@@ -670,3 +670,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-076
 - Image rocov2-train-049591: Ryan S et al. (2017), CC BY, via PubMed Central (PMC5574225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574225>. Published caption: "Sagittal MRI of right knee with chronic osteomyelitis from distal femur diaphysis to most distal aspect."
+
+## rad1-26122617256b0-001
+- Image rocov2-train-007695: Gothner M et al. (2012), CC BY, via PubMed Central (PMC3443664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443664>. Published caption: "Grade I dislocated open fracture of the lower extremity (anterior-posterior)."
+
+## rad1-26122617256b0-003
+- Image rocov2-train-053357: Ramlatchan SR et al. (2020), CC BY, via PubMed Central (PMC7440264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440264>. Published caption: "Lateral plain radiograph of the right index finger demonstrating fracture of the distal third of the proximal phalanx (arrow) with no bone-to-bone contact and intact articular surfaces"
+
+## rad1-26122617256b0-025
+- Image rocov2-train-047119: Ornon G et al. (2020), CC BY, via PubMed Central (PMC7647969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7647969>. Published caption: "Knee Medial Collateral Ligament tear proximal, MRI T2 image with a proximal hypersignal of the MCL representing by the blue arrow"
+
+## rad1-26122617256b0-027
+- Image rocov2-test-001136: Khalyfa A et al. (2022), CC BY, via PubMed Central (PMC9165616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9165616>. Published caption: "Right upper extremity X-ray depicting a right humeral neck fracture (red arrow)"
+
+## rad1-26122617256b0-037
+- Image rocov2-train-011021: Mehdi Nasab SA et al. (2012), CC BY, via PubMed Central (PMC4004990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4004990>. Published caption: "Fracture of the radius and ulna in a 42 year-old man."
+
+## rad1-26122617256b0-043
+- Image rocov2-train-017485: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4780689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780689>. Published caption: "Lateral radiograph of a patient showing an infrapatellar tendon rupture and proximal migration of the left patella."
+
+## rad1-26122617256b0-045
+- Image rocov2-test-000753: Bhat V et al. (2021), CC BY, via PubMed Central (PMC8778647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8778647>. Published caption: "AP X-ray of the pelvis showing sclerosis of the sacroiliac joint margins with widening of the sacroiliac joint space (downward blue arrow).AP - Anteroposterior"
+
+## rad1-26122617256b0-052
+- Image rocov2-train-019742: Kucera T et al. (2016), CC BY, via PubMed Central (PMC5021483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021483>. Published caption: "Lateral X-ray image of the weight bearing left foot, visible negative inclination of calcaneus (white line), and collapse of middle part of tarsus (angle α) with plantar prominence of cuboid bone (arrow)."
+
+## rad1-26122617256b0-056
+- Image rocov2-train-023259: Zhang CQ et al. (2010), CC BY, via PubMed Central (PMC2920859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2920859>. Published caption: "Initial radiograph of one representative case showing unstable intertrochanteric and subtrochanteric fractures of the right femur."
+
+## rad1-26122617256b0-060
+- Image rocov2-train-047169: Delaney FT et al. (2020), CC BY, via PubMed Central (PMC7447733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7447733>. Published caption: "Axial CT image demonstrating chronic changes of septic arthritis at the left sacroiliac joint. Joint space widening and peri-articular bone deformity with reactive sclerosis is seen (red arrow)"
+
+## rad1-26122617256b0-072
+- Image rocov2-valid-005557: Sanderson B et al. (2022), CC BY, via PubMed Central (PMC9088232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9088232>. Published caption: "AP pelvis inlet view demonstrating a displaced left greater trochanter fracture with two distinct fracture fragments."
+
+## rad1-26122617256b0-074
+- Image rocov2-train-013337: Baidoo PK et al. (2021), CC BY, via PubMed Central (PMC8123753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8123753>. Published caption: "Preoperative pelvic X‐ray, AP, showing fracture dislocation of the left hip joint"
+
+## rad1-26122617256b0-082
+- Image rocov2-valid-000184: Hashem M et al. (2022), CC BY, via PubMed Central (PMC9023225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023225>. Published caption: "AP radiograph of the pelvis showing pseudoarthrosis of femur neck fracture with significant varus deformity: neck-shaft angle, 75 degree; Pauwels type 3, 63 degree."
+
+## rad1-26122617256b0-086
+- Image rocov2-train-007046: Traverso A et al. (2020), CC BY, via PubMed Central (PMC7737432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7737432>. Published caption: "MRI 1. Sagittal T2 fat sat view. Osteomyelitis of the patella (blue arrow) and fat pad infiltration were observed (red arrows)."
+
+## rad1-26122617256b0-090
+- Image rocov2-train-035546: Bansal K et al. (2020), CC BY, via PubMed Central (PMC7526972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526972>. Published caption: "X-ray of the right ankle A 20-mm lesion seen in the distal tibia diaphysis was highly concerning for osteomyelitis with a Brodie's abscess given the aggressive periosteal reaction."
+
+## rad1-26122617256b0-093
+- Image rocov2-test-000047: Aflatooni J et al. (2022), CC BY, via PubMed Central (PMC9529202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9529202>. Published caption: "Anterior-posterior tibia-fibula radiographs of initial open tibia/fibula shaft fractures."
+
+## rad1-26122617256b0-100
+- Image rocov2-train-059528: Wafa H et al. (2018), CC BY, via PubMed Central (PMC5771369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771369>. Published caption: "Pelvic x-rays showed a bilateral sacroiiitis grade 4"

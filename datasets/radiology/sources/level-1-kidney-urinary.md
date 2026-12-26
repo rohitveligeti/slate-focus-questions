@@ -502,3 +502,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-061
 - Image rocov2-train-016271: Amacher SA et al. (2021), CC BY, via PubMed Central (PMC7913388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913388>. Published caption: "Contrast-enhanced abdominal CT scan, with a bilateral hypo-perfused renal cortex and an adequately perfused renal medulla = “reverse rim sign”. This finding is pathognomonic for acute renal cortical necrosis"
+
+## rad1-26122617256b0-038
+- Image rocov2-valid-001248: De Lorenzis E et al. (2022), CC BY, via PubMed Central (PMC9457409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9457409>. Published caption: "CT scan showing multiple kidney stones in a patient affected by spina bifida."
+
+## rad1-26122617256b0-071
+- Image rocov2-train-019612: Chandhoke RA et al. (2015), CC BY, via PubMed Central (PMC4996560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996560>. Published caption: "Preoperative voiding cystourethrogram (VCUG) showing ballooning of large left bladder diverticulum measuring 400 mL based on post void residual urine volume."
+
+## rad1-26122617256b0-075
+- Image rocov2-train-009040: Doddi S et al. (2009), CC BY, via PubMed Central (PMC2769438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769438>. Published caption: "MRI confirming that the mass is an adrenal myelolipoma."
+
+## rad1-26122617256b0-077
+- Image rocov2-train-004073: Abt D et al. (2014), CC BY, via PubMed Central (PMC4058583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058583>. Published caption: "Retrograde ureteropyelography showing ureteral stenosis at the L3 vertebral level."

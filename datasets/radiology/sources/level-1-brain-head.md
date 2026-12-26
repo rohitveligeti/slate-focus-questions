@@ -538,3 +538,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-070
 - Image rocov2-train-022757: Shan K et al. (2017), CC BY, via PubMed Central (PMC5314602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5314602>. Published caption: "A brain computed tomography image showing the thrombus in the left middle cerebral artery (arrow)"
+
+## rad1-26122617256b0-006
+- Image rocov2-valid-004354: Faure Conter C et al. (2022), CC BY, via PubMed Central (PMC9557181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9557181>. Published caption: "Post-contrast sagittal T1-weighted MRI showing bifocal germinoma."
+
+## rad1-26122617256b0-007
+- Image rocov2-train-031704: Stroehle M et al. (2017), CC BY, via PubMed Central (PMC5628234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628234>. Published caption: "Severe traumatic brain injury with skull impression, intraventricular bleeding, midline shift, brain edema, and intracerebral bleeding."
+
+## rad1-26122617256b0-008
+- Image rocov2-train-046812: Nagasaki H et al. (2017), CC BY, via PubMed Central (PMC5331233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5331233>. Published caption: "Axial computed tomography showing a diffuse subarachnoid hemorrhage in the basal cistern that is relatively prominent on the right side."
+
+## rad1-26122617256b0-012
+- Image rocov2-valid-006811: Anderson DJ et al. (2022), CC BY, via PubMed Central (PMC9364427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364427>. Published caption: "Brain MRI showing a left frontal extra-axial mass (1.0 x 0.8 cm) confirmed to be a meningioma on pathology"
+
+## rad1-26122617256b0-018
+- Image rocov2-train-004426: Garnett MR et al. (2007), CC BY, via PubMed Central (PMC1855047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1855047>. Published caption: "CT of a craniopharyngioma. This unenhanced CT shows a calcified cystic structure in the supra sellar region, together with hydrocephalus"
+
+## rad1-26122617256b0-019
+- Image rocov2-train-011306: Patel VJ et al. (2015), CC BY, via PubMed Central (PMC4627833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627833>. Published caption: "Contrasted MR demonstrating DVA and surrounding vasogenic edema"
+
+## rad1-26122617256b0-023
+- Image rocov2-train-054067: Thakur R et al. (2018), CC BY, via PubMed Central (PMC5843387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843387>. Published caption: "Sagittal reconstruction image from a computed tomography angiogram demonstrates the cerebellar parenchymal hematoma (arrow) and the adjacent arteriovenous malformation (double arrow)."
+
+## rad1-26122617256b0-031
+- Image rocov2-train-038912: Iencean SM et al. (2008), CC BY, via PubMed Central (PMC3018963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018963>. Published caption: "A contrast CT image of a deep frontal tumor with brain edema as a case of parenchymatous intracranial hypertension"
+
+## rad1-26122617256b0-035
+- Image rocov2-test-002261: Opara NU (2022), CC BY, via PubMed Central (PMC9230689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230689>. Published caption: "Head CT scan showing multiple cysticerci in the cerebral cortex."
+
+## rad1-26122617256b0-039
+- Image rocov2-train-011780: Wang F et al. (2021), CC BY, via PubMed Central (PMC8479872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8479872>. Published caption: "Computed tomography head showed an acute left subdural hemorrhage with significant left-to-right midline shift."
+
+## rad1-26122617256b0-063
+- Image rocov2-train-000442: Vegunta R et al. (2021), CC BY, via PubMed Central (PMC7919759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919759>. Published caption: "Patient 3 imaging result. The image shows acute or subacute left PCA distribution infarct. Additional smaller infarct within the left splenium of the corpus callosum is also seen. PCA: posterior cerebral artery"
+
+## rad1-26122617256b0-096
+- Image rocov2-test-006634: Edzie EKM et al. (2021), CC BY, via PubMed Central (PMC8797039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797039>. Published caption: "an axial non-enhanced CT scan of the head showing hyperdense collections of acute blood attenuation in the sulci in keeping with acute subarachnoid hemorrhage (blue short arrows)"

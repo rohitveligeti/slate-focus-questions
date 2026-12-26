@@ -400,3 +400,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-068
 - Image rocov2-valid-002283: Tarsitano A et al. (2021), CC BY, via PubMed Central (PMC8658100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8658100>. Published caption: "CT scan showing the incidental finding of a small osteoma located in the floor of the left maxillary sinus (white arrow)."
+
+## rad1-26122617256b0-015
+- Image rocov2-train-035121: Rose AM et al. (2017), CC BY, via PubMed Central (PMC5741819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5741819>. Published caption: "CT scan showing left orbital melanoma, with a typical configuration suggesting a well-defined benign mass; the rapid onset of symptoms over a few months, however, belies the sinister nature of the condition."
+
+## rad1-26122617256b0-024
+- Image rocov2-test-008506: Kamath S et al. (2022), CC BY, via PubMed Central (PMC8824768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8824768>. Published caption: "CT scan of head - axial view showing right parapharyngeal abscess"
+
+## rad1-26122617256b0-026
+- Image rocov2-valid-007408: Barber L et al. (2022), CC BY, via PubMed Central (PMC8943115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943115>. Published caption: "Angiography of the right common carotid angiography demonstrated a large pseudoaneurysm filling from the junction of the right petrous and laceral segments of the internal carotid artery with active bleeding"
+
+## rad1-26122617256b0-087
+- Image rocov2-train-010089: Feller L et al. (2009), CC BY, via PubMed Central (PMC2779176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779176>. Published caption: "Cropped panoramic radiograph of fibrous dysplasia of the left mandible. Note the diffuse mottled-glass appearance and tooth displacement."

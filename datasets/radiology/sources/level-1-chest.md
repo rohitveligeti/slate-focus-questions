@@ -1159,3 +1159,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-090
 - Image rocov2-valid-001852: Abello Vaamonde JA et al. (2022), CC BY, via PubMed Central (PMC9307268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307268>. Published caption: "Frontal chest CT at admission: right pleural effusion occupying 100% of the lung."
+
+## rad1-26122617256b0-002
+- Image rocov2-train-005487: Sonia F et al. (2020), CC BY, via PubMed Central (PMC7515794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515794>. Published caption: "Computed tomographic image of chest on day 8 of admission. Green arrow represents pneumothorax and red arrow represents pneumomediastinum."
+
+## rad1-26122617256b0-005
+- Image rocov2-train-048189: Cheta J et al. (2017), CC BY, via PubMed Central (PMC5734466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734466>. Published caption: "CTPA with extensive embolic filling defects throughout the pulmonary vasculature. Significant embolic filling defects are noted in the right (red arrow) and left (blue) main pulmonary artery."
+
+## rad1-26122617256b0-010
+- Image rocov2-train-004830: Miller JC et al. (2019), CC BY, via PubMed Central (PMC6692994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6692994>. Published caption: "Chest X‐ray showing left‐sided pleural air‐fluid level with mediastinal shift concerning for hydropneumothorax"
+
+## rad1-26122617256b0-013
+- Image rocov2-train-039800: King P (2012), CC BY, via PubMed Central (PMC3567431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3567431>. Published caption: "Computed tomography (CT) scan of a subject with severe lower lobe bronchiectasis and recurrent isolation of H . influenzae from sputum."
+
+## rad1-26122617256b0-021
+- Image rocov2-train-024407: Kundu S et al. (2010), CC BY, via PubMed Central (PMC2988167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988167>. Published caption: "Chest X-ray showing right-sided pyopneumothorax with bilateral parenchymal lesions"
+
+## rad1-26122617256b0-032
+- Image rocov2-train-016587: Garcia L et al. (2018), CC BY, via PubMed Central (PMC5891102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5891102>. Published caption: "Computed tomography scan of the chest of a 37‐year‐old woman with Lemierre's syndrome shows multifocal pneumonia (solid arrows) with bilateral pleural effusion (dashed arrows)."
+
+## rad1-26122617256b0-033
+- Image rocov2-train-000200: Kumar A et al. (2009), CC BY, via PubMed Central (PMC2685771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2685771>. Published caption: "Chest X-ray showing free air under diaphragm (single arrow head) along with the Bochdalek hernia on the right side (double arrow head)."
+
+## rad1-26122617256b0-036
+- Image rocov2-test-004818: Huang S et al. (2022), CC BY, via PubMed Central (PMC9038431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038431>. Published caption: "Chest X-ray of the patient upon admission demonstrating right-sided loculated pleural effusion (red arrow)."
+
+## rad1-26122617256b0-040
+- Image rocov2-train-003277: Elkholy KO et al. (2020), CC BY, via PubMed Central (PMC7495962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495962>. Published caption: "Chest X-ray shows bilateral pleural effusions (blue arrows) and cardiomegaly."
+
+## rad1-26122617256b0-041
+- Image rocov2-test-000436: Raja A et al. (2022), CC BY, via PubMed Central (PMC9236696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236696>. Published caption: "CT chest showing right-sided pleural effusion."
+
+## rad1-26122617256b0-042
+- Image rocov2-train-012580: Silva C et al. (2016), CC BY, via PubMed Central (PMC4737041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4737041>. Published caption: "Chest X-ray with left-sided pneumothorax and cervical subcutaneous emphysema."
+
+## rad1-26122617256b0-057
+- Image rocov2-train-007795: Thambidurai L et al. (2017), CC BY, via PubMed Central (PMC6159249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159249>. Published caption: "Case 2(c): Axial CT image of the chest in lung window shows cavitating consolidation in the left upper lobe."
+
+## rad1-26122617256b0-059
+- Image rocov2-train-007114: K C N et al. (2021), CC BY, via PubMed Central (PMC8384385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8384385>. Published caption: "CT pulmonary angiography with septic embolus in the right lung as shown by the red arrow."
+
+## rad1-26122617256b0-079
+- Image rocov2-train-036016: Kisku KH et al. (2008), CC BY, via PubMed Central (PMC2853047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853047>. Published caption: "Chest X- ray showing opaque left hemithorax with signs of volume loss."
+
+## rad1-26122617256b0-080
+- Image rocov2-train-014209: Arıkan Akdağlı S et al. (2014), CC BY, via PubMed Central (PMC4454048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454048>. Published caption: "Pneumocystis pneumonia showing bilateral, perihilar ground-glass opacities; the lung periphery is spared."
+
+## rad1-26122617256b0-083
+- Image rocov2-train-019066: Cantinotti M et al. (2011), CC BY, via PubMed Central (PMC3268750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268750>. Published caption: "Chest X-Ray. Diffuse, bilateral, small lung nodules suggestive of acute miliary pulmonary tuberculosis."
+
+## rad1-26122617256b0-084
+- Image rocov2-test-004467: Mir ZE et al. (2022), CC BY, via PubMed Central (PMC9167472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167472>. Published caption: "thoracic CT scan showing diffuse patchy ground-glass opacities suggesting COVID-19 pneumonia with pulmonary impairment of 50%"
+
+## rad1-26122617256b0-092
+- Image rocov2-train-055289: Oizumi H et al. (2016), CC BY, via PubMed Central (PMC5124430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5124430>. Published caption: "Initial chest computed tomography. Computed tomogram showed slight pericardial effusion (arrow). Computed tomogram showed left hemothorax with extravasation of contrast (arrow heads)"
+
+## rad1-26122617256b0-094
+- Image rocov2-test-003009: El Marraki Z et al. (2022), CC BY, via PubMed Central (PMC9577392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577392>. Published caption: "Thoracic angioscan showing bilateral proximal pulmonary embolism."
+
+## rad1-26122617256b0-095
+- Image rocov2-test-004796: Kumar S et al. (2021), CC BY, via PubMed Central (PMC8716128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716128>. Published caption: "Contrast-enhanced computed tomography (CECT) thorax showing loculated pleural effusion (A) and pleural effusion with communication to subcutaneous plane (B)."
+
+## rad1-26122617256b0-098
+- Image rocov2-train-041719: Daliya P et al. (2012), CC BY, via PubMed Central (PMC3954270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954270>. Published caption: "Erect chest x-ray confirming perforation following withdrawal of the nasogastric tube"
+
+## rad1-26122617256b0-099
+- Image rocov2-train-014655: Sureka B et al. (2016), CC BY, via PubMed Central (PMC4863188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863188>. Published caption: "Pleural effusion. Ultrasound image showing right pleural effusion (arrow) with passive atelectasis."

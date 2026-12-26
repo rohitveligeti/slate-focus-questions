@@ -133,3 +133,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-063
 - Image rocov2-train-005037: Xiang L et al. (2014), CC BY, via PubMed Central (PMC4219764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219764>. Published caption: "An 8-week fetus associated with a small (less than one-third of the chorionic sac circumference) subchorionic hematoma (arrows) [26]."
+
+## rad1-26122617256b0-020
+- Image rocov2-train-048699: Jurkiewicz E et al. (2015), CC BY, via PubMed Central (PMC4560768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560768>. Published caption: "Case 2. Axial unenhanced CT scan demonstrates bilateral teratomas of the ovaries with intratumoral fat and focal calcifications (seen on the left side)"
+
+## rad1-26122617256b0-022
+- Image rocov2-train-020201: Goetze C et al. (2021), CC BY, via PubMed Central (PMC8461941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8461941>. Published caption: "Antero-posterior radiography of the pelvis which shows advanced osteoarthritis secondary to hip dysplasia of both sides combined with a congenital pubic diastasis of 18 cm"

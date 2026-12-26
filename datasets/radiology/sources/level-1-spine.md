@@ -178,3 +178,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-048
 - Image rocov2-train-016905: Gerszten PC et al. (2016), CC BY, via PubMed Central (PMC5059158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059158>. Published caption: "Case Example of a Four-Level ACDF Using the Optio-C ImplantA 65-year-old man presented with progressive cervical spondylotic myelopathy with a sagittal T2 weighted MRI demonstrating four levels of cervical stenosis."
+
+## rad1-26122617256b0-004
+- Image rocov2-train-038590: Berger AA et al. (2020), CC BY, via PubMed Central (PMC7495963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495963>. Published caption: "Sagittal CT of the lumbar spine. Sagittal CT of the lumbar spine demonstrating a defect at the L4 level. The red arrow highlights a fracture at the L4 pars interarticularis."
+
+## rad1-26122617256b0-009
+- Image rocov2-train-010544: Endo K et al. (2014), CC BY, via PubMed Central (PMC3997712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997712>. Published caption: "Magnetic resonance image demonstrated a large sacral tumor that spread into the soft tissue and compressed the rectum."
+
+## rad1-26122617256b0-034
+- Image rocov2-train-035374: Srikantia N et al. (2009), CC BY, via PubMed Central (PMC2885881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2885881>. Published caption: "MRI of spine showing the collapse of dorsal 9 vertebra with cord compression"
+
+## rad1-26122617256b0-049
+- Image rocov2-train-009092: Koakutsu T et al. (2012), CC BY, via PubMed Central (PMC3282246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3282246>. Published caption: "MR images of the lumbar spine revealed spinal canal stenosis at L4/5 (T2-weighted image, sagittal section)."
+
+## rad1-26122617256b0-054
+- Image rocov2-train-050921: Langberg S et al. (2020), CC BY, via PubMed Central (PMC7434279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434279>. Published caption: "Axial T-2 weighted magnetic resonance imaging pelvis revealing a 3.4 x 3.2 x 7.9 centimeter abscess involving the left paraspinal muscle (*)."
+
+## rad1-26122617256b0-069
+- Image rocov2-train-008620: Chaturvedi A et al. (2009), CC BY, via PubMed Central (PMC2747413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747413>. Published caption: "Axial T2W MRI image at L3–4 shows a left facet synovial cyst (arrow)."
+
+## rad1-26122617256b0-085
+- Image rocov2-train-056692: Riahi H et al. (2018), CC BY, via PubMed Central (PMC6032692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032692>. Published caption: "Aneurysmal bone cyst of C2. Lateral radiograph of the cervical spine shows an expansile lesion of the spinous process of C2 (arrow)."
+
+## rad1-26122617256b0-091
+- Image rocov2-train-024244: Schiedo RM et al. (2017), CC BY, via PubMed Central (PMC5519309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519309>. Published caption: "Non-contrast T2 MRI of the spine. There is evidence of osteomyelitis at the L2-L3 and L3-L4 intervertebral levels with abscess in the disc space at the L3-L4 and anterior aspect of the disc at L2-L3."

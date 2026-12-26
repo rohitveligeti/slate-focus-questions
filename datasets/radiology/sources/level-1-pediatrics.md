@@ -163,3 +163,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-067
 - Image rocov2-test-005036: Hong P et al. (2021), CC BY, via PubMed Central (PMC8790532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8790532>. Published caption: "Gartland type III supracondylar fracture of a 4-year-old girl."
+
+## rad1-26122617256b0-017
+- Image rocov2-train-045122: Kennedy IW et al. (2014), CC BY, via PubMed Central (PMC3927262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3927262>. Published caption: "Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’ fragment."

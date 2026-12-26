@@ -1039,3 +1039,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-091
 - Image rocov2-train-042054: Rosenbohm A et al. (2017), CC BY, via PubMed Central (PMC5623666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5623666>. Published caption: "Pericardial effusion (arrow) in short axis view."
+
+## rad1-26122617256b0-011
+- Image rocov2-train-021602: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8085638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085638>. Published caption: "Thoracoabdominal computed tomography in coronal view during visit in the emergency department showing a massive thrombus in the aortoiliac region"
+
+## rad1-26122617256b0-014
+- Image rocov2-train-037077: Sakellaridis T et al. (2006), CC BY, via PubMed Central (PMC1403776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1403776>. Published caption: "MRI revealing a thrombus in the inferior vena cava (the arrow shows the thrombus)]."
+
+## rad1-26122617256b0-028
+- Image rocov2-train-001539: Trimeche B et al. (2009), CC BY, via PubMed Central (PMC2829621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829621>. Published caption: "Transesophageal echocardiography revealing large heterogeneous density tumor in the left atrium."
+
+## rad1-26122617256b0-046
+- Image rocov2-train-030415: Saleh Y et al. (2018), CC BY, via PubMed Central (PMC5986037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5986037>. Published caption: "Left ventricular angiogram showing a large inferior wall aneurysm."
+
+## rad1-26122617256b0-055
+- Image rocov2-train-026031: Sammut J et al. (2012), CC BY, via PubMed Central (PMC3954361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954361>. Published caption: "More proximal computed tomography demonstrating left accessory renal artery arising from origin of abdominal aortic aneurysm that was supplying the lower pole tumour, the superior aspect of which can also be visualised"
+
+## rad1-26122617256b0-065
+- Image rocov2-train-013867: Ata F et al. (2020), CC BY, via PubMed Central (PMC7410400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410400>. Published caption: "Red arrows: circumferential pericardial effusion (echocardiogram)."
+
+## rad1-26122617256b0-066
+- Image rocov2-valid-006686: Hamid K et al. (2022), CC BY, via PubMed Central (PMC9275549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275549>. Published caption: "Computed tomography angiogram for pulmonary embolism. Yellow arrow pointing to contrast filling defect at the location of the right atrial thrombus."
+
+## rad1-26122617256b0-070
+- Image rocov2-train-038754: Manasrah N et al. (2021), CC BY, via PubMed Central (PMC7997683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7997683>. Published caption: "LHC shows spiral dissection of the RCA.LHC, left heart catheterization; RCA, right coronary artery"
+
+## rad1-26122617256b0-076
+- Image rocov2-train-055010: Singh G et al. (2020), CC BY, via PubMed Central (PMC7458717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458717>. Published caption: "Echocardiogram -- apical four-chamber view demonstrating a heterogeneous left ventricular thrombus at the apex (arrow)."
+
+## rad1-26122617256b0-081
+- Image rocov2-train-021006: Lewars J et al. (2021), CC BY, via PubMed Central (PMC8139363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139363>. Published caption: "Transesophageal echocardiogram demonstrating left atrial mural thrombus.RA: Right atrium; LA: Left atrium; RV: Right ventricle; LV: Left ventricle"
+
+## rad1-26122617256b0-088
+- Image rocov2-valid-006229: Zayour M et al. (2022), CC BY, via PubMed Central (PMC9326958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9326958>. Published caption: "MRI T2 sequence showing mid myocardial increased signal in the inferolateral wall suggesting myocarditis (blue arrow)."

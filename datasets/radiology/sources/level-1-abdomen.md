@@ -1225,3 +1225,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617209fb-086
 - Image rocov2-train-001569: Amoateng M et al. (2021), CC BY, via PubMed Central (PMC8053063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053063>. Published caption: "C.T. abdomen revealing abscess in the 7th segment of the liver."
+
+## rad1-26122617256b0-016
+- Image rocov2-valid-007884: Ropero-Luis G et al. (2022), CC BY, via PubMed Central (PMC9060836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9060836>. Published caption: "Coronal section of the abdominal CT scan performed on admission, showing abscesses in the psoas (orange arrow) and quadratus lumborum (yellow arrow) muscles, and local cellulitis adjacent to the latter (ellipse)."
+
+## rad1-26122617256b0-029
+- Image rocov2-train-029759: Xu T et al. (2013), CC BY, via PubMed Central (PMC3809316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3809316>. Published caption: "Computed tomography (CT) scan demonstrating left lumbar hernia containing fatty tissue"
+
+## rad1-26122617256b0-030
+- Image rocov2-train-010189: Lehwald N et al. (2010), CC BY, via PubMed Central (PMC3016302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016302>. Published caption: "Undifferentiated carcinoma, sarcomatoid variant of the head of the pancreas: computed tomography scan of the abdomen shows a lesion of the head of the pancreas head with cystic and solid parts."
+
+## rad1-26122617256b0-044
+- Image rocov2-train-058808: Ochoa JE et al. (2016), CC BY, via PubMed Central (PMC4856910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856910>. Published caption: "CT abdomen and pelvis sagittal view demonstrating severe stenosis at the origin of the celiac artery."
+
+## rad1-26122617256b0-047
+- Image rocov2-train-035774: Zafar AM et al. (2008), CC BY, via PubMed Central (PMC2612686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2612686>. Published caption: "Pre-operative abdominal computed tomography scan of the patient demonstrating characteristic features of mesenteric panniculitis; 'misty mesentry' (white arrow) and whorling/stranding of the mesentry (arrowhead)."
+
+## rad1-26122617256b0-048
+- Image rocov2-test-005666: Abdullah M et al. (2022), CC BY, via PubMed Central (PMC9447472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447472>. Published caption: "CT scan with contrast of the abdomen and pelvis, axial view showing pancreatic pseudocyst."
+
+## rad1-26122617256b0-050
+- Image rocov2-valid-004409: Wang J et al. (2021), CC BY, via PubMed Central (PMC8610450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610450>. Published caption: "Computed tomography of the abdomen and pelvis with intravenous contrast depicting a perisplenic hematoma (arrow) with small amounts of blood products extending into the intraperitoneal space from the spleen (X)."
+
+## rad1-26122617256b0-051
+- Image rocov2-valid-007905: Chen CC et al. (2022), CC BY, via PubMed Central (PMC9177220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177220>. Published caption: "Axial view of abdominal computed tomography. Gallstone in the distal ileum."
+
+## rad1-26122617256b0-053
+- Image rocov2-train-040659: Okur SK et al. (2016), CC BY, via PubMed Central (PMC4812262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4812262>. Published caption: "CT image showing 98 × 95 mm abscess with air-fluid levels at the entrance to the pelvic cavity."
+
+## rad1-26122617256b0-058
+- Image rocov2-train-024462: Stillman K et al. (2015), CC BY, via PubMed Central (PMC4427215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427215>. Published caption: "Axial view computed tomographic scan revealing hematoma within the rectus sheath (arrow)."
+
+## rad1-26122617256b0-061
+- Image rocov2-train-050136: Nikolopoulos I et al. (2014), CC BY, via PubMed Central (PMC4098984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4098984>. Published caption: "CT abdomen and pelvis coronal view with IV contrast illustrating left sided femoral hernia containing small bowel and small bowel obstruction."
+
+## rad1-26122617256b0-062
+- Image rocov2-test-008646: Abed V et al. (2022), CC BY, via PubMed Central (PMC9170386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170386>. Published caption: "CT scan showing intussusception in the left hemiabdomen."
+
+## rad1-26122617256b0-064
+- Image rocov2-test-002855: Alharbi OT et al. (2022), CC BY, via PubMed Central (PMC9536811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536811>. Published caption: "Axial view of the foreign body in distal ileum (yellow arrow)."
+
+## rad1-26122617256b0-067
+- Image rocov2-train-002363: Krämer S et al. (2020), CC BY, via PubMed Central (PMC7756753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7756753>. Published caption: "Severe esophageal stenosis in a patient with RDEB"
+
+## rad1-26122617256b0-068
+- Image rocov2-valid-004077: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Coronal CT showing gallstone within the lumen of the duodenum (white arrow) and also note gas within the common bile duct (black arrow)."
+
+## rad1-26122617256b0-073
+- Image rocov2-test-006431: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Axial computed tomography image of the abdomen.A calculus (blue arrow) is visualised within the duodenum. Further evidence of gastric dilatation can be seen (red arrow)."
+
+## rad1-26122617256b0-078
+- Image rocov2-train-043698: Flageole H et al. (2011), CC BY, via PubMed Central (PMC3350058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350058>. Published caption: "Abdominal X-ray at first presentation confirming profound constipation with large fecaloma."
+
+## rad1-26122617256b0-089
+- Image rocov2-train-049588: Willingham FF et al. (2015), CC BY, via PubMed Central (PMC4402559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4402559>. Published caption: "Image from a computed tomography scan demonstrating an endophytic tumor arising in a challenging location in the gastric antrum."
+
+## rad1-26122617256b0-097
+- Image rocov2-train-021990: Burns RL et al. (2016), CC BY, via PubMed Central (PMC4912998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4912998>. Published caption: "Axial CT image demonstrating mesenteric fat stranding (oval) with enlarged mesenteric lymph nodes (arrow) indicative of mesenteric panniculitis."
