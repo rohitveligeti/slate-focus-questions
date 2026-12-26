@@ -946,3 +946,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-025
 - Image rocov2-train-015389: Elkholy KO et al. (2021), CC BY, via PubMed Central (PMC7942390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7942390>. Published caption: "LAD thrombosis. Angiogram image showing thrombosis in the mid-LAD (notice abrupt discontinuation of the contrast material; white arrow).LAD, left anterior descending artery"
+
+## rad1-26122617150d7-008
+- Image rocov2-train-047690: Roberts CE et al. (2021), CC BY, via PubMed Central (PMC8516026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8516026>. Published caption: "Posteroanterior chest radiograph showing placement of ICD with the calcified ventricular aneurysm wall seen projecting over the left heart (yellow arrow)."
+
+## rad1-26122617150d7-017
+- Image rocov2-valid-004380: Thomas RP et al. (2021), CC BY, via PubMed Central (PMC8642069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8642069>. Published caption: "Computed tomography angiogram revealed high dense concentric mural thickening involving the ascending and descending thoracic aorta (arrows) representing an intramural hematoma."
+
+## rad1-26122617150d7-022
+- Image rocov2-train-029073: Spangler R et al. (2014), CC BY, via PubMed Central (PMC4306086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306086>. Published caption: "CT angiogram demonstrating stenosis of the superior mesenteric artery."
+
+## rad1-26122617150d7-023
+- Image rocov2-train-031371: Magdás A et al. (2021), CC BY, via PubMed Central (PMC8161442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161442>. Published caption: "2D transthoracic echocardiography, apical four chamber view—the left ventricular cavity is filled by multiple thrombi: apical-septal (AS), -lateral (AL) and basal-infero-septal (BIS)."
+
+## rad1-26122617150d7-026
+- Image rocov2-train-034196: Maia ADS et al. (2020), CC BY, via PubMed Central (PMC7731853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731853>. Published caption: "Pericardial effusion visualized in the trauma center during FAST."
+
+## rad1-26122617150d7-030
+- Image rocov2-train-039036: Hussain A et al. (2021), CC BY, via PubMed Central (PMC7916442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7916442>. Published caption: "Cardiac MRI showing extensive sub-epicardial lateral wall LGE (shown by arrows) in keeping with myocarditis.MRI: magnetic resonance imaging, LGE: late gadolinium enhancement."
+
+## rad1-26122617150d7-032
+- Image rocov2-train-029731: Herrera Ortiz AF et al. (2021), CC BY, via PubMed Central (PMC8294112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294112>. Published caption: "Chest radiography showing dextrocardia (white arrows)"
+
+## rad1-26122617150d7-035
+- Image rocov2-valid-002346: Dá Mesquita Faustino F et al. (2022), CC BY, via PubMed Central (PMC9464420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464420>. Published caption: "Thoracic computed tomography angiography image in the axial plane at the level of the right ventricle, identifying the air-fluid level in the right ventricular lumen (arrow), compatible with gas embolism."
+
+## rad1-26122617150d7-046
+- Image rocov2-valid-005290: Aimanan K et al. (2022), CC BY, via PubMed Central (PMC9010893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010893>. Published caption: "Long segment occlusion from the origin of left CIA (A) until the proximal CFA (B)."
+
+## rad1-26122617150d7-058
+- Image rocov2-train-035668: Lei Z et al. (2013), CC BY, via PubMed Central (PMC3809194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3809194>. Published caption: "Invasive coronary angiogram of the right coronary artery showing a middle and distal severe stenosis"
+
+## rad1-26122617150d7-082
+- Image rocov2-train-053761: Amano Y et al. (2012), CC BY, via PubMed Central (PMC3438740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3438740>. Published caption: "25-year-old male with acute myocarditis. T2-weighted MRI shows myocardial edema associated with acute myocarditis (arrows). The edema predominantly involves the epicardial or transmural myocardium in the lateral wall."

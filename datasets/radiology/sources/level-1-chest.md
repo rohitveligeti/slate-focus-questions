@@ -1054,3 +1054,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-030
 - Image rocov2-train-031313: Kragel C et al. (2011), CC BY, via PubMed Central (PMC3150316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3150316>. Published caption: "Computed tomographic scan revealing a large pleural-based mass in the left hemithorax."
+
+## rad1-26122617150d7-001
+- Image rocov2-train-003217: Campos Costa F et al. (2020), CC BY, via PubMed Central (PMC7678761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7678761>. Published caption: "CT scan showing a left pneumothorax"
+
+## rad1-26122617150d7-002
+- Image rocov2-train-055470: Tian R et al. (2016), CC BY, via PubMed Central (PMC5370816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5370816>. Published caption: "CTPA confirmed the diagnosis of PTE in the left superior and left inferior pulmonary arteries in case 2. CTPA = computed tomographic pulmonary angiography, PTE = pulmonary thromboembolism."
+
+## rad1-26122617150d7-004
+- Image rocov2-train-011023: Darwish B et al. (2021), CC BY, via PubMed Central (PMC8220229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8220229>. Published caption: "Showing the CXR with the shrapnel in the right hemithorax (red arrows)."
+
+## rad1-26122617150d7-007
+- Image rocov2-train-032741: Akpinar G et al. (2015), CC BY, via PubMed Central (PMC4641300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641300>. Published caption: "Computed tomography scan of the chest demonstrates bilateral pleural effusion."
+
+## rad1-26122617150d7-010
+- Image rocov2-train-042400: Azar N et al. (2019), CC BY, via PubMed Central (PMC6607960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6607960>. Published caption: "Preoperative CT scan of chest demonstrating the wide retroxyphoid defect in the diaphragm with herniated small bowel and colon into the right inferior hemithorax."
+
+## rad1-26122617150d7-011
+- Image rocov2-train-054784: McDonald LS et al. (2014), CC BY, via PubMed Central (PMC4022431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022431>. Published caption: "Axial chest computerized tomography scan demonstrating subcutaneous free air throughout the chest secondary to a pneumothorax."
+
+## rad1-26122617150d7-013
+- Image rocov2-train-013794: Sharma V et al. (2010), CC BY, via PubMed Central (PMC2941259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2941259>. Published caption: "CT chest showing bronchiectasis."
+
+## rad1-26122617150d7-034
+- Image rocov2-train-025964: Miller IJ et al. (2010), CC BY, via PubMed Central (PMC2954972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954972>. Published caption: "Chest CT showing bilateral metastatic tumor nodules in the lung bases."
+
+## rad1-26122617150d7-039
+- Image rocov2-train-046757: Rizzi EB et al. (2011), CC BY, via PubMed Central (PMC3184086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3184086>. Published caption: "28 year-old man with pulmonary tuberculosis, HRCT shows bronchogenic spread and interstitial changes with peribronchial thickening."
+
+## rad1-26122617150d7-051
+- Image rocov2-test-002372: Jain A et al. (2022), CC BY, via PubMed Central (PMC9203265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203265>. Published caption: "CT angiogram of the chest demonstrating large hiatal hernia with air-fluid level in the coronal plane."
+
+## rad1-26122617150d7-053
+- Image rocov2-train-030814: Jagadish PS et al. (2020), CC BY, via PubMed Central (PMC7431304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431304>. Published caption: "Chest X-ray of the patient. The image displays the development of diffuse pulmonary interstitial edema/infiltrates, including perihilar vascular congestion (yellow arrows) and Kerley B lines (blue arrows)"
+
+## rad1-26122617150d7-054
+- Image rocov2-train-043119: Seegobin K et al. (2017), CC BY, via PubMed Central (PMC5646314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5646314>. Published caption: "Chest X-ray with homogenous consolidation in the left lower lung field."
+
+## rad1-26122617150d7-061
+- Image rocov2-valid-009921: Ghabisha S et al. (2021), CC BY, via PubMed Central (PMC8831220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831220>. Published caption: "a chest computed tomography scan reveals a large diaphragmatic defect in the left side and complete collapse of the left lung"
+
+## rad1-26122617150d7-069
+- Image rocov2-train-014353: Tana C et al. (2020), CC BY, via PubMed Central (PMC7565100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565100>. Published caption: "Bilateral pulmonary infiltrates and minimal mediastinal widening (arrows) in a patient with sarcoidosis."
+
+## rad1-26122617150d7-080
+- Image rocov2-train-051394: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8389857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389857>. Published caption: "Computed tomography angiography (CTA) - blue arrow showing right pulmonary embolism"
+
+## rad1-26122617150d7-081
+- Image rocov2-valid-000963: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9249078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249078>. Published caption: "Chest radiograph showing right-sided pneumothorax following removal of malpositioned chest tube"
+
+## rad1-26122617150d7-083
+- Image rocov2-train-030834: Saeed S et al. (2017), CC BY, via PubMed Central (PMC5602445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602445>. Published caption: "Right-sided pneumothorax as shown by the arrows (Right) on initial chest X-ray with tracheostomy tube repositioned (Top arrow)"
+
+## rad1-26122617150d7-084
+- Image rocov2-train-020685: Rajdev K et al. (2020), CC BY, via PubMed Central (PMC7816758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816758>. Published caption: "Chest X-ray showing moderate right-sided apicolateral pneumothorax (depicted by red arrow)."

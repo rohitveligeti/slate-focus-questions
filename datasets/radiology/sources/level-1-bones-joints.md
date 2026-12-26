@@ -583,3 +583,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-033
 - Image rocov2-train-014282: Mitra S et al. (2009), CC BY, via PubMed Central (PMC2902211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902211>. Published caption: "PA view of chest showing fracture of left clavicle"
+
+## rad1-26122617150d7-003
+- Image rocov2-train-053527: Alshehri K et al. (2021), CC BY, via PubMed Central (PMC8442721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8442721>. Published caption: "AP view of the left tibia and fibula fracture. AP: anteroposterior"
+
+## rad1-26122617150d7-015
+- Image rocov2-train-043118: Bagaria V et al. (2008), CC BY, via PubMed Central (PMC2759619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759619>. Published caption: "CT scan showing the retained fragments and fracture of the posterior lip of the acetabulum"
+
+## rad1-26122617150d7-016
+- Image rocov2-train-014375: Vehmas T et al. (2006), CC BY, via PubMed Central (PMC1564413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1564413>. Published caption: "Osteoarthritis makes joint spaces narrow and thus biases finger length measurements."
+
+## rad1-26122617150d7-020
+- Image rocov2-test-002465: Nogueira Gomes T et al. (2022), CC BY, via PubMed Central (PMC9249022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249022>. Published caption: "Left knee X-ray anteroposterior incidence showing signs of osteoarthritis (joint space narrowing and osteophyte formation) and chondrocalcinosis (red arrow)."
+
+## rad1-26122617150d7-024
+- Image rocov2-test-007126: Kim MS (2022), CC BY, via PubMed Central (PMC9250205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250205>. Published caption: "Comminuted midshaft left clavicle fracture (Robinson classification type 2B2)"
+
+## rad1-26122617150d7-025
+- Image rocov2-train-037986: Murphy JD et al. (2021), CC BY, via PubMed Central (PMC8487633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487633>. Published caption: "Sagittal view of preoperative CT scan of the left shoulder demonstrating a four-part proximal humerus (PH) posterior fracture-dislocation."
+
+## rad1-26122617150d7-038
+- Image rocov2-test-008561: Romero-López JP et al. (2021), CC BY, via PubMed Central (PMC8531414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531414>. Published caption: "Chronic changes in a patient with JoSpA. Lateral view showing complete tarsal ankylosis and plantar enthesophytosis. Courtesy of Dr. Rubén Burgos-Vargas."
+
+## rad1-26122617150d7-040
+- Image rocov2-train-040462: Vellingiri K et al. (2020), CC BY, via PubMed Central (PMC7523747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523747>. Published caption: "Plain radiographs of the right foot lateral view showing comminuted right calcaneum fracture with bone loss."
+
+## rad1-26122617150d7-043
+- Image rocov2-train-008167: Ziran B et al. (2015), CC BY, via PubMed Central (PMC4423112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423112>. Published caption: "CT scan of the right shoulder axial view showing the posterior dislocation and reverse Hill Sachs lesion."
+
+## rad1-26122617150d7-047
+- Image rocov2-train-008127: Yalizis MA et al. (2016), CC BY, via PubMed Central (PMC4804075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4804075>. Published caption: "Medial clavicle fracture detected on CT scan."
+
+## rad1-26122617150d7-052
+- Image rocov2-train-012645: Khadabadi NA et al. (2015), CC BY, via PubMed Central (PMC4460205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460205>. Published caption: "A T 2 weighted coronal magnetic resonance imaging (MRI) scan of pelvis with both hips showing oedema adjacent to the fracture line in the neck."
+
+## rad1-26122617150d7-063
+- Image rocov2-test-007751: Mohapatra A et al. (2022), CC BY, via PubMed Central (PMC8815812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815812>. Published caption: "Digital radiograph showing the dislocation of the sternoclavicular joint with separation between the medial end of clavicle (red arrow) and sternum clearly visible (green arrow)."
+
+## rad1-26122617150d7-066
+- Image rocov2-valid-000275: Gomez DN et al. (2022), CC BY, via PubMed Central (PMC9017913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9017913>. Published caption: "T2 weighted image showing a spinoglenoid cyst over the supraspinous fossa of the shoulder. Cruciform measurements show the presence of infraspinatus muscle atrophy."
+
+## rad1-26122617150d7-070
+- Image rocov2-train-050326: Agarwal MP et al. (2009), CC BY, via PubMed Central (PMC2694777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2694777>. Published caption: "X-Ray of pelvis showing sacroilitis."
+
+## rad1-26122617150d7-073
+- Image rocov2-train-052517: Elmadag M et al. (2013), CC BY, via PubMed Central (PMC3612475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3612475>. Published caption: "Patient admitted to our emergency service with right-sided proximal femoral fracture and dislocation."
+
+## rad1-26122617150d7-078
+- Image rocov2-test-000978: Lempainen L et al. (2022), CC BY, via PubMed Central (PMC8932115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932115>. Published caption: "Sagittal gradient echo MRI image that shows patella-tendon complete proximal rupture. Proximal retraction of the patella"
+
+## rad1-26122617150d7-079
+- Image rocov2-train-039626: Sukeik M et al. (2009), CC BY, via PubMed Central (PMC2803971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803971>. Published caption: "AP view showing minimally displaced fracture of proximal humerus."

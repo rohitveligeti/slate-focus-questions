@@ -367,3 +367,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-083
 - Image rocov2-train-031564: Figaro N et al. (2020), CC BY, via PubMed Central (PMC7512093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512093>. Published caption: "Axial computed tomography showing left cervical cystic hygroma."
+
+## rad1-26122617150d7-006
+- Image rocov2-train-009735: Rojas-Jaimes J et al. (2021), CC BY, via PubMed Central (PMC8222648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8222648>. Published caption: "Head computed tomography of the patient, showing perforation of the cartilaginous part of the nasal septum (red arrow)"
+
+## rad1-26122617150d7-009
+- Image rocov2-train-053998: Hodolic M et al. (2014), CC BY, via PubMed Central (PMC4110078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110078>. Published caption: "Positron emission tomography-computed tomography coronal slice: Adenoma of the parathyroid that incidentally took-up 18F-fluorocholine (SUVmax 3.4)."
+
+## rad1-26122617150d7-019
+- Image rocov2-train-049388: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Diffuse large B-cell lymphoma of the left maxillary sinus. Contrast-enhanced CT image showing a homogeneously enhanced lesion accompanied by remaining sinus walls as a linear structure within the tumor (arrows)."

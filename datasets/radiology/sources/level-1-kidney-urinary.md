@@ -472,3 +472,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-031
 - Image rocov2-train-052565: Gagne ML et al. (2018), CC BY, via PubMed Central (PMC5965131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965131>. Published caption: "Computed tomography of the abdomen and pelvis in axial view with arrows demonstrating bilateral hydronephrosis"
+
+## rad1-26122617150d7-042
+- Image rocov2-train-053209: Ghandi Y et al. (2017), CC BY, via PubMed Central (PMC5643871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643871>. Published caption: "Abdominal computed tomography scan, axial view, showing apparent hepatomegaly and a single kidney."
+
+## rad1-26122617150d7-059
+- Image rocov2-train-030750: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8169008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169008>. Published caption: "Right renal angiogram showing stenosis of the right renal artery (red arrow)"
+
+## rad1-26122617150d7-060
+- Image rocov2-train-023838: Lu J et al. (2012), CC BY, via PubMed Central (PMC3305464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305464>. Published caption: "CT showed a tumor at posterior wall of the bladder which has not invaded the perivesical spaces and uterus."
+
+## rad1-26122617150d7-065
+- Image rocov2-train-003229: Bretterbauer KM et al. (2015), CC BY, via PubMed Central (PMC4374331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4374331>. Published caption: "Arterial phase of the computerized tomography showing the ruptured kidney with the central renal angiomyolipoma with retroperitoneal hematoma and precaval right renal artery. 116 × 87 mm (150 × 150 DPI)."

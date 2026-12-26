@@ -118,3 +118,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-024
 - Image rocov2-train-030954: Abdalla-Ribeiro H et al. (2021), CC BY, via PubMed Central (PMC8049285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049285>. Published caption: "USTVBP image showing a longitudinal section of the rectosigmoid segment.Deep endometriosis nodule in the anterior wall with involvement up to the outer muscular layer (blue arrows)."
+
+## rad1-26122617150d7-018
+- Image rocov2-train-059290: Tsuji M et al. (2020), CC BY, via PubMed Central (PMC7655246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655246>. Published caption: "Magnetic resonance imaging was performed before uterine artery embolization. MR images show clearly visible fibroids and not tumors."
+
+## rad1-26122617150d7-048
+- Image rocov2-train-037968: Kumar A et al. (2021), CC BY, via PubMed Central (PMC8257459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257459>. Published caption: "Computerized tomography of abdomen showing enlarged and thrombosed right ovarian vein"
+
+## rad1-26122617150d7-068
+- Image rocov2-train-013963: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Transverse sonogram of a 14-year-old female with mature cystic teratoma demonstrates a cystic Rokitansky nodule (arrows) in a cystic mass. Note that there is echogenic debris at the gravity-dependent portion of the cyst"

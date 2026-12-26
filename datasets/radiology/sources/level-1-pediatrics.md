@@ -157,3 +157,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-021
 - Image rocov2-train-007236: Ayadi ID et al. (2015), CC BY, via PubMed Central (PMC4561136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561136>. Published caption: "Bone demineralization; humerus deformity; radius and ulna fractures with callus formation"
+
+## rad1-26122617150d7-021
+- Image rocov2-train-041692: Al Faqeeh AA et al. (2020), CC BY, via PubMed Central (PMC7574818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574818>. Published caption: "An abdominal radiograph demonstrating a single bubble sign (red arrow), which aligns with the diagnosis of pyloric atresia"
+
+## rad1-26122617150d7-067
+- Image rocov2-test-005036: Hong P et al. (2021), CC BY, via PubMed Central (PMC8790532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8790532>. Published caption: "Gartland type III supracondylar fracture of a 4-year-old girl."

@@ -1120,3 +1120,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-032
 - Image rocov2-train-045931: Raphael C et al. (2010), CC BY, via PubMed Central (PMC3022673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022673>. Published caption: "Abdominal computed tomography scan from 2002 showing a large tumour in the liver that was confirmed on biopsy as hepatic epithelioid hemangioendothelioma.."
+
+## rad1-26122617150d7-005
+- Image rocov2-test-005203: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "Transverse CT image with intravenous contrast of a 29-year-old male. Massive ascites is indicated in the abdomen cavity (stars). The peritoneum's thin linear contrast enhancement is also noted. Tuberculous peritonitis"
+
+## rad1-26122617150d7-012
+- Image rocov2-test-009243: Ali AM et al. (2022), CC BY, via PubMed Central (PMC9112500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9112500>. Published caption: "An axial abdominal CT showing free sub-diaphragmatic with air–fluid levels under right hemidiaphragm (yellow arrow), extensive free intraperitoneal fluid (blue arrow), and left pleural effusion (red arrow)"
+
+## rad1-26122617150d7-027
+- Image rocov2-train-050072: Pandit N et al. (2020), CC BY, via PubMed Central (PMC7509544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7509544>. Published caption: "Computed tomography scan demonstrates jejunojejunal intussusception with a target sign (arrow) and minimal dilated proximal jejunal loop."
+
+## rad1-26122617150d7-028
+- Image rocov2-test-002269: Dubovský M et al. (2022), CC BY, via PubMed Central (PMC9308901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308901>. Published caption: "CT scan - coronal plane. Hematoma of size 130 x 80 x 50 mm in the right musculus rectus abdominis can be seen"
+
+## rad1-26122617150d7-029
+- Image rocov2-train-042630: Takiyama A et al. (2016), CC BY, via PubMed Central (PMC5080717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080717>. Published caption: "Case 3: ascending colon cancer (arrowhead) invading the adjacent small bowel (arrow)"
+
+## rad1-26122617150d7-031
+- Image rocov2-train-001794: Sivasambu B et al. (2015), CC BY, via PubMed Central (PMC4532813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532813>. Published caption: "Computed tomography of abdomen and pelvis axial view showing portal vein thrombosis."
+
+## rad1-26122617150d7-041
+- Image rocov2-train-043674: Hakimian D et al. (2017), CC BY, via PubMed Central (PMC5748310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5748310>. Published caption: "Postmortem CT, axial view, revealing pneumatosis intestinalis along the small bowel and right colon along with free air and unclear fluid in the peritoneal cavity."
+
+## rad1-26122617150d7-049
+- Image rocov2-train-026285: Lansdown AJ et al. (2011), CC BY, via PubMed Central (PMC3147154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3147154>. Published caption: "CT, axial view. The loculated right-sided psoas abscess extends to the skin surface (A)."
+
+## rad1-26122617150d7-050
+- Image rocov2-train-001819: Zhan T et al. (2012), CC BY, via PubMed Central (PMC3533690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3533690>. Published caption: "Magnetic resonance image of rectal cancer prior to neoadjuvant therapy. Arrow indicates the enlarged lymph nodes in mesorectum."
+
+## rad1-26122617150d7-056
+- Image rocov2-train-007670: Ehsan P et al. (2021), CC BY, via PubMed Central (PMC8249145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249145>. Published caption: "CT abdomen showing pancreatic inflammation and edema (white arrows).CT: computed tomography"
+
+## rad1-26122617150d7-057
+- Image rocov2-test-006952: Assad MA et al. (2021), CC BY, via PubMed Central (PMC8584604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8584604>. Published caption: "CT image. Axial image of CT scan of the abdomen demonstrating a right inguinal hernia with a rim-enhancing structure representing the inflamed appendix (arrow).CT, computed tomography"
+
+## rad1-26122617150d7-062
+- Image rocov2-train-030098: Mulita F et al. (2021), CC BY, via PubMed Central (PMC8077386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8077386>. Published caption: "Abdominal CT scan of a 14‐year‐old boy. The spleen contained a large single abscess of 13 cm × 9 cm"
+
+## rad1-26122617150d7-064
+- Image rocov2-train-027637: Bouassria A et al. (2013), CC BY, via PubMed Central (PMC3750490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750490>. Published caption: "Abdominal ultra sonography of our patient showing appendicitis."
+
+## rad1-26122617150d7-071
+- Image rocov2-train-030829: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2788443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788443>. Published caption: "Axial CT image shows complete fracture through the neck of the pancreas, minimal peripancreatic fluid and soft tissue stranding in the peripancreatic fat"
+
+## rad1-26122617150d7-072
+- Image rocov2-train-020971: Kuroda T et al. (2013), CC BY, via PubMed Central (PMC3693877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3693877>. Published caption: "Abdominal CT shows swelling of the pancreas head, multiple pseudopancreatic cysts, and also atrophic kidneys."
+
+## rad1-26122617150d7-075
+- Image rocov2-train-016880: Caserta NMG et al. (2021), CC BY, via PubMed Central (PMC7863710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863710>. Published caption: "A 45 year-old male with hypertriglyceridemia and alcohol use disorder. Oral contrast-enhanced coronal CT, in the portal phase, showing acute pancreatitis complicated by an abscess invading the left inguinal canal."
+
+## rad1-26122617150d7-076
+- Image rocov2-train-009612: Lourenço S et al. (2020), CC BY, via PubMed Central (PMC7733777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733777>. Published caption: "Abdomino-pelvic CT (axial section) revealing the gallstone (white arrow) impacted in terminal ileum, causing proximal small bowel dilatation."
+
+## rad1-26122617150d7-077
+- Image rocov2-test-007891: Akyüz B (2022), CC BY, via PubMed Central (PMC9536805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536805>. Published caption: "CT shows right hepatic lobe subcapsular abscess (arrowheads)."

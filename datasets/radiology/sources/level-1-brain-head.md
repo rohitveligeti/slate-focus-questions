@@ -499,3 +499,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226163458a-020
 - Image rocov2-train-002252: Maduemem K et al. (2018), CC BY, via PubMed Central (PMC5898842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898842>. Published caption: "No new haemorrhage. There is marked increase in hydrocephalus involving both lateral ventricles (arrow) and the third ventricle."
+
+## rad1-26122617150d7-033
+- Image rocov2-train-030347: Zeleňák K et al. (2021), CC BY, via PubMed Central (PMC8229281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8229281>. Published caption: "Detection of right middle cerebral artery occlusion by artificial intelligence from NCCT scan."
+
+## rad1-26122617150d7-036
+- Image rocov2-train-034005: Bhogal S et al. (2021), CC BY, via PubMed Central (PMC8219174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219174>. Published caption: "MRI demonstrating suprasellar mass (yellow arrow) measuring 2.5 x 2.2 x 2.0 cm, abutting and uplifting the optic chiasm, findings compatible with a hemorrhagic pituitary adenoma."
+
+## rad1-26122617150d7-037
+- Image rocov2-train-051599: Bagshaw SM et al. (2004), CC BY, via PubMed Central (PMC515303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC515303>. Published caption: "Computerized Tomography (CT) head showing diffuse cerebral edema with effacement of basal cisterns and generalized loss of gray-white differentiation"
+
+## rad1-26122617150d7-044
+- Image rocov2-train-011253: Bakhshi SK et al. (2021), CC BY, via PubMed Central (PMC8482807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482807>. Published caption: "Right frontal arteriovenous malformation (case 1)Pre-operative digital subtraction angiogram of right internal carotid artery showing the arteriovenous malformation as well as the coiled middle cerebral artery aneurysm."
+
+## rad1-26122617150d7-045
+- Image rocov2-train-003628: Bhargava R (2019), CC BY, via PubMed Central (PMC6707494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707494>. Published caption: "Acute subdural hematoma: extra-axial hyperdense area along calvarium of right frontoparietal regions. Note the midline shift, subfalcine herniation (arrow) and cerebral edema"
+
+## rad1-26122617150d7-055
+- Image rocov2-test-000185: Lin TY et al. (2022), CC BY, via PubMed Central (PMC8780981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8780981>. Published caption: "Magnetic resonance imaging with contrast revealed filling defect of the superior sagittal sinus (white arrow) that confirm the diagnosis of cerebral venous sinus thrombosis. A, anterior; P, posterior; H, head; F, foot."
+
+## rad1-26122617150d7-074
+- Image rocov2-test-001505: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9015058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015058>. Published caption: "A: Encephalomalacia of the left frontoparietal lobes corresponding to a previous infarction of the left MCA territory. B: Associated skull vault thickening."

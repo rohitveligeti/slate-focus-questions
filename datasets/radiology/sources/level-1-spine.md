@@ -166,3 +166,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-014
 - Image rocov2-train-012026: Zhang S et al. (2017), CC BY, via PubMed Central (PMC5217254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5217254>. Published caption: "Preoperative sagittal view of computed tomographic scans of the thoracic spine revealed the burst fractures of T7 vertebrae and complete dislocation of T6 vertebrae"
+
+## rad1-26122617150d7-014
+- Image rocov2-valid-007267: Alshamrani AM et al. (2021), CC BY, via PubMed Central (PMC8643015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8643015>. Published caption: "Coronal computed tomography image of the spine demonstrating complete lateral dislocation of the lumbar spine (arrow)"
