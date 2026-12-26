@@ -703,3 +703,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-074
 - Image rocov2-train-003333: Ghazali AB et al. (2021), CC BY, via PubMed Central (PMC8257362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257362>. Published caption: "Maxillary odontogenic myxoma in a 26-year-old woman (Patient 3). Cropped panoramic image shows ill-defined multilocular radiolucency located in the dentate area from maxillary right first premolar to the third molar."
+
+## rad1-261226202563a-033
+- Image rocov2-test-003051: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Coronal view of the abscess (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"
+
+## rad1-261226202563a-059
+- Image rocov2-train-029632: Limeres J et al. (2020), CC BY, via PubMed Central (PMC7694380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694380>. Published caption: "Oligodontia in a patient with Wolf-Hirschhorn syndrome."
+
+## rad1-261226202563a-068
+- Image rocov2-test-002626: Seçin I et al. (2021), CC BY, via PubMed Central (PMC8558305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8558305>. Published caption: "CT image of primary submandibular SDC tumor (indicated by white arrows)."

@@ -283,3 +283,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-066
 - Image rocov2-train-027128: Kera J et al. (2021), CC BY, via PubMed Central (PMC8362864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362864>. Published caption: "Axial T2 weighted images confirm absence of globes bilaterally (black stars), compatible with diagnosis of anophthalmia."
+
+## rad1-261226202563a-008
+- Image rocov2-test-000495: Keita P et al. (2022), CC BY, via PubMed Central (PMC9165916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9165916>. Published caption: "Chest X-ray of the congenital diaphragmatic hernia (arrow)"
+
+## rad1-261226202563a-037
+- Image rocov2-train-000244: ALGhasab NS et al. (2021), CC BY, via PubMed Central (PMC8322495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8322495>. Published caption: "Anteroposterior radiograph of the chest from a 3-year-old girl shows dextrocardia with left-sided aortic arch and stomach. There is a gastric bubble with an elevated left hemidiaphragm."
+
+## rad1-261226202563a-041
+- Image rocov2-train-041219: Capobianco G et al. (2013), CC BY, via PubMed Central (PMC3606759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606759>. Published caption: "Rx showing right femur fracture."
+
+## rad1-261226202563a-093
+- Image rocov2-train-007117: Otero J et al. (2017), CC BY, via PubMed Central (PMC5253479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253479>. Published caption: "Longitudinal oblique abdominal ultrasound in the midline demonstrates an ovoid mass (curved arrow) showing the characteristic “pseudokidney” feature of intussusception."

@@ -382,3 +382,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-069
 - Image rocov2-valid-000192: Žatecký J et al. (2022), CC BY, via PubMed Central (PMC8978402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978402>. Published caption: "CT scan showing multiple compression fractures of thoracic vertebrae"
+
+## rad1-261226202563a-048
+- Image rocov2-train-051678: Alawadhi A et al. (2016), CC BY, via PubMed Central (PMC4738733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4738733>. Published caption: "Axial section of MRI at the level of L5 showing left paraspinal intramuscular hematoma."
+
+## rad1-261226202563a-066
+- Image rocov2-test-000181: Žatecký J et al. (2022), CC BY, via PubMed Central (PMC8978402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978402>. Published caption: "MRI scan confirming multiple compression fractures of thoracic vertebrae"

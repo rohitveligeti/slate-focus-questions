@@ -1033,3 +1033,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-063
 - Image rocov2-train-043323: Haruta-Tsukamoto A et al. (2018), CC BY, via PubMed Central (PMC5799642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799642>. Published caption: "T2‐weighted MRI imaging of brain. Obsolete cerebral infarction was recognized in the left‐dominated thalamus as illustrated by a circle."
+
+## rad1-261226202563a-005
+- Image rocov2-train-023147: Destek S et al. (2017), CC BY, via PubMed Central (PMC5340950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5340950>. Published caption: "MRI of the pituitary microadenoma."
+
+## rad1-261226202563a-007
+- Image rocov2-valid-008626: Marin A et al. (2022), CC BY, via PubMed Central (PMC9328114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328114>. Published caption: "MRI brain showing posterior cerebral artery infarct (blue arrow)"
+
+## rad1-261226202563a-010
+- Image rocov2-train-027018: Sghir M et al. (2015), CC BY, via PubMed Central (PMC4594980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4594980>. Published caption: "Cerebral MRI showing agenesis of cerebellar vermis causing the “molar tooth sign”"
+
+## rad1-261226202563a-013
+- Image rocov2-train-035902: Gupta RK et al. (2009), CC BY, via PubMed Central (PMC2804008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804008>. Published caption: "MRV 2 days post admission demonstrating thrombosis of the superior saggital sinus (arrows)."
+
+## rad1-261226202563a-026
+- Image rocov2-train-045738: Briosa E Gala D et al. (2014), CC BY, via PubMed Central (PMC4265375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4265375>. Published caption: "7 mm saccular aneurysm at the right sylvian trifurcation."
+
+## rad1-261226202563a-035
+- Image rocov2-train-026799: Oberoi M et al. (2021), CC BY, via PubMed Central (PMC8080855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8080855>. Published caption: "Magnetic resonance angiography of the head showing left middle cerebral artery proximal M1 segment occlusion (red arrow)"
+
+## rad1-261226202563a-036
+- Image rocov2-train-027135: Hamilton S et al. (2021), CC BY, via PubMed Central (PMC8247790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8247790>. Published caption: "CT scan on the second day of admission showing large evolving infarct within left temporal and left parietal lobe (yellow arrows)."
+
+## rad1-261226202563a-049
+- Image rocov2-train-050242: Khan M et al. (2011), CC BY, via PubMed Central (PMC3219577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219577>. Published caption: "Diffusion-weighted image showing an acute ischemic infarct in the left medial thalamus."

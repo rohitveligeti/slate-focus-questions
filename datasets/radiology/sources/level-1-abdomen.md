@@ -2338,3 +2338,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-079
 - Image rocov2-train-017328: Sertkaya M et al. (2016), CC BY, via PubMed Central (PMC5578591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578591>. Published caption: "Intussusception of the colon"
+
+## rad1-261226202563a-006
+- Image rocov2-train-044309: Wiley Z et al. (2019), CC BY, via PubMed Central (PMC6399537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6399537>. Published caption: "Coronal IV contrast-enhanced CT demonstrating bilateral psoas abscesses (red arrows)."
+
+## rad1-261226202563a-011
+- Image rocov2-train-053256: Madokoro S et al. (2020), CC BY, via PubMed Central (PMC7098417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7098417>. Published caption: "Computed tomography (CT) on the 28th hospital day (arrows)CT revealed left pyothorax and emphysematous gastritis."
+
+## rad1-261226202563a-012
+- Image rocov2-train-000693: Samaras P et al. (2008), CC BY, via PubMed Central (PMC2478651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478651>. Published caption: "Celiac angiogram. Celiac angiogram with pseudoaneurysm of a left segmental artery (arrow) and disseminated metastases (arrowheads)."
+
+## rad1-261226202563a-029
+- Image rocov2-train-034707: Huda T et al. (2019), CC BY, via PubMed Central (PMC6713571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6713571>. Published caption: "Contrast-enhanced computed tomography (CECT) showing jejunal gastrointestinal stromal tumor (GIST)."
+
+## rad1-261226202563a-030
+- Image rocov2-test-000502: Fusaroli P et al. (2021), CC BY, via PubMed Central (PMC8539296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8539296>. Published caption: "EUS shows multiple stones in a dilated common bile duct."
+
+## rad1-261226202563a-032
+- Image rocov2-valid-009278: Seang S et al. (2022), CC BY, via PubMed Central (PMC9550486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550486>. Published caption: "Computed tomography scan of gallbladder fundus herniation into parastomal hernia (arrow) with thickened fundal wall and pericholecystic fluid in axial plane."
+
+## rad1-261226202563a-040
+- Image rocov2-valid-004740: Christenson RV et al. (2022), CC BY, via PubMed Central (PMC9440765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440765>. Published caption: "Contrast-enhanced coronal section. Abdomen and Pelvis CT scan noting epiploic appendagitis at the mid descending colon."
+
+## rad1-261226202563a-042
+- Image rocov2-train-015134: Zou X et al. (2021), CC BY, via PubMed Central (PMC8017665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017665>. Published caption: "Incomplete intestinal obstruction, dilation and wall thinken of the small intestine"
+
+## rad1-261226202563a-047
+- Image rocov2-train-031607: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 6-year-old male patient with known Caroli syndrome. Axial plane arterial phase CT image shows central dot sign (arrow)"
+
+## rad1-261226202563a-050
+- Image rocov2-train-048541: Dinc B et al. (2013), CC BY, via PubMed Central (PMC3564572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3564572>. Published caption: "Invasive tumor at the level of transverse colon."
+
+## rad1-261226202563a-052
+- Image rocov2-train-029366: George J et al. (2018), CC BY, via PubMed Central (PMC6079490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6079490>. Published caption: "Axial CT image showing (A) retroperitoneal free gas around the right kidney (not typical with transverse colon perforation), (B) transverse colon, and (C) perforation of the transverse colon."
+
+## rad1-261226202563a-053
+- Image rocov2-train-040126: Samejima Peternelli N et al. (2015), CC BY, via PubMed Central (PMC4561321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561321>. Published caption: "MRI shows main pancreatic duct dilation and stones."
+
+## rad1-261226202563a-058
+- Image rocov2-train-044462: Saleem MM (2009), CC BY, via PubMed Central (PMC2646742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646742>. Published caption: "Computed tomography scan of the liver showing the liver abscess."
+
+## rad1-261226202563a-062
+- Image rocov2-train-057614: Zavras N et al. (2016), CC BY, via PubMed Central (PMC5061943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5061943>. Published caption: "Axial U/S view of ileocolic intussusception: multiple concentric ring/donut sign."
+
+## rad1-261226202563a-065
+- Image rocov2-train-013431: Shahnazari B et al. (2012), CC BY, via PubMed Central (PMC3472613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3472613>. Published caption: "Barium enema of the patient revealed diverticulosis of the sigmoid colon and left colon."
+
+## rad1-261226202563a-072
+- Image rocov2-train-054241: Bullen A et al. (2018), CC BY, via PubMed Central (PMC6222078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6222078>. Published caption: "MRI abdomen, coronal view showing large bowel volvulus in the left upper quadrant."
+
+## rad1-261226202563a-073
+- Image rocov2-train-041420: Phan DHL et al. (2021), CC BY, via PubMed Central (PMC8158849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8158849>. Published caption: "Large rectus sheath haematoma on computed tomography (white arrow)."
+
+## rad1-261226202563a-087
+- Image rocov2-train-046159: Gong L et al. (2018), CC BY, via PubMed Central (PMC5760015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5760015>. Published caption: "Abdominal CT scan showing a liver abscess."
+
+## rad1-261226202563a-088
+- Image rocov2-train-007877: Benjelloun el B et al. (2009), CC BY, via PubMed Central (PMC2684097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684097>. Published caption: "CT of the abdomen demonstrating classic target sign in the the left upper quadrant, pathognomonic for ileoileal intussusception."
+
+## rad1-261226202563a-090
+- Image rocov2-train-059750: Malde S (2010), CC BY, via PubMed Central (PMC2933638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933638>. Published caption: "Intra-operative cholangiogram confirming common bile duct (CBD) stones and agenesis of the gallbladder."

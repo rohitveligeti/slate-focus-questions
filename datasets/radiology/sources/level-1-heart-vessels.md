@@ -1903,3 +1903,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-078
 - Image rocov2-train-027347: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8025797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8025797>. Published caption: "2D echocardiogram on apical view showing fluid around the right atrium and ventricle with a completely collapsed right ventricle (arrow)."
+
+## rad1-261226202563a-009
+- Image rocov2-train-025147: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Sagittal CT showing communication of aneurysmal sac with L4/5 disc (arrow) with endplate destruction."
+
+## rad1-261226202563a-016
+- Image rocov2-valid-001872: Neves MBM et al. (2021), CC BY, via PubMed Central (PMC8555127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555127>. Published caption: "Transthoracic echocardiogram showing pericardial effusion (calipers)"
+
+## rad1-261226202563a-021
+- Image rocov2-valid-008049: Xie X et al. (2022), CC BY, via PubMed Central (PMC8832689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8832689>. Published caption: "Coronary angiogram. An obstruction in the midportion of right coronary artery"
+
+## rad1-261226202563a-039
+- Image rocov2-train-046991: Dalvin M et al. (2019), CC BY, via PubMed Central (PMC6556803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6556803>. Published caption: "Visualization of pseudoaneurysm prior to the use of VASCADE."
+
+## rad1-261226202563a-055
+- Image rocov2-train-010600: Barnett D et al. (2020), CC BY, via PubMed Central (PMC7529486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529486>. Published caption: "Ultrasound demonstrating echogenic (thrombosed) blood within the common femoral vein (red arrow)."
+
+## rad1-261226202563a-070
+- Image rocov2-train-023507: Zarour CC et al. (2020), CC BY, via PubMed Central (PMC7550242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550242>. Published caption: "Pericardial Abscess: Sagittal CT Chest, Abdomen, and Pelvis With IV and Oral Contrast."
+
+## rad1-261226202563a-082
+- Image rocov2-train-015394: Elkholy KO et al. (2021), CC BY, via PubMed Central (PMC7942390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7942390>. Published caption: "RCA thrombosis. Angiogram image shows thrombosis of the mid-RCA (notice abrupt discontinuation of the contrast material; white arrow).RCA, right coronary artery"
+
+## rad1-261226202563a-084
+- Image rocov2-valid-002215: Radovanovic M et al. (2022), CC BY, via PubMed Central (PMC9408225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408225>. Published caption: "TTE (parasternal long-axis view) showing an increasing pericardial effusion measuring 1.33 cm (marked by two white stars)."
+
+## rad1-261226202563a-094
+- Image rocov2-train-055671: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "Two-dimensional echocardiography apical four-chamber view showing pericardial effusion."

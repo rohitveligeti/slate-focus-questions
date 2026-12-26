@@ -892,3 +892,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-075
 - Image rocov2-test-007871: Deen S et al. (2022), CC BY, via PubMed Central (PMC9547664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547664>. Published caption: "CT Abdomen (Coronal View): Large simple cyst originating from the right seminal vesicle and compressing the anterior bladder wall"
+
+## rad1-261226202563a-019
+- Image rocov2-train-045221: Ibn Majdoub Hassani K et al. (2013), CC BY, via PubMed Central (PMC3852814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852814>. Published caption: "CT showing a right scrotal Pneumatocele."
+
+## rad1-261226202563a-025
+- Image rocov2-train-038569: Lawal O et al. (2019), CC BY, via PubMed Central (PMC6387707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6387707>. Published caption: "Intravenous urogram showing grade II right hydronephrosis with hydroureter (large arrow) and left ureterocele (small arrow)."
+
+## rad1-261226202563a-064
+- Image rocov2-test-006710: Gordillo C et al. (2022), CC BY, via PubMed Central (PMC9055977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9055977>. Published caption: "Coronal image illustrates right-sided hydronephrosis (green arrow) caused by the pelvic mass"
+
+## rad1-261226202563a-076
+- Image rocov2-test-004527: Boukhannous I et al. (2022), CC BY, via PubMed Central (PMC9127944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9127944>. Published caption: "Computed tomography scan objectifying an aspect of acute right pyelonephritis predominant at the level of the upper pole during abscessation, measuring 75 × 70.6 mm."

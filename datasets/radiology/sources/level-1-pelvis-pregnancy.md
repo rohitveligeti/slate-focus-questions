@@ -220,3 +220,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-064
 - Image rocov2-train-055345: Yin B et al. (2016), CC BY, via PubMed Central (PMC4705762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4705762>. Published caption: "Female, 59 years, a cystic-solid fibrothecoma on the left side (arrow)"
+
+## rad1-261226202563a-060
+- Image rocov2-train-023882: Walsh E et al. (2021), CC BY, via PubMed Central (PMC7896403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896403>. Published caption: "Positron emission tomography scan showing 18F-fluorodeoxyglucose uptake in left inguinal lymph node, which was confirmed to have metastatic squamous cell carcinomas"
+
+## rad1-261226202563a-061
+- Image rocov2-train-039179: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "Abdominal pelvic scan showing enlarged multicystic ovaries (16cm rights, 12cm lefts) with ascites in a patient with ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"

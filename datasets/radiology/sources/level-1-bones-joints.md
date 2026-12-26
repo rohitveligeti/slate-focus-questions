@@ -1216,3 +1216,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262024b44-034
 - Image rocov2-train-000436: Capobianco CM et al. (2010), CC BY, via PubMed Central (PMC2831018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831018>. Published caption: "Preoperative anteroposterior radiographic view showing the severe midfoot fracture-dislocation of the diabetic CN foot."
+
+## rad1-261226202563a-001
+- Image rocov2-test-008944: Rao A et al. (2021), CC BY, via PubMed Central (PMC8710169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710169>. Published caption: "An anterior posterior radiograph of the patient's right knee with limited view of the femur showing the hook-shaped osteochondroma (red arrow)."
+
+## rad1-261226202563a-003
+- Image rocov2-train-047274: Lu Y et al. (2021), CC BY, via PubMed Central (PMC8126171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8126171>. Published caption: "AP radiograph of fractures showing the left humerus, ulna and radius on admission"
+
+## rad1-261226202563a-015
+- Image rocov2-train-040789: Rehman MA et al. (2007), CC BY, via PubMed Central (PMC2225418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2225418>. Published caption: "Showing presence of intraarticular bullet in right hip joint and arthritis."
+
+## rad1-261226202563a-023
+- Image rocov2-valid-008711: Cui B et al. (2021), CC BY, via PubMed Central (PMC8654551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654551>. Published caption: "Patient's metatarsal motion fracture."
+
+## rad1-261226202563a-031
+- Image rocov2-train-048796: Barros A et al. (2017), CC BY, via PubMed Central (PMC5458004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5458004>. Published caption: "Right leg ultrasound demonstrating fibular cortical discontinuity and soft tissue edema (arrow)."
+
+## rad1-261226202563a-034
+- Image rocov2-train-033061: Liporace FA et al. (2012), CC BY, via PubMed Central (PMC3299612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3299612>. Published caption: "Posttraction radiograph of distal femur fracture with varus alignment."
+
+## rad1-261226202563a-044
+- Image rocov2-train-043382: Ramoutar DN et al. (2009), CC BY, via PubMed Central (PMC2769426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769426>. Published caption: "Plain radiograph of right hand post injury showing trapezium fracture and carpometacarpal dislocation."
+
+## rad1-261226202563a-046
+- Image rocov2-train-031633: Chiu E et al. (2020), CC BY, via PubMed Central (PMC7496493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496493>. Published caption: "Pelvic X-ray shows bilateral atypical femoral fractures"
+
+## rad1-261226202563a-051
+- Image rocov2-train-037625: Morón M et al. (2014), CC BY, via PubMed Central (PMC4235236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4235236>. Published caption: "MRI: Giant interosseous ganglion of the scaphoid with cortical bone disrupture, lunate collapse, no severe chondropathy fossa lunata, and capitate."
+
+## rad1-261226202563a-054
+- Image rocov2-train-037082: Smith T et al. (2020), CC BY, via PubMed Central (PMC7443034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7443034>. Published caption: "Sagittal CT image demonstrating large anteroinferior glenoid rim fracture involving approximately 25% of the glenoid width."
+
+## rad1-261226202563a-057
+- Image rocov2-train-034815: Thyagarajan DS et al. (2009), CC BY, via PubMed Central (PMC2907001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907001>. Published caption: "The radiographic appearance of the four-part fracture of the proximal humerus"
+
+## rad1-261226202563a-067
+- Image rocov2-train-030921: Suranigi SM et al. (2016), CC BY, via PubMed Central (PMC4802013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4802013>. Published caption: "Radiograph showing extensive active osteomyelitis of middle third clavicle with sequestrum and involucrum."
+
+## rad1-261226202563a-075
+- Image rocov2-train-039068: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous bursitis of the right trochanteric bursa (arrow) on an axial, fat-suppressed T2W MRI. The distended bursa contains fluid, whereas the thickened synovium is of relatively low signal intensity"
