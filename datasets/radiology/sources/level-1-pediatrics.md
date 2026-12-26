@@ -457,3 +457,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-010
 - Image rocov2-train-018626: Petraglia AL et al. (2010), CC BY, via PubMed Central (PMC2940094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2940094>. Published caption: "Non-contrast head CT of infant demonstrating soft tissue fluid collection. The Hounsfield units were consistent with water/ CSF. No fractures were identified"
+
+## rad1-26122621269c7-021
+- Image rocov2-train-040547: Machtei A et al. (2014), CC BY, via PubMed Central (PMC4095653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095653>. Published caption: "Abdominal MRI, coronal view, on day five of life showing low signal intensity of the liver parenchyma with preservation of the signal intensity of splenic parenchyma (T2WI protocol). Calculations of T2∗ showed rapid decay consistent with iron overload."
+
+## rad1-26122621269c7-064
+- Image rocov2-train-011681: Li Y et al. (2021), CC BY, via PubMed Central (PMC8021277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8021277>. Published caption: "Transverse sonographic image of the fetal brain at 20 weeks 6 days, obtained by transabdominal ultrasound. Enlarged bilateral choroid plexus, with associated ventriculomegaly is seen; left lateral cerebral ventricle measures 13 mm in atrial diameter."
+
+## rad1-26122621269c7-084
+- Image rocov2-valid-007854: He Y et al. (2022), CC BY, via PubMed Central (PMC9280888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280888>. Published caption: "The voiding cystourethrogram showed the obstruction and the proximal dilation of the urethra without vesicoureteral reflux, and a large amount of residual contrast solution in the bladder after voiding. The arrow points to the circular defect of the anterior u"

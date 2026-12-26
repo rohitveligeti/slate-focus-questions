@@ -3637,3 +3637,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-098
 - Image rocov2-train-012819: Sardar A et al. (2018), CC BY, via PubMed Central (PMC5971350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971350>. Published caption: "Computed tomography of the abdomen showing peritoneal thickening (arrows), consistent with peritonitis."
+
+## rad1-26122621269c7-032
+- Image rocov2-valid-004516: Aritake T et al. (2022), CC BY, via PubMed Central (PMC9391532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391532>. Published caption: "Contrast-enhanced CT scan findings after two courses of FOLFOXIRI. Enhanced CT shows an entero-cutaneous fistula due to tumor penetration of the abdominal wall"
+
+## rad1-26122621269c7-039
+- Image rocov2-train-014868: Bilski M et al. (2018), CC BY, via PubMed Central (PMC5828302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828302>. Published caption: "Abdominal CT scan performed before the surgery. Significant spleen enlargement is visible with distinctive area of parenchyma affected by the angiosarcoma."
+
+## rad1-26122621269c7-041
+- Image rocov2-train-037397: Ahmed IA et al. (2021), CC BY, via PubMed Central (PMC8403497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403497>. Published caption: "Hemorrhagic changes within the distal pancreatic body and tail with mass effect on the gastric body. Areas of necrosis suboptimally assessed in the absence of intravenous contrast.Red arrow: acute pancreatitis; white arrow: hemorrhagic changes within distal pa"
+
+## rad1-26122621269c7-043
+- Image rocov2-train-028074: Lee C et al. (2021), CC BY, via PubMed Central (PMC8412850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412850>. Published caption: "MRCPMagnetic resonance cholangiopancreatography (MRCP) with evidence of edematous pancreatitis (white arrows); the common bile duct as seen here is not dilated (white arrow head) and no other biliary abnormalities were noted."
+
+## rad1-26122621269c7-047
+- Image rocov2-train-000201: Soh RY et al. (2018), CC BY, via PubMed Central (PMC6101469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101469>. Published caption: "Magnetic resonance cholangiopancreatography (MRCP).The cystic duct and common bile duct are markedly distended with a smooth and short narrowing (solid arrow) at the distal aspect. No biliary stone is identified. The main pancreatic duct (dotted arrow) is not "
+
+## rad1-26122621269c7-050
+- Image rocov2-train-030831: Gendvilaitė N et al. (2021), CC BY, via PubMed Central (PMC8311849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311849>. Published caption: "CT scan of the lymphangioma (marked by open arrows) in right abdomen area. The mass is reaching the right side of abdomen wall, contacting abdominal aorta, vena cava and right common iliac artery, also ileocolic artery and vein."
+
+## rad1-26122621269c7-051
+- Image rocov2-train-051745: Kobayashi S et al. (2020), CC BY, via PubMed Central (PMC7565329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565329>. Published caption: "Caroli’s disease in a 58-year-old man. In the equilibrium phase on contrast-enhanced CT, multiple hypodense cystic or tube-like structures (arrows) are observed throughout the liver. Contrast-enhanced portal venous branches (arrowheads) are observed in the cen"
+
+## rad1-26122621269c7-058
+- Image rocov2-train-048511: Kensinger ME et al. (2021), CC BY, via PubMed Central (PMC8216575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216575>. Published caption: "Axial CT demonstrating psoas abscesses with measurements. Axial image of the abdomen at the level of the psoas muscles utilizing soft tissue windows. This demonstrates left greater than right psoas intramuscular complicated collections with thick intrinsic sep"
+
+## rad1-26122621269c7-061
+- Image rocov2-train-036523: Foster RJ et al. (2015), CC BY, via PubMed Central (PMC6159162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159162>. Published caption: "MRI transverse T2 weighted sequence demonstrating gallstones (red arrow), a normal calibre distal common bile duct with no internal filling defects/stones (blue arrow) and a normal non-dilated paraumbilical vein (yellow arrow)."
+
+## rad1-26122621269c7-062
+- Image rocov2-test-009789: Nalwa HS et al. (2022), CC BY, via PubMed Central (PMC9587752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587752>. Published caption: "Non-contrast CT scan of the abdomen three weeks post-surgery.Blue arrows highlighting the margins of the pancreatic cyst"
+
+## rad1-26122621269c7-075
+- Image rocov2-test-005814: Verdecia J et al. (2022), CC BY, via PubMed Central (PMC9106552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9106552>. Published caption: "There was dilation in the common bile duct and the cystic duct, which measured 12 mm. The cut-off is right at the beginning of its intrapancreatic portion. Extensive hyperechoic material consistent with sludge was visualized endosonographically in the common b"
+
+## rad1-26122621269c7-077
+- Image rocov2-train-051968: Marzouka GR et al. (2014), CC BY, via PubMed Central (PMC4265510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4265510>. Published caption: "Magnetic resonance of abdomen. Axial view. Limited view with no major evidence of biliary ductal dilatation or filling defect in the visualized portions of the duct. The left lobe of the liver is enlarged. There is also splenomegaly."
+
+## rad1-26122621269c7-078
+- Image rocov2-train-038504: Nouira K et al. (2007), CC BY, via PubMed Central (PMC3614658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614658>. Published caption: "Axial CT scan after contrast injection in portal phase. The hepatic hemangioma has the same enhancement than that of the aorta."
+
+## rad1-26122621269c7-080
+- Image rocov2-train-030059: Lima LL et al. (2016), CC BY, via PubMed Central (PMC5073391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073391>. Published caption: "CT of the abdomen showing three hypointense, hypovascular lesions with peripheral enhancement in a patient with GTN. The patient evolved to liver rupture, hemoperitoneum, and death. The autopsy revealed metastatic choriocarcinoma of the liver."
+
+## rad1-26122621269c7-081
+- Image rocov2-train-043322: Kawai H et al. (2017), CC BY, via PubMed Central (PMC5267580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267580>. Published caption: "One year after hepatic resection, enhanced computed tomography revealed a solitary, low-density, and hypovascular tumor with a diameter of 10 mm in segment 5 of the liver (arrow)"
+
+## rad1-26122621269c7-095
+- Image rocov2-train-050105: Wagatsuma K et al. (2021), CC BY, via PubMed Central (PMC8483883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483883>. Published caption: "Endoscopic retrograde cholangiopancreatography (ERCP) findings at the time of diagnosis. An ERCP revealing a pancreaticobiliary maljunction of a non-dilated biliary duct. Multiple stenoses of the common bile duct caused by swollen lymph nodes can be observed."
+
+## rad1-26122621269c7-096
+- Image rocov2-train-012845: Mendes D et al. (2020), CC BY, via PubMed Central (PMC7752400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752400>. Published caption: "Case 1: CT scan of the abdomen and pelvis revealing a rectus sheath hematoma. Two relatively communicating high‐density expansive formations, the largest, anterior to the bladder, and the other, slightly lower and lateralized to the right, extending to the mes"

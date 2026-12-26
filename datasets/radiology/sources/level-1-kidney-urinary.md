@@ -1300,3 +1300,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-050
 - Image rocov2-train-057700: Kaluarachchi VTS et al. (2018), CC BY, via PubMed Central (PMC6076903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6076903>. Published caption: "Well-defined avidly enhancing (190 HU) mass lesion 66 x 59 mm in the region of R/suprarenal gland. There is a centrally nonenhancing component suggestive of necrosis (red arrow). No evidence of metastasis."
+
+## rad1-26122621269c7-017
+- Image rocov2-train-047563: Washington S et al. (2016), CC BY, via PubMed Central (PMC5021480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021480>. Published caption: "Cystogram demonstrating extravasation and contrast and urine out of the bladder. A: embolization coils in bilateral internal iliac arteries. B: extravasation of contrast outside of the bladder. C: suprapubic tube balloon."
+
+## rad1-26122621269c7-030
+- Image rocov2-train-059797: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Renal artery embolism. A 47-year-old female with a history of atrial fibrillation presented with acute left flank pain and massive hematuria. Coronally reformatted post-contrast abdominal CT image demonstrates endoluminal embolus within the left renal artery ("
+
+## rad1-26122621269c7-040
+- Image rocov2-train-033712: Edwards A et al. (2019), CC BY, via PubMed Central (PMC6329208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329208>. Published caption: "Voiding cystourethrogram showing left reflux as well as a dilated urethra in a girl with bladder and bowel dysfunction.This is the so-called “spinning top” urethra that results from incomplete relaxation of the external sphincter/pelvic floor.This is an origin"
+
+## rad1-26122621269c7-042
+- Image rocov2-train-012084: Lee JSZ et al. (2021), CC BY, via PubMed Central (PMC8286918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286918>. Published caption: "Delayed excretory phase CT image of contrast extravasation into a urinoma (white arrow) following left ureteric injury during a left partial nephrectomy. The yellow arrow demonstrates the site of active contrast extravasation from the left pelvi-ureteric junct"
+
+## rad1-26122621269c7-063
+- Image rocov2-test-001349: Hammond EJ et al. (2022), CC BY, via PubMed Central (PMC9566666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566666>. Published caption: "CT sagittal view representing the peri-ureteral fluid and gas-filled lesion, consistent with abscess. CT: computed tomography"
+
+## rad1-26122621269c7-067
+- Image rocov2-train-035983: Sinclair N et al. (2014), CC BY, via PubMed Central (PMC4052936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4052936>. Published caption: "Coronal STIR shows 3 × 4 cm mildly hyperintense mass with central linear hypointensity within left lobe of prostate causing deviation of ureter and bladder outlet obstruction (white arrow). A 2 cm mass superior/posterior to the urinary bladder demonstrates sim"
+
+## rad1-26122621269c7-069
+- Image rocov2-train-003296: Marques DT et al. (2012), CC BY, via PubMed Central (PMC3533859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3533859>. Published caption: "Four months older computed tomography scan (coronal maximum intension projection reconstruction of the excretory phase). This previous computed tomography scan demonstrates a large non-complicated pelvicalyceal cyst on the right kidney with no signs of communi"
+
+## rad1-26122621269c7-073
+- Image rocov2-train-007443: Yu MY et al. (2011), CC BY, via PubMed Central (PMC3914124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914124>. Published caption: "Right percutaneous nephrostomy (PCN) was inserted by radiologist due to progressive right hydronephrosis. Antegrade pyelography (prone position) revealed right upper third ureteral stricture at L5 level with mild to moderate hydronephrosis."
+
+## rad1-26122621269c7-083
+- Image rocov2-train-028413: Nikolovski I et al. (2021), CC BY, via PubMed Central (PMC7893914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893914>. Published caption: "45-year-old female with metastatic fumarate hydratase-deficient renal cell carcinoma. Delayed phase post-contrast axial computed tomography showing endophytic renal mass with infiltrative margin (arrow), renal sinus fat invasion (dashed arrow), and hilar colle"
+
+## rad1-26122621269c7-085
+- Image rocov2-train-052032: Tsili AC et al. (2011), CC BY, via PubMed Central (PMC3113326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113326>. Published caption: "Transverse T1-weighted image depicts a multilobular left scrotal mass (arrow), located in the paratesticular space. The lesion had similar signal intensity, when compared to the normal testicular parenchyma (asterisk). Left hydrocele (long arrow)."
+
+## rad1-26122621269c7-087
+- Image rocov2-train-054894: Jiya FB et al. (2021), CC BY, via PubMed Central (PMC8111630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111630>. Published caption: "Sonogram of the left kidney of an emphysematous pyelonephritis patient at the Usmanu Danfodiyo University Teaching Hospital, Sokoto, Nigeria, November 2019. Figure shows renomegaly, reduced renal parenchyma echogenicity and multiple irregular mixed echoes with"
+
+## rad1-26122621269c7-092
+- Image rocov2-valid-000543: Tews HC et al. (2022), CC BY, via PubMed Central (PMC9029242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9029242>. Published caption: "Abdominal magnetic resonance imaging (MRI) at day 21 after admission revealed a bilateral adrenal haemorrhage."

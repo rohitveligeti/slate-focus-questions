@@ -1636,3 +1636,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-092
 - Image rocov2-train-026009: Giraldo G et al. (2016), CC BY, via PubMed Central (PMC4975130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4975130>. Published caption: "Cerebral nuclear magnetic resonance of the patient that show increased ventricular system without signs of edema and the arrow show the herniated cerebellum."
+
+## rad1-26122621269c7-001
+- Image rocov2-valid-004760: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 51 years-old female with uncontrolled hypertension shows an intracerebral hemorrhage involving the left basal ganglia (A). Note the compression of the ipsilateral ventricle and midline shift"
+
+## rad1-26122621269c7-005
+- Image rocov2-train-046251: Mironov A et al. (2014), CC BY, via PubMed Central (PMC3970447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970447>. Published caption: "Cranial CT without contrast in the horizontal plane, showing an arachnoid cyst in the region of the left temporal lobe."
+
+## rad1-26122621269c7-010
+- Image rocov2-valid-003666: Jain A et al. (2022), CC BY, via PubMed Central (PMC9433785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9433785>. Published caption: "Representative T2 view of the MRI of the brain showing areas of infarction in bilateral PCA stroke. Axial view of the MRI of the brain. The areas of infarction are indicated as follows: red arrow indicates right occipital lobe, while green arrow indicates left"
+
+## rad1-26122621269c7-012
+- Image rocov2-train-007767: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Schwannoma. Contrast-enhanced axial T1-weighted MRI sequence. Patient with type 2 neurofibromatosis presenting bilateral (right) schwannoma, extending to the internal auditory canal (arrow), with a meningioma (arrowhead) visible in the left middle fossa."
+
+## rad1-26122621269c7-022
+- Image rocov2-train-036121: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Neurocysticercosis. Axial FLAIR MRI showing cyst-like formations with signal intensities similar to that of the CSF, affecting the right temporal and left occipital lobes (arrows), and containing scolices (arrowheads). There is no evidence of perilesional edem"
+
+## rad1-26122621269c7-023
+- Image rocov2-train-011255: Bakhshi SK et al. (2021), CC BY, via PubMed Central (PMC8482807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482807>. Published caption: "Post-embolization digital subtraction angiogram (case 2)Cerebral angiography after embolization showed approximately 80-90% obliteration of malformation."
+
+## rad1-26122621269c7-028
+- Image rocov2-train-001648: Kanakia KP et al. (2021), CC BY, via PubMed Central (PMC8497043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8497043>. Published caption: "CT venogram on admission. Red arrow: depressed skull fracture, blue arrow: non-opacification of contrast medium in posterior one-third of the superior sagittal sinus indicating an occlusive cerebral venous sinus thrombosis"
+
+## rad1-26122621269c7-029
+- Image rocov2-train-044071: Dziadkowiec KN et al. (2020), CC BY, via PubMed Central (PMC7455465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455465>. Published caption: "Axial T2 flair magnetic resonance imaging (MRI) of the brain revealing periventricular demyelinating process (white arrows) and white matter inflammatory changes around the perimedullary veins, known as Dawson Fingers (red arrows) consistent with multiple scle"
+
+## rad1-26122621269c7-034
+- Image rocov2-test-003507: Dos Santos E Santos C et al. (2021), CC BY, via PubMed Central (PMC8782097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782097>. Published caption: "Sagittal T1 MRI without contrast. Cystic lesion in the cerebellar hemisphere with associated mass effect and compression of the fourth ventricle and dorsal brainstem (blue arrow)"
+
+## rad1-26122621269c7-056
+- Image rocov2-train-038027: Rai R et al. (2018), CC BY, via PubMed Central (PMC6132595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132595>. Published caption: "Coronal MRI illustrating extensive downward sloping of brain tissue (frontal lobes) through the cribriform plate. Note the brain tissue on the right side is more herniated when compared with the left side, which is also herniated (arrows).MRI: magnetic resonan"
+
+## rad1-26122621269c7-072
+- Image rocov2-train-002429: Sattler R et al. (2020), CC BY, via PubMed Central (PMC7834551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834551>. Published caption: "MRI of brain without contrast. Magnetic Resonance Imaging revealing an early acute ischemic infarct in the left frontal lobe."
+
+## rad1-26122621269c7-082
+- Image rocov2-train-034831: Nangunoori R et al. (2016), CC BY, via PubMed Central (PMC4846391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4846391>. Published caption: "Recurrent Hemangioblastoma After Initial ResectionMRI of the brain with contrast revealing a hemangioblastoma at the cervicomedullary junction."

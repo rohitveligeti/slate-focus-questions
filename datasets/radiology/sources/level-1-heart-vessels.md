@@ -2749,3 +2749,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-094
 - Image rocov2-train-013066: Roy M et al. (2017), CC BY, via PubMed Central (PMC5259659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259659>. Published caption: "Coronal reformatted view from CT angiogram shows an intraluminal filling defect within the proximal left internal carotid artery consistent with thrombus (white arrow). There is also adjacent calcified atheromatous plaque (black asterisk). The internal carotid"
+
+## rad1-26122621269c7-004
+- Image rocov2-train-037146: Duggirala A et al. (2015), CC BY, via PubMed Central (PMC4381652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381652>. Published caption: "A computed tomography (CT) scan with contrast showing an abdominal aortic aneurysm. This aneurysm was asymptomatic and found during routine surveillance scanning of a 67 year old male. Calcified atherosclerotic plaque is noted on the aneurysm wall and in the d"
+
+## rad1-26122621269c7-015
+- Image rocov2-train-020432: Kawamura Y et al. (2016), CC BY, via PubMed Central (PMC5084419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5084419>. Published caption: "Left coronary angiography on the day 180 of the illness. Injection of the left coronary artery demonstrated a large, saccular aneurysm in the proximal left anterior descending and circumflex coronary arteries (White arrow)"
+
+## rad1-26122621269c7-016
+- Image rocov2-valid-009563: Schermer BA et al. (2022), CC BY, via PubMed Central (PMC8649579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8649579>. Published caption: "Sagittal angiography image showing the pseudoaneurysm originating from the popliteal artery, directly dorsal of the tibial part of the total knee arthroplasty."
+
+## rad1-26122621269c7-033
+- Image rocov2-train-021603: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8085638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085638>. Published caption: "Echocardiography in parasternal short axis view performed post-operatively showing a large thrombus in the left ventricle"
+
+## rad1-26122621269c7-038
+- Image rocov2-train-005263: Tien YC et al. (2011), CC BY, via PubMed Central (PMC3114796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114796>. Published caption: "Cross section of chest CT: arrow (white) points the pseuoaneurysm, compression of pulmonary artery by pseudoaneuysm was noted. Pericardium effusion is identified in hyper-density (white arrow head) suggesting bloody component that may resulted from the pseudoa"
+
+## rad1-26122621269c7-049
+- Image rocov2-train-015243: Raval JJ et al. (2021), CC BY, via PubMed Central (PMC8201668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8201668>. Published caption: "A Cardiac MRI, T-2 weighted axial image of diastolic phase with late gadolinium enhancement sequence, demonstrating left ventricular dilation and large bilateral pleural effusions and pericardial effusions (white arrows). Myocardial tissue characterization wit"
+
+## rad1-26122621269c7-068
+- Image rocov2-train-002010: Evangelista A et al. (2016), CC BY, via PubMed Central (PMC5642834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642834>. Published caption: "TTE shows pericardial effusion Black arrow) with compression of the right ventricle and collapse of the right atrium secondary to pericaldial tamponade.Note aortic root enlargement with an intimal flap (white small arrows)."

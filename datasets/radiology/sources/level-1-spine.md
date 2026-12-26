@@ -640,3 +640,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-095
 - Image rocov2-valid-003933: Hersh AM et al. (2022), CC BY, via PubMed Central (PMC9485889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9485889>. Published caption: "Sagittal T2-weighted MRI of pediatric patient with an intramedullary mass extending from C4-T3. Increased T2 signal is seen both cranially and caudally to the tumor. The lesion appears enhancing, although several areas of central non-enhancement consistent wit"
+
+## rad1-26122621269c7-002
+- Image rocov2-valid-007727: Tsirikos AI et al. (2022), CC BY, via PubMed Central (PMC9408534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408534>. Published caption: "Patient aged 15 years and 9 months with a right thoracic AIS producing thoracic translocation and listing of the trunk to the right, as well as a lordotic thoracic spine causing spinal penetration into the chest, partial bronchial obstruction and right lower l"
+
+## rad1-26122621269c7-052
+- Image rocov2-train-054369: Grossman JT et al. (2021), CC BY, via PubMed Central (PMC8380469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380469>. Published caption: "NCCT image of the lumbar spine: sagittal view. The image shows an incidental finding of anterior step defect with a vague line of condensation just inferior to this consistent with a subacute L2 compression fracture. NCCT: non-contrast computed tomography; L2:"
+
+## rad1-26122621269c7-090
+- Image rocov2-train-050049: Poh F et al. (2014), CC BY, via PubMed Central (PMC4158253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158253>. Published caption: "Axial T1-weighted fat-suppressed image postcontrast shows a well-defined rim-enhancing collection (white arrows) at the anterior perisacral space compatible with abscess, as well as abnormal marrow enhancement (thick arrow) in the sacrum consistent with osteom"
+
+## rad1-26122621269c7-097
+- Image rocov2-train-026244: Bulthuis VJ et al. (2017), CC BY, via PubMed Central (PMC5425500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425500>. Published caption: "Sagittal T2-weighted MR image of the cervical spine. An epidural mass with fluid level, consistent with an acute hemorrhage, is compressing the lower brain stem and upper cervical spinal cord at the level of the foramen magnum (white arrow). Additionally, hemo"

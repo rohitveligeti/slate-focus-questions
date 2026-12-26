@@ -1078,3 +1078,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-082
 - Image rocov2-train-039153: Zhu J et al. (2014), CC BY, via PubMed Central (PMC4063592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063592>. Published caption: "Case 8, a 13-year-old female with embryonal rhabdomyosarcoma in the orbit. Axial contrast-enhanced T1-weighted imaging shows a left orbital mass with homogeneous enhancement (long arrow) extending to the left ethmoid sinus (arrowhead) and left middle cranial f"
+
+## rad1-26122621269c7-003
+- Image rocov2-train-006977: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating right nasal septal deviation and severe bilateral maxillary sinusitis. No concha bullosa is present. The left maxillary sinus has a greater degree of inflammatory involvement than the right sinus."
+
+## rad1-26122621269c7-011
+- Image rocov2-valid-002767: Higashi H et al. (2022), CC BY, via PubMed Central (PMC9263523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9263523>. Published caption: "Sagittal view of an enhanced CT showing a region of fluid retention with gas in front of the cervical spine, with an appearance consistent with a retropharyngeal or prevertebral abscess (red arrow)."
+
+## rad1-26122621269c7-024
+- Image rocov2-train-049994: Chen NN et al. (2020), CC BY, via PubMed Central (PMC7731521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731521>. Published caption: "Magnetic resonance imaging (MRI) image of the patient. Magnetic resonance imaging (MRI), T2WI, axial view showed a well-defined, oval shape right intraconal tumor that hyperintensity signal with contrast enhancement about 16 × 24 × 22 mm in size (arrow)"
+
+## rad1-26122621269c7-031
+- Image rocov2-train-021876: Manasewitsch NT et al. (2020), CC BY, via PubMed Central (PMC7522191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522191>. Published caption: "Patient’s presentation six months later. T. 1 post-gadolinium contrast, fat-suppressed, coronal view of the orbits demonstrates increased enhancement of the left optic nerve head to the orbital apex consistent with optic neuritis. The previously seen enhanceme"
+
+## rad1-26122621269c7-044
+- Image rocov2-train-013403: El Hasbani G et al. (2019), CC BY, via PubMed Central (PMC6700407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6700407>. Published caption: "Coronal CT scan of the sinuses showing frontal ethmoidal recesses obstructed bilaterally. Moderate opacification of the ethmoid air cells bilaterally is present. Right sphenoid sinus is hypoplastic and moderately opacified. The right sphenoethmoidal recess is "
+
+## rad1-26122621269c7-088
+- Image rocov2-train-045307: Vanden Eede H et al. (2021), CC BY, via PubMed Central (PMC8020545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020545>. Published caption: "CECT, axial image. Large collection of fluid and air bubbles (hence, deep neck abscess) in the visceral space (red arrow). Draped over the thyroid gland, with a component between the right thyroid gland lobe and the trachea (green arrow), peripherally containe"
+
+## rad1-26122621269c7-093
+- Image rocov2-train-036263: Celik M et al. (2018), CC BY, via PubMed Central (PMC5954383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5954383>. Published caption: "Thin-slice coronal computed tomographic image of a sample case with inner ear malformation obtained before cochlear implantation surgery (Cochlea has not 2.5 spirals and only one cochleo-vestibular cavity is found)."

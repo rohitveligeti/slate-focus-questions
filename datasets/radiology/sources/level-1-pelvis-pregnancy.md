@@ -364,3 +364,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-069
 - Image rocov2-valid-008185: Virarkar M et al. (2022), CC BY, via PubMed Central (PMC9102312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9102312>. Published caption: "FIGO stage III. A 49-year-old female with squamous cell carcinoma of the vulva. Axial T2 weighted MRI image shows infiltrative vulvar tumor (asterisk) involving, anteriorly, the lower one-third of the urethra (long thin arrow) and, posteriorly, the lower one-t"
+
+## rad1-26122621269c7-036
+- Image rocov2-train-022849: Chang CF et al. (2014), CC BY, via PubMed Central (PMC3996130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3996130>. Published caption: "Coronary, post-contrast enhancement imaging shows a large heterogeneous tumor arising from the left adnexa (arrow); in addition, a right adnexal tumor is noted, with a focal radiodense lesion (shorter arrow), consistent with bilateral ovarian complex tumors."
+
+## rad1-26122621269c7-046
+- Image rocov2-train-036306: Dhanda S et al. (2014), CC BY, via PubMed Central (PMC4122023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122023>. Published caption: "Sagittal T2-weighted MR image in a patient with invasive mole demonstrates a heterogeneous, hyperintense uterine mass in the fundus with a myometrial epicenter (arrows). Tortuous flow voids (arrowheads) consistent with vessels are seen in the adjoining myometr"
+
+## rad1-26122621269c7-086
+- Image rocov2-train-038067: Zamani F et al. (2012), CC BY, via PubMed Central (PMC3569552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3569552>. Published caption: "A 46-year-old woman with biopsy-proven endometrial carcinoma. Sagittal T2-weighted MRI shows a large mass within the endometrial cavity invading the deep myometrium and cervical stroma. Histopathology confirmed stage ІІ endometrial carcinoma."
+
+## rad1-26122621269c7-098
+- Image rocov2-test-004076: Galgano SJ et al. (2022), CC BY, via PubMed Central (PMC8774300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774300>. Published caption: "55-year-old male with newly diagnosed penile cancer presents for initial staging CT of the abdomen and pelvis. Axial contrast enhanced CT through the level of the pelvis demonstrates an abnormally rounded, enlarged right inguinal lymph node (arrow) that was co"
+
+## rad1-26122621269c7-100
+- Image rocov2-train-041731: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Leiomyoma: Sagittal T2-weighted image; heterogeneous and hypointense mass with well-defined borders, with mass effect on adjacent tissues (asterisk) representing leiomyoma. There are also features suggestive of adenomyosis"

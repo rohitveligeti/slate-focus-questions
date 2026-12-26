@@ -3667,3 +3667,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-091
 - Image rocov2-train-042543: Keshary A et al. (2020), CC BY, via PubMed Central (PMC7676441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676441>. Published caption: "Chest computed tomography with contrast.Interval development of cavitation was seen later in nodular infiltrates consistent with septic emboli."
+
+## rad1-26122621269c7-006
+- Image rocov2-train-039018: Mei Z et al. (2018), CC BY, via PubMed Central (PMC6393003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6393003>. Published caption: "A follow-up CT of the chest at the completion of his fourth chemotherapy regimens showing tumor shrinkage between pre- and postchemotherapy (arrow). CT = computed tomography."
+
+## rad1-26122621269c7-007
+- Image rocov2-train-057899: Tariq U et al. (2018), CC BY, via PubMed Central (PMC6075640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075640>. Published caption: "Chest X-ray showing bilateral pneumothorax.Red arrows point toward highly radiolucent areas in the thorax demonstrating bilateral pneumothorax.Yellow arrows point toward medially displaced lung parenchyma due to bilateral pneumothorax."
+
+## rad1-26122621269c7-008
+- Image rocov2-train-059343: Patel S et al. (2020), CC BY, via PubMed Central (PMC7431299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431299>. Published caption: "Coronal CT angiogram of the chest featuring a massive type IV hiatal hernia with intra-abdominal contents. A massive type IV hiatal hernia (orange outline) containing a large portion of the pancreas (blue arrow) and stomach (green arrow) is shown entering the "
+
+## rad1-26122621269c7-013
+- Image rocov2-train-036824: Malik B et al. (2021), CC BY, via PubMed Central (PMC8047761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047761>. Published caption: "High-resolution CT of the chest (transverse view) at week 16: after five weeks of pirfenidone therapy, there is mild bronchiectasis. There is no reticular nodular density or significant ground-glass opacity.Yellow arrows show bronchiectasis"
+
+## rad1-26122621269c7-018
+- Image rocov2-train-034889: Gargani Y et al. (2011), CC BY, via PubMed Central (PMC3103256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3103256>. Published caption: "Patient 1 Postoperative CT thorax showing many large lung bullae in left apex with smaller bullae, and a bullectomy suture line in the right. The aspergilloma and surrounding cavity that was found has been excised."
+
+## rad1-26122621269c7-019
+- Image rocov2-train-036933: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7478520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478520>. Published caption: "CT scan of the chest. Coronal view showing a giant bulla with septae (arrowheads) involving entire left upper lobe of the lung, occupying more than two-third of the left hemithorax resulting in compression of left lower lobe of lung parenchyma (pointed with ar"
+
+## rad1-26122621269c7-025
+- Image rocov2-train-035050: Drekolias D et al. (2020), CC BY, via PubMed Central (PMC7478690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478690>. Published caption: "Evidence of bronchiectasis and findings consistent with usual interstitial pneumonia pattern."
+
+## rad1-26122621269c7-026
+- Image rocov2-train-027741: Boglou P et al. (2016), CC BY, via PubMed Central (PMC5002455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002455>. Published caption: "HRCT of the chest at the level of the carina. An enlargement of the right and left main bronchi is observed measuring in axial dimensions 2.1 cm and 1.8 cm, respectively. A subpleural reticular pattern associated with focal thickening of the pleura and tractio"
+
+## rad1-26122621269c7-027
+- Image rocov2-test-002309: Runge E et al. (2021), CC BY, via PubMed Central (PMC8720238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720238>. Published caption: "Extensive pneumomediastinum which has progressed which appears to exert some mass effect on the right ventricle. Diffuse bilateral ground-glass and consolidative opacities consistent with a history of COVID pneumonia."
+
+## rad1-26122621269c7-035
+- Image rocov2-train-036189: Abuserewa ST et al. (2021), CC BY, via PubMed Central (PMC8345019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345019>. Published caption: "CT chest without contrast showing right-sided small encysted pleural effusion (red arrow on the right) with pneumothorax (blue arrow), and small, free, left-sided pleural effusion (red arrow on the left)."
+
+## rad1-26122621269c7-048
+- Image rocov2-train-027397: Hashmi R (2018), CC BY, via PubMed Central (PMC5765337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765337>. Published caption: "Contrast-enhanced CT of the chest obtained in a patient with Hodgkin lymphoma reveals multiple enlarged lymph nodes in the mediastinum. The lymph nodes located anterior and to the left of the aortic arch (asterisk) are called para-aortic nodes, while those loc"
+
+## rad1-26122621269c7-053
+- Image rocov2-valid-002425: Wu YP et al. (2021), CC BY, via PubMed Central (PMC8569516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569516>. Published caption: "In a 66-year-old male with esophageal squamous cell carcinoma at cT. 3N. 0M. 0, the preoperative thoracic contrast-enhanced CT scans depict the gross tumor volume obtained by manual delineation along the margin of the abnormal esophageal wall slice-by-slice, a"
+
+## rad1-26122621269c7-055
+- Image rocov2-train-047809: Sumdani H et al. (2019), CC BY, via PubMed Central (PMC6743663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6743663>. Published caption: "Chest X-ray evaluating causes for dyspnea.The radiograph shows right lung volume reduction manifested by tracheal deviation (green arrow), mediastinal shift (blue arrow), and elevation of the right hemidiaphragm (red arrow). There is also increased prominence "
+
+## rad1-26122621269c7-057
+- Image rocov2-valid-004031: Cömert RG et al. (2022), CC BY, via PubMed Central (PMC9536981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536981>. Published caption: "A 55-year-old male patient with COVID-19 pneumonia and known history of hypertension. “Typical” according to RSNA guidelines, and CORADS score given as 5. Bilateral widespread subpleural curvilinear opacities are demonstrated (black arrows)."
+
+## rad1-26122621269c7-066
+- Image rocov2-train-023457: Wu HH et al. (2013), CC BY, via PubMed Central (PMC4235038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4235038>. Published caption: "Chest radiograph of a 44-year-old woman showed an abnormally elevated diaphragm on the left side. Subsequent CT scan confirmed the diagnosis of eventration."
+
+## rad1-26122621269c7-071
+- Image rocov2-train-037088: Macaron G et al. (2016), CC BY, via PubMed Central (PMC4877454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877454>. Published caption: "Chest CT showing anterior mediastinal mass with calcification and regional invasion consistent with athymic tumor."
+
+## rad1-26122621269c7-074
+- Image rocov2-train-039421: Singhi AK et al. (2010), CC BY, via PubMed Central (PMC2921528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2921528>. Published caption: "X-ray chest in postero-anterior view 24 hours after atrial septal defect device closure showing established pulmonary edema"
+
+## rad1-26122621269c7-076
+- Image rocov2-train-033409: Masarapu V et al. (2020), CC BY, via PubMed Central (PMC7547061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7547061>. Published caption: "Acute esophagitis. Fifty-year-old male with diffuse chest pain and mild fever. Sagittal CT image show diffuse circumferential wall thickening with mild enhancement involving almost entire esophagus (arrows). Intraluminal fluid (asterisk) is noted"
+
+## rad1-26122621269c7-089
+- Image rocov2-train-006054: Sherren PB et al. (2009), CC BY, via PubMed Central (PMC2804570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804570>. Published caption: "Axial chest CT demonstrating multiple parenchymal lung contusions; collapsed bilateral haemopneumothoraces; tube thoracostomies; surgical emphysema; large left-sided pneumopericardium; and displacement of the heart into the right hemithorax."
+
+## rad1-26122621269c7-094
+- Image rocov2-train-038788: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Pneumocystis jirovecii pneumonia. High-resolution CT scan of a lung window in a case of Pneumocystis jirovecii pneumonia showing bilateral perihilar ground glass opacities and few centrilobular nodules."
+
+## rad1-26122621269c7-099
+- Image rocov2-train-023138: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "An AP chest radiograph showing atelectasis of the right lower lobe. Note that the collapsing lobe has moved centrally and inferiorly towards the lower dorsal spine, where it is seen as a triangular opacity partially silhouetting the right hemidiaphragm and ass"

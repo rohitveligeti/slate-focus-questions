@@ -1873,3 +1873,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262126cee-100
 - Image rocov2-valid-004055: Ardakani MV et al. (2022), CC BY, via PubMed Central (PMC9168355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9168355>. Published caption: "AP view pelvic X-ray shows sclerosis and collapse of bilateral femoral head in favor of femoral head AVN (green arrow). Soft tissue edema and displaced gluteal fat plans are in favor of joint fluid and possible inflammatory process (Yellow arrow)"
+
+## rad1-26122621269c7-009
+- Image rocov2-train-044898: Baig MU et al. (2017), CC BY, via PubMed Central (PMC6710495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6710495>. Published caption: "Lateral view of the periprosthetic fracture. Red circle and arrow showing the displaced periprosthetic fracture"
+
+## rad1-26122621269c7-014
+- Image rocov2-train-004397: Tanaka S et al. (2019), CC BY, via PubMed Central (PMC6664512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6664512>. Published caption: "Radiograph 9 months after the osteosynthesis showing nonunion at the site of the fracture."
+
+## rad1-26122621269c7-020
+- Image rocov2-train-021480: Ritchie ED et al. (2011), CC BY, via PubMed Central (PMC3123199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123199>. Published caption: "CT scan with axial view. Sacral fracture with entrapment and distention of the ileum and jejunum. 1 sacral fracture. 2 distended entrapped ileum 3. distention of the small intestine."
+
+## rad1-26122621269c7-037
+- Image rocov2-test-005012: Guzman AJ et al. (2022), CC BY, via PubMed Central (PMC9309739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9309739>. Published caption: "Preoperative T1 coronal imaging of the chest without contrast. A Large high‐grade chronic appearing, likely full‐thickness tear of the sternal head of the left pectoralis major near the distal myotendinous junction is identified by the green arrow"
+
+## rad1-26122621269c7-045
+- Image rocov2-train-050710: de Oliveira AD et al. (2020), CC BY, via PubMed Central (PMC7451574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7451574>. Published caption: "Male patient, thirteen-year-old, with osteoblastic osteosarcoma.(A) STIR image in the coronal plane showing large expansive formation in the right distal femur with infiltration of bone marrow and extension to adjacent soft tissues."
+
+## rad1-26122621269c7-054
+- Image rocov2-train-039816: Bakkaly AE et al. (2017), CC BY, via PubMed Central (PMC5491732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491732>. Published caption: "Standard radiography of the pelvis showing an aspect of a high pure right posterior iliac variety dislocation without fracture lesions"
+
+## rad1-26122621269c7-059
+- Image rocov2-train-036640: Patel RV et al. (2019), CC BY, via PubMed Central (PMC6783232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6783232>. Published caption: "Coronal T2-weighted fat-suppressed magnetic resonance (MR) image from the same MR scan as the prior figure. There is edema-like signal (asterisks) within the lunate and triquetrum adjacent to the coalition (solid arrow), consistent with stress changes."
+
+## rad1-26122621269c7-060
+- Image rocov2-train-032961: Batra S et al. (2008), CC BY, via PubMed Central (PMC2248167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2248167>. Published caption: "Anteroposterior radiographs obtained in a 67-year-old woman with painful right hip. View obtained 3 months after pain began reveals typical osteoarthritis"
+
+## rad1-26122621269c7-065
+- Image rocov2-test-008064: Diallo K et al. (2021), CC BY, via PubMed Central (PMC8684112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684112>. Published caption: "The left shoulder x-ray showed a patch of osteolysis (thick blue arrow) on the humeral head with a clear osteosclerosis border line (small black arrow). The lesion is centered by an osteocondensed image (long black arrow) with an appearance of cortical rupture"
+
+## rad1-26122621269c7-070
+- Image rocov2-train-013548: Amanatullah DF et al. (2013), CC BY, via PubMed Central (PMC3866835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866835>. Published caption: "Postoperative day 1 right hip radiograph demonstrating a subtrochanteric femur fracture after the patient rolled in bed and heard a “crack.”"
+
+## rad1-26122621269c7-079
+- Image rocov2-train-039660: Awan O et al. (2015), CC BY, via PubMed Central (PMC4321666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4321666>. Published caption: "Sagittal STIR unenhanced MR image of the right foot in a 17-year-old male with cuboid-navicular coalition reveals abnormal articulation between the cuboid and navicular as well as marrow edema along both sides of the coalition (arrows)."
+
+## rad1-26122621269c7-091
+- Image rocov2-valid-006398: Bueno BT et al. (2022), CC BY, via PubMed Central (PMC9308370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308370>. Published caption: "Coronal STIR 3T image of metacarpophalangeal joint. Coronal STIR 3T image acquired through the long finger MCP. A long arrow demarcates the avulsed proximal aspect of the RCL from the MC head without a Stener lesion. The short arrow demarcates the low signal, "
