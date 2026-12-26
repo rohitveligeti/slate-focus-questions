@@ -646,3 +646,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-098
 - Image rocov2-train-032857: Zaheer F et al. (2013), CC BY, via PubMed Central (PMC3860018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860018>. Published caption: "A 3 cm wide left occipital metastatic mass with oedema of the white matter."
+
+## rad1-261226182224c-003
+- Image rocov2-train-007044: Chon J et al. (2020), CC BY, via PubMed Central (PMC7220730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220730>. Published caption: "Computed tomography (CT) scan shows high attenuation in the acute pontine hemorrhage with intraventricular hemorrhage at the fourth ventricle."
+
+## rad1-261226182224c-005
+- Image rocov2-train-037118: Rison RA et al. (2013), CC BY, via PubMed Central (PMC3750277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750277>. Published caption: "Diffusion-weighted magnetic resonance imaging demonstrating an acute ischemic infarct within the mid left temporal lobe."
+
+## rad1-261226182224c-006
+- Image rocov2-train-027418: Agapejev S et al. (2011), CC BY, via PubMed Central (PMC3206365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206365>. Published caption: "Anteroposterior view of the right carotid angiography showing an aneurysm (arrow) at the bifurcation of the right middle cerebral artery."
+
+## rad1-261226182224c-021
+- Image rocov2-train-001597: Sudhoff H et al. (2020), CC BY, via PubMed Central (PMC7434924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434924>. Published caption: "The exemplary VS before resection (T2 TSE). Arrow indicates tumor."
+
+## rad1-261226182224c-032
+- Image rocov2-train-039849: Krupa K et al. (2013), CC BY, via PubMed Central (PMC3763572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3763572>. Published caption: "FLAIR, axial plane. Lymphoma affecting callosal genu."
+
+## rad1-261226182224c-033
+- Image rocov2-train-016202: Ziu E et al. (2016), CC BY, via PubMed Central (PMC4959818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959818>. Published caption: "MRVMRV in the coronal view demonstrates near complete occlusion of the entire venous system."
+
+## rad1-261226182224c-040
+- Image rocov2-train-023844: Lim JW et al. (2010), CC BY, via PubMed Central (PMC2964789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964789>. Published caption: "Preoperative brain computed tomography (CT) image showing a calcified cystic mass in the pineal gland (A)"
+
+## rad1-261226182224c-045
+- Image rocov2-valid-009823: Anízar Rodríguez CB et al. (2022), CC BY, via PubMed Central (PMC9482415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482415>. Published caption: "Sagittal T1 MRI Brain.Hyperintense lesion in frontal lobe suggestive of hemorrhage."
+
+## rad1-261226182224c-062
+- Image rocov2-train-004229: Munakomi S et al. (2016), CC BY, via PubMed Central (PMC5017293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5017293>. Published caption: "CT head image showing evidence of right sided uncal herniation with obliteration of the ipsilateral crural and the ambient cisterns following temporo-parietal huge contusion."
+
+## rad1-261226182224c-072
+- Image rocov2-train-024176: Kurnutala LN et al. (2020), CC BY, via PubMed Central (PMC7474566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474566>. Published caption: "Non-contrast CT of the brain. The image shows evidence of early left middle cerebral artery territory infarct. CT: computed tomography"
+
+## rad1-261226182224c-078
+- Image rocov2-valid-006172: Iturregui J et al. (2022), CC BY, via PubMed Central (PMC9196812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9196812>. Published caption: "T1-weighted coronal MRI of the pituitary demonstrating a 1.1 cm × 1.5 cm × 1.1 cm cystic sellar mass which represents a pituitary macroadenoma (arrow)."
+
+## rad1-261226182224c-091
+- Image rocov2-train-039424: Gkrania-Klotsas E et al. (2008), CC BY, via PubMed Central (PMC2615445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2615445>. Published caption: "Magnetic resonance imaging of the patient, showing the area of haemorrhage."

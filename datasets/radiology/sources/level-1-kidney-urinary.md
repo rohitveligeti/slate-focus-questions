@@ -586,3 +586,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-095
 - Image rocov2-train-031478: Moazzam MS et al. (2010), CC BY, via PubMed Central (PMC2938503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938503>. Published caption: "CECT-scan of abdomen showing tumour arising from the right adrenal gland with streaking of fat posterior to the tumour suggesting haemorrhage (arrow)"
+
+## rad1-261226182224c-022
+- Image rocov2-valid-005625: Al Rashed AA et al. (2022), CC BY, via PubMed Central (PMC9358131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358131>. Published caption: "Coronal view of CT abdomen with IV contrast enhancement demonstrating right renal mass with concurrent L1 vertebrae fracture"
+
+## rad1-261226182224c-041
+- Image rocov2-train-027071: van der Vlies CH et al. (2011), CC BY, via PubMed Central (PMC3170179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170179>. Published caption: "Computed tomography with intravenous contrast demonstrating large hematoma around the right kidney with contrast extravasation."
+
+## rad1-261226182224c-073
+- Image rocov2-train-027164: Gelman J et al. (2015), CC BY, via PubMed Central (PMC4672120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4672120>. Published caption: "Simultaneous antegrade and retrograde urethral imaging demonstrating a bulbar urethral obliteration, further confirmed with antegrade cystoscopy."
+
+## rad1-261226182224c-100
+- Image rocov2-train-016510: Hu XY et al. (2017), CC BY, via PubMed Central (PMC5331631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5331631>. Published caption: "Left central renal tumor was partially resected"

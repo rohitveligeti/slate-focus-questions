@@ -193,3 +193,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-055
 - Image rocov2-train-029170: Tamirat M et al. (2020), CC BY, via PubMed Central (PMC8054458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054458>. Published caption: "Chest X-ray film showing global cardiomegaly, with big heart compressing the lung fields bilaterally"
+
+## rad1-261226182224c-009
+- Image rocov2-train-041404: Uzun O et al. (2007), CC BY, via PubMed Central (PMC3225855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3225855>. Published caption: "Echocardiography on a newborn child shows multiple rhabdomyomas in both ventricles. In this child the diagnosis of tuberous sclerosis was confirmed."
+
+## rad1-261226182224c-047
+- Image rocov2-train-039634: Alanay Y et al. (2011), CC BY, via PubMed Central (PMC3245489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245489>. Published caption: "Fractures in Osteogenesis Imperfecta"
+
+## rad1-261226182224c-048
+- Image rocov2-train-020460: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto–bladder neck fistula (arrow). The distal colostogram shows that the distal colon opens into the bladder neck and so this is a high type of ano-rectal malformation. (R: rectum and B: bladder)"

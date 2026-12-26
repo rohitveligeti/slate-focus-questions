@@ -217,3 +217,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-094
 - Image rocov2-train-049754: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with back pain and pancytopenia. Lateral thoracolumbar X-ray reveals multiple collapsed vertebrae."
+
+## rad1-261226182224c-014
+- Image rocov2-train-050325: Wasnik AP et al. (2007), CC BY, via PubMed Central (PMC2981900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2981900>. Published caption: "Saggittal T1W MRI showing large lipoma extending subcutaneously through the bony defect. Segment of the rudimentary accessory limb also seen"
+
+## rad1-261226182224c-061
+- Image rocov2-train-041048: Kalita O (2011), CC BY, via PubMed Central (PMC3263682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263682>. Published caption: "Intramedullary metastasis of colorectal carcinoma."
+
+## rad1-261226182224c-069
+- Image rocov2-valid-008759: Huang D et al. (2022), CC BY, via PubMed Central (PMC8897967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897967>. Published caption: "Lumbosacral spine, lateral view. Depression of the superior endplate of the T12 vertebra with wedging suggests a compression fracture (white arrow)."
+
+## rad1-261226182224c-074
+- Image rocov2-valid-000557: Wang Y et al. (2022), CC BY, via PubMed Central (PMC9251139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251139>. Published caption: "MRI shows obvious spinal stenosis caused by bony narrow or backward protrusion or prolapse of intervertebral disc."
+
+## rad1-261226182224c-093
+- Image rocov2-train-037913: Rael EL et al. (2012), CC BY, via PubMed Central (PMC3651150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3651150>. Published caption: "Scoliosis in a patient with AD-HIES."

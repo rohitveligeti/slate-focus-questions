@@ -814,3 +814,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-097
 - Image rocov2-train-020438: Liu YP et al. (2014), CC BY, via PubMed Central (PMC3955554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955554>. Published caption: "A bilateral femoral head necrosis Patient, whose left hip is very gross, but the right side is basically good and the femoral head did not depressed"
+
+## rad1-261226182224c-004
+- Image rocov2-train-046366: Jones M et al. (2016), CC BY, via PubMed Central (PMC4960332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4960332>. Published caption: "Initial AP radiograph showing a mid-diaphyseal humeral fracture with mild angulation."
+
+## rad1-261226182224c-017
+- Image rocov2-train-041959: Tafti D et al. (2020), CC BY, via PubMed Central (PMC7537486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7537486>. Published caption: "Case 3 ankle radiograph. A frontal radiograph of the ankle demonstrates a small avulsion fracture of the medial malleolus (white arrow) with moderate soft tissue swelling (white arrowhead)."
+
+## rad1-261226182224c-018
+- Image rocov2-train-034637: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Fascial calcifications in dermatomyositis. Lateral X-ray of the knee of a patient with dermatomyositis, showing leaf-like calcifications along the fascial planes and subcutaneous tissue, outlining the muscle groups"
+
+## rad1-261226182224c-019
+- Image rocov2-valid-009357: Li Y et al. (2022), CC BY, via PubMed Central (PMC9098045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098045>. Published caption: "Fracture classification and displacement degree.Radiograph showing a Delbet type-Ⅲ femoral neck fracture with significant displacement."
+
+## rad1-261226182224c-024
+- Image rocov2-train-046752: Keihan Shokouh H et al. (2014), CC BY, via PubMed Central (PMC4199290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4199290>. Published caption: "Comminuted Midshaft Clavicular Fracture"
+
+## rad1-261226182224c-037
+- Image rocov2-train-034946: Hofman M et al. (2011), CC BY, via PubMed Central (PMC3200234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200234>. Published caption: "Initial X-ray of the dislocated proximal humeral fracture."
+
+## rad1-261226182224c-049
+- Image rocov2-train-021458: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6080731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080731>. Published caption: "X-ray of the pelvis. Pre-operative X-ray showing hip dysplasia and leg shortening."
+
+## rad1-261226182224c-058
+- Image rocov2-train-022596: Choo CH et al. (2021), CC BY, via PubMed Central (PMC8043640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043640>. Published caption: "MRI coronal view of right chest showed complete PMT rupture and medialisation of muscle belly. Lower PM is retracted and leaving a 5cm gap."
+
+## rad1-261226182224c-066
+- Image rocov2-test-009904: Tagomori H et al. (2022), CC BY, via PubMed Central (PMC9076345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076345>. Published caption: "Preoperative radiograph of the present case demonstrating bilateral femoral neck stress fracture with osteosclerosis."
+
+## rad1-261226182224c-075
+- Image rocov2-train-017905: Hersnaes PN et al. (2021), CC BY, via PubMed Central (PMC8436430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8436430>. Published caption: "Preoperative x-ray of severe osteoarthritis"
+
+## rad1-261226182224c-083
+- Image rocov2-valid-008292: Pisecky L et al. (2021), CC BY, via PubMed Central (PMC8537607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8537607>. Published caption: "CT scan in horizontal view showing the synostosis of the left side."

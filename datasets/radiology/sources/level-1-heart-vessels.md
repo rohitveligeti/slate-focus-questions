@@ -1189,3 +1189,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-075
 - Image rocov2-train-025781: Ng TG et al. (2021), CC BY, via PubMed Central (PMC8075827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075827>. Published caption: "Axial image at a slightly lower level shows an aneurysm (curved black arrow) projecting from the anterior wall of the proximal descending aorta with gas bubbles (white arrow) along the left lateral wall."
+
+## rad1-261226182224c-001
+- Image rocov2-valid-007192: Hulkoti V et al. (2021), CC BY, via PubMed Central (PMC8743344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8743344>. Published caption: "CT pulmonary angiogram showing thrombus in pulmonary artery"
+
+## rad1-261226182224c-015
+- Image rocov2-valid-002692: Kitasato A et al. (2022), CC BY, via PubMed Central (PMC9126771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126771>. Published caption: "A chest X-ray showed dextrocardia."
+
+## rad1-261226182224c-026
+- Image rocov2-train-051039: Kapur S et al. (2014), CC BY, via PubMed Central (PMC5649816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649816>. Published caption: "Transthoracic echocardiogram showing massive pericardial effusion."
+
+## rad1-261226182224c-029
+- Image rocov2-train-034566: Mosebach CM et al. (2019), CC BY, via PubMed Central (PMC6758982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6758982>. Published caption: "Admission computed tomography (CT) scan showing cardiomegaly"
+
+## rad1-261226182224c-030
+- Image rocov2-train-022193: Narh JT et al. (2021), CC BY, via PubMed Central (PMC8426033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8426033>. Published caption: "Coronary angiogram of the left coronary system in the right anterior oblique view showing 100% stenosis of the second obtuse marginal branch of the left circumflex artery (OM-2) (blue arrow)."
+
+## rad1-261226182224c-036
+- Image rocov2-valid-002176: Balachandran P et al. (2022), CC BY, via PubMed Central (PMC9021683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9021683>. Published caption: "Duplex ultrasound image showing pseudoaneurysm arising from its parent left IEA before thrombin injection."
+
+## rad1-261226182224c-044
+- Image rocov2-train-045975: Arnold C et al. (2019), CC BY, via PubMed Central (PMC6663283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6663283>. Published caption: "CT demonstrating intraventricular cardiac thrombus (arrow)"
+
+## rad1-261226182224c-046
+- Image rocov2-train-057156: Vidjak V et al. (2011), CC BY, via PubMed Central (PMC3350133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350133>. Published caption: "Coronal MPR MSCT angiography showing pseudoaneurysm and occlusion of part of SMA."
+
+## rad1-261226182224c-056
+- Image rocov2-train-040702: Koubaissi SA et al. (2020), CC BY, via PubMed Central (PMC7752463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752463>. Published caption: "Large dissecting ascending aortic aneurysm occupying more than half of the mediastinal width"
+
+## rad1-261226182224c-063
+- Image rocov2-train-010031: Bougrine R et al. (2021), CC BY, via PubMed Central (PMC7924907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924907>. Published caption: "The large thrombosis innominate artery aneurysm is seen at the thoracic TDM"
+
+## rad1-261226182224c-065
+- Image rocov2-train-031359: Arboix A et al. (2012), CC BY, via PubMed Central (PMC3394108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3394108>. Published caption: "Transthoracic echocardiography shows a left ventricular aneurysm (VI) in a patient with history of acute myocardial infarction."
+
+## rad1-261226182224c-070
+- Image rocov2-valid-006846: Ramanandafy H et al. (2022), CC BY, via PubMed Central (PMC8762538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762538>. Published caption: "Mediastinal window chest CT scan with injection: pulmonary arteriovenous malformation of right pulmonary field"
+
+## rad1-261226182224c-077
+- Image rocov2-valid-002278: Shah K et al. (2022), CC BY, via PubMed Central (PMC8986344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8986344>. Published caption: "Parasternal long-axis view on transesophageal echocardiography revealing a large aortic valve vegetation (1.5 × 1.4 cm) and paravalvular abscess involving the aortic root"
+
+## rad1-261226182224c-080
+- Image rocov2-train-000309: Wills-Sanin B et al. (2014), CC BY, via PubMed Central (PMC4251112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4251112>. Published caption: "Contrast enhanced axial CT view showing air embolism (black arrow) inside intrahepatic portion of vena cava."
+
+## rad1-261226182224c-084
+- Image rocov2-test-003217: Parekh A et al. (2022), CC BY, via PubMed Central (PMC9335862) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9335862>. Published caption: "Coronary angiogram demonstrating 90% stenosis of the first obtuse marginal branch (demonstrated by the black arrow) and 70% stenosis of the first diagonal branch (demonstrated by the red arrow)."
+
+## rad1-261226182224c-085
+- Image rocov2-train-038134: Hammami S et al. (2006), CC BY, via PubMed Central (PMC1764004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1764004>. Published caption: "Abdominal computed tomographic scan showing a common iliac vein thrombosis."
+
+## rad1-261226182224c-086
+- Image rocov2-train-014453: Lasek-Bal A et al. (2015), CC BY, via PubMed Central (PMC4417224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4417224>. Published caption: "Occlusion in region of internal carotid artery bifurcation."
+
+## rad1-261226182224c-090
+- Image rocov2-test-001772: Abdelazeem B et al. (2022), CC BY, via PubMed Central (PMC9010422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010422>. Published caption: "Magnetic resonance imaging revealed a mycotic abdominal aortic aneurysm"
+
+## rad1-261226182224c-094
+- Image rocov2-train-015110: Ali H et al. (2021), CC BY, via PubMed Central (PMC8038912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038912>. Published caption: "Superior venacavogram showing SVC occlusion (white arrows).SVC = superior vena cava"
+
+## rad1-261226182224c-097
+- Image rocov2-valid-000786: Karki S et al. (2022), CC BY, via PubMed Central (PMC9200005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200005>. Published caption: "Chest X-ray showing dextrocardia."
+
+## rad1-261226182224c-098
+- Image rocov2-train-027992: Obagi A et al. (2021), CC BY, via PubMed Central (PMC8312776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312776>. Published caption: "CT of the chest with contrast showing a small right lower lobe pulmonary embolism (yellow arrow).CT: computed tomography"

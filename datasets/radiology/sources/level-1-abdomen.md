@@ -1471,3 +1471,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-093
 - Image rocov2-train-006227: Elm'hadi C et al. (2015), CC BY, via PubMed Central (PMC4545985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4545985>. Published caption: "Axial CT showing intussusception at the ascending colon with wall thickening"
+
+## rad1-261226182224c-008
+- Image rocov2-train-004109: Baral B et al. (2021), CC BY, via PubMed Central (PMC8285100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285100>. Published caption: "Coronal CT abdomen showing extensive para-aortic lymphadenopathy (arrow), with a large necrotic lymph node (star) and massive splenomegaly (double arrows)."
+
+## rad1-261226182224c-011
+- Image rocov2-test-000382: Bahl N et al. (2022), CC BY, via PubMed Central (PMC9485011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9485011>. Published caption: "Intraoperative fluoroscopy demonstrating right lower quadrant radiopaque foreign body"
+
+## rad1-261226182224c-020
+- Image rocov2-train-041559: Ferreira Junior EG et al. (2019), CC BY, via PubMed Central (PMC6403175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6403175>. Published caption: "Computed tomography scan with contrast: The arrow points to the stomach that shows a severe dilatation, suggesting an associated pyloric stenosis."
+
+## rad1-261226182224c-031
+- Image rocov2-train-004150: White-Gittens IC et al. (2017), CC BY, via PubMed Central (PMC5768316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5768316>. Published caption: "Abdominal computed tomography, sagittal plane Left inguinal hernia (arrow) contains dilated small bowel loops. Infiltration of fat and engorgement of herniated vessels and fluid are also noted."
+
+## rad1-261226182224c-034
+- Image rocov2-train-022526: Teixeira da Silva F et al. (2021), CC BY, via PubMed Central (PMC7935201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935201>. Published caption: "Abdominal CT scan showing an area of spleen infarct (black arrow)"
+
+## rad1-261226182224c-039
+- Image rocov2-valid-004044: Zafar M et al. (2022), CC BY, via PubMed Central (PMC8765566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765566>. Published caption: "CT abdomen showing splenomegaly of 18.5 cm (red arrow) and multiple mesenteric lymph nodes (blue arrow)"
+
+## rad1-261226182224c-042
+- Image rocov2-train-037191: Jacomino K et al. (2021), CC BY, via PubMed Central (PMC8349524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349524>. Published caption: "Fluid-filled loops of bowel (arrow) with interloop free fluid (star), concerning for a small bowel obstruction (SBO), are noted in the hernia sac."
+
+## rad1-261226182224c-043
+- Image rocov2-valid-005649: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "Chest CT scan showing a hydatid cyst, containing multiple daughter cysts, in the right lobe of the liver."
+
+## rad1-261226182224c-054
+- Image rocov2-valid-000412: Ogawa H et al. (2021), CC BY, via PubMed Central (PMC8578112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578112>. Published caption: "A male patient in his 70 s. On T2-weighted image, autoimmune pancreatitis-affected area shows slightly high intensity demarcated by a low-intensity rim"
+
+## rad1-261226182224c-060
+- Image rocov2-train-043521: Bousseaden A et al. (2011), CC BY, via PubMed Central (PMC3155120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155120>. Published caption: "Axial CT of the abdomen shows the edematous wall of the intussuscipiens and the mass around the invaginating mesenteric fat."
+
+## rad1-261226182224c-071
+- Image rocov2-train-046551: Chauhan V et al. (2016), CC BY, via PubMed Central (PMC6243293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243293>. Published caption: "Axial venous phase contrast-enhanced CT image showing a large retroperitoneal abscess containing air pockets (arrows)."
+
+## rad1-261226182224c-079
+- Image rocov2-train-005935: Kalayci T (2021), CC BY, via PubMed Central (PMC8179055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8179055>. Published caption: "Abdominal and pelvic CT showed a left inferior rectus sheath hematoma reaching approximately 9 cm in width."
+
+## rad1-261226182224c-082
+- Image rocov2-train-058159: Azimuddin K et al. (2013), CC BY, via PubMed Central (PMC3860038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860038>. Published caption: "Rectal wall thickening and pneumatosis with perirectal inflammatory stranding."
+
+## rad1-261226182224c-088
+- Image rocov2-train-009727: Kao EN et al. (2018), CC BY, via PubMed Central (PMC6197384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197384>. Published caption: "Intra-abdominal abscess with shrimp leg."
+
+## rad1-261226182224c-089
+- Image rocov2-train-043865: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Pancreatic lymphoma. Contrast-enhanced axial CT of the abdomen, showing a well-defined, homogeneous, hypovascularized focal mass at the head of the pancreas (arrow), altering the path of the adjacent blood vessels."

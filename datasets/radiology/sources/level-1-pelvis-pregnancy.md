@@ -154,3 +154,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-090
 - Image rocov2-train-044414: Arkadopoulos N et al. (2011), CC BY, via PubMed Central (PMC3257196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3257196>. Published caption: "Abdominal CT scan-arrow showing thrombosed right ovarian vein."
+
+## rad1-261226182224c-007
+- Image rocov2-train-040457: D'Arena G et al. (2013), CC BY, via PubMed Central (PMC3867231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867231>. Published caption: "CT scan of a patient with FG showing emphysematous gangrene of perineum and scrotum (A). two additional parameters, such as age and extent of the disease.13"
+
+## rad1-261226182224c-067
+- Image rocov2-train-031642: Kachewar S et al. (2011), CC BY, via PubMed Central (PMC3265187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3265187>. Published caption: "Longitudinal ultrasound image shows intracavernosal haematoma (H) and the site of ruptured tunica (marked by an arrow)."

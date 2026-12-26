@@ -1438,3 +1438,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-100
 - Image rocov2-train-001970: Silverman MB et al. (2020), CC BY, via PubMed Central (PMC7676771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676771>. Published caption: "Computed tomography of the chest with contrast demonstrating a right lower lobe pulmonary embolism (arrow)."
+
+## rad1-261226182224c-002
+- Image rocov2-valid-009151: Baroud S et al. (2021), CC BY, via PubMed Central (PMC8712097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712097>. Published caption: "Large left pleural effusion seen on chest computed tomography"
+
+## rad1-261226182224c-012
+- Image rocov2-train-028370: Kamel R et al. (2016), CC BY, via PubMed Central (PMC5023839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5023839>. Published caption: "CT of the chest, revealing extensive metastatic disease with numerous pulmonary nodular masses and bilateral pleural effusions."
+
+## rad1-261226182224c-013
+- Image rocov2-train-011986: Mohning MP et al. (2019), CC BY, via PubMed Central (PMC6636264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6636264>. Published caption: "Multiple foci of honeycombing in UIP. Note the uniform cysts with a stacked appearance located in the subpleural lung, characteristic of honeycombing. UIP, usual interstitial pneumonia."
+
+## rad1-261226182224c-016
+- Image rocov2-train-048920: Shiralkar S et al. (2021), CC BY, via PubMed Central (PMC8286427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286427>. Published caption: "Chest CT prior to insertion of right-sided chest drain showing large hydropneumothorax (arrow)"
+
+## rad1-261226182224c-027
+- Image rocov2-train-043476: Hirakawa H et al. (2017), CC BY, via PubMed Central (PMC5312436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312436>. Published caption: "Computed tomography scan confirms a solid tumor (53×35 mm) in the anterior mediastinum (arrow)"
+
+## rad1-261226182224c-028
+- Image rocov2-train-056138: Tzaveas A et al. (2008), CC BY, via PubMed Central (PMC2590610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2590610>. Published caption: "The x-ray finding of the bronchogenic carcinoma."
+
+## rad1-261226182224c-035
+- Image rocov2-valid-007258: Shah S et al. (2022), CC BY, via PubMed Central (PMC9391133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391133>. Published caption: "CT scan: right lower lobe consolidation."
+
+## rad1-261226182224c-038
+- Image rocov2-train-030478: Dey RK et al. (2021), CC BY, via PubMed Central (PMC7852477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7852477>. Published caption: "X-ray of case 2 showing bilateral ill-defined airspace consolidations involving mostly lower zones with peripheral distribution"
+
+## rad1-261226182224c-050
+- Image rocov2-valid-003061: Zaki HA et al. (2022), CC BY, via PubMed Central (PMC8840804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8840804>. Published caption: "Chest X-ray (PA and erect view) showed cardiac size is enlarged with biventricular configuration (The blue line), also evidence of infiltration on the right lower lung zone (yellow arrowheads) suggestive of pneumonia."
+
+## rad1-261226182224c-051
+- Image rocov2-train-013692: Healy CF et al. (2011), CC BY, via PubMed Central (PMC3200072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200072>. Published caption: "Axial fused PET/CT thorax at the level of the pulmonary bifurcation: massive right-sided chest wall plasmacytoma (arrow)."
+
+## rad1-261226182224c-053
+- Image rocov2-train-033462: Cheung NK et al. (2013), CC BY, via PubMed Central (PMC3800675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800675>. Published caption: "Coronal view on CT chest: a large and irregular pneumatocele extending throughout the left lung with extensive pulmonary contusions."
+
+## rad1-261226182224c-055
+- Image rocov2-train-028567: Noël A et al. (2020), CC BY, via PubMed Central (PMC7705623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7705623>. Published caption: "Chest computed tomography (CT) revealed progression of the tumor in the left lung (white arrow)."
+
+## rad1-261226182224c-057
+- Image rocov2-train-000333: Miyashita N et al. (2009), CC BY, via PubMed Central (PMC2680832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680832>. Published caption: "30-year-old woman with M. pneumoniae pneumonia. CT shows bronchial wall thickening (arrows). Lobular areas of consolidation and ground-glass attenuation are also seen."
+
+## rad1-261226182224c-059
+- Image rocov2-test-000646: Risal R et al. (2022), CC BY, via PubMed Central (PMC9356580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356580>. Published caption: "Right upper lobe (red arrow) and perihilar consolidations."
+
+## rad1-261226182224c-064
+- Image rocov2-train-041783: Aktaş T et al. (2016), CC BY, via PubMed Central (PMC5074938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074938>. Published caption: "Fourty years old female patient with the alveolar densities and ground glass opacities (alveolar hemorrhage) were seen in computerized tomography (CT) scanning of the chest"
+
+## rad1-261226182224c-068
+- Image rocov2-train-056610: Tzouvelekis A et al. (2009), CC BY, via PubMed Central (PMC2783073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783073>. Published caption: "Posteroanterior chest radiograph at presentation shows patchy areas of consolidation with a predominantly peripheral and subpleural distribution mainly in the right lung."
+
+## rad1-261226182224c-076
+- Image rocov2-train-027594: Ferraris LE et al. (2020), CC BY, via PubMed Central (PMC7717080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7717080>. Published caption: "Thorax CT scan: bilateral interstitial pneumonia (arrows)"
+
+## rad1-261226182224c-081
+- Image rocov2-train-024494: Valentini P et al. (2008), CC BY, via PubMed Central (PMC2390582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2390582>. Published caption: "Chest CT of a patient with necrotizing pneumonia caused by CA-MRSA USA300 genotype. The CT scan, obtained on hospital day 5, shows multiple nodular lesions, some with a central cavitation, and bilateral pleural effusion."
+
+## rad1-261226182224c-095
+- Image rocov2-train-032028: Kouritas VK et al. (2009), CC BY, via PubMed Central (PMC2827118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827118>. Published caption: "Chest X-ray of the patient showing right-sided heamothorax."
+
+## rad1-261226182224c-096
+- Image rocov2-train-024023: Khan AN et al. (2010), CC BY, via PubMed Central (PMC2883201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2883201>. Published caption: "A chest radiograph showing calcified metastases from an osteogenic sarcoma. Note that the density of the tumors and the skeletal tissues is similar"
+
+## rad1-261226182224c-099
+- Image rocov2-train-054689: Riawati T et al. (2021), CC BY, via PubMed Central (PMC7826043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826043>. Published caption: "Plain chest X-ray showed bilateral consolidation in the basal lung."

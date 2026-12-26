@@ -478,3 +478,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182173b-078
 - Image rocov2-train-041603: Jensen AD et al. (2011), CC BY, via PubMed Central (PMC3038940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038940>. Published caption: "Extensive ameloblastic carcinoma originating from the left maxilla: axial, contrast-enhanced T1 weighted MRI."
+
+## rad1-261226182224c-010
+- Image rocov2-test-007974: Gima E et al. (2022), CC BY, via PubMed Central (PMC9508323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508323>. Published caption: "Sagittal view of the patient’s CT PNSThe osteoma is indicated by the green arrow.FS: frontal sinus; FSDP: frontal sinus drainage pathway; CT: computed tomography; PNS: paranasal sinus"
+
+## rad1-261226182224c-023
+- Image rocov2-test-008913: Chew ZH et al. (2022), CC BY, via PubMed Central (PMC8948445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8948445>. Published caption: "Axial CECT revealed a homogenous lesion in the left parotid gland with peripheral rim enhancement suggestive of an abscess (arrow).CECT - Contrast-enhanced computed tomography"
+
+## rad1-261226182224c-025
+- Image rocov2-train-059911: Srivanitchapoom C et al. (2018), CC BY, via PubMed Central (PMC6247437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247437>. Published caption: "Contrast-enhanced CT scan demonstrated an abscess at left posterior tongue (arrow)."
+
+## rad1-261226182224c-052
+- Image rocov2-train-024673: Labajian V et al. (2013), CC BY, via PubMed Central (PMC3870636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870636>. Published caption: "Axial CT scan showing the osseous tumor filling the frontal recess bilaterally."
+
+## rad1-261226182224c-087
+- Image rocov2-train-034540: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC7883589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883589>. Published caption: "Neck ultrasound showing left internal jugular vein thrombosis (red arrow)."
+
+## rad1-261226182224c-092
+- Image rocov2-train-005776: Caylakli F et al. (2006), CC BY, via PubMed Central (PMC1570343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1570343>. Published caption: "Right maxillary mucocele eroding superior wall of the sinus causing eye proptosis and cheek swelling."
