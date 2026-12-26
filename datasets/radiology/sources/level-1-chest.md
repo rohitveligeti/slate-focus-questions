@@ -925,3 +925,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-092
 - Image rocov2-train-032630: Okuda M et al. (2012), CC BY, via PubMed Central (PMC3485098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485098>. Published caption: "Chest roentgenography on admission showing multiple bullae and bilateral emphysema with left diaphragmatic hernia."
+
+## rad1-2612261630c29-004
+- Image rocov2-train-043724: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Thoracic CT. P – pneumothorax. H – hemothorax"
+
+## rad1-2612261630c29-006
+- Image rocov2-train-014776: Lim SL et al. (2020), CC BY, via PubMed Central (PMC7522179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522179>. Published caption: "Chest X-ray showing bilateral pleural effusion with bibasilar atelectasis"
+
+## rad1-2612261630c29-008
+- Image rocov2-train-055395: Ouachaou J et al. (2021), CC BY, via PubMed Central (PMC7879037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7879037>. Published caption: "Computed tomography scan on admission, axial plane. An expressive non-tension pneumopericardium communicating with a large left pneumothorax. Left lung contusion can also be noticed."
+
+## rad1-2612261630c29-013
+- Image rocov2-train-010039: Amaniti E et al. (2019), CC BY, via PubMed Central (PMC6409028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6409028>. Published caption: "Operating theater chest X-ray with right pneumothorax."
+
+## rad1-2612261630c29-018
+- Image rocov2-train-030589: Chen YC et al. (2021), CC BY, via PubMed Central (PMC8293538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293538>. Published caption: "Multislice spiral CT showed an endotracheal foreign body (peanut)"
+
+## rad1-2612261630c29-024
+- Image rocov2-test-005823: Lakhdar S et al. (2022), CC BY, via PubMed Central (PMC9038509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038509>. Published caption: "Coronal view of the chest CT demonstrating bilateral cysts"
+
+## rad1-2612261630c29-033
+- Image rocov2-train-020268: Saha S et al. (2021), CC BY, via PubMed Central (PMC8157819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8157819>. Published caption: "Coronal view of the computed tomography scan of the chest revealed consolidation and air bronchograms involving the right upper lobe."
+
+## rad1-2612261630c29-051
+- Image rocov2-test-005125: Yang J et al. (2022), CC BY, via PubMed Central (PMC8819866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8819866>. Published caption: "Chest CT images of patients diagnosed with BHD syndrome. Multiple lung cysts ofvarying sizes can be seen. The lung cysts are in the interlobular fissure areas"
+
+## rad1-2612261630c29-065
+- Image rocov2-train-042136: Gupta K et al. (2020), CC BY, via PubMed Central (PMC7549857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7549857>. Published caption: "CT scan: sagittal section of the chest and abdomen revealing a large upper anterior mediastinal mass with central necrosis and with a mass effect on the heart"
+
+## rad1-2612261630c29-072
+- Image rocov2-valid-006449: Chacko A et al. (2022), CC BY, via PubMed Central (PMC9177219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177219>. Published caption: "Computed tomographic angiogram of the chest with IV contrast. The arrow designates a large right-sided hemothorax."
+
+## rad1-2612261630c29-076
+- Image rocov2-train-034860: Fukusumi M et al. (2013), CC BY, via PubMed Central (PMC3751366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3751366>. Published caption: "Chest X-ray in June 2007 revealed a left pleural effusion."
+
+## rad1-2612261630c29-079
+- Image rocov2-train-038933: Zhang W et al. (2010), CC BY, via PubMed Central (PMC2898700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898700>. Published caption: "Chest X-ray showed a right pneumothorax."
+
+## rad1-2612261630c29-085
+- Image rocov2-train-034575: Schiavon LL et al. (2010), CC BY, via PubMed Central (PMC5139719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139719>. Published caption: "Thoracic computed tomography (CT) showing a small right-side pneumothorax (white arrows)."
+
+## rad1-2612261630c29-086
+- Image rocov2-train-036151: Cheema MA et al. (2021), CC BY, via PubMed Central (PMC8203726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203726>. Published caption: "Chest X-ray divulging a large right-sided pleural effusion."

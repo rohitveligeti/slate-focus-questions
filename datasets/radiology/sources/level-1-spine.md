@@ -154,3 +154,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-022
 - Image rocov2-test-006949: Koruga N et al. (2022), CC BY, via PubMed Central (PMC9031859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031859>. Published caption: "Preoperative MRI scanning of cranio-cervical junction revealed critical stenosis and myelopathy, 14 years of age."
+
+## rad1-2612261630c29-011
+- Image rocov2-train-025184: Raychaudhuri P et al. (2012), CC BY, via PubMed Central (PMC3350007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350007>. Published caption: "Type III displaced and angulated fracture of the odontoid process."
+
+## rad1-2612261630c29-058
+- Image rocov2-valid-000845: Chandrikasing R et al. (2021), CC BY, via PubMed Central (PMC8903714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903714>. Published caption: "T2_tse sagittal images of the cervical spine showing major edema and minimal syrinx formation of the myelum extending all the way from C1 to C6"

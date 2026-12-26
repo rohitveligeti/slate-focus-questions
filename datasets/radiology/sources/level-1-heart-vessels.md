@@ -814,3 +814,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-096
 - Image rocov2-train-057784: Hussain AS et al. (2016), CC BY, via PubMed Central (PMC5031923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031923>. Published caption: "A CT angiogram showing carotid dissection"
+
+## rad1-2612261630c29-001
+- Image rocov2-train-057909: Mohamed MA et al. (2018), CC BY, via PubMed Central (PMC5849347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849347>. Published caption: "Transverse section demonstrating the dissection along the entire span of the aortic arch"
+
+## rad1-2612261630c29-003
+- Image rocov2-train-050780: Wierda E et al. (2012), CC BY, via PubMed Central (PMC3530858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530858>. Published caption: "Computed tomography angiogram showing chronic thromboembolic clots in the central left and right pulmonary arteries (arrows)."
+
+## rad1-2612261630c29-005
+- Image rocov2-train-024770: Li BT et al. (2014), CC BY, via PubMed Central (PMC4470240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4470240>. Published caption: "Computed tomography (CT) chest axial view. Large pericardial effusion and moderate bilateral pleural effusions."
+
+## rad1-2612261630c29-007
+- Image rocov2-test-002949: Yang C et al. (2022), CC BY, via PubMed Central (PMC9434961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9434961>. Published caption: "Chest radiograph on admission shows dextrocardia and positioning of the aortic arch on the right side, no tumor shadow could be seen"
+
+## rad1-2612261630c29-016
+- Image rocov2-train-021624: Vecchia JD et al. (2020), CC BY, via PubMed Central (PMC7434271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434271>. Published caption: "Sagittal view of computed tomography angiogram of abdomen and pelvis showing a proximal celiac artery aneurysm (arrow) with surrounding inflammation and trace hemorrhage."
+
+## rad1-2612261630c29-042
+- Image rocov2-train-021810: Gerede DM et al. (2015), CC BY, via PubMed Central (PMC4413033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4413033>. Published caption: "Coronary angiography image with a conus branch of the right coronary artery (large black arrows) vascularizing the myxoma with a wide area vascular network (small black arrows)."
+
+## rad1-2612261630c29-044
+- Image rocov2-test-007880: Moldovan H et al. (2021), CC BY, via PubMed Central (PMC8617843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8617843>. Published caption: "CTA image showing right coronary artery obstruction (yellow arrow) and the endoluminal thrombus (filling defect in the ascending aorta—green arrow)."
+
+## rad1-2612261630c29-048
+- Image rocov2-train-016055: Watanabe M et al. (2009), CC BY, via PubMed Central (PMC2737801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737801>. Published caption: "Cerebral angiogram performed on 1 October 2003. The floating thrombus is observed at the left internal carotid artery (arrow)."
+
+## rad1-2612261630c29-049
+- Image rocov2-train-011792: Elbaz-Greener G et al. (2017), CC BY, via PubMed Central (PMC5458034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5458034>. Published caption: "Chest X‐ray showing enlargement of the cardiac silhouette and left‐sided pleural effusion with accompanying atelectasis."
+
+## rad1-2612261630c29-052
+- Image rocov2-train-008109: Bennour E et al. (2020), CC BY, via PubMed Central (PMC7813658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813658>. Published caption: "cardiac CT scan showing a heavily calcified aneurysm"
+
+## rad1-2612261630c29-061
+- Image rocov2-train-013633: Mittal P et al. (2010), CC BY, via PubMed Central (PMC2997225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2997225>. Published caption: "Sagittal T2W MR (Figure 1b) image shows a heterogeneous mass with multiple hypointense areas which bloom on GRE image (Figure 1c, white arrow) indicating hemorrhage."
+
+## rad1-2612261630c29-064
+- Image rocov2-train-047163: Afzal AM et al. (2015), CC BY, via PubMed Central (PMC4464675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4464675>. Published caption: "T1 MRI with sagittal view showing the tumor in the IVC with right atrial clot at the tip of the tumor (arrow)."
+
+## rad1-2612261630c29-075
+- Image rocov2-valid-002268: Landa E et al. (2022), CC BY, via PubMed Central (PMC8963726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963726>. Published caption: "Aortic dissection as seen on CT angiogram. CT: computed tomography"
+
+## rad1-2612261630c29-077
+- Image rocov2-train-030218: Abdelmahmuod EA et al. (2021), CC BY, via PubMed Central (PMC8405528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405528>. Published caption: "CT chest showed right side pulmonary embolism"
+
+## rad1-2612261630c29-078
+- Image rocov2-train-042826: Bath AS et al. (2019), CC BY, via PubMed Central (PMC6689485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6689485>. Published caption: "Arrow showing circumferential pericardial effusion in parasternal short axis view of transthoracic echocardiogram"
+
+## rad1-2612261630c29-080
+- Image rocov2-train-028175: Baldeo C et al. (2015), CC BY, via PubMed Central (PMC4421031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4421031>. Published caption: "PA CXR showing cardiomegaly, interstitial edema, and small bilateral effusions."
+
+## rad1-2612261630c29-081
+- Image rocov2-train-037029: Alvarez JR et al. (2009), CC BY, via PubMed Central (PMC2740252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740252>. Published caption: "Left coronary angiograms demonstrating vascular supply to the myxoma."
+
+## rad1-2612261630c29-082
+- Image rocov2-test-000254: Jain MS et al. (2022), CC BY, via PubMed Central (PMC9172894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9172894>. Published caption: "Axial CT angiography of the abdomen with contrast showing aortic dissection"
+
+## rad1-2612261630c29-083
+- Image rocov2-train-026216: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8349697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349697>. Published caption: "CTA PE protocol imaging showing right pulmonary artery (blue arrow) with thrombus in the distal right pulmonary artery (red arrow).CTA, computed tomography angiography; PE, pulmonary embolism"
+
+## rad1-2612261630c29-084
+- Image rocov2-train-022715: Zeitjian V et al. (2017), CC BY, via PubMed Central (PMC5748098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5748098>. Published caption: "CT chest transverse view (pericardial effusion denoted by ∗)."
+
+## rad1-2612261630c29-087
+- Image rocov2-train-001429: El-Majzoub N et al. (2015), CC BY, via PubMed Central (PMC4548102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4548102>. Published caption: "Computed tomography scan of the chest with contrast showing a pulmonary embolus in the right main pulmonary artery (arrow head), with calcified lymph nodes (arrow), in addition to right pleural effusion (asterisk)."

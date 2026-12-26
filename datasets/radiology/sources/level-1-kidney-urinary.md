@@ -418,3 +418,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-077
 - Image rocov2-train-040050: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3754401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754401>. Published caption: "Figure 2: Voiding Cysturethrogram showing utricle cyst posterior to bladder and communicating with prostatic urethra"
+
+## rad1-2612261630c29-017
+- Image rocov2-train-024729: Ettl T et al. (2008), CC BY, via PubMed Central (PMC2515301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2515301>. Published caption: "Abdomen: Left renal tumour (4.6 × 4.1 cm2)."
+
+## rad1-2612261630c29-020
+- Image rocov2-train-027894: Kozaczuk S et al. (2015), CC BY, via PubMed Central (PMC4535675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4535675>. Published caption: "Bilateral nodular lesions in the right and left adrenal glands (phaeochromocytoma) in abdominal computed tomography"
+
+## rad1-2612261630c29-023
+- Image rocov2-test-001937: Casipit BA et al. (2022), CC BY, via PubMed Central (PMC9128144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128144>. Published caption: "Renal ultrasound showing an obstructive 1-cm calculus at the left UPJ, causing moderate to severe hydronephrosis"
+
+## rad1-2612261630c29-038
+- Image rocov2-train-010214: El-Ghar MA et al. (2021), CC BY, via PubMed Central (PMC7824127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7824127>. Published caption: "Encrusted pyelitis in horseshoe kidney. Axial non-contrast CT image shows horseshoe kidney with malrotation of both compartments and marginally calcified calyces."
+
+## rad1-2612261630c29-047
+- Image rocov2-train-004613: Moghtadaie A et al. (2020), CC BY, via PubMed Central (PMC7542977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7542977>. Published caption: "MRI image of the patient on initial admission at our center showing multilocular cyst at right kidney"
+
+## rad1-2612261630c29-050
+- Image rocov2-train-014018: Ando SM et al. (2018), CC BY, via PubMed Central (PMC5996786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996786>. Published caption: "Abdominal radiography demonstrates staghorn calculus in right kidney."

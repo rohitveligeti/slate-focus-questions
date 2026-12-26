@@ -970,3 +970,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-100
 - Image rocov2-train-050762: Rubay D et al. (2019), CC BY, via PubMed Central (PMC6701889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701889>. Published caption: "CT scan of the abdomen and pelvis showing the Right Obturator Hernia (Axial view)."
+
+## rad1-2612261630c29-002
+- Image rocov2-train-011550: Hoard R et al. (2020), CC BY, via PubMed Central (PMC7545303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545303>. Published caption: "Pretransplant splenomegaly."
+
+## rad1-2612261630c29-014
+- Image rocov2-train-056879: Rastogi R (2009), CC BY, via PubMed Central (PMC2702940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702940>. Published caption: "Axial contrast-enhanced CT image showing polypoidal neurofibroma along the greater curvature of the stomach and diffuse mural thickening in the region of pyloric antrum"
+
+## rad1-2612261630c29-015
+- Image rocov2-train-053447: Luz JH et al. (2017), CC BY, via PubMed Central (PMC5295188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295188>. Published caption: "Angiography during DEB TACE. The angiography during TACE shows the large tumor occupying a central position in the liver"
+
+## rad1-2612261630c29-019
+- Image rocov2-train-008923: O'Brien JM et al. (2015), CC BY, via PubMed Central (PMC4443756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443756>. Published caption: "CT of abdomen/pelvic revealing a 7.6 × 5 cm left colonic abscess."
+
+## rad1-2612261630c29-022
+- Image rocov2-train-031603: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 60-year-old female patient with known long-standing PLD. Axial plane T2W fat-saturated MR image shows multiple parenchymal cysts in the liver (arrows)"
+
+## rad1-2612261630c29-025
+- Image rocov2-train-023475: Poh WS et al. (2021), CC BY, via PubMed Central (PMC7941036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7941036>. Published caption: "Showing 4.2 cm calcified gallstone within the duodenum on CT abdomen."
+
+## rad1-2612261630c29-026
+- Image rocov2-train-050114: Robb PM et al. (2012), CC BY, via PubMed Central (PMC5074821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074821>. Published caption: "Pre-procedure CTA demonstrating diffuse pancreatitis with pseudocyst and a large pseudoaneurysm arising from a branch of the superior mesenteric artery."
+
+## rad1-2612261630c29-028
+- Image rocov2-test-001936: Teo J et al. (2022), CC BY, via PubMed Central (PMC9543432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9543432>. Published caption: "Thickening of the second and third part of the duodenum (arrows) associated with gastric outlet obstruction."
+
+## rad1-2612261630c29-031
+- Image rocov2-train-042401: Azar N et al. (2019), CC BY, via PubMed Central (PMC6607960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6607960>. Published caption: "Another slice of the CT scan of the chest revealing the large size of this Morgagni hernia with multiple loops of small bowel and colon in the right inferior hemithorax."
+
+## rad1-2612261630c29-035
+- Image rocov2-train-004416: Chen S et al. (2018), CC BY, via PubMed Central (PMC5756415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5756415>. Published caption: "CT scan of liver. CT scan revealed multiple large daughter cysts with peripheral focal areas of calcification"
+
+## rad1-2612261630c29-037
+- Image rocov2-train-059610: Samra GS et al. (2021), CC BY, via PubMed Central (PMC8411099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8411099>. Published caption: "T-1 MRI abdomen with an annotated hepatic abscess in the lower left lobe"
+
+## rad1-2612261630c29-040
+- Image rocov2-train-044173: Pawa N et al. (2009), CC BY, via PubMed Central (PMC2803898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803898>. Published caption: "Abdominal CT scan revealing small bowel obstruction together with mural thickening of the distal ileum."
+
+## rad1-2612261630c29-041
+- Image rocov2-train-056999: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Ileocolic intussusception. Contrast-enhanced CT scan shows a ‘bowel in bowel’ configuration (arrow) with mesenteric fat invagination in the right lower quadrant"
+
+## rad1-2612261630c29-046
+- Image rocov2-train-033265: Londeree W et al. (2014), CC BY, via PubMed Central (PMC3926318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3926318>. Published caption: "CT abdomen/pelvis read as a large fat-containing inguinal hernia present on the right side extending into the scrotal sac. No bowel loops are contained but there is a significant amount of omentum and fat present."
+
+## rad1-2612261630c29-054
+- Image rocov2-valid-008241: Sánchez-Gollarte A et al. (2021), CC BY, via PubMed Central (PMC8549386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549386>. Published caption: "Forty-eight hour CT scan showing acute pancreatitis and peripancreatic fluid with no hypodense areas of pancreatic necrosis (yellow arrow)."
+
+## rad1-2612261630c29-057
+- Image rocov2-test-004260: Torabi H et al. (2021), CC BY, via PubMed Central (PMC8800376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800376>. Published caption: "Coronal view of splenic hydatid cyst on abdominal CT scan. The green arrow shows the location of the splenic hydatid cyst"
+
+## rad1-2612261630c29-059
+- Image rocov2-train-043457: Zhu J et al. (2015), CC BY, via PubMed Central (PMC4246649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4246649>. Published caption: "A 46-year-old male with a high-grade extragastrointestinal stromal tumor in the mesentery. Coronal contrast-enhanced computed tomography image showing a 19.3-cm cystic mass with markedly peripheral enhancement."
+
+## rad1-2612261630c29-060
+- Image rocov2-test-001493: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC9373880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9373880>. Published caption: "Right upper quadrant ultrasound. Red arrows pointing to gallstones within the gallbladder"
+
+## rad1-2612261630c29-062
+- Image rocov2-train-038564: Rana AA et al. (2018), CC BY, via PubMed Central (PMC6388873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6388873>. Published caption: "Blind ending structure with calcification (arrow) and surrounding fat stranding that appears to be arising from a loop of distal small bowel, representing Meckel’s diverticulitis."
+
+## rad1-2612261630c29-063
+- Image rocov2-train-026704: Bharathan B et al. (2016), CC BY, via PubMed Central (PMC5343140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343140>. Published caption: "MRI of the abdomen demonstrating multiple hypogenic splenic abscesses."
+
+## rad1-2612261630c29-066
+- Image rocov2-train-023410: Okoro KU et al. (2018), CC BY, via PubMed Central (PMC5845528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5845528>. Published caption: "Solid white arrow outlining fluid-filled appendix suggestive of appendicitis."
+
+## rad1-2612261630c29-068
+- Image rocov2-train-029086: Tazi EM et al. (2011), CC BY, via PubMed Central (PMC5649886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649886>. Published caption: "CT scan of liver showing a 4 cm mass in the left lobe with areas of necrosis."
+
+## rad1-2612261630c29-070
+- Image rocov2-train-020368: Bollegala N et al. (2017), CC BY, via PubMed Central (PMC5317120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5317120>. Published caption: "Axial contrast enhanced CT image demonstrating a heterogeneous splenic abscess (thick arrow)."
+
+## rad1-2612261630c29-074
+- Image rocov2-valid-004174: Abuhelwa Z et al. (2021), CC BY, via PubMed Central (PMC8580209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580209>. Published caption: "CT of the abdomen showing a significant increase in the size of all hepatic metastatic lesions, with lesions appearing more hypodense, representing hemorrhage"

@@ -100,3 +100,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-061
 - Image rocov2-train-041729: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Adenomyoma: Sagittal T2-weighted image; circumscribed intra-myometrial hypointense mass with ill-defined margins and minimal mass effect with high-signal foci (white arrow)"
+
+## rad1-2612261630c29-053
+- Image rocov2-valid-005416: Piachas A et al. (2022), CC BY, via PubMed Central (PMC8859406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8859406>. Published caption: "High T1‐weighted signal intensity of the ovarian cyst demonstrated the hemorrhagic content of the lesion"
+
+## rad1-2612261630c29-073
+- Image rocov2-train-034024: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Tubal ectopic pregnancy by transvaginal ultrasound. The arrow indicates the ectopic gestation with circumferential Doppler flow, called the “Ring of Fire”"

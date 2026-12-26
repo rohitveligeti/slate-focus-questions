@@ -136,3 +136,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-043
 - Image rocov2-train-004780: Valayannopoulos V et al. (2010), CC BY, via PubMed Central (PMC2873242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873242>. Published caption: "Rapidly progressing 9-year old female MPS VI patient: radiograph of hip showing dysplastic femoral head and severe hip dysplasia."
+
+## rad1-2612261630c29-012
+- Image rocov2-valid-004390: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Three-year-old female with bilateral anterior (black arrows) and posterior healed rib fractures (white arrows) on an AP chest view. These are high-specificity fractures for NAI."
+
+## rad1-2612261630c29-030
+- Image rocov2-train-046472: Martins AC et al. (2014), CC BY, via PubMed Central (PMC3945074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945074>. Published caption: "Chest radiography showing cardiomegaly. There is marked dilation of the left ventricle and increased pulmonary blood flow."
+
+## rad1-2612261630c29-036
+- Image rocov2-train-002250: Maduemem K et al. (2018), CC BY, via PubMed Central (PMC5898842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898842>. Published caption: "Grade IV left-sided intraventricular haemorrhage (arrow). Grade III right-sided intraventricular haemorrhage. Mild midline shift to the right."
+
+## rad1-2612261630c29-039
+- Image rocov2-train-008504: Sterian A et al. (2015), CC BY, via PubMed Central (PMC4656969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656969>. Published caption: "A 3-year-old patient with 4 fractures of the tibia and anterior bowing"

@@ -337,3 +337,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-099
 - Image rocov2-test-001566: Hassan MAE et al. (2022), CC BY, via PubMed Central (PMC9610765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9610765>. Published caption: "US imaging findings in benign lesion. Grayscale US image of the thyroid gland in a 16-year-old boy demonstrate isthmic solitary predominately cystic nodule with small solid component (red arrows)."
+
+## rad1-2612261630c29-010
+- Image rocov2-train-057117: Alberti A et al. (2020), CC BY, via PubMed Central (PMC7559512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7559512>. Published caption: "Periapical radiograph of one case of peri-implantitis in a non-diabetic subject."
+
+## rad1-2612261630c29-043
+- Image rocov2-test-001535: Dulskas A et al. (2022), CC BY, via PubMed Central (PMC9428635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428635>. Published caption: "Contrast enhanced magnetic resonance imaging (MRI) before cryoablation – 10 cm in length tumour invading parapharyngeal, submandibular, palatoglossal arch and palatopharyngeus."
+
+## rad1-2612261630c29-069
+- Image rocov2-train-031527: Venkataramana NK et al. (2010), CC BY, via PubMed Central (PMC2964785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964785>. Published caption: "MRI axial view showing a neurofibroma in the left infra temporal fossa"

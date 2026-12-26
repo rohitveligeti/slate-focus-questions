@@ -523,3 +523,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-089
 - Image rocov2-train-031545: Peidro L et al. (2008), CC BY, via PubMed Central (PMC2840816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840816>. Published caption: "Preoperative X-ray showing osteoarthritis of the shoulder"
+
+## rad1-2612261630c29-009
+- Image rocov2-train-057643: Khaoula BA et al. (2011), CC BY, via PubMed Central (PMC3505895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505895>. Published caption: "Radiographs of pathological subtrochanteric fracture of right femur."
+
+## rad1-2612261630c29-029
+- Image rocov2-train-015526: Mittal A et al. (2008), CC BY, via PubMed Central (PMC2747430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747430>. Published caption: "USG shows a well-defined cyst (arrow) with an echogenic scolex (arrowhead), in the subcutaneous tissues"
+
+## rad1-2612261630c29-032
+- Image rocov2-test-007074: Bhure VR et al. (2022), CC BY, via PubMed Central (PMC9278802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9278802>. Published caption: "X-ray tibia (lateral view) shows a tibial shaft fracture."
+
+## rad1-2612261630c29-045
+- Image rocov2-train-050411: Miller TL et al. (2016), CC BY, via PubMed Central (PMC5016928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5016928>. Published caption: "T2 sagittal MRI of the ankle demonstrating grade II stress fracture/stress reaction of the talar neck"
+
+## rad1-2612261630c29-055
+- Image rocov2-test-009295: Li Z et al. (2022), CC BY, via PubMed Central (PMC9001105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001105>. Published caption: "Anteroposterior X-ray images of the pelvis showed that the left femoral head had been absorbed, and the rest of the femoral neck had been dislocated and formed a pseudarthrosis (arrow)."
+
+## rad1-2612261630c29-067
+- Image rocov2-train-025812: Lakmichi MA et al. (2011), CC BY, via PubMed Central (PMC3215540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215540>. Published caption: "TDM showing a right buttocks and iliac fossa mass with destruction of adjacent structures and invasion of the spinal canal in a patient who consulted for sciatica leading to the discovery of a renal cell carcinoma"

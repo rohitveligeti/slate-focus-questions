@@ -445,3 +445,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261621f7b-098
 - Image rocov2-train-005832: Prasad SC et al. (2013), CC BY, via PubMed Central (PMC3875144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3875144>. Published caption: "CT scan showing fracture of the left mastoid bone and comminuted fracture of the left occipital bone."
+
+## rad1-2612261630c29-021
+- Image rocov2-train-028275: Kurukumbi M et al. (2018), CC BY, via PubMed Central (PMC6311803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311803>. Published caption: "Brain MRI axial T2 FLAIR image showing left PCA infarction."
+
+## rad1-2612261630c29-027
+- Image rocov2-train-005964: Verma S et al. (2021), CC BY, via PubMed Central (PMC8015663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015663>. Published caption: "Subdural haemorrhage in case 2.Computed tomography head of patient B showing biconcave hyperdensity in the right parieto-occipital location with associated midline shift suggestive of subdural hemorrhage."
+
+## rad1-2612261630c29-034
+- Image rocov2-train-020188: Apaydin M et al. (2010), CC BY, via PubMed Central (PMC3423690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423690>. Published caption: "Coronal T1 post-contrast MR image shows endolymphatic sac tumour on the left vestibular aqueduct."
+
+## rad1-2612261630c29-056
+- Image rocov2-train-028254: Sanli AM et al. (2010), CC BY, via PubMed Central (PMC3011111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3011111>. Published caption: "Cranial axial MRI with contrast showing a 1.5 × 2 cm nodular tumor, localized in the right lateral recess of the forth ventricle and showing homogenous enhancement."
+
+## rad1-2612261630c29-071
+- Image rocov2-train-010364: Arora V et al. (2009), CC BY, via PubMed Central (PMC2804129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804129>. Published caption: "Axial CT scan of ventricles showing dilatation and separation of lateral ventricles with corpus callosum agenesis with colpocephaly"
