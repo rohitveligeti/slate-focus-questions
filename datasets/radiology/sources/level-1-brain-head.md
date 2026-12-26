@@ -943,3 +943,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-096
 - Image rocov2-train-045332: Imam SF et al. (2017), CC BY, via PubMed Central (PMC5690469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690469>. Published caption: "Coronal view on contrast CT scan showing superior sagittal sinus blockage and extensive thrombosis at the confluences of the sinuses. CT: computed tomography"
+
+## rad1-2612262017f26-003
+- Image rocov2-valid-007647: Daniel PMB et al. (2021), CC BY, via PubMed Central (PMC8582958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582958>. Published caption: "Axial diffusion-weighted image showing acute infarction in the right lentiform nucleus (white arrow)."
+
+## rad1-2612262017f26-004
+- Image rocov2-train-038107: Harclerode Z et al. (2013), CC BY, via PubMed Central (PMC3938177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3938177>. Published caption: "Cerebral angiography demonstrated a wide necked aneurysm at the termination of the ICA."
+
+## rad1-2612262017f26-018
+- Image rocov2-train-048637: Bridwell RE et al. (2020), CC BY, via PubMed Central (PMC7703702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7703702>. Published caption: "Coronal slice of a non-contrast head computed tomography demonstrating bilateral symmetric subacute subdural hematomas (blue arrows) with sulci effacement."
+
+## rad1-2612262017f26-020
+- Image rocov2-train-025674: Young M et al. (2021), CC BY, via PubMed Central (PMC8336517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336517>. Published caption: "Initial head CT demonstrating left caudate nucleus intracerebral hemorrhage with left lateral ventricle intraventricular hemorrhage (arrow)CT: computed tomography"
+
+## rad1-2612262017f26-029
+- Image rocov2-test-008465: Costa IN et al. (2022), CC BY, via PubMed Central (PMC9491679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491679>. Published caption: "Brain CTDiffuse subarachnoid haemorrhage (arrow) in the basal cistern, predominantly on the left side of the pentagonal cistern"
+
+## rad1-2612262017f26-048
+- Image rocov2-train-049193: Wu YH et al. (2018), CC BY, via PubMed Central (PMC5943851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5943851>. Published caption: "Computed tomography showing left thalamus hemorrhage (coronal view)."
+
+## rad1-2612262017f26-054
+- Image rocov2-train-050298: Ju C et al. (2017), CC BY, via PubMed Central (PMC5655161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5655161>. Published caption: "Computed tomography (CT) head: time of admission.Non-contrasted CT of the head showing midline cerebellar intraparenchymal hemorrhage, diffuse subarachnoid hemorrhage, and ventriculomegaly."
+
+## rad1-2612262017f26-063
+- Image rocov2-train-006244: Kanchustambham V et al. (2017), CC BY, via PubMed Central (PMC5473730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5473730>. Published caption: "Acute to subacute cortical infarcts involving the right frontal lobe"
+
+## rad1-2612262017f26-068
+- Image rocov2-train-040177: Krahulik D et al. (2020), CC BY, via PubMed Central (PMC7463481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7463481>. Published caption: "Angiography with distal aneurysm on the left PICA"
+
+## rad1-2612262017f26-069
+- Image rocov2-valid-000929: Fatmi SS et al. (2022), CC BY, via PubMed Central (PMC9045799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045799>. Published caption: "MRI BrainMRI image showing patchy acute infarctions within the left frontal lobe and right parietal lobe as indicated by arrows."

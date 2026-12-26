@@ -205,3 +205,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-057
 - Image rocov2-valid-007928: Panagiotopoulou PB et al. (2021), CC BY, via PubMed Central (PMC8589944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589944>. Published caption: "Patient with ovarian cancer and peritoneal carcinomatosis. Coronal reconstructed CT image shows multiple voluminous calcified implants in the peritoneum (black arrows)"
+
+## rad1-2612262017f26-021
+- Image rocov2-train-040506: Munoz JL et al. (2018), CC BY, via PubMed Central (PMC6129320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129320>. Published caption: "Transvaginal ultrasound: ultrasound imaging of viable cervical ectopic pregnancy. The fetus and placenta appear to be inferior or distal to the internal cervical os. The external os had about 1 cm of functional length."

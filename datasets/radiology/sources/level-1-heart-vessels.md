@@ -1735,3 +1735,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-098
 - Image rocov2-train-053822: Ashraf M et al. (2020), CC BY, via PubMed Central (PMC7444990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444990>. Published caption: "Chest X-ray showing cardiomegaly with no acute lung infiltrates."
+
+## rad1-2612262017f26-002
+- Image rocov2-train-023820: Saad M et al. (2018), CC BY, via PubMed Central (PMC5851743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5851743>. Published caption: "CT angiogram of the chest showing saddle embolus in pulmonary arteries (marked with blue arrow). CT = computed tomography."
+
+## rad1-2612262017f26-005
+- Image rocov2-train-012216: Murugan K et al. (2008), CC BY, via PubMed Central (PMC2768645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768645>. Published caption: "Axial FIESTA image shows an intimal flap (arrow) and a thrombosed aneurysm (arrowheads)"
+
+## rad1-2612262017f26-009
+- Image rocov2-valid-004518: Amaqdouf S et al. (2021), CC BY, via PubMed Central (PMC8626648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626648>. Published caption: "Coronary angiography: occlusion of the left circumflex artery. Cx: Left circumflex artery."
+
+## rad1-2612262017f26-017
+- Image rocov2-train-008625: Graup V et al. (2020), CC BY, via PubMed Central (PMC7731855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731855>. Published caption: "Thoraco-abdominal CT scan on the day of the first diagnosis, showing aortic aneurysm and dissection membrane."
+
+## rad1-2612262017f26-030
+- Image rocov2-train-015649: Yilmaz S et al. (2014), CC BY, via PubMed Central (PMC4290649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4290649>. Published caption: "The arteriography of the popliteal artery showed the pseudoaneurysm."
+
+## rad1-2612262017f26-032
+- Image rocov2-valid-004022: Biskupski P et al. (2022), CC BY, via PubMed Central (PMC9206460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206460>. Published caption: "Cardiac MRI vertical long-axis view showing apical hypertrophy and an apical aneurysm. A 21 x 14 mm thrombus is evident in the aneurysm, indicated with the red arrow."
+
+## rad1-2612262017f26-037
+- Image rocov2-valid-005072: Kong A et al. (2021), CC BY, via PubMed Central (PMC8592315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592315>. Published caption: "Cardiac computed tomography with angiography of the chest showing a large left true ventricular aneurysm."
+
+## rad1-2612262017f26-039
+- Image rocov2-train-046948: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Anteroposterior digital subtraction angiogram of the abdominal aorta demonstrated a very large infrarenal abdominal aortic aneurysm (yellow arrow) with a left common iliac artery aneurysm (blue arrow)."
+
+## rad1-2612262017f26-047
+- Image rocov2-valid-002267: Landa E et al. (2022), CC BY, via PubMed Central (PMC8963726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963726>. Published caption: "Focal arterial dissection along with thrombus extending upward in the descending thoracic aorta approaching the distal arch as seen on CT angiogram. CT: computed tomography"
+
+## rad1-2612262017f26-049
+- Image rocov2-train-055727: Cai A et al. (2018), CC BY, via PubMed Central (PMC6250020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6250020>. Published caption: "Coronary angiography demonstrating ostial LMCA stenosis."
+
+## rad1-2612262017f26-051
+- Image rocov2-train-003254: Moldovan H et al. (2019), CC BY, via PubMed Central (PMC6631313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6631313>. Published caption: "Left coronary angiogram - arrows show severe proximal left anterior descending artery (LAD) stenosis."
+
+## rad1-2612262017f26-058
+- Image rocov2-train-028972: Vohra HA et al. (2006), CC BY, via PubMed Central (PMC1479808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1479808>. Published caption: "CT scan showing leakage of contrast from the left ventricle free wall rupture (arrow)."
+
+## rad1-2612262017f26-062
+- Image rocov2-train-044215: de Oliveira Leite TF et al. (2021), CC BY, via PubMed Central (PMC8243608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8243608>. Published caption: "Initial arteriography with visualization of the giant right common iliac artery pseudoaneurysm"
+
+## rad1-2612262017f26-065
+- Image rocov2-train-014212: Clark E et al. (2021), CC BY, via PubMed Central (PMC8286635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286635>. Published caption: "Pulmonary CTA demonstrating PE on the right (red arrow) and on the left (blue arrow).CTA, computed tomography angiogram; PE, pulmonary emboli"

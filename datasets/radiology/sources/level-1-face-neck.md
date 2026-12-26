@@ -661,3 +661,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-087
 - Image rocov2-test-009708: El Mesnaoui R et al. (2022), CC BY, via PubMed Central (PMC9341305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9341305>. Published caption: "Thrombus of the right carotid artery."
+
+## rad1-2612262017f26-022
+- Image rocov2-test-004259: Walsh M et al. (2022), CC BY, via PubMed Central (PMC9004408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004408>. Published caption: "Orthopantomogram depicting the ectopic tooth in the right maxillary sinus."

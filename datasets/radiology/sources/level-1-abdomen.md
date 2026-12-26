@@ -2122,3 +2122,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-097
 - Image rocov2-train-039575: Lashbrook DJ et al. (2006), CC BY, via PubMed Central (PMC1523371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1523371>. Published caption: "Case 2. Areas of contrast enhancement are seen more inferiorly in the spleen on CECT. These lie adjacent to a hypodense cyst-like lesion and further lacerations. The splenic capsule is disrupted anteriorly."
+
+## rad1-2612262017f26-016
+- Image rocov2-train-031498: Vijayanarayanan A et al. (2020), CC BY, via PubMed Central (PMC7819680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7819680>. Published caption: "Computed tomography scan of the abdomen demonstrating splenomegaly (red arrow)"
+
+## rad1-2612262017f26-027
+- Image rocov2-train-004913: Kucera S et al. (2017), CC BY, via PubMed Central (PMC5773269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773269>. Published caption: "Colonic ptosis. Arrow = transverse colon in pelvis; stars = food residue and barium in stomach"
+
+## rad1-2612262017f26-028
+- Image rocov2-train-040956: Reddy S et al. (2018), CC BY, via PubMed Central (PMC5866111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866111>. Published caption: "Initial CT scan of abdomen with arrows indicating multiple liver abscesses. CT: computed tomography"
+
+## rad1-2612262017f26-035
+- Image rocov2-train-057961: Chen R et al. (2008), CC BY, via PubMed Central (PMC2566566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2566566>. Published caption: "Abdominal Plain Film. Black arrow showed a large mass (the fecal calculus) with clear border on the left upper quarter of the abdomen. White arrow head show two vapor-liquid levels."
+
+## rad1-2612262017f26-036
+- Image rocov2-train-039142: Ietto G et al. (2021), CC BY, via PubMed Central (PMC8134727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8134727>. Published caption: "CT-scan axial view: large abscesses in both psoas muscles and multiple bone lytic lesions of the pelvis."
+
+## rad1-2612262017f26-041
+- Image rocov2-valid-006530: Teixeira AM et al. (2022), CC BY, via PubMed Central (PMC9033640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033640>. Published caption: "Computerized tomography (CT) with angiography with vena cava invasion. Computerized tomography (CT) with angiography showing a liver mass compatible with hepatocellular carcinoma with vena cava invasion (arrow)."
+
+## rad1-2612262017f26-042
+- Image rocov2-test-009763: Chaouch MA et al. (2022), CC BY, via PubMed Central (PMC9643409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9643409>. Published caption: "Axial view of abdominal CT scan showing the two psoas muscle hydatid cyst."
+
+## rad1-2612262017f26-044
+- Image rocov2-train-024752: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5664268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664268>. Published caption: "Axial plane CT angiography of the abdomen early arterial phase demonstrates contrast filling of an intrahepatic pseudoaneurysm (blue arrow) by a prominent right hepatic artery (yellow arrow)."
+
+## rad1-2612262017f26-045
+- Image rocov2-test-009004: Charalambous C et al. (2022), CC BY, via PubMed Central (PMC9090127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090127>. Published caption: "Sagittal view of abdominal CT showing dilated appendix, the red arrow indicates the superinfection of appendiceal mucocele, and the yellow arrow indicates the appendicolith."
+
+## rad1-2612262017f26-050
+- Image rocov2-test-003168: Cherouaqi Y et al. (2021), CC BY, via PubMed Central (PMC8669972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669972>. Published caption: "A pancreatic MRI suggesting a mucinous cystadenoma of the tail of the pancreas.MRI: magnetic resonance imaging"
+
+## rad1-2612262017f26-055
+- Image rocov2-train-028168: Katz H et al. (2018), CC BY, via PubMed Central (PMC6037340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037340>. Published caption: "CT abdomen/pelvis Computed tomography (CT) of the abdomen and pelvis demonstrating a colonic mass (red arrow) with dilated colon (blue arrow) indicating obstruction."
+
+## rad1-2612262017f26-059
+- Image rocov2-test-008020: Ayala D et al. (2022), CC BY, via PubMed Central (PMC9568720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9568720>. Published caption: "Endovascular view of gastroduodenal artery pseudoaneurysm (red arrow pointing to the pseudoaneurysm)."
+
+## rad1-2612262017f26-060
+- Image rocov2-train-054980: Kumagai H et al. (2012), CC BY, via PubMed Central (PMC3485130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485130>. Published caption: "Contrast radiography of our patient on their initial visit. Scirrhous type gastric cancer was distributed in the wide area of the stomach with stricture of the gastric body seen on contrast radiography."
+
+## rad1-2612262017f26-066
+- Image rocov2-train-053548: Rajapakse P (2020), CC BY, via PubMed Central (PMC7781774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781774>. Published caption: "Splenomegaly measuring 16.87 cm"

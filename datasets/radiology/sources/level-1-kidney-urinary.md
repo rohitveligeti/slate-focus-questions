@@ -811,3 +811,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-092
 - Image rocov2-train-044135: Fava Spessoto LC et al. (2021), CC BY, via PubMed Central (PMC8480225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480225>. Published caption: "Abdominal tomogram showing left scrotum with voluminous hydrocele and increased testicle with heterogeneous enhancement."
+
+## rad1-2612262017f26-008
+- Image rocov2-valid-002246: Harada N et al. (2022), CC BY, via PubMed Central (PMC9249645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249645>. Published caption: "CT showing right middle and lower calyx stones (the longest diameter: 36 mm, the average CT value: 798 Hounsfield unit)."
+
+## rad1-2612262017f26-014
+- Image rocov2-train-012783: Suillot J et al. (2020), CC BY, via PubMed Central (PMC7773467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773467>. Published caption: "Retrograde pyelography showing bilateral hydro-uretero-nephrosis with a complete ureteral stenosis on the right and a partial ureteral stenosis on the left."

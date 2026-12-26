@@ -1141,3 +1141,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-069
 - Image rocov2-train-000437: Capobianco CM et al. (2010), CC BY, via PubMed Central (PMC2831018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831018>. Published caption: "Lateral radiographic view showing the severe midfoot fracture-dislocation of the diabetic CN foot."
+
+## rad1-2612262017f26-001
+- Image rocov2-train-002395: Albert S et al. (2014), CC BY, via PubMed Central (PMC4129962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129962>. Published caption: "Plain radiograph showing a displaced fracture of clavicle and comminuted fracture shaft of humerus."
+
+## rad1-2612262017f26-007
+- Image rocov2-valid-002410: Goyal L et al. (2022), CC BY, via PubMed Central (PMC9077024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9077024>. Published caption: "Colle's distal radial fracture"
+
+## rad1-2612262017f26-011
+- Image rocov2-train-044138: Ampadiotaki MM et al. (2021), CC BY, via PubMed Central (PMC8158068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8158068>. Published caption: "Anteroposterior X-ray of a 38-year-old paraplegic patient showing neurogenic heterotopic ossification in both hips following T1 fracture."
+
+## rad1-2612262017f26-012
+- Image rocov2-train-006886: Liu T et al. (2020), CC BY, via PubMed Central (PMC7670157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670157>. Published caption: "Male patient, 42 years old, Rockwood type V right AC dislocation."
+
+## rad1-2612262017f26-013
+- Image rocov2-test-008241: Sabacinski K et al. (2022), CC BY, via PubMed Central (PMC8898095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898095>. Published caption: "Left femur fracture."
+
+## rad1-2612262017f26-024
+- Image rocov2-train-031743: Delaney R et al. (2011), CC BY, via PubMed Central (PMC3505894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505894>. Published caption: "Axial CT scan of the pelvis shows the location of the bullet in the femoral head with accompanying fracture."
+
+## rad1-2612262017f26-046
+- Image rocov2-train-026448: Shim MR (2018), CC BY, via PubMed Central (PMC6261391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6261391>. Published caption: "Oblique view of the wrist joint revealing acute calcific tendinitis of the flexor carpi ulnaris with a 1.3 × 0.7 cm calcium deposit (arrow) anterior to the pisiform."
+
+## rad1-2612262017f26-053
+- Image rocov2-train-043831: Olive A et al. (2021), CC BY, via PubMed Central (PMC8478471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478471>. Published caption: "Antero-posterior view X-ray taken on day of admission, showing a left surgical neck of humerus fracture with anterior displacement of the proximal humeral shaft."

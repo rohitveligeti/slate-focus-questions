@@ -2086,3 +2086,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-100
 - Image rocov2-train-008891: Sood N et al. (2011), CC BY, via PubMed Central (PMC3109763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109763>. Published caption: "Computed tomography of the chest with I.V. contrast showing right-sided pleural effusion."
+
+## rad1-2612262017f26-006
+- Image rocov2-valid-000036: Singh R et al. (2022), CC BY, via PubMed Central (PMC9512257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9512257>. Published caption: "Day 3 Chest X-ray, showed right-sided pneumothorax (yellow arrows) with left-sided ICT in situ (red arrow)."
+
+## rad1-2612262017f26-015
+- Image rocov2-test-008001: Del Grande F et al. (2022), CC BY, via PubMed Central (PMC8870800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870800>. Published caption: "A 62-year-old female patient with grade 2 chondrosarcoma at the posterior rib adjacent to the costovertebral junction. Axial chest CT shows a soft tissue mass at the posterior rib with calcifications."
+
+## rad1-2612262017f26-023
+- Image rocov2-train-019092: Gosein MA et al. (2016), CC BY, via PubMed Central (PMC4973052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4973052>. Published caption: "Axial CT of the Chest: Pulmonary window. A solitary thin walled lung cyst was present in the periphery of the left upper lobe (arrow)"
+
+## rad1-2612262017f26-026
+- Image rocov2-test-005937: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC9254712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254712>. Published caption: "CT scan of a patient who suffered a traffic accident, showing the comminuted-displaced fracture lines in the manubrium (A), rib fractures (B), and hemothorax (C) on the left."
+
+## rad1-2612262017f26-031
+- Image rocov2-test-004649: Noori MAM et al. (2022), CC BY, via PubMed Central (PMC9288816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288816>. Published caption: "CT chest showing pericardial cyst measuring 8.1 x 4.2 cm (black arrow)"
+
+## rad1-2612262017f26-033
+- Image rocov2-train-011988: Mohning MP et al. (2019), CC BY, via PubMed Central (PMC6636264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6636264>. Published caption: "Exuberant honeycombing in a patient with UIP secondary to connective tissue disease. Note honeycombing is the predominant feature, accounting for over 70% of the fibrotic area. UIP, usual interstitial pneumonia."
+
+## rad1-2612262017f26-034
+- Image rocov2-train-052773: Gillman LM et al. (2009), CC BY, via PubMed Central (PMC2734531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734531>. Published caption: "Resuscitative ultrasound image of large pleural collection (*) seen here above the diaphragm (arrows) around the collapsed right lower lobe (arrowheads). Note also the free intra-abdominal fluid (Black star)."
+
+## rad1-2612262017f26-038
+- Image rocov2-train-042230: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Infectious bronchiolitis: thin section CT shows diffuse clustered branching tree-in-bud opacities"
+
+## rad1-2612262017f26-040
+- Image rocov2-train-038487: Al-Ani A et al. (2013), CC BY, via PubMed Central (PMC3562643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3562643>. Published caption: "Chest X-ray revealed two fairly large unruptured hydatid cysts in the right lung and ruptured hydatid cyst in the left lung."
+
+## rad1-2612262017f26-043
+- Image rocov2-train-041786: Sakhuja V et al. (2008), CC BY, via PubMed Central (PMC2813535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813535>. Published caption: "Chest skiagram showing bilateral pleural effusion"
+
+## rad1-2612262017f26-056
+- Image rocov2-train-055657: Kwon JB et al. (2013), CC BY, via PubMed Central (PMC3623779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623779>. Published caption: "Chest x-ray showing bilateral pneumothorax with a flattened diaphragm and sharpened costophrenic angle."
+
+## rad1-2612262017f26-057
+- Image rocov2-train-036727: Sood N et al. (2011), CC BY, via PubMed Central (PMC3420501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420501>. Published caption: "Chest CT showing bullous disease."
+
+## rad1-2612262017f26-064
+- Image rocov2-train-015727: Feriani N et al. (2016), CC BY, via PubMed Central (PMC4842357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4842357>. Published caption: "Chest CT scan showing left-sided pneumothorax."
+
+## rad1-2612262017f26-067
+- Image rocov2-train-016118: Sharaf-Eldin M et al. (2016), CC BY, via PubMed Central (PMC4909926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4909926>. Published caption: "Chest X-ray showing right sided moderate pleural effusion (hepatic hydrothorax)."
+
+## rad1-2612262017f26-070
+- Image rocov2-train-047009: Rani A et al. (2019), CC BY, via PubMed Central (PMC6709834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6709834>. Published caption: "Chest X-ray PA view showing the massive right sided pleural effusion"

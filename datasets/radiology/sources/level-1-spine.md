@@ -355,3 +355,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-064
 - Image rocov2-train-040263: Demetrious J et al. (2008), CC BY, via PubMed Central (PMC2533337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533337>. Published caption: "MRI sagittal T1WI reveals scattered foci of decreased signal intensity reflective of metastatic disease affecting the cervical and thoracic spine regions."
+
+## rad1-2612262017f26-061
+- Image rocov2-train-041663: Mihevc M et al. (2021), CC BY, via PubMed Central (PMC8028780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028780>. Published caption: "Magnetic resonance imaging of the lumbosacral spine revealing multilevel (L3-S1) degenerative lumbar spinal stenosis"

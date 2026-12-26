@@ -250,3 +250,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620151fe-006
 - Image rocov2-train-035130: Arafah M et al. (2011), CC BY, via PubMed Central (PMC3090252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3090252>. Published caption: "Chest X-ray shows left-sided congenital diaphragmatic hernia with herniating loops of large bowel into the right hemithorax."
+
+## rad1-2612262017f26-010
+- Image rocov2-train-014611: Kassem MW et al. (2018), CC BY, via PubMed Central (PMC5896872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5896872>. Published caption: "MRI scout image noting the large VGAM (red arrow) seen in the patient shown in Figure 2MRI: magnetic resonance imaging; VGAM: vein of Galen aneurysmal malformation."
+
+## rad1-2612262017f26-019
+- Image rocov2-train-012585: Dos Santos IGG et al. (2018), CC BY, via PubMed Central (PMC6034718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034718>. Published caption: "X-ray of a preterm newborn, in the supine position with vertical rays, indicating generalized distension of intestinal loops and pneumatosis (arrows) in segments of the large and small bowel."
+
+## rad1-2612262017f26-025
+- Image rocov2-test-001290: Al-Abdi SY et al. (2022), CC BY, via PubMed Central (PMC9562886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9562886>. Published caption: "X-ray demonstrating congenital pseudarthrosis of the right clavicle."
+
+## rad1-2612262017f26-052
+- Image rocov2-train-011067: Hashimoto A et al. (2018), CC BY, via PubMed Central (PMC5971261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971261>. Published caption: "Lateral neck X-ray. Obstruction of the nasopharyngeal airway due to adenoid hypertrophy is apparent."
