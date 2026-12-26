@@ -175,3 +175,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-043
 - Image rocov2-train-056452: Woodard TL et al. (2012), CC BY, via PubMed Central (PMC3529507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3529507>. Published caption: "Pelvic ultrasound, showing a large complex ovarian cyst with layered low level echoes measuring 5.1 × 3.8 cm."
+
+## rad1-2612261925fa9-034
+- Image rocov2-train-041725: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Diffuse adenomyosis: Sagittal T2-weighed image; thickening of the junctional zone forming an ill-defined area of low signal intensity, with punctate high-intensity myometrial foci (white arrow)"
+
+## rad1-2612261925fa9-087
+- Image rocov2-test-007921: Kano M et al. (2022), CC BY, via PubMed Central (PMC9424445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424445>. Published caption: "T2 sagittal image of the tumor at diagnosis. Magnetic resonance image shows a large solid mass in the vagina"
+
+## rad1-2612261925fa9-089
+- Image rocov2-train-033123: Homaei Shandiz F et al. (2021), CC BY, via PubMed Central (PMC8271255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8271255>. Published caption: "Ovarian cystic mass with solid component"

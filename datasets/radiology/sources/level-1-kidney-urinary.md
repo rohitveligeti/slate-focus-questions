@@ -697,3 +697,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-088
 - Image rocov2-train-033937: Petrovska J et al. (2015), CC BY, via PubMed Central (PMC4877914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877914>. Published caption: "Adrenal tumor on abdominal CT."
+
+## rad1-2612261925fa9-004
+- Image rocov2-train-000858: Li SJ et al. (2021), CC BY, via PubMed Central (PMC8405820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405820>. Published caption: "Adrenal cortical carcinoma invading IVC. Portal venous CT coronal image demonstrates a large adrenal cortical carcinoma (asterisk) with irregular margins, areas of necrosis and invasion of the IVC (arrow)"
+
+## rad1-2612261925fa9-008
+- Image rocov2-train-003140: Roose R et al. (2018), CC BY, via PubMed Central (PMC6032476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032476>. Published caption: "Axial delayed contrast phase CT scan in prone position. A ‘Jackstone’ is seen anteriorly in the bladder. Also notice a diverticulum at the left lateral bladder wall."
+
+## rad1-2612261925fa9-024
+- Image rocov2-train-022552: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Simple cyst with posterior enhancement in an adult kidney. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line."
+
+## rad1-2612261925fa9-030
+- Image rocov2-test-008190: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "A 54-year-old male patient with Crohn’s disease. Axial oblique CT showing an adenoma (solid arrow) in the right adrenal gland and a myelolipoma (dashed arrow) in the left adrenal gland."
+
+## rad1-2612261925fa9-036
+- Image rocov2-train-023992: Dropkin BM et al. (2018), CC BY, via PubMed Central (PMC6033302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6033302>. Published caption: "Right hydronephrosis secondary to a right ureteral mass."
+
+## rad1-2612261925fa9-054
+- Image rocov2-train-054802: Wu YL et al. (2014), CC BY, via PubMed Central (PMC3961212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961212>. Published caption: "Radiography of the kidneys and urinary bladder.A radio-opaque stone measuring 11×6 mm in size in the central portion of the left kidney (arrow)."
+
+## rad1-2612261925fa9-077
+- Image rocov2-train-027365: Amalou H et al. (2012), CC BY, via PubMed Central (PMC3532915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3532915>. Published caption: "Preprocedure enhanced CT shows a mixed solid and cystic enhancing posterior renal tumor (6 o'clock in kidney)."
+
+## rad1-2612261925fa9-093
+- Image rocov2-train-046734: Kadouri Y et al. (2020), CC BY, via PubMed Central (PMC7666685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666685>. Published caption: "CT scan showing a huge bladder tumor invading the peri-bladder fat classified T3N0M0"
+
+## rad1-2612261925fa9-099
+- Image rocov2-train-036496: Naranji I et al. (2013), CC BY, via PubMed Central (PMC3637467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637467>. Published caption: "Ultrasound with hydronephrosis and dilated pelvis."

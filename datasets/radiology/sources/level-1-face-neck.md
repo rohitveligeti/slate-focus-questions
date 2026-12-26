@@ -562,3 +562,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-070
 - Image rocov2-train-033084: Binnebösel M et al. (2009), CC BY, via PubMed Central (PMC2740042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740042>. Published caption: "CT-scan representing thrombosis of the left internal jugular vein due to a dislocated left subclavian catheter (white arrows)."
+
+## rad1-2612261925fa9-012
+- Image rocov2-train-035732: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Bilateral unerupted (inverted) conical mesiodentes observed during radiographic examination of fractured anterior teeth."
+
+## rad1-2612261925fa9-061
+- Image rocov2-test-003050: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Cross view of the abscess at C3 level (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"
+
+## rad1-2612261925fa9-088
+- Image rocov2-valid-000834: Rana K et al. (2022), CC BY, via PubMed Central (PMC9581877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9581877>. Published caption: "Cysticercosis. Contrast-enhanced CT of the orbits demonstrates a hypodense cystic mass within the left superior rectus with peripheral rim enhancement (arrow)"
+
+## rad1-2612261925fa9-090
+- Image rocov2-train-002969: DeCroos FC et al. (2011), CC BY, via PubMed Central (PMC3168817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168817>. Published caption: "Axial CT scan (admission) shows bilateral periapical dental granulomas"

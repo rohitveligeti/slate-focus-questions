@@ -772,3 +772,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-078
 - Image rocov2-test-003659: Cattoni A et al. (2022), CC BY, via PubMed Central (PMC9445167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9445167>. Published caption: "Gadolinium-enhanced brain magnetic resonance highlighting a 5 mm bilobed cyst of the pineal gland (arrow)."
+
+## rad1-2612261925fa9-003
+- Image rocov2-train-056912: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5820010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820010>. Published caption: "Non-contrast head computed tomography shows diffuse subarachnoid hemorrhage (arrow) and hydrocephalus (double arrow)."
+
+## rad1-2612261925fa9-011
+- Image rocov2-test-006613: Rashid F et al. (2022), CC BY, via PubMed Central (PMC9585048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9585048>. Published caption: "MRI Head showing multiple acute ischemic infarctions (arrows) in left basal ganglia and left cerebral hemisphere."
+
+## rad1-2612261925fa9-031
+- Image rocov2-train-028130: Khan AH et al. (2017), CC BY, via PubMed Central (PMC5703589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703589>. Published caption: "Computed tomography showing arachnoid cyst on left frontal convexity with mass effect on frontal lobe.Cyst is denoted by a red star."
+
+## rad1-2612261925fa9-035
+- Image rocov2-train-058469: Ma M et al. (2017), CC BY, via PubMed Central (PMC5690740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690740>. Published caption: "The head CT scan. It was shown that a severe subdural hematoma (A) causing midline shift (D), bilateral intraventricular hemorrhage (B), and subarachnoid hemorrhage (C)."
+
+## rad1-2612261925fa9-050
+- Image rocov2-train-019200: Coronel-Restrepo N et al. (2013), CC BY, via PubMed Central (PMC3664475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3664475>. Published caption: "Brain MRI was performed with evidence of intracerebral hematoma with right frontal brain edema."
+
+## rad1-2612261925fa9-056
+- Image rocov2-train-024432: de Figueiredo NSV et al. (2017), CC BY, via PubMed Central (PMC5710691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5710691>. Published caption: "Venous brain MRI performed at second day with filling failure from left transverse sinus to ipsilateral jugular vein due to a cerebral venous sinus thrombosis."
+
+## rad1-2612261925fa9-071
+- Image rocov2-train-007614: Carmelli G et al. (2018), CC BY, via PubMed Central (PMC5965132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965132>. Published caption: "Computed tomographic angiography of the patient’s brain demonstrating left middle cerebral artery mycotic aneurysm with intracerebral hemorrhage (black arrow) and surrounding vasogenic edema (arrow head)."
+
+## rad1-2612261925fa9-083
+- Image rocov2-train-004586: Rossettini G et al. (2021), CC BY, via PubMed Central (PMC7899735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899735>. Published caption: "Coronal brain MRI.Coronal brain MRI showing cerebellar tonsil herniation (arrow) through the foramen magnum."
+
+## rad1-2612261925fa9-085
+- Image rocov2-train-052051: Yoshihara H et al. (2011), CC BY, via PubMed Central (PMC3161841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3161841>. Published caption: "Cranial CT image obtained on the second hospital day at our institution. This axial cut demonstrates extensive brain stem infarction (white arrow) attributed to bilateral vertebral artery occlusion."
+
+## rad1-2612261925fa9-100
+- Image rocov2-valid-000178: Sarhan FMA et al. (2022), CC BY, via PubMed Central (PMC9121243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9121243>. Published caption: "Head Computed Tomography scan demonstrates an acute hemorrhage in the left frontal lobe with associated vasogenic edema and severe left-to-right midline shift."

@@ -994,3 +994,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-090
 - Image rocov2-train-002317: Schnetzke M et al. (2015), CC BY, via PubMed Central (PMC4545864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4545864>. Published caption: "Example of a complete LCL tear and partial MCL tear in MRI"
+
+## rad1-2612261925fa9-001
+- Image rocov2-train-008572: Paladini P et al. (2012), CC BY, via PubMed Central (PMC3728778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728778>. Published caption: "Xray shows a displaced middle third fracture of clavicle."
+
+## rad1-2612261925fa9-015
+- Image rocov2-train-053528: Alshehri K et al. (2021), CC BY, via PubMed Central (PMC8442721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8442721>. Published caption: "Lateral view of the left tibia fibula fracture"
+
+## rad1-2612261925fa9-025
+- Image rocov2-train-001878: Bogner R et al. (2016), CC BY, via PubMed Central (PMC5131233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5131233>. Published caption: "Radiograph of a 3-part proximal humeral fracture of a 96-year-old woman."
+
+## rad1-2612261925fa9-026
+- Image rocov2-train-000685: Li MK et al. (2017), CC BY, via PubMed Central (PMC5606104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5606104>. Published caption: "Anteroposterior left ACJ radiograph demonstrating Rockwood V ACJ dislocation."
+
+## rad1-2612261925fa9-029
+- Image rocov2-train-028942: Sharma H et al. (2005), CC BY, via PubMed Central (PMC1079861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1079861>. Published caption: "Preoperative lateral radiograph of the elbow revealing elbow dislocation."
+
+## rad1-2612261925fa9-041
+- Image rocov2-valid-003885: Usman M et al. (2021), CC BY, via PubMed Central (PMC8590463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590463>. Published caption: "Right Acetabular fracture with Medial migration of the Femoral Head (Axial view)"
+
+## rad1-2612261925fa9-045
+- Image rocov2-train-052154: McGonagle L et al. (2012), CC BY, via PubMed Central (PMC3954249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954249>. Published caption: "Elbow lateral condyle fracture (Milch type II)"
+
+## rad1-2612261925fa9-059
+- Image rocov2-train-028218: Serbest S et al. (2015), CC BY, via PubMed Central (PMC4554161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554161>. Published caption: "Pelvis anteroposterior x-ray shows a right anterior inferior iliac spine avulsion fracture in case 4."
+
+## rad1-2612261925fa9-066
+- Image rocov2-train-056052: van Hoef S et al. (2016), CC BY, via PubMed Central (PMC4893580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893580>. Published caption: "Anteroposterior X-ray showing a pertrochanteric fracture of the left femur."
+
+## rad1-2612261925fa9-075
+- Image rocov2-train-044754: Mohan K et al. (2018), CC BY, via PubMed Central (PMC6384034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6384034>. Published caption: "Lateralised, dislocated patella (yellow arrow) on coronal magnetic resonance image of right knee."
+
+## rad1-2612261925fa9-086
+- Image rocov2-train-027480: Rana R et al. (2020), CC BY, via PubMed Central (PMC7788007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788007>. Published caption: "X-ray showing Pipkin fracture-dislocation (arrow)"

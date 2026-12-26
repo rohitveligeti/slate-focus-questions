@@ -1777,3 +1777,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-098
 - Image rocov2-test-003613: Gaskin DA et al. (2022), CC BY, via PubMed Central (PMC8847009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847009>. Published caption: "Axial view of the abdominal CT scan showing intussusception."
+
+## rad1-2612261925fa9-006
+- Image rocov2-train-051841: Shahid F et al. (2020), CC BY, via PubMed Central (PMC7525315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7525315>. Published caption: "CT scan of case number 2 showing foreign body in the ileum (arrow)."
+
+## rad1-2612261925fa9-007
+- Image rocov2-train-041148: Joyce KM et al. (2014), CC BY, via PubMed Central (PMC4094443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4094443>. Published caption: "MRI showing jejunal intussusception (red arrow)."
+
+## rad1-2612261925fa9-016
+- Image rocov2-train-031043: Chan FH et al. (2009), CC BY, via PubMed Central (PMC2804112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804112>. Published caption: "Computed tomography scan of the abdomen showed massive splenomegaly and extensive lymphadenopathy . (L: liver, S: spleen, N: lymphadenopathy)."
+
+## rad1-2612261925fa9-019
+- Image rocov2-train-002685: Charles Bronson S et al. (2021), CC BY, via PubMed Central (PMC7939034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7939034>. Published caption: "CT of the abdomen showing total pancreatic lipomatosis. CT: computed tomography"
+
+## rad1-2612261925fa9-020
+- Image rocov2-train-059108: Bird NT et al. (2014), CC BY, via PubMed Central (PMC4046005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4046005>. Published caption: "Transverse view on CT of the bilateral iliopsoas abscesses."
+
+## rad1-2612261925fa9-021
+- Image rocov2-train-052991: Ordonez A et al. (2016), CC BY, via PubMed Central (PMC4975732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4975732>. Published caption: "Coronal CT. Mesenteric volvulus illustrating a twisted configuration in the right abdomen with marked small bowel dilatation (arrow). Marked dilatation of the stomach (a); duodenum (b); and diverticulum (c)"
+
+## rad1-2612261925fa9-023
+- Image rocov2-train-009204: Arık MK et al. (2013), CC BY, via PubMed Central (PMC3872161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3872161>. Published caption: "CT imagination of liver rupture."
+
+## rad1-2612261925fa9-033
+- Image rocov2-valid-006047: Bokhari SFH et al. (2022), CC BY, via PubMed Central (PMC9547125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547125>. Published caption: "X-ray of abdomen indicating intestinal obstruction."
+
+## rad1-2612261925fa9-038
+- Image rocov2-train-001199: Tucker WD et al. (2020), CC BY, via PubMed Central (PMC7526963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526963>. Published caption: "Repeat CT scan showing a small amount of free air (see arrow) adjacent to loops of small bowel within the ventral hernia and associated inflammatory changes"
+
+## rad1-2612261925fa9-052
+- Image rocov2-test-001725: Tostes FT et al. (2022), CC BY, via PubMed Central (PMC9601385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9601385>. Published caption: "Abdominal computed tomography (CT) showing a greendemarcated solid cystic lesion of 7 cm in the head of the pancreas (Green lines)."
+
+## rad1-2612261925fa9-060
+- Image rocov2-train-051675: Jones R et al. (2012), CC BY, via PubMed Central (PMC3492071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492071>. Published caption: "Sagittal computed tomography image shows a calculus in the distal small bowel with proximal dilatation."
+
+## rad1-2612261925fa9-067
+- Image rocov2-test-006892: Radonjić T et al. (2022), CC BY, via PubMed Central (PMC9497677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9497677>. Published caption: "An impacted calculus in the neck of the gallbladder (red arrow)."
+
+## rad1-2612261925fa9-070
+- Image rocov2-valid-009452: Izumi H et al. (2022), CC BY, via PubMed Central (PMC9264532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9264532>. Published caption: "Preoperative contrast-enhanced computed tomography scan. The yellow arrow indicates a pancreatic cancer site"
+
+## rad1-2612261925fa9-072
+- Image rocov2-train-006045: Ghanaati H et al. (2010), CC BY, via PubMed Central (PMC3270347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270347>. Published caption: "Percutaneous transhepatic cholangiogram of a patient with cholangiocarcinoma shows a severe stenosis of common bile duct"
+
+## rad1-2612261925fa9-082
+- Image rocov2-valid-006727: Maetani I (2022), CC BY, via PubMed Central (PMC9395687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395687>. Published caption: "CT findings of cases with highly advanced gastric cancer. Multiple dilations and wall-thickening of the small bowel suggest multiple small-bowel obstructions are found."

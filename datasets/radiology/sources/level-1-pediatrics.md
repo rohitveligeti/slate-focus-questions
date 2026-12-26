@@ -232,3 +232,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-087
 - Image rocov2-train-035243: El Azzouzi D (2014), CC BY, via PubMed Central (PMC4189859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189859>. Published caption: "Upper gastrointestinal contrast study showing organoaxial volvulus of stomach"
+
+## rad1-2612261925fa9-044
+- Image rocov2-train-044774: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained on postnatal day 11. Diffuse pulmonary interstitial emphysema with growing pseudocystic changes in the right lung field can be seen on this X-ray."

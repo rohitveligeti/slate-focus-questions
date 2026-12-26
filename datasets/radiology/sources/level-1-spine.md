@@ -277,3 +277,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-095
 - Image rocov2-train-057540: Mouawad NJ et al. (2011), CC BY, via PubMed Central (PMC3083339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3083339>. Published caption: "Kyphoscoliosis of the spine in Patient 1 as a precipitant for gallbladder torsion."
+
+## rad1-2612261925fa9-084
+- Image rocov2-train-055313: Pakula AM et al. (2011), CC BY, via PubMed Central (PMC3072950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3072950>. Published caption: "Lateral CT scan of thoracic spine demonstrates T3/4 fracture dislocation (white arrow)."
+
+## rad1-2612261925fa9-094
+- Image rocov2-train-046266: McDade K et al. (2021), CC BY, via PubMed Central (PMC8086746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086746>. Published caption: "Sagittal view of retropharyngeal abscess, spanning from C2-T4 with maximum AP thickness of 7 mm."

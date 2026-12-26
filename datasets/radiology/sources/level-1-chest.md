@@ -1771,3 +1771,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261920338-100
 - Image rocov2-train-019927: Atakla HG et al. (2020), CC BY, via PubMed Central (PMC7875781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875781>. Published caption: "Uneven airspace opacities and frosted glass diffuse opacities characteristic of COVID-19 viral infection and pulmonary embolism"
+
+## rad1-2612261925fa9-002
+- Image rocov2-train-047282: Migneault D et al. (2015), CC BY, via PubMed Central (PMC4350959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350959>. Published caption: "CT pulmonary angiography (CTPA) showinga bilateral pulmonary embolisms with clots in branch arteries."
+
+## rad1-2612261925fa9-005
+- Image rocov2-test-006040: Khan A et al. (2022), CC BY, via PubMed Central (PMC8970320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8970320>. Published caption: "CT chest showing multiple septic pulmonary emboli (yellow arrows) and cavitary nodule (orange arrow)CT: computed tomography"
+
+## rad1-2612261925fa9-009
+- Image rocov2-train-057294: Bougrini Y et al. (2021), CC BY, via PubMed Central (PMC8498676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498676>. Published caption: "tomodensitometrie (TDM) thoracique processus tumoral hilo-apical droit"
+
+## rad1-2612261925fa9-013
+- Image rocov2-test-000453: Suresh K et al. (2021), CC BY, via PubMed Central (PMC8671082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671082>. Published caption: "CT chest showing severe diffuse bilateral pneumonia, extensive pneumomediastinum, pneumopericardium, and subcutaneous emphysema"
+
+## rad1-2612261925fa9-017
+- Image rocov2-test-007543: Hogan G (2021), CC BY, via PubMed Central (PMC8546193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8546193>. Published caption: "Coronal CTPA slice demonstrating extensive pneumomediastinum and associated COVID-19 pneumonitis. CTPA: computed tomography pulmonary angiogram; COVID-19: coronavirus disease 2019"
+
+## rad1-2612261925fa9-022
+- Image rocov2-test-007016: Yavuz S et al. (2022), CC BY, via PubMed Central (PMC9209344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209344>. Published caption: "CT chest showed bilateral consolidation (red arrows) with air bronchogram."
+
+## rad1-2612261925fa9-028
+- Image rocov2-train-011480: Tayeb M et al. (2011), CC BY, via PubMed Central (PMC3152917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3152917>. Published caption: "X-ray of the chest taken in the erect position, showing dextrocardia, fundic gas shadow under the right dome of the diaphragm, the liver shadow and free gas under the left dome of diaphragm."
+
+## rad1-2612261925fa9-039
+- Image rocov2-train-000582: Rajdev K et al. (2018), CC BY, via PubMed Central (PMC5922503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922503>. Published caption: "CT scan of chest showing left-sided pleural effusion.CT: Computed tomography"
+
+## rad1-2612261925fa9-043
+- Image rocov2-train-005934: Kalayci T (2021), CC BY, via PubMed Central (PMC8179055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8179055>. Published caption: "A 78-year-old woman patient with COVID-19 pneumonia (areas with pneumonitis are shown with an arrow)."
+
+## rad1-2612261925fa9-046
+- Image rocov2-train-029118: Mohamed NA et al. (2016), CC BY, via PubMed Central (PMC5053594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5053594>. Published caption: "Chest CT scan showing a massive left pleural effusion with collapsed left lung."
+
+## rad1-2612261925fa9-047
+- Image rocov2-train-000336: Miyashita N et al. (2009), CC BY, via PubMed Central (PMC2680832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680832>. Published caption: "31-year-old man with severe M. pneumoniae pneumonia with respiratory failure requiring mechanical ventilation. CT shows bilateral air-space consolidation and pleural effusion."
+
+## rad1-2612261925fa9-051
+- Image rocov2-train-038005: Atwal R et al. (2018), CC BY, via PubMed Central (PMC6024161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6024161>. Published caption: "Transverse slice of computed tomography scan of abdomen and pelvis showing right lower lobe consolidation."
+
+## rad1-2612261925fa9-057
+- Image rocov2-test-009168: Reick-Mitrisin V et al. (2022), CC BY, via PubMed Central (PMC9445407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9445407>. Published caption: "Zoomed-in craniocaudal magnified view of the patient’s right breast on mammography. Multiple subcutaneous cysts are visualized (arrow)."
+
+## rad1-2612261925fa9-058
+- Image rocov2-test-002634: Rasheed W et al. (2022), CC BY, via PubMed Central (PMC9534531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534531>. Published caption: "Dense bilateral pulmonary infiltrates on CT scan chest indicating ARDS (as indicated by the arrow)ARDS: Acute respiratory distress syndrome."
+
+## rad1-2612261925fa9-063
+- Image rocov2-train-031147: Al-Salem AH (2011), CC BY, via PubMed Central (PMC3201063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3201063>. Published caption: "Lateral chest X-ray showing bowel herniation into the chest."
+
+## rad1-2612261925fa9-064
+- Image rocov2-train-057755: Vishwakarma P et al. (2021), CC BY, via PubMed Central (PMC8004380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8004380>. Published caption: "Chest X-ray showed right side mid and lower zone consolidation in nondiabetic patients."
+
+## rad1-2612261925fa9-073
+- Image rocov2-valid-005399: Gara TM et al. (2022), CC BY, via PubMed Central (PMC9202490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202490>. Published caption: "Right upper lobe and right middle lobe aspiration pneumonia marked by the white arrow. This image demonstrates the marked distal esophageal dilation (yellow arrow)"
+
+## rad1-2612261925fa9-076
+- Image rocov2-train-002611: Khaliq MF et al. (2019), CC BY, via PubMed Central (PMC6501261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6501261>. Published caption: "CT chest demonstrating multifocal pneumonia in the left lung base with areas of suspected internal necrosis. No mediastinal lymphadenopathy is visible."
+
+## rad1-2612261925fa9-091
+- Image rocov2-train-004390: Kanchustambham V et al. (2017), CC BY, via PubMed Central (PMC5342890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5342890>. Published caption: "Coronal section on CT chest showing endobronchial lesion with extrinsic compression of the left main stem bronchus with post-obstructive atlectasis"
+
+## rad1-2612261925fa9-092
+- Image rocov2-train-049953: Peak DK et al. (2019), CC BY, via PubMed Central (PMC6366380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366380>. Published caption: "Anteroposterior chest radiograph in the emergency department showed bilateral pulmonary edema."
+
+## rad1-2612261925fa9-095
+- Image rocov2-train-012697: Frye SA et al. (2009), CC BY, via PubMed Central (PMC2769399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769399>. Published caption: "Initial chest X-ray revealing bronchogenic cyst in the posterior right middle lobe (10 × 10 × 8 cm3)."
+
+## rad1-2612261925fa9-097
+- Image rocov2-train-036316: Lee K et al. (2012), CC BY, via PubMed Central (PMC3485871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485871>. Published caption: "Saddle pulmonary embolism (white arrow) in a patient with SAH."
+
+## rad1-2612261925fa9-098
+- Image rocov2-test-002487: Loroch A et al. (2021), CC BY, via PubMed Central (PMC8709235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709235>. Published caption: "Chest X-ray (anteroposterior view) revealing marked subcutaneous emphysema and pneumomediastinum (angel wing sign, green arrows) with a small left-sided pneumothorax."
