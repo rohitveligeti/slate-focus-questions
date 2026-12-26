@@ -601,3 +601,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-092
 - Image rocov2-train-044055: Valladares E et al. (2010), CC BY, via PubMed Central (PMC2936322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936322>. Published caption: "Ultrasound image: 32.3 weeks of gestation. Transverse scan image thorough the fetal abdomen identifying a mass occupying the entire left hemiabdomen (meconium pseudocyst), with mixed echogenicity. No calcifications were observed."
+
+## rad1-2612262224c4e-019
+- Image rocov2-train-021184: Andronikou S et al. (2017), CC BY, via PubMed Central (PMC5608781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608781>. Published caption: "Axial contrast-enhanced CT in a 2-year-old girl with left-side necrotising pneumonia and pericardial collection (white arrows) in the process of being drained. There is poor enhancement of the visible portions of the left lung and an air-filled thin-walled cav"
+
+## rad1-2612262224c4e-053
+- Image rocov2-train-021692: Montella S et al. (2017), CC BY, via PubMed Central (PMC5343832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343832>. Published caption: "High resolution computed tomography scan of a 6-year-old boy with recurrent pneumonia in the right lower lobe due to congenital cystic adenomatoid malformation (diagnosis confirmed at lung biopsy after lobectomy)."

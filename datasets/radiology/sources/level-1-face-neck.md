@@ -1450,3 +1450,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-070
 - Image rocov2-test-003079: Baker AH et al. (2022), CC BY, via PubMed Central (PMC8885223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885223>. Published caption: "Magnetic resonance imaging of brain and orbits demonstrating signal abnormality consistent with orbital infantile hemangioma (arrow)."
+
+## rad1-2612262224c4e-100
+- Image rocov2-valid-003495: Gharavi SM et al. (2022), CC BY, via PubMed Central (PMC9031630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031630>. Published caption: "Trauma. Sagittal CT image of the TMJ demonstrates comminuted fracture of the condylar neck with a displacement of the fracture fragments. Mild sclerosis around the fracture lines suggests a component of interval healing. The tip of the mandibular condyle (arro"

@@ -3319,3 +3319,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-098
 - Image rocov2-train-012181: Tran M et al. (2020), CC BY, via PubMed Central (PMC7467753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467753>. Published caption: "Computed tomography (CT) of chest showing a filling defect in the right upper labor pulmonary artery extending into the segmental and subsegmental pulmonary branches consistent with an acute pulmonary embolism (yellow arrowhead). Patchy infiltrates are indicat"
+
+## rad1-2612262224c4e-001
+- Image rocov2-train-026030: Sammut J et al. (2012), CC BY, via PubMed Central (PMC3954361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954361>. Published caption: "Computed tomography of abdomen demonstrating left-sided lower pole renal tumour (highly suspicious of renal cell carcinoma) together with large abdominal aortic aneurysm"
+
+## rad1-2612262224c4e-003
+- Image rocov2-train-046273: Pandey P et al. (2016), CC BY, via PubMed Central (PMC5175419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175419>. Published caption: "Patient 3: Axial image of CT pulmonary angiogram showing thrombi as filling defects in right main pulmonary artery (right arrow) extending into its branch and in distal left pulmonary artery (left arrow) with extension into its superior branch."
+
+## rad1-2612262224c4e-005
+- Image rocov2-train-027183: De Silva RJ et al. (2006), CC BY, via PubMed Central (PMC1592293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1592293>. Published caption: "CT image of occluded right pulmonary artery and aortic dissection. Contrast enhanced CT image at the level of the right pulmonary artery demonstrates an aneurismal ascending aorta (AA) with a dissection flap and adjacent mediastinal haematoma. The right main p"
+
+## rad1-2612262224c4e-012
+- Image rocov2-train-059460: Doleman B et al. (2013), CC BY, via PubMed Central (PMC3741700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741700>. Published caption: "MIP (Maximum Intensity Projection) image from Magnetic Resonance Angiography (MRA) examination demonstrating occlusion of the left external iliac artery (arrows). The left common iliac artery, internal iliac artery, and common femoral artery remain patent."
+
+## rad1-2612262224c4e-024
+- Image rocov2-valid-006712: Moosavi J et al. (2022), CC BY, via PubMed Central (PMC8807733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807733>. Published caption: "Electrocardiogram-gated CT angiography in oblique coronal plane depicts a contrast-filled outpouching from the proximal ascending aorta just above the sinotubular junction in favor of Pseudoaneurysm (A) Pseudoaneurysm, (B) ascending aorta"
+
+## rad1-2612262224c4e-051
+- Image rocov2-train-029348: Mavrogeni SI et al. (2021), CC BY, via PubMed Central (PMC8237858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237858>. Published caption: "LGE image showing extensive myocardial infarction in anterior wall (bright area) with microvascular obstruction (dark area within the white area of scar) in a patient with T2DM. This figure is original and based on data from Mavrogeni et al."
+
+## rad1-2612262224c4e-063
+- Image rocov2-train-001777: Makarawate P et al. (2013), CC BY, via PubMed Central (PMC3763578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3763578>. Published caption: "Axial contrast-enhanced CT scan showed enhanced soft tissue nodules (asterisk) that have infiltrated the pericardium, moderate amount of pericardial effusion (arrow), right pleural effusion (E), and partially occlusive clot in posterobasal segmental branch of "
+
+## rad1-2612262224c4e-069
+- Image rocov2-train-036100: Lather HD et al. (2016), CC BY, via PubMed Central (PMC5086384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086384>. Published caption: "CT of the chest demonstrates a new, moderate, loculated, pericardial effusion and a small left-sided pleural effusion. Right and left atria are normal in diameter."
+
+## rad1-2612262224c4e-071
+- Image rocov2-train-014254: Schreyer KE et al. (2017), CC BY, via PubMed Central (PMC5965222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965222>. Published caption: "Computed tomographic angiography in axial view demonstrates complete occlusion of the proximal descending thoracic aortic stent (arrow)."
+
+## rad1-2612262224c4e-082
+- Image rocov2-train-023481: Adler C et al. (2018), CC BY, via PubMed Central (PMC5977127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977127>. Published caption: "Axial non-contrast image demonstrating intramural hematoma (curved arrow) in the descending thoracic aorta. Note that the crescent-shaped intramural hematoma has higher attenuation than the thin portions of normal arterial wall surrounding it."
+
+## rad1-2612262224c4e-091
+- Image rocov2-train-044678: Gu X et al. (2017), CC BY, via PubMed Central (PMC5348157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5348157>. Published caption: "(Patient #2) Transthoracic echocardiogram (parasternal long axis view) showed the right sinus of Valsalva aneurysm and the entry site of rupture (arrow) into the dissecting cystic-like cavity in the interventricular septum. AO = aorta, LA = left atrium, LV = l"
+
+## rad1-2612262224c4e-097
+- Image rocov2-test-004282: Andreou AY et al. (2022), CC BY, via PubMed Central (PMC9475009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9475009>. Published caption: "Conventional coronary angiography image depicting obstructive stenosis (arrows) in proximal left anterior descending coronary artery. First septal perforator artery (SPA), which arises immediately proximal to the stenosis, is also shown"
+
+## rad1-2612262224c4e-098
+- Image rocov2-train-047221: Sinha MK et al. (2021), CC BY, via PubMed Central (PMC7863074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863074>. Published caption: "Coronal image of the contrast-enhanced computed tomography (CECT) of thorax, abdomen and pelvis showing a partial thrombus in the infra-hepatic inferior vena cava (arrow). Mild fluid collection seen in the perihepatic and perisplenic spaces (arrowheads) indica"
+
+## rad1-2612262224c4e-099
+- Image rocov2-train-049980: Bautista-Rodriguez C et al. (2018), CC BY, via PubMed Central (PMC6212474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6212474>. Published caption: "Transthoracic echocardiography showing severely dilated LV with spontaneous contrast and mural thrombus. LA, left atrium; MV, mitral valve; LV, left ventricle; Ao, Ascending aorta; *spontaneous contrast; arrows pointing mural thrombus."

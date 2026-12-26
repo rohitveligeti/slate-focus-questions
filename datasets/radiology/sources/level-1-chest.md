@@ -4750,3 +4750,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-099
 - Image rocov2-train-003616: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "Interstitial and parenchymal findings. An 88-year-old female patient presented with progressive respiratory distress and equivocal X-ray findings. A chest CT was performed for diagnostic purposes and the subsequent RT-PCR result was positive for COVID-19. An a"
+
+## rad1-2612262224c4e-002
+- Image rocov2-valid-000766: Ichinokawa H et al. (2022), CC BY, via PubMed Central (PMC8881475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881475>. Published caption: "Chest radiography showing a knife penetrating the left chest wall and pneumothorax. The yellow arrows indicate the collapsed left lung. (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of this art"
+
+## rad1-2612262224c4e-010
+- Image rocov2-train-055829: Drafts BC et al. (2010), CC BY, via PubMed Central (PMC2817870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817870>. Published caption: "Chest Computed Tomography Scan. Sagittal oblique multiplanar reformat (MPR) from outside CT scan demonstrating discontinuity of diaphragm (white arrows) through which portions of the stomach (S) and transverse colon (C) have herniated."
+
+## rad1-2612262224c4e-014
+- Image rocov2-train-013716: Banno A et al. (2015), CC BY, via PubMed Central (PMC4569663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569663>. Published caption: "Contrast-enhanced computed tomography findings. The tumor measured 20 × 28 × 28 cm and was segmented. Free air is visible. The boundary between the tumor and the pectoralis major muscle is unclear. The axillary lymph nodes were mildly enlarged, with a maximum "
+
+## rad1-2612262224c4e-021
+- Image rocov2-test-008345: Hefeda M et al. (2022), CC BY, via PubMed Central (PMC8727045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727045>. Published caption: "Female patient, aged 35 years, after 7 days from onset of fever. Bilateral lower lobes patchy areas of consolidation with air bronchogram and mild right pleural effusion"
+
+## rad1-2612262224c4e-025
+- Image rocov2-train-010336: Kim DI et al. (2019), CC BY, via PubMed Central (PMC6519496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519496>. Published caption: "The right middle lobe mass, first imaged 4 months prior, has reduced in size after administration of chemoradiotherapy following a histopathological diagnosis of primary lung squamous cell carcinoma."
+
+## rad1-2612262224c4e-036
+- Image rocov2-train-043644: Hashmi R (2019), CC BY, via PubMed Central (PMC6352052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6352052>. Published caption: "Contrast enhanced CT of the chest of a 25 years old male with Hodgkin lymphoma shows a large confluent mass (arrows) in the anterior mediastinum encasing, but not compressing, the right and left brachiocephalic veins (A and D respectively), brachiocephalic art"
+
+## rad1-2612262224c4e-037
+- Image rocov2-train-019683: Ledda RE et al. (2021), CC BY, via PubMed Central (PMC8328081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328081>. Published caption: "Axial CT image shows cylindrical bronchiectasis in the left lower lobe. The disproportion between the bronchi and the corresponding pulmonary arteries running perpendicular to the axial plane recalls the “signet ring” appearance (arrowhead). Mucus plugging app"
+
+## rad1-2612262224c4e-040
+- Image rocov2-train-046297: Rashid F et al. (2009), CC BY, via PubMed Central (PMC2630954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2630954>. Published caption: "Axial computed tomography scan of the chest and abdomen demonstrating plate atelectasis in the right upper lobe presumably as a consequence of the longstanding right-sided anterior diaphragmatic hernia of Morgagni which displaces the heart to the left."
+
+## rad1-2612262224c4e-044
+- Image rocov2-train-036877: Ko CC et al. (2021), CC BY, via PubMed Central (PMC8252278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8252278>. Published caption: "Measurement of tumor thickness for tumor burden assessment in malignant pleural mesothelioma (MPM) according to modified RECIST. The tumor thickness is measured perpendicularly to the chest wall (arrows) or mediastinum, not measuring the tumor longest diameter"
+
+## rad1-2612262224c4e-046
+- Image rocov2-train-000202: Soh RY et al. (2018), CC BY, via PubMed Central (PMC6101469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101469>. Published caption: "Computed tomography (CT) of the chest confirms a large right pleural effusion with collapse of the middle and lower lobe.The bulging nodular hypoenhancing mass (*) in the right lower lobe is suspicious for primary bronchogenic malignancy."
+
+## rad1-2612262224c4e-054
+- Image rocov2-train-032434: Barnes D et al. (2017), CC BY, via PubMed Central (PMC5359148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359148>. Published caption: "Acquired tracheobronchomegaly in a 72-year-old patient with a history of treated tuberculosis. (i) Axial MDCT shows tracheal dilatation, bronchiectasis, and tuberculosis sequelae, with a dense band and a calcification in the right superior lobe"
+
+## rad1-2612262224c4e-055
+- Image rocov2-train-046378: Jayachamarajapura Onkarmurthy N et al. (2021), CC BY, via PubMed Central (PMC8272944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272944>. Published caption: "CXR showing bilateral reticular opacities consistent with multifocal pneumonia. CXR, chest X-ray"
+
+## rad1-2612262224c4e-059
+- Image rocov2-train-018683: Rana A et al. (2020), CC BY, via PubMed Central (PMC7449619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449619>. Published caption: "CT chest without contrast showing large right lung effusions (red arrow) with atelectasis and cardiomegaly"
+
+## rad1-2612262224c4e-065
+- Image rocov2-test-003875: Melo T et al. (2022), CC BY, via PubMed Central (PMC8862617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862617>. Published caption: "Peripheral pulmonary artery pseudoaneurysm.Five days post-biopsy CT image. Contrast-enhanced axial image at the level of the biopsy showing persistent alveolar haemorrhage and a subpleural peripheral pulmonary artery pseudoaneurysm (circle) at the site of the "
+
+## rad1-2612262224c4e-068
+- Image rocov2-train-010200: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan of a 59-year-old male patient who was treated in the intensive care unit for 12 days with a diagnosis of COVID-19, showing pulmonary opacities, one with an inverted halo sign (arrows), characterized by consolidation with a low-attenuation center."
+
+## rad1-2612262224c4e-070
+- Image rocov2-train-022136: Barbetakis N et al. (2008), CC BY, via PubMed Central (PMC2527607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2527607>. Published caption: "MRI of the chest revealed an anterior mediastinal mass consistent with a thymic tumor."
+
+## rad1-2612262224c4e-077
+- Image rocov2-train-000114: Ammirabile A et al. (2021), CC BY, via PubMed Central (PMC8391473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8391473>. Published caption: "Mycoplasma pneumonia: area of consolidation (lung hepatization) with blurred margins and disappearance of pleural line. Adjacent to the affected area, evidence of normal A-lines, i.e., hyperechoic horizontal lines deeper than visible pleural line, parallel and"
+
+## rad1-2612262224c4e-078
+- Image rocov2-train-023137: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "A frontal radiograph shows a segmental collapse of the right upper lobe. Note the elevation of the lesser fissure and the right hilum and a minor mediastinal shift to the right. This was an asthmatic patient, with a mucus plug"
+
+## rad1-2612262224c4e-079
+- Image rocov2-train-014987: Gajda M et al. (2016), CC BY, via PubMed Central (PMC5325007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5325007>. Published caption: "Postoperative thoracic CT. Metastatic tumor (arrows) located in the left lung"
+
+## rad1-2612262224c4e-080
+- Image rocov2-train-010599: Snaebjornsson P et al. (2011), CC BY, via PubMed Central (PMC3135183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3135183>. Published caption: "Coronal CT scan image demonstrating the hemothorax (1) with atelectasis of the right lung (2), mediastinal shift to the left, and downward displacement of the liver (3), but no visible intrapulmonary lesions or other signs of malignancy."
+
+## rad1-2612262224c4e-081
+- Image rocov2-train-003154: Qi Y et al. (2014), CC BY, via PubMed Central (PMC4063653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063653>. Published caption: "Male, 55 years old. The patient presented with uneven thickening of the cavity wall and wall nodules, however, there was no compartment in the cavity. The patient was diagnosed with highly differentiated adenocarcinoma accompanied by bronchial alveolar carcino"
+
+## rad1-2612262224c4e-090
+- Image rocov2-train-019469: Picard S et al. (2021), CC BY, via PubMed Central (PMC8253683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253683>. Published caption: "Case 2—CT chest upper lobes with deterioration of pneumonitis despite treatment"
+
+## rad1-2612262224c4e-095
+- Image rocov2-train-030815: Jagadish PS et al. (2020), CC BY, via PubMed Central (PMC7431304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431304>. Published caption: "CT chest without contrast. The image displays dense airspace consolidations (yellow arrows); BAL obtained shortly after radiography revealed diffuse alveolar hemorrhage. CT: computed tomography; BAL: bronchoalveolar lavage"

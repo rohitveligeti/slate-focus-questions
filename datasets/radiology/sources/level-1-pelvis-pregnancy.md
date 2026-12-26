@@ -550,3 +550,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-080
 - Image rocov2-train-006352: Onder O et al. (2021), CC BY, via PubMed Central (PMC8263845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263845>. Published caption: "Deep endometriosis. A 40-year-old woman with no known medical history presenting with pelvic pain and hematuria. Sagittal precontrast CT image shows a nodular soft tissue mass located in the bladder dome inseparable from the anterior uterine wall. A neoplastic"
+
+## rad1-2612262224c4e-057
+- Image rocov2-test-008932: Wong YM et al. (2021), CC BY, via PubMed Central (PMC8665916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8665916>. Published caption: "Bilateral solid ovarian masses first detected on staging CT in a 54-year-old female with newly diagnosed ILC. Coronal T2-weighted MR image of the pelvis shows bilateral, solid, ovarian masses with heterogeneous low T2-weighted signal (arrowheads), suggestive o"
+
+## rad1-2612262224c4e-074
+- Image rocov2-train-009159: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 40-year-old woman with genital tuberculosis. Hysterosalpingogram shows irregular contour of the uterine cavity with diminished capacity resembling a trifoliate like appearance (arrow). Obstruction of the fallopian tubes and intravasation of contrast medium a"
+
+## rad1-2612262224c4e-075
+- Image rocov2-train-044085: Mizutamari E et al. (2014), CC BY, via PubMed Central (PMC4100263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100263>. Published caption: "Hysterosalpingography at 8 months after cesarean section revealed mild indentation of the endometrium at the uterine fundus with right tubal occlusion."

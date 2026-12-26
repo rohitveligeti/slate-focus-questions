@@ -4732,3 +4732,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-096
 - Image rocov2-train-038031: Lun Y et al. (2017), CC BY, via PubMed Central (PMC5564601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5564601>. Published caption: "Abdominal computed tomography. A typical computed tomography manifestation of enlarged pancreas with blurred outline, disappearance of peripancreatic space and thickened left renal fascia was highly suggestive of acute pancreatitis."
+
+## rad1-2612262224c4e-009
+- Image rocov2-valid-006810: Ghukasyan H (2022), CC BY, via PubMed Central (PMC9250807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250807>. Published caption: "A PET/CT scan revealing a 3.3-cm focus (green arrows) of the upregulated somatostatin receptor in the small bowel consistent with a primary neuroendocrine tumor. PET/CT, positron emission tomography/computed tomography"
+
+## rad1-2612262224c4e-017
+- Image rocov2-train-054355: Tabone R et al. (2021), CC BY, via PubMed Central (PMC7963451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7963451>. Published caption: "Axial computed tomography (CT) image demonstrating perforation of a migrated biliary stent into the anterior abdominal wall."
+
+## rad1-2612262224c4e-018
+- Image rocov2-valid-009689: Yi F et al. (2022), CC BY, via PubMed Central (PMC9200601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200601>. Published caption: "Left gastric vein. A 76-year-old female with a three-year history of autoimmune-related liver cirrhosis presented with recurrent hematemesis and melena. The coronal contrast-enhanced CT scan on the portal vein phase demonstrated the enlarged and tortuous left "
+
+## rad1-2612262224c4e-020
+- Image rocov2-train-049142: Engin G et al. (2007), CC BY, via PubMed Central (PMC2164961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2164961>. Published caption: "Abdominal CT image of slightly more distal of figure 2 shows multiple, mesenteric (white small arrows) and retroperitoneal (black arrows), well-defined, homogenous, solid masses. There is also grade 3 hydronephrosis in the left kidney (white arrowhead)"
+
+## rad1-2612262224c4e-028
+- Image rocov2-train-059533: Song D et al. (2021), CC BY, via PubMed Central (PMC8353377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8353377>. Published caption: "Computed tomography of chest without contrast revealing Chilaiditi's sign and absence of pulmonary embolism."
+
+## rad1-2612262224c4e-034
+- Image rocov2-train-004490: Parza K et al. (2021), CC BY, via PubMed Central (PMC8214500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214500>. Published caption: "Magnetic resonance (MR) T2-weighted (axial view) findings consistent with perforated gangrenous cholecystitis.Note there is fundal wall discontinuity (green arrow) and subjacent right upper quadrant and subcapsular abscesses/phlegmonous change (red arrow)."
+
+## rad1-2612262224c4e-039
+- Image rocov2-valid-006868: Karacan A et al. (2021), CC BY, via PubMed Central (PMC8771018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771018>. Published caption: "A 30-year-old male COVID-19 patient presenting with abdominal pain. CT scan shows volume increase in the pancreas (white arrow) and increased density in the surrounding fatty tissue (blue arrow), consistent with pancreatitis."
+
+## rad1-2612262224c4e-043
+- Image rocov2-train-005658: Perpar A et al. (2015), CC BY, via PubMed Central (PMC4387995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387995>. Published caption: "Image of a CT slice which confirmed superior mesenteric artery thrombosis (white circle) and resultant ischemia without contrast enhancement of the bowel wall (red arrow). For comparison there are some bowel loops with contrast enhancement of the bowel wall vi"
+
+## rad1-2612262224c4e-045
+- Image rocov2-train-019123: Cavanagh Y et al. (2018), CC BY, via PubMed Central (PMC5899864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5899864>. Published caption: "CT of abdomen and pelvis with contrast showing a markedly distended abdomen without focal wall thickening. The J-shaped stomach is rotated along its long axis, displaying a gastric volvulus. Fluid, consistent with blood, is seen tracking along the paracolic gu"
+
+## rad1-2612262224c4e-049
+- Image rocov2-train-037292: Al Tasseh F et al. (2017), CC BY, via PubMed Central (PMC5457989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457989>. Published caption: "Abdominal ultrasound showing huge diffusely heterogeneous hepatomegaly 13 × 8 ×14.6 cm (volume 974 mL) with well‐delineated innumerable lesions (5–42 mm of diameter) hypoechogenic, some with peripheral halo displacing the adjacent vessels."
+
+## rad1-2612262224c4e-050
+- Image rocov2-train-045706: Toosi TD et al. (2008), CC BY, via PubMed Central (PMC2329654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2329654>. Published caption: "Small bowel series (small bowel transit) shows narrowing and irregularity of the terminal ileum and ulceration in its wall, highly suspicious for tuberculosis."
+
+## rad1-2612262224c4e-052
+- Image rocov2-test-002526: Villanueva J et al. (2022), CC BY, via PubMed Central (PMC9506509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506509>. Published caption: "A repeat CT of the abdomen and pelvis (axial view) with contrast, performed two days after the first CT showed worsening pancreatitis with signs of liquefactive necrosis associated with left greater than right basilar subsegmental consolidation and showed inte"
+
+## rad1-2612262224c4e-056
+- Image rocov2-train-019160: Sato R et al. (2016), CC BY, via PubMed Central (PMC4912544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4912544>. Published caption: "Computer tomography demonstrated a cystic mass protruding outward from the fundus of the gallbladder (white triangles). The tumor, 25 mm in diameter, showed mild contrast enhancement in the cyst wall on portal venous phase"
+
+## rad1-2612262224c4e-058
+- Image rocov2-test-006834: Liu S et al. (2022), CC BY, via PubMed Central (PMC9107723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107723>. Published caption: "DSA shows severe stenosis of the right and left branches of the portal vein, consistent with the CT showing the site of compression of the lesion"
+
+## rad1-2612262224c4e-061
+- Image rocov2-train-012940: Lee C et al. (2008), CC BY, via PubMed Central (PMC2259327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2259327>. Published caption: "CT scan of abdomen showing i) multiple intussusceptions demonstrating doughnut signs (white arrows), intussusceptiens [A], intussusceptum [B], distended loop of small bowel [C] and ii) haemangioma of right quadratus lumborum muscle (dark arrow)."
+
+## rad1-2612262224c4e-062
+- Image rocov2-test-004975: Nyenhuis RA et al. (2022), CC BY, via PubMed Central (PMC8956496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956496>. Published caption: "Barium swallow with small bowel follow-through. The Barium swallow image is demonstrating filling of the stomach and proximal duodenum without filling of the distal duodenum secondary to obstruction."
+
+## rad1-2612262224c4e-072
+- Image rocov2-train-013643: Sanders D et al. (2021), CC BY, via PubMed Central (PMC8055170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055170>. Published caption: "Intrahepatic duct stenosis without dilation, consistent with secondary sclerosing cholangitis"
+
+## rad1-2612262224c4e-083
+- Image rocov2-train-029782: Kielar AZ et al. (2012), CC BY, via PubMed Central (PMC3139131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3139131>. Published caption: "38-year-old patient with Crohn's disease with 8 mm thick slab reconstruction in coronal-oblique plane. There is mural thickening of the ileum (black arrows), increased mesenteric fat attenuation, and prominence of the vasa recta (white arrowhead), all in keepi"
+
+## rad1-2612262224c4e-084
+- Image rocov2-test-006797: Alabd A et al. (2022), CC BY, via PubMed Central (PMC9045545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045545>. Published caption: "Computed tomography scan showing liner gas-filled tract (arrow) between the stomach and gall bladder, consistent with cholecystogastric fistula."
+
+## rad1-2612262224c4e-087
+- Image rocov2-train-043891: Keogh SJ et al. (2012), CC BY, via PubMed Central (PMC3457858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3457858>. Published caption: "Contrast enhanced computed tomography (CT) of abdomen. The spleen is enlarged and contains a well-defined wedge shaped peripheral zone of low attenuation which does not enhance consistent with infarction (arrows). There is enlargement and tortuosity of the spl"
+
+## rad1-2612262224c4e-088
+- Image rocov2-train-059804: Hackert T et al. (2011), CC BY, via PubMed Central (PMC3756412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3756412>. Published caption: "CT scan showing pancreatic head cancer with infiltration of the celiac trunk. Infiltration of common hepatic, left gastric and splenic artery (white circle, left, middle and right vessel). Technically not resectable finding."
+
+## rad1-2612262224c4e-092
+- Image rocov2-valid-005429: Abu-Shaban K et al. (2022), CC BY, via PubMed Central (PMC9107286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107286>. Published caption: "Three-month postoperative CTThe image shows expanding focal area of fat in the right upper quadrant that has increased in thickness from a previous study 11 months prior, measuring 5.5 cm x 5.0 cm. There is a moderate displacement of adjacent bowel loops, rais"
+
+## rad1-2612262224c4e-093
+- Image rocov2-train-051742: Kobayashi S et al. (2020), CC BY, via PubMed Central (PMC7565329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565329>. Published caption: "Equilibrium phase image of a contrast-enhanced CT of BDN. A hypodense tubular structure (arrows) is observed in the hepatic hilum of the right lobe. Enhancement of the right main portal branch is discontinued (*), which represents thrombotic obstruction of the"

@@ -2140,3 +2140,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-068
 - Image rocov2-train-055701: Mandura RA (2021), CC BY, via PubMed Central (PMC7978389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7978389>. Published caption: "Computed tomography (CT) scan of the brain showed bilateral asymmetrical cortical and subcortical hypodense areas at bilateral occipital lobes (arrows), a finding consistent with posterior reversible encephalopathy syndrome (PRES)."
+
+## rad1-2612262224c4e-006
+- Image rocov2-train-001647: Kanakia KP et al. (2021), CC BY, via PubMed Central (PMC8497043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8497043>. Published caption: "CT head without contrast on admission. Green arrow: traumatic right frontal sub-dural hematoma, red arrow: traumatic left frontal hemorrhagic contusion, blue arrow: scalp hematoma; yellow arrow: traumatic sub-arachnoid hemorrhage"
+
+## rad1-2612262224c4e-007
+- Image rocov2-valid-004916: Morel BC et al. (2022), CC BY, via PubMed Central (PMC9224812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224812>. Published caption: "A 48-year-old male who presented with a seizure found to have an unruptured left posterior temporal lobe SM grade II AVM with arterial supply from the left middle cerebral artery (MCA), PCA, and left middle meningeal artery (MMA) (A,B). Given the location of t"
+
+## rad1-2612262224c4e-013
+- Image rocov2-test-007706: Malone M et al. (2022), CC BY, via PubMed Central (PMC9374177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9374177>. Published caption: "CT image of intraventricular hemorrhage in the left lateral ventricle.The arrow points to the 2.8 cm × 2.1 cm × 3.2 cm left temporal lobe hemorrhage with intraventricular blood in the left lateral ventricle and possibly temporal horn on the left and surroundin"
+
+## rad1-2612262224c4e-026
+- Image rocov2-test-001631: Bellamkonda A et al. (2022), CC BY, via PubMed Central (PMC9138484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138484>. Published caption: "CT head showing bilateral white matter hypodensities compatible with chronic ischemic/degenerative changes, cerebral and cerebellar volume loss, and no acute stroke or evidence of hemorrhage, chronic lacunar infarct in right periventricular white matter is not"
+
+## rad1-2612262224c4e-027
+- Image rocov2-valid-006629: Edzie EKM et al. (2021), CC BY, via PubMed Central (PMC8797039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797039>. Published caption: "a non-contrast head CT scan showing acute subdural hematomas with loss of gyri and sulci (red short and violet arrows), mass effect (green short arrows), midline shift (yellow arrow) compared to the normal midline position (yellow short arrow)"
+
+## rad1-2612262224c4e-029
+- Image rocov2-train-034832: Nangunoori R et al. (2016), CC BY, via PubMed Central (PMC4846391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4846391>. Published caption: "Hemangioblastoma After Attempted Surgical ResectionRepeat MRI of the brain after attempted surgical resection showing no significant change in the size of the tumor or associated brainstem compression."
+
+## rad1-2612262224c4e-047
+- Image rocov2-test-002130: Idowu AO et al. (2022), CC BY, via PubMed Central (PMC9286309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286309>. Published caption: "Linear hyperdensity in the region of the left MCA consistent with dense MCA sign of hyperacute infarct.MCA: middle cerebral artery"
+
+## rad1-2612262224c4e-048
+- Image rocov2-valid-002088: Magrinelli F et al. (2021), CC BY, via PubMed Central (PMC8549026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549026>. Published caption: "Axial, gadolinium‐enhanced, T1‐weighted MRI image showing abscessual evolution of a brain lesion in the pons 9 days after the onset of neurological symptoms"
+
+## rad1-2612262224c4e-060
+- Image rocov2-train-017695: Antoniou S et al. (2021), CC BY, via PubMed Central (PMC8454065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454065>. Published caption: "Post-contrast T2-weighted MR-image demonstrates moderately thickened infudibulum, consistent with hypophysitis"
+
+## rad1-2612262224c4e-064
+- Image rocov2-train-030521: Amin OS et al. (2011), CC BY, via PubMed Central (PMC3177913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177913>. Published caption: "Non-contrast brain CT scan of the patient, which was done approximately four hours after developing her symptoms. Note that the hematoma lies at the deep right cerebellar hemisphere and is surrounded by mild cytotoxic edema. The fourth ventricle was not compre"

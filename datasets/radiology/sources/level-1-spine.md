@@ -898,3 +898,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-087
 - Image rocov2-train-026935: Mohamed EH et al. (2020), CC BY, via PubMed Central (PMC7681751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681751>. Published caption: "MRI T2WI sagittal view shows extensive extradural hematoma severe mass effect on the cord (red arrow) with evidence of edema (blue arrow), most severe at the level from the seventh to the tenth dorsal vertebra (D7-D10)MRI: magnetic resonance imaging, T2WI: T2-"
+
+## rad1-2612262224c4e-008
+- Image rocov2-valid-001932: Hudec J et al. (2022), CC BY, via PubMed Central (PMC9221680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9221680>. Published caption: "X-ray before surgery with progressive scoliosis, Cobb angle 95°."
+
+## rad1-2612262224c4e-030
+- Image rocov2-train-050916: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5349742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349742>. Published caption: "Right-sided pseudomeningocele.Axial T2 sequence reveals the right-sided pseudomeningocele manifested as a T2 hyperintense signal, similar to CSF, between the spinal cord and right neural foramen. Note the long-standing enlargement of the right neural foramen."
+
+## rad1-2612262224c4e-067
+- Image rocov2-valid-008694: Jung JH et al. (2021), CC BY, via PubMed Central (PMC8864130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864130>. Published caption: "Abdomen CT conducted at 3 months after cessation of miliary TB treatment. A newly defined presumed cold abscess within the left psoas muscle at the level of T10 to L2 and TB spondylitis at the T12 and L1 are observed. CT, computed tomography; TB, tuberculosis."
+
+## rad1-2612262224c4e-096
+- Image rocov2-train-003561: Vo DT et al. (2016), CC BY, via PubMed Central (PMC5069864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069864>. Published caption: "Magnetic resonance imaging scan of the cervical spinal cord of the intramedullary abscess upon admission. This sagittal T2-weighted image shows an expansile intramedullary area of increased T2 signaling present in the spinal cord from C2 to C5"

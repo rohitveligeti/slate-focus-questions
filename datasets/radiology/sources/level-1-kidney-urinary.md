@@ -1699,3 +1699,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-089
 - Image rocov2-train-006704: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Axial portal venous phase CT shows a homogenous soft tissue metastasis in the right perinephric space, slightly indenting the adjacent kidney (arrow). The primary tumour, an adrenal carcinoma, had been excised previously (see clips dorsal to the inferior vena "
+
+## rad1-2612262224c4e-004
+- Image rocov2-valid-005985: O' Connor CJ et al. (2022), CC BY, via PubMed Central (PMC9251550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251550>. Published caption: "Non contrast computed tomography of the abdomen and pelvis, coronal plane.There are bilateral dilated renal calcyes, each filled with calculi. A semilunar shape of the calyces along with their high number compared to a normal kidney can be seen. Renal parenchy"
+
+## rad1-2612262224c4e-011
+- Image rocov2-train-059799: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Renal vein thrombosis. A 38-year-old woman with known antiphospholipid antibody syndrome (APS) presents to ED with severe left flank pain and gross hematuria. Coronally reformatted post-contrast CT image demonstrates a large thrombus (arrows) in the left renal"
+
+## rad1-2612262224c4e-031
+- Image rocov2-test-004951: Hussain A et al. (2021), CC BY, via PubMed Central (PMC8592782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592782>. Published caption: "Sagittal contrast-enhanced CT with intravenous and oral contrast demonstrates the split of the IVC at the level of the L1 vertebral body with a pre-isthmic IVC (white arrow) and a posterior IVC (red arrow) which closely approximates the horseshoe kidney before"
+
+## rad1-2612262224c4e-041
+- Image rocov2-valid-003035: Quinn V et al. (2022), CC BY, via PubMed Central (PMC9197745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197745>. Published caption: "A point-of-care ultrasound image obtained with a linear transducer in the transverse plane illustrates a heterogeneous collection superior and to the right of the urinary bladder surrounded by hyperechoic inflammatory changes. (U = urachal cyst; B = bladder)"
+
+## rad1-2612262224c4e-042
+- Image rocov2-test-009232: Cleveland B et al. (2021), CC BY, via PubMed Central (PMC8628392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8628392>. Published caption: "Coronal CT image demonstrating patient’s focal nephrocalcinosis prior to treatment"
+
+## rad1-2612262224c4e-066
+- Image rocov2-train-022834: Saarinen HJ et al. (2016), CC BY, via PubMed Central (PMC4862219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4862219>. Published caption: "A contrast-enhanced abdominal computed tomography scan performed a day after the first visit reveals a renal infarction of the left kidney"
+
+## rad1-2612262224c4e-073
+- Image rocov2-test-001350: Hammond EJ et al. (2022), CC BY, via PubMed Central (PMC9566666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566666>. Published caption: "Cross-sectional CT transverse view demonstrating a gas- and fluid-filled peri-ureteral structure, consistent with abscess. CT: computed tomography"
+
+## rad1-2612262224c4e-076
+- Image rocov2-train-038365: Fonseca EKUN et al. (2018), CC BY, via PubMed Central (PMC6034721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034721>. Published caption: "Testicular trauma. Post-trauma ultrasound of the testis showing a fracture line in the tunica albuginea (arrows). Note the diffusely heterogeneous echotexture, with hypoechoic foci of permeation, indicative of intratesticular hematoma."
+
+## rad1-2612262224c4e-085
+- Image rocov2-train-057548: Sharmeen S et al. (2016), CC BY, via PubMed Central (PMC4745585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745585>. Published caption: "CT of abdomen and pelvis without IV contrast. CT of abdomen and pelvis without IV contrast showing a 3 mm nonobstructing left renal calculus with normal size kidneys and no nephrocalcinosis."
+
+## rad1-2612262224c4e-086
+- Image rocov2-train-012781: Shah R et al. (2017), CC BY, via PubMed Central (PMC5467769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5467769>. Published caption: "CT abdomen and pelvis without contrast showing bladder diverticulum, cannot rule out bladder rupture"

@@ -2479,3 +2479,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262220634-073
 - Image rocov2-train-045203: Wollstein R et al. (2012), CC BY, via PubMed Central (PMC3432518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432518>. Published caption: "An example of STT joint arthritis stage 3 according to the classification system used. There is also thumb trapeziometacarpal arthritis and distal radioulnar joint arthritis. There is no evidence of radiocarpal arthritis."
+
+## rad1-2612262224c4e-015
+- Image rocov2-train-055463: González MR et al. (2021), CC BY, via PubMed Central (PMC8174550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8174550>. Published caption: "AP radiograph of the right hip at presentation demonstrates a pathological fracture through a sharply marginated lytic lesion in the intertrochanteric region of the right femur. Note small bony fracture fragments (arrow) in the dependent portion of the lytic l"
+
+## rad1-2612262224c4e-016
+- Image rocov2-train-044239: Lidder S et al. (2009), CC BY, via PubMed Central (PMC2767143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767143>. Published caption: "An anterioposterior radiograph of the pelvis showing degenerative changes of the left hip and the dislocated right Exeter total hip replacement, with the prosthetic femoral head articulating freely within a neoacetabulum."
+
+## rad1-2612262224c4e-022
+- Image rocov2-train-034641: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Muscle calcifications in fibrodysplasia ossificans progressiva. Frontal X-ray of the pelvis showing heterotopic ossification between the pelvis and the femur in a patient with fibrodysplasia ossificans progressiva evolving to restriction of lower limb mobility"
+
+## rad1-2612262224c4e-023
+- Image rocov2-test-005121: Thankappan A et al. (2022), CC BY, via PubMed Central (PMC9587748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587748>. Published caption: "preoperative X-ray of left shoulder showing pathological comminuted fracture of proximal humerus (involving neck, greater and lesser tuberosities) with extensive lytic areas and cortical destruction of the metadiaphyseal region of the humerus (white arrow), an"
+
+## rad1-2612262224c4e-032
+- Image rocov2-train-023935: Naqvi GA et al. (2009), CC BY, via PubMed Central (PMC2878704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878704>. Published caption: "Coronal-oblique T2-weighted magnetic resonance image showing full-thickness rotator cuff tear (arrow), indicated by high signal intensity fluid replacing the insertion of the supraspinatus tendon at the greater tuberosity"
+
+## rad1-2612262224c4e-033
+- Image rocov2-train-008183: Pundkare GT et al. (2018), CC BY, via PubMed Central (PMC6092543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092543>. Published caption: "Lateral radiograph view showing Classification Type A. Dorsal dislocation of multiple metacarpals without any associated fractures."
+
+## rad1-2612262224c4e-035
+- Image rocov2-train-051344: Oakley MJ et al. (2007), CC BY, via PubMed Central (PMC2241775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2241775>. Published caption: "Antero-posterior X-ray of the pelvis demonstrating an unstable pelvic ring with anterior symphyseal disruption and rotation of the left hemipelvis due to an infected non-union secondary to an iatrogenic fracture after repeated posterior iliac crest bone graft "
+
+## rad1-2612262224c4e-038
+- Image rocov2-train-040658: Jorgensen JE et al. (2018), CC BY, via PubMed Central (PMC6260376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6260376>. Published caption: "X-ray taken 6 months after symptom debut. Arrow show fracture line at the right ischial tubercle. Displacement was less than 10 mm."
+
+## rad1-2612262224c4e-089
+- Image rocov2-train-052404: Koch A et al. (2021), CC BY, via PubMed Central (PMC8044939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8044939>. Published caption: "17 y old, male, treated because painful hip dislocation."
+
+## rad1-2612262224c4e-094
+- Image rocov2-train-010421: Baig MN et al. (2018), CC BY, via PubMed Central (PMC5866109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866109>. Published caption: "X-ray of the pelvis - basicervical fracture. X-ray of the antero-posterior pelvis revealing abnormal bone texture in the right proximal femur with a cortical breach superiorly in the femoral neck."
