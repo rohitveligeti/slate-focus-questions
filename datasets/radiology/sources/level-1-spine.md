@@ -388,3 +388,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-066
 - Image rocov2-test-000181: Žatecký J et al. (2022), CC BY, via PubMed Central (PMC8978402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978402>. Published caption: "MRI scan confirming multiple compression fractures of thoracic vertebrae"
+
+## rad1-2612262027b41-002
+- Image rocov2-train-028871: Murugesan C et al. (2009), CC BY, via PubMed Central (PMC2803832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803832>. Published caption: "Scoliosis of thoracic and lumbar spine."
+
+## rad1-2612262027b41-024
+- Image rocov2-train-047674: Saleh ES et al. (2021), CC BY, via PubMed Central (PMC8323075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8323075>. Published caption: "Sagittal MRI image of the lumbar spine of the same 12-year-old female with tuberculosis, showing multilevel involvement from L4 to S1 and a large anterior phlegmon"
+
+## rad1-2612262027b41-026
+- Image rocov2-train-021650: Kotecki M et al. (2021), CC BY, via PubMed Central (PMC8509796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8509796>. Published caption: "Lateral flexion view radiograph in a 63-year-old female with rheumatoid arthritis shows anterior AAS-8.8 mm (between crosses). AAS: atlanto-axial subluxation."
+
+## rad1-2612262027b41-032
+- Image rocov2-train-023627: Li Y et al. (2021), CC BY, via PubMed Central (PMC7797147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797147>. Published caption: "The occupying ratio of the OPLL was calculated as: ossified thickness of the most stenotic area (b)/anteroposterior diameter of the spinal canal (a) × 100%"

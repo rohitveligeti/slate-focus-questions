@@ -295,3 +295,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-093
 - Image rocov2-train-007117: Otero J et al. (2017), CC BY, via PubMed Central (PMC5253479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253479>. Published caption: "Longitudinal oblique abdominal ultrasound in the midline demonstrates an ovoid mass (curved arrow) showing the characteristic “pseudokidney” feature of intussusception."
+
+## rad1-2612262027b41-013
+- Image rocov2-valid-001659: Alasmari BG et al. (2022), CC BY, via PubMed Central (PMC9512311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9512311>. Published caption: "Chest X-ray (anteroposterior view) depicting dextrocardia (white arrow)"
+
+## rad1-2612262027b41-021
+- Image rocov2-train-031627: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 5-year-old male patient with recurrent urinary tract infection. Voiding cystourethrogram demonstrates a contrast filling prostatic utricle cyst (arrows)"

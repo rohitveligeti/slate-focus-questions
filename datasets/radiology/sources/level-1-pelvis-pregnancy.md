@@ -226,3 +226,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-061
 - Image rocov2-train-039179: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "Abdominal pelvic scan showing enlarged multicystic ovaries (16cm rights, 12cm lefts) with ascites in a patient with ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"
+
+## rad1-2612262027b41-070
+- Image rocov2-train-035163: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "Netter syndrome. Obliteration of entire uterine cavity due to extensive synechiae formation giving of glove’s finger appearance."

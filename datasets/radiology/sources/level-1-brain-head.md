@@ -1057,3 +1057,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-049
 - Image rocov2-train-050242: Khan M et al. (2011), CC BY, via PubMed Central (PMC3219577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219577>. Published caption: "Diffusion-weighted image showing an acute ischemic infarct in the left medial thalamus."
+
+## rad1-2612262027b41-004
+- Image rocov2-valid-004755: Gohal SO et al. (2021), CC BY, via PubMed Central (PMC8758979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758979>. Published caption: "Coronal CT head angiography demonstrates a large saccular aneurysm (arrow) of the right internal carotid artery.CT: computed tomography"
+
+## rad1-2612262027b41-005
+- Image rocov2-train-043295: Lahiri D et al. (2021), CC BY, via PubMed Central (PMC7968257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968257>. Published caption: "Magnetic Resonance Imaging of brain (T2 sequence) showing multiple cysts with scolex contained therein"
+
+## rad1-2612262027b41-009
+- Image rocov2-valid-002274: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8923258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923258>. Published caption: "MRI head showing pituitary tumor"
+
+## rad1-2612262027b41-022
+- Image rocov2-test-007416: Stefaniak U et al. (2022), CC BY, via PubMed Central (PMC8946163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8946163>. Published caption: "Coronal (T2-weighted sequence)—cyst—at the front of the temporal lobe."
+
+## rad1-2612262027b41-041
+- Image rocov2-valid-000980: Ong YN (2022), CC BY, via PubMed Central (PMC9324527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9324527>. Published caption: "The blue arrow shows the right depressed frontal bone fracture with pneumocranium on the non-contrast computed tomography of the brain (bone window)."
+
+## rad1-2612262027b41-054
+- Image rocov2-valid-005060: Ritchie C et al. (2022), CC BY, via PubMed Central (PMC9392856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392856>. Published caption: "Head CT findings compatible with acute subarachnoid hemorrhage involving portions of the suprasellar, interpeduncular, and prepontine cisterns."
+
+## rad1-2612262027b41-055
+- Image rocov2-train-038021: Khazaei M et al. (2021), CC BY, via PubMed Central (PMC7952167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952167>. Published caption: "First brain CT scan showing cortical vein thrombosis (inferior anastomosis vein) (rectus arrow) with right temporal infarction in which transformation to hemorrhage occurs (curved arrow)."
+
+## rad1-2612262027b41-074
+- Image rocov2-train-050872: Rajjoub K et al. (2021), CC BY, via PubMed Central (PMC8216022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216022>. Published caption: "Cerebral angiogram demonstrating the A2-3 junction aneurysm"

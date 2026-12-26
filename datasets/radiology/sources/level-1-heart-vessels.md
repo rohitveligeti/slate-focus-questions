@@ -1930,3 +1930,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-094
 - Image rocov2-train-055671: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "Two-dimensional echocardiography apical four-chamber view showing pericardial effusion."
+
+## rad1-2612262027b41-006
+- Image rocov2-train-054335: Jaffan AA (2013), CC BY, via PubMed Central (PMC3671280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671280>. Published caption: "Aortogram showing total occlusion of the distal abdominal aorta and bilateral common iliac arteries."
+
+## rad1-2612262027b41-014
+- Image rocov2-train-053094: Anzouan-Kacou JB et al. (2011), CC BY, via PubMed Central (PMC4007781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4007781>. Published caption: "Chest radiography with a marked cardiomegaly suggesting massively dilated right atrium (RA). Cardio thoracic ratio was 89%."
+
+## rad1-2612262027b41-016
+- Image rocov2-train-038086: An X et al. (2021), CC BY, via PubMed Central (PMC8176730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176730>. Published caption: "Coronary angiography identified a coronary artery to pulmonary artery fistula with giant aneurysmal dilation through Left Anterior Oblique angulation"
+
+## rad1-2612262027b41-017
+- Image rocov2-train-008376: Susilo H et al. (2021), CC BY, via PubMed Central (PMC7968529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968529>. Published caption: "Chest CT scan of the patient.Red arrow showing the location of the thrombus."
+
+## rad1-2612262027b41-023
+- Image rocov2-train-018052: Swed S et al. (2021), CC BY, via PubMed Central (PMC8449019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449019>. Published caption: "Multislice CT scan showing the dimensions of the aneurysm; 13 × 8 cm."
+
+## rad1-2612262027b41-031
+- Image rocov2-train-021727: Kuhelj D et al. (2013), CC BY, via PubMed Central (PMC3794879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3794879>. Published caption: "Coronal MIP reconstructions of CTA, revealing a segmental, occlusive acute embolism of the mid portion of SMA stem."
+
+## rad1-2612262027b41-042
+- Image rocov2-test-007339: Satyavolu B et al. (2021), CC BY, via PubMed Central (PMC8511468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8511468>. Published caption: "CT ImagingComputed tomography (CT) scan showing evidence of a large pericardial effusion (asterisk) and a distended colon (diamond)."
+
+## rad1-2612262027b41-047
+- Image rocov2-train-048018: Gooneratne IK et al. (2010), CC BY, via PubMed Central (PMC2924517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924517>. Published caption: "Carotid angiography–right internal carotid artery occlusion in the cervical region secondary to dissection"
+
+## rad1-2612262027b41-059
+- Image rocov2-train-054284: Hasbani GE et al. (2020), CC BY, via PubMed Central (PMC7641022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641022>. Published caption: "Initial coronary angiogram showing severe stenosis (95%) in the proximal LAD artery (Arrow)."
+
+## rad1-2612262027b41-063
+- Image rocov2-train-005213: Gaddipati VC et al. (2017), CC BY, via PubMed Central (PMC5587959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5587959>. Published caption: "Cardiac CTA. Pseudoaneurysm arising superiorly from the mid-apical free wall of the right ventricle measuring up to 6.1 cm in maximal diameter with a 15 mm neck (red arrow)."
+
+## rad1-2612262027b41-072
+- Image rocov2-test-008436: Fantin A et al. (2021), CC BY, via PubMed Central (PMC8720493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720493>. Published caption: "Chest CT confirming acute pulmonary embolism (white arrowhead)CT: computed tomography"
+
+## rad1-2612262027b41-075
+- Image rocov2-train-055670: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "Two-dimensional echocardiography long-axis view showing pericardial effusion."

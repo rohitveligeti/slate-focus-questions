@@ -712,3 +712,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-068
 - Image rocov2-test-002626: Seçin I et al. (2021), CC BY, via PubMed Central (PMC8558305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8558305>. Published caption: "CT image of primary submandibular SDC tumor (indicated by white arrows)."
+
+## rad1-2612262027b41-033
+- Image rocov2-train-011454: Asif T et al. (2017), CC BY, via PubMed Central (PMC5510979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510979>. Published caption: "Magnetic resonance imaging (MRI) of soft tissues of the neck showing a retropharyngeal abscess (white arrow)"
+
+## rad1-2612262027b41-036
+- Image rocov2-valid-002303: Gupta D et al. (2022), CC BY, via PubMed Central (PMC8890759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890759>. Published caption: "Neck CECT (coronal view) showing a large non-enhancing cyst (yellow arrow) compressing the thyroid lobe (red arrow) reaching to the superior mediastinum (green arrow at the arch of aorta)."
+
+## rad1-2612262027b41-038
+- Image rocov2-train-053417: Mona M et al. (2021), CC BY, via PubMed Central (PMC8003910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003910>. Published caption: "Periapical radiograph of tooth #24. Extensive resorptive defect observed on multiple areas of the dental root. The prognosis for this tooth was deemed guarded due to advanced ERR."
+
+## rad1-2612262027b41-046
+- Image rocov2-test-002411: Wiggins RH et al. (2022), CC BY, via PubMed Central (PMC9179458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179458>. Published caption: "Non-Hodgkin lymphoma of the right parotid gland. On this axial FDG PET-CT image, diffuse large B-cell lymphoma completely fills the superficial (white arrow) and deep (white arrowhead) lobes of the right parotid gland."
+
+## rad1-2612262027b41-067
+- Image rocov2-train-035028: Santander P et al. (2018), CC BY, via PubMed Central (PMC6169230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169230>. Published caption: "Panoramic radiograph (January 2012). Unclear radiolucency at teeth 13 and 23. Ectopic tooth 27."

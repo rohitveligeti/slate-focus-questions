@@ -2398,3 +2398,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-090
 - Image rocov2-train-059750: Malde S (2010), CC BY, via PubMed Central (PMC2933638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933638>. Published caption: "Intra-operative cholangiogram confirming common bile duct (CBD) stones and agenesis of the gallbladder."
+
+## rad1-2612262027b41-007
+- Image rocov2-test-007465: Christodoulou P et al. (2022), CC BY, via PubMed Central (PMC8942065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8942065>. Published caption: "Sagittal view in abdominal CT scan, yellow arrow indicates stomach herniation."
+
+## rad1-2612262027b41-018
+- Image rocov2-train-015556: Soufi M et al. (2013), CC BY, via PubMed Central (PMC3544607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3544607>. Published caption: "CT scan showing the 20 x 14 cm simple liver cyst."
+
+## rad1-2612262027b41-019
+- Image rocov2-train-009147: Takano Y et al. (2017), CC BY, via PubMed Central (PMC5340034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5340034>. Published caption: "An abscess 5 cm in diameter was observed in the right hepatic lobe on abdominal computed tomography, within which gas-related fluid formation was detected (arrow). A cyst was observed in the left lobe"
+
+## rad1-2612262027b41-020
+- Image rocov2-valid-008152: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Unenhanced axial CT image showing a gallstone (arrow) in a patient with metastatic angiosarcoma."
+
+## rad1-2612262027b41-028
+- Image rocov2-train-026222: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8349697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349697>. Published caption: "Axial view of CTA abdomen and pelvis demonstrating the splenic artery (blue arrow) with an aneurysm in the proximal part of the splenic artery (red arrow).CTA, computed tomography angiography"
+
+## rad1-2612262027b41-039
+- Image rocov2-train-059558: Yeoh WC et al. (2021), CC BY, via PubMed Central (PMC8436278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8436278>. Published caption: "CT abdomen coronal view shows large right retroperitoneal hematoma (red arrow) involving right psoas muscle displaced right kidney (K) anterosuperiorly."
+
+## rad1-2612262027b41-048
+- Image rocov2-train-057574: Yildiz AE et al. (2013), CC BY, via PubMed Central (PMC3654276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3654276>. Published caption: "Axial contrast enhanced CT image at bone window demonstrates small and calcified spleen of a patient with sickle cell disease."
+
+## rad1-2612262027b41-049
+- Image rocov2-train-046274: Chan S et al. (2017), CC BY, via PubMed Central (PMC5253495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253495>. Published caption: "Cholangiogram demonstrating filling defects representative of biliary stones (arrows) present in the common bile duct."
+
+## rad1-2612262027b41-051
+- Image rocov2-train-059104: Woolnough K et al. (2012), CC BY, via PubMed Central (PMC3349473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349473>. Published caption: "A polycystic liver with a single large cyst (arrow) measuring 20 × 21 × 18 cm."
+
+## rad1-2612262027b41-052
+- Image rocov2-valid-002515: Kim E et al. (2021), CC BY, via PubMed Central (PMC8651419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8651419>. Published caption: "Axial abdominal CT angiogram showing free air in peritoneal cavity (white arrow) secondary to perforated duodenum."
+
+## rad1-2612262027b41-057
+- Image rocov2-valid-008917: Nasr D et al. (2022), CC BY, via PubMed Central (PMC9286009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286009>. Published caption: "CT angiography of the abdomen and pelvis. Axial CTA image of the abdomen and pelvis showing active extravasation into pancreatic pseudocyst (green arrow)."
+
+## rad1-2612262027b41-060
+- Image rocov2-train-028785: Issa H et al. (2012), CC BY, via PubMed Central (PMC5051085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051085>. Published caption: "ERCP showing an impacted large cystic duct stone causing Mirrizi’s syndrome."
+
+## rad1-2612262027b41-064
+- Image rocov2-test-004551: Alkhatib AA et al. (2022), CC BY, via PubMed Central (PMC9124549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124549>. Published caption: "Cholangiogram showing a filling defect in a dilated cystic duct (white arrow)"
+
+## rad1-2612262027b41-066
+- Image rocov2-train-045064: Hu Q et al. (2021), CC BY, via PubMed Central (PMC8164803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164803>. Published caption: "CT of the abdomen suggests intussusception(concentric circle sign)"
+
+## rad1-2612262027b41-069
+- Image rocov2-train-049643: El Khoury L et al. (2018), CC BY, via PubMed Central (PMC6198127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198127>. Published caption: "Preoperative abdominal CT with enormous recurrence of incisional hernia along the right iliac fossa."
+
+## rad1-2612262027b41-073
+- Image rocov2-valid-007558: Abidali M et al. (2022), CC BY, via PubMed Central (PMC9019218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9019218>. Published caption: "CT scan showing giant hepatic abscess with occult bile leak. The outlined arch indicates the liver nestled within the ribs, preventing natural wound contractile forces."

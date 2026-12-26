@@ -904,3 +904,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-076
 - Image rocov2-test-004527: Boukhannous I et al. (2022), CC BY, via PubMed Central (PMC9127944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9127944>. Published caption: "Computed tomography scan objectifying an aspect of acute right pyelonephritis predominant at the level of the upper pole during abscessation, measuring 75 × 70.6 mm."
+
+## rad1-2612262027b41-011
+- Image rocov2-train-037336: Oueslati A et al. (2020), CC BY, via PubMed Central (PMC7519792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519792>. Published caption: "early snapshot of intravenous urography: image of “snake head” surrounded by a light halo on the cystogram"
+
+## rad1-2612262027b41-015
+- Image rocov2-train-032060: Asif T et al. (2017), CC BY, via PubMed Central (PMC5584999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5584999>. Published caption: "X-ray cystogram showing colovesical fistula (red arrow) connecting the bladder to the proximal sigmoid colon"
+
+## rad1-2612262027b41-025
+- Image rocov2-train-011083: Yurdakul OV et al. (2018), CC BY, via PubMed Central (PMC5857328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5857328>. Published caption: "T2-weighted axial MRI scan showing polycystic kidneys."
+
+## rad1-2612262027b41-030
+- Image rocov2-train-016623: Eadie E et al. (2018), CC BY, via PubMed Central (PMC6300387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300387>. Published caption: "A non-contrast axial computed tomography image showing a large staghorn calculus (yellow arrow)"
+
+## rad1-2612262027b41-037
+- Image rocov2-test-008990: Salupo NW et al. (2022), CC BY, via PubMed Central (PMC9164525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164525>. Published caption: "Abdominal computed tomography scan demonstrating multiple cortical and renal sinus cysts in the right kidney. No involvement of the left kidney was identified."
+
+## rad1-2612262027b41-040
+- Image rocov2-train-059405: Dwivedi S et al. (2008), CC BY, via PubMed Central (PMC2740513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740513>. Published caption: "X-ray of the pelvis showing a large urethral stone"
+
+## rad1-2612262027b41-043
+- Image rocov2-train-034762: Gu SP et al. (2013), CC BY, via PubMed Central (PMC3702709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3702709>. Published caption: "Preoperative KUB of a patient (case 1) with bladder diverticulum accompanied by bladder calculus. KUB, kidney, ureter and bladder X-ray."
+
+## rad1-2612262027b41-061
+- Image rocov2-train-001579: Khemchandani SI (2008), CC BY, via PubMed Central (PMC2684388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684388>. Published caption: "Intravenous pyelography (IVP) show left hydroureteronephrosis with nonvisualization of right kidney and urinary bladder"
+
+## rad1-2612262027b41-065
+- Image rocov2-train-033413: Appiah KAA et al. (2020), CC BY, via PubMed Central (PMC7559505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7559505>. Published caption: "RUG in the left oblique view showing a 7 cm long partial occlusion of the penile and bulbar urethra."
+
+## rad1-2612262027b41-068
+- Image rocov2-train-013580: Mirzakhani H et al. (2020), CC BY, via PubMed Central (PMC7499334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499334>. Published caption: "Noncontrast CT abdomen in coronal plane showing bilateral hydronephrosis."

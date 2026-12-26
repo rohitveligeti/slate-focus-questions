@@ -2380,3 +2380,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-092
 - Image rocov2-train-047688: Brem FL et al. (2021), CC BY, via PubMed Central (PMC8179989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8179989>. Published caption: "chest CT scan showing suggestive radiological finding related to COVID-19-pneumonia at the lung parenchyma including peripheral distribution of ground-glass opacities associated with consolidation"
+
+## rad1-2612262027b41-008
+- Image rocov2-train-054047: Khan YA (2012), CC BY, via PubMed Central (PMC3418046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418046>. Published caption: "Figure 2: Bilateral pleural effusions with pneumothorax on left side."
+
+## rad1-2612262027b41-010
+- Image rocov2-train-001166: Mizumoto J (2021), CC BY, via PubMed Central (PMC8411399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8411399>. Published caption: "Right pneumothorax revealed by chest computed tomography"
+
+## rad1-2612262027b41-034
+- Image rocov2-valid-009062: Green O et al. (2022), CC BY, via PubMed Central (PMC9399978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399978>. Published caption: "Representative CT cut of a subject with moderate bronchiectasis"
+
+## rad1-2612262027b41-045
+- Image rocov2-train-013415: Agarwal P et al. (2011), CC BY, via PubMed Central (PMC3078479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3078479>. Published caption: "Axial reconstruction of the CT scan showing well-circumscribed cystic mass closely related to the oesophagus."
+
+## rad1-2612262027b41-050
+- Image rocov2-valid-002792: Hanabusa Y et al. (2022), CC BY, via PubMed Central (PMC9240951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9240951>. Published caption: "Chest radiograph on admission. Chest radiograph showing a massive left pleural effusion, with mediastinal deviation to the right."
+
+## rad1-2612262027b41-056
+- Image rocov2-valid-007119: Anand R et al. (2022), CC BY, via PubMed Central (PMC9090303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090303>. Published caption: "CT chest demonstrating extravasation of oral contrast from esophagus into the right mediastinum/hemithorax with associated pneumomediastinum"
+
+## rad1-2612262027b41-076
+- Image rocov2-train-012354: Salim S et al. (2008), CC BY, via PubMed Central (PMC2567296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2567296>. Published caption: "X-ray chest on admission. X-ray of the chest (PA-view), showing a left sided massive pleural effusion. This X-ray was taken on admission."

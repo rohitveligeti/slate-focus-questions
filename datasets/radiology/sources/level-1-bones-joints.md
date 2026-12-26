@@ -1255,3 +1255,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226202563a-075
 - Image rocov2-train-039068: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous bursitis of the right trochanteric bursa (arrow) on an axial, fat-suppressed T2W MRI. The distended bursa contains fluid, whereas the thickened synovium is of relatively low signal intensity"
+
+## rad1-2612262027b41-001
+- Image rocov2-test-002179: Chiu YC et al. (2022), CC BY, via PubMed Central (PMC9276368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276368>. Published caption: "Radiograph showing left femoral shaft fracture."
+
+## rad1-2612262027b41-003
+- Image rocov2-train-030438: Zogbi DR et al. (2014), CC BY, via PubMed Central (PMC4273953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273953>. Published caption: "Preoperative X-Ray (Profile) of patient with fracture of the distal third of the humeral shaft"
+
+## rad1-2612262027b41-012
+- Image rocov2-train-000797: Deng Y et al. (2018), CC BY, via PubMed Central (PMC6230424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230424>. Published caption: "Lateral radiograph of the right shin and foot. Anterior dislocation of the talus (thick white arrow) and proximal fibular fracture (thin white arrow) are seen."
+
+## rad1-2612262027b41-027
+- Image rocov2-train-011382: Jacob M et al. (2021), CC BY, via PubMed Central (PMC8360739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8360739>. Published caption: "Left femur fracture."
+
+## rad1-2612262027b41-029
+- Image rocov2-train-008613: Aspenberg P et al. (2010), CC BY, via PubMed Central (PMC2917569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2917569>. Published caption: "Right femur. Arrow indicates undisplaced fatigue fracture."
+
+## rad1-2612262027b41-035
+- Image rocov2-train-014874: Chari PR (2007), CC BY, via PubMed Central (PMC2989127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989127>. Published caption: "Plain skiagram of right shoulder showing expansile multicystic lesion involving the entire scapula and upper third of humerus. Note malunited pathological fracture of humerus."
+
+## rad1-2612262027b41-044
+- Image rocov2-test-008479: Sambri A et al. (2021), CC BY, via PubMed Central (PMC8709091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709091>. Published caption: "Brodie’s abscess in a 30-year-old man. Computed tomography of the pelvis showed a small (1.5 cm) radiolucent lesion with thick and irregular sclerotic margins (arrow)."
+
+## rad1-2612262027b41-053
+- Image rocov2-train-019692: Avery DM et al. (2016), CC BY, via PubMed Central (PMC5025579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025579>. Published caption: "Axial CT image demonstrating a hook of the hamate fracture (red arrow) in a college hockey player"
+
+## rad1-2612262027b41-058
+- Image rocov2-train-044126: Köhm M et al. (2020), CC BY, via PubMed Central (PMC7492526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7492526>. Published caption: "Plain x-ray of the right hand with arthritis mutilans."
+
+## rad1-2612262027b41-062
+- Image rocov2-train-013691: Healy CF et al. (2011), CC BY, via PubMed Central (PMC3200072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200072>. Published caption: "Axial CT pelvis: diffuse myeloma involving the sacrum and iliac bones bilaterally, with cortical destruction of the left iliac bone (arrow)."
+
+## rad1-2612262027b41-071
+- Image rocov2-train-047552: Bahia VS (2008), CC BY, via PubMed Central (PMC5619095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619095>. Published caption: "Radiography showing fracture of the clavicle."
