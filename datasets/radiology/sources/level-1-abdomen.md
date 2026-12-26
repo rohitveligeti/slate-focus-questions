@@ -5107,3 +5107,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-079
 - Image rocov2-train-036957: Constantinoiu S et al. (2008), CC BY, via PubMed Central (PMC5654080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654080>. Published caption: "Rx – G-D: the leakage of the abdominal esophagus;"
+
+## rad1-2612262315cd8-004
+- Image rocov2-train-031618: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 13-year-old male patient with known CF and pancreatic insufficiency. Axial plane T2W MR image reveals innumerable cysts of subcentimeter size scattered throughout the pancreas, almost completely replacing the parenchyma (arrows)"
+
+## rad1-2612262315cd8-009
+- Image rocov2-train-013573: Ozkan Z et al. (2011), CC BY, via PubMed Central (PMC3123183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123183>. Published caption: "A plain abdominal radiography (PAR) revealed a needle located in the upper abdomen."
+
+## rad1-2612262315cd8-010
+- Image rocov2-train-046516: Negahi A et al. (2021), CC BY, via PubMed Central (PMC7813079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813079>. Published caption: "Axial abdominal computed tomography scan demonstrated a huge hypodense mass occupying the abdominal cavity and compressing intestinal loops"
+
+## rad1-2612262315cd8-018
+- Image rocov2-train-036864: Patil KK et al. (2010), CC BY, via PubMed Central (PMC3003212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003212>. Published caption: "CT scan showing marker of mop"
+
+## rad1-2612262315cd8-022
+- Image rocov2-train-000159: Alzeer ZA et al. (2021), CC BY, via PubMed Central (PMC8502532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502532>. Published caption: "A transverse view of the CT scan showing a subdiaphragmatic collection (red arrow).CT: Computed tomography."
+
+## rad1-2612262315cd8-025
+- Image rocov2-train-003873: Field Z et al. (2018), CC BY, via PubMed Central (PMC6304633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304633>. Published caption: "CT scan of the upper abdomen. Low-attenuation surrounding the distal esophagus with esophageal wall thickening (arrows)."
+
+## rad1-2612262315cd8-027
+- Image rocov2-test-000505: Nasr S et al. (2022), CC BY, via PubMed Central (PMC9487444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9487444>. Published caption: "Portal venography showing jejunal varices"
+
+## rad1-2612262315cd8-029
+- Image rocov2-test-007453: Shidahara H et al. (2022), CC BY, via PubMed Central (PMC9554172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9554172>. Published caption: "A second dynamic CT shows extravasation from the SAP into the stomach (triangle)"
+
+## rad1-2612262315cd8-035
+- Image rocov2-test-007069: Sharma R et al. (2021), CC BY, via PubMed Central (PMC8530502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8530502>. Published caption: "CT angiography scan demonstrating hydropic gallbladder on the left (red arrow)"
+
+## rad1-2612262315cd8-042
+- Image rocov2-train-010756: Wagh MS et al. (2013), CC BY, via PubMed Central (PMC3727195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3727195>. Published caption: "Cholangiogram of a patient with postliver transplant anastomotic stricture."
+
+## rad1-2612262315cd8-045
+- Image rocov2-train-018840: Wells D et al. (2017), CC BY, via PubMed Central (PMC5965441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965441>. Published caption: "Subcostal oblique parasagittal image with color flow Doppler demonstrates a lack of color flow in the portal vein (black arrow)."
+
+## rad1-2612262315cd8-058
+- Image rocov2-train-015780: Benchekroune K et al. (2020), CC BY, via PubMed Central (PMC7755374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755374>. Published caption: "ascite maternelle (anses grêliques flottantes)"

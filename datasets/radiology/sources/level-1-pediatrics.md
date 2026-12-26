@@ -655,3 +655,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-071
 - Image rocov2-train-027235: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6279005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279005>. Published caption: "X-ray left hip with slipped epiphysis.X-ray showing complete slippage of the epiphysis."
+
+## rad1-2612262315cd8-048
+- Image rocov2-train-054236: Pratap A et al. (2007), CC BY, via PubMed Central (PMC2093923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2093923>. Published caption: "Invertogram showing a high blind pouch in a newborn undergoing primary SSARP. A blind distal pouch within 1 cms from the last vertebral bone can be corrected by this approach."
+
+## rad1-2612262315cd8-050
+- Image rocov2-train-008176: Lamichhane A et al. (2020), CC BY, via PubMed Central (PMC7580366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580366>. Published caption: "CECT shows predominantly left sided large bowel loops with whirlpool sign and inverted SMA/SMV relation."
+
+## rad1-2612262315cd8-056
+- Image rocov2-train-056194: Sarin YK et al. (2012), CC BY, via PubMed Central (PMC4420395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420395>. Published caption: "Figure 1: The double bubble sign"

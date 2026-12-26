@@ -1810,3 +1810,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-078
 - Image rocov2-train-023038: Öztürk H (2015), CC BY, via PubMed Central (PMC4356352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356352>. Published caption: "Computed tomography imaging of the coronal reconstruction indicating the left adrenal metastatic mass (arrow)."
+
+## rad1-2612262315cd8-002
+- Image rocov2-train-034452: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC7939540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7939540>. Published caption: "Coronal-T2-weighted MRI without contrast showing further extension off mass (red arrow) throughout the inferior vena cava expanding into the right atrium (blue arrow)MRI: Magnetic Resonance Imaging"
+
+## rad1-2612262315cd8-003
+- Image rocov2-test-008093: Ostrowska M et al. (2021), CC BY, via PubMed Central (PMC8700548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700548>. Published caption: "CT scan with contrast showing left kidney and absence of right kidney."
+
+## rad1-2612262315cd8-016
+- Image rocov2-train-019615: Suffredini G et al. (2017), CC BY, via PubMed Central (PMC5806932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5806932>. Published caption: "CT Scan Patient TwoRed arrow shows large hypervascular right-sided adrenal mass"
+
+## rad1-2612262315cd8-019
+- Image rocov2-train-002335: Samalavicius NE et al. (2012), CC BY, via PubMed Central (PMC3485089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485089>. Published caption: "Magnetic resonance image demonstrating moderate sized rectourethral fistula (arrows)."

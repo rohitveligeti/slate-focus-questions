@@ -1552,3 +1552,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-072
 - Image rocov2-train-024740: Zhang F et al. (2020), CC BY, via PubMed Central (PMC7585655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585655>. Published caption: "Thyroid left lobe nodule, in a female, 45 years old. Plain CT scan showing smooth low-density ring sign (↑) around the nodule, pathologically confirmed as nodular goiter."
+
+## rad1-2612262315cd8-015
+- Image rocov2-train-058320: Cruz CV et al. (2016), CC BY, via PubMed Central (PMC4811072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4811072>. Published caption: "Orthopantomogram. Nine supernumerary teeth distributed in the maxillary and mandibular arches."
+
+## rad1-2612262315cd8-030
+- Image rocov2-test-008771: Rajaram Mohan K et al. (2022), CC BY, via PubMed Central (PMC9356664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356664>. Published caption: "One mesiodens was inverted and attached to the anterior maxillary labial cortical plate"
+
+## rad1-2612262315cd8-037
+- Image rocov2-train-048676: Cecchini A et al. (2021), CC BY, via PubMed Central (PMC8409800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409800>. Published caption: "CT scan of the patient's sinuses, facial bones, and neck. The scan revealed subcutaneous stranding in numerous pockets of air throughout the left face and neck without fluid collection (arrow)CT: computed tomography"
+
+## rad1-2612262315cd8-040
+- Image rocov2-train-052115: Bathula SS et al. (2020), CC BY, via PubMed Central (PMC7540412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7540412>. Published caption: "Right hypopharyngeal laceration-superior cornu of the thyroid cartilage. A right neck laceration into hypopharynx through superior cornu of the thyroid cartilage with subcutaneous free air present. Arrow shows nasogastric tube in hypopharynx and free communica"
+
+## rad1-2612262315cd8-047
+- Image rocov2-test-008959: Saraniti C et al. (2022), CC BY, via PubMed Central (PMC9119336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119336>. Published caption: "Neck CT (sagittal scan) showing DISH at C5-C6 level and Zenker's diverticulum at C7 level (red arrow)"
+
+## rad1-2612262315cd8-051
+- Image rocov2-valid-007701: Momin SMB et al. (2022), CC BY, via PubMed Central (PMC9106383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9106383>. Published caption: "US thyroid. This demonstrates a large solid hypoechoic nodule in the right thyroid lobe (blue arrow) with likely extra-capsular extension measuring 32 × 22 × 41 mm3 in dimension, graded a U5 thyroid nodule. An fine needle aspiration cytology (FNAC) was subsequ"

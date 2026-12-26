@@ -2641,3 +2641,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-077
 - Image rocov2-train-014000: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Biceps tendon instability. The long head of the biceps tendon is stabilized by the biceps pulley. Damage to the biceps pulley can cause biceps instability and medial displacement of the biceps tendon. On this axial fat-saturated T1 weighted MR arthrographic im"
+
+## rad1-2612262315cd8-013
+- Image rocov2-train-024638: Noman K et al. (2020), CC BY, via PubMed Central (PMC7490551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7490551>. Published caption: "T1 weighted coronal MRI image showing extensive defect of medial femoral condyle in comparison with relatively normal lateral femoral condyle. Red arrow indicates medial lesion. Blue arrow indicates noral lateral femoral condyle."
+
+## rad1-2612262315cd8-023
+- Image rocov2-valid-000363: Newman DP et al. (2021), CC BY, via PubMed Central (PMC8520408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520408>. Published caption: "Ischiofemoral impingement is visualized on an axial T1 MRI.The distance between the lesser trochanter and the ischial tuberosity is approximately 10 mm, with evidence of fatty infiltration of the quadratus femoris muscle."
+
+## rad1-2612262315cd8-038
+- Image rocov2-train-057193: Baudi P et al. (2017), CC BY, via PubMed Central (PMC5646151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5646151>. Published caption: "Measure of the lenght of Hill-Sachs lesion on CT sagittal view 55x46mm (150 x 150 DPI)."
+
+## rad1-2612262315cd8-049
+- Image rocov2-train-025178: Morris H et al. (2014), CC BY, via PubMed Central (PMC3895757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895757>. Published caption: "X-ray imaging of gouty tophus in an adolescent. Lateral view of the forearm shows subcutaneous nodules along the dorsal aspect of the proximal forearm."

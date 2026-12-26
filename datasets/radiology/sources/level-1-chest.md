@@ -5161,3 +5161,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-076
 - Image rocov2-train-006110: Sabawi M et al. (2021), CC BY, via PubMed Central (PMC7990559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7990559>. Published caption: "A single-contrast upper GI study performed with a water-soluble contrast shows contrast leak (yellow arrow) extending upwards from the gastric remnant into the left lung base with contrast opacification of the left lower lobe peripheral bronchial branches (red"
+
+## rad1-2612262315cd8-005
+- Image rocov2-train-027295: Abdel Jalil R et al. (2021), CC BY, via PubMed Central (PMC7893885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893885>. Published caption: "Pre-operative chest CT scan showing the location of pulmonary nodule in patient 2. Preoperative chest CT scan – axial view – pulmonary window, showing a left upper lobe pulmonary nodule as indicated by the white arrow"
+
+## rad1-2612262315cd8-006
+- Image rocov2-train-039926: Habib ZG et al. (2015), CC BY, via PubMed Central (PMC4538769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4538769>. Published caption: "Chest radiograph showing widespread (whole lung) reticuloalveolar “miliary” infiltrates."
+
+## rad1-2612262315cd8-014
+- Image rocov2-train-058598: Mondello B et al. (2011), CC BY, via PubMed Central (PMC3170318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170318>. Published caption: "CT scan demonstrating a vegetating neoplasm of the left main bronchus (white arrow) without signs of extrabronchial infiltration."
+
+## rad1-2612262315cd8-017
+- Image rocov2-train-008612: Beaupre R et al. (2020), CC BY, via PubMed Central (PMC7434262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434262>. Published caption: "Initial chest radiograph of a patient with COVID-19 showing scattered, bilateral, hazy airspace opacities (indicated by the arrows)."
+
+## rad1-2612262315cd8-024
+- Image rocov2-train-028826: Ocak I et al. (2015), CC BY, via PubMed Central (PMC4529955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4529955>. Published caption: "PA chest X-ray taken in July 2013 shows mass lesion at the level of left cardiophrenic recess and biapical large bullae."
+
+## rad1-2612262315cd8-026
+- Image rocov2-train-002624: Deepak J et al. (2020), CC BY, via PubMed Central (PMC8136599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136599>. Published caption: "Axial CT chest showing multiple pulmonary nodules in the right upper lobe. Black arrow pointing to RUL nodules"
+
+## rad1-2612262315cd8-031
+- Image rocov2-test-007898: Adam R et al. (2022), CC BY, via PubMed Central (PMC9558490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9558490>. Published caption: "Post-contrast T1 fat-saturated MRI axial image at the time of presentation.Corresponding to the mammographic and ultrasound findings at the site of the surgical scar, there is an enhancing mass in the central inner right breast at posterior depth (white arrow)"
+
+## rad1-2612262315cd8-034
+- Image rocov2-test-006672: El Haj Chehade A et al. (2022), CC BY, via PubMed Central (PMC8741495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8741495>. Published caption: "Chest X-ray showing left lung hypoplasia, left lung hyperlucency and reticulations, a hyperinflated right lung, and a left mediastinal shift."
+
+## rad1-2612262315cd8-036
+- Image rocov2-train-037718: Ballet B et al. (2021), CC BY, via PubMed Central (PMC7883556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883556>. Published caption: "CT thorax revealing bilateral hilar lymphadenopathy"
+
+## rad1-2612262315cd8-041
+- Image rocov2-test-002156: Akoum A et al. (2021), CC BY, via PubMed Central (PMC8664403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664403>. Published caption: "CT scan of the chest showing a tree in a bud appearance"
+
+## rad1-2612262315cd8-044
+- Image rocov2-train-007391: Ormeci T et al. (2015), CC BY, via PubMed Central (PMC4369899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4369899>. Published caption: "Metastatic nodules disseminated on pleural surfaces (arrows) and pericardial fat pads (star) are visualized by CECT."
+
+## rad1-2612262315cd8-060
+- Image rocov2-valid-000165: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC9302605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302605>. Published caption: "Initial thoracic CT.Red circle showing numerous nodules in the lung"

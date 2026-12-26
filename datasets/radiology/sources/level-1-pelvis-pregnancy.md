@@ -589,3 +589,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-038
 - Image rocov2-train-007056: Fisahn C et al. (2016), CC BY, via PubMed Central (PMC5101106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101106>. Published caption: "Intrauterine venography. Enlarged left ovarian vein (arrow) and huge ovarian varix (within circle)"
+
+## rad1-2612262315cd8-043
+- Image rocov2-test-005055: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 fat saturation weighing: Full path of fistula from L5-S1 (yellow arrow) to the vagina. The fistula (red arrow) presents with a hyperintense wall surrounding a hypointense lumen."

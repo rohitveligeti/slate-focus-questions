@@ -2242,3 +2242,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-029
 - Image rocov2-valid-004544: Degener T et al. (2021), CC BY, via PubMed Central (PMC8578817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578817>. Published caption: "MRI Brain with increase in size of left occipital fluid collection to 11mm, prior to left occipital craniotomy"
+
+## rad1-2612262315cd8-001
+- Image rocov2-train-052204: Kizilay Z et al. (2015), CC BY, via PubMed Central (PMC4877774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877774>. Published caption: "Symptomatic pneumocephalus in axial cranial CT obtained in postperative period."
+
+## rad1-2612262315cd8-008
+- Image rocov2-train-005447: Choayb S et al. (2021), CC BY, via PubMed Central (PMC8121601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121601>. Published caption: "Axial CT scan showing bilateral calcifications of the globus pallidus."
+
+## rad1-2612262315cd8-011
+- Image rocov2-train-031819: Deuri A et al. (2010), CC BY, via PubMed Central (PMC3016581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016581>. Published caption: "Postoperative CT scan of brain showing massive intracerebral bleed"
+
+## rad1-2612262315cd8-021
+- Image rocov2-train-048063: Sambasivan M et al. (2010), CC BY, via PubMed Central (PMC2964798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964798>. Published caption: "Plain CT head, coronal section, shows a focal osteolytic lesion in the right high temporal region, with interruption of the outer table and an intact inner table of the skull"
+
+## rad1-2612262315cd8-032
+- Image rocov2-train-060063: Ratnavalli E (2010), CC BY, via PubMed Central (PMC3039160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039160>. Published caption: "MRI brain T1W sagittal image showing atrophy of midbrain tegmentum – the humming bird sign in a 67-year-old man with progressive nonfluent aphasia and speech apraxia"
+
+## rad1-2612262315cd8-033
+- Image rocov2-train-008180: Singhal N et al. (2010), CC BY, via PubMed Central (PMC3087987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087987>. Published caption: "Dandy-Walker variant presenting as the ‘key sign’"
+
+## rad1-2612262315cd8-052
+- Image rocov2-train-012233: Ministrini S et al. (2015), CC BY, via PubMed Central (PMC4641384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641384>. Published caption: "Retained bullet in the brain"
+
+## rad1-2612262315cd8-059
+- Image rocov2-train-025160: Khan MZ et al. (2021), CC BY, via PubMed Central (PMC7898552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7898552>. Published caption: "CT scan of the patient. Note the presence of air bubbles (blue arrows) in the sulci diffusely (also known as the “air bubble” sign)CT: computed tomography"
+
+## rad1-2612262315cd8-061
+- Image rocov2-test-002558: Alsallamin I et al. (2022), CC BY, via PubMed Central (PMC8906196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906196>. Published caption: "Brain CT scan without contrast, pneumocephalus. Red arrows show gas-like foci, pneumocephalus."

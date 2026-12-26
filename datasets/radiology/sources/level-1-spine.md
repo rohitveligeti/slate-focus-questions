@@ -955,3 +955,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-051
 - Image rocov2-train-000646: Hasegawa A et al. (2015), CC BY, via PubMed Central (PMC4458293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458293>. Published caption: "Lateral view of the cervical radiograph showing atlantoaxial subluxation in the flexion position."
+
+## rad1-2612262315cd8-053
+- Image rocov2-train-001591: Chan KH et al. (2021), CC BY, via PubMed Central (PMC7971715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971715>. Published caption: "MRI of the lumbar spine showed degenerative retrolisthesis of L5 on S1 with a degenerative L5-S1 disk cartilage and with a small left-sided disk protrusion (axial view)."

@@ -3535,3 +3535,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262246b51-080
 - Image rocov2-test-009754: Robu M et al. (2022), CC BY, via PubMed Central (PMC9609154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9609154>. Published caption: "Small true lumen of the abdominal aorta at the origin of the celiac trunk, and protruding false lumen with a “double” intimal flap at this level."
+
+## rad1-2612262315cd8-007
+- Image rocov2-train-037779: Das BB et al. (2020), CC BY, via PubMed Central (PMC7598652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598652>. Published caption: "Left ventricle (LV) angiography showing right pulmonary artery (RPA) arising from aorta (AO). Arrows pointing to pruning of distal vasculature on right lung."
+
+## rad1-2612262315cd8-012
+- Image rocov2-test-008755: Mittal R et al. (2022), CC BY, via PubMed Central (PMC8957896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957896>. Published caption: "CT angiogram of the head and neck shows showing irregular calcified atherosclerotic plaques."
+
+## rad1-2612262315cd8-020
+- Image rocov2-train-053897: Corno AF et al. (2013), CC BY, via PubMed Central (PMC3860890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860890>. Published caption: "CT angiography scan of a patient with left isomerism and interruption of the inferior vena cava, showing the presence of separate hepatic veins draining into the right atrium, and the presence of total anomalous pulmonary venous connection with “polarized” con"
+
+## rad1-2612262315cd8-028
+- Image rocov2-train-046167: Mohammad AN et al. (2021), CC BY, via PubMed Central (PMC7995800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7995800>. Published caption: "Cardiac catheterization showing the single coronary artery origin from the right cusp with patent vessels"
+
+## rad1-2612262315cd8-039
+- Image rocov2-test-002735: Patel P et al. (2022), CC BY, via PubMed Central (PMC9203247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203247>. Published caption: "CT chest showing pneumopericardium (green arrow)"
+
+## rad1-2612262315cd8-046
+- Image rocov2-train-041657: Kolla KR et al. (2018), CC BY, via PubMed Central (PMC5908390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908390>. Published caption: "Left heart catheterization, showing ballooning of the mid-left ventricular cavity during systole"
+
+## rad1-2612262315cd8-054
+- Image rocov2-train-031305: Agarwal A et al. (2021), CC BY, via PubMed Central (PMC8364742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364742>. Published caption: "Sagittal CECT shows the aortomesenteric angle (green lines) of 11 degrees. Note resultant compression of the LRV (yellow arrow) between the aorta (1) and the SMA (2).CECT - Contrast-enhanced computed tomography; LRV - left renal vein; SMA - superior mesenteric"
+
+## rad1-2612262315cd8-055
+- Image rocov2-train-035442: Markota D et al. (2014), CC BY, via PubMed Central (PMC4008345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008345>. Published caption: "Selective coronary angiography shows multiple fistulae from the artery circumflex to the left ventricle (arrows)."
+
+## rad1-2612262315cd8-057
+- Image rocov2-train-059166: Mahboob HB et al. (2018), CC BY, via PubMed Central (PMC5884296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5884296>. Published caption: "Transthoracic echocardiogram obtained before administration of t-PA: apical views showing a severely dilated right ventricle (RV) with reduced right ventricular systolic function. RV free wall is hypokinetic and RV apical wall is hypercontractile (arrow; McCon"
