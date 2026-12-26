@@ -2272,3 +2272,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-092
 - Image rocov2-train-060102: Kwon JB et al. (2013), CC BY, via PubMed Central (PMC3599068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599068>. Published caption: "Preoperative computed tomography scan revealed pericardial effusion."
+
+## rad1-2612262120163-006
+- Image rocov2-train-039569: Sanjay P et al. (2007), CC BY, via PubMed Central (PMC2231347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2231347>. Published caption: "CT lateral projection showing the popliteal artery aneurysm with the pseudoaneurysm."
+
+## rad1-2612262120163-007
+- Image rocov2-train-009331: Costa RL et al. (2020), CC BY, via PubMed Central (PMC7785497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7785497>. Published caption: "CT angiogram demonstrating filling defects in branches of pulmonary arteries bilaterally in keeping with pulmonary emboli."
+
+## rad1-2612262120163-010
+- Image rocov2-train-019587: Wang HW et al. (2016), CC BY, via PubMed Central (PMC4818795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4818795>. Published caption: "Transverse chest CT scanning, arrow indicated the aortic aneurysm."
+
+## rad1-2612262120163-012
+- Image rocov2-train-017414: Sharma H et al. (2017), CC BY, via PubMed Central (PMC5523535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5523535>. Published caption: "Angiogram showing abrupt cut-off in the contrast flow in the axillary vein (arrow) indicating obstruction."
+
+## rad1-2612262120163-020
+- Image rocov2-train-026787: Kötter I et al. (2021), CC BY, via PubMed Central (PMC8063110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063110>. Published caption: "Pulmonary arterial aneurysm (CT scan with contrast agent) of a 24 year old male patient with definite BS and hemoptysis."
+
+## rad1-2612262120163-041
+- Image rocov2-train-044581: Iyer P et al. (2017), CC BY, via PubMed Central (PMC5282409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5282409>. Published caption: "Axial CT chest showing a large pericardial effusion with a small left pleural effusion."
+
+## rad1-2612262120163-050
+- Image rocov2-train-005166: Guadarrama-Conzuelo F et al. (2019), CC BY, via PubMed Central (PMC6692098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6692098>. Published caption: "Deep vein thrombosis of the left popliteal vein. Sonogram of the left popliteal vein (V. popl. Izq.) showing thrombi (blue arrows)."
+
+## rad1-2612262120163-058
+- Image rocov2-train-043031: Alves UD et al. (2016), CC BY, via PubMed Central (PMC5073386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073386>. Published caption: "Chest CT scan, with a mediastinal window, of a 23-year-old patient with sickle cell disease, showing cardiomegaly."
+
+## rad1-2612262120163-061
+- Image rocov2-train-035665: Aljabri B (2009), CC BY, via PubMed Central (PMC2702942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702942>. Published caption: "Magnetic resonance imaging of the abdomen demonstrates a large celiac artery aneurysm involving the trifurcation"
+
+## rad1-2612262120163-066
+- Image rocov2-train-005744: Victor S et al. (2021), CC BY, via PubMed Central (PMC8310738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8310738>. Published caption: "CTA demonstrating a giant saccular aneurysm of the left main coronary artery. CTA, Computed tomography angiography."
+
+## rad1-2612262120163-068
+- Image rocov2-train-000929: Ghalem A et al. (2017), CC BY, via PubMed Central (PMC5681017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5681017>. Published caption: "Transthoracic echocardiography: an apical two chamber view showing two enormous intraventricular apical thrombi"
+
+## rad1-2612262120163-072
+- Image rocov2-test-008472: Mishra A et al. (2022), CC BY, via PubMed Central (PMC9246448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246448>. Published caption: "Coronary angiogram in RAO view showing stenosis (90-95%) of LAD artery RAO: right anterior oblique; LAD: left anterior descending"
+
+## rad1-2612262120163-073
+- Image rocov2-train-047030: Nuebel J et al. (2010), CC BY, via PubMed Central (PMC2852378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2852378>. Published caption: "Preoperative Chest X-ray showed a dextroposition and mesocardia with scimitar vein."
+
+## rad1-2612262120163-074
+- Image rocov2-test-009583: Laaribi I et al. (2022), CC BY, via PubMed Central (PMC8687716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8687716>. Published caption: "Ultrasound image of left internal jugular vein thrombosis."
+
+## rad1-2612262120163-082
+- Image rocov2-train-037150: Sadiq W et al. (2017), CC BY, via PubMed Central (PMC5823484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5823484>. Published caption: "CT pulmonary angiogram showing thrombus in the right pulmonary artery. CT: computed tomography"
+
+## rad1-2612262120163-085
+- Image rocov2-train-006834: Naqvi S et al. (2017), CC BY, via PubMed Central (PMC5498117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5498117>. Published caption: "Chest x-ray. Arrows pointing towards cardiomegaly."
+
+## rad1-2612262120163-088
+- Image rocov2-train-046980: Salas Noain J et al. (2020), CC BY, via PubMed Central (PMC7505637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505637>. Published caption: "Coronary angiogram of the LAD artery. The stenotic disease of the LAD and its septal branches.LDA: left anterior descending."
+
+## rad1-2612262120163-089
+- Image rocov2-train-003315: Babu J et al. (2015), CC BY, via PubMed Central (PMC5295541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295541>. Published caption: "Echocardiography (apical four-chamber view) showing dilated chambers, with layered left ventricular thrombus."
+
+## rad1-2612262120163-091
+- Image rocov2-train-038375: Lim AYL et al. (2021), CC BY, via PubMed Central (PMC8494530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494530>. Published caption: "CTPA prior to thrombolysis with pulmonary embolism present (arrows)."
+
+## rad1-2612262120163-094
+- Image rocov2-train-058413: Noschang J et al. (2018), CC BY, via PubMed Central (PMC6034731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034731>. Published caption: "Chronic PTE in an 86-year-old female patient with a history of breast cancer. Axial CT scan showing a filling defect with obtuse margins in the right pulmonary artery, with patent flow in the distal bed."
+
+## rad1-2612262120163-096
+- Image rocov2-train-021298: Li C et al. (2018), CC BY, via PubMed Central (PMC6200469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6200469>. Published caption: "Computed tomography pulmonary angiography revealed multiple pulmonary embolisms, including a complete embolism of the left pulmonary artery (PA) and partial in the branches of the right PA."

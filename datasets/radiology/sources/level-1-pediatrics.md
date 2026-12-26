@@ -361,3 +361,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-051
 - Image rocov2-train-034863: Thomas N et al. (2018), CC BY, via PubMed Central (PMC5789292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5789292>. Published caption: "Chest X-ray showing extensive bronchopneumonia."
+
+## rad1-2612262120163-031
+- Image rocov2-train-023102: Aboul Enein HA et al. (2008), CC BY, via PubMed Central (PMC3040914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3040914>. Published caption: "Sagital MRI T1 weighted image of the brain and sella showing features of increased intracranial pressure in a 7-year-old boy, partial empty sella syndrome."
+
+## rad1-2612262120163-036
+- Image rocov2-train-040875: Redjil N et al. (2015), CC BY, via PubMed Central (PMC4546717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546717>. Published caption: "The wrist lateral radiograph showing epiphyseal separation fractures of the radius"

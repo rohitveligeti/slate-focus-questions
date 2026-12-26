@@ -829,3 +829,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-016
 - Image rocov2-train-031718: Gray S et al. (2018), CC BY, via PubMed Central (PMC6047837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6047837>. Published caption: "Thyroid cartilage fracture with a pharyngeal hematoma (red arrow)"
+
+## rad1-2612262120163-002
+- Image rocov2-train-034359: Ho NWW et al. (2021), CC BY, via PubMed Central (PMC8389856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389856>. Published caption: "CT imaging demonstrating a foreign body (arrow)"
+
+## rad1-2612262120163-029
+- Image rocov2-train-036851: Saleem S et al. (2019), CC BY, via PubMed Central (PMC6758996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6758996>. Published caption: "Axial CT scan, showing pansinusitis"
+
+## rad1-2612262120163-055
+- Image rocov2-train-000157: Celakil T et al. (2016), CC BY, via PubMed Central (PMC4842355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4842355>. Published caption: "Panoramic radiograph showing osteomyelitis in the right mandibula due to extraction of the right mandibular second molar tooth."
+
+## rad1-2612262120163-060
+- Image rocov2-train-050667: Abtahi SMB et al. (2020), CC BY, via PubMed Central (PMC7475137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7475137>. Published caption: "Inferior orbital cellulitis secondary to blow out fracture, Orbital CT scan coronal view revealed inferior wall fracture with total opacity of the left maxillary and ethmoid sinuses"
+
+## rad1-2612262120163-078
+- Image rocov2-test-000918: Chalard F et al. (2022), CC BY, via PubMed Central (PMC8873326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873326>. Published caption: "Acute viral right parotitis. Enlarged, hypervascularized parotid on ultrasonography"

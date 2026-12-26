@@ -2869,3 +2869,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-095
 - Image rocov2-train-038666: McLaren B et al. (2019), CC BY, via PubMed Central (PMC8278846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278846>. Published caption: "Chest X-ray on day 5 of admission, demonstrating right pleural effusion."
+
+## rad1-2612262120163-008
+- Image rocov2-train-027743: Boglou P et al. (2016), CC BY, via PubMed Central (PMC5002455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002455>. Published caption: "HRCT of the chest at the level of the lower lobes. An extended and coarse subpleural reticular pattern is noted associated with traction bronchiectasis and bronchiolectasis as well as with honeycombing."
+
+## rad1-2612262120163-009
+- Image rocov2-valid-005608: Luttmann KF et al. (2022), CC BY, via PubMed Central (PMC8849488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849488>. Published caption: "Left pleural effusion at the lung base with tracking along the lateral pleural surface"
+
+## rad1-2612262120163-025
+- Image rocov2-train-020597: Steinmann D et al. (2010), CC BY, via PubMed Central (PMC2892654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892654>. Published caption: "Preoperative chest CT scan revealing right accentuated severe bronchiectasis accompanied by pulmonary emphysema."
+
+## rad1-2612262120163-030
+- Image rocov2-valid-006559: Azad M et al. (2022), CC BY, via PubMed Central (PMC9279034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9279034>. Published caption: "CT of chest showing multiple, large multi-loculated pleural effusions of the right hemithorax causing complete opacification (red arrows)"
+
+## rad1-2612262120163-032
+- Image rocov2-test-005644: McCullough J et al. (2022), CC BY, via PubMed Central (PMC9018020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018020>. Published caption: "Computed Tomography of the Chest with Intravenous ContrastWhite arrow: Adenocarcinoma of the superior segment of the right lower lobe. Blue asterisks: Right hilar adenopathy and subcarinal lymph node"
+
+## rad1-2612262120163-033
+- Image rocov2-train-016423: Fraile Alonso I et al. (2021), CC BY, via PubMed Central (PMC7806545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7806545>. Published caption: "TC shows calcified image compatible with lung hamartoma (white arrow)."
+
+## rad1-2612262120163-035
+- Image rocov2-train-003915: Figueredo C et al. (2021), CC BY, via PubMed Central (PMC8081009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8081009>. Published caption: "Barium swallow esophagram with multiple areas of stenosis in the upper and lower third of the esophagus."
+
+## rad1-2612262120163-047
+- Image rocov2-train-023215: Zhan X et al. (2021), CC BY, via PubMed Central (PMC7881640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881640>. Published caption: "The CT of a male ILD patient in his mid 50s, who was anti-PL-7 positive, showing ground glass opacity, reticulation and traction bronchiectasis"
+
+## rad1-2612262120163-048
+- Image rocov2-train-046656: Gillespie M et al. (2020), CC BY, via PubMed Central (PMC7434282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434282>. Published caption: "Radiograph of this patient with coronavirus disease 2019 demonstrates dense patchy airspace disease bilaterally (arrows)."
+
+## rad1-2612262120163-049
+- Image rocov2-valid-003195: Morales G et al. (2022), CC BY, via PubMed Central (PMC8924607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8924607>. Published caption: "CT angiography of the head and neck. Small right apical pneumothorax (solid arrow) and pneumomediastinum (nonsolid arrows) are demonstrated."
+
+## rad1-2612262120163-057
+- Image rocov2-train-036798: Nagase T et al. (2021), CC BY, via PubMed Central (PMC8355724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355724>. Published caption: "Chest radiography on admission revealed pneumonia over the left lung."
+
+## rad1-2612262120163-070
+- Image rocov2-train-049954: Peak DK et al. (2019), CC BY, via PubMed Central (PMC6366380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366380>. Published caption: "Coronal chest computed tomography demonstrated bilateral pulmonary edema."
+
+## rad1-2612262120163-071
+- Image rocov2-valid-003779: Rasul TF et al. (2022), CC BY, via PubMed Central (PMC9115620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9115620>. Published caption: "Computed tomography of the upper-middle lung. Upper-middle lung CT shows diffuse emphysematous changes (black arrow) with a bullous disease, as well as calcified nodules (white arrow)."
+
+## rad1-2612262120163-076
+- Image rocov2-test-005182: Pellegrini JR et al. (2021), CC BY, via PubMed Central (PMC8627593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627593>. Published caption: "Chest x-ray depicting acute respiratory distress syndrome"
+
+## rad1-2612262120163-081
+- Image rocov2-train-015757: Yildizhan R et al. (2008), CC BY, via PubMed Central (PMC2596110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2596110>. Published caption: "The anteroposterior chest X-ray revealed right pleural effusion."
+
+## rad1-2612262120163-083
+- Image rocov2-train-017778: Mogami R et al. (2016), CC BY, via PubMed Central (PMC5073385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073385>. Published caption: "Subsegmental consolidations and bronchiectasis."
+
+## rad1-2612262120163-090
+- Image rocov2-test-002201: Rahman AU et al. (2022), CC BY, via PubMed Central (PMC9176829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9176829>. Published caption: "Arrows point to bilateral pleural effusions"
+
+## rad1-2612262120163-092
+- Image rocov2-train-044390: Rapeport WG et al. (2020), CC BY, via PubMed Central (PMC7646070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7646070>. Published caption: "Bronchiectasis complicating ABPA. Bilateral lower lobe bronchiectasis with marked bronchial wall thickening in most bronchi, but not all. Some distal air trapping and some tree in bud appearances"
+
+## rad1-2612262120163-093
+- Image rocov2-train-050044: Prakash M et al. (2011), CC BY, via PubMed Central (PMC3081565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3081565>. Published caption: "Computed tomography scanogram showing right pleural effusion"
+
+## rad1-2612262120163-095
+- Image rocov2-valid-003609: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8847706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847706>. Published caption: "Chest radiograph showing right-sided pleural effusion"
+
+## rad1-2612262120163-097
+- Image rocov2-test-005947: Ahmed A et al. (2022), CC BY, via PubMed Central (PMC9107919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107919>. Published caption: "Chest X‐ray revealed a moderate right‐sided pleural effusion"

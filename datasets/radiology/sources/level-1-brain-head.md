@@ -1267,3 +1267,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-083
 - Image rocov2-train-038606: Furuto Y et al. (2021), CC BY, via PubMed Central (PMC8204417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8204417>. Published caption: "Diffusion-weighted magnetic resonance imaging of the head reveals a high-intensity signal in the left occipital-temporal lobe, which indicates acute cerebral infarction"
+
+## rad1-2612262120163-015
+- Image rocov2-test-002825: Treitl KM et al. (2022), CC BY, via PubMed Central (PMC8626374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626374>. Published caption: "Axial view of a CT scan of the head in the bone window. The white arrows mark typical punched-out osteolytic lesions in the skull of a 48-year-old female patient with multiple myeloma"
+
+## rad1-2612262120163-019
+- Image rocov2-test-007132: Shankar M et al. (2022), CC BY, via PubMed Central (PMC8865986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865986>. Published caption: "This image is a CT scan of the patient done on admission. Of note, these CT scans show a large, 15mm pituitary adenoma (red circle)."
+
+## rad1-2612262120163-024
+- Image rocov2-train-014450: Kethireddy N et al. (2019), CC BY, via PubMed Central (PMC6453619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6453619>. Published caption: "Magnetic resonance imaging of the brain showing thrombosis of the left transverse sinus."
+
+## rad1-2612262120163-045
+- Image rocov2-train-023940: Talamo L et al. (2017), CC BY, via PubMed Central (PMC5334383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5334383>. Published caption: "MRI demonstrating superior sagittal sinus thrombosis"
+
+## rad1-2612262120163-056
+- Image rocov2-train-001984: Kinoshita H et al. (2018), CC BY, via PubMed Central (PMC6008881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6008881>. Published caption: "FSPGR sequence, coronal image of brain showing right parietal subdural hemorrhage."
+
+## rad1-2612262120163-086
+- Image rocov2-train-059192: Salloum S et al. (2019), CC BY, via PubMed Central (PMC6333077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333077>. Published caption: "Head CT with contrast arrows indicate the thrombosis within the right transverse sinus; minimal contrast is seen past the thrombosis indicating near‐complete obstruction of the vessel"

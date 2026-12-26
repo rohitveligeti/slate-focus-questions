@@ -2896,3 +2896,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-088
 - Image rocov2-train-046770: Velusamy A et al. (2009), CC BY, via PubMed Central (PMC2647933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2647933>. Published caption: "Computed tomography scan showing appendix mucocele."
+
+## rad1-2612262120163-013
+- Image rocov2-valid-001227: Dulberger A et al. (2022), CC BY, via PubMed Central (PMC9534222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534222>. Published caption: "Active extravasation of the right inferior epigastric artery leading to a rectus sheath hematoma"
+
+## rad1-2612262120163-017
+- Image rocov2-test-002623: Aydin Y et al. (2022), CC BY, via PubMed Central (PMC9359342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9359342>. Published caption: "Posteroanterior chest radiography showing a subdiaphragmatic calcified hepatic hydatid cyst."
+
+## rad1-2612262120163-018
+- Image rocov2-train-020519: Aziz M (2017), CC BY, via PubMed Central (PMC5644815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5644815>. Published caption: "Acute pancreatitis.Computed tomography (CT) of abdomen demonstrating diffusely enlarged pancreas with indistinct margin due to inflammation representing acute pancreatitis (red arrows pointing towards inflamed pancreas)."
+
+## rad1-2612262120163-022
+- Image rocov2-train-047724: Fenner H et al. (2019), CC BY, via PubMed Central (PMC6614992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6614992>. Published caption: "Axial CT scan demonstrating the diameter of the diaphragmatic hernia."
+
+## rad1-2612262120163-023
+- Image rocov2-train-030212: Ray S et al. (2015), CC BY, via PubMed Central (PMC4564375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564375>. Published caption: "CT scan of the abdomen showing a large pseudocyst in the body and tail of the pancreas"
+
+## rad1-2612262120163-026
+- Image rocov2-train-034022: Wang Q et al. (2015), CC BY, via PubMed Central (PMC4635812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4635812>. Published caption: "A 67-year-old woman with a large left retroperitoneal liposarcoma. Non–contrast-enhanced computed tomography scan shows a large fat-containing mass (white arrowheads) with coarse calcification (white arrow)."
+
+## rad1-2612262120163-034
+- Image rocov2-train-057535: Enakpene CA et al. (2016), CC BY, via PubMed Central (PMC4789400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789400>. Published caption: "Retroperitoneal hematoma: coronal image of CT of the abdomen shows aneurysm in the left lower quadrant (narrow arrow), associated with a large left lower quadrant hematoma (bold arrow)."
+
+## rad1-2612262120163-037
+- Image rocov2-train-034092: Sharma M et al. (2010), CC BY, via PubMed Central (PMC2890920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890920>. Published caption: "Contrast-enhanced axial CT scan demonstrates a fecaloma (arrow) in the proximal sigmoid colon and at the site of the perforation, with colonic wall thickening (arrowhead) due to pressure necrosis"
+
+## rad1-2612262120163-039
+- Image rocov2-train-015176: Tasci T et al. (2009), CC BY, via PubMed Central (PMC2803863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803863>. Published caption: "Abdominal MRI showing bilateral psoas muscle abscesses (arrows)."
+
+## rad1-2612262120163-040
+- Image rocov2-valid-006893: Bandaru SS et al. (2022), CC BY, via PubMed Central (PMC8934199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934199>. Published caption: "Ultrasound showing hepatomegaly."
+
+## rad1-2612262120163-046
+- Image rocov2-train-058399: Shen A et al. (2017), CC BY, via PubMed Central (PMC5703590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703590>. Published caption: "Multiple hepatic abscesses and multiple air fluid levels."
+
+## rad1-2612262120163-051
+- Image rocov2-train-027524: Stein S et al. (2021), CC BY, via PubMed Central (PMC8009447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009447>. Published caption: "Perforated appendicitis with an abscess in the right lower quadrant. Red line shows abscess measuring 28.6 mm."
+
+## rad1-2612262120163-052
+- Image rocov2-train-056259: Patel PH et al. (2012), CC BY, via PubMed Central (PMC3379955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3379955>. Published caption: "Computed tomography of the abdomen and pelvis, coronal section. A computed tomography scan taken on day 5, showing small bowel obstruction with proximal bowel dilatation and a transition point at the proximal jejunum."
+
+## rad1-2612262120163-065
+- Image rocov2-valid-006288: Rampersad CA et al. (2022), CC BY, via PubMed Central (PMC8912172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912172>. Published caption: "Axial postcontrast CT shows the lamellated appearance of the giant appendicolith within the right lower quadrant, with mild appendiceal mural thickening, indicative of mild acute appendicitis.CT: computed tomography"
+
+## rad1-2612262120163-077
+- Image rocov2-train-022358: Abbood A et al. (2021), CC BY, via PubMed Central (PMC8286180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286180>. Published caption: "Coronal CT of chest and abdomen showing the large hiatal hernia located above the diaphragm with the liver “L” apparent."
+
+## rad1-2612262120163-079
+- Image rocov2-train-002439: Ebrahimi N et al. (2021), CC BY, via PubMed Central (PMC7816850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816850>. Published caption: "CT of the abdomen and pelvis with coronal view showing ileo-colic intussusception."
+
+## rad1-2612262120163-084
+- Image rocov2-train-040295: Sabzi F et al. (2017), CC BY, via PubMed Central (PMC5749331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749331>. Published caption: "Herniation of abdominal organs into right hemithorax"

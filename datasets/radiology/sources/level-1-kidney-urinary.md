@@ -1072,3 +1072,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-086
 - Image rocov2-train-006702: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Coronal portal venous CT demonstrating an exophytic heterogeneous renal cell carcinoma arising from the lower pole of the right kidney (arrow)"
+
+## rad1-2612262120163-021
+- Image rocov2-train-036502: Govindarajan KK et al. (2019), CC BY, via PubMed Central (PMC6699441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699441>. Published caption: "Right renal injury (Grade 5 - shattered renal parenchyma with contained hematoma)"
+
+## rad1-2612262120163-027
+- Image rocov2-valid-002203: Rahoui M et al. (2022), CC BY, via PubMed Central (PMC9289330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289330>. Published caption: "CT scan confirming right renal agenesis."
+
+## rad1-2612262120163-038
+- Image rocov2-test-006894: Mattos MHE et al. (2022), CC BY, via PubMed Central (PMC8967315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967315>. Published caption: "Computed tomography scan showing a saccular aneurysm with parietal calcification of the left renal artery on the plane of the renal hilum, measuring 1.0cm x 1.0cm (coronal plane)"
+
+## rad1-2612262120163-044
+- Image rocov2-train-054604: Khoo JJ et al. (2011), CC BY, via PubMed Central (PMC3056214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056214>. Published caption: "Left adrenal phaeochromocytoma with areas of necrosis and hemorrhage."
+
+## rad1-2612262120163-053
+- Image rocov2-train-003170: Wang H et al. (2013), CC BY, via PubMed Central (PMC3669029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3669029>. Published caption: "Enlarged para-aortic lymph nodes compressed the left upper ureter causing left ureteral obstruction and hydronephrosis. Arrow, left ureteral obstruction."
+
+## rad1-2612262120163-063
+- Image rocov2-train-038595: Gupta K et al. (2015), CC BY, via PubMed Central (PMC4470415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4470415>. Published caption: "Ultrasound image shows renal cysts and angiomyolipomas seen as cystic and hyperechoic lesions in the kidneys (arrows)"
+
+## rad1-2612262120163-064
+- Image rocov2-train-055782: Sejima T et al. (2018), CC BY, via PubMed Central (PMC6158768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6158768>. Published caption: "Enhanced CT scan of case 2 demonstrated a right renal tumor. The tumor was diagnosed as RCC by the radiologist who is the attending doctor and belongs to the Japan Radiological Society. RCC, renal cell carcinoma."
+
+## rad1-2612262120163-080
+- Image rocov2-train-059972: Mohan A et al. (2017), CC BY, via PubMed Central (PMC5663783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5663783>. Published caption: "Magnetic resonance imaging (parasagittal section) showing left inguinoscrotal bladder herniation"
+
+## rad1-2612262120163-087
+- Image rocov2-train-032116: Mellas S et al. (2012), CC BY, via PubMed Central (PMC3506901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506901>. Published caption: "CT of the abdomen showing giant hydronephrosis."

@@ -481,3 +481,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-087
 - Image rocov2-test-008761: Cannata-Andía JB et al. (2021), CC BY, via PubMed Central (PMC8623966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8623966>. Published caption: "X-ray image of a 71 years old woman with aortic calcifications, low bone density and a vertebral fracture."
+
+## rad1-2612262120163-004
+- Image rocov2-train-057206: Dada RS et al. (2021), CC BY, via PubMed Central (PMC8397513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397513>. Published caption: "40° thoracolumbar dextroscoliosis"
+
+## rad1-2612262120163-005
+- Image rocov2-train-027410: Dong ZH et al. (2010), CC BY, via PubMed Central (PMC3220027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3220027>. Published caption: "Reformatted coronal image of a 51-year-old female patient who had crush trauma as a result of an earthquake shows an oblique fracture from T5 through T7 and form type C3 lesions."
+
+## rad1-2612262120163-014
+- Image rocov2-train-039629: Mitchell RM et al. (2017), CC BY, via PubMed Central (PMC5547187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5547187>. Published caption: "A sagittal section from a CT scan of a patient aged 71 years. The grade 3 L1 fracture and grade 2 L4 fracture (indicated) were not reported by the radiologist. The patient went on to suffer a hip fracture 3 years later"
+
+## rad1-2612262120163-059
+- Image rocov2-train-011101: Ferrara LA (2012), CC BY, via PubMed Central (PMC3287027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287027>. Published caption: "Radiographic representation of cervical spondylosis."

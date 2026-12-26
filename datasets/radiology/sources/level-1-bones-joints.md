@@ -1456,3 +1456,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-079
 - Image rocov2-train-048095: Good DW et al. (2011), CC BY, via PubMed Central (PMC3199280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3199280>. Published caption: "Comminuted fracture of right acetabulum (Case 2)."
+
+## rad1-2612262120163-001
+- Image rocov2-train-006796: Ozkan K et al. (2009), CC BY, via PubMed Central (PMC2740036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740036>. Published caption: "Preoperative AP roentgenography of femur shaft fracture."
+
+## rad1-2612262120163-003
+- Image rocov2-train-020220: Blaas LS et al. (2020), CC BY, via PubMed Central (PMC7738585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7738585>. Published caption: "Radiograph of patient with Neer type 2 fracture."
+
+## rad1-2612262120163-011
+- Image rocov2-test-000632: Michałus I et al. (2022), CC BY, via PubMed Central (PMC9031194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031194>. Published caption: "Fractures of the femurs in an adult patient with infantile HPP."
+
+## rad1-2612262120163-016
+- Image rocov2-valid-008482: Shermetaro J et al. (2022), CC BY, via PubMed Central (PMC9417064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9417064>. Published caption: "Coronal view of the pelvis computed tomography scan demonstrating non-displaced left sacral ala fracture"
+
+## rad1-2612262120163-028
+- Image rocov2-train-000772: Radulescu R et al. (2013), CC BY, via PubMed Central (PMC3786497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3786497>. Published caption: "Antero-posterior X-Ray view of the left hip showing anterior displacement of the femoral head and intertrochanteric fracture"
+
+## rad1-2612262120163-042
+- Image rocov2-train-046055: Zhang W et al. (2016), CC BY, via PubMed Central (PMC6011843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6011843>. Published caption: "AP radiographic reveal a ipsilateral left femoral neck and sub-trochanteric fracture."
+
+## rad1-2612262120163-043
+- Image rocov2-train-025355: Kurtul Yildiz H et al. (2016), CC BY, via PubMed Central (PMC5014770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5014770>. Published caption: "Axial PD-fatsat MRI of a Sect. 3 cm above the knee joint. Although there is type A trochlear dysplasia and the sulcus angle is increased to 150°, the trochlea is symmetric"
+
+## rad1-2612262120163-054
+- Image rocov2-test-008323: Albouk AM et al. (2022), CC BY, via PubMed Central (PMC9298604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9298604>. Published caption: "Pelvic MRI showed right hip septic arthritis and large iliacus muscle abscess."
+
+## rad1-2612262120163-062
+- Image rocov2-valid-006809: Tian S et al. (2022), CC BY, via PubMed Central (PMC8970878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8970878>. Published caption: "Radiographic characteristics of both-column fractures with PW involvement. The “antispur” sign is marked with a red arrow in the obturator-oblique view."
+
+## rad1-2612262120163-069
+- Image rocov2-train-029044: Davis SJ et al. (2017), CC BY, via PubMed Central (PMC6169932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169932>. Published caption: "Pocket-sized ultrasound sagittal view of the Achilles rupture."

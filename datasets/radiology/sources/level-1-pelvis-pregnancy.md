@@ -262,3 +262,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621150eb-033
 - Image rocov2-train-022781: Mikos T et al. (2009), CC BY, via PubMed Central (PMC2740117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740117>. Published caption: "Initial computed tomogram of the abdomen of the patient with a giant ovarian cyst mimicking ascites."
+
+## rad1-2612262120163-067
+- Image rocov2-train-029360: Boujoual M et al. (2016), CC BY, via PubMed Central (PMC5072828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5072828>. Published caption: "Pelvic CT showing dermoid cyst of the left ovary measuring 36 x 37 mm"
+
+## rad1-2612262120163-075
+- Image rocov2-train-001301: Villegas E et al. (2014), CC BY, via PubMed Central (PMC4041893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4041893>. Published caption: "Transvaginal scan. Tubal ectopic pregnancy and hemoperitoneum."
