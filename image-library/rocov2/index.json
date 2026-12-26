@@ -22,7 +22,7 @@
    "bodyArea": "Chest",
    "images": 4102,
    "path": "x-ray/chest.csv",
-   "imageFiles": 3797
+   "imageFiles": 3796
   },
   {
    "scanType": "X-ray",
@@ -43,21 +43,21 @@
    "bodyArea": "Brain and head",
    "images": 2777,
    "path": "mri/brain-and-head.csv",
-   "imageFiles": 2527
+   "imageFiles": 2525
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Unclear from caption",
    "images": 2516,
    "path": "x-ray/unclear-from-caption.csv",
-   "imageFiles": 2359
+   "imageFiles": 2358
   },
   {
    "scanType": "CT",
    "bodyArea": "Unclear from caption",
    "images": 2310,
    "path": "ct/unclear-from-caption.csv",
-   "imageFiles": 2025
+   "imageFiles": 2024
   },
   {
    "scanType": "CT",
@@ -134,7 +134,7 @@
    "bodyArea": "Spine",
    "images": 989,
    "path": "mri/spine.csv",
-   "imageFiles": 892
+   "imageFiles": 891
   },
   {
    "scanType": "MRI",
@@ -162,7 +162,7 @@
    "bodyArea": "Heart",
    "images": 836,
    "path": "ct/heart.csv",
-   "imageFiles": 746
+   "imageFiles": 745
   },
   {
    "scanType": "Ultrasound",
@@ -183,7 +183,7 @@
    "bodyArea": "Dental",
    "images": 676,
    "path": "ct/dental.csv",
-   "imageFiles": 604
+   "imageFiles": 603
   },
   {
    "scanType": "Angiography",

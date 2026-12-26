@@ -1,7 +1,7 @@
 {
   "id": "radiology",
   "name": "Radiology Images",
-  "description": "Two-step board-style questions on real scans, made by AI and checked by a second AI. New questions are added through the day.",
+  "description": "Questions on real scans, made by AI and checked by a second AI. Level 1 asks for the diagnosis. Level 2 asks for a second step, such as the next test or the mechanism. New questions are added through the day.",
   "version": "1.0.0",
   "license": "Images: CC BY (credit on each question). Question text: no license granted yet.",
   "attribution": "Images from open-access articles in PubMed Central, through ROCOv2 (Rückert et al. 2024).",
@@ -10,10 +10,18 @@
   "releaseStatus": "beta",
   "packs": [
     {
+      "id": "level-1-diagnosis",
+      "name": "Level 1: What's the Diagnosis?",
+      "version": 1,
+      "recommended": true,
+      "level": 1
+    },
+    {
       "id": "chest-xray",
       "name": "Chest X-ray",
       "version": 1,
-      "recommended": true
+      "recommended": true,
+      "level": 2
     }
   ]
 }

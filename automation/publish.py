@@ -31,7 +31,7 @@ for pack in {t[0] for t in todo}:
     f = DS / "packs" / f"{pack}.json"; old = json.loads(f.read_text("utf-8")) if f.exists() else []; new = [t for t in todo if t[0] == pack]
     f.write_text(dump(old + [t[1] for t in new]), "utf-8"); p = next((x for x in info["packs"] if x["id"] == pack), None)
     if p: p["version"] += 1
-    else: info["packs"].append({"id": pack, "name": packs[pack]["name"], "version": 1, "recommended": True})
+    else: info["packs"].append({"id": pack, "name": packs[pack]["name"], "version": 1, "recommended": True, "level": 2})
     s = DS / "sources" / f"{pack}.md"; s.parent.mkdir(exist_ok=True); text = s.read_text("utf-8") if s.exists() else f"# Sources: {packs[pack]['name']}\n"
     for _, r, img, q in new:
         (DS / "images").mkdir(exist_ok=True); shutil.copy(W / "images" / f"{img}.jpg", DS / "images" / f"{r['id']}.jpg"); c = cand[img]
