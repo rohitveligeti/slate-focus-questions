@@ -1420,3 +1420,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-090
 - Image rocov2-train-023722: Krüger M et al. (2013), CC BY, via PubMed Central (PMC3725788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725788>. Published caption: "Case  3—preoperative OPTG. Beside multiple carious lesions the present X-ray examination reveals signs of chronic periodontal disease with a general loss of horizontal bone level, liberation of both dental roots, and bifurcations. The local maximum of destruct"
+
+## rad1-2612262215b45-036
+- Image rocov2-train-051866: du Preez H et al. (2016), CC BY, via PubMed Central (PMC5110477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5110477>. Published caption: "Axial 1.5 mm CT bone reformats of mandible. There is wide variation in the imaging appearances of ossifying fibromas, often the diagnosis of lucent jaw lesions will only be made following MDT discussion and histopathology sampling. This ossifying fibroma of th"
+
+## rad1-2612262215b45-045
+- Image rocov2-train-034429: Baig FN et al. (2017), CC BY, via PubMed Central (PMC5662577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662577>. Published caption: "Transverse color Doppler sonogram of a nodule in the right thyroid lobe which was proven to be follicular thyroid carcinoma (outlined). The nodule showed both peripheral (arrows) and central (arrowheads) vascularity. SCM, sternocleidomastoid muscle; CCA, commo"
+
+## rad1-2612262215b45-053
+- Image rocov2-train-021897: Consolaro A et al. (2018), CC BY, via PubMed Central (PMC5962245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5962245>. Published caption: "Diagnostic radiography of the maxillary left central incisor with replacement resorption induced by dental trauma, whose prognosis is the inevitable tooth loss. The right central incisor also suffered trauma, but without progression to dentoalveolar ankylosis,"
+
+## rad1-2612262215b45-058
+- Image rocov2-train-000652: Morris SR et al. (2008), CC BY, via PubMed Central (PMC2694609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2694609>. Published caption: "T1 weighted MRI scan showing right sided herniation of brain contents through the orbital bony structural abnormality with proptosis of the globe."
+
+## rad1-2612262215b45-081
+- Image rocov2-train-010457: Costantinides F et al. (2012), CC BY, via PubMed Central (PMC3517307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517307>. Published caption: "Axial contrast-enhanced fat suppressed T1-weighted MR. The image demonstrates ethmoid and sphenoid sinusitis and an heterogeneous enhancement of left eyelid tissues and of orbital fat. The left orbital extraocular muscles show a moderate enhancement due to ede"

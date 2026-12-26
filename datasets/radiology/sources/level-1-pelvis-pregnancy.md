@@ -532,3 +532,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-086
 - Image rocov2-train-009152: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 38-year-old woman with genital tuberculosis. Hysterosalpingogram shows bilateral tubal occlusion in the distal portion (arrows). Uterine cavity is normal. Intravasation of contrast medium into the pelvic vein is evident"
+
+## rad1-2612262215b45-030
+- Image rocov2-train-053960: Kildušis E et al. (2014), CC BY, via PubMed Central (PMC3896874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3896874>. Published caption: "High-resolution modern imaging view of retro-rectal cystic hamartoma."
+
+## rad1-2612262215b45-041
+- Image rocov2-valid-002337: Tantipalakorn C et al. (2022), CC BY, via PubMed Central (PMC9600217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600217>. Published caption: "and Video S2: A color flow ultrasound of the same mass as Figure 1 shows swirling flow in the mass, which is consistent with the arterial flow as presented in Figure 2 and video S2. A uterine artery aneurysm was diagnosed based on the finding of active swirlin"
+
+## rad1-2612262215b45-052
+- Image rocov2-train-005249: Gajendran I et al. (2019), CC BY, via PubMed Central (PMC6741396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741396>. Published caption: "Single arrow: a left-sided upper vagina which is collapsed. The lower vagina is normal and appears to have a common channel. This appearance is suggestive of uterus didelphys with right-sided hematometrocolpos."
+
+## rad1-2612262215b45-072
+- Image rocov2-train-009156: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 28-year-old woman with genital tuberculosis. Hysterosalpingogram shows terminal sacculation in right fallopian tube due to the peritoneal adhesion, Left tube is occluded (arrows). Uterine cavity is normal."

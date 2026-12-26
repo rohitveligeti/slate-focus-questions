@@ -2104,3 +2104,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-094
 - Image rocov2-test-006106: Malayala SV et al. (2021), CC BY, via PubMed Central (PMC8569692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569692>. Published caption: "MRI brain showing bilateral cerebellar white matter signal abnormalities in COVID-19 cerebellitis"
+
+## rad1-2612262215b45-001
+- Image rocov2-train-054064: Thakur R et al. (2018), CC BY, via PubMed Central (PMC5843387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843387>. Published caption: "Lateral projection angiographic image from a right internal carotid artery injection shows a large arteriovenous malformation nidus (arrow) fed by multiple enlarged feeding anterior and middle cerebral artery branches."Right" indicates the patient's right side"
+
+## rad1-2612262215b45-011
+- Image rocov2-train-043778: Uomori T et al. (2021), CC BY, via PubMed Central (PMC8236417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236417>. Published caption: "CT scan on the day when the patient developed consciousness disorder. Bleeding near the posterior horn of the left lateral ventricle was prominently enlarged to 8 cm in diameter, and left uncus herniation and subfalcian herniation were evident"
+
+## rad1-2612262215b45-028
+- Image rocov2-train-039961: Rabhi S et al. (2011), CC BY, via PubMed Central (PMC3282934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3282934>. Published caption: "T1-weighted magnetic resonance imaging scan showing ring enhancing of the capsule-thalamic lesion after gadolinium injection in a Moroccan patient with hemichorea-hemiballismus as an initial manifestation of acquired immunodeficiency syndrome and toxoplasma in"
+
+## rad1-2612262215b45-034
+- Image rocov2-train-038244: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5513739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5513739>. Published caption: "Coronal reconstruction from a computed tomography angiogram reveals a complete occlusion of the right middle cerebral artery and supraclinoid internal carotid artery (single arrow)Notice the normal contralateral middle cerebral artery and internal carotid arte"
+
+## rad1-2612262215b45-049
+- Image rocov2-train-007777: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Remote cerebellar hemorrhage. Axial CT, with a parenchymal window, showing dense foci with a striped aspect, affecting both cerebellar hemispheres (arrows), consistent with bleeding, in a patient recently submitted to neurosurgery."
+
+## rad1-2612262215b45-071
+- Image rocov2-valid-005402: Lee JH et al. (2021), CC BY, via PubMed Central (PMC8718232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718232>. Published caption: "Follow-up brain computed tomography taken after 2 days shows a marked increase in the extent of infarct-related edema in the right cerebral hemisphere with left-sided midline shifting."

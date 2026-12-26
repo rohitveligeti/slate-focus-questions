@@ -2437,3 +2437,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-074
 - Image rocov2-train-016626: Takazawa Y et al. (2013), CC BY, via PubMed Central (PMC3844589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844589>. Published caption: "Proton magnetic resonance image (sagittal view) of case 2 demonstrating hemorrhage and focal discontinuity, consistent with a rupture of the left patellar tendon."
+
+## rad1-2612262215b45-008
+- Image rocov2-valid-003890: Bhan K et al. (2021), CC BY, via PubMed Central (PMC8613712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8613712>. Published caption: "Postoperative dadiograph at day 35 demonstrating a dislocation of the bipolar hip hemiarthroplasty prosthesis"
+
+## rad1-2612262215b45-027
+- Image rocov2-test-009942: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 27-year-old woman, victim of a motorcycle versus car collision, who evolved to pain and edema in the right foot. Anteroposterior X-ray of the right foot showing a homolateral Lisfranc fracture-dislocation. Note the increase in the distance between the first "
+
+## rad1-2612262215b45-043
+- Image rocov2-test-006978: Spanyer J et al. (2021), CC BY, via PubMed Central (PMC8567490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8567490>. Published caption: "Representative atypical femur fracture radiograph. A 65‐year‐old female patient was taking bisphosphonates for 6 years, with 6 months of progressive prodromal thigh pain. She had seen an orthopedic surgeon 1 month prior to the fracture with pelvic x‐rays showi"
+
+## rad1-2612262215b45-048
+- Image rocov2-valid-009744: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "80-year-old male with CPPD arthropathy. Severe first carpometacarpal osteoarthritis, chondrocalcinosis (blue arrow), degenerative changes and hook osteophytes in the second and third metacarpals (yellow arrows) are findings to lead to the diagnosis."
+
+## rad1-2612262215b45-054
+- Image rocov2-train-042663: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Extraskeletal chondroma, Sagittal proton density with fat saturation image shows a heterogeneous mass within the fat pad, with high signal of chondroid matrix and oedema and low signal of calcification or ossification (courtesy of Dr. L. Pietrobono, IRCCS Poli"
+
+## rad1-2612262215b45-055
+- Image rocov2-train-005052: Chang F et al. (2014), CC BY, via PubMed Central (PMC4090394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090394>. Published caption: "The radiograph of the right shoulder showing the tumor in the right scapula before surgery."

@@ -3253,3 +3253,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-095
 - Image rocov2-test-003116: Akinmoladun JA et al. (2022), CC BY, via PubMed Central (PMC8933448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933448>. Published caption: "four chamber view of the heart of a fetus at 24-week GA; the block and slim arrows show hypoplastic left ventricle and left atrium respectively; the findings are consistent with hypoplastic left heart syndrome, a lethal congenital anomaly (RV= right ventricle,"
+
+## rad1-2612262215b45-004
+- Image rocov2-train-052564: Gagne ML et al. (2018), CC BY, via PubMed Central (PMC5965131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965131>. Published caption: "Computed tomography without contrast of the abdomen and pelvis in axial view with an arrow demonstrating a 9 × 9 cm infrarenal aortic aneurysm."
+
+## rad1-2612262215b45-009
+- Image rocov2-train-055678: Sugaya A et al. (2018), CC BY, via PubMed Central (PMC5889255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889255>. Published caption: "Contrast‐enhanced chest computed tomography. A dilatation of the ascending aorta and a dissection of the descending aorta are observed. The soft tissue around the ascending aorta is thickened showing irregular surfaces (arrows)."
+
+## rad1-2612262215b45-014
+- Image rocov2-train-027862: Blum AG et al. (2021), CC BY, via PubMed Central (PMC7881081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881081>. Published caption: "Pseudoaneurysm of the RA (arrow), after intra-arterial injection of buprenorphine, demonstrated with CTA"
+
+## rad1-2612262215b45-018
+- Image rocov2-train-048351: Jakobsen LK et al. (2014), CC BY, via PubMed Central (PMC4016794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4016794>. Published caption: "Reversed apical 4-chamber view – pericardial effusion. Pathological reversed apical 4-chamber view (the transducer is rotated 180 degrees compared to the classical apical 4-chamber view) from patient with aortic dissection and pericardial effusion. E = Effusio"
+
+## rad1-2612262215b45-029
+- Image rocov2-train-006519: Chang KM et al. (2021), CC BY, via PubMed Central (PMC7938714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7938714>. Published caption: "Computerized tomography (CT) angiogram of the chest showing ascending aortic aneurysm up to 5.5 x 5.2 cm in diameter without aortic dissection or intramural hematoma."
+
+## rad1-2612262215b45-031
+- Image rocov2-valid-002373: Timal RJ et al. (2022), CC BY, via PubMed Central (PMC9401088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9401088>. Published caption: "Venography: Patient (ICD 195) undergoing venography at follow-up.* Implantable cardioverter-defibrillator; black arrow: right atrial and right ventricular leads;+ indicates extensive collateral veins; white arrow: central vein stenosis."
+
+## rad1-2612262215b45-068
+- Image rocov2-valid-002097: Drake A et al. (2022), CC BY, via PubMed Central (PMC8885218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885218>. Published caption: "Longitudinal view of the distal brachial artery at the bifurcation into ulnar artery (deep, blue) and radial artery (superficial, red). Note the occlusive thrombus to the right of the color flow just distal to the origin of the radial artery (arrow)."
+
+## rad1-2612262215b45-085
+- Image rocov2-train-047801: Eisele T et al. (2016), CC BY, via PubMed Central (PMC4860231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4860231>. Published caption: "Thrombotic occlusion of the left common femoral artery (CFA). Absence of flow can be appreciated in the distal part of the vessel, associated with thrombus formation (red arrows). The origin of a collateral artery can be depicted proximally to the vessel occlu"

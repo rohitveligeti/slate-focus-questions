@@ -862,3 +862,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-062
 - Image rocov2-train-054751: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2740093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740093>. Published caption: "T2-weighted magnetic resonance imaging sequence that was made post intervention, showed severe impingement on the spinal cord at the level of C7. Dramatic progression of the kyphosis to 90 degrees had occurred. In addition significant hypoplasia of the cervica"
+
+## rad1-2612262215b45-020
+- Image rocov2-train-044561: Rainey SC et al. (2018), CC BY, via PubMed Central (PMC6235640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6235640>. Published caption: "MRI Spine.MRI of cervical, thoracic, and lumbar spine demonstrating a near holocord hemorrhagic, intramedullary mass consistent with a congenital immature teratoma.MRI: Magnetic resonance imaging"
+
+## rad1-2612262215b45-038
+- Image rocov2-test-001192: Nyc MA et al. (2022), CC BY, via PubMed Central (PMC9417063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9417063>. Published caption: "MRI (SAG T1 + contrast sequence) showing a long segment of epidural enhancement compatible with epidural phlegmon/abscess, extending T12 through the imaged sacral levels, which contributes to a varying degree of the spinal canal and neural foraminal narrowing."
+
+## rad1-2612262215b45-042
+- Image rocov2-train-023056: Yoshimura S et al. (2017), CC BY, via PubMed Central (PMC5578948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578948>. Published caption: "MRI at the onset of paraplegia showed the destructions of the Th2–3 vertebral bodies (arrow) and the intervertebral disc accompanying epidural abscess (circled high intensity area) compressing the spinal cord at the level of Th2–3"
+
+## rad1-2612262215b45-050
+- Image rocov2-train-049716: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging Without Contrast of the Lumbar SpineSagittal image revealing improvement of the acute discitis at the L2-L3 vertebral joint"
+
+## rad1-2612262215b45-057
+- Image rocov2-train-026753: Kassim NK et al. (2021), CC BY, via PubMed Central (PMC8043642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043642>. Published caption: "Complete transection of C5 level of spinal cord and cord oedema (Day 1 MRI after admission)."
+
+## rad1-2612262215b45-064
+- Image rocov2-test-005728: Stepien KM et al. (2022), CC BY, via PubMed Central (PMC8935042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935042>. Published caption: "Thoraco-lumbar kyphosis. T2-weighted sagittal MRI of the adult spine with MPS VI, demonstrating abnormal vertebra body shape at L2, resulting in kyphosis at L1-L2 (red arrow) and early spinal canal compromise (yellow arrows)."
+
+## rad1-2612262215b45-075
+- Image rocov2-train-005543: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Caudal regression syndrome (complete agenesis of sacrum): Frontal radiograph of the pelvis shows a contracted pelvis due to absence of the sacral segments; the two iliac wings can be seen pseudo-articulating with each other and with the caudal portion of L3 du"
+
+## rad1-2612262215b45-090
+- Image rocov2-train-048120: Townsend M et al. (2019), CC BY, via PubMed Central (PMC6519485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519485>. Published caption: "T 2 weighted sagittal MRI image showing enhancement of T8 and T9 vertebral bodies and intervertebral disc consistent with spondylodiscitis."

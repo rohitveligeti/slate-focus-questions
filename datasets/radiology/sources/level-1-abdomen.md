@@ -4585,3 +4585,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-098
 - Image rocov2-train-038541: Shah MV et al. (2021), CC BY, via PubMed Central (PMC8155794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8155794>. Published caption: "CT of the abdomen and pelvis with contrast showing diffuse colonic wall thickening from the rectosigmoid to the proximal ascending colon consistent with pancolitis."
+
+## rad1-2612262215b45-002
+- Image rocov2-valid-001414: Ghimire N et al. (2021), CC BY, via PubMed Central (PMC8749400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749400>. Published caption: "Coronal section of the previous unenhanced CT colonoscopy which demonstrated large and small calcified gallstones in the gallbladder (thin arrow) and a large right inguinoscrotal hernia containing small bowel loops (arrow heads delineating the neck)."
+
+## rad1-2612262215b45-003
+- Image rocov2-train-027316: Shah SI et al. (2020), CC BY, via PubMed Central (PMC7752602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752602>. Published caption: "CT Abdomen/Pelvis from diagnosis, revealing splenomegaly without appreciable additional mesenteric adenopathy"
+
+## rad1-2612262215b45-017
+- Image rocov2-train-018899: Tuboku-Metzger VR et al. (2011), CC BY, via PubMed Central (PMC3215995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215995>. Published caption: "CT scan demonstrating the large pancreatic pseudocyst and free gas within the abdomen. This CT image, taken within a few hours of our patient's admission, shows the large 17 × 11 cm pseudocyst (indicated by the white arrow) and free gas within the abdomen."
+
+## rad1-2612262215b45-023
+- Image rocov2-train-001557: Sahni S et al. (2017), CC BY, via PubMed Central (PMC5773266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773266>. Published caption: "Barium swallow consistent with possible small bowel obstruction (SBO).The figure illustrates a barium swallow study showing distention of stomach and proximal duodenum (white arrows) with abrupt narrowing of the third part of the duodenum (red arrow). Radiogra"
+
+## rad1-2612262215b45-025
+- Image rocov2-train-059139: Reddy R (2021), CC BY, via PubMed Central (PMC8489599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489599>. Published caption: "Contrast-enhanced computed tomography image of the upper abdomen in portal venous phase demonstrating a well-circumscribed collection (arrow) in segments 5 and 6 of the right lobe of liver with ragged edges and multiple internal septations.Note the localized p"
+
+## rad1-2612262215b45-026
+- Image rocov2-train-010860: Bauci G et al. (2021), CC BY, via PubMed Central (PMC7837361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837361>. Published caption: "CT scan: severe mechanical obstruction of the small intestine caused probably by adhesions."
+
+## rad1-2612262215b45-033
+- Image rocov2-test-006413: Zafar M et al. (2021), CC BY, via PubMed Central (PMC8649674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8649674>. Published caption: "CT cross-sectional view of the abdomen shows widespread metastasis of stomach cancer to the liver and portal area. A delayed washout pattern of the mass is also seen (white arrow)CT: computed tomography; IV b: segment IV (inferior) lateral to the falciform lig"
+
+## rad1-2612262215b45-040
+- Image rocov2-train-051989: Haddad FG et al. (2018), CC BY, via PubMed Central (PMC6157651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157651>. Published caption: "Abdominal computed tomography (CT) scan, axial view, showing dilatation of the biliopancreatic limb of the REYGB with SB intussusception (arrow) through the jejunojejunostomy. REYGB: Roux-en-Y gastric bypass surgery; SB: small bowel."
+
+## rad1-2612262215b45-044
+- Image rocov2-train-044785: Elnaggar M et al. (2020), CC BY, via PubMed Central (PMC7682540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682540>. Published caption: "Computed tomography scan of the abdomen and pelvis with intravenous contrast, coronal view, demonstrating a thrombus.Coronal view of a computed tomography scan of the abdomen and pelvis with intravenous contrast revealing a large thrombus in the superior mesen"
+
+## rad1-2612262215b45-051
+- Image rocov2-valid-007798: Lin Q et al. (2021), CC BY, via PubMed Central (PMC8531473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531473>. Published caption: "Supine examination of a male patient showed increased gallbladder volume, interrupted continuity of the gallbladder wall, perforation (straight arrows), uneven thickening of the gallbladder wall with mucosal layer abscission (swan-tail arrows), cholestasis (pe"
+
+## rad1-2612262215b45-056
+- Image rocov2-train-017238: Plahuta I et al. (2019), CC BY, via PubMed Central (PMC6452480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6452480>. Published caption: "A CT scan in 2010 revealed a ruptured HCC in segment 6 of the liver (white arrows) and a contrast medium extravasation (black arrow). Free fluid (blood) was present in the abdominal cavity (black triangles). CT, computed tomography; HCC, hepatocellular carcino"
+
+## rad1-2612262215b45-060
+- Image rocov2-train-018426: Alston D et al. (2013), CC BY, via PubMed Central (PMC3825931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825931>. Published caption: "Computed tomography image showing a left sided collection at the site of a laparoscopically inserted hernia repair mesh."
+
+## rad1-2612262215b45-061
+- Image rocov2-train-003936: Lakhani DA et al. (2021), CC BY, via PubMed Central (PMC8111443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111443>. Published caption: "CT abdomen and pelvis with intravenous contrast administration, axial view demonstrates a wide necked incisional hernia in the right lower quadrant containing a tubular structure (white arrow) with associated diffuse edema in the hernial sac. Of note: The imag"
+
+## rad1-2612262215b45-063
+- Image rocov2-test-001665: Iamwat J et al. (2021), CC BY, via PubMed Central (PMC8531161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531161>. Published caption: "Uncomplicated appendicitis. A coronal-reformatted CT image of a 35-year-old woman presenting with a 7-h onset of right lower quadrant pain, elevated white blood cell counts (11,590 cells/mm3) and neutrophilia (80.3% neutrophils) reveals a dilated appendix (arr"
+
+## rad1-2612262215b45-065
+- Image rocov2-train-057797: Vatansev H et al. (2021), CC BY, via PubMed Central (PMC8101479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8101479>. Published caption: "Abdominal noncontrast-enhanced computed tomography in a 44-year-old man recovering from severe coronavirus disease 2019 pneumonia with signs of acute pancreatitis, including inflammatory changes in peripancreatic fat in the pancreas (white-framed arrow)."
+
+## rad1-2612262215b45-074
+- Image rocov2-train-036543: Papavasiliou K et al. (2021), CC BY, via PubMed Central (PMC8249124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249124>. Published caption: "Contrast-enhanced CT scan of the abdomen (axial view) three months after the initial evaluation of the patient. Notice the existence of a single hydatid cyst with distinct calcified walls, arising from segment II of the left lobe of the liver (white arrows)."
+
+## rad1-2612262215b45-078
+- Image rocov2-valid-007195: Meng Y et al. (2022), CC BY, via PubMed Central (PMC9066763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9066763>. Published caption: "MRCP shows dilation of the common bile duct (arrow), the pancreatic duct orifice is located in the wall of the dilated bile duct, and a filling defect can be seen in the duodenal cavity. At first it was considered a duodenal diverticulum, but later it was conf"
+
+## rad1-2612262215b45-080
+- Image rocov2-train-043868: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Intestinal perforation related to the treatment of lymphoma. Contrastenhanced axial CT of the abdomen, showing high-grade lymphoma of the duodenum in a patient undergoing chemotherapy, with tumor regression followed by intestinal perforation (arrow)."
+
+## rad1-2612262215b45-083
+- Image rocov2-valid-005307: Morelli C et al. (2021), CC BY, via PubMed Central (PMC8541408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541408>. Published caption: "Colitis. Edematous thickening of the walls of the rectum-sigma with hyperdense aspects of the mucosa showing contrast enhancement after administration of contrast medium. Intra-abdominal effusion is associated."
+
+## rad1-2612262215b45-084
+- Image rocov2-test-003295: McCormack SM et al. (2022), CC BY, via PubMed Central (PMC9397543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397543>. Published caption: "CT of the abdomen without contrast, supine position, displaying PI (black arrows).PI - pneumatosis intestinalis"
+
+## rad1-2612262215b45-086
+- Image rocov2-valid-009807: Ahmed M et al. (2022), CC BY, via PubMed Central (PMC9527131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527131>. Published caption: "Computerized tomography of the abdomen and pelvis.Consistent with small bowel obstruction and significantly dilated small bowel (red arrow)."
+
+## rad1-2612262215b45-089
+- Image rocov2-test-005658: Ahmed SM et al. (2021), CC BY, via PubMed Central (PMC8668146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668146>. Published caption: "Transverse view of intussusception.The transverse view demonstrates a long segment fat density in the lumen, from the proximal transverse colon to the distal descending colon, consistent with intussusception."
+
+## rad1-2612262215b45-091
+- Image rocov2-train-007809: Costa Almeida CE et al. (2021), CC BY, via PubMed Central (PMC7957144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7957144>. Published caption: "Abdominal CT scan seven days after surgical drainage. An ongoing multiloculated abscess in the left lobe is identified with a drain inside."
+
+## rad1-2612262215b45-096
+- Image rocov2-train-017183: Ahmed MF et al. (2020), CC BY, via PubMed Central (PMC7417323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417323>. Published caption: "Ultrasonography of the abdomen demonstrating an increase in the size of the abscess to 12.3 x 11.9 cm after hepatic drain placement. The arrows point to area of interest."

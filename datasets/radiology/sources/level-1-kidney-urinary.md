@@ -1660,3 +1660,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-100
 - Image rocov2-train-010551: Oueida Z et al. (2011), CC BY, via PubMed Central (PMC5649692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649692>. Published caption: "CT scan of the abdomen showing wedge-shaped hypodensities in both kidneys bilaterally consistent with renal infarcts."
+
+## rad1-2612262215b45-012
+- Image rocov2-valid-005759: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Sagittal reformatted CT image from CT cystogram after injection of contrast material through Foley catheter (F) shows rupture of bladder dome (thin white arrow) with extravasation of dense contrast material (thick white arrow) into the peritoneal space."
+
+## rad1-2612262215b45-013
+- Image rocov2-train-017043: Pandya VK et al. (2016), CC BY, via PubMed Central (PMC4756265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4756265>. Published caption: "A 56-year-old man with renal cell carcinoma in renal allograft. Findings: Coronal CT with intravenous contrast, arterial phase of abdomen showing heterogeneously enhancing mass lesion at the upper pole of renal allograft (white arrow) in the right iliac fossa "
+
+## rad1-2612262215b45-016
+- Image rocov2-train-016035: Poyet C et al. (2013), CC BY, via PubMed Central (PMC3686631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3686631>. Published caption: "The pre-operative CT-scan revealed a 15.4 mm stone in the lower calix of the left kidney. Metal wires in the renal parenchyma were adjacent to the stone. Coiling material in the collecting system or within the stone was not identified."
+
+## rad1-2612262215b45-024
+- Image rocov2-valid-007653: Fung KFK et al. (2022), CC BY, via PubMed Central (PMC9142718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142718>. Published caption: "Selected image from DSA demonstrated a high flow aneurysmal AVF at right renal hilum. The fistula (white arrow) measures 7.34 mm and connects an aneurysmally dilated anterior division of right renal artery (white arrowhead) with the superior venous varix (blac"
+
+## rad1-2612262215b45-037
+- Image rocov2-train-057171: Nishimura N et al. (2020), CC BY, via PubMed Central (PMC7609182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7609182>. Published caption: "Nephrocalcinosis of native kidneys. Abdominal CT revealed severe calcification of the bilateral kidneys in October 20XX. Nephrocalcinosis was not improved although the urine calcium levels maintained a normal range thereafter. In this case, tumoral calcinosis "
+
+## rad1-2612262215b45-079
+- Image rocov2-train-031132: Teh J et al. (2017), CC BY, via PubMed Central (PMC5610707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610707>. Published caption: "Coronal non-contrast CT KUB showing a markedly thick-walled bladder with peri-vesical stranding consistent with cystitis."
+
+## rad1-2612262215b45-087
+- Image rocov2-train-051451: Swonke ML et al. (2018), CC BY, via PubMed Central (PMC6286750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286750>. Published caption: "Coronal CT scan of the abdomen and pelvis with contrast revealed a 6 mm obstructing right proximal ureteral stone (not shown in image) causing mild hydronephrosis and a 2 cm left inferior pole staghorn calculus causing calyceal dilatation (arrow)."

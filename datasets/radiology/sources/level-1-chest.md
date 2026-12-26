@@ -4600,3 +4600,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-099
 - Image rocov2-train-042222: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "COVID-19pneumonia: parahilar GGO without round configuration and bilateral pleural effusion, despite indeterminate findings for COVID-19 pneumonia, RT-PCR test was positive for COVID-19"
+
+## rad1-2612262215b45-005
+- Image rocov2-test-000741: Ichinokawa H et al. (2022), CC BY, via PubMed Central (PMC8881475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881475>. Published caption: "Chest CT showing penetration of the lower left lobe that reached the left dorsal chest wall. The yellow arrows show the knife secured with a towel or tape. The black arrows show the knife penetrating to the dorsal muscle layer of the 9th intercostal space. The"
+
+## rad1-2612262215b45-006
+- Image rocov2-train-034539: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC7883589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883589>. Published caption: "Reformatted CT chest without contrast showing right-sided loculated pleural effusion (red arrow) and left-sided cavitary lung nodule (yellow arrow) prior to pigtail catheter placement.CT, computed tomography"
+
+## rad1-2612262215b45-010
+- Image rocov2-train-029372: Foto NJ et al. (2021), CC BY, via PubMed Central (PMC7993423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993423>. Published caption: "Fused gallium-68 DOTATATE positron emission tomography-computed tomography axial image demonstrates focal increased somatostatin receptor avidity within the left upper lobe endobronchial mass consistent with a neuroendocrine tumor."
+
+## rad1-2612262215b45-015
+- Image rocov2-train-027287: Tomasian A et al. (2010), CC BY, via PubMed Central (PMC2817869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817869>. Published caption: "Axial view of PET-CT scan image demonstrates a large hypermetabolic mass with intense uptake of F18 Levo-DOPA in the posterior mediastinum near the left atrium which is consistent with paraganglioma."
+
+## rad1-2612262215b45-019
+- Image rocov2-train-019371: Ng JY et al. (2018), CC BY, via PubMed Central (PMC5860885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5860885>. Published caption: "Chest X-ray – large focal area of consolidation seen in the right upper mid zone, consistent with right-upper lobe pneumonia."
+
+## rad1-2612262215b45-021
+- Image rocov2-train-026605: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "CT pattern most consistent with a nonidiopathic pulmonary fibrosis diagnosis. Coronal CT scan demonstrates pulmonary fibrosis but with substantial upper lung reticular opacities and architectural distortion in addition to ground-glass abnormality and mosaic at"
+
+## rad1-2612262215b45-022
+- Image rocov2-train-002926: Vetrugno L et al. (2020), CC BY, via PubMed Central (PMC7422672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422672>. Published caption: "Typical chest CT imaging appearance of COVID-19 pneumonia. High-resolution CT image of a COVID-19 patient presenting fever with dry cough and myalgia for 10 days shows bilateral, multifocal, peripheral, and confluent areas of ground-glass opacity (GGO) with “c"
+
+## rad1-2612262215b45-032
+- Image rocov2-valid-003599: Vulisha AK et al. (2021), CC BY, via PubMed Central (PMC8128152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128152>. Published caption: "CT of the chest showing significant interval worsening of cavitary right middle lobe lesion, now demonstrating an internal air-fluid levels and gas-filled septations and measuring up to 18.6 cm. This likely represents evolution of lung necrosis with probable s"
+
+## rad1-2612262215b45-046
+- Image rocov2-train-036942: El Hiday AH et al. (2008), CC BY, via PubMed Central (PMC2700440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700440>. Published caption: "Chest X-ray shows homogenous opacity present at the middle and lower zones of the right lung obliterating the outline of the right dome of the diaphragm and the right CP angle suggesting pulmonary consolidation with large right pleural effusion. Left lung is c"
+
+## rad1-2612262215b45-047
+- Image rocov2-train-016604: Bukhari N et al. (2020), CC BY, via PubMed Central (PMC7478553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478553>. Published caption: "Enhanced axial thin-section chest CT (lung window)The image demonstrates a single right middle lobe round well-defined solid nodule (arrow), considered as newly developed pulmonary metastasis, i.e., disease progression. CT: computed tomography"
+
+## rad1-2612262215b45-059
+- Image rocov2-test-002631: Lê MP et al. (2022), CC BY, via PubMed Central (PMC9457386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9457386>. Published caption: "Lung consolidation in a COVID-19 patient. Lobar consolidations (translobar) visualized as a tissue-like pattern of the lower lobe. The air bronchograms are visualized as hyperechoic signs within consolidation (air-filled bronchi) (red Asterix). A small pleural"
+
+## rad1-2612262215b45-062
+- Image rocov2-train-043646: Hashmi R (2019), CC BY, via PubMed Central (PMC6352052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6352052>. Published caption: "Contrast enhanced CT of the chest of a 58 years old man with carcinoma esophagus shows a large exophytic mass (arrow) in the esophagus narrowing its lumen and a large lymph nodal metastasis (asterisk) in the left paraesophageal region. Small lucencies within t"
+
+## rad1-2612262215b45-066
+- Image rocov2-train-046402: Restrepo-Gualteros SM et al. (2014), CC BY, via PubMed Central (PMC4036547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4036547>. Published caption: "Consolidation pattern in CMV lung infection. Fourteen year old boy with history of renal transplant. A retrocardial consolidation is seen in CT scan along with scattered opacities with lower density resembling ground glass pattern (arrows). Bronchoalveolar lav"
+
+## rad1-2612262215b45-067
+- Image rocov2-train-038785: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Pulmonary hemorrhage. Axial high resolution CT scans showing consolidation superimposed with ground glass opacities suggestive of pulmonary hemorrhage."
+
+## rad1-2612262215b45-069
+- Image rocov2-train-004796: Burel J et al. (2021), CC BY, via PubMed Central (PMC8360261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8360261>. Published caption: "Pleural empyema. Axial post-contrast CT image (mediastinal window) showing a pyothorax caused by a bronchopleural fistula in the aftermath of a right upper lobectomy. We can observe loss of the internal concavity of the pleural pouch, with a biconvex collectio"
+
+## rad1-2612262215b45-070
+- Image rocov2-train-027676: Spapen J et al. (2013), CC BY, via PubMed Central (PMC4010036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010036>. Published caption: "Chest X-ray, 2 h after admission, revealing a rapidly evolving right pleural effusion."
+
+## rad1-2612262215b45-073
+- Image rocov2-train-036355: Marini T et al. (2017), CC BY, via PubMed Central (PMC5265201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265201>. Published caption: "Bronchial obstruction due to asthma. Axial CT image in a patient during an asthma exacerbation demonstrating a mosaic attenuation pattern of the pulmonary parenchyma consistent with air-trapping"
+
+## rad1-2612262215b45-076
+- Image rocov2-test-005522: Johnson JN et al. (2021), CC BY, via PubMed Central (PMC8504030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504030>. Published caption: "Case 9: Figure 2. Portable chest radiograph. Bilateral, peri-hilar airspace opacities and Kerley B lines consistent with acute pulmonary edema"
+
+## rad1-2612262215b45-082
+- Image rocov2-train-029699: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Hemopericardium and bilateral hemothorax. Postcontrast axial MDCT of a polytraumatized patient reveals a pericardial (curved arrow) and a bilateral pleural effusion (straight arrows), with high attenuation consistent with fresh blood content."
+
+## rad1-2612262215b45-088
+- Image rocov2-train-014040: Marčić M et al. (2021), CC BY, via PubMed Central (PMC8299328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8299328>. Published caption: "In January 2021, a 24-year-old male patient with history of Kleine-Levin disease was admitted to the emergency department as a SARS-Cov-2 positive with high fever, cough, dyspnea, anosmia, dysgeusia and fatigue. Symptoms worsened 6 days after the onset of infe"
+
+## rad1-2612262215b45-092
+- Image rocov2-test-003783: Rasul TF et al. (2022), CC BY, via PubMed Central (PMC9115620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9115620>. Published caption: "Computed tomography of basilar lungs. CT of basilar lungs shows left pleural effusion (grey arrow), pulmonary fibrotic 'honeycombing' pattern (black arrows), residual bullous changes (white arrows), and peripulmonary artery lymphadenopathy."
+
+## rad1-2612262215b45-093
+- Image rocov2-valid-002341: Yi KM et al. (2022), CC BY, via PubMed Central (PMC8973799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8973799>. Published caption: "Emergency bedside chest radiography showing features of pulmonary edema with a normal cardiac silhouette during the ICU period"
+
+## rad1-2612262215b45-094
+- Image rocov2-train-013533: Lee J et al. (2020), CC BY, via PubMed Central (PMC7557742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7557742>. Published caption: "Left side chylothorax after surgery."
+
+## rad1-2612262215b45-095
+- Image rocov2-train-029834: Sverzellati N (2013), CC BY, via PubMed Central (PMC3643237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643237>. Published caption: "Biopsy-proved UIP with an HRCT pattern inconsistent with UIP. There are some patchy ground-glass and peripheral reticular opacities. which are more suggestive of nonspecific interstitial pneumonia (NSIP)."

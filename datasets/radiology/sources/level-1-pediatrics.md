@@ -580,3 +580,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621582d0-046
 - Image rocov2-test-005154: Higano NS et al. (2022), CC BY, via PubMed Central (PMC8921108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921108>. Published caption: "Typical appearance of bronchopulmonary dysplasia (BPD). Anteroposterior (AP) chest radiograph of a girl born at 25 weeks of gestation who is now post-menstrual age 36 weeks (11 weeks old) with severe BPD. The girl is still intubated and has a ductus arteriosus"
+
+## rad1-2612262215b45-007
+- Image rocov2-train-018547: Bouchahda H et al. (2017), CC BY, via PubMed Central (PMC5568004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5568004>. Published caption: "Postnatal thoracoabdominal X-ray: there are 12 dorsal vertebrae of normal morphology, with total agenesis of the lumbosacral spine (arrow); the omphalic sac containing digestive clarity"
+
+## rad1-2612262215b45-035
+- Image rocov2-train-031622: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 1-year-old male patient presented with progressively enlarging abdominal girth. Axial plane CT image after IV and oral contrast use shows a large purely cystic mass (star), displacing the bowel loops to the left side of the abdomen. Histopathological examina"
+
+## rad1-2612262215b45-039
+- Image rocov2-test-000200: Fuma K et al. (2022), CC BY, via PubMed Central (PMC9506681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506681>. Published caption: "The 2D sonographic image of the fetal chest (horizontal section)Congenital diaphragmatic hernia with herniation of the stomach (S) more than halfway past the mid-line (dotted line). The heart (arrows) was shifted into the right thoracic cavity. The right lung "
+
+## rad1-2612262215b45-077
+- Image rocov2-train-047204: de Oliveira GA et al. (2015), CC BY, via PubMed Central (PMC4725401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725401>. Published caption: "Anteroposterior view of chest in a three-year-old boy undergoing treatment for constipation with mineral oil e diagnosis of bronchopneumonia refractory to antibiotics. Coalescent opacities in both lungs, with "butterfly wing" distribution. In the clinical cont"
