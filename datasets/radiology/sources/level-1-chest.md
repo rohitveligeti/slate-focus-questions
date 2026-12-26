@@ -280,3 +280,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-100
 - Image rocov2-train-028192: Aga Z et al. (2016), CC BY, via PubMed Central (PMC4754474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4754474>. Published caption: "Chest X-ray displaying pneumomediastinum (indicated by black arrows) and left-sided pleural effusion."
+
+## rad1-2612261620821-006
+- Image rocov2-train-046576: Salah O et al. (2020), CC BY, via PubMed Central (PMC7544614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544614>. Published caption: "CT of the thorax demonstrating bilateral emphysematous bullous changes with pneumothorax"
+
+## rad1-2612261620821-008
+- Image rocov2-train-053697: Blanco Jimenez J et al. (2021), CC BY, via PubMed Central (PMC8135628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8135628>. Published caption: "Axial section of the CT pulmonary angiogram. Multiple rounded pulmonary angiosarcoma metastatic lesions. Yellow arrows: Multiple pulmonary nodules"
+
+## rad1-2612261620821-014
+- Image rocov2-train-002986: Li X et al. (2017), CC BY, via PubMed Central (PMC5589697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5589697>. Published caption: "CT scan showed decreased pleural effusion with lung recruitment"
+
+## rad1-2612261620821-015
+- Image rocov2-train-042597: Avanesov M et al. (2021), CC BY, via PubMed Central (PMC7809820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809820>. Published caption: "Transversal CT image of a 43-year old male smoker with extensive paraseptal emphysema in both apical upper lobes (white arrowheads) and multiple bilateral pulmonary cysts (white arrows)"
+
+## rad1-2612261620821-020
+- Image rocov2-train-008000: Mopeli RK et al. (2020), CC BY, via PubMed Central (PMC8203073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203073>. Published caption: "Chest computed tomography scan showing a right lower-lobe collapse consolidation (indicated by arrow)."
+
+## rad1-2612261620821-022
+- Image rocov2-train-013739: Ben Abdallah AK et al. (2019), CC BY, via PubMed Central (PMC6500519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6500519>. Published caption: "Radiography shows multiple hydatid cysts of the lungs, one in the right side and two in the left side"
+
+## rad1-2612261620821-025
+- Image rocov2-train-052251: Elouazzani H et al. (2011), CC BY, via PubMed Central (PMC3130682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3130682>. Published caption: "CT of thorax. It shows a round cystic tumor, with significant calcification in the right anterior mediastinum."
+
+## rad1-2612261620821-043
+- Image rocov2-train-053966: Moremi MD et al. (2018), CC BY, via PubMed Central (PMC8432928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432928>. Published caption: "Middle mediastinal cystic mass with mass effect on the superior vena cava and trachea and with associated anterior displacement of the anterior mediastinum, left lung collapse and right lung compensatory hyperinflation."
+
+## rad1-2612261620821-051
+- Image rocov2-train-000349: Ren T et al. (2012), CC BY, via PubMed Central (PMC3295565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295565>. Published caption: "CT findings of angiosarcoma of the diaphragm (tumors were located under the chest, a huge volume, heterogeneous enhancement, No mediastinal lymph nodes)."
+
+## rad1-2612261620821-059
+- Image rocov2-train-055035: Mistry JH et al. (2013), CC BY, via PubMed Central (PMC3685585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3685585>. Published caption: "CT chest showing tumor in left upper lobe."
+
+## rad1-2612261620821-090
+- Image rocov2-test-008458: Said UN et al. (2021), CC BY, via PubMed Central (PMC8525690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525690>. Published caption: "Chest X-ray on presentation.Chest X-ray taken on presentation at the Accident and ED showing focal consolidation in both lung fields in keeping with severe community-acquired pneumonia."
+
+## rad1-2612261620821-100
+- Image rocov2-train-044191: Sajid F et al. (2021), CC BY, via PubMed Central (PMC8437086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437086>. Published caption: "CT scan of the chest with contrast (axial image) shows traction bronchiectasis (yellow arrow) and subpleural reticulations (red arrowhead) in the right lung base that is suggestive of progressive fibrosis"

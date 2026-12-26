@@ -67,3 +67,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-082
 - Image rocov2-train-000325: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "MRI T2-weighted Sequence, Coronal Plane Image. Congenital Scoliosis from Hemivertebra Patient # 21. MRI demonstrates convex zone deficiency in the vertebral body growth plate."
+
+## rad1-2612261620821-001
+- Image rocov2-train-011497: Sarlak AY et al. (2009), CC BY, via PubMed Central (PMC2633314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633314>. Published caption: "Eight-year-old girl with Lenke type 3CN scoliosis (Patient no 7) Preoperative anteroposterior radiograph shows 50.4° thoracic curve and 60.6° lumbar curve."
+
+## rad1-2612261620821-010
+- Image rocov2-train-021611: Jiang B et al. (2014), CC BY, via PubMed Central (PMC4202694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4202694>. Published caption: "Three-dimensional reconstruction of computed tomography showed spinal fracture-dislocation of T6 to T7."
+
+## rad1-2612261620821-037
+- Image rocov2-train-018443: Kamat AS et al. (2015), CC BY, via PubMed Central (PMC4725614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725614>. Published caption: "Axial T2-weighted MRI of the thoracic spine demonstrating invasive hydatidosis"
+
+## rad1-2612261620821-079
+- Image rocov2-train-035695: Mehdipour-Dastjerdi R et al. (2018), CC BY, via PubMed Central (PMC6131336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6131336>. Published caption: "Longitudinal extensive transverse myelitis (LETM)"

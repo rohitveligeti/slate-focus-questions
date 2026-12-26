@@ -133,3 +133,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-098
 - Image rocov2-train-013600: Najoui M et al. (2013), CC BY, via PubMed Central (PMC3617614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3617614>. Published caption: "KUB showing two giant prostatic calculi"
+
+## rad1-2612261620821-003
+- Image rocov2-train-010091: Shiza ST et al. (2021), CC BY, via PubMed Central (PMC8046683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046683>. Published caption: "CT abdomen showing multiple varying-sized cysts replacing parenchyma in both kidneys and liver (blue arrows).CT; computed tomography."
+
+## rad1-2612261620821-021
+- Image rocov2-test-009620: Fujita N et al. (2022), CC BY, via PubMed Central (PMC9290772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9290772>. Published caption: "Contrast‐enhanced computed tomography of the abdomen. Bilateral bladder hernias are shown as fluid‐filled structures continuous with the bladder"
+
+## rad1-2612261620821-023
+- Image rocov2-train-054974: Blanc J et al. (2021), CC BY, via PubMed Central (PMC8164811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164811>. Published caption: "Computed tomography image of the left renal mass at diagnosis."
+
+## rad1-2612261620821-034
+- Image rocov2-train-043441: Topaktaş R et al. (2011), CC BY, via PubMed Central (PMC3182766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182766>. Published caption: "Preoperative oblique cystography shows extravasation of contrast material through the fistula from bladder to the rectum."
+
+## rad1-2612261620821-040
+- Image rocov2-train-025686: Alam R et al. (2016), CC BY, via PubMed Central (PMC4887639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4887639>. Published caption: "CT with contrast of the abdomen and pelvis demonstrating 3.2 cm anterior bladder mass (red arrow). The mass is a smooth, well-circumscribed lesion, which would be atypical for urothelial cell carcinoma."
+
+## rad1-2612261620821-063
+- Image rocov2-valid-001071: Kamanda MI (2021), CC BY, via PubMed Central (PMC8803247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803247>. Published caption: "Coronal reformat showing the PUJ obstruction due to lower pole crossing vessels. Retroaortic Left renal vein (1) and Inferior pole Left renal artery (2)."
+
+## rad1-2612261620821-065
+- Image rocov2-train-030525: Bartholomew R et al. (2021), CC BY, via PubMed Central (PMC8421185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421185>. Published caption: "CT cystogram showing contrast extravasation into peritoneum and a small amount of free peritoneal air."
+
+## rad1-2612261620821-066
+- Image rocov2-train-039555: Kumar A et al. (2015), CC BY, via PubMed Central (PMC5438011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438011>. Published caption: "Plain CT scan showing subcapsular hematoma over anteromedial surface of transplanted kidney (arrow)."
+
+## rad1-2612261620821-069
+- Image rocov2-train-012414: Antonescu O et al. (2021), CC BY, via PubMed Central (PMC8269974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269974>. Published caption: "Coronal reconstruction of portal venous phase contrast-enhanced CT abdomen and pelvis demonstrates acute hemorrhage at the superior pole of the left kidney with active extravasation."
+
+## rad1-2612261620821-075
+- Image rocov2-valid-008155: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "A 67-year-old male with dyspnea. Chest CT showing a hyperdense renal cyst (arrow)."
+
+## rad1-2612261620821-092
+- Image rocov2-train-003219: Ishibashi Y et al. (2014), CC BY, via PubMed Central (PMC4132431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4132431>. Published caption: "Enhanced abdominal computed tomography. An abdominal computed tomography image showing a hemorrhagic cyst in the upper pole of the left kidney (arrowheads)."
+
+## rad1-2612261620821-098
+- Image rocov2-train-059189: Elmoheen A et al. (2020), CC BY, via PubMed Central (PMC7437116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437116>. Published caption: "CT KUB showing right moderate to severe hydronephrosis (red arrow).CT KUB, computed tomography of the kidney and the urinary bladder"

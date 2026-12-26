@@ -34,3 +34,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-032
 - Image rocov2-train-049661: Wani I et al. (2010), CC BY, via PubMed Central (PMC2884461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884461>. Published caption: "Computed tomography scan showing large cyst in the abdomen arising from the right adenexa"
+
+## rad1-2612261620821-004
+- Image rocov2-train-055867: Shrestha BM et al. (2021), CC BY, via PubMed Central (PMC7900347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900347>. Published caption: "CT scan (transverse section) showing foreign body (rod) posterior to Urinary bladder and anterior to rectum."
+
+## rad1-2612261620821-039
+- Image rocov2-test-001447: Buonomo F et al. (2022), CC BY, via PubMed Central (PMC8774433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774433>. Published caption: "Acquired pseudoaneurysm from the ascending branch of the left uterine artery. Note the to-and-fro sign and the yin-yang image."
+
+## rad1-2612261620821-046
+- Image rocov2-valid-001917: Buonomo F et al. (2022), CC BY, via PubMed Central (PMC9101565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9101565>. Published caption: "Transvaginal US picture of a multilocular-solid lesion with papillary projections (high-grade clear cell adenocarcinoma of the ovary)."
+
+## rad1-2612261620821-062
+- Image rocov2-train-019267: Machairiotis N et al. (2013), CC BY, via PubMed Central (PMC3942279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3942279>. Published caption: "Endometrioma in the abdominal wall at point of the cesarian section [T-1w.i. and fat saturation technique]."
+
+## rad1-2612261620821-094
+- Image rocov2-train-025037: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Serous cystadenoma of the broad ligament in a 19-year-old woman. Axial T2-weighted imaging showing a unilocular cystic tumor (asterisk) clearly demarked from the left ovary (arrow) and the uterus (triangle)."

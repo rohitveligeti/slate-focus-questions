@@ -163,3 +163,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-090
 - Image rocov2-test-006202: Konarski W et al. (2022), CC BY, via PubMed Central (PMC9407887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9407887>. Published caption: "Ganglion cysts (dotted line) compressing the ulnar nerve (arrows)."
+
+## rad1-2612261620821-016
+- Image rocov2-train-039422: Iftikhar N et al. (2021), CC BY, via PubMed Central (PMC8418586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418586>. Published caption: "Patient’s shoulder radiograph pre-reduction with an outline of the Hill-Sachs fracture and an arrow pointing toward the Hill-Sachs lesion on the humeral head. Outlined in yellow is a loose fracture fragment."
+
+## rad1-2612261620821-019
+- Image rocov2-train-014405: Al Kaissi A et al. (2006), CC BY, via PubMed Central (PMC1624850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1624850>. Published caption: "Hand x-ray showed synostosis between capitate-hamate-and lunate-triquetrum."
+
+## rad1-2612261620821-055
+- Image rocov2-train-029067: Cusco X et al. (2009), CC BY, via PubMed Central (PMC2724434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2724434>. Published caption: "Lateral radiograph showing the kneecap in superior dislocation with blocking in the osteophytosis of the inferior patellar pole and femoral osteophyte."
+
+## rad1-2612261620821-077
+- Image rocov2-train-005010: Sweiti H et al. (2018), CC BY, via PubMed Central (PMC5859890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5859890>. Published caption: "Preoperative MRI scan in a patient with type B sciatic nerve involvement and G2 liposarcoma."
+
+## rad1-2612261620821-081
+- Image rocov2-train-014531: Aslam HM et al. (2020), CC BY, via PubMed Central (PMC7417320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417320>. Published caption: "Arrow head indicating right thigh hematoma."
+
+## rad1-2612261620821-089
+- Image rocov2-train-010411: Mehdi Nasab SA (2013), CC BY, via PubMed Central (PMC3876504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3876504>. Published caption: "Anteroposterior Radiograph of the Shoulder Showing Displaced Fracture of the Acromial Base"
+
+## rad1-2612261620821-095
+- Image rocov2-test-000473: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9227729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9227729>. Published caption: "Magnetic resonance imaging of the chest showing osteomyelitis in the manubrium (arrow) with associated phlegmonous change and evidence of septic arthritis (arrow) in the left sternoclavicular joint"

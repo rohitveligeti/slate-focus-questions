@@ -307,3 +307,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-097
 - Image rocov2-train-030855: Verma S et al. (2010), CC BY, via PubMed Central (PMC3017930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017930>. Published caption: "Coronary angiogram in left anterior oblique (LAO) 40° view showing total occlusion of RCA with absent distal flow"
+
+## rad1-2612261620821-007
+- Image rocov2-train-057584: Bravman JT et al. (2008), CC BY, via PubMed Central (PMC2637899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2637899>. Published caption: "Same case as in figure 1. Angiography demonstrates a traumatic axillary artery pseudoaneurysm (arrow)."
+
+## rad1-2612261620821-009
+- Image rocov2-train-057089: Kikuchi H et al. (2016), CC BY, via PubMed Central (PMC6243320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243320>. Published caption: "Curved multiplanar reconstruction of CT angiography showing a segmental occlusive acute embolism of the mid portion of the main trunk of superior mesenteric artery proximal to the ileocolic artery (arrows)."
+
+## rad1-2612261620821-028
+- Image rocov2-valid-002773: Feng J et al. (2022), CC BY, via PubMed Central (PMC9234165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234165>. Published caption: "Chest X-ray shows dextrocardia in this patient with situs inversus."
+
+## rad1-2612261620821-030
+- Image rocov2-valid-002430: Huang D et al. (2022), CC BY, via PubMed Central (PMC9427664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427664>. Published caption: "Coronal view CTA demonstrating aortic ulceration with pseudoaneurysm and intramural hematoma extending through the aortic wall"
+
+## rad1-2612261620821-041
+- Image rocov2-train-041650: Dhillon SK et al. (2011), CC BY, via PubMed Central (PMC5358128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358128>. Published caption: "Right coronary artery (RCA) pre-intervention revealing 90% occlusion of the mid RCA with thrombus formation."
+
+## rad1-2612261620821-047
+- Image rocov2-train-014246: Dusaud M et al. (2015), CC BY, via PubMed Central (PMC4426900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426900>. Published caption: "Computerized tomography (CT) scan of the abdomen demonstrating the thrombus extended from the left renal vein to the IVC. The arrow indicates the 40 mm thrombus."
+
+## rad1-2612261620821-052
+- Image rocov2-valid-007520: Tanaka Y et al. (2022), CC BY, via PubMed Central (PMC8881121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881121>. Published caption: "Coronary angiography image. Coronary angiogram on admission in Case 1 shows the total occlusion of the mid circumflex"
+
+## rad1-2612261620821-057
+- Image rocov2-test-001295: Bowers KM et al. (2022), CC BY, via PubMed Central (PMC9124481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124481>. Published caption: "CT chest with contrast demonstrating a pseudoaneurysm of the aorta (measurements) and air-fluid levels in surrounding tissues (arrows)."
+
+## rad1-2612261620821-058
+- Image rocov2-train-040405: Au-Yong I et al. (2010), CC BY, via PubMed Central (PMC2843665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843665>. Published caption: "3-dimensional reconstructions of the CT better demonstrating the anatomical relationships and demonstrating communication between the connection between the SMA and the aneurysm sac (arrow)."
+
+## rad1-2612261620821-073
+- Image rocov2-train-021928: Atzeni F et al. (2018), CC BY, via PubMed Central (PMC5819573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819573>. Published caption: "Coronary CT: chronic total occlusion of left anterior descending artery."
+
+## rad1-2612261620821-074
+- Image rocov2-train-019045: Al-Said Y et al. (2013), CC BY, via PubMed Central (PMC3787621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787621>. Published caption: "Echocardiogram showing left atrial myxoma (arrow)."
+
+## rad1-2612261620821-083
+- Image rocov2-train-039251: Sedhai YR et al. (2019), CC BY, via PubMed Central (PMC6381552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6381552>. Published caption: "Selective right renal angiogram showing renal artery branch aneurysm with extravascular leakage of contrast."
+
+## rad1-2612261620821-084
+- Image rocov2-test-006684: Hamid K et al. (2022), CC BY, via PubMed Central (PMC9275549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275549>. Published caption: "Computed tomography angiogram for pulmonary embolism. Yellow arrow pointing to contrast filling defect at the location of the right atrial thrombus."
+
+## rad1-2612261620821-085
+- Image rocov2-train-004088: Ranard LS et al. (2020), CC BY, via PubMed Central (PMC7543370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7543370>. Published caption: "Transthoracic echocardiogram. Parasternal short-axis view demonstrating apical left ventricle thrombus (arrow)."
+
+## rad1-2612261620821-086
+- Image rocov2-train-038266: Kamath S et al. (2021), CC BY, via PubMed Central (PMC8202806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202806>. Published caption: "Green arrow showing complete occlusion of the right external illiac artery compared to orange artery showing patent left external iliac artery."
+
+## rad1-2612261620821-087
+- Image rocov2-train-008908: Argov O et al. (2013), CC BY, via PubMed Central (PMC3548697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3548697>. Published caption: "TEE showing a thrombus in the left atrium (arrow)."
+
+## rad1-2612261620821-093
+- Image rocov2-test-008729: Rigby R et al. (2022), CC BY, via PubMed Central (PMC9197737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197737>. Published caption: "Axial computed tomography demonstrating significant stenosis of the left internal carotid artery (black arrow) vs the patent right internal carotid artery (white arrow)."
+
+## rad1-2612261620821-096
+- Image rocov2-train-052215: Huette P et al. (2020), CC BY, via PubMed Central (PMC7758117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7758117>. Published caption: "Angio-computed tomography scan on sagittal view showing an acute Type A aortic dissection with complete malperfusion of inferior mesenteric and iliac arteries."
+
+## rad1-2612261620821-099
+- Image rocov2-train-030161: Herfarth HH et al. (2009), CC BY, via PubMed Central (PMC2659789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2659789>. Published caption: "Pericardial effusion in a 47-year-old patient with active Crohn's disease."

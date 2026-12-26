@@ -175,3 +175,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-092
 - Image rocov2-train-056376: Shankar Hari M et al. (2010), CC BY, via PubMed Central (PMC2923168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923168>. Published caption: "Computed tomography image showing significant edema predominantly in the supratentorial region."
+
+## rad1-2612261620821-013
+- Image rocov2-train-051339: Betka J et al. (2014), CC BY, via PubMed Central (PMC4058457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058457>. Published caption: "CT scan of patient with intracerebellar haematoma."
+
+## rad1-2612261620821-033
+- Image rocov2-valid-005689: Agarwal S A et al. (2022), CC BY, via PubMed Central (PMC9491627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491627>. Published caption: "MRV image at presentation. Thrombosis of the left transverse dural venous sinus (black arrow); MRV: magnetic resonance venography"
+
+## rad1-2612261620821-056
+- Image rocov2-train-013705: Nguyen TK et al. (2015), CC BY, via PubMed Central (PMC4659581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4659581>. Published caption: "Preoperative MRI of the HeadAxial slice. T2-weighted image that demonstrates a solitary 2.9 cm left occipital lobe adenocarincoma, metastatic from a lung primary."
+
+## rad1-2612261620821-076
+- Image rocov2-test-003922: Hsu CC et al. (2022), CC BY, via PubMed Central (PMC9276179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276179>. Published caption: "Sagittal view of T1-weighted sellar MRI: a pituitary macroadenoma with mild displacement of the optic chiasm. MRI = magnetic resonance imaging."

@@ -31,3 +31,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-043
 - Image rocov2-test-009697: Dayasiri K et al. (2022), CC BY, via PubMed Central (PMC9579550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579550>. Published caption: "Healing intrauterine fractures"
+
+## rad1-2612261620821-002
+- Image rocov2-train-054204: Diaconescu S et al. (2016), CC BY, via PubMed Central (PMC4753337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4753337>. Published caption: "Foreign body at the cardia of a 6-year-old boy."
+
+## rad1-2612261620821-026
+- Image rocov2-train-053992: Lardhi AA (2010), CC BY, via PubMed Central (PMC3045108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3045108>. Published caption: "Radiographic finding of infant with ALCAPA shows cardiomegaly and pulmonary congestion"
+
+## rad1-2612261620821-044
+- Image rocov2-valid-002238: Shikhrakar S et al. (2022), CC BY, via PubMed Central (PMC9192219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9192219>. Published caption: "Diffuse osteopenic changes and fractures of ribs (marked more on left hemithorax shown by arrowhead)."
+
+## rad1-2612261620821-068
+- Image rocov2-train-041403: Uzun O et al. (2007), CC BY, via PubMed Central (PMC3225855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3225855>. Published caption: "Rhabdomyoma on the tricuspid valve with some inflow obstruction in a different patient."
+
+## rad1-2612261620821-071
+- Image rocov2-train-007958: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 25-week fetus with the left congenital diaphragmatic hernia. Fetal CMR FIESTA four-chamber view image shows the stomach herniated into the left chest (arrow) and the heart pushed to the right side (open arrow)"

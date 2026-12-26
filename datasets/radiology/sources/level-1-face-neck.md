@@ -115,3 +115,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-076
 - Image rocov2-train-013850: Sharma SB et al. (2012), CC BY, via PubMed Central (PMC3542898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542898>. Published caption: "Lateral neck radiographic image (barium swallow study) of a patient who developed retropharyngeal abscess secondary to fish bone ingestion trauma."
+
+## rad1-2612261620821-011
+- Image rocov2-train-006462: Arifa SP et al. (2019), CC BY, via PubMed Central (PMC6504031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6504031>. Published caption: "Occlusal radiograph showing salivary gland calculi"
+
+## rad1-2612261620821-017
+- Image rocov2-valid-007606: Gism Elseed I et al. (2022), CC BY, via PubMed Central (PMC9009272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009272>. Published caption: "Neck CT: sagittal section of right deep cervical lymphadenopathy with central necrosis."
+
+## rad1-2612261620821-024
+- Image rocov2-valid-007924: Gima E et al. (2022), CC BY, via PubMed Central (PMC9508323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508323>. Published caption: "Axial view of the patient’s CT PNSThe osteoma is indicated by the green arrow.CT: computed tomography; PNS: paranasal sinus"
+
+## rad1-2612261620821-032
+- Image rocov2-valid-002671: Seçin I et al. (2021), CC BY, via PubMed Central (PMC8558305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8558305>. Published caption: "CT image of primary sinonasal SDC tumor (indicated by black arrows)."
+
+## rad1-2612261620821-045
+- Image rocov2-train-000029: Kelesidis T et al. (2010), CC BY, via PubMed Central (PMC2882928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882928>. Published caption: "Coronal view of the intra-nasal foreign body."
+
+## rad1-2612261620821-053
+- Image rocov2-train-057173: Cikojević D et al. (2014), CC BY, via PubMed Central (PMC4096441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096441>. Published caption: "Coronal multislice computed tomography image of osteoblastoma."
+
+## rad1-2612261620821-060
+- Image rocov2-train-047183: Baek JH et al. (2020), CC BY, via PubMed Central (PMC7402911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7402911>. Published caption: "Post-intubation computed tomographic image of the neck. Axial view shows a retropharyngeal hematoma occupying the whole retropharyngeal space (arrows) and the endotracheal tube maintaining airway patency."
+
+## rad1-2612261620821-080
+- Image rocov2-train-057022: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "Orthopentamogram of the 9 years old male with cleido-cranial dysplasia showing deciduous retained teeth, numerous supernumerary teeth and dental age lagging behind chronological age"

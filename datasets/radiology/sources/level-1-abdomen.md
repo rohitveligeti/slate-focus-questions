@@ -283,3 +283,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226161402e-099
 - Image rocov2-train-030988: Manian U et al. (2009), CC BY, via PubMed Central (PMC3614750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614750>. Published caption: "Computed Tomography (portal venous phase images) showing small segmental splenic infarcts (10-20% volume)."
+
+## rad1-2612261620821-005
+- Image rocov2-train-033047: Singla A et al. (2010), CC BY, via PubMed Central (PMC5139855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139855>. Published caption: "Abdominal radiograph showing a partial small bowel obstruction with retained capsule."
+
+## rad1-2612261620821-012
+- Image rocov2-train-024829: Ahmed M et al. (2021), CC BY, via PubMed Central (PMC8301727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8301727>. Published caption: "CT angiogram of the abdomen (coronal plane).Pseudoaneurysm: contrast outside the vessel depicted by the red arrow.Grade IV liver injury depicted by the black arrow."
+
+## rad1-2612261620821-018
+- Image rocov2-train-052168: Duarte F et al. (2016), CC BY, via PubMed Central (PMC5021469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021469>. Published caption: "Chest/abdomen X-ray showing right pneumothorax and also air under diaphragm suggesting perforated viscus."
+
+## rad1-2612261620821-027
+- Image rocov2-test-000238: Schweitzer D et al. (2021), CC BY, via PubMed Central (PMC8521232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8521232>. Published caption: "Coronal CT image, the largest diameter of the caecum is 10 cm, intestinal pneumatosis is indicated by 1 arrow."
+
+## rad1-2612261620821-029
+- Image rocov2-train-039143: Ietto G et al. (2021), CC BY, via PubMed Central (PMC8134727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8134727>. Published caption: "CT-scan coronal view: the abscesses were deeply in both the psoas muscles."
+
+## rad1-2612261620821-031
+- Image rocov2-train-032176: Hoilat GJ et al. (2021), CC BY, via PubMed Central (PMC7872947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872947>. Published caption: "Abdominal computed tomography (CT) showing a nodular contour of the liver concerning for liver cirrhosis (blue arrowhead) and splenomegaly (red arrowhead)"
+
+## rad1-2612261620821-035
+- Image rocov2-test-008671: Thalheimer A et al. (2021), CC BY, via PubMed Central (PMC8536528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8536528>. Published caption: "CT Abdomen with evidence of a small bowel obstruction at two contiguous points (white arrows) by means of closed loop obstruction. See also dilated small bowel loops proximal to closed loop site."
+
+## rad1-2612261620821-036
+- Image rocov2-train-000702: Leitão P et al. (2017), CC BY, via PubMed Central (PMC5282424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5282424>. Published caption: "Axial contrast enhanced CT image nicely shows the hypodense lesions with water density and multiple smaller cysts at the periphery of the larger cysts (daughter cysts, arrowheads)."
+
+## rad1-2612261620821-038
+- Image rocov2-train-056104: Saroj SK et al. (2016), CC BY, via PubMed Central (PMC5198190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5198190>. Published caption: "CT scan showing stomach herniation in left Bochdalek hernia."
+
+## rad1-2612261620821-042
+- Image rocov2-train-031688: Mifune Y et al. (2012), CC BY, via PubMed Central (PMC3350244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350244>. Published caption: "An abdominal CT showed about a 6 cm hematoma in the retroperitoneal space (arrow)."
+
+## rad1-2612261620821-048
+- Image rocov2-train-053551: Inayat F et al. (2018), CC BY, via PubMed Central (PMC6298624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6298624>. Published caption: "Computed tomography abdomen showing enlarged and edematous pancreas with smooth, indistinct margins, nonvisualized pancreatic duct, and peripancreatic fat stranding.Arrow indicates the above-mentioned findings."
+
+## rad1-2612261620821-049
+- Image rocov2-train-025930: Asfaw SH et al. (2013), CC BY, via PubMed Central (PMC3662113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3662113>. Published caption: "Axial CT scan showing a wedge shaped low-attenuation area in the spleen representing an area of infarction (red arrow)."
+
+## rad1-2612261620821-050
+- Image rocov2-train-053581: Dumas-Campagna M et al. (2014), CC BY, via PubMed Central (PMC4039102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4039102>. Published caption: "Barium swallow showing a short esophageal stenosis at the C5-C6 level and a long esophageal stenosis in the mid esophagus."
+
+## rad1-2612261620821-054
+- Image rocov2-train-007681: Bardonnet K et al. (2013), CC BY, via PubMed Central (PMC3564901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3564901>. Published caption: "Abdominal CT Scan (1982): alveolar echinococcosis heterogeneous lesion of the right lobe of the liver, including a large necrotic area (N) and a calcified area (C)."
+
+## rad1-2612261620821-061
+- Image rocov2-train-015221: Sheets NW et al. (2021), CC BY, via PubMed Central (PMC8110284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110284>. Published caption: "Traumatic left lumbar hernia."
+
+## rad1-2612261620821-064
+- Image rocov2-valid-008502: Martelo R et al. (2021), CC BY, via PubMed Central (PMC8711260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8711260>. Published caption: "Contrast-enhanced CT scan (axial plane) on admission showing heterogeneous splenomegaly with several hyperdense areas, corresponding to intrasplenic and subcapsular hematomas together with rupture of the splenic capsule."
+
+## rad1-2612261620821-067
+- Image rocov2-train-026141: Abunnaja S et al. (2014), CC BY, via PubMed Central (PMC4150516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4150516>. Published caption: "Coronal CT view: intercostal hernia between 10th rib and 11th rib at left midaxillary line (white arrow)."
+
+## rad1-2612261620821-070
+- Image rocov2-train-052796: Ishimaru D et al. (2010), CC BY, via PubMed Central (PMC3265240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3265240>. Published caption: "Chest radiograph obtained in the barium-swallowing examination showing stricture of the distal oesophagus. The black arrow indicates the oesophageal stenosis."
+
+## rad1-2612261620821-072
+- Image rocov2-train-032299: De Silva WS et al. (2016), CC BY, via PubMed Central (PMC4947321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4947321>. Published caption: "An axial section of the computed tomography enterogram showing the duodenal mucosal intussusceptum (*) and the duodenal polyp as the lead point of the intussusception (**)"
+
+## rad1-2612261620821-078
+- Image rocov2-train-011595: Manganyi R et al. (2020), CC BY, via PubMed Central (PMC8203059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203059>. Published caption: "Repeat computed tomography chest scan showing intact splenic cyst and left effusion."
+
+## rad1-2612261620821-082
+- Image rocov2-train-034990: Wronski M et al. (2011), CC BY, via PubMed Central (PMC3423715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423715>. Published caption: "CT scan shows the desmoid tumour of the mesentery infiltrating the small bowel: a well-defined hypodense and homogenous mass diffusely attached to the bowel wall."
+
+## rad1-2612261620821-088
+- Image rocov2-train-015255: Salemans PB et al. (2013), CC BY, via PubMed Central (PMC3736546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3736546>. Published caption: "Plain abdominal radiograph showing Rigler's triad (pneumobilia indicated by the circle, ectopic gallstone indicated by the arrow, and bowel distension indicated by the asterisk)."
+
+## rad1-2612261620821-091
+- Image rocov2-train-041284: Tadano S et al. (2014), CC BY, via PubMed Central (PMC4217767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4217767>. Published caption: "Upper gastrointestinal tract radiography revealed an esophageal submucosal tumor (arrow) at the distal esophagus."
+
+## rad1-2612261620821-097
+- Image rocov2-train-022348: Eze VN (2016), CC BY, via PubMed Central (PMC6180850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Longitudinal view of intussuscepted bowel on ultrasound measuring 8.2 cm."
