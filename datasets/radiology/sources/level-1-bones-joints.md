@@ -1753,3 +1753,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-074
 - Image rocov2-test-000259: Gomez DN et al. (2022), CC BY, via PubMed Central (PMC9017913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9017913>. Published caption: "T2 weighted image showing a persistent spinoglenoid cyst of the shoulder following initial surgery. There is further atrophy of the infraspinatus muscle compared to the earlier MRI pre-operatively."
+
+## rad1-26122621264f7-006
+- Image rocov2-train-000535: Datt R et al. (2021), CC BY, via PubMed Central (PMC8038924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038924>. Published caption: "CT scan (axial section) of the left shoulder showing the anteriorly dislocated humeral head (arrow head) locked over the anterior glenoid (asterisk mark) with a large Hill-Sachs lesion (thick arrow) and an associated greater tuberosity fracture (thin arrow)."
+
+## rad1-26122621264f7-008
+- Image rocov2-train-036537: Murray JC et al. (2014), CC BY, via PubMed Central (PMC3978388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3978388>. Published caption: "Sagittal T1 TSE magnetic resonance image of right shoulder showing a homogenous lesion (arrow) compatible with an intermuscular lipoma under the posterior aspect of the deltoid, extending to the undersurface of the acromion."
+
+## rad1-26122621264f7-010
+- Image rocov2-test-009939: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 27-year-old man who had been struck by a motor vehicle traveling at high speed. Anteroposterior X-ray of the forearm taken with a plaster splint showing a fracture of the distal radial diaphysis (thin arrow), accompanied by diastasis of the distal radioulnar"
+
+## rad1-26122621264f7-012
+- Image rocov2-train-032599: Mautone M et al. (2014), CC BY, via PubMed Central (PMC4070323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4070323>. Published caption: "Computed tomography demonstrates soft tissue abscess formations anterior to the distal tibia with fluid (short arrow) and air-fluid levels (long arrow). Gas locules in the midfoot bones and extensive subcutaneous gas involving predominantly the dorsum of the f"
+
+## rad1-26122621264f7-015
+- Image rocov2-test-003493: Samelis PV et al. (2022), CC BY, via PubMed Central (PMC8815820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815820>. Published caption: "Two-stage revision for PJI after total replacement of the right hip using a prefabricated spacer.Breakage (yellow arrow) and dislocation (blue arrow) of the spacer out of the acetabulum (asterisk).PJI: Prosthetic joint infection."
+
+## rad1-26122621264f7-018
+- Image rocov2-train-039025: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 23-year-old male, human immunodeficiency virus status unknown, presented with left heel pain and a draining sinus. Sagittal T1-weighted fat sat, post-contrasted magnetic resonance imaging of the left hind foot demonstrates a small rim-enhancing collection in"
+
+## rad1-26122621264f7-028
+- Image rocov2-train-007331: Tzioupis C et al. (2011), CC BY, via PubMed Central (PMC3055835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3055835>. Published caption: "Anteroposterior radiograph demonstrating failure of the TGN with fracture of the proximal end of the nail, nonunion of the fracture site and varus deformity of the proximal femur."
+
+## rad1-26122621264f7-036
+- Image rocov2-valid-005492: Willinger L et al. (2022), CC BY, via PubMed Central (PMC9033723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033723>. Published caption: "Sagittal fat-suppressed proton density weighted MRI shows a separation of the posteromedial capsule and the posterior horn of the medial meniscus (ramp lesion, long →) and bone oedema at the posterior medial tibial plateau (thick →)"
+
+## rad1-26122621264f7-037
+- Image rocov2-test-004827: Ghazanfar H et al. (2021), CC BY, via PubMed Central (PMC8752125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752125>. Published caption: "MRI of the left upper extremity showing showed left humerus and proximal radius osteomyelitis, myositis of brachialis, brachioradialis, and triceps muscles (blue arrow), complex glenohumeral joint effusion, and biceps tenosynovitis. MRI: Magnetic Resonance Ima"
+
+## rad1-26122621264f7-053
+- Image rocov2-train-048795: Sonoda K et al. (2015), CC BY, via PubMed Central (PMC4630241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4630241>. Published caption: "A coronal T1-weighted magnetic resonance image obtained 8.5 months after the initiation of corticosteroid therapy for purpura nephritis. Note the low-intensity band lesion in the left femoral head but no obvious abnormality in the right femoral head"
+
+## rad1-26122621264f7-078
+- Image rocov2-train-058561: Boutin RD et al. (2018), CC BY, via PubMed Central (PMC6110058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6110058>. Published caption: "SLAP tear. Branching linear signal located posterior to the biceps anchor in a 19 year-old collegiate athlete on a coronal fat-suppressed T2-weighted image. Also note the presence of distal clavicle erosion and edema in this athlete with distal clavicular oste"
+
+## rad1-26122621264f7-084
+- Image rocov2-valid-009742: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "79-year-old male with psoriatic arthritis. Hand radiographs demonstrate diffuse soft-tissue swelling in the index finger (sausage finger). Small marginal erosions are present in the DIP joint along with mild fluffy periosteal reaction."
+
+## rad1-26122621264f7-096
+- Image rocov2-train-000238: Morio F et al. (2021), CC BY, via PubMed Central (PMC8189802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189802>. Published caption: "The plain radiograph before surgery. End-stage osteoarthritis was revealed in both hips."
+
+## rad1-26122621264f7-099
+- Image rocov2-train-050951: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2621127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2621127>. Published caption: "Anteroposterior pelvis radiograph showed progressive hip deformity in connection with progressive dislocation and deficiency of the acetabulum. There was posterior dislocation of the left hip at the age of 11 years. Proximal femoral osteotomy and a redirection"

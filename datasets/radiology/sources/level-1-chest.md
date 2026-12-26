@@ -3460,3 +3460,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-095
 - Image rocov2-train-025395: Kunihiro Y et al. (2021), CC BY, via PubMed Central (PMC8093369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093369>. Published caption: "A 29-year-old man with bacterial pneumonia under treatment for acute leukemia. High-resolution computed tomography shows patchy ground-glass attenuation with bronchovascular bundle thickening (arrow)"
+
+## rad1-26122621264f7-002
+- Image rocov2-train-043264: von Ranke FM et al. (2017), CC BY, via PubMed Central (PMC5347503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347503>. Published caption: "A 52-year-old woman with tuberous sclerosis complex presenting with sudden onset of right chest pain and dyspnoea. Axial CT image obtained with the lung window setting shows right-sided pneumothorax and numerous thin-walled cysts scattered throughout the lungs"
+
+## rad1-26122621264f7-005
+- Image rocov2-train-022207: Elsayed AG et al. (2018), CC BY, via PubMed Central (PMC6065618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6065618>. Published caption: "10/2012: One year after resection of primary tumor, computed tomography (CT) lung shows new left lower lung nodule."
+
+## rad1-26122621264f7-014
+- Image rocov2-train-033266: Chaaya G et al. (2017), CC BY, via PubMed Central (PMC5323025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5323025>. Published caption: "CT scan of the chest with IV contrast. A thrombus (white arrow) in the left superior pulmonary vein stump after left upper lobectomy [6]."
+
+## rad1-26122621264f7-016
+- Image rocov2-train-012850: Aghayev A et al. (2020), CC BY, via PubMed Central (PMC7434252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434252>. Published caption: "Patient 1, three-dimensional reconstruction of pulmonary embolus in left interlobar pulmonary embolus (axial view) (white arrow) visualized by ferumoxytol-enhanced magnetic resonance angiography demonstrating total occlusion of the intravascular lumen."
+
+## rad1-26122621264f7-019
+- Image rocov2-train-037847: Chen CJ et al. (2012), CC BY, via PubMed Central (PMC3446638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446638>. Published caption: "CT image from a 48-year-old male patient diagnosed with hepatocellular carcinoma. The followup unenhanced CT of 18F-fluoride PET/CT, in the lung window, revealed numerous tiny pulmonary nodules in the bilateral lungs (arrows). The largest nodule was 0.6 cm in "
+
+## rad1-26122621264f7-025
+- Image rocov2-train-013578: Tilanus A et al. (2015), CC BY, via PubMed Central (PMC4525752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4525752>. Published caption: "CT scan (prior to treatment) showing diffuse pulmonary fibrosis (honeycombing) and bilateral pleural fluid collection."
+
+## rad1-26122621264f7-030
+- Image rocov2-train-025299: Zainuddin MA et al. (2010), CC BY, via PubMed Central (PMC2955228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955228>. Published caption: "Chest radiograph taken 3 months postoperatively showing lung metastasis and a moderate left pleural effusion. Preoperative chest radiograph was normal"
+
+## rad1-26122621264f7-033
+- Image rocov2-train-029695: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Pulmonary contusion and hemothorax in a patient who fell down of his bike. Axial MDCT in lung window at the level of left cardiac chamber shows right lower lung contusion (thin arrow) associated with ipsilateral hemothorax (thick arrow)."
+
+## rad1-26122621264f7-035
+- Image rocov2-train-045110: de Almeida JR et al. (2016), CC BY, via PubMed Central (PMC4938442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4938442>. Published caption: "Multiple regions of enhancement in the right breast on an axial T1-weighted fat-saturated post-contrast image. The lesion was biopsied, and the patient subsequently underwent surgery, which confirmed the diagnosis of multicentric invasive lobular carcinoma."
+
+## rad1-26122621264f7-042
+- Image rocov2-valid-007074: Yunus Shah M et al. (2022), CC BY, via PubMed Central (PMC9374115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9374115>. Published caption: "Contrast-enhanced computed tomography of the abdomen and chest showing a large diaphragmatic hernia with herniated bowel loops in the transverse colon, the splenic flexure of the colon with mesentery, the spleen, and the tail of the pancreas, as well as the co"
+
+## rad1-26122621264f7-044
+- Image rocov2-train-044734: Larcher R et al. (2017), CC BY, via PubMed Central (PMC5500973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500973>. Published caption: "Thoracic CT scan showing a cavitary community-acquired pneumonia due to A. pittii with the largest cavitation of the right lower lobe, three days after admission"
+
+## rad1-26122621264f7-048
+- Image rocov2-train-026610: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "Consolidation. Left upper lobe consolidation in a patient with infectious pneumonia. The lung attenuation is diffusely increased, with air bronchograms, and the underlying vessels are completely obscured by the airspace opacity. Ground-glass opacities are seen"
+
+## rad1-26122621264f7-051
+- Image rocov2-train-023223: Gu K et al. (2019), CC BY, via PubMed Central (PMC6777828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6777828>. Published caption: "Placement of ROIs within the tumor.Regions of interest were drawn on the outline of the enhancing portion of the tumor (Polygon with a dashed margin). Areas showing necrosis (arrow) or cavitation were excluded from the ROI. ‘Heterogeneity’ was the standard dev"
+
+## rad1-26122621264f7-059
+- Image rocov2-test-009117: Soldati G et al. (2022), CC BY, via PubMed Central (PMC9027485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027485>. Published caption: "B-lines with variable appearance (cardiogenic pulmonary edema). B-lines are qualitatively characterized by their brightness, the full screen extension, the pleural origin, and the presence or absence of internal modulation. Convex probe, 6 MHz."
+
+## rad1-26122621264f7-064
+- Image rocov2-train-041227: de Wolf SP et al. (2014), CC BY, via PubMed Central (PMC4335596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4335596>. Published caption: "Ultrasound image of the upper right lobe.The dotted arrows indicate the rib shadows. The horizontal arrow indicates the pleura. Between the dotted arrows B-lines can be seen in a pattern called ground-glass rockets, showing an interstitial syndrome."
+
+## rad1-26122621264f7-067
+- Image rocov2-valid-002138: D'Addio E et al. (2022), CC BY, via PubMed Central (PMC8883880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883880>. Published caption: "Left lung ultrasound showing a consolidation of the lung and the absence of the normal A lines."
+
+## rad1-26122621264f7-072
+- Image rocov2-train-036353: Marini T et al. (2017), CC BY, via PubMed Central (PMC5265201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265201>. Published caption: "Bronchiectasis due to recurrent aspiration. Axial CT imaging demonstrates sequela of chronic/recurrent aspiration with lower lobe-predominant bronchiectasis (solid arrows) and multiple ill-defined centrilobular and tree-in-bud nodules in the dependent portion "
+
+## rad1-26122621264f7-074
+- Image rocov2-train-049084: Mohamed Y et al. (2020), CC BY, via PubMed Central (PMC7484493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7484493>. Published caption: "An axial chest CT from a 60-year-old man with COVİD-19 pneumonia. Non-contrast-enhanced chest CT image showed multiple peripheral ground-glass opacities distributed in the bilateral lung fields, combined with consolidation"
+
+## rad1-26122621264f7-077
+- Image rocov2-train-026293: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 1. Chest computed tomography (CT) coronal view. Nonspecific sub pleural pulmonary infiltrates in the left upper lobe (yellow arrow). CT guided needle biopsy of this lesion revealed eosinophilic infiltrates consistent with acute eosinophilic pneumonia"
+
+## rad1-26122621264f7-079
+- Image rocov2-train-037211: Edrada EM et al. (2020), CC BY, via PubMed Central (PMC7154063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7154063>. Published caption: "Posteroanterior chest radiograph of patient 2, 27 January 2020 (illness day 10). Hazy infiltrates in both lung fields consistent with pneumonia"
+
+## rad1-26122621264f7-085
+- Image rocov2-test-006903: Khan AR et al. (2022), CC BY, via PubMed Central (PMC9136551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9136551>. Published caption: "Coronal contrast CT image showing arteriovenous (AV) malformations Coronal contrast reformatted CT image, set on the mediastinal window.Maximum intensity projection (MIP) software was applied to the images to make the vascular connections more conspicuous."
+
+## rad1-26122621264f7-094
+- Image rocov2-train-039254: Beg M et al. (2019), CC BY, via PubMed Central (PMC6467430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6467430>. Published caption: "Chest X-ray revealing hyper-inflated lungs without any focal consolidation."
+
+## rad1-26122621264f7-095
+- Image rocov2-train-003326: Moloney F et al. (2013), CC BY, via PubMed Central (PMC3784231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3784231>. Published caption: "Chest MRI (coronal T1 gradient echo sequence with intravenous gadolinium contrast enhancement) in a 50-year-old male patient with Castleman disease. The left paraspinal pleural-based mass demonstrates homogenous enhancement following intravenous gadolinium adm"

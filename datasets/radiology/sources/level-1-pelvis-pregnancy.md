@@ -331,3 +331,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-087
 - Image rocov2-train-007892: Phillips CH et al. (2015), CC BY, via PubMed Central (PMC5424419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424419>. Published caption: "36 year-old G2P1A1 female with a history of infertility × 3 years, presenting for baseline assessment of tubal patency prior to initiation of ART. HSG demonstrates normal contour of the endometrial cavity. The left fallopian tube opacifies normally and demonst"
+
+## rad1-26122621264f7-021
+- Image rocov2-train-051509: Hassani KI et al. (2010), CC BY, via PubMed Central (PMC2938513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938513>. Published caption: "Ultrasonography demonstrating free fluid adjacent to the kidney, consistent with a large amount of hemoperitoneum in a patient with ruptured ectopic pregnancy"
+
+## rad1-26122621264f7-043
+- Image rocov2-train-006560: Pan J et al. (2014), CC BY, via PubMed Central (PMC4186604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186604>. Published caption: "Computed tomography scan showing the location of the tumor beside the anus, and the appreciable affect on its normal structure."
+
+## rad1-26122621264f7-090
+- Image rocov2-train-002117: Lewiss RE et al. (2012), CC BY, via PubMed Central (PMC3480933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3480933>. Published caption: "Coronal view of left tubo-ovarian complex. A more organized heterogeneous collection consistent with an abscess."
+
+## rad1-26122621264f7-093
+- Image rocov2-train-003804: Stabile G et al. (2020), CC BY, via PubMed Central (PMC7555978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555978>. Published caption: "2D Transvaginal image of an interstitial ectopic pregnancy. The empty uterine cavity, the myometrial layer of less than 5 mm surrounding the GS, a chorionic sac separated and laterally located >1 cm from the sideward portion of the uterine cavity, the visualiz"

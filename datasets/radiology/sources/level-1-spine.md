@@ -601,3 +601,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-092
 - Image rocov2-valid-001148: Malinovic M et al. (2021), CC BY, via PubMed Central (PMC8547379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547379>. Published caption: "Preoperative MRI.Preoperative MRI indicating mild cord atrophy from C2 to C4, moderate stenosis at C2-C3 and C5-C7, and severe stenosis at C3-C5 (indicated by the arrow). In addition, disc herniation was noted at C4-C5 and C6-C7."
+
+## rad1-26122621264f7-001
+- Image rocov2-train-047360: Marrazzo A et al. (2021), CC BY, via PubMed Central (PMC8469574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8469574>. Published caption: "Cystic-like appearance of a tumor on the spinal cord in a three-year-old child. MRI was performed for headache. Sagittal T2-weighted image shows diffuse cervical–dorsal syringomyelia (arrowheads) not related to a neoplasm but to Chiari 1 syndrome. Migration of"
+
+## rad1-26122621264f7-013
+- Image rocov2-train-025719: Scheyerer MJ et al. (2013), CC BY, via PubMed Central (PMC3833842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3833842>. Published caption: "Lateral radiographs obtained 6 years after anterior screw fixation in a 77-year old man who suffered a type II odontoid fracture after fall of 3 meter. The image demonstrates a pseudarthrosis at the base of C2 with a breakage of the screw."
+
+## rad1-26122621264f7-039
+- Image rocov2-valid-008717: Wu W et al. (2022), CC BY, via PubMed Central (PMC9316733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316733>. Published caption: "Measurement of vertebral compression ratio is done using the following formula: B/[(A + C)/2]. A Anterior vertebral height of upper vertebra, B anterior vertebral height of fracture level, C anterior vertebral height of lower vertebra"
+
+## rad1-26122621264f7-049
+- Image rocov2-train-014404: Al Kaissi A et al. (2006), CC BY, via PubMed Central (PMC1624850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1624850>. Published caption: "showed spinal segmentation defects and marked thoracic scoliosis (Cobb angle of 85 degree) with a unilateral unsegmented bar along the cervical and the thoracic spine, CT scan showed two unsegmented spinal bars-upper right arrow showed unsegmented unilateral c"
+
+## rad1-26122621264f7-052
+- Image rocov2-train-003749: Ghiță RA et al. (2015), CC BY, via PubMed Central (PMC4392099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4392099>. Published caption: "Compensated congenital scoliosis – 2 alternant hemivertebrae: T6 and T9 with 2 normal vertebrae between them"
+
+## rad1-26122621264f7-071
+- Image rocov2-test-009447: Rammos D et al. (2022), CC BY, via PubMed Central (PMC9236634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236634>. Published caption: "Sagittal T1 Gd+ MRI of the same patient Sagittal T1 Gd+ MRI of the same patient disclosed abnormal, serpiginous vessels between the tumour at L3 and the conus medullaris (arrow). This represents a typical sign of filum terminale paragangliomas."
+
+## rad1-26122621264f7-075
+- Image rocov2-train-038118: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Os odontoideum: sagittal reformatted CT image of the craniocervical junction performed as part of a trauma CT assessment of a young female victim of a fall from height demonstrates a pre-existing os odontoideum (large white arrow) mimicking a type II odontoid "

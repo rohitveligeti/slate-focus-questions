@@ -3454,3 +3454,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-093
 - Image rocov2-test-000292: Zdrojewska M et al. (2022), CC BY, via PubMed Central (PMC9230179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230179>. Published caption: "Adrenal lymphangioma. Abdomen CT, transverse cross-section, after eight years."
+
+## rad1-26122621264f7-017
+- Image rocov2-valid-009926: Mitrovic-Jovanovic M et al. (2022), CC BY, via PubMed Central (PMC9028915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9028915>. Published caption: "Contrast-enhanced computed tomography, coronal reconstruction, arterial phase of the exam reveals numerous confluent cystic lesions (white arrows) in the region of pancreatic tail and body (A) and also multiple small scattered solid hypervascular tumors (white"
+
+## rad1-26122621264f7-020
+- Image rocov2-train-000737: Murthy R et al. (2006), CC BY, via PubMed Central (PMC3097629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097629>. Published caption: "Pre-Y90 microsphere therapy planning evaluation in a 58 year old female with hepatic metastatic colorectal cancer. Contrast enhanced axial CT scan demonstrates numerous bilobar low attenuation lesions consistent with metastases. Note patency of the portal vein"
+
+## rad1-26122621264f7-029
+- Image rocov2-train-059915: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5045328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045328>. Published caption: "A Computed Tomography Scan of the Abdomen The arrow demarcates a thick-walled gallbladder with a rim of pericholecystic fluid present in the gallbladder fossa with a normal-appearing liver."
+
+## rad1-26122621264f7-038
+- Image rocov2-train-014235: Donatini G et al. (2009), CC BY, via PubMed Central (PMC2769316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769316>. Published caption: "Venous phase CT shows a dubious new finding suggesting a minimal vascular abnormality within the pseudocyst."
+
+## rad1-26122621264f7-041
+- Image rocov2-test-005590: Wongjarupong N et al. (2021), CC BY, via PubMed Central (PMC8605961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605961>. Published caption: "CT with angiography showing hemoperitoneum (white arrow) with possible source of hemorrhage from portosystemic collateral (yellow arrow) in the region of greater omentum and small bowel wall; axial view."
+
+## rad1-26122621264f7-045
+- Image rocov2-train-019524: Reis FR et al. (2015), CC BY, via PubMed Central (PMC4725400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725400>. Published caption: "Female, 78-year-old patient presenting with enterorrhagia over the past two days. At CT angiography portal phase, a stenosing lesion is observed in the sigmoid (arrow). Additional finding: diverticular disease in the colon."
+
+## rad1-26122621264f7-047
+- Image rocov2-test-005737: Burke JR et al. (2022), CC BY, via PubMed Central (PMC9019068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9019068>. Published caption: "MRI of the pelvis and rectum demonstrates a large well defined cystic lesion filling the entire lower pelvis with intermediate-to-high signal, likely solid components antero-inferiorly but no invasive margin. Histopathology showed benign tailgut cyst with prev"
+
+## rad1-26122621264f7-050
+- Image rocov2-valid-006555: Acevedo-Mendez BA et al. (2021), CC BY, via PubMed Central (PMC8609612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8609612>. Published caption: "CT scan of the abdomen and pelvis. Peripancreatic fat is infiltrated (arrows) and there is a fluid surrounding the pancreas and along with the lesser sac consistent with acute pancreatitis."
+
+## rad1-26122621264f7-054
+- Image rocov2-train-018939: Rectal Cancer Alliance Of Canada (RCAC) et al. (2015), CC BY, via PubMed Central (PMC4412930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4412930>. Published caption: "Mid rectal T3 tumor 1mm. No suspicious lymph nodes and no EMVI. T: primary tumor; EMD: extramural depth of invasion; CRM: circumferential resection margin; and EMVI: extramural venous invasion."
+
+## rad1-26122621264f7-055
+- Image rocov2-train-033854: Ejtehadi F et al. (2017), CC BY, via PubMed Central (PMC5425843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425843>. Published caption: "Follow-up CT abdomen pelvis showing a dilated tubular structure arising from the medial aspect of the caecum with unchanged features suggestive of a benign appendicular mucocele and no other intra-abdominal pathology."
+
+## rad1-26122621264f7-057
+- Image rocov2-test-004907: Newcomer JB et al. (2021), CC BY, via PubMed Central (PMC8654136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654136>. Published caption: "Celiac artery angiography revealing punctate foci of contrast extravasation in the splenic parenchyma consistent with multifocal tiny pseudoaneurysms"
+
+## rad1-26122621264f7-061
+- Image rocov2-train-009435: Sahdev A (2016), CC BY, via PubMed Central (PMC4971689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4971689>. Published caption: "Fifty-five year old woman with endometriod carcinoma of the ovary. Hepatic subcapsular deposits (arrows) with invasion of underlying liver parenchyma (dashed arrows). The invasion requires hepato-biliary surgical assistance as segmentectomy or lobectomy may be"
+
+## rad1-26122621264f7-066
+- Image rocov2-valid-000600: Chan CK et al. (2022), CC BY, via PubMed Central (PMC9437379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9437379>. Published caption: "Sagittal View CT abdomen/pelvis with IV contrast. CT: Computed Tomography; IV: IntravenousThe CT image shows an abscess (50.8 x 60.0 x 60.0 mm, red arrow) with surrounding inflammation of the small bowel and sigmoid colon"
+
+## rad1-26122621264f7-073
+- Image rocov2-test-006387: Qureshi M et al. (2022), CC BY, via PubMed Central (PMC9038505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038505>. Published caption: "MRI of the liver with contrast. Markedly enlarged liver with abnormal T2 signal (blue arrow) and heterogeneous enhancement with splenomegaly (orange arrow)."
+
+## rad1-26122621264f7-076
+- Image rocov2-train-041622: Tochigi T et al. (2018), CC BY, via PubMed Central (PMC5868871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5868871>. Published caption: "Computed tomography image shows pericolic abscess walled off by colon, mesocolon, bladder and pelvic peritoneum. This is Hinchey stage II. This patient was treated with antibiotics but failed. Sigmoid colon resection was carried out"
+
+## rad1-26122621264f7-083
+- Image rocov2-train-054555: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2747443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747443>. Published caption: "Transaxial contrast-enhanced CT scan shows a large, loculated retroperitoneal collection displacing the stomach anterosuperiorly (white arrows) with a pseudowall and septae and a calculus in the distal part of CBD (black arrow)"
+
+## rad1-26122621264f7-087
+- Image rocov2-train-004117: Damer SA (2017), CC BY, via PubMed Central (PMC7746027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746027>. Published caption: "Image 3: Pelvic Abscess without Signs of Communication with Bowel."
+
+## rad1-26122621264f7-092
+- Image rocov2-test-009825: Akita M et al. (2022), CC BY, via PubMed Central (PMC8762531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762531>. Published caption: "Endoscopic retrograde cholangiography revealed a protruding tumor in the hilar bile duct with intrahepatic bile duct dilatation. Repeated biopsies showed that the tumor extended from the hepatic duct confluence to the intrapancreatic bile duct around the super"

@@ -2653,3 +2653,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-073
 - Image rocov2-train-016387: Gündüz Y et al. (2021), CC BY, via PubMed Central (PMC8283471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283471>. Published caption: "At the admission chest CTs of this case (58 years age, male, with hypertension and coronary artery disease), there was pericardial effusion in coronal section. This case also died despite all kinds of treatment.White arrows: pericardial effusion."
+
+## rad1-26122621264f7-003
+- Image rocov2-train-011673: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "A classic type-A dissection in a 53-year-old man with known arterial hypertension. The dissection flap is clearly seen in the ascending and descending aorta (arrows). The presence of a dissection flap in the ascending aorta classifies this as a Stanford type-A"
+
+## rad1-26122621264f7-007
+- Image rocov2-train-017060: Yuksekkaya R et al. (2013), CC BY, via PubMed Central (PMC3703373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703373>. Published caption: "Contrast-enhanced axial multidetector CT angiography image obtained at the level of thoracal 11th vertebra reveals chronic-contained aneurysm rupture of the aorta with vertebral erosion and lysis. Draped aorta sign is present (arrow). Aortic lumen was irregula"
+
+## rad1-26122621264f7-011
+- Image rocov2-train-055314: Batnyam U et al. (2017), CC BY, via PubMed Central (PMC5703585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703585>. Published caption: "Total occlusion of right coronary artery. An emergent left heart catheterization revealed total occlusion of the right coronary artery in the previously placed stent (arrow). There was no flow distal to the occlusion."
+
+## rad1-26122621264f7-022
+- Image rocov2-valid-008751: Vinod VC et al. (2022), CC BY, via PubMed Central (PMC9575144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575144>. Published caption: "Transesophageal echocardiogram with midesophageal aortic valve view depicting aortic valve with aortic root abscess marked by a red arrow, with an echo-lucent channel centrally. Profound first-degree heart block is also observed.AoV, aortic valve; Ao, aorta; R"
+
+## rad1-26122621264f7-040
+- Image rocov2-valid-005677: Bzikha R et al. (2022), CC BY, via PubMed Central (PMC9423809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9423809>. Published caption: "Steady-state free precession four-chamber cine view of cardiac magnetic resonance imaging demonstrating an apical obliteration of the right ventricle with a mass-like appearance protruding into the cavity from the right ventricular free wall. Note the pericard"
+
+## rad1-26122621264f7-060
+- Image rocov2-train-044090: Doepp F et al. (2005), CC BY, via PubMed Central (PMC1156922) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1156922>. Published caption: "Cardiac duplex ultrasound image (4-chamber view), obtained 2 days after thrombolysis showing the thrombus attached to left ventricular apex (arrow)."
+
+## rad1-26122621264f7-086
+- Image rocov2-valid-001797: Mahmoud A et al. (2022), CC BY, via PubMed Central (PMC9209575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209575>. Published caption: "Transthoracic echocardiogram shows a mobile echodensity on the anterior aortic leaflet measuring 20 x 14 mm consistent with endocarditis (yellow arrow)"

@@ -1558,3 +1558,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-079
 - Image rocov2-train-055876: Elsawaf Y et al. (2020), CC BY, via PubMed Central (PMC7790325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7790325>. Published caption: "Pre-embolization MRI of the brain MRI of the brain depicting a dysplastic superficial intra-axial aneurysm arising at the distal left middle cerebral artery (MCA) branch with hemorrhage of the left posterior frontal lobe anterior to the central sulcus (white a"
+
+## rad1-26122621264f7-009
+- Image rocov2-train-002999: Rabiei K et al. (2014), CC BY, via PubMed Central (PMC4078003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4078003>. Published caption: "T1-weighted MRI image. A large arachnoid cyst deforms right frontal lobe; outer membrane of cyst is faintly visible. This patient presented with headache, vertigo, and seizures. The cyst wall consisted of respiratory-like epithelium."
+
+## rad1-26122621264f7-023
+- Image rocov2-test-008785: Ansoumane Hawa K et al. (2022), CC BY, via PubMed Central (PMC8813157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8813157>. Published caption: "Cerebral CT, axial slice, without injection of contrast.Left deep parietal hematoma (green arrow), with perilesional edema (white arrow) and right falcique engagement.CT: computed tomography"
+
+## rad1-26122621264f7-032
+- Image rocov2-train-013216: Scholz M et al. (2010), CC BY, via PubMed Central (PMC2913918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913918>. Published caption: "MRI, T1 weighted images after administration of gadolinium, coronal section, demonstrates the circumscribed skull base tumor."
+
+## rad1-26122621264f7-070
+- Image rocov2-train-041845: Ruge MI et al. (2021), CC BY, via PubMed Central (PMC7841895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7841895>. Published caption: "Illustrative case: a 39-year-old female patient underwent MRI for intermittent tinnitus in January 2013 with diagnosis of an incidental convexity meningioma in the posterior fossa. Initially she refused any treatment. A follow-up MRI after 12 months demonstrat"
+
+## rad1-26122621264f7-081
+- Image rocov2-test-009660: Oliveira IM et al. (2022), CC BY, via PubMed Central (PMC8864687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864687>. Published caption: "A 40-year-old man with a closed head injury and skull fractures who presented with a three-day history of a decreased level of consciousness. An unenhanced axial CT scan (not depicted) showed a hyperdense thrombus in the left transverse sinus. A coronal MR ven"
+
+## rad1-26122621264f7-082
+- Image rocov2-train-031559: Dekeyzer S et al. (2017), CC BY, via PubMed Central (PMC5359145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359145>. Published caption: "Cerebral metastasis. 1.5-T coronal contrast-enhanced T1W images show multiple bilateral nodular contrast-enhancing lesions, including one in the right hippocampal body (white arrow). This was a brain metastasized bronchial carcinoma"
+
+## rad1-26122621264f7-097
+- Image rocov2-valid-009401: Kraemer LS et al. (2022), CC BY, via PubMed Central (PMC9199570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199570>. Published caption: "MRI Brain with contrast enhancement. T. 1 image showing central clearing, heterogeneous contrast enhancement with rim enhancement. Consistent with glioblastoma multiforme."
+
+## rad1-26122621264f7-098
+- Image rocov2-test-005238: Kannauje PK et al. (2022), CC BY, via PubMed Central (PMC9388958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388958>. Published caption: "T2-weighted brain MRI in axial view of the sibling showing deep interpeduncular fossa, elongated bilateral superior cerebellar peduncle, and hypoplastic vermis consistent with Joubert syndrome"

@@ -1012,3 +1012,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-055
 - Image rocov2-train-031395: Wu H et al. (2018), CC BY, via PubMed Central (PMC5774807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774807>. Published caption: "A 41-year-old man with multinodular goiter.Longitudinal sonogram shows an 36-mm, smooth, mixed isoechoic nodule in the right thyroid lobe. Echogenic focus is located at the margin of solid component (solid arrow); comet-tail artifact is located within the cyst"
+
+## rad1-26122621264f7-024
+- Image rocov2-valid-000934: Chalard F et al. (2022), CC BY, via PubMed Central (PMC8873326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873326>. Published caption: "Left parotid gland abscess on CT, after intravenous injection of contrast medium"
+
+## rad1-26122621264f7-034
+- Image rocov2-train-056513: Baig S et al. (2021), CC BY, via PubMed Central (PMC8057747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8057747>. Published caption: "Axial enhanced CTThe image shows edema of the aryepiglottic folds bilaterally (orange arrows), posterior hypopharyngeal wall (red arrow), and swelling of the epiglottis (yellow arrow). The presence of the endotracheal tube (blue asterisk) and nasogastric tube "
+
+## rad1-26122621264f7-065
+- Image rocov2-train-000886: Teasdale E et al. (2011), CC BY, via PubMed Central (PMC3098522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3098522>. Published caption: "Axial 2 mm MIP at the level of C4. The left vertebral artery is normal. The right shows a lumen compressed on either side by low attenuation filling defect. This is a dissection flap and as the images are scrolled up and down on the workstation, it becomes evi"
+
+## rad1-26122621264f7-069
+- Image rocov2-valid-009849: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a mixed solid-cystic nodule (1 point) that was isoechoic (1 point), was wider-than-tall (0 points), and extended beyond the anterior limit of the thyroid gland (3 points), without echogenic foci or acoustic shadowing artifacts (0 points). Therefore, t"
+
+## rad1-26122621264f7-080
+- Image rocov2-train-036753: Kafas P et al. (2009), CC BY, via PubMed Central (PMC2783125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783125>. Published caption: "Unilateral panoramic tomography showing a teardrop-like radio-opaque foreign body in the mandible. Chronic inflammation and bone remodelling can be seen in the area over the mental nerve and around the foreign body (dashed arrows). Recent dental extraction in "
+
+## rad1-26122621264f7-088
+- Image rocov2-train-014110: Gassner HG et al. (2015), CC BY, via PubMed Central (PMC4940979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4940979>. Published caption: "15-year-old female patient with symptomatic recurrence of a monostotic fibrous dysplasia status post transcranial removal 3 years previously. The patient presented with increasing diplopia and cephalgia."
+
+## rad1-26122621264f7-089
+- Image rocov2-train-045116: Sood A et al. (2016), CC BY, via PubMed Central (PMC4922373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4922373>. Published caption: "Coronal view of computed tomography max/face revealing a right-sided medial orbital wall blowout fracture without entrapment."

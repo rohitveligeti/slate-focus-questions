@@ -427,3 +427,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-077
 - Image rocov2-train-009208: Cassart M (2017), CC BY, via PubMed Central (PMC6251471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6251471>. Published caption: "Left diaphragmatic hernia content. Axial T2-weighted sequence on a 33 week-old foetus with left diaphragmatic hernia. The content of the hernia is well characterized showing the stomach (white arrow), the spleen (arrow head), the kidney (dotted arrow), the sma"
+
+## rad1-26122621264f7-026
+- Image rocov2-train-002301: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Septo-optic dysplasia plus. A 6-year-old male with eyelid myoclonus. Coronal T2-weighted MRI scan showing absence of the septum pellucidum and a wide cerebrospinal fluid-filled cleft (arrow) in the right frontal lobe (extending from the polar region to the med"
+
+## rad1-26122621264f7-046
+- Image rocov2-train-036123: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Neonatal hypoxic-ischemic encephalopathy. Axial T2-weighted MRI showing multiple cysts of varying sizes, with intensity similar to that of the CSF, distributed bilaterally in the white matter (arrows). Note the dilatation of the lateral ventricles (asterisks),"
+
+## rad1-26122621264f7-056
+- Image rocov2-train-031612: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "Newborn with prenatally detected left kidney cysts underwent an US study on the first day of life. Sagittal view US image shows multiple cysts in the left renal fossa with no discernible normal renal parenchyma. The right kidney was normal (not shown). Imaging"
+
+## rad1-26122621264f7-058
+- Image rocov2-train-043286: d'Angelo P et al. (2021), CC BY, via PubMed Central (PMC7846524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846524>. Published caption: "Chronic nonbacterial osteomyelitis in an 8-year-old boy. Coronal T2-W short tau inversion recovery MR image (repetition time/echo time = 5,000/58 ms) of the knees/legs shows involvement of the right tibial metaphysis and diaphysis, and the right epiphysis (arr"
+
+## rad1-26122621264f7-062
+- Image rocov2-train-010048: Raeiq A (2018), CC BY, via PubMed Central (PMC5947933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947933>. Published caption: "Sagittal CISS T2-enhanced brain MRI showing encephalomeningocele and associated membranes (green arrow), and persistent fetal vein (red arrow)CISS: constructive interference in steady state; MRI: magnetic resonance imaging."
+
+## rad1-26122621264f7-063
+- Image rocov2-train-005837: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2584075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584075>. Published caption: "Anteroposterior radiograph of the lower limbs showed profound unilateral tibiofibular hypoplasia with subsequent development of ball and socket ankle joint secondary to fibular-tarsal dysplasia. Dysplasia of the tarsal and the metatarsals and hypoplasia of the"
+
+## rad1-26122621264f7-068
+- Image rocov2-train-022712: Lima CMAO et al. (2018), CC BY, via PubMed Central (PMC6198831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198831>. Published caption: "The V sign of Naclerio. A one-year-old male, hospitalized with a diagnosis of pneumonia in the lower left lobe, with no satisfactory response to treatment. After the insertion of a nasogastric tube, there was worsening of the clinical status, a chest X-ray sho"
+
+## rad1-26122621264f7-100
+- Image rocov2-test-004161: Markova T et al. (2022), CC BY, via PubMed Central (PMC9498659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498659>. Published caption: "End-stage osteoarthritis of the hip joints of the 15-year-old patient with MED type 4. Anteroposterior radiograph of the hips: abnormal shape and structure of the epiphysis of the femoral head on the right side—half-moon shape (white arrow), secondary reduced "

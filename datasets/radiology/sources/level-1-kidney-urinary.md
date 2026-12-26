@@ -1252,3 +1252,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621254a9-091
 - Image rocov2-train-039812: Businger A et al. (2009), CC BY, via PubMed Central (PMC2740287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740287>. Published caption: "Contrast-enhanced CT scan of the abdomen shows a well-defined, highly vascularized renal tumor. The mass extends towards the renal pelvis and the right kidney is laterally displaced. Tumor borders are indicated by arrows."
+
+## rad1-26122621264f7-004
+- Image rocov2-valid-004416: Singh A et al. (2022), CC BY, via PubMed Central (PMC9148245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9148245>. Published caption: "Sagittal view of CT abdomen pelvis without IV contrast.Red circle marking 6 mm non-obstructing left renal stone."
+
+## rad1-26122621264f7-027
+- Image rocov2-train-039751: Schnoeller TJ et al. (2011), CC BY, via PubMed Central (PMC3233505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3233505>. Published caption: "Large clear cell renal cell carcinoma prior to nephron-sparing surgery in a patient with chronic renal failure."
+
+## rad1-26122621264f7-031
+- Image rocov2-train-020851: Galgano SJ et al. (2020), CC BY, via PubMed Central (PMC7555625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555625>. Published caption: "Axial CT images from the excretory phase of a CT urogram performed for hematuria demonstrating a polypoid filling defect arising near the left ureteral orifice (arrow), highly suspicious for bladder cancer."
+
+## rad1-26122621264f7-091
+- Image rocov2-train-018261: Trivedi J et al. (2021), CC BY, via PubMed Central (PMC7973355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7973355>. Published caption: "Sagittal T2W image shows large high T2 signal lesion in the right scrotum in keeping with a hydrocele (red arrow), thickened bladder wall which is low T2 signal is in keeping with a trabeculated bladder wall with debris (black arrow). Low T2 signal lesions see"
