@@ -3574,3 +3574,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-099
 - Image rocov2-valid-008151: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Chest CT of a 44-year-old male, showing a small, well-defined lesion (arrow) with low attenuation (≤ 20 HU), consistent with a hepatic cyst."
+
+## rad1-2612262126cee-009
+- Image rocov2-train-027799: Burcharth J et al. (2011), CC BY, via PubMed Central (PMC3350017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350017>. Published caption: "Abdominal CT scan showing air entrapment in the right colonic wall (marked by arrow), colonic liquid levels resembling colonic obstruction, and suspicion of sigmoidal volvulus."
+
+## rad1-2612262126cee-015
+- Image rocov2-train-001558: Sahni S et al. (2017), CC BY, via PubMed Central (PMC5773266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773266>. Published caption: "Computed tomography (CT) scan (axial view) of abdomen raising suspicion of superior mesenteric artery (SMA) syndrome.The figure depicts a computed tomography (CT) scan of abdomen showing dilatation of stomach (ST) and the first (D1) and second (D2) part of duo"
+
+## rad1-2612262126cee-016
+- Image rocov2-train-008111: Yamauchi Y et al. (2014), CC BY, via PubMed Central (PMC4195353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4195353>. Published caption: "Abdominal CT image showing the stone (arrow) in the ileocecal region on hospital day 59. The stone was successfully passed into the duodenum in the previous ERCP. The image also shows distension of the small intestine proximal to the stone and the accumulation"
+
+## rad1-2612262126cee-022
+- Image rocov2-train-048829: Chaudhry A et al. (2021), CC BY, via PubMed Central (PMC8275059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8275059>. Published caption: "Computerized tomography scan of the abdomen showing pancreatitis without evidence of necrosis."
+
+## rad1-2612262126cee-027
+- Image rocov2-train-057338: Pan Z et al. (2013), CC BY, via PubMed Central (PMC3570537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3570537>. Published caption: "Selecting the best contrast-noise-ratio (CNR) for displaying gastric cancer with GSI Viewer analysis tool.ROI selections for primary lesion and normal gastric wall on an axial image."
+
+## rad1-2612262126cee-031
+- Image rocov2-train-014969: Sharifi Doloui D et al. (2014), CC BY, via PubMed Central (PMC4090644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090644>. Published caption: "Abdominal CT scan of the patient with oral without IV contrast shows calcification of the tumoral mass"
+
+## rad1-2612262126cee-037
+- Image rocov2-train-025777: Mirali H et al. (2021), CC BY, via PubMed Central (PMC8238496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238496>. Published caption: "Coronal abdominal CT scan view in arterial phase after iodine injection. The image showed the diffuse spleen hemangiomatosis; the enlarged size of the spleen artery was also noticed. CT: computed tomography"
+
+## rad1-2612262126cee-038
+- Image rocov2-train-052408: Direksunthorn T (2017), CC BY, via PubMed Central (PMC5394413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5394413>. Published caption: "Axial computed tomography (CT) scan (portal venous phase) shows thrombosed left portal vein (arrow). Multiple small periportal vessels, which represent dilated collateral veins, which is the so-called cavernous transformation. Left portal vein thrombosis cause"
+
+## rad1-2612262126cee-042
+- Image rocov2-train-044169: Kajal P et al. (2016), CC BY, via PubMed Central (PMC5116233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5116233>. Published caption: "Figure 1:CT scan demonstrating a very large, homogeneous splenic cyst compressing the normal splenic parenchyma and adjacent viscera and even crossing the midline."
+
+## rad1-2612262126cee-049
+- Image rocov2-train-002313: Huang D et al. (2021), CC BY, via PubMed Central (PMC8025799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8025799>. Published caption: "CT scan demonstrating a large right-side indirect hernia (arrow) with multiple loops of small bowel extending into the hernia defect (asterix), along with a direct hernia and small bowel distention throughout the abdomen.CT, computed tomography"
+
+## rad1-2612262126cee-051
+- Image rocov2-train-031807: Frank D et al. (2018), CC BY, via PubMed Central (PMC6075481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075481>. Published caption: "Computed tomography, axial image, demonstrating large fluid collection (*) centered over the left psoas. The left kidney is displaced and demonstrates a staghorn calculus with cystic changes contiguous with the fluid collection (arrow). There is artifact from "
+
+## rad1-2612262126cee-063
+- Image rocov2-train-002482: Murata M et al. (2017), CC BY, via PubMed Central (PMC5340454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5340454>. Published caption: "Contrast-enhanced computed tomography images showing a tumor in the pancreatic head measuring 3.0 × 2.5 cm in diameter and invading the common bile duct (indicated by a blue arrow). Lymphadenopathy was observed posterior to the pancreatic head (red arrow)."
+
+## rad1-2612262126cee-070
+- Image rocov2-train-053499: Laghi FA et al. (2021), CC BY, via PubMed Central (PMC7958108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7958108>. Published caption: "Coronal CT image in a patient with fever and abdominal pain one week after cholecystectomy. There is elevation of the right hemidiaphragm with an encapsulated collection containing fluid and gas between the diaphragm and the surface of the liver consistent wit"
+
+## rad1-2612262126cee-074
+- Image rocov2-train-047998: Ligiero Braga T et al. (2018), CC BY, via PubMed Central (PMC5871954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5871954>. Published caption: "CT scan showing a PPoma of the head (solid arrow) of the pancreas causing pancreatic duct dilation (dashed arrow). The tumor is a discrete lesion, with well-defined borders, and shows contrast enhancement in the arterial phase [30]."
+
+## rad1-2612262126cee-079
+- Image rocov2-test-003252: Tanaka R et al. (2022), CC BY, via PubMed Central (PMC9090212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090212>. Published caption: "Endoscopic retrograde cholangiopancreatography. Endoscopic retrograde cholangiopancreatography reveals the junction of the pancreatic duct and bile duct located outside the duodenal wall with a long common channel (red arrow). The yellow arrow shows the fillin"
+
+## rad1-2612262126cee-080
+- Image rocov2-train-015204: Bonatti M et al. (2017), CC BY, via PubMed Central (PMC5359147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359147>. Published caption: "Gallbladder adenomyomatosis: typical oral cholecystography findings. In this case of fundal type GA, RAS (arrows) are filled by contrast material as a consequence of their communication with the gallbladder lumen. Courtesy of Marco Ferigato, radiographer at Bo"
+
+## rad1-2612262126cee-081
+- Image rocov2-train-026475: Yamada K et al. (2021), CC BY, via PubMed Central (PMC7803827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803827>. Published caption: "Contrast study from the transnasal decompression tube shows distention (arrow), stenosis (white arrowhead) of the terminal ileum, and normal ascending colon (black arrowhead)"
+
+## rad1-2612262126cee-085
+- Image rocov2-test-004033: Tamura T et al. (2022), CC BY, via PubMed Central (PMC9465250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465250>. Published caption: "Fundamental B-mode EUS for staging of gallbladder carcinoma. T3 gallbladder carcinoma: hypoechoic tumor (arrow) in the gallbladder without a disrupted hyperechoic layer (arrowhead)."
+
+## rad1-2612262126cee-090
+- Image rocov2-train-051251: Ngo D et al. (2015), CC BY, via PubMed Central (PMC4656242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656242>. Published caption: "A 63-year-old female with metastatic breast cancer undergoing treatment with a drug regimen that includes lapatinib. Longitudinal US of the liver reveals diffuse starry sky appearance consistent with diffuse hepatic oedema and acute hepatitis"
+
+## rad1-2612262126cee-096
+- Image rocov2-train-046675: Bains A et al. (2013), CC BY, via PubMed Central (PMC5051118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051118>. Published caption: "Plain X-Ray abdomen, supine position demonstrating volvulus without fluid levels."
+
+## rad1-2612262126cee-098
+- Image rocov2-train-012819: Sardar A et al. (2018), CC BY, via PubMed Central (PMC5971350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971350>. Published caption: "Computed tomography of the abdomen showing peritoneal thickening (arrows), consistent with peritonitis."

@@ -1828,3 +1828,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-100
 - Image rocov2-train-021531: Gottschalk AW et al. (2009), CC BY, via PubMed Central (PMC2631494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2631494>. Published caption: "T2-weighted image of the patient's left heel. MRI machines measure proton density; density is proportional to how dark a tissue appears on the scan. 'T1' and 'T2' are technical terms describing the time required for proton relaxation. T2 images make adipose ti"
+
+## rad1-2612262126cee-003
+- Image rocov2-train-054589: Calvo NJ et al. (2021), CC BY, via PubMed Central (PMC7971712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971712>. Published caption: "T1-weighted turbo spin echo MRI with gadolinium contrast of the right thigh in axial plane. An anterior compartment mass (yellow arrow) measuring 26 × 19 × 14 cm. The central non-lipogenic component measures 24 × 19 × 14 cm and demonstrates irregular, inhomoge"
+
+## rad1-2612262126cee-007
+- Image rocov2-train-024610: Sharma PK et al. (2021), CC BY, via PubMed Central (PMC8412882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412882>. Published caption: "Magnetic resonance imaging of the right ankle at presentation. The T1-weighted sagittal image demonstrated a 3 x 2.5 cm lytic lesion in the body of calcaneum (black arrow), with hyperintense signals characteristic of fatty tissue, in addition to minimal effusi"
+
+## rad1-2612262126cee-019
+- Image rocov2-valid-009910: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 36-year-old man, victim of being struck by a bicycle, who evolved to pain in the right knee. Anteroposterior X-ray of the right knee showing a comminuted bicondylar fracture with significant depression of the lateral condyle of the tibia (thick arrow) and in"
+
+## rad1-2612262126cee-023
+- Image rocov2-train-014425: Tsukada S et al. (2012), CC BY, via PubMed Central (PMC3475029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3475029>. Published caption: "Stress fracture at screw tip (black arrow head). A thickened bone cortex can be seen at the dorsal bone cortex of the screw tip."
+
+## rad1-2612262126cee-029
+- Image rocov2-train-036927: Suresh S et al. (2009), CC BY, via PubMed Central (PMC2762180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2762180>. Published caption: "Coronal STIR images shows marrow edema as uniform hyperintensity signal involving head and neck of left femur and extending till the intertrochanteric region. No evidence of avascular necrosis of left femoral head"
+
+## rad1-2612262126cee-032
+- Image rocov2-valid-009915: Flores C et al. (2022), CC BY, via PubMed Central (PMC9477133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477133>. Published caption: "Coronal T2-weighted magnetic resonance imaging of the left shoulder with fat saturation shows focal osseous edema within the humerus at the level of the infraspinatus muscle insertion on the greater tubercle (arrow). A complex paralabral cyst can also be parti"
+
+## rad1-2612262126cee-035
+- Image rocov2-test-006954: Topalis C et al. (2021), CC BY, via PubMed Central (PMC8654059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654059>. Published caption: "Left (L) posterior elbow dislocation (white arrow) without periarticular fracture (view 1)."
+
+## rad1-2612262126cee-046
+- Image rocov2-train-031425: Rahimi SS et al. (2021), CC BY, via PubMed Central (PMC8046550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046550>. Published caption: "MRI of the patient's right knee showing small to moderate right knee effusion compared to a normal left knee. There is no myositis or soft tissue fluid changes."
+
+## rad1-2612262126cee-062
+- Image rocov2-train-010891: Jalal H et al. (2011), CC BY, via PubMed Central (PMC3183038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3183038>. Published caption: "T1-weighted fat saturation sequence after intravenous gadolinium chelate administration reveals strong contrast enhancement of the tumor. We note the skip lesion in the talus as a low signal mass with peripheral enhancement."
+
+## rad1-2612262126cee-068
+- Image rocov2-train-056790: Makinen J et al. (2017), CC BY, via PubMed Central (PMC5973609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5973609>. Published caption: "Stress view radiography of the ankle demonstrating an irregularity of the lateral malleolus cortex consistent with a non-displaced Weber B fracture."
+
+## rad1-2612262126cee-087
+- Image rocov2-train-015817: Buttaro M et al. (2014), CC BY, via PubMed Central (PMC4199077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4199077>. Published caption: "Preoperative AP radiograph of the left hip showing a healed intersubtrochanteric fracture with a dynamic condylar screw and osteosynthesis plate, coxa vara, and posttraumatic osteoarthritis."
+
+## rad1-2612262126cee-088
+- Image rocov2-train-020451: Guehring M et al. (2017), CC BY, via PubMed Central (PMC5683370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5683370>. Published caption: "CT scan after posterior shoulder dislocation"
+
+## rad1-2612262126cee-097
+- Image rocov2-valid-008615: Maisi N et al. (2022), CC BY, via PubMed Central (PMC9450209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450209>. Published caption: "Transient hip osteoporosis (T2 STIR sequence at the coronal level): Extensive disturbance of magnetic signal intensity of the right femoral head and neck with increased signal intensity on T2 STIR sequence, corresponding to bone edema (red arrows). The contour"
+
+## rad1-2612262126cee-099
+- Image rocov2-valid-003065: Benndorf M et al. (2022), CC BY, via PubMed Central (PMC8854272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8854272>. Published caption: "Grade IC. A 71-year-old woman. A geographic lytic bone tumor in the proximal left humerus is observed. The tumor is geographic in nature and has a ragged and poorly defined margin (solid arrow). Total penetration of cortex is evident (dashed arrow) and results"
+
+## rad1-2612262126cee-100
+- Image rocov2-valid-004055: Ardakani MV et al. (2022), CC BY, via PubMed Central (PMC9168355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9168355>. Published caption: "AP view pelvic X-ray shows sclerosis and collapse of bilateral femoral head in favor of femoral head AVN (green arrow). Soft tissue edema and displaced gluteal fat plans are in favor of joint fluid and possible inflammatory process (Yellow arrow)"

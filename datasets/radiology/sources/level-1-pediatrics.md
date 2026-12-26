@@ -451,3 +451,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-100
 - Image rocov2-test-004161: Markova T et al. (2022), CC BY, via PubMed Central (PMC9498659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498659>. Published caption: "End-stage osteoarthritis of the hip joints of the 15-year-old patient with MED type 4. Anteroposterior radiograph of the hips: abnormal shape and structure of the epiphysis of the femoral head on the right side—half-moon shape (white arrow), secondary reduced "
+
+## rad1-2612262126cee-004
+- Image rocov2-train-043056: Schneidmüller D et al. (2011), CC BY, via PubMed Central (PMC3096600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3096600>. Published caption: "A buckle fracture of the distal radius. The classification is determined as follows: localization in the skeleton - radius = 2; localization in the bone - metaphysis (square rule) = 3; morphology - shaft = s; fracture type - buckle fracture = 2; displacement -"
+
+## rad1-2612262126cee-010
+- Image rocov2-train-018626: Petraglia AL et al. (2010), CC BY, via PubMed Central (PMC2940094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2940094>. Published caption: "Non-contrast head CT of infant demonstrating soft tissue fluid collection. The Hounsfield units were consistent with water/ CSF. No fractures were identified"

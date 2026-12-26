@@ -2710,3 +2710,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-075
 - Image rocov2-test-005683: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "A 32-year-old female patient with a hydatid cyst of unknown origin. Contrast-enhanced CT of the chest, showing a lesion consistent with a hydatid cyst in the left ventricular apex (arrow)."
+
+## rad1-2612262126cee-011
+- Image rocov2-train-015363: Jurado LF et al. (2020), CC BY, via PubMed Central (PMC7449104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449104>. Published caption: "Contrasted chest computed tomography, mediastinal window. There is a 3-millimeter thickening and abnormal pericardial enhancement, pericardial effusion, which does not produce compression of the right ventricle, and pre-aortic adenopathy with heterogeneous enh"
+
+## rad1-2612262126cee-021
+- Image rocov2-train-024961: Griffith C et al. (2021), CC BY, via PubMed Central (PMC7881939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881939>. Published caption: "Lower in the pelvis, after bifurcation of both common iliac arteries, the internal iliac artery aneurysm visibly abutting the spine at the level of iliac crest"
+
+## rad1-2612262126cee-025
+- Image rocov2-train-029792: Griffin KJ et al. (2012), CC BY, via PubMed Central (PMC3474963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474963>. Published caption: "Angiogram showing complete occlusion of the left common iliac artery with no distal flow and collapsed right external iliac systems consistent with hypotension."
+
+## rad1-2612262126cee-034
+- Image rocov2-valid-001188: Malik J et al. (2022), CC BY, via PubMed Central (PMC9406731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406731>. Published caption: "Thrombus in the outflow vein.Legend: A thrombus (arrows) in a dilated outflow vein. Acute thrombi are hypo-echoic (darker), as is the left part of this thrombus. The resulting stenosis is not significant (residual diameter 4 mm), albeit the thrombus could furt"
+
+## rad1-2612262126cee-039
+- Image rocov2-test-008414: Rahman A et al. (2022), CC BY, via PubMed Central (PMC9107317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107317>. Published caption: "Contrast-enhanced coronal CT image of the abdomen shows re-thrombosis of the IVC after partial thrombectomy and placement of IVC filter (partially visualized, green arrow), the yellow arrow shows the infra-renal IVC."
+
+## rad1-2612262126cee-040
+- Image rocov2-test-002333: Timal RJ et al. (2022), CC BY, via PubMed Central (PMC9401088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9401088>. Published caption: "Venography: Patient (ICD 195) undergoing venography at follow-up.* Implantable cardioverter-defibrillator; black arrows: right atrial and right ventricular leads;+ indicates extensive collateral veins; white arrow: central vein stenosis."
+
+## rad1-2612262126cee-045
+- Image rocov2-train-033312: Tsigkas G et al. (2011), CC BY, via PubMed Central (PMC3174121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3174121>. Published caption: "Multidetector Computed Tomography Angiography (MDCTA): Median plane depicts the extended dissection from the ascending aorta, passing through the origins of celiac trunk (black arrow) and superior mesenteric artery (arrow head) down to the iliac arteries (whit"
+
+## rad1-2612262126cee-048
+- Image rocov2-test-000432: Toyoda Y et al. (2022), CC BY, via PubMed Central (PMC9394012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9394012>. Published caption: "Preoperative coronary artery angiography showed that the abnormal aneurysm branched from the end of the LCX (white arrow). The aneurysm drained into the CS. CS, coronary sinus; LCX, left circumflex artery"
+
+## rad1-2612262126cee-057
+- Image rocov2-train-059801: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Celiac artery dissection. A 47-year-old heavy smoker male with known hypertension presented to ED with sharp epigastric pain. Axial plane post-contrast image shows thickening of the celiac artery wall (arrows) suggestive for intramural hematoma and celiac arte"
+
+## rad1-2612262126cee-071
+- Image rocov2-train-052870: Mok KL (2016), CC BY, via PubMed Central (PMC4983798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983798>. Published caption: "Acute cor pulmonale due to massive pulmonary embolism. A parasternal short axis view shows a dilated RV and D-shaped LV on parasternal view in a patient with massive pulmonary embolism. The flattened IVS is highlighted by red arrows. (RV right ventricle; LV le"
+
+## rad1-2612262126cee-077
+- Image rocov2-train-026224: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8349697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349697>. Published caption: "CTA abdomen and pelvis on POD#1 showing thrombus in the celiac artery (red arrow) right after bifurcation from descending aorta (blue arrow) and thrombus in the splenic artery (green arrow).CTA, computed tomography angiography; POD, post-operative day"
+
+## rad1-2612262126cee-093
+- Image rocov2-train-037738: Khalid TJ et al. (2009), CC BY, via PubMed Central (PMC2635122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635122>. Published caption: "Trans-esophageal echocardiogram: TEE shows a large mass, likely extrinsic to the heart, compressing the left atrium (LA). RA denotes Right Atrium; RV denotes Right Ventricle; LV denotes Left Ventricle; P denotes the Cardiac Paraganglioma."
+
+## rad1-2612262126cee-094
+- Image rocov2-train-013066: Roy M et al. (2017), CC BY, via PubMed Central (PMC5259659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259659>. Published caption: "Coronal reformatted view from CT angiogram shows an intraluminal filling defect within the proximal left internal carotid artery consistent with thrombus (white arrow). There is also adjacent calcified atheromatous plaque (black asterisk). The internal carotid"

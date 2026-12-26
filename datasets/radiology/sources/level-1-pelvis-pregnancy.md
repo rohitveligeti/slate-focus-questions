@@ -349,3 +349,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-079
 - Image rocov2-train-001174: Matsushima H et al. (2021), CC BY, via PubMed Central (PMC8380159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380159>. Published caption: "Magnetic resonance image 7 months following uterine artery embolization. T2-weighted axial image demonstrates a residual fibroid (white arrow) in the myometrium. The irregularity of the endometrium adjacent to the fibroid is shown. The asterisk (∗) shows anoth"
+
+## rad1-2612262126cee-006
+- Image rocov2-train-046318: Bellino A et al. (2020), CC BY, via PubMed Central (PMC7434253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434253>. Published caption: "Computed tomography coronal reformat showing the ruptured splenic artery aneurysm (arrow) and significant hemoperitoneum around the liver and spleen (asterisks). The gravid uterus with developing fetus is also noted within the pelvis (dagger), a combination ra"
+
+## rad1-2612262126cee-028
+- Image rocov2-train-001804: Kwon SY et al. (2017), CC BY, via PubMed Central (PMC5437189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437189>. Published caption: "From patient #3. Transverse delayed post-contrast CT of the pelvis. The patient is in a prone position. There has been interval placement of a right-sided transgluteal drainage catheter (arrowhead) in to the posterior pelvic abscess (arrow), which was also see"
+
+## rad1-2612262126cee-033
+- Image rocov2-train-034025: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Interstitial ectopic pregnancy by transvaginal ultrasound. The arrow indicates thin (<5 mm) myometrium overlying the ectopic pregnancy. This finding by ultrasound, in combination with the lateral location of the gestation, has a reported specificity of 88-93 %"
+
+## rad1-2612262126cee-065
+- Image rocov2-test-006783: Chauhan S et al. (2022), CC BY, via PubMed Central (PMC9546745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9546745>. Published caption: "CECT of the abdomen showing extensive ascites with peritoneal carcinomatosis and bilateral heterogeneous enhancing ovarian mass. Arrows marked A and B show bilateral ovarian mass with gross ascites.CECT: contrast-enhanced computed tomography"
+
+## rad1-2612262126cee-069
+- Image rocov2-valid-008185: Virarkar M et al. (2022), CC BY, via PubMed Central (PMC9102312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9102312>. Published caption: "FIGO stage III. A 49-year-old female with squamous cell carcinoma of the vulva. Axial T2 weighted MRI image shows infiltrative vulvar tumor (asterisk) involving, anteriorly, the lower one-third of the urethra (long thin arrow) and, posteriorly, the lower one-t"

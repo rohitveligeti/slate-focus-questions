@@ -1609,3 +1609,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-092
 - Image rocov2-train-057569: Daugherty S et al. (2021), CC BY, via PubMed Central (PMC7872609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872609>. Published caption: "Magnetic resonance image of the head with contrast (T2 image) in a 50-year-old male with dizziness. White arrows identify a heterogeneous lesion in the left frontal centrum semiovale consistent with Balò’s concentric sclerosis."
+
+## rad1-2612262126cee-013
+- Image rocov2-train-028158: Mackenzie G et al. (2017), CC BY, via PubMed Central (PMC5710312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5710312>. Published caption: "Pulvinar sign of variant Creutzfeldt-Jakob disease.Axial fluid-attenuated inversion recovery image demonstrates symmetrical hyperintensity of the posterior thalamic nuclei. Image courtesy of David Summers, Western General Hospital, Edinburgh, UK."
+
+## rad1-2612262126cee-020
+- Image rocov2-train-044001: Rakha S et al. (2010), CC BY, via PubMed Central (PMC2909206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909206>. Published caption: "MRI brain scan performed mid-treatment. The MRI brain scan performed shortly after readmission with acute neurological symptoms, demonstrates a number of ring-enhancing lesions with surrounding oedema which were thought likely to be metastases."
+
+## rad1-2612262126cee-026
+- Image rocov2-test-009944: Kilbane Myers J et al. (2022), CC BY, via PubMed Central (PMC8958116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958116>. Published caption: "T1 post contrast brain MRI with pituitary protocol (sagittal image)Image showing a dumbbell lesion in the pituitary consistent with metastatic disease to the pituitary. Gray arrows: pituitary mass"
+
+## rad1-2612262126cee-030
+- Image rocov2-train-026356: Khan F et al. (2021), CC BY, via PubMed Central (PMC8482202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482202>. Published caption: "Magnetic resonance venography (MRV) on admission revealed a lack of flow-related signal in the left transverse sinus, correlating with dense vein sign seen on non-contrast head computed tomography (CT), confirming the presence of cerebral venous thrombosis. Ad"
+
+## rad1-2612262126cee-059
+- Image rocov2-train-053957: Lane RJ et al. (2013), CC BY, via PubMed Central (PMC3639158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639158>. Published caption: "Patient 9. Cough headache caused by left cerebellar hemisphere meningioma. There were no abnormal signs apart from a strongly positive Valsalva test."
+
+## rad1-2612262126cee-061
+- Image rocov2-train-036826: Voit M et al. (2021), CC BY, via PubMed Central (PMC7906273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906273>. Published caption: "Magnetic Resonance Imaging of BrainMagnetic resonance imaging of brain without contrast demonstrating acute infarct in right medial posterior occipital lobe in the right posterior cerebral artery territory (white arrow)."
+
+## rad1-2612262126cee-076
+- Image rocov2-train-029242: Bisinotto HS et al. (2021), CC BY, via PubMed Central (PMC8029941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029941>. Published caption: "A 67-year-old male patient who presented with sudden-onset headache, blurred vision, and a reduced level of consciousness. Axial CT scan showing hypoattenuation of the cortical and subcortical regions, involving the medial temporal and occipital lobes, as well"
+
+## rad1-2612262126cee-078
+- Image rocov2-train-018639: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Suprasellar meningioma in a sagittal T1-weighted MRI sequence. Note the hyperostosis of the sphenoid bone (arrow) and the distinct separation from the sella turcica by the sellar diaphragm, findings that support the diagnostic hypothesis of meningioma."
+
+## rad1-2612262126cee-092
+- Image rocov2-train-026009: Giraldo G et al. (2016), CC BY, via PubMed Central (PMC4975130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4975130>. Published caption: "Cerebral nuclear magnetic resonance of the patient that show increased ventricular system without signs of edema and the arrow show the herniated cerebellum."

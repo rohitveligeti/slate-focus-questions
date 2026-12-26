@@ -3604,3 +3604,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-097
 - Image rocov2-train-032978: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Pulmonary abscess. A 36-year-old male was admitted with sepsis a week earlier. A CT was performed due to low response to antibiotic treatment. A large cavity is seen in the right upper lobe with an air-fluid level (long arrow). Rim enhancement is seen in the c"
+
+## rad1-2612262126cee-001
+- Image rocov2-valid-004966: Kim GW et al. (2022), CC BY, via PubMed Central (PMC8871004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871004>. Published caption: "A chest computed tomography (CT) features of the lung masses. A chest CT (April 2017) showed pneumothorax in the left lung and multiple masses in both lungs. The amount of pneumothorax was small (solid arrows) because CT was performed after the chest tube (dot"
+
+## rad1-2612262126cee-002
+- Image rocov2-train-034375: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295575>. Published caption: "High-resolution computed tomography scan showing cystic bronchiectasis with bronchial wall thickening and mucous plugging."
+
+## rad1-2612262126cee-005
+- Image rocov2-train-029052: Bandaru S et al. (2018), CC BY, via PubMed Central (PMC5907393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5907393>. Published caption: "Arterial-phase axial computed tomographs of the lower thorax demonstrating a moderate left pleural effusion with associated compressive atelectasis. Peripheral cavitary pulmonary lesions and partially visualized tricuspid valve (with known vegetation) are show"
+
+## rad1-2612262126cee-014
+- Image rocov2-valid-002809: Ceriz T et al. (2022), CC BY, via PubMed Central (PMC9072258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9072258>. Published caption: "Second CT scan after the thoracic drainage technique. Extensive high-volume bilateral hydrothorax (star) and pneumothorax (arrow) associated with pleural effusion (circle) are shown, as well as the bilateral thoracic drainage tubes in the pleural cavity (line)"
+
+## rad1-2612262126cee-017
+- Image rocov2-train-025425: Hussain SA et al. (2020), CC BY, via PubMed Central (PMC7495951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495951>. Published caption: "Coronal CT scan. The arrows show large mass along the right chest wall measuring 8.6 x 8 cm with adjacent conglomerate adenopathy. There is associated destruction of right ribs 2 and 3 with pathologic fractures. CT: computed tomography"
+
+## rad1-2612262126cee-024
+- Image rocov2-train-026606: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "Combined pulmonary fibrosis and emphysema. Coronal CT image demonstrates upper lung–predominant centrilobular and paraseptal emphysema with additional lower lung, peripheral-predominant reticular abnormality, traction bronchiectasis, and honeycomb cyst formati"
+
+## rad1-2612262126cee-036
+- Image rocov2-train-045536: Sayit AT et al. (2021), CC BY, via PubMed Central (PMC8186891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8186891>. Published caption: "Axial non-enhanced chest computed tomography image revealing diffuse bilateral patchy ground-glass opacities and consolidations in the peripheral and posterior lung regions, with the presence of air content on the left side (arrow), consistent with pneumomedia"
+
+## rad1-2612262126cee-043
+- Image rocov2-train-012718: Govil N et al. (2016), CC BY, via PubMed Central (PMC4792641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792641>. Published caption: "Axial post contrast CT of mediastinal mass Axial post contrast CT image in mediastinal window at subcarinal level shows a predominantly cystic peripherally enhancing subcarinal mass (M) abutting the descending thoracic aorta (arrow) and causing mass effect on "
+
+## rad1-2612262126cee-044
+- Image rocov2-train-025289: Ishikawa S et al. (2017), CC BY, via PubMed Central (PMC5804616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804616>. Published caption: "Postoperative chest X-ray showed right pneumothorax (arrows). The decrease in radiolucency in the left chest is considered to be due to pleural effusion"
+
+## rad1-2612262126cee-052
+- Image rocov2-test-005478: Gómez-Ramos JJ et al. (2022), CC BY, via PubMed Central (PMC8955108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8955108>. Published caption: "Plain chest radiograph in anteroposterior projection on admission of patient to the ED. A small pneumothorax can be observed in the upper right part of the left hemithorax of approximately 20%, as well as signs of pulmonary hyperinflation, with horizontalizati"
+
+## rad1-2612262126cee-053
+- Image rocov2-test-000944: Haseli S et al. (2022), CC BY, via PubMed Central (PMC8871555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871555>. Published caption: "A 46-year-old man with high-grade fever and chills. The axial contrast-enhanced CT shows significant right-sided pleural effusion with the near complete collapse of the right lung resulting in a shift of the heart and mediastinum to the left side. There is ple"
+
+## rad1-2612262126cee-054
+- Image rocov2-test-000525: Tews HC et al. (2022), CC BY, via PubMed Central (PMC9029242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9029242>. Published caption: "Thoracic computed tomography (CT) at day 9 after admission revealed a bilateral central pulmonary embolism."
+
+## rad1-2612262126cee-056
+- Image rocov2-train-025699: Patel L et al. (2021), CC BY, via PubMed Central (PMC8418556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418556>. Published caption: "CT angiography showed diffuse bilateral ground glass opacities consistent with COVID 19 pneumonia"
+
+## rad1-2612262126cee-058
+- Image rocov2-train-032433: Barnes D et al. (2017), CC BY, via PubMed Central (PMC5359148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359148>. Published caption: "A 17-year-old male after a motorbike crash. MDCT scan and multiplanar coronal reconstruction showing complete rupture of the inferior lobe of the bronchus (arrow) causing pneumomediastinum (arrowhead) and pneumothorax. Areas of consolidation due to contusion a"
+
+## rad1-2612262126cee-064
+- Image rocov2-test-009717: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8723700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723700>. Published caption: "Chest X-ray of our patient showing the picture of the pulmonary edema. Red arrow: fluid in the transverse fissure; green arrows: Kerley B lines; blue arrows: cephalization of blood vessels; green stars: fullness in the hilum"
+
+## rad1-2612262126cee-066
+- Image rocov2-train-024618: Israr Ul Haq M et al. (2018), CC BY, via PubMed Central (PMC6175253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6175253>. Published caption: "X-ray tuberculosis.Probable cavity in the right lung apex with evidence of consolidation."
+
+## rad1-2612262126cee-067
+- Image rocov2-train-016939: Dzefi-Tettey K et al. (2020), CC BY, via PubMed Central (PMC8042805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042805>. Published caption: "An axial non-contrast enhanced chest CT scan; lung window of a 66-year-old woman with fever and breathlessness for 9-days shows diffuse, bilateral, posterior basal, ground glass infiltrates, dense consolidation (Arrow) and air bronchograms with minimal right p"
+
+## rad1-2612262126cee-084
+- Image rocov2-test-002800: Mihalcea L et al. (2022), CC BY, via PubMed Central (PMC9097646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9097646>. Published caption: "Postcontrast thoracic CT-scan revealing bilateral pleural effusions. No signs for central thromboembolism or pneumothorax were documented."
+
+## rad1-2612262126cee-086
+- Image rocov2-train-029370: Foto NJ et al. (2021), CC BY, via PubMed Central (PMC7993423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993423>. Published caption: "Fused F18-fludeoxyglucose positron emission tomography-computed tomography axial image shows the left upper lobe endobronchial lesion without significant radiotracer uptake, suggesting a low-grade, well-differentiated tumor (arrow)."
+
+## rad1-2612262126cee-089
+- Image rocov2-train-001100: Abel ML et al. (2017), CC BY, via PubMed Central (PMC5319179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5319179>. Published caption: "Chest CT with IV contrast obtained at the onset of respiratory insufficiency, showing new diffuse bilateral heterogeneous and consolidative opacities with small right greater than left pleural effusions, consistent with ARDS"
+
+## rad1-2612262126cee-091
+- Image rocov2-train-042543: Keshary A et al. (2020), CC BY, via PubMed Central (PMC7676441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676441>. Published caption: "Chest computed tomography with contrast.Interval development of cavitation was seen later in nodular infiltrates consistent with septic emboli."

@@ -1285,3 +1285,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-091
 - Image rocov2-train-000023: Khougali HS et al. (2021), CC BY, via PubMed Central (PMC8020546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020546>. Published caption: "Computed tomography urography. The right kidney is ectopically placed in the pelvis, measures 9.6 cm bipolar length, and is medially and inferiorly faced. The left kidney is also ectopically placed in the pelvis, measures 9.3 cm in bipolar length, is mal-rotat"
+
+## rad1-2612262126cee-012
+- Image rocov2-train-038901: James V et al. (2020), CC BY, via PubMed Central (PMC7714802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714802>. Published caption: "Renal calculi: Renal calculi seen in the renal pelvis as an echogenic focus (long thin arrows). There is associated posterior acoustic shadowing seen behind the echogenic foci (thick arrows). Pelvicalyceal dilation is also seen secondary to obstructive uropath"
+
+## rad1-2612262126cee-018
+- Image rocov2-train-006689: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Conal portal venous CT shows gas in the perinephric space (arrowhead), demonstrating its longitudinal conal orientation and that it contains both the kidney and the adrenal (arrow). The gas was secondary to a perforation during colonoscopy"
+
+## rad1-2612262126cee-041
+- Image rocov2-train-036994: Lee KYG et al. (2019), CC BY, via PubMed Central (PMC6726184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6726184>. Published caption: "DSA pre-embolization. Catheter tip is situated at left renal artery (arrow). Dilated and tortuous left renal vein with early opacification (arrow head), which occur before left renal parenchymal staining due to abnormal shunting. DSA,digital subtraction angiog"
+
+## rad1-2612262126cee-047
+- Image rocov2-test-006741: Kbirou A et al. (2022), CC BY, via PubMed Central (PMC8851286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8851286>. Published caption: "A descending pyelography in a patient admitted for OA secondary to cervical cancer derived by bilateral percutaneous nephrostomy showing a clear stop in the passage of the contrast agent to the pelvic level making it impossible to raise the double-J stent."
+
+## rad1-2612262126cee-050
+- Image rocov2-train-057700: Kaluarachchi VTS et al. (2018), CC BY, via PubMed Central (PMC6076903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6076903>. Published caption: "Well-defined avidly enhancing (190 HU) mass lesion 66 x 59 mm in the region of R/suprarenal gland. There is a centrally nonenhancing component suggestive of necrosis (red arrow). No evidence of metastasis."

@@ -631,3 +631,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-081
 - Image rocov2-train-036073: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Sagittal T2-weighted MRI of his cervical spine shows an oblong expansile intramedullary lesion at the C2-C3 level of his spinal cord, associated with large proximal and distal syrinx and edema extending from the cervico-medullary junction to the inferior aspec"
+
+## rad1-2612262126cee-073
+- Image rocov2-train-020232: Mamo G et al. (2021), CC BY, via PubMed Central (PMC7872494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872494>. Published caption: "CT of the chest without contrast, coronal view.This shows an osseous structure dividing the vertebral canal in two as well as mild thoracic levoscoliosis."
+
+## rad1-2612262126cee-083
+- Image rocov2-test-000638: Jung C et al. (2021), CC BY, via PubMed Central (PMC8774787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774787>. Published caption: "Sagittal T2-weighted fast spin-echo sequence; 53 y/o female; congenital block vertebra C6/7 with degenerative changes in segment C5/6 (disk prolapse) and otherwise normal cervical spine consistent with ASDI. Please also note T2-hyperintense lesions in the cerv"
+
+## rad1-2612262126cee-095
+- Image rocov2-valid-003933: Hersh AM et al. (2022), CC BY, via PubMed Central (PMC9485889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9485889>. Published caption: "Sagittal T2-weighted MRI of pediatric patient with an intramedullary mass extending from C4-T3. Increased T2 signal is seen both cranially and caudally to the tumor. The lesion appears enhancing, although several areas of central non-enhancement consistent wit"

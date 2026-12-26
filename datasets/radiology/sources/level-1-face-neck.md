@@ -1060,3 +1060,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621262b3-090
 - Image rocov2-train-019652: Bordoni B et al. (2021), CC BY, via PubMed Central (PMC8503936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8503936>. Published caption: "Squamous cell carcinoma of the left tongue. The MRI shows an extension in depth greater than what is visible. The neoplasm approaches very close to the midline (arrow) but does not reach it.MRI: magnetic resonance imaging"
+
+## rad1-2612262126cee-008
+- Image rocov2-train-008055: Pilavaki M et al. (2010), CC BY, via PubMed Central (PMC2853553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853553>. Published caption: "Axial T2-weighted image reveals an enlargement of the left parotid gland and a total replacement of the normal parenchyma with mixed-type solid and cystic lesions."
+
+## rad1-2612262126cee-055
+- Image rocov2-train-022657: Surov A et al. (2018), CC BY, via PubMed Central (PMC5955087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5955087>. Published caption: "ADC histogram analysis parameters and histopathological findings in a large oral/oropharynx squamous cell carcinoma(A) T1 weighted image after intravenous administration of contrast medium showing a large oral lesion (arrow). (B) ADC map of the tumor with a RO"
+
+## rad1-2612262126cee-060
+- Image rocov2-train-051186: Bag AK et al. (2021), CC BY, via PubMed Central (PMC8295117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8295117>. Published caption: "Optic nerve glioma mimicking optic nerve sheath meningioma. The postcontrast coronal T1-weighted image through the orbit shows the tumor around the central hypointense, minimally enlarged right optic nerve. There is no appreciable enhancement of the optic nerv"
+
+## rad1-2612262126cee-072
+- Image rocov2-train-001291: Dankbaar JW et al. (2015), CC BY, via PubMed Central (PMC4569601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569601>. Published caption: "Preseptal abscess: Axial ce. CT image in soft tissue window showing a heterogeneous collection in the right eyelid with rim-enhancement (*) indicative of preseptal abscess; note the adjacent opacification of the ethmoid sinus (E) indicative of ethmoiditis"
+
+## rad1-2612262126cee-075
+- Image rocov2-train-047045: Hahn SY et al. (2017), CC BY, via PubMed Central (PMC5752494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752494>. Published caption: "A 44-year-old man with a papillary thyroid carcinoma without any mutation in right thyroid lobe. Transverse (A) and longitudinal (B) ultrasonographic images show a 3.0-cm solid mass with circumscribed margin, oval-to-round shape, isoechogenicity, parallel orie"
+
+## rad1-2612262126cee-082
+- Image rocov2-train-039153: Zhu J et al. (2014), CC BY, via PubMed Central (PMC4063592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063592>. Published caption: "Case 8, a 13-year-old female with embryonal rhabdomyosarcoma in the orbit. Axial contrast-enhanced T1-weighted imaging shows a left orbital mass with homogeneous enhancement (long arrow) extending to the left ethmoid sinus (arrowhead) and left middle cranial f"
