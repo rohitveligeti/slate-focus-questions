@@ -1570,3 +1570,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-051
 - Image rocov2-valid-007701: Momin SMB et al. (2022), CC BY, via PubMed Central (PMC9106383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9106383>. Published caption: "US thyroid. This demonstrates a large solid hypoechoic nodule in the right thyroid lobe (blue arrow) with likely extra-capsular extension measuring 32 × 22 × 41 mm3 in dimension, graded a U5 thyroid nodule. An fine needle aspiration cytology (FNAC) was subsequ"
+
+## rad1-2612262319dac-004
+- Image rocov2-train-032483: Natsui S et al. (2017), CC BY, via PubMed Central (PMC5965188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965188>. Published caption: "Coronal view of computed tomography of the patient’s neck demonstrates subcutaneous emphysema (arrow) and pneumomediastinum (arrowhead)."
+
+## rad1-2612262319dac-008
+- Image rocov2-train-040980: Singh H et al. (2018), CC BY, via PubMed Central (PMC6072448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6072448>. Published caption: "Pretreatment panoramic radiograph showing the horizontally impacted maxillary incisor."
+
+## rad1-2612262319dac-030
+- Image rocov2-train-028373: Ray B et al. (2009), CC BY, via PubMed Central (PMC2812769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2812769>. Published caption: "Orthopantogram showing a supernumerary tooth in the left maxillary antrum (black arrow)"
+
+## rad1-2612262319dac-039
+- Image rocov2-train-000121: Nicolai P et al. (2012), CC BY, via PubMed Central (PMC3228400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3228400>. Published caption: "Axial contrast enhanced MRI: extensive JA with a typical pattern of spread into the cancellous bone of the basisphenoid along the vidian canal (white dotted line); on the contralateral side, black arrows indicate the right vidian nerve. Moreover, the lesion sp"
+
+## rad1-2612262319dac-044
+- Image rocov2-valid-006654: Matos G (2022), CC BY, via PubMed Central (PMC9228332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228332>. Published caption: "Periapical radiographic images showing a radiolucent area of apex with bone rarefaction on Tooth 12"
+
+## rad1-2612262319dac-046
+- Image rocov2-train-009591: Ebmeyer J et al. (2009), CC BY, via PubMed Central (PMC2717088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2717088>. Published caption: "CT image of the well defined, hypodense, round to oval submucosal mass in the left supraglottic larynx (arrow)."
+
+## rad1-2612262319dac-061
+- Image rocov2-train-023705: John V et al. (2016), CC BY, via PubMed Central (PMC5090081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5090081>. Published caption: "Presence of peri-implant bone loss."
+
+## rad1-2612262319dac-067
+- Image rocov2-valid-006682: Rossi NA et al. (2022), CC BY, via PubMed Central (PMC9458503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458503>. Published caption: "Computed tomographic (CT) neck with contrast. Axial view showing left palatine tonsillar mass extending to midline measuring 2 × 72.5 × 2.7 cm (red arrow)"
+
+## rad1-2612262319dac-074
+- Image rocov2-train-046162: Nguyen L et al. (2021), CC BY, via PubMed Central (PMC8502013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502013>. Published caption: "Lateral view radiograph of soft tissue of neck demonstrating severely narrowed airway (arrow)"

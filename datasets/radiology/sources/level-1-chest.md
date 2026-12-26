@@ -5197,3 +5197,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-060
 - Image rocov2-valid-000165: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC9302605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302605>. Published caption: "Initial thoracic CT.Red circle showing numerous nodules in the lung"
+
+## rad1-2612262319dac-007
+- Image rocov2-train-017915: Yamamoto S et al. (2019), CC BY, via PubMed Central (PMC6604495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6604495>. Published caption: "Computed tomography scan showing a 9-cm mass in the right breast (arrow)."
+
+## rad1-2612262319dac-016
+- Image rocov2-train-010354: Imanaka H et al. (2010), CC BY, via PubMed Central (PMC2843707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843707>. Published caption: "The patient's chest X-ray on admission to the intensive care unit. Diffuse infiltration was observed throughout the lungs."
+
+## rad1-2612262319dac-018
+- Image rocov2-train-018296: Khalid M et al. (2018), CC BY, via PubMed Central (PMC6017159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6017159>. Published caption: "Computed tomography (CT) chest showed perihilar mass (Arrow)."
+
+## rad1-2612262319dac-021
+- Image rocov2-train-021136: Silva LLCD et al. (2017), CC BY, via PubMed Central (PMC5875168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5875168>. Published caption: "Thorax tomography scan with contrast media, axial slice, showing voluminous expansive formation in anterior mediastinum without clear cleavage plan with supra-aortic branches and superior cava vein, and erasure of extrapleural fat (arrow), which suggested inva"
+
+## rad1-2612262319dac-024
+- Image rocov2-train-026604: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "Reticular abnormality and architectural distortion. Reticular abnormality consists of a fine network or mesh of overlapping linear lines within the secondary pulmonary lobule. It is this network or mesh that separates reticular abnormality from ground-glass op"
+
+## rad1-2612262319dac-025
+- Image rocov2-train-012554: El-Halabi MM et al. (2014), CC BY, via PubMed Central (PMC4186498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186498>. Published caption: "Computed tomography scan of the chest showing the large subcarinal and precarinal lymph nodes. White lines present the largest dimensions of the subcarinal lymph node observed (5.2×3.5 cm)."
+
+## rad1-2612262319dac-028
+- Image rocov2-train-019421: Seth HS et al. (2017), CC BY, via PubMed Central (PMC5409250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409250>. Published caption: "PA chest radiography view showing a well-defined lesion (arrow) in the right lower zone of the lung with air fluid level."
+
+## rad1-2612262319dac-033
+- Image rocov2-train-041826: Herreros B et al. (2018), CC BY, via PubMed Central (PMC6161313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6161313>. Published caption: "Chest X-ray on 16th day: Extensive bilateral reticulo-nodular infiltrates."
+
+## rad1-2612262319dac-037
+- Image rocov2-valid-008318: Hefeda M et al. (2022), CC BY, via PubMed Central (PMC8727045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727045>. Published caption: "Male patient, aged 62 years four days from onset of symptoms. Wide patches of ground glass infiltration and dense large vessels"
+
+## rad1-2612262319dac-038
+- Image rocov2-train-021127: Ghalleb M et al. (2021), CC BY, via PubMed Central (PMC7896393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896393>. Published caption: "Speculated retro-areolar opacity"
+
+## rad1-2612262319dac-040
+- Image rocov2-train-002525: Vujovic D et al. (2017), CC BY, via PubMed Central (PMC5423888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5423888>. Published caption: "Figure 2: A) CT scan of liver showing liver protrusion through the thoracic wall defect."
+
+## rad1-2612262319dac-042
+- Image rocov2-train-024273: Helber HA et al. (2018), CC BY, via PubMed Central (PMC6019244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6019244>. Published caption: "Diffuse bilateral ground-glass infiltrate, suggesting drug reaction"
+
+## rad1-2612262319dac-049
+- Image rocov2-train-028342: Alabed IB (2014), CC BY, via PubMed Central (PMC4616281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616281>. Published caption: "CT-chest revealed diffuse alveolar opacities. CT = computed tomography."
+
+## rad1-2612262319dac-051
+- Image rocov2-train-018885: Patel R et al. (2015), CC BY, via PubMed Central (PMC4299767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299767>. Published caption: "CT scan thorax showing multiple cavitary lesions in left lung predominantly in upper lobe, with hemorrhagic debris in the cavities. Bronchiectatic changes were also noted in right lung but to a milder level of affection."
+
+## rad1-2612262319dac-056
+- Image rocov2-valid-009113: Vats M et al. (2022), CC BY, via PubMed Central (PMC8761323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761323>. Published caption: "CECT Axial section showing bilateral axillary lymph nodes with invasion of right lymph node metastatic mass into the skin of right axilla (white solid arrows)"
+
+## rad1-2612262319dac-057
+- Image rocov2-valid-009325: Alavi SMA et al. (2022), CC BY, via PubMed Central (PMC9366936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366936>. Published caption: "Multifocal ground‐glass opacities in low‐dose high‐resolution chest computed tomography (HRCT)"
+
+## rad1-2612262319dac-059
+- Image rocov2-valid-001740: Kawabata A et al. (2022), CC BY, via PubMed Central (PMC9017090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9017090>. Published caption: "FDG-PET showing the novel lymphadenopathy with an FDG uptake in the left axilla and left supraclavicular region (arrows)."
+
+## rad1-2612262319dac-060
+- Image rocov2-train-048455: Yamanaka Y et al. (2017), CC BY, via PubMed Central (PMC5494406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494406>. Published caption: "Fluorodeoxyglucose positron emission tomography revealed abnormal uptake in the bilateral hilar and mediastinal lymph nodes, left axillary lymph node, hepatic portal region lymph node, and left iliac artery region lymph node."
+
+## rad1-2612262319dac-087
+- Image rocov2-train-034518: Takahashi T et al. (2016), CC BY, via PubMed Central (PMC5093096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093096>. Published caption: "Chest computed tomography (CT) revealed a 28 × 18 mm spiculated cavitary nodule accompanied by parenchymal infiltration in the left upper lobe"
+
+## rad1-2612262319dac-093
+- Image rocov2-train-037932: Mathioudakis N et al. (2012), CC BY, via PubMed Central (PMC3347466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3347466>. Published caption: "Chest CT: 6 cm right infrahilar mass with involvement of the subcarinal and paraesophageal nodes."
+
+## rad1-2612262319dac-094
+- Image rocov2-train-036340: Magazine R et al. (2012), CC BY, via PubMed Central (PMC3485489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485489>. Published caption: "HRCT demonstrating interstitial thickening (arrow head) and honeycombing (arrow) in basal regions of lung."
+
+## rad1-2612262319dac-095
+- Image rocov2-train-006848: Khalid I et al. (2009), CC BY, via PubMed Central (PMC2783053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783053>. Published caption: "Computed tomographic (CT) scan. Non-contrast CT scan showing diffuse bilateral ground-glass opacities."

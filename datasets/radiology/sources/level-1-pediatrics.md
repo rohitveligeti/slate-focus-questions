@@ -664,3 +664,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-056
 - Image rocov2-train-056194: Sarin YK et al. (2012), CC BY, via PubMed Central (PMC4420395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420395>. Published caption: "Figure 1: The double bubble sign"
+
+## rad1-2612262319dac-050
+- Image rocov2-train-035295: Uehara Y et al. (2021), CC BY, via PubMed Central (PMC8022363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022363>. Published caption: "US at 10 days of life. It revealed multiple hypoechoic liver nodules (arrow)"
+
+## rad1-2612262319dac-053
+- Image rocov2-train-014818: Al Tawil K et al. (2012), CC BY, via PubMed Central (PMC3375074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375074>. Published caption: "A baby gram X-ray showing a severely distended abdomen with free intraperitoneal air in front of liver (black arrow) and umbilical artery catheter (right striped block arrow) and umbilical vein catheter (left block arrow) in situ. An endotracheal tube (notched"
+
+## rad1-2612262319dac-055
+- Image rocov2-train-014341: Karber B et al. (2016), CC BY, via PubMed Central (PMC5002298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002298>. Published caption: "Abdominal X-ray, day of life 1: distended abdomen with centralization of bowel loops showing massive ascites."

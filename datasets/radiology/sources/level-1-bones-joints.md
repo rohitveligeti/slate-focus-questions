@@ -2653,3 +2653,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-049
 - Image rocov2-train-025178: Morris H et al. (2014), CC BY, via PubMed Central (PMC3895757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895757>. Published caption: "X-ray imaging of gouty tophus in an adolescent. Lateral view of the forearm shows subcutaneous nodules along the dorsal aspect of the proximal forearm."
+
+## rad1-2612262319dac-009
+- Image rocov2-train-012357: Gouse M et al. (2014), CC BY, via PubMed Central (PMC4170923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4170923>. Published caption: "Plain radiograph of pelvis showing a permeative lesion in the left ilium with significant cortical destruction."
+
+## rad1-2612262319dac-017
+- Image rocov2-train-003066: Rodrigues RN et al. (2015), CC BY, via PubMed Central (PMC4725398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725398>. Published caption: "Coronal MRI T2-weighted image without fat saturation showing significant volumetric reduction of the ADQ muscle, with complete fatty infiltration of its fibers (grade IV) secondary to chronic denervation (> 1 year)."
+
+## rad1-2612262319dac-020
+- Image rocov2-train-032762: Vaishya R et al. (2015), CC BY, via PubMed Central (PMC4524749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4524749>. Published caption: "Computer tomography (CT scan) showing a large lytic lesion involving the sacrum (Case #2)."
+
+## rad1-2612262319dac-026
+- Image rocov2-train-005834: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2584075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584075>. Published caption: "Anteroposterior radiograph of the upper limbs after the reconstruction showed profound radial aplasia, metaphyseal cupping associated with hypoplastic/defective ossification of the carpal bones. Pseudoepiphyses with proximally situated newly reconstructed thum"
+
+## rad1-2612262319dac-058
+- Image rocov2-train-039158: Hagmann S et al. (2011), CC BY, via PubMed Central (PMC3258224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3258224>. Published caption: "Radiographic evaluation of UBC morphology. The radiographs were evaluated according to the following parameters: length (L), width (Q), width of the growth plate (EF), distance from the adjacent growth plate (d) and distance from the growth plate to the joint "
+
+## rad1-2612262319dac-063
+- Image rocov2-train-044525: Umer M et al. (2017), CC BY, via PubMed Central (PMC5732632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5732632>. Published caption: "Cortical break with soft tissue component, an aggessive lesion."
+
+## rad1-2612262319dac-068
+- Image rocov2-train-010888: Jalal H et al. (2011), CC BY, via PubMed Central (PMC3183038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3183038>. Published caption: "Lateral radiographs of the patient's foot show a condensed lesion in the calcaneus with aggressive periosteal reaction and soft-tissue swelling."
+
+## rad1-2612262319dac-080
+- Image rocov2-train-028881: Shen Z et al. (2006), CC BY, via PubMed Central (PMC1526628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1526628>. Published caption: "Preoperative radiograph from a study patient before revision hip arthroplasty for aseptic loosening. Arrows denote the area of extensive peri-implant osteolysis along the femoral shaft."
+
+## rad1-2612262319dac-084
+- Image rocov2-train-037164: Li X et al. (2018), CC BY, via PubMed Central (PMC6179288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6179288>. Published caption: "Twenty months after operation.Hallux valgus recurrence was noticed."
+
+## rad1-2612262319dac-090
+- Image rocov2-train-002442: Pan Z et al. (2014), CC BY, via PubMed Central (PMC4042134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4042134>. Published caption: "Technetium-99 m methylene diphosphonate bone scintigraphy showing metastatic involvement of the thoracic vertebra, humeri, and ribs."
+
+## rad1-2612262319dac-092
+- Image rocov2-train-020221: Blaas LS et al. (2020), CC BY, via PubMed Central (PMC7738585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7738585>. Published caption: "Radiograph of patient with painful nonunion."

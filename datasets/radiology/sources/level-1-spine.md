@@ -958,3 +958,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-053
 - Image rocov2-train-001591: Chan KH et al. (2021), CC BY, via PubMed Central (PMC7971715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971715>. Published caption: "MRI of the lumbar spine showed degenerative retrolisthesis of L5 on S1 with a degenerative L5-S1 disk cartilage and with a small left-sided disk protrusion (axial view)."
+
+## rad1-2612262319dac-032
+- Image rocov2-train-011324: Rahman S et al. (2021), CC BY, via PubMed Central (PMC8053230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053230>. Published caption: "The CT scan showed a paravertebral soft tissue mass at the T6-T7 level with the destruction of part of the T6 vertebral body"
+
+## rad1-2612262319dac-088
+- Image rocov2-train-041326: Jehangir W et al. (2021), CC BY, via PubMed Central (PMC8205574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8205574>. Published caption: "PET/CT GA-68 dotatate scan showing multiple scattered metastatic lesions to the spine with subtle increase in size and conspicuity of a few sacral and lumbar lesions."

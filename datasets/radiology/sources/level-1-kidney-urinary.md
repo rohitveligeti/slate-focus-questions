@@ -1822,3 +1822,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-019
 - Image rocov2-train-002335: Samalavicius NE et al. (2012), CC BY, via PubMed Central (PMC3485089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485089>. Published caption: "Magnetic resonance image demonstrating moderate sized rectourethral fistula (arrows)."
+
+## rad1-2612262319dac-011
+- Image rocov2-train-011883: Brown N et al. (2019), CC BY, via PubMed Central (PMC6745128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6745128>. Published caption: "Axial noncontrast CT scan of the abdomen showing air (arrows) in the left renal parenchyma."
+
+## rad1-2612262319dac-029
+- Image rocov2-train-059461: Doleman B et al. (2013), CC BY, via PubMed Central (PMC3741700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741700>. Published caption: "Axial CT image at the level of the adrenal glands demonstrating bilateral adrenal masses (arrows)."
+
+## rad1-2612262319dac-045
+- Image rocov2-test-001473: Alqarni MA et al. (2021), CC BY, via PubMed Central (PMC8723736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723736>. Published caption: "Axial CT image demonstrates an outpouching fluid-filled structure (arrow) arising from the dome of the bladder.CT: computed tomography"
+
+## rad1-2612262319dac-066
+- Image rocov2-train-047823: Gorantla R et al. (2010), CC BY, via PubMed Central (PMC2963753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963753>. Published caption: "Non-enhanced, axial CT scan shows symmetric, hypodense perirenal collections (arrows) with an average Hounsfield value of 8"
+
+## rad1-2612262319dac-081
+- Image rocov2-train-056865: Ueki T et al. (2020), CC BY, via PubMed Central (PMC7399002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399002>. Published caption: "Enhanced abdominal computed tomography (CT) findings. Enhanced abdominal CT showed a 30-mm soft-tissue mass involving the left ureter in front of the bifurcation of the left common iliac artery (arrow)"
+
+## rad1-2612262319dac-082
+- Image rocov2-valid-003436: Elkammash A et al. (2022), CC BY, via PubMed Central (PMC9527081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527081>. Published caption: "Multiphasic CT of adrenal glands coronal section showing a left adrenal heterogenous mass pushing the left kidney downwards (arrow)."
+
+## rad1-2612262319dac-083
+- Image rocov2-train-036939: Vaidyanathan S et al. (2008), CC BY, via PubMed Central (PMC2467398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2467398>. Published caption: "Another 20 ml of Optiray 300 was injected and X-ray was taken. This X-ray clearly demonstrated localised extravasation of contrast on the superior aspect of urinary bladder around the tip of Foley catheter."
+
+## rad1-2612262319dac-085
+- Image rocov2-valid-008097: Mehmetoğlu F (2022), CC BY, via PubMed Central (PMC9166383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166383>. Published caption: "Upright abdominal X-ray of the patient showing the Foley catheter migrating forward in the pelvis and air-fluid levels. The intraabdominal part of the Foley catheter is indicated (yellow line). Intravenous lines (white arrows), bladder catheter (red arrow)"
+
+## rad1-2612262319dac-086
+- Image rocov2-train-007065: Roels P et al. (2016), CC BY, via PubMed Central (PMC6100414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100414>. Published caption: "Axial unenhanced CT scan of the abdomen shows a disruption of the bladder wall at the right ­posterolateral side."
+
+## rad1-2612262319dac-091
+- Image rocov2-train-019988: Weber-Donat G et al. (2010), CC BY, via PubMed Central (PMC2829891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829891>. Published caption: "Ultrasonography shows thickening of the wall of the urinary bladder."

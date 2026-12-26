@@ -2269,3 +2269,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-061
 - Image rocov2-test-002558: Alsallamin I et al. (2022), CC BY, via PubMed Central (PMC8906196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906196>. Published caption: "Brain CT scan without contrast, pneumocephalus. Red arrows show gas-like foci, pneumocephalus."
+
+## rad1-2612262319dac-001
+- Image rocov2-train-025722: Kato M (2015), CC BY, via PubMed Central (PMC4439546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4439546>. Published caption: "Complete agyria in a DCX mutation patient (Grade 1 on the severity scale). T2-weighted axial MRI image. Wide shallow sylvian fissures create a figure-of-eight appearance. The thickness of the cortex is over 10 mm. A high-intensity (white) line (arrow heads) be"
+
+## rad1-2612262319dac-005
+- Image rocov2-train-037282: Albert A et al. (2017), CC BY, via PubMed Central (PMC5727684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5727684>. Published caption: "CT head with extensive pneumocephalus within the sulci and cisterns."
+
+## rad1-2612262319dac-006
+- Image rocov2-train-041295: Hassanzadeh Rad A et al. (2017), CC BY, via PubMed Central (PMC5329764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5329764>. Published caption: "The coronal view of brain MRI with bilateral signal intensity in both thalamus"
+
+## rad1-2612262319dac-022
+- Image rocov2-train-048632: Fox Hanson K et al. (2018), CC BY, via PubMed Central (PMC6046181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6046181>. Published caption: "T1-weighted image with contrast, highlighting new right-sided cerebellopontine angle lesion (arrow)."
+
+## rad1-2612262319dac-023
+- Image rocov2-train-000060: Pernicone E et al. (2020), CC BY, via PubMed Central (PMC7580968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580968>. Published caption: "Time-of-flight MRA Obtained One Month After Initial ImagingTime-of-flight MR angiogram (MRA) one month after the patient was initially noted to be unresponsive showed absence of flow-related signal in the circle of Willis and branch arteries bilaterally. Red a"
+
+## rad1-2612262319dac-052
+- Image rocov2-test-003802: Alammora A et al. (2022), CC BY, via PubMed Central (PMC9428365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428365>. Published caption: "CT of the head without contrast showing a well-defined parenchymal hyperdensity (red arrow) in the right parietal periventricular location, suggestive of parenchymal bleed"
+
+## rad1-2612262319dac-054
+- Image rocov2-valid-003010: Hussaini SA et al. (2021), CC BY, via PubMed Central (PMC8575253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575253>. Published caption: "Initial non-contrast CT head on the day of admission. The arrow indicates the ischemic region that is visible as a hypodense fronto-parietal area extending to the insular cortex and external capsule.CT: Computed Tomography"
+
+## rad1-2612262319dac-065
+- Image rocov2-train-056394: El Soufi H et al. (2021), CC BY, via PubMed Central (PMC7875643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875643>. Published caption: "Axial postcontrast T1-weighted MRI brain showing a subdural collection along the right convexity measuring up to 0.9 cm in thickness."
+
+## rad1-2612262319dac-072
+- Image rocov2-train-013159: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A lateral skull radiograph shows Wormian bones (arrows), widened sutures, an enlarged pituitary fossa (arrowhead), basilar invagination, and a hypoplastic frontal sinus"

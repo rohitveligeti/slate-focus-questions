@@ -3562,3 +3562,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-057
 - Image rocov2-train-059166: Mahboob HB et al. (2018), CC BY, via PubMed Central (PMC5884296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5884296>. Published caption: "Transthoracic echocardiogram obtained before administration of t-PA: apical views showing a severely dilated right ventricle (RV) with reduced right ventricular systolic function. RV free wall is hypokinetic and RV apical wall is hypercontractile (arrow; McCon"
+
+## rad1-2612262319dac-003
+- Image rocov2-test-006247: Nepal S et al. (2022), CC BY, via PubMed Central (PMC9580039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9580039>. Published caption: "Transesophageal echocardiogram, mid-esophageal right ventricular inflow and outflow view showing an oval well-defined mass in the left atrium arising from the interatrial septum Ao - aortic root in short axis, LA - left atrium, M - mass, RV - right ventricle, "
+
+## rad1-2612262319dac-031
+- Image rocov2-train-041372: Tayama E et al. (2014), CC BY, via PubMed Central (PMC4075505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4075505>. Published caption: "Preoperative echocardiography showing a high-velocity jet (arrow) originating from the left ventricular outflow tract and extending to the right atrium along the tricuspid valve leaflet. LA: left atrium; LV: left ventricle; RA: right atrium; RV: right ventricl"
+
+## rad1-2612262319dac-034
+- Image rocov2-train-015263: Charif F et al. (2021), CC BY, via PubMed Central (PMC8114586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114586>. Published caption: "Computed tomography angiography (Axial view)Shows the communication between the aorta (AO) and the inferior vena cava (IVC) during the arterial phase. we also note the presence of the foreign material in the AO."
+
+## rad1-2612262319dac-048
+- Image rocov2-train-024934: Noronha N et al. (2017), CC BY, via PubMed Central (PMC5823058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5823058>. Published caption: "Aortic angiography showing exuberant collateral circulation of the right lung"
+
+## rad1-2612262319dac-064
+- Image rocov2-train-027756: Bucciarelli-Ducci C et al. (2020), CC BY, via PubMed Central (PMC7520984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7520984>. Published caption: "Pulmonary arterial hypertension. Short axis balanced steady state free precession cine image in patient with precapillary pulmonary hypertension in diastole demonstrating right ventricular dilatation and hypertrophy as well as bulging of the interventricular s"
+
+## rad1-2612262319dac-077
+- Image rocov2-train-056717: Mancera M et al. (2020), CC BY, via PubMed Central (PMC7676799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676799>. Published caption: "Computed tomography of the chest obtained at prior hospitalization demonstrates the presence of a persistent left-sided superior vena cava (arrow), as well as the complete absence of an accompanying right-sided superior vena cava."
+
+## rad1-2612262319dac-079
+- Image rocov2-train-016746: Kehrl T et al. (2015), CC BY, via PubMed Central (PMC4644046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644046>. Published caption: "Parasternal long axis view showing double left atrium (arrow)."

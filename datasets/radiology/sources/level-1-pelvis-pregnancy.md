@@ -592,3 +592,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-043
 - Image rocov2-test-005055: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 fat saturation weighing: Full path of fistula from L5-S1 (yellow arrow) to the vagina. The fistula (red arrow) presents with a hyperintense wall surrounding a hypointense lumen."
+
+## rad1-2612262319dac-041
+- Image rocov2-train-031769: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Sagittal MIP image showing multiple uterine and vaginal collaterals (arrows and arrowheads, respectively)"
+
+## rad1-2612262319dac-076
+- Image rocov2-train-043680: Hamdan A et al. (2021), CC BY, via PubMed Central (PMC8497182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8497182>. Published caption: "CT abdomen and pelvis on admission. Left adnexa mass is 4.61 x 4.41 cm in dimension; left side ureter is compressed by the mass posteriorly (white arrow)CT: computed tomography"

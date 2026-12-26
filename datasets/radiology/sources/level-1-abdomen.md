@@ -5143,3 +5143,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262315cd8-058
 - Image rocov2-train-015780: Benchekroune K et al. (2020), CC BY, via PubMed Central (PMC7755374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755374>. Published caption: "ascite maternelle (anses grêliques flottantes)"
+
+## rad1-2612262319dac-002
+- Image rocov2-test-005452: Barrie J et al. (2022), CC BY, via PubMed Central (PMC9403883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403883>. Published caption: "A coronal CT scan view of the abdomen showing fistulization between the duodenum and the hepatic parenchyma with a ballpen in the fistula (black arrow). There was no evidence of free gas or fluid in the peritoneal cavity."
+
+## rad1-2612262319dac-010
+- Image rocov2-train-058208: Gray S et al. (2021), CC BY, via PubMed Central (PMC7891801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7891801>. Published caption: "Axial CT scan of the abdomen demonstrating gas in the portal and perigastric veins (arrows).CT, computed tomography"
+
+## rad1-2612262319dac-012
+- Image rocov2-train-051452: Mansour S et al. (2020), CC BY, via PubMed Central (PMC7689376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689376>. Published caption: "Plain abdominal X-ray showing gastric band localized to the left lower quadrant (arrow)."
+
+## rad1-2612262319dac-013
+- Image rocov2-train-051054: Cochetti G et al. (2021), CC BY, via PubMed Central (PMC7957192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7957192>. Published caption: "CT-scan, the imaging revealed a heterogeneous retroperitoneal mass of 17 cm in diameter containing necrotic and hemorrhagic areas, at the level of the superior left renal pole infiltrating partially the diaphragm (arrows)."
+
+## rad1-2612262319dac-014
+- Image rocov2-train-027099: Yagihashi Y et al. (2011), CC BY, via PubMed Central (PMC3350296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350296>. Published caption: "Coronal section of abdominal CT demonstrating a large water density occupying much of the left retroperitoneal space."
+
+## rad1-2612262319dac-015
+- Image rocov2-train-015091: Argento A (2012), CC BY, via PubMed Central (PMC5649843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649843>. Published caption: "CT scan of the abdomen and pelvis with and without contrast illustrating multiple liver lesions, largest measuring 4 to 5 cm."
+
+## rad1-2612262319dac-019
+- Image rocov2-train-028040: Hambali NL et al. (2020), CC BY, via PubMed Central (PMC7701301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7701301>. Published caption: "HRCT thorax, including the liver. Key images of two scans of the same patient, at the same slice taken 3 weeks apart. The initial scan shows a large right liver lobe mass (white arrow). Please note that no obvious lesion is seen in the left liver lobe."
+
+## rad1-2612262319dac-027
+- Image rocov2-train-057196: Capilli F et al. (2017), CC BY, via PubMed Central (PMC5266821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5266821>. Published caption: "Arterial phase of contrast-enhanced CT scan depicts multiple hypervascular lesions in the spleen (black arrow) and liver (white arrow)."
+
+## rad1-2612262319dac-035
+- Image rocov2-train-000038: Yuan Y et al. (2020), CC BY, via PubMed Central (PMC7594467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594467>. Published caption: "Abdominal CT. Abdominal CT shows a mass communicated with the small intestinal lumen (white arrow), and the outer and inner margins of the mass are irregular. A lymph node involvement is observed in the adjacent mesentery (red arrow)"
+
+## rad1-2612262319dac-036
+- Image rocov2-train-006855: Hashemi SR et al. (2021), CC BY, via PubMed Central (PMC8019170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019170>. Published caption: "Preoperative pelvic computed tomography scan of patient 1. Borders of the abdominal wall mass are marked by arrows"
+
+## rad1-2612262319dac-043
+- Image rocov2-train-030081: Ali A et al. (2021), CC BY, via PubMed Central (PMC8221656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221656>. Published caption: "Abdominal CT revealing diffuse enlargement of pancreas with imprecise borders."
+
+## rad1-2612262319dac-047
+- Image rocov2-train-018412: Bendinelli C et al. (2012), CC BY, via PubMed Central (PMC3441203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3441203>. Published caption: "Coronal CT view: Hepatic colonic flexure and some liver tissue are included in the sac of TTIH."
+
+## rad1-2612262319dac-062
+- Image rocov2-train-048701: Erkan G et al. (2011), CC BY, via PubMed Central (PMC3170808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170808>. Published caption: "Coronal reformatted multislice abdominal computed tomography displaying a terminal ileum segment in the right-lower quadrant with marked thickening when compared to the adjacent ileal segments and showing mild enhancement after oral and intravenous contrast ag"
+
+## rad1-2612262319dac-069
+- Image rocov2-train-016957: Spangler J et al. (2020), CC BY, via PubMed Central (PMC7434248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434248>. Published caption: "Mesenteric whirl sign visualized on computed tomography (yellow arrow)."
+
+## rad1-2612262319dac-070
+- Image rocov2-train-002486: Chapman RW et al. (2017), CC BY, via PubMed Central (PMC5486581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5486581>. Published caption: "Magnetic resonance cholangiopancreatography (MRCP) showing a dominant stricture. This is a thick-slab heavily T2-weighted MRCP image which shows a long dominant stricture involving the entire length of the common bile duct and the distal common hepatic duct. T"
+
+## rad1-2612262319dac-071
+- Image rocov2-train-019666: Singham S et al. (2009), CC BY, via PubMed Central (PMC3097779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097779>. Published caption: "More anteriorly the duodenum is seen curling around the diaphragm and entering the abdomen via the oesophageal hiatus. The proximal body and fundus are seen below the diaphragm. (White arrows: duodenum, thick white arrow: diaphragm at the hiatus)"
+
+## rad1-2612262319dac-073
+- Image rocov2-train-040159: Kassim T et al. (2018), CC BY, via PubMed Central (PMC6107039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107039>. Published caption: "Contrast enhanced computed tomography (CT) abdomen/pelvis showing a segment of small bowel in the right lower quadrant with areas of stricture and dilation."
+
+## rad1-2612262319dac-075
+- Image rocov2-valid-005156: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "A 19-year-old male. Post-contrast CT image shows multiple mesenteric lymphadenopathies with peripheral enhancement"
+
+## rad1-2612262319dac-078
+- Image rocov2-train-012861: Basnayake O et al. (2020), CC BY, via PubMed Central (PMC7547356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7547356>. Published caption: "Chest X-ray: yellow arrow shows gas under the right hemidiaphragm."
+
+## rad1-2612262319dac-089
+- Image rocov2-test-005911: Chuang J et al. (2022), CC BY, via PubMed Central (PMC9553379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9553379>. Published caption: "Magnetic resonance cholangiopancreatography image demonstrating a massive biliary dilation."
+
+## rad1-2612262319dac-096
+- Image rocov2-test-002052: Lim D et al. (2022), CC BY, via PubMed Central (PMC8906152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906152>. Published caption: "Contrast enhanced CT scan of the abdomen and pelvis in axial plain demonstrating persistent mural thickening of the terminal ileum which shows mural thickening and hyperenhancement. No proximal small bowel dilatation. Small volume free fluid seen on previous s"
+
+## rad1-2612262319dac-097
+- Image rocov2-train-021236: Coco D et al. (2021), CC BY, via PubMed Central (PMC7825372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825372>. Published caption: "CT scan demonstrated a “twist” in the mesentery with “whirpool sign” of the jejunum"
