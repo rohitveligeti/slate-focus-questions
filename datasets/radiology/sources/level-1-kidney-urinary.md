@@ -670,3 +670,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-078
 - Image rocov2-train-032066: Kapogiannis F et al. (2020), CC BY, via PubMed Central (PMC7430685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430685>. Published caption: "Plain X-ray KUB shows large stone burden in the urinary bladder and the prostate gland. KUB: kidneys, ureters and bladder"
+
+## rad1-2612261920338-004
+- Image rocov2-test-005800: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Coronal reformatted image from CT cystogram shows bladder (B) with rupture of bladder dome (thin white arrow) and extravasation of contrast material (thick white arrow) into peritoneal space."
+
+## rad1-2612261920338-005
+- Image rocov2-train-030259: Carrasco A et al. (2018), CC BY, via PubMed Central (PMC6304889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304889>. Published caption: "Sagittal section showing the occupation in a posterior situation of the kidney with the pedicle in the right hemithorax."
+
+## rad1-2612261920338-007
+- Image rocov2-valid-006428: Rudra OS et al. (2022), CC BY, via PubMed Central (PMC9177235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177235>. Published caption: "Ultrasonography of the abdomen showed a 15 mm calculus in the proximal right ureter at the pelvic-ureteric junction"
+
+## rad1-2612261920338-032
+- Image rocov2-train-032138: Loloi J et al. (2021), CC BY, via PubMed Central (PMC8449067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449067>. Published caption: "CT abdomen/pelvis revealing marked right hydronephrosis secondary to an endoluminal lesion in the distal ureter."
+
+## rad1-2612261920338-048
+- Image rocov2-train-042350: Loertzer H et al. (2013), CC BY, via PubMed Central (PMC3706310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3706310>. Published caption: "CT-scan with a 19 × 22 mm exophytic tumor of the right kidney located in the renal polar lines, 4–7 mm away from the sinus or collecting system; R.E.N.A.L.-Nephrometry Score: 7a [R(1)+E(1)+N(2)+A(a)+L(3)= 7a]."
+
+## rad1-2612261920338-053
+- Image rocov2-train-054550: Neyra JA et al. (2014), CC BY, via PubMed Central (PMC4175968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175968>. Published caption: "Renal sonography showing uncomplicated nephrolithiasis."
+
+## rad1-2612261920338-055
+- Image rocov2-train-055327: Sechrist E et al. (2021), CC BY, via PubMed Central (PMC8377551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8377551>. Published caption: "Coronal CT image in the delayed phase demonstrates a right ureterosciatic hernia with the curlicue sign (white arrow). The ureter is opacified with contrast in this image."
+
+## rad1-2612261920338-062
+- Image rocov2-train-018973: Zamani H et al. (2012), CC BY, via PubMed Central (PMC3425039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3425039>. Published caption: "Angiography. Abdominal aorta injection: renal artery stenosis."
+
+## rad1-2612261920338-088
+- Image rocov2-train-033937: Petrovska J et al. (2015), CC BY, via PubMed Central (PMC4877914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877914>. Published caption: "Adrenal tumor on abdominal CT."

@@ -550,3 +550,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-081
 - Image rocov2-train-052524: Kang SH et al. (2015), CC BY, via PubMed Central (PMC4350827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350827>. Published caption: "Medial bulging of the lateral nasal wall with obstructive septal deviation in an adult patient with cystic fibrosis, causing symptoms of bilateral nasal obstruction."
+
+## rad1-2612261920338-040
+- Image rocov2-train-040810: Jaksha AF et al. (2016), CC BY, via PubMed Central (PMC5040157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040157>. Published caption: "Chronic rhinosinusitis with nasal polyps (CRSwNP).Coronal CT scan of CRSwNP showing extensive polyposis lining the bilateral maxillary, ethmoid, and frontal sinuses."
+
+## rad1-2612261920338-041
+- Image rocov2-train-013029: Naqash TA et al. (2018), CC BY, via PubMed Central (PMC5828096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828096>. Published caption: "Panoramic radiograph showing agenesis of maxillary lateral incisors, mandibular incisors, and all 4 third molars."
+
+## rad1-2612261920338-042
+- Image rocov2-train-039727: Sharouny H et al. (2014), CC BY, via PubMed Central (PMC4270643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4270643>. Published caption: "Extravasation of the contrast agent (red arrow) following submandibular duct rupture during sialography; an intra-glandular radiopaque calculus is seen (circle). White arrow indicates the submandibular duct."
+
+## rad1-2612261920338-070
+- Image rocov2-train-033084: Binnebösel M et al. (2009), CC BY, via PubMed Central (PMC2740042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740042>. Published caption: "CT-scan representing thrombosis of the left internal jugular vein due to a dislocated left subclavian catheter (white arrows)."

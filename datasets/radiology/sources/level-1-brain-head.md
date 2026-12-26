@@ -748,3 +748,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-092
 - Image rocov2-train-018634: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Contrast-enhanced axial T1-weighted MRI sequence showing a macroadenoma invading the cavernous sinus, although not altering the caliber of the left carotid artery."
+
+## rad1-2612261920338-008
+- Image rocov2-train-001341: Flynn L et al. (2015), CC BY, via PubMed Central (PMC4752028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4752028>. Published caption: "CT image of subarachnoid haemorrhage.Non-contrast CT scan of brain showing subarachnoid haemorrhage in classical “star sign” distribution with blood distributed along basal vessels."
+
+## rad1-2612261920338-017
+- Image rocov2-train-011299: Mao A et al. (2021), CC BY, via PubMed Central (PMC7920225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920225>. Published caption: "Non-contrasted coronal CT demonstrates hyperdense lentiform epidural hematoma in the left temporal lobe with maximum thickness measuring approximately 1.4 cm (yellow arrow)."
+
+## rad1-2612261920338-019
+- Image rocov2-train-006010: Sirilert S et al. (2019), CC BY, via PubMed Central (PMC6637432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6637432>. Published caption: "T2‐MRI Pituitary coronal scan at 32 wk of gestation: macroadenoma (M) with significant compression of optic chiasm (O)"
+
+## rad1-2612261920338-034
+- Image rocov2-train-040473: Tachezy M et al. (2009), CC BY, via PubMed Central (PMC2792227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2792227>. Published caption: "Contrast enhanced T1w MR Image shows the cranial abscesses in the right fronto-parietal white matter with the surrounding edema (→) and a further small abscess in the left gyrus frontalis superior."
+
+## rad1-2612261920338-054
+- Image rocov2-train-051234: Vallamkondu V et al. (2013), CC BY, via PubMed Central (PMC3600267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600267>. Published caption: "Contrast CT scan showing a 4 cm enhancing mass in the right middle cranial fossa in keeping with a sphenoidal ridge meningioma."
+
+## rad1-2612261920338-060
+- Image rocov2-train-034256: Hodges J et al. (2020), CC BY, via PubMed Central (PMC7593741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7593741>. Published caption: "Axial T2: increased T2 signal in the left petrous apex lesion, typical for cholesterol granuloma (long arrow). Fluid signal in the left middle ear, mastoid air cells, and sphenoid sinus (short arrows)."
+
+## rad1-2612261920338-074
+- Image rocov2-train-014916: Kuruvilla T et al. (2014), CC BY, via PubMed Central (PMC4067844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4067844>. Published caption: "Magnetic resonance imaging: T1-weighted coronal image showing bilateral hippocampal atrophy in Alzheimer's disease."
+
+## rad1-2612261920338-078
+- Image rocov2-test-003659: Cattoni A et al. (2022), CC BY, via PubMed Central (PMC9445167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9445167>. Published caption: "Gadolinium-enhanced brain magnetic resonance highlighting a 5 mm bilobed cyst of the pineal gland (arrow)."

@@ -1381,3 +1381,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-099
 - Image rocov2-train-055120: Obagi A et al. (2021), CC BY, via PubMed Central (PMC8255049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255049>. Published caption: "AP/CRA view of the LAD showing 95% stenosis in mid-segment (arrow)AP: anterior-posterior; CRA: cranial; LAD: left anterior descending"
+
+## rad1-2612261920338-002
+- Image rocov2-train-020035: Fernandes N et al. (2013), CC BY, via PubMed Central (PMC3662630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3662630>. Published caption: "CT scan showing pleura-pericardial effusion."
+
+## rad1-2612261920338-012
+- Image rocov2-train-043018: Smith MC et al. (2021), CC BY, via PubMed Central (PMC8275069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8275069>. Published caption: "Coronary angiography highlighting aneurysms of the left anterior descending artery in right anterior oblique caudal projection"
+
+## rad1-2612261920338-022
+- Image rocov2-train-047298: Hasheminasab Zavareh R et al. (2016), CC BY, via PubMed Central (PMC5139943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139943>. Published caption: "Contrast-enhanced chest computed tomography revealed large heterogeneous mass in right atrium (black arrow) and bilateral pleural effusion."
+
+## rad1-2612261920338-023
+- Image rocov2-train-040188: Mehmood MA et al. (2020), CC BY, via PubMed Central (PMC7725493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725493>. Published caption: "Echo showing parasternal long axis view. Pericardial effusion (blue arrow)"
+
+## rad1-2612261920338-027
+- Image rocov2-train-006839: Breitling MT et al. (2021), CC BY, via PubMed Central (PMC8459802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8459802>. Published caption: "Computed Tomography Angiogram (abdomen and pelvis). The white arrow shows dissection at descending aorta."
+
+## rad1-2612261920338-038
+- Image rocov2-test-001514: Singh A et al. (2022), CC BY, via PubMed Central (PMC9128791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128791>. Published caption: "Axillary venography demonstrating complete occlusion of the right subclavian vein"
+
+## rad1-2612261920338-050
+- Image rocov2-train-001951: Português J et al. (2017), CC BY, via PubMed Central (PMC5392407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392407>. Published caption: "Computed tomography angiography revealing right heart chamber dilatation and the presence of a curled worm-like thrombus (type A) in the right atrium."
+
+## rad1-2612261920338-052
+- Image rocov2-train-044398: Ikenaga S et al. (2013), CC BY, via PubMed Central (PMC3563508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3563508>. Published caption: "Computed tomography (CT) image showing an aneurysm of the sinus of Valsalva and an extended aortic aneurysm, spanning the proximal descending aorta to level of the abdominal aorta."
+
+## rad1-2612261920338-056
+- Image rocov2-train-017189: Kilic ID et al. (2010), CC BY, via PubMed Central (PMC2833296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2833296>. Published caption: "Arrows show thrombus compromising the flow in the left anterior descending artery."
+
+## rad1-2612261920338-065
+- Image rocov2-valid-006268: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC8932404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932404>. Published caption: "Transthoracic echocardiogram with noticeable large effusion and the yellow arrow showing the right ventricular collapse"
+
+## rad1-2612261920338-067
+- Image rocov2-train-048136: da Silva MOM et al. (2021), CC BY, via PubMed Central (PMC8422057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8422057>. Published caption: "shows thrombosis of the popliteal artery"
+
+## rad1-2612261920338-071
+- Image rocov2-train-021623: Vecchia JD et al. (2020), CC BY, via PubMed Central (PMC7434271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434271>. Published caption: "Axial view of computed tomography angiogram of abdomen and pelvis showing a proximal celiac artery aneurysm (arrow) with surrounding inflammation and trace hemorrhage."
+
+## rad1-2612261920338-081
+- Image rocov2-train-002899: Thrumurthy SG et al. (2011), CC BY, via PubMed Central (PMC3022539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022539>. Published caption: "Contrast computed tomography of the pelvis demonstrating thrombosis (black arrow) within the lower inferior vena cava, just before the abdominal aortic bifurcation (white arrow)."
+
+## rad1-2612261920338-083
+- Image rocov2-train-037922: Apitzsch JC et al. (2014), CC BY, via PubMed Central (PMC3997340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997340>. Published caption: "Axial view of the chest, soft tissue-windowing.Rupture of the right ventricle (white arrow) with contrast medium exiting into the sternal cavity and dorsal heamatomas in the pleural space (black arrows)."
+
+## rad1-2612261920338-085
+- Image rocov2-train-050137: Sallade TD et al. (2019), CC BY, via PubMed Central (PMC6682250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6682250>. Published caption: "Axial slice of computed tomography (CT) of the chest (pulmonary embolism protocol): CT showing pericardial cyst (arrow)."
+
+## rad1-2612261920338-092
+- Image rocov2-test-003123: Ismail H et al. (2022), CC BY, via PubMed Central (PMC9381830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9381830>. Published caption: "Mitral stenosis: Representative parasternal long axis view during showing mitral stenosis in a woman with rheumatic heart disease. Both leaflets are affected with thickening and also restriction of their movement."

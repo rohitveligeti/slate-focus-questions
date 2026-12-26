@@ -223,3 +223,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-087
 - Image rocov2-test-007319: Reinicke T et al. (2022), CC BY, via PubMed Central (PMC8846374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846374>. Published caption: "Barium enema suggestive of Hirschsprung's disease.Diffuse small-caliber left colon to the level of the mid transverse colon with saw-tooth irregularity likely representing a long segment of Hirschsprung's disease."
+
+## rad1-2612261920338-015
+- Image rocov2-train-036417: Mirza B et al. (2008), CC BY, via PubMed Central (PMC2569030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2569030>. Published caption: "X-rays radiograph abdomen (erect posture) showing a double bubble sign indicative of duodenal obstruction."
+
+## rad1-2612261920338-049
+- Image rocov2-train-006280: Colta RC et al. (2016), CC BY, via PubMed Central (PMC4959024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959024>. Published caption: "Fig. 2Hip showing moderate dysplasia. Arrows point to the acetabulum"
+
+## rad1-2612261920338-087
+- Image rocov2-train-035243: El Azzouzi D (2014), CC BY, via PubMed Central (PMC4189859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189859>. Published caption: "Upper gastrointestinal contrast study showing organoaxial volvulus of stomach"

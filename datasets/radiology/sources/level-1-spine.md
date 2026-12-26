@@ -268,3 +268,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-065
 - Image rocov2-train-034069: Gabel BC et al. (2015), CC BY, via PubMed Central (PMC4494538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4494538>. Published caption: "Preoperative anteroposterior x-ray. This is a preoperative anteroposterior x-ray demonstrating a fracture dislocation of the L5 vertebrae relative to S1. There is significant lateral listhesis apparent."
+
+## rad1-2612261920338-020
+- Image rocov2-train-021969: Cekmez Y et al. (2015), CC BY, via PubMed Central (PMC4443913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443913>. Published caption: "MRI images of right sacroiliac junction and sacroiliitis are shown by the arrow. Edema of right psoas muscle is shown by asterisk."
+
+## rad1-2612261920338-064
+- Image rocov2-train-005361: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative lateral supine CT scan with sagittal reconstruction showing the anterolisthesis of L4 and the avulsion L5 fracture (black arrow)."
+
+## rad1-2612261920338-095
+- Image rocov2-train-057540: Mouawad NJ et al. (2011), CC BY, via PubMed Central (PMC3083339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3083339>. Published caption: "Kyphoscoliosis of the spine in Patient 1 as a precipitant for gallbladder torsion."

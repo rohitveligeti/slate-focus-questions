@@ -1696,3 +1696,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-094
 - Image rocov2-train-036342: Jain S et al. (2017), CC BY, via PubMed Central (PMC5454585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5454585>. Published caption: "Splenomegaly with dilated splenic vein"
+
+## rad1-2612261920338-009
+- Image rocov2-train-024234: Canovai E et al. (2021), CC BY, via PubMed Central (PMC7933591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7933591>. Published caption: "Abdominal computed tomography demonstrating extensive portal collaterals (arrow), ascites (square) and splenomegaly (asterisk)."
+
+## rad1-2612261920338-014
+- Image rocov2-valid-004564: Joshi A et al. (2022), CC BY, via PubMed Central (PMC9085655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9085655>. Published caption: "CT angiography via the right femoral route. CT: Computed TomographyThe arrow shows a superior pancreaticoduodenal artery pseudoaneurysm."
+
+## rad1-2612261920338-024
+- Image rocov2-train-026474: Yamada K et al. (2021), CC BY, via PubMed Central (PMC7803827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803827>. Published caption: "Computed tomography demonstrates that the whole bowel is distended, with an air-fluid level in the small intestine. Wall thickening and stenosis of the terminal ileum (white arrow) are found"
+
+## rad1-2612261920338-028
+- Image rocov2-train-024751: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5664268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664268>. Published caption: "Color Doppler ultrasound demonstrating bidirectional blood flow within an intrahepatic pseudoaneurysm “Ying-Yang sign” (yellow arrow)."
+
+## rad1-2612261920338-029
+- Image rocov2-train-056364: Yeh J et al. (2021), CC BY, via PubMed Central (PMC7989002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7989002>. Published caption: "Abdominal computed tomography. Pancreatic oedema with surrounding fat stranding"
+
+## rad1-2612261920338-033
+- Image rocov2-test-002876: Sandomenico F et al. (2022), CC BY, via PubMed Central (PMC9025054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025054>. Published caption: "Gallbladder perforation: discontinuity of the gallbladder wall with fluid collection extended posteriorly to the right hepatic lobe (arrows)."
+
+## rad1-2612261920338-037
+- Image rocov2-train-042151: Enofe I et al. (2020), CC BY, via PubMed Central (PMC7563073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563073>. Published caption: "Coronal CT section of the abdomen and pelvis showing a large splenic hematoma."
+
+## rad1-2612261920338-044
+- Image rocov2-train-043862: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Multinodular splenic involvement by lymphoma. Contrast-enhanced axial CT of the abdomen, showing multiple hypovascularized nodules in the spleen (asterisk) and perigastric lymph node involvement (arrow)."
+
+## rad1-2612261920338-047
+- Image rocov2-train-013655: Napolitano V et al. (2009), CC BY, via PubMed Central (PMC2787485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2787485>. Published caption: "Pseudoaneurysm on the right branch of the hepatic artery."
+
+## rad1-2612261920338-051
+- Image rocov2-valid-005161: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "A contrast-enhanced CT image of a 69-year-old male demonstrates the left iliopsoas abscess (arrows)"
+
+## rad1-2612261920338-057
+- Image rocov2-test-004031: Tamura T et al. (2022), CC BY, via PubMed Central (PMC9465250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465250>. Published caption: "Fundamental B-mode EUS for gallbladder polypoid lesions. Gallbladder adenocarcinoma: internal hypoechoic heterogenous papillary elevated mass lesion (arrow)."
+
+## rad1-2612261920338-059
+- Image rocov2-train-007556: Jafari A (2018), CC BY, via PubMed Central (PMC5912231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5912231>. Published caption: "Abdominal CT (axial) demonstrated a large subcapsular biloma in the right lobe of the liver. Notable compression of underlying parenchyma is evident."
+
+## rad1-2612261920338-066
+- Image rocov2-train-034808: Timsaal Y et al. (2021), CC BY, via PubMed Central (PMC8364781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364781>. Published caption: "Coronal contrast triphasic CT scan showing massive hepatomegaly with homogenecity (yellow arrow).CT, computed tomography"
+
+## rad1-2612261920338-072
+- Image rocov2-train-032498: Tsang CF (2021), CC BY, via PubMed Central (PMC8084435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8084435>. Published caption: "Axial CT image demonstrates two 25-mm gallstones (blue arrows) in a loop of small bowel in the right lower quadrant."
+
+## rad1-2612261920338-075
+- Image rocov2-train-014348: Faria C et al. (2021), CC BY, via PubMed Central (PMC7930979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930979>. Published caption: "Thoraco-abdominopelvic CT showing splenic infarction."
+
+## rad1-2612261920338-076
+- Image rocov2-train-048355: Suzuki T et al. (2019), CC BY, via PubMed Central (PMC6390758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390758>. Published caption: "Enhanced computed tomography image showing a large hepatic cyst (63 mm in diameter) on the left liver lobe in a patient with Helicobacter cinaedi infection on the day of hospital admission, Tokyo, Japan, July 2017."
+
+## rad1-2612261920338-077
+- Image rocov2-valid-000591: Irwan et al. (2021), CC BY, via PubMed Central (PMC8545666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8545666>. Published caption: "Abdominal CT scan demonstrated: (A) Large pseudocyst pancreas (B) Multiple stones in the major pancreatic duct and the largest stone in the pancreatic head."
+
+## rad1-2612261920338-079
+- Image rocov2-test-003686: Dweik A et al. (2022), CC BY, via PubMed Central (PMC9205271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205271>. Published caption: "Evidence of pneumatosis involving the proximal gastric wall that was seen on admission"
+
+## rad1-2612261920338-082
+- Image rocov2-train-030984: Manian U et al. (2009), CC BY, via PubMed Central (PMC3614750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614750>. Published caption: "CT scan shows retroperitoneal haematoma (arrow) between left psoas muscle and left kidney."
+
+## rad1-2612261920338-084
+- Image rocov2-train-002260: Katano K et al. (2020), CC BY, via PubMed Central (PMC7519024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519024>. Published caption: "Abdominal CT scan revealed full-layer perforation in the posterior rectal wall and leakage of feces into the extraperitoneal space (yellow arrow)"
+
+## rad1-2612261920338-086
+- Image rocov2-train-002677: Iqbal J et al. (2018), CC BY, via PubMed Central (PMC5929941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929941>. Published caption: "Acute appendicitis in a 21-year-old male. Axial contrast enhanced image showing dilated appendix measuring 11 mm (Arrow) in maximum thickness with enhancement of its walls."
+
+## rad1-2612261920338-089
+- Image rocov2-train-004193: Keerty D et al. (2020), CC BY, via PubMed Central (PMC7769740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769740>. Published caption: "Computed tomography of the abdomen and pelvis. Red arrow: Large left flank lymphocele measuring 20.4 x 9.8 x 6.2 cm with no associated gas formation or substantial surrounding inflammation."
+
+## rad1-2612261920338-091
+- Image rocov2-train-002484: Kolli S et al. (2021), CC BY, via PubMed Central (PMC8105256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105256>. Published caption: "CT imaging of PVT in a COVID-19 positive patient.CT, computed tomography; PVT, portal vein thrombosis; COVID-19, coronavirus disease 2019"
+
+## rad1-2612261920338-093
+- Image rocov2-train-009274: Sharma D et al. (2020), CC BY, via PubMed Central (PMC7530210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7530210>. Published caption: "Computed tomography scan demonstrating right-sided inguinal hernia—in this case, a dilated appendiceal tip within the femoral canal (De Garengeot hernia)."
+
+## rad1-2612261920338-094
+- Image rocov2-train-050003: Schaaf KA et al. (2019), CC BY, via PubMed Central (PMC6500615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6500615>. Published caption: "CT abdomen/pelvis image of right sided De Garengeot's hernia with adjacent abscess measuring 4.3 cm x 3.5 cm transversely."
+
+## rad1-2612261920338-096
+- Image rocov2-train-010276: Rabie ME et al. (2011), CC BY, via PubMed Central (PMC3350237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350237>. Published caption: "Barium enema showing apple core appearance and shouldering (white arrow), suggestive of colon cancer."
+
+## rad1-2612261920338-098
+- Image rocov2-test-003613: Gaskin DA et al. (2022), CC BY, via PubMed Central (PMC8847009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847009>. Published caption: "Axial view of the abdominal CT scan showing intussusception."

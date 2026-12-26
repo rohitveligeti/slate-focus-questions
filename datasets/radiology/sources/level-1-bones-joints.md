@@ -967,3 +967,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-084
 - Image rocov2-train-034476: Isik M et al. (2013), CC BY, via PubMed Central (PMC3750239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750239>. Published caption: "Radiologic image of complete glenohumeral dislocation and fracture line."
+
+## rad1-2612261920338-003
+- Image rocov2-valid-008003: Alkaduhimi H et al. (2022), CC BY, via PubMed Central (PMC9091784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9091784>. Published caption: "A shoulder dislocation with a concomitant greater tuberosity fracture."
+
+## rad1-2612261920338-011
+- Image rocov2-train-050884: Ohanisian L et al. (2019), CC BY, via PubMed Central (PMC6510660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6510660>. Published caption: "Axial CT demonstrating a right comminuted scapular fracture. CT: computed tomography"
+
+## rad1-2612261920338-013
+- Image rocov2-train-034736: Bousbaa H et al. (2017), CC BY, via PubMed Central (PMC5622821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622821>. Published caption: "The second case with a pubic disjunction associated with a fracture of the left sacred aileron"
+
+## rad1-2612261920338-036
+- Image rocov2-valid-002053: Best K et al. (2022), CC BY, via PubMed Central (PMC8848260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8848260>. Published caption: "Short-T1 inversion recovery (STIR) MRI of the pelvis.Red arrow indicates destructive changes of the symphysis pubis with osteomyelitis of the pubic bodies."
+
+## rad1-2612261920338-045
+- Image rocov2-valid-002197: Betten DP et al. (2022), CC BY, via PubMed Central (PMC9130008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130008>. Published caption: "Computed tomography (CT) imaging demonstrating bilateral scapular body fractures."
+
+## rad1-2612261920338-046
+- Image rocov2-train-011999: Morozumi J et al. (2009), CC BY, via PubMed Central (PMC2740283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740283>. Published caption: "Computed tomography showed pelvic fractures with contrast medium extravasation (white arrow)."
+
+## rad1-2612261920338-058
+- Image rocov2-train-059335: Matli VVK et al. (2021), CC BY, via PubMed Central (PMC8454596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454596>. Published caption: "CT chest with contrast shows expansile, extrahepatic hepatocellular carcinoma metastasis to the left scapula (yellow triangle and arrow)"
+
+## rad1-2612261920338-063
+- Image rocov2-train-017978: Agrawal AC et al. (2021), CC BY, via PubMed Central (PMC8122010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8122010>. Published caption: "Preoperative X-ray of a giant cell tumour of the left proximal humerus around 20 years ago (2000)"
+
+## rad1-2612261920338-090
+- Image rocov2-train-002317: Schnetzke M et al. (2015), CC BY, via PubMed Central (PMC4545864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4545864>. Published caption: "Example of a complete LCL tear and partial MCL tear in MRI"

@@ -172,3 +172,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-062
 - Image rocov2-train-034030: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Cesarean scar ectopic pregnancy by transvaginal ultrasound. The arrow indicates the thin myometrium (3 mm) between the bladder (indicated with the number 1) and the gestational sac"
+
+## rad1-2612261920338-043
+- Image rocov2-train-056452: Woodard TL et al. (2012), CC BY, via PubMed Central (PMC3529507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3529507>. Published caption: "Pelvic ultrasound, showing a large complex ovarian cyst with layered low level echoes measuring 5.1 × 3.8 cm."

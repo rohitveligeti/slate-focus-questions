@@ -1711,3 +1711,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261915812-100
 - Image rocov2-train-029813: Cheong Y et al. (2020), CC BY, via PubMed Central (PMC7505381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505381>. Published caption: "Computed tomography scans showing consolidation (bilateral pleural and fissural effusion) and interlobular septal thickening in both lungs."
+
+## rad1-2612261920338-001
+- Image rocov2-train-033559: Mahajan A et al. (2021), CC BY, via PubMed Central (PMC8059777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059777>. Published caption: "Computed tomography of chest (axial section)CT chest demonstrates large bilateral pleural effusions (white asterisks)"
+
+## rad1-2612261920338-006
+- Image rocov2-train-013888: Verschoor AJ et al. (2014), CC BY, via PubMed Central (PMC4191680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191680>. Published caption: "CT scan of patient 4. The CT scan shows the massive pulmonary metastases and a left-sided pneumothorax."
+
+## rad1-2612261920338-010
+- Image rocov2-train-008957: Koirala A et al. (2020), CC BY, via PubMed Central (PMC7571596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571596>. Published caption: "Digital subtraction angiography of right bronchial artery via microcatheter injection showing pseudoaneurysm sac with patent distal flow. A: microcatheter injection. B: pseudoaneurysm sac"
+
+## rad1-2612261920338-016
+- Image rocov2-train-019663: Singham S et al. (2009), CC BY, via PubMed Central (PMC3097779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097779>. Published caption: "CXR demonstrates large hiatus herniae with air-fluid level projected over the heart. Nasogastric tube can be seen at approximately T9 level."
+
+## rad1-2612261920338-018
+- Image rocov2-train-011359: El Aziz S et al. (2012), CC BY, via PubMed Central (PMC3415048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3415048>. Published caption: "Right medium lobe large tumor at the thorax tomography scan, with speculated margin, in contact with the big lung sulcus and elargment of right inferior lobe"
+
+## rad1-2612261920338-021
+- Image rocov2-test-009640: Zhang Y et al. (2022), CC BY, via PubMed Central (PMC9388329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388329>. Published caption: "CT scan showing a right-sided anterior mediastinal mass measuring 6 cm x 4.8 cm x 7.1 cm (red arrow) and a thin saddle PE (blue arrow)PE: Pulmonary emboli."
+
+## rad1-2612261920338-025
+- Image rocov2-train-048558: Marques LC et al. (2017), CC BY, via PubMed Central (PMC5344664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5344664>. Published caption: "Chest X-ray (anteroposterior - bed). Marked cardiomegaly and free pulmonary fields."
+
+## rad1-2612261920338-026
+- Image rocov2-train-029149: Rahi MS et al. (2021), CC BY, via PubMed Central (PMC8365540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8365540>. Published caption: "A computed tomography of the chest and abdomen in the coronal view showing a large intramuscular hematoma within the left lateral chest wall and extending to the upper abdomen, denoted by a star and a circle"
+
+## rad1-2612261920338-030
+- Image rocov2-train-008260: Khalid U et al. (2021), CC BY, via PubMed Central (PMC8301277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8301277>. Published caption: "A section of the contrast enhanced CT Chest of a patient diagnosed with breast carcinoma, showing enlarged subcarinal or station 7 lymph node (white arrow)"
+
+## rad1-2612261920338-031
+- Image rocov2-train-013524: Teixeira N et al. (2021), CC BY, via PubMed Central (PMC8060025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8060025>. Published caption: "Chest x-ray. Chest x-ray showing several foci of consolidation scattered throughout the lung parenchyma."
+
+## rad1-2612261920338-035
+- Image rocov2-train-029323: Vandse R et al. (2015), CC BY, via PubMed Central (PMC4536612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4536612>. Published caption: "A preoperative chest X-ray showing complete collapse of the left lung."
+
+## rad1-2612261920338-039
+- Image rocov2-train-045100: Fathala A (2010), CC BY, via PubMed Central (PMC3089824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3089824>. Published caption: "Total absence of the left lung perfusion in a 35-year-old female with severe pulmonary hypertension. Pulmonary computed tomography angiography (CTA) reveals complete occlusion of LPA with thrombus (arrow)"
+
+## rad1-2612261920338-061
+- Image rocov2-valid-009862: Baksh A et al. (2022), CC BY, via PubMed Central (PMC9484586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484586>. Published caption: "CT thorax showing bilateral basal large consolidations associated with multifocal peripheral ground glass opacities, typical for COVID-19 pneumonia."
+
+## rad1-2612261920338-068
+- Image rocov2-train-040039: Bartziokas K et al. (2010), CC BY, via PubMed Central (PMC2848624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848624>. Published caption: "Chest radiography from a patient with right lower lobe pneumonia."
+
+## rad1-2612261920338-069
+- Image rocov2-train-013833: Morita FH et al. (2013), CC BY, via PubMed Central (PMC3765877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765877>. Published caption: "CT scan shows a bulky tumor in the lower third of the esophagus (arrow)."
+
+## rad1-2612261920338-073
+- Image rocov2-train-045444: Sia CH et al. (2018), CC BY, via PubMed Central (PMC6200444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6200444>. Published caption: "Right apical pneumothorax with apex-cupola distance of 3.6 cm."
+
+## rad1-2612261920338-080
+- Image rocov2-train-038784: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Acute respiratory distress syndrome. Chest radiograph in a patient with acute respiratory distress syndrome (admitted to intensive care unit) showing diffuse coalescent opacities and consolidation in both lungs."
+
+## rad1-2612261920338-097
+- Image rocov2-train-016618: Symeonidis D et al. (2012), CC BY, via PubMed Central (PMC3423012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423012>. Published caption: "Computed tomography scan image showing the herniation of the stomach into the chest."
+
+## rad1-2612261920338-099
+- Image rocov2-train-028669: Cho Y et al. (2010), CC BY, via PubMed Central (PMC2987964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987964>. Published caption: "Chest X-ray showing right pleural effusion."
+
+## rad1-2612261920338-100
+- Image rocov2-train-019927: Atakla HG et al. (2020), CC BY, via PubMed Central (PMC7875781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875781>. Published caption: "Uneven airspace opacities and frosted glass diffuse opacities characteristic of COVID-19 viral infection and pulmonary embolism"
