@@ -36,11 +36,11 @@ def rows():
         for r in csv.DictReader(open(f, encoding="utf-8")):
             if r["image_path"]: r["section"] = f"{f.parent.name}/{f.stem}"; yield r
 def ledger():
-    """image id -> record, from every run. Claims by runs that never finished lapse after 3 hours."""
+    """image id -> record, from every run. Claims by runs that never finished lapse after 45 minutes."""
     out = json.loads((ROOT / "automation/used.json").read_text("utf-8"))
     for f in LED.glob("*.json"):
         d = json.loads(f.read_text("utf-8"))
-        if d["state"] == "working" and (now() - datetime.datetime.fromisoformat(d["started"])).total_seconds() > 10800: continue
+        if d["state"] == "working" and (now() - datetime.datetime.fromisoformat(d["started"])).total_seconds() > 2700: continue
         out.update(d["images"])
     return out
 def dump(p, x): p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(x, ensure_ascii=False, indent=0) + "\n", "utf-8")
@@ -49,6 +49,7 @@ def pick(W, n):
     from PIL import Image, ImageDraw, ImageFont
     run = now().strftime("%y%m%d%H%M") + uuid.uuid4().hex[:3]; got = []
     def step():
+        if sum(1 for f in LED.glob("*.json") for d in [json.loads(f.read_text("utf-8"))] if d["state"] == "working" and (now() - datetime.datetime.fromisoformat(d["started"])).total_seconds() < 2700) >= 14: sys.exit("TOO MANY OPEN CLAIMS. Finish a claimed round before picking again, or stop.")
         got.clear(); led = ledger(); rnd = random.Random(run); tiers = [[], [], []]; arts = set()
         for r in rows():
             if r["id"] in led: continue
@@ -159,9 +160,11 @@ def publish(W, limit=100):
     take = [q for _, q in sorted(order, key=lambda t: t[0])][:limit]; out = {}
     def step():
         img = {}; info = json.loads((DS / "dataset.json").read_text("utf-8")); sizes = json.loads((DS / "image-sizes.json").read_text("utf-8")); by = collections.defaultdict(list); out.clear()
-        (DS / "images").mkdir(exist_ok=True)
+        (DS / "images").mkdir(exist_ok=True); taken = {k for k, v in ledger().items() if v["status"] == "used" and f"-{run}-" not in v.get("question", "")}
         for k, q in enumerate(take, 1):
-            c = C[q["i"]]; name = f"rad1-{run}-{k:03d}"; src = W / "images" / f"{c['id']}.jpg"; shutil.copy(src, DS / "images" / f"{name}.jpg"); sizes[name] = src.stat().st_size
+            c = C[q["i"]]
+            if c["id"] in taken: continue
+            name = f"rad1-{run}-{k:03d}"; src = W / "images" / f"{c['id']}.jpg"; shutil.copy(src, DS / "images" / f"{name}.jpg"); sizes[name] = src.stat().st_size
             by[q["area"]].append((dict(id=name, subject="Radiology – " + AREAS[q["area"]], question=q["question"], options=q["options"], correctIndex=q["correctIndex"], explanation=f"{q['answer']}. {q['clue']}", imageName=name, imageCredit="Image: " + c["credit"] + ".", imageSourceURL=c["source_url"]), c))
             img[c["id"]] = {"status": "used", "question": name}
         for a, L in by.items():
@@ -188,14 +191,14 @@ def publish(W, limit=100):
             w = csv.writer(f, lineterminator="\n"); w.writerow(["id", "reason", "meaning", "note"])
             for k, v in sorted(ledger().items()):
                 if v["status"] in ("unusable", "rejected"): z = v.get("reason", "set aside earlier"); w.writerow([k, z, REASONS.get(z, ""), v.get("note", "")])
-        write_progress(); names = [f"datasets/radiology/images/rad1-{run}-{k:03d}.jpg" for k in range(1, len(take) + 1)]
+        write_progress(); names = [f"datasets/radiology/images/{v['question']}.jpg" for v in img.values() if v["status"] == "used"]
         git("add", "--sparse", *names); git("add", "datasets/radiology/packs", "datasets/radiology/sources", "datasets/radiology/dataset.json", "datasets/radiology/image-sizes.json", "automation/ledger", "automation/progress.json", "PROGRESS.md", "README.md", "image-library/rocov2/unusable.csv", *([str(p.relative_to(ROOT)) for p in LIB.glob("*/*.csv")] if gone else []))
         lost = git("diff", "--cached", "--name-only", "--diff-filter=D").stdout.split()
         if len(lost) > len(gone) or any(not x.startswith("image-library/rocov2/images/") for x in lost): sys.exit(f"Refusing to push: {len(lost)} unexpected deletions, such as {lost[:3]}")
         r = subprocess.run([sys.executable, str(ROOT / "scripts/build.py")], capture_output=True, text=True)
         if r.returncode: sys.exit(r.stdout + r.stderr)
         git("add", "catalog.json")
-    retry(step, f"Add {len(take)} level 1 questions (run {run})"); p = json.loads((ROOT / "automation/progress.json").read_text("utf-8")); print("PUBLISHED", len(take), dict(out)); print(f"{p['percentDone']}% done, {p['left']:,} images left")
+    retry(step, f"Add {len(take)} level 1 questions (run {run})"); p = json.loads((ROOT / "automation/progress.json").read_text("utf-8")); print("PUBLISHED", sum(out.values()), dict(out)); print(f"{p['percentDone']}% done, {p['left']:,} images left")
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("cmd", choices=["pick", "build", "grade", "publish", "progress", "refresh"]); ap.add_argument("work", nargs="?"); ap.add_argument("--n", type=int, default=260); a = ap.parse_args()
