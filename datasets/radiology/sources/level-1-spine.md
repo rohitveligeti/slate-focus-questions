@@ -415,3 +415,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-070
 - Image rocov2-train-016680: Acar EA et al. (2017), CC BY, via PubMed Central (PMC5440872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5440872>. Published caption: "Fracture line in odontoid process (white arrow), diffuse osteolytic lesions (black arrow)."
+
+## rad1-26122620291d5-006
+- Image rocov2-train-004702: Tsirikos AI et al. (2008), CC BY, via PubMed Central (PMC2246147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2246147>. Published caption: "Preoperative anteroposterior radiograph of the spine shows a left thoracolumbar scoliosis extending from T10 to L2 and measuring 50°."
+
+## rad1-26122620291d5-028
+- Image rocov2-train-012658: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5602273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602273>. Published caption: "Image showing the computed tomography of generalized osteoporosis and compression fracture of lumbar (L3) vertebral body (yellow arrow)"
+
+## rad1-26122620291d5-043
+- Image rocov2-train-056872: Ravago MA et al. (2021), CC BY, via PubMed Central (PMC8412849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412849>. Published caption: "Reformatted sagittal image shows fracture through the vertebral body (arrowhead) with vacuum discs at multiple higher levels (curved arrows)."
+
+## rad1-26122620291d5-064
+- Image rocov2-valid-003102: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Cross view of the abscess at T5 level (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"

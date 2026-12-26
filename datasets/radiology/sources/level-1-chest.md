@@ -2440,3 +2440,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-076
 - Image rocov2-train-003438: Mohan KM et al. (2010), CC BY, via PubMed Central (PMC2893434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893434>. Published caption: "Chest radiograph showing bilateral pleural effusion, massive on left side"
+
+## rad1-26122620291d5-001
+- Image rocov2-test-008663: Naragund AV et al. (2022), CC BY, via PubMed Central (PMC9395760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395760>. Published caption: "CT image showing bilateral pleural effusion marked by arrows"
+
+## rad1-26122620291d5-002
+- Image rocov2-train-053488: Mostajeran K et al. (2021), CC BY, via PubMed Central (PMC8263235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263235>. Published caption: "Computed tomography angiography coronal view demonstrated a large saddle embolism as shown by the red arrow."
+
+## rad1-26122620291d5-003
+- Image rocov2-train-022993: Jerjes W et al. (2010), CC BY, via PubMed Central (PMC2882907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882907>. Published caption: "Distant metastasis-axial chest CT showing tumour metastasis to the plural spaces and parenchyma of the lungs."
+
+## rad1-26122620291d5-004
+- Image rocov2-train-037695: Alsaggaf M et al. (2021), CC BY, via PubMed Central (PMC8139839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139839>. Published caption: "CXR with delayed PTX post-biopsy (arrows)CXR: chest radiograph; PTX: pneumothorax"
+
+## rad1-26122620291d5-005
+- Image rocov2-test-004138: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8794462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794462>. Published caption: "Computed tomography axial view of the chest demonstrates bilateral massive surgical emphysema mainly on the right side (red arrows), with evidence of left-sided pneumothorax (blue arrow)."
+
+## rad1-26122620291d5-007
+- Image rocov2-valid-000739: Chowdhury T et al. (2021), CC BY, via PubMed Central (PMC8800393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800393>. Published caption: "X-ray showing pleural effusions secondary to pneumonia (black arrow), in addition to chronic stable, S-shaped scoliosis (red arrow)."
+
+## rad1-26122620291d5-019
+- Image rocov2-train-007532: Galili Y et al. (2019), CC BY, via PubMed Central (PMC6512030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6512030>. Published caption: "PA chest radiograph showing a large left-sided pleural effusion (arrow)."
+
+## rad1-26122620291d5-023
+- Image rocov2-train-057717: Cen D et al. (2017), CC BY, via PubMed Central (PMC5355144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5355144>. Published caption: "Infiltrating ductal carcinoma associated with microcalcification (Feature A: morphology— coarse heterogenous calcifications)"
+
+## rad1-26122620291d5-036
+- Image rocov2-valid-005699: Gupta N et al. (2022), CC BY, via PubMed Central (PMC8785391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785391>. Published caption: "Axial HRCT thorax image showing ground-glass opacities in subpleural and peripheral regions of bilateral lungs typical for COVID pneumonitis"
+
+## rad1-26122620291d5-039
+- Image rocov2-train-033458: Martinez-Romo MA et al. (2020), CC BY, via PubMed Central (PMC7434264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434264>. Published caption: "Radiograph demonstrating multifocal patchy ill-defined opacities (arrows) in bilateral lung fields, suggestive of atypical/viral pneumonia."
+
+## rad1-26122620291d5-055
+- Image rocov2-train-012389: George D et al. (2010), CC BY, via PubMed Central (PMC2963801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963801>. Published caption: "Preoperative chest roentgenogram showing a large hiatal hernia."
+
+## rad1-26122620291d5-058
+- Image rocov2-train-020034: Fernandes N et al. (2013), CC BY, via PubMed Central (PMC3662630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3662630>. Published caption: "Chest roentgenogram showing cardiomegaly and right pleural effusion."
+
+## rad1-26122620291d5-059
+- Image rocov2-valid-008205: Earle M et al. (2021), CC BY, via PubMed Central (PMC8683236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683236>. Published caption: "AP chest radiograph on initial presentation demonstrating a wedge like consolidation in the right-lower-lobe delineated by yellow arrows."
+
+## rad1-26122620291d5-069
+- Image rocov2-train-029380: Francisco MJ et al. (2016), CC BY, via PubMed Central (PMC5234763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5234763>. Published caption: "B1 lines (arrows) typical of hemodynamic edema"
+
+## rad1-26122620291d5-071
+- Image rocov2-train-007258: Esquibel A et al. (2017), CC BY, via PubMed Central (PMC5632861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5632861>. Published caption: "Left sided empyema and left lower lobe collapse prior to drainage."
+
+## rad1-26122620291d5-075
+- Image rocov2-train-035139: Yuan MK et al. (2014), CC BY, via PubMed Central (PMC4022395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022395>. Published caption: "Thin section CT of an 86 –year-old male with NTM ( Mycobacterium avium complex ) lung disease demonstrating the bronchiectasis and cystic changes at left upper lobe."
+
+## rad1-26122620291d5-076
+- Image rocov2-train-054266: Dinc T et al. (2015), CC BY, via PubMed Central (PMC4561313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561313>. Published caption: "Chest X-ray. Right lung was pushed upwards and right hemithorax was filled with intestines."
+
+## rad1-26122620291d5-083
+- Image rocov2-train-043352: Singh B et al. (2021), CC BY, via PubMed Central (PMC7995472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7995472>. Published caption: "AP chest x-ray demonstrating extensive multifocal, round, nodular opacities compatible with metastatic disease."
+
+## rad1-26122620291d5-084
+- Image rocov2-train-051395: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8389857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389857>. Published caption: "Computed tomography angiography (CTA) - blue arrow showing left pulmonary embolism"
+
+## rad1-26122620291d5-086
+- Image rocov2-train-054905: Sundaralingam A et al. (2020), CC BY, via PubMed Central (PMC7761906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7761906>. Published caption: "Chest radiograph (CXR) demonstrating a pleural effusion."
+
+## rad1-26122620291d5-087
+- Image rocov2-train-004405: Meena MK et al. (2020), CC BY, via PubMed Central (PMC7781496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781496>. Published caption: "Chest X-ray of unilateral left-sided pneumothorax"
+
+## rad1-26122620291d5-088
+- Image rocov2-train-030141: John S et al. (2009), CC BY, via PubMed Central (PMC2769311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769311>. Published caption: "Chest X-ray showing right sided pleural effusion."
+
+## rad1-26122620291d5-089
+- Image rocov2-valid-003956: Mansour MM et al. (2022), CC BY, via PubMed Central (PMC8934036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934036>. Published caption: "Axial view of CTPA in the arterial phase showing filling defects (acute PE) involving the left and right main pulmonary arteries (arrows).CTPA: computed tomography pulmonary angiogram, PE: pulmonary embolism."
+
+## rad1-26122620291d5-090
+- Image rocov2-train-042494: Venugopalan Pathiyil D et al. (2021), CC BY, via PubMed Central (PMC8505081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505081>. Published caption: "Chest X-ray showing a left-sided pleural effusion."
+
+## rad1-26122620291d5-091
+- Image rocov2-train-030267: Ratnayake L et al. (2011), CC BY, via PubMed Central (PMC3177941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177941>. Published caption: "Chest X-ray on admission. This X-ray image shows a large right-sided pleural effusion."

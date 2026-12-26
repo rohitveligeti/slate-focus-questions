@@ -1117,3 +1117,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-069
 - Image rocov2-test-001703: Sadik JC et al. (2022), CC BY, via PubMed Central (PMC9410175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410175>. Published caption: "Nonenhanced CT. Spontaneous hyperdensity of the thrombus in the right lateral/sigmoid sinus junction."
+
+## rad1-26122620291d5-010
+- Image rocov2-train-045126: Covello BR et al. (2021), CC BY, via PubMed Central (PMC7920222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920222>. Published caption: "Diffusion-weighted MRI shows a small focus of diffusion restriction in the left occipital cortex compatible with an acute small vessel embolic infarct."
+
+## rad1-26122620291d5-011
+- Image rocov2-train-031792: Suwan PT et al. (2012), CC BY, via PubMed Central (PMC3471412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3471412>. Published caption: "Sagittal MRI demonstrating an abscess within the frontal scalp (arrow) and an adjacent epidural abscess (circle)."
+
+## rad1-26122620291d5-014
+- Image rocov2-train-007970: Cavalheiro S et al. (2016), CC BY, via PubMed Central (PMC4882355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4882355>. Published caption: "Hypertensive ventriculomegaly with gross parenchymal and basal ganglia calcifications"
+
+## rad1-26122620291d5-017
+- Image rocov2-train-013164: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "Sagittal T1W MRI shows basilar invagination (arrow) with an Arnold-Chiari I malformation (arrowhead)"
+
+## rad1-26122620291d5-025
+- Image rocov2-test-004398: Silvestri P et al. (2022), CC BY, via PubMed Central (PMC9009147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009147>. Published caption: "Sagittal scan of magnetic resonance showing thrombosis cast of the superior sagittal sinus (white arrow) and transverse-sigmoid sinuses (black arrow)."
+
+## rad1-26122620291d5-056
+- Image rocov2-train-018645: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Hemangioma. Coronal T2-weighted MRI sequence showing a left juxtasellar lesion with a markedly hyperintense, homogeneous signal."
+
+## rad1-26122620291d5-057
+- Image rocov2-train-004042: Chitkara A et al. (2020), CC BY, via PubMed Central (PMC7735530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7735530>. Published caption: "Neurocysticercosis in the right frontal lobe of the brain, post-contrast coronal MRI."
+
+## rad1-26122620291d5-061
+- Image rocov2-train-048016: Gooneratne IK et al. (2010), CC BY, via PubMed Central (PMC2924517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924517>. Published caption: "CT brain – right occipital infarct"

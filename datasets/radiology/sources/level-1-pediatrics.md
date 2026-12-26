@@ -307,3 +307,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-056
 - Image rocov2-train-000624: Labib S et al. (2011), CC BY, via PubMed Central (PMC3215555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215555>. Published caption: "X-ray showing destruction and amputation of fingers in a child suffering from congenital insensitivity to pain with anhydrosis"
+
+## rad1-26122620291d5-034
+- Image rocov2-train-044044: Uruc V et al. (2014), CC BY, via PubMed Central (PMC4058270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058270>. Published caption: "A six-year-old girl with right side neglected modified Severin classification type IV developmental dysplasia of hip."
+
+## rad1-26122620291d5-046
+- Image rocov2-train-021691: Montella S et al. (2017), CC BY, via PubMed Central (PMC5343832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343832>. Published caption: "Chest radiography of a 7-year-old girl with middle lobe syndrome."
+
+## rad1-26122620291d5-082
+- Image rocov2-train-053467: Yavuz S et al. (2021), CC BY, via PubMed Central (PMC8362863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362863>. Published caption: "Chest radiography revealed newly developed left-sided pneumothorax."

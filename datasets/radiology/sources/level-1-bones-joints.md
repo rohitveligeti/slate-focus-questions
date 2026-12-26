@@ -1315,3 +1315,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-063
 - Image rocov2-test-009780: Miller PE et al. (2021), CC BY, via PubMed Central (PMC8666159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666159>. Published caption: "Pelvis MRI coronal view. Yellow arrow shows the subchondral collapse in the superolateral aspect of the left femoral head"
+
+## rad1-26122620291d5-033
+- Image rocov2-train-042534: Khaw YC et al. (2019), CC BY, via PubMed Central (PMC6702981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6702981>. Published caption: "Computer Tomographic scan revealing multiloculate intramuscular abscess (yellow * ) at right anterior and posterior scapula extending into axillary region in the axial view."
+
+## rad1-26122620291d5-045
+- Image rocov2-train-032136: Mautone M et al. (2017), CC BY, via PubMed Central (PMC6159173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159173>. Published caption: "Radiograph of the left foot demonstrates a dressing overlying a heel ulcer and a wedge-shaped calcaneal avulsion fracture (arrow) at the posterior calcaneum."
+
+## rad1-26122620291d5-054
+- Image rocov2-train-008186: Pundkare GT et al. (2018), CC BY, via PubMed Central (PMC6092543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092543>. Published caption: "Lateral radiograph view showing Classification Type C.1. Divergent dislocations of multiple metacarpals with concomitant metacarpal shaft fractures."

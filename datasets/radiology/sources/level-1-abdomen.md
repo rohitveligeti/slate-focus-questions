@@ -2491,3 +2491,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-072
 - Image rocov2-valid-006076: Vest M et al. (2022), CC BY, via PubMed Central (PMC8971073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971073>. Published caption: "CT abdomen/pelvis with contrast showing fat stranding and fluid around the pancreas with pancreatic necrosis (red arrows)."
+
+## rad1-26122620291d5-008
+- Image rocov2-valid-001271: Horiguchi K et al. (2022), CC BY, via PubMed Central (PMC8772697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8772697>. Published caption: "Chest computed tomography angiography (coronal section). The red arrow shows the content of the hernia, suspected to be the greater omentum."
+
+## rad1-26122620291d5-012
+- Image rocov2-train-015538: Felgendreff P et al. (2021), CC BY, via PubMed Central (PMC8481182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481182>. Published caption: "Coronal presentation of the portal vein in a polycystic liver. The kidneys are also polycystically degenerated as seen in the CT scan (CT Revolution 256 slice, GE Healthcare, USA) before transplantation"
+
+## rad1-26122620291d5-015
+- Image rocov2-valid-001323: Teixeira H et al. (2022), CC BY, via PubMed Central (PMC8985450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8985450>. Published caption: "CT scan of the abdomen. Coronal plane showing an ileo-colic intussusception with classic ‘sausage-shaped mass’ (arrow)."
+
+## rad1-26122620291d5-018
+- Image rocov2-valid-000034: Drew Z et al. (2022), CC BY, via PubMed Central (PMC8906146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906146>. Published caption: "Preoperative CT (axial plane) demonstrating appendix rupture with a gas containing collection (red arrows) adjacent to the caecum (green arrow). The collection contains multiple appendicoliths (white arrow)."
+
+## rad1-26122620291d5-026
+- Image rocov2-train-020792: Aravamudan VM et al. (2018), CC BY, via PubMed Central (PMC6323427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6323427>. Published caption: "Computed tomographic coronal section showing hepatosplenomegaly."
+
+## rad1-26122620291d5-027
+- Image rocov2-valid-002313: Dubovský M et al. (2022), CC BY, via PubMed Central (PMC9308901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308901>. Published caption: "CT scan - coronal plane. The hematoma in the left retroperitoneum was of size 170 x 125 x 120 mm, attached to the left musculus psoas major, with present active bleeding"
+
+## rad1-26122620291d5-030
+- Image rocov2-test-007641: Aziz AA et al. (2022), CC BY, via PubMed Central (PMC8881081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881081>. Published caption: "CT scan of abdomen and pelvis; red arrow points to small bowel pneumatosis."
+
+## rad1-26122620291d5-032
+- Image rocov2-train-026326: Bains L et al. (2021), CC BY, via PubMed Central (PMC8140418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8140418>. Published caption: "Coronal section showing hypodense intraluminal content suggestive of lipoma (arrow)"
+
+## rad1-26122620291d5-037
+- Image rocov2-train-019955: Kurtzman N et al. (2021), CC BY, via PubMed Central (PMC7872600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872600>. Published caption: "Coronal computed tomography of the abdomen and pelvis of 37-year-old male with intermittent fever and vague abdominal pain with hepatic abscess (arrows)."
+
+## rad1-26122620291d5-038
+- Image rocov2-train-000027: Mukherjee A et al. (2020), CC BY, via PubMed Central (PMC7410405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410405>. Published caption: "New CTA of abdomen showing huge variegated hematoma (yellow arrows) suggesting recent hemorrhage.CTA, CT with angiography"
+
+## rad1-26122620291d5-041
+- Image rocov2-train-022734: Murena L et al. (2009), CC BY, via PubMed Central (PMC2740144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740144>. Published caption: "Abdominal angio-CT scan: bilateral iliopsoas haematomas."
+
+## rad1-26122620291d5-042
+- Image rocov2-valid-003680: Masuda S et al. (2022), CC BY, via PubMed Central (PMC9104499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9104499>. Published caption: "Contrast-enhanced computed tomography.Computed tomography showing edematous changes throughout the colon (arrows)."
+
+## rad1-26122620291d5-047
+- Image rocov2-train-016229: Hashimoto Y et al. (2010), CC BY, via PubMed Central (PMC3010627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010627>. Published caption: "Computerized tomography detected a 43 × 37 × 31-cm tumor in the right retroperitoneum, and the right kidney was deflected greatly to the left ventral side (white arrow)."
+
+## rad1-26122620291d5-048
+- Image rocov2-valid-006964: Foster P et al. (2022), CC BY, via PubMed Central (PMC9209401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209401>. Published caption: "Admission CT suspects pancreatitis.The image is showing fat stranding on the tail of the pancreas (circled)."
+
+## rad1-26122620291d5-049
+- Image rocov2-train-029080: Spangler R et al. (2014), CC BY, via PubMed Central (PMC4306086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306086>. Published caption: "Upright abdominal radiograph demonstrating an air-fluid level in the gallbladder, diagnostic for emphysematous cholecystitis."
+
+## rad1-26122620291d5-051
+- Image rocov2-train-014193: Elkattawy S et al. (2021), CC BY, via PubMed Central (PMC8451257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451257>. Published caption: "CT of the abdomen showing splenic infarcts."
+
+## rad1-26122620291d5-060
+- Image rocov2-valid-007284: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen showing a thick-walled, distended gallbladder, in keeping with acute cholecystitis."
+
+## rad1-26122620291d5-065
+- Image rocov2-train-018924: Sar S et al. (2009), CC BY, via PubMed Central (PMC2740186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740186>. Published caption: "Repeat CT scan of the abdomen a few months later showing the same foreign body embedded in iliopsoas muscle with an abscess in the area."
+
+## rad1-26122620291d5-066
+- Image rocov2-valid-002984: Sugita H et al. (2022), CC BY, via PubMed Central (PMC8828790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828790>. Published caption: "CT scan showed wall thickness and stenosis of the distal CBD (arrow)."
+
+## rad1-26122620291d5-067
+- Image rocov2-train-030102: Daid SS et al. (2020), CC BY, via PubMed Central (PMC7557520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7557520>. Published caption: "Three-phase liver CT confirming the heterogeneous area to be intra-parenchymal hemorrhage in the right side of the liver"
+
+## rad1-26122620291d5-072
+- Image rocov2-train-013434: Barbosa Neto O et al. (2016), CC BY, via PubMed Central (PMC4752370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4752370>. Published caption: "Staging CT scan.Coronal CT scan showing multiple abdominal agglomerated masses with cystic components revealing evidence of peritoneal carcinomatosis."
+
+## rad1-26122620291d5-074
+- Image rocov2-valid-002243: Tamrat G et al. (2022), CC BY, via PubMed Central (PMC9446079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9446079>. Published caption: "CT scan showing pancreatic body transection involving the duct (Red arrow), with distal pancreatic edema"
+
+## rad1-26122620291d5-081
+- Image rocov2-train-045823: Cakir IM et al. (2021), CC BY, via PubMed Central (PMC8083889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8083889>. Published caption: "Axial computed tomography. Cystic lesion in liver segment 6 (arrow)."

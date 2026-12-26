@@ -742,3 +742,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-053
 - Image rocov2-train-034755: Kalsi H et al. (2013), CC BY, via PubMed Central (PMC4086593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086593>. Published caption: "Dental panoramic tomograph showing displacement of 22 and 24 and ectopically positioned 23"
+
+## rad1-26122620291d5-044
+- Image rocov2-train-052522: Kang SH et al. (2015), CC BY, via PubMed Central (PMC4350827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350827>. Published caption: "Nasal polyposis in a ΔF508 homozygous adolescent with cystic fibrosis."
+
+## rad1-26122620291d5-073
+- Image rocov2-train-031800: Torun MT et al. (2015), CC BY, via PubMed Central (PMC4672106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4672106>. Published caption: "A 4 × 3 cm cystic mass filling the epiglottic vallecula and obstructing the airway."

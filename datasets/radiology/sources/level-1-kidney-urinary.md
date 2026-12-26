@@ -943,3 +943,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-065
 - Image rocov2-train-023280: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2827048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827048>. Published caption: "Cystogram showing marked trabecular thickening."
+
+## rad1-26122620291d5-021
+- Image rocov2-train-044369: Benatiya MA et al. (2012), CC BY, via PubMed Central (PMC3473970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3473970>. Published caption: "Computed tomography, shows a left renal tumor with central stellate scar"
+
+## rad1-26122620291d5-022
+- Image rocov2-test-006771: Wu TH et al. (2021), CC BY, via PubMed Central (PMC8780077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8780077>. Published caption: "Cyclic voiding cystourethrography. A cystic lesion that communicates with the prostatic urethra (yellow arrow) posteriorly is suspected to be a large prostatic utricle (write arrow)."
+
+## rad1-26122620291d5-050
+- Image rocov2-train-033567: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC8025794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8025794>. Published caption: "Coronal view- T2-weighted MRI showing a left adrenal mass (red arrow) and a right renal cyst (yellow arrow)MRI: magnetic resonance imaging"
+
+## rad1-26122620291d5-052
+- Image rocov2-train-037304: Ceran C et al. (2012), CC BY, via PubMed Central (PMC3423797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423797>. Published caption: "Posteroanterior pelvic radiogram of case  2 showed that there is a linear radio-opaque shadow in the region of bulbar urethra. In this graph the foreign body seems about 3 to 4 cm because of its direction."
+
+## rad1-26122620291d5-068
+- Image rocov2-valid-003442: Chen C et al. (2021), CC BY, via PubMed Central (PMC8686221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8686221>. Published caption: "The CAG data on 12th October 2020 showed a 95% stenosis of the proximal segment of left renal artery and the middle part was blurred with multi-channel-like blood flow"
+
+## rad1-26122620291d5-070
+- Image rocov2-train-005751: Papalampros AE et al. (2011), CC BY, via PubMed Central (PMC3078860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3078860>. Published caption: "Computed tomography (CT) scan showing the tumor at the external margin of the left kidney (red arrow)."
+
+## rad1-26122620291d5-078
+- Image rocov2-valid-000055: Bakir M et al. (2022), CC BY, via PubMed Central (PMC9484758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484758>. Published caption: "Pelvic CT scan. The scan shows loculated prostatic abscesses (dashed circle)."

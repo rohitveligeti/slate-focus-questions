@@ -232,3 +232,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-052
 - Image rocov2-test-003759: Young H et al. (2022), CC BY, via PubMed Central (PMC9034528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034528>. Published caption: "Large left ovarian cystic structure with homogeneous low-level internal echoes"
+
+## rad1-26122620291d5-013
+- Image rocov2-test-009617: Jabi R et al. (2021), CC BY, via PubMed Central (PMC8654626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654626>. Published caption: "sagittal cut:MRI show strangulation of a pregnant uterus through an orifice of 6 cm, resulting in a strangulated hernia of a pregnant uterus at the umbilical level, with the."

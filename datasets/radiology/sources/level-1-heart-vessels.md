@@ -2005,3 +2005,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262030e14-078
 - Image rocov2-train-047666: Zahra U et al. (2021), CC BY, via PubMed Central (PMC7894216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894216>. Published caption: "Computed tomographic pulmonary angiography.LPA - left pulmonary artery - occlusive pulmonary thromboembolus involving left pulmonary artery."
+
+## rad1-26122620291d5-009
+- Image rocov2-test-007696: Patel K et al. (2022), CC BY, via PubMed Central (PMC9162096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162096>. Published caption: "Transthoracic echocardiogram showed large pericardial effusion (red arrows)."
+
+## rad1-26122620291d5-016
+- Image rocov2-valid-002119: Faccioli E et al. (2022), CC BY, via PubMed Central (PMC8873165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873165>. Published caption: "CT scan showing evidence of pneumopericardium consequent to the traumatic rupture of the right bronchial anastomotic line during attempted mechanical dilatation"
+
+## rad1-26122620291d5-020
+- Image rocov2-train-003788: Ahmed I (2009), CC BY, via PubMed Central (PMC2827053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827053>. Published caption: "There is narrowing of the origin of the right renal artery due to dissection (thick arrow)."
+
+## rad1-26122620291d5-024
+- Image rocov2-valid-002561: Robinson C et al. (2022), CC BY, via PubMed Central (PMC8901107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901107>. Published caption: "Axial CTA demonstrating celiac artery dissection (arrow)CTA: computed tomography angiography."
+
+## rad1-26122620291d5-029
+- Image rocov2-train-008406: Soares RA et al. (2021), CC BY, via PubMed Central (PMC8256881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8256881>. Published caption: "Aortography in anteroposterior plane showing infra-renal aneurysm in case 1."
+
+## rad1-26122620291d5-031
+- Image rocov2-valid-009893: Ebhohon E et al. (2022), CC BY, via PubMed Central (PMC9004112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004112>. Published caption: "CT scan shows the short axis of the right ventricle (dashed line) is wider than the left ventricle (solid line), a condition called RV strain and is caused by acute pulmonary embolism"
+
+## rad1-26122620291d5-035
+- Image rocov2-train-005277: Nguyen TT et al. (2013), CC BY, via PubMed Central (PMC3660211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3660211>. Published caption: "CT angiography showing a left vertebral artery dissection located at the C4 and C5 transverse foramina (arrow)."
+
+## rad1-26122620291d5-040
+- Image rocov2-valid-008053: Meric M et al. (2022), CC BY, via PubMed Central (PMC9423816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9423816>. Published caption: "Preoperative angiographic image showing coronary artery aneurysm."
+
+## rad1-26122620291d5-053
+- Image rocov2-train-004621: Amano Y et al. (2012), CC BY, via PubMed Central (PMC3304748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3304748>. Published caption: "Navigator-gated 3D fat-suppressed DE-CMR shows myocardial scar following infarction."
+
+## rad1-26122620291d5-062
+- Image rocov2-train-028333: Ashrafian H et al. (2006), CC BY, via PubMed Central (PMC1420389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1420389>. Published caption: "Coronary Angiography Showing Flow-Limiting Coronary Stenosis in the Mid-LADFlow-limiting coronary stenosis is designated by the black arrow."
+
+## rad1-26122620291d5-063
+- Image rocov2-train-000930: Ghalem A et al. (2017), CC BY, via PubMed Central (PMC5681017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5681017>. Published caption: "Coronary angiography (RAO 16°/ CAU 25°) showing an occlusion of the left anterior descending coronary artery"
+
+## rad1-26122620291d5-077
+- Image rocov2-train-008507: Gabriel SA et al. (2016), CC BY, via PubMed Central (PMC5829733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5829733>. Published caption: "Intraoperative aortography with evidence of the descending thoracic aortic aneurysm (arrow)."
+
+## rad1-26122620291d5-079
+- Image rocov2-train-013507: Mouhsine A et al. (2014), CC BY, via PubMed Central (PMC4405061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4405061>. Published caption: "Reconstructed coronal CT scan showing the same image of the pericardial cystic lesion next to the right ventricle"
+
+## rad1-26122620291d5-080
+- Image rocov2-train-011142: Enamorado-Enamorado J et al. (2011), CC BY, via PubMed Central (PMC4010066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010066>. Published caption: "Arteriography where it is observed the pseudoaneurysm of the left subclavian artery."
+
+## rad1-26122620291d5-085
+- Image rocov2-train-013919: Bui PV et al. (2016), CC BY, via PubMed Central (PMC4942679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4942679>. Published caption: "Transthoracic echocardiography (TTE) performed on day one of the hospitalization. The image shows a pericardial effusion."
