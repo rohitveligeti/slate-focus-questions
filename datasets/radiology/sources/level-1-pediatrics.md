@@ -376,3 +376,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-002
 - Image rocov2-train-024327: Pereda A et al. (2013), CC BY, via PubMed Central (PMC3848564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3848564>. Published caption: "Right hand in a non adult individual with heterozygous mutation in PTHLH. Severe shortening of IV and V metacarpals is clearly observed (courtesy of Dr. Cécile Teinturier-Thomas, personal collection; Dr. Caroline Silve, molecular diagnosis, unpublished case)."
+
+## rad1-2612262132f08-022
+- Image rocov2-valid-000912: Tirta M et al. (2022), CC BY, via PubMed Central (PMC9441153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441153>. Published caption: "Subluxation of the left femoral head in a nine-month girl with persistent septic arthritis of the hip.The yellow arrow shows the subluxation of the left femoral head. Fluoroscopy-assisted closed reduction was performed and maintained with a hip spica cast."
+
+## rad1-2612262132f08-023
+- Image rocov2-train-054957: Concepcion NDP et al. (2017), CC BY, via PubMed Central (PMC5574960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574960>. Published caption: "Primary progressive tuberculous disease in a 15-month-old boy. Axial contrast-enhanced CT image shows progressive Ghon focus (asterisk) in the right middle lobe and progressive hilar lymphadenopathy (arrow). The enlarged lymph node demonstrates the characteris"
+
+## rad1-2612262132f08-029
+- Image rocov2-train-031047: Alaseirlis DA et al. (2011), CC BY, via PubMed Central (PMC3191474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3191474>. Published caption: "Radiographic presentation of a 6 years old patient with fibular hemimelia type II. Patient's (case 6) radiographs on first examination in the age of 6 years old showing a complete absence of the fibula, antero-medial bowing of the tibia which is significantly "
+
+## rad1-2612262132f08-044
+- Image rocov2-train-015617: Bauschard M et al. (2012), CC BY, via PubMed Central (PMC3261465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3261465>. Published caption: "Procedure as CEVL components in a case of grade IV reflux in an infant girl. Voiding cystourethrogram (VCUG) showing Grade IV reflux in an 18 month old girl with recurrent febrile urine infection which breaks through prophylactic antiseptic administration. The"
+
+## rad1-2612262132f08-045
+- Image rocov2-train-005547: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Small left colon syndrome: Frontal radiograph of the abdomen as part of a contrast enema examination using iodinated contrast (gastrografin) shows a narrow caliber of the left colon, with an abrupt transition at the splenic flexure. Multiple filling defects in"
+
+## rad1-2612262132f08-054
+- Image rocov2-train-006097: Lin A et al. (2019), CC BY, via PubMed Central (PMC6512031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6512031>. Published caption: "Diffuse bowel dilatation and two circular radiopaque opacities in the bowel suspicious of foreign body."
+
+## rad1-2612262132f08-058
+- Image rocov2-train-049621: Bowden SA et al. (2013), CC BY, via PubMed Central (PMC3880733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880733>. Published caption: "Voiding cystourethrogram demonstrating a thick-walled, trabeculated bladder with an enlarged posterior urethra that is consistent with posterior urethral valves."

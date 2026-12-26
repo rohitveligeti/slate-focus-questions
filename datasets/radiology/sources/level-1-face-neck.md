@@ -868,3 +868,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-044
 - Image rocov2-test-004447: Loroch A et al. (2022), CC BY, via PubMed Central (PMC8881992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881992>. Published caption: "CT of the neck with contrast (axial plane) revealing a long, thick right styloid process (red arrow) consistent with a clinical diagnosis of Eagle's syndrome."
+
+## rad1-2612262132f08-030
+- Image rocov2-train-035727: Leboime A et al. (2009), CC BY, via PubMed Central (PMC3003503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003503>. Published caption: "Aspergilloma visible as a soft tissue mass. Computed tomography (coronal view) of the maxillary sinus in Patient 6 before the first surgical procedure. Note the mass containing hyperdense foci that are highly suggestive of aspergilloma (arrow)."
+
+## rad1-2612262132f08-042
+- Image rocov2-valid-005415: Sandasecra S et al. (2022), CC BY, via PubMed Central (PMC9271320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271320>. Published caption: "CT (sagittal plane) of the goiter extending below thoracic inlet into mediastinum.Yellow arrow indicates solid cystic component of goiter at the cervical region, green arrow indicates goiter extending below thoracic inlet, upper border of the manubrium (front)"
+
+## rad1-2612262132f08-057
+- Image rocov2-train-011453: Asif T et al. (2017), CC BY, via PubMed Central (PMC5510979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510979>. Published caption: "Magnetic resonance imaging (MRI) of the brain showing extensive inflammatory/infectious changes involving the intraconal and extraconal fat of the right and left orbits (black stars) concerning for orbital cellulitis. Meningeal enhancement is also seen at the "
+
+## rad1-2612262132f08-074
+- Image rocov2-train-000459: Berg BI et al. (2016), CC BY, via PubMed Central (PMC5806936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5806936>. Published caption: "Panoramic radiograph: Patient: 48 years old, female, metastatic breast cancer, zoledronic acid. Red arrows point to the necrotic area. The corresponding magnetic resonance imaging (MRI) images are shown in Figure 6 and Figure 7. American Association of Oral an"

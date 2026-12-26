@@ -1525,3 +1525,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-046
 - Image rocov2-train-054788: Ghorbani Abdehgah A et al. (2016), CC BY, via PubMed Central (PMC4969564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969564>. Published caption: "Coronal T2-weighted MRI shows a lobulated well-defined mass in right anterior chest wall arising from medial clavicle with bony destruction and upward extension to supraclavicular region consistent with chondrosarcoma."
+
+## rad1-2612262132f08-008
+- Image rocov2-test-008491: Shermetaro J et al. (2022), CC BY, via PubMed Central (PMC9417064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9417064>. Published caption: "Initial pelvis radiograph demonstrating left posterior superior (right arrow) and right anterior inferior (left arrow) native hip dislocations with pubic diastasis, right sacroiliac joint widening and left sacral ala fracture with distal extension"
+
+## rad1-2612262132f08-009
+- Image rocov2-valid-009741: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "60-year-old female with long-standing rheumatoid arthritis. Hand radiographs shows erosive changes in the PIP and MCP joints as well as the wrist. Ulnar subluxation of the fingers at MCP joints is also present. Note the distal interphalangeal joints are spared"
+
+## rad1-2612262132f08-016
+- Image rocov2-train-043309: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6314394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314394>. Published caption: "Rotator cuff tear - MRIMagnetic resonance imaging (MRI) showing a rotator cuff tear.Yellow - insertion site of supraspinatus; Red - space where the supraspinatus is present; Blue - retracted tendon of the supraspinatus muscle."
+
+## rad1-2612262132f08-019
+- Image rocov2-train-009803: Al-Khatib Y et al. (2021), CC BY, via PubMed Central (PMC8405411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405411>. Published caption: "Anterior-posterior X-ray showing the anterior left glenohumeral joint dislocation with an avulsion fracture of the greater tuberosity.The avulsion fracture of the greater tuberosity (A), and the anterior left glenohumeral joint dislocation (B) can be seen. The"
+
+## rad1-2612262132f08-047
+- Image rocov2-train-015813: Lee MH et al. (2017), CC BY, via PubMed Central (PMC6124192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124192>. Published caption: "MRI left hip/pelvis: Results are consistent with AVN and early collapse of the femoral head with sclerotic margins."
+
+## rad1-2612262132f08-060
+- Image rocov2-test-006956: Topalis C et al. (2021), CC BY, via PubMed Central (PMC8654059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654059>. Published caption: "Right (R) posterior elbow dislocation (white arrow) without periarticular fracture (view 1)."
+
+## rad1-2612262132f08-063
+- Image rocov2-train-033800: Kanlic EM et al. (2010), CC BY, via PubMed Central (PMC2933643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933643>. Published caption: "Antero-posterior x-ray of unstable pertrochanteric fracture sustained after simple fall by an elderly patient. Eighteen hours after the injury he started developing signs of acute thigh compartment syndrome and was taken urgently to operating room for anterior"

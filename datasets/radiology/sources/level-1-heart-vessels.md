@@ -2407,3 +2407,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-040
 - Image rocov2-train-046935: Lacalzada J et al. (2013), CC BY, via PubMed Central (PMC3765988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765988>. Published caption: "At 6 months after discharge, transthoracic echocardiography showed recurrence of apical thrombus, and the same abnormalities of left ventricular segmental contraction observed at 4 months after discharge."
+
+## rad1-2612262132f08-003
+- Image rocov2-train-031918: Pawlukiewicz AJ et al. (2020), CC BY, via PubMed Central (PMC7431306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431306>. Published caption: "Coronal view of CT angiography of the chest showing a large aortic aneurysm with dissection, with a solid black arrow depicting the dissection in the ascending aorta, a solid white arrow depicting the dissection in the left internal carotid artery, and a white"
+
+## rad1-2612262132f08-025
+- Image rocov2-train-056505: Kelman J et al. (2018), CC BY, via PubMed Central (PMC6319535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319535>. Published caption: "Digital subtraction venography demonstrating complete occlusion of the left common iliac vein and collateralization. The site of occlusion is identified (white arrow). Contrast injected ipsilateral and distal to the lesions is seen draining to the contralatera"
+
+## rad1-2612262132f08-026
+- Image rocov2-train-055213: Rajiah P (2013), CC BY, via PubMed Central (PMC3874367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874367>. Published caption: "Pseudoaneurysm—coronal reconstructed CT image in a 53-year-old male following aortic surgery shows a pseudoaneurysm with narrow neck originating from the lateral aspect of the ascending aorta."
+
+## rad1-2612262132f08-031
+- Image rocov2-train-017059: Yuksekkaya R et al. (2013), CC BY, via PubMed Central (PMC3703373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703373>. Published caption: "Contrast-enhanced axial multidetector CT angiography image obtained at the level of thoracal 11th vertebra reveals chronic-contained aneurysm rupture of the aorta (*) with vertebral erosion and lysis. Draped aorta sign is present (arrow)."
+
+## rad1-2612262132f08-041
+- Image rocov2-test-008220: Austein F et al. (2021), CC BY, via PubMed Central (PMC8648696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8648696>. Published caption: "Image section of computed tomography in axial view of the heart. In this patient, a fulminant pulmonary embolism (white arrow) was observed in addition to the cerebral large-vessel occlusion. In cardiac imaging as part of the CS-CT protocol, a contrast jet in "
+
+## rad1-2612262132f08-049
+- Image rocov2-train-020557: Nasra K et al. (2021), CC BY, via PubMed Central (PMC8451510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451510>. Published caption: "Digital subtraction pulmonary angiography demonstrates the peripheral pulmonary artery aneurysm (red arrow) arising from the superior segmental and subsegmental branches (yellow arrow). A pigtail catheter is seen in the left pulmonary artery (blue arrow). The "
+
+## rad1-2612262132f08-055
+- Image rocov2-train-026726: Rosenbaum S et al. (2016), CC BY, via PubMed Central (PMC4878005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4878005>. Published caption: "Initial CT-angiography showing left carotid occlusion. CT-angiography of the left carotid artery demonstrates calcified plaque of the left carotid bulb with atherosclerotic occlusion of the internal carotid artery (a). Of note the left external carotid artery "
+
+## rad1-2612262132f08-065
+- Image rocov2-train-012393: Guevara C et al. (2017), CC BY, via PubMed Central (PMC5465274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5465274>. Published caption: "Computed tomography angiography. Dissection of the left internal carotid artery with flaps (white arrow) compare with normal right internal carotid artery (arrowhead). No abnormalities on the left vertebral artery are seen on this study."
+
+## rad1-2612262132f08-068
+- Image rocov2-train-033530: Ali H et al. (2021), CC BY, via PubMed Central (PMC8260192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8260192>. Published caption: "Computed tomography abdominal angiography. Computed tomography angiography of the abdomen demonstrated acute angle J-configuration of the takeoff of the celiac axis, with stenosis (red arrow) at its origin and focal post-stenotic dilatation."
+
+## rad1-2612262132f08-080
+- Image rocov2-test-005245: Moulder Z et al. (2022), CC BY, via PubMed Central (PMC8931818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931818>. Published caption: "Axial image on CT angiogram shows enlargement of the left ICA diameter with a narrowed eccentric lumen compressed by the approximately isoattenuating intramural hematoma (straight arrow) relative to the surrounding muscle. This is in comparison to the normal e"

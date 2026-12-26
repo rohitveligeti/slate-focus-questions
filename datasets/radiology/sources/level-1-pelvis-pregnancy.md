@@ -277,3 +277,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-017
 - Image rocov2-train-060070: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 51-year-old woman known to have fibroids, which have been treated by uterine artery embolization 18 months earlier. Axial CT scan shows several fibroids with peripheral calcification (arrows)"
+
+## rad1-2612262132f08-075
+- Image rocov2-train-041728: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Pseudo-widening of the endometrium: Sagittal T2-weighted images; thickened junctional zone with striated high-signal intensity areas radiating from the endometrium toward the myometrium (white arrow), an appearance that simulates invasion by endometrial carcin"

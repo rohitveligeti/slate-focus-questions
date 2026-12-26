@@ -1342,3 +1342,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-024
 - Image rocov2-valid-000476: M Ali N et al. (2021), CC BY, via PubMed Central (PMC8598685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598685>. Published caption: "MRI shows large right parietal-temporal-occipital area cortical and subcortical area of restricted diffusion consistent with acute infarct."
+
+## rad1-2612262132f08-001
+- Image rocov2-valid-009257: Bhangal R et al. (2022), CC BY, via PubMed Central (PMC9115732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9115732>. Published caption: "CT of the head shows mild, vague patchy areas of low attenuation in the periventricular white matter, likely ischemic/hypertensive in nature. Dense bilateral near-symmetric areas of increased density/mineralization in the left and right basal ganglia and to a "
+
+## rad1-2612262132f08-002
+- Image rocov2-train-002888: Weisbrod L et al. (2021), CC BY, via PubMed Central (PMC8389884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389884>. Published caption: "Coronal non-contrasted CT head demonstrating ventriculomegaly of the third lateral ventricle (white arrow), third ventricle (yellow arrow), and temporal horns (blue arrow) despite functioning EVD terminating in right foramen of Monro (black arrow). CT, compute"
+
+## rad1-2612262132f08-005
+- Image rocov2-train-026343: Shah FA et al. (2021), CC BY, via PubMed Central (PMC7947262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7947262>. Published caption: "MRI of the brain with T1 hyperintensity (red arrows) consistent with a thin subdural hematoma, 3 mm in maximal thickness"
+
+## rad1-2612262132f08-021
+- Image rocov2-train-000677: Bharat A et al. (2020), CC BY, via PubMed Central (PMC7676822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676822>. Published caption: "MRI brain sagittal view with numerous contrast-enhancing lesions (white arrows) within cerebral hemisphere measuring between 2-14 mm, the largest lesion being 12 x 13 x 14 mm within the superior left frontal lobe with mild surrounding vasogenic edema (red circ"
+
+## rad1-2612262132f08-028
+- Image rocov2-valid-006410: Jung S et al. (2022), CC BY, via PubMed Central (PMC8805241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8805241>. Published caption: "Non-enhanced brain computed tomography (CT). Brain CT showed an acute intracerebral hemorrhage (arrow) with perilesional edema at the parietotemporooccipital lobe. An acute intraventricular hemorrhage causing a midline shift to the left was also noted"
+
+## rad1-2612262132f08-032
+- Image rocov2-test-008466: Costa IN et al. (2022), CC BY, via PubMed Central (PMC9491679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491679>. Published caption: "Brain MRIA neoplastic lesion (arrow), extending from the lenticulocapsular region to the medial aspect of the temporal lobe on the left, presenting perilesional oedema and a mass effect on the third ventricle and the left lateral ventricle, with a deviation of"
+
+## rad1-2612262132f08-046
+- Image rocov2-valid-001379: Katragadda S et al. (2022), CC BY, via PubMed Central (PMC9336115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336115>. Published caption: "MRI of the head without contrast showing multifocal infarctions (white arrows)"
+
+## rad1-2612262132f08-052
+- Image rocov2-train-008717: Wiseman K et al. (2021), CC BY, via PubMed Central (PMC8501465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501465>. Published caption: "Computed tomography scan of the head without contrast showing acute infarct of the left cerebellar hemisphere with the hemorrhagic conversion with effacement of the fourth ventricle."
+
+## rad1-2612262132f08-053
+- Image rocov2-train-003417: Yip K et al. (2009), CC BY, via PubMed Central (PMC2827145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827145>. Published caption: "MRI HEAD (axial) without contrast. Meningitis related bifrontal/bitemporal subdural empyema. Notice the pronounced thickening up to 1.2 cm in the left side."
+
+## rad1-2612262132f08-073
+- Image rocov2-train-017824: Beretta L et al. (2008), CC BY, via PubMed Central (PMC2700610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700610>. Published caption: "MR T2 sagittal image showing multiple cortico-subcortical frontal hemorrhagic contusions (arrow 1); a hemorrhagic contusion in the posterior part of the corpus callosum (arrow 2); and edema of the splenium and contusion of the dorsolateral part of the brainste"

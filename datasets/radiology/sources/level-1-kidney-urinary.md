@@ -1132,3 +1132,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-028
 - Image rocov2-train-006544: Weichert S et al. (2012), CC BY, via PubMed Central (PMC3342153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342153>. Published caption: "Renal ultrasound. Hyperechogenic renal parenchyma due to persistent Candida pyelonephritis and massive pelviectasis."
+
+## rad1-2612262132f08-012
+- Image rocov2-train-004806: Goral V et al. (2015), CC BY, via PubMed Central (PMC5578522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578522>. Published caption: "Right renal stone"
+
+## rad1-2612262132f08-013
+- Image rocov2-train-002828: Vaidyanathan S et al. (2012), CC BY, via PubMed Central (PMC3296613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3296613>. Published caption: "Case number: 2. X-ray of urinary bladder, taken on 03 October 2011, showed multiple calculi within the bladder. This patient developed severe autonomic dysreflexia when lithotripsy was carried out without anaesthesia."
+
+## rad1-2612262132f08-014
+- Image rocov2-train-029500: Brountzos EN et al. (2009), CC BY, via PubMed Central (PMC2827089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827089>. Published caption: "Abdominal digital subtraction angiography of a 30-year-old female patient presenting with hypertension of recent onset depicts a high-grade stenosis at the trunk of the right renal artery. Note that the lesion has characteristic features of the intimal type of"
+
+## rad1-2612262132f08-062
+- Image rocov2-train-050523: Oliveira SCS et al. (2020), CC BY, via PubMed Central (PMC7641481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641481>. Published caption: "Contrast-enhanced CT of the abdomen Contrast-enhanced computed tomography of the abdomen in the portal venous phase showed a thrombus in the right renal vein with extension to the inferior vena cava (white arrow). Regarding the right kidney, it is possible to "

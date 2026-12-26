@@ -3004,3 +3004,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-045
 - Image rocov2-train-025393: Kunihiro Y et al. (2021), CC BY, via PubMed Central (PMC8093369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093369>. Published caption: "A 60-year-old man with pneumocystis pneumonia under treatment for acute lymphoid leukemia. High-resolution computed tomography shows extensive ground-glass attenuation with a mosaic pattern"
+
+## rad1-2612262132f08-004
+- Image rocov2-train-007521: Jang HJ et al. (2021), CC BY, via PubMed Central (PMC8274025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274025>. Published caption: "MR image revealing an encapsulated fatty mass. The mass was located between the right serratus anterior muscle and the right rib cage. The size of the mass was estimated to be 5.5 × 2.3 × 5.2 cm. The mass was insulated in the right 6th–7th intercostal space re"
+
+## rad1-2612262132f08-006
+- Image rocov2-train-041071: Chowdhury S et al. (2019), CC BY, via PubMed Central (PMC6333061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333061>. Published caption: "Axial plane view of the CT chest on lung window shows right‐sided subcutaneous emphysema (yellow arrow), right pneumothorax (white arrow), right hemothorax (green arrow), “fallen lung” sign (double brown arrows), and the presence of bilateral chest tubes (blac"
+
+## rad1-2612262132f08-007
+- Image rocov2-train-042098: Mao A et al. (2020), CC BY, via PubMed Central (PMC7682545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682545>. Published caption: "Frontal chest radiograph demonstrates a large foreign body (yellow arrow) consistent with a metal fence post projecting into the mid-right hemothorax"
+
+## rad1-2612262132f08-010
+- Image rocov2-train-013405: Dawson JK et al. (2021), CC BY, via PubMed Central (PMC8079289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8079289>. Published caption: "Transverse high-resolution computed tomography (CT) image of chest demonstrating a usual interstitial pneumonia (UIP) pattern—a fibrotic ILD pattern—in a patient with rheumatoid arthritis. Typically UIP pattern shows a basal predominance and emanates out from "
+
+## rad1-2612262132f08-027
+- Image rocov2-train-027783: Giannotta M et al. (2016), CC BY, via PubMed Central (PMC6195924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195924>. Published caption: "Axial CT scan through the lower lobe of the left lung in the lung window. An anomalous artery reaches a dysplastic parenchymal area in the left lower lobe posterior segment, corresponding to intralobar pulmonary sequestration (arrow); consolidation and trappin"
+
+## rad1-2612262132f08-034
+- Image rocov2-train-052382: Laslett N et al. (2021), CC BY, via PubMed Central (PMC8223605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8223605>. Published caption: "Chest X-ray of the patient. The image shows moderate bilateral opacities without effusion"
+
+## rad1-2612262132f08-035
+- Image rocov2-train-036686: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "A CXR on a patient with COPD that had undergone a recent shoulder arthroplasty presented with acute shortness of breath. Diagnosis of left-sided pneumothorax was made clinically and from the CXR. A question of bullous emphysema was raised so an urgent CT scan "
+
+## rad1-2612262132f08-036
+- Image rocov2-train-011743: Matsumoto RAEK et al. (2018), CC BY, via PubMed Central (PMC6198842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198842>. Published caption: "Ultrasound showing an irregular, spiculated, hypoechoic mass, with posterior acoustic shadowing, with no flow on Doppler evaluation. Percutaneous biopsy of the mass resulted in a diagnosis of perilobular lymphocytic infiltrate, consistent with diabetic mastopa"
+
+## rad1-2612262132f08-037
+- Image rocov2-train-021881: Pina Prata R et al. (2021), CC BY, via PubMed Central (PMC7989716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7989716>. Published caption: "Atypical features in a patient with sickle cell anemia and rt-PCR positivity for COVID-19—bilateral lung effusion (*) and peripheral and dependent consolidation in the lower lobes with scarce ground-glass opacities. This patient also had an increased diameter "
+
+## rad1-2612262132f08-039
+- Image rocov2-train-055062: Long CJ et al. (2020), CC BY, via PubMed Central (PMC7294760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7294760>. Published caption: "CT image of another 46-year-old male patient showing multiple areas of small patchy GGO on the lateral and posterior basal segments of both lower lobes, with many lesions immediately adjacent to the subpleural region. There is visible localized pleural thicken"
+
+## rad1-2612262132f08-050
+- Image rocov2-valid-000141: Alnabwani D et al. (2021), CC BY, via PubMed Central (PMC8785986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785986>. Published caption: "CT chest without contrast coronal view showing moderate right pleural effusion (red arrow)."
+
+## rad1-2612262132f08-067
+- Image rocov2-train-032981: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Tuberculosis. This 68-year-old male previously lived in areas of endemic tuberculosis. He was admitted with productive cough and fever in the evening in the past two weeks. Now he has hemoptysis with a C-reactive protein level of 120 mg/L. The initial radiogra"
+
+## rad1-2612262132f08-069
+- Image rocov2-train-052845: Maebayashi T et al. (2017), CC BY, via PubMed Central (PMC5721517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5721517>. Published caption: "Computed tomography of the chest: An esophageal tumor, which appears to compress the membranous portion of the trachea, is considered to be indicative of advanced esophageal cancer as an en bloc mass with lymph node metastasis"
+
+## rad1-2612262132f08-070
+- Image rocov2-valid-003456: Tana C et al. (2022), CC BY, via PubMed Central (PMC9599235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9599235>. Published caption: "Distribution of micronodules in sarcoidosis. The axial HRCT scan in a patient with pulmonary sarcoidosis shows the typical perilymphatic distribution of micronodules along the subpleural interstitial space (yellow arrows), along the fissure (yellow arrowheads)"
+
+## rad1-2612262132f08-072
+- Image rocov2-valid-001658: Mochida Y et al. (2022), CC BY, via PubMed Central (PMC9117577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9117577>. Published caption: "Diagnosis of tension gastrothorax. Computed tomography showed prolapse of the stomach into the thoracic cavity and compression of the left thoracic cavity. The two-layered structure of the gastric wall and diaphragm indicated gastrothorax (arrow)"
+
+## rad1-2612262132f08-078
+- Image rocov2-train-038791: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Idiopathic pulmonary fibrosis. High-resolution CT scan showing diffuse areas of interstitial thickening in both lungs with honey-combing and fibrosis in a case of biliary cirrhosis."
+
+## rad1-2612262132f08-079
+- Image rocov2-train-016936: Dzefi-Tettey K et al. (2020), CC BY, via PubMed Central (PMC8042805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042805>. Published caption: "An axial non-enhanced chest CT scan of a 52-year-old man with breathlessness and cough of 14-days duration. Lung window image shows a reversed halo sign (arrow) with bilateral posterior basal consolidation. RT-PCR test confirmed COVID-19."
+
+## rad1-2612262132f08-081
+- Image rocov2-valid-009148: Mayekar MV et al. (2022), CC BY, via PubMed Central (PMC9587383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587383>. Published caption: "High-resolution CT thorax (mediastinal window) showing right-sided moderate pleural effusion (red arrow)"
+
+## rad1-2612262132f08-083
+- Image rocov2-test-003225: Singh A et al. (2022), CC BY, via PubMed Central (PMC8919431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8919431>. Published caption: "Computed tomography without contrast demonstrating small bilateral pleural effusions and infiltrates. Red arrows: demonstrating the bilateral pleural effusions; blue arrows: demonstrating the bilateral infiltrates"
+
+## rad1-2612262132f08-084
+- Image rocov2-train-002791: Kanamoto M et al. (2020), CC BY, via PubMed Central (PMC7538677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7538677>. Published caption: "Computed tomography of the chest demonstrating bilateral patchy ground-glass opacities with interlobular septal thickening consistent with the crazy paving pattern found in patients with coronavirus disease 2019"
+
+## rad1-2612262132f08-085
+- Image rocov2-train-050178: Aygun C et al. (2009), CC BY, via PubMed Central (PMC5139752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139752>. Published caption: "Pre-treatment PA chest radiograph of the case 2: a large pleural effusion evident in the left hemithorax was seen."

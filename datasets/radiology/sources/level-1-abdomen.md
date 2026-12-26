@@ -3031,3 +3031,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-047
 - Image rocov2-train-003184: Martínez DP et al. (2008), CC BY, via PubMed Central (PMC2396155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2396155>. Published caption: "Axial computerized tomography: edematous pancreatitis, without necrosis foci, abscesses, hemorrhage, pseudocysts, associated with liquid deposits in the pararenal region."
+
+## rad1-2612262132f08-011
+- Image rocov2-valid-003564: Pham CXQ et al. (2021), CC BY, via PubMed Central (PMC8610453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610453>. Published caption: "Computed tomography of the abdomen and pelvis without contrast reveals pneumatosis in the walls of the stomach (black arrow) and extensive portal venous gas (white arrow)."
+
+## rad1-2612262132f08-015
+- Image rocov2-train-008421: Mu X et al. (2021), CC BY, via PubMed Central (PMC8487480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487480>. Published caption: "Coronal contrast-enhanced CT image shows marked circumferential wall thickening of the descending and sigmoid colon with luminal narrowing, associated mucosal hyperenhancement, as well as adjacent inflammatory stranding and edema (see arrowhead)"
+
+## rad1-2612262132f08-017
+- Image rocov2-train-054441: O'Connor OJ et al. (2011), CC BY, via PubMed Central (PMC3263658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263658>. Published caption: "Carcinoma at the rectosigmoid junction at CT colonography. There is enhancing tissue at the rectosigmoid junction with circumferential wall thickening (arrow), shouldered margins, and luminal stenosis consistent with carcinoma."
+
+## rad1-2612262132f08-018
+- Image rocov2-train-056422: Kimura N et al. (2015), CC BY, via PubMed Central (PMC4530921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530921>. Published caption: "Axial image-donut sign (arrow) indicative of intussusception: fat, vessels and a segment of small bowel (the intussusceptum) prolapsed into the lumen of another segment of small bowel (the intussuscipiens, the outer ring or donut)."
+
+## rad1-2612262132f08-020
+- Image rocov2-train-028315: Haug HM et al. (2019), CC BY, via PubMed Central (PMC6288317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6288317>. Published caption: "Patient 1. CT on second postop. day. Infarction in the left liver lobe (1) and the spleen (2) with neighbouring fluid collection (3)."
+
+## rad1-2612262132f08-024
+- Image rocov2-train-019381: Teixeira FJR et al. (2017), CC BY, via PubMed Central (PMC5343298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343298>. Published caption: "Axial computerized tomography view of a burst cecal appendix (up to 3.5 cm), with thin and regular walls, and no signs of densification of adjacent adipose tissue. This corresponds to the cystic formation already described in the ultrasound, compatible with mu"
+
+## rad1-2612262132f08-033
+- Image rocov2-valid-001281: Luhning K et al. (2021), CC BY, via PubMed Central (PMC8684064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684064>. Published caption: "Computed tomography abdomen postoperative day 15: Large subcapsular liver hematoma has increased in size, now measuring 18 cm in cranial-caudal dimension. However, no CT features of active bleed are present. Along the superior margin of the hematoma, the liver"
+
+## rad1-2612262132f08-038
+- Image rocov2-train-043675: Hakimian D et al. (2017), CC BY, via PubMed Central (PMC5748310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5748310>. Published caption: "Postmortem CT, coronal view, pneumatosis intestinalis along the small bowel, right colon, and sigmoid, with gas in the portal system and blood vessels, with a large amount of unclear fluid around the liver and in the right paracolic gutter."
+
+## rad1-2612262132f08-040
+- Image rocov2-train-035005: Lai Y et al. (2020), CC BY, via PubMed Central (PMC7544274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544274>. Published caption: "Axial CT image indicated intrathoracic stomach herniation through the left diaphragmatic defect (red arrows), meanwhile, bulky and folded into a “Ω” shaped pancreas closed to the diaphragmatic defect (yellow arrows). CT = computerized tomography."
+
+## rad1-2612262132f08-048
+- Image rocov2-train-039109: Mehra R et al. (2016), CC BY, via PubMed Central (PMC4863181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863181>. Published caption: "A plain erect abdominal X-ray of Case 2, showing right paraduodenal hernia. The opening of the fossae of Waldeyer is marked by arrow a). small bowel loops are clustered to the right of the midline (marked by arrow b), in a well circumscribed hernial sac."
+
+## rad1-2612262132f08-051
+- Image rocov2-train-040102: Udongwo N et al. (2021), CC BY, via PubMed Central (PMC8423324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423324>. Published caption: "Computed tomography scan of the abdomen/pelvis demonstrating findings associated with acute pancreatitis (red arrow) including diffuse enlargement of the pancreas in addition to an irregular contour of the pancreatic margins, and peripancreatic fat stranding."
+
+## rad1-2612262132f08-056
+- Image rocov2-test-001666: Iamwat J et al. (2021), CC BY, via PubMed Central (PMC8531161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531161>. Published caption: "Fluid and air collection. A coronal-reformatted CT image of a 54-year-old woman presenting with right lower abdominal pain and fever for 20 h, elevated white blood cell counts (18,060 cells/mm3) and neutrophilia (92.2% neutrophils) shows an extraluminal air bu"
+
+## rad1-2612262132f08-064
+- Image rocov2-train-050416: Ram P et al. (2016), CC BY, via PubMed Central (PMC5080465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080465>. Published caption: "CT image of abdomen showing marked colonic dilation without any evidence of obstruction."
+
+## rad1-2612262132f08-066
+- Image rocov2-valid-002930: Sandomenico F et al. (2022), CC BY, via PubMed Central (PMC9025054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025054>. Published caption: "Acute calculous cholecystitis with pancreatitis (biliary pancreatitis): axial scan shows an acute cholecystitis (white arrow) with edematous hypoattenuating pancreatitis with surrounding peripancreatic fat strands (arrowheads) and fluid (black arrows)."
+
+## rad1-2612262132f08-071
+- Image rocov2-train-031257: Kashani A et al. (2017), CC BY, via PubMed Central (PMC5444241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5444241>. Published caption: "Computed tomography scan reveals a 12.6 × 11.2 cm liver mass with central necrosis and heterogeneous enhancement (white arrow) and esophageal wall thickening (gray arrow) with a large luminal mass (black arrow) almost obstructing the lumen."
+
+## rad1-2612262132f08-076
+- Image rocov2-test-009438: El Aissaoui F et al. (2022), CC BY, via PubMed Central (PMC9275784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275784>. Published caption: "Upper gastrointestinal radiogram showing pyloric incomplete stenosis with normal duodenum opacification"
+
+## rad1-2612262132f08-077
+- Image rocov2-train-037444: Sakata K et al. (2015), CC BY, via PubMed Central (PMC4560123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560123>. Published caption: "Pancreatic pseudocyst. Acute pancreatitis repeatedly occurred 1 month after the first operation, and a pancreatic pseudocyst developed at the same site. Enhanced computed tomography (CT) showed a cyst with a diameter of 29 mm in the body of the pancreas"
+
+## rad1-2612262132f08-082
+- Image rocov2-train-038929: Ahmad J et al. (2021), CC BY, via PubMed Central (PMC7914100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914100>. Published caption: "CT abdomen image obtained in Emergency Department indicating findings consistent with pancreatitis."

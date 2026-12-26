@@ -508,3 +508,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212896b-048
 - Image rocov2-valid-002899: Pitchford CA et al. (2021), CC BY, via PubMed Central (PMC8559580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559580>. Published caption: "MRI lumbar spine (sagittal view).Aggressive marrow replacing a mass of the L3 vertebral body causing focal severe spinal canal narrowing. The red arrow indicates the mass effect in the vertebral body as a result of metastatic disease."
+
+## rad1-2612262132f08-043
+- Image rocov2-test-001161: Alfaraj D et al. (2022), CC BY, via PubMed Central (PMC8725633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725633>. Published caption: "CT scan lumbar without contrast. Showing L2 vertebral body compression fracture with no definitive compression on the spinal cord"
+
+## rad1-2612262132f08-059
+- Image rocov2-train-033547: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8262579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262579>. Published caption: "T2 weighted MR lumbar spine. Sagittal view of MR lumbar spine at initial presentation. T2 weighted image shows extensive edema signal at the L3 vertebral body and severe retropulsion of the vertebral body causing severe spinal canal stenosis (marked by the bla"
+
+## rad1-2612262132f08-061
+- Image rocov2-train-057276: Gangadhar K et al. (2012), CC BY, via PubMed Central (PMC3350255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350255>. Published caption: "Sagittal T1 postcontrast MR image of the cervical spine showing multiple intramedullary intensely enhancing mass lesions at cervical cord and extramedullary mass lesion at C5 level suggestive of ependymomas/astrocytomas and neurofibroma, respectively."
