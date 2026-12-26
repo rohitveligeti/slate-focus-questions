@@ -496,3 +496,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-092
 - Image rocov2-train-005776: Caylakli F et al. (2006), CC BY, via PubMed Central (PMC1570343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1570343>. Published caption: "Right maxillary mucocele eroding superior wall of the sinus causing eye proptosis and cheek swelling."
+
+## rad1-2612261826e3b-005
+- Image rocov2-valid-000353: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 34-year-old man. Axial unenhanced CT image showing a metallic intraocular foreign body."
+
+## rad1-2612261826e3b-028
+- Image rocov2-train-011113: Lopachin T et al. (2020), CC BY, via PubMed Central (PMC7676784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676784>. Published caption: "Computed tomography demonstrating allergic fungal sinusitis. The shorter arrow notes destruction of orbital wall, with longer arrow demonstrating compression of superior rectus muscle."
+
+## rad1-2612261826e3b-052
+- Image rocov2-valid-001003: Eleftheriotis G et al. (2022), CC BY, via PubMed Central (PMC8895654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8895654>. Published caption: "Contrast-enhanced computed tomography of the neck on first admission, revealing bilateral enlarged lymph nodes with central necrosis due to tuberculous lymphadenitis (arrowheads)"
+
+## rad1-2612261826e3b-069
+- Image rocov2-train-052950: Spinzia A et al. (2014), CC BY, via PubMed Central (PMC4096438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096438>. Published caption: "Pre-operative computed tomography scan in axial projection demonstrating bilateral pterygoid process fracture."
+
+## rad1-2612261826e3b-080
+- Image rocov2-train-040429: Kobayashi M et al. (2015), CC BY, via PubMed Central (PMC4560134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560134>. Published caption: "Computed tomography. Thyroid tumor with a diagnosis as a well- differentiated papillary carcinoma, invaded the cervical esophagus and right jugular vein with lymph node metastasis in July 2004"
+
+## rad1-2612261826e3b-083
+- Image rocov2-train-008685: Wadhwa L et al. (2021), CC BY, via PubMed Central (PMC8445006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8445006>. Published caption: "MRI T2 brain axial view. The image shows right orbital cellulitis and sinusitis (indicated by proptosis, enhancement of soft tissue, and sinuses)MRI: magnetic resonance imaging"

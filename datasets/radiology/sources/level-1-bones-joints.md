@@ -847,3 +847,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-083
 - Image rocov2-valid-008292: Pisecky L et al. (2021), CC BY, via PubMed Central (PMC8537607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8537607>. Published caption: "CT scan in horizontal view showing the synostosis of the left side."
+
+## rad1-2612261826e3b-001
+- Image rocov2-train-048784: Pace TB et al. (2013), CC BY, via PubMed Central (PMC3690678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3690678>. Published caption: "Ten year old hip with dislocation."
+
+## rad1-2612261826e3b-003
+- Image rocov2-train-044616: Keeley A et al. (2009), CC BY, via PubMed Central (PMC2729301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2729301>. Published caption: "Lateral radiograph of patient's knee showing minimally displaced transverse fracture of inferior third patella."
+
+## rad1-2612261826e3b-012
+- Image rocov2-train-042371: Xiao J et al. (2017), CC BY, via PubMed Central (PMC5965207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965207>. Published caption: "Computed tomography axial image demonstrating bilateral posterior hip dislocations (arrows)."
+
+## rad1-2612261826e3b-015
+- Image rocov2-train-037430: Venkatesh Gupta SK et al. (2018), CC BY, via PubMed Central (PMC6373887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6373887>. Published caption: "X-ray of the right knee shows intra-articular dislocation of the patella: anteroposterior view"
+
+## rad1-2612261826e3b-022
+- Image rocov2-train-052692: Tyagi V et al. (2018), CC BY, via PubMed Central (PMC6022300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022300>. Published caption: "CT: right iliopsoas abscess with calcifications and air (arrowhead)."
+
+## rad1-2612261826e3b-030
+- Image rocov2-test-000532: Boeriu E et al. (2022), CC BY, via PubMed Central (PMC9225229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9225229>. Published caption: "Patient no 4. CT image—Massive right iliopsoas muscle hematoma."
+
+## rad1-2612261826e3b-033
+- Image rocov2-train-049284: Hayashi S et al. (2012), CC BY, via PubMed Central (PMC3318264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318264>. Published caption: "CT image showing pelvis. Arrows indicate fracture site of iliac bone."
+
+## rad1-2612261826e3b-040
+- Image rocov2-train-002060: Parker S et al. (2014), CC BY, via PubMed Central (PMC4241333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241333>. Published caption: "AP X-ray pelvis showing bilateral displaced intracapsular neck of femur fractures."
+
+## rad1-2612261826e3b-054
+- Image rocov2-train-016162: Klingebiel S et al. (2021), CC BY, via PubMed Central (PMC7826686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826686>. Published caption: "Axial plane of a computer tomography, right shoulder with anterior spacer dislocation and ventral glenoid erosion."
+
+## rad1-2612261826e3b-079
+- Image rocov2-valid-008705: Ibraheem A (2022), CC BY, via PubMed Central (PMC9477559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477559>. Published caption: "Plain radiograph showing pathological fracture in the left humeral shaft."
+
+## rad1-2612261826e3b-081
+- Image rocov2-test-001164: Greear E et al. (2021), CC BY, via PubMed Central (PMC8730794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8730794>. Published caption: "X-ray of the pelvis. Single frontal view of the low pelvis demonstrating bilateral femoral head avascular necrosis. Mild subchondral collapse on the left. No definite subchondral collapse on the right."
+
+## rad1-2612261826e3b-082
+- Image rocov2-train-015138: Craxford S et al. (2013), CC BY, via PubMed Central (PMC3877589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3877589>. Published caption: "Preoperative AP pelvis demonstrating a left sided intertrochanteric neck of femur fracture."
+
+## rad1-2612261826e3b-090
+- Image rocov2-train-009084: Srirangarajan T et al. (2021), CC BY, via PubMed Central (PMC8261161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8261161>. Published caption: "Lateral radiograph of right ankle demonstrating a prominent fractured and displaced posterior process of talus."
+
+## rad1-2612261826e3b-093
+- Image rocov2-train-021011: Gündeş H et al. (2010), CC BY, via PubMed Central (PMC2984580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984580>. Published caption: "Computed Tomography (CT) scans of the wrist revealed a round hypodense cystic lesion of 10 mm in diameter."

@@ -232,3 +232,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-093
 - Image rocov2-train-037913: Rael EL et al. (2012), CC BY, via PubMed Central (PMC3651150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3651150>. Published caption: "Scoliosis in a patient with AD-HIES."
+
+## rad1-2612261826e3b-004
+- Image rocov2-valid-003012: Javaid H et al. (2021), CC BY, via PubMed Central (PMC8530501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8530501>. Published caption: "Chest X-ray shows tracheal deviation toward the left side of the chest (yellow arrow) and thoracic scoliosis (red arrow)."
+
+## rad1-2612261826e3b-051
+- Image rocov2-train-048106: Saifullah Khan S et al. (2020), CC BY, via PubMed Central (PMC7537571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7537571>. Published caption: "Case one: thoracic scoliosis as evident on the scoliosis X-ray"
+
+## rad1-2612261826e3b-058
+- Image rocov2-train-029628: Varikkodan I et al. (2021), CC BY, via PubMed Central (PMC8312997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312997>. Published caption: "MRI showing C6/C7 infective spondylodiscitis (yellow arrow) with enhancing epidural soft tissue/phlegmon from C5 through C7 (black arrow) causing mild cervical cord compression."
+
+## rad1-2612261826e3b-094
+- Image rocov2-train-035838: Koul R et al. (2017), CC BY, via PubMed Central (PMC5726818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5726818>. Published caption: "- T2 weighted sagittal MRI spine shows long segment transverse myelitis from C1 to T7 level. (arrows)"

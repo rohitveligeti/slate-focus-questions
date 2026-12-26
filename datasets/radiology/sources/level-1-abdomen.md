@@ -1516,3 +1516,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-089
 - Image rocov2-train-043865: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Pancreatic lymphoma. Contrast-enhanced axial CT of the abdomen, showing a well-defined, homogeneous, hypovascularized focal mass at the head of the pancreas (arrow), altering the path of the adjacent blood vessels."
+
+## rad1-2612261826e3b-002
+- Image rocov2-train-039317: Vyas D et al. (2012), CC BY, via PubMed Central (PMC3565865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3565865>. Published caption: "Pre-operative computer tomography (CT) scan images (axial, coronal and sagittal views of the giant cyst)."
+
+## rad1-2612261826e3b-009
+- Image rocov2-train-032742: Nammour T et al. (2021), CC BY, via PubMed Central (PMC8280081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280081>. Published caption: "Magnetic resonance cholangiopancreatography showed the gallbladder, dialated common bile duct, common hepatic duct, and proximal right and left hepatic ducts packed with gallstones."
+
+## rad1-2612261826e3b-013
+- Image rocov2-test-000564: Faryad S et al. (2022), CC BY, via PubMed Central (PMC9157610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9157610>. Published caption: "Coronal CT abdomen with contrast showing subcapsular perisplenic hematoma (red arrow)."
+
+## rad1-2612261826e3b-018
+- Image rocov2-train-058207: Gray S et al. (2021), CC BY, via PubMed Central (PMC7891801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7891801>. Published caption: "Coronal CT scan of the abdomen and pelvis demonstrating portal gas (blue arrow) and gastric outlet obstruction.CT, computed tomography"
+
+## rad1-2612261826e3b-024
+- Image rocov2-train-056438: Buiar PG et al. (2017), CC BY, via PubMed Central (PMC5435810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435810>. Published caption: "Abdominal CT in coronal cut showing the massive hepatomegaly."
+
+## rad1-2612261826e3b-031
+- Image rocov2-train-045716: Taydaş O et al. (2017), CC BY, via PubMed Central (PMC5615971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615971>. Published caption: "Contrast-enhanced abdominal computed tomography shows pneumatosis intestinalis (white arrow) and air in mesenteric vessels (black arrow)"
+
+## rad1-2612261826e3b-032
+- Image rocov2-train-041658: Poyraz N et al. (2016), CC BY, via PubMed Central (PMC4745290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745290>. Published caption: "Contrast-enhanced CT scan reveals typically hydatid liver cyst as CE 3a cyst following the WHO classification (arrow) adjacent to the IVC (asterisk)."
+
+## rad1-2612261826e3b-034
+- Image rocov2-train-001906: Ulusan S et al. (2009), CC BY, via PubMed Central (PMC5139700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139700>. Published caption: "A postcontrast computed tomographic scan showed a huge primary calcified GIST (arrows) with a cystic component."
+
+## rad1-2612261826e3b-035
+- Image rocov2-test-007208: Krzeczowski RM et al. (2022), CC BY, via PubMed Central (PMC8913435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8913435>. Published caption: "Computer tomography demonstrating a multicystic splenic cyst. The spleen contains an 8-cm multiloculated cystic mass (star) with some mural calcifications (arrow) in the cysts."
+
+## rad1-2612261826e3b-044
+- Image rocov2-train-050887: Wong K et al. (2013), CC BY, via PubMed Central (PMC3716219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3716219>. Published caption: "Contrast enhanced CT of the abdomen showing a nonocclusive thrombus within the main portal vein (white arrow)."
+
+## rad1-2612261826e3b-046
+- Image rocov2-train-019796: Palatucci V et al. (2014), CC BY, via PubMed Central (PMC4140424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4140424>. Published caption: "Right rectus sheath haematoma"
+
+## rad1-2612261826e3b-053
+- Image rocov2-train-058545: Azmi FP et al. (2020), CC BY, via PubMed Central (PMC7765713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7765713>. Published caption: "CT of the abdomen showing the small bowel obstruction with transition zone at the proximal ileum."
+
+## rad1-2612261826e3b-056
+- Image rocov2-test-005680: Deane K et al. (2021), CC BY, via PubMed Central (PMC8582617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582617>. Published caption: "CT scan of the abdomen showing hepatosplenomegaly"
+
+## rad1-2612261826e3b-062
+- Image rocov2-valid-008996: Mohammadian M et al. (2022), CC BY, via PubMed Central (PMC9467494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467494>. Published caption: "Initial computed tomography of the abdomen showing diverticular abscess and superior mesenteric vein thrombosis"
+
+## rad1-2612261826e3b-072
+- Image rocov2-train-032259: Ioannou P (2018), CC BY, via PubMed Central (PMC5987144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5987144>. Published caption: "the abdominal computerized tomography with intravenous contrast shows a peripheral hypodense triangular area at the spleen of about 3.2cm x 2.9cm that does not uptake contrast, suggesting a splenic infarct"
+
+## rad1-2612261826e3b-088
+- Image rocov2-train-042152: Enofe I et al. (2020), CC BY, via PubMed Central (PMC7563073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563073>. Published caption: "Axial CT scan section showing large subcapsular hematoma of the spleen with hemoperitoneum."
+
+## rad1-2612261826e3b-089
+- Image rocov2-train-023827: Avcu S et al. (2009), CC BY, via PubMed Central (PMC2709968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2709968>. Published caption: "CT image showing dilated bile ducts which contain lineer hyperdens material corresponding to germinative membranes and other cyst contents."
+
+## rad1-2612261826e3b-097
+- Image rocov2-valid-007125: Karki BR et al. (2022), CC BY, via PubMed Central (PMC9509295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9509295>. Published caption: "CT A/P axial view demonstrating multiple, hypoattenuating, ill-defined cystic lesions in the liver (red arrows) with peripheral enhancement and internal septation. CT A/P: computed tomography of the abdomen and pelvis"
+
+## rad1-2612261826e3b-098
+- Image rocov2-train-006116: Doycheva I et al. (2009), CC BY, via PubMed Central (PMC2666152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2666152>. Published caption: "A gallstone in the duodenum and a distended stomach was seen on CT scan."

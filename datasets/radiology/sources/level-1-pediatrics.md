@@ -202,3 +202,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-048
 - Image rocov2-train-020460: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto–bladder neck fistula (arrow). The distal colostogram shows that the distal colon opens into the bladder neck and so this is a high type of ano-rectal malformation. (R: rectum and B: bladder)"
+
+## rad1-2612261826e3b-025
+- Image rocov2-train-048973: van Rijn RR et al. (2017), CC BY, via PubMed Central (PMC5608837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608837>. Published caption: "Axial postmortem CT in a boy age 4 years 4 months shows an ileocolic intussusception (arrow). At autopsy a Meckel diverticulum was found as a pathological lead point"
+
+## rad1-2612261826e3b-066
+- Image rocov2-train-000920: Giampietro PF (2012), CC BY, via PubMed Central (PMC3820596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3820596>. Published caption: "Radiographic features of spondylocostal dystostosis including contiguous vertebral malformations with asymmetric rib malformations. Photograph courtesy of Peter D. Turnpenny M.D., Royal Devon and Exeter Hospital."
+
+## rad1-2612261826e3b-070
+- Image rocov2-train-000573: Sarrafan N et al. (2015), CC BY, via PubMed Central (PMC4590380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4590380>. Published caption: "Displaced humerus supracondylar fracture in a 5 years old patient."
+
+## rad1-2612261826e3b-084
+- Image rocov2-train-057008: Jariwala MP et al. (2018), CC BY, via PubMed Central (PMC6107029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107029>. Published caption: "Diffuse pulmonary hemorrhage in 3-year-old presenting with pulmonary-renal syndrome diagnosed as MPA."

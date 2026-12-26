@@ -598,3 +598,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-100
 - Image rocov2-train-016510: Hu XY et al. (2017), CC BY, via PubMed Central (PMC5331631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5331631>. Published caption: "Left central renal tumor was partially resected"
+
+## rad1-2612261826e3b-008
+- Image rocov2-train-014102: Khawaja AR et al. (2020), CC BY, via PubMed Central (PMC7479807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479807>. Published caption: "Level 4 thrombus with arrow (Black) showing mass in right kidney and white arrow thrombus in IVC extending to right atrium."
+
+## rad1-2612261826e3b-026
+- Image rocov2-valid-000238: Ahmed F et al. (2022), CC BY, via PubMed Central (PMC8956832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956832>. Published caption: "giant bladder stone in plain radiography"
+
+## rad1-2612261826e3b-071
+- Image rocov2-train-035645: Ventura FL et al. (2021), CC BY, via PubMed Central (PMC8381446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381446>. Published caption: "VCUG demonstrating evidence of fistulous communication of the urethra and rectum.VCUG: voiding cystourethrogram"
+
+## rad1-2612261826e3b-078
+- Image rocov2-test-000821: Parosanu A et al. (2022), CC BY, via PubMed Central (PMC9537597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537597>. Published caption: "A computed tomography scan showed a left kidney mass (arrow) with features suggestive of primary renal cell carcinoma"
+
+## rad1-2612261826e3b-095
+- Image rocov2-train-050429: Jandou I et al. (2021), CC BY, via PubMed Central (PMC8093895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093895>. Published caption: "Abdomino-pelvic CT revealed bladder tumor process budding at the expense of the left lateral wall."

@@ -1501,3 +1501,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-099
 - Image rocov2-train-054689: Riawati T et al. (2021), CC BY, via PubMed Central (PMC7826043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826043>. Published caption: "Plain chest X-ray showed bilateral consolidation in the basal lung."
+
+## rad1-2612261826e3b-006
+- Image rocov2-train-042363: Bhatt H et al. (2020), CC BY, via PubMed Central (PMC7556894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7556894>. Published caption: "Computed tomography (CT) angiogram of the chest showing large, bilateral pulmonary emboli with a saddle embolus (blue arrow)"
+
+## rad1-2612261826e3b-010
+- Image rocov2-train-002556: Foà R et al. (2014), CC BY, via PubMed Central (PMC4170978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4170978>. Published caption: "The axial CT scan at first diagnosis, showing a contrast-enhanced solid mass (arrow) in the right axilla, with a total extrapleural growth."
+
+## rad1-2612261826e3b-011
+- Image rocov2-train-014719: Yoon JS et al. (2013), CC BY, via PubMed Central (PMC3707778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707778>. Published caption: "Measuring the size of pneumothorax. The area of pneumothorax were measured on a chest radiograph using an automated region of interest caculator in a picture archiving communication system."
+
+## rad1-2612261826e3b-016
+- Image rocov2-train-047220: Sinha MK et al. (2021), CC BY, via PubMed Central (PMC7863074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863074>. Published caption: "Axial-section image of the contrast-enhanced computed tomography (CECT) of thorax showing a hypodense filling defect (arrow) in the inferior branch of right pulmonary artery suggestive of acute pulmonary thromboembolism."
+
+## rad1-2612261826e3b-017
+- Image rocov2-train-035628: van Doorn-Schepens ML et al. (2016), CC BY, via PubMed Central (PMC5330233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5330233>. Published caption: "Thoracic computed tomography (CT) of the lungs showing diffuse ground glass opacities and bilateral consolidations in the upper pulmonary lobe."
+
+## rad1-2612261826e3b-019
+- Image rocov2-train-042218: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Pulmonary alveolar proteinosis: thin section CT shows bilateral GGO and reticulation (crazy-paving appearance)"
+
+## rad1-2612261826e3b-029
+- Image rocov2-valid-006481: Catalano M et al. (2022), CC BY, via PubMed Central (PMC8758018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758018>. Published caption: "Computed tomography scan at diagnosis: right upper lung non-small cell lung carcinoma (NSCLC) (pT. 2b. N. 0M. 0) of 6×6.5×4 cm."
+
+## rad1-2612261826e3b-036
+- Image rocov2-train-041463: Shabrawishi M et al. (2021), CC BY, via PubMed Central (PMC8142794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142794>. Published caption: "Frontal chest X‐ray showing lobar consolidation of the right upper lobe with central cavitation"
+
+## rad1-2612261826e3b-037
+- Image rocov2-test-006693: Cloutet A et al. (2022), CC BY, via PubMed Central (PMC9028854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9028854>. Published caption: "CT chest showing multiple scattered pleural nodules, some with cavitations suggestive of septic pulmonary emboli (blue arrows)"
+
+## rad1-2612261826e3b-038
+- Image rocov2-valid-001213: Unold J et al. (2021), CC BY, via PubMed Central (PMC8610487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610487>. Published caption: "Post-intubation chest anterior-posterior radiograph demonstrating pneumonia and gigantic bulla (white arrow)."
+
+## rad1-2612261826e3b-042
+- Image rocov2-train-050315: Mylonaki E et al. (2008), CC BY, via PubMed Central (PMC2459199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2459199>. Published caption: "Computed tomography of the chest at admission showing consolidation with an air bronchogram in the right middle lobe and areas of atelectasis and ground glass opacities in the middle and lower right lobes."
+
+## rad1-2612261826e3b-043
+- Image rocov2-train-012244: Xiang C et al. (2020), CC BY, via PubMed Central (PMC7436346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7436346>. Published caption: "Imaging in a 26-year-old man who presented with fever for 6 days. Axial CT image shows patchy consolidation with air bronchogram (black arrow) in the lateral basal segment of the right lower lobe."
+
+## rad1-2612261826e3b-045
+- Image rocov2-train-058236: Arslan G et al. (2021), CC BY, via PubMed Central (PMC8022618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022618>. Published caption: "No typical signs of COVID-19The CT-image shows bronchiectasis, bronchial wall thickening—CO-RADS 2. There are no ground glass opacities"
+
+## rad1-2612261826e3b-050
+- Image rocov2-train-029737: Katsoulis K et al. (2009), CC BY, via PubMed Central (PMC2803842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803842>. Published caption: "Computed tomography demonstrating organized consolidations with air bronchogram at the lung bases and air in the mediastinum."
+
+## rad1-2612261826e3b-055
+- Image rocov2-test-000097: Mégevand V et al. (2022), CC BY, via PubMed Central (PMC9336576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336576>. Published caption: "Thoracic computed tomography scan revealing obstruction of the right lower bronchus by a contrast-enhanced intraluminal lesion of 2.5 cm in diameter."
+
+## rad1-2612261826e3b-057
+- Image rocov2-train-007654: Forte MJ et al. (2019), CC BY, via PubMed Central (PMC6701301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701301>. Published caption: "Representative axial CT for PE image of our patient upon admission to the intensive care unit showing dense airspace opacities involving predominantly the left upper lobe and small pleural effusion."
+
+## rad1-2612261826e3b-059
+- Image rocov2-train-019172: Katyal N et al. (2017), CC BY, via PubMed Central (PMC5832401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5832401>. Published caption: "Computed tomography (CT) chest scan.CT chest shows a right upper lobe mass with mediastinal and carinal invasion, ipsilateral loculated pleural effusion, and thickening of the pleura."
+
+## rad1-2612261826e3b-061
+- Image rocov2-train-012700: Frye SA et al. (2009), CC BY, via PubMed Central (PMC2769399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769399>. Published caption: "Substantial bronchogenic cyst, 16 × 9 × 11 cm3, over 95% full of fluid."
+
+## rad1-2612261826e3b-064
+- Image rocov2-valid-001625: Aron JL et al. (2022), CC BY, via PubMed Central (PMC9521514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521514>. Published caption: "Mediastinal and bilateral hilar lymphadenopathy with right middle lobe airspace consolidation and pneumonia.Black arrow: hilar lymphadenopathy. Red arrow: airspace consolidation."
+
+## rad1-2612261826e3b-065
+- Image rocov2-valid-001652: Maggi L et al. (2021), CC BY, via PubMed Central (PMC8699896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699896>. Published caption: "Transversal scan with linear probe of COVID-19 pneumonia: fused B lines configuring “white lung”."
+
+## rad1-2612261826e3b-067
+- Image rocov2-test-008333: Gabelloni M et al. (2022), CC BY, via PubMed Central (PMC8918086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918086>. Published caption: "Axial CT image demonstrating bilateral lung consolidation in a COVID-19 patient with New Delhi Metallo-β-Lactamase (NDM)-producing Klebsiella pneumoniae"
+
+## rad1-2612261826e3b-073
+- Image rocov2-train-023939: Kalaitzis C et al. (2009), CC BY, via PubMed Central (PMC2737795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737795>. Published caption: "CT scan of the chest shows a tumour mass in the left lung."
+
+## rad1-2612261826e3b-074
+- Image rocov2-train-011461: Lachi T et al. (2015), CC BY, via PubMed Central (PMC4633070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4633070>. Published caption: "A 31-year-old man with heterogeneous and homogeneous, parahilar, bilateral pulmonary consolidations."
+
+## rad1-2612261826e3b-086
+- Image rocov2-valid-002397: Esteak T et al. (2022), CC BY, via PubMed Central (PMC9126598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126598>. Published caption: "Portable chest X-ray revealing bilateral consolidation with left-sided effusion."
+
+## rad1-2612261826e3b-087
+- Image rocov2-train-030554: Papaioannou VE et al. (2008), CC BY, via PubMed Central (PMC2415356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2415356>. Published caption: "Acute bilateral pulmonary edema with pleural effusions."

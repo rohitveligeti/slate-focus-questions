@@ -682,3 +682,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-091
 - Image rocov2-train-039424: Gkrania-Klotsas E et al. (2008), CC BY, via PubMed Central (PMC2615445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2615445>. Published caption: "Magnetic resonance imaging of the patient, showing the area of haemorrhage."
+
+## rad1-2612261826e3b-014
+- Image rocov2-train-059571: Tamaki T et al. (2010), CC BY, via PubMed Central (PMC2833309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2833309>. Published caption: "Axial fluid-attenuated inversion recovery magnetic resonance image showing cerebral infarction in the right cerebral hemisphere."
+
+## rad1-2612261826e3b-020
+- Image rocov2-train-030461: Godasi R et al. (2017), CC BY, via PubMed Central (PMC5714403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5714403>. Published caption: "Magnetic resonance imaging of the head with gradient echo sequence showing bilateral occipital hemorrhages (two red arrows)"
+
+## rad1-2612261826e3b-021
+- Image rocov2-train-057593: Otto AM et al. (2021), CC BY, via PubMed Central (PMC8358278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8358278>. Published caption: "Lacunar infarct: focal area of restricted diffusion within the right thalamus in the area of the internal capsule and basal ganglia."
+
+## rad1-2612261826e3b-039
+- Image rocov2-train-013728: Syrmos N et al. (2013), CC BY, via PubMed Central (PMC3556865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556865>. Published caption: "Preoperative axial CT scan of the head shows the entry point of the metallic body, causing radiographical artifacts. The frontal horn damage can be suspected because of the bilateral intraventricular hemorrhage."
+
+## rad1-2612261826e3b-063
+- Image rocov2-test-000819: Landsman A et al. (2022), CC BY, via PubMed Central (PMC9187138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187138>. Published caption: "MRI of the brain showing right-sided cerebellar infarct."
+
+## rad1-2612261826e3b-075
+- Image rocov2-train-016416: Li P et al. (2009), CC BY, via PubMed Central (PMC2804018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804018>. Published caption: "Axial CT image FD presents as "ground-glass" appearance on CT and there is a cystic and solid mass of sella turcica."

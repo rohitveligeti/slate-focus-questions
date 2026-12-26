@@ -160,3 +160,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182224c-067
 - Image rocov2-train-031642: Kachewar S et al. (2011), CC BY, via PubMed Central (PMC3265187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3265187>. Published caption: "Longitudinal ultrasound image shows intracavernosal haematoma (H) and the site of ruptured tunica (marked by an arrow)."
+
+## rad1-2612261826e3b-068
+- Image rocov2-train-048850: Antao B et al. (2015), CC BY, via PubMed Central (PMC4698560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4698560>. Published caption: "Abdomen and pelvic ultrasonography, showing a complex large cystic mass arising from right ovary approximately 7 cm in diameter. There is a 2 cm thin walled daughter cyst within the large cyst."
+
+## rad1-2612261826e3b-092
+- Image rocov2-train-011868: Madaan S et al. (2021), CC BY, via PubMed Central (PMC8432423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432423>. Published caption: "Right adnexal sac with a live twin ectopic gestation of approximately seven weeks and two days. No intrauterine pregnancy."
