@@ -2164,3 +2164,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-066
 - Image rocov2-train-053548: Rajapakse P (2020), CC BY, via PubMed Central (PMC7781774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781774>. Published caption: "Splenomegaly measuring 16.87 cm"
+
+## rad1-2612262021965-007
+- Image rocov2-train-009613: Lourenço S et al. (2020), CC BY, via PubMed Central (PMC7733777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733777>. Published caption: "Abdomino-pelvic CT (coronal section) revealing the gallstone (white arrow) impacted in terminal ileum, causing proximal small bowel dilatation."
+
+## rad1-2612262021965-017
+- Image rocov2-train-041147: Joyce KM et al. (2014), CC BY, via PubMed Central (PMC4094443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4094443>. Published caption: "CT showing target lesion of jejunal intussusception (red arrow) – interpreted radiologically as benign."
+
+## rad1-2612262021965-021
+- Image rocov2-train-013098: Rana APS et al. (2021), CC BY, via PubMed Central (PMC8040935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040935>. Published caption: "CT abdomen showing a large cystic lesion ( white arrow ) of spleen"
+
+## rad1-2612262021965-022
+- Image rocov2-train-022195: Terrace JD et al. (2013), CC BY, via PubMed Central (PMC3825972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825972>. Published caption: "CT scan of abdomen and pelvis showing radio-dense bony foreign body perforating through the sigmoid colon (red arrow). Flecks of free intra-peritoneal air can be seen (yellow arrows)."
+
+## rad1-2612262021965-025
+- Image rocov2-train-038434: Hussain SA et al. (2021), CC BY, via PubMed Central (PMC8086741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086741>. Published caption: "Multiple peripheral wedge-shaped infarcts in the spleen"
+
+## rad1-2612262021965-026
+- Image rocov2-train-026646: Mandarano G et al. (2008), CC BY, via PubMed Central (PMC3097748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097748>. Published caption: "An axial T2 weighted FRFSE Respiratory Triggered sequence demonstrating multiple stones within the gall bladder and diagnostic quality image sharpness."
+
+## rad1-2612262021965-028
+- Image rocov2-test-002094: Frazão J et al. (2022), CC BY, via PubMed Central (PMC8986506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8986506>. Published caption: "Air-fluid levels on X-ray showed a small intestinal obstruction."
+
+## rad1-2612262021965-032
+- Image rocov2-test-000368: Tanabe S et al. (2022), CC BY, via PubMed Central (PMC8765564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765564>. Published caption: "Computed tomography of the pancreas. The tumor (yellow arrows) is located in the tail of the pancreas."
+
+## rad1-2612262021965-034
+- Image rocov2-train-051807: Singh P et al. (2021), CC BY, via PubMed Central (PMC8083905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8083905>. Published caption: "Axial view hepatic artery pseudoaneurysm seen on CTA abdomen. Red arrow pointing to the hepatic artery pseudoaneurysm as seen on an axial view on CTA puted tomography angiography (CTA)"
+
+## rad1-2612262021965-036
+- Image rocov2-train-011406: Reis DG et al. (2014), CC BY, via PubMed Central (PMC4678677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4678677>. Published caption: "CT scan with contrast of the abdomen showing the median cystic image"
+
+## rad1-2612262021965-040
+- Image rocov2-test-006550: Teixeira AM et al. (2022), CC BY, via PubMed Central (PMC9033640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033640>. Published caption: "Computerized tomography (CT) with angiography. Computerized tomography with angiography showing a liver mass compatible with hepatocarcinoma (outlined by the stars)."
+
+## rad1-2612262021965-050
+- Image rocov2-train-011508: Scanlan RA et al. (2021), CC BY, via PubMed Central (PMC7898375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7898375>. Published caption: "Transverse CT section demonstrating large bowel obstruction (yellow asterisk)."
+
+## rad1-2612262021965-052
+- Image rocov2-train-056996: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Epiploic appendagitis. Contrast-enhanced CT scan shows a fat density lesion (arrow) with a hyperdense rim and fat stranding adjacent to the ascending colon"
+
+## rad1-2612262021965-062
+- Image rocov2-train-052745: Wang Y et al. (2014), CC BY, via PubMed Central (PMC4163179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4163179>. Published caption: "Typical sign of intestinal intussusception in abdominal CT scan: concentric circle (white arrow)"
+
+## rad1-2612262021965-066
+- Image rocov2-train-057651: Choi PW (2017), CC BY, via PubMed Central (PMC5516733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516733>. Published caption: "Axial CT image shows distended proximal bowel loop and collapsed distal loop (white arrow) at a transition zone (black arrow) between the uterus (asterisk) and the rectum (star)."

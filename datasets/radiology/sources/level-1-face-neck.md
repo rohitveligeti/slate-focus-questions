@@ -664,3 +664,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-022
 - Image rocov2-test-004259: Walsh M et al. (2022), CC BY, via PubMed Central (PMC9004408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004408>. Published caption: "Orthopantomogram depicting the ectopic tooth in the right maxillary sinus."
+
+## rad1-2612262021965-009
+- Image rocov2-train-059214: Hammer S et al. (2012), CC BY, via PubMed Central (PMC3500722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3500722>. Published caption: "Transverse gadolinium-enhanced 3D time of flight magnetic resonance angiography images at baseline in 2004 show the bilateral carotid body tumors (arrows)."
+
+## rad1-2612262021965-048
+- Image rocov2-train-012986: Allareddy V et al. (2012), CC BY, via PubMed Central (PMC3523569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523569>. Published caption: "Florid cemento-osseous dysplasia seen as mixed predominantly radiolucent lesions seen in the periapical regions of most of the teeth in the maxillae and the mandible on this panoramic reconstruction image."
+
+## rad1-2612262021965-056
+- Image rocov2-train-041649: Saratziotis A et al. (2014), CC BY, via PubMed Central (PMC4244941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244941>. Published caption: "Axial view of the CT scan of the paranasal sinus showing the osteoma of the medial wall of the left-sided maxillary sinus."

@@ -1,34 +1,34 @@
 # Radiology progress
 
-**17.7% done** `████░░░░░░░░░░░░░░░░` 9,423 of 53,204 images reviewed, 3,606 questions made.
+**18.2% done** `████░░░░░░░░░░░░░░░░` 9,682 of 53,204 images reviewed, 3,675 questions made.
 
-Updated 2026-12-26 20:21 UTC. This page is rebuilt each time questions are added. An image counts as done once it has a question or is marked unusable ([list](image-library/rocov2/unusable.csv)).
+Updated 2026-12-26 20:24 UTC. This page is rebuilt each time questions are added. An image counts as done once it has a question or is marked unusable ([list](image-library/rocov2/unusable.csv)).
 
 ## By deck
 
 | | Done | | Reviewed | Used | Unusable | Left | Questions |
 |---|---:|---|---:|---:|---:|---:|---:|
-| Chest | 22.3% | `████░░░░░░░░░░░░░░░░` | 1,935 of 8,660 | 756 | 1,179 | 6,725 | 710 |
-| Abdomen | 21.0% | `████░░░░░░░░░░░░░░░░` | 1,504 of 7,159 | 604 | 900 | 5,655 | 721 |
-| Kidney and Urinary | 23.1% | `█████░░░░░░░░░░░░░░░` | 741 of 3,203 | 323 | 418 | 2,462 | 272 |
-| Brain and Head | 16.8% | `███░░░░░░░░░░░░░░░░░` | 838 of 4,979 | 364 | 474 | 4,141 | 324 |
-| Spine | 15.9% | `███░░░░░░░░░░░░░░░░░` | 356 of 2,235 | 127 | 229 | 1,879 | 119 |
-| Bones and Joints | 17.2% | `███░░░░░░░░░░░░░░░░░` | 798 of 4,651 | 310 | 488 | 3,853 | 388 |
-| Pelvis and Pregnancy | 17.1% | `███░░░░░░░░░░░░░░░░░` | 204 of 1,192 | 56 | 148 | 988 | 69 |
-| Face and Neck | 12.7% | `███░░░░░░░░░░░░░░░░░` | 985 of 7,753 | 419 | 566 | 6,768 | 221 |
-| Heart and Vessels | 20.1% | `████░░░░░░░░░░░░░░░░` | 1,186 of 5,888 | 416 | 770 | 4,702 | 592 |
-| Body area not sorted yet | 11.7% | `██░░░░░░░░░░░░░░░░░░` | 876 of 7,484 | 231 | 645 | 6,608 |  |
+| Chest | 23.0% | `█████░░░░░░░░░░░░░░░` | 1,992 of 8,660 | 769 | 1,223 | 6,668 | 722 |
+| Abdomen | 21.7% | `████░░░░░░░░░░░░░░░░` | 1,550 of 7,159 | 617 | 933 | 5,609 | 736 |
+| Kidney and Urinary | 23.9% | `█████░░░░░░░░░░░░░░░` | 765 of 3,203 | 332 | 433 | 2,438 | 278 |
+| Brain and Head | 17.2% | `███░░░░░░░░░░░░░░░░░` | 857 of 4,979 | 370 | 487 | 4,122 | 332 |
+| Spine | 16.3% | `███░░░░░░░░░░░░░░░░░` | 364 of 2,235 | 130 | 234 | 1,871 | 121 |
+| Bones and Joints | 17.6% | `████░░░░░░░░░░░░░░░░` | 818 of 4,651 | 315 | 503 | 3,833 | 394 |
+| Pelvis and Pregnancy | 17.4% | `███░░░░░░░░░░░░░░░░░` | 208 of 1,192 | 57 | 151 | 984 | 69 |
+| Face and Neck | 13.0% | `███░░░░░░░░░░░░░░░░░` | 1,009 of 7,753 | 424 | 585 | 6,744 | 224 |
+| Heart and Vessels | 20.7% | `████░░░░░░░░░░░░░░░░` | 1,216 of 5,888 | 426 | 790 | 4,672 | 606 |
+| Body area not sorted yet | 12.1% | `██░░░░░░░░░░░░░░░░░░` | 903 of 7,484 | 235 | 668 | 6,581 |  |
 
-The Pediatrics deck has 87 questions. Its images come from the other rows, so it has no percent of its own. Images in the unsorted row join a deck when a question is written. A question can land in a different deck than its image's row.
+The Pediatrics deck has 90 questions. Its images come from the other rows, so it has no percent of its own. Images in the unsorted row join a deck when a question is written. A question can land in a different deck than its image's row.
 
 ## By scan type
 
 | | Done | | Reviewed | Used | Unusable | Left |
 |---|---:|---|---:|---:|---:|---:|
-| CT | 21.5% | `████░░░░░░░░░░░░░░░░` | 4,127 of 19,196 | 1,882 | 2,245 | 15,069 |
-| X-ray | 13.8% | `███░░░░░░░░░░░░░░░░░` | 2,149 of 15,560 | 781 | 1,368 | 13,411 |
-| MRI | 16.9% | `███░░░░░░░░░░░░░░░░░` | 1,513 of 8,933 | 518 | 995 | 7,420 |
-| Ultrasound | 16.5% | `███░░░░░░░░░░░░░░░░░` | 932 of 5,646 | 225 | 707 | 4,714 |
-| Angiography | 20.0% | `████░░░░░░░░░░░░░░░░` | 614 of 3,074 | 181 | 433 | 2,460 |
-| Other | 12.5% | `██░░░░░░░░░░░░░░░░░░` | 61 of 488 | 13 | 48 | 427 |
+| CT | 22.1% | `████░░░░░░░░░░░░░░░░` | 4,249 of 19,196 | 1,912 | 2,337 | 14,947 |
+| X-ray | 14.1% | `███░░░░░░░░░░░░░░░░░` | 2,199 of 15,560 | 799 | 1,400 | 13,361 |
+| MRI | 17.4% | `███░░░░░░░░░░░░░░░░░` | 1,558 of 8,933 | 528 | 1,030 | 7,375 |
+| Ultrasound | 17.0% | `███░░░░░░░░░░░░░░░░░` | 957 of 5,646 | 233 | 724 | 4,689 |
+| Angiography | 20.5% | `████░░░░░░░░░░░░░░░░` | 629 of 3,074 | 184 | 445 | 2,445 |
+| Other | 12.9% | `███░░░░░░░░░░░░░░░░░` | 63 of 488 | 13 | 50 | 425 |
 | PET | 8.8% | `██░░░░░░░░░░░░░░░░░░` | 27 of 307 | 6 | 21 | 280 |

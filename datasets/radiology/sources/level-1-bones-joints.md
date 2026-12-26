@@ -1165,3 +1165,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-053
 - Image rocov2-train-043831: Olive A et al. (2021), CC BY, via PubMed Central (PMC8478471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478471>. Published caption: "Antero-posterior view X-ray taken on day of admission, showing a left surgical neck of humerus fracture with anterior displacement of the proximal humeral shaft."
+
+## rad1-2612262021965-002
+- Image rocov2-valid-000995: Lempainen L et al. (2022), CC BY, via PubMed Central (PMC8932115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932115>. Published caption: "Coronal MRI STIR image that shows a chronic hematoma adjacent to the iliotibial tract, Morel-Lavallee lesion"
+
+## rad1-2612262021965-011
+- Image rocov2-train-011248: Burleson SL et al. (2020), CC BY, via PubMed Central (PMC7721766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721766>. Published caption: "Musculoskeletal ultrasound of a young male patient with blunt trauma demonstrating two separate sections of tibial cortex (t), with displacement (arrows). Note the associated fracture hematoma visualized (*)"
+
+## rad1-2612262021965-013
+- Image rocov2-train-037431: Venkatesh Gupta SK et al. (2018), CC BY, via PubMed Central (PMC6373887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6373887>. Published caption: "X-ray of the right knee shows intra-articular dislocation of the patella: lateral view"
+
+## rad1-2612262021965-035
+- Image rocov2-valid-008454: Shermetaro J et al. (2022), CC BY, via PubMed Central (PMC9142166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142166>. Published caption: "Lateral radiograph of the left shoulder demonstrating a comminuted proximal humerus fracture with posterior humeral head dislocation"
+
+## rad1-2612262021965-055
+- Image rocov2-train-041600: Jin S et al. (2017), CC BY, via PubMed Central (PMC5728808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728808>. Published caption: "Preoperative bilateral anteroposterior shoulders x-ray showing a combination of right proximal humerus fracture with shoulder dislocation."
+
+## rad1-2612262021965-057
+- Image rocov2-train-016443: Omer RF et al. (2016), CC BY, via PubMed Central (PMC4970814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970814>. Published caption: "X-ray of right hand showing massive soft tissue mass, periosteal reaction and bone cavities in line with eumycetoma appearance."

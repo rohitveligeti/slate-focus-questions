@@ -358,3 +358,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-061
 - Image rocov2-train-041663: Mihevc M et al. (2021), CC BY, via PubMed Central (PMC8028780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028780>. Published caption: "Magnetic resonance imaging of the lumbosacral spine revealing multilevel (L3-S1) degenerative lumbar spinal stenosis"
+
+## rad1-2612262021965-045
+- Image rocov2-train-031560: Elmadag M et al. (2015), CC BY, via PubMed Central (PMC4313671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4313671>. Published caption: "A burst fracture of L1 associated with a vertebral hemangioma causing canal compression with expansion of the L1 body."
+
+## rad1-2612262021965-049
+- Image rocov2-train-056873: Ravago MA et al. (2021), CC BY, via PubMed Central (PMC8412849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412849>. Published caption: "Coronal reformatted view shows fracture through T9 vertebral body (arrowhead) with small air bubbles (arrow) in the left paraspinal region."

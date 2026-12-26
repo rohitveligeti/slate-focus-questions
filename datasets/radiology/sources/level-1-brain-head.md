@@ -973,3 +973,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-069
 - Image rocov2-valid-000929: Fatmi SS et al. (2022), CC BY, via PubMed Central (PMC9045799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045799>. Published caption: "MRI BrainMRI image showing patchy acute infarctions within the left frontal lobe and right parietal lobe as indicated by arrows."
+
+## rad1-2612262021965-012
+- Image rocov2-train-019656: Dumitru AE et al. (2021), CC BY, via PubMed Central (PMC7982264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7982264>. Published caption: "Gadolinium-enhanced T1-weighted MRI scan, sagittal section, showing a large extra-axial tumor inserted on the middle skull base dura mater, with the specific dural tail sign, suggestive of meningioma."
+
+## rad1-2612262021965-016
+- Image rocov2-train-039840: Krupa K et al. (2013), CC BY, via PubMed Central (PMC3763572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3763572>. Published caption: "SE sequence, T1WI, sagittal plane. Dorsal tubulonodular lipoma overlying the thick and shortened CC."
+
+## rad1-2612262021965-018
+- Image rocov2-train-002563: Ashrafi MR et al. (2011), CC BY, via PubMed Central (PMC3522313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522313>. Published caption: "Prominent thalamoperforating collaterals (puff of smoke), absence of supraclinoid portions of both ICAs and bilateral hypertrophied leptomeningeal vessels, especially middle meningeal arteries are noted in the MRA study."
+
+## rad1-2612262021965-029
+- Image rocov2-train-018647: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Sagittal T1-weighted MRI sequence with fat saturation, showing an ectopic neurohypophysis (solid arrow), secondary to a macroadenoma (dashed arrow)."
+
+## rad1-2612262021965-037
+- Image rocov2-train-055808: Elkhouly A et al. (2020), CC BY, via PubMed Central (PMC7529496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529496>. Published caption: "CT scan on the third day of admission showing large evolving infarct within left temporal/left parietal lobe (yellow arrow)."
+
+## rad1-2612262021965-042
+- Image rocov2-train-020186: Apaydin M et al. (2010), CC BY, via PubMed Central (PMC3423690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423690>. Published caption: "Axial T1 post-contrast MR image shows choroid plexus papilloma in the lateral ventricle."
+
+## rad1-2612262021965-044
+- Image rocov2-train-009411: Fedoul B et al. (2012), CC BY, via PubMed Central (PMC3396858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3396858>. Published caption: "Brain MRI T2, axial sequence, showing a hyperintense cyst image in the vermis. The cyst produces a mass effect on brainstem and 4th ventricle"
+
+## rad1-2612262021965-051
+- Image rocov2-train-035120: Albano S et al. (2021), CC BY, via PubMed Central (PMC8051531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051531>. Published caption: "CT angiogram of the head with contrast. The arrow indicates proximal left middle cerebral artery occlusion."

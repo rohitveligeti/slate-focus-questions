@@ -817,3 +817,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-014
 - Image rocov2-train-012783: Suillot J et al. (2020), CC BY, via PubMed Central (PMC7773467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773467>. Published caption: "Retrograde pyelography showing bilateral hydro-uretero-nephrosis with a complete ureteral stenosis on the right and a partial ureteral stenosis on the left."
+
+## rad1-2612262021965-006
+- Image rocov2-train-026262: Han CH et al. (2020), CC BY, via PubMed Central (PMC7113199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7113199>. Published caption: "CT of kidneys, ureters and bladder (coronal view) showing bilateral renal calculi (case 2)"
+
+## rad1-2612262021965-015
+- Image rocov2-train-020343: Panda SS et al. (2013), CC BY, via PubMed Central (PMC3754414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754414>. Published caption: "Figure 2:Voiding cystourethrogram showing the anterior urethral diverticulum. Thick arrow: bladder, Thin arrow: posterior urethra, Asterix: diverticulum in anterior urethra"
+
+## rad1-2612262021965-038
+- Image rocov2-train-044978: Nikolaos F et al. (2014), CC BY, via PubMed Central (PMC3971491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971491>. Published caption: "Ureteropyelogram revealing an obstruction of the lower right ureter, local ureteral dilatation, and intraluminal filling defect."
+
+## rad1-2612262021965-043
+- Image rocov2-train-029238: Stiles CE et al. (2018), CC BY, via PubMed Central (PMC5863246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863246>. Published caption: "Renal ultrasound showing a renal cyst (arrow)."
+
+## rad1-2612262021965-047
+- Image rocov2-valid-000673: Shangpliang DM et al. (2022), CC BY, via PubMed Central (PMC8933607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933607>. Published caption: "CECT of the abdomen showing a large solid cystic lobulated mass of the left kidney measuring 26 x 16cm in size with perilesional streakiness.CECT, contrast-enhanced computed tomography"
+
+## rad1-2612262021965-053
+- Image rocov2-train-006318: Spettel S et al. (2011), CC BY, via PubMed Central (PMC3236405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3236405>. Published caption: "Voiding cystourethrogram: Patient 3 with spinal cord injury showing a dilated proximal urethra to external urethral sphincter (arrow), also left ureteral reflux."

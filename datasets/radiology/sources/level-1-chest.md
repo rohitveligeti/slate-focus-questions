@@ -2131,3 +2131,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-070
 - Image rocov2-train-047009: Rani A et al. (2019), CC BY, via PubMed Central (PMC6709834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6709834>. Published caption: "Chest X-ray PA view showing the massive right sided pleural effusion"
+
+## rad1-2612262021965-001
+- Image rocov2-test-008481: Rasul TF et al. (2022), CC BY, via PubMed Central (PMC9077744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9077744>. Published caption: "Pre-thoracentesis chest CT showing moderate bilateral opacities (arrows) with mild patchy opacity and bronchiectasis in the right upper lobe, potentially scarring or fibrosis."
+
+## rad1-2612262021965-003
+- Image rocov2-test-008356: Khaja M et al. (2022), CC BY, via PubMed Central (PMC9534519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534519>. Published caption: "CT chest axial view showing a large right pleural effusion (red arrow) with minimal left pleural effusion (blue arrow)."
+
+## rad1-2612262021965-008
+- Image rocov2-train-034708: Singh GB et al. (2015), CC BY, via PubMed Central (PMC4589616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4589616>. Published caption: "X-ray chest PA view showing a radio-opaque foreign body at the level of cricopharynx."
+
+## rad1-2612262021965-041
+- Image rocov2-train-009073: Yasin M et al. (2018), CC BY, via PubMed Central (PMC6166900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6166900>. Published caption: "Chest X-ray showing pulmonary edema."
+
+## rad1-2612262021965-054
+- Image rocov2-test-006566: Rajan J et al. (2021), CC BY, via PubMed Central (PMC8647463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8647463>. Published caption: "Computed tomography image demonstrating the presternal low-density mass with rim enhancement suggestive of an abscess (shown by arrow)"
+
+## rad1-2612262021965-058
+- Image rocov2-train-043343: Dalal N et al. (2020), CC BY, via PubMed Central (PMC7671297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7671297>. Published caption: "Chest X-ray showing large right-sided pleural effusion."
+
+## rad1-2612262021965-060
+- Image rocov2-train-042779: Georgakopoulou VE et al. (2020), CC BY, via PubMed Central (PMC7526968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526968>. Published caption: "CT of the chest on admission showing a large left pleural effusion, small right pleural effusion, and small pericardial effusion"
+
+## rad1-2612262021965-064
+- Image rocov2-train-052037: Pathmanathan S et al. (2015), CC BY, via PubMed Central (PMC5922340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922340>. Published caption: "Chest radiograph on presentation showing evidence of right-sided pleural effusion"
+
+## rad1-2612262021965-065
+- Image rocov2-train-041784: Aktaş T et al. (2016), CC BY, via PubMed Central (PMC5074938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074938>. Published caption: "The same patient in Fig. 1 with bilateral pleural effusion is seen in CT scanning of the chest"
+
+## rad1-2612262021965-067
+- Image rocov2-train-026112: Nguyen P et al. (2020), CC BY, via PubMed Central (PMC7839278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7839278>. Published caption: "Chest X-ray depicting right-sided pleural effusion (red arrow)"
+
+## rad1-2612262021965-068
+- Image rocov2-train-057803: Baral S et al. (2020), CC BY, via PubMed Central (PMC7530217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7530217>. Published caption: "Showing the complete white out lung field on left chest with tracheal shift to right side suggestive of pleural effusion."
+
+## rad1-2612262021965-069
+- Image rocov2-train-007321: AlGhunaim EM et al. (2019), CC BY, via PubMed Central (PMC6408993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6408993>. Published caption: "CXR of the case on admission showing the white out lung on the left side giving the impression of massive pleural effusion."

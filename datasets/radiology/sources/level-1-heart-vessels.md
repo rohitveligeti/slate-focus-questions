@@ -1777,3 +1777,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-065
 - Image rocov2-train-014212: Clark E et al. (2021), CC BY, via PubMed Central (PMC8286635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286635>. Published caption: "Pulmonary CTA demonstrating PE on the right (red arrow) and on the left (blue arrow).CTA, computed tomography angiogram; PE, pulmonary emboli"
+
+## rad1-2612262021965-004
+- Image rocov2-test-009648: Girgin S et al. (2022), CC BY, via PubMed Central (PMC9421346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9421346>. Published caption: "Ascending aortic aneurysm and transverse diameter of 69 mm on CT angiography"
+
+## rad1-2612262021965-005
+- Image rocov2-test-006305: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC8932404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932404>. Published caption: "Computed tomography angiography (CTA) of the chest with the yellow arrow showing large circumferential pericardial effusion"
+
+## rad1-2612262021965-010
+- Image rocov2-test-000105: Manuel V et al. (2022), CC BY, via PubMed Central (PMC9529750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9529750>. Published caption: "Transthoracic echocardiogram showing a giant mass (white arrow) in the left atrium obstructing the mitral valve (yellow arrow) that is suggestive of myxoma"
+
+## rad1-2612262021965-019
+- Image rocov2-train-041520: Pek JL et al. (2021), CC BY, via PubMed Central (PMC8197061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8197061>. Published caption: "angiogram showing diffuse stenosis from proximal to middle and mid stage subtotal occlusion of the RCA"
+
+## rad1-2612262021965-023
+- Image rocov2-train-017502: Sulu A et al. (2018), CC BY, via PubMed Central (PMC5851161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5851161>. Published caption: "Right atrial aneurysm by CT angiography. LA: left atrium; LV: left ventricle; RA: right atrium; RAA: right atrial aneurysm; RV: right ventricle."
+
+## rad1-2612262021965-024
+- Image rocov2-train-045919: Fiengo L et al. (2013), CC BY, via PubMed Central (PMC3629711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3629711>. Published caption: "Abdominal Computed Tomography showing complete thrombosis of Inferior Vena Cava."
+
+## rad1-2612262021965-027
+- Image rocov2-train-046271: Pandey P et al. (2016), CC BY, via PubMed Central (PMC5175419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175419>. Published caption: "Patient 1: Axial image of computed tomography (CT) pulmonary angiogram with filling defect in right pulmonary artery (arrow) indicating thrombus."
+
+## rad1-2612262021965-030
+- Image rocov2-test-006680: Mrad IB et al. (2021), CC BY, via PubMed Central (PMC8590276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590276>. Published caption: "perioperative angiography showing the total occlusion of the left hypogastric artery (blue arrow) and the aneurysm of the common iliac artery (red arrow)"
+
+## rad1-2612262021965-031
+- Image rocov2-train-026965: Gaspar HA et al. (2015), CC BY, via PubMed Central (PMC4641179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641179>. Published caption: "Cardiac tamponade with large pericardial effusion and diastolic collapse of the right ventricle (arrow). LA: left atrium; LV: left ventricle; PE: pericardial effusion. RA: right atrium; RV: right ventricle."
+
+## rad1-2612262021965-033
+- Image rocov2-train-022589: Chao CM et al. (2011), CC BY, via PubMed Central (PMC3542920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542920>. Published caption: "Computed tomography of chest showed aortic intramural hematoma (arrow)."
+
+## rad1-2612262021965-039
+- Image rocov2-train-049979: Bautista-Rodriguez C et al. (2018), CC BY, via PubMed Central (PMC6212474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6212474>. Published caption: "Transthoracic echocardiography showing an extensive LA thrombus. LA, left atrium; LV, left ventricle; AoV, aortic valve; *thrombus."
+
+## rad1-2612262021965-046
+- Image rocov2-train-001212: Ahmad J et al. (2021), CC BY, via PubMed Central (PMC8482215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482215>. Published caption: "Chest radiograph on admission, demonstrating cardiomegaly."
+
+## rad1-2612262021965-059
+- Image rocov2-valid-000667: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8831319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831319>. Published caption: "Echocardiography parasternal long-axis view showing left atrial myxoma"
+
+## rad1-2612262021965-063
+- Image rocov2-train-002913: Rao S et al. (2020), CC BY, via PubMed Central (PMC7418494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7418494>. Published caption: "Apical four-chamber view by transthoracic echocardiogram at admission showing the large pericardial effusion"

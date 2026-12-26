@@ -262,3 +262,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-052
 - Image rocov2-train-011067: Hashimoto A et al. (2018), CC BY, via PubMed Central (PMC5971261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971261>. Published caption: "Lateral neck X-ray. Obstruction of the nasopharyngeal airway due to adenoid hypertrophy is apparent."
+
+## rad1-2612262021965-014
+- Image rocov2-train-005802: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "Bilateral pneumothorax seen in the neonate with meconium aspiration"
+
+## rad1-2612262021965-020
+- Image rocov2-train-051465: Bayar UO et al. (2010), CC BY, via PubMed Central (PMC2842976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842976>. Published caption: "Sonographic examination revealed uniloculated, 40 × 37 mm sized, smooth contour congenital cystic lung lesion which originated from left hemi thorax."
+
+## rad1-2612262021965-061
+- Image rocov2-train-046361: Bauman Z et al. (2015), CC BY, via PubMed Central (PMC4477220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4477220>. Published caption: "Upper gastrointestinal small bowel follow-through at 4 hours showing dilated loops of proximal small bowel and no progression of contrast through to the colon, suggestive of small bowel obstruction."
