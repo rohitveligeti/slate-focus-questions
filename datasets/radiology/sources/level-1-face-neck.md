@@ -1435,3 +1435,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-081
 - Image rocov2-train-010457: Costantinides F et al. (2012), CC BY, via PubMed Central (PMC3517307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517307>. Published caption: "Axial contrast-enhanced fat suppressed T1-weighted MR. The image demonstrates ethmoid and sphenoid sinusitis and an heterogeneous enhancement of left eyelid tissues and of orbital fat. The left orbital extraocular muscles show a moderate enhancement due to ede"
+
+## rad1-2612262220634-009
+- Image rocov2-test-008956: Rautaporras N et al. (2022), CC BY, via PubMed Central (PMC8916597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916597>. Published caption: "On both sides in the sublingual space and on top of and partly inside the muscles of the mouth floor, broad plate-like abscess (arrows). The abcess was incised, drained and extraoral drains were placed under general anesthesia by maxillofacial surgeons. Patien"
+
+## rad1-2612262220634-024
+- Image rocov2-test-006496: Torrente N et al. (2022), CC BY, via PubMed Central (PMC9484788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484788>. Published caption: "Right postseptal/orbital cellulitis with edema and inflammatory stranding in the inferior and medial right extraconal orbital space concerning for phlegmon (yellow arrow). Right proptosis is noted from mass effect. Severe opacification is noted in the right et"
+
+## rad1-2612262220634-041
+- Image rocov2-train-059562: Zhang XL et al. (2014), CC BY, via PubMed Central (PMC4151646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4151646>. Published caption: "Ultrasound scan of a papillary thyroid non-microcarcinoma (non-PTMC) in a 56-year-old female. A hypoechoic nodule, 2.04×1.76 cm in size, was observed in the right lobe. The non-PTMC has a less clear boundary, shallow lobulation and microcalcification."
+
+## rad1-2612262220634-061
+- Image rocov2-train-018313: Krausz AA et al. (2009), CC BY, via PubMed Central (PMC2693512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2693512>. Published caption: "Male patient who sustained high velocity injury to the lower face. Tracheostomy was performed in the Shock-Trauma Unit. Lateral x-ray shows comminuted fracture of the mandible with huge soft tissue swelling of the neck and narrowing of the airway (white arrow)"
+
+## rad1-2612262220634-070
+- Image rocov2-test-003079: Baker AH et al. (2022), CC BY, via PubMed Central (PMC8885223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885223>. Published caption: "Magnetic resonance imaging of brain and orbits demonstrating signal abnormality consistent with orbital infantile hemangioma (arrow)."

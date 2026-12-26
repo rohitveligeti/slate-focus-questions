@@ -886,3 +886,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-090
 - Image rocov2-train-048120: Townsend M et al. (2019), CC BY, via PubMed Central (PMC6519485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519485>. Published caption: "T 2 weighted sagittal MRI image showing enhancement of T8 and T9 vertebral bodies and intervertebral disc consistent with spondylodiscitis."
+
+## rad1-2612262220634-038
+- Image rocov2-train-012062: Hartel MJ et al. (2011), CC BY, via PubMed Central (PMC3213034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3213034>. Published caption: "T2-weighed MRI scan in a median-sagittal plane of the cervical spine. There is a C 6/7 luxation fracture without evidence for a profound spinal cord lesion. The degenerative alterations, particularly the large bridging spondylophytes are consistent with Forest"
+
+## rad1-2612262220634-047
+- Image rocov2-train-026027: Ahmed G et al. (2021), CC BY, via PubMed Central (PMC7946570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946570>. Published caption: "Axial T1 post-gadolinium MRI image at the T1 vertebral level.Note the homogenously enhancing intradural lesion (red arrow) in the right posterolateral aspect of the spinal cord. The lesion exhibits both intramedullary and extramedullary components, which are r"
+
+## rad1-2612262220634-052
+- Image rocov2-test-006759: Ilangovan G et al. (2021), CC BY, via PubMed Central (PMC8553234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8553234>. Published caption: "Computed tomography (saggital view) of the lumbosacral spine in the bone window. The collapse of multiple vertebrae, a marked reduction in the vertebral body height, and a linear intraosseous cleft in L2 (arrow) are shown. L: lumbar."
+
+## rad1-2612262220634-087
+- Image rocov2-train-026935: Mohamed EH et al. (2020), CC BY, via PubMed Central (PMC7681751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681751>. Published caption: "MRI T2WI sagittal view shows extensive extradural hematoma severe mass effect on the cord (red arrow) with evidence of edema (blue arrow), most severe at the level from the seventh to the tenth dorsal vertebra (D7-D10)MRI: magnetic resonance imaging, T2WI: T2-"

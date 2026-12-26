@@ -4672,3 +4672,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-095
 - Image rocov2-train-029834: Sverzellati N (2013), CC BY, via PubMed Central (PMC3643237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643237>. Published caption: "Biopsy-proved UIP with an HRCT pattern inconsistent with UIP. There are some patchy ground-glass and peripheral reticular opacities. which are more suggestive of nonspecific interstitial pneumonia (NSIP)."
+
+## rad1-2612262220634-004
+- Image rocov2-train-023316: Amiconi S et al. (2014), CC BY, via PubMed Central (PMC3909902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909902>. Published caption: "High resolution computed tomography scan of the chest. Large mantle pneumothorax at the level of the right middle lobe, observed 3 days after hysterectomy."
+
+## rad1-2612262220634-006
+- Image rocov2-valid-003205: Ciuca IM et al. (2022), CC BY, via PubMed Central (PMC8871437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871437>. Published caption: "CT scan of the same patient, with various types of bronchiectasis: (1) cylindrical bronchiectasis with moderate bronchial wall thickening; (2) varicose bronchiectasis; and (3) a round/spiculated consolidation, corresponding to previous LUS consolidation. CT sc"
+
+## rad1-2612262220634-013
+- Image rocov2-train-012719: Govil N et al. (2016), CC BY, via PubMed Central (PMC4792641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792641>. Published caption: "Coronal non-contrast T2 MRI image of mediastinal mass Coronal non-contrast T2 STIR (Short Tau inversion recovery) image shows a heterogeneous, mixed solid and cystic mass in subcarinal location causing elongation and at least moderate narrowing of the left mai"
+
+## rad1-2612262220634-016
+- Image rocov2-train-033460: Martinez-Romo MA et al. (2020), CC BY, via PubMed Central (PMC7434264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434264>. Published caption: "Chest computed tomography (coronal image) demonstrating multifocal peripheral bilateral ground glass opacities (arrows) with interlobular septal thickening (arrowheads) and mild peribronchial thickening, suggestive of infectious/inflammatory airway disease whi"
+
+## rad1-2612262220634-017
+- Image rocov2-train-048889: Irmejs A et al. (2017), CC BY, via PubMed Central (PMC5590706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5590706>. Published caption: "CT scan before treatment. Large tumor mass fixed to the chest wall (arrow)"
+
+## rad1-2612262220634-023
+- Image rocov2-valid-001406: Vohra M et al. (2022), CC BY, via PubMed Central (PMC9104494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9104494>. Published caption: "CECT of the thorax. The image revealed multiple nodular opacities of varying sizes showing mild post-contrast enhancement with peri-nodular consolidations along with central cavitation located diffusely in bilateral lung fields. CECT: contrast-enhanced compute"
+
+## rad1-2612262220634-026
+- Image rocov2-train-022785: Panackel C et al. (2008), CC BY, via PubMed Central (PMC2702880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702880>. Published caption: "CT scan of lower chest after oral and IV contrast showing a cystic lesion in posterior mediastinum compressing the esophagus. Air contrast level is seen in lower esophagus suggestive of stasis"
+
+## rad1-2612262220634-032
+- Image rocov2-train-028472: Hefeda M (2020), CC BY, via PubMed Central (PMC7691695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7691695>. Published caption: "Patient about 24 days after onset of symptoms. A well-defined area of consolidation/fibrosis seen in the right lower lobe, no other abnormality was noted in both lungs"
+
+## rad1-2612262220634-033
+- Image rocov2-train-015508: Kim YS et al. (2012), CC BY, via PubMed Central (PMC3538609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3538609>. Published caption: "Chest x-ray after removal of indwelling pleural catheter showing a large right-sided loculated hydropneumothorax."
+
+## rad1-2612262220634-035
+- Image rocov2-train-008325: Takalkar A et al. (2008), CC BY, via PubMed Central (PMC2766900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766900>. Published caption: "MIP image from a PET study of a 69-year-old man with NHL. Biopsy from the enlarged right axillary nodes (arrow) showed a low-grade lymphoma. The PET study shows moderate uptake in the bilateral neck; supraclavicular, axillary, mediastinal and inguinofemoral ly"
+
+## rad1-2612262220634-037
+- Image rocov2-train-036352: Marini T et al. (2017), CC BY, via PubMed Central (PMC5265201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265201>. Published caption: "Bronchiectasis due to allergic bronchopulmonary aspergillosis (ABPA). Axial CT image demonstrates the multifocal areas of central bronchiectasis with upper lobe predominance with adjacent areas of atelectasis, ground-glass opacity, and centrilobular nodules"
+
+## rad1-2612262220634-040
+- Image rocov2-train-032624: Alameel T et al. (2009), CC BY, via PubMed Central (PMC2803911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803911>. Published caption: "Coronal CT image shows the cavitating left lower lobe pneumonia. The fluid- and gas-containing collection transgresses the diaphragm and enters the retroperitoneal space. Although not shown here, this collection is contiguous with an abnormally thickened splen"
+
+## rad1-2612262220634-048
+- Image rocov2-valid-005183: Keka-Sylaj A et al. (2022), CC BY, via PubMed Central (PMC8969283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8969283>. Published caption: "A plain axial chest computed tomography scan showing a large well-defined hypodense mass in the right hemithorax that was derived from the posterior mediastinum. Expansive growth was observed in all directions, which shifted the mediastinal structures in the a"
+
+## rad1-2612262220634-049
+- Image rocov2-valid-003068: Ledda RE et al. (2022), CC BY, via PubMed Central (PMC8761184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761184>. Published caption: "Axial CT image without contrast (slice thickness of 1 mm) of a 68-year-old gentleman shows traction bronchiectases (white circle) and some cystic airspaces with thick fibrous walls (black circles), which represent fibrotic parenchymal changes"
+
+## rad1-2612262220634-054
+- Image rocov2-test-003590: Vulisha AK et al. (2021), CC BY, via PubMed Central (PMC8128152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128152>. Published caption: "CT of the chest showing significant interval worsening of cavitary right middle lobe lesion, now demonstrating an internal air-fluid levels and gas-filled septations and measuring up to 18.6 cm. This likely represents evolution of lung necrosis with probable s"
+
+## rad1-2612262220634-055
+- Image rocov2-train-010054: Wiesel S et al. (2017), CC BY, via PubMed Central (PMC5621779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621779>. Published caption: "Coronal computed tomography (CT) chest showing acute respiratory distress syndrome (ARDS).Reconstituted coronal CT chest illustrating right-sided bullous disease and left-sided apical bullous disease (white arrows). Also shown is left-sided consolidation with "
+
+## rad1-2612262220634-059
+- Image rocov2-train-027399: Hashmi R (2018), CC BY, via PubMed Central (PMC5765337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765337>. Published caption: "Contrast-enhanced CT of the upper chest in a 45-year-old man reveals a large heterogeneous anterior mediastinal mass (asterisk) with internal fatty density suggesting thymolipoma. A normal lymph node with a fatty hilum (arrow) is seen in the right axilla. Anot"
+
+## rad1-2612262220634-060
+- Image rocov2-test-000127: Alnabwani D et al. (2021), CC BY, via PubMed Central (PMC8785986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785986>. Published caption: "CT chest without contrast axial view showing moderate right pleural effusion (red arrow)."
+
+## rad1-2612262220634-063
+- Image rocov2-valid-009464: Pintican RM et al. (2022), CC BY, via PubMed Central (PMC9179636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179636>. Published caption: "42-year-old RAD51C mutation carrier patient with right breast cancer. There is an oval, hypoechoic mass with indistinct margins (arrows), parallel orientation compared to skin, with internal vascularity and soft elastography appearance (TSUKUBA score 2). Patho"
+
+## rad1-2612262220634-071
+- Image rocov2-valid-008249: Palmucci S et al. (2021), CC BY, via PubMed Central (PMC8700038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700038>. Published caption: "Axial high resolution CT scan in a female patient with Granulomatosis with polyangiitis shows nodule with cavitation presenting thick walls and irregular margins (yellow arrow)."
+
+## rad1-2612262220634-075
+- Image rocov2-train-040392: Gillman LM et al. (2012), CC BY, via PubMed Central (PMC3352312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3352312>. Published caption: "Image of the lung illustrating multiple comet tail artifacts (arrows) consistent with alveolar-interstitial syndrome, in this case caused by a pulmonary contusion."
+
+## rad1-2612262220634-076
+- Image rocov2-train-027700: Bouchagier K et al. (2018), CC BY, via PubMed Central (PMC5926517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5926517>. Published caption: "Abdomen and thorax CT scan. The findings confirmed the diagnosis of diaphragm traumatic herniation and the development of acute respiratory distress syndrome due to functional right pneumonectomy. Note that the right hemidiaphragm is absent and a large part of"
+
+## rad1-2612262220634-091
+- Image rocov2-train-019470: Picard S et al. (2021), CC BY, via PubMed Central (PMC8253683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253683>. Published caption: "Case 2—CT chest lower lobes with deterioration of pneumonitis despite treatment"
+
+## rad1-2612262220634-095
+- Image rocov2-valid-006615: Duc VT et al. (2022), CC BY, via PubMed Central (PMC9177221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177221>. Published caption: "Typical radiographic pattern in a critical case of SARS-CoV-2 pneumonia. This CXR showed ground-glass opacities and consolidations in bilateral, peripheral lower, and mid-zones. The Brixia score was 12, the RALE score was 7, and the mCXR score was 9. This case"
+
+## rad1-2612262220634-097
+- Image rocov2-test-004223: Choksi US et al. (2022), CC BY, via PubMed Central (PMC9199564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199564>. Published caption: "High-resolution CT scan showing a typical pattern of bronchiectasis with a tram track sign is seen in the image (orange arrow).Additionally, micronodules and non-specific ground-glass opacities are seen (green arrow)."
+
+## rad1-2612262220634-099
+- Image rocov2-train-003616: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "Interstitial and parenchymal findings. An 88-year-old female patient presented with progressive respiratory distress and equivocal X-ray findings. A chest CT was performed for diagnostic purposes and the subsequent RT-PCR result was positive for COVID-19. An a"

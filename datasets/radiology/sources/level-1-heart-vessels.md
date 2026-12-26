@@ -3277,3 +3277,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-085
 - Image rocov2-train-047801: Eisele T et al. (2016), CC BY, via PubMed Central (PMC4860231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4860231>. Published caption: "Thrombotic occlusion of the left common femoral artery (CFA). Absence of flow can be appreciated in the distal part of the vessel, associated with thrombus formation (red arrows). The origin of a collateral artery can be depicted proximally to the vessel occlu"
+
+## rad1-2612262220634-003
+- Image rocov2-train-007564: Doolub G et al. (2013), CC BY, via PubMed Central (PMC3623473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623473>. Published caption: "Microvascular obstruction: three-chamber MRI demonstrates near full-thickness transmural infarct (arrow) in the basal anteroseptum. There is a black area (curved arrow) within the bright scar consistent with microvascular obstruction [14]."
+
+## rad1-2612262220634-008
+- Image rocov2-train-005200: Fornazari VAV et al. (2021), CC BY, via PubMed Central (PMC8029929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029929>. Published caption: "Axial CT angiography of the abdomen with iodinated contrast, in the arterial phase, showing a pseudoaneurysm to the left of the infrarenal abdominal aorta, with retroperitoneal extravasation due to restriction to the psoas muscle group (arrow)."
+
+## rad1-2612262220634-011
+- Image rocov2-train-053095: Anzouan-Kacou JB et al. (2011), CC BY, via PubMed Central (PMC4007781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4007781>. Published caption: "Transthoracic echocardiography, apical four chambers view. Massive enlargement of the right atrium. The right atrial area was 80.6 cm² (53.7 cm²/m²), and the calculated right atrial volume was 621 mL (414 mL/m²). LA: left atrium. LV: left ventricle. RA: right "
+
+## rad1-2612262220634-019
+- Image rocov2-train-052707: Andrusaitis J et al. (2018), CC BY, via PubMed Central (PMC5965129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965129>. Published caption: "Additional view of the computed tomography pulmonary angiogram demonstrating occlusive and nonocclusive lower lobe pulmonary artery emboli bilaterally (yellow arrows). Straightening and leftward bowing (yellow line) of the interventricular septum indicating ri"
+
+## rad1-2612262220634-020
+- Image rocov2-test-007239: Chen D et al. (2022), CC BY, via PubMed Central (PMC8864843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864843>. Published caption: "Large Ellis type III coronary perforation at distal edge of the BVS with no flow to distal LAD beyond the rupture. Prolonged balloon inflation immediately proximal to the site of perforation combined with fluid and vasopressor support achieved haemodynamic sta"
+
+## rad1-2612262220634-034
+- Image rocov2-train-002385: Dedeilias P et al. (2010), CC BY, via PubMed Central (PMC2904740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2904740>. Published caption: "Contrast CT scan. Contrast computed tomography of the superior mediastinum showing (white arrow) the pseudoaneurysm of the aorta causing compression of superior vena cava (black arrow). (A denotes ascending aorta, D denotes descending aorta)."
+
+## rad1-2612262220634-043
+- Image rocov2-train-007168: Ologun GO et al. (2017), CC BY, via PubMed Central (PMC5690397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690397>. Published caption: "CTA of left upper extremity: Coronal view demonstrating complete occlusion of the distal brachial artery measuring 10 cm in length (outlined and arrow). There is diminished flow in the radial and ulnar arteries.CTA: Computed tomographic angiography"
+
+## rad1-2612262220634-045
+- Image rocov2-train-044634: Kakinuma D et al. (2021), CC BY, via PubMed Central (PMC7988026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7988026>. Published caption: "Abdominal computed tomography findings on the fifth day after surgical sigmoid colon resection and colostomy construction. An aneurysm in the common hepatic artery (white arrow) and extravasation (white triangles) are observed"
+
+## rad1-2612262220634-064
+- Image rocov2-train-046085: Palla AR et al. (2011), CC BY, via PubMed Central (PMC5358316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358316>. Published caption: "Sagital view of the heart on Cardiac MRI with T2 weighted and viability/scar imaging showing diffuse circumferential, abnormal myocardial enhancement consistent with myocarditis of the left ventricle (shown by arrows)."
+
+## rad1-2612262220634-082
+- Image rocov2-train-052877: Mok KL (2016), CC BY, via PubMed Central (PMC4983798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983798>. Published caption: "Hemopericardium and cardiac tamponade. This subxyphoid four-chamber view shows echogenic clots and hemopericardium in a patient with cardiac tamponade due to aortic dissection (PcE pericardial effusion; thickness = 28.3 mm)"
+
+## rad1-2612262220634-086
+- Image rocov2-train-057690: Gürel E et al. (2016), CC BY, via PubMed Central (PMC4749776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4749776>. Published caption: "Aortic arch angiogram revealed critical stenosis in the proximal right internal carotid artery (black arrow), variant origin of the left common carotid artery from the innominate artery, and also critical stenosis in the proximal left internal carotid artery ("
+
+## rad1-2612262220634-090
+- Image rocov2-train-023725: Fernando R et al. (2016), CC BY, via PubMed Central (PMC6180852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180852>. Published caption: "Digital subtraction angiogram performed during peripherally inserted central venous catheter insertion demonstrates a filling defect in the left brachiocephalic vein (black arrow), representing a thrombus. A left internal jugular vein central line is in situ ("
+
+## rad1-2612262220634-093
+- Image rocov2-train-010674: Ramlakhan R et al. (2017), CC BY, via PubMed Central (PMC5642032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642032>. Published caption: "Example of calculation of the Qanadli obstruction index from CTPA. Axial CT scan shows a proximal completely occlusive thrombus (long arrow) in the right main pulmonary artery, and partial thrombus in the left main pulmonary artery (short arrow). The Qanadli s"
+
+## rad1-2612262220634-098
+- Image rocov2-train-012181: Tran M et al. (2020), CC BY, via PubMed Central (PMC7467753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467753>. Published caption: "Computed tomography (CT) of chest showing a filling defect in the right upper labor pulmonary artery extending into the segmental and subsegmental pulmonary branches consistent with an acute pulmonary embolism (yellow arrowhead). Patchy infiltrates are indicat"

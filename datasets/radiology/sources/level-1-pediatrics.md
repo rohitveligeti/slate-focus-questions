@@ -592,3 +592,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-077
 - Image rocov2-train-047204: de Oliveira GA et al. (2015), CC BY, via PubMed Central (PMC4725401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725401>. Published caption: "Anteroposterior view of chest in a three-year-old boy undergoing treatment for constipation with mineral oil e diagnosis of bronchopneumonia refractory to antibiotics. Coalescent opacities in both lungs, with "butterfly wing" distribution. In the clinical cont"
+
+## rad1-2612262220634-002
+- Image rocov2-valid-001686: Tarabishi MM et al. (2022), CC BY, via PubMed Central (PMC8837814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837814>. Published caption: "X-ray image taken on the day of the admission showing the hip, femur, and knee of a skeletally immature patient. A right femur spiral fracture in the mid-diaphyseal region can be seen along with a deformity that cannot be reduced due to epidermolysis bullosa a"
+
+## rad1-2612262220634-056
+- Image rocov2-train-031619: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "An 8-year-old male patient presenting to the emergency department (ED) with right lower quadrant pain. Axial view US image shows a cystic mass with thick wall suggested for “double-wall” sign: The mucosa appears hyperechoic (arrow) whereas the muscular layer h"
+
+## rad1-2612262220634-092
+- Image rocov2-train-044055: Valladares E et al. (2010), CC BY, via PubMed Central (PMC2936322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936322>. Published caption: "Ultrasound image: 32.3 weeks of gestation. Transverse scan image thorough the fetal abdomen identifying a mass occupying the entire left hemiabdomen (meconium pseudocyst), with mixed echogenicity. No calcifications were observed."

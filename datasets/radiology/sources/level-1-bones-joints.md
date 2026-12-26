@@ -2455,3 +2455,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-055
 - Image rocov2-train-005052: Chang F et al. (2014), CC BY, via PubMed Central (PMC4090394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090394>. Published caption: "The radiograph of the right shoulder showing the tumor in the right scapula before surgery."
+
+## rad1-2612262220634-007
+- Image rocov2-train-043598: Bicanic G et al. (2014), CC BY, via PubMed Central (PMC4038082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4038082>. Published caption: "Plain radiograph of the fractured prosthesis."
+
+## rad1-2612262220634-010
+- Image rocov2-train-051646: Wynn-Jones H et al. (2011), CC BY, via PubMed Central (PMC3235307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3235307>. Published caption: "Moderate adverse reaction to metal debris. A sagittal T2W MR positioned just medial to the acetabular cup demonstrates moderate periprosthetic disease with a large cystic collection, demarcated by a low signal wall (black arrow), and filled with debris (white "
+
+## rad1-2612262220634-021
+- Image rocov2-train-000390: Rosendahl K et al. (2020), CC BY, via PubMed Central (PMC7605664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7605664>. Published caption: "Radiograph of the hand in a 12-year-old boy with healing fractures to the 2nd and 3rd metacarpals, showing osteopenia due to inactivity.The zone of provisional calcification becomes more conspicuous, as its visualization is enhanced by the radiolucency in the "
+
+## rad1-2612262220634-022
+- Image rocov2-valid-009329: Van Tol AL et al. (2022), CC BY, via PubMed Central (PMC9287961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9287961>. Published caption: "Sagittal T1, sagittal T2, axial T2, with addition of sagittal STIR and resolve sequences. MRI demonstrated small amount of fluid in the right SI joint with associated bone marrow edema suggesting sacroiliitis and osteomyelitis (circled)"
+
+## rad1-2612262220634-027
+- Image rocov2-valid-009051: Vendittoli PA et al. (2022), CC BY, via PubMed Central (PMC9000212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9000212>. Published caption: "(a) Antero-posterior pelvis radiograph of a 75-year-old woman with severe bilateral hip osteoarthritis. During the right THA surgery, the acetabular cavity was reamed to 47 mm. A monobloc acetabular component of 48 mm was implanted with a DM polyethylene head "
+
+## rad1-2612262220634-039
+- Image rocov2-valid-005120: Găman MA et al. (2022), CC BY, via PubMed Central (PMC9379215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9379215>. Published caption: "Non-contrast CT of the abdomen and pelvis one year before the current presentation depicting layering hyperdense material in the right pelvic cystic lesion with fluid calcium levels (white arrow), consistent with tumoral calcinosis."
+
+## rad1-2612262220634-065
+- Image rocov2-train-001049: Awad A et al. (2021), CC BY, via PubMed Central (PMC8461936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8461936>. Published caption: "lateral view X-ray Right foot, shows features of cortical erosion and central cavitation consistent with chronic osteomyelitis in the calcaneum bone"
+
+## rad1-2612262220634-073
+- Image rocov2-train-045203: Wollstein R et al. (2012), CC BY, via PubMed Central (PMC3432518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432518>. Published caption: "An example of STT joint arthritis stage 3 according to the classification system used. There is also thumb trapeziometacarpal arthritis and distal radioulnar joint arthritis. There is no evidence of radiocarpal arthritis."

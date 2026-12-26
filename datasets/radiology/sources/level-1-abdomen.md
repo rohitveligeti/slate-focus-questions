@@ -4657,3 +4657,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-096
 - Image rocov2-train-017183: Ahmed MF et al. (2020), CC BY, via PubMed Central (PMC7417323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417323>. Published caption: "Ultrasonography of the abdomen demonstrating an increase in the size of the abscess to 12.3 x 11.9 cm after hepatic drain placement. The arrows point to area of interest."
+
+## rad1-2612262220634-012
+- Image rocov2-train-037396: Ahmed IA et al. (2021), CC BY, via PubMed Central (PMC8403497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403497>. Published caption: "Severe acute interstitial edematous pancreatitis without organized peripancreatic fluid collection.Black arrow: pancreatitis; white arrow: peripancreatic fluid collection."
+
+## rad1-2612262220634-030
+- Image rocov2-train-022625: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Intravenous contrast-enhanced axial CT of the abdomen showing diverticulitis with perforation and pelvic abscesses with heterogeneous content (arrow) in a patient who subsequently underwent surgery, during which a large amount of pus and feces were found in th"
+
+## rad1-2612262220634-031
+- Image rocov2-train-025403: Devgun P et al. (2013), CC BY, via PubMed Central (PMC3747401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747401>. Published caption: "Axial CT image with enteric contrast demonstrates pneumoperitoneum in the right upper quadrant of the abdomen, anterior to the liver (arrow). Multiple large “cysts” are seen within the wall of the small bowel (dashed arrow), consistent with “pneumatosis cystoi"
+
+## rad1-2612262220634-036
+- Image rocov2-train-003468: Chiapponi C et al. (2010), CC BY, via PubMed Central (PMC2867990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2867990>. Published caption: "Computed tomography (CT) of the abdomen (coronal reformation). L = liver, GB = gallbladder, D = duodenum, S = spleen, B = blood. Several calcified stones are appreciated outside the gallbladder (solid arrows in figure 2b). Notice also progredient hyperdense fl"
+
+## rad1-2612262220634-042
+- Image rocov2-train-048100: Mehra R et al. (2015), CC BY, via PubMed Central (PMC4527260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527260>. Published caption: "Abdomen CT scan (coronal plane): the area indicated by the arrow showed grossly dilated D1, D2 and D3 segments of the duodenum, with constriction seen at the duodeno-jejunal junction. The small bowel loops are partially collapsed after the lesion."
+
+## rad1-2612262220634-044
+- Image rocov2-train-058075: Adhikari R et al. (2021), CC BY, via PubMed Central (PMC8065175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065175>. Published caption: "CT Scan Abdomen and Pelvis without contrast- Coronal View- Showing air under the liver from intestinal perforation."
+
+## rad1-2612262220634-046
+- Image rocov2-train-034625: McKinley SK et al. (2013), CC BY, via PubMed Central (PMC3866781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866781>. Published caption: "CT abdomen and pelvis with IV contrast, coronal image, demonstrating a large fatty lesion with associated soft tissue component in the right peritoneum extending into the right lower quadrant along the right paracolic gutter measuring 10.3 × 7.4 cm and 18.1 cm"
+
+## rad1-2612262220634-051
+- Image rocov2-valid-007740: Symeonidis D et al. (2022), CC BY, via PubMed Central (PMC9439879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439879>. Published caption: "Magnetic resonance cholangiopancreatography image showing the dilated common bile duct (white arrow) with several filling defects consistent with gallstones. The main pancreatic duct (green arrow) is depicted as well."
+
+## rad1-2612262220634-053
+- Image rocov2-test-009602: Childers J et al. (2022), CC BY, via PubMed Central (PMC9348832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9348832>. Published caption: "Computed tomography angiogram of the aorta showing thrombus within the splenic artery with wedge-shaped areas for possible infarction (arrowhead) and a 6 mm thrombus in the infrarenal abdominal aorta (arrow)."
+
+## rad1-2612262220634-057
+- Image rocov2-train-034846: Wang J et al. (2014), CC BY, via PubMed Central (PMC4114715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4114715>. Published caption: "Abdominal computed tomography of the patient with primary adrenal nodular lymphocyte-predominant Hodgkin lymphoma. A soft tissue mass was observed in the left adrenal gland (arrow), measuring 4.5×5.5 cm, with a less uniform density and clear borders."
+
+## rad1-2612262220634-058
+- Image rocov2-valid-004078: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Coronal portal venous CT, as previous image, showing gallbladder adherent to duodenum with a calcified opacity representing a gallstone within the duodenal lumen (black arrow). Also note massive gastric distension (white arrow)."
+
+## rad1-2612262220634-062
+- Image rocov2-train-050466: Matli VVK et al. (2021), CC BY, via PubMed Central (PMC8454458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454458>. Published caption: "Computed tomography scan of the abdomen and pelvis with a loculated fluid collection measuring 17.8 × 13.4 × 16.7 cm, which is perihepatic bile ascites that has formed an extrahepatic biloma distorting the hepatic parenchyma."
+
+## rad1-2612262220634-066
+- Image rocov2-train-024892: Giambelluca D et al. (2019), CC BY, via PubMed Central (PMC6386757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6386757>. Published caption: "Acute epiploic appendagitis in a 53-year-old man. Axial non-contrast CT image demonstrates a fat-density lesion (arrow) that abuts the hepatic flexure of the transverse colon. Mild fat stranding is surrounding the lesion (arrowhead)"
+
+## rad1-2612262220634-067
+- Image rocov2-train-059207: Brizi MG et al. (2021), CC BY, via PubMed Central (PMC8292294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8292294>. Published caption: "WON evolution. Acute necrotizing pancreatitis in a 61-years-old man. Four weeks after the onset axial CECT scan shows the presence of an encapsulated collection (WON) in the peripancreatic fat near the body and the tail of the gland (arrows)"
+
+## rad1-2612262220634-069
+- Image rocov2-test-007322: Grigorakis S et al. (2022), CC BY, via PubMed Central (PMC8916545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916545>. Published caption: "Abdominal CT-Scan in the transverse plane showing a large subcapsular liver infiltrate consistent with a hematoma. The capsule is intact."
+
+## rad1-2612262220634-072
+- Image rocov2-test-002008: Walter FA et al. (2022), CC BY, via PubMed Central (PMC9495291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9495291>. Published caption: "Transverse section of CT abdomen and pelvis without contrast from the initial emergency department visit showing colonic wall thickening and fat stranding (red arrows) consistent with uncomplicated diverticulitis"
+
+## rad1-2612262220634-074
+- Image rocov2-train-044641: Memon W et al. (2020), CC BY, via PubMed Central (PMC7755679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755679>. Published caption: "Fluid collection present in the gallbladder fossa indicating a post-operative seroma."
+
+## rad1-2612262220634-077
+- Image rocov2-train-045939: Chung S et al. (2009), CC BY, via PubMed Central (PMC2803880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803880>. Published caption: "Upper gastrointestinal series with gastrograffin reveals the hematoma compressing the second portion of the duodenum and the partial passage of gastrograffin via a near-totally occluded duodenal lumen without leakage outside."
+
+## rad1-2612262220634-078
+- Image rocov2-train-011416: Fujioka S et al. (2015), CC BY, via PubMed Central (PMC4560129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560129>. Published caption: "CT image which has been performed 14 days after stent graft placement. A low-density area corresponding to the liver abscess was observed in the right hepatic lobe"
+
+## rad1-2612262220634-079
+- Image rocov2-train-033826: Teelucksingh S et al. (2020), CC BY, via PubMed Central (PMC7567300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7567300>. Published caption: "Coronal T2-weighted MRI image showing mural thickening of the gallbladder fundus and body with fluid-filled intramural diverticula (red arrow) and an hourglass configuration (black arrow) consistent with gallbladder adenomyomatosis (segmental type)."
+
+## rad1-2612262220634-081
+- Image rocov2-train-059486: Hafner A et al. (2020), CC BY, via PubMed Central (PMC7523539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523539>. Published caption: "CT with IV contrast reveals normal appearing liver and moderate splenomegaly"
+
+## rad1-2612262220634-084
+- Image rocov2-train-006267: Ramírez de la Piscina P et al. (2014), CC BY, via PubMed Central (PMC4058590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058590>. Published caption: "Abdominal and pelvic CT scan in a patient with hepatorenal polycystic disease. Large hepatic cysts causing stenosis and displacement of the inferior vena cava and compression of the suprahepatic veins in relation to a Budd-Chiari syndrome."
+
+## rad1-2612262220634-085
+- Image rocov2-train-051282: Choi PW (2019), CC BY, via PubMed Central (PMC6351351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6351351>. Published caption: "Follow-up contrast-enhanced axial computed tomography image showing the massive hematoma in the perirectal space, without any definite signs of extravasation."
+
+## rad1-2612262220634-094
+- Image rocov2-train-007937: Kerenick D et al. (2018), CC BY, via PubMed Central (PMC6230363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230363>. Published caption: "Computed tomography of the abdomen showing decreased contrast uptake in the spleen consistent with large area of infarct (arrow)."
+
+## rad1-2612262220634-096
+- Image rocov2-train-038031: Lun Y et al. (2017), CC BY, via PubMed Central (PMC5564601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5564601>. Published caption: "Abdominal computed tomography. A typical computed tomography manifestation of enlarged pancreas with blurred outline, disappearance of peripancreatic space and thickened left renal fascia was highly suggestive of acute pancreatitis."

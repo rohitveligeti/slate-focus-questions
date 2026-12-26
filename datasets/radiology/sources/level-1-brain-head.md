@@ -2122,3 +2122,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-071
 - Image rocov2-valid-005402: Lee JH et al. (2021), CC BY, via PubMed Central (PMC8718232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718232>. Published caption: "Follow-up brain computed tomography taken after 2 days shows a marked increase in the extent of infarct-related edema in the right cerebral hemisphere with left-sided midline shifting."
+
+## rad1-2612262220634-001
+- Image rocov2-train-011257: Bakhshi SK et al. (2021), CC BY, via PubMed Central (PMC8482807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482807>. Published caption: "Pre-operative digital subtraction angiogram (case 3)Pre-operative digital subtraction angiography of the right internal carotid artery, showing arteriovenous malformation in the right posterior parietal lobe. It was primarily being fed by the middle cerebral a"
+
+## rad1-2612262220634-005
+- Image rocov2-train-024417: Nakadate Y et al. (2021), CC BY, via PubMed Central (PMC7869335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869335>. Published caption: "Postoperative brain computed tomography. Arrow shows cerebellar hemorrhage (30 × 37 mm)"
+
+## rad1-2612262220634-014
+- Image rocov2-train-039020: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 50-year-old patient with human immunodeficiency virus presented with new onset seizures and a reduced Glasgow coma scale (11/15). Post-contrasted computed tomography of the brain revealed diffuse leptomeningeal enhancement (white arrows) consistent with tube"
+
+## rad1-2612262220634-015
+- Image rocov2-train-054146: Patel R et al. (2012), CC BY, via PubMed Central (PMC3542926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542926>. Published caption: "MRI Interpretation: Large partially thrombosed 25 mm basilar artery aneurysm without evidence of rupture. There is an acute or early subacute infarct within the left posterior inferior cerebellar artery distribution. There is also a questionable small focus of"
+
+## rad1-2612262220634-050
+- Image rocov2-train-033852: Ordookhanian C et al. (2018), CC BY, via PubMed Central (PMC6197528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197528>. Published caption: "Computed tomography (CT) scan of an 18-year-old bicycle versus vehicle head-on patient. Computed tomography (CT) study conducted on an 18-year-old male patient upon the immediate deterioration of the initial presenting condition (GCS 13 to GCS 5 in four hours)"
+
+## rad1-2612262220634-068
+- Image rocov2-train-055701: Mandura RA (2021), CC BY, via PubMed Central (PMC7978389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7978389>. Published caption: "Computed tomography (CT) scan of the brain showed bilateral asymmetrical cortical and subcortical hypodense areas at bilateral occipital lobes (arrows), a finding consistent with posterior reversible encephalopathy syndrome (PRES)."

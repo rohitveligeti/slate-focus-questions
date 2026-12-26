@@ -544,3 +544,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-072
 - Image rocov2-train-009156: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 28-year-old woman with genital tuberculosis. Hysterosalpingogram shows terminal sacculation in right fallopian tube due to the peritoneal adhesion, Left tube is occluded (arrows). Uterine cavity is normal."
+
+## rad1-2612262220634-028
+- Image rocov2-train-032076: Ahlschlager LM et al. (2021), CC BY, via PubMed Central (PMC8364120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364120>. Published caption: "CT scan of the abdomen and pelvis in the coronal plane. The scan revealed large volume hemoperitoneum (red arrows), location of interstitial ectopic pregnancy (blue arrows), an empty uterine cavity (blue arrows), and the area of suspected rupture (yellow arrow"
+
+## rad1-2612262220634-080
+- Image rocov2-train-006352: Onder O et al. (2021), CC BY, via PubMed Central (PMC8263845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263845>. Published caption: "Deep endometriosis. A 40-year-old woman with no known medical history presenting with pelvic pain and hematuria. Sagittal precontrast CT image shows a nodular soft tissue mass located in the bladder dome inseparable from the anterior uterine wall. A neoplastic"

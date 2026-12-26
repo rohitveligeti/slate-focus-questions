@@ -1681,3 +1681,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262215b45-087
 - Image rocov2-train-051451: Swonke ML et al. (2018), CC BY, via PubMed Central (PMC6286750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286750>. Published caption: "Coronal CT scan of the abdomen and pelvis with contrast revealed a 6 mm obstructing right proximal ureteral stone (not shown in image) causing mild hydronephrosis and a 2 cm left inferior pole staghorn calculus causing calyceal dilatation (arrow)."
+
+## rad1-2612262220634-018
+- Image rocov2-train-022026: Granata A et al. (2021), CC BY, via PubMed Central (PMC7826835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826835>. Published caption: "RMI, axial FIESTA sequence, shows the compression of the left renal vein between the aorta and superior mesenteric artery in a patient affected by nutcracker syndrome with flank pain and pelvic congestion syndrome. In this image, the beck sign (white arrow) is"
+
+## rad1-2612262220634-025
+- Image rocov2-train-052853: Libert F et al. (2016), CC BY, via PubMed Central (PMC6102943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6102943>. Published caption: "Left testicular CCRCC metastasis in a 77 year-old man. Longitudinal US of the left testis showing an intra-testicular slightly hyperechoic tumor replacing almost the entire testis. Solid component is dominant but several cystic areas are also depicted. Note th"
+
+## rad1-2612262220634-029
+- Image rocov2-train-027977: Becker AB et al. (2010), CC BY, via PubMed Central (PMC2918628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2918628>. Published caption: "Computerized tomography of the abdomen and pelvis with intravenous contrast demonstrating an ectopic pelvic kidney with multiple deep lacerations (indicated by arrows), and a large retroperitoneal hematoma displacing the kidney to the left lower abdomen."
+
+## rad1-2612262220634-083
+- Image rocov2-valid-009654: Kang KS et al. (2022), CC BY, via PubMed Central (PMC8846983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846983>. Published caption: "CT angiogram showing normal findings on the right side but the left kidney is severely hypoperfused with probably multiple renal infarcts."
+
+## rad1-2612262220634-088
+- Image rocov2-train-044821: Ntorkou AA et al. (2016), CC BY, via PubMed Central (PMC4815127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4815127>. Published caption: "Transverse T2-weighted image demonstrates left paratesticular tumor heterogeneity. The mass (arrowhead) was slightly hyperintense when compared to the ipsilateral testicular parenchyma (arrow). Left hydrocele (long arrow)"
+
+## rad1-2612262220634-089
+- Image rocov2-train-006704: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Axial portal venous phase CT shows a homogenous soft tissue metastasis in the right perinephric space, slightly indenting the adjacent kidney (arrow). The primary tumour, an adrenal carcinoma, had been excised previously (see clips dorsal to the inferior vena "
