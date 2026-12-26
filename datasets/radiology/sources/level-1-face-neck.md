@@ -637,3 +637,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-061
 - Image rocov2-train-010440: Lim RS et al. (2013), CC BY, via PubMed Central (PMC3723000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3723000>. Published caption: "Coronal CT view of sinuses showing right-sided sinusitis with mucosal thickening of the maxillary sinus and anterior ethmoids."
+
+## rad1-261226201373d-012
+- Image rocov2-train-037069: Siedlecki AN et al. (2016), CC BY, via PubMed Central (PMC5080503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080503>. Published caption: "A representative axial head computed tomography image demonstrating an intraorbital metallic foreign body adjacent to the left optic nerve."
+
+## rad1-261226201373d-033
+- Image rocov2-train-003996: Ali NAM et al. (2021), CC BY, via PubMed Central (PMC8212677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212677>. Published caption: "Axial CT scan of the eyes showing a 4-mm dense foreign body in the angle of the anterior chamber of the left eye, located nasally."
+
+## rad1-261226201373d-042
+- Image rocov2-train-016644: Mouronte-Roibás C et al. (2016), CC BY, via PubMed Central (PMC4904553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904553>. Published caption: "Subacute thyroiditis (∗)."

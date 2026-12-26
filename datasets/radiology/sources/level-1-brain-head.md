@@ -892,3 +892,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-073
 - Image rocov2-train-053372: Arif S et al. (2020), CC BY, via PubMed Central (PMC7505619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505619>. Published caption: "Axial image of non-contrast CT scan brain Extensive edema is visible in both cerebral hemispheres (red arrows).CT, computed tomography"
+
+## rad1-261226201373d-004
+- Image rocov2-train-058378: J Cochrane T et al. (2017), CC BY, via PubMed Central (PMC5494049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494049>. Published caption: "CT of patient on admission demonstrating pneumocranium with old skull fractures"
+
+## rad1-261226201373d-006
+- Image rocov2-test-000021: Hamadi R et al. (2022), CC BY, via PubMed Central (PMC9250100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250100>. Published caption: "Computed tomography of the head showing large intraparenchymal hemorrhage of the left anterior temporal lobe and left inferior frontal lobe (arrows) with surrounding edema and mass effect."
+
+## rad1-261226201373d-007
+- Image rocov2-test-002231: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8923258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923258>. Published caption: "MRI shows pituitary tumor"
+
+## rad1-261226201373d-030
+- Image rocov2-train-040491: Ilyayeva E et al. (2018), CC BY, via PubMed Central (PMC6260547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6260547>. Published caption: "Maximum intensity projection (MIP) axial image of the CT angiogram demonstrates severe stenosis of the internal carotid arteries (single arrows) and occlusion of the Rt, MCA (double arrows)."
+
+## rad1-261226201373d-036
+- Image rocov2-train-058691: Kola S et al. (2021), CC BY, via PubMed Central (PMC8432442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432442>. Published caption: "Cerebral angiogram showing proximal basilar artery occlusion (arrow)"
+
+## rad1-261226201373d-052
+- Image rocov2-valid-004647: Wong J et al. (2022), CC BY, via PubMed Central (PMC9375518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375518>. Published caption: "An axial, T2 magnetic resonance image showing extensive bilateral posterior cerebral artery territory infarcts complicated by haemorrhagic transformation (arrows)."
+
+## rad1-261226201373d-057
+- Image rocov2-train-028486: Ciurea AV et al. (2011), CC BY, via PubMed Central (PMC3168813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168813>. Published caption: "Linear right parietal skull fracture."
+
+## rad1-261226201373d-064
+- Image rocov2-test-007387: Zhu Y et al. (2021), CC BY, via PubMed Central (PMC8628400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8628400>. Published caption: "The maximum width of the edema zone around the contusion was selected, 3 points were equally spaced along the line and the corresponding CT values were recorded"
+
+## rad1-261226201373d-068
+- Image rocov2-train-035939: de Oliveira Manoel AL et al. (2016), CC BY, via PubMed Central (PMC5027096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5027096>. Published caption: "Spot sign. Initially described as contrast extravasation on CTA, the term has evolved to encompass foci of enhancement within the hematoma on CTA (red arrow)"

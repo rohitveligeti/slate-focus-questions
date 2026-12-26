@@ -322,3 +322,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-060
 - Image rocov2-test-000308: Wang Y et al. (2022), CC BY, via PubMed Central (PMC9164894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164894>. Published caption: "MRI of the lumbar spine obtained at the 10-year-old girl’s initial visit revealed Schmorl’s node at L4 and S1, platyspondyly of the lumbar vertebrae, and a lumbar disk herniation at the L5/S1 level"
+
+## rad1-261226201373d-014
+- Image rocov2-train-021720: Siasios I et al. (2016), CC BY, via PubMed Central (PMC4933853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4933853>. Published caption: "Sagittal CT scan of the thoracic spine showing an oblique fracture traversing the T8 inferior endplate, T8-T9 interspace, and posterior aspect of the T9 vertebral body (arrow)."
+
+## rad1-261226201373d-021
+- Image rocov2-train-020187: Apaydin M et al. (2010), CC BY, via PubMed Central (PMC3423690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423690>. Published caption: "Sagittal T1 post-contrast MR image shows cerebellar haemangioblastoma in the foremen magnum with spinal haemangioblastomas."
+
+## rad1-261226201373d-040
+- Image rocov2-train-031392: Axenhus M et al. (2021), CC BY, via PubMed Central (PMC8342271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8342271>. Published caption: "Spinal magnetic resonance image show plasmacytoma (white arrow) encapsulating the whole of Th8 with severe spinal cord compression with subsequent myelopathy"
+
+## rad1-261226201373d-059
+- Image rocov2-valid-005534: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "MRI thoracic spine with findings of discitis/osteomyelitis involving T5-6 with trace enhancement of the left anterior T5-6 epidural space."
+
+## rad1-261226201373d-062
+- Image rocov2-train-005359: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative supine lateral roentgenogram on admission of the lumbar spine showing Meyerding III anterolisthesis of L4. The black arrow shows the avulsion fracture of the anterior–superior vertebral corner."

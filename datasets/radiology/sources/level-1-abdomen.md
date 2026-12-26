@@ -2023,3 +2023,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-077
 - Image rocov2-test-004873: Abuzaina K et al. (2022), CC BY, via PubMed Central (PMC9388264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388264>. Published caption: "Axial image of contrast-enhanced CT shows dilated small bowel loop, a sign of small bowel obstruction."
+
+## rad1-261226201373d-009
+- Image rocov2-train-019301: Petrea S et al. (2014), CC BY, via PubMed Central (PMC4197482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4197482>. Published caption: "Gastric FB (wires); perforation with peritonitis, hydroaeric levels"
+
+## rad1-261226201373d-011
+- Image rocov2-valid-007603: Alratrout H et al. (2022), CC BY, via PubMed Central (PMC8956143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956143>. Published caption: "Abdominal computerized tomography (CT) scan with pneumatosis intestinalis of the right colon (arrows) (soft tissue window)"
+
+## rad1-261226201373d-019
+- Image rocov2-train-004110: Baral B et al. (2021), CC BY, via PubMed Central (PMC8285100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285100>. Published caption: "Axial CT abdomen redemonstrating generalized lymphadenopathy (arrows) with massive splenomegaly (star)."
+
+## rad1-261226201373d-032
+- Image rocov2-train-024219: Bansal R et al. (2018), CC BY, via PubMed Central (PMC5822869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5822869>. Published caption: "Coronal abdominal CT scan image showing retroperitoneal abscess."
+
+## rad1-261226201373d-041
+- Image rocov2-train-029106: Sethi AK et al. (2021), CC BY, via PubMed Central (PMC8235008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8235008>. Published caption: "CT scan showing splenomegaly"
+
+## rad1-261226201373d-043
+- Image rocov2-train-030127: Kshirsagar AY et al. (2008), CC BY, via PubMed Central (PMC2810825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810825>. Published caption: "The contrast study showing dilated esophagus with stomach in state of volvulus"
+
+## rad1-261226201373d-045
+- Image rocov2-train-029507: Shakya VC et al. (2013), CC BY, via PubMed Central (PMC3612875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3612875>. Published caption: "Axial CT scan showing large liver hematoma compressing the liver"
+
+## rad1-261226201373d-046
+- Image rocov2-train-038998: Suzuki K et al. (2015), CC BY, via PubMed Central (PMC4458532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458532>. Published caption: "Angiography shows occlusion of the SMA with missing branches."
+
+## rad1-261226201373d-048
+- Image rocov2-train-014603: Kihara K et al. (2015), CC BY, via PubMed Central (PMC4643071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4643071>. Published caption: "MRI of sagittal plane revealed a balky tumor in lower rectum, measured 76 mm in diameter"
+
+## rad1-261226201373d-055
+- Image rocov2-test-005735: El Khassoui A et al. (2021), CC BY, via PubMed Central (PMC8590589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590589>. Published caption: "CT scan showing a well-limited hydatid cyst in the expansion of left psoas muscle."
+
+## rad1-261226201373d-060
+- Image rocov2-train-023113: Anyfantakis D et al. (2010), CC BY, via PubMed Central (PMC2909991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909991>. Published caption: "Computed tomography abdominal scan shows a cystic lesion in the left lobe of the liver."
+
+## rad1-261226201373d-061
+- Image rocov2-test-003303: Iba Ba J et al. (2022), CC BY, via PubMed Central (PMC9128451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128451>. Published caption: "Volumineux abcès initial du psoas gauche vu en tomodensitométrie. Voluminous initial left psoas abscess seen on CT scan"
+
+## rad1-261226201373d-063
+- Image rocov2-train-038911: Kawanishi K et al. (2021), CC BY, via PubMed Central (PMC8212671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212671>. Published caption: "A contrast-enhanced computed tomography (CECT) scan showing a typical abscess finding of a 50-mm well-defined hypodense lesion with peripheral ring enhancing located next to the inflamed ileum (red arrows)."

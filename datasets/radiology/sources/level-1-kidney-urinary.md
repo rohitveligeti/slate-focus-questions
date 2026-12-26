@@ -760,3 +760,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-085
 - Image rocov2-train-051794: Altaf A et al. (2020), CC BY, via PubMed Central (PMC7815496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815496>. Published caption: "Acute obstructing calculi in the distal left ureter"
+
+## rad1-261226201373d-013
+- Image rocov2-train-058855: Vagholkar K et al. (2016), CC BY, via PubMed Central (PMC4980506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980506>. Published caption: "Cystogram showing extravasation of the contrast into the peritoneal cavity marked by arrows."
+
+## rad1-261226201373d-015
+- Image rocov2-train-056470: Chiarugi M et al. (2008), CC BY, via PubMed Central (PMC2636789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2636789>. Published caption: "CT scan showing honeycomb kidneys (white arrows) with contrast blush inside a right retroperitoneal hematoma (black arrow)."
+
+## rad1-261226201373d-016
+- Image rocov2-train-022598: Añazco PH et al. (2021), CC BY, via PubMed Central (PMC8061971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8061971>. Published caption: "Abdominal computed tomography showing thrombus in left kidney artery immediately before its bifurcation. The thrombus totally obstructs its previous division and partially obstructs the posterior division."
+
+## rad1-261226201373d-022
+- Image rocov2-train-037582: Ghatak S et al. (2009), CC BY, via PubMed Central (PMC2803976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803976>. Published caption: "Coronal section CT scan of right sided adrenal myelolipoma."
+
+## rad1-261226201373d-024
+- Image rocov2-train-031410: Vaidyanathan S et al. (2008), CC BY, via PubMed Central (PMC2600789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2600789>. Published caption: "X-ray of urinary bladder taken on 14 May 2007 shows several vesical calculi (arrow)."
+
+## rad1-261226201373d-034
+- Image rocov2-train-011119: Tripathi S et al. (2021), CC BY, via PubMed Central (PMC8297498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297498>. Published caption: "MRI of the abdomen and pelvis showing left renal mass, renal vein, and IVC thrombus."
+
+## rad1-261226201373d-035
+- Image rocov2-train-038153: Chen JH et al. (2009), CC BY, via PubMed Central (PMC3290045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3290045>. Published caption: "Sonography of the pelvis showing a large cystic lesion 9.5 cm in diameter (right) and a 0.25 cm small hole connecting the diverticulum (right) and the bladder (left) with a left-to-right jet phenomenon."
+
+## rad1-261226201373d-044
+- Image rocov2-train-006700: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Axial portal venous CT shows a heterogeneous mass (short arrow) at the right renal hilum, with invasion of the inferior vena cava (long arrow). This was excised and was pathologically shown to be a phaeochromocytoma"
+
+## rad1-261226201373d-053
+- Image rocov2-train-016875: Caserta NMG et al. (2021), CC BY, via PubMed Central (PMC7863710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863710>. Published caption: "Coronal CT in the arterial phase showing a massive renal cell carcinoma that was hypervascularized on the right, together with nodules typical of peritoneal carcinomatosis, one of them in the left hernia sac (arrows)."
+
+## rad1-261226201373d-066
+- Image rocov2-train-008508: Schneider S et al. (2012), CC BY, via PubMed Central (PMC3168270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168270>. Published caption: "Computer tomography with hydronephrosis of the right kidney."

@@ -1648,3 +1648,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-078
 - Image rocov2-train-046004: Thompson M et al. (2017), CC BY, via PubMed Central (PMC5965413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965413>. Published caption: "Parasternal long-axis transthoracic view showing pericardial effusion (star) and thickened posterior mitral valve leaflet (arrow)."
+
+## rad1-261226201373d-001
+- Image rocov2-train-046944: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Contrast-enhanced axial CT of the abdomen and pelvis (level of L4) image showing 9.5 x 9.0 cm infrarenal AAA with peripheral mural thrombus. AAA: abdominal aortic aneurysm; CT: computed tomography"
+
+## rad1-261226201373d-008
+- Image rocov2-valid-001331: Zaazoue KA et al. (2022), CC BY, via PubMed Central (PMC9467485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467485>. Published caption: "PseudoaneurysmCT angiography of the right lower extremity confirming the pseudoaneurysm arising from the proximal aspect of the anterior tibial artery (arrows)."
+
+## rad1-261226201373d-017
+- Image rocov2-train-016135: Kaya A et al. (2016), CC BY, via PubMed Central (PMC4764739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4764739>. Published caption: "Transverse cut view of chest CT shows a bullet in the pericardial sac with pericardial effusion."
+
+## rad1-261226201373d-018
+- Image rocov2-train-011675: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "A small defect in the intimal aortic layer (arrow) can be seen, representing an entry point for an intramural hematoma extending into the ascending and descending aorta (arrowheads)."
+
+## rad1-261226201373d-026
+- Image rocov2-train-039031: Gargah T et al. (2010), CC BY, via PubMed Central (PMC2918613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2918613>. Published caption: "Conventional angiography showed aneurysm in the origin of superior mesenteric artery."
+
+## rad1-261226201373d-031
+- Image rocov2-train-049730: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Post contrast, non-gated staging CT Chest showing a left atrial mass, concerning for cardiac myxoma."
+
+## rad1-261226201373d-038
+- Image rocov2-train-000306: Tuck N et al. (2021), CC BY, via PubMed Central (PMC8396413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396413>. Published caption: "CT scan with frontal view of inferior vena cava thrombus"
+
+## rad1-261226201373d-039
+- Image rocov2-train-016867: Keymel S et al. (2014), CC BY, via PubMed Central (PMC4295343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4295343>. Published caption: "False aneurysm of a segment artery of the left lobe. Pulmonary angiography during hemoptysis presented extravasation of contrast media from a segment artery of the left lobe and the formation of a false aneurysm."
+
+## rad1-261226201373d-047
+- Image rocov2-train-049174: Dutra BL et al. (2015), CC BY, via PubMed Central (PMC4567365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4567365>. Published caption: "Sagittal oblique reconstruction with the maximum intensity projection technique identifying the aneurysm on the inferior wall of the aortic arch where the recurrent laryngeal nerve usually travels along this vessel."
+
+## rad1-261226201373d-054
+- Image rocov2-valid-003036: Umar H et al. (2021), CC BY, via PubMed Central (PMC8710849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710849>. Published caption: "Two‐dimensional (2D) echocardiogram showing huge thrombus in the right atrium, measuring 34.1 × 31.9 mm"
+
+## rad1-261226201373d-058
+- Image rocov2-train-016290: Al-Sardi M et al. (2021), CC BY, via PubMed Central (PMC8442807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8442807>. Published caption: "Transthoracic echocardiogram. Parasternal long-axis view showing severe aortic valve stenosis"
+
+## rad1-261226201373d-065
+- Image rocov2-train-055041: Madkour M et al. (2021), CC BY, via PubMed Central (PMC8232980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232980>. Published caption: "Right anterior oblique (RAO) coronary angiographic image showing complete 100% ostial occlusion of the left anterior descending (LAD)."
+
+## rad1-261226201373d-067
+- Image rocov2-test-003504: Okeke RI et al. (2022), CC BY, via PubMed Central (PMC9464108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464108>. Published caption: "Occlusive right internal carotid dissection (arrow)."
+
+## rad1-261226201373d-070
+- Image rocov2-train-055156: Ohki M (2012), CC BY, via PubMed Central (PMC3420719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420719>. Published caption: "Transverse CT of the chest showing an aortic saccular aneurysm, protruding downward, in the aortopulmonary window."

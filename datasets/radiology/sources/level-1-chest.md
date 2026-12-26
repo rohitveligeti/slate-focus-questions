@@ -1960,3 +1960,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-064
 - Image rocov2-train-010465: Hassani KI et al. (2009), CC BY, via PubMed Central (PMC2769379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769379>. Published caption: "Chest X-ray demonstrated a right pleural effusion."
+
+## rad1-261226201373d-003
+- Image rocov2-train-040395: Barbieri S et al. (2017), CC BY, via PubMed Central (PMC5392382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392382>. Published caption: "Left-sided pneumothorax due to the collision."
+
+## rad1-261226201373d-005
+- Image rocov2-train-004235: Sera T et al. (2017), CC BY, via PubMed Central (PMC5248444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5248444>. Published caption: "Lung CT findings: the CT images also showed multiple metastatic lung tumors"
+
+## rad1-261226201373d-010
+- Image rocov2-valid-004195: Yamashita M et al. (2022), CC BY, via PubMed Central (PMC8900970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900970>. Published caption: "Chest CT showing bilateral pleural effusions (white arrow) and calcification of coronary arteries (white arrowhead)CT: computed tomography"
+
+## rad1-261226201373d-020
+- Image rocov2-train-008015: Apilánez Urquiola MA et al. (2018), CC BY, via PubMed Central (PMC6099037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099037>. Published caption: "Pulmonary CT scan. Multiple thick‐walled cystic images within bilateral basal condensation and in the right upper lobe and pneumatoceles in the context of necrotizing pneumonia"
+
+## rad1-261226201373d-023
+- Image rocov2-train-011757: Lim TS et al. (2016), CC BY, via PubMed Central (PMC5103153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5103153>. Published caption: "Chest X-ray shows significant right pleural effusion."
+
+## rad1-261226201373d-025
+- Image rocov2-train-003309: Chan KY et al. (2021), CC BY, via PubMed Central (PMC8057134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8057134>. Published caption: "Massive haemopneumothorax on CT."
+
+## rad1-261226201373d-027
+- Image rocov2-train-049316: Rai SP et al. (2010), CC BY, via PubMed Central (PMC2823152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823152>. Published caption: "Computed tomography scan confirmed the diaphragmatic hernia with herniation of the stomach, pylorus, ascending and transverse colon into the right hemithorax (black arrow)"
+
+## rad1-261226201373d-049
+- Image rocov2-valid-001084: Ahmadi S et al. (2022), CC BY, via PubMed Central (PMC9482559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482559>. Published caption: "Spiral chest CT depicted a consolidation in posterior aspect of left lung"
+
+## rad1-261226201373d-051
+- Image rocov2-train-000923: Tahiri LL et al. (2013), CC BY, via PubMed Central (PMC3623763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623763>. Published caption: "Computed tomography (CT) scan showing intrathoracal displacement of the cholecyst with three stones."
+
+## rad1-261226201373d-069
+- Image rocov2-test-001577: Javeed M et al. (2022), CC BY, via PubMed Central (PMC9272902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9272902>. Published caption: "Initial chest X-ray revealed a large left-sided pleural effusion with significant rightward tracheal deviation and a diminished right lung field."
+
+## rad1-261226201373d-071
+- Image rocov2-train-048399: Kant S et al. (2011), CC BY, via PubMed Central (PMC3099513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099513>. Published caption: "Chest X-ray revealed bilateral pleural effusion"
+
+## rad1-261226201373d-072
+- Image rocov2-train-048024: Asghar MU et al. (2018), CC BY, via PubMed Central (PMC6318110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318110>. Published caption: "Significant right-sided pleural effusion"
+
+## rad1-261226201373d-073
+- Image rocov2-valid-004291: Rhazari M et al. (2022), CC BY, via PubMed Central (PMC9132562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132562>. Published caption: "Chest x-ray showing mild unilateral left pleural effusion"

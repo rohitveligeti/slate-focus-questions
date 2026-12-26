@@ -1105,3 +1105,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-057
 - Image rocov2-test-000686: Desai K et al. (2022), CC BY, via PubMed Central (PMC9558361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9558361>. Published caption: "X-ray of the hand showing an expansile lytic lesion with a pathologic fracture of the third proximal phalanx"
+
+## rad1-261226201373d-002
+- Image rocov2-train-014419: Evangelopoulos DS et al. (2009), CC BY, via PubMed Central (PMC2753336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2753336>. Published caption: "Whole-body scan of a trauma patient with bilateral femur fractures."
+
+## rad1-261226201373d-028
+- Image rocov2-valid-008079: Singh G et al. (2022), CC BY, via PubMed Central (PMC9464522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464522>. Published caption: "Coronal T2-weighted MRI showing multiloculated cystic mass on PCL (black arrow)"
+
+## rad1-261226201373d-029
+- Image rocov2-test-000111: Tippabhatla A et al. (2022), CC BY, via PubMed Central (PMC9322079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322079>. Published caption: "Femur x-ray showing the distal displaced femoral fracture (view 1)"
+
+## rad1-261226201373d-037
+- Image rocov2-train-036091: Mayer SL et al. (2021), CC BY, via PubMed Central (PMC8005316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005316>. Published caption: "Sagittal PD TSE image demonstrating multilobulated cysts involving the tibial nerve. PD, proton density; TSE, turbo spin echo"
+
+## rad1-261226201373d-050
+- Image rocov2-train-054440: Geurts JAP et al. (2021), CC BY, via PubMed Central (PMC7894567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894567>. Published caption: "Chronic osteomyelitis of the radial bone, showing complete involvement of cortex and intramedullary canal (Cierny IV)"
+
+## rad1-261226201373d-056
+- Image rocov2-train-037989: Murphy JD et al. (2021), CC BY, via PubMed Central (PMC8487633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487633>. Published caption: "Sagittal view of preoperative CT scan of the right shoulder demonstrating a four-part proximal humerus (PH) posterior fracture-dislocation."
