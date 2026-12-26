@@ -310,3 +310,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-073
 - Image rocov2-train-017582: Polis B et al. (2016), CC BY, via PubMed Central (PMC5086345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086345>. Published caption: "CT scan of fractured VB (axial)"
+
+## rad1-2612262009a3c-002
+- Image rocov2-valid-006407: Kaliaperumal C (2022), CC BY, via PubMed Central (PMC9310421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310421>. Published caption: "Axial CT scan of the thorax demonstrating foreign body(knife) in the spinal canal in an oblique position reaching the anterior aspect of the spinal canal"
+
+## rad1-2612262009a3c-038
+- Image rocov2-valid-004324: Davy SW et al. (2021), CC BY, via PubMed Central (PMC9185849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9185849>. Published caption: "Sagittal reformatted CT of the lumbar spine in an 83-year-old female demonstrating severe osteoporotic compression fracture of L1, moderate compression fracture of T11 and mild compression fracture of L2"
+
+## rad1-2612262009a3c-041
+- Image rocov2-test-009153: Johnson A et al. (2022), CC BY, via PubMed Central (PMC9076044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076044>. Published caption: "C1 burst fracture (anterior) - axial image"
+
+## rad1-2612262009a3c-060
+- Image rocov2-test-000308: Wang Y et al. (2022), CC BY, via PubMed Central (PMC9164894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164894>. Published caption: "MRI of the lumbar spine obtained at the 10-year-old girl’s initial visit revealed Schmorl’s node at L4 and S1, platyspondyly of the lumbar vertebrae, and a lumbar disk herniation at the L5/S1 level"

@@ -193,3 +193,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-077
 - Image rocov2-train-033128: Simon V et al. (2021), CC BY, via PubMed Central (PMC8325097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325097>. Published caption: "Pelvic magnetic resonance imaging, in sagittal T2-weighted sequence.A large 12 cm leiomyoma of left lateral cervical sidewall, FIGO 8, filling the pelvis."
+
+## rad1-2612262009a3c-051
+- Image rocov2-train-022110: Hornung M et al. (2008), CC BY, via PubMed Central (PMC2275731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2275731>. Published caption: "CT scan showing two very large ovarian tumors in the lower abdomen."

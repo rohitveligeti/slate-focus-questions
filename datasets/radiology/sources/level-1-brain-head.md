@@ -856,3 +856,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-065
 - Image rocov2-train-024689: Brown E et al. (2016), CC BY, via PubMed Central (PMC4775791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775791>. Published caption: "Axial MR image (T2 weighted, fat saturated) showing the vestibular schwannoma affecting the left vestibulocochlear nerve."
+
+## rad1-2612262009a3c-003
+- Image rocov2-train-007128: Hamon M et al. (2007), CC BY, via PubMed Central (PMC1896179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1896179>. Published caption: "Typical positive DW-MRI (diffusion weighted-MRI) in asymptomatic patient confirming a recent cerebral infarction before catheterization."
+
+## rad1-2612262009a3c-013
+- Image rocov2-train-051501: Hortelano E et al. (2010), CC BY, via PubMed Central (PMC2914667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2914667>. Published caption: "Multiple metastases of colon cancer affecting other brain regions."
+
+## rad1-2612262009a3c-020
+- Image rocov2-valid-008888: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8824470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8824470>. Published caption: "MRI showing multiple tuberculomas"
+
+## rad1-2612262009a3c-025
+- Image rocov2-train-029498: Strano-Rossi S et al. (2021), CC BY, via PubMed Central (PMC8062144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8062144>. Published caption: "CT image showing massive cerebral edema"
+
+## rad1-2612262009a3c-033
+- Image rocov2-train-007773: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Cerebellar abscess-complicated otomastoiditis. Gadolinium-contrast-enhanced axial T1-weighted MRI sequence showing a lesion with enhancement of its walls, involving the cerebellum."
+
+## rad1-2612262009a3c-045
+- Image rocov2-train-036610: Muin DA et al. (2015), CC BY, via PubMed Central (PMC4649079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4649079>. Published caption: "Tuberculoma in the left pedunculus cerebri at time of first encounter (frontal view)."
+
+## rad1-2612262009a3c-046
+- Image rocov2-train-010208: Sapra A et al. (2020), CC BY, via PubMed Central (PMC7489789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489789>. Published caption: "The magnetic resonance angiogram of the head shows a high-grade stenosis versus segmental occlusion of the right middle cerebral artery M1 segment (red arrow)"
+
+## rad1-2612262009a3c-053
+- Image rocov2-test-007412: Yadav JK et al. (2022), CC BY, via PubMed Central (PMC8847414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847414>. Published caption: "MRI brain showing intracerebral hematoma in the left parieto‐occipital region"
+
+## rad1-2612262009a3c-054
+- Image rocov2-train-027679: Cross D et al. (2015), CC BY, via PubMed Central (PMC4391153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4391153>. Published caption: "Noncontrasted CT demonstrating brain abscess and pneumocephalus."
+
+## rad1-2612262009a3c-066
+- Image rocov2-train-046878: Bokhari R et al. (2012), CC BY, via PubMed Central (PMC3443652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443652>. Published caption: "Sagittal computed tomography scan demonstrating the extent of the subcortical and intraparenchymal cerebellar hemorrhage. Note the classic zebra sign."
+
+## rad1-2612262009a3c-071
+- Image rocov2-valid-006650: Alghobaishi A et al. (2022), CC BY, via PubMed Central (PMC9422350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422350>. Published caption: "Non-contrast CT study shows right sided basal ganglia hyperdense hemorrhage noted with mass effect ipsilateral lateral ventricle and related perifocal edema. Extension of the hemorrhage into the ventricular system."
+
+## rad1-2612262009a3c-073
+- Image rocov2-train-053372: Arif S et al. (2020), CC BY, via PubMed Central (PMC7505619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505619>. Published caption: "Axial image of non-contrast CT scan brain Extensive edema is visible in both cerebral hemispheres (red arrows).CT, computed tomography"

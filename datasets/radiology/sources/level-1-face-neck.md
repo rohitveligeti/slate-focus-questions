@@ -625,3 +625,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-079
 - Image rocov2-train-016812: Aksoy F et al. (2009), CC BY, via PubMed Central (PMC2803970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803970>. Published caption: "Bilateral choanal atresia is seen in axial plane computer tomography of the paranasal sinuses."
+
+## rad1-2612262009a3c-004
+- Image rocov2-train-018819: Yenigun A et al. (2016), CC BY, via PubMed Central (PMC5086371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086371>. Published caption: "Coronal neck CT image showing cervical subcutaneous gas (white arrow) and right inflamed submandibular gland region with ductal stones (black arrow)."
+
+## rad1-2612262009a3c-024
+- Image rocov2-train-044721: Smeets R et al. (2008), CC BY, via PubMed Central (PMC2358884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2358884>. Published caption: "Contrast enhanced CT, soft tissue window: Tumor of the tongue (10 cm) with a large lymphe node metastasis near the right cervical vessel-nerve-sheath (red arrow)."
+
+## rad1-2612262009a3c-043
+- Image rocov2-valid-005975: Inman BL et al. (2021), CC BY, via PubMed Central (PMC8791540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8791540>. Published caption: "Transverse image of large retropharyngeal abscess with rightward mass effect on the trachea and severe glottic compression White Arrows: Large retropharyngeal abscess Grey Arrow: Tracheal displacement"
+
+## rad1-2612262009a3c-061
+- Image rocov2-train-010440: Lim RS et al. (2013), CC BY, via PubMed Central (PMC3723000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3723000>. Published caption: "Coronal CT view of sinuses showing right-sided sinusitis with mucosal thickening of the maxillary sinus and anterior ethmoids."

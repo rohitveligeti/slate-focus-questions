@@ -1606,3 +1606,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-090
 - Image rocov2-valid-008598: Kaeley N et al. (2022), CC BY, via PubMed Central (PMC9399661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399661>. Published caption: "CT aortogram showing Stanford type A aortic dissection (arrow) (coronal view)"
+
+## rad1-2612262009a3c-009
+- Image rocov2-train-038447: Wessly P et al. (2017), CC BY, via PubMed Central (PMC5602375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602375>. Published caption: "Coronary angiogram showing aneurysm in the left anterior descending (LAD) coronary artery (arrow)."
+
+## rad1-2612262009a3c-011
+- Image rocov2-train-040846: Darbari A et al. (2021), CC BY, via PubMed Central (PMC8379707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8379707>. Published caption: "DSA images of left-sided E-ICA aneurysm showing wide-necked aneurysm of ICA with carotid bifurcation.DSA, digital subtraction angiography; E-ICA, extra-cranial internal carotid artery; ICA, internal carotid artery"
+
+## rad1-2612262009a3c-018
+- Image rocov2-train-044908: Ravari H et al. (2011), CC BY, via PubMed Central (PMC3371954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3371954>. Published caption: "Abdominal CT scan showing infrarenal aortic aneurysm"
+
+## rad1-2612262009a3c-027
+- Image rocov2-train-020567: Fischer AJ et al. (2016), CC BY, via PubMed Central (PMC4757730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4757730>. Published caption: "Coronary angiography revealing a complete occlusion of the left anterior descending coronary artery marked with the black arrow."
+
+## rad1-2612262009a3c-029
+- Image rocov2-train-041249: Seegobin K et al. (2017), CC BY, via PubMed Central (PMC5523346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5523346>. Published caption: "Tapered high grade stenosis of the proximal right brachial artery with collateral muscular branches."
+
+## rad1-2612262009a3c-039
+- Image rocov2-test-000722: Vachalcová M et al. (2022), CC BY, via PubMed Central (PMC8999600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8999600>. Published caption: "CT finding of first thrombus in the area of left ventricular apex (purple arrow)."
+
+## rad1-2612262009a3c-040
+- Image rocov2-train-016606: Sollie ZW et al. (2021), CC BY, via PubMed Central (PMC7984891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984891>. Published caption: "Coronal view of the computed tomography angiogram of the chest revealing a large circumferential pericardial effusion"
+
+## rad1-2612262009a3c-044
+- Image rocov2-train-022291: Nagy Z et al. (2015), CC BY, via PubMed Central (PMC4410167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410167>. Published caption: "Preoperative CT scan: upper arrow pointing to the inferior vena cava with tumor thrombus, the arrow bellow pointing to the metastasis."
+
+## rad1-2612262009a3c-056
+- Image rocov2-valid-006956: Lasfer C et al. (2022), CC BY, via PubMed Central (PMC9525920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525920>. Published caption: "CT-pulmonary angiography: arterial phase revealing a thrombus causing significant luminal stenosis of the left main pulmonary artery"
+
+## rad1-2612262009a3c-059
+- Image rocov2-train-032786: Masood QF et al. (2018), CC BY, via PubMed Central (PMC6122645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6122645>. Published caption: "Angiograph showing left anterior descending (LAD) artery dissection."
+
+## rad1-2612262009a3c-068
+- Image rocov2-train-028724: Kaul P et al. (2007), CC BY, via PubMed Central (PMC1934902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1934902>. Published caption: "Chest X-ray showing widened cardiac silhouette suggestive of large pericardial effusion."
+
+## rad1-2612262009a3c-074
+- Image rocov2-train-014155: Ustunyurt E et al. (2014), CC BY, via PubMed Central (PMC4156176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156176>. Published caption: "Chest radiography of the patient. Dextrocardia and a right subphrenic gastric bubble are evident."
+
+## rad1-2612262009a3c-076
+- Image rocov2-train-003101: Arya SO et al. (2009), CC BY, via PubMed Central (PMC2821761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2821761>. Published caption: "Echocardiogram on day 1 of admission showing massive pericardial effusion present globally around the heart."
+
+## rad1-2612262009a3c-078
+- Image rocov2-train-046004: Thompson M et al. (2017), CC BY, via PubMed Central (PMC5965413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965413>. Published caption: "Parasternal long-axis transthoracic view showing pericardial effusion (star) and thickened posterior mitral valve leaflet (arrow)."

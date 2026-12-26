@@ -1924,3 +1924,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-075
 - Image rocov2-test-001035: Ghazanfar H et al. (2022), CC BY, via PubMed Central (PMC9403217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403217>. Published caption: "Chest ultrasound showing pleural effusion (blue arrow), liver (orange arrow), and lung (green arrow)"
+
+## rad1-2612262009a3c-001
+- Image rocov2-test-004058: Love J et al. (2022), CC BY, via PubMed Central (PMC9012587) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012587>. Published caption: "Chest x-ray on arrival demonstrating large right pneumothorax with right lung atelectasis."
+
+## rad1-2612262009a3c-005
+- Image rocov2-train-037071: Hamid M et al. (2018), CC BY, via PubMed Central (PMC6107042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107042>. Published caption: "CT chest axial view showing large right-sided pneumothorax (yellow arrow) with extensive subcutaneous air (green arrowheads) throughout the thorax. CT: computed tomography"
+
+## rad1-2612262009a3c-006
+- Image rocov2-train-042531: Mohamed M et al. (2017), CC BY, via PubMed Central (PMC5965409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965409>. Published caption: "Computed tomography of the chest with contrast showing bilateral pleural effusions more remarkable on the left side (white arrows)."
+
+## rad1-2612262009a3c-008
+- Image rocov2-train-045858: Raoufi M et al. (2016), CC BY, via PubMed Central (PMC4894734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4894734>. Published caption: "Chest radiograph shows in the lower zone bronchiectasis changes (white star), dextrocardia (blue arrow) and right-sided gastric bubble (white arrow)"
+
+## rad1-2612262009a3c-017
+- Image rocov2-train-044211: Al Skaini MS et al. (2013), CC BY, via PubMed Central (PMC4098607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4098607>. Published caption: "Collapsed left lung with herniation of the stomach and bowel in the left hemithorax with marked mediastinal shift to the right"
+
+## rad1-2612262009a3c-031
+- Image rocov2-train-033299: Prasad R et al. (2009), CC BY, via PubMed Central (PMC2862516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2862516>. Published caption: "CT scan of the chest showing a crescent shaped lucency (air crescent sign) with in the area of consolidation left upper lobe"
+
+## rad1-2612262009a3c-032
+- Image rocov2-valid-000950: Soares R et al. (2022), CC BY, via PubMed Central (PMC9416628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9416628>. Published caption: "PET scan showing the primary tumor in the right breast"
+
+## rad1-2612262009a3c-037
+- Image rocov2-train-022356: Abbood A et al. (2021), CC BY, via PubMed Central (PMC8286180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286180>. Published caption: "Upright chest X-ray showing large intrathoracic hiatal hernia between the yellow arrows."
+
+## rad1-2612262009a3c-048
+- Image rocov2-train-056113: Mardighian A et al. (2016), CC BY, via PubMed Central (PMC6243315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243315>. Published caption: "Anteroposterior sitting chest X-ray demonstrating the presence of a bowel loop in the basal right hemithorax with associated air/fluid levels."
+
+## rad1-2612262009a3c-058
+- Image rocov2-valid-006785: Huang D et al. (2021), CC BY, via PubMed Central (PMC8756554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8756554>. Published caption: "CT with contrast angiography with a sagittal view of a large hiatal hernia with suspected organo-axial volvulus and free fluid surrounding the distal esophagus"
+
+## rad1-2612262009a3c-062
+- Image rocov2-valid-009937: Mpe MJ et al. (2021), CC BY, via PubMed Central (PMC8573813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8573813>. Published caption: "Chest X-ray showing reduction in the size of the left hemithorax, plethora of the right lung and leftward shift of the mediastinum."
+
+## rad1-2612262009a3c-064
+- Image rocov2-train-010465: Hassani KI et al. (2009), CC BY, via PubMed Central (PMC2769379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769379>. Published caption: "Chest X-ray demonstrated a right pleural effusion."

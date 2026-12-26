@@ -1954,3 +1954,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-088
 - Image rocov2-train-014356: Tana C et al. (2020), CC BY, via PubMed Central (PMC7565100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565100>. Published caption: "Massive hepatomegaly in a patient with sarcoidosis."
+
+## rad1-2612262009a3c-007
+- Image rocov2-valid-008946: Samant S et al. (2021), CC BY, via PubMed Central (PMC8583227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8583227>. Published caption: "Moderate splenomegaly of 18.6 cm"
+
+## rad1-2612262009a3c-010
+- Image rocov2-train-018363: Mulla M et al. (2010), CC BY, via PubMed Central (PMC2890918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890918>. Published caption: "Coronal T2 spin echo MRI showing bulky rectal tumor (green arrow), CRM (red arrow) and its involvement by the tumor (blue arrow)"
+
+## rad1-2612262009a3c-014
+- Image rocov2-test-009570: Mohammed AA et al. (2022), CC BY, via PubMed Central (PMC9436618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436618>. Published caption: "CT scan of the abdomen showing intestinal obstruction caused by Meckel's diverticulum."
+
+## rad1-2612262009a3c-015
+- Image rocov2-train-002898: Thrumurthy SG et al. (2011), CC BY, via PubMed Central (PMC3022539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022539>. Published caption: "Contrast computed tomography reconstruction illustrating pyloric tumour (arrows) with consequent gastric outlet obstruction. No regional lymphadenopathy or distant metastases were noted."
+
+## rad1-2612262009a3c-019
+- Image rocov2-train-019264: Brañes A et al. (2020), CC BY, via PubMed Central (PMC7752348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752348>. Published caption: "Axial T2‐weighted MRCP showing gallbladder and common bile duct stones with situs inversus"
+
+## rad1-2612262009a3c-022
+- Image rocov2-train-029615: Atzmony L et al. (2008), CC BY, via PubMed Central (PMC2615038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2615038>. Published caption: "Two large splenic infarcts, as demonstrated on an abdominal CT scan (white arrows)."
+
+## rad1-2612262009a3c-023
+- Image rocov2-train-041437: Chetwood A et al. (2010), CC BY, via PubMed Central (PMC3023898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3023898>. Published caption: "Coronal CTA image showing areas of low attenuation representing infarction within the spleen (thick arrow) and bilateral kidneys (thin arrows)."
+
+## rad1-2612262009a3c-026
+- Image rocov2-train-011318: Zhang Y et al. (2014), CC BY, via PubMed Central (PMC3994486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3994486>. Published caption: "Computed tomography scans suggestive of a hypodense cystic lesion arising from the spleen."
+
+## rad1-2612262009a3c-028
+- Image rocov2-train-019293: Nematihonar B et al. (2021), CC BY, via PubMed Central (PMC8300980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8300980>. Published caption: "The yellow arrows in the image confirm a huge rectus sheath hematoma"
+
+## rad1-2612262009a3c-030
+- Image rocov2-train-042834: Zizzo M et al. (2015), CC BY, via PubMed Central (PMC4504646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504646>. Published caption: "CT scan of upper abdomen showing a subcapsular hepatic hematoma (hypodense area indicated by the arrows) in which is present a source of active bleeding (circle). CT = computed tomography."
+
+## rad1-2612262009a3c-035
+- Image rocov2-train-006652: Kohisa J et al. (2018), CC BY, via PubMed Central (PMC6132140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132140>. Published caption: "Computed tomography showed diffuse swelling of the pancreas, multiple cysts from the head to the tail, and calcification"
+
+## rad1-2612262009a3c-036
+- Image rocov2-train-043437: Issa H et al. (2011), CC BY, via PubMed Central (PMC5139850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139850>. Published caption: "CT-scan showing small intestines intussusceptions secondary to a metastasizing malignant melanoma."
+
+## rad1-2612262009a3c-050
+- Image rocov2-valid-007286: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen showing a sagittal view of a paraumbilical hernia containing bowel, causing small bowel obstruction."
+
+## rad1-2612262009a3c-052
+- Image rocov2-valid-003670: Bhattarai AM et al. (2022), CC BY, via PubMed Central (PMC9252250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9252250>. Published caption: "Coronal image of contrast-enhanced CT scan of the abdomen shows left-sided appendicitis (block arrow) with peri-appendiceal fat stranding."
+
+## rad1-2612262009a3c-055
+- Image rocov2-valid-001895: Kim SH et al. (2021), CC BY, via PubMed Central (PMC8592308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592308>. Published caption: "Computed Tomography Scan Computed tomography coronal view showed multiple loops of the small intestine with wall thickening, edema, and hyperenhancement."
+
+## rad1-2612262009a3c-063
+- Image rocov2-train-001275: Bailey CE et al. (2014), CC BY, via PubMed Central (PMC5137649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5137649>. Published caption: "Endoscopic ultrasonography of a gastric duplication cyst"
+
+## rad1-2612262009a3c-065
+- Image rocov2-test-003355: Khafaji RA et al. (2021), CC BY, via PubMed Central (PMC8727498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727498>. Published caption: "Axial CT image of the abdomen demonstrates an oval-shaped fat-density structure with hyperdense rim (arrow) representing epiploic appendagitis.CT: computed tomography"
+
+## rad1-2612262009a3c-067
+- Image rocov2-valid-003158: Menakuru SR et al. (2021), CC BY, via PubMed Central (PMC8802664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802664>. Published caption: "The CT scan of abdomen and pelvis shows bulky lymphadenopathy throughout with massive splenomegaly"
+
+## rad1-2612262009a3c-069
+- Image rocov2-train-050665: Potts J et al. (2014), CC BY, via PubMed Central (PMC5137662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5137662>. Published caption: "Axial computed tomography of the abdomen with contrast showing small bowel intussusception with ‘target’ lesion (arrow)"
+
+## rad1-2612262009a3c-070
+- Image rocov2-valid-000349: Sharma P et al. (2021), CC BY, via PubMed Central (PMC8684352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684352>. Published caption: "Upright abdominal X-ray. Arrows indicate dilated small bowel loops that suggest evolving small bowel obstruction"
+
+## rad1-2612262009a3c-072
+- Image rocov2-valid-000287: Chaughtai S et al. (2022), CC BY, via PubMed Central (PMC9356767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356767>. Published caption: "Subsequent computed tomography of the abdomen and pelvis showing the progression of splenic infarction with significant perisplenic fluid on day nine."
+
+## rad1-2612262009a3c-075
+- Image rocov2-train-001172: Evans MG et al. (2021), CC BY, via PubMed Central (PMC8023617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023617>. Published caption: "The patient’s abdominal CT scan demonstrates massive splenomegaly with adjacent abdominal lymphadenopathy."
+
+## rad1-2612262009a3c-077
+- Image rocov2-test-004873: Abuzaina K et al. (2022), CC BY, via PubMed Central (PMC9388264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388264>. Published caption: "Axial image of contrast-enhanced CT shows dilated small bowel loop, a sign of small bowel obstruction."

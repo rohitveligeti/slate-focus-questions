@@ -1081,3 +1081,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-060
 - Image rocov2-train-006425: Laun R et al. (2015), CC BY, via PubMed Central (PMC4686843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4686843>. Published caption: "Same patient: preoperative CT scans, demonstrating the Mason Type III radial head fracture. No associated bony injuries could be detected."
+
+## rad1-2612262009a3c-012
+- Image rocov2-train-015919: Tsakotos GA et al. (2010), CC BY, via PubMed Central (PMC2917441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2917441>. Published caption: "Initial post traumatic anteroposterior X-ray of the femur. Hip dysplasia with severe arthritis is recognized. An oblique mid shaft fracture is revealed"
+
+## rad1-2612262009a3c-016
+- Image rocov2-train-004246: Omoumi P (2016), CC BY, via PubMed Central (PMC6100670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100670>. Published caption: "MR arthrogram of 17-year-old male with history of antero-inferior shoulder dislocation, showing detachment of labrum at the antero-inferior quadrant (white arrow) with continuity of periosteum (black arrows)."
+
+## rad1-2612262009a3c-021
+- Image rocov2-train-059245: Chagou A et al. (2014), CC BY, via PubMed Central (PMC4315476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4315476>. Published caption: "Radiography showing the Monteggia fracture in a second patient"
+
+## rad1-2612262009a3c-034
+- Image rocov2-train-042660: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Meniscal cyst. Sagittal proton density with fat saturation image (a) shows meniscal cyst (arrow) extending into the fat pad (oedematous), arising from lateral meniscus"
+
+## rad1-2612262009a3c-042
+- Image rocov2-train-010257: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Intraosseous ganglion cyst.Sagittal FS T2-WI showing a well-delineated fluid-filled lesion at the posterolateral femoral condyle (white arrowhead). There is some adjacent bone marrow edema."
+
+## rad1-2612262009a3c-047
+- Image rocov2-train-007731: Troelsen A et al. (2009), CC BY, via PubMed Central (PMC2823204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823204>. Published caption: "An acetabular labral tear visualized by MR arthrography (coronal view) with contrast medium running through the base of the labrum."
+
+## rad1-2612262009a3c-049
+- Image rocov2-train-039067: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Chronic tuberculous osteomyelitis of the ulna in a child. Plain radiograph of the right forearm shows osteolytic destruction of the proximal ulna with surrounding sclerosis and cortical thickening"
+
+## rad1-2612262009a3c-057
+- Image rocov2-test-000686: Desai K et al. (2022), CC BY, via PubMed Central (PMC9558361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9558361>. Published caption: "X-ray of the hand showing an expansile lytic lesion with a pathologic fracture of the third proximal phalanx"
