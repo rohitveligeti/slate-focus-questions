@@ -1825,3 +1825,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-094
 - Image rocov2-train-042735: Feidert A (2020), CC BY, via PubMed Central (PMC7449631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449631>. Published caption: "Three-dimensional FLAIR sequence with axial reformatting. Increased signal intensities around the left occipital horn consistent with astrogliosis (white arrows).FlAIR: fluid-attenuated inversion recovery."
+
+## rad1-26122621565ef-005
+- Image rocov2-train-006024: Iliescu IA (2015), CC BY, via PubMed Central (PMC4556906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4556906>. Published caption: "Bilateral chronic subdural haematoma; what should be taken into account is the absence of the mass effect on the structures of the median line, and the presence of the compressive effect on the noble brain structures – MRI image, T1"
+
+## rad1-26122621565ef-009
+- Image rocov2-train-034103: Retta SF et al. (2016), CC BY, via PubMed Central (PMC5155701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5155701>. Published caption: "MRI appearance of a Cerebral Cavernous Malformation.Axial T2 FSE MRI of a CCM lesion in an affected patient (image courtesy of Dr. Maria Consuelo Valentini, “Città della Salute e della Scienza” University Hospital of Torino, Italy)."
+
+## rad1-26122621565ef-011
+- Image rocov2-test-005880: Mao A et al. (2022), CC BY, via PubMed Central (PMC9286519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286519>. Published caption: "Cerebral digital subtraction angiogram (venous phase)Right transradial cerebral digital subtraction angiogram (venous phase) shows a large Spetzler-Martin grade 5 (SM5) left frontoparietal AVM measuring 8.5 cm x 8.5 cm x 7.5 cm (red arrow).AVM: Arteriovenous m"
+
+## rad1-26122621565ef-012
+- Image rocov2-train-001375: Alves VPV et al. (2021), CC BY, via PubMed Central (PMC8475166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475166>. Published caption: "Case 6. Brain CT of a 61-year-old woman with COVID-19 showing supratentorial and infratentorial hematomas (arrows). The patient also had acute ischemic strokes in the left parieto-occipital and right parietal lobes, with hemorrhagic transformation (not shown)."
+
+## rad1-26122621565ef-022
+- Image rocov2-train-005439: Kolsi N et al. (2017), CC BY, via PubMed Central (PMC5491736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491736>. Published caption: "CT in axial cuts after PDC injection in parenchymatous window showing a hypodensic collection on both sides of the internal table of the left frontal sinus with peripheral contrast (arrow) in favor of a left frontal extradural empyema complicating sinusitis Fr"
+
+## rad1-26122621565ef-025
+- Image rocov2-train-013169: Abdelmasih R et al. (2021), CC BY, via PubMed Central (PMC8059482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059482>. Published caption: "MRI brain with and without contrast: arrow showing an extra-axial tumor, measuring 3.3 x 2.4 x 3.0 cm, at the level of the left cavernous sinus with evidence of concavity involving the pituitary gland"
+
+## rad1-26122621565ef-026
+- Image rocov2-test-006632: Edzie EKM et al. (2021), CC BY, via PubMed Central (PMC8797039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797039>. Published caption: "an axial non-enhanced CT scan of the head showing an acute right frontal intraparenchymal hemorrhage (red arrow), perilesional edema without a midline shift (blue short arrows), and subtle acute left occipital epidural hematoma (yellow short arrows)"
+
+## rad1-26122621565ef-047
+- Image rocov2-train-008736: Trojak B et al. (2011), CC BY, via PubMed Central (PMC3148997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3148997>. Published caption: "T2-weighted magnetic resonance imaging scan showing bilateral superficial and deep to the right ischemic infarcts which concern different vascular territories in a young adult four days after he smoked cannabis."
+
+## rad1-26122621565ef-065
+- Image rocov2-train-030522: Amin OS et al. (2011), CC BY, via PubMed Central (PMC3177913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177913>. Published caption: "Non-contrast brain CT scan of the same patient, which was done about 2 hours after the re-bleed. The second hemorrhage lies at the left deep dentate nuclei and is not surrounded by edema, implying a very recent development. The first hematoma at the right cere"
+
+## rad1-26122621565ef-069
+- Image rocov2-train-008536: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 63-year-old female who presented with 2 years history of cognitive decline, mainly in semantic and visual recognition functions. On axial FLAIR image, there is asymmetric temporal lobe atrophy without gliosis, right greater than left. Based on cognitive test"

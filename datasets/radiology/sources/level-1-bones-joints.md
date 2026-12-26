@@ -2113,3 +2113,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-100
 - Image rocov2-train-039065: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous arthritis of the wrist. Coronal, fat-suppressed T2W MRI shows hyperintense bone marrow edema involving the distal radius, scaphoid, lunate and triquetrum. Note increased joint fluid in the distal radioulnar and radiocarpal joints and erosion of the"
+
+## rad1-26122621565ef-001
+- Image rocov2-valid-008115: Hermena S et al. (2021), CC BY, via PubMed Central (PMC8705880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8705880>. Published caption: "Anteroposterior X-ray of the right hip showing dislocated polyethylene liner-metal cup articulation of dual-mobility total hip arthroplasty. The polyethylene liner is attached to the prosthetic head, as demonstrated by the green arrows."
+
+## rad1-26122621565ef-007
+- Image rocov2-train-018157: Neogi DS et al. (2011), CC BY, via PubMed Central (PMC3004088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3004088>. Published caption: "Radiograph of the pelvis including both hips and thighs (an anteroposterior view) at presentation showing pertrochanteric fracture of the left femur with an ipsilateral femoral neck fracture and posterior dislocation of the right hip with a posterior acetabula"
+
+## rad1-26122621565ef-015
+- Image rocov2-test-003771: Fiore M et al. (2021), CC BY, via PubMed Central (PMC8541977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541977>. Published caption: "T2w axial MRI of the left thigh in a 54-year-old male, affected by synovial sarcoma with multiple lung metastasis at diagnosis, showed a large inhomogeneous mass with the so-called “triple sign”: fibrotic areas (low signal intensity — arrow), solid cellular el"
+
+## rad1-26122621565ef-018
+- Image rocov2-valid-005887: Mair O et al. (2021), CC BY, via PubMed Central (PMC8732374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8732374>. Published caption: "An axial CT of the distal tibia showing the typical six fracture fragments. A, anterior fragment; AL, anterolateral fragment; P, posterior fragment; PL, posterolateral fragment; C, central die-punch fragment; M, medial fragment; F, fibula."
+
+## rad1-26122621565ef-019
+- Image rocov2-train-002867: Kanojia RK et al. (2013), CC BY, via PubMed Central (PMC3590503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590503>. Published caption: "Radiograph showing anterior dislocation of right hip and posterior dislocation of left hip joint, without any associated fracture."
+
+## rad1-26122621565ef-020
+- Image rocov2-test-009941: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "An 83-year-old man who had fallen from standing height. Anteroposterior X-ray of the left hip showing a fracture of the femoral neck (arrow).The trabeculae of the femoral head and acetabulum are parallel, characteristic of a complete and fully displaced fractu"
+
+## rad1-26122621565ef-050
+- Image rocov2-valid-003198: Kompoliti E et al. (2021), CC BY, via PubMed Central (PMC8544666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8544666>. Published caption: "A 42-year-old male patient with pseudarthrosis following previous scaphoid fracture. Coronal CT reconstruction showing the fracture non-union (arrow), the proximal pole osteosclerosis with cyst formation (arrowhead) and the subarticular osteosclerosis of the r"
+
+## rad1-26122621565ef-052
+- Image rocov2-train-018668: Girish G et al. (2012), CC BY, via PubMed Central (PMC3349129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349129>. Published caption: "Lymphoma. A 30-year-old male with lymphoma. Axial CT scan illustrating permeative lesion of the right ilium with associated large soft tissue mass (asterisk) and relatively intact intervening cortex, a hallmark of small round blue cell tumors like lymphoma."
+
+## rad1-26122621565ef-059
+- Image rocov2-train-009016: Callahan B et al. (2020), CC BY, via PubMed Central (PMC7839801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7839801>. Published caption: "Lateral X-ray after fall. Lateral X-ray view of the right knee following fall with wound dehiscence demonstrates new displaced horizontal patellar fracture of the inferior pole of the patella. Patella alta is noted."
+
+## rad1-26122621565ef-072
+- Image rocov2-test-006701: Weaver JS et al. (2021), CC BY, via PubMed Central (PMC8745871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8745871>. Published caption: "A 74-year-old man with gouty arthropathy involving bilateral hands. PA radiograph of the right hand shows erosive and cyst-like changes about multiple joints of the hand and ulnar styloid with adjacent dense soft-tissue nodules (arrows) consistent with gouty a"
+
+## rad1-26122621565ef-077
+- Image rocov2-train-009722: Bastian JD et al. (2021), CC BY, via PubMed Central (PMC8476395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8476395>. Published caption: "Preoperative anteroposterior radiograph of the pelvis showing an acetabular fracture (incomplete anterior column posterior hemitransverse) with break-out of the quadrilateral plate, impaction at the acetabular roof (asterisk) and medial subluxation of the femo"
+
+## rad1-26122621565ef-085
+- Image rocov2-train-042655: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Superolateral HFP impingement. Axial proton density with fat saturation MR image shows oedema in superolateral portion of HFP in a young athlete with persistent knee pain in superolateral portion of the knee"
+
+## rad1-26122621565ef-086
+- Image rocov2-train-030017: Rasoli S et al. (2012), CC BY, via PubMed Central (PMC3293004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3293004>. Published caption: "Axial computerized tomography (CT) at six months after the injury. The image shows a non-united, displaced, and isolated fracture of the body of the triquetrum."

@@ -1423,3 +1423,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-068
 - Image rocov2-train-015463: Lee SD et al. (2011), CC BY, via PubMed Central (PMC3056206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056206>. Published caption: "Computed tomography after abdominal trauma reveals left renal injury (grade IV, black arrow) and perirenal hematoma (white arrow)."
+
+## rad1-26122621565ef-010
+- Image rocov2-train-025284: Buckley B et al. (2016), CC BY, via PubMed Central (PMC4956632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4956632>. Published caption: "Digital subtraction angiogram in a 35-year-old woman with uncontrolled hypertension demonstrates contiguous relative stenoses alternating with fusiform aneurysmal dilatation of the right renal artery due to fibromuscular dysplasia resembling a string of beads "
+
+## rad1-26122621565ef-054
+- Image rocov2-train-014534: Tuscano C et al. (2014), CC BY, via PubMed Central (PMC4145537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145537>. Published caption: "The presurgical high resolution T2w MRI imaging with a dark intraprostatic hypointense spot (white arrow) in the context of the right lobe relatively hyperintense peripheral zone, demonstrating an apparently organ-confined neoplastic disease."
+
+## rad1-26122621565ef-055
+- Image rocov2-train-050530: Poon E et al. (2011), CC BY, via PubMed Central (PMC3108321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108321>. Published caption: "Computed tomography (CT) coronal view of our patient's thorax and abdomen, showing a large right renal cell carcinoma (arrow) 4 months later. This image is in the same coronal cut as Figure 1, as can be seen from evaluation of the vertebral column."
+
+## rad1-26122621565ef-068
+- Image rocov2-train-045239: Finnan RP et al. (2008), CC BY, via PubMed Central (PMC2576047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576047>. Published caption: "Postoperative CT cystogram showing incomplete reduction of the symphysis with persistence of the bladder incarceration within the pubic symphysis. The herniated bladder has been outlined for clarity."
+
+## rad1-26122621565ef-073
+- Image rocov2-train-003888: Nieder C et al. (2014), CC BY, via PubMed Central (PMC3970251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970251>. Published caption: "Axial computed tomography scan of the abdomen showing bilateral hydronephrosis without enlarged retroperitoneal lymph nodes."
+
+## rad1-26122621565ef-081
+- Image rocov2-train-013602: Najoui M et al. (2013), CC BY, via PubMed Central (PMC3617614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3617614>. Published caption: "Urethral stenosis"

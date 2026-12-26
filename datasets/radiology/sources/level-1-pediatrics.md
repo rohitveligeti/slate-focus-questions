@@ -514,3 +514,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-082
 - Image rocov2-valid-004391: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Five-year-old-male with a distal radial diaphyseal fracture with callus formation (white arrow) indicating a healing fracture on an AP view of the right forearm. This is a low-specificity fracture for non-accidental injury."
+
+## rad1-26122621565ef-076
+- Image rocov2-train-042015: Simoncic M et al. (2014), CC BY, via PubMed Central (PMC4230561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4230561>. Published caption: "Chest x-ray after birth demonstrates large round tumour in the right hemithorax. (6 × 7 cm) with deviation of mediastinal structures to the left. Soft tissues of the thoracic wall are oedematous."

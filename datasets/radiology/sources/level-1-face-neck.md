@@ -1207,3 +1207,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-099
 - Image rocov2-test-008427: Soimu G et al. (2022), CC BY, via PubMed Central (PMC9271348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271348>. Published caption: "Solid ameloblastoma mimicking apical periodontitis. Well-defined unilocular radiolucency in the anterior mandible extending from the left lateral incisor to the right first premolar, causing displacement of lower incisors and right canine."
+
+## rad1-26122621565ef-027
+- Image rocov2-train-028030: Touati MM et al. (2015), CC BY, via PubMed Central (PMC4501291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4501291>. Published caption: "Axial T1-weighted magnetic resonance image of the facial area showing an invasive tumor occupying the right infratemporal fossa and maxillary sinus with irregular boundaries, heterogeneous intermediary signal at T1 weight, with sphenoidal, ethmoidonasal, and n"
+
+## rad1-26122621565ef-031
+- Image rocov2-train-055998: Yang Q et al. (2017), CC BY, via PubMed Central (PMC5219029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219029>. Published caption: "Radiation-induced osteosarcoma 10 years after radiotherapy of a 53-year-old man. Axial contrast-enhanced CT image showed a large heterogeneous tumor, with a large amount of tumor bone formation, arising from the right mandibular ramus destroying the right mass"
+
+## rad1-26122621565ef-038
+- Image rocov2-train-014511: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Dacryoadenitis: coronal post gadolinium T1WI shows abnormal enhancement of the enlarged lacrimal gland (arrow)T1WI - T1-weighted image"
+
+## rad1-26122621565ef-056
+- Image rocov2-train-007827: Shreedhar B et al. (2012), CC BY, via PubMed Central (PMC3312265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3312265>. Published caption: "Oral pantomogram showing well-defined radiolucent cyst with canine tooth (arrow)."
+
+## rad1-26122621565ef-057
+- Image rocov2-test-008973: Tahiri I et al. (2022), CC BY, via PubMed Central (PMC8941970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8941970>. Published caption: "Scannographic presentation of the right sinonasal mucosal melanoma (hypodense structure invading the inferior concha and the floor of the maxillary sinus).Black arrow, tumor invasion to the floor of the right maxillary sinus; blue arrow, destruction of the rig"
+
+## rad1-26122621565ef-063
+- Image rocov2-train-024727: Ettl T et al. (2008), CC BY, via PubMed Central (PMC2515301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2515301>. Published caption: "Computerized tomography (CT) with contrast medium (CM): Axial image of the head and neck: Tumour (4 × 5 cm2) of the left buccal soft tissues with central necrotic and partly calcified components and resorption of the left mandible."
+
+## rad1-26122621565ef-064
+- Image rocov2-train-027342: Chen SL et al. (2021), CC BY, via PubMed Central (PMC8468266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8468266>. Published caption: "The axial view of CT from a patient with multiple deep neck spaces involved. There were abscess formations in retropharyngeal space, parapharyngneal space, submandibular space, and parotid space. (R: retropharyngeal space; P: parapharyngeal space; S: submandib"

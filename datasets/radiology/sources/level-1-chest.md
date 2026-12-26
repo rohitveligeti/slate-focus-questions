@@ -3967,3 +3967,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-091
 - Image rocov2-train-048047: Swarup MS et al. (2020), CC BY, via PubMed Central (PMC7564854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7564854>. Published caption: "A 14-year-old female presenting with a left breast swelling. Axial post-contrast computed tomography image shows a large chest wall abscess involving the left pectoralis muscle with involvement of the costal cartilage and 5th rib. A similar but smaller collect"
+
+## rad1-26122621565ef-002
+- Image rocov2-train-027605: Ottevanger R et al. (2020), CC BY, via PubMed Central (PMC7487324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7487324>. Published caption: "Transversal images of the CT-scan revealing the foreign body trapped in both pulmonal arteries, consistent with a CVC remnant. CT, computed tomography; CVC, Central venous catheters."
+
+## rad1-26122621565ef-003
+- Image rocov2-train-003325: Moloney F et al. (2013), CC BY, via PubMed Central (PMC3784231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3784231>. Published caption: "Chest MRI (coronal T1-weighted turbospin echo sequence) in a 50-year-old male patient with Castleman disease. The left paraspinal pleural-based mass is slightly hyperintense to skeletal muscle on T1-weighted sequences (arrow)."
+
+## rad1-26122621565ef-016
+- Image rocov2-train-057901: Tariq U et al. (2018), CC BY, via PubMed Central (PMC6075640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075640>. Published caption: "Chest X-ray showing recurrent pneumothorax on the right side.Red arrow points toward an extensive area of radiolucency on the right side signifying right sided pneumothorax.Yellow arrow points toward medially displaced lung parenchyma on the right side.Blue ar"
+
+## rad1-26122621565ef-017
+- Image rocov2-train-020638: Koo KSh et al. (2010), CC BY, via PubMed Central (PMC2987954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987954>. Published caption: "Computed tomography angiogram of the chest. A CT angiogram of the chest performed on hospital day one shows a large pleural fluid accumulation in the left pleural space (white arrowheads) with compressive atelectasis of the left lung as well as a pericardial e"
+
+## rad1-26122621565ef-023
+- Image rocov2-train-019235: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7444987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444987>. Published caption: "Patient 1A 42-year-old female patient presented with a persistent cough and fever. Her D-dimer was 433 ng/mL and there was a clinical concern of a pulmonary embolus. A CT pulmonary angiogram (CTPA) scan was performed of the chest, which demonstrated changes co"
+
+## rad1-26122621565ef-035
+- Image rocov2-train-052531: Portalatin GM et al. (2021), CC BY, via PubMed Central (PMC7992914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7992914>. Published caption: "Coronal view of CT chest with diffuse peripheral ground glass, consolidative, nodular opacities in all lobes consistent with multifocal pneumonia (black arrows).CT, computed tomography"
+
+## rad1-26122621565ef-036
+- Image rocov2-valid-008399: Ferrão D et al. (2022), CC BY, via PubMed Central (PMC8860715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860715>. Published caption: "Lung peri-hilar mass obliterating the left main bronchus. A large lung mass located in the left peri-hilar and peri-cardiac regions is apparent; it is spiculated and poorly defined, which, in association with the impressive hypereosinophilia that the patient p"
+
+## rad1-26122621565ef-039
+- Image rocov2-train-020376: Komo T et al. (2021), CC BY, via PubMed Central (PMC8264597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8264597>. Published caption: "Contrast-enhanced CT examination revealed interstitial pneumonia developed after nine courses of nivolumab."
+
+## rad1-26122621565ef-040
+- Image rocov2-train-003921: Sossou C et al. (2018), CC BY, via PubMed Central (PMC6230408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230408>. Published caption: "Computed tomography of the chest without contrast. Moderate right pleural effusion with passive atelectasis of the right middle and lower lobes; bilateral hilar lymphadenopathy; perihepatic ascites."
+
+## rad1-26122621565ef-041
+- Image rocov2-train-038782: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Subacute bacterial empyema. Axial contrast-enhanced CT scan in a known case of cirrhosis showing empyema (asterisk) in right pleural cavity with enhancement of pleura (arrows). Ascites and changes of cirrhosis in liver are also noted."
+
+## rad1-26122621565ef-045
+- Image rocov2-test-002187: Strange CD et al. (2021), CC BY, via PubMed Central (PMC8762255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762255>. Published caption: "70 year old man with WHO type B3 thymoma. Contrast-enhanced CT shows right prevascular mediastinal mass with heterogeneous attenuation and areas of necrosis (arrow), consistent with more aggressive WHO subtype identified pathologically."
+
+## rad1-26122621565ef-046
+- Image rocov2-train-034336: de Melo ASA et al. (2017), CC BY, via PubMed Central (PMC5746881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5746881>. Published caption: "A 26-year-old male gunshot victim. Axial CT scan of the chest demonstrating tubular consolidation affecting the middle lung lobe and lingula, representing pulmonary contusion along the path of a firearm projectile (arrows). Note the bilateral pleural effusion "
+
+## rad1-26122621565ef-051
+- Image rocov2-train-028060: Elmokadem AH et al. (2021), CC BY, via PubMed Central (PMC7856625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856625>. Published caption: "Non-infectious mimickers of indeterminate COVID-19. Pulmonary alveolar proteinosis proved by bronchoalveolar lavage (BAL) in a 38-year-old male smoker, axial CT image shows asymmetric bilateral patchy areas of GGO superimposed with interlobular septal thickeni"
+
+## rad1-26122621565ef-053
+- Image rocov2-test-004391: Wiggins B et al. (2022), CC BY, via PubMed Central (PMC9224768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224768>. Published caption: "Transverse-view computed tomography of the chest in abdomen window. Red arrow demonstrates thickening of the distal esophagus with perforation consistent with Boerhaave syndrome. Yellow arrow demonstrates pneumomediastinum secondary to esophageal perforation."
+
+## rad1-26122621565ef-066
+- Image rocov2-train-017879: Mukku VK et al. (2019), CC BY, via PubMed Central (PMC6556798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6556798>. Published caption: "The blue arrows show the visceral pleural line indicating the presence of pneumothorax and diaphragmatic free air. The orange arrow reveals a large 56 mm mass at the base of the lung (confirmed as liver on computed tomography)."
+
+## rad1-26122621565ef-071
+- Image rocov2-valid-003018: Muhammad A et al. (2021), CC BY, via PubMed Central (PMC8604094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604094>. Published caption: "CT of chest, abdomen, and pelvis. The purple arrow shows innumerable pulmonary masses and lymphangitic carcinomatosis in bilateral lungs with focal areas of hypoattenuation consistent with necrosis and mediastinal and bilateral hilar lymphadenopathy with mass "
+
+## rad1-26122621565ef-078
+- Image rocov2-train-007800: Heuvelings CC et al. (2016), CC BY, via PubMed Central (PMC4735240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4735240>. Published caption: "Chest CT after development of respiratory distress showing coarse interstitial thickening with cyst formation and areas of unaffected parenchyma suggestive of pneumocystis pneumonia, which was later microbiologically confirmed in BAL"
+
+## rad1-26122621565ef-083
+- Image rocov2-train-041226: de Wolf SP et al. (2014), CC BY, via PubMed Central (PMC4335596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4335596>. Published caption: "Chest radiograph one hour after drainage of the left hemopneumothorax showing bilateral pulmonary edema."
+
+## rad1-26122621565ef-088
+- Image rocov2-train-031106: Reekie T et al. (2014), CC BY, via PubMed Central (PMC4145376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145376>. Published caption: "Chest X-ray taken ten minutes after partial decompression of left sided tension pneumothorax (patient still requiring positive pressure ventilation)."
+
+## rad1-26122621565ef-089
+- Image rocov2-train-003614: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "Axial CT through lung bases of a male patient (lung parenchymal window level settings)A 45-year-old male patient presented with cough, fever, and progressive shortness of breath while self-isolating. His respiratory function deteriorated and he was admitted to"
+
+## rad1-26122621565ef-091
+- Image rocov2-train-054158: Coates A et al. (2013), CC BY, via PubMed Central (PMC3603167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603167>. Published caption: "Chest radiograph showing left-sided pleural effusion shortly after admission."
+
+## rad1-26122621565ef-093
+- Image rocov2-train-057372: Ried M et al. (2015), CC BY, via PubMed Central (PMC4627626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627626>. Published caption: "Thymoma Masaoka-stage III (WHO A) with infiltration of SCV and the right atrium with obstruction. Complete macroscopic resection (R0) with resection of the SCV and reconstruction with Dacron-prosthesis under CPB support (cannulation of the ascending aorta and "
+
+## rad1-26122621565ef-094
+- Image rocov2-train-055683: Attoh SA et al. (2020), CC BY, via PubMed Central (PMC7670026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670026>. Published caption: "High resolution computerised tomography scan of a 60 year old female patient with COVID-19 (37 Military Hospital, Accra, Ghana, April 2020). Case 2: Axial image showing traction bronchiectasis in an area of ground-glass opacities (red arrows) and bilateral ‘cr"
+
+## rad1-26122621565ef-095
+- Image rocov2-train-029176: Abu Hishmeh M et al. (2018), CC BY, via PubMed Central (PMC6206516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6206516>. Published caption: "Large Left-Sided pleural effusion with tracheal deviation to the contralateral side. Also sternal wires from previous open-heart surgery are noted."

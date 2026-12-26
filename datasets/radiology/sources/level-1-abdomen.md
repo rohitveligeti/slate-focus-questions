@@ -3973,3 +3973,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-098
 - Image rocov2-train-013805: Eitler K et al. (2021), CC BY, via PubMed Central (PMC7981884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981884>. Published caption: "PTD-cholangiogram: The suspicion of Bismuth-Corlette stage II Klatskin tumour arose because a subocclusive stenosis of the extrahepatic bile duct was proven"
+
+## rad1-26122621565ef-024
+- Image rocov2-train-042835: Zizzo M et al. (2015), CC BY, via PubMed Central (PMC4504646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504646>. Published caption: "CT scan of middle abdomen showing a subcapsular hepatic hematoma on the surface of the right lobe of liver (hypodense area indicated by the arrows) in which is present a source of active bleeding (circle). CT = computed tomography."
+
+## rad1-26122621565ef-028
+- Image rocov2-train-052605: Doherty DT et al. (2021), CC BY, via PubMed Central (PMC7981777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981777>. Published caption: "A 78‐y‐old gentleman was seen in the vascular surgery clinic due to peripheral arterial disease. Computed tomography discovered unconventional visceral arrangement. In this case, a large right inguinal hernia has distorted the usual retroperitoneal anatomy and"
+
+## rad1-26122621565ef-030
+- Image rocov2-test-008338: Kurimoto M et al. (2022), CC BY, via PubMed Central (PMC9218022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9218022>. Published caption: "Findings of CT on arrival at the hospital. Dynamic contrast-enhanced CT scan showing extravasation of contrast medium from the ruptured tumor in the medial segment of the liver and a large amount of high-density intra-abdominal fluid collection"
+
+## rad1-26122621565ef-033
+- Image rocov2-train-016695: Chen GW et al. (2013), CC BY, via PubMed Central (PMC3744506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3744506>. Published caption: "In a 59-year-old man with hepatocellular carcinoma with S5 and S8, abdominal wall artery participates in blood supply for the carcinoma.Maximum intensity projection displays that a large, twist branch of abdominal wall artery enter the tumor (white arrow)."
+
+## rad1-26122621565ef-034
+- Image rocov2-train-012846: Mendes D et al. (2020), CC BY, via PubMed Central (PMC7752400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752400>. Published caption: "Case 3: CT scan of the abdomen and pelvis revealing a left rectus sheath hematoma. Heterogeneous thickening of the left large rectus abdominis muscle, with dense areas, revealing a hematoma with still relatively recent hemorrhage"
+
+## rad1-26122621565ef-058
+- Image rocov2-train-004249: Neofytou K et al. (2013), CC BY, via PubMed Central (PMC3707261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707261>. Published caption: "Chest X-ray after the insertion of a right-sided chest tube. Pneumothorax has completely resolved. Existence of Intraperitoneal free air."
+
+## rad1-26122621565ef-060
+- Image rocov2-test-006695: Naik N et al. (2021), CC BY, via PubMed Central (PMC8681884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681884>. Published caption: "Computed tomography of the abdomen (axial view) showing well-defined enhancing tumor in the gallbladder (yellow arrow), involving segment V of the liver and abdominal wall, with distended gallbladder (blue arrow) without any evidence of cholelithiasis."
+
+## rad1-26122621565ef-062
+- Image rocov2-train-005737: Dua KS et al. (2009), CC BY, via PubMed Central (PMC2762695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2762695>. Published caption: "CT scan of the abdomen shows a 5.3 × 4.4 cm cystic lesion (arrow) in the body/tail of the pancreas without any changes in acute or chronic pancreatitis"
+
+## rad1-26122621565ef-075
+- Image rocov2-test-004911: Özcan HN et al. (2022), CC BY, via PubMed Central (PMC8941063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8941063>. Published caption: "A 15-year-old girl with gastric adenocarcinoma (signet ring cell carcinoma). She had abdominal pain and anemia complaints for the last 4–5 months. Her Hb value was 6.9 gr/dL (normal range 11.7–15.5 gr/dL). Axial T2-weighted image shows diffuse increased gastri"
+
+## rad1-26122621565ef-079
+- Image rocov2-valid-008105: Fine GC et al. (2022), CC BY, via PubMed Central (PMC9221374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9221374>. Published caption: "Angiosarcoma of the spleen. Axial FDG PET-CT of the upper abdomen shows an intensely hypermetabolic splenic tumor (white arrow) with scattered areas of necrosis. A hypermetabolic right adrenal metastasis is also present (white arrowhead)."
+
+## rad1-26122621565ef-080
+- Image rocov2-train-056991: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Appendicolith without appendicitis. Contrast-enhanced CT scan shows a nonobstructive appendicolith (arrow) in a normal-caliber appendix without periappendiceal inflammation"
+
+## rad1-26122621565ef-082
+- Image rocov2-train-051990: Haddad FG et al. (2018), CC BY, via PubMed Central (PMC6157651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157651>. Published caption: "Abdominal computed tomography (CT) scan, sagittal view, showing dilatation of the biliopancreatic limb of the REYGB with SB intussusception (arrow) through the jejunojejunostomy. REYGB: Roux-en-Y gastric bypass surgery; SB: small bowel."

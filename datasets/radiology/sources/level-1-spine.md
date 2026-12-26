@@ -718,3 +718,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-079
 - Image rocov2-train-014594: Shatsky JB et al. (2016), CC BY, via PubMed Central (PMC4913000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4913000>. Published caption: "Midaxial sagittal cervical spine CT showing a slightly distracted Type II dens fracture without additional cervical spine fracture."
+
+## rad1-26122621565ef-014
+- Image rocov2-train-019564: Bertoli MJ et al. (2021), CC BY, via PubMed Central (PMC8132029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8132029>. Published caption: "Digital subtraction angiogram in lateral projection of the injection of the anterior spinal artery at T8 with its hairpin turn feeding the AVM and the pseudoaneurysm which extends from T9 to T12. The venous plexus is contrast filled inferiorly with opacificati"
+
+## rad1-26122621565ef-042
+- Image rocov2-train-038117: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Bilateral posterolateral rachischisis: axial CT image through the atlas (C1 vertebra) of the craniocervical junction of a 47-year-old female who suffered blunt trauma to the head and complained of neck pain. Bilateral developmental posterolateral rachischisis "
+
+## rad1-26122621565ef-074
+- Image rocov2-valid-003397: Algahtani AY et al. (2022), CC BY, via PubMed Central (PMC9527564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527564>. Published caption: "Magnetic resonance imaging scan sagittal view showed stenosis at C4/5.Magnetic resonance imaging scan after six moths showed worsening of cervical stenosis at level above proximal junction level C4/5."

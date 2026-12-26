@@ -2947,3 +2947,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-078
 - Image rocov2-valid-005198: Moulder Z et al. (2022), CC BY, via PubMed Central (PMC8931818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931818>. Published caption: "CT angiogram coronal maximum intensity projection (MIP, 0.625 mm slice thickness) reconstruction image shows a long-tapered stenosis in the left ICA, originating beyond the carotid bulb (straight arrows). This is in keeping with a dissection. Normal ICA on the"
+
+## rad1-26122621565ef-004
+- Image rocov2-valid-006298: Sirajuddin A et al. (2021), CC BY, via PubMed Central (PMC8262179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262179>. Published caption: "Coronary calcium scoring in a 64-year-old woman with diabetes mellitus and intermittent chest pressure. Selected axial CT image from a coronary calcium score examination shows calcification within the left main coronary artery, left anterior descending (LAD) c"
+
+## rad1-26122621565ef-006
+- Image rocov2-train-021669: Harmon TS et al. (2020), CC BY, via PubMed Central (PMC7772157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7772157>. Published caption: "Axial Computed Tomography Angiography of a Pre-Procedural Stanford B Aortic DissectionA pre-procedural axial computed tomography angiogram shows the caliber sizes of the respective true (blue arrow) and false (green arrow) dissection lumens. The aortic diamete"
+
+## rad1-26122621565ef-008
+- Image rocov2-train-052706: Andrusaitis J et al. (2018), CC BY, via PubMed Central (PMC5965129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965129>. Published caption: "Computed tomography pulmonary angiogram demonstrating a saddle embolism at the main pulmonary artery bifurcation extending into right and left pulmonary arteries (yellow arrows). Also visible is an enlarged main pulmonary artery diameter (red dashed line) rela"
+
+## rad1-26122621565ef-013
+- Image rocov2-valid-003759: Vu VH et al. (2021), CC BY, via PubMed Central (PMC8331313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8331313>. Published caption: "The spiral computed tomography angiogram obtained with highly concentrated contrast material and high flow technique showed multiple pulmonary emboli that subtotally occluded the right upper lobar pulmonary artery (∗) and the left lingular artery (∗∗). The lef"
+
+## rad1-26122621565ef-021
+- Image rocov2-train-005262: Tien YC et al. (2011), CC BY, via PubMed Central (PMC3114796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114796>. Published caption: "Chest computed tomography (CT) in sagital oblique reformation: a pseudoaneurysm size over 6*6 cm arises from aortic arch (black arrow) and suspicious hemorrhage into pericardium."
+
+## rad1-26122621565ef-029
+- Image rocov2-train-059173: Patil S et al. (2008), CC BY, via PubMed Central (PMC2840734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840734>. Published caption: "Two-dimensional echocardiography in short-axis view at the level of aortic valve showed a large aneurysm (arrow heads; 18 mm) involving the proximal left anterior descending artery (LAD) with the presence of thrombus (arrow)"
+
+## rad1-26122621565ef-032
+- Image rocov2-train-017378: Kumar R et al. (2021), CC BY, via PubMed Central (PMC8509095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8509095>. Published caption: "Cardiac T2-weighted magnetic resonance imaging showing isointense mass in the LV attached to endocardium of the interventricular septum through a narrow pedicle. LV, left ventricle; LA, left atrium; RA, right atrium; RV, right ventricle; CAT, calcified amorpho"
+
+## rad1-26122621565ef-043
+- Image rocov2-test-007508: Durongpisitkul K et al. (2022), CC BY, via PubMed Central (PMC9584733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9584733>. Published caption: "The covered stent unexpectedly embolized into the right atrium as visualized on anterior view angiography of the right atrium. The black arrow and white arrow indicate the position of the bare stent and the covered stent, respectively."
+
+## rad1-26122621565ef-044
+- Image rocov2-train-045297: Yasuda M et al. (2017), CC BY, via PubMed Central (PMC5292349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5292349>. Published caption: "The pseudoaneurysm was detected upon celiac axis injection, with the aneurysmal sac slightly lateral to the edge of the plastic stent (arrow). The sac was no longer seen on a selective digital subtraction angiography image after successful embolization. Blood "
+
+## rad1-26122621565ef-048
+- Image rocov2-valid-006889: Khan AR et al. (2022), CC BY, via PubMed Central (PMC9136551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9136551>. Published caption: "Coronal contrast CT image showing arteriovenous (AV) malformations. Coronal contrast reformatted CT image, set on the mediastinal window.Maximum intensity projection (MIP) software was applied to the images to make the vascular connections more conspicuous."
+
+## rad1-26122621565ef-049
+- Image rocov2-train-018349: Chapman BM et al. (2021), CC BY, via PubMed Central (PMC7993434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993434>. Published caption: "Visceral angiography showing the gastroduodenal artery (GDA) pseudoaneurysm (arrows) and the complex anatomy that made it unsuitable for endovascular repair. Contrast was quickly dissipated because of the size of the pseudoaneurysm and the high-volume flow thr"
+
+## rad1-26122621565ef-061
+- Image rocov2-train-009405: Leopardi M et al. (2018), CC BY, via PubMed Central (PMC6319530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319530>. Published caption: "CT-scan without media-contrast, at Emergency room which showed a large increase of abdominal aortic diameter (140 × 130 mm) with rupture and hemoperitoneum. CT-scan: Computed Tomography scan"
+
+## rad1-26122621565ef-070
+- Image rocov2-train-040439: Vandamme YM et al. (2014), CC BY, via PubMed Central (PMC3999874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3999874>. Published caption: "Typical magnetic resonance imaging image of myocarditis. This figure shows a magnetic resonance imaging four chamber cardiac view. Mid-wall late gadolinium enhancement of the lateral wall is visible (arrows). This is a common MRI aspect of myocarditis."
+
+## rad1-26122621565ef-087
+- Image rocov2-train-012992: Jayakrishnan B et al. (2021), CC BY, via PubMed Central (PMC8051218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051218>. Published caption: "CT pulmonary angiogram mediastinal window axial coronal oblique view demonstrating saddle embolus involving distal main pulmonary artery and extending into both left and right pulmonary arteries ( white arrows) and a well-defined right lung lateral subpleural "
+
+## rad1-26122621565ef-090
+- Image rocov2-valid-004237: Gurjar H et al. (2022), CC BY, via PubMed Central (PMC8890591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890591>. Published caption: "Injection via 6 Fr JR 3.5 guiding catheter into the left pulmonary artery showing the total cutoff of the left interlobar artery (arrows and broken lines showing anticipated artery, which is non-opacified with the contrast due to the thrombus)JR: Judkins right"
+
+## rad1-26122621565ef-092
+- Image rocov2-train-025665: Hand WR et al. (2011), CC BY, via PubMed Central (PMC3505951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505951>. Published caption: "TEE image of the aortic valve (AV) and root in mid-esophageal long axis view. The dissection is visible just distal to the sinotubular junction. Notice that the intimal flap (IF) traverses the width of the proximal aorta."

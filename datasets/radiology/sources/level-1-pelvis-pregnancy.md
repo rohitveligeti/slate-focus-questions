@@ -424,3 +424,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262155a7d-092
 - Image rocov2-test-006129: Nguyen KP et al. (2022), CC BY, via PubMed Central (PMC8984062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8984062>. Published caption: "Transabdominal sagittal view of the pelvis with color Doppler, inferior to the uterus, demonstrates the right ovary (solid white arrow) with normal vascular flow. However, the left ovary (dashed white arrow), displaced by a large anechoic simple cyst, does not"
+
+## rad1-26122621565ef-037
+- Image rocov2-train-002807: Hsieh CH et al. (2010), CC BY, via PubMed Central (PMC3001446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3001446>. Published caption: "Pelvic MRI after concurrent chemoradiation therapy and HT-guided SBRT shows multiple uterine myomas and adenomyosis without local recurrence or pelvic lymphadenopathy."
+
+## rad1-26122621565ef-067
+- Image rocov2-train-013961: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Transverse sonogram of a 20-year-old female with a mature cystic teratoma. A densely echogenic protuberance on the left side of the wall projecting into the cystic lumen is consistent with a Rokitansky nodule"
+
+## rad1-26122621565ef-084
+- Image rocov2-train-026526: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Complete obstruction of uterine cavity with glove’s finger appearance. Pelvic calcification (probably lymph node calcification) is detected"
