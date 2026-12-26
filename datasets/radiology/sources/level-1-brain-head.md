@@ -700,3 +700,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-075
 - Image rocov2-train-016416: Li P et al. (2009), CC BY, via PubMed Central (PMC2804018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804018>. Published caption: "Axial CT image FD presents as "ground-glass" appearance on CT and there is a cystic and solid mass of sella turcica."
+
+## rad1-261226182996d-001
+- Image rocov2-test-005338: Hess RM et al. (2021), CC BY, via PubMed Central (PMC8608669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608669>. Published caption: "Contrast-enhanced MRI showing a 9.7 x 3.9 x 2.6 cm (98 cc) ring enhancing lesion of the left frontal lobe in the prior area of infarction. MRI, magnetic resonance imaging"
+
+## rad1-261226182996d-003
+- Image rocov2-valid-004269: Jain V et al. (2021), CC BY, via PubMed Central (PMC8555749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555749>. Published caption: "Noncontrast axial head CT at admission showing SDH.SDH = subdural hematoma"
+
+## rad1-261226182996d-008
+- Image rocov2-train-003626: Bhargava R (2019), CC BY, via PubMed Central (PMC6707494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707494>. Published caption: "Subarachnoid hemorrhage: diffuse hyperdense areas in all basal cisterns and both Sylvian fissures"
+
+## rad1-261226182996d-039
+- Image rocov2-train-028824: Frisardi G et al. (2010), CC BY, via PubMed Central (PMC2909162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909162>. Published caption: "Magnetic Resonance Imaging (MRI). The patient's MRI scan shows a large meningioma, 8 cm in diameter (arrow) with lateral displacement of the brainstem."
+
+## rad1-261226182996d-056
+- Image rocov2-train-054434: Huang C et al. (2021), CC BY, via PubMed Central (PMC8171145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171145>. Published caption: "Computed tomography of the tumour (long white arrow). CT revealed an oval low-density mass in the right thalamus."
+
+## rad1-261226182996d-059
+- Image rocov2-train-051067: Faisal MJ et al. (2021), CC BY, via PubMed Central (PMC8403460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403460>. Published caption: "Computed tomography scan of the head showing an axial view in which a metallic foreign body is seen with a beam hardening artefact"
+
+## rad1-261226182996d-075
+- Image rocov2-train-046880: Bokhari R et al. (2012), CC BY, via PubMed Central (PMC3443652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443652>. Published caption: "Axial computed tomography scan demonstrating bilateral acute cerebellar hemorrhage."
+
+## rad1-261226182996d-077
+- Image rocov2-train-016052: Krupp W et al. (2012), CC BY, via PubMed Central (PMC3351746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3351746>. Published caption: "Magnetic resonance imaging T1 weighted image past gadolinium shows a thickening of the dura, but no enhancement within the epidermoid tumor."
+
+## rad1-261226182996d-080
+- Image rocov2-valid-009314: Madhusankha KHD et al. (2021), CC BY, via PubMed Central (PMC8549576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549576>. Published caption: "Contrast CT angiogram demonstrating left internal carotid artery aneurysm"
+
+## rad1-261226182996d-087
+- Image rocov2-train-034200: De Tommasi A et al. (2007), CC BY, via PubMed Central (PMC1934909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1934909>. Published caption: "Sagittal T1 weighed MR showing the polycystic fronto-parietal tumour."

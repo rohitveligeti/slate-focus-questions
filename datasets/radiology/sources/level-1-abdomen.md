@@ -1573,3 +1573,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-098
 - Image rocov2-train-006116: Doycheva I et al. (2009), CC BY, via PubMed Central (PMC2666152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2666152>. Published caption: "A gallstone in the duodenum and a distended stomach was seen on CT scan."
+
+## rad1-261226182996d-005
+- Image rocov2-valid-009831: Chuang FJ et al. (2022), CC BY, via PubMed Central (PMC9359701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9359701>. Published caption: "Coronal view of a CT image of a large faecaloma in the sigmoid."
+
+## rad1-261226182996d-018
+- Image rocov2-train-049480: Araujo SA et al. (2010), CC BY, via PubMed Central (PMC2911159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2911159>. Published caption: "Computerized tomography of the abdomen showing hepatosplenomegaly."
+
+## rad1-261226182996d-019
+- Image rocov2-train-020720: Xu F et al. (2011), CC BY, via PubMed Central (PMC3118146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118146>. Published caption: "Contrast computed tomography revealing splenomegaly and varicose veins (triangles)."
+
+## rad1-261226182996d-022
+- Image rocov2-train-010885: Sinagra E et al. (2012), CC BY, via PubMed Central (PMC3475311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3475311>. Published caption: "Residual portal cavernoma showed at CT scan."
+
+## rad1-261226182996d-026
+- Image rocov2-train-028640: Zerti HM et al. (2021), CC BY, via PubMed Central (PMC8418819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418819>. Published caption: "Coronal CT demonstrates a large hematoma in the periduodenal region with a focus of active extravasation (blue arrow)."
+
+## rad1-261226182996d-027
+- Image rocov2-train-005721: Sheikh AAE et al. (2021), CC BY, via PubMed Central (PMC8121122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121122>. Published caption: "Axial plane of CT abdomen and pelvis two years prior to presentation with cholangitis and subsequent ERCP revealing pneumobilia (arrow)."
+
+## rad1-261226182996d-028
+- Image rocov2-train-012436: He Q et al. (2021), CC BY, via PubMed Central (PMC8008608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008608>. Published caption: "Splenic artery dissection with spleen infarction. Arrows indicate splenic artery dissection and infarction"
+
+## rad1-261226182996d-029
+- Image rocov2-train-028184: Steinbrück K et al. (2011), CC BY, via PubMed Central (PMC3195350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195350>. Published caption: "Preoperatory magnetic resonance of patient 1, showing the intrahepatic cystic dilatation of the bile ducts, especially on the right liver."
+
+## rad1-261226182996d-037
+- Image rocov2-valid-008741: Khanna K et al. (2022), CC BY, via PubMed Central (PMC9514005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9514005>. Published caption: "CT scan with IV contrast showing multiple liver abscesses (arrows)CT: computed tomography"
+
+## rad1-261226182996d-038
+- Image rocov2-train-043585: Kirmizi S et al. (2016), CC BY, via PubMed Central (PMC5118859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118859>. Published caption: "Hydatid cyst at the hepatic hilum, the cavernous transformation of the portal vein and patent superior mesenteric vein"
+
+## rad1-261226182996d-047
+- Image rocov2-train-013615: Abboud EC et al. (2018), CC BY, via PubMed Central (PMC6230413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230413>. Published caption: "CT scan showing some of the multiple ill-defined liver lesions concerning for metastatic disease in setting of a primary SBO."
+
+## rad1-261226182996d-049
+- Image rocov2-test-007531: Alfahhad MF et al. (2021), CC BY, via PubMed Central (PMC8684804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684804>. Published caption: "Coronal image of a non-contrast CT abdomen demonstrating a localized large high attenuation fluid (arrow) seen in the left side of the retroperitoneum suggestive of a hematoma"
+
+## rad1-261226182996d-057
+- Image rocov2-train-004940: Shaw AG et al. (2009), CC BY, via PubMed Central (PMC2783097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783097>. Published caption: "Computed tomography showing a right inferior rectus sheath hematoma."
+
+## rad1-261226182996d-066
+- Image rocov2-train-022175: Sankar S et al. (2008), CC BY, via PubMed Central (PMC2570680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570680>. Published caption: "Large duodenal tumor with brisk contrast enhancement."
+
+## rad1-261226182996d-067
+- Image rocov2-train-018923: Sar S et al. (2009), CC BY, via PubMed Central (PMC2740186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740186>. Published caption: "CT scan of the abdomen showing an appendix mass with a small abscess and a linear opaque foreign body."
+
+## rad1-261226182996d-068
+- Image rocov2-train-049448: Castelijn DAR et al. (2018), CC BY, via PubMed Central (PMC5843162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843162>. Published caption: "Abdominal ultrasound shows signs of an AAC with gall bladder wall thickening (white arrow).AAC, acute acalculous cholecystitis."
+
+## rad1-261226182996d-070
+- Image rocov2-train-015522: Heendeniya A et al. (2018), CC BY, via PubMed Central (PMC6221217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221217>. Published caption: "Coronal view of a T2-weighted magnetic resonance imaging (MRI) demonstrating multiple hydatid cysts of the liver."
+
+## rad1-261226182996d-084
+- Image rocov2-train-032533: Skovsen AP et al. (2013), CC BY, via PubMed Central (PMC3874342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874342>. Published caption: "CT-abdomen showing small bowel obstruction, radiodense foreign body (capsule endoscope), and intraperitoneal air."
+
+## rad1-261226182996d-088
+- Image rocov2-train-002176: Heinrich S et al. (2017), CC BY, via PubMed Central (PMC5578014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578014>. Published caption: "Computed tomography image of a tumor in the pancreatic head which surrounds the superior mesenteric artery (arrow: “unresectable”)."
+
+## rad1-261226182996d-089
+- Image rocov2-train-030307: Pokhrel B et al. (2021), CC BY, via PubMed Central (PMC8183308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183308>. Published caption: "Axial view of contrast CT (portal phase) showing occluding thrombus in the splenic vein and the portal vein (yellow arrow).CT, computed tomography"
+
+## rad1-261226182996d-093
+- Image rocov2-train-034415: Hanandeh A et al. (2019), CC BY, via PubMed Central (PMC6687419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6687419>. Published caption: "Initial CT scan illustrating the gallstone within the gallbladder (white arrow)"
+
+## rad1-261226182996d-095
+- Image rocov2-valid-001612: Lazenby C et al. (2022), CC BY, via PubMed Central (PMC8848636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8848636>. Published caption: "Transverse view of gastric intussusception"

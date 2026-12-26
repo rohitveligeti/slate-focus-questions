@@ -514,3 +514,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-083
 - Image rocov2-train-008685: Wadhwa L et al. (2021), CC BY, via PubMed Central (PMC8445006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8445006>. Published caption: "MRI T2 brain axial view. The image shows right orbital cellulitis and sinusitis (indicated by proptosis, enhancement of soft tissue, and sinuses)MRI: magnetic resonance imaging"
+
+## rad1-261226182996d-010
+- Image rocov2-train-044706: Tsilivigkos C et al. (2021), CC BY, via PubMed Central (PMC8223890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8223890>. Published caption: "Diffuse lipomatosis on CT scan"
+
+## rad1-261226182996d-030
+- Image rocov2-train-047082: Inaba T et al. (2015), CC BY, via PubMed Central (PMC4359859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4359859>. Published caption: "Contrast-enhanced computed tomography images of the tumor. A 2.8 cm sized tumor was present at the left parotid gland. The tumor was relatively circumscribed and contained a low-density area inside."
+
+## rad1-261226182996d-058
+- Image rocov2-test-006008: Inman BL et al. (2021), CC BY, via PubMed Central (PMC8791540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8791540>. Published caption: "Sagittal view of a large retropharyngeal abscess with extension into the mediastinum. White Arrows: Large retropharyngeal abscess with extension into the mediastinum"
+
+## rad1-261226182996d-060
+- Image rocov2-train-054422: Padmashree S et al. (2013), CC BY, via PubMed Central (PMC3681214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3681214>. Published caption: "Part of the OPG showing the presence of radiopaque foreign body in the region of right mental foramen."

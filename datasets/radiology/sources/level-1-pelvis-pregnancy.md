@@ -166,3 +166,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-092
 - Image rocov2-train-011868: Madaan S et al. (2021), CC BY, via PubMed Central (PMC8432423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432423>. Published caption: "Right adnexal sac with a live twin ectopic gestation of approximately seven weeks and two days. No intrauterine pregnancy."
+
+## rad1-261226182996d-061
+- Image rocov2-train-060074: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "Sagittal T2W MRI image shows thickening of the junctional zone in a patient with adenomyosis. The thickening is most marked posteriorly (arrow) and several small cystic spaces can be seen within it"
+
+## rad1-261226182996d-062
+- Image rocov2-train-034030: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Cesarean scar ectopic pregnancy by transvaginal ultrasound. The arrow indicates the thin myometrium (3 mm) between the bladder (indicated with the number 1) and the gestational sac"

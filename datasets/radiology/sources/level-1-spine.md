@@ -244,3 +244,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-094
 - Image rocov2-train-035838: Koul R et al. (2017), CC BY, via PubMed Central (PMC5726818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5726818>. Published caption: "- T2 weighted sagittal MRI spine shows long segment transverse myelitis from C1 to T7 level. (arrows)"
+
+## rad1-261226182996d-034
+- Image rocov2-train-021977: Gupta S et al. (2012), CC BY, via PubMed Central (PMC3419093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3419093>. Published caption: "Lateral radiograph of the cervical spine shows a fracture in the body of the C2 vertebra (small arrow) with increased soft tissue shadow in the prevertebral region (long arrow)."
+
+## rad1-261226182996d-036
+- Image rocov2-train-020836: Lacerda C et al. (2017), CC BY, via PubMed Central (PMC5748127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5748127>. Published caption: "Case 2: sagittal T2-weighted image showing lytic lesions at L2 and L3 vertebral bodies, intervertebral disc destruction, anterior epidural abscess (white arrow), and scoliotic deformity centered in L2-L3."
+
+## rad1-261226182996d-050
+- Image rocov2-train-048528: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Coronal CT section of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis shaped like a crown or halo around the dens."

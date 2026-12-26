@@ -1297,3 +1297,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-100
 - Image rocov2-train-005358: McCoy CE et al. (2017), CC BY, via PubMed Central (PMC5965447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965447>. Published caption: "Computed tomography of chest revealing rupture of right ventricle with leak of contrast and associated hemopericardium (white arrow)."
+
+## rad1-261226182996d-011
+- Image rocov2-train-039568: Sanjay P et al. (2007), CC BY, via PubMed Central (PMC2231347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2231347>. Published caption: "CT image showing bilateral popliteal artery aneurysms with extravasation of contrast-enhanced blood with surrounding aneurysm on the right side. (Arrow pointing to the popliteal artery)."
+
+## rad1-261226182996d-020
+- Image rocov2-train-059872: Zubaidi A (2009), CC BY, via PubMed Central (PMC2702950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702950>. Published caption: "Early selective splenic artery arteriogram demonstrates three aneurysms"
+
+## rad1-261226182996d-024
+- Image rocov2-train-010681: Selim M et al. (2020), CC BY, via PubMed Central (PMC7678884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7678884>. Published caption: "CT with contrast showing an isolated unruptured left common iliac artery aneurysm. CT: computed tomography"
+
+## rad1-261226182996d-032
+- Image rocov2-train-047485: Lo WL et al. (2015), CC BY, via PubMed Central (PMC4463952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4463952>. Published caption: "Sonography image showing an AAA in a longitudinal section. It shows the continuity of the aneurysm with the rest of the abdominal aorta"
+
+## rad1-261226182996d-042
+- Image rocov2-train-059539: Kurdi M et al. (2013), CC BY, via PubMed Central (PMC3800601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800601>. Published caption: "Anterior-posterior view of cerebral angiographic (DSA) image demonstrating an 8 mm right M3-MCA fusiform aneurysm and a 4 mm M2-MCA saccular aneurysm."
+
+## rad1-261226182996d-045
+- Image rocov2-train-045477: Plácido R et al. (2016), CC BY, via PubMed Central (PMC5059937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059937>. Published caption: "Pericardial effusion (arrows) in a patient with takotsubo syndrome. Cine CMR 4-chamber view (late systole)"
+
+## rad1-261226182996d-054
+- Image rocov2-train-025267: Salih M et al. (2021), CC BY, via PubMed Central (PMC7990021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7990021>. Published caption: "Pre-intervention arteriogram demonstrating high-grade stenosis of the left common carotid and brachiocephalic arteries."
+
+## rad1-261226182996d-055
+- Image rocov2-train-002657: Khalid U et al. (2017), CC BY, via PubMed Central (PMC5965226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965226>. Published caption: "Apical four-chamber view illustrating a pericardial effusion (straight arrow) along with right atrial collapse (curved arrow) during ventricular systole (Note the mitral valve [arrowhead] is closed.)"
+
+## rad1-261226182996d-074
+- Image rocov2-train-011677: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "An intramural blood pool (arrow) can be seen, feeding from an intercostal artery. This small blood collection appears in an otherwise thrombosed intramural hematoma (arrowhead)."
+
+## rad1-261226182996d-079
+- Image rocov2-train-015751: Nazareth J et al. (2011), CC BY, via PubMed Central (PMC3177937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177937>. Published caption: "Right coronary artery angiogram. The giant aneurysm is seen at the catheter tip."
+
+## rad1-261226182996d-081
+- Image rocov2-train-011793: Elbaz-Greener G et al. (2017), CC BY, via PubMed Central (PMC5458034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5458034>. Published caption: "Pericardial effusion and bilateral pleural effusion."
+
+## rad1-261226182996d-083
+- Image rocov2-train-033604: Ramcharan MM et al. (2020), CC BY, via PubMed Central (PMC7566978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566978>. Published caption: "Computed tomography angiogram showing a right common iliac occlusion (arrow)"
+
+## rad1-261226182996d-090
+- Image rocov2-train-035666: Aljabri B (2009), CC BY, via PubMed Central (PMC2702942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702942>. Published caption: "Aortography demonstrates a celiac artery aneurysm originating from its trifurcation with a patent gastroduodenal artery"
+
+## rad1-261226182996d-096
+- Image rocov2-test-008703: Khan Z et al. (2022), CC BY, via PubMed Central (PMC9286320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286320>. Published caption: "Severe stenosis at the level of ostium in the obtuse marginal branch of the left circumflex artery"
+
+## rad1-261226182996d-098
+- Image rocov2-train-049057: Montcriol A et al. (2009), CC BY, via PubMed Central (PMC2737767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737767>. Published caption: "Pre-operative transthoracic echocardiography showing mitral vegetation and mitral chordal rupture."
+
+## rad1-261226182996d-099
+- Image rocov2-train-009068: Puertas-Abreu E et al. (2012), CC BY, via PubMed Central (PMC3295660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295660>. Published caption: "Pericardial effusion with pleural effusion."

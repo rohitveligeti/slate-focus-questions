@@ -889,3 +889,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-093
 - Image rocov2-train-021011: Gündeş H et al. (2010), CC BY, via PubMed Central (PMC2984580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984580>. Published caption: "Computed Tomography (CT) scans of the wrist revealed a round hypodense cystic lesion of 10 mm in diameter."
+
+## rad1-261226182996d-002
+- Image rocov2-train-033544: Tiwari V et al. (2017), CC BY, via PubMed Central (PMC5585000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585000>. Published caption: "Case 3: Plain radiograph of the right knee—anteroposterior view. Presence of a bony outgrowth (yellow arrow) from the medial aspect of right proximal tibial metaphysis suggestive of an osteochondroma."
+
+## rad1-261226182996d-004
+- Image rocov2-train-006337: Blom AW et al. (2009), CC BY, via PubMed Central (PMC2823174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823174>. Published caption: "Preoperatively. Loose acetabular component and migration, leading to dislocation."
+
+## rad1-261226182996d-007
+- Image rocov2-train-055866: Shrestha BM et al. (2021), CC BY, via PubMed Central (PMC7900347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900347>. Published caption: "CT scan (oblique sagittal section) showing high density foreign body (rod) passing adjacent to S1 vertebrae from perineum to loin."
+
+## rad1-261226182996d-009
+- Image rocov2-test-009713: Hedge G et al. (2021), CC BY, via PubMed Central (PMC8506166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8506166>. Published caption: "Anteroposterior radiograph of the proximal femur with atypical femoral fracture in the left proximal femur. Note the lucent transverse fracture line with endosteal and periosteal beaking (arrow)."
+
+## rad1-261226182996d-012
+- Image rocov2-train-029414: Edwards SR et al. (2020), CC BY, via PubMed Central (PMC7431315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431315>. Published caption: "Anterior-Posterior radiograph showing the metatarsal fracture with osteophytic bone formation"
+
+## rad1-261226182996d-013
+- Image rocov2-test-001199: Almasri MS et al. (2021), CC BY, via PubMed Central (PMC8786579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786579>. Published caption: "Plain X-ray of the pelvis showing multiple innumerable lytic lesions involving the whole pelvic bones (black arrowhead). A pathological fracture of the left femur neck is noted (white arrowhead)."
+
+## rad1-261226182996d-021
+- Image rocov2-train-024381: Khanzada Z et al. (2011), CC BY, via PubMed Central (PMC3141712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141712>. Published caption: "Sagittal view magnetic resonance imaging (MRI) scans of the patient's right ankle showing rupture of the Achilles tendon."
+
+## rad1-261226182996d-043
+- Image rocov2-train-050187: Okoro T et al. (2010), CC BY, via PubMed Central (PMC2868823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2868823>. Published caption: "Hypertrophic non-union of the pathological fracture through the right ulna."
+
+## rad1-261226182996d-063
+- Image rocov2-train-052721: Trabelsi A et al. (2020), CC BY, via PubMed Central (PMC7436640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7436640>. Published caption: "Metaphyseal fracture of the radial neck"
+
+## rad1-261226182996d-069
+- Image rocov2-train-025583: Ersin M et al. (2020), CC BY, via PubMed Central (PMC8023973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8023973>. Published caption: "A case of severe CN with talar collapse."
+
+## rad1-261226182996d-071
+- Image rocov2-train-046215: Kumar N et al. (2016), CC BY, via PubMed Central (PMC5333665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333665>. Published caption: "Radiograph of Case One showing T-Type Acetabular fracture."
+
+## rad1-261226182996d-082
+- Image rocov2-valid-005237: Schlickewei C et al. (2022), CC BY, via PubMed Central (PMC9224582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224582>. Published caption: "A 62-year-old female patient presenting end-stage valgus tibiotalar osteoarthritis."
+
+## rad1-261226182996d-091
+- Image rocov2-train-053069: Yang Q et al. (2021), CC BY, via PubMed Central (PMC8341551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8341551>. Published caption: "A 42-year-old man fell from height and his X-ray examination revealed that a femoral intertrochanteric fracture had occurred and that the fracture was displaced."
+
+## rad1-261226182996d-094
+- Image rocov2-train-047753: Dauchy FA et al. (2009), CC BY, via PubMed Central (PMC2823166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823166>. Published caption: "CT scan with soft tissue window showing a 7 × 5 cm left psoas abscess (asterisk). The left infected implant has been removed."

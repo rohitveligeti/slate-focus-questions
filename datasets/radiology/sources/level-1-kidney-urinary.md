@@ -613,3 +613,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-095
 - Image rocov2-train-050429: Jandou I et al. (2021), CC BY, via PubMed Central (PMC8093895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093895>. Published caption: "Abdomino-pelvic CT revealed bladder tumor process budding at the expense of the left lateral wall."
+
+## rad1-261226182996d-023
+- Image rocov2-test-002778: Asleson L et al. (2022), CC BY, via PubMed Central (PMC9588280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588280>. Published caption: "Computed tomography (CT) abdomen and pelvis with contrast showing thrombosis of the left renal vein (arrow)"
+
+## rad1-261226182996d-025
+- Image rocov2-train-046700: Kohli HS et al. (2021), CC BY, via PubMed Central (PMC8425154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8425154>. Published caption: "Initial CT image showing the apparent benign left adrenal incidentaloma, which is homogenous, rounded, and has a low density measuring 24.1 mm (maximum diameter).CT: computed tomography"
+
+## rad1-261226182996d-033
+- Image rocov2-train-037768: Kowalski F et al. (2021), CC BY, via PubMed Central (PMC7889795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7889795>. Published caption: "CT scan (transverse plane) showing emphysematous cystitis (A) Bladder lumen with urine and gas (B) Gas bubbles in the bladder wall (C) The inflammatory process passes into right groin (gas bubbles in the right groin)."
+
+## rad1-261226182996d-035
+- Image rocov2-train-005762: Ferari C et al. (2020), CC BY, via PubMed Central (PMC7539112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7539112>. Published caption: "Coronal CT image showing evidence of emphysematous pyelonephritis (red arrow)."
+
+## rad1-261226182996d-051
+- Image rocov2-train-026205: Ongun S et al. (2014), CC BY, via PubMed Central (PMC4129924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129924>. Published caption: "Swelled and nonfunctional left kidney and a thrombus including left renal vein and inferior vena cava."
+
+## rad1-261226182996d-053
+- Image rocov2-train-022565: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Renal stone located at the pyeloureteric junction with accompanying hydronephrosis."
+
+## rad1-261226182996d-072
+- Image rocov2-train-010881: Magu S et al. (2010), CC BY, via PubMed Central (PMC2931127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931127>. Published caption: "Axial USG image of the right kidney reveals multiple cysts in the perirenal region and the region of the pelvis"
+
+## rad1-261226182996d-092
+- Image rocov2-train-023535: Modi P et al. (2009), CC BY, via PubMed Central (PMC2779970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779970>. Published caption: "A computed tomography showing crossed fused ectopia. The ectopic kidney is situated anterolateral to the orthotopic kidney"
