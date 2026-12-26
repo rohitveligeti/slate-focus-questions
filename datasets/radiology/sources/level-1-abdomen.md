@@ -3292,3 +3292,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-100
 - Image rocov2-valid-007285: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen showing peri-pancreatic inflammatory stranding in keeping with acute severe pancreatitis, with no evidence of necrosis."
+
+## rad1-2612262125fd6-001
+- Image rocov2-train-046945: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Contrast-enhanced midline sagittal CT image showing a 9.5 cm infrarenal AAA with mural thrombus. The yellow horizontal line denotes the level of the axial image in Figure 1.AAA: abdominal aortic aneurysm; CT: computed tomography"
+
+## rad1-2612262125fd6-016
+- Image rocov2-train-025404: Devgun P et al. (2013), CC BY, via PubMed Central (PMC3747401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747401>. Published caption: "Axial CT image with enteric contrast demonstrates multiple large “cysts” within the wall of the small bowel (arrows). Enteric contrast is visualized within the lumen of small bowel at the left side of the abdomen, without extravasation (dashed arrows)."
+
+## rad1-2612262125fd6-018
+- Image rocov2-train-012848: Mendes D et al. (2020), CC BY, via PubMed Central (PMC7752400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752400>. Published caption: "Case 5: CT scan of the abdomen and pelvis revealing a right rectus sheath hematoma. Large expansive oval formation depending on the abdominal wall of the right hemi‐abdomen, very markedly heterogeneous, with areas of greater and lesser density, compatible with"
+
+## rad1-2612262125fd6-019
+- Image rocov2-train-031233: Siddiqui RS et al. (2020), CC BY, via PubMed Central (PMC7749819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749819>. Published caption: "CT abdomen showing hypodense lesion in the liver, splenomegaly and retroperitoneal lymphadenopathy. A: Portocaval Lymph Nodes, B: Right Posterior Hepatic Lobe Hypodense Lesion, C: Paraaortic Retroperitoneal Lymphadenopathy, D: Enlarged Spleen"
+
+## rad1-2612262125fd6-026
+- Image rocov2-train-020283: Hobbs N et al. (2020), CC BY, via PubMed Central (PMC7813539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813539>. Published caption: "An axial cut CT scan showing small bowel dilation consistent with small bowel obstruction (white arrow indicates distended, fluid- and gas-filled small bowel; black arrow indicates the transition point at the ileocaecal valve)"
+
+## rad1-2612262125fd6-029
+- Image rocov2-train-027448: Cudia B et al. (2020), CC BY, via PubMed Central (PMC7779134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7779134>. Published caption: "Abdominal CT scan frame. Showing a cystic hypodense lesion with hyperdense content located between the mesenteric vessels in the left lower abdominal quadrant, which determines a dislocation of the intestinal loops and vessels along with hyperdensity of the su"
+
+## rad1-2612262125fd6-032
+- Image rocov2-train-043866: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Pancreatic lymphoma. Contrast-enhanced CT of the abdomen, showing an expansive, solid, hypovascularized lesion at the head of the pancreas (broad arrow). The lesion promotes stenosis of the biliary tract in its intrapancreatic portion, with upstream dilatation"
+
+## rad1-2612262125fd6-036
+- Image rocov2-train-008782: Ozaki Y et al. (2015), CC BY, via PubMed Central (PMC4307901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307901>. Published caption: "Enhanced computed tomography scan of the abdomen showing the multilocular cystic mass. Enhanced computed tomography scan showing a multilocular cystic mass (arrow) with enhanced septa, measuring 82 × 66 mm in liver segment 8."
+
+## rad1-2612262125fd6-042
+- Image rocov2-train-027167: Casella F et al. (2009), CC BY, via PubMed Central (PMC2740293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740293>. Published caption: "Computed Tomography scan of a 29 year old man with Klebsiella pneumoniae liver abscess. Abdominal Computed Tomography scan showing a 10 cm diameter Klebsiella related abscess. Notice, as a distinctive feature, the hypodense lesion with internal septa and irreg"
+
+## rad1-2612262125fd6-045
+- Image rocov2-train-047138: Rajesh S et al. (2015), CC BY, via PubMed Central (PMC4620257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620257>. Published caption: "Axial CECT image acquired in the portal venous phase showing enhancement of the caudate lobe (asterisk) while rest of the liver parenchyma in the periphery remains predominantly hypoenhancing. Thrombosed right and middle hepatic veins (white arrows) and IVC (b"
+
+## rad1-2612262125fd6-059
+- Image rocov2-train-013587: Ng JY et al. (2021), CC BY, via PubMed Central (PMC8462748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8462748>. Published caption: "Progress CT scan. CT Imaging six months after diagnosis showing persistent PVT with cavernous transformation of portal vein"
+
+## rad1-2612262125fd6-067
+- Image rocov2-train-007310: Stambo GW et al. (2007), CC BY, via PubMed Central (PMC2225468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2225468>. Published caption: "CT scan abdomen with contrast demonstrated highly vascular tumor with heterogeneous uptake pattern consistent with hepatic angiosarcoma."
+
+## rad1-2612262125fd6-069
+- Image rocov2-train-050905: Della Corte A et al. (2021), CC BY, via PubMed Central (PMC8509141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8509141>. Published caption: "Pre- and post-embolization angiography. A giant hemangioma with vascular afference from the left hepatic artery originating independently from the celiac trunk is identified (a). Embolization is performed with microparticles and Squid 18 to achieve complete le"
+
+## rad1-2612262125fd6-075
+- Image rocov2-train-014063: Mostbeck G et al. (2016), CC BY, via PubMed Central (PMC4805616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805616>. Published caption: "T1-weighted, fat-suppressed axial MRI after intravenous MRI contrast (gadoterate) in acute appendicitis: thickened appendix with Gd enhancement, minimal periappendiceal stranding"
+
+## rad1-2612262125fd6-080
+- Image rocov2-train-029273: Dadzan E et al. (2012), CC BY, via PubMed Central (PMC3295700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295700>. Published caption: "Computed tomography (CT) scan of the abdomen showing distended stomach compatible with gastric outlet obstruction (long black arrow), gallbladder fossa abscess (area of different density inside the liver) (white arrows), and free air inside the fossa (short bl"
+
+## rad1-2612262125fd6-089
+- Image rocov2-train-004484: Rodríguez Carnero P et al. (2017), CC BY, via PubMed Central (PMC5265192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265192>. Published caption: "32-year-old patient, recently travelling from Cameroon and with previous history of malaria, presenting with fever, chills, generalised abdominal pain, and myalgia. The image of an abdominal US scan depicts splenomegaly of 17 cm. Plasmodium falciparum was dete"
+
+## rad1-2612262125fd6-092
+- Image rocov2-valid-004020: Tamura T et al. (2022), CC BY, via PubMed Central (PMC9465250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465250>. Published caption: "Fundamental B-mode EUS for gallbladder wall thickening. Gallbladder adenocarcinoma: gallbladder wall thickening of more than 10 mm, hypoechoic internal echogenicity, inhomogeneous internal echo pattern, and disrupted wall layer."
+
+## rad1-2612262125fd6-096
+- Image rocov2-train-044063: Pamarthy R et al. (2020), CC BY, via PubMed Central (PMC7410023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410023>. Published caption: "A CT scan showing dilated small bowel without a transition point (suggesting intestinal pseudo-obstruction) in patient with adenocarcinoma of prostate (nonmetastatic)."

@@ -412,3 +412,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-034
 - Image rocov2-train-020312: Uresti MA et al. (2017), CC BY, via PubMed Central (PMC5224755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224755>. Published caption: "Figure 2: Magnetic resonance angiography that shows mass with characteristics of a hemolymphangioma."
+
+## rad1-2612262125fd6-039
+- Image rocov2-valid-007292: Reinicke T et al. (2022), CC BY, via PubMed Central (PMC8846374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846374>. Published caption: "Esophageal atresia with tracheoesophageal fistula.The feeding tube terminates in the proximal esophagus, with bowel gas noted throughout the abdomen. The appearance was suggestive of esophageal atresia with associated tracheoesophageal fistula."

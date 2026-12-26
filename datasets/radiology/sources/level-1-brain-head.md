@@ -1462,3 +1462,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-092
 - Image rocov2-train-031941: Aherne NJ et al. (2008), CC BY, via PubMed Central (PMC2633279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633279>. Published caption: "MR features of intracranial pilomatrix carcinoma. Coronal T1 weighted image (post intravenous contrast) demonstrating invasion of skull base with extension into intracranial cavity on left side from a large volume enhancing tumour mass arising from the cutaneo"
+
+## rad1-2612262125fd6-004
+- Image rocov2-valid-004762: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 55 years-old female with acute ischemic infarction involving the left middle cerebral artery territory. Patient presented with right hemiplegia that evolved over past 9 hours. Large ill-defined low density area (arrows) involvi"
+
+## rad1-2612262125fd6-006
+- Image rocov2-train-033232: Edzie EK et al. (2021), CC BY, via PubMed Central (PMC8065308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065308>. Published caption: "An axial non-enhanced CT scan of the brain of a 49-year-old woman, a known hypertensive who presented with a sudden onset of right hemiparesis, showing an area of hyperdensity at the left basal ganglia (red arrow) with minimal perilesional edema in keeping wit"
+
+## rad1-2612262125fd6-015
+- Image rocov2-train-049066: Andino-Ríos GG et al. (2018), CC BY, via PubMed Central (PMC5949168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5949168>. Published caption: "Coronal MRI T1 sequence with gadolinium. Intra- and suprasellar tumor with extension to the floor of third ventricle, after first surgery."
+
+## rad1-2612262125fd6-027
+- Image rocov2-valid-002164: Yacoub MS et al. (2022), CC BY, via PubMed Central (PMC9045554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045554>. Published caption: "CT Angiography of the brain indicates area of relative perfusion deficits in the left middle cerebral artery (MCA) territory. Cerebral blood flow of left MCA territory suggestive of 6mL of core infarct with less than 30% volume, shown in yellow color within a "
+
+## rad1-2612262125fd6-035
+- Image rocov2-valid-009643: Dalaqua M et al. (2022), CC BY, via PubMed Central (PMC8864690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864690>. Published caption: "Jugulotympanic paraganglioma. 61-year-old female presenting with hearing loss, right facial palsy, dysphagia, and Horner syndrome. Gadolinium-enhanced axial spin-echo T1WI showing an enhancing lesion (arrow) centered in right jugular foramen, involving the glo"
+
+## rad1-2612262125fd6-038
+- Image rocov2-valid-003633: Agapoff Iv JR (2022), CC BY, via PubMed Central (PMC8890893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890893>. Published caption: "Computerized tomography (CT) axial head without contrast showing intraparenchymal hemorrhage and secondary mass effect."
+
+## rad1-2612262125fd6-054
+- Image rocov2-train-047497: Copley PC et al. (2021), CC BY, via PubMed Central (PMC8116277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116277>. Published caption: "T2-weighted axial MRI. Large right-sided subdural haematoma with severe midline shift. In addition to effacement of the right lateral ventricle, there is enlargement of the trigone of the left lateral ventricle consistent with left-sided hydrocephalus"
+
+## rad1-2612262125fd6-060
+- Image rocov2-train-054147: Patel R et al. (2012), CC BY, via PubMed Central (PMC3542926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542926>. Published caption: "Hospital day 3 CT head without contrast: Diffuse subarachnoid blood products. There are also blood products layering within the occipital horns of the bilateral lateral ventricles. There are also subarachnoid blood products extending inferiorly surrounding the"
+
+## rad1-2612262125fd6-071
+- Image rocov2-train-008535: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 68-year-old male with clinical diagnosis of sporadic Alzheimer disease. Coronal T2W image shows diffuse mild to moderate brain parenchymal volume loss and bilateral hippocampal atrophy, right greater than left (asterisks)"
+
+## rad1-2612262125fd6-074
+- Image rocov2-valid-001378: Katragadda S et al. (2022), CC BY, via PubMed Central (PMC9336115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336115>. Published caption: "Head CT without contrast showing multifocal infarctions (white arrows)"
+
+## rad1-2612262125fd6-076
+- Image rocov2-test-006331: Hassel B et al. (2022), CC BY, via PubMed Central (PMC9372434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9372434>. Published caption: "Cystic glioblastoma. Note how the cyst is in close contact with tumor tissue (white asterisk) and the surrounding brain tissue, both white matter and overlying neocortex. Red asterisks indicate the zone of peri-tumoral edema."
+
+## rad1-2612262125fd6-094
+- Image rocov2-train-005171: Lallana EC et al. (2011), CC BY, via PubMed Central (PMC3151601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3151601>. Published caption: "A 54 year old woman with auto-immune hepatitis on treatment with azathioprine for five years who presented with sub-acute neurologic symptoms of right facial drooping and loss of vision in the right eye. MRI revealed a ring-enhancing pontine lesion. Pathologic"
+
+## rad1-2612262125fd6-100
+- Image rocov2-train-034127: Cavalheiro S et al. (2015), CC BY, via PubMed Central (PMC4564452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564452>. Published caption: "Intraventricular hemorrhage after endoscopic biopsy of a quadrigeminal plate lesion—pilocytic astrocytoma"

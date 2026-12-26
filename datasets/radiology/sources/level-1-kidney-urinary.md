@@ -1201,3 +1201,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-098
 - Image rocov2-train-039376: Choksi A et al. (2021), CC BY, via PubMed Central (PMC8486555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486555>. Published caption: "Intraoperative fluoroscopic cystography with images captured in the anterior-posterior view. Fluoroscopic images demonstrate the bladder perforation; however, with a single view, it is unclear whether the extravasation of contrast is intraperitoneal."
+
+## rad1-2612262125fd6-048
+- Image rocov2-valid-000027: Mirza N et al. (2022), CC BY, via PubMed Central (PMC9284839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284839>. Published caption: "Computer tomography image of chest/abdomen/pelvis showing adrenal mass on coronal plane. Image showing heterogenous 7.7 cm lesion in length (black arrow) appearing to be arising from left adrenal glands in contact with the upper pole of left kidney with areas "
+
+## rad1-2612262125fd6-070
+- Image rocov2-train-000022: Khougali HS et al. (2021), CC BY, via PubMed Central (PMC8020546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020546>. Published caption: "Abdominopelvic ultrasound scan showed ectopic kidneys at the hemi-pelvis, fused in their upper poles, normal size and texture of the kidneys with normal corticomedullary differentiation, no stones or obstructive changes"
+
+## rad1-2612262125fd6-078
+- Image rocov2-train-038772: Van den Driessche A et al. (2010), CC BY, via PubMed Central (PMC2905432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905432>. Published caption: "White arrow: typical string of beads pattern of the right renal artery. Dotted white arrow: thrombus formation in the right upper renal artery. Short black arrow: aneurysm formation. Long black arrow: renal infarction due to thrombus formation of the right mid"
+
+## rad1-2612262125fd6-087
+- Image rocov2-train-044820: Ntorkou AA et al. (2016), CC BY, via PubMed Central (PMC4815127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4815127>. Published caption: "Transverse T1-weighted image shows a well-demarcated left paratesticular mass, lying adjacent to the scrotal wall. The lesion (arrowhead) demonstrated mainly similar signal intensity, when compared to the ipsilateral displaced testis (arrow). Significant left "
+
+## rad1-2612262125fd6-099
+- Image rocov2-train-036140: Odak M et al. (2020), CC BY, via PubMed Central (PMC7681755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681755>. Published caption: "MRI of the abdomen without contrast showing a large heterogeneous mass arising from the superior aspect of the left kidney (red circle). Dense area (white arrow) contrasting with hypodense area (red arrow) suggesting the presence of fat and hypervascularity, i"

@@ -553,3 +553,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-039
 - Image rocov2-train-022952: Hermet M et al. (2012), CC BY, via PubMed Central (PMC3519695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3519695>. Published caption: "Magnetic imaging resonance scan showing persistent hypersignal of the right sacroiliac joint 3 months after diagnosis."
+
+## rad1-2612262125fd6-008
+- Image rocov2-test-007443: Jenko N et al. (2022), CC BY, via PubMed Central (PMC9271114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271114>. Published caption: "A sagittal T2 magnetic resonance image of the craniocervical junction in a 7-year-old girl with achondroplasia. T2 signal change is present in the cervical cord (arrow) without evidence of foramen magnum stenosis"
+
+## rad1-2612262125fd6-017
+- Image rocov2-train-038116: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Posterior rachischisis: axial CT image through the atlas (C1 vertebra) of the craniocervical junction of a road traffic accident victim (pedestrian versus car with “bullseye” impact of the victim’s head against the windscreen of the car) demonstrating a develo"
+
+## rad1-2612262125fd6-068
+- Image rocov2-train-032481: Patel R et al. (2016), CC BY, via PubMed Central (PMC5187466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5187466>. Published caption: "Axial view of MRI lumbar spine. T1 image with contrast depicting edema and erosive changes within vertebral body consistent with diskitis and osteomyelitis. Also figure demonstrates abscess extending into ventral epidural space."
+
+## rad1-2612262125fd6-073
+- Image rocov2-train-049717: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging Without Contrast of the Lumbar SpineAxial image of the lumbar spine revealing decreased size of the abscesses (see arrows) in the psoas muscles bilaterally"

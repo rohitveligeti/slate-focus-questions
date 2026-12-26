@@ -2557,3 +2557,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-083
 - Image rocov2-train-047611: Saa L et al. (2019), CC BY, via PubMed Central (PMC6516627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6516627>. Published caption: "Left lower extremity popliteal artery exhibiting significant collateral arteries. Arrows depict popliteal artery occlusion without vascular flow."
+
+## rad1-2612262125fd6-009
+- Image rocov2-train-001672: Khorolsky C et al. (2021), CC BY, via PubMed Central (PMC8369983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369983>. Published caption: "Chest computed tomography angiography demonstrating a large ventricular septal rupture in the mid inferior septal wall (arrows) with free communication between the right and left ventricles. LV, left ventricle; RV, right ventricle."
+
+## rad1-2612262125fd6-010
+- Image rocov2-train-050144: Dumic I et al. (2017), CC BY, via PubMed Central (PMC5742877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742877>. Published caption: "Axial CT image of the chest at the level of the main pulmonary artery bifurcation. Arrows denote two of the multiple pulmonary artery emboli (filling defects) which were observed bilaterally in this patient within both lobar and segmental pulmonary arteries."
+
+## rad1-2612262125fd6-022
+- Image rocov2-train-032285: Wenners A et al. (2013), CC BY, via PubMed Central (PMC3917422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3917422>. Published caption: "Postnatal transthoracal echocardiography (four chamber view): severe hypoplasia of the left ventricle with endocardial fibroelastosis and hypoplasia of the left atrium are seen. Abbreviations: LA, Left atrium; LV, Left ventricle; RA, Right atrium; RV, Right ve"
+
+## rad1-2612262125fd6-023
+- Image rocov2-test-009675: Kang KS et al. (2022), CC BY, via PubMed Central (PMC8846983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846983>. Published caption: "Abdominal aortic angiography revealing normal right-sided findings. In contrast, the left renal artery is totally occluded at the ostium (blue arrow) with angiographic appearance of a thrombus at the ostium with contrast staining."
+
+## rad1-2612262125fd6-024
+- Image rocov2-train-049020: Zhang C et al. (2016), CC BY, via PubMed Central (PMC5126397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126397>. Published caption: "Plain radiographic features of pulmonary artery dissection. Posteroanterior chest radiograph showing cardiac enlargement and pulmonary arterial overcirculation. Pulmonary arterial overcirculation is indicated by prominent pulmonary arterial segments and greatl"
+
+## rad1-2612262125fd6-033
+- Image rocov2-train-011528: Salhab K et al. (2018), CC BY, via PubMed Central (PMC6408248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6408248>. Published caption: "Type A dissection with a definite true and false lumen and an intramural hematoma. The dissection did not extend into the arch vessels; however, it extended down the abdominal aorta. The visceral segment was not compromised, but the left renal artery originate"
+
+## rad1-2612262125fd6-037
+- Image rocov2-train-029914: Tapia GP et al. (2015), CC BY, via PubMed Central (PMC4603058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4603058>. Published caption: "CT scan image. Axial view. LCCARS and Stanford B aortic dissection. (Blue arrow, dissected aberrant right subclavian artery; red arrow, right common carotid artery; purple arrow, left subclavian artery; yellow arrow, left common carotid artery; green arrow, tr"
+
+## rad1-2612262125fd6-041
+- Image rocov2-train-023615: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5426822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5426822>. Published caption: "Left common carotid artery DSA reveals stagnant flow in the extracranial left ICA (arrow) related to a complete occlusion of the downstream intracranial ICA.DSA - digital subtraction angiography; ICA - internal carotid artery."
+
+## rad1-2612262125fd6-043
+- Image rocov2-test-006335: Sirajuddin A et al. (2021), CC BY, via PubMed Central (PMC8262179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262179>. Published caption: "Exertional dyspnea in a 69-year-old man. (a) Curved multiplanar reformatted CCTA image of the right coronary artery (RCA) shows scattered calcified and noncalcified plaque within the proximal and mid vessel. There is an area of moderate (50%–69%) stenosis (arr"
+
+## rad1-2612262125fd6-053
+- Image rocov2-train-059800: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Celiac artery dissection. A 37-year-old male with known polyarteritis nodosa presented to ED with excruciating epigastric pain. Axial plane post-contrast CT image demonstrates the intimal flap in the celiac trunk consistent with isolated dissection (arrow). Th"
+
+## rad1-2612262125fd6-057
+- Image rocov2-test-005018: Abdelzaher A et al. (2022), CC BY, via PubMed Central (PMC8744377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8744377>. Published caption: "Internal carotid artery thrombus. 36-year-old-man with COVID-19 transferred to ICU on extracorporeal membrane oxygenation, developed acute onset of quadriplegia. Axial image from a CT angiogram shows acute thrombus within the right internal carotid artery (arr"
+
+## rad1-2612262125fd6-063
+- Image rocov2-train-013105: Panagiotou M et al. (2008), CC BY, via PubMed Central (PMC2383893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2383893>. Published caption: "Coronary angiography. Coronary angiography, white arrow denote major atrial branch of the right coronary artery supplying the left atrial tumor mass, marked neovascularity with clusters of tortuous vessels, and blood pooling (light arrow)."
+
+## rad1-2612262125fd6-079
+- Image rocov2-train-024821: Nazir S et al. (2013), CC BY, via PubMed Central (PMC3863516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3863516>. Published caption: "Axial slice from contrast-enhanced CT study demonstrating direct communication and erosion of the abscess cavity into the anterior ascending aorta resulting in a localised peri-aortic area of contrast extravasation (black arrowhead)."
+
+## rad1-2612262125fd6-082
+- Image rocov2-train-035791: Bruegger D et al. (2011), CC BY, via PubMed Central (PMC3082235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3082235>. Published caption: "Postoperative contrast-enhanced computed tomography scan confirming development of a large intramural hematoma almost obliterating the left atrial chamber. RA: right atrium; RV: right ventricle; LA: left atrium; LV: left ventricle; H: intramural hematoma; A: d"
+
+## rad1-2612262125fd6-091
+- Image rocov2-valid-006462: Alrefaee A et al. (2022), CC BY, via PubMed Central (PMC9250348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250348>. Published caption: "Transthoracic echocardiogram without contrast agent, demonstrating left ventricular apical thrombus (red arrow)"

@@ -3256,3 +3256,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-099
 - Image rocov2-train-035283: Gennatas S et al. (2013), CC BY, via PubMed Central (PMC3640977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3640977>. Published caption: "Chest CT showing disease response and a 50% left-sided pneumothorax. Staging CT scan following 4 weeks of treatment showing disease response and a 50% left-sided pneumothorax on ‘lung windows’."
+
+## rad1-2612262125fd6-007
+- Image rocov2-train-049018: Drekolias D et al. (2020), CC BY, via PubMed Central (PMC7781781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781781>. Published caption: "CT angiography revealed bilateral pleural effusions (orange arrows) with no signs of any inflammatory process and no pulmonary embolism."
+
+## rad1-2612262125fd6-011
+- Image rocov2-test-009391: Föh B et al. (2022), CC BY, via PubMed Central (PMC8857824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857824>. Published caption: "Chest X-ray at admission. White arrows indicate pleural masses, initially interpreted as possible mesothelioma"
+
+## rad1-2612262125fd6-012
+- Image rocov2-train-044604: Chmielecki J et al. (2021), CC BY, via PubMed Central (PMC7946485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946485>. Published caption: "Computed tomography of chest cavity after intravenous contrast injection in axial plane. Free fluid in the right pleurum with atelectasis of the right lung and mediastinal shift. ∗Free fluid in pleural cavity. L: lung; M: mediastinum."
+
+## rad1-2612262125fd6-014
+- Image rocov2-train-041464: Shabrawishi M et al. (2021), CC BY, via PubMed Central (PMC8142794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142794>. Published caption: "Frontal chest X‐ray showing lobar consolidation of the right upper lobe and sublobar consolidation of the left upper lobe with possible central cavitation"
+
+## rad1-2612262125fd6-030
+- Image rocov2-train-015241: Raval JJ et al. (2021), CC BY, via PubMed Central (PMC8201668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8201668>. Published caption: "An axial view on computed tomography (CT) chest imaging obtained after the patient’s rapid cardiopulmonary decline demonstrating dense pulmonary consolidations, diffuse pulmonary nodules, and moderate pericardial (black arrow) and bilateral pleural effusions w"
+
+## rad1-2612262125fd6-044
+- Image rocov2-train-019306: İyikesici MS et al. (2017), CC BY, via PubMed Central (PMC5589510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5589510>. Published caption: "Whole body (18F)-FDG-PET-CT scan showing a 77 mm x 55 mm primary tumor in the left breast (arrow 1), multiple widespread liver masses (arrow 2), and an upper left nodular abdominal lesion (arrow 3).The metastases are so widespread, the use of arrows is nearly "
+
+## rad1-2612262125fd6-047
+- Image rocov2-train-021185: Andronikou S et al. (2017), CC BY, via PubMed Central (PMC5608781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608781>. Published caption: "Longitudinal US of the right chest in a 6-year-old girl demonstrates a large, uncomplicated effusion (white arrows) surrounding a consolidated underlying lung (black arrow) and filling the costophrenic angles, anteriorly and posteriorly. The patient was referr"
+
+## rad1-2612262125fd6-050
+- Image rocov2-train-008423: Almutairi A et al. (2018), CC BY, via PubMed Central (PMC5976941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5976941>. Published caption: "Axial T2 weighted image shows a large cyst in the right lower lobe representing parenchymal hydatid cyst (blue arrow); there is also a large cyst with air seen in the left lower lobe representing hydatid cyst in the left lung (green arrow)."
+
+## rad1-2612262125fd6-051
+- Image rocov2-train-032984: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Miliary tuberculosis. A 65-year-old female with dyspnea was admitted as her pneumonia was not improving despite treatment. The CT was performed with a suspicion of pulmonary embolism. The images show multiple small cavitary nodules in the upper and lower lobes"
+
+## rad1-2612262125fd6-056
+- Image rocov2-train-034337: de Melo ASA et al. (2017), CC BY, via PubMed Central (PMC5746881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5746881>. Published caption: "A 65-year-old male victim of a knife attack. Axial CT scan of the chest showing laceration and contusion of the right lung, accompanied by a misaligned rib fracture and lesion of the adjacent intercostal musculature, with hemopneumothorax. Extensive soft-tissu"
+
+## rad1-2612262125fd6-058
+- Image rocov2-valid-005131: Iovine E et al. (2022), CC BY, via PubMed Central (PMC9024723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9024723>. Published caption: "Chest X-ray performed in the emergency department. The exam showed an extensive and inhomogeneous hypodiaphania extending from the upper third to the lower third of the right lung as for pneumonia with a pleural effusion in the right hemithorax associated. The"
+
+## rad1-2612262125fd6-064
+- Image rocov2-valid-004831: Musolino AM et al. (2021), CC BY, via PubMed Central (PMC8770918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8770918>. Published caption: "Grayscale lung ultrasound examination (transverse scan between intercostal fields; linear probe with 12 MHz frequency) of a 7-year-old boy with bacterial lobar pneumonia, shows hepatized subpleural consolidation with fluid bronchograms (arrows) and fibrinous i"
+
+## rad1-2612262125fd6-077
+- Image rocov2-train-039137: Kobak S (2020), CC BY, via PubMed Central (PMC7841089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7841089>. Published caption: "Thorax CT showed bilateral hilar lymphadenopathy (grade 1 sarcoidosis) – 3months after delivery."
+
+## rad1-2612262125fd6-085
+- Image rocov2-test-004283: Durrani M et al. (2022), CC BY, via PubMed Central (PMC8713193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713193>. Published caption: "Chest X-ray of a COVID positive, middle aged female patient showing homogenous consolidation in bilateral lung fields predominantly in peripheral distribution in mid and lower zones with obscuration of cardiac and diaphragmatic silhouette and costophrenic angl"
+
+## rad1-2612262125fd6-088
+- Image rocov2-train-018127: Biswas S et al. (2014), CC BY, via PubMed Central (PMC3926366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3926366>. Published caption: "Postprocedural chest X-ray showing right mediastinal hematoma. Thoracic and vascular surgery team was consulted immediately and the decision was made to emergently take the patient to the operating room for evacuation of a mediastinal hematoma. Central and art"
+
+## rad1-2612262125fd6-097
+- Image rocov2-train-019144: Saad AB et al. (2019), CC BY, via PubMed Central (PMC7906545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906545>. Published caption: "Chest X ray-case 1: persistent left basal consolidation (white star) with a left mediastinal attraction (white arrow)"
+
+## rad1-2612262125fd6-098
+- Image rocov2-train-023135: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "Plate atelectasis/discoid atelectasis (arrow) is common following thoraco-abdominal surgery and administration of a general anesthetic"

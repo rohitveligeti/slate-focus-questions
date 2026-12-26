@@ -946,3 +946,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-097
 - Image rocov2-train-023389: Hernandez JM et al. (2021), CC BY, via PubMed Central (PMC7870094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870094>. Published caption: "CT facial bones with contrast showing left-sided pre-septal cellulitis and probable subdermal fluid collection (yellow arrow)CT: computed tomography"
+
+## rad1-2612262125fd6-021
+- Image rocov2-test-000657: Pabbisetti D et al. (2022), CC BY, via PubMed Central (PMC9461726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461726>. Published caption: "Post-contrast SPGR coronal—intensely enhancing tumor along the right ECA (orange arrows)—perivascular spread. Right CCA bifurcation is labeled with green arrow. Perineural tumor component along right mandibular nerve through widened foramen ovale is labelled w"
+
+## rad1-2612262125fd6-040
+- Image rocov2-train-012349: Alves IDS et al. (2021), CC BY, via PubMed Central (PMC8029935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029935>. Published caption: "Coronal CT of the paranasal sinuses showing a bone defect in the floor of the left maxillary sinus (red arrow), which corresponds to an oroantral fistula causing odontogenic sinusitis. Note also the radicular amputation of the adjacent tooth (blue arrow)."
+
+## rad1-2612262125fd6-046
+- Image rocov2-test-002195: Moscona-Nissan A et al. (2022), CC BY, via PubMed Central (PMC8813562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8813562>. Published caption: "Contrasted supra-aortic trunk angiotomography. An axial cut after common carotid bifurcation, showing right and left carotid body tumors"
+
+## rad1-2612262125fd6-049
+- Image rocov2-train-016360: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Choroidal melanoma. USG reveals a lenticular-shaped mass (arrow) deeply embedded in, and arising from, the choroid in an adult woman with a history of gradual loss of vision in her right eye (R). The mass is moderately reflective a sign suggestive of choroidal"
+
+## rad1-2612262125fd6-072
+- Image rocov2-train-056501: Nada G et al. (2017), CC BY, via PubMed Central (PMC5398241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5398241>. Published caption: "Axial CT scan of the neck revealed a well-defined mass of a very low-density without enhancement, highly suggestive of lipoma. This lesion, which was encapsulated, arose from the left para-laryngeal space (arrow)"
+
+## rad1-2612262125fd6-086
+- Image rocov2-valid-008417: Soimu G et al. (2022), CC BY, via PubMed Central (PMC9271348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271348>. Published caption: "Solid ameloblastoma mimicking apical periodontitis. Well-defined unilocular radiolucency in the anterior mandible extending from the left lateral incisor to the right second premolar, causing teeth displacement and root resorption (Courtesy: Drs. Roberto Basto"

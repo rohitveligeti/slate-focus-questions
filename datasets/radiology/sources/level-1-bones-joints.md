@@ -1654,3 +1654,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125a3b-095
 - Image rocov2-train-035890: Wolf O et al. (2021), CC BY, via PubMed Central (PMC7862175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7862175>. Published caption: "Axial CT slice in the scapular plane displaying glenoid retroversion of >30°, as often seen in dysplastic Walch C type glenoids. The greater tuberosity is detached from the humeral head in this four‐part proximal humeral fracture."
+
+## rad1-2612262125fd6-002
+- Image rocov2-train-050995: Flanigan DC et al. (2011), CC BY, via PubMed Central (PMC3087231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087231>. Published caption: "CT three months after injury shows a posterior lip right acetabular fracture with bridging bone at the posterior margin of the fragment"
+
+## rad1-2612262125fd6-003
+- Image rocov2-train-033821: Suttie SA et al. (2008), CC BY, via PubMed Central (PMC2531122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531122>. Published caption: "Anteroposterior view of right shoulder 10 weeks after the primary injury, revealing malalignment of fracture ends and attempts at formation of primary callus (arrow)."
+
+## rad1-2612262125fd6-005
+- Image rocov2-test-009932: Shiraz A et al. (2022), CC BY, via PubMed Central (PMC8912197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912197>. Published caption: "CTA of the right upper limb. CTA of the right upper limb shows extensive emphysema and edema in the entire right upper limb in subcutaneous and deep soft tissues. Right brachiocephalic trunk, subclavian, axillary, brachial, radial, and ulnar arteries are gross"
+
+## rad1-2612262125fd6-013
+- Image rocov2-train-054587: Calvo NJ et al. (2021), CC BY, via PubMed Central (PMC7971712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971712>. Published caption: "T1-weighted turbo spin echo MRI without contrast of the right thigh in axial plane. A 20 × 6 × 5 cm multi-loculated mass (yellow arrow) with a superior lipogenic component and inferior non-lipogenic component (9 × 5 × 5 cm). There is no invasion of the femur ("
+
+## rad1-2612262125fd6-025
+- Image rocov2-test-006614: Jorgensen C et al. (2021), CC BY, via PubMed Central (PMC8610474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610474>. Published caption: "Anterior-posterior and oblique plain radiograph of the right hand demonstrates fractures through the radial aspect of the base of the third metacarpal (black arrows) with dorsal carpometacarpal dislocations of the third through fifth metacarpals (white arrow)."
+
+## rad1-2612262125fd6-028
+- Image rocov2-train-003430: Weber CD et al. (2021), CC BY, via PubMed Central (PMC8226590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8226590>. Published caption: "(a–i). Patella Dislocation. (a) Patella sunrise view, suggestive of MPFL and MPTL avulsion, a large osteochondral defect of the patella, and a displaced fragment in the lateral gutter. (b,c) MRI of the left knee, joint effusion, osteochondral fracture of the p"
+
+## rad1-2612262125fd6-031
+- Image rocov2-test-008638: Maisi N et al. (2022), CC BY, via PubMed Central (PMC9450209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450209>. Published caption: "Avascular necrosis (T2 STIR sequence at the coronal level:Grade III Avascular necrosis of the right femoral head: Pathological focus on subchondral surface of the bone, which is surrounded by a double linear halo (yellow arrow) and an extensive bone edema (red"
+
+## rad1-2612262125fd6-034
+- Image rocov2-train-000632: Neto N et al. (2016), CC BY, via PubMed Central (PMC4805620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805620>. Published caption: "Intraosseous ganglion cyst of the tibia incidentally depicted in a 40-year-old man who underwent an MRI scan due to intermittent, subacute non-specific knee pain. Sagittal FS PD-WI shows a metaepiphyseal, large, multiloculated cystic lesion of the tibia, which"
+
+## rad1-2612262125fd6-052
+- Image rocov2-train-049892: Hong SH et al. (2009), CC BY, via PubMed Central (PMC2766750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766750>. Published caption: "Two weeks after symptom onset, a callus was formed at the fracture site."
+
+## rad1-2612262125fd6-055
+- Image rocov2-train-023856: Elias I et al. (2008), CC BY, via PubMed Central (PMC2329634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2329634>. Published caption: "Sagittal STIR MR image of a 25-year-old male shows patchy edema signal within the body of the talus (long arrow), which extends to the subchondral region of the talar dome (short arrow). This same edema pattern was observed in nine of the twelve ankles and may"
+
+## rad1-2612262125fd6-065
+- Image rocov2-train-033489: Vande Berg B et al. (2016), CC BY, via PubMed Central (PMC6100418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100418>. Published caption: "Hill Sachs lesion (black arrow) seen as a cortical depression of the postero-superior aspect of the humeral head. This depression is located medial to the head-neck junction (arrowhead). A Bankart lesion (fracture of the antero-inferior aspect of the glenoid r"
+
+## rad1-2612262125fd6-081
+- Image rocov2-train-014600: Kocutar T et al. (2016), CC BY, via PubMed Central (PMC6180849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180849>. Published caption: "X-ray image of the right shoulder. A wide, lucent fracture line without dislocation between the fragments is seen at the distal third of the right clavicle (black arrow). The X-ray was taken during the patient’s first visit to the emergency department and was "
+
+## rad1-2612262125fd6-084
+- Image rocov2-train-003668: Sampaio PCM et al. (2017), CC BY, via PubMed Central (PMC5563016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5563016>. Published caption: "Right knee magnetic resonance image: joint effusion with synovitis signs. Patient presented with intense pain on the right knee, with increased capitation in bone scintigraphy, medial compartment tibiofemoral joint space narrowing and suprapatellar synovial bu"
+
+## rad1-2612262125fd6-093
+- Image rocov2-train-008502: Sterian A et al. (2015), CC BY, via PubMed Central (PMC4656969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656969>. Published caption: "Right femur bowing after 2 fractures in the middle section and right tibia bowing after 3 fractures"
+
+## rad1-2612262125fd6-095
+- Image rocov2-train-039066: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous arthritis of the metacarpophalangeal joint. Coronal, fat-suppressed T2W MRI shows hyperintense bone marrow edema on both sides of the third metacarpophalangeal joint with joint fluid effusion. The margin of the subchondral cortical bone of the head"

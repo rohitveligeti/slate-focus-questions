@@ -292,3 +292,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-072
 - Image rocov2-train-043099: Al-Oufi D et al. (2021), CC BY, via PubMed Central (PMC8020610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020610>. Published caption: "Pelvic radiograph showing a radio-opaque object (yellow arrow), most likely representing a disk battery foreign body at the lower part of the pelvic cavity (vagina)."
+
+## rad1-2612262125fd6-020
+- Image rocov2-train-010752: Lee MS et al. (2018), CC BY, via PubMed Central (PMC6040737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6040737>. Published caption: "A 28-year-old woman with torsed left ovarian mature teratoma.Coronal contrast-enhanced CT scan shows a thickened pedicle (curved arrow) left superior to the fatty mass (asterisk). Denting (arrow) of the mass surface at the attachment site of the thickened pedi"
+
+## rad1-2612262125fd6-061
+- Image rocov2-train-013971: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Sagittal T2-weighted MR image of a 56-year-old female (same case as in Fig. 15) with mature cystic teratoma shows chemical shift artefact (arrowheads) in the interface of two different hyperintense layers. Note that the complete gravity-dependent layering of t"
+
+## rad1-2612262125fd6-062
+- Image rocov2-test-000678: Reddy R (2021), CC BY, via PubMed Central (PMC8730798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8730798>. Published caption: "Transverse ultrasonography image demonstrating a heterogeneous intrauterine mass containing multiple cystic spaces. Note the absent fetal parts with an associated snow-storm appearance consistent with features of complete molar pregnancy."
+
+## rad1-2612262125fd6-066
+- Image rocov2-train-035144: Awwad A et al. (2018), CC BY, via PubMed Central (PMC6319536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319536>. Published caption: "A 64-year-old polytrauma female patient admitted with reduced consciousness, pelvic fracture dislocation and right pelvic haematoma. Urgent arterial phase trauma CT scan (1 mm slice thickness) axial image showing a high-density focus (red arrow) representing c"
+
+## rad1-2612262125fd6-083
+- Image rocov2-train-024155: Takagi H et al. (2018), CC BY, via PubMed Central (PMC6142723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6142723>. Published caption: "Pretreatment magnetic resonance imaging of our patient with endometriosis. Axial T1-weighted imaging at the first consultation. Two ovarian tumors (tumor size: right < left) show high-intensity signals (arrows), and the internal structure shows a blood-resista"
+
+## rad1-2612262125fd6-090
+- Image rocov2-valid-005966: Chow L et al. (2021), CC BY, via PubMed Central (PMC8590682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590682>. Published caption: "46-year-old woman with FIGO stage 1 vulvar adenoid cystic carcinoma of the left Bartholin gland. Axial PET-CT shows an intensely FDG-avid soft tissue mass (arrow). There was no evidence of lymphadenopathy or distant metastases (not shown). The pathologic stagi"
