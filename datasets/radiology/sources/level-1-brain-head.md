@@ -244,3 +244,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-090
 - Image rocov2-train-023753: Hermstad E et al. (2010), CC BY, via PubMed Central (PMC2823146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823146>. Published caption: "CT image of patients skull fractures and fragmentation with acute intracerebral hemorrhage and midline shift"
+
+## rad1-2612261613755-037
+- Image rocov2-train-046270: Gungor A et al. (2015), CC BY, via PubMed Central (PMC4515254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515254>. Published caption: "Coronal T2-weighted MR image showing giant saccular aneurysm."
+
+## rad1-2612261613755-058
+- Image rocov2-valid-002207: Abbott A et al. (2021), CC BY, via PubMed Central (PMC8525692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525692>. Published caption: "MRI of the head with extensive confluent vasogenic edema within the bitemporal lobes"
+
+## rad1-2612261613755-059
+- Image rocov2-train-033613: Choi CK et al. (2013), CC BY, via PubMed Central (PMC3623113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623113>. Published caption: "Sagittal magnetic resonance image of Arnold-Chiari type I malformation. White arrow denotes the 7 mm tonsillar herniation from the cerebellum. No syringomyelia is seen."
+
+## rad1-2612261613755-060
+- Image rocov2-train-056469: Ali A et al. (2020), CC BY, via PubMed Central (PMC7430660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430660>. Published caption: "CT scan brain showing a large right frontal lobe hemorrhage (red arrow) and cortical thickening of the skull (yellow arrows)."
+
+## rad1-2612261613755-086
+- Image rocov2-test-005545: Gohal SO et al. (2021), CC BY, via PubMed Central (PMC8785805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785805>. Published caption: "T1-weighted MR image with a contrast-enhancement shows cerebral abscess (arrow).MR: magnetic resonance"

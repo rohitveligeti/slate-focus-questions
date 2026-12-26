@@ -97,3 +97,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-035
 - Image rocov2-train-049715: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging with Contrast of the Lumbar SpineAxial image of the lumbar spine revealing multiple abscesses (see arrows) in the psoas muscles with prevertebral inflammation"
+
+## rad1-2612261613755-001
+- Image rocov2-train-033027: van der Haert L et al. (2018), CC BY, via PubMed Central (PMC6293180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6293180>. Published caption: "Radiography showing the dorso‐lumbar scoliosis, before correction"

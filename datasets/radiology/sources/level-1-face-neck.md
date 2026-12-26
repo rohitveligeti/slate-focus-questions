@@ -169,3 +169,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-080
 - Image rocov2-train-033069: Venkitaraman R et al. (2007), CC BY, via PubMed Central (PMC2186337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2186337>. Published caption: "Computerised Tomograph of the orbit showing the lacrimal sac tumour with contrast enhancement."
+
+## rad1-2612261613755-014
+- Image rocov2-train-043349: Shahidi S et al. (2020), CC BY, via PubMed Central (PMC7463335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7463335>. Published caption: "Pre-op MRI scan (coronal plane). Preoperative MRI T2 sequence showing the tumour measuring 40 × 23 mm obstructing the frontal sinus drainage pathway with infraorbital extension and bowing of the nasal septum."
+
+## rad1-2612261613755-032
+- Image rocov2-train-055786: Desai B et al. (2011), CC BY, via PubMed Central (PMC3199233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3199233>. Published caption: "Extensive hemorrhage into sinus cavities."
+
+## rad1-2612261613755-040
+- Image rocov2-train-006167: Abad S et al. (2009), CC BY, via PubMed Central (PMC2633272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633272>. Published caption: "Cervical spine radiograph showing pellet and haematoma."
+
+## rad1-2612261613755-042
+- Image rocov2-train-017761: Gupta B et al. (2011), CC BY, via PubMed Central (PMC3195808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195808>. Published caption: "X-ray lateral view showing a radio-opaque foreign body at the junction of C5-C6 vertebrae (level of laryngeal ventricle)."
+
+## rad1-2612261613755-048
+- Image rocov2-train-049848: Mody MD et al. (2016), CC BY, via PubMed Central (PMC4834160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4834160>. Published caption: "Neck CT showing patient's left glottis tumor."
+
+## rad1-2612261613755-051
+- Image rocov2-train-014505: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Orbital abscess: coronal post gadolinium T1WI shows peripheral enhancement of the lesions (arrows), indicative of abscess. T. 1WI - T1-weighted image"
+
+## rad1-2612261613755-082
+- Image rocov2-valid-009554: Houle AN et al. (2021), CC BY, via PubMed Central (PMC8630978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8630978>. Published caption: "Computed tomography scan coronal section displayed the right lateral orbit subperiosteal abscess (black arrow) and right maxillary sinusitis."
+
+## rad1-2612261613755-097
+- Image rocov2-train-042745: Ved R et al. (2016), CC BY, via PubMed Central (PMC5099476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099476>. Published caption: "Arterial phase CT neck: axial view of neck haematoma demonstrating compression of the intubated trachea."

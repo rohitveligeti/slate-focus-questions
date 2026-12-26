@@ -229,3 +229,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-064
 - Image rocov2-train-043844: Ioannou M et al. (2009), CC BY, via PubMed Central (PMC2769434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769434>. Published caption: "Preoperative T1-weighted MR image demonstrates a multinodular tumor of the posterior tibial nerve."
+
+## rad1-2612261613755-005
+- Image rocov2-train-015058: Panagiotopoulos E et al. (2009), CC BY, via PubMed Central (PMC2726542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726542>. Published caption: "Plain radiograph showing gross displacement at the fracture site."
+
+## rad1-2612261613755-010
+- Image rocov2-test-003592: Yang I et al. (2022), CC BY, via PubMed Central (PMC8822200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8822200>. Published caption: "Medial dislocation. The outline of the dislocated bearing can be seen in black and has been positioned using the bearing markers (parallel lines between the femoral and tibial component)."
+
+## rad1-2612261613755-015
+- Image rocov2-train-027937: Pandit S et al. (2009), CC BY, via PubMed Central (PMC2740206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740206>. Published caption: "Radiograph of Case #3. Fracture through scaphoid located just distal to waist with mild displacement. Slight widening of the scapholunate interval is also noted. No avascular necrosis is evident."
+
+## rad1-2612261613755-029
+- Image rocov2-train-002309: Buchancová J et al. (2008), CC BY, via PubMed Central (PMC2993488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2993488>. Published caption: "Skeletal fluorosis (Stage II–III). Osteosclerosis of diaphyses of forearm and calcification in membrana interossea (arrows)."
+
+## rad1-2612261613755-030
+- Image rocov2-train-002916: Sharff K et al. (2015), CC BY, via PubMed Central (PMC4475530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4475530>. Published caption: "Abscesses around the left knee joint."
+
+## rad1-2612261613755-034
+- Image rocov2-train-024123: Rapp M et al. (2011), CC BY, via PubMed Central (PMC3046000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3046000>. Published caption: "Incomplete filling of the cyst. Acute pathologic fracture of the right proximal humerus."
+
+## rad1-2612261613755-035
+- Image rocov2-test-009084: Papaioannou I et al. (2022), CC BY, via PubMed Central (PMC9038585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038585>. Published caption: "Anteroposterior plain radiogram of the hip and pelvis on admission to the emergency department.Yellow arrows demonstrate the fracture line of the left proximal femur."
+
+## rad1-2612261613755-043
+- Image rocov2-train-032463: Shu HT et al. (2021), CC BY, via PubMed Central (PMC7854336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854336>. Published caption: "Coronal T2-weighted MRI of the left knee in patient 2Coronal T2-weighted MRI of the left knee demonstrating rupture of the LCL (red arrow)."
+
+## rad1-2612261613755-049
+- Image rocov2-train-003228: Oliver ND et al. (2012), CC BY, via PubMed Central (PMC3523589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523589>. Published caption: "Coronal STIR MRI image showing high signal change in the right thigh associated with intramuscular oedema."
+
+## rad1-2612261613755-062
+- Image rocov2-test-004424: Tang B et al. (2021), CC BY, via PubMed Central (PMC8524955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8524955>. Published caption: "Ankle MRI of the 18-year-old young male patient. T2-weighted sagittal view of the ankle MRI revealed a 0.94 × 0.82 × 1.58 cm, well-defined, cystic structure in medial, central talus (arrow)"
+
+## rad1-2612261613755-065
+- Image rocov2-test-001297: Speer CG et al. (2021), CC BY, via PubMed Central (PMC8542153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8542153>. Published caption: "Prereduction anteroposterior ankle radiograph showing medial dislocation of the talus."
+
+## rad1-2612261613755-068
+- Image rocov2-train-028480: Parkar AP (2016), CC BY, via PubMed Central (PMC6100662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100662>. Published caption: "Total rupture of the graft, no visible fibres on sagittal T2-weighted MRI (arrow)."
+
+## rad1-2612261613755-076
+- Image rocov2-train-033092: Jackson C et al. (2018), CC BY, via PubMed Central (PMC6230414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230414>. Published caption: "Atypical subtrochanteric femur fracture: Initial identification of atypical subtrochanteric femur fractures can be identified by characteristic lateral cortical thickening."
+
+## rad1-2612261613755-079
+- Image rocov2-train-026652: Zhang J et al. (2012), CC BY, via PubMed Central (PMC3546855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3546855>. Published caption: "Right margin of the acetabulum in metastatic breast cancer before the operation."
+
+## rad1-2612261613755-093
+- Image rocov2-train-042376: Ramphul K et al. (2018), CC BY, via PubMed Central (PMC5935432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5935432>. Published caption: "X-ray showed genu valgum in lower extremities with bowing of lower legs. No scoliosis was observed."
+
+## rad1-2612261613755-095
+- Image rocov2-train-018975: Freitas A et al. (2016), CC BY, via PubMed Central (PMC4863867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863867>. Published caption: "Radiography in frog position of the right hip, with anterior fracture dislocation or avulsion of the apophysis of the greater trochanter."

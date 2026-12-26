@@ -61,3 +61,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-098
 - Image rocov2-train-018456: Ullah I et al. (2021), CC BY, via PubMed Central (PMC7920235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920235>. Published caption: "Chest X-ray before pleural tap showing massive right-sided pleural effusion"
+
+## rad1-2612261613755-007
+- Image rocov2-test-001809: Todo M et al. (2022), CC BY, via PubMed Central (PMC9008082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008082>. Published caption: "Chest X-ray shows the stomach and intestine in the thoracic cavity. The diagnosis of CDH was confirmed"
+
+## rad1-2612261613755-024
+- Image rocov2-test-002200: Shikhrakar S et al. (2022), CC BY, via PubMed Central (PMC9192219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9192219>. Published caption: "Plain radiograph showing fractures of bilateral clavicles, left humeral diaphysis, bilateral lower limbs, and bilateral ribs which were marked in the left hemithorax (fracture lines shown by arrowhead)."
+
+## rad1-2612261613755-033
+- Image rocov2-test-008706: Manan MR et al. (2022), CC BY, via PubMed Central (PMC9404682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9404682>. Published caption: "Bucket handle fracture (classical metaphyseal lesion)Case courtesy of Dr. Hani Makky Al Salam, Radiopaedia.org, rID: 13614"
+
+## rad1-2612261613755-075
+- Image rocov2-train-046536: Slatter MA et al. (2020), CC BY, via PubMed Central (PMC7347510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7347510>. Published caption: "Rapidly progressive left sided thoracic non-Hodgkin lymphoma in an 8 year old patient with Nijmegen Breakage syndrome"
+
+## rad1-2612261613755-088
+- Image rocov2-train-031329: Traisrisilp K et al. (2021), CC BY, via PubMed Central (PMC7997219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7997219>. Published caption: "Bilateral bony choanal atresia: narrowing of bilateral posterior choanae, measuring about 0.29 and 0.22 cm on right and left sides, respectively."
+
+## rad1-2612261613755-098
+- Image rocov2-train-003841: Upadhyay S et al. (2010), CC BY, via PubMed Central (PMC2938499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938499>. Published caption: "Chest X-ray demonstrating massive cardiomegaly with oligemic appearing lung fields"

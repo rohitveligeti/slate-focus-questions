@@ -499,3 +499,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-097
 - Image rocov2-train-034699: Keese D et al. (2019), CC BY, via PubMed Central (PMC6606722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6606722>. Published caption: "Sonography in the transverse plane of the right lower abdominal quadrant revealed the typical “target sign” of intussusception with a diameter of 27 mm, focal bowel wall thickening and fluid between the two bowel walls."
+
+## rad1-2612261613755-006
+- Image rocov2-train-029394: Kahyaoğlu M et al. (2017), CC BY, via PubMed Central (PMC5849594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849594>. Published caption: "Contrast-enhanced chest computed tomography scan in the axial plane, showing 2 cysts in the liver (arrows)."
+
+## rad1-2612261613755-008
+- Image rocov2-train-028543: Munger D et al. (2017), CC BY, via PubMed Central (PMC5643087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643087>. Published caption: "An anterior-posterior (AP) X-ray of the abdomen read as “free intraperitoneal air suggestive of a perforated viscus” (arrows)."
+
+## rad1-2612261613755-013
+- Image rocov2-train-028149: Long J et al. (2014), CC BY, via PubMed Central (PMC5137643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5137643>. Published caption: "Contrast enhanced computed tomography transverse (left) and coronal (right) section showing 16cm × 16cm cystic lesion in right lobe of liver"
+
+## rad1-2612261613755-016
+- Image rocov2-train-046937: Gunawan PI et al. (2021), CC BY, via PubMed Central (PMC8106785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106785>. Published caption: "plain abdominal X-ray showed of fractured ventriculoperitoneal shunt tip in abdominal cavity"
+
+## rad1-2612261613755-017
+- Image rocov2-test-002024: Steiger S et al. (2022), CC BY, via PubMed Central (PMC9239293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239293>. Published caption: "Coronal view moderate pancolitis. Red arrows indicate significant bowel wall thickening to the cecum, ascending, and descending colon"
+
+## rad1-2612261613755-020
+- Image rocov2-valid-009545: Serpa E et al. (2022), CC BY, via PubMed Central (PMC9568729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9568729>. Published caption: "Coronal CT scan with oral contrast - dilated small bowel loops, foreign body (arrow)."
+
+## rad1-2612261613755-025
+- Image rocov2-valid-002338: Sawa J et al. (2022), CC BY, via PubMed Central (PMC8812924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8812924>. Published caption: "Abdominal CT scan on the fifth day. The CT revealed a giant esophageal hiatal hernia.CT, computed tomography"
+
+## rad1-2612261613755-028
+- Image rocov2-valid-000899: Argyle TC et al. (2022), CC BY, via PubMed Central (PMC9345625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9345625>. Published caption: "Computerized tomography scan of the abdomen showing massive splenomegaly."
+
+## rad1-2612261613755-031
+- Image rocov2-train-001148: Fuchs A et al. (2021), CC BY, via PubMed Central (PMC8403485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403485>. Published caption: "Sagittal CT demonstrating the retroperitoneal hematoma at the level of the sacrum, medial to the sacroiliac joint.H, heart; L, liver; S, stomach; *, retroperitoneal hematoma"
+
+## rad1-2612261613755-041
+- Image rocov2-train-047142: Rajesh S et al. (2015), CC BY, via PubMed Central (PMC4620257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620257>. Published caption: "Thrombosed middle and left hepatic veins appearing as hypodense nonenhancing structures (arrows) on a background of heterogeneous liver parenchyma and ascites (asterisk)."
+
+## rad1-2612261613755-045
+- Image rocov2-train-045139: Leake TF et al. (2010), CC BY, via PubMed Central (PMC2829519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829519>. Published caption: "This is a gastrograffin meal highlighting diverticulae in the duodenum, performed six weeks prior to admission for further evaluation of oesophagitis."
+
+## rad1-2612261613755-050
+- Image rocov2-train-009311: Mishra R et al. (2016), CC BY, via PubMed Central (PMC4745868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745868>. Published caption: "Axial cut of abdomen on day 1: arrow showing mildly edematous pancreas, with moderate peripancreatic infiltrative changes secondary to moderate acute pancreatitis."
+
+## rad1-2612261613755-061
+- Image rocov2-train-039574: Lashbrook DJ et al. (2006), CC BY, via PubMed Central (PMC1523371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1523371>. Published caption: "Case 2. CECT shows a laceration through the anterosuperior portion of the spleen with perisplenic haematoma and abdominal free fluid."
+
+## rad1-2612261613755-066
+- Image rocov2-train-048497: Utsunomiya T et al. (2021), CC BY, via PubMed Central (PMC8364785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364785>. Published caption: "Abdominal CT at the onset of symptoms suggestive of acute abdomen. A 10 cm diameter liver tumor was seen to protrude from the left lateral segment of the liver and high-density ascites was identified around the liver."
+
+## rad1-2612261613755-073
+- Image rocov2-train-055053: Kapoor S et al. (2012), CC BY, via PubMed Central (PMC3356893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3356893>. Published caption: "CT scan showing large hematoma in Right lobe of liver following blunt trauma. The hematoma was complicated by bilhemia."
+
+## rad1-2612261613755-074
+- Image rocov2-train-021545: Benhammane H et al. (2012), CC BY, via PubMed Central (PMC3517832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517832>. Published caption: "Abdominal computed tomography showing gastric and duodenal distension related to an irregular thickening with stenosis localized to genus inferius duodenal portion."
+
+## rad1-2612261613755-078
+- Image rocov2-train-056065: Tran MP et al. (2008), CC BY, via PubMed Central (PMC2600825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2600825>. Published caption: "CT scan of the abdomen with contrast of Case 2 showing a large, loculated liver abscess measuring 10 cm."
+
+## rad1-2612261613755-080
+- Image rocov2-valid-002120: Tian D et al. (2022), CC BY, via PubMed Central (PMC9450330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450330>. Published caption: "Magnetic resonance cholangiopancreatography (MRCP) shows hepatobiliary duct dilation and stones in the common bile duct (blue arrow). The main pancreatic duct dilated irregularly (yellow arrow)"
+
+## rad1-2612261613755-081
+- Image rocov2-train-031081: Gaduputi V et al. (2013), CC BY, via PubMed Central (PMC3800636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800636>. Published caption: "CT of abdomen revealed a large hematoma inferior and medial to the liver (white arrow) and abutting the pancreatic head (black arrow)."
+
+## rad1-2612261613755-085
+- Image rocov2-train-035573: Ay Y et al. (2021), CC BY, via PubMed Central (PMC8012246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012246>. Published caption: "CT findings of rectus hematoma. Black arrow: active contrast leak in the inferior epigastric artery area. Arrowhead: giant hematoma. Asteriks: paracentesis site.CT, computed tomography"
+
+## rad1-2612261613755-087
+- Image rocov2-valid-009633: Varre JS et al. (2021), CC BY, via PubMed Central (PMC8557323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557323>. Published caption: "Abdominal CT scan (axial plane) showing gallstone in the duodenum with a cholecystoduodenal fistula."
+
+## rad1-2612261613755-089
+- Image rocov2-train-060031: Barker R et al. (2013), CC BY, via PubMed Central (PMC3639685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639685>. Published caption: "Computed tomography (CT) of the abdomen demonstrating a left-sided spigelian hernia with incarcerated loop of small bowel (white arrow points to loop of small bowel incarcerated)."

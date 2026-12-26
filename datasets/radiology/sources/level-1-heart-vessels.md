@@ -451,3 +451,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-096
 - Image rocov2-test-001154: Khan B et al. (2021), CC BY, via PubMed Central (PMC9107882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107882>. Published caption: "Coronary Angiography Right Anterior Oblique caudal view shows significant occlusion of ostial LAD artery."
+
+## rad1-2612261613755-002
+- Image rocov2-test-004759: Alabdullatif SM et al. (2021), CC BY, via PubMed Central (PMC8575337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575337>. Published caption: "Computed TomographyAxial computed tomography angiography demonstrating aortic aneurysm (arrow) with circumferential thrombus."
+
+## rad1-2612261613755-018
+- Image rocov2-train-017918: Hood P et al. (2018), CC BY, via PubMed Central (PMC6075626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075626>. Published caption: "Angiogram was performed with a flush catheter from a left brachial approach showing a massive thoracic aortic aneurysm measuring 9 cm and a type III arch with a short proximal landing zone (red arrow) neck."
+
+## rad1-2612261613755-023
+- Image rocov2-train-027566: Folsi V et al. (2014), CC BY, via PubMed Central (PMC4046054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4046054>. Published caption: "Chest X-ray showing severe cardiomegaly."
+
+## rad1-2612261613755-027
+- Image rocov2-train-038783: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Intrathoracic portosystemic collaterals. Axial contrast-enhanced CT scan showing intrathoracic portosystemic collateral in the form of dilated paraesophageal veins (arrow) in a case of cirrhosis."
+
+## rad1-2612261613755-036
+- Image rocov2-train-023505: Zarour CC et al. (2020), CC BY, via PubMed Central (PMC7550242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550242>. Published caption: "Pericardial Abscess: Axial CT Chest With IV Contrast."
+
+## rad1-2612261613755-044
+- Image rocov2-train-023476: Fuchs MCHW et al. (2017), CC BY, via PubMed Central (PMC5727692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5727692>. Published caption: "CT angiography showing the pseudoaneurysm and AV fistula lateral of the right knee."
+
+## rad1-2612261613755-046
+- Image rocov2-train-010297: O'Connor JV et al. (2009), CC BY, via PubMed Central (PMC2749011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749011>. Published caption: "Reconstructed computed tomography with contrast demonstrating a pseudoaneurysm at the junction of the right subclavian and common carotid arteries (arrow)."
+
+## rad1-2612261613755-055
+- Image rocov2-test-003106: Schamroth Pravda N et al. (2021), CC BY, via PubMed Central (PMC8541551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541551>. Published caption: "Severe atherosclerotic stenosis of the LAD in a female patient with ACS."
+
+## rad1-2612261613755-067
+- Image rocov2-valid-007643: Hwang J et al. (2022), CC BY, via PubMed Central (PMC9526020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9526020>. Published caption: "Contrast-enhanced axial CTA image: aneurysmal dilation of the LCX CAF measures up to 26 mm (ruler measurement)."
+
+## rad1-2612261613755-069
+- Image rocov2-train-037820: Chapra AF et al. (2021), CC BY, via PubMed Central (PMC8136297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136297>. Published caption: "Sagittal contrast CT (arterial phase) images showing a large, heterogeneously enhancing pericardial mass (arrowhead) with pericardial effusion (star)"
+
+## rad1-2612261613755-070
+- Image rocov2-train-026221: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8349697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349697>. Published caption: "Coronal view of CTA abdomen and pelvis demonstrating the filling of contrast in the splenic artery due to an aneurysm (red arrow).CTA, computed tomography angiography"
+
+## rad1-2612261613755-071
+- Image rocov2-train-034756: Cheng Z et al. (2015), CC BY, via PubMed Central (PMC4654907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4654907>. Published caption: "The color Doppler ultrasonography of the right lower limb showed the presence of the aneurysm at the right femoral superficial artery accompanied by peri-hematoma"
+
+## rad1-2612261613755-096
+- Image rocov2-train-031372: Magdás A et al. (2021), CC BY, via PubMed Central (PMC8161442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161442>. Published caption: "2D transthoracic echocardiography, parasternal short axis view at the level of papillary muscles—visualization of apical-septal (AS) and -lateral (AL) thrombi in the anterior part of the left ventricle."

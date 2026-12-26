@@ -58,3 +58,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-062
 - Image rocov2-train-025033: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Leiomyoma of the broad ligament in a 30-year-old woman. Axial T2- weighted imaging showing a hypointense tumor (asterisk) demarked from both ovaries (arrows) and the uterus (triangle)."
+
+## rad1-2612261613755-091
+- Image rocov2-train-008511: Decleer W et al. (2021), CC BY, via PubMed Central (PMC7863694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863694>. Published caption: "Longitudinal MRI image of the pelvis showing the extensiveness of the parasitic leiomyoma (red arrow: section line between abdominal wall and tumour)."

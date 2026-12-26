@@ -433,3 +433,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-095
 - Image rocov2-train-004350: Tenneti P et al. (2018), CC BY, via PubMed Central (PMC6034760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034760>. Published caption: "CT scan chest (May 2014)Relapsed Ewing's sarcoma in the lungs with multiple pulmonary nodules, the largest being 11.8 x 9.8 mm (arrow on right)CT: computed tomography"
+
+## rad1-2612261613755-003
+- Image rocov2-test-006479: Gogia B et al. (2021), CC BY, via PubMed Central (PMC8581642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8581642>. Published caption: "Chest CT showed a 4-cm left-breast mass with central necrosis."
+
+## rad1-2612261613755-004
+- Image rocov2-valid-004917: Yamagishi H et al. (2021), CC BY, via PubMed Central (PMC8548448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8548448>. Published caption: "Computed tomography at the onset of pneumothorax showing cystic lesions in the fissure between the right middle and lower lobes (arrow)"
+
+## rad1-2612261613755-009
+- Image rocov2-valid-000302: Bauer PK et al. (2021), CC BY, via PubMed Central (PMC8599315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599315>. Published caption: "Chest CT scan in the axial plane and lung window revealing extensive bilateral pleural effusions (red arrows) with adjacent areas of pulmonary compression atelectasis (blue arrows)"
+
+## rad1-2612261613755-019
+- Image rocov2-train-029893: Suliman AM et al. (2021), CC BY, via PubMed Central (PMC8204208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8204208>. Published caption: "Progression of the bilateral pulmonary consolidation on chest X-ray"
+
+## rad1-2612261613755-022
+- Image rocov2-train-031368: Liu Y et al. (2017), CC BY, via PubMed Central (PMC5450333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5450333>. Published caption: "Chest CT showing multiple thin-walled cysts in Patient B24"
+
+## rad1-2612261613755-026
+- Image rocov2-train-055900: Kapil N et al. (2018), CC BY, via PubMed Central (PMC6065617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6065617>. Published caption: "Axial section showing radio opaque foreign body in mediastinum. Note the proximity to inferior vena cava and the adjacent lung (white arrow)"
+
+## rad1-2612261613755-038
+- Image rocov2-valid-005099: Nogueira Gomes T et al. (2022), CC BY, via PubMed Central (PMC8892591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8892591>. Published caption: "Axial view chest CT imaging showing area of intercostal widening with lung herniation on left lower thoracic region, between ribs 8 and 9 (red arrow)."
+
+## rad1-2612261613755-039
+- Image rocov2-train-041613: Abe H et al. (2020), CC BY, via PubMed Central (PMC7721958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721958>. Published caption: "Computed tomography showed a rapid increase in right chest wall tumors and pleural dissemination"
+
+## rad1-2612261613755-047
+- Image rocov2-train-010898: Dragoumis DM et al. (2010), CC BY, via PubMed Central (PMC3010785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010785>. Published caption: "Sagittal magnetic resonance mammography demonstrating the collapsed intracapsular rupture of the left implant"
+
+## rad1-2612261613755-053
+- Image rocov2-train-036979: Elzouki AN et al. (2012), CC BY, via PubMed Central (PMC3530861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530861>. Published caption: "Chest CT showing the encysted pleural effusion."
+
+## rad1-2612261613755-054
+- Image rocov2-valid-007071: Wang K et al. (2022), CC BY, via PubMed Central (PMC9529478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9529478>. Published caption: "49-year-old woman with TNBC (invasive ductal breast cancer). Lesion was an irregular mass with crab-like margin and hypoechoic pattern."
+
+## rad1-2612261613755-056
+- Image rocov2-valid-006866: Karacan A et al. (2021), CC BY, via PubMed Central (PMC8771018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771018>. Published caption: "A 66-year-old male COVID-19 patient presenting fever with cough for seven days. Multiple ground-glass opacities and consolidation with a thickened intralobular and interlobular septum (arrows)."
+
+## rad1-2612261613755-057
+- Image rocov2-train-002586: Amin M et al. (2018), CC BY, via PubMed Central (PMC6230366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230366>. Published caption: "Axial view of a computed tomography of the chest revealing large right breast hematoma (red circle)."
+
+## rad1-2612261613755-063
+- Image rocov2-train-012804: Bui JT et al. (2021), CC BY, via PubMed Central (PMC8415585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8415585>. Published caption: "Diffuse septic pulmonary emboli.Coronal computed tomography scan depicting diffuse septic pulmonary emboli in a patient with tricuspid valve endocarditis and history of injection drug use."
+
+## rad1-2612261613755-083
+- Image rocov2-valid-009170: AlMutiri AM et al. (2021), CC BY, via PubMed Central (PMC8531578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531578>. Published caption: "Chest X-ray revealing severe acute respiratory distress syndrome. A pacemaker was inserted for arrhythmia."
+
+## rad1-2612261613755-084
+- Image rocov2-train-047292: Raheem A et al. (2021), CC BY, via PubMed Central (PMC8210704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8210704>. Published caption: "Chest X-ray showing right middle lobe (red arrow) and left lingular consolidation (blue arrow)."
+
+## rad1-2612261613755-092
+- Image rocov2-train-029499: Strano-Rossi S et al. (2021), CC BY, via PubMed Central (PMC8062144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8062144>. Published caption: "CT image showing massive edema of the lungs"
+
+## rad1-2612261613755-099
+- Image rocov2-valid-005780: Lakhdar S et al. (2022), CC BY, via PubMed Central (PMC9038509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038509>. Published caption: "Axial view of the chest CT demonstrating multiple lung cysts"
+
+## rad1-2612261613755-100
+- Image rocov2-train-018587: Setiawan E et al. (2021), CC BY, via PubMed Central (PMC8053222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053222>. Published caption: "Initial Chest X-Ray showed massive pleural effusion on the right pleural cavity."

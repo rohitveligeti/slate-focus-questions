@@ -232,3 +232,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616126cf-082
 - Image rocov2-train-009136: Cobley J et al. (2018), CC BY, via PubMed Central (PMC5937608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937608>. Published caption: "Contrast enhanced CT scan of renal tract, in coronal plane showing appearance of matrix stone throughout the right kidney."
+
+## rad1-2612261613755-011
+- Image rocov2-train-022016: Vaidyanathan S et al. (2013), CC BY, via PubMed Central (PMC3600272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600272>. Published caption: "X-ray of abdomen, performed on 05 December 2008, revealed multiple calculi in urinary bladder."
+
+## rad1-2612261613755-012
+- Image rocov2-train-033985: Rodrigues JC et al. (2016), CC BY, via PubMed Central (PMC4860770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4860770>. Published caption: "Axial bright blood imaging revealing a horseshoe kidney (*). The usual ascent of the kidneys out of the pelvis is impeded by the physical constraint of the inferior mesenteric artery (solid red arrow)"
+
+## rad1-2612261613755-021
+- Image rocov2-train-002699: Shah SS et al. (2008), CC BY, via PubMed Central (PMC2253551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253551>. Published caption: "CT scan showing tumour in the upper moiety of the crossed fused renal ectopia."
+
+## rad1-2612261613755-052
+- Image rocov2-test-003408: Elkammash A et al. (2022), CC BY, via PubMed Central (PMC9527081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527081>. Published caption: "MRI abdomen with adrenal protocol coronal view, showing a heterogenous left adrenal tumour overlying the upper pole of the left kidney (arrow)."
+
+## rad1-2612261613755-064
+- Image rocov2-test-003195: Santos MS et al. (2022), CC BY, via PubMed Central (PMC9377794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377794>. Published caption: "Magnetic resonance imaging of the abdomen in T2, showing the left mass corresponding to the paraganglioma (blue arrow)"
+
+## rad1-2612261613755-072
+- Image rocov2-train-005199: Modi S et al. (2016), CC BY, via PubMed Central (PMC5347375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347375>. Published caption: "CT scan – coronal view showing right kidney mass with subcapsular haematoma (arrows)."
+
+## rad1-2612261613755-077
+- Image rocov2-train-042265: Desai D et al. (2016), CC BY, via PubMed Central (PMC4996571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996571>. Published caption: "Large left central region renal cyst with adjacent 8 mm calculus in upper pole calix."
+
+## rad1-2612261613755-090
+- Image rocov2-train-048331: Banerji JS et al. (2008), CC BY, via PubMed Central (PMC2684390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684390>. Published caption: "CT showing right hydronephrosis with a small pelvic lesion"
+
+## rad1-2612261613755-094
+- Image rocov2-train-006696: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Diffuse large B-cell lymphoma filling the left perirenal space and laterally displacing the kidney. The best clue to the diagnosis is that patent vessels can be seen passing through the mass (arrows)"
