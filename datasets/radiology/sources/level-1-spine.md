@@ -622,3 +622,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-075
 - Image rocov2-train-038118: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Os odontoideum: sagittal reformatted CT image of the craniocervical junction performed as part of a trauma CT assessment of a young female victim of a fall from height demonstrates a pre-existing os odontoideum (large white arrow) mimicking a type II odontoid "
+
+## rad1-26122621262b3-025
+- Image rocov2-train-053932: Armstrong A et al. (2013), CC BY, via PubMed Central (PMC3755417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3755417>. Published caption: "Coronal Thoracic Spine MRI image, T2W. Abnormal high signal in T5 and T8 vertebral bodies with right atypical thoracic scoliosis."
+
+## rad1-26122621262b3-038
+- Image rocov2-valid-002126: Babici D et al. (2021), CC BY, via PubMed Central (PMC8714041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714041>. Published caption: "Sagittal view MRI of the cervical spine. Multilevel cervical degenerative disc disease with loss of normal cervical lordosis (white arrows)Levels of mild to severe central stenosis from C4 to T1 (red arrows)"
+
+## rad1-26122621262b3-081
+- Image rocov2-train-036073: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Sagittal T2-weighted MRI of his cervical spine shows an oblong expansile intramedullary lesion at the C2-C3 level of his spinal cord, associated with large proximal and distal syrinx and edema extending from the cervico-medullary junction to the inferior aspec"

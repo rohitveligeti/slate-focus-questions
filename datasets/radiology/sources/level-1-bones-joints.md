@@ -1795,3 +1795,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-099
 - Image rocov2-train-050951: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2621127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2621127>. Published caption: "Anteroposterior pelvis radiograph showed progressive hip deformity in connection with progressive dislocation and deficiency of the acetabulum. There was posterior dislocation of the left hip at the age of 11 years. Proximal femoral osteotomy and a redirection"
+
+## rad1-26122621262b3-007
+- Image rocov2-train-041514: Danssaert Z et al. (2020), CC BY, via PubMed Central (PMC7486113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486113>. Published caption: "MRI of the right hand with contrast, axial view. Inflammatory edematous changes surrounding the extensor tendons of the second, third, and fourth compartments (white arrows), and to a lesser extent the fifth and sixth extensor compartments. The second, third, "
+
+## rad1-26122621262b3-013
+- Image rocov2-test-003018: Benndorf M et al. (2022), CC BY, via PubMed Central (PMC8854272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8854272>. Published caption: "Grade IB. A 32-year-old man. A well-defined lytic bone tumor in the right superior pubic ramus is observed. The tumor is geographic in nature and has a regular to lobulated margin. There is thinning of the expanded shell, but no total cortical penetration. The"
+
+## rad1-26122621262b3-020
+- Image rocov2-valid-008019: Hussein MAM et al. (2021), CC BY, via PubMed Central (PMC8702419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702419>. Published caption: "22-year-old man with a rhinopharyngeal vault PMT who presented with a 4-year history of generalized pain and progressive weakness confining him to a wheelchair. Plain radiograph demonstrates multiple insufficiency fractures (arrowheads) with features of osteom"
+
+## rad1-26122621262b3-023
+- Image rocov2-valid-004973: Guzman AJ et al. (2022), CC BY, via PubMed Central (PMC9309739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9309739>. Published caption: "Preoperative T1 axial imaging of the chest without contrast. Full thickness tear of the sternal head of the left pectoral major is again identified by the green arrow"
+
+## rad1-26122621262b3-037
+- Image rocov2-test-008867: Restrepo R et al. (2022), CC BY, via PubMed Central (PMC9360065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9360065>. Published caption: "Chondroblastoma containing aneurysmal bone cyst (ABC)-like changes in a 13-year-old boy. A sagittal fat-suppressed T2-weighted magnetic resonance image of the knee shows a well-defined, lobulated lesion involving the posterior aspect of the proximal tibial epi"
+
+## rad1-26122621262b3-039
+- Image rocov2-train-047540: Sen RK (2009), CC BY, via PubMed Central (PMC2739499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2739499>. Published caption: "T2 weighted coronal section shows avascular necrosis involving bilateral femoral heads with reparative border appearing hypo/hyperintense (double rim sign) on right side indicating granulation and sclerosis respectively. Dark line bordering the AVN focus on le"
+
+## rad1-26122621262b3-062
+- Image rocov2-test-007948: Tomar L et al. (2022), CC BY, via PubMed Central (PMC8934014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934014>. Published caption: "Pelvis radiograph with a right hip fracture of the neck femur and left hip bipolar prosthesis in situ"
+
+## rad1-26122621262b3-071
+- Image rocov2-train-050584: Rehman R et al. (2021), CC BY, via PubMed Central (PMC8231071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8231071>. Published caption: "T1-weighted magnetic resonance imaging of the pelvis. T. 1-weighted MRI of the pelvis demonstrates a round, predominantly hypointense lesion measuring 10 × 10 × 11 cm3 within the right gluteus maximus muscle. There is predominantly peripheral enhancement and i"
+
+## rad1-26122621262b3-088
+- Image rocov2-train-013993: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Paralabral cyst. On axial fat-saturated T1 weighted MR arthrographic image, the identification of a paralabral cyst (blue arrow) can help differentiating a pathologically torn labrum (yellow arrow) from normal anatomic variants of labrum."
+
+## rad1-26122621262b3-098
+- Image rocov2-train-039071: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Soft tissue tuberculosis along the medial aspect of the left knee. There is associated osteomyelitis. Coronal, fat-suppressed, T2W MRI shows a high-signal-intensity soft tissue abscess, with adjacent bone marrow edema involving the medial condyle and a T2 hype"
+
+## rad1-26122621262b3-100
+- Image rocov2-train-021531: Gottschalk AW et al. (2009), CC BY, via PubMed Central (PMC2631494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2631494>. Published caption: "T2-weighted image of the patient's left heel. MRI machines measure proton density; density is proportional to how dark a tissue appears on the scan. 'T1' and 'T2' are technical terms describing the time required for proton relaxation. T2 images make adipose ti"

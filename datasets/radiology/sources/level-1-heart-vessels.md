@@ -2674,3 +2674,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-086
 - Image rocov2-valid-001797: Mahmoud A et al. (2022), CC BY, via PubMed Central (PMC9209575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209575>. Published caption: "Transthoracic echocardiogram shows a mobile echodensity on the anterior aortic leaflet measuring 20 x 14 mm consistent with endocarditis (yellow arrow)"
+
+## rad1-26122621262b3-014
+- Image rocov2-train-049409: Sokhanvar S et al. (2009), CC BY, via PubMed Central (PMC2767142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767142>. Published caption: "Coronary angiogram after right coronary administration of contrast material in the left anterior oblique position. The angiogram revealed a 9 mm aneurysm of the proximal right coronary artery."
+
+## rad1-26122621262b3-016
+- Image rocov2-valid-005930: Thomas K et al. (2022), CC BY, via PubMed Central (PMC9592206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592206>. Published caption: "CT imaging with 6.6 cm aneurysm of the ascending thoracic aorta without dissection. Large pericardial effusion."
+
+## rad1-26122621262b3-028
+- Image rocov2-train-039706: Altshuler E (2021), CC BY, via PubMed Central (PMC8169009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169009>. Published caption: "Repeat CT at the time of diagnosis. Circumferential soft tissue thickening around the distal abdominal aorta and proximal right common iliac measuring up to 1 cm in thickness (arrow). There is no appreciable hydronephrosis or ureteral displacement."
+
+## rad1-26122621262b3-033
+- Image rocov2-test-002528: Brook I et al. (2022), CC BY, via PubMed Central (PMC8851753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8851753>. Published caption: "Angiogram of the left carotid artery before stenting showing 80% stenosis"
+
+## rad1-26122621262b3-035
+- Image rocov2-test-004724: Rugbeer Y et al. (2022), CC BY, via PubMed Central (PMC8956493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956493>. Published caption: "Four-chamber view with gadolinium enhancement. Arrows indicate late gadolinium enhancement: Significant mid-wall myocardial enhancement of the mid-ventricle and apical lateral wall is observed, indicating significant fibrosis."
+
+## rad1-26122621262b3-036
+- Image rocov2-train-024079: Tkalčić L et al. (2017), CC BY, via PubMed Central (PMC5521092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5521092>. Published caption: "Control DSA showed persistent aneurysmal sack filling after implantation of self-expandable covered stent due to incomplete aneurysmal neck covering."
+
+## rad1-26122621262b3-040
+- Image rocov2-train-048223: Milici C et al. (2013), CC BY, via PubMed Central (PMC3845733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3845733>. Published caption: "Multidetector Computed Tomography (MDCT) multiplanar reconstruction (MPR) image on oblique coronal plane demonstrates an intrapericardial grossly round mass (arrows) between the left atrium and the left ventricle. The mass impresses the posterior wall of the l"
+
+## rad1-26122621262b3-043
+- Image rocov2-train-048235: Akimoto K et al. (2020), CC BY, via PubMed Central (PMC7530739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7530739>. Published caption: "Case 1: left CAG showed a huge aneurysm with calcification of the proximal left coronary artery, and the LAD is obstructed at the outflow of the aneurysm (red arrowhead), and the blood is supplied by the collateral circulation tract from the right coronary art"
+
+## rad1-26122621262b3-049
+- Image rocov2-train-010992: Cardarelli-Leite L et al. (2016), CC BY, via PubMed Central (PMC5073393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073393>. Published caption: "Cockett syndrome or May-Thurner syndrome. Axial CT showing suprapubic venous collateral circulation (asterisk), which creates communication between the right and left common femoral veins (arrow and arrowhead, respectively)."
+
+## rad1-26122621262b3-064
+- Image rocov2-train-000692: Samaras P et al. (2008), CC BY, via PubMed Central (PMC2478651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478651>. Published caption: "Contrast-enhanced abdominal CT. The left liver lobe is hypertrophied after extended right hemihepatectomy. There is an arterial pseudoaneurysm (arrow) close to the hepato-enteric anastomosis. A hypervascular metastasis is depicted on the same cut (arrowheads)."
+
+## rad1-26122621262b3-072
+- Image rocov2-train-035790: Bruegger D et al. (2011), CC BY, via PubMed Central (PMC3082235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3082235>. Published caption: "Postoperative transthoracic echocardiogram, apical 4-chamber view, showing development of an echogenic mass (54 × 40 mm) compatible with an intramural left atrial hematoma. RV: right ventricle; LV: left ventricle; RA: right atrium; LA: left atrium; H: intramur"
+
+## rad1-26122621262b3-075
+- Image rocov2-test-005683: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "A 32-year-old female patient with a hydatid cyst of unknown origin. Contrast-enhanced CT of the chest, showing a lesion consistent with a hydatid cyst in the left ventricular apex (arrow)."

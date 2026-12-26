@@ -1033,3 +1033,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-089
 - Image rocov2-train-045116: Sood A et al. (2016), CC BY, via PubMed Central (PMC4922373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4922373>. Published caption: "Coronal view of computed tomography max/face revealing a right-sided medial orbital wall blowout fracture without entrapment."
+
+## rad1-26122621262b3-011
+- Image rocov2-valid-006465: Russ AE et al. (2022), CC BY, via PubMed Central (PMC9436497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436497>. Published caption: "Brain magnetic resonance imaging with contrast of our patient. A) Demonstrates significant mucosal thickening of the maxillary sinus (arrow) consistent with recurrent sinusitis. B) Demonstrates return of right frontal osteomyelitis (arrow)."
+
+## rad1-26122621262b3-018
+- Image rocov2-train-022492: Foreman SM et al. (2011), CC BY, via PubMed Central (PMC3126711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3126711>. Published caption: "Axial CT scan of the cervical spine. 3 mm transaxial CT scan with nonionic intravenous contrast. The non-enhancing cystic mass involves the paraspinal musculature and is adjacent to the posterior elements particularly the spinous process and laminae of C4. Not"
+
+## rad1-26122621262b3-022
+- Image rocov2-train-003606: Kamili MA et al. (2009), CC BY, via PubMed Central (PMC2905189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905189>. Published caption: "The orbital MRI reveals bilateral advanced proptosis with diffuse infiltration of orbital fat, obliteration of optic nerves, extraocular muscles with fi xation of intraorbital structures and enlarged lacrimal glands. Extraocular muscles show diffuse enlargemen"
+
+## rad1-26122621262b3-024
+- Image rocov2-train-014507: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Preseptal cellulitis with abscess: axial post gadolinium T1WI shows diffuse enhancement in the preseptal space with a small peripherally enhancing area medially (arrow), indicative of preseptal abscess. T. 1WI - T1-weighted image"
+
+## rad1-26122621262b3-029
+- Image rocov2-train-029225: Kukwa W et al. (2011), CC BY, via PubMed Central (PMC3118944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118944>. Published caption: "A two-phase CT scan, performed in August 2005 showing a 24.8 × 15.7 mm poorly delineated tumor, located at the right side of the larynx, invading the vocal fold and the ventricular fold, contracting the pyriform recess and constricting the glottis."
+
+## rad1-26122621262b3-042
+- Image rocov2-train-049495: Caglar O et al. (2019), CC BY, via PubMed Central (PMC6421763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6421763>. Published caption: "Contrast-enhanced axial (CT) image: expansile mass originating from the left side of the hyoid bone with cystic-necrotic components and calcific foci (arrows). The mass produces compressive effect on the left submandibular gland (S) and vallecula."
+
+## rad1-26122621262b3-066
+- Image rocov2-train-011602: Dumitrescu CE et al. (2008), CC BY, via PubMed Central (PMC2459161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2459161>. Published caption: "Fluid-filled cyst in FD. True fluid-filled cysts can occur in FD lesions. Shown is the CT scan of fluid-filled cyst that arose in a 12 year old boy with MAS who presented with facial nerve parasthesias and displacement of the orbit that occurred over approxima"
+
+## rad1-26122621262b3-083
+- Image rocov2-train-031811: Tang KL et al. (2014), CC BY, via PubMed Central (PMC3895851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895851>. Published caption: "Enhanced CT scanning of the thyroid gland shows a cystic-solid low density mass, which is located underneath lateral lobes of the thyroid gland and manifested as inhomogeneous enhancement (Black arrow). Inside of the mass, a lamellar non-enhanced area is visib"
+
+## rad1-26122621262b3-090
+- Image rocov2-train-019652: Bordoni B et al. (2021), CC BY, via PubMed Central (PMC8503936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8503936>. Published caption: "Squamous cell carcinoma of the left tongue. The MRI shows an extension in depth greater than what is visible. The neoplasm approaches very close to the midline (arrow) but does not reach it.MRI: magnetic resonance imaging"

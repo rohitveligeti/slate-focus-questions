@@ -1264,3 +1264,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-091
 - Image rocov2-train-018261: Trivedi J et al. (2021), CC BY, via PubMed Central (PMC7973355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7973355>. Published caption: "Sagittal T2W image shows large high T2 signal lesion in the right scrotum in keeping with a hydrocele (red arrow), thickened bladder wall which is low T2 signal is in keeping with a trabeculated bladder wall with debris (black arrow). Low T2 signal lesions see"
+
+## rad1-26122621262b3-008
+- Image rocov2-valid-005287: Aoki R et al. (2021), CC BY, via PubMed Central (PMC8639547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8639547>. Published caption: "Abdominal contrast-enhancement computed tomography with partial resuscitative endovascular balloon occlusion of the aorta in Zone I in a patient with multiple traumas showing no enhancement in the left kidney (arrow). The left renal artery was irregular and oc"
+
+## rad1-26122621262b3-015
+- Image rocov2-train-016392: Meyyur Aravamudan V et al. (2017), CC BY, via PubMed Central (PMC5516737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516737>. Published caption: "At the time of diagnosis. Imaging studies of patient, CT thorax, and abdomen and pelvis show bilateral adrenal masses which are homogenous measuring 3.7 × 5.4 × 6.3 cm on the left (78.3 average HU), while the right adrenal gland measures 5.5 × 2.7 × 5.9 cm (72"
+
+## rad1-26122621262b3-041
+- Image rocov2-valid-002794: Liu C et al. (2022), CC BY, via PubMed Central (PMC8966176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8966176>. Published caption: "CTA showed that ① the mass in the right kidney was significantly enhanced, but that in the left kidney was not significantly enhanced; ② there was thrombosis in the right renal vein, while the left renal vein had no thrombosis"
+
+## rad1-26122621262b3-048
+- Image rocov2-train-038130: Kiriyama M et al. (2021), CC BY, via PubMed Central (PMC8121604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121604>. Published caption: "Enhanced abdominal computed tomography (CT) on arrival. CT showed extravasation of contrast medium from the injured right kidney. An accompanying massive retroperitoneal hematoma had pushed up the visceral organs into the ventral side."
+
+## rad1-26122621262b3-056
+- Image rocov2-train-010549: Freudenstein D et al. (2012), CC BY, via PubMed Central (PMC3298714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298714>. Published caption: "The voiding cystourethrosonography shows a urethral obstruction with a pre-stenotic dilatation of the urethra and the seminal vesicles (thick arrows). The patient also had a thickened bladder and two bladder diverticuli (small arrows)."
+
+## rad1-26122621262b3-067
+- Image rocov2-train-050591: Ologun GO et al. (2017), CC BY, via PubMed Central (PMC5642812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642812>. Published caption: "Computed tomography (CT) revealed a 19 x 14.5 x 15.8 cm mass (outlined) involving the right adrenal gland with peripheral heterogenous soft tissue attenuation and low central attenuation with scatter internal coarse calcification, probably with central necrosi"
+
+## rad1-26122621262b3-091
+- Image rocov2-train-000023: Khougali HS et al. (2021), CC BY, via PubMed Central (PMC8020546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020546>. Published caption: "Computed tomography urography. The right kidney is ectopically placed in the pelvis, measures 9.6 cm bipolar length, and is medially and inferiorly faced. The left kidney is also ectopically placed in the pelvis, measures 9.3 cm in bipolar length, is mal-rotat"

@@ -1582,3 +1582,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-098
 - Image rocov2-test-005238: Kannauje PK et al. (2022), CC BY, via PubMed Central (PMC9388958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388958>. Published caption: "T2-weighted brain MRI in axial view of the sibling showing deep interpeduncular fossa, elongated bilateral superior cerebellar peduncle, and hypoplastic vermis consistent with Joubert syndrome"
+
+## rad1-26122621262b3-001
+- Image rocov2-test-004801: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 79 years-old male with uncontrolled hypertension shows an intracerebral hemorrhage (A). Hemorrhage is centered over the left sided lentiform nucleus. Low density area surrounding the hemorrhage (arrows) represent peri-focal oed"
+
+## rad1-26122621262b3-009
+- Image rocov2-valid-005184: Kannauje PK et al. (2022), CC BY, via PubMed Central (PMC9388958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388958>. Published caption: "T2-weighted brain MRI in axial view showing deep interpeduncular fossa, elongated bilateral superior cerebellar peduncles, and hypoplasia of the cerebellar vermis, giving a molar tooth sign (MTS), consistent with Joubert syndrome"
+
+## rad1-26122621262b3-030
+- Image rocov2-train-028128: Khan AH et al. (2017), CC BY, via PubMed Central (PMC5703589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703589>. Published caption: "Computed tomography showing a 4.3 x 5.6 x 3.1 cm cerebrospinal fluid density structure over the left frontal convexity with mass effect on the adjacent frontal lobe and slight scalloping of the overlying calvarium. This area suppresses completely on fluid-atte"
+
+## rad1-26122621262b3-051
+- Image rocov2-train-036124: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Enlarged perivascular space. Axial FLAIR MRI showing a small cyst-like lesion in the left temporal lobe with a signal similar to that of the CSF (arrow). Note the slight hyperintensity in the surrounding brain parenchyma (arrowhead)."
+
+## rad1-26122621262b3-061
+- Image rocov2-train-016165: El Ouali O et al. (2012), CC BY, via PubMed Central (PMC3459696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3459696>. Published caption: "Cerebral computed tomography (CT) scan showing a spontaneous hyperdensity lesion of the midbrain consistent with a midbrain hematoma."
+
+## rad1-26122621262b3-069
+- Image rocov2-train-006960: Dang DD et al. (2020), CC BY, via PubMed Central (PMC7735529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7735529>. Published caption: "Pre-operative non-contrast CT head. Axial cut at the level of the frontal sinus demonstrates a large right frontal, extra-axial, heterogeneously dense mass measuring 5.7cm x 6.5cm x 5.0cm in size (black arrow). The mass is surrounded by notable vasogenic edema"
+
+## rad1-26122621262b3-077
+- Image rocov2-train-057766: Deserno Né Lehmann TM et al. (2013), CC BY, via PubMed Central (PMC3782694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3782694>. Published caption: "Depiction of fiber tracts in the vicinity of a grade IV glioblastoma. The volumetric tracking result (yellow) was overlaid on an axial T2-FLAIR image. Red and green arrows indicate the necrotic tumor core and peritumoral hyperintensity, respectively. In the fr"
+
+## rad1-26122621262b3-085
+- Image rocov2-train-010382: Ghaly RF et al. (2010), CC BY, via PubMed Central (PMC2940086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2940086>. Published caption: "Axial CT scan of the brain without contrast 20 hours after completing prostatectomy demonstrates right MCA territory infarction with 3-mm midline shift"
+
+## rad1-26122621262b3-092
+- Image rocov2-train-057569: Daugherty S et al. (2021), CC BY, via PubMed Central (PMC7872609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872609>. Published caption: "Magnetic resonance image of the head with contrast (T2 image) in a 50-year-old male with dizziness. White arrows identify a heterogeneous lesion in the left frontal centrum semiovale consistent with Balò’s concentric sclerosis."

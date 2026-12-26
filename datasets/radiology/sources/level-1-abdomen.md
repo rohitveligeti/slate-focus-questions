@@ -3508,3 +3508,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-092
 - Image rocov2-test-009825: Akita M et al. (2022), CC BY, via PubMed Central (PMC8762531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762531>. Published caption: "Endoscopic retrograde cholangiography revealed a protruding tumor in the hilar bile duct with intrahepatic bile duct dilatation. Repeated biopsies showed that the tumor extended from the hepatic duct confluence to the intrapancreatic bile duct around the super"
+
+## rad1-26122621262b3-002
+- Image rocov2-train-038899: James V et al. (2020), CC BY, via PubMed Central (PMC7714802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714802>. Published caption: "Gall bladder calculi: Gall bladder calculi appears as a highly reflective echogenic focus (long thin arrows) within gallbladder lumen (star), with prominent posterior acoustic shadowing (thick arrows). The liver parenchyma (arrowheads) can be seen on the super"
+
+## rad1-26122621262b3-004
+- Image rocov2-train-025498: Archontovasilis F et al. (2007), CC BY, via PubMed Central (PMC1976114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1976114>. Published caption: "Contrast-enhanced abdominal CT scan, with oral and i.v. contrast, shows a large (15 × 15 cm), well-demarcated, solid and cystic, heterogeneously enhanced mass located between the right lobe of the liver and the right kidney."
+
+## rad1-26122621262b3-005
+- Image rocov2-test-009652: Gazzaniga G et al. (2022), CC BY, via PubMed Central (PMC8996919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8996919>. Published caption: "Radiological findings in a 79-year-old patient diagnosed at our institution with a gastrointestinal stromal tumor (GIST) and symptoms of abdominal pain. CT scan shows the presence of gas in the gastric wall at the greater curvature and in left intrahepatic por"
+
+## rad1-26122621262b3-019
+- Image rocov2-test-000457: Khatib S et al. (2022), CC BY, via PubMed Central (PMC9071239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071239>. Published caption: "CT scan of the abdomen with IV contrast after paracentesis. CT scan of the abdomen with IV contrast after abdominal paracentesis showing improved abdominal ascites (yellow arrow), and a new bowel loop inside the umbilical hernia (red arrow)."
+
+## rad1-26122621262b3-027
+- Image rocov2-valid-001671: Santos SF et al. (2022), CC BY, via PubMed Central (PMC9254708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254708>. Published caption: "Mucocele of the appendix: an incidentaloma in a 78-year-old woman. Axial CT scan of the abdomen and pelvis, showing a hypodense ovoid structure (solid arrow) in close proximity to the ileocecal valve, measuring 2.8 cm in diameter. Note also the curvilinear mur"
+
+## rad1-26122621262b3-032
+- Image rocov2-train-054225: Sureka B et al. (2016), CC BY, via PubMed Central (PMC4760067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4760067>. Published caption: "CECT of a 51-year-old female showing walled-off necrosis (WON) after an episode of necrotizing pancreatitis. WON is seen in the pancreatic- as well as peripancreatic region and is characterized by well-defined, thick, enhancing wall (arrows). Collection appear"
+
+## rad1-26122621262b3-034
+- Image rocov2-train-041945: Ladic A et al. (2017), CC BY, via PubMed Central (PMC5635636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635636>. Published caption: "Contrast-enhanced computed tomography axial scan at follow-up showing a huge gas-forming abscess in the right liver lobe (arrow)."
+
+## rad1-26122621262b3-044
+- Image rocov2-test-009714: Menegon Tasselli F et al. (2021), CC BY, via PubMed Central (PMC8584916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8584916>. Published caption: "Axial CT scan of the abdomen in portal/venous phase. Circumferential thickening in ileocolic intussusception caused by the lipoma; note the mesenteric fat and vessels (white oval) and the terminal ileum associated with the intussuscipiens (asterisk)."
+
+## rad1-26122621262b3-045
+- Image rocov2-train-037074: Ray S et al. (2009), CC BY, via PubMed Central (PMC2769297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769297>. Published caption: "CECT abdomen showing a large hydatid cyst in the right lobe of the liver with wall calcification (red arrow) and separation of membranes (pink arrow). The endocyst has herniated through the ectocyst (white arrow), giving rise to a dumbbell shaped appearance."
+
+## rad1-26122621262b3-047
+- Image rocov2-train-046630: Liakakos T et al. (2008), CC BY, via PubMed Central (PMC2396657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2396657>. Published caption: "Contrast-enhanced helical CT scan. This scan demonstrates the heterogeneous enhancement of a large tumour of the head of the pancreas, in contact with the superior mesenteric vein (SMV), without signs of infiltration or encasement of the vein, or the superior "
+
+## rad1-26122621262b3-050
+- Image rocov2-train-006591: Lopes PGM et al. (2018), CC BY, via PubMed Central (PMC5935402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5935402>. Published caption: "Neoplasm in the pancreatic head, with no signs of vascular invasion. Hypovascular mass in the pancreatic head (arrowhead). Superior mesenteric artery (black arrow) and superior mesenteric vein (small white arrow). Note that the degree of contact between the tu"
+
+## rad1-26122621262b3-055
+- Image rocov2-train-058183: Thota V et al. (2021), CC BY, via PubMed Central (PMC8011359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8011359>. Published caption: "CT scan of the abdomen. The yellow arrows depict a large polypoid soft tissue mass arising from the lesser curvature of the stomach extending posteriorly towards the gastric cardia measuring at least 3.4 cm x 6.0 cm, without extension into distal esophagus or "
+
+## rad1-26122621262b3-059
+- Image rocov2-train-057699: Lee CW et al. (2015), CC BY, via PubMed Central (PMC4460858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460858>. Published caption: "Postoperative recurrence after liver-preserving surgery. A 38 year-old female received laparoscopic cystic fenestration for intrahepatic biliary cystadenoma. Four months after the operation, tumor recurrence was documented by CT. The high density objects besid"
+
+## rad1-26122621262b3-073
+- Image rocov2-train-028091: Geyer T et al. (2020), CC BY, via PubMed Central (PMC7824701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7824701>. Published caption: "Sonomorphological features and histopathological assessment of poorly differentiated hepatocellular carcinoma (HCC). (a) Homogeneous, hyperechoic liver lesion in native B-mode (yellow arrow). (b) The lesion shows peripheral hypervascularization in Doppler mode"
+
+## rad1-26122621262b3-080
+- Image rocov2-train-003828: Lee E et al. (2012), CC BY, via PubMed Central (PMC3272914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3272914>. Published caption: "Post-TACE MR of bilobar hepatic metastases from the same patient in the arterial phase. Note the brightness of the aorta and lack of enhancement of the lesions compared to Figure 1, indicating the ischemia produced by the embolization."
+
+## rad1-26122621262b3-082
+- Image rocov2-train-024238: Ochiai T et al. (2016), CC BY, via PubMed Central (PMC4850680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850680>. Published caption: "A cyst adenocarcinoma (diameter 4 cm) was accidentally detected in the caudate lobe of a 64-year-old female patient. The lesion consisted of a thick cystic capsule and papillary tumor without extra-capsule growth"
+
+## rad1-26122621262b3-086
+- Image rocov2-test-002382: Belabbes FZ et al. (2022), CC BY, via PubMed Central (PMC8935970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935970>. Published caption: "Endoscopic retrograde cholangiopancreatography: X-ray image after opacification showing stenosis of the main bile duct (red arrow) with dilation of the intrahepatic bile ducts (green arrow)."
+
+## rad1-26122621262b3-087
+- Image rocov2-valid-008294: Au C et al. (2022), CC BY, via PubMed Central (PMC9184851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9184851>. Published caption: "Repeat CT abdomen/pelvis on hospital day 9. Red arrow indicates a large 8.4 cm complex collection with surrounding mesenteric edema in the right lower quadrant is contiguous with the cecum, ascending colon, and terminal ileum."
+
+## rad1-26122621262b3-094
+- Image rocov2-train-025992: Aguirre Pascual E et al. (2017), CC BY, via PubMed Central (PMC6159283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159283>. Published caption: "Greyscale ultrasound panorama of the left hypochondrium and flank. The spleen appears as a homogeneous hypoechoic comma-shaped mass (S); it should be noted that the spleen is located under the lower pole of the kidney (K) in the ectopic position."
+
+## rad1-26122621262b3-095
+- Image rocov2-train-033884: Saradna A et al. (2017), CC BY, via PubMed Central (PMC5773273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773273>. Published caption: "Computed tomography coronal image showing proximal/mid-common bile duct stone (thin arrow)Additional layering stones (thick arrow) in the gallbladder are also visualized. Intra and extra-hepatic ductal dilatation is seen."
+
+## rad1-26122621262b3-096
+- Image rocov2-train-051141: Dughayli MS et al. (2011), CC BY, via PubMed Central (PMC3042959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3042959>. Published caption: "A computed tomography (CT) scan of the abdomen and pelvis showing free intra-peritoneal air consistent with a perforated viscus."
+
+## rad1-26122621262b3-099
+- Image rocov2-valid-008151: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Chest CT of a 44-year-old male, showing a small, well-defined lesion (arrow) with low attenuation (≤ 20 HU), consistent with a hepatic cyst."

@@ -343,3 +343,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-093
 - Image rocov2-train-003804: Stabile G et al. (2020), CC BY, via PubMed Central (PMC7555978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555978>. Published caption: "2D Transvaginal image of an interstitial ectopic pregnancy. The empty uterine cavity, the myometrial layer of less than 5 mm surrounding the GS, a chorionic sac separated and laterally located >1 cm from the sideward portion of the uterine cavity, the visualiz"
+
+## rad1-26122621262b3-074
+- Image rocov2-train-007575: Hunt JC et al. (2010), CC BY, via PubMed Central (PMC3065870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065870>. Published caption: "CT scan of the patient's abdomen on postpartum day 27 demonstrating the uterus with the retained placenta was demonstrated (arrow). The presence of dilated, fluid filled loops of small bowel with collapse of the large bowel confirmed the diagnosis of a mechani"
+
+## rad1-26122621262b3-079
+- Image rocov2-train-001174: Matsushima H et al. (2021), CC BY, via PubMed Central (PMC8380159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380159>. Published caption: "Magnetic resonance image 7 months following uterine artery embolization. T2-weighted axial image demonstrates a residual fibroid (white arrow) in the myometrium. The irregularity of the endometrium adjacent to the fibroid is shown. The asterisk (∗) shows anoth"

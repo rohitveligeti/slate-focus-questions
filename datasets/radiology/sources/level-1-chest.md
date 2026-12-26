@@ -3529,3 +3529,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621264f7-095
 - Image rocov2-train-003326: Moloney F et al. (2013), CC BY, via PubMed Central (PMC3784231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3784231>. Published caption: "Chest MRI (coronal T1 gradient echo sequence with intravenous gadolinium contrast enhancement) in a 50-year-old male patient with Castleman disease. The left paraspinal pleural-based mass demonstrates homogenous enhancement following intravenous gadolinium adm"
+
+## rad1-26122621262b3-003
+- Image rocov2-train-007549: Bernadette NN et al. (2017), CC BY, via PubMed Central (PMC5591923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591923>. Published caption: "Chest X-ray of the same girl 12 days after admission, loculated empyema, and foreign body at almost the same position."
+
+## rad1-26122621262b3-006
+- Image rocov2-train-042994: Paraschiv M (2014), CC BY, via PubMed Central (PMC4233436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4233436>. Published caption: "Gaseous thoracic syndrome after tracheal rupture (emergency intubation for broncho-pneumonia and bilateral pleuresia)"
+
+## rad1-26122621262b3-010
+- Image rocov2-train-057410: McCoy CE et al. (2018), CC BY, via PubMed Central (PMC6230340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230340>. Published caption: "Chest computed tomography scan at the level of the aortic arch demonstrating left-sided pneumothorax (horizontal black arrow) with high-density pleural effusion compatible with hemothorax. There is a large tear of the left pectoral muscles with distraction of "
+
+## rad1-26122621262b3-012
+- Image rocov2-test-009971: Reandelar MJ et al. (2021), CC BY, via PubMed Central (PMC8644113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8644113>. Published caption: "Chest X-ray from the ED upon presentation.Large right sided pneumothorax with complete collapse of the right lung. Shift of mediastinum and heart to left consistent with tension pneumothorax. Proximal density left lung which may be related to tension pneumotho"
+
+## rad1-26122621262b3-017
+- Image rocov2-train-041998: Walsh SL et al. (2015), CC BY, via PubMed Central (PMC4581474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581474>. Published caption: "Biopsy proven UIP. MDT diagnosis: rheumatoid arthritis related UIP. Total disease extent at this level: 90 %. Ground glass opacification: 60 %, extent of reticulation 25 %, extent of honeycombing 15 %. Traction bronchiectasis scores in both patterns: 3. Consen"
+
+## rad1-26122621262b3-021
+- Image rocov2-train-029697: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Polytraumatized patient who was hit by a car. Axial MDCT after intravenous contrast administration, at the level of aortic arch, demonstrates mediastinal hemorrhage (thin arrow) and left anterior chest muscle wall hematoma (pectoralis major, thick arrow)."
+
+## rad1-26122621262b3-026
+- Image rocov2-train-025727: Diederich S (2016), CC BY, via PubMed Central (PMC4828781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4828781>. Published caption: "Drug-induced lung disease with a NSIP pattern (non-specific interstitial pneumonia). Patient with chemotherapy for bladder cancer. Chest CT at the level of the right pulmonary artery at lung window. Diffuse bilateral peripheral reticular pattern, ground glass "
+
+## rad1-26122621262b3-031
+- Image rocov2-train-035699: Reddy R et al. (2021), CC BY, via PubMed Central (PMC8169091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169091>. Published caption: "Chest CT depicting patchy airspace disease with air bronchograms (blue arrow) in the right middle lobe and a right infrahilar mass (red arrow) measuring 3.3 × 2.6 cm with encasement of the right middle lobe bronchi.CT: computed tomography"
+
+## rad1-26122621262b3-046
+- Image rocov2-train-045539: Henninger B et al. (2009), CC BY, via PubMed Central (PMC2769329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769329>. Published caption: "Chest computed tomography showed an 3 × 5 cm measuring intrathoracic tumor with broadly based contact to the pericardium, surrounded by pneumatocele. It was identified as an extrapulmonary, mediastinal benign solitary fibrous tumor."
+
+## rad1-26122621262b3-052
+- Image rocov2-valid-006589: Haldar N et al. (2022), CC BY, via PubMed Central (PMC8568602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8568602>. Published caption: "Presenting positron emission tomography/computed tomography. Representative positron emission tomography/computed tomography coronal slice of the left upper lobe cavitary adenocarcinoma with hyper-metabolic rind and nonbulky lymphadenopathy."
+
+## rad1-26122621262b3-053
+- Image rocov2-train-023470: Bongetti EK et al. (2021), CC BY, via PubMed Central (PMC7813071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813071>. Published caption: "Multiple nodules are seen, throughout the lungs (arrows). The appearance is consistent with "showering" type metastasis, from thyroid primary cancer. At the midzone of the left lung, there is a large bulla (*), measuring approximately 6.24 cm, unchanged in app"
+
+## rad1-26122621262b3-054
+- Image rocov2-train-036687: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "A CXR on a patient with thoracic trauma following a road traffic accident. Diagnosis of a hemopneumothorax was made, but before proceeding to a chest drain placement, a CT scan was obtained as a part of a work up for multiple traumas, which showed a diaphragma"
+
+## rad1-26122621262b3-057
+- Image rocov2-train-057826: Xia T et al. (2014), CC BY, via PubMed Central (PMC4602428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602428>. Published caption: "A 19-year-old woman presented with a history of right chest pain for about 1 month. Enhanced CT scan shows that the tumor had mild heterogeneous enhancement in the posterior right chest wall (arrow) and bony destruction (arrowhead)."
+
+## rad1-26122621262b3-058
+- Image rocov2-train-056816: Sato M et al. (2020), CC BY, via PubMed Central (PMC7573191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7573191>. Published caption: "Contrast-enhanced chest computed tomography scan confirmed the ultrasound findings and showed mass effect on the superior vena cava, which was significantly narrowed. The inside of the tumor could not be clearly visualized on contrast-enhanced imaging; neither"
+
+## rad1-26122621262b3-060
+- Image rocov2-train-028193: Aga Z et al. (2016), CC BY, via PubMed Central (PMC4754474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4754474>. Published caption: "Chest computed tomography (CT) scan revealing a distal esophageal rupture with an oral contrast leak (indicated by the black arrow) from the ruptured esophagus (indicated by the white arrow), in addition to pneumomediastinum (asterisk) and left-sided pleural e"
+
+## rad1-26122621262b3-063
+- Image rocov2-valid-004177: Prasad RM et al. (2021), CC BY, via PubMed Central (PMC8675614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675614>. Published caption: "Admission chest computed tomography, transverse view of upper lobes, shows dominant right upper lobe intracavitary lesion. The central component is 2.1 × 2.3 cm (previously 2.0 × 2.3 cm). The mural nodule within this cavitation is 2.1 × 1.2 cm (previously 1.5 "
+
+## rad1-26122621262b3-065
+- Image rocov2-train-019318: Claure-Del Granado R et al. (2016), CC BY, via PubMed Central (PMC4970195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970195>. Published caption: "Lung comet tail image. ‘B lines’ also known as comet-tail images are a marker of pulmonary edema. In the presence of extravascular lung water the reflection of the ultrasound beam on the sub-pleural interlobular septa thickened by edema creates comet-tail reve"
+
+## rad1-26122621262b3-068
+- Image rocov2-valid-004832: Musolino AM et al. (2021), CC BY, via PubMed Central (PMC8770918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8770918>. Published caption: "Grayscale lung ultrasound examination (transverse scan between intercostal fields; linear probe with 12 MHz frequency) of a 5-year-old boy with bacterial pneumonia lobar, shows subpleural consolidation of an inflammatory/infectious nature with numerous element"
+
+## rad1-26122621262b3-070
+- Image rocov2-train-008491: Datta AK et al. (2009), CC BY, via PubMed Central (PMC2635121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635121>. Published caption: "CT scan showed a hyperluscent, hyper extended lobe with midline substantial herniation and compression of the remaining lung. The mediastinum is significantly shifted away from the side of the abnormal lobe."
+
+## rad1-26122621262b3-076
+- Image rocov2-train-039807: Duan H et al. (2016), CC BY, via PubMed Central (PMC5093757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093757>. Published caption: "M. abscessus lung disease in a 62-year-old woman.Chest CT scan shows centrilobular nodules and bronchiectasis. Also note lesions without segment or lobe predominance."
+
+## rad1-26122621262b3-078
+- Image rocov2-test-008042: Gill S et al. (2022), CC BY, via PubMed Central (PMC9273205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273205>. Published caption: "Chest x-ray: Multiple massive bullae formation (arrows) within the left lung. Moderate reticular interstitial opacities of the right lower lobe consistent with pulmonary fibrosis versus infiltrates."
+
+## rad1-26122621262b3-084
+- Image rocov2-test-001777: Zhou W et al. (2021), CC BY, via PubMed Central (PMC8570766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570766>. Published caption: "Case 1: A 37-year-old woman with mucinous breast carcinoma with micropapillary pattern (MUMPC) presented with a hypoechoic mass (1.7 × 1.5 × 1.4 cm) in the left breast. The lesion had a non-circumscribed margin, irregular shape, and enhanced posterior echo (wh"
+
+## rad1-26122621262b3-089
+- Image rocov2-train-000110: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC8367390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367390>. Published caption: "Chest radiograph demonstrating a right-sided pneumothorax (red arrow), a right-sided apical cavitary lesion (yellow arrow), a chemotherapy port (blue arrow), and a PICC line (green arrow).PICC: peripherally inserted central catheter"
+
+## rad1-26122621262b3-093
+- Image rocov2-train-040077: James CO et al. (2009), CC BY, via PubMed Central (PMC2740040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740040>. Published caption: "CT scan of the chest shows extensive left basilar pleural disease with loss of lung volume, nodular left pleural thickening and a nodular pericardium. Nodules in the right lung are consistent with metastatic disease."
+
+## rad1-26122621262b3-097
+- Image rocov2-train-032978: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Pulmonary abscess. A 36-year-old male was admitted with sepsis a week earlier. A CT was performed due to low response to antibiotic treatment. A large cavity is seen in the right upper lobe with an air-fluid level (long arrow). Rim enhancement is seen in the c"
