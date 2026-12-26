@@ -2098,3 +2098,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-087
 - Image rocov2-valid-001201: Moore CM et al. (2022), CC BY, via PubMed Central (PMC9392423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392423>. Published caption: "Venogram showing a thrombus in the proximal left innominate vein (red arrow)."
+
+## rad1-2612262037211-011
+- Image rocov2-train-008907: Argov O et al. (2013), CC BY, via PubMed Central (PMC3548697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3548697>. Published caption: "Sagittal CT section showing a thrombus in the distal aorta (arrow)."
+
+## rad1-2612262037211-013
+- Image rocov2-train-007572: Beksac K et al. (2016), CC BY, via PubMed Central (PMC4826675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826675>. Published caption: "Selective angiography shows the multiple aneurysms along splenic artery."
+
+## rad1-2612262037211-022
+- Image rocov2-train-039542: Mayne KJ et al. (2021), CC BY, via PubMed Central (PMC8289448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289448>. Published caption: "CT abdomen showing extensive thrombus (arrow) extending from the left common iliac vein through the IVC at the level of the renal veins"
+
+## rad1-2612262037211-037
+- Image rocov2-train-026300: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 8. Cine SSFP 4 chamber. Initial CMR with moderate pericardial effusion"
+
+## rad1-2612262037211-048
+- Image rocov2-train-032600: El Khoury A et al. (2021), CC BY, via PubMed Central (PMC8153516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8153516>. Published caption: "Chest X-ray showing massive cardiomegaly"
+
+## rad1-2612262037211-060
+- Image rocov2-train-040470: Shah K et al. (2017), CC BY, via PubMed Central (PMC5350331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5350331>. Published caption: "CT abdomen showing an expanding abdominal aortic aneurysm with few gas bubbles around prior endovascular graft (arrow)."
+
+## rad1-2612262037211-063
+- Image rocov2-valid-005289: Yamamoto A et al. (2021), CC BY, via PubMed Central (PMC8684169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684169>. Published caption: "Computed tomographic image shows severe stenosis of the left renal vein. The purple arrow indicates the beak sign"
+
+## rad1-2612262037211-069
+- Image rocov2-train-033659: Groudan K et al. (2020), CC BY, via PubMed Central (PMC7781786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781786>. Published caption: "CT of chest showing a completely occlusive thrombus of the superior vena cava"
+
+## rad1-2612262037211-085
+- Image rocov2-test-009427: Lim W et al. (2022), CC BY, via PubMed Central (PMC8816465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8816465>. Published caption: "Echocardiogram showing intracardiac thrombus in right ventricle on subcostal view"
+
+## rad1-2612262037211-086
+- Image rocov2-test-009405: Ramirez Damera R et al. (2022), CC BY, via PubMed Central (PMC8994673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8994673>. Published caption: "Coronal view of computed tomography with angiography of the chest showing a ventricular free wall rupture with extravasation of contrast from the left ventricle to the pericardial space (red arrow)."

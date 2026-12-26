@@ -763,3 +763,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-056
 - Image rocov2-train-046963: Mat Lazim N (2018), CC BY, via PubMed Central (PMC6203238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6203238>. Published caption: "CT scan of the neck showed a heterogenous, well encapsulated tumor which located between the carotid artery and the vagal nerve."
+
+## rad1-2612262037211-027
+- Image rocov2-train-028898: Agarwal G et al. (2008), CC BY, via PubMed Central (PMC2259367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2259367>. Published caption: "Contrast-enhanced CT scan of the neck showing a multi-septate cystic neck mass, lying superficial to the thyroid lobes and strap muscles."
+
+## rad1-2612262037211-042
+- Image rocov2-train-004685: Langford B et al. (2020), CC BY, via PubMed Central (PMC7487496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7487496>. Published caption: "MRI T2 Fat Saturated sequence of cervical spine shows high-signal intensity in the soft tissues representing inflammatory edema of the prevertebral muscles and elongated retropharyngeal effusion (blue rectangle)"
+
+## rad1-2612262037211-044
+- Image rocov2-train-036216: Cebeci F et al. (2009), CC BY, via PubMed Central (PMC2783121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783121>. Published caption: "Paranasal computerized tomography revealing pansinusitis."
+
+## rad1-2612262037211-055
+- Image rocov2-train-040606: Castellarin P et al. (2010), CC BY, via PubMed Central (PMC2939410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2939410>. Published caption: "Plasmacytoma: axial noncontrast CT image at the level of left maxillary sinus demonstrates an expansile, destructive intraosseous lesion involving the left maxillary sinus."
+
+## rad1-2612262037211-082
+- Image rocov2-train-019513: Sahin YF et al. (2012), CC BY, via PubMed Central (PMC3420515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420515>. Published caption: "CT scan showing the foreign body in the left maxillary sinus."
+
+## rad1-2612262037211-083
+- Image rocov2-train-015378: Harish KM et al. (2019), CC BY, via PubMed Central (PMC6411341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6411341>. Published caption: "Coronal computed tomography view demonstrating fracture at the infraorbital rim"
+
+## rad1-2612262037211-091
+- Image rocov2-train-023958: Termos S et al. (2017), CC BY, via PubMed Central (PMC5664328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664328>. Published caption: "Ultrasound neck showing a well-defined hypoechoic parathyroid adenoma (arrow)."

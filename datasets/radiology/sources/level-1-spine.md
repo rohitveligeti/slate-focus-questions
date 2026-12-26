@@ -439,3 +439,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-089
 - Image rocov2-test-005358: Taujan GC et al. (2022), CC BY, via PubMed Central (PMC9547343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547343>. Published caption: "X‐ray with showing multiple vertebral fractures"
+
+## rad1-2612262037211-003
+- Image rocov2-train-000539: Obatake M et al. (2011), CC BY, via PubMed Central (PMC3189477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3189477>. Published caption: "Chest X-ray image shows severe scoliosis."
+
+## rad1-2612262037211-015
+- Image rocov2-test-006761: Ilangovan G et al. (2021), CC BY, via PubMed Central (PMC8553234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8553234>. Published caption: "Magnetic resonance image of the lumbosacral spine (sagittal T2-weighted image)A fluid cleft (arrow) below the superior endplates of L1 and L3, indicative of Kummell’s disease, is shown. L: lumbar."
+
+## rad1-2612262037211-036
+- Image rocov2-train-007072: Hussain NS et al. (2016), CC BY, via PubMed Central (PMC4935450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4935450>. Published caption: "MRI, sagittal T2MRI imaging reveals severe multilevel spinal stenosis with severely hypertrophied ligamentum flavum"
+
+## rad1-2612262037211-084
+- Image rocov2-train-021721: Siasios I et al. (2016), CC BY, via PubMed Central (PMC4933853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4933853>. Published caption: "Sagittal MRI, T1 sequence, showing the T8-T9 fractures involving the anterior and middle columns with widening of the anterior disc space (arrow)."
+
+## rad1-2612262037211-095
+- Image rocov2-train-034094: Sharma S et al. (2009), CC BY, via PubMed Central (PMC3318880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318880>. Published caption: "T2W saggital MR image of a 32 year old male showing long segment cord edema from C2-7 levels."

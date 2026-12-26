@@ -2638,3 +2638,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-096
 - Image rocov2-valid-005679: Rampersad FS et al. (2022), CC BY, via PubMed Central (PMC8958046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958046>. Published caption: "Long-axis ultrasound images of the gallbladder with multiple, well-defined hyperechoic foci and posterior acoustic shadowing in keeping with cholelithiasis (arrow)There were no sonographic features of cholecystitis."
+
+## rad1-2612262037211-001
+- Image rocov2-train-057816: Akhtar MA et al. (2009), CC BY, via PubMed Central (PMC2702971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702971>. Published caption: "X-ray abdomen showing foreign body"
+
+## rad1-2612262037211-004
+- Image rocov2-train-023427: Landen S et al. (2014), CC BY, via PubMed Central (PMC3932648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932648>. Published caption: "Transverse section of arterial phase of magnetic resonance: large right liver lobe tumor exhibiting early peripheral enhancement and a central cystic component."
+
+## rad1-2612262037211-014
+- Image rocov2-train-038122: Sharma D et al. (2012), CC BY, via PubMed Central (PMC3512245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3512245>. Published caption: "Sagittal reformatted MDCT image shows the fistula (red arrow) lying anteriorly and the calculus (white arrow) with a hyperdense rim."
+
+## rad1-2612262037211-018
+- Image rocov2-test-000755: Alkhurmudi M et al. (2022), CC BY, via PubMed Central (PMC8905659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905659>. Published caption: "US gallbladder left lateral decubitus view with black arrows indicating multiple stones"
+
+## rad1-2612262037211-025
+- Image rocov2-train-042524: Weatherall TJ et al. (2015), CC BY, via PubMed Central (PMC4506901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4506901>. Published caption: "An 8.6 cm right-sided liver mass with associated abscess."
+
+## rad1-2612262037211-030
+- Image rocov2-test-002065: Shimagaki T et al. (2022), CC BY, via PubMed Central (PMC9581503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9581503>. Published caption: "Preoperative computed-tomography imaging demonstrating giant liver cyst (axial section)."
+
+## rad1-2612262037211-032
+- Image rocov2-train-019263: Brañes A et al. (2020), CC BY, via PubMed Central (PMC7752348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752348>. Published caption: "Coronal T2‐weighted MRCP showing multiple common bile duct stones and situs inversus totalis"
+
+## rad1-2612262037211-034
+- Image rocov2-train-009250: Ismail MH (2010), CC BY, via PubMed Central (PMC5139721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139721>. Published caption: "Triphasic CT (Arterial Phase): Enhanced tumor (arrow) with hypodense center and fatty liver."
+
+## rad1-2612262037211-038
+- Image rocov2-test-007774: Symeonidis D et al. (2022), CC BY, via PubMed Central (PMC9439879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439879>. Published caption: "Computed tomography image showing the acute necrotic collection (green arrow) along with diffuse edema of the pancreatic parenchyma (white arrow)."
+
+## rad1-2612262037211-039
+- Image rocov2-train-030489: Khan R et al. (2015), CC BY, via PubMed Central (PMC5040532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040532>. Published caption: "CT of abdomen demonstrating degree of pancreatitis."
+
+## rad1-2612262037211-047
+- Image rocov2-train-018005: Williams S et al. (2020), CC BY, via PubMed Central (PMC7813524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813524>. Published caption: "Computed tomography (CT) scan of the abdomen and pelvis showing a high grade small bowel obstruction with the small bowel lumen measuring up to 4.8 cm."
+
+## rad1-2612262037211-049
+- Image rocov2-train-005336: Joshi U et al. (2017), CC BY, via PubMed Central (PMC5378858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5378858>. Published caption: "Noncontrast axial image shows wall calcification of the pancreatic cyst."
+
+## rad1-2612262037211-054
+- Image rocov2-train-047241: Aloreidi K et al. (2017), CC BY, via PubMed Central (PMC5591995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591995>. Published caption: "ERCP showing multiple CBD stones. Note that the right hepatic duct is not visualized due to obstruction."
+
+## rad1-2612262037211-056
+- Image rocov2-valid-000789: Felux K et al. (2022), CC BY, via PubMed Central (PMC8815286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815286>. Published caption: "Computed tomography, cross-sectional view, showing the large right colon mass causing obstruction."
+
+## rad1-2612262037211-067
+- Image rocov2-train-002520: Okumura K et al. (2011), CC BY, via PubMed Central (PMC3214171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3214171>. Published caption: "CT scan showing cholelithiasis (white arrow), choledocholithiasis and dilated common bile duct (black arrow) with a calcified stone."
+
+## rad1-2612262037211-071
+- Image rocov2-train-047407: Vael A et al. (2017), CC BY, via PubMed Central (PMC5854329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854329>. Published caption: "Coronal image demonstrating the venous infarction of the small bowel in the lower abdomen."
+
+## rad1-2612262037211-093
+- Image rocov2-train-051245: Ma JH et al. (2013), CC BY, via PubMed Central (PMC3700980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3700980>. Published caption: "Computed tomography scan with contrast enhancement demonstrating the desmoid tumor originating from the abdominal transversal and internal oblique muscle fascia, with an inhomogeneous formation. Arrow indicates tumor."
+
+## rad1-2612262037211-100
+- Image rocov2-train-022994: Jerjes W et al. (2010), CC BY, via PubMed Central (PMC2882907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882907>. Published caption: "Distant metastasis-axial upper abdominal CT showing multiple tumour deposits and cysts in the liver."

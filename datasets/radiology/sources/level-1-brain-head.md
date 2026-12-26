@@ -1159,3 +1159,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-076
 - Image rocov2-test-001127: Donato UM et al. (2022), CC BY, via PubMed Central (PMC9400923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400923>. Published caption: "Head CTPrimary CT Impression: Left basilar skull fracture communicating with the ipsilateral mastoid air cells."
+
+## rad1-2612262037211-007
+- Image rocov2-test-000020: Hamadi R et al. (2022), CC BY, via PubMed Central (PMC9250100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250100>. Published caption: "Computed tomography of the head: coronal view showing the effacement of the left lateral ventricle frontal horn and 5-mm left to right midline shift (yellow arrow) secondary to intraparenchymal hemorrhage (red arrow)"
+
+## rad1-2612262037211-020
+- Image rocov2-train-038068: Ghanimi Zamli AK et al. (2019), CC BY, via PubMed Central (PMC6559694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559694>. Published caption: "Magnetic resonance imaging showed a huge right occipital lobe tumour with mass effect."
+
+## rad1-2612262037211-021
+- Image rocov2-train-012294: Nakhl F et al. (2010), CC BY, via PubMed Central (PMC2958331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2958331>. Published caption: "T1-weighted MR images with gadolinium. Nonhomogeneously enhancing left frontal tumor"
+
+## rad1-2612262037211-029
+- Image rocov2-train-051764: Ramdurg P et al. (2016), CC BY, via PubMed Central (PMC5174163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5174163>. Published caption: "Contrast axial MRI shows the extension of the tumor into the internal auditory canal represents “shark fin” appearance (white arrow)."
+
+## rad1-2612262037211-040
+- Image rocov2-train-007098: Malikova H et al. (2016), CC BY, via PubMed Central (PMC4980423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980423>. Published caption: "Cyst formation in the right frontal lobe (non-contrast scan). There are clear signs of mass effect, high protein cyst content, and fluid–fluid level (FLAIR transversal scan)"
+
+## rad1-2612262037211-041
+- Image rocov2-train-000441: Vegunta R et al. (2021), CC BY, via PubMed Central (PMC7919759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919759>. Published caption: "Patient 2 imaging result. The image shows multiple likely acute infarcts within the bilateral cerebral hemispheres and left inferior cerebellum"
+
+## rad1-2612262037211-061
+- Image rocov2-train-052448: Constantin F et al. (2017), CC BY, via PubMed Central (PMC5710022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5710022>. Published caption: "Preoperative Head MRI (blue arrow - orbital cellulitis, red arrow - sinusitis, yellow arrow - brain abscess)"

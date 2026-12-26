@@ -976,3 +976,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-092
 - Image rocov2-valid-000303: Zdrojewska M et al. (2022), CC BY, via PubMed Central (PMC9230179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230179>. Published caption: "Pheochromocytoma. Abdomen CT, transverse cross-section."
+
+## rad1-2612262037211-019
+- Image rocov2-train-052920: Mizusawa H et al. (2021), CC BY, via PubMed Central (PMC8413222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8413222>. Published caption: "Thoracoabdominal contrast‐enhanced computed tomography. There were multiple large tumors in the bladder (arrows). There were no findings of lymph node enlargement or distant metastasis."
+
+## rad1-2612262037211-045
+- Image rocov2-train-013276: Chang D et al. (2019), CC BY, via PubMed Central (PMC6561525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6561525>. Published caption: "Abdominal ultrasound showing a 6.2 cm cyst at the upper pole of the left kidney."
+
+## rad1-2612262037211-046
+- Image rocov2-train-058564: Fernando MH et al. (2017), CC BY, via PubMed Central (PMC5628229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628229>. Published caption: "X‐ray KUB (at presentation) showed a 2.2 × 1.8 mm elongated bladder stone."
+
+## rad1-2612262037211-050
+- Image rocov2-train-006288: Bazine A et al. (2017), CC BY, via PubMed Central (PMC5811165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5811165>. Published caption: "Right renal mass. Axial CT scan showing large right renal mass (denoted by arrows), poorly defined, heterogeneous, and containing hypodense regions of tumor necrosis (denoted by the star).CT, computed tomography."
+
+## rad1-2612262037211-075
+- Image rocov2-train-037297: De Angelis M et al. (2018), CC BY, via PubMed Central (PMC6186383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6186383>. Published caption: "Abdominal-pelvic CT scan with endovenous contrast: right inguinal hernia, containing the whole urinary bladder and the right pelvic ureter dilated."
+
+## rad1-2612262037211-076
+- Image rocov2-valid-002455: Rzepka E et al. (2022), CC BY, via PubMed Central (PMC9389316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389316>. Published caption: "Patient number 7: CT of the abdomen, venous phase, axial image – right adrenal lesion with solid-cystic appearance (thick arrow), central area of fluid attenuation, with fluid-fluid level (thin arrow)."
+
+## rad1-2612262037211-079
+- Image rocov2-train-054307: Stravodimos KG et al. (2008), CC BY, via PubMed Central (PMC2579304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2579304>. Published caption: "Pre-operative intravenous pyelography; ureteropelvic junction obstruction in the lower of the two collecting systems."
+
+## rad1-2612262037211-080
+- Image rocov2-train-016554: Fornazari VAV et al. (2020), CC BY, via PubMed Central (PMC7720659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720659>. Published caption: "Axial CTA, in the corticomedullary phase, showing a pseudoaneurysm in the renal middle segment and a perirenal hematoma on the right."
+
+## rad1-2612262037211-081
+- Image rocov2-train-053107: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2769349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769349>. Published caption: "Intravenous urography (06 January 1992): Twenty minutes film showed marked bilateral hydronephrosis."
+
+## rad1-2612262037211-098
+- Image rocov2-train-022571: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Chronic pyelonephritis with reduced kidney size and focal cortical thinning. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line."

@@ -328,3 +328,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-097
 - Image rocov2-train-052722: Trabelsi A et al. (2020), CC BY, via PubMed Central (PMC7436640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7436640>. Published caption: "epiphyseal separation fracture type II of Salter and Harris"
+
+## rad1-2612262037211-088
+- Image rocov2-test-007006: Kaur P et al. (2021), CC BY, via PubMed Central (PMC8580671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580671>. Published caption: "The X-ray of one hand with wrist in case 5-pycnodysostosis patient showing delayed bone age and acroosteolysis in the distal phalanges of thumb and index finger."
+
+## rad1-2612262037211-097
+- Image rocov2-train-010930: Sarin YK (2010), CC BY, via PubMed Central (PMC3417996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3417996>. Published caption: "Figure 1: Plain X-ray abdomen shows distal bowel obstruction."

@@ -1354,3 +1354,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-098
 - Image rocov2-train-042662: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Ganglion. Sagittal proton density with fat saturation demonstrates a multilocular ganglion cyst (arrows) within HFP in a patient with anterior pain and oedema of the HFP"
+
+## rad1-2612262037211-012
+- Image rocov2-train-044792: Haghnegahdar A et al. (2016), CC BY, via PubMed Central (PMC5006826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5006826>. Published caption: "Arrow points to a wooden foreign body on the ultrasound image."
+
+## rad1-2612262037211-023
+- Image rocov2-train-023922: Volpi A et al. (2021), CC BY, via PubMed Central (PMC8278968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278968>. Published caption: "Anteroposterior pelvis radiograph of the patient with a significantly displaced avulsion fracture of a left lesser trochanter"
+
+## rad1-2612262037211-026
+- Image rocov2-test-009766: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "Frontal view of the hand in a 40-year-old female with rheumatoid arthritis. Severe pancarpal joint space loss is present as well as juxta-articular demineralization. Distal interphalangeal joints are spared."
+
+## rad1-2612262037211-064
+- Image rocov2-train-022206: Elsayed AG et al. (2018), CC BY, via PubMed Central (PMC6065618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6065618>. Published caption: "Magnetic resonance imaging (MRI) showing right gluteal extraskeletal myxoid chondrosarcoma."
+
+## rad1-2612262037211-065
+- Image rocov2-train-030551: Dev A et al. (2020), CC BY, via PubMed Central (PMC7439198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7439198>. Published caption: "Axial CT scan demonstrating anteriorly displaced fracture dislocation of the SC joint."
+
+## rad1-2612262037211-066
+- Image rocov2-train-008928: Vosoughi AR et al. (2021), CC BY, via PubMed Central (PMC8261937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8261937>. Published caption: "A case of simultaneous lateral dome talus osteochondral fracture and medial body fracture"
+
+## rad1-2612262037211-073
+- Image rocov2-train-034640: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Muscle calcifications in calcified muscle hematoma. Lateral X-ray of the leg showing a mass with predominantly peripheral soft-tissue calcifications, corresponding to a muscle hematoma with dystrophic calcifications."

@@ -241,3 +241,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262034a81-081
 - Image rocov2-train-034023: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Tubal ectopic pregnancy by transvaginal ultrasound. The arrow indicates the ectopic gestation with a surrounding hyperechoic ring, called the ‘bagel’ or ‘tubal’ sign"
+
+## rad1-2612262037211-035
+- Image rocov2-train-021508: Gaurilcikas A et al. (2020), CC BY, via PubMed Central (PMC7763161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7763161>. Published caption: "Multilocular cystic ovarian lesion."
+
+## rad1-2612262037211-059
+- Image rocov2-train-034284: Taga S et al. (2013), CC BY, via PubMed Central (PMC3852859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852859>. Published caption: "An ultrasonography showing a large multicystic placenta."
+
+## rad1-2612262037211-072
+- Image rocov2-train-025817: Li JS et al. (2016), CC BY, via PubMed Central (PMC4745980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745980>. Published caption: "Ultrasound image showing large, complex cystic mass in the left adnexa measuring 5.9 × 8.4 × 5.5 cm in dimensions."
