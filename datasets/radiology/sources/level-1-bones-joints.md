@@ -1909,3 +1909,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-091
 - Image rocov2-valid-006398: Bueno BT et al. (2022), CC BY, via PubMed Central (PMC9308370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308370>. Published caption: "Coronal STIR 3T image of metacarpophalangeal joint. Coronal STIR 3T image acquired through the long finger MCP. A long arrow demarcates the avulsed proximal aspect of the RCL from the MC head without a Stener lesion. The short arrow demarcates the low signal, "
+
+## rad1-26122621274b9-005
+- Image rocov2-train-044824: Barreira M et al. (2020), CC BY, via PubMed Central (PMC7701893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7701893>. Published caption: "T1-weigthed coronal MRI image showing a capsulated adipose tumour without tendon involvement."
+
+## rad1-26122621274b9-011
+- Image rocov2-train-058299: Milants A et al. (2017), CC BY, via PubMed Central (PMC5854308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854308>. Published caption: "Sagittal PD fat-sat image confirming the double-layered patella. This image also demonstrates a significant intra-articular fluid effusion, as well as some fluid in the Hoffa patpad. A: anterior patellar segment; P: posterior patellar segment."
+
+## rad1-26122621274b9-021
+- Image rocov2-train-020955: Maselli F et al. (2021), CC BY, via PubMed Central (PMC8146853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8146853>. Published caption: "X-rays: The yellow arrow indicates an abnormal exostosis on the posterior superior aspect of the calcaneal bone."
+
+## rad1-26122621274b9-027
+- Image rocov2-train-047284: Moreno-Fenoll IB et al. (2021), CC BY, via PubMed Central (PMC8319350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319350>. Published caption: "Initial AP X-ray that shows a Rockwood type IV acromioclavicular joint dislocation, and possible implication of sternoclavicular joint."
+
+## rad1-26122621274b9-028
+- Image rocov2-test-009905: Chang CY et al. (2022), CC BY, via PubMed Central (PMC9283187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283187>. Published caption: "Case 4. Cartilaginous neoplasm. There is an expansile mixed lesion (arrows) expanding the posterior right iliac bone (axial location). The lesion has central punctate foci of calcifications consistent with a cartilaginous lesion and concerning endosteal scallo"
+
+## rad1-26122621274b9-033
+- Image rocov2-train-034134: von Engelhardt LV et al. (2010), CC BY, via PubMed Central (PMC2906436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2906436>. Published caption: "Axial PD-weighted TSE MRI of a 41-year-old female with a first LPD. At the medial facet of the patella, a full-thickness defect of the cartilage (grade 4) with fracture of the subchondral bone (long white arrow) and a free cartilage fragment (long black arrow)"
+
+## rad1-26122621274b9-036
+- Image rocov2-train-014060: Kim SJ et al. (2018), CC BY, via PubMed Central (PMC5753487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753487>. Published caption: "The sonographic image showed the greatest longitudinal tear along the long axis of the rotator cuff tendon and muscle in the modified Crass position. The tear size was measured by the greatest longitudinal tear length (red line) in several longitudinal section"
+
+## rad1-26122621274b9-048
+- Image rocov2-valid-008639: Vogel C et al. (2022), CC BY, via PubMed Central (PMC8922735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8922735>. Published caption: "MRI Pelvis T1 fluid sensitive STIR sequence with arrows pointing to abnormal muscle signal of the muscles of quadriceps femoris indicating myoedematous changes"
+
+## rad1-26122621274b9-057
+- Image rocov2-train-033041: Ishikura H et al. (2021), CC BY, via PubMed Central (PMC8152131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8152131>. Published caption: "A plain computed tomography image of the bilateral hip in the coronal section showing a notably flimsy inner table of the left acetabulum. The periprosthetic fracture of the left femur can also be seen in this view"
+
+## rad1-26122621274b9-062
+- Image rocov2-train-053433: Boavida L et al. (2021), CC BY, via PubMed Central (PMC8439395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439395>. Published caption: "Axial MRI demonstrating increased volume and heterogeneity of the adductor, vastus and sartorius muscles (arrows) associated with perifascial edema and multiple areas compatible with muscle infarction.MRI, magnetic resonance imaging"
+
+## rad1-26122621274b9-066
+- Image rocov2-test-000487: Tadych AS et al. (2021), CC BY, via PubMed Central (PMC8610458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610458>. Published caption: "Lateral radiograph of right arm. Arrows identify displacement of the anterior and posterior fat pads consistent with a joint effusion."
+
+## rad1-26122621274b9-073
+- Image rocov2-train-034908: Ahlmann ER et al. (2011), CC BY, via PubMed Central (PMC3504258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504258>. Published caption: "Plain radiographs of the upper extremity taken 8 years earlier revealed a destructive lytic process involving the humerus, radius, and ulna with pathologic midshaft humerus fracture and chronic dislocation of the humeroulnar joint."
+
+## rad1-26122621274b9-076
+- Image rocov2-train-042365: Singh MP et al. (2008), CC BY, via PubMed Central (PMC2759594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759594>. Published caption: "X-ray antero posterior view showing avascular necrosis and collapse of femoral head following primary valgus osteotomy and osteosynthesis, at two years follow-up"
+
+## rad1-26122621274b9-079
+- Image rocov2-test-000752: Bhat V et al. (2021), CC BY, via PubMed Central (PMC8778647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8778647>. Published caption: "Coronal T2 weighted MRI image showing myositis of right iliopsoas muscles (rightward orange arrow) with diffuse marrow hypointensity (downward orange arrow) secondary to lymphomatous infiltration.MRI - Magnetic Resonance Imaging"
+
+## rad1-26122621274b9-080
+- Image rocov2-train-006399: Agnollitto PM et al. (2016), CC BY, via PubMed Central (PMC4770398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4770398>. Published caption: "Radiography of right shoulder. Anteroposterior view showing glenohumeral joint space widening (continuous arrows). The humerus presented with internal rotation. The dashed arrow indicates fracture of the coracoid process."
+
+## rad1-26122621274b9-087
+- Image rocov2-train-047586: Capehart S et al. (2019), CC BY, via PubMed Central (PMC6497190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6497190>. Published caption: "Anterioposterior pelvic radiograph demonstrating superior and lateral displacement of the right femoral head relative to the acetabulum (arrow) and internal hip rotation consistent with posterior hip dislocation."
+
+## rad1-26122621274b9-091
+- Image rocov2-train-051860: Tvedten E et al. (2021), CC BY, via PubMed Central (PMC8159331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159331>. Published caption: "MRI of cervical spine (axial T2) revealing osteochondroma of the right first rib (at yellow arrowhead)MRI - Magnetic Resonance ImagingRight paraspinal mass that appears to arise from the right first rib with continuity of the medullary cavity and bright periph"
+
+## rad1-26122621274b9-093
+- Image rocov2-train-030730: Ferrer-Santacreu EM et al. (2012), CC BY, via PubMed Central (PMC3346996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3346996>. Published caption: "Cartilage lesion in proximal tibia. Malignancy was suspected because of the size, but it turned out to be an enchondroma after biopsy."

@@ -3730,3 +3730,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-099
 - Image rocov2-train-023138: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "An AP chest radiograph showing atelectasis of the right lower lobe. Note that the collapsing lobe has moved centrally and inferiorly towards the lower dorsal spine, where it is seen as a triangular opacity partially silhouetting the right hemidiaphragm and ass"
+
+## rad1-26122621274b9-001
+- Image rocov2-train-028187: Kawamura N et al. (2016), CC BY, via PubMed Central (PMC4904537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904537>. Published caption: "Coronal postcontrast CT image showing bronchopulmonary sequestration in a left paraspinal location. Herniated bowel loops and the superior mesenteric artery are seen in the left hemithorax. A branch from coeliac artery is seen supplying spleen, which is locate"
+
+## rad1-26122621274b9-006
+- Image rocov2-train-008105: Legare TB et al. (2017), CC BY, via PubMed Central (PMC5820013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820013>. Published caption: "Computed tomography of the chest. This is a coronal view of the patients CT chest in the preset lung window. The red arrows demonstrate metastatic lesions of pulmonary sarcomatoid lung cancer in the left lung. The black arrow demonstrates the patients' remaini"
+
+## rad1-26122621274b9-008
+- Image rocov2-test-005124: Yang J et al. (2022), CC BY, via PubMed Central (PMC8819866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8819866>. Published caption: "Chest CT images of patients diagnosed with BHD syndrome. Multiple lung cysts of willow-like, oval, and irregular shapes and varying sizes can be seen. The lung cysts are in the mediastinal subpleural and interlobular fissure areas in both lungs and grow near t"
+
+## rad1-26122621274b9-009
+- Image rocov2-train-027400: Hashmi R (2018), CC BY, via PubMed Central (PMC5765337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765337>. Published caption: "Non-contrast CT of the chest of a 65-year-old female with sarcoidosis shows multiple areas of focal calcification suggesting calcified lymph nodes (arrows) in the para-aortic and paratracheal regions of the mediastinum. The left ward deviation of the mediastin"
+
+## rad1-26122621274b9-013
+- Image rocov2-valid-001890: Flynn DN et al. (2022), CC BY, via PubMed Central (PMC9187206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187206>. Published caption: "Right-sided pneumothorax with a nearly complete lung collapse in a patient following breast surgery."
+
+## rad1-26122621274b9-015
+- Image rocov2-valid-000905: A Halim NI et al. (2022), CC BY, via PubMed Central (PMC9406469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406469>. Published caption: "An example of a radiograph categorized as a major discrepancy. A chest radiograph was performed on a 50-year-old man with underlying bronchial asthma who presented with shortness of breath. The trainee missed the pneumothorax in the left hemithorax in about 20"
+
+## rad1-26122621274b9-025
+- Image rocov2-train-022667: Akdogan RE et al. (2021), CC BY, via PubMed Central (PMC7798182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7798182>. Published caption: "CT scan of the chest showing left-sided tension pneumothorax (red arrow), right-sided pneumothorax, pneumomediastinum (green arrow), and extensive subcutaneous emphysema of the chest wall (yellow arrow) with an indwelling right-sided chest tube."
+
+## rad1-26122621274b9-046
+- Image rocov2-train-044164: Chu ZG et al. (2016), CC BY, via PubMed Central (PMC5054773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5054773>. Published caption: "Beam-shaped opacity. Beam-shaped opacity refers to the shadow with ground glass opacity located at the side of a tumor close to the pleura. It is usually curved and has different directions, similarly to a light beam (arrows)."
+
+## rad1-26122621274b9-047
+- Image rocov2-train-045689: Srivastava S et al. (2008), CC BY, via PubMed Central (PMC2584089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584089>. Published caption: "Computerized Tomography of the chest; Computerized Tomography image of the thorax and mediastinum taken after the patient was intubated. The image shows extensive retropharyngeal haematoma (A). There is also evidence of a right pleural effusion (B)."
+
+## rad1-26122621274b9-058
+- Image rocov2-valid-007857: Adam R et al. (2022), CC BY, via PubMed Central (PMC9558490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9558490>. Published caption: "MLO view from screening mammogram 16 years prior to presentation.There is a focal asymmetry in the central inner right breast at posterior depth. This focal asymmetry was biopsied, and pathology revealed stage IA estrogen receptor-positive/progesterone recepto"
+
+## rad1-26122621274b9-059
+- Image rocov2-train-011071: Ramadori G (2021), CC BY, via PubMed Central (PMC8268290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268290>. Published caption: "Conventional radiological investigation of the chest of a SARS-CoV-2-positive 65-year-old patient performed in the sitting position upon hospitalization. The D-dimer serum plasma level was slightly elevated [372 ng/mL DDU], fibrinogen was 975 mg/dL [180/380 no"
+
+## rad1-26122621274b9-069
+- Image rocov2-train-010670: Shah G et al. (2010), CC BY, via PubMed Central (PMC2890934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890934>. Published caption: "Breast USG in a patient with a rapidly growing lump in the left breast shows a well-defined, gently lobulated, hypoechoic, mildly vascular encapsulated mass (arrow) with multiple, linear, anechoic “clefts” (arrowhead), findings classically seen in a phyllodes "
+
+## rad1-26122621274b9-084
+- Image rocov2-test-009436: Ali K et al. (2021), CC BY, via PubMed Central (PMC8760035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760035>. Published caption: "Chest X-ray shows right-sided pleural effusion with the possibility of mass lesion along the right lower hemithorax."
+
+## rad1-26122621274b9-088
+- Image rocov2-train-057666: Soydal C et al. (2014), CC BY, via PubMed Central (PMC3957965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957965>. Published caption: "67 year old male patient who had been diagnosed as squa- mous cell cancer by endoscopic biopsy of distal esophageal lesion. 18F-FDG PET/CT showed FDG uptake in distal esophageal lesion with 17.9 SUVmax and MTV was calculated as 22.22 cm3."

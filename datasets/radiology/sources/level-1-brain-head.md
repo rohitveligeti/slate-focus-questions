@@ -1672,3 +1672,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-082
 - Image rocov2-train-034831: Nangunoori R et al. (2016), CC BY, via PubMed Central (PMC4846391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4846391>. Published caption: "Recurrent Hemangioblastoma After Initial ResectionMRI of the brain with contrast revealing a hemangioblastoma at the cervicomedullary junction."
+
+## rad1-26122621274b9-007
+- Image rocov2-train-012194: Birenbaum D (2010), CC BY, via PubMed Central (PMC2823144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823144>. Published caption: "Cerebellar/infratentorial bleed in a child. The only chance for survival is rapid decompression to avoid pressure on the brainstem. The prognosis will be related to rapid access to the operating room and an experienced neurosurgeon"
+
+## rad1-26122621274b9-018
+- Image rocov2-train-037805: Bartlett K et al. (2020), CC BY, via PubMed Central (PMC7676806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676806>. Published caption: "A single, magnetic resonance imaging slice of diffusion-weighted imaging of the patient’s brain. The image shows high-intensity signaling in the right basal ganglia, indicated by the arrow. The high-intensity signaling in the right basal ganglia is consistent "
+
+## rad1-26122621274b9-024
+- Image rocov2-valid-001296: Oyedeji O et al. (2022), CC BY, via PubMed Central (PMC9559515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559515>. Published caption: "Axial MRI SWI sequence showing innumerable foci of signal attenuation in the subcortical white matter consistent with “starfield” appearance of fat embolism"
+
+## rad1-26122621274b9-031
+- Image rocov2-train-048833: Wichova H et al. (2018), CC BY, via PubMed Central (PMC6344067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6344067>. Published caption: "High-resolution CT scan highlighting the temporal bone defect and the associated encephalocele. CT: computed tomography"
+
+## rad1-26122621274b9-035
+- Image rocov2-train-005945: Gilsdorf CB et al. (2020), CC BY, via PubMed Central (PMC7676768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676768>. Published caption: "Axial view of noncontrast computed tomography of the brain depicting a large right-sided parietal/temporal/occipital hemorrhage (arrow) with right-to-left midline shift in a 64-year-old female with history of non-small-cell lung cancer following initiation of "
+
+## rad1-26122621274b9-040
+- Image rocov2-train-053142: Dewan K et al. (2019), CC BY, via PubMed Central (PMC6390259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390259>. Published caption: "T1-weighted magnetic resonance imaging (MRI) of the head demonstrating abnormal signal along the dural surface of the right medial petrous region (smaller arrow) and paraclinoid region as well as sphenoid bone and cavernous sinus with upper sphenoid tumor exte"
+
+## rad1-26122621274b9-052
+- Image rocov2-train-016262: Dhamija B et al. (2012), CC BY, via PubMed Central (PMC3512258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3512258>. Published caption: "Sagittal MRI Head scans showing the presence of a large posterior fossa arachnoid cyst, this is predominantly left sided, causing mild midline shift and some distortion of the ventricular system. There is no hydrocephalus."
+
+## rad1-26122621274b9-055
+- Image rocov2-test-007220: Mills D et al. (2022), CC BY, via PubMed Central (PMC9054428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054428>. Published caption: "Multifocal large regions of encephalomalacia (after several events of cerebral infarction) with prominence of the lateral ventricular system."
+
+## rad1-26122621274b9-065
+- Image rocov2-train-002760: He X et al. (2017), CC BY, via PubMed Central (PMC5626171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5626171>. Published caption: "Feeding VesselsMRI with contrast demonstrating the blood supply to the meningioma in a 36-year-old male. This CPA meningioma had many adjacent vessels (short arrow) and perforating vessels (long arrow).CPA: cerebellopontine angle; MRI: magnetic resonance imagi"

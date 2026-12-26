@@ -466,3 +466,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-084
 - Image rocov2-valid-007854: He Y et al. (2022), CC BY, via PubMed Central (PMC9280888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280888>. Published caption: "The voiding cystourethrogram showed the obstruction and the proximal dilation of the urethra without vesicoureteral reflux, and a large amount of residual contrast solution in the bladder after voiding. The arrow points to the circular defect of the anterior u"
+
+## rad1-26122621274b9-068
+- Image rocov2-train-047006: Vanden Berghe S et al. (2018), CC BY, via PubMed Central (PMC6108451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108451>. Published caption: "Frontal plain radiograph of the chest, showing the Spinnaker-Sail Sign. Both lobes of the thymus are lifted and displaced into the upper mediastinum, creating a wedge-shaped opacity. This resembles a Spinnaker sail. A pneumothorax can be seen at the left lung "

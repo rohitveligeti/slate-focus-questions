@@ -1099,3 +1099,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-093
 - Image rocov2-train-036263: Celik M et al. (2018), CC BY, via PubMed Central (PMC5954383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5954383>. Published caption: "Thin-slice coronal computed tomographic image of a sample case with inner ear malformation obtained before cochlear implantation surgery (Cochlea has not 2.5 spirals and only one cochleo-vestibular cavity is found)."
+
+## rad1-26122621274b9-019
+- Image rocov2-valid-009840: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a mixed solid-cystic nodule. In such nodules, only the solid component should be scored for the echogenicity, margin, and echogenic foci categories. In this case, the nodule was assigned 1 point for being mixed, 2 points for being hypoechoic, 0 points"
+
+## rad1-26122621274b9-020
+- Image rocov2-train-023503: Learned KO et al. (2020), CC BY, via PubMed Central (PMC7465748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465748>. Published caption: "Pre-operative contrast-enhanced CT of the neck. (a) Axial and (b) coronal CT images through the supraglottis and thyroid cartilage show expansion of the thyroid cartilage (arrows) with internal hypoattenuation and peripheral rim enhancement, which is compatibl"
+
+## rad1-26122621274b9-022
+- Image rocov2-train-011008: Saraceni C et al. (2013), CC BY, via PubMed Central (PMC3647105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3647105>. Published caption: "CT image of the brain, axial view – There is a large expansile soft tissue mass centered within the left maxillary sinus with extensive osseous dehiscence. Tumor extends into the left orbital floor, nasal cavity, left nasopharynx, left pterygopalatine fossa, l"
+
+## rad1-26122621274b9-029
+- Image rocov2-test-007946: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Axial CT acquisition reconstructed with a soft tissue algorithm of a choroidal detachment with choroidal hemorrhage, visible as hyperdense lentiform component on CT (white arrows), that diverges approaching to the optic disc (compared to the retinal detachment"
+
+## rad1-26122621274b9-037
+- Image rocov2-train-043400: Sakaida H et al. (2016), CC BY, via PubMed Central (PMC4978824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4978824>. Published caption: "Noncontrast axial computed tomography showing a fish bone measuring 37 mm in length, lodged horizontally at the level of the lower end of the cricoid cartilage. No findings suggestive of mucosal perforation or soft tissue edema around the esophagus are apparen"
+
+## rad1-26122621274b9-044
+- Image rocov2-valid-003212: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "40-year-old female with right vertebral artery intramural hematoma. Axial image multidetector CT angiographic image shows right vertebral artery mural thickening consistent with intramural hematoma with moderate luminal narrowing."
+
+## rad1-26122621274b9-045
+- Image rocov2-train-023588: Trinh JM et al. (2021), CC BY, via PubMed Central (PMC7870833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870833>. Published caption: "Axial CT slice showing ill-defined contours of a necrotic ulcerated p16− tumour (arrow) of the right palatine tonsil involving the base of the tongue and floor of mouth in a 53-year-old male smoker. Genioglossus muscles were also involved (arrowheads)."
+
+## rad1-26122621274b9-049
+- Image rocov2-train-057466: Bin Saeedan M et al. (2016), CC BY, via PubMed Central (PMC4956631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4956631>. Published caption: "Diffuse thyroid large B-cell lymphoma in 79-year-old female patient. a Axial enhanced neck CT scan demonstrates a homogeneously hypodense and minimally enhancing large right thyroid solid mass (long white arrow) extending into the thyroid isthmus. It is encasi"
+
+## rad1-26122621274b9-074
+- Image rocov2-test-007637: Feraco P et al. (2021), CC BY, via PubMed Central (PMC8520521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520521>. Published caption: "A 2-year-old male with bilateral SN deafness from birth. Axial CT obtained at IAC level shows bilateral atresia of IAC. On the left side the IE structures are absent; a residual otocyst is appreciable (arrow). Formation of the petrous bone is normal but the ot"
+
+## rad1-26122621274b9-077
+- Image rocov2-train-032075: Holtmann H et al. (2016), CC BY, via PubMed Central (PMC4700729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4700729>. Published caption: "Coronal slice of a native CT-scan of the midfacial area for the measurement of orbital floor defect sizes. Shown is a zygomatic bone fracture on the right side involving the lateroorbital column, the orbital floor and the anterior maxillary sinus wall"
+
+## rad1-26122621274b9-081
+- Image rocov2-test-009592: Spadari F et al. (2022), CC BY, via PubMed Central (PMC9288940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288940>. Published caption: "Sagittal view: wide unilocular oval cystic lesion of the left retromolar trigone. The lesion measures 40 mm and shows a sclerotic margin. The anterosuperior cortex is resorbed. The mandibular canal is separated from the lesion by a thin bone layer"
+
+## rad1-26122621274b9-082
+- Image rocov2-train-020037: Hu S et al. (2014), CC BY, via PubMed Central (PMC3861601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861601>. Published caption: "Type II BCC with infection. Axial plain CT scan revealed a left, poorly circumscribed mass with thickened walls in the neck. The density of the sternomastoid muscle and submandibular gland was found to be decreased and the adjacent fat planes were obscured. BC"
+
+## rad1-26122621274b9-083
+- Image rocov2-train-044028: Tashiro M et al. (2021), CC BY, via PubMed Central (PMC8448687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8448687>. Published caption: "Contrast-enhanced CT 6 months after tumor resection showed a new swelling (arrows) of the right upper cervical lymph node, suggesting metastasis"
+
+## rad1-26122621274b9-089
+- Image rocov2-valid-004579: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8559581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559581>. Published caption: "CT axial with IV contrast. On axial contrast-enhanced CT, the left palatine tonsil demonstrates a small focus of low attenuation with an internal gas locule compatible with a small peritonsillar abscess (white arrowhead)CT: computed tomography; IV: intravenous"
+
+## rad1-26122621274b9-098
+- Image rocov2-train-047046: Hahn SY et al. (2017), CC BY, via PubMed Central (PMC5752494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752494>. Published caption: "A 52-year-old woman with a papillary thyroid carcinoma with BRAF mutation in right thyroid lobe. Transverse (A) and longitudinal (B) ultrasonographic images show a 2.2-cm solid mass with spiculated margin, irregular shape, hypoechogenicity, non-parallel orient"

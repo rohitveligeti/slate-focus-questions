@@ -2770,3 +2770,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-068
 - Image rocov2-train-002010: Evangelista A et al. (2016), CC BY, via PubMed Central (PMC5642834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642834>. Published caption: "TTE shows pericardial effusion Black arrow) with compression of the right ventricle and collapse of the right atrium secondary to pericaldial tamponade.Note aortic root enlargement with an intimal flap (white small arrows)."
+
+## rad1-26122621274b9-038
+- Image rocov2-valid-003322: Karimpour K et al. (2022), CC BY, via PubMed Central (PMC9222333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222333>. Published caption: "Example frame from four-chamber trans-thoracic echocardiography showing venous gas emboli circulating in the right atrium and ventricle. These appear as bright spots against the dark background that is the blood inside the chambers. The dashed ellipse outlines"
+
+## rad1-26122621274b9-056
+- Image rocov2-train-027757: Bucciarelli-Ducci C et al. (2020), CC BY, via PubMed Central (PMC7520984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7520984>. Published caption: "Bicuspid valve. Balanced steady-state, free precession cine CMR in the short-axis plane demonstrating a bicuspid aortic valve in a young woman with Turner syndrome. Echocardiography is first-line modality for assessment of cardiac valves. However, CMR can corr"
+
+## rad1-26122621274b9-064
+- Image rocov2-train-023479: Adler C et al. (2018), CC BY, via PubMed Central (PMC5977127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977127>. Published caption: "Axial image of type A aortic dissection demonstrating both the cobweb sign (long arrow) and eccentric calcification in the dissection flap (short arrow) in the descending aorta. Note that the eccentric calcification abuts the true lumen."
+
+## rad1-26122621274b9-067
+- Image rocov2-train-047510: DeBoer RE et al. (2021), CC BY, via PubMed Central (PMC7893676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893676>. Published caption: "Right ovarian vein with a filling defect (black arrow) consistent with right ovarian vein thrombosis."
+
+## rad1-26122621274b9-071
+- Image rocov2-train-039311: Al Sinani A et al. (2021), CC BY, via PubMed Central (PMC8346263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346263>. Published caption: "Venogram done 24 h after catheter-directed thrombolysis showing almost complete resolution of the deep vein thrombosis with good flow re-established in the femoral and iliac veins. There is, however, significant stenosis seen in the left common iliac vein sugg"
+
+## rad1-26122621274b9-078
+- Image rocov2-train-018209: Cardenas J et al. (2020), CC BY, via PubMed Central (PMC7434281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434281>. Published caption: "Coronal view of abdominal computed tomography angiography demonstrating contrast reaching but not flowing past the site of occlusion at the aortic endograft (arrow)."
+
+## rad1-26122621274b9-092
+- Image rocov2-valid-007080: Batra R et al. (2022), CC BY, via PubMed Central (PMC9217719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217719>. Published caption: "CT chest coronal reformatted image without contrast demonstrating small-to-moderate-sized pericardial effusion.Arrow pointing to pericardial effusion.CT: computerized tomography"

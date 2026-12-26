@@ -379,3 +379,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-100
 - Image rocov2-train-041731: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Leiomyoma: Sagittal T2-weighted image; heterogeneous and hypointense mass with well-defined borders, with mass effect on adjacent tissues (asterisk) representing leiomyoma. There are also features suggestive of adenomyosis"
+
+## rad1-26122621274b9-017
+- Image rocov2-train-009154: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 34-year-old woman with genital tuberculosis. Hysterosalpingogram shows (Floral appearance). Twisted hydrosalpinx resemble a floral appearance at the left side (arrow). Right tube is occluded. Uterine cavity has a normal size and shape"
+
+## rad1-26122621274b9-075
+- Image rocov2-train-019576: Scialpi M et al. (2009), CC BY, via PubMed Central (PMC2766875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766875>. Published caption: "Coronal T2W (TR / TE = 5000 / 100) MRI shows the mass (T), displacing the uterus (U) cranially, and causing distension of the fornices and enlargement of the vaginal lumen* with high signal intensity. Note the acute angles (arrows) between the tumor and vagina"
+
+## rad1-26122621274b9-096
+- Image rocov2-test-001313: Livingston JK et al. (2021), CC BY, via PubMed Central (PMC8610478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610478>. Published caption: "Coronal view of contrast-enhanced computed tomography in a woman with four days of right lower quadrant/pelvic pain, showing the “whirlpool sign” of ovarian torsion (black arrow), confirmed at laparoscopy. Also shown is 10 × 15 centimeter (cm) right ovarian cy"

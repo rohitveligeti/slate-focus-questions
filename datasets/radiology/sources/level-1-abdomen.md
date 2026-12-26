@@ -3688,3 +3688,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-096
 - Image rocov2-train-012845: Mendes D et al. (2020), CC BY, via PubMed Central (PMC7752400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752400>. Published caption: "Case 1: CT scan of the abdomen and pelvis revealing a rectus sheath hematoma. Two relatively communicating high‐density expansive formations, the largest, anterior to the bladder, and the other, slightly lower and lateralized to the right, extending to the mes"
+
+## rad1-26122621274b9-004
+- Image rocov2-train-047936: Kamarul Bahrin MH et al. (2021), CC BY, via PubMed Central (PMC8380762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380762>. Published caption: "Transverse plane view of patient’s Ga68-DOTATATE-PET/CT scan demonstrating multiple foci of intense increased tracer uptake within both lobes of the liver and within the proximal pancreas, signifying a metastatic NETNET - neuroendocrine tumour"
+
+## rad1-26122621274b9-010
+- Image rocov2-valid-003325: McCormack SM et al. (2022), CC BY, via PubMed Central (PMC9397543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397543>. Published caption: "CT of the abdomen and pelvis without contrast, supine position, coronal view displaying diffuse ascites (white arrowheads) and PI (black arrows).PI - pneumatosis intestinalis"
+
+## rad1-26122621274b9-016
+- Image rocov2-valid-001805: Maliyakkal AM et al. (2022), CC BY, via PubMed Central (PMC8884540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884540>. Published caption: "CT scan of the abdomen with IV contrast (axial view)IV: IntravenousCT scan image shows a large right sub-capsular hepatic lesion with an irregular outline, predominantly containing gas (white arrow) with minimal dependent fluid (blue arrow), suggestive of gas-"
+
+## rad1-26122621274b9-023
+- Image rocov2-train-016142: Garcia-Carbonero R et al. (2015), CC BY, via PubMed Central (PMC4661203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4661203>. Published caption: "Coronal reformatted arterial phase contrast-enhanced multidetector CT image demonstrates multiple enteropancreatic neuroendocrine tumors (arrows) in a patient with MEN-1. These tumors and their metastases are often hypervascular. They are usually more conspicu"
+
+## rad1-26122621274b9-026
+- Image rocov2-train-057341: Pan Z et al. (2013), CC BY, via PubMed Central (PMC3570537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3570537>. Published caption: "Same patient as Figure 3.Monochromatic image in portal phase demonstrated striation enhancement of blurring and wide reticular strands surrounding the outer border (arrow heads) of the tumor staged as T3 which was proved by histology."
+
+## rad1-26122621274b9-030
+- Image rocov2-valid-007161: Amouei M et al. (2022), CC BY, via PubMed Central (PMC9440973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440973>. Published caption: "Small bowel obstruction in a 31-year-old female with known scleroderma presenting with generalized abdominal pain, nausea, and vomiting without previous Hx of surgery. Axial view of CTE shows extensive cutaneous and subcutaneous calcifications (thick white arr"
+
+## rad1-26122621274b9-032
+- Image rocov2-train-033617: Desikan SP et al. (2020), CC BY, via PubMed Central (PMC7543161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7543161>. Published caption: "Single shot fast spin echo magnetic resonance image shows intrahepatic and extrahepatic bile duct dilatation (white arrows) with abrupt narrowing at the head of the pancreas (white arrowhead), compatible with biliary obstruction."
+
+## rad1-26122621274b9-039
+- Image rocov2-train-014234: Donatini G et al. (2009), CC BY, via PubMed Central (PMC2769316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769316>. Published caption: "Patient at admission: arterial phase CT shows normal splenic artery immediately behind a large pancreatic pseudocyst."
+
+## rad1-26122621274b9-041
+- Image rocov2-test-006372: Bhaludin BN et al. (2021), CC BY, via PubMed Central (PMC8684573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684573>. Published caption: "79-year-old woman with radiation-associated angiosarcoma of the breast. Axial contrast-enhanced CT shows multiple liver metastases which are of predominantly low attenuation with central and peripheral areas of enhancement. Haemoperitoneum is seen adjacent to "
+
+## rad1-26122621274b9-042
+- Image rocov2-valid-006160: Fang T et al. (2021), CC BY, via PubMed Central (PMC8649836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8649836>. Published caption: "Imaging examinations performed before surgery. Enhanced CT scans on March 21, 2020 of abdomen revealed that occupying lesions in the middle and upper rectum, the intestinal lumen was narrowed, and the serosal layer was hairy. After enhancement, the lesion was "
+
+## rad1-26122621274b9-051
+- Image rocov2-train-026574: Hatziagorou E et al. (2016), CC BY, via PubMed Central (PMC4823490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4823490>. Published caption: "T2-weighted coronal MR image—TRUFI (True Fast Imaging with steady-state-free precession) sequence—obtained at the level of the portal-splenic venous confluence shows multiple high signal cysts of varying size replacing the pancreas."
+
+## rad1-26122621274b9-053
+- Image rocov2-train-046060: Yoshii H et al. (2021), CC BY, via PubMed Central (PMC8190555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190555>. Published caption: "Endoscopic ultrasound image. A 47.3 × 31.3‐mm hypoechoic tumor at the posterior wall of the middle part of the gastric corpus. It is suspected to be derived from the muscular layer of the fourth layer of the gastric wall (red arrow)"
+
+## rad1-26122621274b9-054
+- Image rocov2-train-051294: Zhang JB et al. (2015), CC BY, via PubMed Central (PMC6319675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319675>. Published caption: "Preoperative contrast-enhanced abdominal computed tomography (CT) scan, axial arterial phase. The images reveal a low-density mass (red arrow head) measuring about 8.2 × 7.6 cm in diameter and prominently involving the uncinate process of the pancreas. The pan"
+
+## rad1-26122621274b9-060
+- Image rocov2-train-000856: Li SJ et al. (2021), CC BY, via PubMed Central (PMC8405820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405820>. Published caption: "Extrinsic compression of IVC. Contrast-enhanced axial image demonstrating extrinsic compression of the IVC (asterisk), which is flattened, secondary to a large nodal mass (arrowhead) from lymphoma. Further lymphomatous infiltration of the right psoas and parav"
+
+## rad1-26122621274b9-061
+- Image rocov2-train-017870: Di Serafino M et al. (2016), CC BY, via PubMed Central (PMC6243317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243317>. Published caption: "Coronal T2 weighted MRI shows intramural fluid-signal intensity lesions within the descending portion of the thickened duodenal wall (arrowhead) and sheet-like tissue adjacent to it (thin arrows), consistent with cystic dystrophy."
+
+## rad1-26122621274b9-063
+- Image rocov2-test-001040: Li N et al. (2022), CC BY, via PubMed Central (PMC8742855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742855>. Published caption: "Contrast enhanced axial CT abdomen of a 46-year-old female illustrates intrahepatic biliary dilatation (dashed black arrows) appearing as linear or tubular and branching low-density areas in the liver. Biliary dilatation in this patient was due to an ampullary"
+
+## rad1-26122621274b9-070
+- Image rocov2-train-007830: Hirasaki S et al. (2009), CC BY, via PubMed Central (PMC2777156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2777156>. Published caption: "An abdominal contrast-enhanced CT scan incidentally demonstrated a heterogeneous mass, 6.5 cm in diameter, with cystic lesion in the retroperitoneum. The tumor exhibited marked enhancement after intravenous administration of contrast material."
+
+## rad1-26122621274b9-090
+- Image rocov2-train-006872: Goubault P et al. (2015), CC BY, via PubMed Central (PMC4486646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4486646>. Published caption: "CT-scan pre-operative view. Note the absence of gallbladder fundus fixation, the presence of gallstones (arrows). On coronal planes we suspected a volvulus (whirl-sign)."
+
+## rad1-26122621274b9-094
+- Image rocov2-train-006884: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2804014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804014>. Published caption: "Axial computed tomography of abdomen, performed on 19 June 2007, revealed midline, lower abdominal wall hernia, whose neck measured 45 millimetres wide. Within the hernia, were several loops of small bowel and vesicostomy. (arrow)."
+
+## rad1-26122621274b9-095
+- Image rocov2-train-034417: Hanandeh A et al. (2019), CC BY, via PubMed Central (PMC6687419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6687419>. Published caption: "Follow-up computed tomography scan three years after initial presentation showing complete erosion of the stone into the duodenum with gastric distention (white arrow indicating the fistula and green arrow indicating the stone)"
+
+## rad1-26122621274b9-099
+- Image rocov2-train-037028: Uçar A et al. (2013), CC BY, via PubMed Central (PMC3759308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759308>. Published caption: "29-year-old man with pT. 4N. 1 rectal cancer. First observerstaged the tumor as T3N2, second observer staged as T4N2 in thepreoperative MR imaging. Two observers accurately predicted CRMinvolvement. T2-weighted para-axial MR image shows the tumor withmesorecta"

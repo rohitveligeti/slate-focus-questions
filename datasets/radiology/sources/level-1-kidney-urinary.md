@@ -1336,3 +1336,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-092
 - Image rocov2-valid-000543: Tews HC et al. (2022), CC BY, via PubMed Central (PMC9029242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9029242>. Published caption: "Abdominal magnetic resonance imaging (MRI) at day 21 after admission revealed a bilateral adrenal haemorrhage."
+
+## rad1-26122621274b9-002
+- Image rocov2-valid-004415: Singh A et al. (2022), CC BY, via PubMed Central (PMC9148245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9148245>. Published caption: "Axial view of CT abdomen pelvis without IV contrast. Red circle marking 6 mm non-obstructing left renal stone."
+
+## rad1-26122621274b9-014
+- Image rocov2-train-023754: Hsieh TY et al. (2011), CC BY, via PubMed Central (PMC3195699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195699>. Published caption: "CT of the abdomen. Arterial phase images of dynamic computed topography scan showed a highly necrotic tumor compressing the renal parenchyma without either invasion to surrounding tissues or local lymphadenopathy."
+
+## rad1-26122621274b9-034
+- Image rocov2-train-053735: McCafferty G et al. (2017), CC BY, via PubMed Central (PMC5965426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965426>. Published caption: "Computed tomography of the abdomen and pelvis showing an enlarged right kidney with perinephric stranding and air in the renal cortex (white arrow) consistent with emphysematous pyelonephritis."
+
+## rad1-26122621274b9-043
+- Image rocov2-train-049541: Edigin E et al. (2019), CC BY, via PubMed Central (PMC6707826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707826>. Published caption: "Contrast-infused CT: Subcutaneous extension of abscess with septation. The left arrow re-identifies the enlarging, and now septated, perinephric abscess with extension into the pelvic cavity. The right arrow identifies infiltration of abscess into the subcutan"
+
+## rad1-26122621274b9-050
+- Image rocov2-train-031193: Gaither TW et al. (2015), CC BY, via PubMed Central (PMC4586958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4586958>. Published caption: "Contrast CT scan of the pelvis of Case 1. CT scan showed abscesses within or adjacent to the bilateral corpus cavernosa. The largest abscess was located in the left corpus cavernosum, measuring 4.8 × 2.8 × 4.4 cm. The additional left corpus cavernosum and righ"
+
+## rad1-26122621274b9-085
+- Image rocov2-train-027686: Sidhu HS et al. (2021), CC BY, via PubMed Central (PMC7869122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869122>. Published caption: "Herlyn–Werner–Wunderlich syndrome in a 31-year-old female. Intravenous pyelogram revealed absent right kidney and normal sized functioning left kidney."

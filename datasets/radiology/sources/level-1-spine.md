@@ -652,3 +652,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621269c7-097
 - Image rocov2-train-026244: Bulthuis VJ et al. (2017), CC BY, via PubMed Central (PMC5425500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425500>. Published caption: "Sagittal T2-weighted MR image of the cervical spine. An epidural mass with fluid level, consistent with an acute hemorrhage, is compressing the lower brain stem and upper cervical spinal cord at the level of the foramen magnum (white arrow). Additionally, hemo"
+
+## rad1-26122621274b9-003
+- Image rocov2-train-000327: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "MRI T2-weighted Coronal Plane Image Idiopathic Scoliosis Patient #26. Schmorl's nodes on superior and inferior marker lines compared to normal discs at the adjacent levels."
+
+## rad1-26122621274b9-012
+- Image rocov2-train-052357: Alimohammadi E et al. (2020), CC BY, via PubMed Central (PMC7654172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7654172>. Published caption: "Cobb angle was measured as the angle between the superior endplate of the vertebra above the fracture and the inferior endplate of the vertebra below the fracture. Vertebral body compression rate (VBCR) and percentage of anterior height compression were calcul"
+
+## rad1-26122621274b9-072
+- Image rocov2-train-038119: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Anterior atlanto-occipital dislocation (type I dislocation): sagittal (right) reformatted CT image of craniocervical junction of a post-mortem CT study of a victim of young male patient who sustained high--force impact to the cranium as a result of an industri"
+
+## rad1-26122621274b9-086
+- Image rocov2-test-009696: Ilges D et al. (2022), CC BY, via PubMed Central (PMC9020139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020139>. Published caption: "MRI of spine with and without contrast showing C3-C4 discitis-osteomyelitis (black arrow), with associated epidural abscess (day 9 of hospitalization)."
+
+## rad1-26122621274b9-097
+- Image rocov2-train-009919: Weiss HR et al. (2009), CC BY, via PubMed Central (PMC2761858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761858>. Published caption: "Scheuermann signs on a lateral X-ray in the thoracolumbar region. The Schmorl's nodes and endplate irregularity may be so severe that lumbar Scheuermann's disease can be confused with infection, tumor, or other conditions [8]."
