@@ -2179,3 +2179,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-095
 - Image rocov2-train-021926: Atzeni F et al. (2018), CC BY, via PubMed Central (PMC5819573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819573>. Published caption: "CRMI: a patient with previous anterior myocardial infarction. Late enhancement imaging showed transmural infarction in the left anterior descending artery."
+
+## rad1-2612262045e18-008
+- Image rocov2-valid-004983: Cinteză E et al. (2022), CC BY, via PubMed Central (PMC9025069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025069>. Published caption: "Coronary angiography. Multiple coronary aneurysms on the anterior descending artery (stop flow, thrombosis process in progress: red arrow) and on the circumflex artery (white arrows)."
+
+## rad1-2612262045e18-022
+- Image rocov2-train-016758: Giovanni N et al. (2011), CC BY, via PubMed Central (PMC3034922) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3034922>. Published caption: "Angio-CT documenting the floating thrombus."
+
+## rad1-2612262045e18-029
+- Image rocov2-valid-003780: Rossi UG et al. (2021), CC BY, via PubMed Central (PMC8714309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714309>. Published caption: "Intraprocedural diagnostic digital subtraction angiography confirmed left popliteal artery aneurysm (arrowhead)."
+
+## rad1-2612262045e18-038
+- Image rocov2-valid-006819: Amin T et al. (2022), CC BY, via PubMed Central (PMC9481223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481223>. Published caption: "A 2D-Echocardiography showing moderate pericardial effusion (red arrows)."
+
+## rad1-2612262045e18-041
+- Image rocov2-train-033869: Dhabalia JV et al. (2007), CC BY, via PubMed Central (PMC2721536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721536>. Published caption: "pseudoaneurysm of renal artery"
+
+## rad1-2612262045e18-060
+- Image rocov2-test-001980: Lyu X et al. (2022), CC BY, via PubMed Central (PMC9045396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045396>. Published caption: "Chest X-RayCardiomegaly with clinical correlation recommended given the patient's relatively young age. No acute pulmonary findings were seen."
+
+## rad1-2612262045e18-070
+- Image rocov2-train-040603: Liu G et al. (2017), CC BY, via PubMed Central (PMC5437583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437583>. Published caption: "Coronary angiography shows occlusions in the distal ends of the LADCA and the first diagonal artery"
+
+## rad1-2612262045e18-071
+- Image rocov2-test-004711: Choinski KN et al. (2022), CC BY, via PubMed Central (PMC9259443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259443>. Published caption: "Computed tomography angiography (CTA) displaying axial view of a saccular, 2.4 × 2.9 × 2.5 cm, mycotic aneurysm of the descending thoracic aorta. The aneurysm neck was ∼1.4 cm, and an 8-mm outer portion was thrombosed."
+
+## rad1-2612262045e18-073
+- Image rocov2-train-041639: Hamdulay KA et al. (2021), CC BY, via PubMed Central (PMC8007162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8007162>. Published caption: "CTA imaging of brachial artery aneurysm of the left arm; BA, brachial aneurysm; BV, basilic vein; C, contrast through aneurysm lumen; H, humerus."
+
+## rad1-2612262045e18-076
+- Image rocov2-test-008008: Washimi S et al. (2022), CC BY, via PubMed Central (PMC8886644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8886644>. Published caption: "Radial artery angiography performed through the introducer showing laceration of the radial artery and active bleeding through the pseudoaneurysm (black arrow)"

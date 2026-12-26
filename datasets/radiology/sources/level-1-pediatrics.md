@@ -340,3 +340,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-075
 - Image rocov2-train-037198: Romano S et al. (2021), CC BY, via PubMed Central (PMC8256546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8256546>. Published caption: "Lateral radiograph at 6 months of age shows the almost complete destruction of T12 vertebral body, resulting in angular kyphosis above 50°"
+
+## rad1-2612262045e18-039
+- Image rocov2-train-003955: Lockwood G et al. (2012), CC BY, via PubMed Central (PMC4420420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420420>. Published caption: "Figure 1: Neonatal renal ultrasound performed prior to operative intervention for prolapse, showing severe left hydronephrosis. Hydronephrosis on the right was comparable in severity."
+
+## rad1-2612262045e18-077
+- Image rocov2-train-005544: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Ventricular septal defect (VSD): Cardiomegaly with plethoric lungs and an inconspicuous aortic knuckle in an infant with ventricular septal defect"
+
+## rad1-2612262045e18-082
+- Image rocov2-train-006949: Lim WY et al. (2020), CC BY, via PubMed Central (PMC7412821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7412821>. Published caption: "Six weeks later: Increased flattening and sclerosis of right capital femoral epiphysis and mild increased fragmentation laterally"
+
+## rad1-2612262045e18-086
+- Image rocov2-train-020258: Maharjan A et al. (2020), CC BY, via PubMed Central (PMC8028519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028519>. Published caption: "X-ray showing red rubber tube not passing beyond 10 cm and gastric distension indicating oesophageal atresia with tracheoesophageal fistula."

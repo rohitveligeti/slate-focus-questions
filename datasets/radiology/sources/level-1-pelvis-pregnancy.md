@@ -250,3 +250,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-072
 - Image rocov2-train-025817: Li JS et al. (2016), CC BY, via PubMed Central (PMC4745980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745980>. Published caption: "Ultrasound image showing large, complex cystic mass in the left adnexa measuring 5.9 × 8.4 × 5.5 cm in dimensions."
+
+## rad1-2612262045e18-031
+- Image rocov2-train-034029: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Cesarean scar ectopic pregnancy by transvaginal ultrasound. The arrow shows the gestational sac implanted in the region of the cesarean scar, clearly outside the endometrial canal"
+
+## rad1-2612262045e18-034
+- Image rocov2-train-004059: Almofareh AM et al. (2021), CC BY, via PubMed Central (PMC8457259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8457259>. Published caption: "Axial computed tomography image.Axial contrast-enhanced computed tomography image of the pelvis (excretory phase) showing a well-defined cyst in the pelvis displacing the urinary bladder to the left (arrows)."
+
+## rad1-2612262045e18-099
+- Image rocov2-train-005039: Xiang L et al. (2014), CC BY, via PubMed Central (PMC4219764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219764>. Published caption: "An 8-week fetus associated with a large (at least two-thirds of the chorionic sac circumference) subchorionic hematoma (arrows) [26]."

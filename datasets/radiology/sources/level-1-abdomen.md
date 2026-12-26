@@ -2758,3 +2758,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-098
 - Image rocov2-train-014215: Leganés Villanueva C et al. (2021), CC BY, via PubMed Central (PMC7931023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931023>. Published caption: "Abdominal ultrasonography showing a thickening of the gallbladder wall of 4.5 mm and pericholecystic edema."
+
+## rad1-2612262045e18-002
+- Image rocov2-test-002138: Balachandran P et al. (2022), CC BY, via PubMed Central (PMC9021683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9021683>. Published caption: "Large retro rectus hematoma of size 8.8 x 11.9 x 14 cm within lower-left rectus sheath extending to the right side across the midline. A 3x3 cm sized pseudoaneurysm arising from the left IEA."
+
+## rad1-2612262045e18-003
+- Image rocov2-train-020862: Shikino K et al. (2021), CC BY, via PubMed Central (PMC8090837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8090837>. Published caption: "Computed tomography showed massive splenomegaly"
+
+## rad1-2612262045e18-005
+- Image rocov2-train-053291: Ma Z et al. (2014), CC BY, via PubMed Central (PMC3982247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3982247>. Published caption: "Computed tomographic scan of liver showing hydatid cyst."
+
+## rad1-2612262045e18-011
+- Image rocov2-train-044588: Shadhu K et al. (2018), CC BY, via PubMed Central (PMC6112942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6112942>. Published caption: "Transverse section of a CT scan imaging showing the primary right lumbar hernia. CT = computed tomography."
+
+## rad1-2612262045e18-013
+- Image rocov2-train-017154: Bin Waqar SH et al. (2019), CC BY, via PubMed Central (PMC6759422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6759422>. Published caption: "Coronal non-contrast computed tomography (CT) showing interposition of the large bowel (*) in between the liver (L) and diaphragm (shown by arrow) in accordance with Chilaiditi syndrome"
+
+## rad1-2612262045e18-014
+- Image rocov2-test-009102: Ayoub M et al. (2022), CC BY, via PubMed Central (PMC9237929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9237929>. Published caption: "CT image showing splenomegaly with subcapsular hematoma of the spleen."
+
+## rad1-2612262045e18-016
+- Image rocov2-train-048004: Blazek A et al. (2021), CC BY, via PubMed Central (PMC8275068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8275068>. Published caption: "Coronal CT scan image showing a cystic mass (red arrow) adjacent to the right kidney measuring approximately 10.1 cm in craniocaudal dimension.CT: computed tomography"
+
+## rad1-2612262045e18-017
+- Image rocov2-train-007887: Yamamoto A et al. (2021), CC BY, via PubMed Central (PMC7889768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7889768>. Published caption: "Abdominal X-ray examination on admission. A thin, 40-mm-long, metallic foreign body resembling an acupuncture needle is seen"
+
+## rad1-2612262045e18-018
+- Image rocov2-train-019515: Evola G et al. (2020), CC BY, via PubMed Central (PMC7522038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522038>. Published caption: "Abdominal CT scan showing splenic rupture with hemoperitoneum."
+
+## rad1-2612262045e18-020
+- Image rocov2-train-041911: Oxenberg J (2016), CC BY, via PubMed Central (PMC4783560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4783560>. Published caption: "Large intraperitoneal cystic mass measuring 17.2 × 14.6 × 17.3 cm with displacement of bowel."
+
+## rad1-2612262045e18-023
+- Image rocov2-train-018577: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "Cystic echinococcosis type CE5 in a 50-year-old female patient with an incidental solid mass reported on ultrasound. Axial precontrast CT shows a round highly calcified lesion in segment IV (white arrow)"
+
+## rad1-2612262045e18-024
+- Image rocov2-train-035097: Sakio R et al. (2021), CC BY, via PubMed Central (PMC8407034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407034>. Published caption: "Double-ballon enteroscopy-assisted contrast study demonstrating intestinal stenosis involving a Meckel’s diverticulum (arrow)."
+
+## rad1-2612262045e18-030
+- Image rocov2-train-050377: Özsoy Z et al. (2015), CC BY, via PubMed Central (PMC4588337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4588337>. Published caption: "Gossypiboma in abdominal computed tomography."
+
+## rad1-2612262045e18-040
+- Image rocov2-train-003739: Syed MK et al. (2021), CC BY, via PubMed Central (PMC8054943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054943>. Published caption: "An abdominal CT scan showing a left-sided cystic lesion notably obstructing the small bowel (red arrow).CT, computed tomography"
+
+## rad1-2612262045e18-047
+- Image rocov2-test-000506: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8786571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786571>. Published caption: "Abdominal X-ray (red arrowheads) demonstrate dilated bowel loops (likely small bowel) with multiple fluid level noted suggesting small bowel obstruction"
+
+## rad1-2612262045e18-058
+- Image rocov2-train-014043: Majbar AM et al. (2014), CC BY, via PubMed Central (PMC3937430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3937430>. Published caption: "Daugther cysts seen as unilocular cysts in the peritoneal cavity."
+
+## rad1-2612262045e18-066
+- Image rocov2-test-007954: Chen CC et al. (2022), CC BY, via PubMed Central (PMC9177220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177220>. Published caption: "Coronal view of abdominal computed tomography. Gallstone in the distal ileum."
+
+## rad1-2612262045e18-067
+- Image rocov2-train-006510: Bakirova GH et al. (2020), CC BY, via PubMed Central (PMC7478901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478901>. Published caption: "Abdominal computed tomographic scan with contrast revealing liver abscesses (black arrows) due to Edwardsiella tarda infection"
+
+## rad1-2612262045e18-072
+- Image rocov2-test-008053: Sato A et al. (2022), CC BY, via PubMed Central (PMC9352829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9352829>. Published caption: "Axial images of contrast-enhanced computed tomography showing an irregular appendix (white arrows) swelling and thickening of the appendix wall with cystic dilation. Calcified lesions are also found inside the appendix"
+
+## rad1-2612262045e18-080
+- Image rocov2-train-005203: Wada T et al. (2011), CC BY, via PubMed Central (PMC3186749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3186749>. Published caption: "Abdominal CT showing the large cystic tumor in the upper left quadrant of the abdomen. A computed tomography scan of the abdomen revealed a large cystic mass appeared to originate from the pancreatic tail."
+
+## rad1-2612262045e18-084
+- Image rocov2-train-046002: Malekhosseini SA et al. (2014), CC BY, via PubMed Central (PMC3993037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3993037>. Published caption: "Abdominal computed tomography scan of the patient, revealing the duplication cyst in the proximity of the gastric lesser curvature."
+
+## rad1-2612262045e18-093
+- Image rocov2-test-001497: Salem N et al. (2021), CC BY, via PubMed Central (PMC8592797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592797>. Published caption: "Ultrasonography findings demonstrating a rectus sheath hematoma between the anterior and posterior aspects of the rectus sheath fascia."
+
+## rad1-2612262045e18-094
+- Image rocov2-train-045616: Oh J (2021), CC BY, via PubMed Central (PMC7813934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813934>. Published caption: "CT scan – axial view – the periappendiceal abscess was approximately 9.0 x 4.8 cm in size"
+
+## rad1-2612262045e18-096
+- Image rocov2-train-013626: Fonio P et al. (2013), CC BY, via PubMed Central (PMC3711736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711736>. Published caption: "Ultrasound features of intussusceptions. Us obtained near the apex shows multiple concentric rings with a hypo-echoic ring surrounding a hyper-echoic ring, which surrounds another hypo echoic ring."

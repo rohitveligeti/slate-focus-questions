@@ -811,3 +811,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-096
 - Image rocov2-train-051880: Lauffer P et al. (2020), CC BY, via PubMed Central (PMC7709059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709059>. Published caption: "Transverse sonographic image of the thyroid gland. In the left thyroid lobe, there is a hypoechoic, well-demarked lesion. Macrocalcifications are ventral and in the middle of the cyst."
+
+## rad1-2612262045e18-032
+- Image rocov2-train-036145: Gonzalez MO et al. (2010), CC BY, via PubMed Central (PMC2892128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892128>. Published caption: "Left medial subperiosteal abscess with associated ethmoid sinusitis"
+
+## rad1-2612262045e18-051
+- Image rocov2-test-007944: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Axial CT acquisition. Left vitreous hemorrhage visible as a diffuse inhomogeneous hyperdensity of the left eyeball (arrow)"
+
+## rad1-2612262045e18-064
+- Image rocov2-train-046327: Zelenik K et al. (2014), CC BY, via PubMed Central (PMC3963371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3963371>. Published caption: "Right internal laryngocele."
+
+## rad1-2612262045e18-087
+- Image rocov2-valid-006109: Giovanella L et al. (2022), CC BY, via PubMed Central (PMC8909041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909041>. Published caption: "Advanced radioiodine-refractory and [18F]FDG-avid metastatic thyroid carcinoma involving the thyroid “in toto” with multiple metastases (lymph nodes, lung, liver, kidney, and bone)."

@@ -466,3 +466,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-082
 - Image rocov2-train-023717: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "Coronal CT of the cervical spine with type II odontoid fracture. Coronal non-contrast CT bone window of type II odontoid fracture."
+
+## rad1-2612262045e18-056
+- Image rocov2-train-015887: Hilliard CA et al. (2017), CC BY, via PubMed Central (PMC5643001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643001>. Published caption: "Lumbar spine MRI (T1 sequence with gadolinium enhancement). Arrow indicates L4–5 discitis/osteomyelitis with epidural extension."
+
+## rad1-2612262045e18-079
+- Image rocov2-train-017581: Polis B et al. (2016), CC BY, via PubMed Central (PMC5086345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086345>. Published caption: "CT scan of fractured VB (sagittal)"

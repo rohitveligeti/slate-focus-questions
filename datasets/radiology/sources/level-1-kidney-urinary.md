@@ -1027,3 +1027,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-097
 - Image rocov2-train-043795: Joshi P et al. (2021), CC BY, via PubMed Central (PMC8321762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321762>. Published caption: "Retrograde pyelogram showed a complete occlusion (~2 centimeters in length) of the proximal ureter. Contrast examination showed a tortuous proximal ureter with kinking."
+
+## rad1-2612262045e18-074
+- Image rocov2-train-012782: Shah R et al. (2017), CC BY, via PubMed Central (PMC5467769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5467769>. Published caption: "X-ray cystogram showing bladder rupture"
+
+## rad1-2612262045e18-075
+- Image rocov2-test-000710: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC8944936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944936>. Published caption: "CT of the abdomen with the white arrow pointing at the left inferior pole hypodensity concerning for infarction"
+
+## rad1-2612262045e18-081
+- Image rocov2-train-049870: Chain S et al. (2006), CC BY, via PubMed Central (PMC1373647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1373647>. Published caption: "Anteroposterior digital subtraction arteriography shows a severe right renal artery stenosis."
+
+## rad1-2612262045e18-083
+- Image rocov2-train-040198: Biswas S et al. (2020), CC BY, via PubMed Central (PMC7486021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486021>. Published caption: "CT abdomen/pelvis coronal view: the arrow indicating herniated bladder"
+
+## rad1-2612262045e18-089
+- Image rocov2-train-017014: Mazouz A et al. (2015), CC BY, via PubMed Central (PMC4432812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4432812>. Published caption: "CT scan of the abdomen showing a solid tumor mass in the right kidney measuring 34mm with exophytic development and moderate enhancement"

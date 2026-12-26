@@ -1213,3 +1213,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-085
 - Image rocov2-train-009988: Donahue ML et al. (2017), CC BY, via PubMed Central (PMC5457987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457987>. Published caption: "Brain MRI showing ventriculomegaly and thin corpus callosum."
+
+## rad1-2612262045e18-004
+- Image rocov2-train-040173: Krahulik D et al. (2020), CC BY, via PubMed Central (PMC7463481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7463481>. Published caption: "Multiple superior cerebellar artery (SCA) and AICA aneurysms along with cortical arteriovenous malformation (AVM) of the cerebellum on lateral angiogram highlighted with arrows."
+
+## rad1-2612262045e18-026
+- Image rocov2-train-056913: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5820010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820010>. Published caption: "Axial computed tomography angiogram shows the wide neck multilobulated left posterior communicating artery region aneurysm (arrow)."
+
+## rad1-2612262045e18-036
+- Image rocov2-train-012761: Thakur S et al. (2013), CC BY, via PubMed Central (PMC3829310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3829310>. Published caption: "T1-weighted right parasagittal image shows the lesion having typical T1 shortening with bright signal specific of lipomas (white arrow). Multiple linear flow voids are also seen within the lesion (black arrow)."
+
+## rad1-2612262045e18-037
+- Image rocov2-valid-006790: Alfahhad MF et al. (2021), CC BY, via PubMed Central (PMC8686011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8686011>. Published caption: "Non-contrast CT brain demonstrating right temporal lobe hemorrhage with a hyperdense right transverse sinus (arrow).CT: computed tomography"
+
+## rad1-2612262045e18-043
+- Image rocov2-train-023388: Ashraf M et al. (2020), CC BY, via PubMed Central (PMC7537820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7537820>. Published caption: "Magnetic resonance imaging of the brain (Flair) shows acute right cerebellar infarct"
+
+## rad1-2612262045e18-052
+- Image rocov2-train-056392: El Soufi H et al. (2021), CC BY, via PubMed Central (PMC7875643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875643>. Published caption: "Noncontrast axial CT head showing a new area of diminished attenuation in the right frontal lobe suggestive of vasogenic edema."
+
+## rad1-2612262045e18-065
+- Image rocov2-valid-005018: Hu J et al. (2021), CC BY, via PubMed Central (PMC8523340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8523340>. Published caption: "Brain computed tomography. Longitudinal section: left subdural hematoma."
+
+## rad1-2612262045e18-069
+- Image rocov2-train-026440: Kawagoe Y et al. (2018), CC BY, via PubMed Central (PMC6189680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6189680>. Published caption: "Axial T2-weighted brain MRI scan shows a solitary metastatic lesion in the right temporal lobe with brain edema."
+
+## rad1-2612262045e18-097
+- Image rocov2-train-054063: Thakur R et al. (2018), CC BY, via PubMed Central (PMC5843387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843387>. Published caption: "Computed tomography of the head reveals a right frontal lobe arteriovenous malformation with scattered calcifications (arrow)."

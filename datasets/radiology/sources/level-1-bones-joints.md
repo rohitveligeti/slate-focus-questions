@@ -1390,3 +1390,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262041548-100
 - Image rocov2-valid-005589: Berger S et al. (2022), CC BY, via PubMed Central (PMC9574577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9574577>. Published caption: "Sagittal T2-weighted magnetic resonance image showing extent of venous malformation of the left forearm (blue arrows) and hand (white arrow)."
+
+## rad1-2612262045e18-010
+- Image rocov2-train-023519: Gandbhir VN et al. (2021), CC BY, via PubMed Central (PMC7811160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7811160>. Published caption: "CT scan image of the foreign body measuring about 2.7 cm in length penetrating the right sacroiliac joint."
+
+## rad1-2612262045e18-012
+- Image rocov2-valid-001095: Sulewski A et al. (2021), CC BY, via PubMed Central (PMC8709043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709043>. Published caption: "Changes found in the knee joint on T1-weighted sequence in a 43-year-old woman: geographical demarcation of bone infarction in the femur and tibia (orange arrows)."
+
+## rad1-2612262045e18-027
+- Image rocov2-train-017854: Morimoto T et al. (2014), CC BY, via PubMed Central (PMC4063565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063565>. Published caption: "Case two: Plain radiograph showing a bony destructive lesion, with calcification in the right ischium and ununited fractures in the shafts of the bilateral femora (Looser’s zones)."
+
+## rad1-2612262045e18-028
+- Image rocov2-train-021012: Gündeş H et al. (2010), CC BY, via PubMed Central (PMC2984580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984580>. Published caption: "Magnetic Resonance (MR) imaging views on fat-suppressed T2 weighted sequences have revealed a homogenous hyper-intense cystic lesion in the lunate with smooth and round contours."
+
+## rad1-2612262045e18-033
+- Image rocov2-train-012758: Misiorowski W et al. (2017), CC BY, via PubMed Central (PMC5671544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671544>. Published caption: "Case 3: CT scan of left proximal tibia: tumor-like extension of heterogenous soft tissue mass penetrating outside the bone (arrow)"
+
+## rad1-2612262045e18-045
+- Image rocov2-test-002807: Thomas RA et al. (2022), CC BY, via PubMed Central (PMC9033634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033634>. Published caption: "Lateral radiograph of the right elbow shows a displaced olecranon metaphyseal fracture (arrow)."
+
+## rad1-2612262045e18-046
+- Image rocov2-train-021470: Fotiadis E et al. (2010), CC BY, via PubMed Central (PMC2841114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841114>. Published caption: "Anteroposterior radiograph of the right hand. Isolated thumb CMC joint dislocation is evident."
+
+## rad1-2612262045e18-048
+- Image rocov2-valid-005078: Thankappan A et al. (2022), CC BY, via PubMed Central (PMC9587748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587748>. Published caption: "preoperative X-ray of pelvis showing displaced intertrochanteric fracture right femur"
+
+## rad1-2612262045e18-054
+- Image rocov2-train-056103: Bondy S et al. (2020), CC BY, via PubMed Central (PMC7900890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900890>. Published caption: "Magnetic resonance imaging revealing the 6.3 × 2.7 cm soft tissue sarcoma of the left hand."
+
+## rad1-2612262045e18-055
+- Image rocov2-train-043015: Bamgboje AO et al. (2021), CC BY, via PubMed Central (PMC7880003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880003>. Published caption: "X-ray of the left knee joint showing chondrocalcinosis on the medial and lateral aspects"
+
+## rad1-2612262045e18-059
+- Image rocov2-test-002891: Ganta N et al. (2022), CC BY, via PubMed Central (PMC8933139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933139>. Published caption: "MRI of right thigh showing inflammatory changes (blue arrows) suggestive of myositis"
+
+## rad1-2612262045e18-078
+- Image rocov2-train-002310: Buchancová J et al. (2008), CC BY, via PubMed Central (PMC2993488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2993488>. Published caption: "Skeletal fluorosis (Stage II). Tibiae and fibulae thinning, ill defined margines (arrows)."
+
+## rad1-2612262045e18-085
+- Image rocov2-train-054055: Vohar V (2008), CC BY, via PubMed Central (PMC2768632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768632>. Published caption: "Ewing's sarcoma of the proximal femur. The plain radiograph shows a heterogeneous appearance with a bizarre pattern of periosteal and subperiosteal reaction"
+
+## rad1-2612262045e18-090
+- Image rocov2-train-055922: Demetrious J (2013), CC BY, via PubMed Central (PMC3706228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3706228>. Published caption: "CT of the chest with contrast. This axial view reveals an anteriorly displaced fracture fragment of the proximal right first rib (white arrow)."
+
+## rad1-2612262045e18-092
+- Image rocov2-train-033400: Gonçalves Pestana JA et al. (2012), CC BY, via PubMed Central (PMC3293029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3293029>. Published caption: "Right Hahn-Steinthal Type 1 capitellum fracture, preoperative lateral radiograph."
