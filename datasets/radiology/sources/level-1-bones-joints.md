@@ -1546,3 +1546,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-063
 - Image rocov2-train-033800: Kanlic EM et al. (2010), CC BY, via PubMed Central (PMC2933643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933643>. Published caption: "Antero-posterior x-ray of unstable pertrochanteric fracture sustained after simple fall by an elderly patient. Eighteen hours after the injury he started developing signs of acute thigh compartment syndrome and was taken urgently to operating room for anterior"
+
+## rad1-26122621239dc-011
+- Image rocov2-valid-009749: Wael M et al. (2022), CC BY, via PubMed Central (PMC9592113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592113>. Published caption: "An X-ray on admission showing a distal, one-third spiral humeral fracture (arrow)"
+
+## rad1-26122621239dc-012
+- Image rocov2-train-029734: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4969149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969149>. Published caption: "MRI T2 weighted saggital view showing hyerintense cyst anterior to radiocapitellar joint"
+
+## rad1-26122621239dc-018
+- Image rocov2-train-026664: Keles-Celik N et al. (2017), CC BY, via PubMed Central (PMC5786346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5786346>. Published caption: "A patient with an avulsion fracture of the tip of the lateral malleolus. Please note the similarity between an avulsion and a true ossicle."
+
+## rad1-26122621239dc-027
+- Image rocov2-test-001152: Usta E et al. (2022), CC BY, via PubMed Central (PMC9338397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9338397>. Published caption: "A patient from group 1 with 4-mm tenosynovitis around the flexor pollicis longus tendon"
+
+## rad1-26122621239dc-039
+- Image rocov2-train-057761: Hootkani A et al. (2010), CC BY, via PubMed Central (PMC2908061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908061>. Published caption: "Radiograph taken before operation demonstrates displaced bilateral femoral neck stress fractures."
+
+## rad1-26122621239dc-043
+- Image rocov2-test-009086: Papaioannou I et al. (2022), CC BY, via PubMed Central (PMC9038585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038585>. Published caption: "Coronal computed tomography angiography image indicates the huge hematoma formation of the left thigh (green arrows)."
+
+## rad1-26122621239dc-044
+- Image rocov2-test-001628: Sathu S et al. (2022), CC BY, via PubMed Central (PMC9482677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482677>. Published caption: "Antero-posterior radiograph of pelvis showing remarkable sclerosis at the iliac border of the bilateral sacroiliac joints."
+
+## rad1-26122621239dc-053
+- Image rocov2-train-041877: Salik M et al. (2021), CC BY, via PubMed Central (PMC8369975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369975>. Published caption: "Another MRI image of the same abscess showing involvement of physis and extension into the metaphysis"
+
+## rad1-26122621239dc-086
+- Image rocov2-train-023348: Ojewola RW et al. (2015), CC BY, via PubMed Central (PMC4568367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568367>. Published caption: "Pelvic X-Ray showing wide pubic diastasis, fractured left upper ischial ramus, and widened sacroiliac joints."
+
+## rad1-26122621239dc-098
+- Image rocov2-train-030721: Dadoniene J et al. (2016), CC BY, via PubMed Central (PMC4705745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4705745>. Published caption: "Osteosclerotic tumour in the right femur head revealed during the whole body computerised tomography (year 2014)"

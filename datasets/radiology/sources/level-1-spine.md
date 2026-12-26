@@ -517,3 +517,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-061
 - Image rocov2-train-057276: Gangadhar K et al. (2012), CC BY, via PubMed Central (PMC3350255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350255>. Published caption: "Sagittal T1 postcontrast MR image of the cervical spine showing multiple intramedullary intensely enhancing mass lesions at cervical cord and extramedullary mass lesion at C5 level suggestive of ependymomas/astrocytomas and neurofibroma, respectively."
+
+## rad1-26122621239dc-013
+- Image rocov2-valid-009423: Rammos D et al. (2022), CC BY, via PubMed Central (PMC9236634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236634>. Published caption: "Sagittal T1 Gd+ MRI of the lumbar spine. Sagittal T1 Gd+ MRI of the lumbar spine showing two intradural cauda equina tumours, a larger one at the L3 level (big arrow) and a smaller one at the S2 level (small arrow)."
+
+## rad1-26122621239dc-022
+- Image rocov2-train-001493: Lichte P et al. (2010), CC BY, via PubMed Central (PMC2898680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898680>. Published caption: "CT-scan: Spinal gunshot with destruction of the spinal cord. These injury caused a complete paraplegia and an unstable fracture of the vertebra."
+
+## rad1-26122621239dc-087
+- Image rocov2-test-004010: Huang D et al. (2022), CC BY, via PubMed Central (PMC9040688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040688>. Published caption: "Axial CT with angiography image at the C3 level showing a right-sided epidural hematoma with an associated sac and cord compression in a left anterolateral direction"

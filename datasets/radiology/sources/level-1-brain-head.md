@@ -1372,3 +1372,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-073
 - Image rocov2-train-017824: Beretta L et al. (2008), CC BY, via PubMed Central (PMC2700610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700610>. Published caption: "MR T2 sagittal image showing multiple cortico-subcortical frontal hemorrhagic contusions (arrow 1); a hemorrhagic contusion in the posterior part of the corpus callosum (arrow 2); and edema of the splenium and contusion of the dorsolateral part of the brainste"
+
+## rad1-26122621239dc-002
+- Image rocov2-train-040115: Ooi KH et al. (2018), CC BY, via PubMed Central (PMC5937999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937999>. Published caption: "Initial T1 Contrast-enhanced Magnetic Resonance ImagingAxial view of tumour (arrow)"
+
+## rad1-26122621239dc-026
+- Image rocov2-train-045997: Gogu AE et al. (2021), CC BY, via PubMed Central (PMC8466125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466125>. Published caption: "MRI axial T2-weighted sequence showed bilateral subcortical confluent hyperintense lesions with vasogenic edema in the frontal, parietal, and occipital lobes and secondary hydrocephalus."
+
+## rad1-26122621239dc-033
+- Image rocov2-train-031248: Hashmi A et al. (2019), CC BY, via PubMed Central (PMC6713241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6713241>. Published caption: "Axial computed tomography venography (CTV) of the thrombus demonstrating delta sign"
+
+## rad1-26122621239dc-034
+- Image rocov2-test-003495: Dhakal B et al. (2022), CC BY, via PubMed Central (PMC9307886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307886>. Published caption: "Axial CECT brain. White arrows showing multiple cystic lesions in bilateral cerebrum, Pink arrow showing calcifications, Yellow arrow showing marked perilesional edema in left parietal and temporal lobes"
+
+## rad1-26122621239dc-041
+- Image rocov2-train-024991: Alwedaie SMJ et al. (2021), CC BY, via PubMed Central (PMC8189271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189271>. Published caption: "Axial brain CT scan.Axial brain CT scan on admission showing a voluminous hemorrhage in the left temporo-occipital area."
+
+## rad1-26122621239dc-042
+- Image rocov2-train-029412: Boscolo M et al. (2014), CC BY, via PubMed Central (PMC3892129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3892129>. Published caption: "Sagittal Gadolinium-enhanced MRI of the large and invasive macroadenoma, with supra- and infra-sellar extension."
+
+## rad1-26122621239dc-061
+- Image rocov2-train-031790: Suwan PT et al. (2012), CC BY, via PubMed Central (PMC3471412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3471412>. Published caption: "Axial CT of the brain demonstrating subperiosteal (arrow) and epidural abscesses (circle)."
+
+## rad1-26122621239dc-063
+- Image rocov2-valid-001237: Choe S et al. (2022), CC BY, via PubMed Central (PMC9377384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377384>. Published caption: "MRI brain T1 weighted series showing cerebellar tonsils herniated below foramen magnum"
+
+## rad1-26122621239dc-064
+- Image rocov2-train-018641: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Intrasellar aneurysm identified by a flow void (arrow), due to the high velocity flow, in a T1-weighted MRI sequence."
+
+## rad1-26122621239dc-068
+- Image rocov2-train-045166: Sodavarapu S et al. (2020), CC BY, via PubMed Central (PMC7444892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444892>. Published caption: "CT of the brain. The image shows an acute non-hemorrhagic infarct in the left temporal cortex (arrows)CT: computed tomography"
+
+## rad1-26122621239dc-083
+- Image rocov2-train-005855: Talaei A et al. (2014), CC BY, via PubMed Central (PMC3927851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3927851>. Published caption: "Left parietal lobe infarction."
+
+## rad1-26122621239dc-090
+- Image rocov2-test-004696: Wong V et al. (2022), CC BY, via PubMed Central (PMC9246433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246433>. Published caption: "Redemonstrated cystic encephalomalacia in the right anterior frontal lobe with surrounding gliosis likely due to old trauma"
+
+## rad1-26122621239dc-100
+- Image rocov2-train-020866: Abuoliat ZA et al. (2017), CC BY, via PubMed Central (PMC5812534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5812534>. Published caption: "Brain magnetic resonance image (MRI T1W1) showing subacute hematoma of splenium of corpus callosum"

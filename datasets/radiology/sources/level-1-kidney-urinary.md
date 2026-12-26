@@ -1144,3 +1144,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-062
 - Image rocov2-train-050523: Oliveira SCS et al. (2020), CC BY, via PubMed Central (PMC7641481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641481>. Published caption: "Contrast-enhanced CT of the abdomen Contrast-enhanced computed tomography of the abdomen in the portal venous phase showed a thrombus in the right renal vein with extension to the inferior vena cava (white arrow). Regarding the right kidney, it is possible to "
+
+## rad1-26122621239dc-016
+- Image rocov2-train-053089: Singh O et al. (2010), CC BY, via PubMed Central (PMC2924550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924550>. Published caption: "Excretory urogram showing reverse-J deformity of right proximal ureter with dilatation, associated with right hydronephrosis"
+
+## rad1-26122621239dc-019
+- Image rocov2-train-038702: Choi TS et al. (2021), CC BY, via PubMed Central (PMC8471782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8471782>. Published caption: "Prostate MRI showed a large cystic mass approximately 13 cm in size, multiple septa and lobulating contours in the prostate, and no visible solid lesions."
+
+## rad1-26122621239dc-062
+- Image rocov2-train-022566: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Centrally-located stone with posterior shadowing. No hydronephrosis is present. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line."
+
+## rad1-26122621239dc-078
+- Image rocov2-train-020134: Parekh JD et al. (2018), CC BY, via PubMed Central (PMC6003794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003794>. Published caption: "Axial CT image showing thickened left ureter (white arrow) and moderate hydronephrosis of the left kidney (red arrow)CT: computed tomography"
+
+## rad1-26122621239dc-089
+- Image rocov2-valid-008681: Zhang LW et al. (2022), CC BY, via PubMed Central (PMC9277858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277858>. Published caption: "The arrow indicates rupture and bleeding of the mucosal artery of the renal pelvis"

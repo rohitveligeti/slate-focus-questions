@@ -880,3 +880,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-074
 - Image rocov2-train-000459: Berg BI et al. (2016), CC BY, via PubMed Central (PMC5806936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5806936>. Published caption: "Panoramic radiograph: Patient: 48 years old, female, metastatic breast cancer, zoledronic acid. Red arrows point to the necrotic area. The corresponding magnetic resonance imaging (MRI) images are shown in Figure 6 and Figure 7. American Association of Oral an"
+
+## rad1-26122621239dc-001
+- Image rocov2-test-003978: Verardi S et al. (2021), CC BY, via PubMed Central (PMC8656633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8656633>. Published caption: "Periapical radiograph of implants affected by peri-implantitis in the lower right quadrant."
+
+## rad1-26122621239dc-008
+- Image rocov2-valid-008493: Kamath S et al. (2022), CC BY, via PubMed Central (PMC8824768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8824768>. Published caption: "MRI-T2 weighted axial section showing mucosal enhancement of left maxillary sinus (blue arrow) with left cheek abscess (yellow arrow) anterior to the maxillary sinus T: transverse relaxation time"
+
+## rad1-26122621239dc-010
+- Image rocov2-train-023023: Lee S et al. (2015), CC BY, via PubMed Central (PMC4456605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4456605>. Published caption: "CT image corresponding to point-of-care ultrasound showing dislocated lens (white arrow)"
+
+## rad1-26122621239dc-032
+- Image rocov2-train-056595: Aramanadka C et al. (2018), CC BY, via PubMed Central (PMC5841118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5841118>. Published caption: "Preoperative CT scan shows the recurrent ameloblastoma in the infratemporal fossa."
+
+## rad1-26122621239dc-070
+- Image rocov2-train-049392: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Rhabdomyosarcoma of the right nasal cavity. Contrast-enhanced CT image showing a homogeneously, slightly enhanced lesion (arrow)."
+
+## rad1-26122621239dc-075
+- Image rocov2-train-035733: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Maxillary occlusal radiograph showing two impacted supernumerary teeth. One on the right side is associated with a radiolucency having sclerotic border suggestive of dentigerous cyst."

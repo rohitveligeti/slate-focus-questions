@@ -397,3 +397,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-058
 - Image rocov2-train-049621: Bowden SA et al. (2013), CC BY, via PubMed Central (PMC3880733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880733>. Published caption: "Voiding cystourethrogram demonstrating a thick-walled, trabeculated bladder with an enlarged posterior urethra that is consistent with posterior urethral valves."
+
+## rad1-26122621239dc-096
+- Image rocov2-train-017172: Iovine E et al. (2021), CC BY, via PubMed Central (PMC8066390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066390>. Published caption: "Neonatal respiratory distress syndrome (NRDS). Coalescent B-lines, irregularity of the pleural line and subpleural consolidation are visible."
+
+## rad1-26122621239dc-099
+- Image rocov2-test-000092: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "A 2-month-old infant with infantile cortical hyperostosis (Caffey disease). Radiograph shows cortical hyperostosis in the left femur and right tibia"

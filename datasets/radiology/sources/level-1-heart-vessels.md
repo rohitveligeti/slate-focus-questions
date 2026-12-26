@@ -2437,3 +2437,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-080
 - Image rocov2-test-005245: Moulder Z et al. (2022), CC BY, via PubMed Central (PMC8931818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931818>. Published caption: "Axial image on CT angiogram shows enlargement of the left ICA diameter with a narrowed eccentric lumen compressed by the approximately isoattenuating intramural hematoma (straight arrow) relative to the surrounding muscle. This is in comparison to the normal e"
+
+## rad1-26122621239dc-003
+- Image rocov2-train-039707: Altshuler E (2021), CC BY, via PubMed Central (PMC8169009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169009>. Published caption: "MRI at the time of diagnosis Circumferential soft tissue thickening (arrow) is clearly visible around the infrarenal aorta. The ureters are not retracted into the soft tissue thickening and there is no hydronephrosis."
+
+## rad1-26122621239dc-015
+- Image rocov2-valid-001265: Mandal KD et al. (2022), CC BY, via PubMed Central (PMC9199993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199993>. Published caption: "Chest x-ray showed cardiomegaly."
+
+## rad1-26122621239dc-017
+- Image rocov2-train-037961: Epperla N et al. (2015), CC BY, via PubMed Central (PMC4457096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4457096>. Published caption: "CT scan of the chest with contrast. The red arrows depict bilateral near occlusive pulmonary emboli"
+
+## rad1-26122621239dc-021
+- Image rocov2-train-012942: Serasli E et al. (2011), CC BY, via PubMed Central (PMC3108942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108942>. Published caption: "Chest spiral CT angiography of the second patient (Case 2) reveals an aneurysmal dilation of the pulmonary trunk and the left pulmonary artery."
+
+## rad1-26122621239dc-028
+- Image rocov2-train-056317: Steimer DA et al. (2017), CC BY, via PubMed Central (PMC5682585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682585>. Published caption: "Initial CT angiogram of the chest with aortic pseudoaneurysm."
+
+## rad1-26122621239dc-029
+- Image rocov2-train-005050: Gabus V et al. (2010), CC BY, via PubMed Central (PMC2924353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924353>. Published caption: "Transthoracic echocardiography at time of diagnosis showing large vegetations on the tricuspid valve caused by Tropheryma whipplei. The tricuspid valve is indicated by an arrow. VD; right ventricle: OD; right atrium."
+
+## rad1-26122621239dc-030
+- Image rocov2-train-046460: Morris-Stiff G et al. (2008), CC BY, via PubMed Central (PMC2244618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2244618>. Published caption: "CT scans demonstrating the dissection at the level of the renal arteries."
+
+## rad1-26122621239dc-035
+- Image rocov2-train-028049: Ibebuogu UN et al. (2007), CC BY, via PubMed Central (PMC2169208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2169208>. Published caption: "Computed tomography scan showing biventricular thrombi (white arrow) and a low attenuation lesion in the right lobe of the liver (black arrow)."
+
+## rad1-26122621239dc-036
+- Image rocov2-train-009637: Pojar M et al. (2014), CC BY, via PubMed Central (PMC4150409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4150409>. Published caption: "Preoperative echocardiography shows left ventricle aneurysm with the thrombus formation (arrow)."
+
+## rad1-26122621239dc-040
+- Image rocov2-valid-000596: Piccioni A et al. (2022), CC BY, via PubMed Central (PMC9325275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9325275>. Published caption: "POCUS echocardiography: subcostal projection with pericardial effusion."
+
+## rad1-26122621239dc-058
+- Image rocov2-train-002470: Bougrine R et al. (2021), CC BY, via PubMed Central (PMC7996477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7996477>. Published caption: "Abdominal tomography imaging showing the huge interventricular cyst bulging into the right ventricle."
+
+## rad1-26122621239dc-088
+- Image rocov2-test-005081: Opitz I et al. (2022), CC BY, via PubMed Central (PMC9317831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317831>. Published caption: "Transthoracic echocardiography showing the thrombus through the foramen ovale (red arrow)."

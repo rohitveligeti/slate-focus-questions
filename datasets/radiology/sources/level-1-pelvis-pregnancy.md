@@ -280,3 +280,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-075
 - Image rocov2-train-041728: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Pseudo-widening of the endometrium: Sagittal T2-weighted images; thickened junctional zone with striated high-signal intensity areas radiating from the endometrium toward the myometrium (white arrow), an appearance that simulates invasion by endometrial carcin"
+
+## rad1-26122621239dc-065
+- Image rocov2-train-031310: Tanaka Y et al. (2020), CC BY, via PubMed Central (PMC7744177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744177>. Published caption: "Magnetic resonance imaging (MRI) findings of primary disease. T2-weighted MRI showing locally advanced cervical cancer that extended into the endometrium."

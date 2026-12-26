@@ -3067,3 +3067,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262132f08-085
 - Image rocov2-train-050178: Aygun C et al. (2009), CC BY, via PubMed Central (PMC5139752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139752>. Published caption: "Pre-treatment PA chest radiograph of the case 2: a large pleural effusion evident in the left hemithorax was seen."
+
+## rad1-26122621239dc-005
+- Image rocov2-train-056105: Saroj SK et al. (2016), CC BY, via PubMed Central (PMC5198190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5198190>. Published caption: "CT scan showing small intestine herniation in left Bochdalek hernia."
+
+## rad1-26122621239dc-006
+- Image rocov2-train-023769: Tashtoush B et al. (2014), CC BY, via PubMed Central (PMC3910399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3910399>. Published caption: "Chest CT coronal view showing bilateral lung bullae more than one-third of the left hemithorax."
+
+## rad1-26122621239dc-007
+- Image rocov2-train-042495: Venugopalan Pathiyil D et al. (2021), CC BY, via PubMed Central (PMC8505081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505081>. Published caption: "CT chest showing the left-sided pleural effusion."
+
+## rad1-26122621239dc-014
+- Image rocov2-test-004639: Talon A et al. (2021), CC BY, via PubMed Central (PMC8186449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8186449>. Published caption: "Chest computed tomography showing a right hilar mass invading the right main stem and lower trachea with complete right lung collapse."
+
+## rad1-26122621239dc-024
+- Image rocov2-valid-001620: Degheili JA et al. (2021), CC BY, via PubMed Central (PMC8599113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599113>. Published caption: "Enhanced computed tomography (CT) scan of the chest (coronal view) demonstrating the presence of bilateral thin wall elliptical-shaped cysts, in the middle and lower lobes of both lungs, with no other ancillary findings."
+
+## rad1-26122621239dc-045
+- Image rocov2-train-048547: Amro L et al. (2017), CC BY, via PubMed Central (PMC5680998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5680998>. Published caption: "Complex anterior mediastinal lymph-tumor necrotic, alveolar condensations accented right and right pleural effusion"
+
+## rad1-26122621239dc-046
+- Image rocov2-train-013458: Prins JTH et al. (2021), CC BY, via PubMed Central (PMC7929885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7929885>. Published caption: "CT scan displaying the costochondral dislocation of the right third rib (arrow)."
+
+## rad1-26122621239dc-050
+- Image rocov2-valid-008698: Chandramohan A et al. (2021), CC BY, via PubMed Central (PMC8613330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8613330>. Published caption: "CT image of a patient with malignant peritoneal mesothelioma and concurrent pleural disease shows pleural based nodules (arrow) and pleural effusion"
+
+## rad1-26122621239dc-051
+- Image rocov2-train-010953: Hirai A et al. (2016), CC BY, via PubMed Central (PMC4877334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877334>. Published caption: "Preoperative computed tomography. Hilar lymph nodes infiltrating the pulmonary artery, and mediastinal lymph node (#6) and main tumor of S1 + 2 segments"
+
+## rad1-26122621239dc-059
+- Image rocov2-test-003709: Ordookhanian C et al. (2021), CC BY, via PubMed Central (PMC8139605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139605>. Published caption: "Chest X-ray reveals lung changes characteristic of COVID-19.COVID-19: coronavirus disease 2019"
+
+## rad1-26122621239dc-060
+- Image rocov2-train-008277: Portillo K et al. (2015), CC BY, via PubMed Central (PMC4563085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4563085>. Published caption: "Case  2. Coronal HRCT reformatted image shows a right pneumothorax and the presence of fibrotic pulmonary infiltrates in both apical regions (arrowheads)."
+
+## rad1-26122621239dc-067
+- Image rocov2-train-042221: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Pulmonary zygomycosis: thin section CT shows multiple nodules with reversed halo sign (RHS) in the right upper and lower lobes"
+
+## rad1-26122621239dc-071
+- Image rocov2-train-056569: Darlong LM (2009), CC BY, via PubMed Central (PMC2734902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734902>. Published caption: "CT scan of the thorax showing a posterior mediastinal neurogenic tumour with no intraspinal extension"
+
+## rad1-26122621239dc-074
+- Image rocov2-train-056358: Abidi K et al. (2015), CC BY, via PubMed Central (PMC4769046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4769046>. Published caption: "Chest computed tomography: cavitatory pneumonia of right lower lobe"
+
+## rad1-26122621239dc-079
+- Image rocov2-valid-007078: Musolino AM et al. (2022), CC BY, via PubMed Central (PMC8746270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8746270>. Published caption: "Pleural effusion < 1 cm, white lung."
+
+## rad1-26122621239dc-080
+- Image rocov2-train-023777: Robbins NM et al. (2012), CC BY, via PubMed Central (PMC3519780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3519780>. Published caption: "Chest CT demonstrating left-sided pneumonia."
+
+## rad1-26122621239dc-085
+- Image rocov2-valid-001521: Alshengeti A et al. (2021), CC BY, via PubMed Central (PMC8520542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520542>. Published caption: "Chest computed tomography image (transverse view). The image shows bilateral pleural effusion (black stars) features of necrotizing pneumonia (multiple pneumatoceles: arrow)."
+
+## rad1-26122621239dc-091
+- Image rocov2-train-048805: Gonlugur U et al. (2020), CC BY, via PubMed Central (PMC7968947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968947>. Published caption: "Chest CT-scan demonstrating lateral segmental collapse of the right middle lobe."
+
+## rad1-26122621239dc-094
+- Image rocov2-train-018938: Castle G et al. (2020), CC BY, via PubMed Central (PMC7717485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7717485>. Published caption: "Cavitating right septic pulmonary embolism with lymphadenopathy."
