@@ -3805,3 +3805,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-070
 - Image rocov2-train-000112: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC8367390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367390>. Published caption: "Chest radiograph demonstrating a right-sided pneumothorax (red arrow), a right-sided apical cavitary lesion (yellow arrow), a chemotherapy port (blue arrow), a PICC line (green arrow), and a pigtail catheter (white arrow).PICC: peripherally inserted central ca"
+
+## rad1-2612262139bb0-007
+- Image rocov2-train-048794: Kouranos V et al. (2017), CC BY, via PubMed Central (PMC5483872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5483872>. Published caption: "Features suggestive of chronic hypersensitivity pneumonitis in different patients. (A) Spared pulmonary lobules are visible within non-fibrotic lung bilaterally (arrows); background fibrosis is evidenced by peripheral reticulation and traction bronchiectasis ("
+
+## rad1-2612262139bb0-010
+- Image rocov2-train-023136: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "The right upper lobe collapses into a triangular opacity with the lesser fissure migrating toward the anterior, superior and medial portions of the chest, closing like a Chinese fan. On an AP chest radiograph, the most striking feature is a superior and medial"
+
+## rad1-2612262139bb0-014
+- Image rocov2-train-058921: Sarkar S et al. (2010), CC BY, via PubMed Central (PMC2946718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946718>. Published caption: "Chest X-ray PA view of Case 1, showing bilateral para-Hilar alveolar filling pattern without cardiomegaly"
+
+## rad1-2612262139bb0-015
+- Image rocov2-train-005801: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "A frontal chest radiograph showing a large left side pneumothorax causing almost complete collapse of the left lung"
+
+## rad1-2612262139bb0-019
+- Image rocov2-valid-009426: Eldaabossi S et al. (2022), CC BY, via PubMed Central (PMC8900297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900297>. Published caption: "Chest X-ray showing right pleural effusion"
+
+## rad1-2612262139bb0-020
+- Image rocov2-train-033408: Masarapu V et al. (2020), CC BY, via PubMed Central (PMC7547061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7547061>. Published caption: "Pneumomediastinum. Thirty-four-year-old male with chest pain after vigorous cough. Axial CT image shows moderate pneumomediastinum (long arrow) caused by Macklin effect. Subpleural gas (short arrow) caused by alveolar rupture in the setting of increased intrat"
+
+## rad1-2612262139bb0-024
+- Image rocov2-train-032140: Vemuri MB et al. (2021), CC BY, via PubMed Central (PMC8350548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350548>. Published caption: "Contrast‐enhanced computed tomography showing a hyperdense foreign body (screw) lodged in the left lower lobe bronchus, with left lower lobe cavitating consolidation, centrilobular and tree‐in‐bud nodules noted in bilateral lung fields"
+
+## rad1-2612262139bb0-038
+- Image rocov2-valid-004254: Parker BM et al. (2022), CC BY, via PubMed Central (PMC9440351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440351>. Published caption: "Computed tomography (CT) of the chest with widespread cavitary nodular parenchymal densities consistent with septic emboli (arrows)"
+
+## rad1-2612262139bb0-047
+- Image rocov2-test-004046: Cömert RG et al. (2022), CC BY, via PubMed Central (PMC9536981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536981>. Published caption: "A 32-year-old male patient with COVID-19 pneumonia with a known diagnosis of asthma. Typical presentation according to RSNA guidelines, CORADS score given as 5. Bilateral lung parenchyma rounded, multifocal GGO lesions (black arrows), reversed halo sign (white"
+
+## rad1-2612262139bb0-053
+- Image rocov2-train-047178: Creech KT et al. (2021), CC BY, via PubMed Central (PMC8214399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214399>. Published caption: "Computed tomography (CT) of the chest from the initial day of presentation revealing a 12.2 cm x 12.1 cm loculated gas and fluid collection within the right lower lobe concerning for pulmonary abscess vs empyema (yellow arrow)"
+
+## rad1-2612262139bb0-059
+- Image rocov2-train-052803: Al-Obaidi A et al. (2021), CC BY, via PubMed Central (PMC8189267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189267>. Published caption: "CT scan of the chest showing left-sided, large, and loculated effusion (red arrow) with chest tube in place (blue arrow).CT: computed tomography"
+
+## rad1-2612262139bb0-063
+- Image rocov2-valid-007386: Arslan B et al. (2022), CC BY, via PubMed Central (PMC9236701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236701>. Published caption: "CT scan of the chest (mediastinal window)A giant cyst measuring 11 × 16 cm with a thick wall and floating hydatid membranes in the pleural fluid (serpent sign)."
+
+## rad1-2612262139bb0-076
+- Image rocov2-valid-007066: Pombo F et al. (2022), CC BY, via PubMed Central (PMC9467480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467480>. Published caption: "Chest X-ray showing pneumonia (white arrows)."
+
+## rad1-2612262139bb0-080
+- Image rocov2-valid-001873: Gonçalves I et al. (2021), CC BY, via PubMed Central (PMC8794415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794415>. Published caption: "Chest radiograph (posteroanterior view).Multiple, bilateral, nodular opacities of variable size (white arrows) and cardiomegaly."
+
+## rad1-2612262139bb0-083
+- Image rocov2-train-014333: Koo BS et al. (2020), CC BY, via PubMed Central (PMC7447431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7447431>. Published caption: "Contrast-enhanced chest computed tomography (CT). A 4.5 cm × 3.4 cm sized cystic pulmonary airway malformation is seen in left lower lobe (arrow)."
+
+## rad1-2612262139bb0-091
+- Image rocov2-train-026609: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "Traction bronchiectasis and bronchiolectasis. Zoomed view of coronal CT demonstrates continuity of dilated irregular airways with the more central bronchi (traction bronchiectasis and bronchiolectasis) in a patient with fibrotic nonspecific interstitial pneumo"
+
+## rad1-2612262139bb0-093
+- Image rocov2-train-045282: Español I et al. (2017), CC BY, via PubMed Central (PMC5538069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538069>. Published caption: "Massive left‐side pleural effusion on chest X‐ray."
+
+## rad1-2612262139bb0-094
+- Image rocov2-test-004483: Kawachi J et al. (2021), CC BY, via PubMed Central (PMC8641432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641432>. Published caption: "Chest radiograph of pneumothorax in coronavirus disease 2019 (patient 1)."

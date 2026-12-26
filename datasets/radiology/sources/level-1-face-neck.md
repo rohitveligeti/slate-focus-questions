@@ -1150,3 +1150,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-066
 - Image rocov2-train-014503: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Orbital cellulitis: axial post-contrast T1WI shows enhancement of the abnormal soft tissue (arrow)T1WI - T1-weighted image"
+
+## rad1-2612262139bb0-004
+- Image rocov2-valid-007892: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Coronal reconstruction with the bone algorithm of a left lateral orbito-zygomatic fracture. Coexistence of fracture of the orbital floor and the lateral wall (white arrows), fracture of the lateral wall of the left maxillary sinus (empty arrow), and fracture o"
+
+## rad1-2612262139bb0-062
+- Image rocov2-test-004232: Patel Chavez C et al. (2022), CC BY, via PubMed Central (PMC9019962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9019962>. Published caption: "Cervical computed tomography. Enlarged right thyroid lobe (AP, W, CC) of 5.5 × 6.0 × 10.0 cm compared to the left lobe with multiple cystic and complex nodules. Extends into the upper substernal region displacing the great vessels, 60% compression of the trach"
+
+## rad1-2612262139bb0-086
+- Image rocov2-test-001515: Hernandez M et al. (2022), CC BY, via PubMed Central (PMC8849527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849527>. Published caption: "CT of the neck with contrast shows retropharyngeal abscess (2 cm x 2 cm x 2.5 cm) on the right with a mass effect on the nasopharynx (asterisk)CT, Computed tomography."

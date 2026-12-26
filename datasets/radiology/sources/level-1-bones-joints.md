@@ -1987,3 +1987,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-058
 - Image rocov2-train-010250: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Displaced medial meniscus fragment in the medial meniscofemoral recess.Coronal FS T2-WI demonstrates shortening of the body of the medial meniscus and displacement of a meniscal fragment within the medial meniscofemoral recess (white arrow). Note adjacent bone"
+
+## rad1-2612262139bb0-008
+- Image rocov2-train-023832: Aslan A et al. (2014), CC BY, via PubMed Central (PMC3918852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918852>. Published caption: "24-year-old female patient (second case) preoperative radiograph of the left femur subtrochanteric fractures."
+
+## rad1-2612262139bb0-042
+- Image rocov2-train-025575: Pathak SK et al. (2021), CC BY, via PubMed Central (PMC8103854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8103854>. Published caption: "Radiograph of the conservatively treated right clavicle fracture showing non-union"
+
+## rad1-2612262139bb0-044
+- Image rocov2-train-013129: Kenanidis E et al. (2020), CC BY, via PubMed Central (PMC7410513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410513>. Published caption: "Preoperative anteroposterior pelvis X-ray demonstrating the subcapital fracture of the left hip"
+
+## rad1-2612262139bb0-045
+- Image rocov2-train-032135: Mautone M et al. (2017), CC BY, via PubMed Central (PMC6159173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159173>. Published caption: "Radiopraph of the left foot demonstrates flattening of the heads of the second (arrow) and third metatarsals, consistent with established avascular necrosis. Note associated diffuse cortical thickening along the metaphyses and diaphysis of the involved metatar"
+
+## rad1-2612262139bb0-060
+- Image rocov2-train-009858: Mendoza-Zubieta V et al. (2016), CC BY, via PubMed Central (PMC4976193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976193>. Published caption: "Chest X-ray with severe widespread cortical bone loss, cysts, and brown tumors (arrows) in ribs, distal third of the clavicle, and humerus for severe cystic fibrous osteitis due to prolonged PHPT."
+
+## rad1-2612262139bb0-064
+- Image rocov2-train-051861: Tvedten E et al. (2021), CC BY, via PubMed Central (PMC8159331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159331>. Published caption: "CT thorax with contrast showing osteochondroma (at yellow arrowhead) arising from the right first rib and possibly the transverse process of T11.8 x 1.8 x 1.6 cm calcified/ossified mass, appearing to arise from the right first rib, suggestive of osteochondroma"
+
+## rad1-2612262139bb0-072
+- Image rocov2-valid-009758: Xiao H et al. (2022), CC BY, via PubMed Central (PMC9392366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392366>. Published caption: "Plain radiograph of pelvis before right hip arthroplasty. Bilateral Ficat IV stage avascular necrosis of femoral head is shown"
+
+## rad1-2612262139bb0-077
+- Image rocov2-valid-007919: Chew E et al. (2022), CC BY, via PubMed Central (PMC8740430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8740430>. Published caption: "Grade 2 (partial tear) anterior cruciate ligament injury. Indicated by arrowhead"
+
+## rad1-2612262139bb0-082
+- Image rocov2-train-044526: Umer M et al. (2017), CC BY, via PubMed Central (PMC5732632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5732632>. Published caption: "Eccentric geographic lesion with a sclerotic margin, a healing nonossifying fibroma is present in proximal tibia."
+
+## rad1-2612262139bb0-084
+- Image rocov2-train-039064: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous arthritis of the right ankle joint. Sagittal, fatsuppressed T2W MRI shows hyperintense joint effusion within the tibiotalar and subtalar joints. The thickened synovium is hypointense (white arrows). Note also bone marrow edema in the distal tibia, "
+
+## rad1-2612262139bb0-085
+- Image rocov2-train-018974: Freitas A et al. (2016), CC BY, via PubMed Central (PMC4863867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863867>. Published caption: "Anterior posterior radiograph of the right hip showing a fracture or avulsion of the apophysis of the greater trochanter with a slight deviation to the top."
+
+## rad1-2612262139bb0-087
+- Image rocov2-train-012670: De Maio F et al. (2016), CC BY, via PubMed Central (PMC5165130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5165130>. Published caption: "AP X-ray of the pelvis detects acetabular protrusion in a 36-year-old patient affected by Marfan syndrome. The patient complained of hip pain and clinical examination showed a restricted range of motion of the hips."
+
+## rad1-2612262139bb0-088
+- Image rocov2-train-051654: Burgos-Vargas R (2012), CC BY, via PubMed Central (PMC3403902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3403902>. Published caption: "Grade 3 bilateral sacroiliitis in a 14-year-old boy with 6 years disease duration. There is subchondral sclerosis of the iliac bone, joint surface irregularities, which include some erosions on both sides, and joint space narrowing of the hips (From Burgos-Var"
+
+## rad1-2612262139bb0-090
+- Image rocov2-train-004322: Saseendar S et al. (2009), CC BY, via PubMed Central (PMC2775722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2775722>. Published caption: "Pre-reduction radiograph showing subglenoid inferior dislocation with humerus parallel to the chest wall."

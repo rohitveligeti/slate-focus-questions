@@ -676,3 +676,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-064
 - Image rocov2-train-030103: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8136454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136454>. Published caption: "MRI showing acute compression fractures of T10 and T11Acute compression fractures of T10 and T11 with kyphotic deformity can be seen: 90% height loss at T10, 30% loss at T11. There is also some chronic compression deformity of T12. There is a ventral epidural "
+
+## rad1-2612262139bb0-034
+- Image rocov2-train-018544: Romero AB et al. (2021), CC BY, via PubMed Central (PMC7885401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885401>. Published caption: "Sagittal computed tomography of cervical spine revealing a large, retrodental calcific mass following the contour of the transverse ligament of atlas, causing severe spinal canal stenosis. The radiographic finding is highlighted by the arrow"
+
+## rad1-2612262139bb0-075
+- Image rocov2-train-012372: Chu A et al. (2015), CC BY, via PubMed Central (PMC4684844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4684844>. Published caption: "Sagittal view of T2 diffusion MRI lumbar spine showing extensive epidural abscess (arrow) extending from the upper dorsal region all the way to the distal conus medullaris, displacing the thecal sac."
+
+## rad1-2612262139bb0-081
+- Image rocov2-train-042235: Gosein M et al. (2020), CC BY, via PubMed Central (PMC7864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7864691>. Published caption: "Sagittal CT of the spine (bone window) shows scattered sclerotic metastatic deposits, with a lytic osseous metastatic focus present within the T12 vertebral body (arrow), in a 69-year-old man with a known diagnosis of metastatic prostate cancer."
+
+## rad1-2612262139bb0-089
+- Image rocov2-valid-004512: Silverman B et al. (2022), CC BY, via PubMed Central (PMC9155590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9155590>. Published caption: "Anterior posterior (AP) view of erect thoracolumbar scoliosis series with severe levoscoliosis centered at the cervicothoracic junction, moderate dextroscoliosis of the upper thoracic spine and mild levoscoliosis of the lower thoracic spine."

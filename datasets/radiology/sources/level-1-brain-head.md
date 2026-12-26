@@ -1729,3 +1729,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-056
 - Image rocov2-train-020515: Holmes E et al. (2021), CC BY, via PubMed Central (PMC7856551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856551>. Published caption: "Axial MRI slice from the fluid-attenuated inversion recovery (FLAIR) image, demonstrating a single infarct in the territory of the inferior division of the right middle cerebral artery. The FLAIR image shows differences in the transverse relaxation time of tis"
+
+## rad1-2612262139bb0-002
+- Image rocov2-test-007130: Feldstein E et al. (2021), CC BY, via PubMed Central (PMC8592311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592311>. Published caption: "Initial diagnostic cerebral angiogram.Initial diagnostic cerebral angiogram revealing grade 4 left frontoparietal arteriovenous malformation (AVM) (black arrow) fed by the left anterior cerebral artery (orange arrow) and the superior division of the left middl"
+
+## rad1-2612262139bb0-018
+- Image rocov2-valid-005128: Kneen KE et al. (2022), CC BY, via PubMed Central (PMC9128766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128766>. Published caption: "MRI brain sagittal view of 12 mm pituitary adenoma. Post-operative MRI showed complete resolution of pituitary adenoma."
+
+## rad1-2612262139bb0-025
+- Image rocov2-train-033234: Edzie EK et al. (2021), CC BY, via PubMed Central (PMC8065308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065308>. Published caption: "An axial non-enhanced CT scan of the brain of a 62-year-old female without a history of hypertension, who presented with a sudden onset of right-sided hemiplegia, showing a hypodense area at the left parieto-occipital region (yellow arrow) in keeping with intr"
+
+## rad1-2612262139bb0-027
+- Image rocov2-train-016374: Kelesidis T et al. (2011), CC BY, via PubMed Central (PMC3122334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3122334>. Published caption: "Magnetic resonance imaging of the brain (transverse view) of the patient showing two right intraventricular and one left intraventricular cystic lesions at varying stages. There is a larger 2.3-cm lesion in the posterior aspect of the right ventricle, which fo"
+
+## rad1-2612262139bb0-037
+- Image rocov2-train-031862: Fahim A et al. (2010), CC BY, via PubMed Central (PMC3018402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018402>. Published caption: "Axial fluid attenuation inversion recovery (FLAIR) MRI of the brain showing a bright signal from the medial temporal lobe on the left side (arrow) consistent with limbic encephalitis."
+
+## rad1-2612262139bb0-046
+- Image rocov2-train-018640: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Large meningioma invading the left cavernous sinus. Gadoliniumcontrast- enhanced coronal T1-weighted MRI sequence showing homogeneous enhancement and circumferential involvement of the left cavernous sinus. Note the reduction in the caliber of the lumen of the"
+
+## rad1-2612262139bb0-049
+- Image rocov2-valid-000993: Mir WAY et al. (2021), CC BY, via PubMed Central (PMC8580108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580108>. Published caption: "A sagittal section of brain CT scan showing a dense appearing superior sagittal sinus suspicious for thrombosis (arrows)"
+
+## rad1-2612262139bb0-057
+- Image rocov2-train-027175: Iliescu IA et al. (2015), CC BY, via PubMed Central (PMC4564043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564043>. Published caption: "MRI aspect with left brain hemisphere subdural haematoma in patient M.F. of 41 years old (45 days after the initial discharge from hospital)"
+
+## rad1-2612262139bb0-066
+- Image rocov2-test-008396: Mbodji AB et al. (2022), CC BY, via PubMed Central (PMC9441295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441295>. Published caption: "Axial section of brain CT scan without injection showing a right internal capsular infarct."

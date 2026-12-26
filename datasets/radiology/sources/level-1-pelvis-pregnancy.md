@@ -397,3 +397,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-051
 - Image rocov2-train-015276: Handley KF et al. (2020), CC BY, via PubMed Central (PMC7755558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755558>. Published caption: "Sagittal (SAG) ultrasound of cervical ectopic pregnancy at 13 weeks 3 days’ gestation, demonstrating an hourglass-shaped uterus with a ballooned endocervical canal, gestational tissue at the level of the cervix, and empty uterine cavity."
+
+## rad1-2612262139bb0-070
+- Image rocov2-train-009229: Khaitov D et al. (2021), CC BY, via PubMed Central (PMC7985475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7985475>. Published caption: "CT abdomen/pelvis with IV contrast demonstrates right adnexal cyst. Ovary in this image unable to be visualized."
+
+## rad1-2612262139bb0-079
+- Image rocov2-train-044318: Patel C et al. (2016), CC BY, via PubMed Central (PMC4751677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751677>. Published caption: "Computed tomography angiogram of abdomen and pelvis. 1 Intra-abdominal pregnancy. 2 Hematoma in cul-de-sac. 3 Uterus"

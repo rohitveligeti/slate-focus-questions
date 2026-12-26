@@ -2830,3 +2830,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-069
 - Image rocov2-train-037058: Dwyer KH et al. (2017), CC BY, via PubMed Central (PMC5965237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965237>. Published caption: "Suprasternal notch short-axis view performed on point-of-care ultrasound in elderly patient presenting to the emergency department after a syncopal event; aortic arch (arrow) with dissection flap (stars)."
+
+## rad1-2612262139bb0-003
+- Image rocov2-train-046946: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Coronal view of a contrast-enhanced CT of the abdomen and pelvis showing a 9.5 cm infrarenal AAA with a 90-degree proximal neck angulation (blue arrow) and peripheral mural thrombus. Additionally, there is also a 3.3 cm left common iliac artery aneurysm (red a"
+
+## rad1-2612262139bb0-005
+- Image rocov2-test-004787: Manes TJ et al. (2022), CC BY, via PubMed Central (PMC9001867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001867>. Published caption: "Computed tomographic angiography of the chest (axial view)Computed tomographic angiography of the chest demonstrating a large saddle embolus (orange arrow) traversing both right and left main pulmonary arteries with additional emboli distally."
+
+## rad1-2612262139bb0-006
+- Image rocov2-train-049111: Shepherd F et al. (2017), CC BY, via PubMed Central (PMC5299177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5299177>. Published caption: "CT pulmonary angiogram revealed a saddle embolus extending into the main, lobar, and segmental pulmonary arterial branches bilaterally with massive clot burden and near complete occlusion of the right main and branch pulmonary arteries."
+
+## rad1-2612262139bb0-013
+- Image rocov2-train-024914: Elenizi K et al. (2021), CC BY, via PubMed Central (PMC8157733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8157733>. Published caption: "Chest x-ray shows cardiomegaly with bilateral hilar congestion"
+
+## rad1-2612262139bb0-029
+- Image rocov2-test-004466: Mir ZE et al. (2022), CC BY, via PubMed Central (PMC9167472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167472>. Published caption: "TTE showing an abundant pericardial effusion in antero-RV (right ventricle) and postero-LV (left ventricle)"
+
+## rad1-2612262139bb0-036
+- Image rocov2-valid-001697: Lamsal S et al. (2022), CC BY, via PubMed Central (PMC9053359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9053359>. Published caption: "Computed Tomography Angiogram Showing Agenesis of the Left Internal Carotid ArteryAn axial maximum intensity projection computed tomography angiogram demonstrates agenesis of the left internal carotid artery (yellow arrow). The native right internal carotid ar"
+
+## rad1-2612262139bb0-043
+- Image rocov2-valid-003695: Pelttari S et al. (2022), CC BY, via PubMed Central (PMC9077871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9077871>. Published caption: "Magnetic resonance angiography of a pseudoxanthoma elasticum patient’s cerebral arteries. The patient had exhibited ischemic symptoms of the vertebrobasilar area in addition to symptoms of right hemisphere ischemia. The left vertebral artery appeared as a mere"
+
+## rad1-2612262139bb0-052
+- Image rocov2-train-036737: Bartus K et al. (2020), CC BY, via PubMed Central (PMC7731837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731837>. Published caption: "Cross-sectional magnetic resonance imaging of the thorax. Four-chamber projection. Giant intracardiac thrombus (arrow) whose base is attached to left atrial wall in suture lines between the recipient’s (R) left atrium and the donor’s (D) left atrium."
+
+## rad1-2612262139bb0-061
+- Image rocov2-train-049826: Filis K et al. (2008), CC BY, via PubMed Central (PMC2633361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633361>. Published caption: "Angiography after catheterization of the innominate artery near the origin of the right common carotid and subclavian arteries demonstrating the occlusion of the brachiocephalic trunk (bold black arrow). Note that contrast media is not running along the right "
+
+## rad1-2612262139bb0-078
+- Image rocov2-train-005648: Levolger S et al. (2020), CC BY, via PubMed Central (PMC7366094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7366094>. Published caption: "A 50-year-old COVID-19-positive man with no medical history developed acute claudication of the right limb without neurologic deficits 3 days after admission. Computed tomography angiography (CTA) showed short occlusion of the right common iliac artery."
+
+## rad1-2612262139bb0-092
+- Image rocov2-train-017055: Abuserewa ST et al. (2021), CC BY, via PubMed Central (PMC7979423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7979423>. Published caption: "CTA chest axial view revealing acute appearing pulmonary emboli (pointed by yellow arrow) identified throughout multiple segmental branches of the left lower lobe pulmonary artery. CTA: computed tomography angiography"
+
+## rad1-2612262139bb0-095
+- Image rocov2-train-027372: Maryniak A et al. (2021), CC BY, via PubMed Central (PMC8184109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184109>. Published caption: "2D transthoracic echocardiography showing a large circumferential pericardial effusion in the parasternal long-axis view."
+
+## rad1-2612262139bb0-098
+- Image rocov2-test-002992: Umar H et al. (2021), CC BY, via PubMed Central (PMC8710849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710849>. Published caption: "Chest X‐ray showing cardiomegaly, prominent hilar/upper lobe vascular marking, and hazy costophrenic angles"
+
+## rad1-2612262139bb0-100
+- Image rocov2-train-029623: Qasim Z (2011), CC BY, via PubMed Central (PMC3226573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3226573>. Published caption: "CTPA image showing similar saddle embolus (white arrows) in right pulmonary artery of the same patient."

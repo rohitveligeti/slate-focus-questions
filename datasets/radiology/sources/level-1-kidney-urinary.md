@@ -1369,3 +1369,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-057
 - Image rocov2-train-026247: Petralia G et al. (2012), CC BY, via PubMed Central (PMC3345940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3345940>. Published caption: "High-resolution T2-weighted image of the prostate. PCa appeared as a lenticular low-signal intensity lesion of the anterior fibromuscular stroma infiltrating into the transitional zone."
+
+## rad1-2612262139bb0-001
+- Image rocov2-test-009135: Ahmadi A et al. (2022), CC BY, via PubMed Central (PMC9379214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9379214>. Published caption: "Coronal view CT abdomen showing left pelvic kidney with staghorn stone (red arrow) and normally located right kidney (green arrow)"
+
+## rad1-2612262139bb0-017
+- Image rocov2-test-006953: Kolachana SM et al. (2022), CC BY, via PubMed Central (PMC8865364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865364>. Published caption: "Coronal computed tomography scan of the abdomen with contrast showing reduced enhancement of the lower pole of the left kidney consistent with infarction."
+
+## rad1-2612262139bb0-035
+- Image rocov2-train-034882: Ajmera P et al. (2021), CC BY, via PubMed Central (PMC7993288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993288>. Published caption: "X-ray of kidney-ureter-bladder revealed a DJ stent on the right side (red arrows). A large radiodense calculus was noted on the right side (red arrowhead)."
+
+## rad1-2612262139bb0-067
+- Image rocov2-valid-000243: Gupta S et al. (2022), CC BY, via PubMed Central (PMC8894089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8894089>. Published caption: "Right side adrenal abscess with calcification (sagittal view)."
+
+## rad1-2612262139bb0-068
+- Image rocov2-train-038312: Pal BC et al. (2007), CC BY, via PubMed Central (PMC2721581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721581>. Published caption: "Cystogram showing contrast in the peritoneal cavity suggesting intraperitoneal rupture of the bladder"
+
+## rad1-2612262139bb0-073
+- Image rocov2-train-026426: Naka N et al. (2007), CC BY, via PubMed Central (PMC1821329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1821329>. Published caption: "CT scan showing bilateral adrenal enlargement consistent with lung cancer metastases (asterisk)."
+
+## rad1-2612262139bb0-074
+- Image rocov2-train-047734: Kirk JE et al. (2008), CC BY, via PubMed Central (PMC2249599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2249599>. Published caption: "Axial CT through the mid-abdomen following intravenous contrast: the normal part of the right kidney(K) is seen posteriorly with a large mass containing central necrosis arising anteriorly(T). Enlarged lymph nodes(L) are also seen adjacent to the aorta."
+
+## rad1-2612262139bb0-097
+- Image rocov2-train-004666: Yang DH (2012), CC BY, via PubMed Central (PMC4411889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4411889>. Published caption: "The axial contrast-enhanced CT image showing a wedge-shaped infarction (arrow) involving the right kidney."

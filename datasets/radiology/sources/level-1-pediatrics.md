@@ -472,3 +472,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-040
 - Image rocov2-train-055617: Murthy V et al. (2013), CC BY, via PubMed Central (PMC3728535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728535>. Published caption: "Neonate B: Sagittal T2W image through the abdomen and pelvis demonstrates a fluid-distended vagina between urinary bladder and compressed rectum. The distal vaginal canal is abnormally narrow with only a subtle channel identified. Suspicious for vaginal stenos"
+
+## rad1-2612262139bb0-009
+- Image rocov2-train-007562: Inoue T et al. (2018), CC BY, via PubMed Central (PMC6034396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034396>. Published caption: "KUB radiograph in our 2-year-old patient. The arrow indicates the stone in the pyeloureteral junction of the right kidney. The dotted arrow indicates the large kidney stone with multiple stones in the upper and lower poles. KUB, kidney, ureter, and bladder."
+
+## rad1-2612262139bb0-016
+- Image rocov2-train-002251: Maduemem K et al. (2018), CC BY, via PubMed Central (PMC5898842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898842>. Published caption: "Grade IV left-sided interventricular haemorrhage (blue arrow). Grade III right-sided intraventricular haemorrhage (red arrow). Midline shift is noted (yellow arrow). There is parenchymal haemorrhage extending into the left frontoparietal region."
+
+## rad1-2612262139bb0-021
+- Image rocov2-train-043262: von Ranke FM et al. (2017), CC BY, via PubMed Central (PMC5347503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347503>. Published caption: "An 8-year-old boy with tuberous sclerosis complex. Axial fluid-attenuation inversion-recovery image demonstrates cortical tubers (arrows) as well-circumscribed areas of high signal intensity. Superficial white matter abnormalities are seen as hyperintense area"
+
+## rad1-2612262139bb0-030
+- Image rocov2-train-018217: Moulton KL et al. (2021), CC BY, via PubMed Central (PMC8035594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8035594>. Published caption: "Initial chest X-ray. Initial chest X-ray upon presentation. Note the hyperaeration of right-sided lobes, herniation of right lung into the left chest cavity, mediastinal shift, and prominent lung markings within the radiolucent right chest."
+
+## rad1-2612262139bb0-032
+- Image rocov2-train-007905: Greggio NA et al. (2010), CC BY, via PubMed Central (PMC2892653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892653>. Published caption: "Flattened right femoral head, joint effusion, enlarged physes, bone marrow oedema of the femoral neck, and minimal sclerotic changes of the articular surface. There is a remarkable increase of the signal on T1W sequences only in the deep portion of the femoral"
+
+## rad1-2612262139bb0-039
+- Image rocov2-valid-008824: Restrepo R et al. (2022), CC BY, via PubMed Central (PMC9360065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9360065>. Published caption: "Epiphyseal extension of an aneurysmal bone cyst of the left distal femur in a 14-year-old girl. An anteroposterior radiograph of the left femur shows a well-defined, lytic, expansile metadiaphyseal lesion (black asterisk) with multiple internal septations caus"
+
+## rad1-2612262139bb0-048
+- Image rocov2-train-028913: Sheth R et al. (2012), CC BY, via PubMed Central (PMC3403118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3403118>. Published caption: "A sagittal gray scale image of the left ovary shows a 4.5 × 5.6 × 4.5 cm cystic mass with low-level-dependent echoes, consistent with internal hemorrhage. A smaller cyst is seen internally, measuring 1.0 cm in diameter. The findings were identical when compare"
+
+## rad1-2612262139bb0-056
+- Image rocov2-valid-004041: Murray-Ramcharan M et al. (2022), CC BY, via PubMed Central (PMC9528922) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528922>. Published caption: "Initial X-ray of the left elbow with medial epicondyle fracture (white arrow)"

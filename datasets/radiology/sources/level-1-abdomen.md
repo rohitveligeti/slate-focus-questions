@@ -3796,3 +3796,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262135cc8-071
 - Image rocov2-test-007169: Hossain S et al. (2021), CC BY, via PubMed Central (PMC8727117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727117>. Published caption: "Computed tomography of the abdomen and pelvis with intravenous contrast in the transverse section showing rim-enhancing fluid-filled collections in hepatic segments 4A and 4B, 6 cm by 4.6 cm in size in the greatest axial dimensions. There are several smaller, "
+
+## rad1-2612262139bb0-011
+- Image rocov2-train-024764: Alataby H et al. (2020), CC BY, via PubMed Central (PMC7417069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417069>. Published caption: "Axial images of the CT abdomen and pelvis with intravenous contrast Axial images of the CT abdomen and pelvis with intravenous contrast reveal a distended stomach with infiltration of the posterior gastric wall with air (blue arrows) consistent with emphysemat"
+
+## rad1-2612262139bb0-012
+- Image rocov2-train-026235: Mehra D et al. (2021), CC BY, via PubMed Central (PMC8294029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294029>. Published caption: "Thoracic CT ScanThis transverse chest computerized tomography (CT) scan shows rightward mediastinal shift, coronary calcifications and stents, the elevation of the left hemidiaphragm, herniation of gastric contents into the thoracic cavity (arrow denotes the a"
+
+## rad1-2612262139bb0-022
+- Image rocov2-test-005610: Graupera B et al. (2022), CC BY, via PubMed Central (PMC9317774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317774>. Published caption: "Sonographic features of an appendiceal mucocele. Ultrasound demonstrates the presence of characteristic concentric echogenic layers (arrows) within a cystic mass or “onion skin” pattern."
+
+## rad1-2612262139bb0-023
+- Image rocov2-train-040139: Culpepper RM et al. (2013), CC BY, via PubMed Central (PMC5437986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437986>. Published caption: "Axial, noncontrasted CT image at the level of the porta hepatis demonstrates freely mobile peritoneal fluid tracking along the liver, spleen, and left lateral abdominal wall at the initial diagnosis of pseudomonas peritonitis."
+
+## rad1-2612262139bb0-026
+- Image rocov2-train-001072: Lee PK et al. (2020), CC BY, via PubMed Central (PMC7452111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7452111>. Published caption: "CT scan of the abdomen demonstrating an enteroenteric intussusception in the right-mid abdomen (at the center of the red box). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-2612262139bb0-028
+- Image rocov2-valid-003601: Babajide O et al. (2022), CC BY, via PubMed Central (PMC8815725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815725>. Published caption: "Computed tomography of the abdomen with intravenous contrast.Red arrow showing increased peripancreatic fat stranding, fluid, and possible early phlegmon suggestive of acute pancreatitis. An organized abscess or other fluid collection is not seen."
+
+## rad1-2612262139bb0-031
+- Image rocov2-train-018787: Muyldermans K et al. (2015), CC BY, via PubMed Central (PMC6032667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032667>. Published caption: "Coronal reconstruction of the initial contrast-enhanced CT performed at the acute onset of appendicitis. The appendix shows a thickened wall, fat stranding, free fluid and the embedded appendicolith. No obvious signs of a macroscopic interruption of the append"
+
+## rad1-2612262139bb0-033
+- Image rocov2-valid-004082: Baco S et al. (2022), CC BY, via PubMed Central (PMC9396380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9396380>. Published caption: "Preoperative abdomen and pelvis CT scan. The image shows a giant incisional ventral hernia with a midline defect, maximum 19.9 cm in width, wide displacement and atrophy of the rectus abdominis muscle (yellow arrows), and herniated bowel loops adherent to the "
+
+## rad1-2612262139bb0-040
+- Image rocov2-train-043161: Chien CY et al. (2012), CC BY, via PubMed Central (PMC3292925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292925>. Published caption: "Enhanced CT scan showed a ruptured irregular liver mass. Enhanced CT scan showed a ruptured irregular liver mass (balck arrow) with prominent enhancement at the liver surface inducing contrast leakage into the right subphrenic space."
+
+## rad1-2612262139bb0-041
+- Image rocov2-train-024895: Giambelluca D et al. (2019), CC BY, via PubMed Central (PMC6386757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6386757>. Published caption: "Acute diverticulitis in a 55-year-old man. Axial non-contrast CT image shows segmental thickening of descending colon, with pericolonic fat stranding (arrow). An inflamed diverticulum is identified abutting the anterior colonic wall (arrowhead)"
+
+## rad1-2612262139bb0-050
+- Image rocov2-train-004488: Parza K et al. (2021), CC BY, via PubMed Central (PMC8214500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214500>. Published caption: "Ultrasound (trans gallbladder view) of the gallbladder consistent with acute cholecystitis.Thickened gallbladder wall (blue arrow) and pericholecystic fluid (orange arrows)."
+
+## rad1-2612262139bb0-051
+- Image rocov2-test-001269: Luhning K et al. (2021), CC BY, via PubMed Central (PMC8684064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684064>. Published caption: "1. Initial CT abdomen: Large subcapsular liver hematoma measuring 16 cm in maximum cranial-caudal dimension. Heterogeneous attenuation is compatible with blood product of varying ages. No active bleed was identified. There is significant mass effect on the liv"
+
+## rad1-2612262139bb0-054
+- Image rocov2-valid-002646: Sallam A et al. (2021), CC BY, via PubMed Central (PMC8719724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8719724>. Published caption: "CT ImageAxial image of CT scan in late arterial and early venous phase showing a 4x5 cm collection adjacent to the mid descending colon and proximal jejunal loops with multiple small air bubbles representing a bowel perforation and an infected collection (arro"
+
+## rad1-2612262139bb0-055
+- Image rocov2-valid-005549: Xiao Y et al. (2022), CC BY, via PubMed Central (PMC9546787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9546787>. Published caption: "CT scan of the abdomen. Remarkable for small bowel obstruction with dilated loops of small bowel measuring up to 3.5cm (examples indicated by yellow and blue lines with respective measurements). Fluid levels are seen within the colon (red arrows)."
+
+## rad1-2612262139bb0-058
+- Image rocov2-train-009065: Venesmaa S et al. (2013), CC BY, via PubMed Central (PMC5074813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074813>. Published caption: "Latest CT scan image taken in the Central Hospital without contrast media shows that the pseudocyst above the pancreatic body is stable (arrow) and no new fluid collections have emerged."
+
+## rad1-2612262139bb0-065
+- Image rocov2-train-014867: Bilski M et al. (2018), CC BY, via PubMed Central (PMC5828302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828302>. Published caption: "Abdominal CT scan showing an enlarged spleen with its visible rupture (1) and bleeding outside the capsule."
+
+## rad1-2612262139bb0-069
+- Image rocov2-train-051083: Zhen Y et al. (2021), CC BY, via PubMed Central (PMC8500579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8500579>. Published caption: "Abdominal X-ray showed an intestinal obstruction (arrows indicate the multiple gas–liquid planes)."
+
+## rad1-2612262139bb0-071
+- Image rocov2-train-040599: Norton EJ et al. (2021), CC BY, via PubMed Central (PMC8180182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8180182>. Published caption: "Splenic infarction (arrow) seen on arterial and PV phase CT scan. PV, Portal vein; CT, computed tomography."
+
+## rad1-2612262139bb0-096
+- Image rocov2-train-026720: Reyes NM et al. (2021), CC BY, via PubMed Central (PMC8489548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489548>. Published caption: "Coronal slice of the CT of the abdomen/pelvis demonstrating a large colonic intussusception in the mid-abdomen with extensive wall thickening and edema."
+
+## rad1-2612262139bb0-099
+- Image rocov2-train-049268: Al-Janabi IS et al. (2014), CC BY, via PubMed Central (PMC3946194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3946194>. Published caption: "Upright plain abdominal X-ray demonstrating a small bowel obstruction. Note the presence of multiple air fluid levels."

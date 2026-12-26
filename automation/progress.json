@@ -1,112 +1,112 @@
 {
 "dataset": "radiology",
-"updated": "2026-12-26T21:39:31Z",
-"percentDone": 31.3,
+"updated": "2026-12-26T21:43:11Z",
+"percentDone": 32.0,
 "images": 53204,
-"reviewed": 16659,
-"used": 6170,
-"unusable": 10489,
-"left": 36545,
-"questions": 6170,
+"reviewed": 17007,
+"used": 6270,
+"unusable": 10737,
+"left": 36197,
+"questions": 6270,
 "decks": [
 {
 "packId": "level-1-chest",
 "name": "Chest",
-"percentDone": 37.5,
+"percentDone": 38.1,
 "images": 8660,
-"reviewed": 3245,
-"used": 1253,
-"unusable": 1992,
-"left": 5415,
-"questions": 1268
+"reviewed": 3303,
+"used": 1278,
+"unusable": 2025,
+"left": 5357,
+"questions": 1286
 },
 {
 "packId": "level-1-abdomen",
 "name": "Abdomen",
-"percentDone": 35.4,
+"percentDone": 36.2,
 "images": 7159,
-"reviewed": 2534,
-"used": 1015,
-"unusable": 1519,
-"left": 4625,
-"questions": 1265
+"reviewed": 2589,
+"used": 1031,
+"unusable": 1558,
+"left": 4570,
+"questions": 1285
 },
 {
 "packId": "level-1-kidney-urinary",
 "name": "Kidney and Urinary",
-"percentDone": 40.2,
+"percentDone": 41.1,
 "images": 3203,
-"reviewed": 1289,
-"used": 538,
-"unusable": 751,
-"left": 1914,
-"questions": 456
+"reviewed": 1318,
+"used": 546,
+"unusable": 772,
+"left": 1885,
+"questions": 464
 },
 {
 "packId": "level-1-brain-head",
 "name": "Brain and Head",
-"percentDone": 31.7,
+"percentDone": 32.4,
 "images": 4979,
-"reviewed": 1580,
-"used": 663,
-"unusable": 917,
-"left": 3399,
-"questions": 576
+"reviewed": 1614,
+"used": 677,
+"unusable": 937,
+"left": 3365,
+"questions": 585
 },
 {
 "packId": "level-1-spine",
 "name": "Spine",
-"percentDone": 29.9,
+"percentDone": 30.6,
 "images": 2235,
-"reviewed": 668,
-"used": 241,
-"unusable": 427,
-"left": 1567,
-"questions": 225
+"reviewed": 684,
+"used": 243,
+"unusable": 441,
+"left": 1551,
+"questions": 229
 },
 {
 "packId": "level-1-bones-joints",
 "name": "Bones and Joints",
-"percentDone": 30.8,
+"percentDone": 31.6,
 "images": 4651,
-"reviewed": 1434,
-"used": 516,
-"unusable": 918,
-"left": 3217,
-"questions": 662
+"reviewed": 1469,
+"used": 523,
+"unusable": 946,
+"left": 3182,
+"questions": 676
 },
 {
 "packId": "level-1-pelvis-pregnancy",
 "name": "Pelvis and Pregnancy",
-"percentDone": 29.9,
+"percentDone": 30.4,
 "images": 1192,
-"reviewed": 357,
-"used": 92,
-"unusable": 265,
-"left": 835,
-"questions": 132
+"reviewed": 362,
+"used": 95,
+"unusable": 267,
+"left": 830,
+"questions": 134
 },
 {
 "packId": "level-1-face-neck",
 "name": "Face and Neck",
-"percentDone": 26.3,
+"percentDone": 27.1,
 "images": 7753,
-"reviewed": 2037,
-"used": 823,
-"unusable": 1214,
-"left": 5716,
-"questions": 383
+"reviewed": 2102,
+"used": 843,
+"unusable": 1259,
+"left": 5651,
+"questions": 386
 },
 {
 "packId": "level-1-heart-vessels",
 "name": "Heart and Vessels",
-"percentDone": 35.3,
+"percentDone": 36.0,
 "images": 5888,
-"reviewed": 2078,
-"used": 672,
-"unusable": 1406,
-"left": 3810,
-"questions": 943
+"reviewed": 2119,
+"used": 677,
+"unusable": 1442,
+"left": 3769,
+"questions": 957
 },
 {
 "packId": "level-1-pediatrics",
@@ -117,81 +117,81 @@
 "used": 0,
 "unusable": 0,
 "left": 0,
-"questions": 157
+"questions": 165
 }
 ],
 "unsorted": {
 "name": "Body area not sorted yet",
-"percentDone": 19.2,
+"percentDone": 19.3,
 "images": 7484,
-"reviewed": 1437,
+"reviewed": 1447,
 "used": 357,
-"unusable": 1080,
-"left": 6047
+"unusable": 1090,
+"left": 6037
 },
 "scanTypes": [
 {
 "name": "CT",
-"percentDone": 37.2,
+"percentDone": 37.9,
 "images": 19196,
-"reviewed": 7133,
-"used": 3175,
-"unusable": 3958,
-"left": 12063
+"reviewed": 7275,
+"used": 3225,
+"unusable": 4050,
+"left": 11921
 },
 {
 "name": "X-ray",
-"percentDone": 24.4,
+"percentDone": 24.9,
 "images": 15560,
-"reviewed": 3795,
-"used": 1318,
-"unusable": 2477,
-"left": 11765
+"reviewed": 3881,
+"used": 1348,
+"unusable": 2533,
+"left": 11679
 },
 {
 "name": "MRI",
-"percentDone": 31.5,
+"percentDone": 32.1,
 "images": 8933,
-"reviewed": 2814,
-"used": 948,
-"unusable": 1866,
-"left": 6119
+"reviewed": 2868,
+"used": 961,
+"unusable": 1907,
+"left": 6065
 },
 {
 "name": "Ultrasound",
-"percentDone": 28.7,
+"percentDone": 29.3,
 "images": 5646,
-"reviewed": 1620,
-"used": 406,
-"unusable": 1214,
-"left": 4026
+"reviewed": 1655,
+"used": 411,
+"unusable": 1244,
+"left": 3991
 },
 {
 "name": "Angiography",
-"percentDone": 36.7,
+"percentDone": 37.6,
 "images": 3074,
-"reviewed": 1129,
-"used": 288,
-"unusable": 841,
-"left": 1945
+"reviewed": 1155,
+"used": 290,
+"unusable": 865,
+"left": 1919
 },
 {
 "name": "Other",
-"percentDone": 21.7,
+"percentDone": 22.1,
 "images": 488,
-"reviewed": 106,
+"reviewed": 108,
 "used": 24,
-"unusable": 82,
-"left": 382
+"unusable": 84,
+"left": 380
 },
 {
 "name": "PET",
-"percentDone": 20.2,
+"percentDone": 21.2,
 "images": 307,
-"reviewed": 62,
+"reviewed": 65,
 "used": 11,
-"unusable": 51,
-"left": 245
+"unusable": 54,
+"left": 242
 }
 ]
 }
