@@ -514,3 +514,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-077
 - Image rocov2-train-004073: Abt D et al. (2014), CC BY, via PubMed Central (PMC4058583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058583>. Published caption: "Retrograde ureteropyelography showing ureteral stenosis at the L3 vertebral level."
+
+## rad1-26122617295da-007
+- Image rocov2-train-031409: Vaidyanathan S et al. (2008), CC BY, via PubMed Central (PMC2600789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2600789>. Published caption: "X-ray of abdomen (27 October 2006) reveals several calcified stones in urinary bladder (arrow)."
+
+## rad1-26122617295da-008
+- Image rocov2-train-004058: Almofareh AM et al. (2021), CC BY, via PubMed Central (PMC8457259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8457259>. Published caption: "Coronal computed tomography image.Coronal computed tomography image of the abdomen showing a right-sided well-defined cyst in the pelvis (arrow) with an absent right kidney."
+
+## rad1-26122617295da-009
+- Image rocov2-train-007200: He Y et al. (2020), CC BY, via PubMed Central (PMC7507809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7507809>. Published caption: "A renal MRI with 4 or more cysts with 1 cm or more in each kidney leads to the diagnosis of ADPKD"
+
+## rad1-26122617295da-012
+- Image rocov2-valid-006645: Liang R et al. (2022), CC BY, via PubMed Central (PMC9239290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239290>. Published caption: "Bilateral hydroureteronephrosis (red arrows) and distended bladder (orange arrow) noted on computed tomography of the abdomen and pelvis."
+
+## rad1-26122617295da-014
+- Image rocov2-train-051593: Martin B et al. (2021), CC BY, via PubMed Central (PMC8371814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371814>. Published caption: "Abdominal CT scan showing a renal tumor of the left side with adjacent renal cyst"
+
+## rad1-26122617295da-029
+- Image rocov2-train-003092: Veenstra GM et al. (2011), CC BY, via PubMed Central (PMC3197000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3197000>. Published caption: "CT coronal image of the kidney tumor. The upper pole tumor lies medially in the left kidney."
+
+## rad1-26122617295da-049
+- Image rocov2-train-037296: De Angelis M et al. (2018), CC BY, via PubMed Central (PMC6186383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6186383>. Published caption: "Abdominal-pelvic CT scan with endovenous contrast: right hydronephrosis with ipsilateral renal atrophy."
+
+## rad1-26122617295da-064
+- Image rocov2-train-015711: Mohammed A et al. (2018), CC BY, via PubMed Central (PMC6430842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6430842>. Published caption: "Abdominal CT scan showing left adrenal tumour of 9 cm"
+
+## rad1-26122617295da-082
+- Image rocov2-train-050431: Jandou I et al. (2021), CC BY, via PubMed Central (PMC8093895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093895>. Published caption: "Abdomino-pelvic CT revealed a bladder tumor process budding at the expense of the left anterolateral wall with exophytic development and site of calcifications."
+
+## rad1-26122617295da-085
+- Image rocov2-train-031369: Liu Y et al. (2017), CC BY, via PubMed Central (PMC5450333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5450333>. Published caption: "CT image showing renal cyst (arrow) in Patients B24"
+
+## rad1-26122617295da-094
+- Image rocov2-train-051052: Sadler GJ et al. (2007), CC BY, via PubMed Central (PMC1800859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1800859>. Published caption: "Abdominal CT scan. Abdominal CT scan demonstrating a left-sided renal tumour (thick arrow) and a polypoidal mass in the wall of the second part of the duodenum (thin arrow) arising from the pancreas (not shown)."
+
+## rad1-26122617295da-098
+- Image rocov2-train-043425: Sumida K et al. (2013), CC BY, via PubMed Central (PMC3644260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3644260>. Published caption: "Abdominal computed tomography shows an enlarged liver and kidneys with multiple cysts in case 2."

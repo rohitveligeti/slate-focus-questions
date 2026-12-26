@@ -202,3 +202,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-091
 - Image rocov2-train-024244: Schiedo RM et al. (2017), CC BY, via PubMed Central (PMC5519309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519309>. Published caption: "Non-contrast T2 MRI of the spine. There is evidence of osteomyelitis at the L2-L3 and L3-L4 intervertebral levels with abscess in the disc space at the L3-L4 and anterior aspect of the disc at L2-L3."
+
+## rad1-26122617295da-002
+- Image rocov2-train-012457: Alterauge A et al. (2017), CC BY, via PubMed Central (PMC5578507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578507>. Published caption: "Coronal multi-planar reconstruction of a CT data set showing the spine of individual C with lateral deviation (scoliosis)."
+
+## rad1-26122617295da-051
+- Image rocov2-train-026627: Comunoglu N et al. (2014), CC BY, via PubMed Central (PMC4276692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4276692>. Published caption: "Sagittal turbo spin-echo (TSE) T2-weighted MRI of cervical spine demonstrates a large expansile intra-axial mass of the spinal cord. The upper cystic part and the lower solid parts of the mass are hyperintense."
+
+## rad1-26122617295da-079
+- Image rocov2-train-000144: Sanjeevan R et al. (2018), CC BY, via PubMed Central (PMC6092529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092529>. Published caption: "Sagittal view of the lumbar spine MRI showing a cystic lesion in the anterior epidural space with high signal intensity on T2-weighted image."
+
+## rad1-26122617295da-090
+- Image rocov2-train-034394: Mattei TA et al. (2011), CC BY, via PubMed Central (PMC3263543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263543>. Published caption: "T2-weighted sagittal MRI demonstrating a 2-level CSM with predominantly anterior compression due to soft disc herniation."

@@ -139,3 +139,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-022
 - Image rocov2-train-020201: Goetze C et al. (2021), CC BY, via PubMed Central (PMC8461941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8461941>. Published caption: "Antero-posterior radiography of the pelvis which shows advanced osteoarthritis secondary to hip dysplasia of both sides combined with a congenital pubic diastasis of 18 cm"
+
+## rad1-26122617295da-021
+- Image rocov2-train-028945: Tokue H et al. (2014), CC BY, via PubMed Central (PMC3895845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895845>. Published caption: "Pelvic magnetic resonance imaging. An axial T2-weighted image—of a 60-year-old woman presenting with an ovarian tumor—revealed a cystic mass with solid portions."
+
+## rad1-26122617295da-069
+- Image rocov2-test-002848: Wei ET et al. (2022), CC BY, via PubMed Central (PMC9114154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9114154>. Published caption: "Transabdominal view of the right pelvis demonstrates target endometrioma in the right adnexa with evidence of a fluid-fluid layer (white arrow)."

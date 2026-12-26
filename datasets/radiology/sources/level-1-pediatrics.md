@@ -166,3 +166,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-017
 - Image rocov2-train-045122: Kennedy IW et al. (2014), CC BY, via PubMed Central (PMC3927262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3927262>. Published caption: "Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’ fragment."
+
+## rad1-26122617295da-017
+- Image rocov2-train-030464: Gucev Z et al. (2010), CC BY, via PubMed Central (PMC2817541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817541>. Published caption: "X-ray: complete agenesis of the left tibia, shortened and thickened fibula, and hypoplastic distal femoral epiphysis."
+
+## rad1-26122617295da-037
+- Image rocov2-train-043012: Pan T et al. (2021), CC BY, via PubMed Central (PMC7880705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880705>. Published caption: "A radiograph demonstrating the left distal radius revealing a minimally angulated greenstick fracture."
+
+## rad1-26122617295da-038
+- Image rocov2-train-059321: Subbarao K (2008), CC BY, via PubMed Central (PMC2747425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747425>. Published caption: "Imperforate anus. Wangensteen's technique in the inverted position with a metallic marker. Gas outlines the rectum"

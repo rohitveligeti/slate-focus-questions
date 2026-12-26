@@ -1072,3 +1072,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-088
 - Image rocov2-valid-006229: Zayour M et al. (2022), CC BY, via PubMed Central (PMC9326958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9326958>. Published caption: "MRI T2 sequence showing mid myocardial increased signal in the inferolateral wall suggesting myocarditis (blue arrow)."
+
+## rad1-26122617295da-024
+- Image rocov2-train-033867: Chu ZG et al. (2010), CC BY, via PubMed Central (PMC2992482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2992482>. Published caption: "This image shows a non-calcified plaque, which manifested as an eccentric filling defect and causes significant stenosis (arrow)."
+
+## rad1-26122617295da-028
+- Image rocov2-valid-000062: Hasan D et al. (2022), CC BY, via PubMed Central (PMC9216485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9216485>. Published caption: "Coronal CT demonstrating left ventricular wall defect and intrapericardial thrombus; asterisk = left ventricular cavity, arrow = left ventricle free wall defect, arrowhead = thrombus."
+
+## rad1-26122617295da-046
+- Image rocov2-train-051392: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8389857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389857>. Published caption: "Computed tomography angiography (CTA) - blue arrow showing thrombus in aortic arch"
+
+## rad1-26122617295da-056
+- Image rocov2-train-046533: Li Y et al. (2018), CC BY, via PubMed Central (PMC6133411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6133411>. Published caption: "Color Doppler imaging revealed an anechoic mass with typical whirling blood flow and a red and blue, biphasic “to-and-fro” pattern, suggesting pseudoaneurysm (asterisk)."
+
+## rad1-26122617295da-068
+- Image rocov2-train-014429: Capin I et al. (2020), CC BY, via PubMed Central (PMC7605943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7605943>. Published caption: "Modified parasternal short-axis view revealing a 2.7 × 1.3 cm thrombus in the left ventricle."
+
+## rad1-26122617295da-070
+- Image rocov2-valid-002284: Mumoli N et al. (2021), CC BY, via PubMed Central (PMC8576875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8576875>. Published caption: "Thoracic CT angiography in coronal view, showing a superior vena cava obstruction determined by thrombus (arrow) around indwelling leads"
+
+## rad1-26122617295da-072
+- Image rocov2-train-006035: Markousis-Mavrogenis G et al. (2021), CC BY, via PubMed Central (PMC8314875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8314875>. Published caption: "Short axis T1-W image showing subepicardial LGE in the lateral wall of LV, due to autoimmune myocarditis."
+
+## rad1-26122617295da-076
+- Image rocov2-train-004973: Ludmir J et al. (2016), CC BY, via PubMed Central (PMC5295532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295532>. Published caption: "Transthoracic echocardiogram demonstrating left ventricular pseudoaneurysm (arrow) in the distal inferolateral wall."
+
+## rad1-26122617295da-077
+- Image rocov2-train-001197: Jehangir W et al. (2015), CC BY, via PubMed Central (PMC4402468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4402468>. Published caption: "Showing total left anterior descending spontaneous dissection."
+
+## rad1-26122617295da-078
+- Image rocov2-train-017441: Afzal A et al. (2018), CC BY, via PubMed Central (PMC6329617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329617>. Published caption: "CT coronary showing a giant coronary artery aneurysm. CT: computed tomography"
+
+## rad1-26122617295da-091
+- Image rocov2-test-008652: Marin A et al. (2022), CC BY, via PubMed Central (PMC9328114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328114>. Published caption: "Transesophageal echocardiography (TEE) showing the largest myxoma, 2 cm in size (red arrow)"

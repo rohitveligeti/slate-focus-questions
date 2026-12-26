@@ -412,3 +412,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-087
 - Image rocov2-train-010089: Feller L et al. (2009), CC BY, via PubMed Central (PMC2779176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779176>. Published caption: "Cropped panoramic radiograph of fibrous dysplasia of the left mandible. Note the diffuse mottled-glass appearance and tooth displacement."
+
+## rad1-26122617295da-016
+- Image rocov2-train-035765: Smith BD et al. (2020), CC BY, via PubMed Central (PMC7428822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7428822>. Published caption: "Computed tomography scan of the neck with contrast revealed a 4 cm × 8 cm × 3 cm cystic mass in the left neck occupying nodal levels 2–4 deep to the sternocleidomastoid muscle."
+
+## rad1-26122617295da-055
+- Image rocov2-train-040811: Jaksha AF et al. (2016), CC BY, via PubMed Central (PMC5040157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040157>. Published caption: "Odontogenic sinusitis.Coronal CT scan demonstrating a periapical lucency extending from tooth #14, resulting in localized left maxillary odontogenic sinusitis."
+
+## rad1-26122617295da-061
+- Image rocov2-train-014510: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Dacryoadenitis: coronal T2WI shows bulky right lacrimal gland with slight heterogeneous signal (arrow)T2WI - T2-weighted image"
+
+## rad1-26122617295da-089
+- Image rocov2-train-008303: Chiang MH et al. (2020), CC BY, via PubMed Central (PMC7717657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7717657>. Published caption: "Coronal computed tomographic view revealing a hypodense cyst with ill-defined margin in the left parotid gland. (arrow head)."
+
+## rad1-26122617295da-092
+- Image rocov2-train-025532: Coultas JA et al. (2015), CC BY, via PubMed Central (PMC4323061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4323061>. Published caption: "Contrast CT scan of the neck showing a thrombus in the left jugular vein (arrow)."

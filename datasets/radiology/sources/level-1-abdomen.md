@@ -1282,3 +1282,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-097
 - Image rocov2-train-021990: Burns RL et al. (2016), CC BY, via PubMed Central (PMC4912998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4912998>. Published caption: "Axial CT image demonstrating mesenteric fat stranding (oval) with enlarged mesenteric lymph nodes (arrow) indicative of mesenteric panniculitis."
+
+## rad1-26122617295da-004
+- Image rocov2-train-042640: Koufakis T et al. (2014), CC BY, via PubMed Central (PMC4085892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085892>. Published caption: "A large hydatid cyst coming from the right lobe of the liver with the characteristic calcified ring around it"
+
+## rad1-26122617295da-005
+- Image rocov2-valid-008974: Osman M et al. (2022), CC BY, via PubMed Central (PMC9469782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9469782>. Published caption: "Posterior gastric wall pneumatosis (arrows)"
+
+## rad1-26122617295da-013
+- Image rocov2-train-024709: Martin AN et al. (2017), CC BY, via PubMed Central (PMC5362719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5362719>. Published caption: "CT scan of the abdomen at the time of recurrent disease demonstrated innumerable lesions in the liver."
+
+## rad1-26122617295da-015
+- Image rocov2-valid-007750: Segovia FD et al. (2022), CC BY, via PubMed Central (PMC9441416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441416>. Published caption: "Axial lung window allows for visualization of bowel wall pneumatosis (green arrows)."
+
+## rad1-26122617295da-019
+- Image rocov2-valid-006163: Kuroda K et al. (2022), CC BY, via PubMed Central (PMC8865912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865912>. Published caption: "The axial image of the contrast-enhanced computed tomography scan of the abdomen and pelvis.The transverse section shows the transition point of the small bowel obstruction caused by the mesenteric tumor (arrow)."
+
+## rad1-26122617295da-022
+- Image rocov2-test-007857: Wang AS et al. (2022), CC BY, via PubMed Central (PMC9529292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9529292>. Published caption: "CT abdomen and pelvis with contrast (Case 5). Coronal view showing a cystic mass in the distal appendix. Pathological examination of the mass showed LAMN.LAMN, low-grade appendiceal mucinous neoplasm"
+
+## rad1-26122617295da-025
+- Image rocov2-train-009718: Bercier M et al. (2017), CC BY, via PubMed Central (PMC6005285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6005285>. Published caption: "Short axis ultrasonographic image of the stomach demonstrating the typical target-like (multilayering) appearance seen in cases of intussusception."
+
+## rad1-26122617295da-030
+- Image rocov2-train-041619: Al Armashi AR et al. (2021), CC BY, via PubMed Central (PMC8443236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8443236>. Published caption: "Initial CT scan of the abdomen. CT scan of the abdomen with IV contrast demonstrated acute interstitial edema of the pancreas. CT: computed tomography"
+
+## rad1-26122617295da-032
+- Image rocov2-train-010010: Kettenbach J et al. (2016), CC BY, via PubMed Central (PMC6243324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243324>. Published caption: "A nodular, contrast-enhancing gastric tumour, about 4 cm in diameter, is seen on the CT scan (arrow)."
+
+## rad1-26122617295da-036
+- Image rocov2-valid-002595: Aldosari DM et al. (2022), CC BY, via PubMed Central (PMC8830589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830589>. Published caption: "Coronal CT image showing the appendix (arrows) herniating to the right inguinal hernia.CT, computed tomography"
+
+## rad1-26122617295da-059
+- Image rocov2-train-041526: Hassani KI et al. (2009), CC BY, via PubMed Central (PMC2705345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705345>. Published caption: "Paraduodenal hematoma shown in the coronal Abdominal CT with contrast. (White arrowhead)."
+
+## rad1-26122617295da-065
+- Image rocov2-train-050481: Taylor MA et al. (2020), CC BY, via PubMed Central (PMC7721848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721848>. Published caption: "Abdominal X-ray showing free intraperitoneal air due to a small bowl perforation. This image depicts suprahepatic accumulation of free air, which is considered a hallmark sign of pneumoperitoneum"
+
+## rad1-26122617295da-067
+- Image rocov2-train-053077: Brichacek M et al. (2012), CC BY, via PubMed Central (PMC3583747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583747>. Published caption: "CT-scan of the abdomen obtained on presentation showed complete non-enhancement of the spleen (arrow) supporting complete splenic infarction."
+
+## rad1-26122617295da-081
+- Image rocov2-valid-004369: Ezeh E et al. (2021), CC BY, via PubMed Central (PMC8584058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8584058>. Published caption: "Initial CT showing psoas abscess (red arrow)."
+
+## rad1-26122617295da-083
+- Image rocov2-train-001570: Amoateng M et al. (2021), CC BY, via PubMed Central (PMC8053063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053063>. Published caption: "Sagittal view of the abdomen revealing the liver abscess."
+
+## rad1-26122617295da-087
+- Image rocov2-train-034485: Muqeet Adnan M et al. (2014), CC BY, via PubMed Central (PMC4100270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100270>. Published caption: "CT scan showing nodular liver contour, indicative of early hepatic injury and cirrhosis."
+
+## rad1-26122617295da-088
+- Image rocov2-train-025076: Saeed Y et al. (2020), CC BY, via PubMed Central (PMC7744231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744231>. Published caption: "Axial MRI showing advancing encapsulated subacute intraperitoneal hematoma. MRI: magnetic resonance imaging."
+
+## rad1-26122617295da-095
+- Image rocov2-train-027579: Amini A et al. (2020), CC BY, via PubMed Central (PMC7502419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502419>. Published caption: "Abdominal CT scan with contrast. The image shows non-necrotic pancreatitis (yellow arrows)CT: computed tomography"
+
+## rad1-26122617295da-099
+- Image rocov2-train-034361: Luhmann A et al. (2009), CC BY, via PubMed Central (PMC2769300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769300>. Published caption: "Ultrasound image showing features suggestive of intussusception."

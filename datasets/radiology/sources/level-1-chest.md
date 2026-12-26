@@ -1225,3 +1225,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-099
 - Image rocov2-train-014655: Sureka B et al. (2016), CC BY, via PubMed Central (PMC4863188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863188>. Published caption: "Pleural effusion. Ultrasound image showing right pleural effusion (arrow) with passive atelectasis."
+
+## rad1-26122617295da-001
+- Image rocov2-train-053040: Conen A et al. (2007), CC BY, via PubMed Central (PMC2078590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2078590>. Published caption: "Chest radiography with left lung collapsed and slight mediastinal shift."
+
+## rad1-26122617295da-006
+- Image rocov2-train-029704: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Rib fracture. Axial MDCT in bone window at the level of pulmonary trunk clearly demonstrates a fracture bone line of 8th posterior right arch associated with ipsilateral hemothorax."
+
+## rad1-26122617295da-010
+- Image rocov2-train-030862: Dhabhar J et al. (2019), CC BY, via PubMed Central (PMC6446494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6446494>. Published caption: "CT Pulmonary Angiogram showing non-lumen occluding thrombus (indicated by red arrows) in the right and left main pulmonary trunk."
+
+## rad1-26122617295da-020
+- Image rocov2-train-024201: Iqbal M et al. (2021), CC BY, via PubMed Central (PMC8269992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269992>. Published caption: "Complex, heterogeneous anterior mediastinal mass, extended into the right hemithorax (marked area)."
+
+## rad1-26122617295da-023
+- Image rocov2-train-040067: Ayad S et al. (2021), CC BY, via PubMed Central (PMC8004547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8004547>. Published caption: "CT of the chest - image 3The image shows dense areas of pulmonary consolidation particularly involving the left upper lobe with the consolidation of at least half of the left upper lobe (arrows)CT: computed tomography"
+
+## rad1-26122617295da-027
+- Image rocov2-valid-001180: Mitsis A et al. (2022), CC BY, via PubMed Central (PMC9206708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206708>. Published caption: "CT lung. CT lung showing right-sided pneumonia and right-sided pleural effusion. CT: computed tomography"
+
+## rad1-26122617295da-033
+- Image rocov2-test-004388: Dolkar T et al. (2022), CC BY, via PubMed Central (PMC9386320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386320>. Published caption: "Chest CTPA with contrast showing large occlusion at the left main pulmonary artery (arrow) and right lung pleural effusion"
+
+## rad1-26122617295da-034
+- Image rocov2-train-050062: Pham J et al. (2018), CC BY, via PubMed Central (PMC5837304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837304>. Published caption: "Patient's initial chest X-ray with arrow depicting right upper lobe pneumonia."
+
+## rad1-26122617295da-039
+- Image rocov2-train-010199: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan showing a subpleural line (arrows) in a patient with a confirmed diagnosis of COVID-19 who presented with a 9-day history of dry cough, dyspnea, and anosmia."
+
+## rad1-26122617295da-040
+- Image rocov2-train-002800: Zaidi ZA et al. (2021), CC BY, via PubMed Central (PMC8294021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294021>. Published caption: "Axial view showing the herniation of contrast-filled bowel loops through the defect in the diaphragm (purple arrow)."
+
+## rad1-26122617295da-047
+- Image rocov2-train-006145: Kalbi DP et al. (2021), CC BY, via PubMed Central (PMC8436833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8436833>. Published caption: "CT thorax of pulmonary arteries showed massive right pleural effusion with complete atelectasis of the right lung (red arrow) in addition to a left-sided cardiomediastinal shift. A: anterior."
+
+## rad1-26122617295da-050
+- Image rocov2-test-000126: Alnabwani D et al. (2021), CC BY, via PubMed Central (PMC8785986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785986>. Published caption: "Chest X-ray PA view: moderate right pleural effusion, minimal left pleural effusion.PA, posteroanterior"
+
+## rad1-26122617295da-053
+- Image rocov2-valid-002226: Strange CD et al. (2021), CC BY, via PubMed Central (PMC8762255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762255>. Published caption: "69 year old woman with thymic carcinoma. Contrast-enhanced CT shows left prevascular mediastinal mass (arrow) with small calcific focus."
+
+## rad1-26122617295da-062
+- Image rocov2-train-003964: Arabi Mianroodi A et al. (2012), CC BY, via PubMed Central (PMC3846215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846215>. Published caption: "Esophageal foreign body which was misdiagnosed as a tracheal foreign body because of respiratory problems."
+
+## rad1-26122617295da-066
+- Image rocov2-train-023780: Guru PK et al. (2018), CC BY, via PubMed Central (PMC6174762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6174762>. Published caption: "Chest X-ray showing features of pulmonary edema."
+
+## rad1-26122617295da-073
+- Image rocov2-train-031284: Dadhwal R et al. (2021), CC BY, via PubMed Central (PMC7861059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7861059>. Published caption: "CT chest showing consolidation and volume loss in the left lower lobe and mild ground-glass opacities bilaterally (arrows)Right: Indicates the right side of the patient; CT: Computed Tomography"
+
+## rad1-26122617295da-075
+- Image rocov2-train-013608: Pometlová J et al. (2021), CC BY, via PubMed Central (PMC8400638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8400638>. Published caption: "CT scan—large left-sided tension hemothorax with the mediastinal shift."
+
+## rad1-26122617295da-080
+- Image rocov2-train-021069: Singh SP et al. (2011), CC BY, via PubMed Central (PMC3097562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097562>. Published caption: "Chest X-ray showing a distended stomach in left hemithorax and contralateral mediastinal shift. Left lung is compressed"
+
+## rad1-26122617295da-093
+- Image rocov2-train-014179: Kandah E et al. (2021), CC BY, via PubMed Central (PMC8082315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8082315>. Published caption: "CT chest with contrast demonstrating filling defects in right lower lobe subsegmental (blue arrows) arteries suggestive of pulmonary embolism."
+
+## rad1-26122617295da-096
+- Image rocov2-train-004085: Charbek E et al. (2019), CC BY, via PubMed Central (PMC6741371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741371>. Published caption: "Posteroanterior radiograph showing moderate size right sided pleural effusion (arrow)"
+
+## rad1-26122617295da-097
+- Image rocov2-test-001830: Mathew R et al. (2022), CC BY, via PubMed Central (PMC9464422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464422>. Published caption: "PET/CT scan showing a large right-sided pneumothorax (arrow) with near complete atelectasis of the remaining right hemithorax."
+
+## rad1-26122617295da-100
+- Image rocov2-train-018278: Jamil A et al. (2021), CC BY, via PubMed Central (PMC7899286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899286>. Published caption: "Computed tomography angiography of the chest showing bilateral pulmonary embolism (yellow arrows)."

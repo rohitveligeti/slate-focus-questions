@@ -721,3 +721,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-100
 - Image rocov2-train-059528: Wafa H et al. (2018), CC BY, via PubMed Central (PMC5771369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771369>. Published caption: "Pelvic x-rays showed a bilateral sacroiiitis grade 4"
+
+## rad1-26122617295da-003
+- Image rocov2-train-042298: Sedláčková H et al. (2021), CC BY, via PubMed Central (PMC8068075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8068075>. Published caption: "Patient with multiple bones metastases in prostate cancer GS 8 (4 + 4) iPSA 45.33 PHI 176.8 in [68Ga]-PSMA-11 PET/CT."
+
+## rad1-26122617295da-018
+- Image rocov2-train-002755: Borro M et al. (2021), CC BY, via PubMed Central (PMC8110491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110491>. Published caption: "Enlargement of the oblique image of the left hand showing the three foreign bodies (red arrows) and the evident inflammatory edema of second and third fingers (color figure online)"
+
+## rad1-26122617295da-026
+- Image rocov2-train-060150: C R et al. (2021), CC BY, via PubMed Central (PMC8164879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164879>. Published caption: "MRI (axial section) of the right forearm showing the circumferential tumor (white arrow) around proximal radius (black arrow)MRI: magnetic resonance imaging"
+
+## rad1-26122617295da-031
+- Image rocov2-train-011323: Rahman S et al. (2021), CC BY, via PubMed Central (PMC8053230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053230>. Published caption: "Chest X-ray revealed a non-displaced fracture of her left clavicle"
+
+## rad1-26122617295da-035
+- Image rocov2-train-050459: Guerrero P et al. (2009), CC BY, via PubMed Central (PMC2732599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732599>. Published caption: "Axial T2 MRI image displays a tear at the patellar attachment (arrowhead)."
+
+## rad1-26122617295da-041
+- Image rocov2-test-002469: Chin CM et al. (2022), CC BY, via PubMed Central (PMC9415700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9415700>. Published caption: "The white arrow indicates the complete rupture of the planta fascia with a 4.2-cm gap between the distal fascia stump and the calcaneal tuberosity on an MRI sagittal view."
+
+## rad1-26122617295da-042
+- Image rocov2-train-057024: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "X-ray PA view chest of the 9-year-old male with cleidocranial dysplasia, showing laterally deficient clavicles"
+
+## rad1-26122617295da-043
+- Image rocov2-train-021872: Fighera TM et al. (2017), CC BY, via PubMed Central (PMC5476898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5476898>. Published caption: "Hip Rx at age 27. Lesions in the iliac bone and right femur compatible with fibrous dysplasia."
+
+## rad1-26122617295da-048
+- Image rocov2-train-055982: Kankilic N et al. (2020), CC BY, via PubMed Central (PMC7454634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7454634>. Published caption: "MRI image of pelvic iliofemoral hydatid cyst."
+
+## rad1-26122617295da-054
+- Image rocov2-train-011350: Takeda S et al. (2019), CC BY, via PubMed Central (PMC6497207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6497207>. Published caption: "Magnetic resonance sagittal T2-weighted image shows proximal patellar tendon rupture (enthesis of the patella) (arrow)."
+
+## rad1-26122617295da-057
+- Image rocov2-train-030663: Brimmo OA et al. (2010), CC BY, via PubMed Central (PMC2822412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822412>. Published caption: "Arteriogram of the right lower extremity confirming the diagnosis of a pseudoaneurysm arising from the anterior tibial artery as it crossed the ankle joint"
+
+## rad1-26122617295da-063
+- Image rocov2-train-028381: Rytter S et al. (2012), CC BY, via PubMed Central (PMC3380240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3380240>. Published caption: "Pes anserine bursitis. Sagittal proton density fat-saturated image of the medial aspect of the left knee in a 47-year-old male floor layer. Arrow, semitendinosus tendon; arrow head, semimembranosus tendon."
+
+## rad1-26122617295da-074
+- Image rocov2-train-034362: Aydogan NH et al. (2013), CC BY, via PubMed Central (PMC3872102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3872102>. Published caption: "Foci of chondromatosis lesions localized in subacromial and subdeltoid regions."

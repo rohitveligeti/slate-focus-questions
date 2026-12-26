@@ -574,3 +574,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617256b0-096
 - Image rocov2-test-006634: Edzie EKM et al. (2021), CC BY, via PubMed Central (PMC8797039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797039>. Published caption: "an axial non-enhanced CT scan of the head showing hyperdense collections of acute blood attenuation in the sulci in keeping with acute subarachnoid hemorrhage (blue short arrows)"
+
+## rad1-26122617295da-011
+- Image rocov2-test-003464: Randhawa HS et al. (2022), CC BY, via PubMed Central (PMC9095436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095436>. Published caption: "T2W axial image showing parallelly oriented lateral ventricles with an uncrossed Probst bundle (yellow arrows) adjacent to it in a patient with corpus callosum agenesis."
+
+## rad1-26122617295da-044
+- Image rocov2-valid-005417: Dias R et al. (2022), CC BY, via PubMed Central (PMC9521777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521777>. Published caption: "CT cerebral venography demonstrating thrombosis of the left transverse sinus. CT: computed tomography."
+
+## rad1-26122617295da-045
+- Image rocov2-train-009675: Ehret F et al. (2018), CC BY, via PubMed Central (PMC5837235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837235>. Published caption: "MRI scan. The image shows a round, solitary tumor with a size of 5 x 5 mm inside the right internal acoustic meatus.MRI: magnetic resonance imaging"
+
+## rad1-26122617295da-052
+- Image rocov2-train-039514: Scranton RA et al. (2021), CC BY, via PubMed Central (PMC7880825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880825>. Published caption: "Axial non contrasted CT of the brain showing subarachnoid hemorrhage in interhemispheric fissure (arrow)."
+
+## rad1-26122617295da-058
+- Image rocov2-test-009822: Verghese RJ et al. (2022), CC BY, via PubMed Central (PMC9356653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356653>. Published caption: "Non-contrast CT of the brain showing diffuse cerebral edema."
+
+## rad1-26122617295da-060
+- Image rocov2-valid-007162: Standridge M et al. (2021), CC BY, via PubMed Central (PMC8577957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8577957>. Published caption: "MRI brain with multiple infarctions in both the cerebrum and cerebellum. MRI: magnetic resonance imaging"
+
+## rad1-26122617295da-071
+- Image rocov2-train-019658: Dumitru AE et al. (2021), CC BY, via PubMed Central (PMC7982264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7982264>. Published caption: "Gadolinium-enhanced T1-weighted MRI scan, sagittal section, showing a large left parieto-occipital extra-axial tumor, with a characteristic dural tail sign and peritumoral edema, suggestive of meningioma."
+
+## rad1-26122617295da-084
+- Image rocov2-train-026116: Yilmaz H et al. (2013), CC BY, via PubMed Central (PMC3600223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600223>. Published caption: "Occlusion from origin of left middle cerebral artery on MRI angiography."
+
+## rad1-26122617295da-086
+- Image rocov2-train-037793: Baugh AD et al. (2013), CC BY, via PubMed Central (PMC3860046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860046>. Published caption: "Left temporal bone fracture, pneumocephalus and left-sided epidural hematoma."
