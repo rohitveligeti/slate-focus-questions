@@ -10,7 +10,7 @@
       "attribution": "MedMCQA, Pal et al. 2022. Filtered and edited.",
       "sourceURL": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
       "factChecked": false,
-      "releaseStatus": "private-testing",
+      "releaseStatus": "beta",
       "questionCount": 65425,
       "packs": [
         {

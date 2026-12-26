@@ -2,7 +2,7 @@
 
 Question datasets for the Slate Focus app. The app reads `catalog.json`, shows the available packs, and downloads only the ones a person picks.
 
-**Status: private testing.** The MedMCQA questions are not fact-checked and their rights are not fully settled. See `datasets/medmcqa/SOURCES.md`.
+**Status: beta.** The MedMCQA questions are not fact-checked, and some answers are wrong or outdated. They are for study practice only, not medical advice. Each dataset keeps its own license and credits in its folder. Rights holders can open an issue to have content removed.
 
 ## Layout
 
@@ -19,13 +19,13 @@ Question datasets for the Slate Focus app. The app reads `catalog.json`, shows t
 
 ## How the app uses it
 
-1. Fetch `catalog.json`.
+1. Fetch `https://raw.githubusercontent.com/rohitveligeti/slate-focus-questions/main/catalog.json`.
 2. Show each dataset's packs with `name`, `questionCount` and `bytes`.
-3. Download a chosen pack from its `path`, and check the file against `sha256`.
+3. Download a chosen pack from the same base address plus its `path`, and check the file against `sha256`.
 4. Save it in the App Group container so the lock screen and notifications can read it offline.
 5. Later, re-fetch the catalog. If a pack's `version` is higher, download it again. Progress is stored by question `id`, so it carries over.
 
-A private repo needs a sign-in to download, so never put a GitHub token inside the app. For testing, bundle a pack with the app. For release, use public hosting.
+The files are public, so the app needs no GitHub token. Never put one in the app. GitHub limits heavy traffic, so move the files to a CDN before the app has many users.
 
 ## Add a dataset
 
