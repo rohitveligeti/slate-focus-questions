@@ -1885,3 +1885,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-100
 - Image rocov2-train-007282: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Prostatic utricle. Oblique RGU image reveals a blind-ending outpouching, filled with the contrast, arising from the prostatic urethra (arrow). The anterior urethra appears normal"
+
+## rad1-2612262333cd6-018
+- Image rocov2-train-009039: Doddi S et al. (2009), CC BY, via PubMed Central (PMC2769438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769438>. Published caption: "CT showing a 12 cm mass, sharply outlined, consisting of mostly fatty tissue, originating from the right kidney or the right adrenal gland."
+
+## rad1-2612262333cd6-072
+- Image rocov2-train-028369: Kamel R et al. (2016), CC BY, via PubMed Central (PMC5023839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5023839>. Published caption: "Ultrasound of the L testicle, revealing a heterogeneous infiltrating solid mass."
+
+## rad1-2612262333cd6-078
+- Image rocov2-train-052792: Liu XJ et al. (2010), CC BY, via PubMed Central (PMC2824745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824745>. Published caption: "Unenhanced CT scan showing a 5.4 × 7.0 cm, homogenous, low-density (27 HU) mass of the left adrenal."

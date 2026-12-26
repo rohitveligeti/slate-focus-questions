@@ -3634,3 +3634,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-096
 - Image rocov2-train-038608: Ayub MT et al. (2020), CC BY, via PubMed Central (PMC7582066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7582066>. Published caption: "Cardiac MR RVOT view showing large PAA."
+
+## rad1-2612262333cd6-016
+- Image rocov2-train-032538: Chien SC et al. (2018), CC BY, via PubMed Central (PMC6250446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6250446>. Published caption: "Chest radiograph showing mediastinal widening."
+
+## rad1-2612262333cd6-020
+- Image rocov2-test-009745: Jiang X et al. (2022), CC BY, via PubMed Central (PMC9100423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9100423>. Published caption: "Chest X-ray:cardiac enlargement and cardiothoracic ratio 0.68."
+
+## rad1-2612262333cd6-021
+- Image rocov2-train-055506: Nakayama M et al. (2013), CC BY, via PubMed Central (PMC3554512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3554512>. Published caption: "Carotid artery calcification detected by multi-detector computed tomography was seen at the origin of the bilateral internal and external carotid arteries (arrows)."
+
+## rad1-2612262333cd6-028
+- Image rocov2-train-016048: Chu A et al. (2018), CC BY, via PubMed Central (PMC6180927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180927>. Published caption: "CT angiography of thorax displaying a suspected mass (dotted line) in the right side of the heart embedding the defibrillator wire (in red arrow head)."
+
+## rad1-2612262333cd6-031
+- Image rocov2-train-040093: Hong D et al. (2013), CC BY, via PubMed Central (PMC3691830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691830>. Published caption: "Vascular calcification in an abdominal radiograph."
+
+## rad1-2612262333cd6-058
+- Image rocov2-train-048992: Arif S et al. (2020), CC BY, via PubMed Central (PMC7515802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515802>. Published caption: "CT arteriography of lower limb reconstructed image. Filling defects are visible throughout the length of common femoral arteries bilaterally (thin white arrows). A filling defect is evident in distal half of right superficial femoral artery (thin black arrow) "
+
+## rad1-2612262333cd6-064
+- Image rocov2-train-046116: Mohamed S et al. (2020), CC BY, via PubMed Central (PMC7523737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523737>. Published caption: "Echocardiography shows acute cor pulmonale.Hugely dilated right side of the heart. Dilated right ventricular dimension, with reverted Brenheimic effect and paradoxical septal motion. Normal left ventricular chamber internal dimensions with good systolic functi"
+
+## rad1-2612262333cd6-067
+- Image rocov2-train-049719: Grande AM et al. (2021), CC BY, via PubMed Central (PMC8279867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279867>. Published caption: "Transthoracic echocardiography: parasternal short axis shows a round mass, 9 mm in diameter (yellow arrow), on the aortic side of the right coronary cusp of the aortic valve."
+
+## rad1-2612262333cd6-073
+- Image rocov2-train-008848: Wadehra A et al. (2010), CC BY, via PubMed Central (PMC3016596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016596>. Published caption: "Intracardiac migration of the lost guide wire"
+
+## rad1-2612262333cd6-077
+- Image rocov2-test-008738: Roberts A et al. (2022), CC BY, via PubMed Central (PMC8890879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890879>. Published caption: "Mid-esophageal 45° TEE view showing the Watchman device floating freely in the left atrium after being dislodged from the left atrial appendage (TEE: transesophageal echocardiogram, LAA: left atrial appendage, LA: left atrium, and LV: left ventricle)."
+
+## rad1-2612262333cd6-082
+- Image rocov2-train-035504: Edemskiy A et al. (2016), CC BY, via PubMed Central (PMC4855485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4855485>. Published caption: "Preoperative multi-spectral CT angiography of the pulmonary artery; Figure demonstrates proximal lesion of pulmonary arteries, that was indicated with red indicator"
+
+## rad1-2612262333cd6-087
+- Image rocov2-train-004159: Ali A et al. (2016), CC BY, via PubMed Central (PMC6243370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243370>. Published caption: "Axial image demonstrating the coronary artery fistula segment communicating with the pulmonary trunk (white arrow) and the blush of iodinated contrast into the pulmonary artery (blue asterisk)."
+
+## rad1-2612262333cd6-088
+- Image rocov2-train-047668: Ajaja MR et al. (2020), CC BY, via PubMed Central (PMC7664151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7664151>. Published caption: "echocardiogram demonstrating a left ventricular mass in a 62-year-old asymptomatic male patient"

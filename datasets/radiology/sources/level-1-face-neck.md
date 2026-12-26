@@ -1678,3 +1678,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-070
 - Image rocov2-train-039307: Trybek G et al. (2021), CC BY, via PubMed Central (PMC8073557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073557>. Published caption: "Impaction of four third molars on orthopantomogram (OPG)."
+
+## rad1-2612262333cd6-003
+- Image rocov2-train-048172: Mashriqi F et al. (2017), CC BY, via PubMed Central (PMC5707173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707173>. Published caption: "Axial head CT of a female child who fell onto a metal rod that entered the right medial orbit, traversed the ethmoid sinuses, and entered the left middle cranial fossa just lateral to the sella turcica.CT: computed tomography"
+
+## rad1-2612262333cd6-004
+- Image rocov2-train-031057: Mele G et al. (2018), CC BY, via PubMed Central (PMC6304832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304832>. Published caption: "MRI before KRd treatment: increase in size of soft tissue in the right intraorbital region, pressing against the upper and lateral rectus muscle; the same soft tissue was observed in the extrassial site close to the large sphenoid wing, pressing against the le"
+
+## rad1-2612262333cd6-008
+- Image rocov2-train-057073: Kambadakone A et al. (2008), CC BY, via PubMed Central (PMC2766909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766909>. Published caption: "Axial CT image shows expansile lesions in the mandible and the maxilla, with mildly sclerotic matrix and internal trabeculations"
+
+## rad1-2612262333cd6-013
+- Image rocov2-train-004869: Marimuthu L et al. (2020), CC BY, via PubMed Central (PMC7790321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7790321>. Published caption: "Orthopantamogram showing radiolucent lesion on left mandible with sclerotic borders denoted by yellow arrows"
+
+## rad1-2612262333cd6-015
+- Image rocov2-train-014054: Nicolazzi MA et al. (2015), CC BY, via PubMed Central (PMC4985366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4985366>. Published caption: "Axial cerebral computed tomography scan image of bilateral retro-orbital tissue causing exophthalmos."
+
+## rad1-2612262333cd6-022
+- Image rocov2-train-052947: Mohebbi MR et al. (2017), CC BY, via PubMed Central (PMC5965452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965452>. Published caption: "Computed tomography shows subcutaneous emphysema around the left orbit (arrow)."
+
+## rad1-2612262333cd6-033
+- Image rocov2-train-023689: Roehling S et al. (2015), CC BY, via PubMed Central (PMC5851168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5851168>. Published caption: "Panoramic radiographic investigation directly after trauma (Image: Institute of Radiology, Kantonsspital Aarau, AG, Aarau, Switzerland)."
+
+## rad1-2612262333cd6-038
+- Image rocov2-train-032921: Oostenbroek-Bisschop JSLI et al. (2016), CC BY, via PubMed Central (PMC5806957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5806957>. Published caption: "Orthopantomograph of the patient during first presentation showing a mixed radiopaque/radiolucent expansive lesion of the right mandibular condyle."
+
+## rad1-2612262333cd6-062
+- Image rocov2-train-030350: Ilha MC et al. (2018), CC BY, via PubMed Central (PMC6034043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034043>. Published caption: "Panoramic radiograph showing a radiolucent area on the coronal portion of the left mandibular first permanent molar of the patient"
+
+## rad1-2612262333cd6-069
+- Image rocov2-train-051694: Palluch F et al. (2011), CC BY, via PubMed Central (PMC3086854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3086854>. Published caption: "An axial T2-weighted MRI of the head and neck region (36th week of pregnancy). The outline of the heterogeneous left parotid lesion is again clearly demarcated and tissue planes preserved. The oropharyngeal lumen is distorted."
+
+## rad1-2612262333cd6-089
+- Image rocov2-train-057045: Olfa B et al. (2021), CC BY, via PubMed Central (PMC8434787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8434787>. Published caption: "a non-obstructive nasal septum deviation with anatomical variations"
+
+## rad1-2612262333cd6-094
+- Image rocov2-train-022126: Patten DK et al. (2017), CC BY, via PubMed Central (PMC5397626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397626>. Published caption: "T1 MRI of neck showing invasion of trachea."
+
+## rad1-2612262333cd6-095
+- Image rocov2-test-005419: Hussain T et al. (2022), CC BY, via PubMed Central (PMC9519657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9519657>. Published caption: "CT scan of a patient with a base of tongue OPSCC with right cervical lymph node metastasis with clinical features of extranodal extension which were confirmed by pathology (white arrow)"

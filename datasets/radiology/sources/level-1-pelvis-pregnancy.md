@@ -610,3 +610,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-051
 - Image rocov2-test-005891: St Louis M et al. (2022), CC BY, via PubMed Central (PMC9400835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400835>. Published caption: "Abdominal and pelvic CTArrow denotes ovarian mass."
+
+## rad1-2612262333cd6-036
+- Image rocov2-train-059327: Mendoza-Rosado F et al. (2021), CC BY, via PubMed Central (PMC8164271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164271>. Published caption: "Abdominal-pelvic magnetic resonance imaging, T1- and T2-weighted sequences. Mass effect findings. Image shows left adnexal mass in extensive contact with the uterine corpus that conditions right confinement of the uterus, eccentric displacement of the small in"
+
+## rad1-2612262333cd6-046
+- Image rocov2-train-030737: Bulut AS et al. (2013), CC BY, via PubMed Central (PMC3730194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730194>. Published caption: "Lobulated mass, filling the pelvis and indenting uterus in MRI."
+
+## rad1-2612262333cd6-056
+- Image rocov2-train-056852: Pappas A et al. (2009), CC BY, via PubMed Central (PMC2803824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803824>. Published caption: "Abdominal X-ray with the Mirena IUS (arrowed)."
+
+## rad1-2612262333cd6-081
+- Image rocov2-train-028544: Clure C et al. (2018), CC BY, via PubMed Central (PMC6080739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080739>. Published caption: "Magnetic resonance image (MRI) of the cervical mass. Magnetic resonance imaging, sagittal view. Arrow indicates cervical mass with elevated T2 signal encircling the external cervical os."

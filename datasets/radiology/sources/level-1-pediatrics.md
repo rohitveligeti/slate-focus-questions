@@ -688,3 +688,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-010
 - Image rocov2-train-022319: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 2-month-old patient. Axial T2-weighted MRI slice showing diffuse, symmetric cerebellar hypoplasia (arrows), with prominence of the CSF spaces in the posterior fossa."
+
+## rad1-2612262333cd6-085
+- Image rocov2-train-012604: Algahtani HA et al. (2010), CC BY, via PubMed Central (PMC2931787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931787>. Published caption: "X-ray of the lower and upper limbs (arrow indicates scurvy line)."
+
+## rad1-2612262333cd6-090
+- Image rocov2-train-027163: Garg RK et al. (2008), CC BY, via PubMed Central (PMC2614945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614945>. Published caption: "Lateral skull radiograph showing open skull sutures, large fontanels, multiple wormian bones and underdeveloped paranasal sinuses."

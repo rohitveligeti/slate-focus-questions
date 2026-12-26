@@ -2368,3 +2368,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-097
 - Image rocov2-train-011571: Gupta A et al. (2021), CC BY, via PubMed Central (PMC8043217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043217>. Published caption: "NCCT head showing hydrocephalus and midline shift - view 1NCCT: noncontrast computed tomography"
+
+## rad1-2612262333cd6-012
+- Image rocov2-test-000940: Khair AM et al. (2022), CC BY, via PubMed Central (PMC9023167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023167>. Published caption: "Case 1: axial T2/FLAIR sequence with foci of white matter hyperintensity suggestive of demyelination. FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-2612262333cd6-023
+- Image rocov2-train-031970: Tasneem B et al. (2021), CC BY, via PubMed Central (PMC8395372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8395372>. Published caption: "Brain CT at 48 hours showing the worsening progression of intracranial injuries (arrow)"
+
+## rad1-2612262333cd6-043
+- Image rocov2-train-008442: Lu YY et al. (2012), CC BY, via PubMed Central (PMC3522372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522372>. Published caption: "Axial T1-weighted view of cranial MRI after intravenous administration of gadolinium. Pachymeningeal enhancement at the bilateral cerebral convexity with more irregular dural thickening at the left frontal convexity is demonstrated. This enhancement is due to "
+
+## rad1-2612262333cd6-050
+- Image rocov2-test-001799: Ahmad M et al. (2021), CC BY, via PubMed Central (PMC8747981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747981>. Published caption: "Sagittal FLAIR displaying midbrain lesion. FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-2612262333cd6-061
+- Image rocov2-train-012193: Birenbaum D (2010), CC BY, via PubMed Central (PMC2823144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823144>. Published caption: "Moderate subcortical intracerebral hemorrhagic stroke"
+
+## rad1-2612262333cd6-074
+- Image rocov2-train-048287: Kadowaki Y et al. (2017), CC BY, via PubMed Central (PMC5498902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5498902>. Published caption: "An intracranial invasive lesion (arrow) is shown on this MRI image."
+
+## rad1-2612262333cd6-079
+- Image rocov2-train-013327: Kita K et al. (2013), CC BY, via PubMed Central (PMC3701472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3701472>. Published caption: "T1-weighted magnetic resonance image of the patient’s brain. The arrow indicates a small, low intensity area in the right thalamus."
+
+## rad1-2612262333cd6-093
+- Image rocov2-train-053162: Kalapala L et al. (2016), CC BY, via PubMed Central (PMC5126398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126398>. Published caption: "Skull radiograph showing osteolytic areas."
+
+## rad1-2612262333cd6-096
+- Image rocov2-test-007519: Alfakhri AS et al. (2022), CC BY, via PubMed Central (PMC9268493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9268493>. Published caption: "Coronal T1-weighted MRI of the pituitary gland with contrast showed a hypoenhancing nodular lesion at the midline of the anterior pituitary, with mild eccentric to the right"

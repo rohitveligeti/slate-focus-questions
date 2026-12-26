@@ -2749,3 +2749,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-099
 - Image rocov2-train-051098: Kraniotis P et al. (2011), CC BY, via PubMed Central (PMC3076253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3076253>. Published caption: "Axial spin-echo T1-weighted image; MRI scan taken at the time of antibiotic treatment initiation. The right piriformis muscle is enlarged. The surrounding fat planes are intact."
+
+## rad1-2612262333cd6-007
+- Image rocov2-train-017987: Wirbel R et al. (2013), CC BY, via PubMed Central (PMC3784266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3784266>. Published caption: "Conventional radiography, AP view of the pelvis: lytic lesions of the right proximal femur (asterisk) and of the left ileum (arrow) became obvious."
+
+## rad1-2612262333cd6-011
+- Image rocov2-valid-009746: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "43-year-old female with scleroderma. Early acro-osteolysis at the tip of the middle finger distal tuft (yellow finger). Foci of soft-tissue calcifications in the thumb, index and middle fingers."
+
+## rad1-2612262333cd6-014
+- Image rocov2-train-028578: Loya R et al. (2017), CC BY, via PubMed Central (PMC5403326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5403326>. Published caption: "Right shoulder radiograph. AP radiograph of the right shoulder demonstrating large, dense, lobulated calcifications in a periarticular distribution (arrow). Double lumen dialysis catheter (arrowhead)."
+
+## rad1-2612262333cd6-019
+- Image rocov2-train-001791: Scolding PS et al. (2016), CC BY, via PubMed Central (PMC4973906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4973906>. Published caption: "X-ray of the left shoulder joint showing soft tissue mass, complete destruction of the humeral head, and multiple cavities in glenoid cavity and coracoid process."
+
+## rad1-2612262333cd6-039
+- Image rocov2-test-008810: Newcomb NL et al. (2022), CC BY, via PubMed Central (PMC8929224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929224>. Published caption: "Computed tomography scan of the left shoulder, sagittal cross-sectional image, shows the Hill-Sachs lesion on the posterior humeral head (arrow)."
+
+## rad1-2612262333cd6-040
+- Image rocov2-train-057925: Papaioannou I et al. (2020), CC BY, via PubMed Central (PMC7769737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769737>. Published caption: "Anteroposterior X-ray of left hip arthroplasty. The green arrow shows the metal debris; the yellow circle shows the “bubble sign”; the black arrow shows the erosion of the acetabular component and also the eccentric location of the femoral head, while the smal"
+
+## rad1-2612262333cd6-042
+- Image rocov2-train-052651: Moy A et al. (2020), CC BY, via PubMed Central (PMC7586418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7586418>. Published caption: "Anterior-posterior view radiograph of the right knee demonstrating high-riding patella (red arrow)"
+
+## rad1-2612262333cd6-049
+- Image rocov2-train-044931: Sadiq MF et al. (2014), CC BY, via PubMed Central (PMC3932826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932826>. Published caption: "Lateral radiograph of the knee demonstrating multiple venous calcifications (phleboliths) (arrows)."
+
+## rad1-2612262333cd6-051
+- Image rocov2-train-050007: Suzuki T et al. (2014), CC BY, via PubMed Central (PMC4070418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4070418>. Published caption: "X-ray of the ankle. X-ray of the ankles showed thickening of the bilateral Achilles tendons [left side (arrows heads): 20 mm, right side (not shown): 19 mm]."
+
+## rad1-2612262333cd6-052
+- Image rocov2-train-025228: Khemka A et al. (2014), CC BY, via PubMed Central (PMC4765264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765264>. Published caption: "Plain radiograph showing an avulsion of the right lesser trochanter."
+
+## rad1-2612262333cd6-054
+- Image rocov2-train-021629: Spadliński Ł et al. (2016), CC BY, via PubMed Central (PMC5126392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126392>. Published caption: "Chest radiograph showing bilateral cervical ribs (arrows) attached to the seventh cervical vertebra."
+
+## rad1-2612262333cd6-059
+- Image rocov2-train-044210: Radulescu R et al. (2013), CC BY, via PubMed Central (PMC4034316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034316>. Published caption: "The anatomical changes of the lateral compartment in valgus knee"
+
+## rad1-2612262333cd6-070
+- Image rocov2-train-013343: Gigis I et al. (2012), CC BY, via PubMed Central (PMC3504234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504234>. Published caption: "Computed tomography showing the mass with its osseous content in the infrapatellar region."
+
+## rad1-2612262333cd6-071
+- Image rocov2-train-058970: Alshahri J et al. (2021), CC BY, via PubMed Central (PMC8040199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040199>. Published caption: "Lumbar computed tomography indicated a large midline, destructive, osseous, sacrococcygeal mass with a large presacral mass with soft tissue components and linear calcification measuring 12.5 × 10.4 × 10.6 cm"
+
+## rad1-2612262333cd6-092
+- Image rocov2-train-002488: Samannodi M (2021), CC BY, via PubMed Central (PMC8346600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346600>. Published caption: "MRI of right knee revealed 2.5 X 2.4 cm ill‐defined mass involving the distal gastrocnemius muscle"
+
+## rad1-2612262333cd6-097
+- Image rocov2-train-009933: Jagadishwer Rao K et al. (2007), CC BY, via PubMed Central (PMC2989506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989506>. Published caption: "X-ray of the pelvis showing coxa breva with subluxed remnant of head of femur with deformed and bifurcated neck"

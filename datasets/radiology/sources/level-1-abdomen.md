@@ -5350,3 +5350,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-098
 - Image rocov2-train-007071: Inayat F et al. (2017), CC BY, via PubMed Central (PMC5633262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5633262>. Published caption: "MRI abdomen. On MRI abdomen, retroperitoneal and para-aortic lymph nodes appeared enlarged up to 1.3 centimeters. A 1.2-cm para-aortic lymph node was also seen just inferior to the duodenum. No mesenteric lymphadenopathy was present and there was no focal lesi"
+
+## rad1-2612262333cd6-001
+- Image rocov2-train-026859: Carr SP et al. (2015), CC BY, via PubMed Central (PMC4334423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4334423>. Published caption: "Chest X-ray revealing free intraperitoneal air under the diaphragm."
+
+## rad1-2612262333cd6-002
+- Image rocov2-train-042904: Shah K et al. (2021), CC BY, via PubMed Central (PMC8405414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405414>. Published caption: "Ultrasound of right upper abdominal quadrant before transjugular intrahepatic portosystemic shunt demonstrating mild ascites."
+
+## rad1-2612262333cd6-005
+- Image rocov2-train-009488: Guest BJ et al. (2019), CC BY, via PubMed Central (PMC6366374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366374>. Published caption: "Computed tomography of the abdomen and pelvis with intravenous contrast demonstrates a right ventriculoperitoneal shunt terminating in the soft tissue of the right lower abdominal wall (white arrow). There is an associated 22 × 20 × 11 cm collection of cerebro"
+
+## rad1-2612262333cd6-009
+- Image rocov2-train-027058: Trindade MR et al. (2009), CC BY, via PubMed Central (PMC2699068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699068>. Published caption: "Computer tomography of the abdomen showing a hypodense spleen lesion"
+
+## rad1-2612262333cd6-017
+- Image rocov2-train-023686: Smith AJ et al. (2018), CC BY, via PubMed Central (PMC5965123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965123>. Published caption: "Computed tomography of the abdomen in the axial plane demonstrating stool burden causing significant displacement of the bladder as noted by the urinary catheter (arrow)."
+
+## rad1-2612262333cd6-024
+- Image rocov2-train-012276: Rollins KE et al. (2011), CC BY, via PubMed Central (PMC3168566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168566>. Published caption: "Computed tomography scan. Gastric mass arising from medial wall of stomach."
+
+## rad1-2612262333cd6-026
+- Image rocov2-train-036163: Al-Najjar M et al. (2013), CC BY, via PubMed Central (PMC3623463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623463>. Published caption: "CT scan of the abdomen revealing 25 mm hyperdense lesion within the distal small bowel (white arrow)."
+
+## rad1-2612262333cd6-027
+- Image rocov2-train-010099: Ohs Z et al. (2021), CC BY, via PubMed Central (PMC8460490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460490>. Published caption: "Axial CT image demonstrates an active extravasation of blood inferior to the right hepatic lobe (arrow).CT, computed tomography."
+
+## rad1-2612262333cd6-030
+- Image rocov2-train-051453: Mansour S et al. (2020), CC BY, via PubMed Central (PMC7689376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689376>. Published caption: "On Coronal abdomino-pelvic CT scan, the gastric band is localized in the upper jejunum (long arrow), with the catheter (short arrow) passing through the upper gastrointestinal tract. Thickened small bowel wall, as well as surrounding fat haziness is also seen."
+
+## rad1-2612262333cd6-035
+- Image rocov2-train-045030: Vernuccio F et al. (2021), CC BY, via PubMed Central (PMC7801550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7801550>. Published caption: "A 41-year-old man with cavernous transformation of the portal vein and FNH-like nodules. Gadoxetate disodium-enhanced MRI shows two FNH-like nodules (arrows) that are hyperintense in the hepatobiliary phase with central small hypointensity due to a central sca"
+
+## rad1-2612262333cd6-037
+- Image rocov2-train-029580: Sadat U et al. (2007), CC BY, via PubMed Central (PMC2174482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2174482>. Published caption: "Selective superior mesenteric artery angiogram showing large feeding artery to a mass in the right iliac fossa with extensive vascular blush."
+
+## rad1-2612262333cd6-041
+- Image rocov2-train-052840: Chen YY et al. (2014), CC BY, via PubMed Central (PMC3977941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3977941>. Published caption: "Computed tomography of the abdomen. Red arrows show the interposition of bowel loops between our patient’s liver and diaphragm."
+
+## rad1-2612262333cd6-044
+- Image rocov2-train-040226: Khaja F et al. (2013), CC BY, via PubMed Central (PMC3891746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3891746>. Published caption: "T2 hyperintense liver lesion on MRI."
+
+## rad1-2612262333cd6-045
+- Image rocov2-train-008165: Kouklakis G et al. (2011), CC BY, via PubMed Central (PMC3123845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123845>. Published caption: "Upper GI study with gastrografin showing a gastrocutaneous fistula (arrow)."
+
+## rad1-2612262333cd6-053
+- Image rocov2-test-008511: Martelo R et al. (2021), CC BY, via PubMed Central (PMC8711260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8711260>. Published caption: "Contrast-enhanced CT scan (axial plane) on admission showing irregular margins on the tail of the pancreas in contact with a collection that extend into the anterior pararenal space."
+
+## rad1-2612262333cd6-065
+- Image rocov2-train-054226: Ercolino GR et al. (2019), CC BY, via PubMed Central (PMC6519491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519491>. Published caption: "Abdominal CECT. Multiple solid masses in the stomach with early intense enhancement followed by progressive washout. CECT, contrast enhanced CT"
+
+## rad1-2612262333cd6-066
+- Image rocov2-valid-008702: Zhang W et al. (2022), CC BY, via PubMed Central (PMC9537001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537001>. Published caption: "Axial computed tomography scan showing that the central venous catheter is located in the stomach."
+
+## rad1-2612262333cd6-083
+- Image rocov2-train-029056: Kataria S et al. (2020), CC BY, via PubMed Central (PMC7423496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7423496>. Published caption: "Transverse section of CT abdomen showing diffuse enlargement of pancreas with ill-defined borders and surrounding peripancreatic fluid."
+
+## rad1-2612262333cd6-099
+- Image rocov2-valid-003120: Sergi M et al. (2022), CC BY, via PubMed Central (PMC9198446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198446>. Published caption: "Increased spleen size, caudalized and with reduced enhancement after MDC. Noted also intra-abdominal overflow."

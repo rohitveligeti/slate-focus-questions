@@ -976,3 +976,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232956d-092
 - Image rocov2-train-029630: Varikkodan I et al. (2021), CC BY, via PubMed Central (PMC8312997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312997>. Published caption: "Lumbar spine X-ray showing small lytic foci involving the superior half of the L4 vertebral body with an ill-defined cortex along the anterosuperior aspect (black arrow), and mild reduction of L3-4-disc space."
+
+## rad1-2612262333cd6-047
+- Image rocov2-train-058533: Biuden S et al. (2021), CC BY, via PubMed Central (PMC8437625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437625>. Published caption: "Sagittal reconstruction (bone window) shows the aspect of an ivory C5 vertebra."
+
+## rad1-2612262333cd6-055
+- Image rocov2-train-043227: Nerlich AG et al. (2021), CC BY, via PubMed Central (PMC8096010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096010>. Published caption: "CT scan of the lumbar vertebra showing a localised irregularly-shaped osseous defect of L2 (arrow)."
