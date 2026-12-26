@@ -1,0 +1,58 @@
+id,reason,meaning,note
+rocov2-test-000571,failed-test,failed the blind test,"No clear key finding: at most mild hip joint narrowing on both sides, and a faint line near the left pubic body could be read as a ramus fracture."
+rocov2-test-000943,set aside earlier,,
+rocov2-test-001031,set aside earlier,,
+rocov2-test-001384,set aside earlier,,
+rocov2-test-002696,failed-test,failed the blind test,"Stone is obvious but on this slice it is a compact renal pelvis stone with no branching into the calyces, so the staghorn shape itself is not shown"
+rocov2-test-004316,set aside earlier,,
+rocov2-test-006607,set aside earlier,,
+rocov2-test-007131,set aside earlier,,
+rocov2-test-008161,failed-test,failed the blind test,"Horseshoe kidney is clear, but there are also large low-density collections/masses in and around the left kidney and left flank, so perinephric abscess is a second defensible answer."
+rocov2-train-000294,failed-test,failed the blind test,"No single best answer: thick-walled left lung cavity with satellite nodules and tree-in-bud/branching opacities. Looks most like cavitary (post-primary) TB, which is not offered; bronchiectasis, lung "
+rocov2-train-000709,failed-test,failed the blind test,"No convincing abnormality matching any option: corpus callosum and fourth ventricle look normal and the tonsils sit at about the level of the foramen magnum, with no clear descent."
+rocov2-train-001039,set aside earlier,,
+rocov2-train-002403,failed-test,failed the blind test,"Only a thin, faint central stripe in the cord, less bright than CSF; it could be a truncation artifact or a normal central canal rather than a definite syrinx."
+rocov2-train-006897,failed-test,failed the blind test,Single slice is not clear enough: stool-filled bowel curving around mesentery and a round soft tissue mass could be read as cecal volvulus or intussusception
+rocov2-train-007590,failed-test,failed the blind test,"Ambiguous: on this contrast-enhanced, narrow-window image the arrowed dark areas could be read as middle cerebral artery infarct or a low-density (chronic) subdural collection"
+rocov2-train-009818,set aside earlier,,
+rocov2-train-010109,set aside earlier,,
+rocov2-train-012045,set aside earlier,,
+rocov2-train-013928,failed-test,failed the blind test,Single T2 slice shows a homogeneous CSF-bright sellar/suprasellar cystic lesion; arachnoid cyst and cystic pituitary macroadenoma are both defensible without other sequences.
+rocov2-train-015399,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-018604,set aside earlier,,
+rocov2-train-023810,set aside earlier,,
+rocov2-train-023978,patient-details,a name or patient number shows,login or code printed on the image
+rocov2-train-025695,set aside earlier,,
+rocov2-train-025965,failed-test,failed the blind test,"Not a convincing Dandy-Walker malformation: the vermis is present with prominent folia, and no clear cystic fourth ventricle or raised torcula is seen. Appearance fits cerebellar atrophy or mega ciste"
+rocov2-train-029031,set aside earlier,,
+rocov2-train-030113,set aside earlier,,
+rocov2-train-030518,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-033138,failed-test,failed the blind test,"Key finding not clearly visible: one coronal slice with no arrow and an abnormal intercondylar notch; anterior cruciate, posterior cruciate and bucket-handle tears cannot be separated reliably"
+rocov2-train-035715,set aside earlier,,
+rocov2-train-037067,patient-details,a name or patient number shows,login or code printed on the image
+rocov2-train-038076,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-039296,failed-test,failed the blind test,"Dense lobulated, popcorn-like matrix in the proximal humerus also fits a cartilage tumor, so enchondroma is defensible alongside osteosarcoma."
+rocov2-train-039496,set aside earlier,,
+rocov2-train-039663,failed-test,failed the blind test,The most obvious finding is a large posterior CSF-like cyst that no option explains; the absent corpus callosum with radiating sulci is hard for a student to recognize on this slice.
+rocov2-train-039933,set aside earlier,,
+rocov2-train-041581,set aside earlier,,
+rocov2-train-045124,failed-test,failed the blind test,"The arrowed outpouching near the anterior communicating artery is tiny and overlaps adjacent vessels, so an aneurysm is not clearly visible."
+rocov2-train-045621,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-045942,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-049622,failed-test,failed the blind test,Mixed sclerotic/lucent distal femur lesion with fairly defined margin and no clear aggressive periosteal reaction or soft tissue mass; osteosarcoma and a cartilage lesion such as enchondroma cannot be
+rocov2-train-050150,failed-test,failed the blind test,"Subarachnoid blood is only faintly dense in the basal cisterns and easy to miss, while the dilated temporal horns are the more obvious finding, making 'Hydrocephalus' a defensible answer."
+rocov2-train-052163,failed-test,failed the blind test,"Key finding not clearly visible: noisy slice shows only a nonspecific midline soft tissue mass/bowel loop, with no convincing target or bowel-within-bowel sign."
+rocov2-train-053385,set aside earlier,,
+rocov2-train-055501,failed-test,failed the blind test,"Ambiguous: gas appears to outline both sides of the bowel wall (free air), but dilated loops also suggest obstruction, and the diaphragm is not in the image, so 'free air under the diaphragm' cannot b"
+rocov2-train-055780,failed-test,failed the blind test,"Right lower opacity has a convex, dome-shaped upper border and no meniscus or mediastinal shift; it looks more like a raised hemidiaphragm, mass or loculated collection than a typical pleural effusion"
+rocov2-train-058779,set aside earlier,,
+rocov2-train-059464,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-valid-000031,set aside earlier,,
+rocov2-valid-000915,failed-test,failed the blind test,"Single unlabeled grayscale image with no compression or Doppler view; the hypoechoic round structures could be normal vessels, so a clot cannot be confirmed from this image."
+rocov2-valid-002441,set aside earlier,,
+rocov2-valid-002976,set aside earlier,,
+rocov2-valid-003419,failed-test,failed the blind test,"Arrowed first metacarpal shows diffuse coarse trabeculation and mild widening rather than a clear lytic enchondroma; Paget disease is also defensible, and there are further subtle lucencies in the ind"
+rocov2-valid-004742,set aside earlier,,
+rocov2-valid-007106,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-valid-007814,set aside earlier,,
+rocov2-valid-009222,failed-test,failed the blind test,"Two abnormalities on the film: the humeral head is dislocated below the coracoid, but there is also an obvious expanded, stepped deformity of the humeral shaft (looks like an old/healing fracture), an"

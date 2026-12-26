@@ -22,6 +22,48 @@
       "version": 1,
       "recommended": true,
       "level": 2
+    },
+    {
+      "id": "level-1-abdomen",
+      "name": "Level 1: Abdomen",
+      "version": 1,
+      "recommended": true,
+      "level": 1
+    },
+    {
+      "id": "level-1-bones-joints",
+      "name": "Level 1: Bones and Joints",
+      "version": 1,
+      "recommended": true,
+      "level": 1
+    },
+    {
+      "id": "level-1-brain-head",
+      "name": "Level 1: Brain and Head",
+      "version": 1,
+      "recommended": true,
+      "level": 1
+    },
+    {
+      "id": "level-1-kidney-urinary",
+      "name": "Level 1: Kidney and Urinary",
+      "version": 1,
+      "recommended": true,
+      "level": 1
+    },
+    {
+      "id": "level-1-chest",
+      "name": "Level 1: Chest",
+      "version": 1,
+      "recommended": true,
+      "level": 1
+    },
+    {
+      "id": "level-1-spine",
+      "name": "Level 1: Spine",
+      "version": 1,
+      "recommended": true,
+      "level": 1
     }
   ]
 }
