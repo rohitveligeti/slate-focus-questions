@@ -1099,3 +1099,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-099
 - Image rocov2-train-017277: Ong DY et al. (2020), CC BY, via PubMed Central (PMC7748894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748894>. Published caption: "Axial CT image showing a large acute retroperitoneal hematoma (asterisk) centered around the paraduodenal region extending anterior to the right anterior pararenal fascia."
+
+## rad1-261226163458a-001
+- Image rocov2-valid-002460: Chou JW et al. (2021), CC BY, via PubMed Central (PMC8616713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616713>. Published caption: "Technetium-99 m pertechnetate showing uptake (arrow) of ectopic gastric mucosa in the right lower quadrant of the abdomen, confirming the diagnosis of Meckel's diverticulum."
+
+## rad1-261226163458a-007
+- Image rocov2-train-040201: Meijs AC et al. (2021), CC BY, via PubMed Central (PMC8110488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110488>. Published caption: "Abdominal CT scan demonstrating a hypervascular para-aortic mass of 7 cm with central necrosis, located caudal to the left kidney"
+
+## rad1-261226163458a-011
+- Image rocov2-valid-008867: Massat B et al. (2022), CC BY, via PubMed Central (PMC9438553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9438553>. Published caption: "CT image of air-fluid levels from the patient's second high-grade distal small bowel obstruction (arrows)CT: computed tomography"
+
+## rad1-261226163458a-014
+- Image rocov2-train-052567: Nabi J et al. (2013), CC BY, via PubMed Central (PMC3590507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590507>. Published caption: "CT appearance of myelolipoma. Contrast-enhanced CT scan of the upper abdomen showing the heterogeneous mass covering upper right retroperitoneal space (arrows) with variable central and peripheral attenuation."
+
+## rad1-261226163458a-027
+- Image rocov2-train-005944: Puvabanditsin S et al. (2018), CC BY, via PubMed Central (PMC6038581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6038581>. Published caption: "Upper gastrointestinal series showing complete obstruction to the flow of contrast at the second portion of the duodenum. There is also contrast filling of the biliary tree above the duodenal bulb noted (arrow)."
+
+## rad1-261226163458a-029
+- Image rocov2-test-008288: Forooghi M et al. (2021), CC BY, via PubMed Central (PMC8645393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645393>. Published caption: "Computed tomography imaging of a 14-year-old boy with evidence of a foreign body (paintbrush) in the pelvic cavity, anterior to sigmoid bowel loops (marked with blue outline)."
+
+## rad1-261226163458a-032
+- Image rocov2-train-045931: Raphael C et al. (2010), CC BY, via PubMed Central (PMC3022673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022673>. Published caption: "Abdominal computed tomography scan from 2002 showing a large tumour in the liver that was confirmed on biopsy as hepatic epithelioid hemangioendothelioma.."

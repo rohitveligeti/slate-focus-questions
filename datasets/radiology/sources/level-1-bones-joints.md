@@ -577,3 +577,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-086
 - Image rocov2-train-012894: Li ZF et al. (2013), CC BY, via PubMed Central (PMC3733771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733771>. Published caption: "Magnetic resonance imaging scan of osteosarcoma in the control."
+
+## rad1-261226163458a-009
+- Image rocov2-train-021828: Mueller F et al. (2011), CC BY, via PubMed Central (PMC3087701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087701>. Published caption: "Pre-operative radiograph of the pelvis showing proximal fracture of the left femoral shaft."
+
+## rad1-261226163458a-033
+- Image rocov2-train-014282: Mitra S et al. (2009), CC BY, via PubMed Central (PMC2902211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902211>. Published caption: "PA view of chest showing fracture of left clavicle"

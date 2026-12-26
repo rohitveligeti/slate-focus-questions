@@ -460,3 +460,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-097
 - Image rocov2-train-019361: Wek C et al. (2013), CC BY, via PubMed Central (PMC3745917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745917>. Published caption: "Plain abdominal radiograph clearly showing spiculated bladder calculi."
+
+## rad1-261226163458a-006
+- Image rocov2-valid-005280: Abo-Zed A et al. (2022), CC BY, via PubMed Central (PMC9394533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9394533>. Published caption: "Abdominal and pelvic CT. The cut showed a 2.8 cm staghorn stone in the upper pole of the right kidney and a 8 mm non-obstructing stone in the interpolar region of the left kidney."
+
+## rad1-261226163458a-026
+- Image rocov2-train-024400: Krishnamoorthy S et al. (2008), CC BY, via PubMed Central (PMC2684360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684360>. Published caption: "IVU showing multiple infundibular stenosis of the left kidney"
+
+## rad1-261226163458a-028
+- Image rocov2-train-015084: Chalokia R et al. (2021), CC BY, via PubMed Central (PMC8491794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491794>. Published caption: "Axial computed tomography view of the tumor in the bladder (red arrow pointing to the tumor)"
+
+## rad1-261226163458a-031
+- Image rocov2-train-052565: Gagne ML et al. (2018), CC BY, via PubMed Central (PMC5965131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965131>. Published caption: "Computed tomography of the abdomen and pelvis in axial view with arrows demonstrating bilateral hydronephrosis"

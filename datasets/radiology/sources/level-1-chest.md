@@ -1030,3 +1030,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-098
 - Image rocov2-train-012636: Abd Jalil AA et al. (2021), CC BY, via PubMed Central (PMC8079213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8079213>. Published caption: "Left medium abundance pleural effusion."
+
+## rad1-261226163458a-005
+- Image rocov2-train-024620: Israr Ul Haq M et al. (2018), CC BY, via PubMed Central (PMC6175253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6175253>. Published caption: "Computed tomography of the patient with tuberculosis.Large cavitation with surrounding area of consolidation."
+
+## rad1-261226163458a-008
+- Image rocov2-valid-003624: Thomas A et al. (2022), CC BY, via PubMed Central (PMC9110040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110040>. Published caption: "Chest X-ray showing a large mass (yellow circle) in the right hemithorax with a mediastinal and tracheal shift to the left."
+
+## rad1-261226163458a-010
+- Image rocov2-train-017222: Grönroos M et al. (2021), CC BY, via PubMed Central (PMC8369709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369709>. Published caption: "Pleural effusion was revealed on chest x-ray"
+
+## rad1-261226163458a-015
+- Image rocov2-train-012784: Alandete S et al. (2016), CC BY, via PubMed Central (PMC6243308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243308>. Published caption: "Chest X-ray showing a rounded subpleural mass in the upper left hemithorax (circle). No rib invasion is seen."
+
+## rad1-261226163458a-017
+- Image rocov2-test-005464: Chou CH et al. (2022), CC BY, via PubMed Central (PMC9011361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9011361>. Published caption: "Computed tomography showed right‐sided pleural effusion and contrast medium extravasations from the right intercostal artery (arrow)"
+
+## rad1-261226163458a-018
+- Image rocov2-train-021613: Jiang B et al. (2014), CC BY, via PubMed Central (PMC4202694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4202694>. Published caption: "Horizontal computed tomography scans showed a large bilateral hemothorax; three vertebral levels in one cut."
+
+## rad1-261226163458a-023
+- Image rocov2-train-000170: Sütçü M et al. (2017), CC BY, via PubMed Central (PMC5322506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5322506>. Published caption: "Pleural effusion from baseline to the left upper lobe and accompanying total collapse of the left lower lobe."
+
+## rad1-261226163458a-030
+- Image rocov2-train-031313: Kragel C et al. (2011), CC BY, via PubMed Central (PMC3150316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3150316>. Published caption: "Computed tomographic scan revealing a large pleural-based mass in the left hemithorax."

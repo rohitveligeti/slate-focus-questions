@@ -937,3 +937,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-100
 - Image rocov2-train-012917: Perez IE et al. (2015), CC BY, via PubMed Central (PMC4493291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493291>. Published caption: "Cardiac catheterization demonstrating severe mid to distal LAD occlusion."
+
+## rad1-261226163458a-004
+- Image rocov2-train-053457: López Hidalgo M et al. (2018), CC BY, via PubMed Central (PMC5863286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863286>. Published caption: "Chest radiogram shows the right-sided heart (apex to the right) and gastric chamber to the right, which adds to the diagnosis of situs inversus."
+
+## rad1-261226163458a-013
+- Image rocov2-valid-008120: Zemleduch T et al. (2022), CC BY, via PubMed Central (PMC9132694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132694>. Published caption: "Chest angiotomography showing saddle pulmonary embolism."
+
+## rad1-261226163458a-025
+- Image rocov2-train-015389: Elkholy KO et al. (2021), CC BY, via PubMed Central (PMC7942390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7942390>. Published caption: "LAD thrombosis. Angiogram image showing thrombosis in the mid-LAD (notice abrupt discontinuation of the contrast material; white arrow).LAD, left anterior descending artery"

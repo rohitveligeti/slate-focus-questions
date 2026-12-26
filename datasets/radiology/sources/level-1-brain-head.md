@@ -484,3 +484,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-082
 - Image rocov2-test-001818: Maryala S et al. (2021), CC BY, via PubMed Central (PMC8608668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608668>. Published caption: "MR cerebral venography (MRV) showing cerebral venous sinus thrombosis (CVST) in the superior sagittal sinus extending into the confluence of sinuses."
+
+## rad1-261226163458a-002
+- Image rocov2-train-035401: Harl F et al. (2018), CC BY, via PubMed Central (PMC6304521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304521>. Published caption: "Surgical planning MRI with contrast shows an irregular left frontal mass (arrow) with surrounding edema (arrow head)."
+
+## rad1-261226163458a-003
+- Image rocov2-train-053333: Pepe F et al. (2020), CC BY, via PubMed Central (PMC7691000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7691000>. Published caption: "Axial T2-weighted view showing the big temporobasal arachnoid cyst communicating with the basal cisterns (Galassi II)."
+
+## rad1-261226163458a-012
+- Image rocov2-train-001453: Kreitzer N et al. (2018), CC BY, via PubMed Central (PMC5789345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5789345>. Published caption: "Pre-operative magnetic resonance imaging (MRI) demonstrates a large meningioma in the atrium of the left lateral ventricle."
+
+## rad1-261226163458a-016
+- Image rocov2-train-026671: Huang YF et al. (2018), CC BY, via PubMed Central (PMC6282109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6282109>. Published caption: "Hypodense defect indicates acute left cerebellar infarction (white arrow)."
+
+## rad1-261226163458a-020
+- Image rocov2-train-002252: Maduemem K et al. (2018), CC BY, via PubMed Central (PMC5898842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898842>. Published caption: "No new haemorrhage. There is marked increase in hydrocephalus involving both lateral ventricles (arrow) and the third ventricle."

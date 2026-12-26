@@ -154,3 +154,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-088
 - Image rocov2-train-033724: Li Z et al. (2014), CC BY, via PubMed Central (PMC4177382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4177382>. Published caption: "X-rays of the hip revealed bilateral femoral head dysplasia."
+
+## rad1-261226163458a-021
+- Image rocov2-train-007236: Ayadi ID et al. (2015), CC BY, via PubMed Central (PMC4561136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561136>. Published caption: "Bone demineralization; humerus deformity; radius and ulna fractures with callus formation"

@@ -109,3 +109,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616158d9-092
 - Image rocov2-train-010232: Odagami M et al. (2021), CC BY, via PubMed Central (PMC7813020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813020>. Published caption: "Coronal T2‐weighted magnetic resonance imaging showing a leiomyoma with partial high signal intensity at the uterine fundus, which was considered to be a degenerated leiomyoma"
+
+## rad1-261226163458a-019
+- Image rocov2-train-049697: Kaushik C et al. (2008), CC BY, via PubMed Central (PMC2766898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766898>. Published caption: "Gradient-echo MRI in the sagittal section shows a posteriorly displaced endometrial stripe (white arrow) and a cystic mass in the anterior myometrium (black arrow)"
+
+## rad1-261226163458a-022
+- Image rocov2-train-030054: Lima LL et al. (2016), CC BY, via PubMed Central (PMC5073391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073391>. Published caption: "Pelvic ultrasound showing a massive theca lutein cyst in a patient with complete hydatidiform mole."
+
+## rad1-261226163458a-024
+- Image rocov2-train-030954: Abdalla-Ribeiro H et al. (2021), CC BY, via PubMed Central (PMC8049285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049285>. Published caption: "USTVBP image showing a longitudinal section of the rectosigmoid segment.Deep endometriosis nodule in the anterior wall with involvement up to the outer muscular layer (blue arrows)."
