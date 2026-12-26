@@ -4819,3 +4819,96 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-095
 - Image rocov2-train-030815: Jagadish PS et al. (2020), CC BY, via PubMed Central (PMC7431304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431304>. Published caption: "CT chest without contrast. The image displays dense airspace consolidations (yellow arrows); BAL obtained shortly after radiography revealed diffuse alveolar hemorrhage. CT: computed tomography; BAL: bronchoalveolar lavage"
+
+## rad1-26122622286c6-004
+- Image rocov2-train-013582: Rogowitz E et al. (2013), CC BY, via PubMed Central (PMC3806362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806362>. Published caption: "CT scan of the chest with contrast reveals a large lobulated anterior mediastinal solid mass (black arrow) with extension into the right hemithorax and the right atrium. There is displacement of the great vessels into the left hemithorax with significant mass "
+
+## rad1-26122622286c6-006
+- Image rocov2-train-041578: Jehangir M et al. (2017), CC BY, via PubMed Central (PMC5438236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438236>. Published caption: "Contrast-enhanced coronal reformatted computed tomography (CT) scan. A large calcified mass is seen in left hemithorax causing righward mediastinal displacement. It is inseperable from the mediastinum and the pleura. Left pulmonary vessels were narrowed and th"
+
+## rad1-26122622286c6-016
+- Image rocov2-train-005690: Pan W et al. (2011), CC BY, via PubMed Central (PMC3170353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170353>. Published caption: "Computed tomography scan of the thorax. The scan shows features typical of pulmonary abscesses, consolidation with a single cavity containing an air-fluid level in the right lung after six days of intravenous cefepime treatment."
+
+## rad1-26122622286c6-019
+- Image rocov2-train-029325: Rais G et al. (2012), CC BY, via PubMed Central (PMC3349582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349582>. Published caption: "Selected sections of a conventional computed tomography scan of the chest. The scan shows a right-sided cavity with thick and irregular walls in the right lower lobe, pleural effusion, and a partially collapsed right lung."
+
+## rad1-26122622286c6-023
+- Image rocov2-train-052178: Singarajah A et al. (2020), CC BY, via PubMed Central (PMC7676808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676808>. Published caption: "Computed tomography angiography of the chest with intravenous contrast in the transverse view demonstrates moderate, scattered, diffuse pulmonary ground-glass and interstitial lung markings without pulmonary embolism as indicated by the red arrows. There is al"
+
+## rad1-26122622286c6-024
+- Image rocov2-valid-005080: Yang J et al. (2022), CC BY, via PubMed Central (PMC8819866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8819866>. Published caption: "Chest CT images of patients diagnosed with BHD syndrome. Multiple well-circumscribed, thin-walled lung cysts of willow-like, oval, and irregular shapes and varying sizes can be seen. The lung cysts are in the mediastinal subpleural and interlobular fissure are"
+
+## rad1-26122622286c6-026
+- Image rocov2-train-043121: Seegobin K et al. (2017), CC BY, via PubMed Central (PMC5646314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5646314>. Published caption: "Coronal section chest CT showing consolidation in the left midzone with air bronchograms consistent with lobar pneumonia, without pleural effusion."
+
+## rad1-26122622286c6-031
+- Image rocov2-train-007799: Heuvelings CC et al. (2016), CC BY, via PubMed Central (PMC4735240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4735240>. Published caption: "Transthoracic ultrasonography showing a hypoechoic consolidation with string-like echogenic reflexes due to remaining air in the bronchial system (sonographic air bronchogram). Additionally, a small pleural effusion is visible"
+
+## rad1-26122622286c6-032
+- Image rocov2-train-014516: Nakamura N et al. (2019), CC BY, via PubMed Central (PMC6452495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6452495>. Published caption: "Chest computed tomography scan findings. A lung tumor was detected in the upper lobe of right lung 6 years after the surgery (arrow)"
+
+## rad1-26122622286c6-040
+- Image rocov2-valid-000116: Abu Asabeh E et al. (2022), CC BY, via PubMed Central (PMC9207083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207083>. Published caption: "Computerized Topography for the patient chest from the Axial view demonstrating a right lobe cavitary lesion with internal gal bubbles and fluids, measuring about 6.3*5.1*4.8 cm in the right lower lobe associated with adjacent ground glass opacities and minima"
+
+## rad1-26122622286c6-041
+- Image rocov2-train-025360: Paganin F et al. (2008), CC BY, via PubMed Central (PMC2518104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518104>. Published caption: "Severe compression of the left main bronchus induced by an esophageal stent.The patient experienced aspiration pneumonia."
+
+## rad1-26122622286c6-045
+- Image rocov2-valid-000026: Mirza N et al. (2022), CC BY, via PubMed Central (PMC9284839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284839>. Published caption: "Computer tomography of chest axial view. Computer tomography of chest showing multiple bilateral pulmonary nodules noted (black arrows) largest 1.5 cm in right lower lobe. Multiple bilateral pulmonary nodules were also noted concerning metastases. There were f"
+
+## rad1-26122622286c6-046
+- Image rocov2-train-050204: Kumata S et al. (2020), CC BY, via PubMed Central (PMC7666458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666458>. Published caption: "Chest x-ray using a portable s-ray system reveals a right-sided tension pneumothorax after the surgery"
+
+## rad1-26122622286c6-047
+- Image rocov2-train-060101: Rodriguez-Vargas CM et al. (2021), CC BY, via PubMed Central (PMC8369126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369126>. Published caption: "Chest x-ray on day 46 of hospitalization. Image showing the chest x-ray after positive liver biopsy for Mycobacterium tuberculosis. The arrows show left lung alveolar infiltrates in the midpart of the lung and apical alveolar infiltrates in the right lobe."
+
+## rad1-26122622286c6-054
+- Image rocov2-train-054665: Tam JK et al. (2013), CC BY, via PubMed Central (PMC4184518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184518>. Published caption: "Chest radiograph showing massive pulmonary cavities in the left lung. Extensive areas of lucency in the left lung were present, resulting in the misdiagnosis of pneumothorax and unnecessary chest tube insertion. Patchy opacities and nodularities can be visuali"
+
+## rad1-26122622286c6-056
+- Image rocov2-train-024820: Nazir S et al. (2013), CC BY, via PubMed Central (PMC3863516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3863516>. Published caption: "Axial slice from contrast-enhanced CT study depicting sternal osteomyelitis and a large related mediastinal collection (black curved arrow). The collection has higher density than that of water in keeping with pus and/or a degree of haemorrhage."
+
+## rad1-26122622286c6-059
+- Image rocov2-train-003613: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "Chest CT findings of a 32-year-old male patient: axial CT section through lung bases. A 32-year-old male patient presented with sudden-onset shortness of breath and chest pain after returning from abroad on a long-distance flight. A CT pulmonary angiogram was "
+
+## rad1-26122622286c6-062
+- Image rocov2-train-009865: Kassel TW et al. (2013), CC BY, via PubMed Central (PMC3626614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3626614>. Published caption: "Thoracic CT of patient 2 during treatment shows bilateral ground-glass opacities (black arrowheads), numerous centrilobular nodules (black arrows), diffuse cylindrical bronchiectasis and bronchial wall thickening (white arrowheads)."
+
+## rad1-26122622286c6-065
+- Image rocov2-train-017286: Koeppen M et al. (2017), CC BY, via PubMed Central (PMC5421092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421092>. Published caption: "Respiratory failure on postoperative day 2. Shown is the chest X-ray with bilateral patchy opacities (black arrows) after urgent reintubation. Together with a normal left ventricular function and poor oxygenation (PaO2 60 mmHg, FiO2 0.8, Horowitz quotient of 7"
+
+## rad1-26122622286c6-067
+- Image rocov2-train-054362: Markland A et al. (2017), CC BY, via PubMed Central (PMC5750514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5750514>. Published caption: "Radiograph on day of admission. Radiograph showing dense consolidation of the right lung obscuring the cardiothymic silhouette and tracheal deviation towards the right. Bilateral consolidation with associated air bronchograms."
+
+## rad1-26122622286c6-071
+- Image rocov2-train-036821: Malik B et al. (2021), CC BY, via PubMed Central (PMC8047761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047761>. Published caption: "CT of the chest (coronal view) at week six: extensive diffuse bilateral pulmonary ground-glass opacities and air-space disease with architectural distortion bronchiectasis are seen. COVID-19 pneumonia/scarring is also noted.Black arrowheads show ground-glass o"
+
+## rad1-26122622286c6-073
+- Image rocov2-train-002402: Piciucchi S et al. (2016), CC BY, via PubMed Central (PMC4877976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877976>. Published caption: "CT scan of a 52 years old lady, affected by idiopathic NSIP. Bilateral, peribronchovascular ground glass attenuation, due to intralobular fibrotic changes. Traction bronchiectasis are present bilaterally surrounded by ground glass,“fibrotic” attenuation, mainl"
+
+## rad1-26122622286c6-074
+- Image rocov2-train-033431: Ennazk L et al. (2013), CC BY, via PubMed Central (PMC3703370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703370>. Published caption: "The chest X-ray showing an opaque image of pleural effusion one week after surgery."
+
+## rad1-26122622286c6-076
+- Image rocov2-train-037957: Josse JM et al. (2012), CC BY, via PubMed Central (PMC3350289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350289>. Published caption: "Repeat CT scan of a Posterior Mediastinal Hematoma measuring 4.6 cm × 4.6 cm × 18.5 cm, two days after patient presentation to MGH."
+
+## rad1-26122622286c6-077
+- Image rocov2-train-033887: Santone A et al. (2021), CC BY, via PubMed Central (PMC7917767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7917767>. Published caption: "HRCT scan of a lung pneumonia. The imaging revealed lesions in the form of multiple confluent patchy areas of ground glass opacities seen scattered at both lungs (yellow arrows)—peripheral in distribution and bilateral minimal pleural effusion (yellow stars)."
+
+## rad1-26122622286c6-078
+- Image rocov2-train-017630: Gasparetto TD et al. (2009), CC BY, via PubMed Central (PMC2720383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2720383>. Published caption: "High-resolution CT scan of a patient with pulmonary KS at the level of the main bronchi shows ground-glass attenuation areas in the posterior regions of both lungs, which correspond to pulmonary hemorrhage. Peribronchovascular thickening is observed in the rig"
+
+## rad1-26122622286c6-082
+- Image rocov2-train-014350: Skedros JG et al. (2014), CC BY, via PubMed Central (PMC4166450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166450>. Published caption: "Chest radiograph taken in the recovery room after surgery. The arrows indicate the pneumothorax."
+
+## rad1-26122622286c6-085
+- Image rocov2-train-014656: Sureka B et al. (2016), CC BY, via PubMed Central (PMC4863188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863188>. Published caption: "Fungal pneumonia. Axial high resolution CT lung window scan showing Aspergillus infection in the form of dense mass-like consolidation (arrows) in bilateral lungs with surrounding areas of ground-glass opacities."
+
+## rad1-26122622286c6-086
+- Image rocov2-train-018564: Gangemi AC et al. (2021), CC BY, via PubMed Central (PMC7946604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946604>. Published caption: "Chest CT on Day of Antiviral Initiation CT Chest taken on day nine of antibiotics and the day of antiviral initiation. Bilateral upper and lower lobe consolidations compatible with multifocal pneumonia (white arrow). Moderate-sized pleural effusions and modera"
+
+## rad1-26122622286c6-093
+- Image rocov2-train-017821: Zhou H et al. (2020), CC BY, via PubMed Central (PMC7598775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598775>. Published caption: "Chest X-ray of the female patient after 1 week of treatment revealed consolidations on the left lung and patchy shadow on the right lung. CT = computed tomography."
+
+## rad1-26122622286c6-095
+- Image rocov2-valid-003774: Mainali A et al. (2022), CC BY, via PubMed Central (PMC9307259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307259>. Published caption: "Portable Chest X-ray anteroposterior view showing a white-out right hemithorax suggestive of right hemothorax after DNase/tPA therapy (arrow).DNase: deoxyribonuclease; tPA: tissue plasminogen activator"

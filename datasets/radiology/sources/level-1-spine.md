@@ -910,3 +910,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-096
 - Image rocov2-train-003561: Vo DT et al. (2016), CC BY, via PubMed Central (PMC5069864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069864>. Published caption: "Magnetic resonance imaging scan of the cervical spinal cord of the intramedullary abscess upon admission. This sagittal T2-weighted image shows an expansile intramedullary area of increased T2 signaling present in the spinal cord from C2 to C5"
+
+## rad1-26122622286c6-012
+- Image rocov2-train-005412: Tian Y et al. (2020), CC BY, via PubMed Central (PMC7732459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732459>. Published caption: "MRI T2WI (axis image) showing hyperintense signal of an oval solid-cystic cavity at the right side of the vertebral body and across through the enlarged L1~L2 intervertebral foramen. Left arrow: The part outside of the spinal canal. Right arrow: The part passi"
+
+## rad1-26122622286c6-015
+- Image rocov2-train-050847: Chen JH et al. (2014), CC BY, via PubMed Central (PMC4063649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063649>. Published caption: "(A) Gadolinium contrast-enhanced magnetic resonance imaging shows a large tumor at the sacrum, with compression of the intestine and urinary bladder. The pink arrows indicate the tumor edge and the asterisk indicates the center of the tumor. (B) Multiple metas"
+
+## rad1-26122622286c6-038
+- Image rocov2-train-046386: Yadav JK et al. (2019), CC BY, via PubMed Central (PMC6836406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6836406>. Published caption: "MRI Thoracolumbar spine showing CSF containing sac with neural tissue herniating through a defect in posterior elements of D11 to L1 vertebrae suggestive of thoracolumbar meningomyelocele with syrinx formation in proximal thoracic cord"
+
+## rad1-26122622286c6-072
+- Image rocov2-train-029705: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Thoracic vertebral fracture in a patient who suffered a car crash. Axial MDCT in bone window. A comminuted thoracic vertebral fracture is depicted with multiple fragments of the body and spinous processes of the third thoracic vertebra. Hemomediastinum, hemoth"
+
+## rad1-26122622286c6-092
+- Image rocov2-train-059728: Buckens CF et al. (2013), CC BY, via PubMed Central (PMC3733867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733867>. Published caption: "Moderate fracture.Degenerative spine showing a moderate (grade 2) wedge shaped fracture (solid arrow), with a reference vertebra immediately cranial (dashed arrow). Anterior, middle and posterior height measurement lines drawn on both. Measurements: For this p"
+
+## rad1-26122622286c6-100
+- Image rocov2-train-019915: Sheng OC et al. (2021), CC BY, via PubMed Central (PMC8466974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466974>. Published caption: "Lumbosacral magnetic resonance imaging without contrast, axial view. V: vertebrae, K: kidney, arrow: epidural hematoma occupies the spinal canal and compresses the spinal cord"

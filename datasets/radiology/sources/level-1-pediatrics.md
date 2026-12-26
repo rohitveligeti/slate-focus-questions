@@ -607,3 +607,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-053
 - Image rocov2-train-021692: Montella S et al. (2017), CC BY, via PubMed Central (PMC5343832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343832>. Published caption: "High resolution computed tomography scan of a 6-year-old boy with recurrent pneumonia in the right lower lobe due to congenital cystic adenomatoid malformation (diagnosis confirmed at lung biopsy after lobectomy)."
+
+## rad1-26122622286c6-014
+- Image rocov2-train-007548: Bernadette NN et al. (2017), CC BY, via PubMed Central (PMC5591923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591923>. Published caption: "Chest X-ray of the 6 Y/O girl after the incident. Massive pleural effusion and air fluid level; foreign body in the right chest at the anatomical site of the esophagus and radiological signs of perforation."
+
+## rad1-26122622286c6-017
+- Image rocov2-train-013167: Srikanthan D et al. (2021), CC BY, via PubMed Central (PMC7798267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7798267>. Published caption: "T2-weighted sagittal pediatric brain MRI. Characteristic diagnostic T2-weighted MRI of pediatric DIPG. Note brainstem which demonstrates a diffuse expansile hyperintense lesion in the pons (arrow). These tumors are surgically unresectable due to their poorly c"
+
+## rad1-26122622286c6-053
+- Image rocov2-valid-002130: Abbasi R et al. (2021), CC BY, via PubMed Central (PMC8630417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8630417>. Published caption: "Emergency Chest High resolution computed tomography scan cut, showing severe empyema and complete collapse of the left lung in a 12-year-old patient with coronavirus disease"
+
+## rad1-26122622286c6-097
+- Image rocov2-train-053506: Hauth E et al. (2017), CC BY, via PubMed Central (PMC5241985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241985>. Published caption: "Girl with pain on the tibia after jumping on the trampoline. Coronal STIR sequence shows a fracture (arrow) of the proximal tibia metaphysis with surrounding soft tissue damage"

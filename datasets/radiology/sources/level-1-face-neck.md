@@ -1453,3 +1453,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-100
 - Image rocov2-valid-003495: Gharavi SM et al. (2022), CC BY, via PubMed Central (PMC9031630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031630>. Published caption: "Trauma. Sagittal CT image of the TMJ demonstrates comminuted fracture of the condylar neck with a displacement of the fracture fragments. Mild sclerosis around the fracture lines suggests a component of interval healing. The tip of the mandibular condyle (arro"
+
+## rad1-26122622286c6-010
+- Image rocov2-valid-000134: Jadhav S et al. (2022), CC BY, via PubMed Central (PMC9124007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124007>. Published caption: "Coronal plane CT-PNS image showing, soft tissue density lesion completely occluding right maxillary sinus, entering the right nasal cavity through the widened ostium with mass effect on the nasal septum resulting in deviated nasal septum with convexity toward "
+
+## rad1-26122622286c6-020
+- Image rocov2-train-044556: Ali IK et al. (2018), CC BY, via PubMed Central (PMC5933576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933576>. Published caption: "A cone beam computed tomography (CBCT) scan (axial view) showing an ill-defined radiolucent lesion in the premolar-molar region with perforation of buccal and lingual cortical plates (black arrow).CBCT - Cone Beam Computed Tomography"
+
+## rad1-26122622286c6-025
+- Image rocov2-valid-009164: Ishikawa Y et al. (2022), CC BY, via PubMed Central (PMC8787017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8787017>. Published caption: "Contrast-enhanced computed tomography scan images revealed a tumor that had spread bilaterally from the sphenoid sinus to the ethmoid sinus and showed multiple honeycomb-like low-density areas and suggested skull base infiltration"
+
+## rad1-26122622286c6-028
+- Image rocov2-train-054258: Kumar Gupta S et al. (2012), CC BY, via PubMed Central (PMC3693646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3693646>. Published caption: "Planar Image of 99mTc MIBI Scan Demonstrate Abnormal Activity in Parathyroid Adenoma (Black Arrow)."
+
+## rad1-26122622286c6-033
+- Image rocov2-train-052523: Kang SH et al. (2015), CC BY, via PubMed Central (PMC4350827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350827>. Published caption: "Widespread nasal polyposis and frontal sinus hypoplasia in an adult cystic fibrosis patient who had undergone nasal surgery and had no sinonasal symptoms."
+
+## rad1-26122622286c6-042
+- Image rocov2-train-025458: LaChance DP et al. (2021), CC BY, via PubMed Central (PMC7869332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869332>. Published caption: "Head/neck CT demonstrating bilateral masses in the carotid bifurcations consistent with carotid body tumors"
+
+## rad1-26122622286c6-050
+- Image rocov2-train-031503: Moturi K et al. (2018), CC BY, via PubMed Central (PMC6005402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6005402>. Published caption: "Orthopantomogram shows a cyst involving the left maxilla with an impacted central incisor, lateral incisor, and canine"
+
+## rad1-26122622286c6-079
+- Image rocov2-train-018936: Gardner JR et al. (2021), CC BY, via PubMed Central (PMC8117817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8117817>. Published caption: "Magnetic resonance imaging indicating central cavitation of IH with peripheral hemosiderin, consistent with intralesion hemorrhage, at age 14 mo"
+
+## rad1-26122622286c6-094
+- Image rocov2-train-044298: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5652888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5652888>. Published caption: "A 38-year-old male with acute calcific tendinitis.Sagittal contrast enhanced computed tomography (CT) scan of the neck (soft tissue window) demonstrating retropharyngeal effusion spanning from cervical spine C1 to C5 levels (yellow arrows)."

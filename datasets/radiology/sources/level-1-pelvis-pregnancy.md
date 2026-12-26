@@ -559,3 +559,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-075
 - Image rocov2-train-044085: Mizutamari E et al. (2014), CC BY, via PubMed Central (PMC4100263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100263>. Published caption: "Hysterosalpingography at 8 months after cesarean section revealed mild indentation of the endometrium at the uterine fundus with right tubal occlusion."
+
+## rad1-26122622286c6-091
+- Image rocov2-train-009158: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 40-year-old woman with genital tuberculosis. Hysterosalpingogram shows multiple irregular intraluminal filling defect, irregularity and indentation of the uterine cavity contour due to synechiae resemble a denticulate uterus (arrow). Both fallopian tubes are"
+
+## rad1-26122622286c6-099
+- Image rocov2-valid-004215: Di Serafino M et al. (2022), CC BY, via PubMed Central (PMC9026765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9026765>. Published caption: "Pelvic congestion syndrome. US axial scan with colour-Doppler mode shows dilated veins in the right adnexa with reversed venous flow after Valsalva maneuver."

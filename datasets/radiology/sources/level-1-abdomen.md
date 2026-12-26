@@ -4801,3 +4801,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-093
 - Image rocov2-train-051742: Kobayashi S et al. (2020), CC BY, via PubMed Central (PMC7565329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565329>. Published caption: "Equilibrium phase image of a contrast-enhanced CT of BDN. A hypodense tubular structure (arrows) is observed in the hepatic hilum of the right lobe. Enhancement of the right main portal branch is discontinued (*), which represents thrombotic obstruction of the"
+
+## rad1-26122622286c6-005
+- Image rocov2-test-001821: Ray J et al. (2021), CC BY, via PubMed Central (PMC8610461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610461>. Published caption: "Computed tomography of the abdomen and pelvis with oral contrast at the level of the stomach performed after needle decompression. Large pneumoperitoneum was still present but without tension. Arrow points to air bubbles seen along lesser gastric curvature sug"
+
+## rad1-26122622286c6-011
+- Image rocov2-test-006189: Kuroda K et al. (2022), CC BY, via PubMed Central (PMC8865912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865912>. Published caption: "The coronal image of the contrast-enhanced computed tomography scan of the abdomen and pelvis.(A) Thickening of the small bowel mesentery consistent with a mass. (B) Dilated loops of the bowel with air-fluid levels. (C) Fecalization of the small bowel contents"
+
+## rad1-26122622286c6-018
+- Image rocov2-train-034142: Micheli D et al. (2021), CC BY, via PubMed Central (PMC8397512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397512>. Published caption: "Sagittal CT of the abdomen and pelvis.Sagittal reconstruction of CT abdomen and pelvis done on hospital day 1 demonstrates rectus diastasis with a large hernia consistent of omentum, large and small intestine, right hepatic lobe of the liver, gallbladder, and "
+
+## rad1-26122622286c6-029
+- Image rocov2-valid-003285: Naguib R (2022), CC BY, via PubMed Central (PMC8752377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752377>. Published caption: "CT scan (coronal view) showing huge right retroperitoneal tumor with central necrosis (thick arrow) pushing the IVC (thin arrow) anteriorly to the right. The left renal vein (arrowhead) is being pushed inferiorly. The IVC and left renal vein are being stretche"
+
+## rad1-26122622286c6-034
+- Image rocov2-test-004484: Schwab ME et al. (2022), CC BY, via PubMed Central (PMC8800360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800360>. Published caption: "Pneumatosis intestinalis. CT of the abdomen without contrast. Gas and fluid distension of the stomach and duodenum. Mild duodenal pneumatosis intestinalis (hollow arrow). Gas in the main portal vein (solid arrow)"
+
+## rad1-26122622286c6-036
+- Image rocov2-train-031253: Duan YF et al. (2013), CC BY, via PubMed Central (PMC3599178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599178>. Published caption: "Enlarged spleen completely replaced by low-density tumor tissue and multiple hypervascular metastases in liver. Contrast-enhanced image in the portal venous phase computed tomography scan showing the enlarged spleen completely replaced by tumor tissue with low"
+
+## rad1-26122622286c6-043
+- Image rocov2-train-033432: Leppäniemi A et al. (2008), CC BY, via PubMed Central (PMC2266717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2266717>. Published caption: "CT scan on admission. Computed tomography on admission shows peripancreatic oedema, thickening of the Gerota's fascia on the left side and at least two poorly defined fluid collections (in other cuts) corresponding to severe acute pancreatitis with Balthazar g"
+
+## rad1-26122622286c6-048
+- Image rocov2-train-004236: Gümüştaş OG et al. (2013), CC BY, via PubMed Central (PMC3600274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600274>. Published caption: "Contrast-enhanced CT axial scan shows retroperitoneal lobulated-septated cystic mass between spleen, stomach, and pancreas. Splenic vein and artery borders are in the cystic mass. Also cystic mass reaches to the pararenal space."
+
+## rad1-26122622286c6-051
+- Image rocov2-train-020666: Abideen ZU et al. (2020), CC BY, via PubMed Central (PMC7526953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526953>. Published caption: "Barium swallow. Findings are consistent with a mesenteroaxial orientation or incomplete mesenteroaxial gastric volvulus of the slightly decompressed stomach with some of the contrast material passing into the duodenum and proximal jejunal loops. The focal shor"
+
+## rad1-26122622286c6-058
+- Image rocov2-train-030067: O'Kane AM et al. (2008), CC BY, via PubMed Central (PMC2241597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2241597>. Published caption: "Contrast-enhanced computerised tomography scan of the abdomen demonstrating a 6 cm × 7 cm tumour mass in the right iliac fossa (white arrow). Although the tumour mass was inseparable from the lower pole of the caecum, it appeared separate from the ileo-caecal "
+
+## rad1-26122622286c6-063
+- Image rocov2-test-006727: Maetani I (2022), CC BY, via PubMed Central (PMC9395687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395687>. Published caption: "Patient with the coexistence of distal small-bowel obstruction. Stent placement for D2 obstruction from gallbladder cancer did not improve obstructive symptoms at all. Contrast examination from a decompression catheter through duodenal SEMS (arrowhead) depicte"
+
+## rad1-26122622286c6-075
+- Image rocov2-train-013180: Zefelippo A et al. (2013), CC BY, via PubMed Central (PMC3881493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3881493>. Published caption: "Repeated CT scan. A CT scan was repeated after the patient developed peritonitis. Peritoneal free air was detected (arrow)."
+
+## rad1-26122622286c6-083
+- Image rocov2-train-043863: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Hepatic lymphoma. Axial CT of the abdomen, showing multiple nodules, of varying sizes, in the liver, most of the nodules being seen to be hypovascularized after the injection of contrast medium (arrow)."
+
+## rad1-26122622286c6-090
+- Image rocov2-train-014160: Colvin HS et al. (2009), CC BY, via PubMed Central (PMC2737788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737788>. Published caption: "Computed tomography scan demonstrating marked soft tissue stranding containing multiple small locules of gas and which is surrounded by several small bowel loops (arrow). This area appears to connect to a loop of small bowel but does not definitely lie in cont"
+
+## rad1-26122622286c6-096
+- Image rocov2-train-038957: Ehwarieme R et al. (2021), CC BY, via PubMed Central (PMC8491800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491800>. Published caption: "Computerized tomography of abdomen and pelvis with IV contrast.There were innumerable small hypodensities throughout the liver, new from a prior PET CT imaging five months prior. These were concerning for microabscesses from bacterial or fungal infection. Nons"

@@ -2170,3 +2170,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-064
 - Image rocov2-train-030521: Amin OS et al. (2011), CC BY, via PubMed Central (PMC3177913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177913>. Published caption: "Non-contrast brain CT scan of the patient, which was done approximately four hours after developing her symptoms. Note that the hematoma lies at the deep right cerebellar hemisphere and is surrounded by mild cytotoxic edema. The fourth ventricle was not compre"
+
+## rad1-26122622286c6-001
+- Image rocov2-train-043815: Harvey JJ et al. (2016), CC BY, via PubMed Central (PMC6180885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180885>. Published caption: "Sagittal CT brain image on bone windows demonstrating a large frontal subdural air collection (arrows) compressing the frontal lobe. The dependent air/fluid level in the sphenoid sinus raises the suspicion of an occult fracture (star)."
+
+## rad1-26122622286c6-022
+- Image rocov2-train-006831: Guimaraes MD et al. (2014), CC BY, via PubMed Central (PMC4331823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331823>. Published caption: "A 37-year-old man with intracranial tumor with mass effect. Axial post-intravenous contrast images. Computed tomographic images of a patient with glioblastoma multiforme in the left frontal lobe. The lesion with irregular contours and heterogeneous enhancement"
+
+## rad1-26122622286c6-052
+- Image rocov2-train-048683: Chavhan GB et al. (2009), CC BY, via PubMed Central (PMC2765171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765171>. Published caption: "The eye-of-the-tiger sign. Axial T2W MRI image of the brain shows hypointensity of the globus palladi (arrows). There is relative hyperintensity of the central part, giving the globus palladi the appearance of the eyes of a tiger. This appearance is seen in Ha"
+
+## rad1-26122622286c6-080
+- Image rocov2-train-056249: Campos LG et al. (2021), CC BY, via PubMed Central (PMC8177683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177683>. Published caption: "Axial FLAIR MRI sequence showing heterogeneous, predominantly hyperintense lesions in the basal nuclei, consistent with gelatinous pseudocysts (arrows), a classical finding of cryptococcosis of the CNS. Note also the granuloma in the choroid plexus (short arro"

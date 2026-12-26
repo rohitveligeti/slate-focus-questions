@@ -2509,3 +2509,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-094
 - Image rocov2-train-010421: Baig MN et al. (2018), CC BY, via PubMed Central (PMC5866109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866109>. Published caption: "X-ray of the pelvis - basicervical fracture. X-ray of the antero-posterior pelvis revealing abnormal bone texture in the right proximal femur with a cortical breach superiorly in the femoral neck."
+
+## rad1-26122622286c6-002
+- Image rocov2-train-034635: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Vascular calcifications in medial calcific sclerosis (Mönckeberg’s arteriosclerosis). Frontal radiograph of the forearm showing small, diffuse, circumferential calcifications in the ulnar artery wall and no luminal narrowing, which is characteristic of Mönckeb"
+
+## rad1-26122622286c6-007
+- Image rocov2-train-041397: Stahel PF et al. (2013), CC BY, via PubMed Central (PMC3898097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3898097>. Published caption: "The axial CT scan confirms the clinical suspicion of a left posterior sternoclavicular joint dislocation (arrow)."
+
+## rad1-26122622286c6-009
+- Image rocov2-train-003406: Bays-Muchmore C et al. (2021), CC BY, via PubMed Central (PMC7872608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872608>. Published caption: "Computed tomography axial image demonstrating a radiopaque linear foreign body (arrow) passing through the iliopsoas muscle without gas or fluid along its path, resting adjacent to right anterior acetabular wall."
+
+## rad1-26122622286c6-021
+- Image rocov2-train-044104: Sahoo SS et al. (2021), CC BY, via PubMed Central (PMC8418272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418272>. Published caption: "Magnetic resonance imaging of left ankle at presentation The T1 weighted image shows a hypointense lesion in the talus bone with surrounding marrow edema without any cortical breach (yellow arrow)."
+
+## rad1-26122622286c6-027
+- Image rocov2-valid-009288: Scalici G et al. (2022), CC BY, via PubMed Central (PMC8892795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8892795>. Published caption: "Periprosthetic femoral fracture with stem mobilization and inadequate bone stock"
+
+## rad1-26122622286c6-030
+- Image rocov2-train-024326: Pereda A et al. (2013), CC BY, via PubMed Central (PMC3848564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3848564>. Published caption: "Hand of a patient with acrodysostosis and multihormonal resistance (OMIM#101800). Severe and generalized brachydactyly, through very short and broad tubular bones, including ulna can be observed. Metacarpals II-V are proximally pointed and cone-shaped proximal"
+
+## rad1-26122622286c6-035
+- Image rocov2-train-058858: Nayyar S et al. (2011), CC BY, via PubMed Central (PMC3350064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350064>. Published caption: "Sagittal STIR image (TR: 5900; TE: 28) of the elbow demonstrating thickening and increased solid in the distal biceps tendon consistent with high-grade partial tearing (solid white arrow). Note associated fluid in the bicipitoradial bursa (dashed white arrow) "
+
+## rad1-26122622286c6-037
+- Image rocov2-train-008184: Pundkare GT et al. (2018), CC BY, via PubMed Central (PMC6092543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092543>. Published caption: "Lateral radiograph showing Classification Type B. Volar dislocation of index and middle finger metacarpals without any associated fractures."
+
+## rad1-26122622286c6-044
+- Image rocov2-train-044750: Romanò CL et al. (2020), CC BY, via PubMed Central (PMC7466174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7466174>. Published caption: "Computed tomography (CT) features: axial scan showing a fluid collection with increasd density surrounding infected bone with a prosthetic implant. Note the swelling and hyperdensity of soft tissues due to edema."
+
+## rad1-26122622286c6-057
+- Image rocov2-train-032619: Salazar D et al. (2021), CC BY, via PubMed Central (PMC8152328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8152328>. Published caption: "Magnetic resonance imaging (MRI) of the hip. Small to moderate articular effusion in the right hip joint, with synovitis and marked dysmorphia of the femoral head with flattening of its superior slope (thin red arrow), and peripheral, subcortical edema of the "
+
+## rad1-26122622286c6-061
+- Image rocov2-train-044515: McDonald LS et al. (2013), CC BY, via PubMed Central (PMC3666926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3666926>. Published caption: "Anterior hip dislocation following revision left total hip arthroplasty. The dislocation was successfully managed by closed reduction and immobilization in a hip abduction brace (not shown)."
+
+## rad1-26122622286c6-064
+- Image rocov2-test-009770: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "82 year-old-female with hand pain. Chondrocalcinosis (blue arrow). Severe osteoarthritis of the first carpometacarpal and sever joint space narrowing in the second MCP with a small hook osteophyte. Severe osteoarthritis of the DIP joints with central erosions "
+
+## rad1-26122622286c6-070
+- Image rocov2-train-030016: Rasoli S et al. (2012), CC BY, via PubMed Central (PMC3293004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3293004>. Published caption: "Coronal magnetic resonance imaging scan of the right wrist at five months after the injury. The image shows a non-united, displaced, and isolated fracture of the body of the triquetrum."
+
+## rad1-26122622286c6-084
+- Image rocov2-train-044966: Yoo MJ et al. (2009), CC BY, via PubMed Central (PMC2766689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766689>. Published caption: "Anteroposterior radiograph of the left clavicle 9 months after the injury. A typical clavicular malunion deformity resulting from that the proximal fragment was displaced superiorly, while the distal fragment was displaced inferiorly, translated medially, and "
+
+## rad1-26122622286c6-088
+- Image rocov2-train-025865: Rossello MI (2020), CC BY, via PubMed Central (PMC6968669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6968669>. Published caption: "Preoperative computed tomography scan image showed scaphoid nonunion with wide necrosis areas with no evidence of radiocarpal arthritis or scaphoid nonunion advanced collapse wrist."
+
+## rad1-26122622286c6-098
+- Image rocov2-train-049278: Fokter SK et al. (2021), CC BY, via PubMed Central (PMC8050927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8050927>. Published caption: "Pelvic X-ray with modular neck fracture shown on the right and situation 1 year after fourth revision of the left THA, respectively"

@@ -3361,3 +3361,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-099
 - Image rocov2-train-049980: Bautista-Rodriguez C et al. (2018), CC BY, via PubMed Central (PMC6212474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6212474>. Published caption: "Transthoracic echocardiography showing severely dilated LV with spontaneous contrast and mural thrombus. LA, left atrium; MV, mitral valve; LV, left ventricle; Ao, Ascending aorta; *spontaneous contrast; arrows pointing mural thrombus."
+
+## rad1-26122622286c6-003
+- Image rocov2-train-058214: Pemmaraju N et al. (2014), CC BY, via PubMed Central (PMC4040935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4040935>. Published caption: "Pre-treatment computed tomography (CT) image with intravenous (IV) contrast, demonstrating bilateral pleural effusions (white arrows) and moderate-sized pericardial effusion (black arrows), prior to thoracentesis, pericardiocentesis, or chemotherapy. Black ast"
+
+## rad1-26122622286c6-008
+- Image rocov2-train-056507: Kelman J et al. (2018), CC BY, via PubMed Central (PMC6319535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319535>. Published caption: "Axial CT of a 55-year old woman presenting with bilateral lower extremity edema and pain. Torturous collaterals connecting the great saphenous veins are noted coursing through the anterior pelvic wall adipose tissue (white arrow)"
+
+## rad1-26122622286c6-049
+- Image rocov2-valid-005438: Vicent L et al. (2022), CC BY, via PubMed Central (PMC9181776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9181776>. Published caption: "A 16-year-old male with native tricuspid valve infective endocarditis due to Viridans Streptococcus. Previous history of CHD with restrictive perimembranous ventricular septal defect, secondary moderate–severe tricuspid regurgitation, and septic pulmonary embo"
+
+## rad1-26122622286c6-060
+- Image rocov2-train-032453: Kaur M et al. (2021), CC BY, via PubMed Central (PMC7993063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993063>. Published caption: "Still frame of apical 3 chamber with zoom on aortic root and ascending aorta. The red arrow points to peri-valvular echolucent pockets consistent with an aortic valve abscess with extension into the aortic root, proximal ascending aorta, and inter-atrial septu"
+
+## rad1-26122622286c6-068
+- Image rocov2-train-048782: Matta A et al. (2020), CC BY, via PubMed Central (PMC7537488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7537488>. Published caption: "TEE image at mid-esophageal aortic valve short axis view. The arrow showing SVA arising from the noncoronary sinus.TEE, transesophageal echocardiogram; SVA, sinus of Valsalva aneurysm; RA, right atrium; NCS, noncoronary sinus; LCS, left coronary sinus; RCS, ri"
+
+## rad1-26122622286c6-069
+- Image rocov2-train-008446: Hashmi R (2017), CC BY, via PubMed Central (PMC5482921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482921>. Published caption: "Post contrast image of CT chest of an elderly male on day 2 after a total knee replacement shows a filling defect in the left pulmonary artery (asterisk) suggesting pulmonary embolism. A small filling defect is also noted in the right pulmonary artery"
+
+## rad1-26122622286c6-081
+- Image rocov2-valid-002251: El Khoury A et al. (2022), CC BY, via PubMed Central (PMC9060737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9060737>. Published caption: "Acute re-thrombosis of the LAD and OM arteries (left anterior descending artery is marked by red arrow while obtuse marginal artery is marked by blue arrow).LAD: left anterior descending artery; OM: obtuse marginal artery"
+
+## rad1-26122622286c6-087
+- Image rocov2-test-000955: Kuroda Y et al. (2022), CC BY, via PubMed Central (PMC9066902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9066902>. Published caption: "Contrast-enhanced sagittal oblique view of the thoracic aorta showing intraluminal, hypodense, and linear strands of a non-enhancing structure (red arrows) in the ascending aorta extending to the left common carotid artery (yellow arrow), suggestive of a throm"
+
+## rad1-26122622286c6-089
+- Image rocov2-test-003342: Tsitlakidis C et al. (2021), CC BY, via PubMed Central (PMC8543884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8543884>. Published caption: "Arrow points to the right kidney. Arrowhead: thrombosed right ovarian vein. Dashed arrow: inferior vena cava. Figs. 1, 2, 3, 4: Halima Al-Amri (2020). Radiologic images of the patient, Sultan Qaboos University Hospital, Muscat, Oman"

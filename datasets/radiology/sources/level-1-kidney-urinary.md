@@ -1729,3 +1729,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262224c4e-086
 - Image rocov2-train-012781: Shah R et al. (2017), CC BY, via PubMed Central (PMC5467769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5467769>. Published caption: "CT abdomen and pelvis without contrast showing bladder diverticulum, cannot rule out bladder rupture"
+
+## rad1-26122622286c6-013
+- Image rocov2-train-020257: Albano D et al. (2021), CC BY, via PubMed Central (PMC8192650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8192650>. Published caption: "Urinary disorders in a 72-year-old man after pelvic RT due to prostate cancer. Retrograde cystourethrogram, oblique view, shows dilatation of the membranous urethra (white arrow) due to a long stenosis of the bulbar segment (black arrow)"
+
+## rad1-26122622286c6-039
+- Image rocov2-train-042416: Washino S et al. (2012), CC BY, via PubMed Central (PMC3508529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3508529>. Published caption: "Computed tomography at 8 months after cystectomy shows a left adrenal tumor (5.0 × 4.0 cm)."
+
+## rad1-26122622286c6-055
+- Image rocov2-train-034873: Wajed JR et al. (2007), CC BY, via PubMed Central (PMC2014766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2014766>. Published caption: "Selective right renal artery angiogram demonstrates abnormal vessels containing areas of aneurysmal dilatation supplying the lower pole angiomyolipoma."
+
+## rad1-26122622286c6-066
+- Image rocov2-train-049793: Triantafyllou S et al. (2018), CC BY, via PubMed Central (PMC6186872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6186872>. Published caption: "The abdominal CT scan which was performed after the initial assessment of the patient with the US confirmed the diagnosis of the left pelvic renal ectopia and the abscess formation in its upper pole (The arrow indicates the site of the abscess)"
