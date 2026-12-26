@@ -259,3 +259,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-099
 - Image rocov2-train-005039: Xiang L et al. (2014), CC BY, via PubMed Central (PMC4219764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219764>. Published caption: "An 8-week fetus associated with a large (at least two-thirds of the chorionic sac circumference) subchorionic hematoma (arrows) [26]."
+
+## rad1-26122621150eb-033
+- Image rocov2-train-022781: Mikos T et al. (2009), CC BY, via PubMed Central (PMC2740117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740117>. Published caption: "Initial computed tomogram of the abdomen of the patient with a giant ovarian cyst mimicking ascites."

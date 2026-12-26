@@ -1240,3 +1240,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-097
 - Image rocov2-train-054063: Thakur R et al. (2018), CC BY, via PubMed Central (PMC5843387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843387>. Published caption: "Computed tomography of the head reveals a right frontal lobe arteriovenous malformation with scattered calcifications (arrow)."
+
+## rad1-26122621150eb-005
+- Image rocov2-train-039590: de Arruda JA et al. (2018), CC BY, via PubMed Central (PMC5937955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937955>. Published caption: "Sagittal magnetic resonance reconstructions of an ACM-I female patient demonstrating the cerebellum herniation into the vertebral canal (red arrow)."
+
+## rad1-26122621150eb-006
+- Image rocov2-train-024496: Wilson A et al. (2020), CC BY, via PubMed Central (PMC7417033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417033>. Published caption: "A CT image of the head demonstrates an extra-axial hematoma overlying the frontal bone. This finding is not relevant to the case report, as a hematoma cannot cause an oculogyric crisis."
+
+## rad1-26122621150eb-009
+- Image rocov2-valid-003026: Chandra MS et al. (2022), CC BY, via PubMed Central (PMC9531848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9531848>. Published caption: "Axial view of MRI DWI sequence showing diffusion restriction signifying infarction. MRI, magnetic resonance imaging; DWI, diffusion weighted imaging"
+
+## rad1-26122621150eb-012
+- Image rocov2-valid-000720: Ordookhanian C et al. (2022), CC BY, via PubMed Central (PMC9132325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132325>. Published caption: "MRI of the head revealed a large left-sided arachnoid cyst (arrows) and redemonstrated the right-sided MCA stroke.MCA: middle cerebral artery; MRI: magnetic resonance imaging"
+
+## rad1-26122621150eb-031
+- Image rocov2-train-016425: Herrero-Ruiz A et al. (2017), CC BY, via PubMed Central (PMC5687133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5687133>. Published caption: "(NMR) pituitary macroadenoma and left superior parietal extra-axial lesion compatible with meningioma."
+
+## rad1-26122621150eb-047
+- Image rocov2-train-043332: Robert M et al. (2008), CC BY, via PubMed Central (PMC3097703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097703>. Published caption: "A coronal contrast-enhanced MRI of the brain demonstrating the heterogeneously enhancing left temporal lobe mass (glioblastoma multiforme) with an associated cystic component (arrow)."
+
+## rad1-26122621150eb-061
+- Image rocov2-valid-003593: Gönüllü E et al. (2021), CC BY, via PubMed Central (PMC8111853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111853>. Published caption: "Hyperintense acute stage thrombus in the right transverse sinus and sigmoid sinus."
+
+## rad1-26122621150eb-081
+- Image rocov2-train-029625: Cironi K et al. (2020), CC BY, via PubMed Central (PMC7606170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606170>. Published caption: "T2-weighted, sagittal MRINote the herniated cerebellar tonsils (T) indicate a CM-1 and the retroverted odontoid process (asterisk).MRI: magnetic resonance imaging, CM-1: Chiari 1 malformation"
+
+## rad1-26122621150eb-083
+- Image rocov2-train-038606: Furuto Y et al. (2021), CC BY, via PubMed Central (PMC8204417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8204417>. Published caption: "Diffusion-weighted magnetic resonance imaging of the head reveals a high-intensity signal in the left occipital-temporal lobe, which indicates acute cerebral infarction"

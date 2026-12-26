@@ -1042,3 +1042,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-089
 - Image rocov2-train-017014: Mazouz A et al. (2015), CC BY, via PubMed Central (PMC4432812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4432812>. Published caption: "CT scan of the abdomen showing a solid tumor mass in the right kidney measuring 34mm with exophytic development and moderate enhancement"
+
+## rad1-26122621150eb-004
+- Image rocov2-train-034328: Al Kadum Hassan MA et al. (2018), CC BY, via PubMed Central (PMC6216091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6216091>. Published caption: "impacted left ureteric stone causing severe left hydroureteronephrosis."
+
+## rad1-26122621150eb-013
+- Image rocov2-train-031625: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 17-year-old male patient with urinary incontinence. Coronal plane T2W MR image shows a midline prostatic cyst (asterisk) that does not extend above the prostate gland"
+
+## rad1-26122621150eb-027
+- Image rocov2-train-038512: Toquero L et al. (2009), CC BY, via PubMed Central (PMC2740276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740276>. Published caption: "Contrast CT scan of the Left Renal Cell Carcinoma revealing a 10 × 8 cm intensely enhancing heterogeneous mass arising from the upper pole."
+
+## rad1-26122621150eb-028
+- Image rocov2-train-006102: Eljabu W et al. (2011), CC BY, via PubMed Central (PMC3262580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262580>. Published caption: "CT scan reveals left hydronephrosis secondary to compression on lower ureter by a rectal mass, previous right nephrectomy."
+
+## rad1-26122621150eb-042
+- Image rocov2-train-024111: Al-Mondhiry J et al. (2020), CC BY, via PubMed Central (PMC7683143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683143>. Published caption: "CT angiogram of the abdomen (arterial phase) showing left superior renal infarction and splenic infarction."
+
+## rad1-26122621150eb-043
+- Image rocov2-valid-003155: Rashid U et al. (2021), CC BY, via PubMed Central (PMC8675570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675570>. Published caption: "Transverse view: Right ureterovesical junction stone"
+
+## rad1-26122621150eb-044
+- Image rocov2-train-006419: Rosenthal AA et al. (2016), CC BY, via PubMed Central (PMC5118512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118512>. Published caption: "A coronal contrast-enhanced CT image shows an ectopic right kidney fused to the lower pole of the left kidney."
+
+## rad1-26122621150eb-066
+- Image rocov2-train-018110: Parisio-Poldiak N et al. (2020), CC BY, via PubMed Central (PMC7781874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781874>. Published caption: "CT scan showing nephrolithiasis in the right kidney"
+
+## rad1-26122621150eb-069
+- Image rocov2-train-010561: Lenzo NP et al. (2018), CC BY, via PubMed Central (PMC5871999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5871999>. Published caption: "Staging 68Ga-PSMA PET/CT. Gleason 4 + 5. PSA 19 ng/mL. Intense 68Ga-PSMA avid primary disease in prostate with 68Ga-PSMA avid superficial left inguinal node metastasis."
+
+## rad1-26122621150eb-086
+- Image rocov2-train-006702: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Coronal portal venous CT demonstrating an exophytic heterogeneous renal cell carcinoma arising from the lower pole of the right kidney (arrow)"

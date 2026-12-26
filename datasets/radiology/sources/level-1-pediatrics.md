@@ -352,3 +352,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-086
 - Image rocov2-train-020258: Maharjan A et al. (2020), CC BY, via PubMed Central (PMC8028519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028519>. Published caption: "X-ray showing red rubber tube not passing beyond 10 cm and gastric distension indicating oesophageal atresia with tracheoesophageal fistula."
+
+## rad1-26122621150eb-038
+- Image rocov2-test-007080: Sanchez A et al. (2022), CC BY, via PubMed Central (PMC8906957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906957>. Published caption: "Neurosonography from the final day of life displays bilateral hematomas in the caudothalamic grooves (arrows)"
+
+## rad1-26122621150eb-050
+- Image rocov2-train-031681: Syed MK et al. (2021), CC BY, via PubMed Central (PMC8290905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8290905>. Published caption: "A radiological depiction of pneumatosis intestinalis (blue arrow) as observed in the study population."
+
+## rad1-26122621150eb-051
+- Image rocov2-train-034863: Thomas N et al. (2018), CC BY, via PubMed Central (PMC5789292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5789292>. Published caption: "Chest X-ray showing extensive bronchopneumonia."

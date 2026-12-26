@@ -472,3 +472,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-079
 - Image rocov2-train-017581: Polis B et al. (2016), CC BY, via PubMed Central (PMC5086345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086345>. Published caption: "CT scan of fractured VB (sagittal)"
+
+## rad1-26122621150eb-052
+- Image rocov2-train-055160: Wiese-Hansen H et al. (2021), CC BY, via PubMed Central (PMC8122927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8122927>. Published caption: "Magnetic resonance imaging (MRI) of lumbar column. The figure demonstrating collapse and fracture of vertebra corpus L1, with edema and compression against the spinal cord."
+
+## rad1-26122621150eb-078
+- Image rocov2-train-002584: Zhang T et al. (2016), CC BY, via PubMed Central (PMC4736612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736612>. Published caption: "Preoperative magnetic resonance image of a 23 year old female patient with lumbosacral tuberculosis"
+
+## rad1-26122621150eb-087
+- Image rocov2-test-008761: Cannata-Andía JB et al. (2021), CC BY, via PubMed Central (PMC8623966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8623966>. Published caption: "X-ray image of a 71 years old woman with aortic calcifications, low bone density and a vertebral fracture."

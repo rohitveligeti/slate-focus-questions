@@ -2818,3 +2818,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-100
 - Image rocov2-train-056211: Miskoff JA et al. (2018), CC BY, via PubMed Central (PMC6248661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248661>. Published caption: "A computed tomography (CT) scan showing opacities described as pneumonia along with patchy infiltrates (arrow)."
+
+## rad1-26122621150eb-015
+- Image rocov2-train-034631: Rentas CM et al. (2020), CC BY, via PubMed Central (PMC7678885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7678885>. Published caption: "Chest X-ray four months prior to diagnosis. Arrows indicate areas of focal consolidation involving the right middle lobe, portions of the right lower lobe, and left midlung"
+
+## rad1-26122621150eb-019
+- Image rocov2-test-004409: June C et al. (2022), CC BY, via PubMed Central (PMC9205385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205385>. Published caption: "Chest x-ray: spontaneous bilateral pneumothorax with severe airspace disease. The diaphragm is flattened, and the thoracic cage is expanded."
+
+## rad1-26122621150eb-020
+- Image rocov2-train-041225: de Wolf SP et al. (2014), CC BY, via PubMed Central (PMC4335596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4335596>. Published caption: "Chest radiograph showing a hemopneumothorax of the left lung."
+
+## rad1-26122621150eb-021
+- Image rocov2-train-027569: Myers M et al. (2018), CC BY, via PubMed Central (PMC5965124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965124>. Published caption: "Chest radiograph demonstrating a consolidation (arrow)."
+
+## rad1-26122621150eb-022
+- Image rocov2-test-000810: Kyere K et al. (2022), CC BY, via PubMed Central (PMC9273171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273171>. Published caption: "CT angiogram of the chest. The red arrow indicates an area of airspace consolidation on the lower lobe of the left lung"
+
+## rad1-26122621150eb-036
+- Image rocov2-train-052801: Al-Obaidi A et al. (2021), CC BY, via PubMed Central (PMC8189267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189267>. Published caption: "CT scan of the chest showing massive left-sided pleural effusion (red arrow).CT: computed tomography"
+
+## rad1-26122621150eb-040
+- Image rocov2-test-009163: Limbu SH et al. (2022), CC BY, via PubMed Central (PMC9199995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199995>. Published caption: "Pancoast superior sulcus tumor."
+
+## rad1-26122621150eb-048
+- Image rocov2-valid-003289: Patel SA et al. (2022), CC BY, via PubMed Central (PMC9286304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286304>. Published caption: "Chest X-ray showing widespread interstitial infiltrates and cardiomegaly due to pulmonary edema."
+
+## rad1-26122621150eb-059
+- Image rocov2-train-032991: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "LAM. An 84-year-old female, previously operated on for an angiomyolipoma, was admitted with dyspnea. CT showed multiple thin-walled cysts with varying sizes."
+
+## rad1-26122621150eb-064
+- Image rocov2-valid-007500: Aydin Y et al. (2022), CC BY, via PubMed Central (PMC9176721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9176721>. Published caption: "Lateral direct radiograph shows a hydatid cyst resembling a heart."
+
+## rad1-26122621150eb-071
+- Image rocov2-valid-007473: Al Zabali SM et al. (2022), CC BY, via PubMed Central (PMC9578658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9578658>. Published caption: "Chest X-ray showing cardiomegaly"
+
+## rad1-26122621150eb-077
+- Image rocov2-train-019685: Ledda RE et al. (2021), CC BY, via PubMed Central (PMC8328081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328081>. Published caption: "Axial CT image shows extensive bilateral thick-walled bronchiectasis with mucus plugging (black arrows), consolidation (black arrowheads) and thickened interlobular septa (white arrowheads)."
+
+## rad1-26122621150eb-085
+- Image rocov2-test-002216: Nemet M et al. (2022), CC BY, via PubMed Central (PMC9428410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428410>. Published caption: "Chest X-ray of patient 1 prior to intrapleural fibrinolytic therapy. The red arrow shows a large left-sided pleural effusion."
+
+## rad1-26122621150eb-091
+- Image rocov2-train-013709: Hussein M et al. (2020), CC BY, via PubMed Central (PMC7587464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7587464>. Published caption: "Chest X-ray showing right-sided moderate effusion with thickening."
+
+## rad1-26122621150eb-093
+- Image rocov2-train-030500: Tawk S et al. (2018), CC BY, via PubMed Central (PMC6032465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032465>. Published caption: "Postero-anterior (PA) chest radiograph showing large left pleural effusion (asterisk) and bilateral bulging of paraspinal lines (arrows)."
+
+## rad1-26122621150eb-094
+- Image rocov2-train-055491: Ramaema DP et al. (2014), CC BY, via PubMed Central (PMC4137701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137701>. Published caption: "25-year-old female patient with right pleuroperitoneal leak following CAPD. Anteroposterior radiograph of the chest demonstrates large right pleural effusion with some underlying consolidation."
+
+## rad1-26122621150eb-095
+- Image rocov2-train-038666: McLaren B et al. (2019), CC BY, via PubMed Central (PMC8278846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278846>. Published caption: "Chest X-ray on day 5 of admission, demonstrating right pleural effusion."

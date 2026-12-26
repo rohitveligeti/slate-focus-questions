@@ -2209,3 +2209,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-076
 - Image rocov2-test-008008: Washimi S et al. (2022), CC BY, via PubMed Central (PMC8886644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8886644>. Published caption: "Radial artery angiography performed through the introducer showing laceration of the radial artery and active bleeding through the pseudoaneurysm (black arrow)"
+
+## rad1-26122621150eb-002
+- Image rocov2-test-006825: Amin T et al. (2022), CC BY, via PubMed Central (PMC9481223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481223>. Published caption: "Computed tomography angiogram of the chest showing large pericardial effusion (red arrows) with borderline pericardial thickening and the presence of mild concavity of the left atrium"
+
+## rad1-26122621150eb-003
+- Image rocov2-valid-009018: Barnawi RM et al. (2022), CC BY, via PubMed Central (PMC8857318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857318>. Published caption: "CT pulmonary angiography shows bilateral pulmonary embolism (arrows).CT: computed tomography"
+
+## rad1-26122621150eb-011
+- Image rocov2-test-009360: Kurihara I et al. (2022), CC BY, via PubMed Central (PMC8657516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8657516>. Published caption: "Enhanced computed tomography showing a 4 × 1.5 × 1.5 cm egg‐shaped thrombus in the abdominal aorta"
+
+## rad1-26122621150eb-014
+- Image rocov2-valid-007296: Tai IH et al. (2022), CC BY, via PubMed Central (PMC9600750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600750>. Published caption: "Selective right coronary aneurysm was showed in this figure. Right coronary angiogram showed a beaded pattern of a saccular/fusiform aneurysm."
+
+## rad1-26122621150eb-018
+- Image rocov2-train-041952: Farooq A et al. (2017), CC BY, via PubMed Central (PMC5481187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5481187>. Published caption: "Coronary angiography demonstrating mild right coronary artery irregularity with a 90% focal lesion with thrombus."
+
+## rad1-26122621150eb-024
+- Image rocov2-train-041023: Angula LN et al. (2020), CC BY, via PubMed Central (PMC7757232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7757232>. Published caption: "preoperative angiography of the left ICA showing the pseudoaneurysm projecting laterally"
+
+## rad1-26122621150eb-029
+- Image rocov2-train-055121: Obagi A et al. (2021), CC BY, via PubMed Central (PMC8255049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255049>. Published caption: "AP/LAO view showing 100% occlusion mid-RCA (arrow)AP: anterior-posterior; LAO: left anterior oblique; RCA: right coronary artery"
+
+## rad1-26122621150eb-032
+- Image rocov2-train-006762: Vinod VC et al. (2020), CC BY, via PubMed Central (PMC7665934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7665934>. Published caption: "AP caudal view showing left main coronary artery aneurysm."
+
+## rad1-26122621150eb-037
+- Image rocov2-train-006648: Anastasius M et al. (2013), CC BY, via PubMed Central (PMC5358309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358309>. Published caption: "Coronary angiogram depicting the left main stenosis."
+
+## rad1-26122621150eb-046
+- Image rocov2-train-034767: Greil G et al. (2017), CC BY, via PubMed Central (PMC5327357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5327357>. Published caption: "Coronary aneurysm. Reformatted image of a 4-year-old patient with Kawasaki disease showing aneurysm in left anterior descending coronary artery (arrow)."
+
+## rad1-26122621150eb-049
+- Image rocov2-valid-001838: Jackson I et al. (2021), CC BY, via PubMed Central (PMC8645413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645413>. Published caption: "CT of the chest with SVC and subclavian thrombus."
+
+## rad1-26122621150eb-057
+- Image rocov2-train-025045: Mungazi SG et al. (2019), CC BY, via PubMed Central (PMC6333062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333062>. Published caption: "Thrombi in the brachiocephalic vein (arrow)"
+
+## rad1-26122621150eb-058
+- Image rocov2-train-009444: Schwaiger JP et al. (2016), CC BY, via PubMed Central (PMC4945673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945673>. Published caption: "Complete occlusion of the left main coronary artery"
+
+## rad1-26122621150eb-062
+- Image rocov2-train-047848: Fotbolcu H et al. (2010), CC BY, via PubMed Central (PMC5592336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5592336>. Published caption: "Thoracic X-ray showing an enlarged heart, and an oval-shaped calcified structure (arrows) related to a calcified antero-apical left ventricular aneurysm."
+
+## rad1-26122621150eb-063
+- Image rocov2-train-012676: Dafnios N et al. (2009), CC BY, via PubMed Central (PMC2712474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712474>. Published caption: "Plain chest radiograph demonstrating the presence of air in the left lateral pericardium (arrows) along with a small left pleural effusion."
+
+## rad1-26122621150eb-074
+- Image rocov2-train-028877: Marinakis S et al. (2013), CC BY, via PubMed Central (PMC4222061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4222061>. Published caption: "Transesophageal echocardiography demonstrating a myxoma of 5.6 × 3.6 cm rising from the right atrium."
+
+## rad1-26122621150eb-080
+- Image rocov2-valid-007552: Almajed MR et al. (2022), CC BY, via PubMed Central (PMC9366026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366026>. Published caption: "Echocardiogram in an apical four-chamber view shows a large pericardial effusion present circumferentially around the entire heart (red arrows)."
+
+## rad1-26122621150eb-082
+- Image rocov2-test-005092: Talwar D et al. (2021), CC BY, via PubMed Central (PMC8575334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575334>. Published caption: "CT pulmonary angiography showing pulmonary embolism. CT-Computed tomography"
+
+## rad1-26122621150eb-089
+- Image rocov2-train-040653: Doniger SJ (2010), CC BY, via PubMed Central (PMC2938495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938495>. Published caption: "Subxiphoid view of pericardial tamponade with a large circumferential pericardial effusion and right ventricular scalloping"
+
+## rad1-26122621150eb-090
+- Image rocov2-valid-000186: Shoaib Khan M et al. (2021), CC BY, via PubMed Central (PMC8559656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559656>. Published caption: "CT angiogram, axial view: Yellow arrows pointing at emboli (grey area) within pulmonary arteries"
+
+## rad1-26122621150eb-092
+- Image rocov2-train-060102: Kwon JB et al. (2013), CC BY, via PubMed Central (PMC3599068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599068>. Published caption: "Preoperative computed tomography scan revealed pericardial effusion."

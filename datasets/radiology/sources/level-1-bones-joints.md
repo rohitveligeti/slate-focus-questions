@@ -1435,3 +1435,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-092
 - Image rocov2-train-033400: Gonçalves Pestana JA et al. (2012), CC BY, via PubMed Central (PMC3293029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3293029>. Published caption: "Right Hahn-Steinthal Type 1 capitellum fracture, preoperative lateral radiograph."
+
+## rad1-26122621150eb-001
+- Image rocov2-train-018689: Mathieson S et al. (2017), CC BY, via PubMed Central (PMC5364092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364092>. Published caption: "Radiograph of left femur demonstrating a comminuted mid-shaft fracture (Source: K Chan)"
+
+## rad1-26122621150eb-010
+- Image rocov2-train-032649: A G et al. (2009), CC BY, via PubMed Central (PMC2895296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2895296>. Published caption: "Radiograph showing a subcutaneous lipoma over the right deltoid. Note its well-defined plain (arrow) and the relative radiolucency as compared to the adjacent soft tissue"
+
+## rad1-26122621150eb-017
+- Image rocov2-train-047122: Khan AW et al. (2020), CC BY, via PubMed Central (PMC7478686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478686>. Published caption: "A skull radiograph depicting multiple punched out lytic lesions (arrows) indicative of multiple myeloma"
+
+## rad1-26122621150eb-023
+- Image rocov2-train-003906: Spielman AF et al. (2021), CC BY, via PubMed Central (PMC8177992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177992>. Published caption: "Plan radiograph at presentation demonstrating trapezium fracture with associated carpometacarpal subluxation."
+
+## rad1-26122621150eb-068
+- Image rocov2-train-014485: Jalan D et al. (2020), CC BY, via PubMed Central (PMC7704018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704018>. Published caption: "MRI showing displaced basicervical neck of femur fracture on the left side and incomplete neck of femur fracture on the right side.MRI: Magnetic resonance imaging."
+
+## rad1-26122621150eb-076
+- Image rocov2-train-042657: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "ACL tear. Sagittal proton density with fat saturation image shows ACL tear with residual femoral stump (arrow), joint effusion (wide arrows) and oedematous HFP"
+
+## rad1-26122621150eb-079
+- Image rocov2-train-048095: Good DW et al. (2011), CC BY, via PubMed Central (PMC3199280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3199280>. Published caption: "Comminuted fracture of right acetabulum (Case 2)."

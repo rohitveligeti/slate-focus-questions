@@ -823,3 +823,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-087
 - Image rocov2-valid-006109: Giovanella L et al. (2022), CC BY, via PubMed Central (PMC8909041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909041>. Published caption: "Advanced radioiodine-refractory and [18F]FDG-avid metastatic thyroid carcinoma involving the thyroid “in toto” with multiple metastases (lymph nodes, lung, liver, kidney, and bone)."
+
+## rad1-26122621150eb-008
+- Image rocov2-valid-008084: Sarepally G et al. (2022), CC BY, via PubMed Central (PMC8849431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849431>. Published caption: "OPG showing fracture site. OPG: orthopantomograph"
+
+## rad1-26122621150eb-016
+- Image rocov2-train-031718: Gray S et al. (2018), CC BY, via PubMed Central (PMC6047837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6047837>. Published caption: "Thyroid cartilage fracture with a pharyngeal hematoma (red arrow)"

@@ -2830,3 +2830,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262045e18-096
 - Image rocov2-train-013626: Fonio P et al. (2013), CC BY, via PubMed Central (PMC3711736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711736>. Published caption: "Ultrasound features of intussusceptions. Us obtained near the apex shows multiple concentric rings with a hypo-echoic ring surrounding a hyper-echoic ring, which surrounds another hypo echoic ring."
+
+## rad1-26122621150eb-007
+- Image rocov2-train-011552: Hoard R et al. (2020), CC BY, via PubMed Central (PMC7545303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545303>. Published caption: "Relapsed splenomegaly."
+
+## rad1-26122621150eb-025
+- Image rocov2-train-019894: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "CT of the abdomen demonstrates lymph nodes involving mesenteric vessels (sandwich sign) anterior to aorta and inferior to vena cava in a patient with lymphoma (arrows)."
+
+## rad1-26122621150eb-026
+- Image rocov2-train-032081: Rabie ME et al. (2015), CC BY, via PubMed Central (PMC4386699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4386699>. Published caption: "Mucocele of the appendix with wall calcification (white arrow)."
+
+## rad1-26122621150eb-030
+- Image rocov2-train-035192: Sempere Ortega C et al. (2017), CC BY, via PubMed Central (PMC6159279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159279>. Published caption: "Same scan as in Figure 1 showing ectopic air bubbles in the posterior gastric (solid arrow) and intrahepatic portal veins (open arrows)."
+
+## rad1-26122621150eb-034
+- Image rocov2-valid-006911: Sobrepera S et al. (2021), CC BY, via PubMed Central (PMC8660943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8660943>. Published caption: "Axial CT with contrast of a 45-year-old woman with HHT demonstrates innumerable enhancing arteriovenous malformations throughout the liver parenchyma. Partially visualized is hypertrophy of the celiac artery"
+
+## rad1-26122621150eb-035
+- Image rocov2-valid-004019: Tamura T et al. (2022), CC BY, via PubMed Central (PMC9465250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465250>. Published caption: "Fundamental B-mode EUS for gallbladder polypoid lesions. Gallbladder adenoma: iso-echoic homogenous pedunculated mass lesion."
+
+## rad1-26122621150eb-039
+- Image rocov2-train-006177: Pandit N et al. (2021), CC BY, via PubMed Central (PMC8164228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164228>. Published caption: "CT abdomen showing well-defined hypodense mass lesion with fat density in the wall of the sigmoid colon causing intussusceptions (arrow)"
+
+## rad1-26122621150eb-041
+- Image rocov2-train-028462: Bagherzadeh Saba R et al. (2016), CC BY, via PubMed Central (PMC5310807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5310807>. Published caption: "Tomographic view of the intussuscepted descending colon"
+
+## rad1-26122621150eb-045
+- Image rocov2-train-042496: Venugopalan Pathiyil D et al. (2021), CC BY, via PubMed Central (PMC8505081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505081>. Published caption: "CT abdomen showing splenic abscess with air foci."
+
+## rad1-26122621150eb-053
+- Image rocov2-train-041084: Pandit N et al. (2021), CC BY, via PubMed Central (PMC8110302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110302>. Published caption: "Contrast CT abdomen showing walled-off pancreatic necrosis in the pancreatic head, close to the distal bile duct."
+
+## rad1-26122621150eb-054
+- Image rocov2-train-043733: Nakamura M et al. (2021), CC BY, via PubMed Central (PMC8062203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8062203>. Published caption: "Small bowel enteroclysis. Stenosis was very severe, and the oral lumen was dilated."
+
+## rad1-26122621150eb-055
+- Image rocov2-train-051036: Gebresellassie HW (2020), CC BY, via PubMed Central (PMC7752552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752552>. Published caption: "An erect plain film of the abdomen showing multiple air fluid and distended small bowel suggestive of small bowel obstruction"
+
+## rad1-26122621150eb-056
+- Image rocov2-train-011412: Koba S et al. (2018), CC BY, via PubMed Central (PMC6333006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333006>. Published caption: "Computed tomography of the abdomen. Pleural effusion (a) and ascites (b) are seen. Within the liver, no abscess lesions were noted."
+
+## rad1-26122621150eb-060
+- Image rocov2-train-036615: Timilsina S et al. (2019), CC BY, via PubMed Central (PMC6695235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6695235>. Published caption: "Coronal sectional image of CT abdomen with blue arrow showing the inflammation surrounding the pancreas compatible with acute pancreatitis."
+
+## rad1-26122621150eb-065
+- Image rocov2-train-024463: Stillman K et al. (2015), CC BY, via PubMed Central (PMC4427215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427215>. Published caption: "Coronal view computed tomographic scan revealing hematoma within the rectus sheath (arrow)."
+
+## rad1-26122621150eb-067
+- Image rocov2-test-000413: Aziz AA et al. (2022), CC BY, via PubMed Central (PMC8831233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831233>. Published caption: "CT scan of the abdomen with IV contrast (coronal view). Arrowhead demonstrates the cavernous transformation of the portal vein and thrombus within the portal vein."
+
+## rad1-26122621150eb-070
+- Image rocov2-test-001395: Khan F et al. (2022), CC BY, via PubMed Central (PMC9461742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461742>. Published caption: "Ultrasound of the gallbladder obtained 1 day post-admission shows a thick-walled gallbladder containing a gallstone (circled)."
+
+## rad1-26122621150eb-072
+- Image rocov2-train-041822: Kamanda MI et al. (2018), CC BY, via PubMed Central (PMC6159115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159115>. Published caption: "CT coronal reformatted image shows acute segmental jejunal infarction with smooth concentric non enhancing wall thickening."
+
+## rad1-26122621150eb-073
+- Image rocov2-train-017635: Lynser D et al. (2015), CC BY, via PubMed Central (PMC4656235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656235>. Published caption: "A 25-year-old female showing coil of ascariasis inside the gall bladder lumen (white arrow)"
+
+## rad1-26122621150eb-075
+- Image rocov2-train-040866: Lambe G et al. (2021), CC BY, via PubMed Central (PMC7921502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921502>. Published caption: "Axial CT abdomen showing calcified gallstones in the gallbladder (red arrow) and cystic duct (green arrow)."
+
+## rad1-26122621150eb-084
+- Image rocov2-test-002459: Selvaraj V et al. (2022), CC BY, via PubMed Central (PMC8958274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958274>. Published caption: "CT abdomen and pelvis with contrast showing splenomegaly measuring 14 cm. CT: computed tomography"
+
+## rad1-26122621150eb-088
+- Image rocov2-train-046770: Velusamy A et al. (2009), CC BY, via PubMed Central (PMC2647933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2647933>. Published caption: "Computed tomography scan showing appendix mucocele."
