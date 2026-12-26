@@ -628,3 +628,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-089
 - Image rocov2-train-052137: Salloum S (2020), CC BY, via PubMed Central (PMC7455435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455435>. Published caption: "Abdominal ultrasonography shows target sign due to large ileocolic intussusception"
+
+## rad1-2612261616ac3-013
+- Image rocov2-train-011551: Hoard R et al. (2020), CC BY, via PubMed Central (PMC7545303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545303>. Published caption: "Post-transplant splenomegaly."
+
+## rad1-2612261616ac3-018
+- Image rocov2-train-023950: An SA et al. (2013), CC BY, via PubMed Central (PMC3571939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3571939>. Published caption: "Abdominal CT with contrast showing a large hematoma and contrast extravasation (arrow) in abdomen."
+
+## rad1-2612261616ac3-024
+- Image rocov2-train-056493: Smiti S et al. (2010), CC BY, via PubMed Central (PMC2844752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844752>. Published caption: "Lymphoma. A 45-year-old male with non-Hodgkin lymphoma has para-aortic and mesenteric lymphadenopathy (arrows) along with splenomegaly (arrowhead), on a contrast-enhanced, axial CT scan of the abdomen"
+
+## rad1-2612261616ac3-037
+- Image rocov2-train-000370: Wang XG et al. (2013), CC BY, via PubMed Central (PMC3579726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3579726>. Published caption: "Contrast-enhanced CT shows a solid and cystic mass with a calcification (arrowed) located in the tail of the pancreas."
+
+## rad1-2612261616ac3-052
+- Image rocov2-train-052325: Kashani A et al. (2015), CC BY, via PubMed Central (PMC5444264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5444264>. Published caption: "Abdominal computed tomography reveals a 5 × 3.7 cm pancreatic-tail mass with central necrosis and multiple lesions throughout the liver, with central low attenuation."
+
+## rad1-2612261616ac3-055
+- Image rocov2-train-027490: Tsiakalos A et al. (2011), CC BY, via PubMed Central (PMC3114000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114000>. Published caption: "Computed tomographic scan of the abdomen showing multiple small abscesses in the left iliopsoas (arrows) that established the diagnosis of pyomyositis."
+
+## rad1-2612261616ac3-057
+- Image rocov2-train-055650: Zhang S et al. (2017), CC BY, via PubMed Central (PMC5585582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585582>. Published caption: "CT showing the drainage tube was in place, but splenic subcapsular hematoma had no change."
+
+## rad1-2612261616ac3-058
+- Image rocov2-train-051887: Toukouki A et al. (2016), CC BY, via PubMed Central (PMC6100622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100622>. Published caption: "Enhanced CT, a few days later: recurrent hemorrhage (white arrow) arising retrogradely from the distal splenic artery (black arrow)."
+
+## rad1-2612261616ac3-063
+- Image rocov2-test-000852: Isogai H et al. (2021), CC BY, via PubMed Central (PMC8557399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557399>. Published caption: "Abdominal CT 5 years prior to admission showing a cyst in the right hepatic lobe."
+
+## rad1-2612261616ac3-065
+- Image rocov2-train-057361: Mirza B et al. (2012), CC BY, via PubMed Central (PMC3418032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418032>. Published caption: "Figure 1: GIT contrast study showing obstruction and filling defect in the proximal jejunum."
+
+## rad1-2612261616ac3-067
+- Image rocov2-train-015072: Telem DA et al. (2009), CC BY, via PubMed Central (PMC2659845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2659845>. Published caption: "Transverse CT image demonstrating right-sided colonic diverticulitis."
+
+## rad1-2612261616ac3-069
+- Image rocov2-test-009409: Kim SH et al. (2022), CC BY, via PubMed Central (PMC8933273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933273>. Published caption: "CT image of the abdomen with contrast revealing mesenteric adenitis (white arrows)"
+
+## rad1-2612261616ac3-072
+- Image rocov2-train-034280: Khwaja J (2017), CC BY, via PubMed Central (PMC5356297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5356297>. Published caption: "Computed tomography of the abdomen and pelvis with intravenous contrast showing bilateral adrenal hemorrhages (arrows)"
+
+## rad1-2612261616ac3-084
+- Image rocov2-valid-008659: Bazigh I et al. (2022), CC BY, via PubMed Central (PMC8956404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956404>. Published caption: "CT evidence of acute pancreatitis with peri-pancreatic necrosis."
+
+## rad1-2612261616ac3-085
+- Image rocov2-train-030870: Sakthivel H et al. (2018), CC BY, via PubMed Central (PMC5919769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5919769>. Published caption: "CECT showing the target sign of jejunojejunal intussusception (white arrow), which was conservatively managed. CECT: contrast-enhanced computed tomography"
+
+## rad1-2612261616ac3-087
+- Image rocov2-valid-001510: Salem N et al. (2021), CC BY, via PubMed Central (PMC8592797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592797>. Published caption: "Computerized tomography findings demonstrating a rectus sheath hematoma between the anterior and posterior aspects of the rectus sheath fascia (red arrow)."
+
+## rad1-2612261616ac3-092
+- Image rocov2-test-002600: Aoki T et al. (2022), CC BY, via PubMed Central (PMC9258154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9258154>. Published caption: "Samples were obtained by TB from bile duct adenocarcinoma"
+
+## rad1-2612261616ac3-099
+- Image rocov2-train-006794: Stern MD et al. (2014), CC BY, via PubMed Central (PMC4141584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4141584>. Published caption: "A 19 weeks pregnant patient with CD, Coronal FIESTA: signs of active disease: mesenteric congestion (arrow) and large bowel mural thickening and edema (dotted arrow)."

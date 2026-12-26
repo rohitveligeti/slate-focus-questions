@@ -268,3 +268,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-072
 - Image rocov2-train-035857: Ueda T et al. (2021), CC BY, via PubMed Central (PMC8255282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255282>. Published caption: "Enhanced CT showing a 2‐cm mass lesion with slight and uneven enhancement in right kidney. Arrows: tumor."
+
+## rad1-2612261616ac3-004
+- Image rocov2-train-001420: Djuimo M et al. (2018), CC BY, via PubMed Central (PMC5969513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969513>. Published caption: "Initial coronal noncontrast CT scan image showing a 1.8 cm midureteral stone, right hydroureteronephrosis proximal to the stone, and thin right renal cortex."
+
+## rad1-2612261616ac3-014
+- Image rocov2-train-002005: Salako AA et al. (2017), CC BY, via PubMed Central (PMC5622815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622815>. Published caption: "CT scan showing both (A) right renal and (B) pelvic tumours"
+
+## rad1-2612261616ac3-021
+- Image rocov2-train-017724: Todenhöfer T et al. (2012), CC BY, via PubMed Central (PMC3348004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3348004>. Published caption: "Preoperative imaging showing a hypervascularized renal tumor with a level I tumor thrombus in the vena cava."
+
+## rad1-2612261616ac3-023
+- Image rocov2-test-007780: Zaman S et al. (2022), CC BY, via PubMed Central (PMC9400833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400833>. Published caption: "Computed tomography scan visualizing a 12 mm kidney stone in the ureteropelvic junction."
+
+## rad1-2612261616ac3-025
+- Image rocov2-train-058163: Kundum PR et al. (2010), CC BY, via PubMed Central (PMC3056630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056630>. Published caption: "Anteroposterior radiograph of the abdomen and pelvis reveals multiple radiodense calculi (arrows) in the pelvis, overlying the symphysis pubis"
+
+## rad1-2612261616ac3-026
+- Image rocov2-train-034827: Lee JH et al. (2015), CC BY, via PubMed Central (PMC4522957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4522957>. Published caption: "CT scan of renal cell carcinoma (Arrow)"
+
+## rad1-2612261616ac3-034
+- Image rocov2-test-008342: Halim I et al. (2021), CC BY, via PubMed Central (PMC8549391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549391>. Published caption: "Computed tomography image (coronal view) showing multiple small prostatic abscesses (arrows) in the peripheral zone."
+
+## rad1-2612261616ac3-054
+- Image rocov2-train-042815: Zugail AS et al. (2018), CC BY, via PubMed Central (PMC6203239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6203239>. Published caption: "Oblique reconstruction late portal phase CT scan showing the tumor (asterisk) totally filling the right ureter."
+
+## rad1-2612261616ac3-062
+- Image rocov2-train-005086: Ali HOE et al. (2021), CC BY, via PubMed Central (PMC8121607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121607>. Published caption: "Ultrasound showing malignant looking left renal mass with mixed solid and cystic component."
+
+## rad1-2612261616ac3-079
+- Image rocov2-train-041446: Kassas JM et al. (2021), CC BY, via PubMed Central (PMC8214727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214727>. Published caption: "Coronal CT FindingsThis non-contrast CT scan from a coronal perspective reveals an infiltrating left-sided bladder tumor (highlighted by red arrow), lymphadenopathy, and fat infiltration."
+
+## rad1-2612261616ac3-090
+- Image rocov2-train-048015: Mathew A et al. (2009), CC BY, via PubMed Central (PMC2875710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2875710>. Published caption: "CT of the abdomen (transverse section) showing sub capsular hematoma (black arrows) compressing the graft kidney (white arrow)"
+
+## rad1-2612261616ac3-093
+- Image rocov2-train-009950: Arun KG et al. (2008), CC BY, via PubMed Central (PMC2847727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847727>. Published caption: "Cystogram showing leakage of the contrast into the peritoneal cavity"
+
+## rad1-2612261616ac3-096
+- Image rocov2-train-035479: Slaoui A et al. (2015), CC BY, via PubMed Central (PMC4733483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4733483>. Published caption: "Cross section of a pelvic MRI showing a urethral leiomyoma"

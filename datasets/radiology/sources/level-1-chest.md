@@ -550,3 +550,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-094
 - Image rocov2-train-023945: Abu-Zaid A et al. (2013), CC BY, via PubMed Central (PMC3697234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3697234>. Published caption: "A chest plain radiograph (X-ray) showing bilateral pleural effusion, partial bibasilar atelectasis, and linear pleural calcifications involving the right lung."
+
+## rad1-2612261616ac3-005
+- Image rocov2-train-055668: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "CT chest lung window showing bilateral pleural effusion."
+
+## rad1-2612261616ac3-006
+- Image rocov2-valid-009012: Maaroufi A et al. (2021), CC BY, via PubMed Central (PMC8675449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675449>. Published caption: "Chest CT showing an anterosuperior mediastinal mass (the yellow star represents the tumor mass)"
+
+## rad1-2612261616ac3-007
+- Image rocov2-train-002954: Conte G et al. (2015), CC BY, via PubMed Central (PMC4435754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4435754>. Published caption: "Chest x-ray showed bilateral hilar lymphadenopathies (arrows) suggestive for chronic granulomatous disease."
+
+## rad1-2612261616ac3-019
+- Image rocov2-train-045035: Bachh AA et al. (2008), CC BY, via PubMed Central (PMC3019347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3019347>. Published caption: "CT thorax showing mycetoma with air crescent in left apico-posterior segment."
+
+## rad1-2612261616ac3-020
+- Image rocov2-train-024619: Israr Ul Haq M et al. (2018), CC BY, via PubMed Central (PMC6175253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6175253>. Published caption: "Chest computed tomography of the patient with tuberculosis.Multiple cavities surrounded by patches of consolidation with some traction bronchiectasis."
+
+## rad1-2612261616ac3-022
+- Image rocov2-test-005757: Pai PG et al. (2022), CC BY, via PubMed Central (PMC8933293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933293>. Published caption: "CT scan showing collection/seroma measuring 6.7 x 9.4 x 11 cm in the pacemaker insertion site. Pacemaker generator and lead wires seen within it."
+
+## rad1-2612261616ac3-027
+- Image rocov2-train-030199: Bach Okholm-Hansen A et al. (2014), CC BY, via PubMed Central (PMC4244116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244116>. Published caption: "Positron emission tomography computed tomography scan of mediastinum. Increased activity equaling the mediastinal tumor mass."
+
+## rad1-2612261616ac3-028
+- Image rocov2-train-044503: O'Kelly F et al. (2009), CC BY, via PubMed Central (PMC2740079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740079>. Published caption: "CT study showing extensive subcutaneous emphysema and left-sided pneumothorax, but no demonstration of the esophageal defect."
+
+## rad1-2612261616ac3-031
+- Image rocov2-valid-003538: Dirie AMH et al. (2022), CC BY, via PubMed Central (PMC9006245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9006245>. Published caption: "Chest CT scan with contrast parenchymal window showing consolidation in the upper lobe of the right lung (arrow)."
+
+## rad1-2612261616ac3-035
+- Image rocov2-train-050930: Niyitanga G et al. (2021), CC BY, via PubMed Central (PMC8478691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478691>. Published caption: "Standard chest x-ray Chest x-ray showing the presence of a right hydropneumothorax."
+
+## rad1-2612261616ac3-041
+- Image rocov2-train-040455: Subhan M et al. (2017), CC BY, via PubMed Central (PMC5679765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5679765>. Published caption: "Computed tomography scan showing bronchiectasis"
+
+## rad1-2612261616ac3-061
+- Image rocov2-train-013341: Jazia RB et al. (2021), CC BY, via PubMed Central (PMC8179990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8179990>. Published caption: "chest X-ray showing large, complete and compressive right-sided pneumothorax associated to pleural effusion"
+
+## rad1-2612261616ac3-066
+- Image rocov2-train-033446: Garcia Rivera MV et al. (2021), CC BY, via PubMed Central (PMC8312766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312766>. Published caption: "Chest CT with intravenous contrast. Two black arrows showing large loculated right pleural effusion, small cardiac effusion and mediastinal adenopathy (red arrow)."
+
+## rad1-2612261616ac3-071
+- Image rocov2-train-042216: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Simple pulmonary eosinophilia: thin section CT shows consolidation and GGO involving mainly the peripheral regions of both upper lobes"
+
+## rad1-2612261616ac3-074
+- Image rocov2-train-054999: Wong E et al. (2020), CC BY, via PubMed Central (PMC7519950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519950>. Published caption: "Antero‐posterior chest X‐ray (CXR) showing a large right‐sided pleural effusion due to ventriculo‐pleural (VPL) shunt."
+
+## rad1-2612261616ac3-078
+- Image rocov2-train-054824: Góes Junior AM et al. (2012), CC BY, via PubMed Central (PMC3446650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446650>. Published caption: "Chest CT with intravascular contrast, coronal view. L: lymphocele; RL: right lung; SCV: subclavian vessels."
+
+## rad1-2612261616ac3-091
+- Image rocov2-valid-007796: Evans A et al. (2022), CC BY, via PubMed Central (PMC8885477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885477>. Published caption: "Ultrasound image of a triple negative breast cancer showing posterior echo enhancement as shown by the arrow heads"
+
+## rad1-2612261616ac3-094
+- Image rocov2-train-021937: Liu W et al. (2021), CC BY, via PubMed Central (PMC8137064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8137064>. Published caption: "Chest CT on June 13 showed enlarged mediastinal cyst."
+
+## rad1-2612261616ac3-097
+- Image rocov2-train-023112: Anyfantakis D et al. (2010), CC BY, via PubMed Central (PMC2909991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909991>. Published caption: "Computed tomography thoracic scan reveals the presence of a large cystic lesion in the right lower lobe."
+
+## rad1-2612261616ac3-100
+- Image rocov2-train-056413: Bonaiti G et al. (2015), CC BY, via PubMed Central (PMC4461751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4461751>. Published caption: "Fibrocavitary form of Mycobacterium avium lung disease."

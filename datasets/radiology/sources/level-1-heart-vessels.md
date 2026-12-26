@@ -544,3 +544,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-092
 - Image rocov2-test-002227: Landa E et al. (2022), CC BY, via PubMed Central (PMC8963726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963726>. Published caption: "Extensive aortic dissection extending to the iliac arteries"
+
+## rad1-2612261616ac3-003
+- Image rocov2-train-055328: Chang CA et al. (2015), CC BY, via PubMed Central (PMC4616461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616461>. Published caption: "Computed tomography pulmonary angiogram shows multifocal filling defects in the pulmonary arterial system in keeping with acute bilateral pulmonary embolism."
+
+## rad1-2612261616ac3-009
+- Image rocov2-train-000220: Reyes HA et al. (2018), CC BY, via PubMed Central (PMC5949188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5949188>. Published caption: "Echocardiogram: an apical four-chamber view showing a 2.2 × 1.4 cm left ventricular thrombus."
+
+## rad1-2612261616ac3-016
+- Image rocov2-train-035979: Yu MD et al. (2021), CC BY, via PubMed Central (PMC8053008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053008>. Published caption: "CT pulmonary angiogram.Presenting CT pulmonary embolism (PE) showing saddle pulmonary embolus in the axial view. Red arrows point to filling defects seen in the main pulmonary arteries and also at the bifurcation."
+
+## rad1-2612261616ac3-043
+- Image rocov2-train-027047: Kingma KD et al. (2016), CC BY, via PubMed Central (PMC5107856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107856>. Published caption: "Splenic artery aneurysm (arrow) of 14 mm on abdominal computed tomographic angiography."
+
+## rad1-2612261616ac3-048
+- Image rocov2-train-035767: Sangey T et al. (2020), CC BY, via PubMed Central (PMC7683120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683120>. Published caption: "Contrast-enhanced CT scan of the abdomen and pelvis, with coronal images showing a large contrast-filled structure in keeping with iliac artery aneurysm compressing and pushing the urinary bladder laterally."
+
+## rad1-2612261616ac3-049
+- Image rocov2-train-057218: Sadat U et al. (2008), CC BY, via PubMed Central (PMC2494545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2494545>. Published caption: "Popliteal artery aneurysm."
+
+## rad1-2612261616ac3-053
+- Image rocov2-train-008906: Argov O et al. (2013), CC BY, via PubMed Central (PMC3548697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3548697>. Published caption: "Transverse CT section at the heart level showing the artificial valve (upper arrow) and a thrombus in the left atrium (lower arrow)."
+
+## rad1-2612261616ac3-070
+- Image rocov2-train-030039: Orrapin S et al. (2016), CC BY, via PubMed Central (PMC4887620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4887620>. Published caption: "Angiogram presented the large aneurysm of common iliac artery and vein."
+
+## rad1-2612261616ac3-076
+- Image rocov2-train-053154: Collado FMS et al. (2018), CC BY, via PubMed Central (PMC6220531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6220531>. Published caption: "Transesophageal echocardiogram (midesophageal at 180 degrees) showing a thrombus (*) attached to the left atrial disc of an Amplatzer PFO occluder (**). LA indicates left atrium; RA, right atrium."
+
+## rad1-2612261616ac3-080
+- Image rocov2-train-058523: Faraj R et al. (2021), CC BY, via PubMed Central (PMC7826081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826081>. Published caption: "Parasternal long axis view, showing pericardial effusion."
+
+## rad1-2612261616ac3-081
+- Image rocov2-test-005769: Shah SH et al. (2021), CC BY, via PubMed Central (PMC8598312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598312>. Published caption: "Coronary angiogram showing giant calcified ascending aortic aneurysm."
+
+## rad1-2612261616ac3-083
+- Image rocov2-train-003405: El-Battrawy I et al. (2016), CC BY, via PubMed Central (PMC4826910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826910>. Published caption: "CT scan confirms a huge intraventricular septum-hematoma."
+
+## rad1-2612261616ac3-095
+- Image rocov2-test-009452: Asfour I et al. (2022), CC BY, via PubMed Central (PMC9380753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380753>. Published caption: "Distal left main coronary artery stenosis of 90%"

@@ -70,3 +70,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-090
 - Image rocov2-valid-004197: Mayuga TJ et al. (2022), CC BY, via PubMed Central (PMC9288656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288656>. Published caption: "Doppler ultrasound of interstitial ectopic pregnancy. There is peripheral and internal flow on color Doppler indicated by the white arrows in a characteristic “ring of fire pattern.”"
+
+## rad1-2612261616ac3-044
+- Image rocov2-train-007513: Li Y et al. (2021), CC BY, via PubMed Central (PMC8183528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183528>. Published caption: "Subchorionic haematoma in the first trimester. A hypoechoic crescent-shaped area separates the uterine wall and chorion (arrow)."

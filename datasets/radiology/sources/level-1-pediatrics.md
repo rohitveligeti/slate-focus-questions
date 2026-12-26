@@ -88,3 +88,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-073
 - Image rocov2-train-028969: Goyal S et al. (2020), CC BY, via PubMed Central (PMC7526158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526158>. Published caption: "Chest x-ray showing collapse, consolidation and mediastinal shift of left lung due to long standing vegetative FB"
+
+## rad1-2612261616ac3-060
+- Image rocov2-train-021366: Schiavon JL et al. (2016), CC BY, via PubMed Central (PMC5238411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5238411>. Published caption: "Axial CT scan with intravenous and oral contrast at the level of the adrenal gland contralateral to the mass (arrow), showing anterior displacement of the abdominal aorta and confirming the diagnosis of neuroblastoma"
+
+## rad1-2612261616ac3-086
+- Image rocov2-train-057026: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "PA view head of 9 years old male with cleidocranial dysplasia showing open metopic fontanelle and suture with numerous Wormian bones"

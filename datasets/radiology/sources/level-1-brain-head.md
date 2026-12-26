@@ -274,3 +274,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-062
 - Image rocov2-train-031358: Arboix A et al. (2012), CC BY, via PubMed Central (PMC3394108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3394108>. Published caption: "Hemorrhagic cardioembolic infarction in a patient with a spectacular shrinking deficit syndrome visualized in the brain MRI study (spin-echo hyperintensity T1-weighted image)."
+
+## rad1-2612261616ac3-011
+- Image rocov2-train-009869: Guida M et al. (2012), CC BY, via PubMed Central (PMC3728774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728774>. Published caption: "saccular aneurysm of A2"
+
+## rad1-2612261616ac3-015
+- Image rocov2-train-016058: Watanabe M et al. (2009), CC BY, via PubMed Central (PMC2737801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737801>. Published caption: "Total occlusion of the horizontal portion of the left middle cerebral artery is clear on emergent cerebral angiogram."
+
+## rad1-2612261616ac3-017
+- Image rocov2-valid-004585: Malinovic M et al. (2021), CC BY, via PubMed Central (PMC8610432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610432>. Published caption: "CTA head/neck.Intraparenchymal hemorrhage and 9 mm subdural hemorrhage were visualized in the left frontal lobe and left temporal lobe. CTA: computed tomography angiography."
+
+## rad1-2612261616ac3-038
+- Image rocov2-train-036940: Balachandran A et al. (2016), CC BY, via PubMed Central (PMC4903141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4903141>. Published caption: "T2 weighted imaging of brain showing acute infarct of left capsuloganglionic region."
+
+## rad1-2612261616ac3-039
+- Image rocov2-train-056480: Kristeva M et al. (2018), CC BY, via PubMed Central (PMC6207282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6207282>. Published caption: "Preoperative MRI of brain with contrast post-COR T1 showing a posterior fossa tumor on the right with asymmetry of the cerebellar soft tissues with increased density"
+
+## rad1-2612261616ac3-040
+- Image rocov2-train-041501: Ng JY et al. (2018), CC BY, via PubMed Central (PMC5997428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997428>. Published caption: "Magnetic resonance imaging (MRI) with gadolinium contrast showing pachymeningeal metastatic disease overlying the right cerebral convexity"
+
+## rad1-2612261616ac3-045
+- Image rocov2-train-055610: Patel S et al. (2021), CC BY, via PubMed Central (PMC8117305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8117305>. Published caption: "Subarachnoid hemorrhage on CT head"
+
+## rad1-2612261616ac3-046
+- Image rocov2-test-001993: Opoku AA et al. (2021), CC BY, via PubMed Central (PMC8227805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8227805>. Published caption: "Odontoid (bold arrow), tonsillar herniation (arrow)."
+
+## rad1-2612261616ac3-056
+- Image rocov2-valid-009094: Shetty SP et al. (2022), CC BY, via PubMed Central (PMC9449334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449334>. Published caption: "Axial NECT shows a subdural hemorrhage in the right cerebral hemisphere. NECT: non-contrast-enhanced computed tomography"
+
+## rad1-2612261616ac3-073
+- Image rocov2-train-004541: Kesserwani H (2021), CC BY, via PubMed Central (PMC7863066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863066>. Published caption: "FLAIR MRI: right frontal cortical ischemic infarct (blue arrow).FLAIR MRI, fluid-attenuated inversion recovery magnetic resonance imaging"
+
+## rad1-2612261616ac3-075
+- Image rocov2-train-011341: Rai HK et al. (2020), CC BY, via PubMed Central (PMC7417088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417088>. Published caption: "Magnetic resonance imaging showing pituitary macroadenoma in sagittal view"
+
+## rad1-2612261616ac3-077
+- Image rocov2-train-025675: Young M et al. (2021), CC BY, via PubMed Central (PMC8336517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336517>. Published caption: "CTA demonstrating left parietal arteriovenous malformation (arrow)CTA: computed tomography angiography"

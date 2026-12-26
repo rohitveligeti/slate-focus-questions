@@ -103,3 +103,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-033
 - Image rocov2-valid-000268: Wong V et al. (2022), CC BY, via PubMed Central (PMC8967071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967071>. Published caption: "MRI showing loss of height at T6 vertebrae and cord compression (red arrow), demineralization (yellow arrow) at the T12 vertebrae, and diffuse mild spondylosis of the thoracic spine (blue arrows)."
+
+## rad1-2612261616ac3-030
+- Image rocov2-train-025145: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Sagittal MRI STIR showing communication of aneurysmal sac with L4/5 disc (arrow) with endplate destruction. STIR, short tau inversion-recovery."

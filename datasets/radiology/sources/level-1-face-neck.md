@@ -226,3 +226,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-085
 - Image rocov2-test-003302: Nikunj A et al. (2022), CC BY, via PubMed Central (PMC9045546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045546>. Published caption: "Preoperative radiograph showing bilateral anterosuperior condylar dislocation"
+
+## rad1-2612261616ac3-001
+- Image rocov2-train-057398: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4475538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4475538>. Published caption: "Axial CT scan showing multiple fractures of the mandible with inward displacement."
+
+## rad1-2612261616ac3-010
+- Image rocov2-train-042563: Park SY et al. (2015), CC BY, via PubMed Central (PMC4610995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4610995>. Published caption: "Computerized tomogram image of the mandible at the initial visit. Expansible cystic mass was found in the mandible, and the buccal cortex of the mandible showed erosive change"
+
+## rad1-2612261616ac3-012
+- Image rocov2-test-003559: Anand R et al. (2021), CC BY, via PubMed Central (PMC8654137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654137>. Published caption: "Axial CT scan showing an ectopic tooth in the left nasal cavity surrounded by soft tissue (white arrow)."
+
+## rad1-2612261616ac3-036
+- Image rocov2-test-003058: Eide JG et al. (2022), CC BY, via PubMed Central (PMC9102473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9102473>. Published caption: "Alternating lines of high and low signal intensity (convoluted cerebriform pattern) seen in an inverted papilloma of the maxillary sinus."
+
+## rad1-2612261616ac3-047
+- Image rocov2-train-013366: Ouhbi I et al. (2020), CC BY, via PubMed Central (PMC7563085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563085>. Published caption: "Transverse section of cranial CT (plane of incudomalleolar joint) showing right longitudinal otic-sparing temporal bone fracture (yellow arrows) and left transverse temporal bone fracture (red arrows)."
+
+## rad1-2612261616ac3-051
+- Image rocov2-test-001265: Alkhaldi A et al. (2022), CC BY, via PubMed Central (PMC9122795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9122795>. Published caption: "CT head & neck with contrast revealed well‐defined retropharyngeal abscess measuring 3.7 × 1.5 × 2.1 cm"
+
+## rad1-2612261616ac3-068
+- Image rocov2-train-050935: Pons Y et al. (2010), CC BY, via PubMed Central (PMC2936320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936320>. Published caption: "CT scan imaging showing the textiloma located in the maxillary sinus and mimicking a cyst recurrence."
+
+## rad1-2612261616ac3-082
+- Image rocov2-train-043420: Renkonen S et al. (2017), CC BY, via PubMed Central (PMC5633621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5633621>. Published caption: "T2 fat-saturated image of bilateral fused metastatic lymph nodes. On the left the larger lymph node aggregate exhibits multifocal cystic change and extends to Levels II, III, IV, and V"
+
+## rad1-2612261616ac3-098
+- Image rocov2-train-005280: Butterfield M et al. (2015), CC BY, via PubMed Central (PMC4380385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380385>. Published caption: "In the coronal view, the abscess (arrow) can be seen within the carotid sheath, separating the jugular vein (v) from the carotid artery (a)."

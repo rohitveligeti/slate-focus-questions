@@ -304,3 +304,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261614554-080
 - Image rocov2-train-057958: Kovilazhikathu Sugathan H et al. (2012), CC BY, via PubMed Central (PMC3384938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384938>. Published caption: "Chronic Type 3 ACJ dislocation."
+
+## rad1-2612261616ac3-002
+- Image rocov2-test-006627: Faizi Z et al. (2022), CC BY, via PubMed Central (PMC9022393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022393>. Published caption: "Comminuted fracture of the right tibia."
+
+## rad1-2612261616ac3-008
+- Image rocov2-train-049168: Casiraghi A et al. (2021), CC BY, via PubMed Central (PMC8249539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249539>. Published caption: "Pelvic radiograph picture showing an obturator hip dislocation with a marginal fracture of the femoral head and an associated severe impaction area on a weight-bearing region"
+
+## rad1-2612261616ac3-029
+- Image rocov2-train-041892: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC8020614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020614>. Published caption: "Anteroposterior hip radiograph demonstrates the fractured femoral head (black arrow). No osteolysis is presented."
+
+## rad1-2612261616ac3-032
+- Image rocov2-train-052487: Leonard M et al. (2009), CC BY, via PubMed Central (PMC2878702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878702>. Published caption: "Preoperative anteroposterior radiograph of a 54-year-old female with a four-part fracture in her left proximal humerus"
+
+## rad1-2612261616ac3-033
+- Image rocov2-train-013918: Furube A et al. (2019), CC BY, via PubMed Central (PMC6509933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6509933>. Published caption: "Abdominal computed tomography showed a left iliac tumor"
+
+## rad1-2612261616ac3-042
+- Image rocov2-train-023526: Keenan KE et al. (2012), CC BY, via PubMed Central (PMC3505890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505890>. Published caption: "Radiograph from date of injury showing the right mid-shaft clavicle fracture. A 2.5 cm fragment is displaced posteriorly, but is not seen well in this radiograph."
+
+## rad1-2612261616ac3-050
+- Image rocov2-train-040581: Soeharno H et al. (2018), CC BY, via PubMed Central (PMC6137681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6137681>. Published caption: "AP radiograph of a left humerus demonstrating a lytic metastatic lesion (arrow) in the proximal diaphysis. Note the extensive cortical involvement, predisposing it to a pathological fracture."
+
+## rad1-2612261616ac3-059
+- Image rocov2-train-027158: Genena A et al. (2020), CC BY, via PubMed Central (PMC7431303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431303>. Published caption: "A lateral radiograph of the right ankle demonstrating signs of avascular necrosis of the talus (arrow)"
+
+## rad1-2612261616ac3-064
+- Image rocov2-train-058201: Stillson JE et al. (2021), CC BY, via PubMed Central (PMC8237283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237283>. Published caption: "Axial T1 fat suppression post-contrast MRI at time of index presentation demonstrating right femur diaphyseal acute osteomyelitis with extraosseous abscess and pyomyositis."
+
+## rad1-2612261616ac3-088
+- Image rocov2-test-009487: Nemunaitis JA et al. (2022), CC BY, via PubMed Central (PMC8920639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920639>. Published caption: "A coronal CTA image of bilateral thighs demonstrating a hematoma in the sartorius of the right thigh."
+
+## rad1-2612261616ac3-089
+- Image rocov2-train-034798: Hammad A et al. (2015), CC BY, via PubMed Central (PMC4689044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689044>. Published caption: "Magnetic resonance imaging scan of the left knee, taken at the day of the acute presentation, showing the leg fasciitis and myositis"
