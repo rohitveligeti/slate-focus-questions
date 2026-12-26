@@ -469,3 +469,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-068
 - Image rocov2-train-047006: Vanden Berghe S et al. (2018), CC BY, via PubMed Central (PMC6108451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108451>. Published caption: "Frontal plain radiograph of the chest, showing the Spinnaker-Sail Sign. Both lobes of the thymus are lifted and displaced into the upper mediastinum, creating a wedge-shaped opacity. This resembles a Spinnaker sail. A pneumothorax can be seen at the left lung "
+
+## rad1-2612262135cc8-040
+- Image rocov2-train-055617: Murthy V et al. (2013), CC BY, via PubMed Central (PMC3728535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728535>. Published caption: "Neonate B: Sagittal T2W image through the abdomen and pelvis demonstrates a fluid-distended vagina between urinary bladder and compressed rectum. The distal vaginal canal is abnormally narrow with only a subtle channel identified. Suspicious for vaginal stenos"

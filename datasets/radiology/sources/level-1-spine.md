@@ -667,3 +667,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-097
 - Image rocov2-train-009919: Weiss HR et al. (2009), CC BY, via PubMed Central (PMC2761858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761858>. Published caption: "Scheuermann signs on a lateral X-ray in the thoracolumbar region. The Schmorl's nodes and endplate irregularity may be so severe that lumbar Scheuermann's disease can be confused with infection, tumor, or other conditions [8]."
+
+## rad1-2612262135cc8-038
+- Image rocov2-train-003750: Ghiță RA et al. (2015), CC BY, via PubMed Central (PMC4392099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4392099>. Published caption: "Decompensated congenital scoliosis – 2 alternant hemivertebrae: T12 and L5’ with 5 normal vertebrae between them"
+
+## rad1-2612262135cc8-045
+- Image rocov2-train-038582: Kapoor N et al. (2014), CC BY, via PubMed Central (PMC4110079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110079>. Published caption: "29 year old male with unusually aggressive extraskeletal myxoid chondrosarcoma presenting in the calf. Axial FDG-PET/CT demonstrating significant FDG uptake (SUVmax 7.4) in bone metastasis in a patient with high density tumor burden."
+
+## rad1-2612262135cc8-064
+- Image rocov2-train-030103: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8136454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136454>. Published caption: "MRI showing acute compression fractures of T10 and T11Acute compression fractures of T10 and T11 with kyphotic deformity can be seen: 90% height loss at T10, 30% loss at T11. There is also some chronic compression deformity of T12. There is a ventral epidural "

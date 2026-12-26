@@ -1963,3 +1963,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-093
 - Image rocov2-train-030730: Ferrer-Santacreu EM et al. (2012), CC BY, via PubMed Central (PMC3346996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3346996>. Published caption: "Cartilage lesion in proximal tibia. Malignancy was suspected because of the size, but it turned out to be an enchondroma after biopsy."
+
+## rad1-2612262135cc8-001
+- Image rocov2-train-005630: Sioros VS et al. (2010), CC BY, via PubMed Central (PMC2919461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919461>. Published caption: "Anteroposteriorradiograph of the right humerus of a 43-year-old man sustained a transverse diaphyseal fracture after a fall during a generalized tonic-clonic attack."
+
+## rad1-2612262135cc8-003
+- Image rocov2-train-049530: Oluku J et al. (2021), CC BY, via PubMed Central (PMC7925057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925057>. Published caption: "Demonstration of a full thickness Achilles tendon rupture in the longitudinal axis.Ultrasound image from Butterfield, 2020 [15]A- Disruption of Achilles tendon, visualisation of abrupt and thickened ends. Original images authorised by respective owners"
+
+## rad1-2612262135cc8-009
+- Image rocov2-test-004761: Bhandari S et al. (2021), CC BY, via PubMed Central (PMC8794725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794725>. Published caption: "MRI of right upper extremity without contrast. The image is showing abnormal tissue and edema within the sheath of the extensor digitorum, intermediate to high signal in T2-weighted images, consistent with prominent tenosynovitis."
+
+## rad1-2612262135cc8-013
+- Image rocov2-train-044573: Papaioannou I et al. (2020), CC BY, via PubMed Central (PMC7606192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606192>. Published caption: "Anteroposterior x-ray of hip and proximal femur demonstrates intertrochanteric fracture and excessive lateral femoral bowing (21 degree). The yellow arrow shows the hip fracture, while the green arrow shows the femoral bowing."
+
+## rad1-2612262135cc8-014
+- Image rocov2-train-024924: Tran HA et al. (2007), CC BY, via PubMed Central (PMC2173901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2173901>. Published caption: "CT scan of the pelvis confirming the extensive gaseous formation tracking along the fascial planes characteristic of myonecrosis (black arrows). The formed gas also extends into the acetabular gap, giving the crescentic appearance (red arrow). Note the marked "
+
+## rad1-2612262135cc8-026
+- Image rocov2-train-035511: von Engelhardt LV et al. (2010), CC BY, via PubMed Central (PMC2873463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873463>. Published caption: "Sagittal PD-weighted TSE MRI of a 41-year-old male. A defect of more than 50% of the cartilage thickness at the medial femoral condyle is visible (white arrow). This finding is defined as grade 3 disease. A grade 2 disorder as a superficial fibrillation or ero"
+
+## rad1-2612262135cc8-053
+- Image rocov2-train-044566: Tsai CH et al. (2012), CC BY, via PubMed Central (PMC3511801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3511801>. Published caption: "The plain Merchant axial radiograph demonstrates an osteochondral fracture of the medial facet of the patella in a first-time traumatic patellar dislocation, a secondary sign of an injury to the medial patellofemoral ligament, at the patellar attachment."
+
+## rad1-2612262135cc8-058
+- Image rocov2-train-010250: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Displaced medial meniscus fragment in the medial meniscofemoral recess.Coronal FS T2-WI demonstrates shortening of the body of the medial meniscus and displacement of a meniscal fragment within the medial meniscofemoral recess (white arrow). Note adjacent bone"

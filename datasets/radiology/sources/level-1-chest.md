@@ -3772,3 +3772,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-088
 - Image rocov2-train-057666: Soydal C et al. (2014), CC BY, via PubMed Central (PMC3957965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957965>. Published caption: "67 year old male patient who had been diagnosed as squa- mous cell cancer by endoscopic biopsy of distal esophageal lesion. 18F-FDG PET/CT showed FDG uptake in distal esophageal lesion with 17.9 SUVmax and MTV was calculated as 22.22 cm3."
+
+## rad1-2612262135cc8-006
+- Image rocov2-train-029671: Lim W et al. (2008), CC BY, via PubMed Central (PMC3097699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097699>. Published caption: "A contrast enhanced CT examination of the chest showing a large heterogenously enhancing solid mass arising from the skeletal chest wall with lytic destruction of the rib and calcifications (arrows). There is a moderate-sized pleural effusion (block arrow) and"
+
+## rad1-2612262135cc8-010
+- Image rocov2-train-002925: Vetrugno L et al. (2020), CC BY, via PubMed Central (PMC7422672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422672>. Published caption: "Typical chest CT imaging appearance of COVID-19 pneumonia. High-resolution CT image of a female COVID-19 patient presenting fever with cough for 5 days shows bilateral, multifocal, and peripheral areas of pure ground-glass opacity (GGO) (arrows)"
+
+## rad1-2612262135cc8-011
+- Image rocov2-train-030002: Iwata S et al. (2021), CC BY, via PubMed Central (PMC8429537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8429537>. Published caption: "A preoperative chest computed tomography image. Thoracic computed tomography showing a left-sided pneumothorax (yellow arrow) and the pacemaker lead (yellow arrowheads) perforating the right ventricle and lung tissue neighboring a pulmonary cyst (red arrow)"
+
+## rad1-2612262135cc8-016
+- Image rocov2-train-022116: Shin HS et al. (2020), CC BY, via PubMed Central (PMC7535045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535045>. Published caption: "Primary multidrug-resistant tuberculosis with 37-year-old woman.The thin section CT (1mm slice thickness) with high-spatial-frequency algorithm and lung window setting shows thick wall cavity and subsegmental or lobular consolidation in right upper lobe. Tree-"
+
+## rad1-2612262135cc8-017
+- Image rocov2-valid-003015: Villanueva DM et al. (2022), CC BY, via PubMed Central (PMC9308497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308497>. Published caption: "Computed tomography of the chest.Computed tomography of the chest depicting a right hydropneumothorax (black arrow) with associated right lower lobe atelectasis, diffuse bilateral ground-glass opacities suggestive of a pneumonic process (black arrowheads), rig"
+
+## rad1-2612262135cc8-018
+- Image rocov2-train-056205: Albakri M et al. (2021), CC BY, via PubMed Central (PMC7886481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7886481>. Published caption: "Chest X ray at presentation showed complete opacification of the left hemithorax consistent with massive pleural effusion. The mediastinum appears shifted to the right side."
+
+## rad1-2612262135cc8-034
+- Image rocov2-train-001184: Radulescu IM et al. (2014), CC BY, via PubMed Central (PMC4233438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4233438>. Published caption: "Multiple lung metastases on a 72yo patient treated for cervix tumor"
+
+## rad1-2612262135cc8-039
+- Image rocov2-train-043645: Hashmi R (2019), CC BY, via PubMed Central (PMC6352052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6352052>. Published caption: "Contrast enhanced CT of the chest obtained in a patient with Hodgkin lymphoma shows a confluent mass (arrows) in the mediastinum anteriorly. The mass indents the superior aspect of the left brachiocephalic vein (asterisk). Small amount of pleural effusion is s"
+
+## rad1-2612262135cc8-042
+- Image rocov2-train-043120: Seegobin K et al. (2017), CC BY, via PubMed Central (PMC5646314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5646314>. Published caption: "Axial section chest CT showing consolidation in the left lingual with air bronchograms consistent with lobar pneumonia, without pleural effusion."
+
+## rad1-2612262135cc8-063
+- Image rocov2-train-016388: Gündüz Y et al. (2021), CC BY, via PubMed Central (PMC8283471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283471>. Published caption: "In the chest CT of the patient (64 years age, female, with diabetes mellitus and chronic renal disease), it was seen that there was marked right lower paratracheal (4R) lymphadenopathy in the noncontrast axial section.White arrow: lymphadenopathy."
+
+## rad1-2612262135cc8-070
+- Image rocov2-train-000112: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC8367390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367390>. Published caption: "Chest radiograph demonstrating a right-sided pneumothorax (red arrow), a right-sided apical cavitary lesion (yellow arrow), a chemotherapy port (blue arrow), a PICC line (green arrow), and a pigtail catheter (white arrow).PICC: peripherally inserted central ca"

@@ -1144,3 +1144,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-098
 - Image rocov2-train-047046: Hahn SY et al. (2017), CC BY, via PubMed Central (PMC5752494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752494>. Published caption: "A 52-year-old woman with a papillary thyroid carcinoma with BRAF mutation in right thyroid lobe. Transverse (A) and longitudinal (B) ultrasonographic images show a 2.2-cm solid mass with spiculated margin, irregular shape, hypoechogenicity, non-parallel orient"
+
+## rad1-2612262135cc8-023
+- Image rocov2-train-006131: Danapal P et al. (2021), CC BY, via PubMed Central (PMC8310900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8310900>. Published caption: "CECT orbit shows left periorbital soft tissue thickening and enhancement suggestive of inflammatory/infective changes. There is also lens dislocation probably due to the breakdown of zonular fibers by Klebsiella pneumoniae.CECT: contrast-enhanced computed tomo"
+
+## rad1-2612262135cc8-066
+- Image rocov2-train-014503: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Orbital cellulitis: axial post-contrast T1WI shows enhancement of the abnormal soft tissue (arrow)T1WI - T1-weighted image"

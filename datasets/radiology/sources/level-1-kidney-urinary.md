@@ -1354,3 +1354,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-085
 - Image rocov2-train-027686: Sidhu HS et al. (2021), CC BY, via PubMed Central (PMC7869122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869122>. Published caption: "Herlyn–Werner–Wunderlich syndrome in a 31-year-old female. Intravenous pyelogram revealed absent right kidney and normal sized functioning left kidney."
+
+## rad1-2612262135cc8-025
+- Image rocov2-train-022027: Granata A et al. (2021), CC BY, via PubMed Central (PMC7826835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826835>. Published caption: "A patient suffering from flank pain, varicocele, and hematuria evaluated at the ultrasound (US) laboratory of the Nephrology and Dialysis Unit. The axial grayscale sonogram demonstrates the anatomical relationships between the left renal vein, aorta, and super"
+
+## rad1-2612262135cc8-036
+- Image rocov2-train-044902: Rehder P et al. (2014), CC BY, via PubMed Central (PMC4166646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166646>. Published caption: "Severe extravasation of contrast solution into the soft tissues is shown (white arrows), yet demonstrating an intact bladder. In the presence of a longitudinal urethral injury contrast solution runs freely into the surrounding soft tissues. The bladder is “pus"
+
+## rad1-2612262135cc8-049
+- Image rocov2-train-050825: Patel PA et al. (2021), CC BY, via PubMed Central (PMC7790992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7790992>. Published caption: "Non-flow limiting dissection. Angiography right renal artery demonstrating a lucent dissection flap with normal distal renal perfusion consistent with a non-flow limiting dissection (arrow)"
+
+## rad1-2612262135cc8-052
+- Image rocov2-train-005219: Benamran D et al. (2017), CC BY, via PubMed Central (PMC5366758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366758>. Published caption: "Digital subtracted angiography at early arterial phase showing an hypertrophic aneurysmal left renal artery. White arrow points to a aneurysmal dilatation at the level of the arteriovenous fistula corresponding to the interposition of a chronic pseudoaneurysm "
+
+## rad1-2612262135cc8-057
+- Image rocov2-train-026247: Petralia G et al. (2012), CC BY, via PubMed Central (PMC3345940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3345940>. Published caption: "High-resolution T2-weighted image of the prostate. PCa appeared as a lenticular low-signal intensity lesion of the anterior fibromuscular stroma infiltrating into the transitional zone."

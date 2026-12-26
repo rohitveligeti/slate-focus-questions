@@ -388,3 +388,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-096
 - Image rocov2-test-001313: Livingston JK et al. (2021), CC BY, via PubMed Central (PMC8610478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610478>. Published caption: "Coronal view of contrast-enhanced computed tomography in a woman with four days of right lower quadrant/pelvic pain, showing the “whirlpool sign” of ovarian torsion (black arrow), confirmed at laparoscopy. Also shown is 10 × 15 centimeter (cm) right ovarian cy"
+
+## rad1-2612262135cc8-031
+- Image rocov2-test-007084: Ghassa A et al. (2022), CC BY, via PubMed Central (PMC9459097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9459097>. Published caption: "Axial view of the abdominal computed tomography in the venous phase with intravenous and oral contrast media showing a massive septated cystic complex of the ovaries that measures up to 40 × 15 × 23 cm. The structure fills the pelvis and extends to the epigast"
+
+## rad1-2612262135cc8-050
+- Image rocov2-train-016567: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3914485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914485>. Published caption: "A 35 year old lady with a history of 5 year of infertility and family tuberculosis history.HSG shows Small irregular hypo plastic uterine cavity. (Dwarf uterus) Spillage of contrast media up to isthmus region of both tubes, under pressure is detected. Pipe-lik"
+
+## rad1-2612262135cc8-051
+- Image rocov2-train-015276: Handley KF et al. (2020), CC BY, via PubMed Central (PMC7755558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755558>. Published caption: "Sagittal (SAG) ultrasound of cervical ectopic pregnancy at 13 weeks 3 days’ gestation, demonstrating an hourglass-shaped uterus with a ballooned endocervical canal, gestational tissue at the level of the cervix, and empty uterine cavity."

@@ -3751,3 +3751,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-099
 - Image rocov2-train-037028: Uçar A et al. (2013), CC BY, via PubMed Central (PMC3759308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759308>. Published caption: "29-year-old man with pT. 4N. 1 rectal cancer. First observerstaged the tumor as T3N2, second observer staged as T4N2 in thepreoperative MR imaging. Two observers accurately predicted CRMinvolvement. T2-weighted para-axial MR image shows the tumor withmesorecta"
+
+## rad1-2612262135cc8-002
+- Image rocov2-train-055326: Sechrist E et al. (2021), CC BY, via PubMed Central (PMC8377551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8377551>. Published caption: "Coronal CT maximum intensity projection demonstrates a right inguinal hernia containing the appendix, consistent with an Amyand hernia (green arrow). Oral contrast is present in the bowel and appendix (color version of figure is available online)."
+
+## rad1-2612262135cc8-008
+- Image rocov2-train-027699: Bouchagier K et al. (2018), CC BY, via PubMed Central (PMC5926517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5926517>. Published caption: "Chest X-ray performed immediately after admission to the Emergency Department. A large part of the small intestine has been transported to the right hemithorax causing functional right pneumonectomy. This image is in accordance with the clinical findings of th"
+
+## rad1-2612262135cc8-015
+- Image rocov2-test-007681: Vara-Luiz F et al. (2022), CC BY, via PubMed Central (PMC9464349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464349>. Published caption: "Abdominal computed tomography with contrast showing acute pancreatitis with diffuse swelling of the pancreas (P) and retropancreatic fluid collection with no signs of necrosis (arrow)."
+
+## rad1-2612262135cc8-019
+- Image rocov2-train-040428: Kanogawa N et al. (2013), CC BY, via PubMed Central (PMC3867862) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867862>. Published caption: "Computed tomography on admission showed atrophic liver and mild splenomegaly. There was moderate ascites but no evidence of cirrhosis."
+
+## rad1-2612262135cc8-020
+- Image rocov2-valid-007131: Yahya HA et al. (2022), CC BY, via PubMed Central (PMC9508895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508895>. Published caption: "Computerized tomography (CT) scan of the abdomen. CT scan of the abdomen showed extensive inflammatory stranding in the lower abdomen and pelvis centered in the right lower quadrant and a thick-walled fluid collection (as indicated by the arrow) in the pelvis "
+
+## rad1-2612262135cc8-028
+- Image rocov2-train-018485: Qasim Agha O et al. (2020), CC BY, via PubMed Central (PMC7479473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479473>. Published caption: "An area of hypodensity involving the right half of the spleen consistent with splenic infarction (arrow)."
+
+## rad1-2612262135cc8-037
+- Image rocov2-test-002337: Arunpriyandan V et al. (2022), CC BY, via PubMed Central (PMC9199561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199561>. Published caption: "Ultrasound of the abdomen revealing hepatic abscess. Arrow indicates a hypoechoic solitary lesion measuring 4.6 × 5.7 cm in size in the subdiaphragmatic region of the right lobe of the liver (segment vii) favoring liver abscess."
+
+## rad1-2612262135cc8-041
+- Image rocov2-train-024893: Giambelluca D et al. (2019), CC BY, via PubMed Central (PMC6386757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6386757>. Published caption: "Acute epiploic appendagitis in a 40-year-old man. Axial non-contrast CT image demonstrates a fatty ovoid lesion with high density rim (arrow) that abuts the sigmoid colon and contain central focal area of hyperattenuation (curved arrow), consistent with the “c"
+
+## rad1-2612262135cc8-047
+- Image rocov2-train-056711: Wilson S et al. (2011), CC BY, via PubMed Central (PMC3166045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3166045>. Published caption: "Ultrasound image of periportal fibrosis in S. mansoni infection.The image was taken during ultrasound examination of a study cohort from Piida village on the shores of Lake Albert, Uganda, in March 2004 and illustrates liver texture pattern C with “pipe-stems."
+
+## rad1-2612262135cc8-048
+- Image rocov2-valid-009505: Navarro F et al. (2022), CC BY, via PubMed Central (PMC9481408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481408>. Published caption: "Computed tomography of the thorax, abdomen, and pelvis. Coronal reconstruction showing a giant HH involving the stomach and part of the duodenum and transverse colon. The blue arrow corresponds to the esophagus compressed by the hiatal hernia; the red arrow co"
+
+## rad1-2612262135cc8-059
+- Image rocov2-train-025312: Mehrzad H et al. (2013), CC BY, via PubMed Central (PMC4890878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4890878>. Published caption: "A PTC performed in a post-liver transplant patient with suspected biliary stenosis demonstrates a significant narrowing within the transplanted common bile duct (yellow arrows). A drainage catheter had previously been placed into a liver abscess."
+
+## rad1-2612262135cc8-061
+- Image rocov2-test-005259: Uchida K et al. (2022), CC BY, via PubMed Central (PMC9439774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439774>. Published caption: "Abdominal computed tomography showing large hepatocellular carcinoma before atezolizumab plus bevacizumab treatment."
+
+## rad1-2612262135cc8-062
+- Image rocov2-train-044326: Chu H et al. (2015), CC BY, via PubMed Central (PMC4511991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4511991>. Published caption: "CT scan showed that patients was complicated with portal thrombosis at 4.5 months post-operatively"
+
+## rad1-2612262135cc8-067
+- Image rocov2-train-022382: Abdelmohsen M et al. (2021), CC BY, via PubMed Central (PMC7873518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873518>. Published caption: "Fifty-eight-year-old COVID-19 male patient isolated in the medical ward then presented with abdominal distention. MDCT study shows positive target sign in small bowel loop segments in the left side of the abdomen (arrows) with submucosal edema and mucosal hype"
+
+## rad1-2612262135cc8-071
+- Image rocov2-test-007169: Hossain S et al. (2021), CC BY, via PubMed Central (PMC8727117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727117>. Published caption: "Computed tomography of the abdomen and pelvis with intravenous contrast in the transverse section showing rim-enhancing fluid-filled collections in hepatic segments 4A and 4B, 6 cm by 4.6 cm in size in the greatest axial dimensions. There are several smaller, "

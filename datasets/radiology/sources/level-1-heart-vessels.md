@@ -2791,3 +2791,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-092
 - Image rocov2-valid-007080: Batra R et al. (2022), CC BY, via PubMed Central (PMC9217719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217719>. Published caption: "CT chest coronal reformatted image without contrast demonstrating small-to-moderate-sized pericardial effusion.Arrow pointing to pericardial effusion.CT: computerized tomography"
+
+## rad1-2612262135cc8-004
+- Image rocov2-train-011678: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "Simultaneous presence of an intramural hematoma in the descending thoracic aorta (arrow), changing into a classic aortic dissection in the abdominal aorta (arrowhead) in a 61-year-old woman. An intramural hematoma can always evolve into a classic aortic dissec"
+
+## rad1-2612262135cc8-005
+- Image rocov2-train-040121: Cypierre A et al. (2012), CC BY, via PubMed Central (PMC3353206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3353206>. Published caption: "Contrast-enhanced thoracic CT scan: circumferential pericardial effusion without other anormalities, in particular aortic lesion."
+
+## rad1-2612262135cc8-007
+- Image rocov2-train-039308: Al Sinani A et al. (2021), CC BY, via PubMed Central (PMC8346263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346263>. Published caption: "A cut of CT pulmonary angiography image showing filling defects in the pulmonary vasculature. A saddle embolus in the pulmonary artery extending into the left and right main pulmonary artery. Large embolus of interlobar, lobar, segmental, subsegmental left and"
+
+## rad1-2612262135cc8-022
+- Image rocov2-valid-005651: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "A 61-year-old male patient with a hydatid cyst resulting from contact with an animal. Chest CT showing a hydatid cyst with lobulated contours filling the right atrium (yellow arrow). Additional lesions consistent with hydatid cysts were detected in the lung (w"
+
+## rad1-2612262135cc8-027
+- Image rocov2-train-001044: Allen CM et al. (2010), CC BY, via PubMed Central (PMC2954374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954374>. Published caption: "Anterioposterior chest radiograph on a 43-year-old man treated with highly active antiretroviral therapy for over 8 years who presented with increasing shortness of breath over the past 3 months that had suddenly worsened, prompting hospital admission. The che"
+
+## rad1-2612262135cc8-032
+- Image rocov2-test-006713: Moosavi J et al. (2022), CC BY, via PubMed Central (PMC8807733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807733>. Published caption: "Flouroscopy during aortic root injection showed a huge pseudoaneurysm, probably at previous surgical clamp site. A Pseudoaneurysm, (B) ascending aorta, (C) sinus of Valsalva, (D) suture of sternotomy"
+
+## rad1-2612262135cc8-033
+- Image rocov2-train-005743: Victor S et al. (2021), CC BY, via PubMed Central (PMC8310738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8310738>. Published caption: "Coronary angiography demonstrating aneurysmal large right coronary with possible layered thrombus"
+
+## rad1-2612262135cc8-035
+- Image rocov2-train-049664: Xu G et al. (2013), CC BY, via PubMed Central (PMC3750226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750226>. Published caption: "Preoperative, transthoracic echocardiographic scan (parasternal short-axis view of aortic root). A tumor measuring approximately 5cm × 5cm and extending from the right ventricle to the pulmonary valve can be seen (arrow)."
+
+## rad1-2612262135cc8-055
+- Image rocov2-train-035069: Rao PS (2021), CC BY, via PubMed Central (PMC8225092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8225092>. Published caption: "Echocardiogram in a parasternal long short axis view of a baby with hypoplastic left heart syndrome illustrates a small left ventricle (LV), a severely hypoplastic aorta (Ao) (arrow), and an enlarged right ventricle (RV). LA, left atrium."
+
+## rad1-2612262135cc8-060
+- Image rocov2-train-049862: Pulling TM et al. (2008), CC BY, via PubMed Central (PMC2605764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2605764>. Published caption: "Axial image from CTA demonstrating a 3.9 cm aneurysm of the proximal aspect of the saphenous vein graft in the right AV groove (white arrow). Contrast opacification is seen in the lumen with mass effect on the adjacent native RCA (black arrow). Contrast can be"
+
+## rad1-2612262135cc8-065
+- Image rocov2-train-056286: Figlewicz MR et al. (2020), CC BY, via PubMed Central (PMC7682919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682919>. Published caption: "Portable anteroposterior chest x-ray demonstrating cardiomegaly (white arrow) without pleural effusion, pneumothorax, or focal consolidation"
+
+## rad1-2612262135cc8-068
+- Image rocov2-train-014056: Nicolazzi MA et al. (2015), CC BY, via PubMed Central (PMC4985366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4985366>. Published caption: "Axial contrast-enhanced computed tomography scan image of the chest showing pericardial effusion (∗) and soft tissue involving right atrioventricular groove, extending to right ventricular free wall and right atria (arrow)."
+
+## rad1-2612262135cc8-069
+- Image rocov2-train-037058: Dwyer KH et al. (2017), CC BY, via PubMed Central (PMC5965237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965237>. Published caption: "Suprasternal notch short-axis view performed on point-of-care ultrasound in elderly patient presenting to the emergency department after a syncopal event; aortic arch (arrow) with dissection flap (stars)."

@@ -1699,3 +1699,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621274b9-065
 - Image rocov2-train-002760: He X et al. (2017), CC BY, via PubMed Central (PMC5626171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5626171>. Published caption: "Feeding VesselsMRI with contrast demonstrating the blood supply to the meningioma in a 36-year-old male. This CPA meningioma had many adjacent vessels (short arrow) and perforating vessels (long arrow).CPA: cerebellopontine angle; MRI: magnetic resonance imagi"
+
+## rad1-2612262135cc8-012
+- Image rocov2-valid-001159: Tang PLY et al. (2022), CC BY, via PubMed Central (PMC8901515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901515>. Published caption: "Post-gadolinium-based contrast-enhanced T1-weighted axial image shows a ring enhancing lesion, in this case a glioblastoma. The peripheral enhancement is caused by accumulation of the contrast agent due to disruption of the BBB"
+
+## rad1-2612262135cc8-021
+- Image rocov2-test-006065: Lombardi G et al. (2022), CC BY, via PubMed Central (PMC9367474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9367474>. Published caption: "Surgical approaches to pineal region tumors: Endoscopic transventricular third ventriculostomy and biopsy with CSF sampling (A), interhemispheric parietal approach (B), suboccipital transtentorial approach (C), and supracerebellar infratentorial approach (D)."
+
+## rad1-2612262135cc8-024
+- Image rocov2-train-059061: Di L et al. (2020), CC BY, via PubMed Central (PMC7805504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805504>. Published caption: "Axial CT indicating post-operative day one bilateral RCH in the superior cerebellum. RCH: remote cerebellar hemorrhage"
+
+## rad1-2612262135cc8-029
+- Image rocov2-train-053959: Lane RJ et al. (2013), CC BY, via PubMed Central (PMC3639158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639158>. Published caption: "Patient 15. Secondary cough headache. Meningioma at right petrous apex. The patient was neurologically normal but had a positive modified Valsalva test."
+
+## rad1-2612262135cc8-030
+- Image rocov2-valid-000260: Sorteberg W et al. (2022), CC BY, via PubMed Central (PMC8761147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761147>. Published caption: "Oblique projection of a dAVF (white arrow) with leptomeningeal drainage of Djindjian type IV. Cerebral angiography with contrast in the occipital artery (left two red arrows) and middle meningeal artery (right two red arrows) supplying the fistula and retrogra"
+
+## rad1-2612262135cc8-043
+- Image rocov2-train-011449: Dilrukshi MD et al. (2017), CC BY, via PubMed Central (PMC5292142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5292142>. Published caption: "T1-weighted contrast-enhanced magnetic resonance imaging of the brain demonstrates a well-defined craniopharyngioma (arrow) within the pituitary fossa with suprasellar extension. The pituitary gland is compressed and the pituitary stalk is displaced by the tum"
+
+## rad1-2612262135cc8-044
+- Image rocov2-train-055441: Chaudhuri MA et al. (2021), CC BY, via PubMed Central (PMC8279908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279908>. Published caption: "MRI brain with abnormal T2 signal in the bilateral medial temporal lobes (white arrows) concerning for autoimmune or infectious encephalitis.MRI: magnetic resonance imaging"
+
+## rad1-2612262135cc8-046
+- Image rocov2-train-051409: Ogunneye O et al. (2012), CC BY, via PubMed Central (PMC3319422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3319422>. Published caption: "MRI findings in the brain of a patient with posterior reversible encephalopathy syndrome. Multifocal, T2-weighted, hyperintense lesions are present within the parasagittal posterior parietal lobe, both cerebellar hemispheres, and the occipital lobes bilaterall"
+
+## rad1-2612262135cc8-054
+- Image rocov2-valid-004778: Qurban Q et al. (2022), CC BY, via PubMed Central (PMC8733037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8733037>. Published caption: "– (yellow arrow): Axial CT image shows midline open communication of the fourth ventricle with a large cystic posterior fossa. The cerebellar hemisphere is hypoplastic representing dandy walker malformation (purple arrow): The temporal horns of the lateral ven"
+
+## rad1-2612262135cc8-056
+- Image rocov2-train-020515: Holmes E et al. (2021), CC BY, via PubMed Central (PMC7856551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856551>. Published caption: "Axial MRI slice from the fluid-attenuated inversion recovery (FLAIR) image, demonstrating a single infarct in the territory of the inferior division of the right middle cerebral artery. The FLAIR image shows differences in the transverse relaxation time of tis"
