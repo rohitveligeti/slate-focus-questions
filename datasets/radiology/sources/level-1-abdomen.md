@@ -2998,3 +2998,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-081
 - Image rocov2-train-045463: Wang YQ et al. (2014), CC BY, via PubMed Central (PMC4012710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4012710>. Published caption: "Contrast enhanced CT confirmed portal vein thrombosis formation."
+
+## rad1-261226212896b-014
+- Image rocov2-valid-007664: Damiani G et al. (2022), CC BY, via PubMed Central (PMC8887548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8887548>. Published caption: "Case 2. Contrast-enhanced abdominal CT scan. This shows a heterogeneous mass on the posterior wall of the antrum, part of the stomach (the white cross inside the tumor is to show the borders of the tumor because it is heterogeneous)."
+
+## rad1-261226212896b-018
+- Image rocov2-train-016872: Caserta NMG et al. (2021), CC BY, via PubMed Central (PMC7863710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863710>. Published caption: "Coronal CT in the portal phase showing an incarcerated left inguinal hernia containing a jejunal loop, complicated by intestinal obstruction. Note the distention of the proximal bowel loops."
+
+## rad1-261226212896b-020
+- Image rocov2-train-024207: Lee AHH et al. (2019), CC BY, via PubMed Central (PMC6697923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6697923>. Published caption: "Computed tomography of the abdomen a month after surgical decompression revealed a large retroperitoneal collection seen within lesser sac between pancreatic tail and stomach, consistent with walled-off necrosis. Axial view"
+
+## rad1-261226212896b-021
+- Image rocov2-train-026542: Recinos LM et al. (2021), CC BY, via PubMed Central (PMC7891802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7891802>. Published caption: "CT scan of the abdomen and pelvis transverse plane.Right retroperitoneal mass (red arrow). Acute pancreatitis with stranding involving the head of the pancreas (yellow thin arrow) and tail (yellow thick arrow). Pancreatic ducts are not visualized."
+
+## rad1-261226212896b-029
+- Image rocov2-train-043009: Nagakari K et al. (2021), CC BY, via PubMed Central (PMC8026799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026799>. Published caption: "Late-phase contrast-enhanced CT. Target sign is detected in the small intestine in right lower abdomen (arrow), which indicates intussusception. The small intestine is diffusely dilated. No ascites or intestinal ischemic changes are seen"
+
+## rad1-261226212896b-031
+- Image rocov2-train-027884: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7444849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444849>. Published caption: "CT scan of the abdomen A coronal section of the abdominal CT scan showing massive hepatomegaly with the right lobe (white arrow) pushing down the bowel and the left lobe of liver extending up to the left upper quadrant of the abdomen (white arrowhead)."
+
+## rad1-261226212896b-038
+- Image rocov2-train-009330: Cull S et al. (2017), CC BY, via PubMed Central (PMC5368371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5368371>. Published caption: "MRI image of an arterially enhanced lesion representing hepatocellular carcinoma seen with washout and delayed capsular enhancement. The tumor measures 2.2 cm in diameter and is located on segment 7 of the liver in close proximity to the tendinous portion of t"
+
+## rad1-261226212896b-039
+- Image rocov2-valid-001056: Li N et al. (2022), CC BY, via PubMed Central (PMC8742855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742855>. Published caption: "Contrast enhanced axial CT abdomen of a 64-year-old female with hepatic abscess (circled) shows an ill-defined, mix density lesion with heterogenous enhancement in the right lobe of the liver. It is to be noted that distinction between an abscess and a necroti"
+
+## rad1-261226212896b-042
+- Image rocov2-train-020723: Nwanji V et al. (2021), CC BY, via PubMed Central (PMC8115192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8115192>. Published caption: "Computed tomography (CT) abdomen/pelvis without contrast showing phlegmon from acute diverticulitis. It was also noted that the peritoneal dialysis catheter terminated in the left lower quadrant with tip adjacent to inflammatory changes and the phlegmon (in re"
+
+## rad1-261226212896b-043
+- Image rocov2-train-035580: Coles M et al. (2021), CC BY, via PubMed Central (PMC8041523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8041523>. Published caption: "Coronal section of computed tomography without contrast of the abdomen and pelvis demonstrating significant dilation of the colon proximal to the colonic anastomosis from prior sigmoidectomy consistent with an obstructing anastomotic stricture."
+
+## rad1-261226212896b-047
+- Image rocov2-train-003184: Martínez DP et al. (2008), CC BY, via PubMed Central (PMC2396155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2396155>. Published caption: "Axial computerized tomography: edematous pancreatitis, without necrosis foci, abscesses, hemorrhage, pseudocysts, associated with liquid deposits in the pararenal region."

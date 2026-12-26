@@ -2383,3 +2383,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-088
 - Image rocov2-test-008620: Kaeley N et al. (2022), CC BY, via PubMed Central (PMC9399661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399661>. Published caption: "CT aortogram showing Stanford type A aortic dissection (arrow) (axial view)"
+
+## rad1-261226212896b-013
+- Image rocov2-train-015614: Zeng Y et al. (2021), CC BY, via PubMed Central (PMC8084032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8084032>. Published caption: "CMR. Cardiac magnetic resonance imaging (CMR) showed a diffuse transmural late gadolinium enhancement (LGE) in ventricular walls. Cardiac magnetic resonance imaging showed a diffused transmural LGE in both ventricular walls which suggested cardiac amyloidosis."
+
+## rad1-261226212896b-015
+- Image rocov2-train-000262: Krokidis M et al. (2009), CC BY, via PubMed Central (PMC2769303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769303>. Published caption: "The 5.5 × 3.9 cm pseudoaneurysm 41 days after biopsy."
+
+## rad1-261226212896b-016
+- Image rocov2-train-058811: Liyen Cartelle A et al. (2020), CC BY, via PubMed Central (PMC7593120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7593120>. Published caption: "Angiography of the celiac axis demonstrated a large distal splenic artery pseudoaneurysm near the splenic hilum (blue arrow) with large volume active bleeding into the gastric lumen (yellow star) likely due to arterial erosion from a known gastric tumor. An ad"
+
+## rad1-261226212896b-022
+- Image rocov2-train-039934: Galvis C et al. (2018), CC BY, via PubMed Central (PMC6174791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6174791>. Published caption: "Aortic aneurysm."
+
+## rad1-261226212896b-025
+- Image rocov2-train-010650: Kumpati GS et al. (2014), CC BY, via PubMed Central (PMC3984718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3984718>. Published caption: "Occlusive thrombus within the distal portion of the aortic endograft following cessation of anticoagulation."
+
+## rad1-261226212896b-033
+- Image rocov2-train-017235: Patel S et al. (2008), CC BY, via PubMed Central (PMC2584657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584657>. Published caption: "Lower limb angiogram showing the presence of a large aneurysm in the posterior tibial artery with normal surrounding leg arteries and branches. No angiographical evidence of atherosclerotic disease."
+
+## rad1-261226212896b-035
+- Image rocov2-test-006850: Filomena D et al. (2022), CC BY, via PubMed Central (PMC9299360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299360>. Published caption: "Contrast-enhanced 3D MR angiography. Forty-year-old woman known with Takayasu disease treated with steroids and immunosuppressive therapy (Imuran). At coronal MIP a focal high-grade narrowing of the right subclavian (thin arrows) and less severe stenosis of th"
+
+## rad1-261226212896b-040
+- Image rocov2-train-046935: Lacalzada J et al. (2013), CC BY, via PubMed Central (PMC3765988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765988>. Published caption: "At 6 months after discharge, transthoracic echocardiography showed recurrence of apical thrombus, and the same abnormalities of left ventricular segmental contraction observed at 4 months after discharge."

@@ -1513,3 +1513,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-073
 - Image rocov2-train-025293: Kanata S et al. (2018), CC BY, via PubMed Central (PMC5831315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831315>. Published caption: "Initial posttraumatic anteroposterior radiograph of the left femur. Congenital hip disease and spiral shaft fracture of the proximal third of the femur are revealed."
+
+## rad1-261226212896b-001
+- Image rocov2-train-034642: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Ossification of the calcaneal tendon. Lateral X-ray of the ankle showing ossification of the calcaneal tendon after surgery to repair a tear, with an organization typical of mature bone (cortical and medullary spaces)."
+
+## rad1-261226212896b-006
+- Image rocov2-valid-006284: Ochi J et al. (2022), CC BY, via PubMed Central (PMC9068663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068663>. Published caption: "A 60-year-old female patient with sarcoidosis who had been treated with steroids for years. A reformatted CT coronal image shows multiple lesions with a serpiginous sclerotic border (arrows), which corresponds to lesions of AVN/bone infarction"
+
+## rad1-261226212896b-026
+- Image rocov2-train-052825: Azarkane M et al. (2014), CC BY, via PubMed Central (PMC4178312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4178312>. Published caption: "Lateral radiograph of the ankle showing medial subtalar dislocation without fractures."
+
+## rad1-261226212896b-046
+- Image rocov2-train-054788: Ghorbani Abdehgah A et al. (2016), CC BY, via PubMed Central (PMC4969564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969564>. Published caption: "Coronal T2-weighted MRI shows a lobulated well-defined mass in right anterior chest wall arising from medial clavicle with bony destruction and upward extension to supraclavicular region consistent with chondrosarcoma."

@@ -373,3 +373,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-065
 - Image rocov2-valid-006154: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Pneumatosis (arrow)."
+
+## rad1-261226212896b-002
+- Image rocov2-train-024327: Pereda A et al. (2013), CC BY, via PubMed Central (PMC3848564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3848564>. Published caption: "Right hand in a non adult individual with heterozygous mutation in PTHLH. Severe shortening of IV and V metacarpals is clearly observed (courtesy of Dr. Cécile Teinturier-Thomas, personal collection; Dr. Caroline Silve, molecular diagnosis, unpublished case)."

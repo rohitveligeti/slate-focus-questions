@@ -2983,3 +2983,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-090
 - Image rocov2-train-013455: Akimoto M et al. (2011), CC BY, via PubMed Central (PMC3335636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335636>. Published caption: "Chest X-ray showing pleural effusion 53 days postburn."
+
+## rad1-261226212896b-011
+- Image rocov2-train-042255: Naranjo M et al. (2021), CC BY, via PubMed Central (PMC8161029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161029>. Published caption: "High-resolution chest CT image demonstrating bilateral peripheral interlobular septal thickening and cystic changes, more predominant in the lower lobes, compatible with systemic sclerosis interstitial lung disease (SSc-ILD) associated pulmonary hypertension ("
+
+## rad1-261226212896b-027
+- Image rocov2-train-035138: Yuan MK et al. (2014), CC BY, via PubMed Central (PMC4022395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022395>. Published caption: "High resolution CT with 1 mm slice-thickness of a 92 –year-old female with NTM ( Mycobacterium avium complex ) lung disease demonstrating the bronchiectasis and cystic changes at left upper and lower lobes and at right lower lobe."
+
+## rad1-261226212896b-030
+- Image rocov2-test-003263: Damázio LOA et al. (2022), CC BY, via PubMed Central (PMC8993179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993179>. Published caption: "A 60-year-old man who presented with a 15-day history of a productive cough in the tenth month post-transplantation. CT scan showing a bronchopneumonia pattern with multifocal centrilobular nodules beginning to coalesce, forming small foci of consolidation, th"
+
+## rad1-261226212896b-034
+- Image rocov2-train-046655: Gillespie M et al. (2020), CC BY, via PubMed Central (PMC7434282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434282>. Published caption: "Crazy-paving pattern noted on computed tomography chest of coronavirus disease 2019 patient as manifested by multiple, patchy ground-glass opacities with reticular and interlobular septal thickening and intralobular lines in the axial plane. Crazy-paving patte"
+
+## rad1-261226212896b-036
+- Image rocov2-train-049534: Shaik IH et al. (2015), CC BY, via PubMed Central (PMC4674589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4674589>. Published caption: "Contrast CT of the thorax showing moderate size left sided pleural effusion (blue arrow) and bilateral silicone implants with intact capsule (red arrows)."
+
+## rad1-261226212896b-041
+- Image rocov2-train-016306: Holden VK et al. (2016), CC BY, via PubMed Central (PMC4790420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4790420>. Published caption: "CT chest with contrast shows a focus within the inferior right upper lobe with a prominent feeding artery 2.9 mm in diameter, consistent with an arteriovenous malformation."
+
+## rad1-261226212896b-045
+- Image rocov2-train-025393: Kunihiro Y et al. (2021), CC BY, via PubMed Central (PMC8093369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093369>. Published caption: "A 60-year-old man with pneumocystis pneumonia under treatment for acute lymphoid leukemia. High-resolution computed tomography shows extensive ground-glass attenuation with a mosaic pattern"

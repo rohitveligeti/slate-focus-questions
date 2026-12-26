@@ -1126,3 +1126,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-085
 - Image rocov2-train-022563: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Hydronephrosis with dilated anechoic pelvis and calyces, along with cortical atrophy. The width of a calyx is measured on the US image in the longitudinal scan plane, and illustrated by ‘+’ and a dashed line."
+
+## rad1-261226212896b-007
+- Image rocov2-valid-004525: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 3: Coronal non-contrast view showing interval worsening in right renal emphysematous pyelonephritis with increased air throughout the kidney. Day three of hospital admission.EPN: emphysematous pyelonephritis"
+
+## rad1-261226212896b-028
+- Image rocov2-train-006544: Weichert S et al. (2012), CC BY, via PubMed Central (PMC3342153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342153>. Published caption: "Renal ultrasound. Hyperechogenic renal parenchyma due to persistent Candida pyelonephritis and massive pelviectasis."

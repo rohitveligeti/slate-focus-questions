@@ -850,3 +850,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-071
 - Image rocov2-test-009334: Erwin DZ et al. (2022), CC BY, via PubMed Central (PMC8923046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923046>. Published caption: "CT neck with contrast White arrow demonstrates the left fourth branchial cleft cyst tracking towards the left pyriform sinus."
+
+## rad1-261226212896b-009
+- Image rocov2-train-032327: Ünver Tuhan H et al. (2015), CC BY, via PubMed Central (PMC4439898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4439898>. Published caption: "Axial unenhanced computed tomography image at the level of the orbits shows displaced fractures through the nasal bridge, ethmoid sinus walls, nondisplaced fracture through the right lateral orbital wall and depicts a fracture extension through the skull base "
+
+## rad1-261226212896b-012
+- Image rocov2-train-047794: Yamamoto S et al. (2019), CC BY, via PubMed Central (PMC6701314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701314>. Published caption: "A panoramic radiograph obtained before the extraction. The radiograph shows that the right lower third molar was horizontal (Pell and Gregory Class I, position A). There are no prior bone lesions associated with the molar, such as cyst and tumor."
+
+## rad1-261226212896b-019
+- Image rocov2-train-039023: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 24-year-old human immunodeficiency virus-negative male with aplastic anaemia presented with bilateral neck swelling. Lymph node biopsy confirmed tuberculous lymphadenitis. Coronal post-contrasted computed tomography of the neck demonstrated multiple, bilater"
+
+## rad1-261226212896b-023
+- Image rocov2-valid-004171: Ozbek L et al. (2021), CC BY, via PubMed Central (PMC8695659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8695659>. Published caption: "CT neck with contrast 20 days post-operatively showing a complex abscess in the left neck."
+
+## rad1-261226212896b-037
+- Image rocov2-train-014451: Kethireddy N et al. (2019), CC BY, via PubMed Central (PMC6453619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6453619>. Published caption: "Computed tomography scan of the internal auditory canal (IAC) without intravenous (IV) contrast demonstrating fluid in the middle ear and multiple left mastoid sinus air cells (white arrow) consistent with otomastoiditis."
+
+## rad1-261226212896b-044
+- Image rocov2-test-004447: Loroch A et al. (2022), CC BY, via PubMed Central (PMC8881992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881992>. Published caption: "CT of the neck with contrast (axial plane) revealing a long, thick right styloid process (red arrow) consistent with a clinical diagnosis of Eagle's syndrome."

@@ -502,3 +502,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-066
 - Image rocov2-valid-003998: Huang D et al. (2022), CC BY, via PubMed Central (PMC9040688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040688>. Published caption: "Sagittal T2 enhanced cervical MRI showing posterior epidural heterogenous collection representing an epidural hematoma extending from the C2-3 level to the T3 level with moderate flattening of the cord"
+
+## rad1-261226212896b-032
+- Image rocov2-train-000132: Numakura K et al. (2014), CC BY, via PubMed Central (PMC4063584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063584>. Published caption: "Pretreatment computed tomography revealed a metastatic bone tumor in the ninth thoracic vertebral arch."
+
+## rad1-261226212896b-048
+- Image rocov2-valid-002899: Pitchford CA et al. (2021), CC BY, via PubMed Central (PMC8559580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559580>. Published caption: "MRI lumbar spine (sagittal view).Aggressive marrow replacing a mass of the L3 vertebral body causing focal severe spinal canal narrowing. The red arrow indicates the mass effect in the vertebral body as a result of metastatic disease."

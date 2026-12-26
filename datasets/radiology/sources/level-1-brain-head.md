@@ -1324,3 +1324,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-078
 - Image rocov2-train-031247: Hashmi A et al. (2019), CC BY, via PubMed Central (PMC6713241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6713241>. Published caption: "Sagittal non-contrast computed tomography (CT) of the thrombus demonstrating a cord sign"
+
+## rad1-261226212896b-003
+- Image rocov2-test-009216: Phate N et al. (2022), CC BY, via PubMed Central (PMC8901147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901147>. Published caption: "DWI axial section of the brain at the level of thalamus showing restricted diffusion in bilateral paramedian thalami consistent with the infarct of artery of Percheron (a variant of P1 segment of the posterior cerebral artery)DWI - diffusion-weighted imaging"
+
+## rad1-261226212896b-004
+- Image rocov2-valid-004759: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 31 years-old male with an epidural (extra-dural) hematoma (arrows) shows a bi-convex hyperdense area in the left frontal region. Typically, an epidural hematoma is lentiform (bi-convex, lens shaped, lemon shaped etc.) and does "
+
+## rad1-261226212896b-005
+- Image rocov2-valid-001295: Oyedeji O et al. (2022), CC BY, via PubMed Central (PMC9559515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559515>. Published caption: "Axial MRI SWI sequence showing innumerable foci of signal attenuation in the posterior fossa consistent with “starfield” appearance of fat embolism"
+
+## rad1-261226212896b-008
+- Image rocov2-train-029123: Boussios S et al. (2015), CC BY, via PubMed Central (PMC4387980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387980>. Published caption: "Left parasagittal FLAIR image of the brain of the patient at the time of his relapse (March 2012). Multiple bright white matter lesions with the long axis perpendicular to the surface of the lateral ventricle compatible with multiple sclerosis."
+
+## rad1-261226212896b-010
+- Image rocov2-valid-005486: Johnson JN et al. (2021), CC BY, via PubMed Central (PMC8504030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504030>. Published caption: "Case 11: Figure 6. Brain MRI T1 SE post gadolinium contrast. Avidly enhancing mass at the anterior left lateral ventricle suspicious of subependymal giant cell astrocytoma (arrow)"
+
+## rad1-261226212896b-024
+- Image rocov2-valid-000476: M Ali N et al. (2021), CC BY, via PubMed Central (PMC8598685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598685>. Published caption: "MRI shows large right parietal-temporal-occipital area cortical and subcortical area of restricted diffusion consistent with acute infarct."

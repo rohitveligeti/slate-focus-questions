@@ -274,3 +274,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124fa1-063
 - Image rocov2-train-059240: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "A 24-year-old woman with a history of 3 years infertility. HSG shows a septate uterus with a left blind hemivagina(atretica) and left renal agenesis (Herlyn-Werner- Wunderlich syndrome)."
+
+## rad1-261226212896b-017
+- Image rocov2-train-060070: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 51-year-old woman known to have fibroids, which have been treated by uterine artery embolization 18 months earlier. Axial CT scan shows several fibroids with peripheral calcification (arrows)"
