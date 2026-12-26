@@ -577,3 +577,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-063
 - Image rocov2-train-009151: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 38-year-old woman with genital tuberculosis. Hysterosalpingogram shows bilateral tubal occlusion at the isthmic portion of the fallopian tubes (arrows). Uterine cavity has normal size and shape"
+
+## rad1-2612262242a77-007
+- Image rocov2-test-001925: Lei K et al. (2021), CC BY, via PubMed Central (PMC8530770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8530770>. Published caption: "Computed tomography (CT) imaging of the abdomen and pelvis revealed a lobulated mass with heterogeneous echotexture in the anterior pelvis measuring 11.4 x 10.4 x 10.1 cm."
+
+## rad1-2612262242a77-038
+- Image rocov2-train-007214: Wong M et al. (2021), CC BY, via PubMed Central (PMC8232598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232598>. Published caption: "Example of a benign endometrial polyp with a regular outline and homogeneous echogenicity on B-mode greyscale ultrasound. On Doppler examination, the polyp had a single feeder vessel."
+
+## rad1-2612262242a77-051
+- Image rocov2-train-038644: Stroumsa D et al. (2011), CC BY, via PubMed Central (PMC3335627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335627>. Published caption: "T2-weighted axial MRI image of the pelvis showing the large heterogeneous left intramural uterine mass (white arrow) encroaching into the uterine cavity (white arrowheads)."

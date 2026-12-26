@@ -1792,3 +1792,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-085
 - Image rocov2-valid-009460: Takeuchi Y et al. (2021), CC BY, via PubMed Central (PMC8621876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8621876>. Published caption: "T2-weighted magnetic resonance image demonstrating the tumor mainly with low signal intensity (arrow). The tumor shows a capsule-like rim at the left lobe of the prostate, suggesting that it is partially invading the rectal wall (arrow)."
+
+## rad1-2612262242a77-041
+- Image rocov2-train-019959: Wani MM et al. (2010), CC BY, via PubMed Central (PMC3008953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3008953>. Published caption: "MRI showing pelvic kidney in relation to bladder"
+
+## rad1-2612262242a77-060
+- Image rocov2-valid-008462: Elmoudane A et al. (2022), CC BY, via PubMed Central (PMC9508410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508410>. Published caption: "Coronal section of CT abdomen showing perinephric collection (red arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"

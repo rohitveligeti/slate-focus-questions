@@ -3472,3 +3472,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-094
 - Image rocov2-train-043800: Almani MU et al. (2020), CC BY, via PubMed Central (PMC7834556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834556>. Published caption: "TTE (long para-sternal axis view): anterior pericardial effusion. White arrow showing pericardial effusion compressing the right ventricle; TTE: transthoracic echocardiogram; RV: right ventricle, LV: left ventricle; A: aortic root."
+
+## rad1-2612262242a77-017
+- Image rocov2-train-001226: Pólos M et al. (2021), CC BY, via PubMed Central (PMC7972190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7972190>. Published caption: "Echocardiographic imaging revealing the presence of significant pericardial collection"
+
+## rad1-2612262242a77-034
+- Image rocov2-train-041003: Moradi B et al. (2017), CC BY, via PubMed Central (PMC5409949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409949>. Published caption: "Apical four-chamber view in transthoracic echocardiography, showing Ebstein’s anomaly with mild-to-moderate tricuspid regurgitation (arrow) and right ventricular and atrial dilation"
+
+## rad1-2612262242a77-046
+- Image rocov2-train-036638: Kwon HJ et al. (2021), CC BY, via PubMed Central (PMC8378096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378096>. Published caption: "Bedside point of care ultrasound (POCUS) during CPR showed a dilated RV and an RV:LV ratio greater than 1, indicating an increase in RV afterload likely secondary to a PE given the clinical context.CPR - cardiopulmonary resuscitation; RV - right ventricle; LV "
+
+## rad1-2612262242a77-048
+- Image rocov2-train-033158: Sousa D et al. (2021), CC BY, via PubMed Central (PMC7958798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7958798>. Published caption: "Echocardiogram showing a nodular image adherent to the right atria (arrow)."
+
+## rad1-2612262242a77-050
+- Image rocov2-train-048420: Moazez C et al. (2017), CC BY, via PubMed Central (PMC5676361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5676361>. Published caption: "Apical view showing the tricuspid valve vegetation and apical displacement of the tricuspid valve."
+
+## rad1-2612262242a77-054
+- Image rocov2-train-031822: Liao ZY et al. (2010), CC BY, via PubMed Central (PMC2933598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933598>. Published caption: "Two-dimensional echocardiography view: a heterogeneous mass as large as 2.3 × 2.4 cm occupying the left atrium (LA) is revealed."
+
+## rad1-2612262242a77-056
+- Image rocov2-train-038094: Espinola-Zavaleta N et al. (2008), CC BY, via PubMed Central (PMC2453104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2453104>. Published caption: "Atrioventricular septal defect with common valve and Rastelli type C insertion in levoisomerism. Two-dimensional 4-chamber image shows the insertion of the anterior leaflets to two papillary muscles (asterisk) joined to the right ventricular free wall. The arr"
+
+## rad1-2612262242a77-064
+- Image rocov2-valid-007217: Elmusa E et al. (2022), CC BY, via PubMed Central (PMC9552853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552853>. Published caption: "CTA chest depicting small amount of heterogeneous hyperdense material along the medial aspect of the right atrium (red arrow) and a 1.4 cm mass at the superior medial aspect of the right atrium (blue arrow).CTA, computed tomography angiogram"
+
+## rad1-2612262242a77-065
+- Image rocov2-valid-008060: Pais JP et al. (2021), CC BY, via PubMed Central (PMC8601156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8601156>. Published caption: "Transthoracic echocardiogram obtained during hospitalization, revealing a mobile tricuspid vegetation (white arrow), with dimensions of 22x18 mm."
+
+## rad1-2612262242a77-066
+- Image rocov2-train-033646: Rognrud K et al. (2020), CC BY, via PubMed Central (PMC7569439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7569439>. Published caption: "TEE image showing a 3.6 cm pedunculated mass within the left atrium."

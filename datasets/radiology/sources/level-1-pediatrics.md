@@ -646,3 +646,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-041
 - Image rocov2-valid-004856: Özcan HN et al. (2022), CC BY, via PubMed Central (PMC8941063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8941063>. Published caption: "An 11-year-old girl was admitted with abdominal pain in the last two days. On physical examination, she had abdominal tenderness. On US, there was a suspicious appearance of intussusception. Contrast-enhanced coronal reformatted CT image shows increased wall t"
+
+## rad1-2612262242a77-020
+- Image rocov2-train-038658: Sinha S et al. (2012), CC BY, via PubMed Central (PMC4420390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420390>. Published caption: "Figure 2: Contrast enema demonstrating microcolon."
+
+## rad1-2612262242a77-055
+- Image rocov2-train-025983: Zeng X et al. (2018), CC BY, via PubMed Central (PMC5977025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977025>. Published caption: "Images obtained from a 3-year-old female with IMT of the frontal bone. The CT scan showed destruction of the inner and outer plates, clear and sharp boundaries, and no calcification or ossification."

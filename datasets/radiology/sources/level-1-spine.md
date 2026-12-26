@@ -940,3 +940,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-072
 - Image rocov2-valid-005022: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast CT: Contrast CT-scan showing spondylodiscitis of L5-S1, with infiltration into the soft tissue surrounding S1. Additionally, a 9.7cm fistula can be seen, starting at the intervertebral disk of L5-S1 (yellow arrow) to the vagina."
+
+## rad1-2612262242a77-009
+- Image rocov2-test-004254: Rathna R et al. (2022), CC BY, via PubMed Central (PMC8844129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844129>. Published caption: "A contrast-enhanced CT of abdomen showing intramedullary air foci within the sacrum (red arrow)."
+
+## rad1-2612262242a77-053
+- Image rocov2-test-002620: Karim F et al. (2022), CC BY, via PubMed Central (PMC8844130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844130>. Published caption: "T1 fat-saturated contrast-enhanced MRI of the lumbar spine. Axial image at L5-S1 level demonstrates worse enhancement of the anterior aspect of the thecal sac and extension of enhancement along the left side of the vertebral body. The nerve roots are displaced"

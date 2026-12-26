@@ -1513,3 +1513,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-083
 - Image rocov2-train-036499: Mete A et al. (2015), CC BY, via PubMed Central (PMC4438462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438462>. Published caption: "Axial fat sat T1-weighted MRI which showed ovoid shaped hyperintensity at right retrobulbar-extraconal region consistent with subperiostal haematoma."
+
+## rad1-2612262242a77-003
+- Image rocov2-train-010628: Gossner J et al. (2013), CC BY, via PubMed Central (PMC3713368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3713368>. Published caption: "Spot view from a fluoroscopic examination in a 76-year-old patient after stroke showing aspiration."
+
+## rad1-2612262242a77-011
+- Image rocov2-test-005729: Kazi AA et al. (2022), CC BY, via PubMed Central (PMC9483992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483992>. Published caption: "Noncontrast CT. Coronal cut demonstrating complete opacification of the right maxillary sinus with partial opacification of the ethmoid air cells as well as thinning of the skull base."
+
+## rad1-2612262242a77-047
+- Image rocov2-train-027649: Taniguchi H et al. (2015), CC BY, via PubMed Central (PMC4320933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4320933>. Published caption: "A cervical Computed Tomography scan at the initial examination showed multiple swollen cervical lymph nodes. The arrow indicates one of the swollen lymph nodes."
+
+## rad1-2612262242a77-061
+- Image rocov2-train-001658: Suarez-Soto A et al. (2013), CC BY, via PubMed Central (PMC3668876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668876>. Published caption: "Patient nº15. 26 years evolution mandibular FD. No significant clinical growth, stable and asymptomatic till date."

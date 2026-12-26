@@ -2596,3 +2596,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-081
 - Image rocov2-train-035718: Shazadeh Safavi P et al. (2017), CC BY, via PubMed Central (PMC5342891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5342891>. Published caption: "Preoperative anteroposterior (AP) view of the left foot demonstrating non-displaced fracture of the proximal phalanx of the first toe and subluxation with fracture of the base of the second metatarsal (‘fleck sign’) indicative of Lisfranc injury"
+
+## rad1-2612262242a77-014
+- Image rocov2-valid-009672: Onada Y et al. (2022), CC BY, via PubMed Central (PMC9205116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205116>. Published caption: "Anteroposterior radiograph of the right shoulder of a 59-year-old Asian woman showing a marked subacromial spur (arrow)"
+
+## rad1-2612262242a77-016
+- Image rocov2-train-022051: Koide M et al. (2015), CC BY, via PubMed Central (PMC4680102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4680102>. Published caption: "A fat suppressed T2-weighted MRI. A sagittal MRI revealed a presence of joint fluid pooling in the elbow and swelling of soft tissues around the joint."
+
+## rad1-2612262242a77-019
+- Image rocov2-train-000893: Ong D et al. (2021), CC BY, via PubMed Central (PMC8177025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177025>. Published caption: "X-ray foot left lateral view (before bullet removal)"
+
+## rad1-2612262242a77-035
+- Image rocov2-train-004599: Kim MJ et al. (2011), CC BY, via PubMed Central (PMC3042668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3042668>. Published caption: "Clear cell CHS located in the epiphysis metaphysis of the proximal femur. The lesion is lytic, slightly expansile, and well delineated from the adjacent normal bone."
+
+## rad1-2612262242a77-036
+- Image rocov2-train-025229: Khemka A et al. (2014), CC BY, via PubMed Central (PMC4765264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765264>. Published caption: "MRI scan showing an avulsion of the right lesser trochanter."
+
+## rad1-2612262242a77-043
+- Image rocov2-train-008317: Samelis PV et al. (2020), CC BY, via PubMed Central (PMC7058394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7058394>. Published caption: "Chondrolysis secondary to delayed treatment of SCFE of the right hip in a 12-year-old girl. The joint space of the right hip (yellow arrows) is less than 50% of the joint space of the left hip (blue arrows). The asterisk indicates the posteroinferior callus of"
+
+## rad1-2612262242a77-045
+- Image rocov2-train-000757: Dhar SA et al. (2020), CC BY, via PubMed Central (PMC7752009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752009>. Published caption: "Freiburg’s infraction of the second metatarsal."
+
+## rad1-2612262242a77-052
+- Image rocov2-valid-001357: Busch A et al. (2022), CC BY, via PubMed Central (PMC9238049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238049>. Published caption: "Plain radiograph shows asymmetric polyethylene wear of the inlay"
+
+## rad1-2612262242a77-059
+- Image rocov2-train-050842: Kummer A et al. (2020), CC BY, via PubMed Central (PMC7414350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7414350>. Published caption: "Oblique multiplanar reconstruction CT image of the right foot shows osseous cubonavicular coalition, associated with a partial osseous coalition between the cuboid and the third cuneiform with a focal lack of subchondral bone plate (black arrowheads) and bone "

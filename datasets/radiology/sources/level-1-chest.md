@@ -5083,3 +5083,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-096
 - Image rocov2-train-055157: Prasad R et al. (2011), CC BY, via PubMed Central (PMC3109837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109837>. Published caption: "The chest X-ray after he presented to us showed homogenous opacities with bilateral pleural effusion"
+
+## rad1-2612262242a77-001
+- Image rocov2-test-000158: Douedi S et al. (2021), CC BY, via PubMed Central (PMC8585239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8585239>. Published caption: "CT scan of the chest.CT scan of the chest showing scattered reticular, ground-glass, atelectatic and fibrotic changes again seen in both lungs. These are slightly worsened compared to Figure 1 especially in the right upper lobe where there is a groundglass pat"
+
+## rad1-2612262242a77-002
+- Image rocov2-train-001874: Kabiri el H et al. (2014), CC BY, via PubMed Central (PMC4218647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4218647>. Published caption: "Chest x-ray revealed a voluminous opacity of the right upper pulmonary lobe"
+
+## rad1-2612262242a77-010
+- Image rocov2-train-027698: Arai H et al. (2012), CC BY, via PubMed Central (PMC3537700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3537700>. Published caption: "Chest computed tomography scan showing the shadow of a solid mass with spiculation in the patient’s right Segment 9b region, and emphysematous lung."
+
+## rad1-2612262242a77-013
+- Image rocov2-train-007317: Froessl LJ et al. (2021), CC BY, via PubMed Central (PMC8436727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8436727>. Published caption: "Computed tomography angiography showing the left upper lobe thick-walled cavity (arrow) 4.8 x 3.4 cm in diameter"
+
+## rad1-2612262242a77-015
+- Image rocov2-train-002135: Kikukawa M et al. (2021), CC BY, via PubMed Central (PMC8450193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8450193>. Published caption: "A contrast-enhanced CT scan showed that bleeding from the parietal pleura traveled along the first ICD and dropped into the intrapleural space."
+
+## rad1-2612262242a77-024
+- Image rocov2-train-011273: Rosat A et al. (2016), CC BY, via PubMed Central (PMC4862797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4862797>. Published caption: "Chest x-ray showing a massive subcutaneous emphysema. Right lung reexpansion after chest tube placement"
+
+## rad1-2612262242a77-027
+- Image rocov2-train-002371: Kurukumbi M et al. (2008), CC BY, via PubMed Central (PMC2500026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2500026>. Published caption: "CT chest image revealing large necrotic mass in the left anterior mediastinum and bilateral hilar lymphadenopathy."
+
+## rad1-2612262242a77-028
+- Image rocov2-train-055002: Kurishima K et al. (2013), CC BY, via PubMed Central (PMC3789010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789010>. Published caption: "Chest computed tomography (CT) scan revealing an ill-defined mass in the upper lobe of the right lung with ipsilateral mediastinal lymph node swelling."
+
+## rad1-2612262242a77-029
+- Image rocov2-test-004001: Oyake M et al. (2022), CC BY, via PubMed Central (PMC8892228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8892228>. Published caption: "Contrast-enhanced CT chest (day 1).A 10 × 7 × 10 cm sized mass was found in the anterior mediastinum (arrowhead). The tracheal bifurcation was highly flattened (inside the circle).CT: computed tomography"
+
+## rad1-2612262242a77-032
+- Image rocov2-train-044249: McLaughlin AM et al. (2008), CC BY, via PubMed Central (PMC2576302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576302>. Published caption: "Axial CT image demonstrating the right hilar mass extending into the right middle lobe and distorting the outline of the right and left atria with CT guided percutanous biopsy of the mass."
+
+## rad1-2612262242a77-037
+- Image rocov2-train-052621: Kannan J et al. (2009), CC BY, via PubMed Central (PMC2902217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902217>. Published caption: "Chest X ray PA view (2007) shows superior mediastinal widening with homogenous opacity in right mid and lower zone"
+
+## rad1-2612262242a77-042
+- Image rocov2-train-055416: Yin H et al. (2020), CC BY, via PubMed Central (PMC7265160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7265160>. Published caption: "Three-dimensional chest computed tomogram showing the fistula originating from the right bronchus, travelling along the esophagus, and passing through the diaphragm and into intrahepatic biliary tract at the site of the esophageal hiatus"
+
+## rad1-2612262242a77-063
+- Image rocov2-train-051268: Choudhury S et al. (2021), CC BY, via PubMed Central (PMC8035986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8035986>. Published caption: "Posteroanterior (PA) chest radiograph of the anterior mediastinal mass (as indicated by the arrows). It is identified by the hilum overlay and preservation of posterior mediastinal lines."
+
+## rad1-2612262242a77-067
+- Image rocov2-train-003524: Shah FA et al. (2021), CC BY, via PubMed Central (PMC7904502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904502>. Published caption: "Chest radiograph displaying an anterior mediastinal mass along the left border of the heart."

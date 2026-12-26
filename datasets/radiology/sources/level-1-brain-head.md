@@ -2221,3 +2221,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-084
 - Image rocov2-train-001360: Gutta R et al. (2021), CC BY, via PubMed Central (PMC8285992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285992>. Published caption: "Progression of radiation necrosis Interval increase in size of the enhancing lesions within the right temporal lobe with related increase in surrounding T2/FLAIR hyperintense signal and increase in mass effect upon the right lateral ventricle and midline shift"
+
+## rad1-2612262242a77-012
+- Image rocov2-train-051889: Noriki S et al. (2017), CC BY, via PubMed Central (PMC5223344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223344>. Published caption: "Brain postmortem CT image 14 h after death (Case 1). An LDA was found in the middle cerebral artery area (arrows)"
+
+## rad1-2612262242a77-021
+- Image rocov2-train-052455: Tenjarla S et al. (2014), CC BY, via PubMed Central (PMC5649773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649773>. Published caption: "T2 post-contrast coronal MRI image of brain showing extension superiorly into the sella and posteriorly into the prepontine cistern with soft tissue prominence of right cavernous sinus with associated encasement of the right internal carotid artery."
+
+## rad1-2612262242a77-025
+- Image rocov2-train-006223: Paidipati Gopalkishna Murthy K (2014), CC BY, via PubMed Central (PMC4190267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190267>. Published caption: "Axial T2 weighted image showing hyperintensity of genu (white arrow) and splenium (white arrowhead) of corpus callosum."
+
+## rad1-2612262242a77-026
+- Image rocov2-train-002303: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Olfactory bulb trauma. A 35-year-old male with anosmia after cranial trauma. Coronal fluid-attenuated inversion recovery MRI sequence showing a hyperintense signal in the olfactory bulbs (arrows)."

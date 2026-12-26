@@ -4966,3 +4966,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262237589-093
 - Image rocov2-valid-003257: Nguyen P et al. (2022), CC BY, via PubMed Central (PMC8776403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776403>. Published caption: "CT consistent with small bowel intussusception and inflammatory changes at the mesentery."
+
+## rad1-2612262242a77-004
+- Image rocov2-train-043878: Kulkarni A et al. (2018), CC BY, via PubMed Central (PMC5771933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771933>. Published caption: "Transverse view of large, rectal fecalith (triangular arrow)."
+
+## rad1-2612262242a77-005
+- Image rocov2-train-033369: Okorie CO (2010), CC BY, via PubMed Central (PMC2908112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908112>. Published caption: "Abdominal X-ray showing a linear, opaque object in the lower abdomen."
+
+## rad1-2612262242a77-006
+- Image rocov2-train-041666: Jaar BG et al. (2014), CC BY, via PubMed Central (PMC4019788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4019788>. Published caption: "A left liver lobe lobulated hypodense lesion 2.2 × 1.9 cm."
+
+## rad1-2612262242a77-008
+- Image rocov2-train-059227: Lee WA (2005), CC BY, via PubMed Central (PMC1236970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1236970>. Published caption: "Contrast enhanced abdominal computed tomography showing an ill defined mass revealing faint inhomogeneous low density in the body of the pancreas."
+
+## rad1-2612262242a77-018
+- Image rocov2-train-049374: Bhattarai S et al. (2021), CC BY, via PubMed Central (PMC7899280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899280>. Published caption: "X-ray of the chest and abdomen showing gas under the diaphragm displacing fundus of the stomach."
+
+## rad1-2612262242a77-022
+- Image rocov2-train-005328: Arai H et al. (2010), CC BY, via PubMed Central (PMC2833305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2833305>. Published caption: "Abdominal CT revealed a large mass with diffuse calcification in the right retroperitoneal space."
+
+## rad1-2612262242a77-023
+- Image rocov2-train-042706: Fujii L et al. (2010), CC BY, via PubMed Central (PMC2901617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901617>. Published caption: "Transverse section of CT abdomen showing subcutaneous emphysema and pneumoperitoneum."
+
+## rad1-2612262242a77-030
+- Image rocov2-train-002162: Drepper M et al. (2013), CC BY, via PubMed Central (PMC4208420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4208420>. Published caption: "Abdominal CT showing mild liver and spleen enlargement."
+
+## rad1-2612262242a77-031
+- Image rocov2-train-047135: Shah P et al. (2009), CC BY, via PubMed Central (PMC2813654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813654>. Published caption: "Contrast-enhanced abdominal computed tomography scan demonstrating a low density mass in the lower pole of the spleen (arrow)."
+
+## rad1-2612262242a77-033
+- Image rocov2-train-042999: Gong J et al. (2013), CC BY, via PubMed Central (PMC3859204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3859204>. Published caption: "Staging CT scan showed a left perirectal soft tissue mass which is 2.0 × 2.2 cm in diameter."
+
+## rad1-2612262242a77-039
+- Image rocov2-train-039723: Subha ST et al. (2018), CC BY, via PubMed Central (PMC6291818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6291818>. Published caption: "Coronal reconstructed 18F-FDG PET-CT image of the abdomen showing multifocal areas with intense FDG uptake indicating extensive liver and subdiaphragmatic involvement.The lesion in the liver demonstrate peculiar ‘doughnut ‘ appearance indicating centrally loca"
+
+## rad1-2612262242a77-040
+- Image rocov2-train-013259: Alsahwan AG et al. (2021), CC BY, via PubMed Central (PMC8176354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176354>. Published caption: "A sagittal plane of CT abdomen showing a large intra-gastric mass, pointed by the blue arrow."
+
+## rad1-2612262242a77-044
+- Image rocov2-train-025190: Chhabra P et al. (2015), CC BY, via PubMed Central (PMC4527257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527257>. Published caption: "CECT of the abdomen, showing dilated, fluid-filled afferent loop (black arrow) and normal efferent loop with oral contrast (white arrow)."
+
+## rad1-2612262242a77-049
+- Image rocov2-train-010698: Toritani K et al. (2020), CC BY, via PubMed Central (PMC7516172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7516172>. Published caption: "Image from abdominal enhanced computed tomography (CT) before PTGBA.CT revealed an enlarged gallbladder. There was no fluid collection."
+
+## rad1-2612262242a77-057
+- Image rocov2-test-000579: Paran M et al. (2022), CC BY, via PubMed Central (PMC9049150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9049150>. Published caption: "A PET-CT Scan Showing a Rectal Mass."
+
+## rad1-2612262242a77-058
+- Image rocov2-test-001226: Kobayashi K et al. (2022), CC BY, via PubMed Central (PMC9200432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200432>. Published caption: "Abdomino-pelvic CT image; dilatation of the small bowel with transition point at the terminal ileum."
+
+## rad1-2612262242a77-062
+- Image rocov2-train-006370: Hajjar R et al. (2019), CC BY, via PubMed Central (PMC6559397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559397>. Published caption: "Pelvic magnetic resonance imaging. Left perirectal mass pushing the rectum slightly to the right"
