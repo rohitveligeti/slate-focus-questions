@@ -460,3 +460,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-071
 - Image rocov2-train-010364: Arora V et al. (2009), CC BY, via PubMed Central (PMC2804129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804129>. Published caption: "Axial CT scan of ventricles showing dilatation and separation of lateral ventricles with corpus callosum agenesis with colpocephaly"
+
+## rad1-26122616158d9-016
+- Image rocov2-train-008880: Sharma M et al. (2020), CC BY, via PubMed Central (PMC7519975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519975>. Published caption: "CT head showing moderate enlargement of the ventricular system with left-sided intraventricular hemorrhage (blue arrows)."
+
+## rad1-26122616158d9-023
+- Image rocov2-train-026095: Hassan KM (2010), CC BY, via PubMed Central (PMC3021937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021937>. Published caption: "Diffusion-weighted image shows acute infarct in left parieto-occipital area"
+
+## rad1-26122616158d9-034
+- Image rocov2-train-049905: Alalwi S et al. (2021), CC BY, via PubMed Central (PMC7894221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894221>. Published caption: "Coronal view of nonenhanced head CT showing the left occipital bone fracture."
+
+## rad1-26122616158d9-039
+- Image rocov2-train-049731: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Digital subtraction angiography confirming aneurysm formation. The largest aneurysm is located in a peripheral branch of the right anterior cerebral artery (highlighted by arrow)."
+
+## rad1-26122616158d9-041
+- Image rocov2-train-052728: Kesserwani H (2020), CC BY, via PubMed Central (PMC7575313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7575313>. Published caption: "MRI of the brain: Demonstration of severe periventricular white matter disease, Binswanger's pattern (blue arrows)MRI: Magnetic Resonance Imaging"
+
+## rad1-26122616158d9-065
+- Image rocov2-test-009601: Vinciguerra A et al. (2022), CC BY, via PubMed Central (PMC9330305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9330305>. Published caption: "Axial T2-weighted MRI showing indirect compression of Dorello’s canal (white arrow) by a cholesterol granuloma of the petrous apex."
+
+## rad1-26122616158d9-068
+- Image rocov2-train-053829: Sharifian M (2012), CC BY, via PubMed Central (PMC3943026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3943026>. Published caption: "Brain MRI in a patient with posterior reversible encephalopathy syndrome (PRES) shows multiple areas of hyperintense signal"
+
+## rad1-26122616158d9-082
+- Image rocov2-test-001818: Maryala S et al. (2021), CC BY, via PubMed Central (PMC8608668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608668>. Published caption: "MR cerebral venography (MRV) showing cerebral venous sinus thrombosis (CVST) in the superior sagittal sinus extending into the confluence of sinuses."

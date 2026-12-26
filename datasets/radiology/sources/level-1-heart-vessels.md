@@ -877,3 +877,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-087
 - Image rocov2-train-001429: El-Majzoub N et al. (2015), CC BY, via PubMed Central (PMC4548102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4548102>. Published caption: "Computed tomography scan of the chest with contrast showing a pulmonary embolus in the right main pulmonary artery (arrow head), with calcified lymph nodes (arrow), in addition to right pleural effusion (asterisk)."
+
+## rad1-26122616158d9-007
+- Image rocov2-train-007106: Cox A et al. (2016), CC BY, via PubMed Central (PMC6195936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195936>. Published caption: "Arterial phase contrast CT (maximum intensity projection) showing left common iliac and right profunda femoris artery aneurysms."
+
+## rad1-26122616158d9-010
+- Image rocov2-test-001854: Neves MBM et al. (2021), CC BY, via PubMed Central (PMC8555127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555127>. Published caption: "Contrast-enhanced chest computed tomography at the level of the inferior pulmonary vein shows moderate pericardial effusion (arrow) and small bilateral pleural fluid (arrowheads)"
+
+## rad1-26122616158d9-019
+- Image rocov2-train-053555: Kaul P et al. (2020), CC BY, via PubMed Central (PMC7541281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7541281>. Published caption: "CT scan showing large pseudoaneurysm (P) in relation to the distal ascending aorta with rupture into adjoining soft tissue with considerable walled mediastinal clot (C) and left hemothorax"
+
+## rad1-26122616158d9-021
+- Image rocov2-train-021809: Gerede DM et al. (2015), CC BY, via PubMed Central (PMC4413033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4413033>. Published caption: "Transthoracic echocardiography shows the giant left atrial myxoma protruding through the mitral valve into the left ventricle during diastole."
+
+## rad1-26122616158d9-026
+- Image rocov2-train-011919: Hafeez A et al. (2018), CC BY, via PubMed Central (PMC5831956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831956>. Published caption: "CT angiography showing acute type B aortic dissection extending into the proximal common iliac arteries (yellow arrows). This parallels with the patient's clinical complaints of scrotal pain and dysuria."
+
+## rad1-26122616158d9-038
+- Image rocov2-train-003530: Kalivoda EJ et al. (2020), CC BY, via PubMed Central (PMC7444960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444960>. Published caption: "Focused cardiac ultrasound (apical four-chamber window) demonstrating a right heart thrombus (arrow). RV, right ventricle; LV, left ventricle; RA, right atrium; LA, left atrium."
+
+## rad1-26122616158d9-046
+- Image rocov2-train-057536: Enakpene CA et al. (2016), CC BY, via PubMed Central (PMC4789400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789400>. Published caption: "Left ovarian artery aneurysm: selective left ovarian arteriogram demonstrates an ovarian artery aneurysm (arrow)."
+
+## rad1-26122616158d9-047
+- Image rocov2-train-045877: Perrotti A et al. (2013), CC BY, via PubMed Central (PMC4253751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4253751>. Published caption: "Preoperative CT scan showing the left ventricular pseudoaneurysm"
+
+## rad1-26122616158d9-048
+- Image rocov2-test-006098: Agarwal KK et al. (2022), CC BY, via PubMed Central (PMC8975714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8975714>. Published caption: "Main portal vein thrombosis (yellow arrow)"
+
+## rad1-26122616158d9-056
+- Image rocov2-train-001556: Chaturvedi A et al. (2016), CC BY, via PubMed Central (PMC4805621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805621>. Published caption: "Assessment of aortic stenosis by planimetry. 2-D cine SSFP acquisition parallel to the valve plane demonstrates the narrowest opening of the aortic orifice. CT of the same patient also demonstrated similar orifice area"
+
+## rad1-26122616158d9-062
+- Image rocov2-train-023735: Bradel L et al. (2021), CC BY, via PubMed Central (PMC8439411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439411>. Published caption: "Gated coronary computed tomography with further visualization of aortic root abscess (yellow arrow)."
+
+## rad1-26122616158d9-063
+- Image rocov2-train-008045: Hosseinsabet A (2016), CC BY, via PubMed Central (PMC5148820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5148820>. Published caption: "Left atrial appendage thrombosis (*) and left atrial thrombosis (**) are illustrated in transesophageal echocardiography (upper esophageal view)."
+
+## rad1-26122616158d9-064
+- Image rocov2-train-020297: Figlewicz MR et al. (2020), CC BY, via PubMed Central (PMC7455393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455393>. Published caption: "Coronal computed tomography. CT angiography of the right axillary artery demonstrating lack of contrast flow and thromboembolism (arrows)"
+
+## rad1-26122616158d9-067
+- Image rocov2-test-000335: Ostertag-Hill CA et al. (2022), CC BY, via PubMed Central (PMC9424253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424253>. Published caption: "Coronal computed tomography image showing bilateral external iliac vein aneurysms."
+
+## rad1-26122616158d9-075
+- Image rocov2-train-043336: Shaik Z et al. (2009), CC BY, via PubMed Central (PMC2803967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803967>. Published caption: "Angiogram showing Thrombotic occlusion of DES in distal Right Coronary Artery."
+
+## rad1-26122616158d9-090
+- Image rocov2-train-056585: Ali S et al. (2011), CC BY, via PubMed Central (PMC3198607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3198607>. Published caption: "Angiography demonstrates aneurysm in the splenic artery with dilated tortuous vessel around suggestive of portal hypertension."
+
+## rad1-26122616158d9-093
+- Image rocov2-train-003440: Stawiarski K et al. (2021), CC BY, via PubMed Central (PMC7825357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825357>. Published caption: "3-dimensional reconstructed view of the sinus of Valsalva aneurysm and tortuous aortic arch."
+
+## rad1-26122616158d9-094
+- Image rocov2-train-051138: Moursy S et al. (2020), CC BY, via PubMed Central (PMC7478927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478927>. Published caption: "Transthoracic echocardiography shows a large (2 cm) pericardial effusion circumferentially surrounding the heart with fibrinous focal strands (white arrows)."
+
+## rad1-26122616158d9-096
+- Image rocov2-train-011529: Salhab K et al. (2018), CC BY, via PubMed Central (PMC6408248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6408248>. Published caption: "Dissection flap within ascending aortic aneurysm with demonstrated true and false lumens."
+
+## rad1-26122616158d9-100
+- Image rocov2-train-012917: Perez IE et al. (2015), CC BY, via PubMed Central (PMC4493291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493291>. Published caption: "Cardiac catheterization demonstrating severe mid to distal LAD occlusion."

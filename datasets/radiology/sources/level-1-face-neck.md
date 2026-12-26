@@ -346,3 +346,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-069
 - Image rocov2-train-031527: Venkataramana NK et al. (2010), CC BY, via PubMed Central (PMC2964785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964785>. Published caption: "MRI axial view showing a neurofibroma in the left infra temporal fossa"
+
+## rad1-26122616158d9-017
+- Image rocov2-valid-003103: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Sagittal view of the abscess (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"
+
+## rad1-26122616158d9-044
+- Image rocov2-train-014111: Gassner HG et al. (2015), CC BY, via PubMed Central (PMC4940979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4940979>. Published caption: "Retroorbital tumor of neuro-ectodermal origin. This 66-year-old patient presented with progredient diplopia and exophthalmos."
+
+## rad1-26122616158d9-053
+- Image rocov2-test-000727: Kuang R et al. (2022), CC BY, via PubMed Central (PMC9095982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095982>. Published caption: "A color Doppler ultrasound of the right cheek. The pseudoaneurysm is connected to a branch of the facial artery."
+
+## rad1-26122616158d9-060
+- Image rocov2-test-000346: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 53-year-old woman. Axial unenhanced CT image showing hemorrhage in posterior chamber of the right eye."
+
+## rad1-26122616158d9-061
+- Image rocov2-train-005441: Kolsi N et al. (2017), CC BY, via PubMed Central (PMC5491736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491736>. Published caption: "Subperiosteal abscess of the right anterior frontal area (long arrow) associated with a homolateral extradural empyema (short arrows) complicating right frontal sinusitis: a typical aspect of "Pott’s Puffy tumour""
+
+## rad1-26122616158d9-069
+- Image rocov2-train-018069: Glickman A et al. (2021), CC BY, via PubMed Central (PMC8075821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075821>. Published caption: "Ocular point-of-care ultrasound demonstrating a posteriorly dislocated lens.AC: Anterior chamber; PC: Posterior chamber; Dislocated lens (solid arrow); Retina (dotted arrow)."
+
+## rad1-26122616158d9-083
+- Image rocov2-train-031564: Figaro N et al. (2020), CC BY, via PubMed Central (PMC7512093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512093>. Published caption: "Axial computed tomography showing left cervical cystic hygroma."

@@ -967,3 +967,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-086
 - Image rocov2-train-036151: Cheema MA et al. (2021), CC BY, via PubMed Central (PMC8203726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203726>. Published caption: "Chest X-ray divulging a large right-sided pleural effusion."
+
+## rad1-26122616158d9-002
+- Image rocov2-train-021262: Abdwani R et al. (2008), CC BY, via PubMed Central (PMC2518148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518148>. Published caption: "Chest CT showed a 3 cm cavitary lesion in the left upper lobe with surrounding consolidation."
+
+## rad1-26122616158d9-005
+- Image rocov2-train-032502: Ben Chaib R et al. (2021), CC BY, via PubMed Central (PMC8215879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215879>. Published caption: "Chest scan of the parenchymal window revealed a left spontaneous pneumothorax."
+
+## rad1-26122616158d9-006
+- Image rocov2-train-055297: Karlo CA et al. (2010), CC BY, via PubMed Central (PMC3000416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3000416>. Published caption: "Coronal reformatted computed tomography (CT) image showing the subpleural lipoma (arrowhead)."
+
+## rad1-26122616158d9-008
+- Image rocov2-train-010510: Lu K et al. (2015), CC BY, via PubMed Central (PMC4530905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530905>. Published caption: "Chest radiograph showing blurred foreign body within the cardiac silhouette (arrow)."
+
+## rad1-26122616158d9-013
+- Image rocov2-train-020704: Tang Z et al. (2020), CC BY, via PubMed Central (PMC7490884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7490884>. Published caption: "Left upper lung tumor"
+
+## rad1-26122616158d9-015
+- Image rocov2-train-051665: Bakhshaee M et al. (2017), CC BY, via PubMed Central (PMC5380398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5380398>. Published caption: "Chest computed tomography scans showing subcutaneous emphysema, pneumomediastinum, pneumothorax, thickening of interlobular septa, and a reticulonodular pattern"
+
+## rad1-26122616158d9-024
+- Image rocov2-train-048187: Cheta J et al. (2017), CC BY, via PubMed Central (PMC5734466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734466>. Published caption: "CTPA demonstrating extensive pulmonary emboli throughout the distal left pulmonary artery (red arrow) extending into the upper and lower lobe branches."
+
+## rad1-26122616158d9-029
+- Image rocov2-train-007372: Pomeranz K et al. (2018), CC BY, via PubMed Central (PMC6075498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075498>. Published caption: "Initial chest radiograph demonstrating mediastinal widening and collapse of the right upper lobe (arrow) in patient with esophageal perforation"
+
+## rad1-26122616158d9-031
+- Image rocov2-train-000836: Gelabert C et al. (2015), CC BY, via PubMed Central (PMC4427224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427224>. Published caption: "Coronal chest computed tomography demonstrating extensive bullous lung disease and no pneumothorax (arrow)."
+
+## rad1-26122616158d9-032
+- Image rocov2-train-058660: Dwyer KH et al. (2016), CC BY, via PubMed Central (PMC4786241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4786241>. Published caption: "Anteroposterior portable chest radiograph: right lower lobe pneumonia."
+
+## rad1-26122616158d9-035
+- Image rocov2-test-008459: Said UN et al. (2021), CC BY, via PubMed Central (PMC8525690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525690>. Published caption: "Chest CT with contrast.Chest CT scan demonstrating septic emboli (arrow)."
+
+## rad1-26122616158d9-042
+- Image rocov2-train-040431: Kobayashi M et al. (2015), CC BY, via PubMed Central (PMC4560134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560134>. Published caption: "Computed tomography scan of thoracic esophageal tumor growing in the middle portion of the mediastinum at the time when the patient suffered from severe dysphagia"
+
+## rad1-26122616158d9-045
+- Image rocov2-valid-008803: Paul T et al. (2021), CC BY, via PubMed Central (PMC9175909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9175909>. Published caption: "Chest X‐ray on presentation showing bilateral pleural effusion"
+
+## rad1-26122616158d9-050
+- Image rocov2-train-043648: Faggion Vinholo T et al. (2020), CC BY, via PubMed Central (PMC7347098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7347098>. Published caption: "Antero-posterior chest X-ray of the patient during hospitalization, revealing bilateral basilar consolidation, arrows."
+
+## rad1-26122616158d9-070
+- Image rocov2-valid-004210: Costa F et al. (2022), CC BY, via PubMed Central (PMC9001239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001239>. Published caption: "Thoracic CT showing areas of organizing pneumonia (arrow)CT, computed tomography"
+
+## rad1-26122616158d9-074
+- Image rocov2-train-004375: Sheikhy K et al. (2018), CC BY, via PubMed Central (PMC6320564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6320564>. Published caption: "Tension pneumothorax in CT scan in association with severe pneumonitis."
+
+## rad1-26122616158d9-077
+- Image rocov2-test-009895: Baksh A et al. (2022), CC BY, via PubMed Central (PMC9484586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484586>. Published caption: "Chest x-ray showing bilateral pulmonary consolidations.AP: anteroposterior"
+
+## rad1-26122616158d9-079
+- Image rocov2-train-056759: Judson MA (2021), CC BY, via PubMed Central (PMC8295651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8295651>. Published caption: "CT scan showing beading of the left and right major fissures with sarcoid granulomas (arrows)."
+
+## rad1-26122616158d9-084
+- Image rocov2-train-041597: Li J et al. (2017), CC BY, via PubMed Central (PMC5815687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5815687>. Published caption: "The mass in the right upper lobe, 8.5 cm × 5.2 cm, with inflammation, atelectasis, exacerbating."
+
+## rad1-26122616158d9-095
+- Image rocov2-train-037978: Manasrah N et al. (2021), CC BY, via PubMed Central (PMC7943398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7943398>. Published caption: "CT-thorax shows large right-sided pneumothorax with several small pleural blebs at the right apex and margin of the right upper lobe."
+
+## rad1-26122616158d9-098
+- Image rocov2-train-012636: Abd Jalil AA et al. (2021), CC BY, via PubMed Central (PMC8079213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8079213>. Published caption: "Left medium abundance pleural effusion."

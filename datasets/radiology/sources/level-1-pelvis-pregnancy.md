@@ -106,3 +106,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-073
 - Image rocov2-train-034024: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Tubal ectopic pregnancy by transvaginal ultrasound. The arrow indicates the ectopic gestation with circumferential Doppler flow, called the “Ring of Fire”"
+
+## rad1-26122616158d9-092
+- Image rocov2-train-010232: Odagami M et al. (2021), CC BY, via PubMed Central (PMC7813020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813020>. Published caption: "Coronal T2‐weighted magnetic resonance imaging showing a leiomyoma with partial high signal intensity at the uterine fundus, which was considered to be a degenerated leiomyoma"

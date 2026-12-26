@@ -541,3 +541,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-067
 - Image rocov2-train-025812: Lakmichi MA et al. (2011), CC BY, via PubMed Central (PMC3215540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215540>. Published caption: "TDM showing a right buttocks and iliac fossa mass with destruction of adjacent structures and invasion of the spinal canal in a patient who consulted for sciatica leading to the discovery of a renal cell carcinoma"
+
+## rad1-26122616158d9-001
+- Image rocov2-train-045231: Curran MG et al. (2021), CC BY, via PubMed Central (PMC7900576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900576>. Published caption: "Anterior posterior radiograph of the right leg showing a comminuted midshaft fracture of the tibia with a minimally displaced comminuted fracture of the fibula."
+
+## rad1-26122616158d9-004
+- Image rocov2-valid-004958: Kumar P et al. (2022), CC BY, via PubMed Central (PMC9441780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441780>. Published caption: "X-ray of the right knee (lateral view) showing bony exostosis in the right femur (black arrow)"
+
+## rad1-26122616158d9-012
+- Image rocov2-train-008944: Hernigou P et al. (2020), CC BY, via PubMed Central (PMC7670135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670135>. Published caption: "MRI appearance of early shoulder osteonecrosis: band‐like hypo‐intense (arrow) zones on T1‐weighted images demarcating the osteonecrosis."
+
+## rad1-26122616158d9-022
+- Image rocov2-train-057905: Poletto E et al. (2021), CC BY, via PubMed Central (PMC8232729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232729>. Published caption: "X-ray images of interphalangeal involvement in EHOA: gull wing appearance along with osteophytes and sclerosis (asterisk) and saw tooth appearance (triangle)."
+
+## rad1-26122616158d9-030
+- Image rocov2-train-030801: Adhikari S et al. (2015), CC BY, via PubMed Central (PMC4380374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380374>. Published caption: "Baker’s cyst (arrows, anechoic distension of the semimembranosus-medial gastrocnemius bursa)."
+
+## rad1-26122616158d9-037
+- Image rocov2-train-007452: Mao Y et al. (2012), CC BY, via PubMed Central (PMC3493367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3493367>. Published caption: "Cyst of the PCL in the sagittal plane on T2-weighted images."
+
+## rad1-26122616158d9-049
+- Image rocov2-train-030168: Dehghani M et al. (2014), CC BY, via PubMed Central (PMC4897411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4897411>. Published caption: "Preoperative radiogram of a 33-year-old male with Lichtman type IIIA Kienböck's disease."
+
+## rad1-26122616158d9-057
+- Image rocov2-train-018307: Shazadeh Safavi P et al. (2018), CC BY, via PubMed Central (PMC5919760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5919760>. Published caption: "Coronal 3T MRI of the right foot.Severe peroneal tenosynovitis with interstitial peroneal tendon tearing (arrow).MRI: Magnetic resonance imaging."
+
+## rad1-26122616158d9-072
+- Image rocov2-train-049105: Shen R et al. (2015), CC BY, via PubMed Central (PMC4578120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578120>. Published caption: "Radiographic findings from the patient shown in Fig. 3, showing bone changes and signs of osteomyelitis."
+
+## rad1-26122616158d9-078
+- Image rocov2-valid-001903: Lee HJ et al. (2021), CC BY, via PubMed Central (PMC8615424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8615424>. Published caption: "Initial shoulder radiograph shows joint space narrowing and subchondral sclerosis of the glenohumeral joint. Loose bodies were located in the subdeltoid bursa and subacromial bursal area."
+
+## rad1-26122616158d9-085
+- Image rocov2-train-015575: Davarinos N et al. (2014), CC BY, via PubMed Central (PMC3971558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971558>. Published caption: "CT coronal slice of the pelvis demonstrating a malunited right superior pubic fracture with a bony spur projecting through the bladder wall."
+
+## rad1-26122616158d9-086
+- Image rocov2-train-012894: Li ZF et al. (2013), CC BY, via PubMed Central (PMC3733771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733771>. Published caption: "Magnetic resonance imaging scan of osteosarcoma in the control."

@@ -160,3 +160,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-058
 - Image rocov2-valid-000845: Chandrikasing R et al. (2021), CC BY, via PubMed Central (PMC8903714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903714>. Published caption: "T2_tse sagittal images of the cervical spine showing major edema and minimal syrinx formation of the myelum extending all the way from C1 to C6"
+
+## rad1-26122616158d9-003
+- Image rocov2-train-002226: Wang Y et al. (2021), CC BY, via PubMed Central (PMC8010312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010312>. Published caption: "X-radiograph showing the patient with a severe thoracic scoliosis and barrel chest."
+
+## rad1-26122616158d9-014
+- Image rocov2-train-012026: Zhang S et al. (2017), CC BY, via PubMed Central (PMC5217254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5217254>. Published caption: "Preoperative sagittal view of computed tomographic scans of the thoracic spine revealed the burst fractures of T7 vertebrae and complete dislocation of T6 vertebrae"

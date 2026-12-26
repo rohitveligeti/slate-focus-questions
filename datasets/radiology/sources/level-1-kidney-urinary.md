@@ -436,3 +436,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-050
 - Image rocov2-train-014018: Ando SM et al. (2018), CC BY, via PubMed Central (PMC5996786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996786>. Published caption: "Abdominal radiography demonstrates staghorn calculus in right kidney."
+
+## rad1-26122616158d9-011
+- Image rocov2-valid-006214: Napitupulu T et al. (2022), CC BY, via PubMed Central (PMC9358262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358262>. Published caption: "The patient’s bladder stone seen on an X-ray."
+
+## rad1-26122616158d9-020
+- Image rocov2-train-048561: Khalil F et al. (2013), CC BY, via PubMed Central (PMC3612480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3612480>. Published caption: "CT scan. Right calyx stone."
+
+## rad1-26122616158d9-033
+- Image rocov2-train-022558: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Angiomyolipoma seen as a hyperechoic mass in the upper pole of an adult kidney."
+
+## rad1-26122616158d9-055
+- Image rocov2-train-015045: Patil S et al. (2011), CC BY, via PubMed Central (PMC3195810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195810>. Published caption: "Gadolinium-enhanced T1 Magnetic Resonance (MR) image of small cell carcinoma of the left renal pelvis. The tumor demonstrates mild homogeneous contrast enhancement (White arrow)."
+
+## rad1-26122616158d9-059
+- Image rocov2-train-037098: Jesrani G et al. (2021), CC BY, via PubMed Central (PMC8380856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380856>. Published caption: "Reconstructed coronal section of the non-contrast computed tomographic scan of abdomen demonstrating bilateral renal replacement lipomatosis (red arrow) and multiple renal calculi."
+
+## rad1-26122616158d9-066
+- Image rocov2-valid-008648: Chan K et al. (2022), CC BY, via PubMed Central (PMC9536849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536849>. Published caption: "CT abdominal-pelvis scan. The image is showing left paratesticular liposarcoma measuring ~14cm."
+
+## rad1-26122616158d9-087
+- Image rocov2-train-015085: Chalokia R et al. (2021), CC BY, via PubMed Central (PMC8491794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491794>. Published caption: "Coronal computed tomography view of the tumor in the bladder (red arrow pointing to the tumor)"
+
+## rad1-26122616158d9-097
+- Image rocov2-train-019361: Wek C et al. (2013), CC BY, via PubMed Central (PMC3745917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745917>. Published caption: "Plain abdominal radiograph clearly showing spiculated bladder calculi."

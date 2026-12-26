@@ -148,3 +148,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-039
 - Image rocov2-train-008504: Sterian A et al. (2015), CC BY, via PubMed Central (PMC4656969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656969>. Published caption: "A 3-year-old patient with 4 fractures of the tibia and anterior bowing"
+
+## rad1-26122616158d9-018
+- Image rocov2-test-006383: Low LYH et al. (2022), CC BY, via PubMed Central (PMC9520233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520233>. Published caption: "X-ray of the child demonstrating an anterior obturator type dislocation of the left hip."
+
+## rad1-26122616158d9-088
+- Image rocov2-train-033724: Li Z et al. (2014), CC BY, via PubMed Central (PMC4177382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4177382>. Published caption: "X-rays of the hip revealed bilateral femoral head dysplasia."

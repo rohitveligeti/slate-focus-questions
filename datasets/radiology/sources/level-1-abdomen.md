@@ -1042,3 +1042,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261630c29-074
 - Image rocov2-valid-004174: Abuhelwa Z et al. (2021), CC BY, via PubMed Central (PMC8580209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580209>. Published caption: "CT of the abdomen showing a significant increase in the size of all hepatic metastatic lesions, with lesions appearing more hypodense, representing hemorrhage"
+
+## rad1-26122616158d9-009
+- Image rocov2-valid-002204: Alali AA et al. (2021), CC BY, via PubMed Central (PMC8713302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713302>. Published caption: "Coronal CT image demonstrating an obstructive thrombus (arrow) seen in the superior mesenteric artery. CT: computed tomography"
+
+## rad1-26122616158d9-025
+- Image rocov2-valid-008964: Charalambous C et al. (2022), CC BY, via PubMed Central (PMC9090127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090127>. Published caption: "Axial view of abdominal CT, the yellow arrow indicates the obstruction of the appendix by appendicolith."
+
+## rad1-26122616158d9-027
+- Image rocov2-train-045531: Livingston LV et al. (2014), CC BY, via PubMed Central (PMC4147201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4147201>. Published caption: "CT venous phase showing large hepatic abscess (arrow)."
+
+## rad1-26122616158d9-028
+- Image rocov2-train-027070: van der Vlies CH et al. (2011), CC BY, via PubMed Central (PMC3170179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170179>. Published caption: "Computed tomography with intravenous contrast showing hemoperitoneum, a fractured spleen with large hematoma and extravasation of contrast medium into the abdominal cavity."
+
+## rad1-26122616158d9-036
+- Image rocov2-train-010192: Karateke F et al. (2013), CC BY, via PubMed Central (PMC3603618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603618>. Published caption: "X-rays visualized a glass leading obstruction."
+
+## rad1-26122616158d9-040
+- Image rocov2-train-016477: Toffaha A et al. (2021), CC BY, via PubMed Central (PMC8292084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8292084>. Published caption: "Abdominal CT scan showing gallbladder containing stones (arrow), with nearby segment IV b abscess (asterisk)."
+
+## rad1-26122616158d9-043
+- Image rocov2-train-011892: Zandieh S et al. (2008), CC BY, via PubMed Central (PMC2518131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518131>. Published caption: "Computerised abdominal tomography showed splenomegaly and absence of the intrahepatic portion of the portal vein (arrow)."
+
+## rad1-26122616158d9-051
+- Image rocov2-train-048717: AlShabyli N (2014), CC BY, via PubMed Central (PMC4119460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119460>. Published caption: "Large mass with central necrosis seen in the left hepatic mass with linear extension invading the greater momentum"
+
+## rad1-26122616158d9-052
+- Image rocov2-test-004608: Pour Mohammad A et al. (2022), CC BY, via PubMed Central (PMC8571488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571488>. Published caption: "Abdominal X-ray (supine) shows a massively dilated stomach in an expected intraabdominal location with collapsed small bowel loops."
+
+## rad1-26122616158d9-054
+- Image rocov2-valid-001453: Baig N et al. (2022), CC BY, via PubMed Central (PMC9155155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9155155>. Published caption: "Coronal view showcases the inferior lumbar hernia above the iliac crest (red arrow)."
+
+## rad1-26122616158d9-058
+- Image rocov2-train-018138: Dorrell R et al. (2020), CC BY, via PubMed Central (PMC7676982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676982>. Published caption: "EUS-guided cholangiography showing a dilated biliary tree with choledocholithiasis."
+
+## rad1-26122616158d9-071
+- Image rocov2-train-003655: Wang C et al. (2021), CC BY, via PubMed Central (PMC8284758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8284758>. Published caption: "An upper gastrointestinal gastrografin study demonstrated compression of the third portion of the duodenum by the overlying superior mesenteric artery (red arrow). This suggests SMA syndrome."
+
+## rad1-26122616158d9-073
+- Image rocov2-valid-007048: Keyal NK et al. (2021), CC BY, via PubMed Central (PMC9200027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200027>. Published caption: "Contrast-enhanced computed tomography of abdomen shows pancreatic necrosis in 30% with swollen neck and tail, peripancreatic inflammation and fluid collection."
+
+## rad1-26122616158d9-076
+- Image rocov2-test-007231: Ammar H et al. (2021), CC BY, via PubMed Central (PMC8683972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683972>. Published caption: "CT coronal image. Retroperitoneal hematoma "arrows""
+
+## rad1-26122616158d9-080
+- Image rocov2-train-028447: Tezcan Y et al. (2011), CC BY, via PubMed Central (PMC3423753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423753>. Published caption: "CT scan of hepatocellular carcinoma in right lobe of the liver."
+
+## rad1-26122616158d9-081
+- Image rocov2-train-035261: El Mesbahi O et al. (2011), CC BY, via PubMed Central (PMC3124421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3124421>. Published caption: "Computed tomographic scan revealing a large gastric tumor."
+
+## rad1-26122616158d9-089
+- Image rocov2-train-043776: Tchangai B et al. (2017), CC BY, via PubMed Central (PMC5299178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5299178>. Published caption: "Gastrografin enema showing partially obstructing mass (textiloma) in transverse colon lumen with contrast leakage."
+
+## rad1-26122616158d9-091
+- Image rocov2-train-020250: Yagi Y et al. (2014), CC BY, via PubMed Central (PMC4030041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030041>. Published caption: "Barium enema findings. The colon tumor was detected as a defect in the sigmoid colon (arrow). Around the sigmoid colon cancer, there were multiple colon diverticula in the sigmoid colon."
+
+## rad1-26122616158d9-099
+- Image rocov2-train-017277: Ong DY et al. (2020), CC BY, via PubMed Central (PMC7748894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748894>. Published caption: "Axial CT image showing a large acute retroperitoneal hematoma (asterisk) centered around the paraduodenal region extending anterior to the right anterior pararenal fascia."
