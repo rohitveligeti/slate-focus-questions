@@ -1591,3 +1591,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-089
 - Image rocov2-train-031628: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 6-year-old female patient presenting to ED with suprapubic pain. Sagittal view US image shows a round-shaped cystic lesion (arrows) above the superior surface of the bladder (star). Due to the mixed echogenicity of the lesion, it was considered an infected u"
+
+## rad1-26122621588e7-044
+- Image rocov2-train-056674: Veroux M et al. (2016), CC BY, via PubMed Central (PMC4998543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4998543>. Published caption: "Graft sonography performed 6 h after hernia repair demonstrates severe hydronephrosis."
+
+## rad1-26122621588e7-046
+- Image rocov2-train-026350: Acar Ö et al. (2014), CC BY, via PubMed Central (PMC3944210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3944210>. Published caption: "Axial MR image of a 56-year-old male patient who has presented due to an incidentally diagnosed right renal mass. Tumor was measuring 2.8 cm in its greatest dimension and R.E.N.A.L. score was 8. He was managed by off-clamp RANSS. Eventual histopathologic diagn"
+
+## rad1-26122621588e7-060
+- Image rocov2-valid-005275: Bose S et al. (2022), CC BY, via PubMed Central (PMC9403006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403006>. Published caption: "CT KUB showing hydronephrotic left kidney (PD-13.1 mm), with 2.4 cm × 1.1 cm oval calculus, normal ureter."
+
+## rad1-26122621588e7-071
+- Image rocov2-train-034883: Ajmera P et al. (2021), CC BY, via PubMed Central (PMC7993288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993288>. Published caption: "Sagittal reconstruction of CT abdomen revealed a large air pocket (red arrow) near the superior pole of the kidney. The air pocket was seen extending as a smaller pocket into the renal cortex, that was giving rise to emphysematous pyelonephritis. A large renal"
+
+## rad1-26122621588e7-076
+- Image rocov2-train-019233: Chou SF et al. (2021), CC BY, via PubMed Central (PMC8284755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8284755>. Published caption: "Preoperative computed tomography was arranged to identify the relative positions of the ureteropelvic junction stone, renal stones, and D-J stent. D-J = double-J catheter."
+
+## rad1-26122621588e7-086
+- Image rocov2-train-014931: Sotošek S et al. (2015), CC BY, via PubMed Central (PMC4352461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352461>. Published caption: "Six months after the rupture of the right renal angiomyolipoma, the complete resolution of the hematoma was observed, with normal renal parenchyma. The enlargement of the left adrenal gland (adenoma) was also observed."

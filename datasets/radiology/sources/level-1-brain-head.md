@@ -2050,3 +2050,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-056
 - Image rocov2-test-004803: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial brain of a 72 years-old female with a subarachnoid hemorrhage shows linear high density areas involving the cerebral sulci (arrows). Note prominent calcification of the choroid plexus in the occipital horns of the lateral ventricle bilateral"
+
+## rad1-26122621588e7-018
+- Image rocov2-valid-006628: Edzie EKM et al. (2021), CC BY, via PubMed Central (PMC8797039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797039>. Published caption: "a non-contrast axial CT scan of the head showing an acute right basal ganglia hemorrhage (red arrow), perilesional edema (blue short arrows), extension into the ipsilateral lateral ventricle (yellow arrow) and mass effect (green arrow)"
+
+## rad1-26122621588e7-019
+- Image rocov2-valid-004763: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of an 82 years-old female with a history of a prior stroke shows an old infarction in the right middle cerebral artery territory (arrows). Note the dilatation of the ipsilateral ventricle (asterisks) due to loss of brain volume"
+
+## rad1-26122621588e7-028
+- Image rocov2-train-039850: Krupa K et al. (2013), CC BY, via PubMed Central (PMC3763572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3763572>. Published caption: "SE, T1WI after gadolinium administration. Lung cancer metastases to the corpus callosum and both cerebral hemispheres."
+
+## rad1-26122621588e7-030
+- Image rocov2-valid-009096: Shetty SP et al. (2022), CC BY, via PubMed Central (PMC9449334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449334>. Published caption: "Axial NECT shows subdural hemorrhage in the left cerebral hemisphere, with mass effect compressing basal cisterns and lateral ventricles, midline shift more than 5mm, subarachnoid hemorrhage noted - Rotterdam score 5NECT: non-contrast-enhanced computed tomogra"
+
+## rad1-26122621588e7-050
+- Image rocov2-train-056519: Mullaguri N et al. (2018), CC BY, via PubMed Central (PMC6034759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034759>. Published caption: "Computed tomography (CT) scan of the brain. Computed tomography axial section showing bilateral posterior inferior cerebellar hemisphere hypodensity (arrows) suggestive of subacute infarction with no effacement of the fourth ventricle."
+
+## rad1-26122621588e7-057
+- Image rocov2-train-006068: Mo Y et al. (2021), CC BY, via PubMed Central (PMC7788539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788539>. Published caption: "Three days after air embolism, CT showed a patchy low-density shadow in bilateral thalamic basal ganglia (yellow area), temporal lobe (red area) and occipital lobe (black area), which was the cerebral infarction lesion after air embolism"
+
+## rad1-26122621588e7-095
+- Image rocov2-train-031434: Naidoo P et al. (2018), CC BY, via PubMed Central (PMC6080966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080966>. Published caption: "Unenhanced CT axial image demonstrates extensive subarachnoid haemorrhage with blood filling the central basal cisterns, bilateral Sylvian fissures and the anterior inter-hemispheric fissure with associated early hydrocephalus"

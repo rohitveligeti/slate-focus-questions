@@ -2326,3 +2326,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-097
 - Image rocov2-train-033674: Ganguly A et al. (2011), CC BY, via PubMed Central (PMC3065899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065899>. Published caption: "Plain radiograph of the hand of a patient with sickle cell anaemia showing patchy lucency and associated soft tissue swelling consistent with osteomyelitis of the middle phalanx of the index finger."
+
+## rad1-26122621588e7-005
+- Image rocov2-train-021853: Carlin E et al. (2017), CC BY, via PubMed Central (PMC5965208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965208>. Published caption: "Anterior-posterior radiograph of the patient’s right hip demonstrating the hip prosthesis dislocated superiorly. Lateral films (not shown) indicated posterior displacement as well."
+
+## rad1-26122621588e7-008
+- Image rocov2-test-000469: Liu YM et al. (2022), CC BY, via PubMed Central (PMC9178478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9178478>. Published caption: "False negative. Note: Galeazzi fracture-dislocation of the right forearm, with fracture of the distal third of the radius and disruption of the distal radioulnar joint. The radial fracture was detected (solid white arrow), but the radio-ulnar dislocation (dash"
+
+## rad1-26122621588e7-009
+- Image rocov2-train-050709: Keresztesi AA et al. (2020), CC BY, via PubMed Central (PMC7764537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7764537>. Published caption: "Hip X-ray after 3-m height fall, anteroposterior incidence. Description: male subject. Right hip with minimally narrowed joint space. Left hip in the ⅓ proximal of the femur with osteosynthesis material (femoral rod distally nailed) slightly moved, degraded. C"
+
+## rad1-26122621588e7-010
+- Image rocov2-train-007903: Greggio NA et al. (2010), CC BY, via PubMed Central (PMC2892653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892653>. Published caption: "Moderate bilateral joint effusion and fat-like aspects of osteonecrosis involving the weight bearing portion of the femoral heads. In the left hip where the articular surface is partially flattened. Bone marrow oedema is also present bilaterally, around the fe"
+
+## rad1-26122621588e7-012
+- Image rocov2-valid-006910: Al-Jabri T et al. (2021), CC BY, via PubMed Central (PMC8686357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8686357>. Published caption: "This lateral radiograph demonstrates significant loosening and collapse. The trigger for this presentation was flexion instability which progressed to this presentation. This underlines the importance of early recognition of instability and addressing the appr"
+
+## rad1-26122621588e7-023
+- Image rocov2-valid-005687: Lee CM et al. (2022), CC BY, via PubMed Central (PMC9197735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197735>. Published caption: "Sagittal view of the proximal Achilles tendon. Point-of-care ultrasound image obtained with a high-frequency linear probe with the probe marker directed cephalad. A large anechoic fluid collection is present between two distinct ends of the ruptured tendon."
+
+## rad1-26122621588e7-041
+- Image rocov2-train-002823: Davis DL (2019), CC BY, via PubMed Central (PMC6472867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472867>. Published caption: "Positive ulnar variance. The ulnar head is distal to the articular surface of the radius (line). Prominent subchondral cystic changes (arrow) are associated with the ulnocarpal joint surface of the lunate in this patient."
+
+## rad1-26122621588e7-049
+- Image rocov2-valid-003416: Sharma S et al. (2021), CC BY, via PubMed Central (PMC8701958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8701958>. Published caption: "CT scan obtained after closed reduction and percutaneous pinning of a medial subtalar dislocation, which was unstable after reduction. Note the posterior process fracture extending into the subtalar joint. Large fragments such as these need to be fixed."
+
+## rad1-26122621588e7-061
+- Image rocov2-train-028266: Nieder C et al. (2009), CC BY, via PubMed Central (PMC2872603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2872603>. Published caption: "Contrast-enhanced computed tomography scan of the right hip after iv contrast injection: abscess indicated by white arrow."
+
+## rad1-26122621588e7-077
+- Image rocov2-test-002182: Samuelson ER et al. (2022), CC BY, via PubMed Central (PMC9410995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410995>. Published caption: "Coronal T2 MRI of the left shoulder demonstrating hyperintensity throughout the infraspinatus muscle, consistent with myositis."
+
+## rad1-26122621588e7-081
+- Image rocov2-test-002522: Ranne JO et al. (2021), CC BY, via PubMed Central (PMC8689262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8689262>. Published caption: "A clavicular fracture occurred in ice-hockey 8 months after the operation. The fracture line went through the clavicular drill hole. The fracture was treated conservatively. The fracture healed, and the tendon reconstruction remained in place. The Clavicular C"
+
+## rad1-26122621588e7-091
+- Image rocov2-train-045406: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6003799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003799>. Published caption: "Periprosthetic FractureVancouver B3 periprosthetic fracture with protrusion of the femoral implant through the cement and lateral wall of the proximal femur."
+
+## rad1-26122621588e7-098
+- Image rocov2-train-018446: Kant R et al. (2020), CC BY, via PubMed Central (PMC7480892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7480892>. Published caption: "MRI of the pelvis and both hips without contrast showing subacute avascular necrosis of the left hip (yellow arrow), and acute, subacute, and chronic avascular necrosis of the right hip (blue arrows)."

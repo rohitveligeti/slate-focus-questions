@@ -4375,3 +4375,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-100
 - Image rocov2-test-003098: Aqib A et al. (2022), CC BY, via PubMed Central (PMC8884462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884462>. Published caption: "Preoperative computed tomography scan of the abdomen showing a 7.2 x 4.7 x 5.3 cm round mass of fat density representing lipoma within the lumen of the transverse colon.The yellow arrow indicates the giant colonic lipoma in the transverse colon."
+
+## rad1-26122621588e7-006
+- Image rocov2-train-015156: Abu-Zaid A et al. (2013), CC BY, via PubMed Central (PMC3708428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3708428>. Published caption: "A chest, abdominal, and pelvic contrast-enhanced computed tomography (CT) scan at the portal venous phase with rectal contrast showed a huge, intraperitoneal, complex, cystic, and multilocular lesion, extending from pelvis up to midabdomen just above umbilicus"
+
+## rad1-26122621588e7-011
+- Image rocov2-train-038845: Ferrari A et al. (2008), CC BY, via PubMed Central (PMC2397406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2397406>. Published caption: "Abdominal CT scan performed before surgery shows both mechanical bowel obstruction and diffuse liver focal lesions due to advanced metastatic disease."
+
+## rad1-26122621588e7-013
+- Image rocov2-train-056929: Anugwom CM et al. (2021), CC BY, via PubMed Central (PMC8502105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502105>. Published caption: "Axial early portal venous phase post-contrast CT image through the liver shows a heterogeneous mass in the right hepatic lobe, with areas of contrast washout (thin, straight arrow) consistent with hepatocellular carcinoma. The mass is seen invading the hepatic"
+
+## rad1-26122621588e7-014
+- Image rocov2-train-045336: Zadeh JR et al. (2015), CC BY, via PubMed Central (PMC4677172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4677172>. Published caption: "Noncontrast CT of patient's abdomen showing a right sided Grynfeltt-Lesshaft hernia. Arrow: adipose tissue herniating through defect at the upper lumbar triangle. Line with square endpoints: hernia sac diameter measurement."
+
+## rad1-26122621588e7-020
+- Image rocov2-train-030129: Dan D et al. (2014), CC BY, via PubMed Central (PMC4058598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058598>. Published caption: "Contrast enhanced CT scan of the abdomen revealing the solid pseudopapillary tumor in the pancreatic tail (P). The spleen (S) is visible distally and an area of cystic degeneration is noted centrally marked by an asterix."
+
+## rad1-26122621588e7-024
+- Image rocov2-train-024755: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5664268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664268>. Published caption: "Coronal plane CT of the abdomen after embolization with administration of intravenous contrast in portal phase done 1 week after the embolization, demonstrating the collection with no active extravasation. There is a peripheral rim of low attenuation likely re"
+
+## rad1-26122621588e7-026
+- Image rocov2-valid-009913: Tian Y et al. (2021), CC BY, via PubMed Central (PMC8534850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534850>. Published caption: "An example of the tumor VOI segmentation on T2WI."
+
+## rad1-26122621588e7-031
+- Image rocov2-train-055801: Ataseven E et al. (2016), CC BY, via PubMed Central (PMC4805352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805352>. Published caption: "Thorax and abdominal computed tomography of the patient demonstrating bilateral areas of consolidation in the lung parenchyma and multiple infarcts in the left lower lobe of the lungs, in the liver, in the spleen, in the left upper lobe of the left and middle "
+
+## rad1-26122621588e7-037
+- Image rocov2-train-051708: Okuda K et al. (2016), CC BY, via PubMed Central (PMC4862177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4862177>. Published caption: "Magnetic resonance imaging of the pelvis before surgery for lung cancer. An abdominal mass with low signal intensity on T2-weighted images and ascites was observed"
+
+## rad1-26122621588e7-040
+- Image rocov2-train-031623: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 39-year-old female patient with progressive abdominal distension underwent an US exam which showed large volume ascites in the abdomen. The clinical and imaging findings were concerning for peritoneal carcinomatosis. Axial plane CT image after IV and oral co"
+
+## rad1-26122621588e7-048
+- Image rocov2-train-027883: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7444849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444849>. Published caption: "Computed tomography (CT) of the abdomen. A transverse view of abdominal CT scan showing massive hepatomegaly (white arrow) with mild diffuse nonspecific hepatic steatosis as indicated with the difference in intensity between liver (white arrow) and spleen (gre"
+
+## rad1-26122621588e7-052
+- Image rocov2-train-027337: Tirthani E et al. (2021), CC BY, via PubMed Central (PMC8411995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8411995>. Published caption: "CT scan of the abdomen.The red arrow indicates the edematous pancreatic body and head with moderate surrounding peripancreatic inflammatory stranding and edema suggestive of acute pancreatitis. The blue arrow indicates a small gallstone visualized in the gallb"
+
+## rad1-26122621588e7-064
+- Image rocov2-test-007364: Alshoabi SA et al. (2022), CC BY, via PubMed Central (PMC8870832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870832>. Published caption: "Tuberculous lymphadenitis in a 27-year-old women with cachexia, loss of appetite and cough. Axial abdominal CT image shows enlarged mesenteric, periaortic, and portahepatis lymph nodes (LNs), (short arrows) due to TB, which usually involves multiple groups, su"
+
+## rad1-26122621588e7-066
+- Image rocov2-train-015220: Sheets NW et al. (2021), CC BY, via PubMed Central (PMC8110284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110284>. Published caption: "Pelvic hematoma without pelvic fractures."
+
+## rad1-26122621588e7-068
+- Image rocov2-train-045497: Thakur S et al. (2015), CC BY, via PubMed Central (PMC4530733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530733>. Published caption: "(A, B) CECT images show a part of small gut loop along with its mesentery invaginating into the lumen of contiguous gut loop giving “bowel-within-bowel” configuration suggestive of entero-enteric intussusception (long black arrow). No mass lesion is seen at th"
+
+## rad1-26122621588e7-070
+- Image rocov2-test-000659: Meer EM et al. (2022), CC BY, via PubMed Central (PMC9013519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9013519>. Published caption: "Axial CT imaging of the lower abdomen with oral contrast.Axial view of the lower abdomen demonstrates extension of the mass from the right lower quadrant to the anterior abdomen. The mass is seen herniating through a defect in the anterior abdominal wall (arro"
+
+## rad1-26122621588e7-073
+- Image rocov2-train-026318: Gulamhussein MA et al. (2015), CC BY, via PubMed Central (PMC4518634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4518634>. Published caption: "Magnetic resonance imaging scan demonstrating a 26.4 mm fistula in the background of hydatid liver disease. The fistulous communication is shown extending from the right lower lung lobe to the posterior aspect of right liver lobe"
+
+## rad1-26122621588e7-075
+- Image rocov2-test-004667: Lawler C et al. (2021), CC BY, via PubMed Central (PMC8712203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712203>. Published caption: "CT with contrast coronal images show nonenhancement of portal venous system consistent with complete thrombosis of portal venous system (black arrow)."
+
+## rad1-26122621588e7-079
+- Image rocov2-valid-006231: Belfield J et al. (2022), CC BY, via PubMed Central (PMC9405778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9405778>. Published caption: "(a) Axial slice from CT KUB in a 35-year-old patient who presented with acute right flank pain demonstrates large retroperitoneal nodal disease. (b) Coronal image from contrast CT shows large nodal disease causing right hydronephrosis, deviation of the aorta a"
+
+## rad1-26122621588e7-082
+- Image rocov2-train-022496: Shanker BA et al. (2013), CC BY, via PubMed Central (PMC3789281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789281>. Published caption: "Isolated dilated right posterior sectoral duct. CT scan demonstrating dilated right posterior duct after adequate drainage of the biloma. Note the anterior ductal system is decompressed."
+
+## rad1-26122621588e7-084
+- Image rocov2-valid-003728: Nasser B et al. (2022), CC BY, via PubMed Central (PMC9271269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271269>. Published caption: "Axial CT image demonstrating a right retroperitoneal hematoma in the region of the right adrenal gland measuring 106.6 mm x 58.1 mm. There are areas of enhancement on arterial phase imaging, which represent congestion of a draining vein or delayed active extra"
+
+## rad1-26122621588e7-093
+- Image rocov2-train-007319: Mori T et al. (2019), CC BY, via PubMed Central (PMC6497212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6497212>. Published caption: "Point-of-care ultrasonography of the abdomen over the right hypochondrium demonstrated a dilated appendix (arrow) measuring 14.4 millimeters (A) with a surrounding rim of complex hypoechoic fluid (arrowhead), suggesting perforation."
+
+## rad1-26122621588e7-099
+- Image rocov2-train-013625: Fonio P et al. (2013), CC BY, via PubMed Central (PMC3711736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711736>. Published caption: "Ultrasound features of intussusceptions. US obtained at the apex shows a hyper echoic outer ring separated from a hypo echoic center by a thin hyper echoic ring, which likely represents the opposed serous surface of the intussuscepted."

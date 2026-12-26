@@ -3166,3 +3166,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-094
 - Image rocov2-valid-006463: Alrefaee A et al. (2022), CC BY, via PubMed Central (PMC9250348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250348>. Published caption: "Cardiac MRI demonstrating a filling defect in the left ventricle consistent with a thrombus (red arrow)"
+
+## rad1-26122621588e7-001
+- Image rocov2-test-004433: Volpe P et al. (2021), CC BY, via PubMed Central (PMC8752914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752914>. Published caption: "Fig. 2 Increasing transverse diameter of the aneurysmal sac 2 years after endovascular aneurysm sealing."
+
+## rad1-26122621588e7-022
+- Image rocov2-train-015731: Mather AN et al. (2010), CC BY, via PubMed Central (PMC2984576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984576>. Published caption: "An example of infarct contouring for quantification. Late gadolinium enhanced short-axis slice through the left ventricle (LV). Green contour delineates epicardial LV border and red contour delineates endocardial LV border. Pink shaded area demarcates the area"
+
+## rad1-26122621588e7-051
+- Image rocov2-train-058053: Song D et al. (2021), CC BY, via PubMed Central (PMC8329505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8329505>. Published caption: "This figure illustrates the color Doppler image showing reversal of blood flow. 50% stenosis of the right carotid artery bulb due to extensive fibrofatty plaque with a transluminal flow of 0.425 m/s in the right internal carotid and right subclavian artery. (F"
+
+## rad1-26122621588e7-063
+- Image rocov2-train-033057: Huan KWSJ et al. (2020), CC BY, via PubMed Central (PMC7758596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7758596>. Published caption: "Fig. 3 The appearance of an aneurysmal segment of arteriovenous fistula after applying Cleaner XT™."
+
+## rad1-26122621588e7-090
+- Image rocov2-train-028526: Khuda Bakhsh Z et al. (2021), CC BY, via PubMed Central (PMC8486359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486359>. Published caption: "Computed tomography aortogram maximum-intensity projection showing filling defect within the profunda femoris artery bilaterally with a faint rim of contrast surrounding starting just distal to its origin and extending inferiorly as it gets its perforator bran"
+
+## rad1-26122621588e7-092
+- Image rocov2-test-001817: Habib PM et al. (2022), CC BY, via PubMed Central (PMC9061222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9061222>. Published caption: "Invasive angiography of aorta with runoff demonstrating atherosclerotic changes in aorta, significant disease within the left CIA, and occlusion of the right CIA.CIA: common iliac artery; EIA: external iliac artery; IIA: internal iliac artery; CFA: common femo"

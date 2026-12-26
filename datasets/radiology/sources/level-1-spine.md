@@ -817,3 +817,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-077
 - Image rocov2-test-005053: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal non-contrast CT of lumbar spine: Initial CT-scan showing collection from L5-S1 disk with fistulation downwards, an anterolisthesis of L5-S1 with inter-apophysary posterior arthritis and a compression of the right root of S1 by the intervertebral disk."
+
+## rad1-26122621588e7-002
+- Image rocov2-test-007763: Tsirikos AI et al. (2022), CC BY, via PubMed Central (PMC9408534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408534>. Published caption: "Patient aged 15 years and 9 months with a right thoracic AIS producing thoracic translocation and listing of the trunk to the right, as well as thoracic flat back producing negative global sagittal balance of the spine and compensatory cervical kyphosis (A,B)."
+
+## rad1-26122621588e7-017
+- Image rocov2-valid-003546: D'Amico A et al. (2022), CC BY, via PubMed Central (PMC8722249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8722249>. Published caption: "Spine malformations in a 35-year-old male with ALGS. Coronal turbo spin echo T2 weighted image depicts severe vertebral dysmorphism, consisting of C5 and C6 fusion (segmentation anomaly) and typical median split of the vertebral body (butterfly vertebra) (whit"
+
+## rad1-26122621588e7-054
+- Image rocov2-test-002503: Porruvecchio E et al. (2022), CC BY, via PubMed Central (PMC8776518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776518>. Published caption: "Sagittal MRI T2-weighted image showing cervical cord oedema and minimal expansion with a long segment signal abnormality discretely involving the posterior column tracts. Abnormal signal is extending up to the level of T3 (yellow arrows)."
+
+## rad1-26122621588e7-059
+- Image rocov2-train-039021: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 3-year-old girl, human immunodeficiency virus negative, presented with weight loss, acute onset of back pain in the lumbar region and refusal to walk. Chest radiograph findings were suggestive of pulmonary tuberculosis. Sagittal T2-weighted magnetic resonanc"
+
+## rad1-26122621588e7-078
+- Image rocov2-train-036466: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8406369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8406369>. Published caption: "Sagittal T2 MRI of the lumbar spine without contrast showing the craniocaudal extension of the hematoma of 11.5 cm extending from T12/L1 to L4 level. MRI, Magnetic resonance imaging."
+
+## rad1-26122621588e7-085
+- Image rocov2-test-004350: Davy SW et al. (2021), CC BY, via PubMed Central (PMC9185849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9185849>. Published caption: "Lateral lumbar spine radiograph of an 80-year-old female with multiple insufficiency compression fractures; severe anterior wedge fracture at T12, mild compression fracture of L1 and L4 superior endplates and moderate compression fracture at L2."
+
+## rad1-26122621588e7-096
+- Image rocov2-train-030043: Özdemir M et al. (2021), CC BY, via PubMed Central (PMC8008460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008460>. Published caption: "Anteroposterior full-length radiographic view of the spine. There is S-shape scoliosis with the upper curve convex to the right and the lower curve convex to the left. There are also vertebral end-plate irregularities and narrowed disc spaces as evidence of de"

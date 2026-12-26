@@ -496,3 +496,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-099
 - Image rocov2-train-025035: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Leiomyoma of the broad ligament with hydropic degeneration in a 43-year-old woman. Coronal T2-weighted imaging showing a markedly heterogeneous tumor (asterisk) with an inferior solid component, displaying isosignal to the muscle in T2 (1) and a superior part "
+
+## rad1-26122621588e7-035
+- Image rocov2-valid-006127: Celli V et al. (2022), CC BY, via PubMed Central (PMC9140978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140978>. Published caption: "Pseudo-widening of the endometrium: sagittal T2-weighted image showing an asymmetrically thickened junctional zone (diffuse adenomyosis) with striated high-signal-intensity areas radiating from the endometrium toward the myometrium, a feature that simulates in"
+
+## rad1-26122621588e7-067
+- Image rocov2-train-009545: Sayasneh A et al. (2015), CC BY, via PubMed Central (PMC4277251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4277251>. Published caption: "A paraovarian cyst with a normal ovary seen separate to it."
+
+## rad1-26122621588e7-072
+- Image rocov2-train-060066: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 51-year-old woman with a history of menorrhagia. Sagittal T2W MRI shows a bulky retroverted uterus containing multiple intramural fibroids and a large submucosal fibroid (arrow) projecting into the endometrial cavity. A complex ovarian cyst is also incidenta"

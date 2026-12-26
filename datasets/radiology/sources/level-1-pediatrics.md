@@ -553,3 +553,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-035
 - Image rocov2-train-051467: Bayar UO et al. (2010), CC BY, via PubMed Central (PMC2842976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842976>. Published caption: "CT imaging of the ballooning of the cyst after birth."
+
+## rad1-26122621588e7-029
+- Image rocov2-test-006904: Al Sanei E et al. (2022), CC BY, via PubMed Central (PMC8782631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782631>. Published caption: "Ultrasound after the fourth transfusion showing severe ventriculomegaly (24 mm)"
+
+## rad1-26122621588e7-036
+- Image rocov2-train-045582: Rios LT et al. (2013), CC BY, via PubMed Central (PMC3677003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3677003>. Published caption: "Prenatal ultrasound of axial plane showing a great cyst image in the left hemithorax compression of the normal left lung tissue and contralateral mediastinal shift."
+
+## rad1-26122621588e7-055
+- Image rocov2-train-001218: Lloyd DF et al. (2016), CC BY, via PubMed Central (PMC5082528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5082528>. Published caption: "Still from a bSSFP cine (real‐time) sequence in a 33‐week fetus with a large left atrial mass (arrowed). The MRI differential diagnosis included myxoma, haemangioma or rhabdomyoma. The latter was confirmed postnatally. RA, right atrium; RA, right ventricle; LV"
+
+## rad1-26122621588e7-056
+- Image rocov2-train-012586: Dos Santos IGG et al. (2018), CC BY, via PubMed Central (PMC6034718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034718>. Published caption: "Conventional X-ray of the abdomen, in the supine position with vertical rays, showing pneumatosis in the large bowel (arrows). The newborn evolved with formation of stenotic lesions in the colon, requiring surgical correction at 38 days of life."
+
+## rad1-26122621588e7-058
+- Image rocov2-test-004414: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Three-year-old male with a medial distal humerus metaphyseal corner fracture (black arrow) and a periosteal reaction medially (white arrow) on an AP view of the left humerus. The metaphyseal corner fracture is a high-specificity fracture location for non-accid"
+
+## rad1-26122621588e7-062
+- Image rocov2-train-026919: Ahn HS et al. (2010), CC BY, via PubMed Central (PMC2828430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2828430>. Published caption: "Imaging findings are shown for a subcapsular hematoma in a one-day old infant. An abdominal sonogram shows a cystic mass containing an internal thin septum with compression of the liver parenchyma in the right lobe of liver (arrow)."

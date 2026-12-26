@@ -1357,3 +1357,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-091
 - Image rocov2-test-002310: Silver E et al. (2022), CC BY, via PubMed Central (PMC9162483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162483>. Published caption: "Axial view of CT scan at initial presentation. There was significant enlargement and uniform enhancement of the right submandibular gland representing sialadenitis without sialolithiasis with severe surrounding inflammatory changes and mass effect upon the upp"
+
+## rad1-26122621588e7-016
+- Image rocov2-train-049946: Harmon CE et al. (2021), CC BY, via PubMed Central (PMC8051535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051535>. Published caption: "Biopsied left trapezius lesion identified on PET/CT. FDG PET/CT reconstructed images demonstrate the FDG avid left trapezius lesion with a maximum standardized uptake value of 7.7 (red circle). This lesion corresponds to biopsy-proven metastatic pancreatic ade"
+
+## rad1-26122621588e7-042
+- Image rocov2-valid-000936: Chalard F et al. (2022), CC BY, via PubMed Central (PMC8873326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873326>. Published caption: "Sialadenosis in an obese teenager. Diffuse enlargement of both parotid glands whose signal is normal and abundant subcutaneous fat, on axial T2-weighted image"
+
+## rad1-26122621588e7-043
+- Image rocov2-train-026925: Barlow JA et al. (2020), CC BY, via PubMed Central (PMC7437130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437130>. Published caption: "Lateral chest radiography demonstrating crucifix inferior to the epiglottis and posterior to the trachea consistent with a proximal esophageal foreign body (orange arrow)."
+
+## rad1-26122621588e7-045
+- Image rocov2-train-047788: Narula N et al. (2018), CC BY, via PubMed Central (PMC5837233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837233>. Published caption: "Magnetic Resonance Imaging (MRI) BrainMRI brain showing right distal internal carotid artery dissection. A notable dissection flap, along with mild inflammatory type signal changes, surrounding the carotid artery is seen (arrow)."
+
+## rad1-26122621588e7-047
+- Image rocov2-train-059912: Srivanitchapoom C et al. (2018), CC BY, via PubMed Central (PMC6247437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247437>. Published caption: "Contrast-enhanced CT scan demonstrated an abscess at left posterior tongue with thyroglossal duct cyst (arrow) was also identified without feature of rim enhancement."
+
+## rad1-26122621588e7-083
+- Image rocov2-train-006472: Johnson JM et al. (2021), CC BY, via PubMed Central (PMC7813040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813040>. Published caption: "61‐y‐old man with benign mixed tumor (pleomorphic adenoma) of the left parotid gland. Initial CT of the neck with contrast reveals a heterogeneously enhancing, relatively hypointense, well‐defined lesion in the left parotid gland measuring 2.6 × 2.1 × 1.9 cm"
+
+## rad1-26122621588e7-087
+- Image rocov2-train-014502: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Orbital cellulitis: coronal STIR image shows hyperintense soft tissue (arrow) extending into the extraconal compartment of the left orbit, abutting the medial rectus with surrounding fat stranding. STIR - short tau inversion recovery"
+
+## rad1-26122621588e7-100
+- Image rocov2-train-044137: Crönlein M et al. (2015), CC BY, via PubMed Central (PMC4511249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4511249>. Published caption: "Second CT scan after ICU admission with coronal reconstructions of the bilateral ICA dissection. “String sign” indicated with an arrow."

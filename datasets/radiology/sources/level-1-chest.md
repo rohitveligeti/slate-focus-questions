@@ -4402,3 +4402,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157ca5-098
 - Image rocov2-train-047733: Kirk JE et al. (2008), CC BY, via PubMed Central (PMC2249599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2249599>. Published caption: "Axial CT of the mid thorax with lung window settings: bilateral pleural effusions and diffuse septal thickening consistent with lymphangitis carcinomatosa."
+
+## rad1-26122621588e7-003
+- Image rocov2-train-035118: Al Dandan O et al. (2020), CC BY, via PubMed Central (PMC7457516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7457516>. Published caption: "Axial computed tomography pulmonary angiography images in the pulmonary thromboembolism-specific window, from a 68-year-old woman with a history of metastatic breast cancer presenting with dyspnea and altered level of consciousness, demonstrating a filling def"
+
+## rad1-26122621588e7-004
+- Image rocov2-test-002758: Ceriz T et al. (2022), CC BY, via PubMed Central (PMC9072258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9072258>. Published caption: "First CT scan. Chest computed tomography (CT) revealed large, bilateral tension hydrothorax (star) and pneumothorax (arrow). Increased pleural effusion can be observed in the left hemithorax and atelectasis in the right medial lobe and both inferior lobes with"
+
+## rad1-26122621588e7-007
+- Image rocov2-train-024586: Sathirareuangchai S et al. (2021), CC BY, via PubMed Central (PMC8402968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8402968>. Published caption: "Coronal CT reformatted image of the chest shows diffuse severe pulmonary involvement by thin-walled cysts. Although several cysts are small (2–5 mm), the majority are much larger, measuring up to 12 mm. Note variable cyst shapes including polygonal shapes and "
+
+## rad1-26122621588e7-015
+- Image rocov2-train-033626: Al Bishawi A et al. (2021), CC BY, via PubMed Central (PMC8022158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022158>. Published caption: "Chest CT upon recent admission.Congestive pulmonary changes in the form of ground glass opacities and pleural effusion at the posterior inferior aspects of both lungs, more on the left. (Arrow heads) Circumferential pericardial effusion (red arrow)."
+
+## rad1-26122621588e7-021
+- Image rocov2-train-013668: Kronenberg P et al. (2014), CC BY, via PubMed Central (PMC4096391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096391>. Published caption: "CT-scan revealing a large perinephric abscess with subphrenic extension and perforation of the diaphragm, causing a gigantic empyema which occupied the lower two thirds of the left hemithorax, totaling a 30 cm large abscess on its largest axis."
+
+## rad1-26122621588e7-025
+- Image rocov2-train-007448: Marques P et al. (2020), CC BY, via PubMed Central (PMC7815289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815289>. Published caption: "Supine chest radiograph. Supine chest radiograph that shows a left basal pneumothorax (yellow arrows), pneumomediastinum (green arrow) and extensive thoracic subcutaneous emphysema (blue arrows). Chest tube (pink asterisk)."
+
+## rad1-26122621588e7-027
+- Image rocov2-train-028600: Akram A (2020), CC BY, via PubMed Central (PMC7444744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444744>. Published caption: "High-resolution computed tomographic features of usual interstitial pneumonia. Diffuse interlobar interstitial thickening is noted at bilateral aerated lungs (red arrows) along with honeycombing more prevalent at lung bases (short black arrows) and mild tracti"
+
+## rad1-26122621588e7-032
+- Image rocov2-train-027547: Chaturvedi A et al. (2016), CC BY, via PubMed Central (PMC4877351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877351>. Published caption: "A 32-year-old female presented with a stab wound to the left anterolateral chest. Lung window axial CT image through the mid-chest demonstrated an irregular, gas-filled defect along the left anterior chest wall extending to the pleural cavity (arrow). This all"
+
+## rad1-26122621588e7-033
+- Image rocov2-train-040289: Nusretoğlu R et al. (2021), CC BY, via PubMed Central (PMC7825218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825218>. Published caption: "The colon which herniated into the thorax is shown in coronal view of the thoracoabdominal computed tomography scan of the patient, performed at the time of their last admission. (The colon was shown with a red arrow, and fluid was shown with an arrowhead)"
+
+## rad1-26122621588e7-034
+- Image rocov2-train-047043: Hawkesford MPH et al. (2015), CC BY, via PubMed Central (PMC6159164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159164>. Published caption: "CT scan (lung window) of chest performed during admission showing a speculated soft tissue mass in the right middle lobe consistent with a primary bronchogenic carcinoma."
+
+## rad1-26122621588e7-038
+- Image rocov2-train-003617: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "A 67-year-old female patient with positive RT-PCR test for COVID-19The patient's CT images showed a subpleural band, a common finding in our cohort of patients. An axial contrast-enhanced CT image demonstrated a thin curvilinear subpleural band seen posteriorl"
+
+## rad1-26122621588e7-039
+- Image rocov2-train-018477: Shamji MF et al. (2011), CC BY, via PubMed Central (PMC3196872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3196872>. Published caption: "Axial contrast-enhanced CT of a 17-year-old girl demonstrates a heterogeneous soft tissue mass in the right hemithorax (arrows) that abuts the costal and vertebral pleura, with no frank evidence of bony invasion. A small right pleural effusion is also present."
+
+## rad1-26122621588e7-053
+- Image rocov2-test-005175: Iovine E et al. (2022), CC BY, via PubMed Central (PMC9024723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9024723>. Published caption: "Lung ultrasound performed on the second day of stay, after the worsening of the clinical condition of the patient. The ultrasound showed the presence of large pleural effusion in the right hemithorax."
+
+## rad1-26122621588e7-065
+- Image rocov2-train-029701: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Right hemothorax with the “hematocrit sign.” Postcontrast axial MDCT at the level of ventricular chambers demonstrates a right pleural effusion with a liquid-liquid level (curved arrow), giving an aspect of layered effusion, consistent with right hemothorax wi"
+
+## rad1-26122621588e7-069
+- Image rocov2-train-047127: Sutton EJ et al. (2017), CC BY, via PubMed Central (PMC5909355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5909355>. Published caption: "Sagittal fat-suppressed T1-weighted first post-contrast image of a breast cancer (arrow) where computer-extracted image phenotype (CEIP) sphericity is high and the radiologist assessed it as round/oval for shape. CEIP and human-extracted image phenotype are co"
+
+## rad1-26122621588e7-074
+- Image rocov2-train-024018: Penteado LP et al. (2018), CC BY, via PubMed Central (PMC5885241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5885241>. Published caption: "Chest X-ray at hospital admission, showing areas of old fibroatelectasis in the pulmonary apices, related to cystic fibrosis. Extensive alveolar consolidation sites in the lower half of the left lung and bronchiectasis containing large amounts of fluid in the "
+
+## rad1-26122621588e7-080
+- Image rocov2-train-019687: Ledda RE et al. (2021), CC BY, via PubMed Central (PMC8328081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328081>. Published caption: "Axial CT image of a patient diagnosed with Kartagener syndrome shows dextrocardia (asterisk) and bilateral bronchiectases involving the middle lobe and both lower lobes. Marked volume loss is evident in the left lower lobe (arrows)."
+
+## rad1-26122621588e7-088
+- Image rocov2-train-019442: Rajdev K et al. (2020), CC BY, via PubMed Central (PMC7430075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430075>. Published caption: "Follow-up chest X-ray performed when the patient was symptomatic (22 hours after transbronchial biopsy). Figure shows the presence of a left-sided apical pneumothorax (black arrow delineates the pleural line)."
+
+## rad1-26122621588e7-089
+- Image rocov2-train-055658: Kwon JB et al. (2013), CC BY, via PubMed Central (PMC3623779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623779>. Published caption: "Severe reexpansion pulmonary edema on the right side of the chest was noted after tube thoracostomy."
+
+## rad1-26122621588e7-094
+- Image rocov2-valid-007099: Rizzo S et al. (2022), CC BY, via PubMed Central (PMC8897725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897725>. Published caption: "Axial CT image shows consolidation with air bronchogram in the right middle lobe and a right pleural effusion. Although the presence of these findings, the scan was categorized as CO-RADS 0 because it did not include the entire chest and therefore considered i"
+
+## rad1-26122621588e7-097
+- Image rocov2-train-042689: Tryfon S et al. (2009), CC BY, via PubMed Central (PMC2644318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644318>. Published caption: "Chest retro-anterior radiograph showing a large right-sided pleural effusion without lung parenchymal disorders."
