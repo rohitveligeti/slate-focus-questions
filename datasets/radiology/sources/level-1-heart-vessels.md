@@ -199,3 +199,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-100
 - Image rocov2-train-037323: Rajendra N et al. (2010), CC BY, via PubMed Central (PMC2848682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848682>. Published caption: "Two-dimensional echo-4 chamber view showing left ventricular apical thrombus."
+
+## rad1-2612261530834-003
+- Image rocov2-train-025387: Fayoda BO et al. (2020), CC BY, via PubMed Central (PMC7725414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725414>. Published caption: "A CTA abdomen and pelvis showing a 5.1 cm AAA with a high-attenuating crescent sign (red arrow)CTA: computed tomography angiogram; AAA: abdominal aortic aneurysm"
+
+## rad1-2612261530834-004
+- Image rocov2-train-010263: Chaulagai B et al. (2021), CC BY, via PubMed Central (PMC7910651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910651>. Published caption: "CT angiography showing embolus and aortic dissection in descending aorta"
+
+## rad1-2612261530834-008
+- Image rocov2-train-053489: Mostajeran K et al. (2021), CC BY, via PubMed Central (PMC8263235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263235>. Published caption: "Computed tomography of the chest, transverse view, demonstrated a large saddle embolus as indicated by the red arrow."
+
+## rad1-2612261530834-013
+- Image rocov2-train-050969: Kakouros N et al. (2010), CC BY, via PubMed Central (PMC2902043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902043>. Published caption: "Chest radiograph confirming dextrocardia with right-sided aortic arch and right-sided gastric bubble."
+
+## rad1-2612261530834-044
+- Image rocov2-train-041215: Prette PR et al. (2018), CC BY, via PubMed Central (PMC6326128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6326128>. Published caption: "Digital subtraction angiography by superselective catheterization of the splenic artery with a Simmons 1 catheter confirming the topography of the pseudoaneurysm and determining the working angle."
+
+## rad1-2612261530834-049
+- Image rocov2-train-014778: Lim SL et al. (2020), CC BY, via PubMed Central (PMC7522179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522179>. Published caption: "CTA of the chest showed pulmonary emboli throughout the right lung, with the greatest clot burden at the right middle lobe (red arrows)CTA, computed tomography angiogram"
+
+## rad1-2612261530834-054
+- Image rocov2-train-059838: Kassim T et al. (2018), CC BY, via PubMed Central (PMC6233954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6233954>. Published caption: "Short axis parasternal view showing a moderate-sized pericardial effusion"
+
+## rad1-2612261530834-060
+- Image rocov2-train-026454: Namburu L et al. (2021), CC BY, via PubMed Central (PMC8513724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8513724>. Published caption: "Transthoracic echocardiogram showing a thrombus in the right atrium (red arrow) and dilated right ventricle (apical four-chamber view)."
+
+## rad1-2612261530834-066
+- Image rocov2-train-056723: Nakano Y et al. (2016), CC BY, via PubMed Central (PMC5031810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031810>. Published caption: "Anterior-posterior cranial view showed the significant stenosis of the proximal portion of the second diagonal branch before percutaneous coronary intervention."
+
+## rad1-2612261530834-081
+- Image rocov2-train-018993: Khajali Z et al. (2017), CC BY, via PubMed Central (PMC5849589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849589>. Published caption: "Chest X-ray (posteroanterior view) of the patient, depicting cardiomegaly."
+
+## rad1-2612261530834-082
+- Image rocov2-valid-003883: Papadopoulos K et al. (2021), CC BY, via PubMed Central (PMC8589514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589514>. Published caption: "Coronary angiography revealed two consecutive critical stenosis of the SVG to PDA."
+
+## rad1-2612261530834-085
+- Image rocov2-train-029751: Kato D et al. (2021), CC BY, via PubMed Central (PMC8257387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257387>. Published caption: "A contrast-enhanced computed tomography scan showing a tumor (arrow) in the right main pulmonary artery."
+
+## rad1-2612261530834-093
+- Image rocov2-valid-006373: Khudhayr EA et al. (2022), CC BY, via PubMed Central (PMC9128767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128767>. Published caption: "Chest x-ray (posterior anterior view) showing dextrocardia"
+
+## rad1-2612261530834-097
+- Image rocov2-test-004476: Berrichi S et al. (2021), CC BY, via PubMed Central (PMC8524807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8524807>. Published caption: "Axial sequence of a contrast-enhanced CT in mediastinal window showing a filling defect (arrow) in the left lobar pulmonary artery suggestive of pulmonary embolism."

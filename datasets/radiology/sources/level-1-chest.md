@@ -175,3 +175,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-081
 - Image rocov2-train-045397: Kaul P et al. (2008), CC BY, via PubMed Central (PMC2408924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2408924>. Published caption: "Chest X ray (PA) view showing a large mediastinal mass occupying middle and lower zones of right chest and causing compressive atelectasis of middle lobe."
+
+## rad1-2612261530834-002
+- Image rocov2-train-016857: Xu XL et al. (2013), CC BY, via PubMed Central (PMC3626910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3626910>. Published caption: "CT scan of the thorax. CT scan of the thorax showing a bilateral pleural effusion, diffused pleural thickening and multiple nodular lesions in the parietal pleura."
+
+## rad1-2612261530834-005
+- Image rocov2-train-049254: Moghadasi AN et al. (2013), CC BY, via PubMed Central (PMC3829274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3829274>. Published caption: "Chest CT scan uncovered a tension pneumothorax"
+
+## rad1-2612261530834-010
+- Image rocov2-valid-001327: Takahashi T et al. (2022), CC BY, via PubMed Central (PMC9561913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9561913>. Published caption: "Chest radiograph on admission showing subcutaneous and mediastinal emphysema. Bilateral pneumothorax is unclear."
+
+## rad1-2612261530834-011
+- Image rocov2-train-052446: Afshar K et al. (2008), CC BY, via PubMed Central (PMC2542401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542401>. Published caption: "Chest radiograph showing moderate right pleural effusion."
+
+## rad1-2612261530834-014
+- Image rocov2-train-057989: Capria S et al. (2013), CC BY, via PubMed Central (PMC3736875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3736875>. Published caption: "CT Scan at diagnosis of AML: bilateral basal parenchymal consolidation with a consensual right pleural effusion."
+
+## rad1-2612261530834-029
+- Image rocov2-valid-003091: Winant AJ et al. (2022), CC BY, via PubMed Central (PMC9025679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025679>. Published caption: "7-year-old male with left sided pulmonary vein stenosis and a history of aspiration. Axial lung window CT image demonstrates consolidation (asterisk) in the left lower lobe and septal thickening (arrowheads)."
+
+## rad1-2612261530834-033
+- Image rocov2-valid-003731: Vajta Gomez JP et al. (2022), CC BY, via PubMed Central (PMC9499834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499834>. Published caption: "Chest CT with intravenous contrast on presentation.Large right-sided pleural effusion and nodular pleural mass (yellow arrow)."
+
+## rad1-2612261530834-037
+- Image rocov2-train-032623: Alameel T et al. (2009), CC BY, via PubMed Central (PMC2803911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803911>. Published caption: "Axial CT image shows a left lower lobe consolidation. Irregular fluid- and gas-containing collections are seen in keeping with cavitation."
+
+## rad1-2612261530834-076
+- Image rocov2-train-024027: Khan AN et al. (2010), CC BY, via PubMed Central (PMC2883201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2883201>. Published caption: "A chest radiograph shows reticulonodular shadowing with bilateral apical lung fibrosis and high density nodules in coal workers pneumoconiosis"
+
+## rad1-2612261530834-084
+- Image rocov2-train-017177: Iovine E et al. (2021), CC BY, via PubMed Central (PMC8066390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066390>. Published caption: "Anechogenic fluid collection above the diaphragm suggestive of pleural effusion (white arrows)."
+
+## rad1-2612261530834-091
+- Image rocov2-train-041340: Kashyap A et al. (2011), CC BY, via PubMed Central (PMC3109838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109838>. Published caption: "CT of thorax showing bilateral pleural and pericardial effusion"
+
+## rad1-2612261530834-092
+- Image rocov2-train-039792: Nakhla SG et al. (2016), CC BY, via PubMed Central (PMC4837257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837257>. Published caption: "Chest X-ray of 73-year-old male revealing large right unilateral pleural effusion."
+
+## rad1-2612261530834-096
+- Image rocov2-train-023678: Turshudzhyan A et al. (2020), CC BY, via PubMed Central (PMC7816189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816189>. Published caption: "CT chest: left lower lobe consolidation/atelectasis (red arrow) with obscuration of proximal left lower lobe bronchus and mildly enlarged mediastinal nodes."

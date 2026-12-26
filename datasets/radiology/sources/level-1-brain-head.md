@@ -124,3 +124,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-095
 - Image rocov2-train-002890: Weisbrod L et al. (2021), CC BY, via PubMed Central (PMC8389884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389884>. Published caption: "MRI brain FLAIR sequence demonstrating enlargement of the bilateral temporal horns of the ventricles with associated transependymal edema. MRI, magnetic resonance imaging; FLAIR, fluid-attenuated inversion recovery."
+
+## rad1-2612261530834-015
+- Image rocov2-test-004268: Liu ED et al. (2021), CC BY, via PubMed Central (PMC8575283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575283>. Published caption: "CT imaging reveals hemorrhage within the fourth ventricle (center arrow) and within the anterior subarachnoid spaces bilaterally (lateral arrows) in close proximity to the Sylvian fissure.CT: computed tomography."
+
+## rad1-2612261530834-017
+- Image rocov2-train-039970: Carroll C et al. (2017), CC BY, via PubMed Central (PMC5965423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965423>. Published caption: "Initial noncontrast computed tomography head demonstrating the presence of the colloid cyst (thick arrow) with associated hydrocephalus (thin arrow)."
+
+## rad1-2612261530834-022
+- Image rocov2-train-024691: Brown E et al. (2016), CC BY, via PubMed Central (PMC4775791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775791>. Published caption: "Axial MR image (T2 diffusion-weighted image) showing the vestibular schwannoma affecting the left vestibulocochlear nerve."
+
+## rad1-2612261530834-026
+- Image rocov2-valid-007521: Tanaka Y et al. (2022), CC BY, via PubMed Central (PMC8881121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881121>. Published caption: "Brain MRI image. Brain MRI on six days from admission in Case 2 shows infarctions in the right thalamus"
+
+## rad1-2612261530834-047
+- Image rocov2-train-050306: Naqvi S et al. (2017), CC BY, via PubMed Central (PMC5647127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5647127>. Published caption: "Tumor in the Pineal Region"
+
+## rad1-2612261530834-075
+- Image rocov2-train-012775: Marzuillo P et al. (2013), CC BY, via PubMed Central (PMC3598247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598247>. Published caption: "The arrow shows Arnold Chiari malformation type 1."

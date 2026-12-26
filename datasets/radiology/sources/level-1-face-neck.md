@@ -61,3 +61,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-076
 - Image rocov2-train-030767: Anil S et al. (2012), CC BY, via PubMed Central (PMC3517821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517821>. Published caption: "Lateral oblique view of the mandible showing the extent of the tumor."
+
+## rad1-2612261530834-007
+- Image rocov2-train-022404: Alzahrani HA et al. (2014), CC BY, via PubMed Central (PMC4024415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4024415>. Published caption: "MRI-axial view showing the cystic lesion with high T2 signal."
+
+## rad1-2612261530834-009
+- Image rocov2-train-056251: Campos LG et al. (2021), CC BY, via PubMed Central (PMC8177683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177683>. Published caption: "A 55-year-old patient with mucormycosis in the sphenoid sinus. Axial T2-weighted MRI sequence showing central hypointensity and a hyperintense halo."
+
+## rad1-2612261530834-023
+- Image rocov2-train-023377: Voss JO et al. (2021), CC BY, via PubMed Central (PMC7884531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7884531>. Published caption: "Broken teeth. Axial CT image showing multiple dislocated hyperdense objects in the upper lip (arrows)"
+
+## rad1-2612261530834-025
+- Image rocov2-train-047797: Shivakumar N et al. (2020), CC BY, via PubMed Central (PMC7689807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689807>. Published caption: "CT scan showing a subperiosteal abscess (white arrow) along the left medial orbital wall along with opacification of the left ethmoid sinus"
+
+## rad1-2612261530834-027
+- Image rocov2-train-019044: Bello SA et al. (2014), CC BY, via PubMed Central (PMC4123483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4123483>. Published caption: "Orthopantomograph showing an ectopic third molar in the right maxillary sinus."
+
+## rad1-2612261530834-030
+- Image rocov2-valid-003706: Alajmi S et al. (2022), CC BY, via PubMed Central (PMC9187251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187251>. Published caption: "Contrast-enhanced magnetic resonance imaging (MRI) of the orbits showing bilateral ocular proptosis with medial recti muscle enlargement (white arrows)."
+
+## rad1-2612261530834-040
+- Image rocov2-train-035730: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Radiographic appearance of an erupted supplemental 21 along with an unerupted tuberculate supernumerary tooth in maxillary central incisor region."
+
+## rad1-2612261530834-055
+- Image rocov2-train-023587: Trinh JM et al. (2021), CC BY, via PubMed Central (PMC7870833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870833>. Published caption: "Axial CT slice showing a necrotic ulcerated (arrow) p16− tumour of the base of the tongue in a 59-year-old male former smoker."
+
+## rad1-2612261530834-063
+- Image rocov2-train-005905: Hrudka J et al. (2021), CC BY, via PubMed Central (PMC8087352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087352>. Published caption: "Cervical computed tomography scan showing voluminous tumor of the thyroid gland with a preponderating mass in the right lobe embedding the right carotid artery."
+
+## rad1-2612261530834-064
+- Image rocov2-test-008792: Subramani M et al. (2021), CC BY, via PubMed Central (PMC8654143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654143>. Published caption: "CT Scan With Multifocal Sinusitis"
+
+## rad1-2612261530834-070
+- Image rocov2-train-044303: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5652888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5652888>. Published caption: "A 53-year-old female with acute calcific tendinitis.Sagittal non-contrast computed tomography (CT) scan of the neck (soft tissue window) demonstrating retropharyngeal effusion (yellow arrows)."
+
+## rad1-2612261530834-095
+- Image rocov2-train-019779: Hammed S et al. (2021), CC BY, via PubMed Central (PMC7972952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7972952>. Published caption: "Contrast computed tomography of the neck – Axial view: Thin-walled cyst medial to the sternocleidomastoid muscle. It compresses the Carotid Sheath and is displacing the trachea and oesophagus to the left."

@@ -43,3 +43,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-093
 - Image rocov2-train-049630: Agrawal A et al. (2007), CC BY, via PubMed Central (PMC2989527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989527>. Published caption: "Mid sagittal T2-weighted image of MRI of dorso-lumbar spine shows the post-traumatic khyphosis at the L1 level with syringomyelia"
+
+## rad1-2612261530834-032
+- Image rocov2-train-032290: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC8212910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212910>. Published caption: "Saggital computed tomography reconstruction image. Blue arrow highlights the fracture of Th12 vertebrae."
+
+## rad1-2612261530834-061
+- Image rocov2-test-003367: Algahtani AY et al. (2022), CC BY, via PubMed Central (PMC9527564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527564>. Published caption: "Magnetic resonance imaging scan sagittal view.Revealed multiple level of cervical spine degenerative changes more at C5/6 causing sever canal stenosis and myelomalacia."
+
+## rad1-2612261530834-067
+- Image rocov2-valid-002550: Alshukairi AN et al. (2021), CC BY, via PubMed Central (PMC8792853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8792853>. Published caption: "Whole spine X-ray of a patient with Osteogenesis Imperfecta and infected with COVID-19 showed severe scoliosis and Cobb’s angle of 70 in the thoracic curve."
+
+## rad1-2612261530834-086
+- Image rocov2-train-024922: Faheem M et al. (2011), CC BY, via PubMed Central (PMC3174127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3174127>. Published caption: "MRI scan showing the teratoma at the level of the lumbosacral region."

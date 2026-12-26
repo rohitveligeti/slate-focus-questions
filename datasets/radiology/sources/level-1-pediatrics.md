@@ -19,3 +19,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-074
 - Image rocov2-test-009030: Tang X et al. (2022), CC BY, via PubMed Central (PMC8928670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8928670>. Published caption: "Chest x-ray shows accumulation of left-sided pleural effusions with decreased left lung volume"
+
+## rad1-2612261530834-048
+- Image rocov2-train-023652: Fueta PO et al. (2021), CC BY, via PubMed Central (PMC7969105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7969105>. Published caption: "Chest X-ray showing new right lung atelectasis."
+
+## rad1-2612261530834-065
+- Image rocov2-train-003460: Thabet MH et al. (2013), CC BY, via PubMed Central (PMC3725977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725977>. Published caption: "Plain X-ray, anteroposterior view: a button battery foreign body in the stomach."

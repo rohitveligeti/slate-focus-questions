@@ -106,3 +106,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-082
 - Image rocov2-train-027155: Genena A et al. (2020), CC BY, via PubMed Central (PMC7431303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431303>. Published caption: "Preoperative antero-posterior radiograph of the right ankle demonstrating pan-talar dislocation (arrow)"
+
+## rad1-2612261530834-012
+- Image rocov2-train-056819: Herregods N et al. (2016), CC BY, via PubMed Central (PMC6100675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100675>. Published caption: "Active and structural sacroiliitis in a 14-year-old boy with JSpA. Semicoronal STIR image shows erosions of both the SI joints with surrounding bone marrow edema and correct signal in the joint space (arrows)."
+
+## rad1-2612261530834-016
+- Image rocov2-train-022903: Ozaki A et al. (2016), CC BY, via PubMed Central (PMC4902418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4902418>. Published caption: "An x-ray showing left distal radius fracture of the patient (arrow)."
+
+## rad1-2612261530834-042
+- Image rocov2-test-008118: Singh G et al. (2022), CC BY, via PubMed Central (PMC9464522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464522>. Published caption: "Saggital T2-weighted MRI showing a multiloculated cystic mass on PCL (black arrow)"
+
+## rad1-2612261530834-050
+- Image rocov2-train-000794: Karlock A et al. (2020), CC BY, via PubMed Central (PMC7417096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417096>. Published caption: "Case 1 MRI showing the sagittal T1 weighted image of the left foot demonstrating a plantar fibroma starting at the first tarsometatarsal joint with no involvement of the plantar musculature or flexor tendons."
+
+## rad1-2612261530834-056
+- Image rocov2-train-042723: Wilmes D et al. (2012), CC BY, via PubMed Central (PMC3532127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3532127>. Published caption: "Anteroposterior radiograph of the pelvis shows a fracture of the inferior pubis ramus (open arrow) and irregularity of the symphisis pubis (arrow)."
+
+## rad1-2612261530834-062
+- Image rocov2-train-016253: Ng VY et al. (2020), CC BY, via PubMed Central (PMC7717086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7717086>. Published caption: "Coronal T1 magnetic resonance imaging of a right axillary malignant peripheral nerve sheath tumor (MPNST)."
+
+## rad1-2612261530834-069
+- Image rocov2-train-015524: Jenkins M et al. (2020), CC BY, via PubMed Central (PMC7606224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606224>. Published caption: "MRI left shoulder MRI left shoulder with arrows showing excess fluid in the subdeltoid bursae indicating bursitis"
+
+## rad1-2612261530834-073
+- Image rocov2-test-002609: Xie X et al. (2022), CC BY, via PubMed Central (PMC9363721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9363721>. Published caption: "A 57‐year old male patients with LE‐PFs. Pelvic radiograph showed fractures on the left superior and inferior pubic ramus and right inferior pubic ramus"
+
+## rad1-2612261530834-080
+- Image rocov2-train-011777: Mallia AJ et al. (2015), CC BY, via PubMed Central (PMC4557822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4557822>. Published caption: "Sagittal magnetic resonance imaging scan of the left foot revealing osteomyelitis of the calcaneum"
+
+## rad1-2612261530834-087
+- Image rocov2-train-056325: Takasago T et al. (2014), CC BY, via PubMed Central (PMC4295342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4295342>. Published caption: "Radiograph showing a trochanteric fracture in the left femur, AO type 31-A2.2 on initial presentation."
+
+## rad1-2612261530834-089
+- Image rocov2-test-007106: Said MKM et al. (2021), CC BY, via PubMed Central (PMC8575725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575725>. Published caption: "Patellofemoral joint osteoarthritis in the skyline view. The patellofemoral joints are degenerated, and the space between the patellofemoral joints is narrow"

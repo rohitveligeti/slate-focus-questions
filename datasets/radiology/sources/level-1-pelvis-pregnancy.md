@@ -25,3 +25,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-085
 - Image rocov2-train-055597: Monib S et al. (2020), CC BY, via PubMed Central (PMC7837633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837633>. Published caption: "Left mediolateral mammogram showing the large phyllodes tumour occupying the lateral aspect of the breast."
+
+## rad1-2612261530834-041
+- Image rocov2-train-003151: Villalaín-González C et al. (2017), CC BY, via PubMed Central (PMC5530533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5530533>. Published caption: "MRI showing a leiomyoma and posteriorly a mass that extends to the uterine isthmus-cervix juncture"
+
+## rad1-2612261530834-058
+- Image rocov2-valid-009279: Nelson LW et al. (2022), CC BY, via PubMed Central (PMC9303160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9303160>. Published caption: "Sagittal view (MRI) of the right adnexal cyst. Note its simple appearance."

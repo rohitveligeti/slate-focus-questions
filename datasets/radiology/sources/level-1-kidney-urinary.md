@@ -82,3 +82,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261525fd4-092
 - Image rocov2-train-034405: Bhatty T et al. (2012), CC BY, via PubMed Central (PMC3430667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3430667>. Published caption: "MRI showing bilateral polycystic kidneys with bleeding in left renal cyst."
+
+## rad1-2612261530834-006
+- Image rocov2-train-016708: Kousoulas L et al. (2018), CC BY, via PubMed Central (PMC5949189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5949189>. Published caption: "Computed tomography shows a completely disrupted right kidney with multiple stones (white arrow) and a large retroperitoneal abscess (black arrow)."
+
+## rad1-2612261530834-020
+- Image rocov2-train-023596: Antoniewicz AA et al. (2010), CC BY, via PubMed Central (PMC2924339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924339>. Published caption: "CT reconstruction of the abdomen showing the size of the renal mass and the thrombus."
+
+## rad1-2612261530834-045
+- Image rocov2-train-043348: Nawabi A et al. (2021), CC BY, via PubMed Central (PMC8208800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208800>. Published caption: "Sagittal view CT: herniation of the transplanted kidney through the right abdominal wall."
+
+## rad1-2612261530834-053
+- Image rocov2-train-008089: Tazi MF et al. (2012), CC BY, via PubMed Central (PMC3403119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3403119>. Published caption: "Cystogram CT showing contrast extravasation with 2 bladder defects."
+
+## rad1-2612261530834-071
+- Image rocov2-train-003889: Nieder C et al. (2014), CC BY, via PubMed Central (PMC3970251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970251>. Published caption: "Computed tomography scan of the abdomen and pelvis showing both hydronephrosis (upper arrow) and thickening of the bladder wall (lower arrow), bladder catheter in situ."
+
+## rad1-2612261530834-078
+- Image rocov2-valid-002077: AlAmri N et al. (2022), CC BY, via PubMed Central (PMC9218995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9218995>. Published caption: "US bladder showed a cystic fluid-field bladder mass of 15 mm × 11 mm over the area of left vesicoureteric junction suggestive of left ureterocele."
+
+## rad1-2612261530834-090
+- Image rocov2-train-050565: Xie Z et al. (2018), CC BY, via PubMed Central (PMC6112982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6112982>. Published caption: "Image from a 27-year-old man with solitary fibrous tumor. An oval-shaped lesion located at the left kidney was observed with slight hyperintensity compared with the renal cortex."
+
+## rad1-2612261530834-099
+- Image rocov2-train-008977: Watanabe R et al. (2017), CC BY, via PubMed Central (PMC5734084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734084>. Published caption: "B) Enhanced computed tomography also showed a slight right hydronephrosis."
