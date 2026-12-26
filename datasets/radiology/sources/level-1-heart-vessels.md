@@ -1966,3 +1966,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-075
 - Image rocov2-train-055670: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "Two-dimensional echocardiography long-axis view showing pericardial effusion."
+
+## rad1-2612262030e14-003
+- Image rocov2-test-008223: Dolkar T et al. (2022), CC BY, via PubMed Central (PMC9377795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377795>. Published caption: "CT angiogram of the chest showing left main pulmonary artery thrombus"
+
+## rad1-2612262030e14-005
+- Image rocov2-train-043669: Mirza M et al. (2018), CC BY, via PubMed Central (PMC6247658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247658>. Published caption: "Subcostal view of the pericardial effusion on transthoracic echocardiogram."
+
+## rad1-2612262030e14-012
+- Image rocov2-train-059497: Güner A (2018), CC BY, via PubMed Central (PMC6246433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6246433>. Published caption: "Parasternal long-axis view of transthoracic echocardiography, showing a non-homogenous spherical mass in the left atrium, simulating a myxoma (arrow)."
+
+## rad1-2612262030e14-019
+- Image rocov2-train-017061: Yuksekkaya R et al. (2013), CC BY, via PubMed Central (PMC3703373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703373>. Published caption: "Contrast-enhanced multidetector CT angiography lateral MPR image shows chronic-contained aneurysm rupture (*) of the aorta with vertebral erosion and lysis (arrow)."
+
+## rad1-2612262030e14-022
+- Image rocov2-valid-009469: Sasipattarapong P et al. (2022), CC BY, via PubMed Central (PMC8881232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881232>. Published caption: "CT angiography abdomen demonstrating multiple infrarenal abdominal aortic aneurysms"
+
+## rad1-2612262030e14-027
+- Image rocov2-train-013109: Parikh I et al. (2021), CC BY, via PubMed Central (PMC8272411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272411>. Published caption: "Chronic Stanford Type A aortic dissection on transesophageal echocardiogram with color flow doppler showing true lumen (blue arrow) and false lumen (orange arrow)."
+
+## rad1-2612262030e14-054
+- Image rocov2-test-003490: Ghumman GM et al. (2022), CC BY, via PubMed Central (PMC9473705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9473705>. Published caption: "Coronary angiography shows a large fusiform aneurysm of the left circumflex artery (13.91 mm) with adjacent proximal and mid stenosis. The catheter diameter (2 mm) is shown in comparison to the aneurysm size"
+
+## rad1-2612262030e14-067
+- Image rocov2-train-033364: Grosse A et al. (2018), CC BY, via PubMed Central (PMC6066236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6066236>. Published caption: "Cardiac thrombi in patients with CTEPH.Axial MDCTA image shows wall-adherent thrombus (arrow) in the right atrium."
+
+## rad1-2612262030e14-071
+- Image rocov2-valid-006089: Tha T et al. (2022), CC BY, via PubMed Central (PMC9499432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499432>. Published caption: "CT pulmonary angiogram demonstrating embolus in the right lower lobe pulmonary artery (arrow)."
+
+## rad1-2612262030e14-073
+- Image rocov2-train-038254: Bhogal S et al. (2018), CC BY, via PubMed Central (PMC6037334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037334>. Published caption: "Computed tomography scan showing evidence of dissection in the aortic arch (upper arrow) and extension into the abdominal aorta (lower arrow)."
+
+## rad1-2612262030e14-074
+- Image rocov2-train-054504: Naqvi SGZ et al. (2020), CC BY, via PubMed Central (PMC7594656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594656>. Published caption: "Echocardiography (parasternal view) demonstrating moderate pericardial effusion"
+
+## rad1-2612262030e14-077
+- Image rocov2-train-055567: Homenko AM et al. (2020), CC BY, via PubMed Central (PMC8353709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8353709>. Published caption: "Patient N., 56 years old. MSCT angiography of the pulmonary arteries. Presence of thromboemboli in the distal parts of the pulmonary arteries with obstruction of their lumen"
+
+## rad1-2612262030e14-078
+- Image rocov2-train-047666: Zahra U et al. (2021), CC BY, via PubMed Central (PMC7894216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894216>. Published caption: "Computed tomographic pulmonary angiography.LPA - left pulmonary artery - occlusive pulmonary thromboembolus involving left pulmonary artery."

@@ -2401,3 +2401,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-076
 - Image rocov2-train-012354: Salim S et al. (2008), CC BY, via PubMed Central (PMC2567296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2567296>. Published caption: "X-ray chest on admission. X-ray of the chest (PA-view), showing a left sided massive pleural effusion. This X-ray was taken on admission."
+
+## rad1-2612262030e14-002
+- Image rocov2-train-010111: Alzayer H (2019), CC BY, via PubMed Central (PMC6526649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6526649>. Published caption: "Transverse plane of computed tomography chest showing more clearly unilocular‐dependent fluid with large right hydropneumothorax."
+
+## rad1-2612262030e14-004
+- Image rocov2-test-009424: Almarhabi H et al. (2022), CC BY, via PubMed Central (PMC8898048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898048>. Published caption: "Selected axial CT image showing extensive bilateral consolidation and large left pneumothorax"
+
+## rad1-2612262030e14-020
+- Image rocov2-train-038007: Atwal R et al. (2018), CC BY, via PubMed Central (PMC6024161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6024161>. Published caption: "Chest radiograph on day 3 of hospital admission showing a moderate right sided pleural effusion. Note the scoliosis, with the convexity of the spine pointing away from the side of the effusion."
+
+## rad1-2612262030e14-024
+- Image rocov2-train-024530: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "CT showing right lung collapse"
+
+## rad1-2612262030e14-026
+- Image rocov2-train-013903: El Hammoumi MM et al. (2015), CC BY, via PubMed Central (PMC4608121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4608121>. Published caption: "Computed tomographic view of a complex aspergilloma of the left lung"
+
+## rad1-2612262030e14-037
+- Image rocov2-train-052339: Gangwani MK et al. (2018), CC BY, via PubMed Central (PMC5991926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5991926>. Published caption: "Image showing the chest X-ray. Bilateral homogeneous, pulmonary effusions with pulmonary vascular congestion (white arrows)"
+
+## rad1-2612262030e14-040
+- Image rocov2-train-032980: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Septic emboli. A 29-year-old male and IV drug abuser was admitted with sepsis and dyspnea. There was a peripheral cavitary lesion in the right lung (black arrow) and a wedge-shaped lesion in the left lung (yellow arrow)."
+
+## rad1-2612262030e14-045
+- Image rocov2-train-049647: Magazine R et al. (2012), CC BY, via PubMed Central (PMC3512244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3512244>. Published caption: "Frontal chest radiograph shows evidence of right-sided aortic arch (open arrow) and also a soft-tissue density in the neck representing thyromegaly (solid arrow)."
+
+## rad1-2612262030e14-046
+- Image rocov2-train-004403: Meena MK et al. (2020), CC BY, via PubMed Central (PMC7781496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781496>. Published caption: "Chest X-ray of bilateral pneumothorax"
+
+## rad1-2612262030e14-057
+- Image rocov2-valid-003121: Sergi M et al. (2022), CC BY, via PubMed Central (PMC9198446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198446>. Published caption: "Marked overdistension of loops with contralateral dislocation of heart and middle-inferior mediastinum."
+
+## rad1-2612262030e14-058
+- Image rocov2-train-053943: Fitzgerald C et al. (2013), CC BY, via PubMed Central (PMC3670470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3670470>. Published caption: "CT Case 2; coronal section demonstrating herniation of the gastric fundus through a diaphragmatic defect-note (as indicated by arrow) air-fluid level in herniated fundus indicating obstruction."
+
+## rad1-2612262030e14-075
+- Image rocov2-valid-009362: Mohammed Y et al. (2022), CC BY, via PubMed Central (PMC8769073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8769073>. Published caption: "Computed tomogram (CT) Chest- Coronal view. Marked volume loss in the left upper lobe with a large cavity containing some soft tissue density material the appearances of which are those of an aspergilloma (blue arrow)."
+
+## rad1-2612262030e14-076
+- Image rocov2-train-003438: Mohan KM et al. (2010), CC BY, via PubMed Central (PMC2893434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893434>. Published caption: "Chest radiograph showing bilateral pleural effusion, massive on left side"

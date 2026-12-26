@@ -2446,3 +2446,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-073
 - Image rocov2-valid-007558: Abidali M et al. (2022), CC BY, via PubMed Central (PMC9019218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9019218>. Published caption: "CT scan showing giant hepatic abscess with occult bile leak. The outlined arch indicates the liver nestled within the ribs, preventing natural wound contractile forces."
+
+## rad1-2612262030e14-006
+- Image rocov2-train-038222: Biswas S et al. (2014), CC BY, via PubMed Central (PMC4009998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009998>. Published caption: "Note that the right upper quadrant bullet has now embolized to the left lower quadrant of the abdomen."
+
+## rad1-2612262030e14-009
+- Image rocov2-test-004555: Ikeda H et al. (2022), CC BY, via PubMed Central (PMC8831320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831320>. Published caption: "Enhanced computed tomography of the liver on admission.Enhanced areas around specific cysts indicate inflammation."
+
+## rad1-2612262030e14-013
+- Image rocov2-train-026445: Sundaramurthi S et al. (2021), CC BY, via PubMed Central (PMC8495111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8495111>. Published caption: "Contrast-enhanced computed tomography (CECT) image showing pancreatic necrosis. The red arrow shows less enhancement suggestive of necrosis."
+
+## rad1-2612262030e14-017
+- Image rocov2-test-002885: Khan S et al. (2022), CC BY, via PubMed Central (PMC9045552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045552>. Published caption: "CT abdomen and pelvis on day one. Arrow showing parastomal hernia containing a portion of the distal stomach.CT: computerized tomography."
+
+## rad1-2612262030e14-025
+- Image rocov2-train-037547: Parlak S et al. (2015), CC BY, via PubMed Central (PMC6032380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032380>. Published caption: "CDUS showing the classic yin-yang flowpattern within the pseudoaneurysm (arrowhead) originating from hepatic artery (arrow). Note that the peripheral partial thrombus in the pseudoaneurysm."
+
+## rad1-2612262030e14-030
+- Image rocov2-train-000457: Frossard JL et al. (2011), CC BY, via PubMed Central (PMC3094361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094361>. Published caption: "Percutaneous cholangiography showing a dilated common bile duct containing multiple calcified stones (arrows) impacted above the papilla of Vater."
+
+## rad1-2612262030e14-031
+- Image rocov2-train-007346: Talwar D et al. (2021), CC BY, via PubMed Central (PMC8514800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514800>. Published caption: "CECT abdomen showing chronic pancreatitis with calcification and pseudocyst involving the tail of pancreas.CECT, contrast-enhanced computed tomography of the abdomen"
+
+## rad1-2612262030e14-038
+- Image rocov2-train-002817: Kunstadt EB et al. (2017), CC BY, via PubMed Central (PMC5965159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965159>. Published caption: "Coronal view from computed tomography of the abdomen and pelvis noting the foreign body in the distal stomach."
+
+## rad1-2612262030e14-039
+- Image rocov2-train-036492: Izumi H et al. (2016), CC BY, via PubMed Central (PMC4722045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4722045>. Published caption: "Magnetic resonance cholangiopancreatography demonstrated a cystic dilatation of the extrahepatic bile duct (Todani’s CBD classification: type 4-A)"
+
+## rad1-2612262030e14-048
+- Image rocov2-test-004086: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Axial CT non-contrast demonstrates gallstone (black arrow) fistulated into duodenum with gas in the gallbladder (white arrow)."
+
+## rad1-2612262030e14-050
+- Image rocov2-train-036286: Kim HS et al. (2016), CC BY, via PubMed Central (PMC4766219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4766219>. Published caption: "CT image (case 1). Herniation (arrow) can be observed through bone defect caused by DCIA flap harvesting. There are no anatomical barriers to avoid herniation"
+
+## rad1-2612262030e14-055
+- Image rocov2-valid-006402: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Axial computed tomography image of the abdomen showing a cholecystoduodenal fistula (blue arrow) connecting the gallbladder (red arrow) and duodenum."
+
+## rad1-2612262030e14-061
+- Image rocov2-train-047058: Jadlowiec CC et al. (2015), CC BY, via PubMed Central (PMC4337196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4337196>. Published caption: "Coronal section from computer tomography imaging demonstrating the point of colonic volvulus (red arrows) within the transverse colon (T)."
+
+## rad1-2612262030e14-068
+- Image rocov2-valid-007508: Maneepairoj N et al. (2022), CC BY, via PubMed Central (PMC8969029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8969029>. Published caption: "Computed tomography image showing an intrahepatic cyst (arrow)."
+
+## rad1-2612262030e14-072
+- Image rocov2-valid-006076: Vest M et al. (2022), CC BY, via PubMed Central (PMC8971073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971073>. Published caption: "CT abdomen/pelvis with contrast showing fat stranding and fluid around the pancreas with pancreatic necrosis (red arrows)."

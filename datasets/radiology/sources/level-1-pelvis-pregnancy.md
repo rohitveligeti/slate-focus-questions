@@ -229,3 +229,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-070
 - Image rocov2-train-035163: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "Netter syndrome. Obliteration of entire uterine cavity due to extensive synechiae formation giving of glove’s finger appearance."
+
+## rad1-2612262030e14-052
+- Image rocov2-test-003759: Young H et al. (2022), CC BY, via PubMed Central (PMC9034528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034528>. Published caption: "Large left ovarian cystic structure with homogeneous low-level internal echoes"

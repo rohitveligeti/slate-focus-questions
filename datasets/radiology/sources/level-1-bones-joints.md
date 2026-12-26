@@ -1288,3 +1288,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-071
 - Image rocov2-train-047552: Bahia VS (2008), CC BY, via PubMed Central (PMC5619095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619095>. Published caption: "Radiography showing fracture of the clavicle."
+
+## rad1-2612262030e14-008
+- Image rocov2-train-053510: Hauth E et al. (2017), CC BY, via PubMed Central (PMC5241985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241985>. Published caption: "Axial STIR MR imaging shows marrow oedema of navicular (arrow ahead) and metatarsal I (arrow)"
+
+## rad1-2612262030e14-011
+- Image rocov2-train-025098: Lee SJ et al. (2010), CC BY, via PubMed Central (PMC2873572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873572>. Published caption: "Sibling C - recent spiral fracture of her left proximal femoral shaft, with no history of significant trauma. Note significant displacement and shortening."
+
+## rad1-2612262030e14-014
+- Image rocov2-valid-001217: Masionis P et al. (2022), CC BY, via PubMed Central (PMC8882311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8882311>. Published caption: "Orthopaedic Trauma Association 31 A3.3 fracture of the right proximal femur"
+
+## rad1-2612262030e14-015
+- Image rocov2-train-041720: Belmir H et al. (2020), CC BY, via PubMed Central (PMC7545982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545982>. Published caption: "radiograph showing a right displaced clavicle fracture"
+
+## rad1-2612262030e14-021
+- Image rocov2-train-020500: Chillemi C et al. (2013), CC BY, via PubMed Central (PMC3568861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3568861>. Published caption: "Radiograph (AP view) of a 34-year-old male showing an ACJ dislocation complicated with a fracture of the lateral third of the clavicle."
+
+## rad1-2612262030e14-028
+- Image rocov2-train-018092: Bubbear JS (2016), CC BY, via PubMed Central (PMC5101006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101006>. Published caption: "Atypical Femoral Fracture of the Right Femur."
+
+## rad1-2612262030e14-047
+- Image rocov2-train-019628: Nyffeler RW et al. (2020), CC BY, via PubMed Central (PMC7679357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7679357>. Published caption: "Axial view of the native left shoulder of patient 11 showing a non-traumatic fracture of the scapular spine"
+
+## rad1-2612262030e14-059
+- Image rocov2-train-029871: Ahmad R et al. (2007), CC BY, via PubMed Central (PMC1950517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950517>. Published caption: "AP view following manipulation showing fracture of the humerus."
+
+## rad1-2612262030e14-063
+- Image rocov2-test-009780: Miller PE et al. (2021), CC BY, via PubMed Central (PMC8666159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666159>. Published caption: "Pelvis MRI coronal view. Yellow arrow shows the subchondral collapse in the superolateral aspect of the left femoral head"

@@ -934,3 +934,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-068
 - Image rocov2-train-013580: Mirzakhani H et al. (2020), CC BY, via PubMed Central (PMC7499334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499334>. Published caption: "Noncontrast CT abdomen in coronal plane showing bilateral hydronephrosis."
+
+## rad1-2612262030e14-036
+- Image rocov2-train-025690: Armah HB et al. (2009), CC BY, via PubMed Central (PMC2704177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2704177>. Published caption: "Computed tomography scan of abdomen and pelvis demonstrating horseshoe shaped kidney and a large multiseptated cystic lesion immediately anterior to the right renal pelvis with central calcification (arrow)."
+
+## rad1-2612262030e14-041
+- Image rocov2-train-043557: Tenkorang S et al. (2017), CC BY, via PubMed Central (PMC5493845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493845>. Published caption: "Axial enhanced computed tomography urography showing severe left hydronephrosis"
+
+## rad1-2612262030e14-065
+- Image rocov2-train-023280: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2827048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827048>. Published caption: "Cystogram showing marked trabecular thickening."

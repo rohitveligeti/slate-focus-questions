@@ -1081,3 +1081,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-074
 - Image rocov2-train-050872: Rajjoub K et al. (2021), CC BY, via PubMed Central (PMC8216022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216022>. Published caption: "Cerebral angiogram demonstrating the A2-3 junction aneurysm"
+
+## rad1-2612262030e14-001
+- Image rocov2-valid-005016: Voigt S et al. (2022), CC BY, via PubMed Central (PMC9260473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9260473>. Published caption: "Example of a symptomatic case (n=3 previous ICH) with multiple cerebellar hemorrhages."
+
+## rad1-2612262030e14-010
+- Image rocov2-train-048411: Sasani M et al. (2009), CC BY, via PubMed Central (PMC2740260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740260>. Published caption: "Coronal FLAIR image shows approximately 3 × 4 cm in diameters cystic mass in the left frontal lobe. Cystic mass has a nodulary portion with different signal at the medial wall."
+
+## rad1-2612262030e14-016
+- Image rocov2-train-004543: Ustrell X et al. (2010), CC BY, via PubMed Central (PMC2994109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994109>. Published caption: "Hyperdense artery sign on CT scan showing a thrombus in the middle cerebral artery."
+
+## rad1-2612262030e14-032
+- Image rocov2-train-030173: Song MW et al. (2020), CC BY, via PubMed Central (PMC7522185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522185>. Published caption: "CT head with contrast shows swelling and enhancement of the front scalp. There are peripherally enhancing extra-axial abscesses subjacent to the frontal bones (arrows)."
+
+## rad1-2612262030e14-034
+- Image rocov2-test-002186: Barthwal S et al. (2021), CC BY, via PubMed Central (PMC8631486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8631486>. Published caption: "Axial T1-weighted post-contrast image Incidental finding of a small peripherally enhancing neurocysticercosis lesion in left frontal lobe (green arrow)."
+
+## rad1-2612262030e14-035
+- Image rocov2-train-020808: Shah D et al. (2021), CC BY, via PubMed Central (PMC8412887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412887>. Published caption: "CT scan demonstrating pineoblastoma (arrow).CT: computed tomography"
+
+## rad1-2612262030e14-042
+- Image rocov2-train-053996: Hodolic M et al. (2014), CC BY, via PubMed Central (PMC4110078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110078>. Published caption: "Positron emission tomography-computed tomography axial slice: Macroadenoma of pituitary gland that incidentally took-up 18F-fluorocholine (SUVmax 3.7)."
+
+## rad1-2612262030e14-043
+- Image rocov2-train-039836: Krupa K et al. (2013), CC BY, via PubMed Central (PMC3763572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3763572>. Published caption: "FSE sequence, T2WI, sagittal plane. Partial callosal agenesis in the form of its shortening."
+
+## rad1-2612262030e14-062
+- Image rocov2-train-009519: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2611982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2611982>. Published caption: "Lateral radiograph of the skull showed large osteolytic/multicystic lesion associated with thick sclerotic rind in the right parietal bone."
+
+## rad1-2612262030e14-064
+- Image rocov2-train-056390: El Soufi H et al. (2021), CC BY, via PubMed Central (PMC7875643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875643>. Published caption: "Noncontrast axial CT head showing the right subdural hematoma with right to left midline shift of 4 mm."
+
+## rad1-2612262030e14-066
+- Image rocov2-train-020143: Khayat HA et al. (2017), CC BY, via PubMed Central (PMC5539170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5539170>. Published caption: "Axial section CT demonstrating diffuse brain edema evident by effacement of cortical sulci and the subarachnoid hemorrhage in both Sylvian fissures (yellow arrows) with seeding into the ventricular system (red arrows)."
+
+## rad1-2612262030e14-069
+- Image rocov2-test-001703: Sadik JC et al. (2022), CC BY, via PubMed Central (PMC9410175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410175>. Published caption: "Nonenhanced CT. Spontaneous hyperdensity of the thrombus in the right lateral/sigmoid sinus junction."

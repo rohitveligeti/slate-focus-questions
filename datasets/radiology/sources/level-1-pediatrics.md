@@ -301,3 +301,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-021
 - Image rocov2-train-031627: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 5-year-old male patient with recurrent urinary tract infection. Voiding cystourethrogram demonstrates a contrast filling prostatic utricle cyst (arrows)"
+
+## rad1-2612262030e14-049
+- Image rocov2-train-031565: Figaro N et al. (2020), CC BY, via PubMed Central (PMC7512093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512093>. Published caption: "Coronal computed tomography showing left cervical cystic hygroma."
+
+## rad1-2612262030e14-056
+- Image rocov2-train-000624: Labib S et al. (2011), CC BY, via PubMed Central (PMC3215555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215555>. Published caption: "X-ray showing destruction and amputation of fingers in a child suffering from congenital insensitivity to pain with anhydrosis"

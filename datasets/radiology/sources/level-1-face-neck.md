@@ -727,3 +727,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-067
 - Image rocov2-train-035028: Santander P et al. (2018), CC BY, via PubMed Central (PMC6169230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169230>. Published caption: "Panoramic radiograph (January 2012). Unclear radiolucency at teeth 13 and 23. Ectopic tooth 27."
+
+## rad1-2612262030e14-018
+- Image rocov2-train-017763: Gupta B et al. (2011), CC BY, via PubMed Central (PMC3195808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195808>. Published caption: "A coronal CT scan of neck showing the radio-opaque foreign body deep in the sternomastoid muscle."
+
+## rad1-2612262030e14-023
+- Image rocov2-train-054368: Atta M et al. (2020), CC BY, via PubMed Central (PMC7431293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431293>. Published caption: "CT scan demonstrating pansinusitis and a large cystic forehead mass (arrow)."
+
+## rad1-2612262030e14-029
+- Image rocov2-train-057077: Madhireddy MR et al. (2018), CC BY, via PubMed Central (PMC6212660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6212660>. Published caption: "Computed tomography coronal view showing cystic occupying maxillary sinus and tooth bud displaced close to the orbital floor"
+
+## rad1-2612262030e14-044
+- Image rocov2-train-057211: Correia MF et al. (2013), CC BY, via PubMed Central (PMC3835716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835716>. Published caption: "Panoramic radiograph demonstrating dental agenesis of 52, 62, 71, 72, 81, 82 (primary dentition) and 12, 22, 31, 32, 41, 42, 15, 25, 35, 45 (permanent dentition)."
+
+## rad1-2612262030e14-053
+- Image rocov2-train-034755: Kalsi H et al. (2013), CC BY, via PubMed Central (PMC4086593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086593>. Published caption: "Dental panoramic tomograph showing displacement of 22 and 24 and ectopically positioned 23"

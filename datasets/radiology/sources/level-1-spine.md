@@ -400,3 +400,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262027b41-032
 - Image rocov2-train-023627: Li Y et al. (2021), CC BY, via PubMed Central (PMC7797147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797147>. Published caption: "The occupying ratio of the OPLL was calculated as: ossified thickness of the most stenotic area (b)/anteroposterior diameter of the spinal canal (a) × 100%"
+
+## rad1-2612262030e14-007
+- Image rocov2-train-048527: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Axial section CT of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis of the transverse ligament posterior to the dens."
+
+## rad1-2612262030e14-033
+- Image rocov2-train-021614: Jiang B et al. (2014), CC BY, via PubMed Central (PMC4202694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4202694>. Published caption: "Anteroposterior thoracic spine plain X-ray showed spinal fracture-dislocation of T6 to T7."
+
+## rad1-2612262030e14-051
+- Image rocov2-train-032840: Kumar Rokaya P et al. (2021), CC BY, via PubMed Central (PMC8369586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369586>. Published caption: "Computed tomography sagittal section showing burst fracture of C5 with spondylolisthesis of C4 and spondyloptosis of C6."
+
+## rad1-2612262030e14-060
+- Image rocov2-test-009154: Johnson A et al. (2022), CC BY, via PubMed Central (PMC9076044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076044>. Published caption: "C1 burst fracture (posterior) - axial image"
+
+## rad1-2612262030e14-070
+- Image rocov2-train-016680: Acar EA et al. (2017), CC BY, via PubMed Central (PMC5440872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5440872>. Published caption: "Fracture line in odontoid process (white arrow), diffuse osteolytic lesions (black arrow)."
