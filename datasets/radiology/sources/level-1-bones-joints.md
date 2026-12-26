@@ -19,3 +19,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612260900aaa-026
 - Image rocov2-test-001538: Fadavi P et al. (2021), CC BY, via PubMed Central (PMC8548816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8548816>. Published caption: "Craniocervical T2W sagittal image in favor of aneurysmal bone cyst at the level of C2"
+
+## rad1-2612261513248-005
+- Image rocov2-test-001706: Passias BJ et al. (2021), CC BY, via PubMed Central (PMC7996478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7996478>. Published caption: "Anteroposterior injury film/radiograph of the left forearm demonstrating an isolated ulnar shaft fracture with minimal displacement and angulation."
+
+## rad1-2612261513248-009
+- Image rocov2-train-011173: Tomar L et al. (2020), CC BY, via PubMed Central (PMC7735168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7735168>. Published caption: "Anteroposterior left hip radiograph with displaced femoral neck fracture (white arrow)."
+
+## rad1-2612261513248-014
+- Image rocov2-train-011383: Jacob M et al. (2021), CC BY, via PubMed Central (PMC8360739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8360739>. Published caption: "Right femur fracture."
+
+## rad1-2612261513248-021
+- Image rocov2-test-006199: Iturregui J et al. (2022), CC BY, via PubMed Central (PMC9196812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9196812>. Published caption: "Oblique radiograph of the right foot demonstrating a mildly displaced transverse fracture of the proximal fifth metatarsal (arrow)."
+
+## rad1-2612261513248-024
+- Image rocov2-train-055576: Asavamongkolkul A et al. (2012), CC BY, via PubMed Central (PMC3407738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407738>. Published caption: "Anteroposterior radiograph of the pelvis showing chondrosarcoma is located at the right pubis and periacetabulum and extends to the left pubic area."
+
+## rad1-2612261513248-038
+- Image rocov2-train-011097: Lutz PM et al. (2021), CC BY, via PubMed Central (PMC8223337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8223337>. Published caption: "Preoperative radiograph showed right ischial tuberosity apophyseal fracture with a large displaced fragment"
+
+## rad1-2612261513248-048
+- Image rocov2-train-015786: Koniuch KL et al. (2018), CC BY, via PubMed Central (PMC6110037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6110037>. Published caption: "CT of the patient's right thigh showing the superficial femoral artery (A) and 5 × 14 cm hematoma (B)."
+
+## rad1-2612261513248-071
+- Image rocov2-valid-003887: Usman M et al. (2021), CC BY, via PubMed Central (PMC8590463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590463>. Published caption: "AP Radiograph demonstrating Pelvic Ring injury with Subtle Superior displacement of Left Hemipelvis* (Vertical Shear Fracture)*Arrows indicating points of Fracture and superior displacement of Left Hemipelvis"
+
+## rad1-2612261513248-081
+- Image rocov2-valid-006489: Gupta AK et al. (2022), CC BY, via PubMed Central (PMC8988905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988905>. Published caption: "Anteroposterior radiograph of the pelvis and both hips showing bilateral fracture neck of femur (left side marked with red arrow)."
+
+## rad1-2612261513248-090
+- Image rocov2-valid-005908: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC9254712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254712>. Published caption: "CT scan of a patient who suffered a fall from height, showing a linear fracture in the manubrium."
+
+## rad1-2612261513248-092
+- Image rocov2-train-052293: Ozden R et al. (2013), CC BY, via PubMed Central (PMC3707792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707792>. Published caption: "Characteristic magnetic resonance imaging findings of ganglion cyst with high signal intensity on the T2 sequence images."
+
+## rad1-2612261513248-093
+- Image rocov2-train-027936: Pandit S et al. (2009), CC BY, via PubMed Central (PMC2740206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740206>. Published caption: "Radiograph of Case #1. Transverse fracture through waist of scaphoid occurring one year previously. No displacement or avascular necrosis is evident."
+
+## rad1-2612261513248-096
+- Image rocov2-train-009859: Mendoza-Zubieta V et al. (2016), CC BY, via PubMed Central (PMC4976193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976193>. Published caption: "Pelvis X-ray with diffuse demineralization, marked decrease in cortical long bone, cysts, and brown tumors (arrows) and multiple pathological fractures for severe osteitis fibrous cystic."

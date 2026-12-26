@@ -16,3 +16,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612260900aaa-015
 - Image rocov2-train-013381: Weerakkody RM et al. (2015), CC BY, via PubMed Central (PMC4655492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4655492>. Published caption: "Brain MRI. MRI scan of the brain showing two closely related cerebral abscesses in the left occipital region and resulting peri-lesional edema and the mid-line shift"
+
+## rad1-2612261513248-006
+- Image rocov2-valid-008309: Gabelloni M et al. (2022), CC BY, via PubMed Central (PMC8918086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918086>. Published caption: "Axial CT image showing intraventricular hemorrhage in a COVID-19 patient with ECMO"
+
+## rad1-2612261513248-007
+- Image rocov2-train-002634: Moore FD et al. (2020), CC BY, via PubMed Central (PMC7788044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788044>. Published caption: "MRI of a 7-month, 3-week old female demonstrating a right-sided parietal lobe infarct."
+
+## rad1-2612261513248-008
+- Image rocov2-valid-005139: Hiratsuka Y et al. (2022), CC BY, via PubMed Central (PMC8958458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958458>. Published caption: "Computed tomography showing the right intracerebral hemorrhage (arrow)."
+
+## rad1-2612261513248-020
+- Image rocov2-train-048315: Marchand AA et al. (2014), CC BY, via PubMed Central (PMC4121950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4121950>. Published caption: "Axial view, CT of the head, soft tissue window reveals compression of the frontal lobe by the meningioma."
+
+## rad1-2612261513248-037
+- Image rocov2-test-002686: Ehret J et al. (2022), CC BY, via PubMed Central (PMC9117037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9117037>. Published caption: "Non-contrast computed axial tomography of the head showing a hemorrhage in the left temporal lobe. Hyperdensity measuring 3.6 x 1.6 x 2.3 cm along the anterosuperior margin of the temporal lobe."
+
+## rad1-2612261513248-039
+- Image rocov2-train-053635: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "T2W axial image in this child with canavans disease showed diffuse symmetrical hyperintensity in white matter including subcortical U fibers (red arrows), corticospinal tracts, cerebellar peduncles"
+
+## rad1-2612261513248-057
+- Image rocov2-train-044716: McNally ME et al. (2012), CC BY, via PubMed Central (PMC5649892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649892>. Published caption: "MRI brain (saggital) reveals obstructive hydrocephalus caused by an enhancing pineal gland mass (large arrow) and leptomeningeal carcinomatosis (LC) (small arrow)."
+
+## rad1-2612261513248-067
+- Image rocov2-train-012041: Marcin Sierra M et al. (2017), CC BY, via PubMed Central (PMC5479594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5479594>. Published caption: "Multiple cysticerci located in the left pontocerebellar cistern (MRI FIESTA)."
+
+## rad1-2612261513248-070
+- Image rocov2-train-015225: Thomas M et al. (2019), CC BY, via PubMed Central (PMC6695243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6695243>. Published caption: "MRI brain showing pituitary macroadenoma with hemorrhagic areas.MRI: magnetic resonance imaging"
+
+## rad1-2612261513248-097
+- Image rocov2-test-004700: Wong J et al. (2022), CC BY, via PubMed Central (PMC9375518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375518>. Published caption: "An axial CT head scan showing acute bilateral superior cerebellar infarcts (arrows)."

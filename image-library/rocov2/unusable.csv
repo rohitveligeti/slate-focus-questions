@@ -1,58 +1,205 @@
 id,reason,meaning,note
+rocov2-test-000435,failed-test,failed the blind test,"finding not visible; confidence 55; Finding not clearly visible: the film mainly shows low lung volumes with high-looking diaphragms, more on the right; bilateral effusions cannot be confirmed, and the single arrow at the right lateral "
+rocov2-test-000474,ambiguous,another diagnosis fits as well,
 rocov2-test-000571,failed-test,failed the blind test,"No clear key finding: at most mild hip joint narrowing on both sides, and a faint line near the left pubic body could be read as a ramus fracture."
 rocov2-test-000943,set aside earlier,,
 rocov2-test-001031,set aside earlier,,
 rocov2-test-001384,set aside earlier,,
+rocov2-test-001653,ambiguous,another diagnosis fits as well,
+rocov2-test-001935,ambiguous,another diagnosis fits as well,
+rocov2-test-001958,failed-test,failed the blind test,"also defensible: Hydronephrosis; also defensible: Simple renal cyst; finding not visible; confidence 66; Poor-quality photo of a CT; the arrow marks a vague low-density right suprarenal/renal area that cannot be reliably told apart from a renal cyst, hydronephrosis or the kidney itself on this one slice."
+rocov2-test-002035,ambiguous,another diagnosis fits as well,
+rocov2-test-002131,not-visible,the finding cannot be seen,
+rocov2-test-002234,ambiguous,another diagnosis fits as well,
+rocov2-test-002323,no-diagnosis,caption names no clear diagnosis,
 rocov2-test-002696,failed-test,failed the blind test,"Stone is obvious but on this slice it is a compact renal pelvis stone with no branching into the calyces, so the staghorn shape itself is not shown"
+rocov2-test-003076,not-visible,the finding cannot be seen,
+rocov2-test-003409,not-visible,the finding cannot be seen,
+rocov2-test-003644,ambiguous,another diagnosis fits as well,
+rocov2-test-004032,not-visible,the finding cannot be seen,
+rocov2-test-004124,no-diagnosis,caption names no clear diagnosis,
 rocov2-test-004316,set aside earlier,,
+rocov2-test-004324,not-visible,the finding cannot be seen,
+rocov2-test-004716,not-visible,the finding cannot be seen,
+rocov2-test-005394,ambiguous,another diagnosis fits as well,
+rocov2-test-005736,no-diagnosis,caption names no clear diagnosis,
 rocov2-test-006607,set aside earlier,,
+rocov2-test-006667,ambiguous,another diagnosis fits as well,
+rocov2-test-006709,not-visible,the finding cannot be seen,
+rocov2-test-007001,ambiguous,another diagnosis fits as well,
 rocov2-test-007131,set aside earlier,,
+rocov2-test-007323,no-diagnosis,caption names no clear diagnosis,
+rocov2-test-007918,not-visible,the finding cannot be seen,
+rocov2-test-008121,no-diagnosis,caption names no clear diagnosis,
 rocov2-test-008161,failed-test,failed the blind test,"Horseshoe kidney is clear, but there are also large low-density collections/masses in and around the left kidney and left flank, so perinephric abscess is a second defensible answer."
 rocov2-train-000294,failed-test,failed the blind test,"No single best answer: thick-walled left lung cavity with satellite nodules and tree-in-bud/branching opacities. Looks most like cavitary (post-primary) TB, which is not offered; bronchiectasis, lung "
+rocov2-train-000498,not-visible,the finding cannot be seen,
+rocov2-train-000546,treated,taken after treatment,
+rocov2-train-000601,failed-test,failed the blind test,also defensible: Massive left pleural effusion
 rocov2-train-000709,failed-test,failed the blind test,"No convincing abnormality matching any option: corpus callosum and fourth ventricle look normal and the tonsils sit at about the level of the foramen magnum, with no clear descent."
 rocov2-train-001039,set aside earlier,,
+rocov2-train-001090,not-visible,the finding cannot be seen,
+rocov2-train-001818,ambiguous,another diagnosis fits as well,
+rocov2-train-001834,not-visible,the finding cannot be seen,
+rocov2-train-002211,not-visible,the finding cannot be seen,
 rocov2-train-002403,failed-test,failed the blind test,"Only a thin, faint central stripe in the cord, less bright than CSF; it could be a truncation artifact or a normal central canal rather than a definite syrinx."
+rocov2-train-002418,ambiguous,another diagnosis fits as well,
+rocov2-train-002610,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-002716,not-visible,the finding cannot be seen,
+rocov2-train-003050,ambiguous,another diagnosis fits as well,
+rocov2-train-003558,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-003638,patient-details,a name or patient number shows,
+rocov2-train-003690,not-visible,the finding cannot be seen,
+rocov2-train-005314,failed-test,failed the blind test,confidence 72
+rocov2-train-005564,not-visible,the finding cannot be seen,
+rocov2-train-005585,ambiguous,another diagnosis fits as well,
+rocov2-train-005754,ambiguous,another diagnosis fits as well,
+rocov2-train-006776,not-visible,the finding cannot be seen,
 rocov2-train-006897,failed-test,failed the blind test,Single slice is not clear enough: stool-filled bowel curving around mesentery and a round soft tissue mass could be read as cecal volvulus or intussusception
+rocov2-train-007000,ambiguous,another diagnosis fits as well,
 rocov2-train-007590,failed-test,failed the blind test,"Ambiguous: on this contrast-enhanced, narrow-window image the arrowed dark areas could be read as middle cerebral artery infarct or a low-density (chronic) subdural collection"
+rocov2-train-008013,not-a-scan,not a human scan,
+rocov2-train-008091,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-008122,not-visible,the finding cannot be seen,
+rocov2-train-008490,ambiguous,another diagnosis fits as well,
+rocov2-train-009334,failed-test,failed the blind test,"finding not visible; Tendon gap is hard for a student to recognise, and the arrow points to a dark area deep to the tendon plane rather than clearly at the tendon defect."
+rocov2-train-009341,not-visible,the finding cannot be seen,
+rocov2-train-009807,not-visible,the finding cannot be seen,
 rocov2-train-009818,set aside earlier,,
 rocov2-train-010109,set aside earlier,,
+rocov2-train-010139,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-011338,not-visible,the finding cannot be seen,
 rocov2-train-012045,set aside earlier,,
+rocov2-train-012419,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-013628,ambiguous,another diagnosis fits as well,
+rocov2-train-013870,not-visible,the finding cannot be seen,
 rocov2-train-013928,failed-test,failed the blind test,Single T2 slice shows a homogeneous CSF-bright sellar/suprasellar cystic lesion; arachnoid cyst and cystic pituitary macroadenoma are both defensible without other sequences.
+rocov2-train-015209,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-015299,failed-test,failed the blind test,also defensible: Lung cancer; confidence 58; Two defensible answers: the soft tissue at the left hilum could be a clot in the left pulmonary artery or a hilar mass (lung cancer) beside it; one slice does not settle it.
 rocov2-train-015399,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-015653,failed-test,failed the blind test,"also defensible: Splenic laceration; confidence 62; Huge low-density rim-enhancing splenic collection around a remnant of spleen is not specific: abscess, or a chronic subcapsular hematoma from splenic laceration, could both be defended without clinica"
+rocov2-train-015697,not-visible,the finding cannot be seen,
+rocov2-train-016041,not-visible,the finding cannot be seen,
+rocov2-train-016224,not-visible,the finding cannot be seen,
+rocov2-train-017631,ambiguous,another diagnosis fits as well,
+rocov2-train-018401,failed-test,failed the blind test,"tester chose Free air under the diaphragm; finding not visible; confidence 72; Only a tiny flat lucency lies below the right hemidiaphragm; it is subtle, not a classic free-air crescent (could be gas in a subphrenic/liver collection), and the right basal opacity is the more obvi"
 rocov2-train-018604,set aside earlier,,
+rocov2-train-018667,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-019196,ambiguous,another diagnosis fits as well,
+rocov2-train-019255,poor-quality,poor image,
+rocov2-train-019362,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-019741,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-019924,ambiguous,another diagnosis fits as well,
+rocov2-train-020047,ambiguous,another diagnosis fits as well,
+rocov2-train-020137,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-022477,not-visible,the finding cannot be seen,
 rocov2-train-023810,set aside earlier,,
 rocov2-train-023978,patient-details,a name or patient number shows,login or code printed on the image
+rocov2-train-024522,ambiguous,another diagnosis fits as well,
+rocov2-train-025677,not-visible,the finding cannot be seen,
 rocov2-train-025695,set aside earlier,,
+rocov2-train-025756,not-visible,the finding cannot be seen,
 rocov2-train-025965,failed-test,failed the blind test,"Not a convincing Dandy-Walker malformation: the vermis is present with prominent folia, and no clear cystic fourth ventricle or raised torcula is seen. Appearance fits cerebellar atrophy or mega ciste"
+rocov2-train-026158,failed-test,failed the blind test,"finding not visible; Finding not clearly visible: only faint, nonspecific haze on a low-contrast film with overlying breast tissue and spinal rods; the answer is reached mainly by elimination."
+rocov2-train-027357,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-028217,not-visible,the finding cannot be seen,
+rocov2-train-028835,ambiguous,another diagnosis fits as well,
+rocov2-train-028922,ambiguous,another diagnosis fits as well,
+rocov2-train-029026,no-diagnosis,caption names no clear diagnosis,
 rocov2-train-029031,set aside earlier,,
+rocov2-train-029869,failed-test,failed the blind test,also defensible: Pneumothorax; Left hydropneumothorax: a straight air-fluid level with apical pleural air means both massive left pleural effusion and pneumothorax are correct.
 rocov2-train-030113,set aside earlier,,
+rocov2-train-030213,no-diagnosis,caption names no clear diagnosis,
 rocov2-train-030518,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-030780,failed-test,failed the blind test,finding not visible; confidence 50; Finding not clearly visible: a single coned view of the stomach with no clear diagnostic sign; outlet obstruction can only be guessed from the lack of contrast beyond the antrum.
+rocov2-train-030887,poor-quality,poor image,
+rocov2-train-031412,patient-details,a name or patient number shows,seen by tester
+rocov2-train-031705,not-visible,the finding cannot be seen,
+rocov2-train-031805,not-visible,the finding cannot be seen,
+rocov2-train-031907,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-032288,no-diagnosis,caption names no clear diagnosis,
 rocov2-train-033138,failed-test,failed the blind test,"Key finding not clearly visible: one coronal slice with no arrow and an abnormal intercondylar notch; anterior cruciate, posterior cruciate and bucket-handle tears cannot be separated reliably"
+rocov2-train-033627,ambiguous,another diagnosis fits as well,
+rocov2-train-034652,no-diagnosis,caption names no clear diagnosis,
 rocov2-train-035715,set aside earlier,,
+rocov2-train-036295,ambiguous,another diagnosis fits as well,
+rocov2-train-036362,ambiguous,another diagnosis fits as well,
 rocov2-train-037067,patient-details,a name or patient number shows,login or code printed on the image
+rocov2-train-037228,ambiguous,another diagnosis fits as well,
 rocov2-train-038076,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-038994,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-039144,not-visible,the finding cannot be seen,
 rocov2-train-039296,failed-test,failed the blind test,"Dense lobulated, popcorn-like matrix in the proximal humerus also fits a cartilage tumor, so enchondroma is defensible alongside osteosarcoma."
 rocov2-train-039496,set aside earlier,,
 rocov2-train-039663,failed-test,failed the blind test,The most obvious finding is a large posterior CSF-like cyst that no option explains; the absent corpus callosum with radiating sulci is hard for a student to recognize on this slice.
 rocov2-train-039933,set aside earlier,,
+rocov2-train-040031,not-visible,the finding cannot be seen,
+rocov2-train-040262,not-visible,the finding cannot be seen,
+rocov2-train-040468,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-040472,ambiguous,another diagnosis fits as well,
+rocov2-train-040584,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-041367,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-041431,ambiguous,another diagnosis fits as well,
 rocov2-train-041581,set aside earlier,,
+rocov2-train-042677,not-visible,the finding cannot be seen,
+rocov2-train-043127,failed-test,failed the blind test,"Image shows diffuse periorbital swelling with one small gas bubble, but no defined rim-enhancing collection; it does not prove an abscess (cellulitis or trapped air fits as well). Answer reached only "
+rocov2-train-043321,ambiguous,another diagnosis fits as well,
+rocov2-train-043545,treated,taken after treatment,
+rocov2-train-043649,not-visible,the finding cannot be seen,
+rocov2-train-044286,treated,taken after treatment,
 rocov2-train-045124,failed-test,failed the blind test,"The arrowed outpouching near the anterior communicating artery is tiny and overlaps adjacent vessels, so an aneurysm is not clearly visible."
 rocov2-train-045621,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-045907,ambiguous,another diagnosis fits as well,
 rocov2-train-045942,failed-test,failed the blind test,tester unsure or a second answer fits
+rocov2-train-047250,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-047772,ambiguous,another diagnosis fits as well,
+rocov2-train-048182,not-visible,the finding cannot be seen,
+rocov2-train-048475,failed-test,failed the blind test,"also defensible: Bladder rupture; also defensible: Bladder diverticulum; finding not visible; confidence 45; Ambiguous image: abrupt narrowing below the bladder neck suggests stricture, but there is also an irregular contrast track beside the urethra (leak or fistula) and a small lateral bladder outpouching "
 rocov2-train-049622,failed-test,failed the blind test,Mixed sclerotic/lucent distal femur lesion with fairly defined margin and no clear aggressive periosteal reaction or soft tissue mass; osteosarcoma and a cartilage lesion such as enchondroma cannot be
 rocov2-train-050150,failed-test,failed the blind test,"Subarachnoid blood is only faintly dense in the basal cisterns and easy to miss, while the dilated temporal horns are the more obvious finding, making 'Hydrocephalus' a defensible answer."
+rocov2-train-050435,failed-test,failed the blind test,confidence 68
+rocov2-train-050460,gives-away,text on the image gives the answer,
+rocov2-train-052050,not-visible,the finding cannot be seen,
 rocov2-train-052163,failed-test,failed the blind test,"Key finding not clearly visible: noisy slice shows only a nonspecific midline soft tissue mass/bowel loop, with no convincing target or bowel-within-bowel sign."
+rocov2-train-052403,not-visible,the finding cannot be seen,
+rocov2-train-052835,failed-test,failed the blind test,also defensible: Lung cancer
+rocov2-train-053241,no-diagnosis,caption names no clear diagnosis,
 rocov2-train-053385,set aside earlier,,
+rocov2-train-053401,ambiguous,another diagnosis fits as well,
+rocov2-train-053508,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-053939,ambiguous,another diagnosis fits as well,
+rocov2-train-053962,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-054293,not-visible,the finding cannot be seen,
+rocov2-train-054341,no-diagnosis,caption names no clear diagnosis,
+rocov2-train-054418,not-visible,the finding cannot be seen,
+rocov2-train-054690,patient-details,a name or patient number shows,
+rocov2-train-054727,patient-details,a name or patient number shows,seen by tester
+rocov2-train-055150,ambiguous,another diagnosis fits as well,
+rocov2-train-055397,not-visible,the finding cannot be seen,
 rocov2-train-055501,failed-test,failed the blind test,"Ambiguous: gas appears to outline both sides of the bowel wall (free air), but dilated loops also suggest obstruction, and the diaphragm is not in the image, so 'free air under the diaphragm' cannot b"
 rocov2-train-055780,failed-test,failed the blind test,"Right lower opacity has a convex, dome-shaped upper border and no meniscus or mediastinal shift; it looks more like a raised hemidiaphragm, mass or loculated collection than a typical pleural effusion"
+rocov2-train-055850,ambiguous,another diagnosis fits as well,
+rocov2-train-055939,ambiguous,another diagnosis fits as well,
+rocov2-train-057066,ambiguous,another diagnosis fits as well,
+rocov2-train-057234,not-visible,the finding cannot be seen,
+rocov2-train-057876,ambiguous,another diagnosis fits as well,
+rocov2-train-058584,ambiguous,another diagnosis fits as well,
 rocov2-train-058779,set aside earlier,,
 rocov2-train-059464,failed-test,failed the blind test,tester unsure or a second answer fits
 rocov2-valid-000031,set aside earlier,,
 rocov2-valid-000915,failed-test,failed the blind test,"Single unlabeled grayscale image with no compression or Doppler view; the hypoechoic round structures could be normal vessels, so a clot cannot be confirmed from this image."
+rocov2-valid-001314,failed-test,failed the blind test,"tester chose Achilles tendon tear; finding not visible; confidence 50; No clear diagnostic finding: the tibiotalar joint is congruent and no fracture is evident; an Achilles tear can only be guessed from dark, underexposed posterior soft tissues, and the talonavicular al"
+rocov2-valid-002380,no-diagnosis,caption names no clear diagnosis,
+rocov2-valid-002429,ambiguous,another diagnosis fits as well,
 rocov2-valid-002441,set aside earlier,,
+rocov2-valid-002876,no-diagnosis,caption names no clear diagnosis,
 rocov2-valid-002976,set aside earlier,,
+rocov2-valid-003335,not-visible,the finding cannot be seen,
 rocov2-valid-003419,failed-test,failed the blind test,"Arrowed first metacarpal shows diffuse coarse trabeculation and mild widening rather than a clear lytic enchondroma; Paget disease is also defensible, and there are further subtle lucencies in the ind"
 rocov2-valid-004742,set aside earlier,,
+rocov2-valid-004782,not-visible,the finding cannot be seen,
+rocov2-valid-005194,not-visible,the finding cannot be seen,
 rocov2-valid-007106,failed-test,failed the blind test,tester unsure or a second answer fits
 rocov2-valid-007814,set aside earlier,,
+rocov2-valid-007920,not-visible,the finding cannot be seen,
 rocov2-valid-009222,failed-test,failed the blind test,"Two abnormalities on the film: the humeral head is dislocated below the coracoid, but there is also an obvious expanded, stepped deformity of the humeral shaft (looks like an old/healing fracture), an"

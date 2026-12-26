@@ -7,3 +7,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612260900aaa-022
 - Image rocov2-train-015798: Al-Khalaila ON et al. (2021), CC BY, via PubMed Central (PMC8056236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8056236>. Published caption: "Repeated Lumbosacral MRI showing L5-S1 spondylodiscitis."
+
+## rad1-2612261513248-001
+- Image rocov2-train-040885: Gkiokas A et al. (2006), CC BY, via PubMed Central (PMC1508157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1508157>. Published caption: "Preoperative standing posteroanterior radiograph showing left dystrophic scoliosis measuring 75 degrees from T4 to the T10."
+
+## rad1-2612261513248-016
+- Image rocov2-train-019027: Thavarajah D et al. (2012), CC BY, via PubMed Central (PMC3954263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954263>. Published caption: "Axial computed tomography demonstrating a traumatic anterior arch atlas fracture"
+
+## rad1-2612261513248-043
+- Image rocov2-train-037603: Zhou Q et al. (2021), CC BY, via PubMed Central (PMC8493756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8493756>. Published caption: "Plain lateral radiographs for measuring local deformity sparameters of spondylolisthesis. SD: Slip degree; SL: Segment lordosis"
+
+## rad1-2612261513248-079
+- Image rocov2-train-011814: Gassend JL et al. (2021), CC BY, via PubMed Central (PMC8119263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8119263>. Published caption: "Fracture of the odontoid process of the axis with posterior displacement of the foramen magnum and skull"
+
+## rad1-2612261513248-098
+- Image rocov2-train-024399: Chalhoub G et al. (2020), CC BY, via PubMed Central (PMC7574981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574981>. Published caption: "Preoperative MRI, sagittal plane, showing subacute L3 compression fracture with a 50%-60% loss of height"
+
+## rad1-2612261513248-099
+- Image rocov2-train-054857: Dar RA et al. (2011), CC BY, via PubMed Central (PMC3350001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350001>. Published caption: "X-ray of chest and cervical spine (PA view) showing left cervical rib with fracture (arrow)."

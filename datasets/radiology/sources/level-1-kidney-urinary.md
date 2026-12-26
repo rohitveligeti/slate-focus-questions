@@ -10,3 +10,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612260900aaa-023
 - Image rocov2-train-044834: Kumar S et al. (2010), CC BY, via PubMed Central (PMC2992657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2992657>. Published caption: "CECT-Left adrenal mass with areas of haemorrhage and necrosis (pheochromocytoma)."
+
+## rad1-2612261513248-022
+- Image rocov2-train-009377: Rhudd AR (2021), CC BY, via PubMed Central (PMC8297111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297111>. Published caption: "CT scan of abdomen - axial slice showing left renal pelvic stone with hydronephrosis"
+
+## rad1-2612261513248-031
+- Image rocov2-train-056574: Stoykov B et al. (2021), CC BY, via PubMed Central (PMC7932883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7932883>. Published caption: "CT scan of left metastatic tumor of the kidney."
+
+## rad1-2612261513248-040
+- Image rocov2-train-033350: Lumen N et al. (2018), CC BY, via PubMed Central (PMC6312620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6312620>. Published caption: "Conventional cystography: massive extraperitoneal extravasation at the bladder neck."
+
+## rad1-2612261513248-049
+- Image rocov2-train-034872: Wajed JR et al. (2007), CC BY, via PubMed Central (PMC2014766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2014766>. Published caption: "Axial CT image demonstrates a large right retroperitoneal haematoma surrounding the angiomyolipoma and displacing the right kidney anteriorly."
+
+## rad1-2612261513248-059
+- Image rocov2-test-005299: Khan Z (2022), CC BY, via PubMed Central (PMC9246457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246457>. Published caption: "Computerized tomography scan of chest, abdomen, and pelvis shows hepatic steatosis (arrow on the right) and left adrenal tumor (arrow on the left)."
+
+## rad1-2612261513248-064
+- Image rocov2-train-005679: Matheny LN et al. (2016), CC BY, via PubMed Central (PMC4837669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837669>. Published caption: "CT abdomen/pelvis with contrast 3 months prior to presentation, obtained in the setting of diverticular disease. Innumerable low-attenuation liver and multiple kidney cysts noted previously."
+
+## rad1-2612261513248-065
+- Image rocov2-train-048296: Kheiri B et al. (2018), CC BY, via PubMed Central (PMC5986007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5986007>. Published caption: "Hydroureteronephrosis and ruptured calyx (arrow)."
+
+## rad1-2612261513248-066
+- Image rocov2-train-058027: Vollans SR et al. (2008), CC BY, via PubMed Central (PMC2565667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2565667>. Published caption: "CT scan showing an 8 mm calculi at the right PUJ."
+
+## rad1-2612261513248-080
+- Image rocov2-test-002790: Suleimanov V et al. (2022), CC BY, via PubMed Central (PMC9516664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9516664>. Published caption: "Axial view of abdominal CT shows an incidental finding of a bladder stone (blue arrow)"
+
+## rad1-2612261513248-083
+- Image rocov2-train-010770: Yokokawa S et al. (2021), CC BY, via PubMed Central (PMC7924093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924093>. Published caption: "Prolapse of ruptured tunica albuginea (arrow) and testicular contents (arrowhead)."
+
+## rad1-2612261513248-084
+- Image rocov2-train-000367: Cabezon-Gutierrez L et al. (2015), CC BY, via PubMed Central (PMC5624676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624676>. Published caption: "CT scan of adrenocortical carcinoma showing necrotic right adrenal mass in close proximity to the body/tail of pancreas and third portion of the duodenum (white arrow)."
+
+## rad1-2612261513248-086
+- Image rocov2-train-053459: Stojanovic V et al. (2009), CC BY, via PubMed Central (PMC2729447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2729447>. Published caption: "Calculi in the calices of the inferior pole of the left kidney 15.5 mm, and interpolarly sized 6.5 mm"
+
+## rad1-2612261513248-088
+- Image rocov2-test-003417: Rakauskas A et al. (2021), CC BY, via PubMed Central (PMC8639607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8639607>. Published caption: "contouring the tumor in Axial DCE sequence, a high contrast uptake is present at the 4-6 o'clock position in the peripheral zone identifying tumor contoured in purple."
+
+## rad1-2612261513248-091
+- Image rocov2-test-007404: Patousis A et al. (2022), CC BY, via PubMed Central (PMC9447475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447475>. Published caption: "CT scan confirms bilateral adrenal hemorrhage. Adrenal congestion with adrenal thickening and periadrenal stranding. The adrenal hematoma appears oval with surrounding stranding of the periadrenal fat."
