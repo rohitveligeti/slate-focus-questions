@@ -1012,3 +1012,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-066
 - Image rocov2-train-025621: Nayfe R et al. (2017), CC BY, via PubMed Central (PMC5574295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574295>. Published caption: "MRI brain with contrast showing intra-axial centered abscess (arrow) in the right thalamic region with associated right to left midline shift and downward herniation."
+
+## rad1-2612262024b44-016
+- Image rocov2-test-002232: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8923258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923258>. Published caption: "MRI showing pituitary tumor"
+
+## rad1-2612262024b44-025
+- Image rocov2-test-001430: Akrim Y et al. (2022), CC BY, via PubMed Central (PMC9245590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9245590>. Published caption: "CT scan showing axial image of multiple intracranial multivesicular cysts in the left parieto-occipital region with localized calcifications (arrow)."
+
+## rad1-2612262024b44-041
+- Image rocov2-train-013927: Edvardsson B et al. (2013), CC BY, via PubMed Central (PMC3568463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3568463>. Published caption: "CT of the brain demonstrating a large supra- and intrasellar arachnoid cyst with mass effect on adjacent structures."
+
+## rad1-2612262024b44-047
+- Image rocov2-test-008930: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8824470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8824470>. Published caption: "MRI brain showing tuberculomas"
+
+## rad1-2612262024b44-050
+- Image rocov2-train-025003: Cooymans P et al. (2010), CC BY, via PubMed Central (PMC3003854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003854>. Published caption: "MRI brain of patient 1. T2-weighted image showing a mass in quadrigeminal cistern (arrow), isointense to cerebrospinal fluid, likely an arachnoid cyst, with compression of quadrigeminal plate"
+
+## rad1-2612262024b44-057
+- Image rocov2-train-001875: Laaguili J et al. (2014), CC BY, via PubMed Central (PMC4250010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4250010>. Published caption: "Brain MRI, T2-weighted axial sequence. High intensity signal. Simple cyst compressing the cerebellar vermis and fourth ventricle"
+
+## rad1-2612262024b44-063
+- Image rocov2-train-043323: Haruta-Tsukamoto A et al. (2018), CC BY, via PubMed Central (PMC5799642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799642>. Published caption: "T2‐weighted MRI imaging of brain. Obsolete cerebral infarction was recognized in the left‐dominated thalamus as illustrated by a circle."

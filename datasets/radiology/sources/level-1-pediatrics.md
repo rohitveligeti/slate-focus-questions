@@ -277,3 +277,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-072
 - Image rocov2-train-003650: Lemire EG (2007), CC BY, via PubMed Central (PMC1948010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1948010>. Published caption: "Greenstick type fracture of the mid-shaft of right tibia."
+
+## rad1-2612262024b44-028
+- Image rocov2-train-004111: Goyal C et al. (2021), CC BY, via PubMed Central (PMC8449575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449575>. Published caption: "blue arrow shows avascular necrosis of left femoral epiphysis"
+
+## rad1-2612262024b44-066
+- Image rocov2-train-027128: Kera J et al. (2021), CC BY, via PubMed Central (PMC8362864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362864>. Published caption: "Axial T2 weighted images confirm absence of globes bilaterally (black stars), compatible with diagnosis of anophthalmia."

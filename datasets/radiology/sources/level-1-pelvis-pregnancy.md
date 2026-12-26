@@ -217,3 +217,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-075
 - Image rocov2-train-012076: Topal U et al. (2018), CC BY, via PubMed Central (PMC6197703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197703>. Published caption: "Cyst of the Canal of Nuck of Ultrasonography view."
+
+## rad1-2612262024b44-064
+- Image rocov2-train-055345: Yin B et al. (2016), CC BY, via PubMed Central (PMC4705762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4705762>. Published caption: "Female, 59 years, a cystic-solid fibrothecoma on the left side (arrow)"

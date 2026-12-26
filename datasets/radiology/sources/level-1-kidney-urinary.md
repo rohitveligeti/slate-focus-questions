@@ -862,3 +862,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-055
 - Image rocov2-train-010178: Upputalla R et al. (2015), CC BY, via PubMed Central (PMC4306212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306212>. Published caption: "CT scan of abdomen on admission. Blue arrow indicates presence of urinoma."
+
+## rad1-2612262024b44-007
+- Image rocov2-train-035921: Taga M et al. (2013), CC BY, via PubMed Central (PMC3870619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870619>. Published caption: "Enhanced MRI showing a bladder tumor at the left wall (arrow). Arrow head shows urethral balloon catheter."
+
+## rad1-2612262024b44-010
+- Image rocov2-train-008397: Hoksbergen AW et al. (2015), CC BY, via PubMed Central (PMC4454712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454712>. Published caption: "Angiography showing a short high grade stenosis (arrow) and poststenotic dilatation of the left renal artery."
+
+## rad1-2612262024b44-017
+- Image rocov2-train-037440: Morisaki A et al. (2021), CC BY, via PubMed Central (PMC8133509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133509>. Published caption: "Voiding CystourethrogramVoiding cystourethrogram revealed bilateral grade 5 vesicoureteral reflux and intrarenal reflux in the right kidney"
+
+## rad1-2612262024b44-031
+- Image rocov2-train-030093: Abid AF et al. (2010), CC BY, via PubMed Central (PMC2934583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934583>. Published caption: "Retrograde ureterogram of the same patient revealed complete obstruction of ureter"
+
+## rad1-2612262024b44-035
+- Image rocov2-train-001762: Choi TS et al. (2021), CC BY, via PubMed Central (PMC8398376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8398376>. Published caption: "Preoperative CT scan revealed a 14 cm-sized renal cyst with thin septa at the upper pole of left kidney."
+
+## rad1-2612262024b44-040
+- Image rocov2-test-002109: Kerr PS et al. (2022), CC BY, via PubMed Central (PMC8951711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951711>. Published caption: "Coronal slice of a computed tomography abdomen/pelvis showing a large stone burden in a solitary pelvic kidney"
+
+## rad1-2612262024b44-048
+- Image rocov2-test-007145: Kandhi S et al. (2022), CC BY, via PubMed Central (PMC9203249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203249>. Published caption: "Computerized tomographic image of the patient’s abdomen (cross-sectional view) showing the right-sided hydronephrosis (red arrow) along with severe constipation with bowel dilation (yellow arrow)"
+
+## rad1-2612262024b44-067
+- Image rocov2-train-003097: Vaidya R et al. (2013), CC BY, via PubMed Central (PMC3750268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750268>. Published caption: "Computed tomography urogram demonstrating contrast extravasation from a calyceal rupture in the mid-left kidney (red arrow) as well as left-sided hydronephrosis (yellow arrow)."
+
+## rad1-2612262024b44-068
+- Image rocov2-train-055906: Earasi K et al. (2020), CC BY, via PubMed Central (PMC7694313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694313>. Published caption: "Computed Tomography results showing a sagittal cross section of the patient’s abdomen with the white arrows indicating the renal cyst and tract extending posteriorly to the diaphragm"
+
+## rad1-2612262024b44-075
+- Image rocov2-test-007871: Deen S et al. (2022), CC BY, via PubMed Central (PMC9547664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547664>. Published caption: "CT Abdomen (Coronal View): Large simple cyst originating from the right seminal vesicle and compressing the anterior bladder wall"

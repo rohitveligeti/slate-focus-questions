@@ -1858,3 +1858,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-085
 - Image rocov2-test-009957: Watase H et al. (2022), CC BY, via PubMed Central (PMC9170377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170377>. Published caption: "Pericardial effusion on the initial computed tomography"
+
+## rad1-2612262024b44-003
+- Image rocov2-train-006542: Elzanaty A et al. (2019), CC BY, via PubMed Central (PMC6783213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6783213>. Published caption: "CT scan showing aortic dissection"
+
+## rad1-2612262024b44-005
+- Image rocov2-train-052566: Gagne ML et al. (2018), CC BY, via PubMed Central (PMC5965131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965131>. Published caption: "Computed tomography of the abdomen and pelvis in coronal view demonstrates a 9 × 9 cm aortic aneurysm (large arrow) and a 10 × 9 cm right common iliac aneurysm (small arrow)"
+
+## rad1-2612262024b44-009
+- Image rocov2-valid-001590: Xu J et al. (2022), CC BY, via PubMed Central (PMC8800237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800237>. Published caption: "Chest X-ray showed mirror-image dextrocardia, with the heart’s silhouette on the right side of her chest"
+
+## rad1-2612262024b44-018
+- Image rocov2-train-056094: Olagunju A et al. (2021), CC BY, via PubMed Central (PMC7990001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7990001>. Published caption: "Parasternal long-axis view on echocardiogram remarkable for a large pericardial effusion."
+
+## rad1-2612262024b44-020
+- Image rocov2-train-038040: Elsadany M et al. (2020), CC BY, via PubMed Central (PMC7423498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7423498>. Published caption: "Left heart catheterization RAO cranial view showing left main coronary artery aneurysm and 75% stenosis in the first diagonal.RAO: right anterior oblique."
+
+## rad1-2612262024b44-026
+- Image rocov2-test-000930: Alexandre K (2022), CC BY, via PubMed Central (PMC9001809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001809>. Published caption: "CT angiography of right lower extremity.Red arrow showing large right superficial femoral artery pseudoaneurysm."
+
+## rad1-2612262024b44-030
+- Image rocov2-valid-001678: Papadoulas S et al. (2021), CC BY, via PubMed Central (PMC8526147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526147>. Published caption: "Computed tomography angiography showing an abdominal aortic aneurysm of 8 cm in diameter extending in both iliac arteries."
+
+## rad1-2612262024b44-033
+- Image rocov2-train-014328: Bouardi NE et al. (2021), CC BY, via PubMed Central (PMC8349918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349918>. Published caption: "angiography view showing the catheterization of the bronchial artery ostium. The aneurysm was distant 15 mm from the ostium and extended to the hilar branches (arrow)."
+
+## rad1-2612262024b44-042
+- Image rocov2-train-038939: Badesha AS et al. (2021), CC BY, via PubMed Central (PMC8460557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460557>. Published caption: "Scan on admission – CT venogram (coronal view)White arrow: thrombus in the left common iliac vein; black arrow: patent right common iliac vein"
+
+## rad1-2612262024b44-045
+- Image rocov2-train-029511: Chourabi C et al. (2020), CC BY, via PubMed Central (PMC7666689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666689>. Published caption: "echocardiography apical 4 chamber view showing large pericardial effusion and collapse of the right atrium (RA), RV: right ventricle, LV: left ventricle and PF: pericardial fluid"
+
+## rad1-2612262024b44-053
+- Image rocov2-train-004583: Kakkos SK et al. (2005), CC BY, via PubMed Central (PMC1087206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1087206>. Published caption: "Digital Subtraction Angiography Showing a Tight Stenosis of the Distal Right Common Carotid Artery"
+
+## rad1-2612262024b44-061
+- Image rocov2-train-012678: Dafnios N et al. (2009), CC BY, via PubMed Central (PMC2712474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712474>. Published caption: "Thoracic computed tomography scan demonstrating hydropneumopericardium (air and contrast material filling the pericardial sac) and bilateral pleural effusions."
+
+## rad1-2612262024b44-065
+- Image rocov2-test-002495: Van Steenberge H et al. (2021), CC BY, via PubMed Central (PMC9176099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9176099>. Published caption: "CT scan showing an intramural hematoma of the descending aorta"
+
+## rad1-2612262024b44-076
+- Image rocov2-train-043054: Dub L et al. (2021), CC BY, via PubMed Central (PMC7883568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883568>. Published caption: "Ultrasound demonstrating a large pericardial effusion"
+
+## rad1-2612262024b44-078
+- Image rocov2-train-027347: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8025797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8025797>. Published caption: "2D echocardiogram on apical view showing fluid around the right atrium and ventricle with a completely collapsed right ventricle (arrow)."

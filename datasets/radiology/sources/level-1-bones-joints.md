@@ -1204,3 +1204,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-090
 - Image rocov2-train-037356: Shultz C et al. (2020), CC BY, via PubMed Central (PMC7415110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7415110>. Published caption: "AP radiograph of the right hip demonstrating a subcapital femoral neck fracture."
+
+## rad1-2612262024b44-001
+- Image rocov2-train-049397: Tsaridis E et al. (2009), CC BY, via PubMed Central (PMC2769475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769475>. Published caption: "Radiograph at presentation showing the femoral diaphyseal fracture."
+
+## rad1-2612262024b44-008
+- Image rocov2-train-004715: Yuasa T et al. (2015), CC BY, via PubMed Central (PMC4581509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581509>. Published caption: "Radiograph showing subtrochanteric fracture of the right femur and a stress fracture in the left femur in the same region. Bones are sclerotic and medullary canal is visible."
+
+## rad1-2612262024b44-022
+- Image rocov2-train-007158: Toepfer A et al. (2013), CC BY, via PubMed Central (PMC3850780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850780>. Published caption: "Exemplary lateral radiograph of a parosteal osteosarcoma, loco typico."
+
+## rad1-2612262024b44-034
+- Image rocov2-train-000436: Capobianco CM et al. (2010), CC BY, via PubMed Central (PMC2831018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831018>. Published caption: "Preoperative anteroposterior radiographic view showing the severe midfoot fracture-dislocation of the diabetic CN foot."

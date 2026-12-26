@@ -370,3 +370,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-076
 - Image rocov2-train-005951: Masteller MA et al. (2012), CC BY, via PubMed Central (PMC3437616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437616>. Published caption: "CT of case report 1 showing location of thoracic fracture."
+
+## rad1-2612262024b44-019
+- Image rocov2-train-030225: Benvenuto S et al. (2021), CC BY, via PubMed Central (PMC8252287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8252287>. Published caption: "T2W MRI sagittal image showing anterior sacral meningocele (8.1 × 8.1 × 8.2 cm) and underlying teratoma (19 mm). The latter was T1W-hyperintense, and T2W- and STIR- hypointense, showing no contrast-enhancing"
+
+## rad1-2612262024b44-021
+- Image rocov2-train-051313: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "Parasagittal CBCT view depict posterior arch agenesis of C1 (yellow arrow) and cochlear implant associated with the left ear. There is a thinning of cortices in the mandibular anterior region."
+
+## rad1-2612262024b44-055
+- Image rocov2-test-004427: Tufanoğlu FH et al. (2022), CC BY, via PubMed Central (PMC9009876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009876>. Published caption: "Contrast-enhanced T1-weighted fat saturated magnetic resonance imaging shows L3-4 and S1 spondylodiscitis with epidural enhancement."
+
+## rad1-2612262024b44-069
+- Image rocov2-valid-000192: Žatecký J et al. (2022), CC BY, via PubMed Central (PMC8978402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978402>. Published caption: "CT scan showing multiple compression fractures of thoracic vertebrae"

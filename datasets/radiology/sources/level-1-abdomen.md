@@ -2284,3 +2284,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-098
 - Image rocov2-train-053190: Wong L et al. (2020), CC BY, via PubMed Central (PMC7610031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7610031>. Published caption: "Intussusception seen on CT."
+
+## rad1-2612262024b44-002
+- Image rocov2-train-042083: Shioya N et al. (2011), CC BY, via PubMed Central (PMC4010013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010013>. Published caption: "Chest radiograph at the initial diagnosis showed bilateral hypodiaphragmatic free air."
+
+## rad1-2612262024b44-011
+- Image rocov2-valid-008295: Rennie AT et al. (2022), CC BY, via PubMed Central (PMC9517954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9517954>. Published caption: "MRI demonstrating a large mass within the gallbladder (white arrow) and one of the two gallstones (red arrow) identified."
+
+## rad1-2612262024b44-013
+- Image rocov2-train-009867: Sun PL et al. (2009), CC BY, via PubMed Central (PMC2806395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806395>. Published caption: "CT scan demonstrates left retroperitoneal hematoma with contrast medium extravasation."
+
+## rad1-2612262024b44-023
+- Image rocov2-train-031683: Syed MK et al. (2021), CC BY, via PubMed Central (PMC8290905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8290905>. Published caption: "A lateral cross-table radiograph showing free gas above the liver (yellow arrow), which is suggestive of intestinal perforation."
+
+## rad1-2612262024b44-027
+- Image rocov2-train-058449: Uysal E et al. (2014), CC BY, via PubMed Central (PMC4259136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4259136>. Published caption: "Computed tomography of abdomen showed edematous characteristics in peripancreatic region."
+
+## rad1-2612262024b44-029
+- Image rocov2-train-002151: Mustafa G et al. (2015), CC BY, via PubMed Central (PMC4288840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4288840>. Published caption: "Figure 1: Abdominal radiograph showing multiple opacification of different sizes scattered throughout the large intestine. The rectum is fully calcified showing complete obstruction."
+
+## rad1-2612262024b44-038
+- Image rocov2-train-056349: Haq MS et al. (2021), CC BY, via PubMed Central (PMC8357410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357410>. Published caption: "Abdominal CT scan with contrast (coronal view) revealing a distended small bowel (yellow arrow), mesenteric lymphadenopathy (blue arrows), and intussusception of distal ileum into cecum (red arrow)."
+
+## rad1-2612262024b44-039
+- Image rocov2-train-029410: Ustaoglu M et al. (2009), CC BY, via PubMed Central (PMC2767133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767133>. Published caption: "Magnetic resonance image of the abdomen showing a hernial sac containing gastric antrum (green arrow), segments of small intestine (blue arrow) and mesenteric fatty tissue (yellow arrow)."
+
+## rad1-2612262024b44-043
+- Image rocov2-train-021553: Segamalai D et al. (2017), CC BY, via PubMed Central (PMC5368372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5368372>. Published caption: "Contrast enhanced CT abdomen showing splenic artery pseudoaneurysm."
+
+## rad1-2612262024b44-046
+- Image rocov2-test-007211: Jagielski M et al. (2021), CC BY, via PubMed Central (PMC8528637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8528637>. Published caption: "CECT of the abdomen in a patient with WOPN at week 8 of acute necrotizing pancreatitis."
+
+## rad1-2612262024b44-049
+- Image rocov2-train-001229: Venkatesh P et al. (2014), CC BY, via PubMed Central (PMC4154050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4154050>. Published caption: "Emergent axial computed tomography scan of the abdomen with contrast enhancement showing extravasation of contrast from the proximal small bowel, indicating bowel perforation."
+
+## rad1-2612262024b44-051
+- Image rocov2-train-059487: Khan MN et al. (2008), CC BY, via PubMed Central (PMC2529271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2529271>. Published caption: "CT scan of abdomen. Red arrow demonstrates a "target lesion" diagnostic of intussusception."
+
+## rad1-2612262024b44-062
+- Image rocov2-train-049660: Dicpinigaitis PV et al. (2015), CC BY, via PubMed Central (PMC4568352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568352>. Published caption: "Axial CT image demonstrating gallbladder wall thickening, mucosal hyperenhancement, and a calcified gallstone."
+
+## rad1-2612262024b44-070
+- Image rocov2-valid-001116: Sundararajan T et al. (2022), CC BY, via PubMed Central (PMC9107380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107380>. Published caption: "CT of the abdomen and pelvis showing focally perforated diverticulitis of the sigmoid colon (red arrow)"
+
+## rad1-2612262024b44-071
+- Image rocov2-valid-006527: Probert S et al. (2022), CC BY, via PubMed Central (PMC8920799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920799>. Published caption: "CT axial view showing the right-sided inguinal hernia, containing the appendix."
+
+## rad1-2612262024b44-072
+- Image rocov2-train-050944: Zhou Q et al. (2020), CC BY, via PubMed Central (PMC7440249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440249>. Published caption: "Abdominal computed tomography image. There were multiple sizes of intrahepatic abscesses, and enlarged lymph nodes around the mesenterium and posterior peritoneum as well as ascites."
+
+## rad1-2612262024b44-073
+- Image rocov2-train-036418: Cameron PA et al. (2017), CC BY, via PubMed Central (PMC5421083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421083>. Published caption: "Endoscopic Retrograde Cholangiopancreaticogram showing sclerosing cholangitis."
+
+## rad1-2612262024b44-079
+- Image rocov2-train-017328: Sertkaya M et al. (2016), CC BY, via PubMed Central (PMC5578591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5578591>. Published caption: "Intussusception of the colon"

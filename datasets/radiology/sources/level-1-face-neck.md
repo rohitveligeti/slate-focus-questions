@@ -682,3 +682,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-069
 - Image rocov2-train-022991: Jerjes W et al. (2010), CC BY, via PubMed Central (PMC2882907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882907>. Published caption: "Recurrence and locoregional spread-bilateral cervical lymphadenopathy of an oral cancer patient."
+
+## rad1-2612262024b44-012
+- Image rocov2-train-036297: Thong HK et al. (2020), CC BY, via PubMed Central (PMC7813980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813980>. Published caption: "CT scan of the neck (coronal view) with a stone (white arrow) seen in the Wharton's duct"
+
+## rad1-2612262024b44-015
+- Image rocov2-train-046328: Zelenik K et al. (2014), CC BY, via PubMed Central (PMC3963371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3963371>. Published caption: "Left combined laryngocele."
+
+## rad1-2612262024b44-037
+- Image rocov2-train-036424: Banihashem Rad SA et al. (2014), CC BY, via PubMed Central (PMC3989876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3989876>. Published caption: "The coronal CT scan demonstrates a very large mixed tumor in the right maxillary sinus. Notice to the size of the lesion and extending to eye floor and wall of the nose"
+
+## rad1-2612262024b44-044
+- Image rocov2-train-032206: Patel SV et al. (2021), CC BY, via PubMed Central (PMC8171134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171134>. Published caption: "Extensive retropharyngeal haematoma effacing the larynx and supraglottic airway anteriorly."
+
+## rad1-2612262024b44-052
+- Image rocov2-train-044069: Karagozoglu KH et al. (2014), CC BY, via PubMed Central (PMC4192564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4192564>. Published caption: "Stage III; extensive osteoradionecrosis of the mandible involving the lower border."
+
+## rad1-2612262024b44-060
+- Image rocov2-train-049770: Patel JJ et al. (2017), CC BY, via PubMed Central (PMC5259656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259656>. Published caption: "Hospital day 0 posterior-anterior chest radiograph demonstrating subglottic stenosis, known as Steeple sign (between red arrows)."
+
+## rad1-2612262024b44-074
+- Image rocov2-train-003333: Ghazali AB et al. (2021), CC BY, via PubMed Central (PMC8257362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257362>. Published caption: "Maxillary odontogenic myxoma in a 26-year-old woman (Patient 3). Cropped panoramic image shows ill-defined multilocular radiolucency located in the dentate area from maxillary right first premolar to the third molar."

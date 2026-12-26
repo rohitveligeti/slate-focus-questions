@@ -2254,3 +2254,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262020e1a-097
 - Image rocov2-train-049551: Akhtar A et al. (2018), CC BY, via PubMed Central (PMC6128371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6128371>. Published caption: "Chest computed tomography scan showing a right-sided basilar opacity with a moderate-sized pleural effusion (yellow arrow)"
+
+## rad1-2612262024b44-004
+- Image rocov2-valid-005833: Shah S et al. (2021), CC BY, via PubMed Central (PMC8521300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8521300>. Published caption: "Chest X‐ray showing right‐sided pneumothorax"
+
+## rad1-2612262024b44-006
+- Image rocov2-train-010594: Mine T et al. (2012), CC BY, via PubMed Central (PMC3760449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760449>. Published caption: "Imaging studies of the chest. Arrows indicate the pleural effusion."
+
+## rad1-2612262024b44-014
+- Image rocov2-train-004755: Rodrigues C et al. (2021), CC BY, via PubMed Central (PMC7955781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7955781>. Published caption: "Chest radiography showing wide hernia of the hiatus June, 2016.The right arrow shows a stomach portion within the thoracic cavity and the left arrow shows another stomach portion within the abdominal cavity."
+
+## rad1-2612262024b44-024
+- Image rocov2-train-032979: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Pulmonary abscess. Same patient. The peripheral location has caused a local empyema (arrows), and there is also an enhancement of the pleura posteriorly, development of empyema (thick arrow)."
+
+## rad1-2612262024b44-032
+- Image rocov2-train-040655: Radunz S et al. (2013), CC BY, via PubMed Central (PMC3745913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745913>. Published caption: "CT scan revealing tracheal stenosis."
+
+## rad1-2612262024b44-036
+- Image rocov2-test-008599: Asif H et al. (2022), CC BY, via PubMed Central (PMC9381858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9381858>. Published caption: "Chest x-ray done within 24 hours of initial presentation showing large right-sided pleural effusion (arrow)"
+
+## rad1-2612262024b44-054
+- Image rocov2-train-010503: Lim CT et al. (2014), CC BY, via PubMed Central (PMC4184723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184723>. Published caption: "Plain chest radiograph showing a typical “sandstorm” appearance of pulmonary alveolar microlithiasis."
+
+## rad1-2612262024b44-056
+- Image rocov2-train-013693: Healy CF et al. (2011), CC BY, via PubMed Central (PMC3200072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200072>. Published caption: "Axial CT thorax postintravenous contrast at the level of T6: diffuse bilateral hilar lymphadenopathy from biopsy-proven multiple myeloma (arrows)."
+
+## rad1-2612262024b44-058
+- Image rocov2-train-036931: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7478520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478520>. Published caption: "Chest radiograph. Chest radiograph (AP view) showing bullous changes involving bilateral upper lobe with severe bullous emphysematous changes particularly in the left hemithorax."
+
+## rad1-2612262024b44-059
+- Image rocov2-train-031832: Lu J et al. (2016), CC BY, via PubMed Central (PMC4985303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4985303>. Published caption: "Chest x-ray revealing a left gastrothorax."
+
+## rad1-2612262024b44-077
+- Image rocov2-train-009058: Qader AQ et al. (2021), CC BY, via PubMed Central (PMC8167805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167805>. Published caption: "A large hiatal hernia noted, posterior to the heart. The stomach is seen herniated within the herniated sac. (arrow)."
+
+## rad1-2612262024b44-080
+- Image rocov2-valid-004362: Upadhyaya S et al. (2022), CC BY, via PubMed Central (PMC9550206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550206>. Published caption: "Chest x-ray suggestive of bilateral pleural effusion (white arrow)."
+
+## rad1-2612262024b44-081
+- Image rocov2-train-059429: Bini R et al. (2014), CC BY, via PubMed Central (PMC4012096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4012096>. Published caption: "Chest x-ray. Black arrow indicates left pleural effusion."
