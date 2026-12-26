@@ -586,3 +586,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-051
 - Image rocov2-train-038644: Stroumsa D et al. (2011), CC BY, via PubMed Central (PMC3335627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335627>. Published caption: "T2-weighted axial MRI image of the pelvis showing the large heterogeneous left intramural uterine mass (white arrow) encroaching into the uterine cavity (white arrowheads)."
+
+## rad1-2612262246b51-038
+- Image rocov2-train-007056: Fisahn C et al. (2016), CC BY, via PubMed Central (PMC5101106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101106>. Published caption: "Intrauterine venography. Enlarged left ovarian vein (arrow) and huge ovarian varix (within circle)"

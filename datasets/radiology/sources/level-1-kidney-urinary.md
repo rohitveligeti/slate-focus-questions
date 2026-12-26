@@ -1798,3 +1798,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-060
 - Image rocov2-valid-008462: Elmoudane A et al. (2022), CC BY, via PubMed Central (PMC9508410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508410>. Published caption: "Coronal section of CT abdomen showing perinephric collection (red arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-2612262246b51-022
+- Image rocov2-train-042451: Thevendran G et al. (2010), CC BY, via PubMed Central (PMC3104656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3104656>. Published caption: "Post contrast CT demonstrating a 10 cm heterogeneously enhancing mass arising from the lower pole of the left kidney. It is centrally necrotic. The mass encroaches onto the left psoas and blocks the fat plane between itself and the left psoas muscle."
+
+## rad1-2612262246b51-026
+- Image rocov2-test-005799: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Axial CT image from delayed scan shows high attenuation fluid (black asterisk) in the pelvis representing extravasated contrast material.Note the higher attenuation portion layering dependently (white arrow)."
+
+## rad1-2612262246b51-063
+- Image rocov2-valid-007117: Alshawwa K et al. (2022), CC BY, via PubMed Central (PMC9200563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200563>. Published caption: "Coronal CT view of the lesion, showing the involvement of the right kidney and IVC."
+
+## rad1-2612262246b51-078
+- Image rocov2-train-023038: Öztürk H (2015), CC BY, via PubMed Central (PMC4356352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356352>. Published caption: "Computed tomography imaging of the coronal reconstruction indicating the left adrenal metastatic mass (arrow)."

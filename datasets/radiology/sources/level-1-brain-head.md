@@ -2233,3 +2233,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-026
 - Image rocov2-train-002303: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Olfactory bulb trauma. A 35-year-old male with anosmia after cranial trauma. Coronal fluid-attenuated inversion recovery MRI sequence showing a hyperintense signal in the olfactory bulbs (arrows)."
+
+## rad1-2612262246b51-003
+- Image rocov2-train-051761: Ramdurg P et al. (2016), CC BY, via PubMed Central (PMC5174163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5174163>. Published caption: "Contrast axial CT shows an ovoid homogeneous enhancing lesion (38 mm × 27 mm) involving right cerebellopontine cistern (white arrow)."
+
+## rad1-2612262246b51-020
+- Image rocov2-train-034489: Siqueira-Neto JI et al. (2012), CC BY, via PubMed Central (PMC5618969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618969>. Published caption: "Flair MRI revealing moderate-severe lesions in white matter."
+
+## rad1-2612262246b51-029
+- Image rocov2-valid-004544: Degener T et al. (2021), CC BY, via PubMed Central (PMC8578817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578817>. Published caption: "MRI Brain with increase in size of left occipital fluid collection to 11mm, prior to left occipital craniotomy"

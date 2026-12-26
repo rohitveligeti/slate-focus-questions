@@ -3502,3 +3502,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-066
 - Image rocov2-train-033646: Rognrud K et al. (2020), CC BY, via PubMed Central (PMC7569439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7569439>. Published caption: "TEE image showing a 3.6 cm pedunculated mass within the left atrium."
+
+## rad1-2612262246b51-008
+- Image rocov2-train-057971: Jin X et al. (2012), CC BY, via PubMed Central (PMC5358245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358245>. Published caption: "Transthoracic echocardiography at the apical 4 chamber view showed right ventricular and atrial dilatation and severe tricuspid valvular regurgitation. RA, right atrium; RV, right ventricle."
+
+## rad1-2612262246b51-009
+- Image rocov2-train-024772: Li BT et al. (2014), CC BY, via PubMed Central (PMC4470240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4470240>. Published caption: "Chest X-ray. Enlargement of pericardial sillouette."
+
+## rad1-2612262246b51-027
+- Image rocov2-test-000101: Chen J et al. (2021), CC BY, via PubMed Central (PMC8555910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555910>. Published caption: "Arteriography of the arteriovenous fistula on the right tibial posterior artery."
+
+## rad1-2612262246b51-031
+- Image rocov2-train-026069: Wilson C et al. (2017), CC BY, via PubMed Central (PMC5749946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749946>. Published caption: "Axial 3D time of flight MRI of the head, noting absence of the carotid canal and internal carotid artery at the skull base (oval). For comparison, note the right-sided internal carotid artery (arrow) at the skull base."
+
+## rad1-2612262246b51-035
+- Image rocov2-test-005589: Al-Sarraf N et al. (2021), CC BY, via PubMed Central (PMC8634322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8634322>. Published caption: "Coronary angiography showing the three coronary arteries arising from single ostium with short LAD and occluded RCA and circumflex artery is shown."
+
+## rad1-2612262246b51-037
+- Image rocov2-train-039651: Baratella E et al. (2021), CC BY, via PubMed Central (PMC7813732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813732>. Published caption: "Pulmonary hypertension: the main pulmonary arterial diameter measured at the level of its bifurcation on the axial CT scan is 38 mm and the ratio of the diameter of the main pulmonary artery to the diameter of the ascending aorta is greater than 1:1"
+
+## rad1-2612262246b51-039
+- Image rocov2-train-009868: Sun PL et al. (2009), CC BY, via PubMed Central (PMC2806395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806395>. Published caption: "Selective arteriogram shows contrast medium extravasation from left lumbar artery."
+
+## rad1-2612262246b51-044
+- Image rocov2-train-018590: Khandelwal N (2008), CC BY, via PubMed Central (PMC2747454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747454>. Published caption: "Saggital MIP image of a CT angiogram shows significant ICA narrowing (arrow) due to a calcified plaque (arrowhead) in the bulb and at the origin"
+
+## rad1-2612262246b51-045
+- Image rocov2-train-060139: Gerecke BJ et al. (2021), CC BY, via PubMed Central (PMC8199228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8199228>. Published caption: "An echocardiographical apical 4-chamber view in a patient with NCCM. LV shows mild dilatation. The arrows mark the deep recesses in the noncompacted layer of the apical and lateral LV wall. LV—left ventricle; LA—left atrium; RV—right ventricle; RA—right atrium"
+
+## rad1-2612262246b51-048
+- Image rocov2-train-051718: Anisau A et al. (2018), CC BY, via PubMed Central (PMC6266964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266964>. Published caption: "CECT of the thorax, soft tissue window, axial image. Normal appearance of the left pulmonary artery (green arrow). Absent right pulmonary artery. Prominent bronchial arteries supplying the right lung (red arrows). Smaller volume of the right lung."
+
+## rad1-2612262246b51-080
+- Image rocov2-test-009754: Robu M et al. (2022), CC BY, via PubMed Central (PMC9609154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9609154>. Published caption: "Small true lumen of the abdominal aorta at the origin of the celiac trunk, and protruding false lumen with a “double” intimal flap at this level."

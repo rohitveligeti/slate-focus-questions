@@ -652,3 +652,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-055
 - Image rocov2-train-025983: Zeng X et al. (2018), CC BY, via PubMed Central (PMC5977025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977025>. Published caption: "Images obtained from a 3-year-old female with IMT of the frontal bone. The CT scan showed destruction of the inner and outer plates, clear and sharp boundaries, and no calcification or ossification."
+
+## rad1-2612262246b51-071
+- Image rocov2-train-027235: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6279005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279005>. Published caption: "X-ray left hip with slipped epiphysis.X-ray showing complete slippage of the epiphysis."

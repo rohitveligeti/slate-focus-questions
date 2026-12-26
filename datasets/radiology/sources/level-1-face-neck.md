@@ -1525,3 +1525,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-061
 - Image rocov2-train-001658: Suarez-Soto A et al. (2013), CC BY, via PubMed Central (PMC3668876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668876>. Published caption: "Patient nº15. 26 years evolution mandibular FD. No significant clinical growth, stable and asymptomatic till date."
+
+## rad1-2612262246b51-001
+- Image rocov2-train-058780: Jiang Y et al. (2021), CC BY, via PubMed Central (PMC7925055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925055>. Published caption: "CT showing pockets of subcutaneous overlying the maxilla bilaterally."
+
+## rad1-2612262246b51-006
+- Image rocov2-train-044554: Ali IK et al. (2018), CC BY, via PubMed Central (PMC5933576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933576>. Published caption: "A reconstructed panoramic view showing ill-defined osteolytic radiolucent lesions in the mandible and other skull bones."
+
+## rad1-2612262246b51-028
+- Image rocov2-train-009110: Gao X et al. (2018), CC BY, via PubMed Central (PMC6137194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6137194>. Published caption: "CT image of paranasal sinus. Irregular soft tissue intensity was observed in right sphenoid sinus with high density of point stripe calcification and lesion on the sinus wall."
+
+## rad1-2612262246b51-052
+- Image rocov2-train-005482: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "Towne radiograph shows bilateral elongated styloid processes (right: 29 mm, left: 30 mm)."
+
+## rad1-2612262246b51-053
+- Image rocov2-train-016843: Ma XH et al. (2016), CC BY, via PubMed Central (PMC5110863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5110863>. Published caption: "Precontrast axial CT scan shows a large round expansile mass hypoattenuating to the facial muscles and centered in the right maxillary sinus with plenty of calcifications."
+
+## rad1-2612262246b51-062
+- Image rocov2-train-019079: Han P et al. (2020), CC BY, via PubMed Central (PMC7678743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7678743>. Published caption: "Palatine tonsillar enlargement and a retropharyngeal fluid density extending from the palatine tonsil down to C7/T1."
+
+## rad1-2612262246b51-067
+- Image rocov2-train-042536: Srikantha L et al. (2020), CC BY, via PubMed Central (PMC7785386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7785386>. Published caption: "Axial CT-neck with contrast reveals an enlarged right inferior parathyroid gland (red arrow)."
+
+## rad1-2612262246b51-069
+- Image rocov2-train-018465: Lamba N et al. (2016), CC BY, via PubMed Central (PMC5015789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5015789>. Published caption: "Computed tomography showing a retrobulbar orbital mass in the left orbit (black arrow)"
+
+## rad1-2612262246b51-072
+- Image rocov2-train-024740: Zhang F et al. (2020), CC BY, via PubMed Central (PMC7585655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585655>. Published caption: "Thyroid left lobe nodule, in a female, 45 years old. Plain CT scan showing smooth low-density ring sign (↑) around the nodule, pathologically confirmed as nodular goiter."

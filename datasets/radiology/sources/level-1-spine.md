@@ -946,3 +946,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-053
 - Image rocov2-test-002620: Karim F et al. (2022), CC BY, via PubMed Central (PMC8844130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844130>. Published caption: "T1 fat-saturated contrast-enhanced MRI of the lumbar spine. Axial image at L5-S1 level demonstrates worse enhancement of the anterior aspect of the thecal sac and extension of enhancement along the left side of the vertebral body. The nerve roots are displaced"
+
+## rad1-2612262246b51-013
+- Image rocov2-train-044432: Bajaj M et al. (2010), CC BY, via PubMed Central (PMC2890915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890915>. Published caption: "Coronal CT scan reconstruction shows a well-corticated depression (arrow) on the superior aspect of the body of C2, with non-visualization of the dens"
+
+## rad1-2612262246b51-042
+- Image rocov2-valid-008892: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Preoperative sagittal cervical computed tomography demonstrating bridging of the vertebral bodies. The arrow pointing to the bridging of the anterior wall of the C3-C4 vertebral level."
+
+## rad1-2612262246b51-051
+- Image rocov2-train-000646: Hasegawa A et al. (2015), CC BY, via PubMed Central (PMC4458293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458293>. Published caption: "Lateral view of the cervical radiograph showing atlantoaxial subluxation in the flexion position."

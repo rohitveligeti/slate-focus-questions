@@ -2623,3 +2623,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-059
 - Image rocov2-train-050842: Kummer A et al. (2020), CC BY, via PubMed Central (PMC7414350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7414350>. Published caption: "Oblique multiplanar reconstruction CT image of the right foot shows osseous cubonavicular coalition, associated with a partial osseous coalition between the cuboid and the third cuneiform with a focal lack of subchondral bone plate (black arrowheads) and bone "
+
+## rad1-2612262246b51-002
+- Image rocov2-train-049302: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Coronal T1-weighted MRI demonstrates decreased signal at the left iliac bone (arrows) and at the left sacral wing (curved arrow)."
+
+## rad1-2612262246b51-004
+- Image rocov2-train-018720: Singh S et al. (2012), CC BY, via PubMed Central (PMC4093642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4093642>. Published caption: "Radiograph showing postaxial polydactyly"
+
+## rad1-2612262246b51-023
+- Image rocov2-train-024535: DeSano J et al. (2021), CC BY, via PubMed Central (PMC7931264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931264>. Published caption: "MRI image of the right hand without gadolinium contrast enhancement. The mass demonstrated a hyperintense signal on coronal T1-weighted imaging (arrow)MRI: magnetic resonance imaging"
+
+## rad1-2612262246b51-055
+- Image rocov2-train-000484: Brow JD et al. (2021), CC BY, via PubMed Central (PMC8480026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480026>. Published caption: "Juxta-articular soft tissue swelling with acro-osteolysis"
+
+## rad1-2612262246b51-056
+- Image rocov2-train-048240: Rezaee A et al. (2009), CC BY, via PubMed Central (PMC2803805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803805>. Published caption: "Left Oblique graphy of the patient's pelvis after retrograde urethrography showing fistula tract and opacification of the right hip joint."
+
+## rad1-2612262246b51-077
+- Image rocov2-train-014000: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Biceps tendon instability. The long head of the biceps tendon is stabilized by the biceps pulley. Damage to the biceps pulley can cause biceps instability and medial displacement of the biceps tendon. On this axial fat-saturated T1 weighted MR arthrographic im"

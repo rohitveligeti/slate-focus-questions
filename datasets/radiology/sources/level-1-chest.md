@@ -5125,3 +5125,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262242a77-067
 - Image rocov2-train-003524: Shah FA et al. (2021), CC BY, via PubMed Central (PMC7904502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904502>. Published caption: "Chest radiograph displaying an anterior mediastinal mass along the left border of the heart."
+
+## rad1-2612262246b51-010
+- Image rocov2-valid-006818: Khoury R et al. (2022), CC BY, via PubMed Central (PMC9499442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499442>. Published caption: "Ultrasound image of the left breast showing the microlobulated hypoechoic nodule (star) with posterior enhancement and the biopsy needle (arrow)."
+
+## rad1-2612262246b51-011
+- Image rocov2-train-056289: Figlewicz MR et al. (2020), CC BY, via PubMed Central (PMC7682919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682919>. Published caption: "Coronal view computed tomography of chest scan with contrast 10.7 cm craniocaudal x 4 cm anteroposterior x 10.1 cm transverse mass (white arrow) inseparable from the right heart border pericardium, displacing the heart to the left with associated compression o"
+
+## rad1-2612262246b51-012
+- Image rocov2-train-039160: Mohan S et al. (2016), CC BY, via PubMed Central (PMC4812356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4812356>. Published caption: "Positron Emission Tomography, Computed Tomography Scan. Fusion PET/CT demonstrating diffuse right cervical and left axillary lymphadenopathy."
+
+## rad1-2612262246b51-017
+- Image rocov2-train-058640: Merle E et al. (2020), CC BY, via PubMed Central (PMC7555461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555461>. Published caption: "CXR with arrows demonstrating severe subcutaneous emphysema."
+
+## rad1-2612262246b51-030
+- Image rocov2-train-033344: Sethi A et al. (2021), CC BY, via PubMed Central (PMC8026086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026086>. Published caption: "CT chest with contrast. Irregular mass concerning for malignancy abutting the right mediastinum within this upper lobe measuring 2.3 x 3 cm.CT: computed tomography"
+
+## rad1-2612262246b51-034
+- Image rocov2-train-024927: Chandrakumaran A et al. (2018), CC BY, via PubMed Central (PMC6151222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151222>. Published caption: "CT chest with contrast showing enlarged pulmonary artery, mediastinal, and hilar lymphadenopathy."
+
+## rad1-2612262246b51-057
+- Image rocov2-train-052341: Furukawa M et al. (2016), CC BY, via PubMed Central (PMC4970290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970290>. Published caption: "Chest computed tomography showing a large mediastinal fluid collection surrounded by a thick capsule that is compressing the trachea and esophagus"
+
+## rad1-2612262246b51-058
+- Image rocov2-test-005567: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8760893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760893>. Published caption: "Computed tomography chest showing pneumomediastinum (blue arrow)"
+
+## rad1-2612262246b51-064
+- Image rocov2-train-059053: Munakomi S et al. (2017), CC BY, via PubMed Central (PMC5437950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437950>. Published caption: "Chest X-ray showing elevated right hemi-diaphragm (white arrow) and right para-hilar mass."
+
+## rad1-2612262246b51-066
+- Image rocov2-test-004172: Sogawa H et al. (2022), CC BY, via PubMed Central (PMC9399150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399150>. Published caption: "Section from chest computed tomography obtained at presentation to our institution showing bilateral upper lobe pulmonary nodules. A dominant solid nodule in the right upper lobe (white arrow) is seen among scattered sub-solid nodules (black arrows)."
+
+## rad1-2612262246b51-068
+- Image rocov2-train-032011: Auxiliadora-Martins M et al. (2010), CC BY, via PubMed Central (PMC2840376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840376>. Published caption: "Chest radiograph showing bilateral pulmonary parenchymal infiltrate compatible with ARDS."
+
+## rad1-2612262246b51-076
+- Image rocov2-train-006110: Sabawi M et al. (2021), CC BY, via PubMed Central (PMC7990559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7990559>. Published caption: "A single-contrast upper GI study performed with a water-soluble contrast shows contrast leak (yellow arrow) extending upwards from the gastric remnant into the left lung base with contrast opacification of the left lower lobe peripheral bronchial branches (red"
