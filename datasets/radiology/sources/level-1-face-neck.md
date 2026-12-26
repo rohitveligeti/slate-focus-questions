@@ -646,3 +646,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-042
 - Image rocov2-train-016644: Mouronte-Roibás C et al. (2016), CC BY, via PubMed Central (PMC4904553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904553>. Published caption: "Subacute thyroiditis (∗)."
+
+## rad1-26122620151fe-019
+- Image rocov2-train-004021: Li XZ et al. (2011), CC BY, via PubMed Central (PMC3285051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3285051>. Published caption: "Ethmoid osteoma. CT revealed a high-density bony shadow in his left ethmoid sinus."
+
+## rad1-26122620151fe-043
+- Image rocov2-valid-009395: Nijakowski K et al. (2022), CC BY, via PubMed Central (PMC8835375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8835375>. Published caption: "Fragment of the panoramic radiograph showing “ghost teeth” (in the mandibular left quadrant) characteristic of regional odontodysplasia—personal collection (K.N., Poland, 2019)."
+
+## rad1-26122620151fe-055
+- Image rocov2-train-017690: Şahlı E et al. (2017), CC BY, via PubMed Central (PMC5384127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5384127>. Published caption: "Orbital computed tomography images showing enlarged inferior and medial rectus muscles in a patient with thyroid-associated ophthalmopathy. The inferior rectus muscle is enlarged, mimicing an orbital tumor"
+
+## rad1-26122620151fe-076
+- Image rocov2-train-043419: Renkonen S et al. (2017), CC BY, via PubMed Central (PMC5633621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5633621>. Published caption: "Gadolinium-enhanced T1 weighted fat-saturated image of Level II fused nodes. The nodes enhance unevenly indicating central necrosis and show enhanced edema in the surrounding soft tissue indicating extranodal extension"
+
+## rad1-26122620151fe-087
+- Image rocov2-test-009708: El Mesnaoui R et al. (2022), CC BY, via PubMed Central (PMC9341305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9341305>. Published caption: "Thrombus of the right carotid artery."

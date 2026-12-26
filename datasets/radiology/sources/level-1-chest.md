@@ -1999,3 +1999,90 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-073
 - Image rocov2-valid-004291: Rhazari M et al. (2022), CC BY, via PubMed Central (PMC9132562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132562>. Published caption: "Chest x-ray showing mild unilateral left pleural effusion"
+
+## rad1-26122620151fe-002
+- Image rocov2-train-009497: Dvorak SN et al. (2019), CC BY, via PubMed Central (PMC6467352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6467352>. Published caption: "Bilateral pleural effusions. CT scan showing bilateral pleural effusions (arrows).CT: computed tomography"
+
+## rad1-26122620151fe-010
+- Image rocov2-train-029702: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Right hemothorax and pneumothorax. Postcontrast axial MCDT shows a right hemopneumothorax creating an air-liquid level (arrow)."
+
+## rad1-26122620151fe-014
+- Image rocov2-train-052520: Gerritsen KG et al. (2009), CC BY, via PubMed Central (PMC2872597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2872597>. Published caption: "Axial CT image showing the consolidation in the right lower lobe (asterix) and the lateral basal segment of the right lower lobe bronchus (arrow)."
+
+## rad1-26122620151fe-015
+- Image rocov2-train-045493: Pop M et al. (2016), CC BY, via PubMed Central (PMC4966788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4966788>. Published caption: "Coronal slice of thoraco-abdominal CT. There is an 18 cm metallic foreign body extending from right liver lobe (segment V and VIII), transdiaphragmatic, to the right upper lobe"
+
+## rad1-26122620151fe-027
+- Image rocov2-train-001650: Jiang AG et al. (2013), CC BY, via PubMed Central (PMC3786812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3786812>. Published caption: "Computed tomography scan revealed evident stenosis of the tracheal lumen at the end of expiration."
+
+## rad1-26122620151fe-028
+- Image rocov2-train-039650: Baratella E et al. (2021), CC BY, via PubMed Central (PMC7813732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813732>. Published caption: "Fibrotic NSIP pattern. The multiplanar coronal reconstruction of this CT scan demonstrates extensive bilateral ground glass opacities with traction bronchiectasis with a peripheral and basal distribution"
+
+## rad1-26122620151fe-030
+- Image rocov2-train-039804: Duan H et al. (2016), CC BY, via PubMed Central (PMC5093757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093757>. Published caption: "M. kansasii lung disease in a 46-year-old man.Chest CT scan shows a cavity and centrilobular nodules in right upper lobe."
+
+## rad1-26122620151fe-034
+- Image rocov2-train-053964: Moremi MD et al. (2018), CC BY, via PubMed Central (PMC8432928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432928>. Published caption: "Middle mediastinal cystic mass lesion. Displacing and compressing the airway and the oesphagus."
+
+## rad1-26122620151fe-039
+- Image rocov2-train-020600: Steinmann D et al. (2010), CC BY, via PubMed Central (PMC2892654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892654>. Published caption: "Chest X-rays of the patient showing a tension pneumothorax on the left side with mediastinal shift."
+
+## rad1-26122620151fe-044
+- Image rocov2-train-029510: Chourabi C et al. (2020), CC BY, via PubMed Central (PMC7666689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666689>. Published caption: "anteroposterior chest radiography showing enlargement of the cardiac silhouette with a right-sided pulmonary effusion"
+
+## rad1-26122620151fe-048
+- Image rocov2-train-011810: Panyko A et al. (2020), CC BY, via PubMed Central (PMC7746014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746014>. Published caption: "Chest CT scan (coronal) reveals a pseudocyst (P) extending from the body and the tail of the pancreas to the posterior mediastinum."
+
+## rad1-26122620151fe-056
+- Image rocov2-train-014461: Pata R et al. (2021), CC BY, via PubMed Central (PMC7863022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863022>. Published caption: "CT chest revealed retained barium within the upper to the mid-thoracic esophagus. Complete left lung atelectasis was noted, likely related to the obstructing filling defect within the left main bronchus."
+
+## rad1-26122620151fe-058
+- Image rocov2-train-054732: Nakashima K et al. (2021), CC BY, via PubMed Central (PMC8338124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8338124>. Published caption: "Chest X-ray at the first visit to our hospital. Chest X-ray at the first visit to our hospital showed large amount of pleural effusion."
+
+## rad1-26122620151fe-065
+- Image rocov2-train-036516: Ramdani H et al. (2021), CC BY, via PubMed Central (PMC8214462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214462>. Published caption: "Axial CT image showing bilateral posterior, peripheral, and rounded ground glass opacities in a patient with organizing pneumonia secondary to dermatomyositis; typical Covid-19 imaging features."
+
+## rad1-26122620151fe-068
+- Image rocov2-valid-004578: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8559581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559581>. Published caption: "CT chest with IV contrast. Axial chest CT demonstrates multifocal pneumonia throughout both lungs and bilateral pleural effusions. CT: computed tomography; IV: intravenous"
+
+## rad1-26122620151fe-071
+- Image rocov2-test-008428: Chang EE et al. (2022), CC BY, via PubMed Central (PMC8964022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8964022>. Published caption: "Chest radiograph with bilateral ground-glass opacities, characteristic of COVID-19 pneumonia"
+
+## rad1-26122620151fe-073
+- Image rocov2-train-019372: Ng JY et al. (2018), CC BY, via PubMed Central (PMC5860885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5860885>. Published caption: "Ultrasound chest – complex septated right-sided effusion with associated low level internal echoes."
+
+## rad1-26122620151fe-077
+- Image rocov2-train-052072: Moser S et al. (2011), CC BY, via PubMed Central (PMC3097005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097005>. Published caption: "Chest CT presenting the mesothelioma"
+
+## rad1-26122620151fe-078
+- Image rocov2-train-025043: Goravey W et al. (2021), CC BY, via PubMed Central (PMC7869353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869353>. Published caption: "CT chest demonstrating left anterior chest wall abscess with thickened walls (arrow) and clear lung fields"
+
+## rad1-26122620151fe-079
+- Image rocov2-train-048671: Hameed M et al. (2020), CC BY, via PubMed Central (PMC7576439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576439>. Published caption: "Right-sided pneumatocele/bullae seen with associated right lower lobe ground glass opacities; and left sided pneumothorax and pneumatocele."
+
+## rad1-26122620151fe-080
+- Image rocov2-train-040035: Putz-Bankuti C et al. (2013), CC BY, via PubMed Central (PMC4208435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4208435>. Published caption: "Chest X-ray showing an area of consolidation in the right lower field (straight arrow) with pleural effusion (bent arrow)."
+
+## rad1-26122620151fe-082
+- Image rocov2-train-027064: Ghafoor K et al. (2021), CC BY, via PubMed Central (PMC8159766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159766>. Published caption: "Chest X-ray showed pulmonary edema"
+
+## rad1-26122620151fe-083
+- Image rocov2-train-047914: Hayes GE et al. (2016), CC BY, via PubMed Central (PMC5753080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753080>. Published caption: "CT scan of SAIA demonstrating right upper lobe aspergilloma with associated pleural thickening and left upper lobe consolidation."
+
+## rad1-26122620151fe-084
+- Image rocov2-train-058926: Davare DL et al. (2016), CC BY, via PubMed Central (PMC5107222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107222>. Published caption: "Axial contrast-enhanced CT of the chest. Note the disruption in the thoracic cavity with lung anterior herniation due to fractured ribs (arrow)."
+
+## rad1-26122620151fe-088
+- Image rocov2-test-009022: Liu F et al. (2022), CC BY, via PubMed Central (PMC9299252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299252>. Published caption: "CT scans of the patient showing thymic neuroendocrine carcinoma with a closed relationship of proximal structures."
+
+## rad1-26122620151fe-094
+- Image rocov2-test-000869: Khaja M et al. (2022), CC BY, via PubMed Central (PMC9546637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9546637>. Published caption: "CT scan of the chest: axial view showing right pleural effusion greater (white arrow) than left."
+
+## rad1-26122620151fe-095
+- Image rocov2-train-039165: Shah FA et al. (2021), CC BY, via PubMed Central (PMC8022677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022677>. Published caption: "Chest radiograph revealed a large right-sided pleural effusion (red arrow)"
+
+## rad1-26122620151fe-099
+- Image rocov2-valid-003881: Rybolt LE et al. (2022), CC BY, via PubMed Central (PMC9126301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126301>. Published caption: "Axial section from a non-contrast CT chest showing bilateral pleural effusions (arrows) and ground-glass opacities"
+
+## rad1-26122620151fe-100
+- Image rocov2-train-008891: Sood N et al. (2011), CC BY, via PubMed Central (PMC3109763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109763>. Published caption: "Computed tomography of the chest with I.V. contrast showing right-sided pleural effusion."

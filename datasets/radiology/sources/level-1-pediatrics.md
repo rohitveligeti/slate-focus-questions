@@ -247,3 +247,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262003b9f-003
 - Image rocov2-train-014610: Kassem MW et al. (2018), CC BY, via PubMed Central (PMC5896872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5896872>. Published caption: "Sagittal T1-weighted MRI of a child with a VGAM (red arrow)Also note the enlarged torcular herophili (TH) (green arrow).MRI: magnetic resonance imaging; VGAM: vein of Galen aneurysmal malformation."
+
+## rad1-26122620151fe-006
+- Image rocov2-train-035130: Arafah M et al. (2011), CC BY, via PubMed Central (PMC3090252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3090252>. Published caption: "Chest X-ray shows left-sided congenital diaphragmatic hernia with herniating loops of large bowel into the right hemithorax."

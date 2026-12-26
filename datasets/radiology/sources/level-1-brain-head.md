@@ -919,3 +919,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-068
 - Image rocov2-train-035939: de Oliveira Manoel AL et al. (2016), CC BY, via PubMed Central (PMC5027096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5027096>. Published caption: "Spot sign. Initially described as contrast extravasation on CTA, the term has evolved to encompass foci of enhancement within the hematoma on CTA (red arrow)"
+
+## rad1-26122620151fe-007
+- Image rocov2-train-026117: He X et al. (2021), CC BY, via PubMed Central (PMC8010253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010253>. Published caption: "Cranial magnetic resonance imaging. Arachnoid cysts of occipital (the arrow underlying) and left middle cranial fossa (the arrow above) had been detected."
+
+## rad1-26122620151fe-012
+- Image rocov2-test-008636: Jadhav SS et al. (2022), CC BY, via PubMed Central (PMC9224917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224917>. Published caption: "Brain MRI plain axial T2-weighted image shows dilated fourth ventricle communicating with a large posterior fossa cyst."
+
+## rad1-26122620151fe-037
+- Image rocov2-train-036125: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Arachnoid granulations. Axial T2-weighted MRI showing rounded, cyst-like lesions, located extra-axially, with intensity similar to that of the CSF, in close proximity to the cerebellar hemispheres (arrows)."
+
+## rad1-26122620151fe-041
+- Image rocov2-train-034226: Karimzadeh P et al. (2016), CC BY, via PubMed Central (PMC4928619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4928619>. Published caption: "A 13-yr-old girl with wilson disease that showed basal ganglia involvement in brain imaging"
+
+## rad1-26122620151fe-045
+- Image rocov2-train-021583: Ostovan VR et al. (2013), CC BY, via PubMed Central (PMC3829285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3829285>. Published caption: "Diffusion weighted magnetic resonance imaging revealed multiple new lacunar infarcts in subcortical white matter of right cerebral hemisphere"
+
+## rad1-26122620151fe-046
+- Image rocov2-train-040555: Thomas P et al. (2008), CC BY, via PubMed Central (PMC2413258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2413258>. Published caption: "Magnetic resonance venogram demonstrating occlusion of the left sigmoid and transverse sinuses."
+
+## rad1-26122620151fe-086
+- Image rocov2-train-032628: Paiva WS et al. (2014), CC BY, via PubMed Central (PMC3988863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3988863>. Published caption: "Computed tomography scan showing a small acute EDH in the right temporal region adjacent to the fracture."
+
+## rad1-26122620151fe-096
+- Image rocov2-train-045332: Imam SF et al. (2017), CC BY, via PubMed Central (PMC5690469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690469>. Published caption: "Coronal view on contrast CT scan showing superior sagittal sinus blockage and extensive thrombosis at the confluences of the sinuses. CT: computed tomography"

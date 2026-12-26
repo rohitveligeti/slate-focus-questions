@@ -1123,3 +1123,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-056
 - Image rocov2-train-037989: Murphy JD et al. (2021), CC BY, via PubMed Central (PMC8487633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487633>. Published caption: "Sagittal view of preoperative CT scan of the right shoulder demonstrating a four-part proximal humerus (PH) posterior fracture-dislocation."
+
+## rad1-26122620151fe-001
+- Image rocov2-train-028813: Bhan K et al. (2021), CC BY, via PubMed Central (PMC8428199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428199>. Published caption: "Distal Tibia fracture at the time of injury (AP View)AP - Anteroposterior"
+
+## rad1-26122620151fe-013
+- Image rocov2-train-056374: Vellingiri K et al. (2020), CC BY, via PubMed Central (PMC7733778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733778>. Published caption: "Plain radiographs of the chest with bilateral shoulder anteroposterior view showing bilateral clavicle fracture"
+
+## rad1-26122620151fe-017
+- Image rocov2-train-004559: Pagonis T et al. (2011), CC BY, via PubMed Central (PMC3227629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227629>. Published caption: "MRI showing the recesses of the lipoma, invading the web spaces between the metacarpals."
+
+## rad1-26122620151fe-036
+- Image rocov2-test-009769: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "50-year-old female with erosive arthritis. Severe osteoarthritis of DIP joints with central erosions and seagull appearance (yellow arrowheads)."
+
+## rad1-26122620151fe-047
+- Image rocov2-train-012965: Chan LW et al. (2016), CC BY, via PubMed Central (PMC4854988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4854988>. Published caption: "Periacetabular chondrosarcoma with extraosseous extension."
+
+## rad1-26122620151fe-069
+- Image rocov2-train-000437: Capobianco CM et al. (2010), CC BY, via PubMed Central (PMC2831018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831018>. Published caption: "Lateral radiographic view showing the severe midfoot fracture-dislocation of the diabetic CN foot."

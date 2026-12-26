@@ -196,3 +196,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262009a3c-051
 - Image rocov2-train-022110: Hornung M et al. (2008), CC BY, via PubMed Central (PMC2275731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2275731>. Published caption: "CT scan showing two very large ovarian tumors in the lower abdomen."
+
+## rad1-26122620151fe-024
+- Image rocov2-test-007993: Ilea C et al. (2022), CC BY, via PubMed Central (PMC9505551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9505551>. Published caption: "MRI examination: coronal T2-weighted (a), axial T2-weighted (b) sagittal T2-weighted (c)—show the ectopic pregnancy on the left ovarian topography."
+
+## rad1-26122620151fe-051
+- Image rocov2-train-018104: Fridman D et al. (2018), CC BY, via PubMed Central (PMC5820579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820579>. Published caption: "Preoperative imaging: T2-weighted pelvic MRI. F: fibroid uterus. B: bladder. ∗Paraurethral leiomyoma."
+
+## rad1-26122620151fe-057
+- Image rocov2-valid-007928: Panagiotopoulou PB et al. (2021), CC BY, via PubMed Central (PMC8589944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589944>. Published caption: "Patient with ovarian cancer and peritoneal carcinomatosis. Coronal reconstructed CT image shows multiple voluminous calcified implants in the peritoneum (black arrows)"

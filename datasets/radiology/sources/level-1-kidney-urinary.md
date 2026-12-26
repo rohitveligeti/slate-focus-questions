@@ -790,3 +790,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-066
 - Image rocov2-train-008508: Schneider S et al. (2012), CC BY, via PubMed Central (PMC3168270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168270>. Published caption: "Computer tomography with hydronephrosis of the right kidney."
+
+## rad1-26122620151fe-018
+- Image rocov2-train-011169: Yakubov R et al. (2021), CC BY, via PubMed Central (PMC8435227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435227>. Published caption: "US image of the right kidney showing grade III medullary nephrocalcinosis and a mild hydronephrosis"
+
+## rad1-26122620151fe-020
+- Image rocov2-train-032234: Sen V et al. (2017), CC BY, via PubMed Central (PMC5462150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5462150>. Published caption: "Computed tomography scan with multiple calculus in left kidney."
+
+## rad1-26122620151fe-053
+- Image rocov2-train-014400: Kassam N et al. (2020), CC BY, via PubMed Central (PMC7467885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467885>. Published caption: "computed tomography of kidneys, ureters, and bladder revealed an obstructive left ureteric calculus at the vesicoureteric junction (VUJ) measuring 4.7 mm with no obvious fat stranding"
+
+## rad1-26122620151fe-072
+- Image rocov2-train-006997: Vos N et al. (2018), CC BY, via PubMed Central (PMC6032655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032655>. Published caption: "US image showing a fat-rich AML (arrow). The tumour is more hyperechoic than the right renal sinus (asterisk) [10]."
+
+## rad1-26122620151fe-081
+- Image rocov2-test-009132: Nimbalkar A et al. (2021), CC BY, via PubMed Central (PMC8785623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785623>. Published caption: "Contrast-enhanced computed tomography (CECT) scan of pelvis shows multiple stones in the prostate gland (yellow circle)"
+
+## rad1-26122620151fe-091
+- Image rocov2-train-019119: Bertolotto M et al. (2020), CC BY, via PubMed Central (PMC7588576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7588576>. Published caption: "Grey-scale appearance of varicocele. Multiple, hypoechoic serpiginous dilated veins (arrowheads) larger than 3 mm containing low-level internal echoes"
+
+## rad1-26122620151fe-092
+- Image rocov2-train-044135: Fava Spessoto LC et al. (2021), CC BY, via PubMed Central (PMC8480225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480225>. Published caption: "Abdominal tomogram showing left scrotum with voluminous hydrocele and increased testicle with heterogeneous enhancement."

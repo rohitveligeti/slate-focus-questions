@@ -337,3 +337,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-062
 - Image rocov2-train-005359: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative supine lateral roentgenogram on admission of the lumbar spine showing Meyerding III anterolisthesis of L4. The black arrow shows the avulsion fracture of the anterior–superior vertebral corner."
+
+## rad1-26122620151fe-004
+- Image rocov2-train-036257: Khan F et al. (2021), CC BY, via PubMed Central (PMC8221659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221659>. Published caption: "Chest and abdominal X-ray showing thoracolumbar scoliosis and left-sided diaphragmatic hernia with a hypoplastic lung (white arrow)."
+
+## rad1-26122620151fe-011
+- Image rocov2-train-007025: Min E et al. (2019), CC BY, via PubMed Central (PMC6650191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6650191>. Published caption: "Sagittal CT demonstrating L2-4 fractures. Note the comminution of L3 and L4 resulting in a ventral defect of L3."
+
+## rad1-26122620151fe-031
+- Image rocov2-train-016822: Sugiura K et al. (2014), CC BY, via PubMed Central (PMC4055382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4055382>. Published caption: "Discography findings showing leakage of contrast media into the annular tear. At this time, the patient reported concordant low back pain, which was completely relieved by intradiscal injection."
+
+## rad1-26122620151fe-040
+- Image rocov2-valid-004622: Hechter S et al. (2022), CC BY, via PubMed Central (PMC9532013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9532013>. Published caption: "MRI of the cervical spine (axial) showing cervical stenosis, done two years prior to presentation."
+
+## rad1-26122620151fe-042
+- Image rocov2-train-018823: Ueki Y et al. (2014), CC BY, via PubMed Central (PMC3965947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965947>. Published caption: "Magnetic resonance T1-weighted, contrast-enhanced image at the time of the third admission. Arrows indicate high signal on vertebrae C4-C7. Arrow heads indicate an epidural abscess."
+
+## rad1-26122620151fe-064
+- Image rocov2-train-040263: Demetrious J et al. (2008), CC BY, via PubMed Central (PMC2533337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533337>. Published caption: "MRI sagittal T1WI reveals scattered foci of decreased signal intensity reflective of metastatic disease affecting the cervical and thoracic spine regions."

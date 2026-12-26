@@ -2062,3 +2062,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-063
 - Image rocov2-train-038911: Kawanishi K et al. (2021), CC BY, via PubMed Central (PMC8212671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212671>. Published caption: "A contrast-enhanced computed tomography (CECT) scan showing a typical abscess finding of a 50-mm well-defined hypodense lesion with peripheral ring enhancing located next to the inflamed ileum (red arrows)."
+
+## rad1-26122620151fe-003
+- Image rocov2-train-041820: Kamanda MI et al. (2018), CC BY, via PubMed Central (PMC6159115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159115>. Published caption: "Axial reformatted venous phase image showing complete occlusive thrombosis of the portal vein (white arrow) and acute infarction of the spleen (dark arrow)."
+
+## rad1-26122620151fe-008
+- Image rocov2-train-002297: Goyes D et al. (2021), CC BY, via PubMed Central (PMC8106460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106460>. Published caption: "Gallbladder ultrasound showing a large gallstone (3.1 cm) filling the lumen of the gallbladder"
+
+## rad1-26122620151fe-009
+- Image rocov2-train-043877: Kulkarni A et al. (2018), CC BY, via PubMed Central (PMC5771933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771933>. Published caption: "Noncontrast CT abdomen/pelvis, coronal view. Rectal fecalith (14 cm; triangular arrow) with subsequent compression of the ureters and resulting bilateral hydronephrosis and hydroureter (white arrow)."
+
+## rad1-26122620151fe-021
+- Image rocov2-train-025805: Miller DB et al. (2020), CC BY, via PubMed Central (PMC7745147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7745147>. Published caption: "Coronal CT displaying sigmoid colon and accompanying abdominal contents traversing into the hernia sac."
+
+## rad1-26122620151fe-022
+- Image rocov2-train-006096: Rashid F et al. (2008), CC BY, via PubMed Central (PMC2630321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2630321>. Published caption: "Abdominal x-ray showing denture causing small bowel obstruction."
+
+## rad1-26122620151fe-023
+- Image rocov2-valid-002665: Danielson EJ et al. (2022), CC BY, via PubMed Central (PMC9521170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521170>. Published caption: "CT image demonstrating a large ventral hernia with an overlying abscess and prominent, associated soft tissue gas (arrow)"
+
+## rad1-26122620151fe-049
+- Image rocov2-train-034130: Alhassan S et al. (2017), CC BY, via PubMed Central (PMC5606714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5606714>. Published caption: "Computed tomography of the abdomen - coronal view. Computed tomography of the abdomen showing a coronal view of a large pancreatic pseudocyst"
+
+## rad1-26122620151fe-050
+- Image rocov2-train-005333: Rashid F et al. (2009), CC BY, via PubMed Central (PMC2739847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2739847>. Published caption: "Axial post IV contrast CT through the lower chest/upper abdomen showing loops of bowel herniating through the disrupted left hemidiaphragm."
+
+## rad1-26122620151fe-054
+- Image rocov2-valid-001954: Teo J et al. (2022), CC BY, via PubMed Central (PMC9543432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9543432>. Published caption: "Axial CT image of groove pancreatitis with paraduodenal cysts and chronic calcific changes in the pancreatic head."
+
+## rad1-26122620151fe-059
+- Image rocov2-valid-002950: Kobayashi N et al. (2021), CC BY, via PubMed Central (PMC8555214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555214>. Published caption: "Abdominal computed tomography indicated traumatic splenic injury and intra-abdominal hemorrhage. Contrast extravasation from the lower pole of the spleen was observed"
+
+## rad1-26122620151fe-060
+- Image rocov2-train-046428: Deepak P et al. (2014), CC BY, via PubMed Central (PMC4124269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124269>. Published caption: "Double contrast barium enema illustrating granular mucosa in a patient with active ulcerative colitis. (Courtesy of Stephen W. Trenkner, MD)."
+
+## rad1-26122620151fe-062
+- Image rocov2-train-009972: Iorgulescu A et al. (2014), CC BY, via PubMed Central (PMC4233435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4233435>. Published caption: "ERCP, multiple choledochal stones"
+
+## rad1-26122620151fe-063
+- Image rocov2-train-042862: Selim M et al. (2020), CC BY, via PubMed Central (PMC7586417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7586417>. Published caption: "CT scan revealing an unruptured mid to distal splenic artery aneurysm"
+
+## rad1-26122620151fe-066
+- Image rocov2-train-010340: Golash V (2007), CC BY, via PubMed Central (PMC2980726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2980726>. Published caption: "CT scan abdomen showing the complete obstruction of the herniated small bowel loop in the port site"
+
+## rad1-26122620151fe-074
+- Image rocov2-train-038278: Falidas E et al. (2012), CC BY, via PubMed Central (PMC3457598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3457598>. Published caption: "Excessive amount of free air surrounding the sigmoid colon and diverticulosis."
+
+## rad1-26122620151fe-075
+- Image rocov2-train-029783: Kielar AZ et al. (2012), CC BY, via PubMed Central (PMC3139131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3139131>. Published caption: "Coronal thick-slab-reconstructed image in a patient with documented Crohn's disease with a chronic stricture causing low-grade obstruction (white arrow)."
+
+## rad1-26122620151fe-085
+- Image rocov2-train-030963: Chatra PS (2018), CC BY, via PubMed Central (PMC6159148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159148>. Published caption: "T2 axial image showing dilated cystic duct with partially visualized calculus (arrow)."
+
+## rad1-26122620151fe-089
+- Image rocov2-train-057471: Abdelhakeem AA et al. (2021), CC BY, via PubMed Central (PMC7866002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7866002>. Published caption: "75-year old male with gastric adenocarcinoma (SRCC). Axial PET-CT images show low 18F-FDG uptake (SUVmax: 3.5) in primary tumor in the body of the stomach (white arrow)."
+
+## rad1-26122620151fe-090
+- Image rocov2-valid-005136: Kobayashi K et al. (2021), CC BY, via PubMed Central (PMC8677856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8677856>. Published caption: "Contrast duodenography image. Duodenal stenosis (white arrow) and bile duct reflux (orange arrow) with a hook-like appearance"
+
+## rad1-26122620151fe-097
+- Image rocov2-train-039575: Lashbrook DJ et al. (2006), CC BY, via PubMed Central (PMC1523371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1523371>. Published caption: "Case 2. Areas of contrast enhancement are seen more inferiorly in the spleen on CECT. These lie adjacent to a hypodense cyst-like lesion and further lacerations. The splenic capsule is disrupted anteriorly."

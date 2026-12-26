@@ -1690,3 +1690,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226201373d-070
 - Image rocov2-train-055156: Ohki M (2012), CC BY, via PubMed Central (PMC3420719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420719>. Published caption: "Transverse CT of the chest showing an aortic saccular aneurysm, protruding downward, in the aortopulmonary window."
+
+## rad1-26122620151fe-005
+- Image rocov2-train-026698: Khuda Bakhsh Z et al. (2021), CC BY, via PubMed Central (PMC8286357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286357>. Published caption: "Axial contrast-enhanced CT scan of the lower thorax demonstrating a filling defect within the lower thoracic aorta representing a thrombus (red arrow)."
+
+## rad1-26122620151fe-016
+- Image rocov2-train-049955: Tigkiropoulos K et al. (2018), CC BY, via PubMed Central (PMC5952497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5952497>. Published caption: "CT angiography depicted occlusion of infrarenal aorta and aortoiliac bifurcation."
+
+## rad1-26122620151fe-025
+- Image rocov2-valid-009029: Kochar S et al. (2021), CC BY, via PubMed Central (PMC8520142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520142>. Published caption: "Selective SMA angiogram confirmed a right iliac fossa pseudoaneurysm supplied by the terminal branch of the SMA (arrow).SMA, superior mesenteric artery"
+
+## rad1-26122620151fe-026
+- Image rocov2-train-039458: Schroff P et al. (2021), CC BY, via PubMed Central (PMC8180197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8180197>. Published caption: "Axial view of the computed tomography of abdomen showing pericardial effusion"
+
+## rad1-26122620151fe-029
+- Image rocov2-train-038944: Badesha AS et al. (2021), CC BY, via PubMed Central (PMC8460557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460557>. Published caption: "Venogram demonstrating a non-occlusive thrombus in the superficial femoral vein (white arrow)"
+
+## rad1-26122620151fe-032
+- Image rocov2-train-000089: Nezafati P et al. (2015), CC BY, via PubMed Central (PMC4508464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508464>. Published caption: "Chest X-ray showing the massive cardiomegaly."
+
+## rad1-26122620151fe-033
+- Image rocov2-train-044591: Zhu D et al. (2017), CC BY, via PubMed Central (PMC5303599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303599>. Published caption: "Transthoracic Echocardiogram (TTE). A left ventricular apical intramural thrombus can be visualized."
+
+## rad1-26122620151fe-035
+- Image rocov2-train-055288: Ken J et al. (2015), CC BY, via PubMed Central (PMC4530915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530915>. Published caption: "Ultrasound image of the distal ulnar artery in longitudinal plane noting reduced flow proximal to the thrombus with absent flow distally and echogenic thrombus (asterisks) within the lumen."
+
+## rad1-26122620151fe-038
+- Image rocov2-test-001466: Gayed A et al. (2022), CC BY, via PubMed Central (PMC9040126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040126>. Published caption: "Computed Tomography of Inferior Vena Cava Tumor ThrombusCoronal computed tomography demonstrating inferior vena cava thrombus (arrowheads) adjacent to a nephrectomy staple (arrow)."
+
+## rad1-26122620151fe-052
+- Image rocov2-train-056301: Eilersen EN et al. (2021), CC BY, via PubMed Central (PMC8301643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8301643>. Published caption: "CTA showing the pseudoaneurysm at 75 mm (blue line) with both thrombus and contrast, and the patent anterior tibial artery (red arrow). Original magnification: 2000 × 2000 pixels."
+
+## rad1-26122620151fe-061
+- Image rocov2-train-008046: Hosseinsabet A (2016), CC BY, via PubMed Central (PMC5148820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5148820>. Published caption: "Right atrial thrombosis (*) is depicted in transesophageal echocardiography (upper esophageal view)."
+
+## rad1-26122620151fe-067
+- Image rocov2-train-021682: Ha YR et al. (2016), CC BY, via PubMed Central (PMC4983789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983789>. Published caption: "Pulmonary embolism, severe. Right ventricular enlargement (more than 0.9 of left ventricular size) is demonstrated (white asterisk). The RV free wall does not appear thickened, indicating an acute RV failure"
+
+## rad1-26122620151fe-070
+- Image rocov2-train-047445: Dieckmann KP et al. (2017), CC BY, via PubMed Central (PMC5359450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359450>. Published caption: "Abdominal computerized tomography showing a large mass in the upper retroperitoneum compressing the vena cava. Thrombotic occlusion of vena cava with extension of intravascular clotting into both iliac veins."
+
+## rad1-26122620151fe-093
+- Image rocov2-valid-007103: González-Maestro V et al. (2022), CC BY, via PubMed Central (PMC8922814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8922814>. Published caption: "Occlusion of the internal carotid artery in the petrous segment to the cavernous segment (single arrow) preceded by a long and progressive stenosis in the sub-petrous segment (double arrow)"
+
+## rad1-26122620151fe-098
+- Image rocov2-train-053822: Ashraf M et al. (2020), CC BY, via PubMed Central (PMC7444990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444990>. Published caption: "Chest X-ray showing cardiomegaly with no acute lung infiltrates."
