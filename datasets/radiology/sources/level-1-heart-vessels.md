@@ -3184,3 +3184,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-092
 - Image rocov2-test-001817: Habib PM et al. (2022), CC BY, via PubMed Central (PMC9061222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9061222>. Published caption: "Invasive angiography of aorta with runoff demonstrating atherosclerotic changes in aorta, significant disease within the left CIA, and occlusion of the right CIA.CIA: common iliac artery; EIA: external iliac artery; IIA: internal iliac artery; CFA: common femo"
+
+## rad1-2612262158f09-007
+- Image rocov2-train-025782: Ng TG et al. (2021), CC BY, via PubMed Central (PMC8075827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075827>. Published caption: "Oblique sagittal reformatted image in the plane of the aortic arch shows fluid and inflammatory changes along with gas bubbles (straight white arrow) along the aortic wall and aneurysm (curved white arrow) projecting anteriorly from the proximal descending tho"
+
+## rad1-2612262158f09-026
+- Image rocov2-test-006890: Haider MS et al. (2022), CC BY, via PubMed Central (PMC9172051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9172051>. Published caption: "CT of the chest/abdomen/pelvis (coronal view). The red arrow shows soft tissue density in the SVC with contrast flowing around the periphery consistent with acute SVC thrombosis.CT: computed tomography; SVC: superior vena cava"
+
+## rad1-2612262158f09-033
+- Image rocov2-train-029214: Gill R et al. (2015), CC BY, via PubMed Central (PMC4313703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4313703>. Published caption: "Transthoracic echocardiogram, apical 2 chamber view with contrast demonstrating a left ventricular apical thrombus (2.4 cm × 1.4 cm) (top arrow) and a second thrombus (1.6 cm × 2.2 cm) (bottom arrow) adherent to the interventricular septum."
+
+## rad1-2612262158f09-051
+- Image rocov2-train-021604: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8085638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085638>. Published caption: "Echocardiography in parasternal long axis view performed post-operatively showing a large thrombus in the left ventricle"
+
+## rad1-2612262158f09-065
+- Image rocov2-train-027198: Zardi DM et al. (2008), CC BY, via PubMed Central (PMC2561006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2561006>. Published caption: "Stenosis of the right coronary artery (arrow). Contrast-enhanced slice CT shows the second segment of the right coronary artery in a multiplanar reconstruction. At the site of lumen reduction, a coronary atherosclerotic plaque with positive remodelling can be "
+
+## rad1-2612262158f09-072
+- Image rocov2-train-044848: Lee J et al. (2021), CC BY, via PubMed Central (PMC8183780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183780>. Published caption: "Chest computed tomography findings. Cardiomegaly with pericardial effusion, bilateral pleural effusions, probably loculate, without discernible pleural thickening."
+
+## rad1-2612262158f09-075
+- Image rocov2-train-001456: Grech R et al. (2013), CC BY, via PubMed Central (PMC3747420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747420>. Published caption: "Coronal reconstruction, showing the entire length of the superior vena cava, that is, from the right and left brachiocephalic veins down to the right atrium. Compression by the septal lipoma is seen, at the point where the SVC enters the atrium."
+
+## rad1-2612262158f09-085
+- Image rocov2-train-022444: Roberts L et al. (2020), CC BY, via PubMed Central (PMC7490313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7490313>. Published caption: "Ultrasound image of a person with compression ultrasound confirmed DVT. Short axis ultrasonographic view of the right femoral vein (a) showing thrombus (arrows) attached to the wall. The right superficial femoral artery (b) is seen adjacent to the femoral vein"
+
+## rad1-2612262158f09-092
+- Image rocov2-train-058671: Cainap SS et al. (2021), CC BY, via PubMed Central (PMC8392323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8392323>. Published caption: "Pediatric ARVC in a 10-year-old male confirmed by Cardiac MRI. The right ventricle has a thin wall with fibro-fatty infiltration and development of an aneurysm; the RV volume is increased [72]. (Case courtesy of Dr Vlad Barskiy, Radiopaedia.org, rID: 69431)."

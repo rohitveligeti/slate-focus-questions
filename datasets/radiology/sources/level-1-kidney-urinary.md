@@ -1609,3 +1609,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-086
 - Image rocov2-train-014931: Sotošek S et al. (2015), CC BY, via PubMed Central (PMC4352461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352461>. Published caption: "Six months after the rupture of the right renal angiomyolipoma, the complete resolution of the hematoma was observed, with normal renal parenchyma. The enlargement of the left adrenal gland (adenoma) was also observed."
+
+## rad1-2612262158f09-009
+- Image rocov2-valid-007252: Samara OA et al. (2022), CC BY, via PubMed Central (PMC8986345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8986345>. Published caption: "Abdominal CT scan showing markedly enlarged kidneys bilaterally extending downwards to the pelvis with innumerable multiple variable-sized renal cysts. Right kidney measures about 29cm, and the left kidney measures about 33cm."
+
+## rad1-2612262158f09-024
+- Image rocov2-train-043265: von Ranke FM et al. (2017), CC BY, via PubMed Central (PMC5347503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347503>. Published caption: "A 38-year-old man with tuberous sclerosis complex and renal lipid-poor angiomyolipoma. Axial contrast-enhanced CT image shows a large, high-attenuation, enhancing heterogeneous tumour with an aneurysm in the right kidney (arrow). This patient also had a small "
+
+## rad1-2612262158f09-025
+- Image rocov2-valid-005548: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9053367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9053367>. Published caption: "An MCUG image during voiding.A (black arrow) indicates reflux of the contrast from the urethra into the right ectopic ureter. B (black arrows) indicates bilateral reflux into the proper ureters. MCUG: micturition cystourethrogram."
+
+## rad1-2612262158f09-046
+- Image rocov2-train-051450: Swonke ML et al. (2018), CC BY, via PubMed Central (PMC6286750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286750>. Published caption: "Axial CT scan of the abdomen and pelvis without contrast revealed an atrophic left kidney and a 4 mm stone (arrowhead) in the right ureterovesical junction causing mild hydroureteronephrosis with findings suggestive of pyelonephritis."
+
+## rad1-2612262158f09-058
+- Image rocov2-train-021779: Sasi S et al. (2020), CC BY, via PubMed Central (PMC7769496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769496>. Published caption: "Ultrasound of transplanted kidney. Transplanted kidney is seen in the right iliac fossa measuring 9.4 cm x 5.9 cm x 5.4 cm with volume of 160 ml (white arrows). It shows normal echogenicity and cortical thickness with mild hydronephrosis and trace of perinephr"
+
+## rad1-2612262158f09-060
+- Image rocov2-train-051952: Hoffner HE et al. (2015), CC BY, via PubMed Central (PMC4996553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996553>. Published caption: "CT abdomen without contrast; axial image of right kidney demonstrating rupture (arrow heads) of a severely hydronephrotic pelvis with associated severe cortical atrophy and urine extravasation."
+
+## rad1-2612262158f09-086
+- Image rocov2-train-016527: Behaeghe M et al. (2018), CC BY, via PubMed Central (PMC6183326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6183326>. Published caption: "Curved reformatted image of the contrast-enhanced computed tomography shows the full-length ectopic dilated ureter and the left side with proximal implantation on the left upper renal pole and distal implantation on the proximal third of the vagina."
+
+## rad1-2612262158f09-089
+- Image rocov2-test-008647: Sangey TI et al. (2022), CC BY, via PubMed Central (PMC9448560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448560>. Published caption: "Contrast sagittal section shows a large hematoma at the left retroperitoneal region (blue arrow), the normal-appearing left kidney (thin red arrow), and an exophytic left upper pole renal mass (red arrowhead)."

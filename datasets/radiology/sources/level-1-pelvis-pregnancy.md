@@ -505,3 +505,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-072
 - Image rocov2-train-060066: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 51-year-old woman with a history of menorrhagia. Sagittal T2W MRI shows a bulky retroverted uterus containing multiple intramural fibroids and a large submucosal fibroid (arrow) projecting into the endometrial cavity. A complex ovarian cyst is also incidenta"
+
+## rad1-2612262158f09-021
+- Image rocov2-train-009153: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 38-year-old woman with genital tuberculosis. Hysterosalpingogram shows terminal saculation and occlusion of both fallopian tubes causing hydrosalpinx (arrows). Uterine cavity has normal appearance."
+
+## rad1-2612262158f09-059
+- Image rocov2-train-010994: Kitai T et al. (2014), CC BY, via PubMed Central (PMC4095732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095732>. Published caption: "Transverse view of contrast-enhanced computed tomography scan showing the presence of fluid within the abdominal cavity and a significantly distended fluid-filled uterus. In addition, free air was detected in the abdominal and uterine cavities. White arrow ind"
+
+## rad1-2612262158f09-067
+- Image rocov2-train-001175: Matsushima H et al. (2021), CC BY, via PubMed Central (PMC8380159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380159>. Published caption: "Magnetic resonance image 11 months following uterine artery embolization. T2-weighted axial image demonstrates further shrinkage of the residual fibroid (white arrow) and improvement of the endometrial irregularity. The asterisk (∗) shows another degenerative "
+
+## rad1-2612262158f09-071
+- Image rocov2-train-031311: Tanaka Y et al. (2020), CC BY, via PubMed Central (PMC7744177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744177>. Published caption: "Magnetic resonance imaging (MRI) findings of endometrial tumors arising after pelvic radiation therapy. T2-weighted MRI showing markedly high-intensity liquid and two tumors in the uterine cavity (arrows)."
+
+## rad1-2612262158f09-082
+- Image rocov2-train-034027: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Interstitial ectopic pregnancy by transvaginal ultrasound. The arrow indicates the ‘interstitial line,’ extending from the endometrium to the cornua, abutting the suspicious mass"

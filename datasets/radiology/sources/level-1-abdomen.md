@@ -4444,3 +4444,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-099
 - Image rocov2-train-013625: Fonio P et al. (2013), CC BY, via PubMed Central (PMC3711736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711736>. Published caption: "Ultrasound features of intussusceptions. US obtained at the apex shows a hyper echoic outer ring separated from a hypo echoic center by a thin hyper echoic ring, which likely represents the opposed serous surface of the intussuscepted."
+
+## rad1-2612262158f09-005
+- Image rocov2-train-039866: Gou ZH et al. (2018), CC BY, via PubMed Central (PMC5916655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5916655>. Published caption: "Fish bone perforating small intestinal on CT image. Axial noncontrast CT image demonstrating an intestinal foreign body (arrow) with associated small intestinal wall thickening and edema. The high-density foreign body with a diameter of 2.9 mm was found to rep"
+
+## rad1-2612262158f09-012
+- Image rocov2-train-024896: Giambelluca D et al. (2019), CC BY, via PubMed Central (PMC6386757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6386757>. Published caption: "Acute appendicitis in a 43-year-old man. Axial non-contrast CT image shows an inflamed vermiform appendix (arrow), with thickened wall and nearby fat stranding. Appendicoliths are identified within the appendix (arrowhead)"
+
+## rad1-2612262158f09-019
+- Image rocov2-train-018526: Punamiya SJ (2008), CC BY, via PubMed Central (PMC2747437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747437>. Published caption: "Mid-shunt stenosis (arrow) in a Wallstent, causing reappearance of varices and ascites. This was treated by balloon dilatation"
+
+## rad1-2612262158f09-020
+- Image rocov2-train-054356: Tabone R et al. (2021), CC BY, via PubMed Central (PMC7963451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7963451>. Published caption: "Sagittal CT image showing migrated biliary stent perforation through jejunum located within a large anterior abdominal wall hernia."
+
+## rad1-2612262158f09-023
+- Image rocov2-valid-001104: Wannasai K et al. (2022), CC BY, via PubMed Central (PMC9217672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217672>. Published caption: "Abdominal ultrasonography for evaluation of the lesion in the left lobe liver.A transverse sonogram demonstrates a well-circumscribed oval-shaped heterogeneously hypoechoic mass with cystic spaces (red arrow), small hyperechoic structures (yellow arrow) repres"
+
+## rad1-2612262158f09-030
+- Image rocov2-train-015452: Oulad Amar A et al. (2021), CC BY, via PubMed Central (PMC8149120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8149120>. Published caption: "T-tube drain cholangiography. The image shows dilatation of the biliary tree (blue arrow), with a cupuliform stop (red arrow) at the CBD due to residual calculus with bile leakage at the vesicular level bed (black arrow)CBD: common bile duct"
+
+## rad1-2612262158f09-032
+- Image rocov2-train-049313: Jones A et al. (2017), CC BY, via PubMed Central (PMC5444916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5444916>. Published caption: "MRI of abdomen without contrast. MRI showing obstruction of the distal colon with dilation of the upstream colon and retained feces. Gravid uterus is partially seen."
+
+## rad1-2612262158f09-034
+- Image rocov2-train-037399: Ahmed IA et al. (2021), CC BY, via PubMed Central (PMC8403497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403497>. Published caption: "Acute necrotic pancreatitis with approximately 90% pancreatic parenchymal necrosis. Acute peripancreatic necrotic fluid collections measuring up to 7.9 cm with marked inflammatory changes surrounding the pancreas.Black arrow: 90% necrosis of the pancreas; whit"
+
+## rad1-2612262158f09-037
+- Image rocov2-train-003196: Armstrong T et al. (2020), CC BY, via PubMed Central (PMC7709073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709073>. Published caption: "Sagittal CT scan with reconstruction to demonstrate the contiguous nature of the large pyogenic abscess extending from the right hepatic lobe inferiorly through multiple lobulated interconnected fluid collections which can be seen arising from the appendiceal "
+
+## rad1-2612262158f09-041
+- Image rocov2-train-030832: Gendvilaitė N et al. (2021), CC BY, via PubMed Central (PMC8311849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311849>. Published caption: "CT scan of the lymphangioma (open arrows) in right abdomen area. The mass extends from pancreatic head and superior mesenteric vein near ileum to right iliac area along the ileocolic artery and vein. Superior mesenteric vein and ileal veins are visible (bold a"
+
+## rad1-2612262158f09-042
+- Image rocov2-train-035410: Furak J et al. (2020), CC BY, via PubMed Central (PMC7737302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7737302>. Published caption: "CT-sagittal view of recurrent tumor at the site of the spleen, 3 year after surgery (red arrow)"
+
+## rad1-2612262158f09-044
+- Image rocov2-train-030590: Chang I et al. (2015), CC BY, via PubMed Central (PMC4429201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429201>. Published caption: "Wall thickening and inflammatory changes involving the sigmoid colon with multifocal pneumoperitoneum. Scattered hypodense collections in the abdomen and pelvis without obvious well-defined, rim-enhancing abscess."
+
+## rad1-2612262158f09-050
+- Image rocov2-train-017239: Plahuta I et al. (2019), CC BY, via PubMed Central (PMC6452480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6452480>. Published caption: "TAE of the bleeding from ruptured HCC. The procedure began with angiography. Contrast medium extravasation could be seen pointing to an active bleeding site (black arrow). A tumor with a pathologically modified vasculature is visible (white arrows). HCC, hepat"
+
+## rad1-2612262158f09-056
+- Image rocov2-train-052236: Huang X et al. (2013), CC BY, via PubMed Central (PMC3789054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789054>. Published caption: "Magnetic resonance imaging (MRI) revealing the location and morphology of the tumor and the adjacent structures. The abdominal aorta was crushed to left and the inferior vena cava was narrowed. The ascending lumbar, azygos and hemiazygos veins were distended a"
+
+## rad1-2612262158f09-057
+- Image rocov2-train-010705: Yu S et al. (2013), CC BY, via PubMed Central (PMC3751817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3751817>. Published caption: "Artery phase of enhanced abdominal MRI 2 years after living donor liver transplantation. The white arrow indicates a 0.7-cm nodule of hepatocellular carcinoma (HCC) with arterial enhancement in segment VI of the allograft."
+
+## rad1-2612262158f09-062
+- Image rocov2-valid-007306: Rubel AR et al. (2022), CC BY, via PubMed Central (PMC9306394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306394>. Published caption: "Axial computed tomography (CT) scan of the abdomen.The image shows a cystic mass in the antrum (white arrow) corresponding to the lesion seen on endoscopy. Liver (L), gallbladder (Gb indicated by open black arrow); body of stomach (S), spleen (Sp), pancreas (P"
+
+## rad1-2612262158f09-064
+- Image rocov2-test-002874: Chen WJ et al. (2022), CC BY, via PubMed Central (PMC9449331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449331>. Published caption: "Endoscopic retrograde cholangiopancreatography demonstrates bile duct obstruction. Endoscopic retrograde cholangiopancreatography indicates bile duct obstruction from an intraductal soft tissue lesion. Contrast injection above the level of filling defect showe"
+
+## rad1-2612262158f09-073
+- Image rocov2-train-005055: Horinouchi H et al. (2020), CC BY, via PubMed Central (PMC7714871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714871>. Published caption: "The cholangiogram via the PTBD catheter (white arrow) in the posterior segmental duct and the C-tube (black arrow) inside common bile duct demonstrates complete obstruction 15 mm in length in the right hepatic duct (white arrowheads)"
+
+## rad1-2612262158f09-077
+- Image rocov2-test-002009: Walter FA et al. (2022), CC BY, via PubMed Central (PMC9495291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9495291>. Published caption: "Transverse section of CT abdomen and pelvis with IV contrast from the subsequent emergency department visit, demonstrating sigmoid colonic wall thickening, fat stranding consistent with diverticulitis (red arrow), and the development of an encapsulated fluid c"
+
+## rad1-2612262158f09-078
+- Image rocov2-train-000483: Brow JD et al. (2021), CC BY, via PubMed Central (PMC8480026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480026>. Published caption: "Splenomegaly"
+
+## rad1-2612262158f09-087
+- Image rocov2-train-016063: Bouquot M et al. (2017), CC BY, via PubMed Central (PMC5700466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5700466>. Published caption: "CT scan with contrast injection: coronal view. Both afferent (thin arrow) and efferent (large arrow) jejunal loops are visible close to the gastrojejunostomy site, where the gastric cancer (arrowhead) protrudes into the gastric lumen"
+
+## rad1-2612262158f09-088
+- Image rocov2-train-046288: Novak KL et al. (2016), CC BY, via PubMed Central (PMC4904691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904691>. Published caption: "First suggestion of terminal ileal Crohn's disease identified on sonography, with thickened distal ileum running over the hypoechoic iliac artery. The white line marks the thickened ileal wall with echogenic or white air in the lumen."
+
+## rad1-2612262158f09-097
+- Image rocov2-train-023150: Subramony R et al. (2015), CC BY, via PubMed Central (PMC4530916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530916>. Published caption: "Follow-up radiologic ultrasound showing presence of mild intrahepatic biliary ductal dilatation as well as a large cystic mass with internal echoes and debris confirmed as a choledochal cyst. The gallbladder with multiple gallbladder stones or polyps is also p"

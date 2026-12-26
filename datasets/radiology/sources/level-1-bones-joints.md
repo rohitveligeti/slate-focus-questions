@@ -2365,3 +2365,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-098
 - Image rocov2-train-018446: Kant R et al. (2020), CC BY, via PubMed Central (PMC7480892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7480892>. Published caption: "MRI of the pelvis and both hips without contrast showing subacute avascular necrosis of the left hip (yellow arrow), and acute, subacute, and chronic avascular necrosis of the right hip (blue arrows)."
+
+## rad1-2612262158f09-001
+- Image rocov2-train-027574: de Jong LW et al. (2020), CC BY, via PubMed Central (PMC7646581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7646581>. Published caption: "Part of a topogram at chest level showing multiple ballistic fragments (arrowheads) in the soft tissues of the right lower neck and the left upper arm. Note the comminuted fracture of the left shoulder (arrow). Lungs and mediastinum seemed unaffected. The vict"
+
+## rad1-2612262158f09-011
+- Image rocov2-test-009767: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "59-year-old female rheumatoid arthritis. Hand radiograph shows extensive erosive changes and osseous loss in the wrist and metacarpophalangeal joints with telescoping and ulnar deviation at the MCP joints. Severe demineralization is also present. Findings repr"
+
+## rad1-2612262158f09-013
+- Image rocov2-train-052824: Azarkane M et al. (2014), CC BY, via PubMed Central (PMC4178312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4178312>. Published caption: "Anteroposterior radiograph of the ankle showing medial subtalar dislocation without fractures."
+
+## rad1-2612262158f09-014
+- Image rocov2-valid-001420: Ostermann RC et al. (2022), CC BY, via PubMed Central (PMC8779502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8779502>. Published caption: "Plain radiography of the right shoulder with inferior dislocation after reduction: the greater tuberosity is fractured and nearly undisplaced after reduction (red arrows)."
+
+## rad1-2612262158f09-016
+- Image rocov2-train-049419: Sommerville SM et al. (2006), CC BY, via PubMed Central (PMC1698139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1698139>. Published caption: "The radiological appearance of her right hip following previous TB, arthrodesis, subsequent lymphoma, and radiotherapy—and there is now a radiation induced sarcoma involving the right hemiplevis! Note that the left hip is normal."
+
+## rad1-2612262158f09-028
+- Image rocov2-train-003712: Papathanassiou ZG et al. (2011), CC BY, via PubMed Central (PMC3372285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3372285>. Published caption: "T2 FAT SAT image shows a heterogeneous lesion containing hyperintense peripheral areas. Medullar invasion is evident (white arrow). A coexisting popliteal cyst is also present (asterisk). Proposed drawing of the growth of the tumor, explaining the images."
+
+## rad1-2612262158f09-047
+- Image rocov2-train-026111: Rouhani A et al. (2010), CC BY, via PubMed Central (PMC2894015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2894015>. Published caption: "CT scan of 5 week old anterior shoulder dislocation in a 65 year old woman And Forward flexion after 1 year."
+
+## rad1-2612262158f09-061
+- Image rocov2-valid-009876: Chang CY et al. (2022), CC BY, via PubMed Central (PMC9283187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283187>. Published caption: "Case 2. Enostosis. 68-year-old female presents with right pelvic pain after a fall. Coronal CT image shows a densely sclerotic lesion (arrow) with spiculated margins in the proximal femur with mean density = 1644 HU"
+
+## rad1-2612262158f09-063
+- Image rocov2-train-013896: Edison MN et al. (2016), CC BY, via PubMed Central (PMC5010379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010379>. Published caption: "Radiograph of the Right Shoulder in this 28-Year-Old Female with Rheumatoid Arthritis. There are numerous periarticular joint erosions (arrows) and joint space narrowing which is consistent with diagnosis of with rheumatoid arthritis."
+
+## rad1-2612262158f09-068
+- Image rocov2-train-032137: Mautone M et al. (2017), CC BY, via PubMed Central (PMC6159173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159173>. Published caption: "Radiograph of the left foot of a 63-year-old female demonstrates isolated destruction of the navicular (arrow) with remaining tarsal bones demonstrated to be intact. Features are consistent with established navicular osteonecrosis (Mueller–Weiss syndrome)."
+
+## rad1-2612262158f09-069
+- Image rocov2-valid-006679: Luu T et al. (2022), CC BY, via PubMed Central (PMC8749209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749209>. Published caption: "White arrow shows the progressive erosive changes at the right sternoclavicular joint with erosions involving the distal clavicle and adjacent sternum, consistent with acute osteomyelitis of the sternoclavicular joint."
+
+## rad1-2612262158f09-093
+- Image rocov2-train-042658: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Patellar tendinopathy after autograft. Sagittal proton density with fat saturation image shows tendinopathy of patellar tendon (arrows) with increased signal intensity and increased anteroposterior diameter of the tendon, and oedema of the HFP"
+
+## rad1-2612262158f09-096
+- Image rocov2-train-052850: Leroux J et al. (2015), CC BY, via PubMed Central (PMC4620820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620820>. Published caption: "Axial T1 weighted with gadolinium of the pelvis. Hyperintense signal of ilium and sacrum on each side of the right sacroiliac joint and effusion (more noticeable at the anterior aspect of the sacroiliac joint) are typical of sacroiliitis."

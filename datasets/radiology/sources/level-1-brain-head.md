@@ -2071,3 +2071,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-095
 - Image rocov2-train-031434: Naidoo P et al. (2018), CC BY, via PubMed Central (PMC6080966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080966>. Published caption: "Unenhanced CT axial image demonstrates extensive subarachnoid haemorrhage with blood filling the central basal cisterns, bilateral Sylvian fissures and the anterior inter-hemispheric fissure with associated early hydrocephalus"
+
+## rad1-2612262158f09-003
+- Image rocov2-valid-003372: Bagheri S et al. (2022), CC BY, via PubMed Central (PMC9001837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001837>. Published caption: "CT of the head/brain without contrast showing a large left frontal intraparenchymal hematoma measuring up to 5.7cm with surrounding edema and intraventricular hemorrhage within the lateral, third, and fourth ventricles. CT, computed tomography."
+
+## rad1-2612262158f09-004
+- Image rocov2-train-057273: Khan AM et al. (2020), CC BY, via PubMed Central (PMC7779152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7779152>. Published caption: "Axial FLAIR T2-weighted image of the patient’s hemisphere, showing hypointense to hyperintense irregular mass with parenchymal involvement and perilesional vasogenic edema (black arrows). The mass was causing midline shift, and mild dilation of the contralater"
+
+## rad1-2612262158f09-017
+- Image rocov2-valid-004648: Wong J et al. (2022), CC BY, via PubMed Central (PMC9375518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375518>. Published caption: "An axial, T2 magnetic resonance image showing extensive bilateral posterior cerebral artery territory infarcts involving the cerebellar hemispheres and medial occipital lobes. This is complicated by haemorrhagic transformation in the bilateral cerebellar hemis"
+
+## rad1-2612262158f09-040
+- Image rocov2-train-005712: Borcheni M et al. (2021), CC BY, via PubMed Central (PMC8038648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038648>. Published caption: "CT scan of the head without contrast. The image demonstrates small amounts of acute intraparenchymal hemorrhage in the right temporal and frontal lobes (yellow arrows) with a large area of associated edema below (white arrow)CT: computed tomography"
+
+## rad1-2612262158f09-053
+- Image rocov2-train-007023: El-Sheikh S et al. (2018), CC BY, via PubMed Central (PMC6318117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318117>. Published caption: "Follow-up magnetic resonance imaging (MRI) three months after discharge, showing loss of volume and encephalomalacia in the right and left occipital region representing sequelae of previous infarction"
+
+## rad1-2612262158f09-055
+- Image rocov2-train-055191: Uzilov AV et al. (2017), CC BY, via PubMed Central (PMC5411693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5411693>. Published caption: "Pituitary magnetic resonance imaging (MRI) coronal image confirmed a right-sided sellar hypointensity consistent with a 4-mm pituitary adenoma."
+
+## rad1-2612262158f09-066
+- Image rocov2-train-010464: Kyaw K et al. (2017), CC BY, via PubMed Central (PMC5757095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5757095>. Published caption: "CT scan of the brain without contrast showing an infarct in the left occipital lobe."

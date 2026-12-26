@@ -4465,3 +4465,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-097
 - Image rocov2-train-042689: Tryfon S et al. (2009), CC BY, via PubMed Central (PMC2644318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644318>. Published caption: "Chest retro-anterior radiograph showing a large right-sided pleural effusion without lung parenchymal disorders."
+
+## rad1-2612262158f09-006
+- Image rocov2-train-033639: Kaykisiz EK et al. (2018), CC BY, via PubMed Central (PMC6317387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6317387>. Published caption: "Pulmonary CT angiography with contrast demonstrates hypodense filling defect within the rigt main pulmonary artery consistent with pulmonary embolism"
+
+## rad1-2612262158f09-008
+- Image rocov2-train-017192: Huang H et al. (2014), CC BY, via PubMed Central (PMC3914364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914364>. Published caption: "Patient with pulmonary fibrosis had positive ANCA at her initial screening: A 64-year-old woman complained of cough and exertional dyspnea. She had UIP-pattern on chest CT: reticular opacities and honeycombing with basal and peripheral distribution. But her AN"
+
+## rad1-2612262158f09-010
+- Image rocov2-valid-006532: Song IH (2021), CC BY, via PubMed Central (PMC8678022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8678022>. Published caption: "A chest x-ray followed up after the onset of symptoms such as severe breathing difficulties and cough with foamy sputum. A newly developed ill-defined consolidation is observed in the left lung."
+
+## rad1-2612262158f09-018
+- Image rocov2-train-052742: Comninos AN et al. (2018), CC BY, via PubMed Central (PMC5930219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5930219>. Published caption: "High‐resolution computed tomography (HRCT) chest showing progressive replacement of lung parenchyma with multiple cysts, and proliferation of abnormal smooth‐muscle cells, in a process termed lymphangioleiomyomatosis (LAM)."
+
+## rad1-2612262158f09-022
+- Image rocov2-valid-002107: Dewi DK et al. (2022), CC BY, via PubMed Central (PMC8892018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8892018>. Published caption: "A chest radiograph revealed cardiomegaly without signs of pulmonary congestion, right bronchopneumonia."
+
+## rad1-2612262158f09-027
+- Image rocov2-train-047647: Luo Y et al. (2013), CC BY, via PubMed Central (PMC3759280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759280>. Published caption: "Post-treatment CT result suggests bilateral pleural effusions were largely not evident, however soft masses surrounding the vertebrae still exist. On March, 6, 2011, the CT scan was performed following treatment. The left arrow indicated a rounded soft tissue "
+
+## rad1-2612262158f09-031
+- Image rocov2-valid-008313: Qureshi IA et al. (2022), CC BY, via PubMed Central (PMC9010009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010009>. Published caption: "Chest X-ray in AP position showing a magnified cardiac silhouette and moderate right-sided pleural effusion noted with possible underlying atelectasis. There is perihilar congestion with a prominence of upper lobe vessels noted."
+
+## rad1-2612262158f09-035
+- Image rocov2-valid-004576: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8559581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559581>. Published caption: "CT chest with IV contrast. Select axial chest CT image of the same patient shows multiple cavitary septic embolic within the left lung (black arrows) along with a small pneumothorax (*) and small left pleural effusion. Airspace consolidation in the right lung "
+
+## rad1-2612262158f09-036
+- Image rocov2-train-001042: Allen CM et al. (2010), CC BY, via PubMed Central (PMC2954374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954374>. Published caption: "Bronchogenic carcinoma. Radiographic appearances are similar to ordinary lung cancer, except that lesions tend to be more peripheral and in the upper lobes as in this case (black arrow). Note the right hilar lymphadenopathy (white arrow)"
+
+## rad1-2612262158f09-043
+- Image rocov2-valid-005746: Łyżwa E et al. (2022), CC BY, via PubMed Central (PMC9406696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406696>. Published caption: "High-resolution computed tomography of the lungs (2015) shows numerous, small, well-defined nodules with a perilymphatic distribution and consolidations in the lung periphery (arrow)."
+
+## rad1-2612262158f09-045
+- Image rocov2-valid-009167: Thieß HM et al. (2022), CC BY, via PubMed Central (PMC8796096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796096>. Published caption: "67-year-old male patient with suspected and ultimately confirmed SARS-CoV-2 infection, who presented with fever, dry cough, dyspnea, headaches, and myalgia. Chest CT revealed peripherally accentuated ground-glass opacities (white arrow) and consolidations (bla"
+
+## rad1-2612262158f09-054
+- Image rocov2-train-023140: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "A frontal chest radiograph showing a left–upper-lobe atelectasis. The radiograph reveals hazy opacification of the left hilum, elevation of the left hilum, near-horizontal course of the left main bronchus, posterior leftward rotation of the heart and the Lufts"
+
+## rad1-2612262158f09-076
+- Image rocov2-train-015123: Bandyopadhyay D et al. (2014), CC BY, via PubMed Central (PMC5649746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649746>. Published caption: "Chest X-ray on admission showed bilateral perihilar haziness and fluid in right transverse fissure consistent with pulmonary edema."
+
+## rad1-2612262158f09-079
+- Image rocov2-train-002516: Sahratov H et al. (2018), CC BY, via PubMed Central (PMC6037625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037625>. Published caption: "Computed tomography image of the inflammatory myofibroblastic tumor, invading the left atrium. White thick arrow: left atrial wall invaded by the tumor; black thin line: left ventricular wall; area surrounded by the black thick line: inflammatory myofibroblast"
+
+## rad1-2612262158f09-081
+- Image rocov2-train-014827: Vanhomwegen C et al. (2021), CC BY, via PubMed Central (PMC8054231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054231>. Published caption: "CT scan after 2 weeks of hospitalisation. In comparison with the initial CT scan, ground glass opacities have been replaced by much more extensive consolidation lesions, especially predominant at the bases. Majoration of bilateral consolidations present in the"
+
+## rad1-2612262158f09-084
+- Image rocov2-train-042224: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Pulmonary hemorrhage: thin section CT shows diffuse bilateral parahilar GGO without round configuration"
+
+## rad1-2612262158f09-091
+- Image rocov2-train-036823: Malik B et al. (2021), CC BY, via PubMed Central (PMC8047761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047761>. Published caption: "High-resolution CT of the chest (coronal view) at week 16: after five weeks of pirfenidone therapy, there is mild bronchiectasis. There is no reticular nodular density or significant ground-glass opacity.Yellow arrows show bronchiectasis"
+
+## rad1-2612262158f09-094
+- Image rocov2-train-025394: Kunihiro Y et al. (2021), CC BY, via PubMed Central (PMC8093369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093369>. Published caption: "A 61-year-old woman with drug-induced pneumonia under chemotherapy for colon cancer. High-resolution computed tomography shows ground-glass attenuation with outer distribution and thickening of the interlobular septum (arrows)"
+
+## rad1-2612262158f09-095
+- Image rocov2-train-043342: Dunn R et al. (2011), CC BY, via PubMed Central (PMC3184040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3184040>. Published caption: "Computed tomography scan of the chest performed on hospital day three revealing bilateral, peripheral reticulonodular opacities consistent with septic pulmonary emboli."
+
+## rad1-2612262158f09-098
+- Image rocov2-train-028530: Pereira A et al. (2015), CC BY, via PubMed Central (PMC4430640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4430640>. Published caption: "Chest X-ray showing enlargement of the mediastinum, consistent with tuberculous abscess mass."
+
+## rad1-2612262158f09-099
+- Image rocov2-train-031302: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Female patient, 76 years old. MDCT shows air bronchogram between opacity with ground-glass attenuation and some consolidation foci associated with bronchial wall thickening and distortion (arrowhead). Positive RT-PCR for SARS-CoV-2."
+
+## rad1-2612262158f09-100
+- Image rocov2-valid-009041: Berrichi S et al. (2021), CC BY, via PubMed Central (PMC8504072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504072>. Published caption: "Axial lung window showing ground-glass opacities with interlobular septal thickening realizing a crazy paving pattern, as well as right lung peripheral pulmonary consolidation.SARS-Cov-2 RT-PCR positive, CT findings consistent with COVID-19 pneumonia CO-RADS 6"

@@ -1381,3 +1381,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-100
 - Image rocov2-train-044137: Crönlein M et al. (2015), CC BY, via PubMed Central (PMC4511249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4511249>. Published caption: "Second CT scan after ICU admission with coronal reconstructions of the bilateral ICA dissection. “String sign” indicated with an arrow."
+
+## rad1-2612262158f09-002
+- Image rocov2-train-052356: Debnam JM (2011), CC BY, via PubMed Central (PMC3108502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108502>. Published caption: "Left facial abscess: (a) Axial contrast-enhanced CT (soft tissue window) shows an abscess (arrow) of the left face. This is characterized by a peripherally enhancing fluid collection with a small focus of air and adjacent soft tissue swelling."
+
+## rad1-2612262158f09-049
+- Image rocov2-test-004348: Ho CY et al. (2021), CC BY, via PubMed Central (PMC8774763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774763>. Published caption: "Axial CT view of an intubated patient with concurrent acute epiglottitis and multiple deep neck infections. Abscesses were detected in the parapharyngeal space and submandibular space. Arrow: endotracheal tube insertion; arrowhead: swollen and inflammatory epi"
+
+## rad1-2612262158f09-052
+- Image rocov2-train-028031: Touati MM et al. (2015), CC BY, via PubMed Central (PMC4501291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4501291>. Published caption: "Coronal T1-weighted magnetic resonance image of the facial area showing an invasive tumor occupying her right infratemporal fossa and maxillary sinus with irregular boundaries, heterogeneous intermediary signal at T1 weight, with sphenoidal, ethmoidonasal, nas"
+
+## rad1-2612262158f09-070
+- Image rocov2-test-005253: Kramer JA et al. (2022), CC BY, via PubMed Central (PMC9182128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9182128>. Published caption: "CT of the neck with IV contrast: acute sialadenitis of the right submandibular gland with mildly dilated intra and extraglandular inflamed ducts without visualization of radiopaque calculi (see arrow).CT: computed tomography; IV: intravenous"
+
+## rad1-2612262158f09-074
+- Image rocov2-train-046023: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "Complete lens dislocation in a man with a history of ocular trauma. Axial US image shows the dislocated lens (arrow), which lies entirely within the vitreous. Membranes from associated vitreous haemorrhage can also be seen"
+
+## rad1-2612262158f09-083
+- Image rocov2-train-004991: Froelich NT et al. (2019), CC BY, via PubMed Central (PMC6433455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6433455>. Published caption: "CT of lytic lesion concerning for eosinophilic granuloma (EG) or hematologic malignancy (HM).Sharply defined lytic lesion zygomatic process of the left frontal bone forming the superolateral wall of the left orbit with intraorbital extension; also extension to"
+
+## rad1-2612262158f09-090
+- Image rocov2-train-044287: Ahmad Sarji S et al. (2006), CC BY, via PubMed Central (PMC3097612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097612>. Published caption: "Fungal sinusitis of a four-year-old girl with myeloid leukaemia. CT of the sinuses revealed opacification of the maxillary sinuses with bone destruction of the medial wall. Mucor species was isolated from maxillary sinus washout."

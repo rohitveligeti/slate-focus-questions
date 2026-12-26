@@ -838,3 +838,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-096
 - Image rocov2-train-030043: Özdemir M et al. (2021), CC BY, via PubMed Central (PMC8008460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008460>. Published caption: "Anteroposterior full-length radiographic view of the spine. There is S-shape scoliosis with the upper curve convex to the right and the lower curve convex to the left. There are also vertebral end-plate irregularities and narrowed disc spaces as evidence of de"
+
+## rad1-2612262158f09-015
+- Image rocov2-test-006815: Anderson DJ et al. (2022), CC BY, via PubMed Central (PMC9364427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364427>. Published caption: "Full-body MRI showing the largest nerve sheath tumor at the level of T7T2 hyperintense paraspinal non-enhancing lesions on the left from levels T4-T8. The largest is at the T7 level and measures 2.0 x 1.4 cm, previously 2.2 x 1.9 cm."
+
+## rad1-2612262158f09-038
+- Image rocov2-train-038463: Guerrero DM et al. (2020), CC BY, via PubMed Central (PMC7489780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489780>. Published caption: "MRI of thoracolumbar area.Image shows abnormal enhancement at level T12-L1 consistent with discitis and osteomyelitis."
+
+## rad1-2612262158f09-048
+- Image rocov2-train-013352: Eden JK et al. (2020), CC BY, via PubMed Central (PMC7527007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527007>. Published caption: "Sagittal T1W MRI of the thoraco-lumbar spine demonstrating widespread vertebral marrow deposits and associated multiple wedge fractures of varying severity throughout the thoracic and lumbar spine. Multiple soft tissue deposits in the subcutaneous fat overlyin"
+
+## rad1-2612262158f09-080
+- Image rocov2-test-009948: Tieppo Francio V et al. (2022), CC BY, via PubMed Central (PMC8950403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8950403>. Published caption: "Lumbar spine magnetic resonance T1 image (MRI) with yellow arrows demonstrating superior endplate vertebral compression fractures of the L1, L2 and L4. In particular, the prominent bone marrow edema of the L4 vertebral endplate is consistent with an acute/suba"

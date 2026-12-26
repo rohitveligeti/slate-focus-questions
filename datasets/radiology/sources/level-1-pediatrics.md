@@ -571,3 +571,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621588e7-062
 - Image rocov2-train-026919: Ahn HS et al. (2010), CC BY, via PubMed Central (PMC2828430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2828430>. Published caption: "Imaging findings are shown for a subcapsular hematoma in a one-day old infant. An abdominal sonogram shows a cystic mass containing an internal thin septum with compression of the liver parenchyma in the right lobe of liver (arrow)."
+
+## rad1-2612262158f09-029
+- Image rocov2-train-004781: Valayannopoulos V et al. (2010), CC BY, via PubMed Central (PMC2873242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873242>. Published caption: "Rapidly progressing 8-year old male MPS VI patient: radiograph of spinal column showing abnormal development of vertebral bodies, paddle-shaped widened ribs and short, thick irregular clavicles, lordosis, kyphosis and scoliosis."
+
+## rad1-2612262158f09-039
+- Image rocov2-train-031613: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 12-day-old newborn with prenatally diagnosed right kidney cysts underwent an abdominal MRI examination. Coronal plane T2W MR image shows multiple cysts completely replacing the right kidney parenchyma (arrows). There was no discernible renal parenchyma aside"
