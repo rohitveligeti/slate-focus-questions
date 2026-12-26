@@ -5263,3 +5263,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-095
 - Image rocov2-train-006848: Khalid I et al. (2009), CC BY, via PubMed Central (PMC2783053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783053>. Published caption: "Computed tomographic (CT) scan. Non-contrast CT scan showing diffuse bilateral ground-glass opacities."
+
+## rad1-261226232471b-003
+- Image rocov2-train-014989: Adhikari R et al. (2021), CC BY, via PubMed Central (PMC8435398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435398>. Published caption: "Computerized tomography of chest showing pneumomediastinum (axial view)."
+
+## rad1-261226232471b-011
+- Image rocov2-train-053146: Inafuku K et al. (2016), CC BY, via PubMed Central (PMC4969969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969969>. Published caption: "Computed tomography image. The chest computed tomography image shows an irregular mass in the S1 segment of the right lung"
+
+## rad1-261226232471b-015
+- Image rocov2-train-002504: Myers SD et al. (2021), CC BY, via PubMed Central (PMC8451524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451524>. Published caption: "CTA of chest showing high density material in the vertebral column and subsegmental pulmonary artery of the right lower lobe.CTA: computed tomography angiography"
+
+## rad1-261226232471b-020
+- Image rocov2-train-005671: Sharma S et al. (2020), CC BY, via PubMed Central (PMC7462649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7462649>. Published caption: "Axial image of the CT scan of chest at the level of nipples shows a large right breast mass (red circle) and right hilar lymphadenopathy (blue arrow)"
+
+## rad1-261226232471b-026
+- Image rocov2-test-009191: Mayekar MV et al. (2022), CC BY, via PubMed Central (PMC9587383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587383>. Published caption: "High-resolution computerized tomography (HRCT) of the thorax (lung window) showing multiple cavitary lesions in more in the right middle lobe and the left upper lobe (red arrows)"
+
+## rad1-261226232471b-027
+- Image rocov2-train-056082: Weber T et al. (2012), CC BY, via PubMed Central (PMC3790599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3790599>. Published caption: "Chest X-ray showing hyperinflated lungs and a discrete subcutaneous emphysema at the neck and the upper mediastinum (arrows)."
+
+## rad1-261226232471b-049
+- Image rocov2-train-043902: Solsi A et al. (2020), CC BY, via PubMed Central (PMC7489790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489790>. Published caption: "Chest X-ray depicting a predominantly right lower lung infiltrate (yellow arrow) concerning for a developing infectious process."
+
+## rad1-261226232471b-053
+- Image rocov2-valid-001041: Beji H et al. (2022), CC BY, via PubMed Central (PMC9027349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027349>. Published caption: "CT scan in the sagittal plane showing a moderately enhancing mediastinal mass displacing the esophagus in its middle third (white arrow)."
+
+## rad1-261226232471b-055
+- Image rocov2-test-008314: Khurana S et al. (2022), CC BY, via PubMed Central (PMC9217678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217678>. Published caption: "Chest CT (sagittal view) demonstrating right basilar cavitary lesion."
+
+## rad1-261226232471b-063
+- Image rocov2-train-054214: Nagano T et al. (2011), CC BY, via PubMed Central (PMC3420486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420486>. Published caption: "Computed tomography (CT) scan of the chest shows a mass opacity involving the right hilar lymph node."
+
+## rad1-261226232471b-068
+- Image rocov2-train-023111: Anyfantakis D et al. (2010), CC BY, via PubMed Central (PMC2909991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909991>. Published caption: "Chest radiograph shows a 9.0 × 8.2 cm homogenous circular opacity in the lower lobe of the right lung."
+
+## rad1-261226232471b-079
+- Image rocov2-train-026994: Gonzalez JJ et al. (2018), CC BY, via PubMed Central (PMC6037330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037330>. Published caption: "Esophageal-pulmonary fistula. Computed tomography of the chest with contrast appears to show a fistulous communication with the esophagus (black arrow) along with a right upper- lobe cavitary lesion (red arrow) with irregular wall thickening."
+
+## rad1-261226232471b-086
+- Image rocov2-train-048881: Har-Even Cohn R et al. (2020), CC BY, via PubMed Central (PMC7495865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495865>. Published caption: "CXR—bilateral opacities"
+
+## rad1-261226232471b-088
+- Image rocov2-train-023960: Melnik I et al. (2013), CC BY, via PubMed Central (PMC3884783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3884783>. Published caption: "CT scan demonstrating an enlarged lymph node in left axilla with hypodense areas."
+
+## rad1-261226232471b-090
+- Image rocov2-train-054601: Chen T et al. (2021), CC BY, via PubMed Central (PMC8052025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052025>. Published caption: "Lung ultrasonography showing a large number of B lines."
+
+## rad1-261226232471b-092
+- Image rocov2-train-036015: Kisku KH et al. (2008), CC BY, via PubMed Central (PMC2853047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853047>. Published caption: "Bronchogram showing right sided rudimentary bronchus."

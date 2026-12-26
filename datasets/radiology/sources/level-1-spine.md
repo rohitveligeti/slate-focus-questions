@@ -964,3 +964,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-088
 - Image rocov2-train-041326: Jehangir W et al. (2021), CC BY, via PubMed Central (PMC8205574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8205574>. Published caption: "PET/CT GA-68 dotatate scan showing multiple scattered metastatic lesions to the spine with subtle increase in size and conspicuity of a few sacral and lumbar lesions."
+
+## rad1-261226232471b-024
+- Image rocov2-train-035481: Celiktas M et al. (2013), CC BY, via PubMed Central (PMC3789316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789316>. Published caption: "Coronal reformatted CT: eroding areas on the posterior elements of T6 and T7 vertebrae."
+
+## rad1-261226232471b-067
+- Image rocov2-train-038537: Ozpeynirci Y et al. (2017), CC BY, via PubMed Central (PMC5807022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5807022>. Published caption: "Case 1The AP view showing a spinal dural AVF supplied by the left L1 radicular artery and opacification of the great radicular artery of Adamkiewicz (white arrow) and the draining veins (black arrow).AP: anteroposterior; AVF: arteriovenous fistula"

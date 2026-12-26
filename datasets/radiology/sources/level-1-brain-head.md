@@ -2296,3 +2296,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-072
 - Image rocov2-train-013159: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A lateral skull radiograph shows Wormian bones (arrows), widened sutures, an enlarged pituitary fossa (arrowhead), basilar invagination, and a hypoplastic frontal sinus"
+
+## rad1-261226232471b-006
+- Image rocov2-valid-008646: Lobao M et al. (2022), CC BY, via PubMed Central (PMC9161619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9161619>. Published caption: "Axial T2 FLAIR, thalamic dorsomedial bilateral symmetric hyperintensity. FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-261226232471b-012
+- Image rocov2-train-005950: Scholl AR et al. (2021), CC BY, via PubMed Central (PMC7997551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7997551>. Published caption: "Post-contrast axial T1 weighted MRI with the arrow indicating foramen of Monro. The lesion is non-contrast enhancing, a feature not typically seen in this neoplasm."
+
+## rad1-261226232471b-019
+- Image rocov2-valid-000889: Ghogare AS et al. (2021), CC BY, via PubMed Central (PMC8786577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786577>. Published caption: "CT Brain showing bilateral basal ganglia whitish calcification (indicated by the colored arrows)."
+
+## rad1-261226232471b-030
+- Image rocov2-train-040588: Yakut N et al. (2015), CC BY, via PubMed Central (PMC4689728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689728>. Published caption: "Preoperative cranial MRI showed a 39 × 34 mm mass lesion"
+
+## rad1-261226232471b-036
+- Image rocov2-train-008440: Koning MV et al. (2014), CC BY, via PubMed Central (PMC4168984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4168984>. Published caption: "Computed tomography scan of the cerebrum displayed fully calcified auricles."
+
+## rad1-261226232471b-043
+- Image rocov2-test-000336: Wang T et al. (2022), CC BY, via PubMed Central (PMC9500521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500521>. Published caption: "Brain MRI: Diffusion-weighted images reveal a focal ischemic stroke in the dorsal pons (arrows)."
+
+## rad1-261226232471b-045
+- Image rocov2-train-026345: Ibekwe E et al. (2018), CC BY, via PubMed Central (PMC6162841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6162841>. Published caption: "Axial CT head demonstrating lytic bone lesion (indicated by red triangle) within the right side of the clivus adjacent to Dorello’s canal likely accounting for the patient’s 6th nerve palsy."
+
+## rad1-261226232471b-046
+- Image rocov2-test-002252: Gaisinskaya P et al. (2022), CC BY, via PubMed Central (PMC9270101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270101>. Published caption: "MRI brain revealing 1.4 cm mass at the posterior margin of Meckel’s cave (arrow)"
+
+## rad1-261226232471b-085
+- Image rocov2-train-000575: Taous A et al. (2016), CC BY, via PubMed Central (PMC4885705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4885705>. Published caption: "Magnetic resonance imaging. Gadolinium-enhanced axial T1 image showing a meningeal enhancement at the left parietal lobe"

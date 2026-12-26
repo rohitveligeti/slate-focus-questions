@@ -673,3 +673,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-055
 - Image rocov2-train-014341: Karber B et al. (2016), CC BY, via PubMed Central (PMC5002298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002298>. Published caption: "Abdominal X-ray, day of life 1: distended abdomen with centralization of bowel loops showing massive ascites."
+
+## rad1-261226232471b-039
+- Image rocov2-train-053116: Tang L et al. (2014), CC BY, via PubMed Central (PMC4009279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009279>. Published caption: "VCUG, 6 months of age: dilated atretic right ureter with high grade vesicoureteral reflux (arrow), high grade vesicoureteral reflux into tortuous left ureter that lies to the left of midline (block arrow), and the dilated left collecting system with blunting o"
+
+## rad1-261226232471b-040
+- Image rocov2-train-032548: Al-Shawwa B et al. (2008), CC BY, via PubMed Central (PMC2442605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2442605>. Published caption: "Proximal esophagus with blind pouch. A catheter is present for contrast."
+
+## rad1-261226232471b-083
+- Image rocov2-train-007237: Ayadi ID et al. (2015), CC BY, via PubMed Central (PMC4561136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561136>. Published caption: "Skull: poor mineralization, wormian bones"
+
+## rad1-261226232471b-094
+- Image rocov2-train-020969: Nael A et al. (2014), CC BY, via PubMed Central (PMC3934455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3934455>. Published caption: "Chest X-ray shows chest soft tissue calcification (arrow heads) and calcification along the left upper arm blood vessels (arrows)."

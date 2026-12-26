@@ -1597,3 +1597,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-074
 - Image rocov2-train-046162: Nguyen L et al. (2021), CC BY, via PubMed Central (PMC8502013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502013>. Published caption: "Lateral view radiograph of soft tissue of neck demonstrating severely narrowed airway (arrow)"
+
+## rad1-261226232471b-001
+- Image rocov2-train-039758: Katge F et al. (2013), CC BY, via PubMed Central (PMC3710607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3710607>. Published caption: "IOPA showing metallic screw in the pulp chamber of #84 with intact pulpal floor."
+
+## rad1-261226232471b-004
+- Image rocov2-train-000321: Sharma G et al. (2014), CC BY, via PubMed Central (PMC4897045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4897045>. Published caption: "Panoramic radiograph depicting transmigrant mandibular left canine with enlarged follicle space showing Type 4 transmigration pattern (case 16). Overretained left maxillary and mandibular canines are present."
+
+## rad1-261226232471b-022
+- Image rocov2-train-043808: Al Feghali KA et al. (2015), CC BY, via PubMed Central (PMC4726268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4726268>. Published caption: "Contrast-enhanced computed tomography scan. Coronal cut showing the lesion eroding the bilateral lamina papyracea and the cribriform plate and encroaching on the medial recti muscles."
+
+## rad1-261226232471b-028
+- Image rocov2-train-059165: Halabi H et al. (2016), CC BY, via PubMed Central (PMC4745912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745912>. Published caption: "CT scan of the paranasal sinuses showing complete opacification of the maxillary sinuses (MS) bilaterally and some of the ethmoid air cells (arrow) including the sphenoid sinuses. There is also obliteration of the osteomeatal complexes bilaterally."
+
+## rad1-261226232471b-029
+- Image rocov2-train-026403: Martines F et al. (2014), CC BY, via PubMed Central (PMC4145834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145834>. Published caption: "Coronal computed tomography scan showing the interruption of the sinus floor (black arrow) corresponding to alveolar process secondary to tooth extraction."
+
+## rad1-261226232471b-033
+- Image rocov2-train-047130: Reddy GS et al. (2014), CC BY, via PubMed Central (PMC4003779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4003779>. Published caption: "Orthopantomograph revealing radioopaque lesion in the right mandibular angle region involving the impacted second molar."
+
+## rad1-261226232471b-035
+- Image rocov2-train-040709: Povlow MR et al. (2021), CC BY, via PubMed Central (PMC8281787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281787>. Published caption: "FDG-18 PET MIP image showing intense radiotracer uptake in left parotid space mass (black arrow). The additional sites of radiotracer uptake in left level II cervical lymph nodes (black circle) consistent with nodal involvement.The patient information at the t"
+
+## rad1-261226232471b-054
+- Image rocov2-test-005320: Beumer LJ et al. (2022), CC BY, via PubMed Central (PMC8719794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8719794>. Published caption: "Multiple radiopacities (arrows) are located near the hilum of the submandibular gland."
+
+## rad1-261226232471b-056
+- Image rocov2-train-017384: Matsuda H et al. (2020), CC BY, via PubMed Central (PMC7683612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683612>. Published caption: "Preoperative CT scan. Air bubbles (arrow) are visible in the vestibule."
+
+## rad1-261226232471b-057
+- Image rocov2-train-056682: Fekonja A et al. (2015), CC BY, via PubMed Central (PMC4362608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4362608>. Published caption: "Hypodontia of both lower second premolars (persistent deciduous second molars)."
+
+## rad1-261226232471b-066
+- Image rocov2-train-033836: Al-Ogaili Z et al. (2014), CC BY, via PubMed Central (PMC3930031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3930031>. Published caption: "Axial contrast enhanced CT scan at the level of true vocal cords showing bilateral solid paraglottic masses (arrows) narrowing the laryngeal lumen (asterisk)."
+
+## rad1-261226232471b-069
+- Image rocov2-valid-008682: Warda F et al. (2022), CC BY, via PubMed Central (PMC8794687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794687>. Published caption: "Enhanced axial computed tomography image at the level of the upper trachea demonstrating a large thyroid mass (red asterisks) resulting in compression and right lateral displacement of the trachea (white asterisk)."
+
+## rad1-261226232471b-070
+- Image rocov2-train-010711: Jahandideh H et al. (2020), CC BY, via PubMed Central (PMC7752441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752441>. Published caption: "IV contrast T1‐weighted MRI. nonenhancing mass in left anterior part of the nasal septum"
+
+## rad1-261226232471b-071
+- Image rocov2-train-042194: Psychogios G et al. (2018), CC BY, via PubMed Central (PMC5928235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5928235>. Published caption: "CT: axial scans showing a thin cleft between epiglottis and anterior osteophytes at the level of C3."
+
+## rad1-261226232471b-075
+- Image rocov2-train-044757: Zammit A et al. (2013), CC BY, via PubMed Central (PMC3671511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671511>. Published caption: "Axial CT scan with contrast at the level of T2, showing an enlarged thyroid gland, larger on the left, with tracheal deviation and inhomogeneous enhancement."
+
+## rad1-261226232471b-076
+- Image rocov2-train-048621: Mishima M et al. (2015), CC BY, via PubMed Central (PMC4627619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627619>. Published caption: "Follow-up plain computed tomography scan conducted on day 3 to screen for head injuries. The yellow-green arrowhead indicates the dilated left superior ophthalmic vein (to 4.8 mm)"
+
+## rad1-261226232471b-095
+- Image rocov2-train-011975: Ghai S et al. (2021), CC BY, via PubMed Central (PMC8446145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8446145>. Published caption: "57-Year-old female patient with 8 mm PTC with extrathyroid extension (ETE). Sagittal image of the right lobe of thyroid gland shows the hypoechoic PTC extending beyond the margin of the gland posteriorly into the perithyroid connective tissue (arrow). The pati"
+
+## rad1-261226232471b-098
+- Image rocov2-train-000400: Loh TL et al. (2014), CC BY, via PubMed Central (PMC4190691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190691>. Published caption: "CT scan 6 months post-op, showing haemorrhagic node and level V lymphadenopathy (arrow)."
+
+## rad1-261226232471b-099
+- Image rocov2-train-036003: Bansal M et al. (2014), CC BY, via PubMed Central (PMC4335117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4335117>. Published caption: "OPG X-ray revealed multiple radiolucent lesions and foating teeth"

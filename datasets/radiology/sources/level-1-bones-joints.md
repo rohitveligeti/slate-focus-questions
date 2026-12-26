@@ -2686,3 +2686,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-092
 - Image rocov2-train-020221: Blaas LS et al. (2020), CC BY, via PubMed Central (PMC7738585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7738585>. Published caption: "Radiograph of patient with painful nonunion."
+
+## rad1-261226232471b-005
+- Image rocov2-train-006947: Lim WY et al. (2020), CC BY, via PubMed Central (PMC7412821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7412821>. Published caption: "Brachydactyly and cone shaped epiphyses seen in patient which is characteristic of ACRDYS"
+
+## rad1-261226232471b-007
+- Image rocov2-train-028577: Loya R et al. (2017), CC BY, via PubMed Central (PMC5403326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5403326>. Published caption: "Right hip radiograph. Anteroposterior (AP) radiograph of the right hip demonstrating large, dense, lobulated calcifications in a periarticular distribution (arrow)."
+
+## rad1-261226232471b-009
+- Image rocov2-train-028531: K C KM et al. (2020), CC BY, via PubMed Central (PMC7775020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7775020>. Published caption: "Antero-posterior view of knee joint showing multiple pieces of broken stainless steel wires and K wires."
+
+## rad1-261226232471b-013
+- Image rocov2-train-044461: Samanta DR et al. (2015), CC BY, via PubMed Central (PMC4553198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4553198>. Published caption: "Contrast enhanced CT scan showing huge scapular swelling."
+
+## rad1-261226232471b-014
+- Image rocov2-train-039742: Williams JL et al. (2020), CC BY, via PubMed Central (PMC7434258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434258>. Published caption: "Magnetic resonance imaging of the right humerus demonstrates a large, heterogeneous mass (arrow) adjacent to the right humeral neck and head, which extends peripherally into the soft tissues, representing malignancy. Arrowhead denotes the normal humeral head."
+
+## rad1-261226232471b-021
+- Image rocov2-test-008513: Lv H et al. (2022), CC BY, via PubMed Central (PMC8943936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943936>. Published caption: "MRI T1 weighted image (sagittal view) showed a hypointense to isointense mass in the left popliteal fossa"
+
+## rad1-261226232471b-038
+- Image rocov2-train-010217: Scheyerer MJ et al. (2014), CC BY, via PubMed Central (PMC4022160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022160>. Published caption: "Illustration of a femoral bump seen on a radiograph (arrow, marked area). It is defined as an aspherical part of the femoral head-neck junction."
+
+## rad1-261226232471b-051
+- Image rocov2-test-008413: Samelis PV et al. (2022), CC BY, via PubMed Central (PMC9477511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477511>. Published caption: "Anteroposterior x-ray view in a 3-year-old girl with bilateral congenital hallux varus. The level of the deformity is at the first metatarsophalangeal joint (yellow arrows). The intermetatarsal angle is normal (asterisk)"
+
+## rad1-261226232471b-052
+- Image rocov2-train-025739: Maraqa TI et al. (2017), CC BY, via PubMed Central (PMC5773274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773274>. Published caption: "Pelvic X-ray. Anterior-posterior (AP) pelvis X-ray demonstrating metallic bullet fragments (arrows) overlying the superior medial right thigh."
+
+## rad1-261226232471b-072
+- Image rocov2-train-008863: Dieckmann R et al. (2014), CC BY, via PubMed Central (PMC4067112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4067112>. Published caption: "Aseptic loosening of the cemented stem in patient no. 5."
+
+## rad1-261226232471b-084
+- Image rocov2-train-042273: Tonogai I et al. (2021), CC BY, via PubMed Central (PMC8010456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010456>. Published caption: "Lateral plain radiographic view of the left ankle obtained preoperatively showing the enlarged posterior talar process in the posterior ankle."

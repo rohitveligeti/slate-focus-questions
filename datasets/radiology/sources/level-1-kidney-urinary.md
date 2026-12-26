@@ -1852,3 +1852,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-091
 - Image rocov2-train-019988: Weber-Donat G et al. (2010), CC BY, via PubMed Central (PMC2829891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829891>. Published caption: "Ultrasonography shows thickening of the wall of the urinary bladder."
+
+## rad1-261226232471b-010
+- Image rocov2-train-048346: Daha SK et al. (2019), CC BY, via PubMed Central (PMC7580416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580416>. Published caption: "Axial view of CT showing the right kidney in the thoracic cavity near the pericardial region along with bowel loops."
+
+## rad1-261226232471b-016
+- Image rocov2-test-005206: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "A 47-year-old male. Coronal post-contrast CT scan shows diffuse thickening of the bladder wall (arrow) and dilated left proximal ureter (arrowheads). Urinary TB"
+
+## rad1-261226232471b-042
+- Image rocov2-train-015980: Singh M et al. (2021), CC BY, via PubMed Central (PMC7932046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7932046>. Published caption: "Left superior renal mass"
+
+## rad1-261226232471b-087
+- Image rocov2-train-021593: Priyadarshi V et al. (2014), CC BY, via PubMed Central (PMC4090822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090822>. Published caption: "Figure 1: CECT showing large heterogeneous enhancing bladder mass arising from left lateral wall of the urinary bladder."
+
+## rad1-261226232471b-093
+- Image rocov2-train-032621: Holm J et al. (2012), CC BY, via PubMed Central (PMC3439942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3439942>. Published caption: "Abdominal CT scan showing large bilateral adrenal masses of homogenous appearance. No other pathology was demonstrated."
+
+## rad1-261226232471b-096
+- Image rocov2-test-005618: Brock GM et al. (2022), CC BY, via PubMed Central (PMC9363503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9363503>. Published caption: "Bladder ultrasound demonstrating echogenic gas in the bladder wall."

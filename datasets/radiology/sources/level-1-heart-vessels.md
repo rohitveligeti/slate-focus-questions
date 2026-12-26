@@ -3583,3 +3583,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-079
 - Image rocov2-train-016746: Kehrl T et al. (2015), CC BY, via PubMed Central (PMC4644046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644046>. Published caption: "Parasternal long axis view showing double left atrium (arrow)."
+
+## rad1-261226232471b-018
+- Image rocov2-train-047603: Durrance RJ et al. (2019), CC BY, via PubMed Central (PMC6681595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6681595>. Published caption: "Chest X-ray of the patient on admission demonstrating markedly enlarged cardiac silhouette with “water-bottle” appearance."
+
+## rad1-261226232471b-025
+- Image rocov2-train-008214: Mowafy A et al. (2021), CC BY, via PubMed Central (PMC8289394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289394>. Published caption: "CT angiogram of the chest demonstrating the descending aorta double lumen"
+
+## rad1-261226232471b-034
+- Image rocov2-test-007903: Caivano D et al. (2021), CC BY, via PubMed Central (PMC8706728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8706728>. Published caption: "Echocardiographic image. Right parasternal short axis view at the heart base showing a large hyperechoic mural vegetation (⁎) between tricuspid (TV) and pulmonic (PV) valves in the right ventricle outflow tract (RVOT). Ao, aorta; e, orientation marker; scale 5"
+
+## rad1-261226232471b-058
+- Image rocov2-train-056924: Roldan CJ et al. (2015), CC BY, via PubMed Central (PMC4644031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644031>. Published caption: "Portable chest radiograph showing a central line inserted in the left subclavian vein, catheter located at persistent left-sided superior vena cava (arrow). Patient was unaware of his congenital variant. He was always asymptomatic during line placement."
+
+## rad1-261226232471b-073
+- Image rocov2-train-011114: de Santis A et al. (2020), CC BY, via PubMed Central (PMC7708205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7708205>. Published caption: "Large mitral vegetation (yellow arrow) in the transesophageal echocardiography"
+
+## rad1-261226232471b-074
+- Image rocov2-valid-008133: Ghasemi-Rad M et al. (2022), CC BY, via PubMed Central (PMC9498860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498860>. Published caption: "Coronal CTA with contrast demonstrating a PSA (black arrow) arising from the left internal iliac artery."
+
+## rad1-261226232471b-077
+- Image rocov2-train-033264: Skorić B et al. (2014), CC BY, via PubMed Central (PMC4295072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4295072>. Published caption: "Subocclusive left anterior descending artery incidentally detected in an asymptomatic patient with anterior wall hypocontractility on routine echocardiographic exam 8 months after transplantation."
+
+## rad1-261226232471b-080
+- Image rocov2-train-019127: Gabsi M et al. (2021), CC BY, via PubMed Central (PMC8051224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051224>. Published caption: "right anterior oblique caudal showing critical stenotic lesion of the proximal segment in the left anterior descending artery and a totally occluded Cx artery"

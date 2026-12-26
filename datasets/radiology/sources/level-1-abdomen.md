@@ -5209,3 +5209,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-097
 - Image rocov2-train-021236: Coco D et al. (2021), CC BY, via PubMed Central (PMC7825372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825372>. Published caption: "CT scan demonstrated a “twist” in the mesentery with “whirpool sign” of the jejunum"
+
+## rad1-261226232471b-002
+- Image rocov2-train-056981: Manna C et al. (2016), CC BY, via PubMed Central (PMC6243366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243366>. Published caption: "Coronal CT reformatted image showing widespread fluid within the abdomen."
+
+## rad1-261226232471b-008
+- Image rocov2-test-008765: Khanna K et al. (2022), CC BY, via PubMed Central (PMC9514005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9514005>. Published caption: "CT scan coronal view. The image shows the enlarged liver compressing the gall bladder and right kidney, pushing it towards the psoas major muscle. The inferior vena cava has deviated from its normal course and appears to be compressing the portal vein and hepa"
+
+## rad1-261226232471b-017
+- Image rocov2-train-042294: Majidirad F et al. (2021), CC BY, via PubMed Central (PMC8514218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514218>. Published caption: "Contrast-enhanced axial CT section showing well-formed, large fecal ball in the dilated rectosigmoid colon"
+
+## rad1-261226232471b-023
+- Image rocov2-train-041676: Namikawa T et al. (2017), CC BY, via PubMed Central (PMC5576276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5576276>. Published caption: "Abdominal computed tomography showing a well-defined mass in the spleen measuring 4 cm in diameter (arrow)"
+
+## rad1-261226232471b-031
+- Image rocov2-train-020821: Okullo A et al. (2013), CC BY, via PubMed Central (PMC3782821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3782821>. Published caption: "CT abdomen and pelvis demonstrating gross faecal loading and colonic dilatation."
+
+## rad1-261226232471b-037
+- Image rocov2-test-004965: Trenschel R et al. (2022), CC BY, via PubMed Central (PMC8916787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916787>. Published caption: "Admission CXR demonstrating pneumoperitoneum.CXR, chest X-ray"
+
+## rad1-261226232471b-044
+- Image rocov2-train-036838: Falidas E et al. (2011), CC BY, via PubMed Central (PMC3061903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3061903>. Published caption: "X-ray abdominal film on admission, showing distended small bowel loops and gas-fluid levels."
+
+## rad1-261226232471b-047
+- Image rocov2-train-024643: Herrera-Gómez A et al. (2008), CC BY, via PubMed Central (PMC2644689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644689>. Published caption: "CT scan. Heterogeneous lesion is observed with zones of fat and solid density that entirely occupy the abdominal cavity, displacing retroperitoneal structures dorsally."
+
+## rad1-261226232471b-048
+- Image rocov2-train-056811: Das S et al. (2021), CC BY, via PubMed Central (PMC8439412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439412>. Published caption: "Positron emission tomography-computed tomography (axial view) showing metabolically active, large, conglomerated multiple lymph nodal mass (arrow)."
+
+## rad1-261226232471b-050
+- Image rocov2-train-035409: Furak J et al. (2020), CC BY, via PubMed Central (PMC7737302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7737302>. Published caption: "Postoperative CT showing loco-regional failure at the site of the spleen (red arrow)"
+
+## rad1-261226232471b-059
+- Image rocov2-train-051920: Sravanthi MV et al. (2020), CC BY, via PubMed Central (PMC7458711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458711>. Published caption: "Axial slice from CT scan of the abdomen demonstrating dilated small bowel loops with air-fluid levels"
+
+## rad1-261226232471b-060
+- Image rocov2-train-013844: Sofić A et al. (2016), CC BY, via PubMed Central (PMC4781946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781946>. Published caption: "US image shows small collection of fluid in hepatorenal recess."
+
+## rad1-261226232471b-061
+- Image rocov2-valid-007612: Aziz AA et al. (2022), CC BY, via PubMed Central (PMC8881081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881081>. Published caption: "CT scan of abdomen and pelvis; red arrow points to air in portal venous vasculature."
+
+## rad1-261226232471b-062
+- Image rocov2-train-053951: Dhannoon A et al. (2021), CC BY, via PubMed Central (PMC8257257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257257>. Published caption: "Transverse plane of CT of abdomen and pelvis illustrating the migration of the internal bumper of the PEG and the sealing of gastric mucosa as indicated by the yellow arrow."
+
+## rad1-261226232471b-064
+- Image rocov2-train-045717: Taydaş O et al. (2017), CC BY, via PubMed Central (PMC5615971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615971>. Published caption: "Contrast-enhanced abdominal computed tomography demonstrates air in portal vein (black arrow)."
+
+## rad1-261226232471b-065
+- Image rocov2-train-007053: Davis T et al. (2021), CC BY, via PubMed Central (PMC8390333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8390333>. Published caption: "CT (axial view) demonstrating high-density soft tissue opacity measuring 5.8 × 4.4 cm in the subcutaneous tissue of the right lower quadrant abutting the anterior aspect of the abdominal wall."
+
+## rad1-261226232471b-081
+- Image rocov2-train-036104: Angelino V et al. (2017), CC BY, via PubMed Central (PMC5854280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854280>. Published caption: "Contrast-enhanced CT, axial slice. Evidence of gastric intramural gas (arrow) and air bubbles within the retroperitoneal space."
+
+## rad1-261226232471b-082
+- Image rocov2-train-036678: Tanaka H et al. (2016), CC BY, via PubMed Central (PMC4963337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4963337>. Published caption: "The abdominal contrast-enhanced CT with oral contrast detected a slightly enhanced solid mass at the antrum with no swallowed contrast inside (dotted circle)"
+
+## rad1-261226232471b-089
+- Image rocov2-train-010424: Matsuda K et al. (2020), CC BY, via PubMed Central (PMC7427830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7427830>. Published caption: "Gastrografin enema showed narrowing at the ileal pouch inlet (red arrow)"
+
+## rad1-261226232471b-091
+- Image rocov2-train-009893: Glosser LD et al. (2021), CC BY, via PubMed Central (PMC8433243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8433243>. Published caption: "CT scan revealing duodenal mass anterior to right kidney."
+
+## rad1-261226232471b-097
+- Image rocov2-test-002806: Yamamoto Y et al. (2022), CC BY, via PubMed Central (PMC9473671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9473671>. Published caption: "Magnetic resonance image showing an enlarged pancreatic head (white arrow)"
+
+## rad1-261226232471b-100
+- Image rocov2-train-021071: Oyasiji T et al. (2009), CC BY, via PubMed Central (PMC2803897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803897>. Published caption: "CT Abdomen showing the mass in the proximal small bowel."

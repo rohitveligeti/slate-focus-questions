@@ -598,3 +598,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262319dac-076
 - Image rocov2-train-043680: Hamdan A et al. (2021), CC BY, via PubMed Central (PMC8497182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8497182>. Published caption: "CT abdomen and pelvis on admission. Left adnexa mass is 4.61 x 4.41 cm in dimension; left side ureter is compressed by the mass posteriorly (white arrow)CT: computed tomography"
+
+## rad1-261226232471b-032
+- Image rocov2-train-006369: Hajjar R et al. (2019), CC BY, via PubMed Central (PMC6559397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559397>. Published caption: "Abdominopelvic computed tomography (CT) scan revealing a left perirectal mass"
+
+## rad1-261226232471b-041
+- Image rocov2-train-057327: Covali R (2017), CC BY, via PubMed Central (PMC5771253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771253>. Published caption: "Uterine cavity is normal. The right fallopian tube is entirely visible, looks normal, but a very little amount of contrast agent could pass beyond its end. Left hydrosalpinx."
+
+## rad1-261226232471b-078
+- Image rocov2-train-007520: Sahiner L et al. (2019), CC BY, via PubMed Central (PMC6466941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6466941>. Published caption: "Huge adnexal mass."
