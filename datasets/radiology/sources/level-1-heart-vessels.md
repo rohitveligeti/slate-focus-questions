@@ -3142,3 +3142,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-088
 - Image rocov2-train-029698: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Thoracic aortic pseudoaneurysm in the context of blunt chest trauma. Sagittal reconstruction of arterial phase MDCT demonstrates an abnormal contour of the thoracic aorta. A sacculation filled with iodinated contrast material involving the anterior aspect of t"
+
+## rad1-2612262157ca5-002
+- Image rocov2-train-059175: Patil S et al. (2008), CC BY, via PubMed Central (PMC2840734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840734>. Published caption: "Left coronary angiography in the left anterior oblique projection shows a normal left main coronary artery and a normal non-dominant left circumflex artery. Arrow points toward the giant aneurysm of the LAD"
+
+## rad1-2612262157ca5-012
+- Image rocov2-train-025457: Venturini A et al. (2008), CC BY, via PubMed Central (PMC2518549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518549>. Published caption: "Preoperative aortography showing the dilatation of the ascending aorta without obvious evidence of limited dissection."
+
+## rad1-2612262157ca5-038
+- Image rocov2-train-049021: Zhang C et al. (2016), CC BY, via PubMed Central (PMC5126397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126397>. Published caption: "Echocardiogram. Two-dimensional transthoracic echocardiography in short-axis view of the heart base showing a greatly dilated pulmonary trunk with the dissection membrane (+). AO, aorta; LA, left atrium; T, true lumen; F, false lumen."
+
+## rad1-2612262157ca5-039
+- Image rocov2-train-033589: Rowland J et al. (2018), CC BY, via PubMed Central (PMC6230367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230367>. Published caption: "Subsequent computed tomography with intravenous contrast demonstrating a 3.2×3.4×5.2 cm radial artery aneurysm (black arrow) within the anterolateral compartment of the distal forearm, as well as diffuse cellulitis of anterior forearm soft tissue with phlegmon"
+
+## rad1-2612262157ca5-068
+- Image rocov2-train-018642: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Aneurysm (arrow) of the cavernous portion of the right internal carotid artery, protruding into the sella turcica. Although the presence of partial thrombosis generated diagnostic confusion with hemorrhagic adenoma, MR angiography clarified the diagnosis."
+
+## rad1-2612262157ca5-074
+- Image rocov2-valid-005181: Iobst TP et al. (2022), CC BY, via PubMed Central (PMC8917964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8917964>. Published caption: "Preoperative CT of the abdomen/pelvis demonstrating celiac artery stenosis with post-stenotic dilatation consistent with MALS.CT: computed tomography; MALS: median arcuate ligament syndrome"
+
+## rad1-2612262157ca5-084
+- Image rocov2-train-040649: Doniger SJ (2010), CC BY, via PubMed Central (PMC2938495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938495>. Published caption: "The apical 4-chamber view of a 5-year-old child with repaired Hypoplastic Left Heart Syndrome. Note the extremely small size of the left ventricle (LV) in relation to the right ventricle (RV)"
+
+## rad1-2612262157ca5-094
+- Image rocov2-valid-006463: Alrefaee A et al. (2022), CC BY, via PubMed Central (PMC9250348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250348>. Published caption: "Cardiac MRI demonstrating a filling defect in the left ventricle consistent with a thrombus (red arrow)"

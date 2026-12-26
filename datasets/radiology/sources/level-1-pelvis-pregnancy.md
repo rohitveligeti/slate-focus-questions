@@ -478,3 +478,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-091
 - Image rocov2-train-059291: Tsuji M et al. (2020), CC BY, via PubMed Central (PMC7655246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655246>. Published caption: "Magnetic resonance imaging was performed 2 years after uterine artery embolization. The leiomyomas grew smaller."
+
+## rad1-2612262157ca5-033
+- Image rocov2-train-045455: Matsutani H et al. (2020), CC BY, via PubMed Central (PMC7448206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448206>. Published caption: "Coronal fused PET/CT image of the borderline Brenner tumor. The PET/CT shows a mild FDG uptake (SUVmax: 2.3) and calcification in the solid component (arrow), and moderate FDG uptake (SUVmax: 5.8) in the papillary tumor (curved arrow)."
+
+## rad1-2612262157ca5-040
+- Image rocov2-train-010754: Lee MS et al. (2018), CC BY, via PubMed Central (PMC6040737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6040737>. Published caption: "A 32-year-old woman with left ovarian mucinous cystadenoma.Uterine deviation (curved arrow) toward the pelvic mass (asterisk) is noted but there is no discernable thickened pedicle between the left uterine cornu and the pelvic mass. Surgery revealed a left ova"
+
+## rad1-2612262157ca5-069
+- Image rocov2-train-031194: Gaither TW et al. (2015), CC BY, via PubMed Central (PMC4586958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4586958>. Published caption: "Contrast CT scan of the pelvis of Case 2. CT scan showed diffuse edematous thickening of the skin of the penis without evidence of focal fluid collection or abscess."
+
+## rad1-2612262157ca5-079
+- Image rocov2-train-035165: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "Cervical tuberculosis. Uterine cavity has small size, diverticular outpunching, ragged irregular contours and obvious deformity. Cervical filling defects, irregularity of cervical lumen and diverticular outpouchings are present. Occlusion of both tubes is also"
+
+## rad1-2612262157ca5-088
+- Image rocov2-train-044056: Valladares E et al. (2010), CC BY, via PubMed Central (PMC2936322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936322>. Published caption: "Ultrasound image: 32.3 weeks of gestation. Longitudinal scan image thorough the fetal abdomen identifying a mass occupying the entire left hemiabdomen (meconium pseudocyst), with mixed echogenicity. No calcifications were observed."
+
+## rad1-2612262157ca5-099
+- Image rocov2-train-025035: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Leiomyoma of the broad ligament with hydropic degeneration in a 43-year-old woman. Coronal T2-weighted imaging showing a markedly heterogeneous tumor (asterisk) with an inferior solid component, displaying isosignal to the muscle in T2 (1) and a superior part "

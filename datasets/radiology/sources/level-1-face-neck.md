@@ -1330,3 +1330,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-083
 - Image rocov2-train-046175: Li Q et al. (2019), CC BY, via PubMed Central (PMC6358413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6358413>. Published caption: "Axial CT of the paranasal sinuses showing the tumor mass affecting the right-sided nasal cavity and nasopharynx. A new bone-like material can be seen in the nasopharynx, without bony erosion involvement of the nasal septum, orbital, and skull base. CT = comput"
+
+## rad1-2612262157ca5-005
+- Image rocov2-train-058322: Sultana N et al. (2012), CC BY, via PubMed Central (PMC3523054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523054>. Published caption: "T1 weighted MRI without gadoliniumcontrast shows a hypo-intense cystic mass (6.5x6.1 cm) in the posterior soft tissue at the craniovertebral junction."
+
+## rad1-2612262157ca5-007
+- Image rocov2-train-055999: Yang Q et al. (2017), CC BY, via PubMed Central (PMC5219029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219029>. Published caption: "Radiation-induced fibrosarcoma 10 years after radiotherapy of a 50-year-old man. Axial contrast-enhanced CT image showed a large heterogeneously marked enhanced tumor with wide invasion into the muscles in the right lower neck (arrows)"
+
+## rad1-2612262157ca5-013
+- Image rocov2-train-007979: Komínek P et al. (2011), CC BY, via PubMed Central (PMC3064657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3064657>. Published caption: "T2W MRI sagittal scan. Well bordered tumorous masses of the nasal cavity, heterogeneous, and more hyperintensive structures, destruction of the surrounding skeleton, prominence of the masses into the bases of frontal sinuses, the rest filled with liquid. No in"
+
+## rad1-2612262157ca5-045
+- Image rocov2-train-012346: Alves IDS et al. (2021), CC BY, via PubMed Central (PMC8029935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029935>. Published caption: "Axial CT of the paranasal sinuses showing lower left third molar (tooth 38) partially unerupted, impacted at the distal root of the second molar, showing cariogenic lesions (red arrows) together with signs of periodontitis (yellow arrow)."
+
+## rad1-2612262157ca5-058
+- Image rocov2-train-050482: Maharaj B et al. (2012), CC BY, via PubMed Central (PMC3734880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3734880>. Published caption: "Panoramic radiograph showing few abnormalities. This radiograph shows complete dentition, with no unerupted or impacted teeth. Interdental bone loss is minimal. A large carious lesion (a) is present in the right second mandibular molar tooth. A peri-apical rad"
+
+## rad1-2612262157ca5-078
+- Image rocov2-train-014509: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Periorbital cellulitis: axial post gadolinium T1WI shows abnormal enhancement of the preseptal soft tissue thickening (arrow) and extending in the infratemporal fossa. T. 1WI - T1-weighted image"
+
+## rad1-2612262157ca5-083
+- Image rocov2-valid-008909: Rautaporras N et al. (2022), CC BY, via PubMed Central (PMC8916597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916597>. Published caption: "Two days later the patient reappeared to the dentist due to difficulties in swallowing and mouth opening. Typical findings of Ludwig’s angina were observed: mouth floor swelling, difficulties in speaking and swallowing and limited mouth opening. The dentist re"
+
+## rad1-2612262157ca5-087
+- Image rocov2-train-058824: Evagelidou E et al. (2009), CC BY, via PubMed Central (PMC2827059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827059>. Published caption: "Cavernous hemangioma of the left upper eyelid in the same patient, on an axial T2- weighted MRI, after intravenous injection of Gadolinium."
+
+## rad1-2612262157ca5-091
+- Image rocov2-test-002310: Silver E et al. (2022), CC BY, via PubMed Central (PMC9162483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162483>. Published caption: "Axial view of CT scan at initial presentation. There was significant enlargement and uniform enhancement of the right submandibular gland representing sialadenitis without sialolithiasis with severe surrounding inflammatory changes and mass effect upon the upp"

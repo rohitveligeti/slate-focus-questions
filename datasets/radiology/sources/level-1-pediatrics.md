@@ -550,3 +550,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-086
 - Image rocov2-train-024616: Nusrat M et al. (2018), CC BY, via PubMed Central (PMC6188159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188159>. Published caption: "Abdominal plain X-ray shows a generalized distention of the loops of the large intestine. Typical findings of Hirschsprung disease were seen. (Consent was obtained to publish this radiograph)."
+
+## rad1-2612262157ca5-035
+- Image rocov2-train-051467: Bayar UO et al. (2010), CC BY, via PubMed Central (PMC2842976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842976>. Published caption: "CT imaging of the ballooning of the cyst after birth."

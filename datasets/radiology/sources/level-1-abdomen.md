@@ -4306,3 +4306,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-100
 - Image rocov2-train-004949: Islam S et al. (2021), CC BY, via PubMed Central (PMC8405173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405173>. Published caption: "CT scan of abdomen and pelvis with intravenous contrast showing a grade Ⅲ liver injury through segment Ⅷ (blue arrow showing penetration of the skin and subcutaneous tissue of anterior abdominal wall; the purple and yellow arrows showing the non-enhancing low "
+
+## rad1-2612262157ca5-015
+- Image rocov2-test-003965: Prien C et al. (2022), CC BY, via PubMed Central (PMC9020807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020807>. Published caption: "Cross-sectional image depicting a large, homogeneous, fatty density (black arrow) consistent with a lipoma causing a near-complete obstruction of the transverse colon"
+
+## rad1-2612262157ca5-016
+- Image rocov2-train-018573: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "HIV-related cholangiopathy in a 16-year-old female patient. Coronal T2-weighted image demonstrates intrahepatic and extrahepatic bile duct dilatation (white arrows) due to papillary stenosis (white arrowhead), a common finding in this disease"
+
+## rad1-2612262157ca5-017
+- Image rocov2-train-007684: Tasleem SH et al. (2018), CC BY, via PubMed Central (PMC6298618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6298618>. Published caption: "Computed tomography abdomen showing esophageal migrated stent-related perforation of the jejunal part of the small bowel; multiple loops of small bowel measuring up to 4.5 cm were noted (Coronal view).Arrow demarcates the location of the migrated stent."
+
+## rad1-2612262157ca5-026
+- Image rocov2-train-034680: Mehta TI et al. (2019), CC BY, via PubMed Central (PMC6555499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6555499>. Published caption: "Arterial phase CT angiography demonstrating right cecal varices (red arrow) without evidence of active hemorrhage. Contrast evident within venous system during arterial phase."
+
+## rad1-2612262157ca5-030
+- Image rocov2-test-006325: Rampersad CA et al. (2022), CC BY, via PubMed Central (PMC8912172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912172>. Published caption: "Coronal post IV contrast CT showing giant appendicolith within the right lower quadrant with periappendiceal fat stranding. No evidence of bowel obstruction or periappendiceal collection can be seen.CT: computed tomography"
+
+## rad1-2612262157ca5-034
+- Image rocov2-test-001555: Moshref L et al. (2021), CC BY, via PubMed Central (PMC8831219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831219>. Published caption: "MRI abdomen showing the liver mass with a segment 6/7 cyst with T2 dark rim and dark intra-cystic areas corresponding to calcifications by CT (most probably a calcified hydatic cyst)"
+
+## rad1-2612262157ca5-036
+- Image rocov2-train-010550: Oueida Z et al. (2011), CC BY, via PubMed Central (PMC5649692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649692>. Published caption: "CT scan of the abdomen showing large splenic wedge-shaped hypodensities consistent with splenic infarcts."
+
+## rad1-2612262157ca5-048
+- Image rocov2-train-052273: Haddad FG et al. (2017), CC BY, via PubMed Central (PMC5433628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5433628>. Published caption: "Contrast abdominal computed tomography (CT) scan. Axial view showing an irregularly marginated 3.0 x 3.0 cm heterogeneous hypodense mass (arrow) nearly completely replacing the distal pancreas, suspicious for pancreatic adenocarcinoma."
+
+## rad1-2612262157ca5-049
+- Image rocov2-valid-003113: Sato M et al. (2022), CC BY, via PubMed Central (PMC9202643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202643>. Published caption: "CT finding. Follow-up CT after gastrectomy for gastric cancer revealed a mesenteric tumor. There were no other malignant findings."
+
+## rad1-2612262157ca5-052
+- Image rocov2-test-000740: Hachem I et al. (2021), CC BY, via PubMed Central (PMC8710351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710351>. Published caption: "Abdominopelvic computed tomography scan displaying an anterior abscess (red arrow) at the site of a previous hernia repair with synthetic mesh."
+
+## rad1-2612262157ca5-053
+- Image rocov2-train-054174: Lin K et al. (2017), CC BY, via PubMed Central (PMC5690289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690289>. Published caption: "Computed tomography scan (abdomen) showed a dominant 5.2x5.5x3.9 cm hypodense lesion consistent with an abscess above the right liver"
+
+## rad1-2612262157ca5-054
+- Image rocov2-valid-006403: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Coronal computed tomography image of the abdomen showing the cholecystoduodenal fistula (blue arrow) connecting the gallbladder (red arrow) and duodenum, wherein there is a large gallstone (yellow arrow).R: right, L: left, S: superior, I: inferior."
+
+## rad1-2612262157ca5-055
+- Image rocov2-train-035972: Tidjane A et al. (2021), CC BY, via PubMed Central (PMC8052623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052623>. Published caption: "MRI showing giant sub-capsular hematoma of the liver without any traumatic or hepatic tumour pathology"
+
+## rad1-2612262157ca5-060
+- Image rocov2-train-057534: Enakpene CA et al. (2016), CC BY, via PubMed Central (PMC4789400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789400>. Published caption: "CT axial image with IV contrast: CT axial image of lower abdomen demonstrates 13 mm × 70 mm aneurysm in the left lower quadrant associated with a large hematoma. This corresponds to the aneurysm in the selective left ovarian arteriogram in Figure 3 (arrow)."
+
+## rad1-2612262157ca5-064
+- Image rocov2-train-038533: Wlock R et al. (2021), CC BY, via PubMed Central (PMC8341026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8341026>. Published caption: "Exophytic solid and cystic gastric mass.Axial CT with contrast revealed a mixed solid and cystic 6.2 cm x 6.1 cm exophytic gastric mass (black arrow) that was located distal to the stomach. This mass was previously determined to be a GIST by biopsy. CT also re"
+
+## rad1-2612262157ca5-066
+- Image rocov2-test-007753: Evans CL et al. (2022), CC BY, via PubMed Central (PMC9521304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521304>. Published caption: "CT of the abdomen without contrast demonstrating hypodense areas of the spleen, consistent with abscess formation given the clinical presentation."
+
+## rad1-2612262157ca5-070
+- Image rocov2-train-043962: Mao A et al. (2020), CC BY, via PubMed Central (PMC7522165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522165>. Published caption: "Initial emergency department CT axial demonstrates an ill-defined hyperattenuating soft tissue mass in the inferior right rectus abdominis muscle measuring approximately 5 x 4 cm with surrounding fat stranding and soft tissue edema that is consistent with an a"
+
+## rad1-2612262157ca5-072
+- Image rocov2-train-056495: Smiti S et al. (2010), CC BY, via PubMed Central (PMC2844752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844752>. Published caption: "Tuberculosis. Axial, contrast-enhanced CT scan in a 40- year- old woman with abdominal pain shows omental thickening (arrow) along with ascites. A possibility of peritoneal carcinomatosis was considered. Histopathology was suggestive of tuberculosis"
+
+## rad1-2612262157ca5-076
+- Image rocov2-train-057539: Mouawad NJ et al. (2011), CC BY, via PubMed Central (PMC3083339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3083339>. Published caption: "The "floating gallbladder." Ultrasound image in Patient 2 of a markedly enlarged gallbladder with a multi-layered hypoechoic rim demonstrating an edematous wall without calculi - the so-called classic description"
+
+## rad1-2612262157ca5-080
+- Image rocov2-train-057988: Michele D et al. (2013), CC BY, via PubMed Central (PMC3850963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850963>. Published caption: "CT scan case 2: Intestin loops distention, with air-fluid levels and endoluminal gallstone."
+
+## rad1-2612262157ca5-085
+- Image rocov2-train-022626: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Adenocarcinoma of the colon. Intravenous and rectal contrast-enhanced coronal CT of the abdomen, showing asymmetric wall thickening in the descending colon (arrow), with an abrupt transition to the normal loop (the shoulder sign)"
+
+## rad1-2612262157ca5-093
+- Image rocov2-train-051865: Lakshmanan S et al. (2020), CC BY, via PubMed Central (PMC7444998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444998>. Published caption: "CT of the abdomen done after three months of diagnosis revealing cirrhotic morphology with nodular shrunken liver (red arrows), caudate hypertrophy (white arrow), and diffusely heterogeneous attenuation."
+
+## rad1-2612262157ca5-100
+- Image rocov2-test-003098: Aqib A et al. (2022), CC BY, via PubMed Central (PMC8884462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884462>. Published caption: "Preoperative computed tomography scan of the abdomen showing a 7.2 x 4.7 x 5.3 cm round mass of fat density representing lipoma within the lumen of the transverse colon.The yellow arrow indicates the giant colonic lipoma in the transverse colon."

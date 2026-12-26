@@ -2284,3 +2284,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-093
 - Image rocov2-train-049277: Fokter SK et al. (2021), CC BY, via PubMed Central (PMC8050927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8050927>. Published caption: "Emergency room X-ray of the left hip with fractured modular femoral neck 3 years after primary THA"
+
+## rad1-2612262157ca5-003
+- Image rocov2-test-004430: Patel NJ et al. (2021), CC BY, via PubMed Central (PMC8764970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8764970>. Published caption: "X-ray of LUE: Left humeral head, transverse fractures across the humeral neck with longitudinal fracture extending into the mid-shaft. Medial angulation of the proximal fracture fragments.Arrows indicate left humeral head, transverse fractures across the humer"
+
+## rad1-2612262157ca5-006
+- Image rocov2-valid-000482: Liu YM et al. (2022), CC BY, via PubMed Central (PMC9178478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9178478>. Published caption: "False negative. Note: Weber B, Lauge Hansen 4 ankle fracture. Only the fibula fracture was detected (solid white arrow). The medial malleolar avulsion was missed (dashed white arrow). Deemed ‘easily-detectable, clinically significant’."
+
+## rad1-2612262157ca5-011
+- Image rocov2-train-039221: Dózsai D et al. (2020), CC BY, via PubMed Central (PMC7493328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7493328>. Published caption: "A 68-year-old patient with an atypical femoral fracture after a low energy fall"
+
+## rad1-2612262157ca5-023
+- Image rocov2-train-045897: Larsen SM et al. (2021), CC BY, via PubMed Central (PMC8048986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8048986>. Published caption: "Radiograph of a 14‐year old female with bilateral spastic cerebral palsy in Gross Motor Function Classification System level V, with painless bilateral complete hip dislocation, deformity of the right femoral head, and no pelvic obliquity."
+
+## rad1-2612262157ca5-032
+- Image rocov2-test-000205: Carroll CJ et al. (2022), CC BY, via PubMed Central (PMC8929215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929215>. Published caption: "Axial fat-suppressed proton density-weighted magnetic resonance imaging (MRI) shows trochlear dysplasia and the measurements taken for determining the trochlear depth ([59 + 58.1] ÷ 2) – 56.5 = 2.05 mm. An axial MRI 3 cm above the joint line is needed to calcu"
+
+## rad1-2612262157ca5-041
+- Image rocov2-train-004113: Desai B et al. (2012), CC BY, via PubMed Central (PMC3542899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542899>. Published caption: "Right elbow, avulsion fracture through an enthesophyte at the triceps tendon insertion on the olecranon process of the right proximal ulna, with 9 mm of proximal retraction. There is underlying chronic tendinosis of the triceps tendon. No additional fractures "
+
+## rad1-2612262157ca5-042
+- Image rocov2-train-008632: Cordeiro F et al. (2011), CC BY, via PubMed Central (PMC3205619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3205619>. Published caption: "MRI correlation of right lower leg (sagittal section, post-gadolinium) showing ring-enhancing nodules and bone marrow infiltration of the calcaneus. Spherical lesions showing hyperintense signal, the so-called dot-in-circle sign in mycetoma."
+
+## rad1-2612262157ca5-043
+- Image rocov2-train-055196: Schilcher J et al. (2009), CC BY, via PubMed Central (PMC2823197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823197>. Published caption: "Typical stress fracture in one of the bisphosphonate-treated patients. Note the transverse fracture line on the lateral side and the cortical thickening."
+
+## rad1-2612262157ca5-059
+- Image rocov2-train-025212: Crawford SB (2018), CC BY, via PubMed Central (PMC5965146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965146>. Published caption: "Pre-repair radiograph demonstrating a fracture (short arrow) to the fourth digit and mallet injury (long arrow) to the third digit."
+
+## rad1-2612262157ca5-065
+- Image rocov2-test-004526: Chua E et al. (2022), CC BY, via PubMed Central (PMC8906143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906143>. Published caption: "Left quadratus femoris HADD in a 25-year-old female presenting with ischiofemoral impingement. Axial PD FS MRI shows a 6-mm low signal deposit within the left quadratus femoris muscle (arrow), associated with marked high signal and expansion in keeping with mu"
+
+## rad1-2612262157ca5-073
+- Image rocov2-train-015618: Yoon JS et al. (2018), CC BY, via PubMed Central (PMC6151251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151251>. Published caption: "A biceps medial dislocation protrudes out of bicipital groove on an axial oblique image of MR arthrography in the right shoulder. Although the insertion of the subscapularis tendon on the footprint seems to be intact, a full-thickness tear at the upper portion"
+
+## rad1-2612262157ca5-081
+- Image rocov2-train-018902: Greig D et al. (2020), CC BY, via PubMed Central (PMC7375486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7375486>. Published caption: "Postoperative radiograph of a patient with acetabular protrusio who underwent total hip arthroplasty complicated by a periprosthetic fracture of the acetabulum."
+
+## rad1-2612262157ca5-095
+- Image rocov2-train-010573: van den Eeden YNT et al. (2021), CC BY, via PubMed Central (PMC8102130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8102130>. Published caption: "Advanced femoral head necrosis on both sides. The anteroposterior projection of the pelvis was made for planning the THA. Because of increasing pain on the right side, correlating with advanced femoral head necrosis, the patient requested THA surgery on the ri"
+
+## rad1-2612262157ca5-097
+- Image rocov2-train-033674: Ganguly A et al. (2011), CC BY, via PubMed Central (PMC3065899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065899>. Published caption: "Plain radiograph of the hand of a patient with sickle cell anaemia showing patchy lucency and associated soft tissue swelling consistent with osteomyelitis of the middle phalanx of the index finger."

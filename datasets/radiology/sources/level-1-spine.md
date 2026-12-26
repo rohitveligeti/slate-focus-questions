@@ -811,3 +811,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-096
 - Image rocov2-train-039768: Muscal E et al. (2011), CC BY, via PubMed Central (PMC3141717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141717>. Published caption: "Sagittal T2-weighted MRI of the cervical spine demonstrates widening of the atlantodental interval, cervical canal stenosis without spinal cord signal changes, and pannus formation (arrow)."
+
+## rad1-2612262157ca5-018
+- Image rocov2-train-012615: Liuhong W et al. (2013), CC BY, via PubMed Central (PMC3857984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857984>. Published caption: "Contrast-enhanced axial CT shows a blood-riched, well defined, expansile, intraosseous tumor without cortical interruption in the sacrum. Some dense, coarse, trabeculated-like bones and residual bone crests within the tumor are observed. Extraosseous involveme"
+
+## rad1-2612262157ca5-077
+- Image rocov2-test-005053: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal non-contrast CT of lumbar spine: Initial CT-scan showing collection from L5-S1 disk with fistulation downwards, an anterolisthesis of L5-S1 with inter-apophysary posterior arthritis and a compression of the right root of S1 by the intervertebral disk."

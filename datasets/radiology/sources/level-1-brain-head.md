@@ -2017,3 +2017,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-094
 - Image rocov2-train-053726: Shah P et al. (2018), CC BY, via PubMed Central (PMC7746026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746026>. Published caption: "Figure 2 A: MRI of the Brain without ContrastA: T2 weighted sagittal image demonstrating a colloid cyst measuring 1.3 cm by 1.3 cm at the level of the Foramen of Monro."
+
+## rad1-2612262157ca5-001
+- Image rocov2-train-018198: Veiga VC et al. (2020), CC BY, via PubMed Central (PMC7595728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7595728>. Published caption: "Tomography of the skull obtained on the fifth postoperative day (and fourth post-extracorporeal membrane oxygenation). Signs of diffuse cerebral edema, subdural hematoma, intraparenchymal hematomas, and effacement of the sulci between the cortical gyri of the "
+
+## rad1-2612262157ca5-004
+- Image rocov2-train-039215: Grelat M et al. (2016), CC BY, via PubMed Central (PMC4766658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4766658>. Published caption: "Cerebral computed tomography scan without contrast, axial section, bone window. Presence of multiple fractures in the vault of the skull, on the right and on the left"
+
+## rad1-2612262157ca5-008
+- Image rocov2-valid-004978: Cerbone M et al. (2022), CC BY, via PubMed Central (PMC9202712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202712>. Published caption: "Brain magnetic resonance imaging—case 3. The image shows very small anterior pituitary, ectopic posterior pituitary, absent pituitary stalk, small optic nerves and chiasm. EPP, ectopic posterior pituitary; ONH, optic nerve hypoplasia; PSA, pituitary stalk abse"
+
+## rad1-2612262157ca5-009
+- Image rocov2-train-000253: Reddy GB et al. (2020), CC BY, via PubMed Central (PMC7430135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430135>. Published caption: "Acute thromboembolic infarction in a 57-year-old: Axial non-contrast CT scan demonstrates left hyperdense middle cerebral artery (MCA) sign (blue arrow), with increased density in the M1 segment of the left MCA, consistent with acute thromboembolic occlusion. "
+
+## rad1-2612262157ca5-014
+- Image rocov2-test-000695: Ordookhanian C et al. (2022), CC BY, via PubMed Central (PMC9132325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132325>. Published caption: "CT of the head revealed a significant right-sided MCA stroke (arrows) as well as a left-sided arachnoid cyst, further evaluated with MRI.CT: computed tomography; MCA: middle cerebral artery; MRI: magnetic resonance imaging"
+
+## rad1-2612262157ca5-021
+- Image rocov2-valid-003522: Dos Santos E Santos C et al. (2021), CC BY, via PubMed Central (PMC8782097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782097>. Published caption: "Axial CT without contrast. Three cm cystic lesion in the posterior fossa, centered in the left medial cerebellar hemisphere with mass effect on the fourth ventricle and surrounding edema (blue arrow)"
+
+## rad1-2612262157ca5-029
+- Image rocov2-train-036671: de Silva RN et al. (2019), CC BY, via PubMed Central (PMC6585307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6585307>. Published caption: "Axial T2-weighted MRI of the brain, showing haemosiderin deposition around the medulla and cerebellum, in a case of superficial siderosis. (Gradient echo (GRE)/T2* imaging would have demonstrated these changes more vividly.)"
+
+## rad1-2612262157ca5-037
+- Image rocov2-train-019006: Musa J et al. (2021), CC BY, via PubMed Central (PMC8371149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371149>. Published caption: "Axial T-1 weighted image shows a large cystic area that occupies the posterior fossa communicating directly with the fourth ventricle. Normal vermis cannot be identified, with a small vermian remnant appearing displaced and rotated superiorly. Features are con"
+
+## rad1-2612262157ca5-046
+- Image rocov2-train-047359: Marrazzo A et al. (2021), CC BY, via PubMed Central (PMC8469574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8469574>. Published caption: "Gadolinium-enhanced T1-weighted image. Craniocervical junction meningioma (arrow) characterized by dural base, well-defined margins, and intense and homogeneous enhancement. Compression and anterior dislocation of the bulb and cervical cord are evident (arrowh"
+
+## rad1-2612262157ca5-051
+- Image rocov2-train-011421: Ulutaş F et al. (2020), CC BY, via PubMed Central (PMC7641029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641029>. Published caption: "T2 weighted image of brain MRI39-year-old man with systemic lupus erythematosus, presenting with headache and seizures after cytotoxic treatment and hypertension. Hyperintense lesions, posterior subcortical right side predominant vasogenic white matter edema i"
+
+## rad1-2612262157ca5-056
+- Image rocov2-test-004803: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial brain of a 72 years-old female with a subarachnoid hemorrhage shows linear high density areas involving the cerebral sulci (arrows). Note prominent calcification of the choroid plexus in the occipital horns of the lateral ventricle bilateral"

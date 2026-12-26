@@ -1576,3 +1576,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-098
 - Image rocov2-train-012009: Altobelli E et al. (2012), CC BY, via PubMed Central (PMC3517837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517837>. Published caption: "Abdomen CT scan: left urinoma, left ureteral stone, and left double J stent."
+
+## rad1-2612262157ca5-047
+- Image rocov2-train-017324: Ying GW et al. (2021), CC BY, via PubMed Central (PMC8335967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8335967>. Published caption: "Abdominal CT with contrast in coronal plane showing a very large tumor in right mid-to-lower abdomen arise from the right kidney, which is being totally replaced. The mass is at least 20.1 x 15.6 x 23.7 cm with tumor thrombus extending into the inferior vena c"
+
+## rad1-2612262157ca5-071
+- Image rocov2-train-014470: Hashmi H et al. (2018), CC BY, via PubMed Central (PMC5977054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977054>. Published caption: "CT chest/abdomen/pelvis showing soft tissue encasing the adrenal glands, kidneys, infrarenal abdominal aorta, and soft tissue in the presacral space consistent with Erdheim-Chester disease."
+
+## rad1-2612262157ca5-075
+- Image rocov2-train-050826: Patel PA et al. (2021), CC BY, via PubMed Central (PMC7790992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7790992>. Published caption: "Distal embolic phenomenon. Post right renal artery angioplasty demonstrating focal segmental renal artery occlusion (short arrow) with absent perfusion consistent with a distal renal thrombo-embolic event post angioplasty (long arrow)"
+
+## rad1-2612262157ca5-086
+- Image rocov2-train-038819: Khorramirouz R et al. (2014), CC BY, via PubMed Central (PMC4293780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4293780>. Published caption: "Sonography was done in 6th day which shows a right dysplastic kidney with the largest cyst size measuring 33∗16 mm after cyst aspiration."
+
+## rad1-2612262157ca5-089
+- Image rocov2-train-031628: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 6-year-old female patient presenting to ED with suprapubic pain. Sagittal view US image shows a round-shaped cystic lesion (arrows) above the superior surface of the bladder (star). Due to the mixed echogenicity of the lesion, it was considered an infected u"

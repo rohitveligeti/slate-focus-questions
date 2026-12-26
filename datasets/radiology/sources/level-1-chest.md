@@ -4339,3 +4339,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262157df4-087
 - Image rocov2-train-025827: Fletcher A et al. (2017), CC BY, via PubMed Central (PMC5418028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5418028>. Published caption: "Axial computerized tomography of the chest. Computerized tomography of the chest reveals right middle lobe and right lower lobe tree-in-bud opacities (arrow), consistent with infectious bronchiolitis."
+
+## rad1-2612262157ca5-010
+- Image rocov2-train-053949: Alfaraidi M et al. (2017), CC BY, via PubMed Central (PMC5576409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5576409>. Published caption: "This contrast chest CT scan shows multiple bilateral masses involving mainly the upper ribs, extending into the thorax and causing mediastinal shift to the left. The largest mass measuring 5,7 cm × 4,1 cm is located on the right side. The masses consist of lar"
+
+## rad1-2612262157ca5-019
+- Image rocov2-train-019684: Ledda RE et al. (2021), CC BY, via PubMed Central (PMC8328081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328081>. Published caption: "Axial CT image in a patient diagnosed with non-tuberculous mycobacterial infection shows varicoid bronchiectasis and volume loss in the middle lobe (arrowhead). Bilateral centrilobular nodules and tree-in-bud opacities (arrows) due to distal airways involvemen"
+
+## rad1-2612262157ca5-020
+- Image rocov2-train-008896: Rego E et al. (2021), CC BY, via PubMed Central (PMC7960023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7960023>. Published caption: "Anteroposterior chest radiograph demonstrates pneumonectomy surgical clips, suture, and left thoracostomy (blue arrows) with many secondary signs of left hemithorax volume loss including leftward tracheal shift, leftward shifting of the azygoesophageal recess "
+
+## rad1-2612262157ca5-022
+- Image rocov2-train-016966: Tanaka S et al. (2020), CC BY, via PubMed Central (PMC7533046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533046>. Published caption: "A chest radiograph taken on POD 34. A foreign body was confirmed at the midline of the neck (arrow). POD, postoperative day"
+
+## rad1-2612262157ca5-024
+- Image rocov2-test-007634: Alsayed BA et al. (2022), CC BY, via PubMed Central (PMC8971094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971094>. Published caption: "Chest HRCT shows bilateral peripheral ground-glass opacification and consolidation. HRCT: high resolution computer tomography"
+
+## rad1-2612262157ca5-025
+- Image rocov2-valid-009487: Mascarell P et al. (2022), CC BY, via PubMed Central (PMC9290226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9290226>. Published caption: "Chest x-ray showing a significant increase in the cardiac silhouette with bilateral pleural effusion without pulmonary lesions"
+
+## rad1-2612262157ca5-027
+- Image rocov2-valid-006412: Yamaguchi T et al. (2022), CC BY, via PubMed Central (PMC8888158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8888158>. Published caption: "High‐resolution computed tomography image showing a typical example of pre‐existing interstitial lung disease (probable usual interstitial pneumonia pattern)"
+
+## rad1-2612262157ca5-028
+- Image rocov2-train-027401: Hashmi R (2018), CC BY, via PubMed Central (PMC5765337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765337>. Published caption: "Contrast-enhanced CT of the chest of a 51-year-old male with invasive thymoma and pleural metastases is shown above. Thymoma appears as a lobulated mediastinal mass (asterisks) encircling the superior vena cava. The thickening seen around the lateral and medic"
+
+## rad1-2612262157ca5-031
+- Image rocov2-train-005869: Gong X et al. (2020), CC BY, via PubMed Central (PMC7331988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7331988>. Published caption: "A 27-year old female with menopause for 38+6 weeks was confirmed as positive for COVID-19.Patchy consolidation could be seen in left lingular segment within sign of intra-bronchial air-bronchogram. A small effusion in bilateral pleural cavity was confirmed."
+
+## rad1-2612262157ca5-044
+- Image rocov2-test-005703: Dash S et al. (2022), CC BY, via PubMed Central (PMC9573206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573206>. Published caption: "Chest X-ray on day 4.The chest X-ray shows significant obliteration of the bilateral costophrenic angles. It indicates moderate pleural effusion. The X-ray was advised when the patient suddenly desaturated to 89% on room air and started complaining of breathle"
+
+## rad1-2612262157ca5-050
+- Image rocov2-test-006034: Ristola MT et al. (2022), CC BY, via PubMed Central (PMC8881072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881072>. Published caption: "Postoperative chest X-ray image showing pneumothorax on the left side."
+
+## rad1-2612262157ca5-057
+- Image rocov2-valid-009347: Sansone F et al. (2021), CC BY, via PubMed Central (PMC8534634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534634>. Published caption: "Basal lung consolidation in a 8 month-old girl, showing hypoechoic triangular shape, pleural line attenuation (thick arrows), air (thin arrows) and fluid (triangles) bronchograms. Depth is approximately 2.5 cm (dotted green line). Ultrasonographic appearance i"
+
+## rad1-2612262157ca5-061
+- Image rocov2-train-010052: Wiesel S et al. (2017), CC BY, via PubMed Central (PMC5621779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621779>. Published caption: "Coronal computed tomography (CT) chest on admission.Reconstituted coronal view of CT chest illustrating bullous disease in the right hemithorax. There is minimal lung parenchyma (white arrow) present, but with bullous changes."
+
+## rad1-2612262157ca5-062
+- Image rocov2-train-005811: El Qadiry R et al. (2018), CC BY, via PubMed Central (PMC6332963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332963>. Published caption: "Pleural effusion."
+
+## rad1-2612262157ca5-063
+- Image rocov2-train-054466: Torres PPTES et al. (2018), CC BY, via PubMed Central (PMC6198837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198837>. Published caption: "Patient with untreated paracoccidioidomycosis. Axial high-resolution computed tomography scan of the chest, showing multiple sparse irregular nodules (arrows), some cavitary (arrowheads)."
+
+## rad1-2612262157ca5-067
+- Image rocov2-train-056934: Bachh AA et al. (2014), CC BY, via PubMed Central (PMC3957016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957016>. Published caption: "Computed tomography (CT) of the thorax, showing the total absence of the right lung with a blindly-ending right main bronchus, complete shift of the mediastinum to the right, and left lung hyperinflated with herniation to the right hemithorax."
+
+## rad1-2612262157ca5-082
+- Image rocov2-train-036138: Odak M et al. (2020), CC BY, via PubMed Central (PMC7681755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681755>. Published caption: "CT of the chest performed on follow-up visit showing multiple moderately thick-walled cysts located throughout the lung parenchyma with progression (red arrows)."
+
+## rad1-2612262157ca5-090
+- Image rocov2-train-058266: Vassilara F et al. (2018), CC BY, via PubMed Central (PMC5925015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5925015>. Published caption: "The patient's chest X-ray showing extensive bilateral airspace disease consistent with ARDS."
+
+## rad1-2612262157ca5-092
+- Image rocov2-train-006133: Rasmuson J et al. (2013), CC BY, via PubMed Central (PMC4231367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4231367>. Published caption: "Chest high-resolution computed tomography image from a patient with Puumala hantavirus infection. Investigation was performed four days post onset of disease and shows bilateral pleural effusion and pulmonary oedema in a previously healthy non-smoking patient "
+
+## rad1-2612262157ca5-096
+- Image rocov2-valid-008247: Palmucci S et al. (2021), CC BY, via PubMed Central (PMC8700038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700038>. Published caption: "A 52-year-old female with MPA vasculitis. Axial high-resolution CT shows GGO in the left upper lobe (white arrows), due to alverolar hemorrhage; a peribronchial opacity is also depicted in the pulmonary parenchyma (white arrowhead)."
+
+## rad1-2612262157ca5-098
+- Image rocov2-train-047733: Kirk JE et al. (2008), CC BY, via PubMed Central (PMC2249599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2249599>. Published caption: "Axial CT of the mid thorax with lung window settings: bilateral pleural effusions and diffuse septal thickening consistent with lymphangitis carcinomatosa."
