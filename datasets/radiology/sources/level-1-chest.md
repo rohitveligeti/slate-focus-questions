@@ -865,3 +865,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-099
 - Image rocov2-valid-003157: Menakuru SR et al. (2021), CC BY, via PubMed Central (PMC8802664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802664>. Published caption: "Radiography showing bilateral airspace disease typical of COVID-19"
+
+## rad1-2612261621f7b-005
+- Image rocov2-train-041149: El Ochi MR et al. (2016), CC BY, via PubMed Central (PMC5046801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5046801>. Published caption: "Axial 18F-fluorodeoxyglucose positron emission tomography/computed tomography fused image showing increased fluorodeoxyglucose uptake in the lung tumor"
+
+## rad1-2612261621f7b-006
+- Image rocov2-test-005143: Pham R et al. (2022), CC BY, via PubMed Central (PMC9520512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520512>. Published caption: "(Case 1). CT imaging demonstrated bilateral segmental and subsegmental pulmonary emboli within the bilateral upper, middle, and lower lobe (arrows)."
+
+## rad1-2612261621f7b-017
+- Image rocov2-train-018537: Shaikh N et al. (2008), CC BY, via PubMed Central (PMC2760911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2760911>. Published caption: "AP radiograph of chest showing bilateral basal air space filling lesions consolidation"
+
+## rad1-2612261621f7b-018
+- Image rocov2-train-003961: Perice L et al. (2020), CC BY, via PubMed Central (PMC7676788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676788>. Published caption: "Tension pneumothorax of the left lung on chest radiograph. Arrow indicates compressed left lung surrounded by free air."
+
+## rad1-2612261621f7b-020
+- Image rocov2-train-002672: Gómez-Rosales R et al. (2013), CC BY, via PubMed Central (PMC3892098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3892098>. Published caption: "Preoperative computed tomography. Preoperative computed tomography scans showed herniation of the intestinal content into the thorax. Cardiac deviation was also shown."
+
+## rad1-2612261621f7b-026
+- Image rocov2-train-016738: Li XM et al. (2013), CC BY, via PubMed Central (PMC3711789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711789>. Published caption: "Oral contrast-enhanced CT scanning of the tumor. Oral contrast-enhanced CT revealed a well-circumscribed, solitary mass of 4.41 × 3.93 cm in the anterior superior mediastinum."
+
+## rad1-2612261621f7b-031
+- Image rocov2-train-042704: Fujii L et al. (2010), CC BY, via PubMed Central (PMC2901617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901617>. Published caption: "Transverse section of CT thorax showing subcutaneous emphysema, bilateral pneumothorax, and pneumomediastinum (arrow)."
+
+## rad1-2612261621f7b-033
+- Image rocov2-test-000913: Yamauchi R et al. (2022), CC BY, via PubMed Central (PMC9123499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123499>. Published caption: "Initial computed tomography of the chest shows a bilateral pleural effusion."
+
+## rad1-2612261621f7b-036
+- Image rocov2-train-008692: Yamada S et al. (2021), CC BY, via PubMed Central (PMC7791691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7791691>. Published caption: "Chest computed tomography on admission showing consolidation in the right lower lobe"
+
+## rad1-2612261621f7b-039
+- Image rocov2-train-033778: Jayakrishnan B et al. (2015), CC BY, via PubMed Central (PMC4309303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4309303>. Published caption: "Chest radiograph showing a right mid zone consolidation and a slightly blunt right costophrenic angle."
+
+## rad1-2612261621f7b-040
+- Image rocov2-train-057815: Mirzaei A et al. (2017), CC BY, via PubMed Central (PMC5473387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5473387>. Published caption: "Spinal CT scan of Thorax with IV contrast showing systemic hilar and mediastinal adenopathies with subtle reticulonodular lungs infiltration compatible with sarcoidosis."
+
+## rad1-2612261621f7b-044
+- Image rocov2-train-036728: Sood N et al. (2011), CC BY, via PubMed Central (PMC3420501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420501>. Published caption: "Chest CT at different section showing bullous disease."
+
+## rad1-2612261621f7b-049
+- Image rocov2-train-033463: Cheung NK et al. (2013), CC BY, via PubMed Central (PMC3800675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800675>. Published caption: "Axial view on CT chest. The pneumatocele measured approximately 6 cm (height) × 3 cm (width) × 4 cm (anteroposterior dimension)."
+
+## rad1-2612261621f7b-053
+- Image rocov2-train-042214: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "COVID-19 pneumonia: thin section CT shows bilateral subpleural GGO and septal thickening"
+
+## rad1-2612261621f7b-068
+- Image rocov2-train-007245: Zheng Z et al. (2020), CC BY, via PubMed Central (PMC7478451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478451>. Published caption: "Chest X-ray: dextrocardia."
+
+## rad1-2612261621f7b-080
+- Image rocov2-train-055920: Demetrious J (2013), CC BY, via PubMed Central (PMC3706228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3706228>. Published caption: "Non-contrast CT of the cervical spine. This coronal view reveals a displaced fracture of the proximal right first rib (white arrow)."
+
+## rad1-2612261621f7b-081
+- Image rocov2-train-046587: Galiatsatos P et al. (2016), CC BY, via PubMed Central (PMC4943533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4943533>. Published caption: "Computed tomography of the chest from our patient, revealing cystic bronchiectasis and ground-glass opacities in the left lung."
+
+## rad1-2612261621f7b-085
+- Image rocov2-train-058471: Binh NT et al. (2021), CC BY, via PubMed Central (PMC8052620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052620>. Published caption: "fibroadenoma at the 3 o'clock position in the left breast, measuring 20mm x 12mm"
+
+## rad1-2612261621f7b-088
+- Image rocov2-train-009232: Wang X et al. (2018), CC BY, via PubMed Central (PMC6221603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221603>. Published caption: "Lung-window computed tomographic image of the patient indicated an isolated thin-walled cystic lesion in left upper lobe (arrow) on November 11th, 2015."
+
+## rad1-2612261621f7b-092
+- Image rocov2-train-032630: Okuda M et al. (2012), CC BY, via PubMed Central (PMC3485098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485098>. Published caption: "Chest roentgenography on admission showing multiple bullae and bilateral emphysema with left diaphragmatic hernia."

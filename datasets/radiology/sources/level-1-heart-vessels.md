@@ -760,3 +760,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-096
 - Image rocov2-train-036494: Bencheikh Y et al. (2016), CC BY, via PubMed Central (PMC5854994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854994>. Published caption: "Gadolinium chelates enhanced MR angiography confirming the stenosis of the tapered left internal carotid artery (arrowheads)."
+
+## rad1-2612261621f7b-002
+- Image rocov2-train-005005: Rodio DM et al. (2018), CC BY, via PubMed Central (PMC5978273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5978273>. Published caption: "Preoperative CT scan showing an abdominal aortic aneurysm surrounded by inflammation/fluid collection (white arrow)."
+
+## rad1-2612261621f7b-007
+- Image rocov2-train-051454: Nonaka D et al. (2018), CC BY, via PubMed Central (PMC6076200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6076200>. Published caption: "Abdominal computed tomography scan on admission showing a massive thrombus in the inferior vena cava and iliofemoral vein (arrow)."
+
+## rad1-2612261621f7b-008
+- Image rocov2-train-012883: Stavrinou LC et al. (2010), CC BY, via PubMed Central (PMC2850509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2850509>. Published caption: "Digital Subtraction Angiography; arrow points the aneurysm."
+
+## rad1-2612261621f7b-010
+- Image rocov2-train-042582: Satish M et al. (2019), CC BY, via PubMed Central (PMC6592471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6592471>. Published caption: "Echocardiographic findings of left ventricular apical thrombus"
+
+## rad1-2612261621f7b-019
+- Image rocov2-valid-002820: Hlaing SS et al. (2022), CC BY, via PubMed Central (PMC9202491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202491>. Published caption: "Coronal chest CT scan with arrows showing thrombus in SVC extending to right atrium"
+
+## rad1-2612261621f7b-027
+- Image rocov2-test-006304: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC8932404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932404>. Published caption: "Transthoracic echocardiogram showing pericardial effusions with dimensions at the right upper corner"
+
+## rad1-2612261621f7b-037
+- Image rocov2-train-001454: Grech R et al. (2013), CC BY, via PubMed Central (PMC3747420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747420>. Published caption: "Axial CT image with intravenous contrast, showing the interatrial septal lipoma (encapsulated)."
+
+## rad1-2612261621f7b-038
+- Image rocov2-train-041189: Rawala MS et al. (2019), CC BY, via PubMed Central (PMC6487140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6487140>. Published caption: "Invasive angiography revealing ectatic/aneurysmal arteries."
+
+## rad1-2612261621f7b-051
+- Image rocov2-train-003755: Skandalou EI et al. (2017), CC BY, via PubMed Central (PMC5671706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671706>. Published caption: "Vascular access angiography: stenosis of the left brachiocephalic vein close to the superior vena cava."
+
+## rad1-2612261621f7b-054
+- Image rocov2-train-044490: Wang G et al. (2021), CC BY, via PubMed Central (PMC8130404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8130404>. Published caption: "Coronary angiography displays severe stenosis of the opening of the anterior descending artery"
+
+## rad1-2612261621f7b-066
+- Image rocov2-train-057097: Stawis AN et al. (2012), CC BY, via PubMed Central (PMC3541793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3541793>. Published caption: "Right cardiac atrial mass shown by CT scan extending into the inferior vena cava, involving the superior vena cava as it enters the atrium, and pericardial effusion."
+
+## rad1-2612261621f7b-071
+- Image rocov2-train-048320: Singh G et al. (2020), CC BY, via PubMed Central (PMC7586351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7586351>. Published caption: "Left lower extremity venogram revealing near-occlusive thrombosis."
+
+## rad1-2612261621f7b-072
+- Image rocov2-train-046670: Stake S et al. (2016), CC BY, via PubMed Central (PMC5075304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075304>. Published caption: "Preoperative angiogram of the right upper extremity revealing attenuation of contrast flow at the level of the subclavian vein secondary to thrombosis."
+
+## rad1-2612261621f7b-076
+- Image rocov2-test-009502: Sam R et al. (2022), CC BY, via PubMed Central (PMC9459654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9459654>. Published caption: "Coronary angiogram demonstrating critical occlusion of mid-LADLAD: left anterior descending artery"
+
+## rad1-2612261621f7b-082
+- Image rocov2-train-012452: Mechchat A et al. (2011), CC BY, via PubMed Central (PMC3215561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215561>. Published caption: "Angio-computed-tomography: an intra-thoracic right sub-clavian artery aneurysm with supra aortic vessels shift"
+
+## rad1-2612261621f7b-090
+- Image rocov2-train-036394: Kaul P (2006), CC BY, via PubMed Central (PMC1613243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1613243>. Published caption: "MR scan, lateral view, showing LV aneurysm (large arrow), contained aneurysmal rupture(small arrow) and small LV cavity (posterior to LV aneurysm)."
+
+## rad1-2612261621f7b-094
+- Image rocov2-train-009956: Gerede DM et al. (2013), CC BY, via PubMed Central (PMC3727182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3727182>. Published caption: "Coronary angiogram shows along coronary dissection at the distal RCA (arrows)."
+
+## rad1-2612261621f7b-096
+- Image rocov2-train-057784: Hussain AS et al. (2016), CC BY, via PubMed Central (PMC5031923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031923>. Published caption: "A CT angiogram showing carotid dissection"

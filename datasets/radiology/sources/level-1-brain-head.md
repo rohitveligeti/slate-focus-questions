@@ -415,3 +415,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-100
 - Image rocov2-train-030926: Rakhra A et al. (2021), CC BY, via PubMed Central (PMC8019322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019322>. Published caption: "CT head, axial view. 1.0 cm hemorrhage at the gray-white junction of the posterior superior mesial right parietal lobe with surrounding edema."
+
+## rad1-2612261621f7b-012
+- Image rocov2-test-004294: Dhagat PK (2022), CC BY, via PubMed Central (PMC9053553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9053553>. Published caption: "Sagittal post-contrast convexity meningioma with osseous invasion (arrow)."
+
+## rad1-2612261621f7b-021
+- Image rocov2-train-016261: Dhamija B et al. (2012), CC BY, via PubMed Central (PMC3512258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3512258>. Published caption: "Axial MRI Head scans showing the presence of a large posterior fossa arachnoid cyst, this is predominantly left sided, causing mild midline shift and some distortion of the ventricular system. There is no hydrocephalus."
+
+## rad1-2612261621f7b-028
+- Image rocov2-train-006011: Sirilert S et al. (2019), CC BY, via PubMed Central (PMC6637432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6637432>. Published caption: "T1‐MRI Pituitary sagittal scan at 2 wk postpartum: macroadenoma (M) with significant compression of optic chiasm (O)"
+
+## rad1-2612261621f7b-030
+- Image rocov2-train-018648: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Sagittal T1-weighted MRI sequence showing an ectopic neurohypophysis (arrow) in a patient with idiopathic growth hormone deficiency."
+
+## rad1-2612261621f7b-046
+- Image rocov2-test-004132: Sangrador-Deitos MV et al. (2022), CC BY, via PubMed Central (PMC8967076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967076>. Published caption: "Digital subtraction angiography. Left vertebrobasilar axis. A remnant neck of a partially thrombosed aneurysm in the telovelotonsillar segment of the PICA is observed (red arrow)."
+
+## rad1-2612261621f7b-064
+- Image rocov2-train-028630: Matsuoka H et al. (2013), CC BY, via PubMed Central (PMC3878316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3878316>. Published caption: "Regrowth of the brain metastases. 4th-line chemotherapy was administered, but patient was hospitalized again. Regrowth of the brain metastases was detected. The arrow indicates the recurrent tumor."
+
+## rad1-2612261621f7b-069
+- Image rocov2-train-012342: Furtner J et al. (2021), CC BY, via PubMed Central (PMC8397686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397686>. Published caption: "Alzheimer’s disease. A 67-old-patient with Alzheimer’s disease who presented with characteristic bilateral atrophy of the temporal lobe, including the hippocampi, depicted on axial T1-weighted images"
+
+## rad1-2612261621f7b-075
+- Image rocov2-train-016200: Ziu E et al. (2016), CC BY, via PubMed Central (PMC4959818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959818>. Published caption: "T2 MRI at PresentationT2 MRI in the axial plane obtained at presentation demonstrates classic venous infarct in the left temporal lobe."
+
+## rad1-2612261621f7b-083
+- Image rocov2-valid-006895: Hajika Y et al. (2022), CC BY, via PubMed Central (PMC8760753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760753>. Published caption: "Computed tomography of the head. The arrow indicates an old cerebral infarction in the right middle cerebral artery region"
+
+## rad1-2612261621f7b-098
+- Image rocov2-train-005832: Prasad SC et al. (2013), CC BY, via PubMed Central (PMC3875144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3875144>. Published caption: "CT scan showing fracture of the left mastoid bone and comminuted fracture of the left occipital bone."

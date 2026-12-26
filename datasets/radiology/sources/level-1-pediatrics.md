@@ -130,3 +130,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-074
 - Image rocov2-valid-008147: Hara T et al. (2021), CC BY, via PubMed Central (PMC8700714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700714>. Published caption: "Daughter cyst. The specific imaging features are exclusively observed in fetal ovarian cysts, but not in other intra-abdominal cyst diseases."
+
+## rad1-2612261621f7b-001
+- Image rocov2-valid-001604: Kostyk P et al. (2022), CC BY, via PubMed Central (PMC9001027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001027>. Published caption: "Preoperative anteroposterior radiograph of infant demonstrating a left-sided congenital diaphragmatic hernia with resultant dextrocardia"
+
+## rad1-2612261621f7b-043
+- Image rocov2-train-004780: Valayannopoulos V et al. (2010), CC BY, via PubMed Central (PMC2873242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873242>. Published caption: "Rapidly progressing 9-year old female MPS VI patient: radiograph of hip showing dysplastic femoral head and severe hip dysplasia."

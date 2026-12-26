@@ -916,3 +916,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-098
 - Image rocov2-train-051436: Saka R et al. (2015), CC BY, via PubMed Central (PMC4508281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508281>. Published caption: "Abdominal CT at previous clinic. This CT was performed 5 weeks before he admitted to our hospital. Retrospectively, intussusception could be pointed out (arrow)."
+
+## rad1-2612261621f7b-014
+- Image rocov2-valid-009242: Fleites O et al. (2022), CC BY, via PubMed Central (PMC9462597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9462597>. Published caption: "CT obtained on ED presentation, showing evidence of SBO with dilated loops of bowel (yellow arrows)SBO: small bowel obstruction"
+
+## rad1-2612261621f7b-015
+- Image rocov2-train-055099: Koizumi M et al. (2005), CC BY, via PubMed Central (PMC1266404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1266404>. Published caption: "ERCP on presentation showing a dilated MPD and cystic lesions in the distal region of the pancreas."
+
+## rad1-2612261621f7b-029
+- Image rocov2-valid-003698: Aldabbab HY et al. (2021), CC BY, via PubMed Central (PMC8571733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571733>. Published caption: "Computed tomography. Computed tomography image showing innumerable, homogeneous, and hypoattenuating cystic lesions in the liver (L) along with ascites (asterisk)"
+
+## rad1-2612261621f7b-041
+- Image rocov2-train-041821: Kamanda MI et al. (2018), CC BY, via PubMed Central (PMC6159115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159115>. Published caption: "Coronal image reveals thrombotic occlusion of the superior mesenteric vein (dark arrow)."
+
+## rad1-2612261621f7b-045
+- Image rocov2-test-001091: Huang YN et al. (2022), CC BY, via PubMed Central (PMC8870670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870670>. Published caption: "Computed tomography of abdomen demonstrated appendicitis (arrow)."
+
+## rad1-2612261621f7b-050
+- Image rocov2-train-020677: Zhang C et al. (2015), CC BY, via PubMed Central (PMC4658154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4658154>. Published caption: "CT examination of SPT shows a well-encapsulated, heterogeneous cystic and solid pancreatic mass."
+
+## rad1-2612261621f7b-052
+- Image rocov2-test-002363: Rahimian S et al. (2022), CC BY, via PubMed Central (PMC8933121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933121>. Published caption: "MRI of abdomen and pelvis with portal vein thrombosis."
+
+## rad1-2612261621f7b-056
+- Image rocov2-train-045446: Luk A et al. (2009), CC BY, via PubMed Central (PMC2646781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646781>. Published caption: "Computer Tomography Revealing an Extra-Adrenal Paraganglioma in the Celiac Region, Measuring 4.5 cm in Diameter"
+
+## rad1-2612261621f7b-057
+- Image rocov2-train-002815: Kunstadt EB et al. (2017), CC BY, via PubMed Central (PMC5965159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965159>. Published caption: "Anterior-posterior upright film with foreign body visualized in mid-upper abdomen (arrow)."
+
+## rad1-2612261621f7b-059
+- Image rocov2-train-032924: Paschou E et al. (2014), CC BY, via PubMed Central (PMC4122011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122011>. Published caption: "Rectus Sheath Hematoma: “hematocrit formation” point."
+
+## rad1-2612261621f7b-063
+- Image rocov2-test-006356: Abi-Saleh SP et al. (2022), CC BY, via PubMed Central (PMC9012552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012552>. Published caption: "Evidence of necrotizing pancreatitis with an area of nonenhancement at the pancreatic neck indicated by the arrow. A: anterior, R: right."
+
+## rad1-2612261621f7b-073
+- Image rocov2-train-024321: Bilgic Y et al. (2015), CC BY, via PubMed Central (PMC4471306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4471306>. Published caption: "Coronal T2 weighted MR imaging with diffuse abdominal lipomatosis of the father of index case."
+
+## rad1-2612261621f7b-074
+- Image rocov2-train-019903: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "A 40-year-old woman with lymphoblastic lymphoma. Axial contrast-enhanced abdominal CT shows splenomegaly with multiple low-attenuation nodules (arrows)."
+
+## rad1-2612261621f7b-078
+- Image rocov2-test-009565: Serpa E et al. (2022), CC BY, via PubMed Central (PMC9568729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9568729>. Published caption: "Axial CT scan - foreign body in small bowel (arrow)."
+
+## rad1-2612261621f7b-079
+- Image rocov2-train-032860: Francesco S et al. (2020), CC BY, via PubMed Central (PMC7691128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7691128>. Published caption: "Pre-operative ct-scan for the study of the parastomal hernia."
+
+## rad1-2612261621f7b-084
+- Image rocov2-train-010761: Bains L et al. (2017), CC BY, via PubMed Central (PMC5244721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5244721>. Published caption: "MRI showing mucocele of gall bladder (transverse plane)"
+
+## rad1-2612261621f7b-093
+- Image rocov2-train-051019: Chowdhury TA et al. (2021), CC BY, via PubMed Central (PMC8310679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8310679>. Published caption: "CT abdomen showing large right paramedian ventral hernia sac that contains abdominal contents (blue arrow)."
+
+## rad1-2612261621f7b-100
+- Image rocov2-train-050762: Rubay D et al. (2019), CC BY, via PubMed Central (PMC6701889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701889>. Published caption: "CT scan of the abdomen and pelvis showing the Right Obturator Hernia (Axial view)."

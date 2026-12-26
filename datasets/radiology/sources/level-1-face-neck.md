@@ -307,3 +307,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-067
 - Image rocov2-test-006901: Bhat SV et al. (2022), CC BY, via PubMed Central (PMC9440992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440992>. Published caption: "OPG revealing a left condylar neck fracture. OPG: OrthopantomogramThe arrow shows the left condylar neck fracture"
+
+## rad1-2612261621f7b-009
+- Image rocov2-train-049386: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Adenoid cystic carcinoma of the left maxillary sinus and nasal cavity. T2-weighted image showing a well-demarcated, lobulated, heterogeneously and strongly hyperintense lesion (arrow)."
+
+## rad1-2612261621f7b-023
+- Image rocov2-valid-004534: Wu Z et al. (2021), CC BY, via PubMed Central (PMC8531091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531091>. Published caption: "CT of the neck showed a tumor occupying almost the entire right lobe of the thyroid gland."
+
+## rad1-2612261621f7b-032
+- Image rocov2-train-059512: Steve AK et al. (2018), CC BY, via PubMed Central (PMC6250482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6250482>. Published caption: "Axial view of computed tomography images demonstrating initial maxillary sinusitis."
+
+## rad1-2612261621f7b-035
+- Image rocov2-train-024646: Bennett WO et al. (2012), CC BY, via PubMed Central (PMC3504374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504374>. Published caption: "Coronal CT image showing bilateral opacification and polyposis in both sphenoethmoidal recesses."
+
+## rad1-2612261621f7b-042
+- Image rocov2-train-039058: Al-Swiahb JN et al. (2010), CC BY, via PubMed Central (PMC2855067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2855067>. Published caption: "Fifteen years with allergic fungal sinusitis with intraorbital and extradural extension."
+
+## rad1-2612261621f7b-087
+- Image rocov2-train-032263: Namad T et al. (2014), CC BY, via PubMed Central (PMC4345222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4345222>. Published caption: "Radiological presentation of the maxillary metastasis from breast cancer (solid mass occupying the right maxillary with orbital and endonasal extension)"
+
+## rad1-2612261621f7b-091
+- Image rocov2-train-021106: Shi S et al. (2014), CC BY, via PubMed Central (PMC4114718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4114718>. Published caption: "Initial panoramic radiograph showing a radiolucent lesion with a moth-eaten margin in the right mandible. The lesion resulted in the fracture of the mandible. The involved teeth appear to be floating on the lesion."
+
+## rad1-2612261621f7b-095
+- Image rocov2-train-027170: Piciu D et al. (2013), CC BY, via PubMed Central (PMC3751033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3751033>. Published caption: "Pre-operative computed tomography of non- functional parathyroid carcinoma (arrowhead) displacing the trachea and the jugular vein, in the right anterior cervical area."
+
+## rad1-2612261621f7b-097
+- Image rocov2-train-012277: Mohanty S et al. (2020), CC BY, via PubMed Central (PMC7768392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7768392>. Published caption: "Contrast-enhanced CT neck showing left cervical abscess."
+
+## rad1-2612261621f7b-099
+- Image rocov2-test-001566: Hassan MAE et al. (2022), CC BY, via PubMed Central (PMC9610765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9610765>. Published caption: "US imaging findings in benign lesion. Grayscale US image of the thyroid gland in a 16-year-old boy demonstrate isthmic solitary predominately cystic nodule with small solid component (red arrows)."

@@ -148,3 +148,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-091
 - Image rocov2-train-007395: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "CT image from SPECT/CT demonstrating marked degenerative arthrosis at right L5/S1 facet (white arrow)."
+
+## rad1-2612261621f7b-016
+- Image rocov2-train-023718: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "Parasagittal section of type II odontoid fracture.The parasagittal view of the odontoid fracture shows 2-3 mm posterior displacement and subluxation of C1 on C2."
+
+## rad1-2612261621f7b-022
+- Image rocov2-test-006949: Koruga N et al. (2022), CC BY, via PubMed Central (PMC9031859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031859>. Published caption: "Preoperative MRI scanning of cranio-cervical junction revealed critical stenosis and myelopathy, 14 years of age."

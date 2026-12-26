@@ -97,3 +97,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-080
 - Image rocov2-test-005426: Tanabe S et al. (2022), CC BY, via PubMed Central (PMC8765578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765578>. Published caption: "Computed tomography (CT) of the ovarian tumor. Abdominal computed tomography showing a 10-cm-large monoblastic ovarian tumor. Yellow arrows: ovarian tumor"
+
+## rad1-2612261621f7b-061
+- Image rocov2-train-041729: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Adenomyoma: Sagittal T2-weighted image; circumscribed intra-myometrial hypointense mass with ill-defined margins and minimal mass effect with high-signal foci (white arrow)"

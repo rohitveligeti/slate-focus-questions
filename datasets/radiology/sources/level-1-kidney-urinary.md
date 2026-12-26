@@ -400,3 +400,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-088
 - Image rocov2-test-006461: Rudra OS et al. (2022), CC BY, via PubMed Central (PMC9177235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177235>. Published caption: "Non-contrast CT scan showing calcific calculus in right pelvic-ureteric junction measuring 15mm x 5mm with right hydronephrosis. CT: computed tomography"
+
+## rad1-2612261621f7b-024
+- Image rocov2-train-022560: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Hydronephrosis due to ureteropelvic junction obstruction in a pediatric patient."
+
+## rad1-2612261621f7b-025
+- Image rocov2-train-003068: Esposito C et al. (2020), CC BY, via PubMed Central (PMC7870782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870782>. Published caption: "X-ray showing a big bladder stone."
+
+## rad1-2612261621f7b-047
+- Image rocov2-valid-002454: Rzepka E et al. (2022), CC BY, via PubMed Central (PMC9389316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389316>. Published caption: "Patient number 4: CT of the abdomen, arterial phase, axial image- thick – walled hemorrhagic cyst of right adrenal gland with strong capsule-contrast enhancement (thick arrow)."
+
+## rad1-2612261621f7b-048
+- Image rocov2-train-055904: Kaya S et al. (2015), CC BY, via PubMed Central (PMC4488581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4488581>. Published caption: "Abdominopelvic computed tomography showing urachal abscess (coronal view)."
+
+## rad1-2612261621f7b-055
+- Image rocov2-train-043924: Higa K et al. (2017), CC BY, via PubMed Central (PMC5820005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820005>. Published caption: "Sagittal urethra with impacted stone"
+
+## rad1-2612261621f7b-077
+- Image rocov2-train-040050: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3754401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754401>. Published caption: "Figure 2: Voiding Cysturethrogram showing utricle cyst posterior to bladder and communicating with prostatic urethra"

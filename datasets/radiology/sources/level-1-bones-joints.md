@@ -484,3 +484,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620373-087
 - Image rocov2-train-051161: Tagomori H et al. (2018), CC BY, via PubMed Central (PMC5949174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5949174>. Published caption: "Preoperative radiograph showing osteoarthritis secondary to developmental dysplasia of the hips."
+
+## rad1-2612261621f7b-003
+- Image rocov2-valid-005388: Govil G et al. (2022), CC BY, via PubMed Central (PMC9187136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187136>. Published caption: "Anteroposterior radiograph of the bilateral knee joint in standing posture with grade IV osteoarthritis with large osteophytes, obliteration of joint space, subluxation of joint, and varus deformity of knees."
+
+## rad1-2612261621f7b-004
+- Image rocov2-train-051200: Unay K et al. (2008), CC BY, via PubMed Central (PMC2566569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2566569>. Published caption: "Bipolar dislocation of fifth phalanx."
+
+## rad1-2612261621f7b-011
+- Image rocov2-train-028814: Bhan K et al. (2021), CC BY, via PubMed Central (PMC8428199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428199>. Published caption: "Distal Tibia fracture at the time of injury (Lateral view)"
+
+## rad1-2612261621f7b-013
+- Image rocov2-train-007673: Hani R et al. (2015), CC BY, via PubMed Central (PMC4564414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564414>. Published caption: "Anteroposterior radiograph of the pelvis showing an obturator dislocation of the right hip"
+
+## rad1-2612261621f7b-034
+- Image rocov2-train-036090: Mayer SL et al. (2021), CC BY, via PubMed Central (PMC8005316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005316>. Published caption: "Sagittal T2-weighted TSE fat-saturated image (transverse view) demonstrating signal hyperintensity due to multilobulated tubular cysts within the tibial nerve. TSE, turbo spin echo"
+
+## rad1-2612261621f7b-058
+- Image rocov2-train-008513: Karuppiah SV et al. (2014), CC BY, via PubMed Central (PMC4021683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4021683>. Published caption: "Fracture dislocation of the elbow with avulsed fragment of olecranon within the joint."
+
+## rad1-2612261621f7b-060
+- Image rocov2-train-014278: Seagger RM et al. (2009), CC BY, via PubMed Central (PMC2907005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907005>. Published caption: "Plain lateral scapula radiograph of right shoulder. A ‘Neer’ 2-part fracture is seen"
+
+## rad1-2612261621f7b-062
+- Image rocov2-valid-007044: Bhure VR et al. (2022), CC BY, via PubMed Central (PMC9278802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9278802>. Published caption: "X-ray of the hip (AP view) shows a fracture of the femoral neck. AP view: anteroposterior."
+
+## rad1-2612261621f7b-065
+- Image rocov2-test-007199: Ho CH et al. (2022), CC BY, via PubMed Central (PMC9330431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9330431>. Published caption: "AP radiograph of the pelvis, showing left basicervical peritrochanteric fracture with displacement and varus angulation."
+
+## rad1-2612261621f7b-067
+- Image rocov2-train-018029: Ashurst J et al. (2015), CC BY, via PubMed Central (PMC4644037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644037>. Published caption: "Oblique fracture of the proximal shaft of the femur with severe displacement and angulation."
+
+## rad1-2612261621f7b-070
+- Image rocov2-train-003665: Koike Y et al. (2010), CC BY, via PubMed Central (PMC2971484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2971484>. Published caption: "Case presentation. Magnetic resonance image (T2WI) of a shoulder showing rotator cuff tear and glenohumeral effusion."
+
+## rad1-2612261621f7b-086
+- Image rocov2-valid-007793: Patel G et al. (2022), CC BY, via PubMed Central (PMC9467484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467484>. Published caption: "Preoperative X-ray showing right-sided AVN (arrow)AVN: avascular necrosis"
+
+## rad1-2612261621f7b-089
+- Image rocov2-train-031545: Peidro L et al. (2008), CC BY, via PubMed Central (PMC2840816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840816>. Published caption: "Preoperative X-ray showing osteoarthritis of the shoulder"
