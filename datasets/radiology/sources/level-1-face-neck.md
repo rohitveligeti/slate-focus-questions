@@ -1159,3 +1159,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-086
 - Image rocov2-test-001515: Hernandez M et al. (2022), CC BY, via PubMed Central (PMC8849527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849527>. Published caption: "CT of the neck with contrast shows retropharyngeal abscess (2 cm x 2 cm x 2.5 cm) on the right with a mass effect on the nasopharynx (asterisk)CT, Computed tomography."
+
+## rad1-2612262143ed4-003
+- Image rocov2-train-049297: Crovetto-Martínez R et al. (2014), CC BY, via PubMed Central (PMC4119319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119319>. Published caption: "CT scan (coronal plane) corresponding to a 49 years old man patient showing a left odontogenic maxillary sinusitis extended to anterior ethmoid sinus. There are a diffuse opacification of the maxillary sinus (A) and anterior ethmoid sinus (arrowheads). The mid"
+
+## rad1-2612262143ed4-009
+- Image rocov2-test-000074: Sultan Abdul Kader MI et al. (2022), CC BY, via PubMed Central (PMC8856645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8856645>. Published caption: "T2-weighted MRI (T2WI).Image showing a well-defined lesion in the right parotid gland with a central homogeneous hyperintense component (*) suggestive of a cyst. Note the heterogeneous peripheral solid component with a few smaller microcysts within."
+
+## rad1-2612262143ed4-011
+- Image rocov2-train-048743: Ziad T et al. (2014), CC BY, via PubMed Central (PMC4341256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4341256>. Published caption: "Cervical CT scan objectifying a retropharyngeal collection without discovertebral lysis and also confirming the presence of the foreign body"
+
+## rad1-2612262143ed4-036
+- Image rocov2-valid-007333: Jiang H et al. (2022), CC BY, via PubMed Central (PMC9303137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9303137>. Published caption: "B-scan ultrasonography of the patient 6 weeks after drainage with radial sclerotomies. Note that the hemorrhage has been cleared from the suprachoroidal space, but the retina is detached."
+
+## rad1-2612262143ed4-062
+- Image rocov2-train-052031: Wong M et al. (2018), CC BY, via PubMed Central (PMC6132101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132101>. Published caption: "Radionuclide (Technetium‐Labeled) Thyroid Scan Consistent with Graves’ Disease"
+
+## rad1-2612262143ed4-071
+- Image rocov2-train-030088: Ko KWS et al. (2021), CC BY, via PubMed Central (PMC7805088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805088>. Published caption: "Magnetic resonance imaging of an 82-year-old man with right orbital MALToma presenting as painless orbital swelling. Coronal T1-weighted post-contrast image shows a homogeneous moderately contrast-enhancing MALToma in the right superior rectus muscle (open arr"

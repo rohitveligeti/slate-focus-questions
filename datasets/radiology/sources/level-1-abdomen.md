@@ -3856,3 +3856,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-099
 - Image rocov2-train-049268: Al-Janabi IS et al. (2014), CC BY, via PubMed Central (PMC3946194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3946194>. Published caption: "Upright plain abdominal X-ray demonstrating a small bowel obstruction. Note the presence of multiple air fluid levels."
+
+## rad1-2612262143ed4-002
+- Image rocov2-test-000330: Ponce Beti MS et al. (2022), CC BY, via PubMed Central (PMC8840888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8840888>. Published caption: "Abdominal and pelvic CT with intravenous contrast. Coronal image illustrating dilated fluid-filled loops of the small intestine consistent with high-grade mechanical obstruction."
+
+## rad1-2612262143ed4-008
+- Image rocov2-train-049629: Asayama N et al. (2014), CC BY, via PubMed Central (PMC3914318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914318>. Published caption: "Abdominal computed tomography at the time of recurrence. Multiple liver metastases with portal thrombosis were found 8 weeks after surgery."
+
+## rad1-2612262143ed4-022
+- Image rocov2-train-059793: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Pylephlebitis. A 56-year-old man with known diabetes presented with acute onset abdominal pain and fever. Coronally reformatted post-contrast abdominal CT image demonstrated diffuse gas and thrombosis within the porto-mesenteric venous axis (arrows). Also, not"
+
+## rad1-2612262143ed4-025
+- Image rocov2-train-032303: Onur MR et al. (2017), CC BY, via PubMed Central (PMC5265196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265196>. Published caption: "Thirty-eight year-old male with diverticulitis and well-contained perforation. Axial contrast-enhanced CT demonstrates edema and thickening of the sigmoid colon wall with multiple diverticulums. A fluid collection adjacent to the sigmoid colon (arrows) is an a"
+
+## rad1-2612262143ed4-032
+- Image rocov2-train-053942: Fitzgerald C et al. (2013), CC BY, via PubMed Central (PMC3670470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3670470>. Published caption: "CT Case 1; saggittal section showing herniation of the gastric fundus through a diaphragmatic defect (as indicated by arrow) with evidence of incarceration-note nasogastric decompression of the abdominal portion of the stomach in the presence of a dilated nond"
+
+## rad1-2612262143ed4-039
+- Image rocov2-train-013528: Sangster GP et al. (2013), CC BY, via PubMed Central (PMC3748773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3748773>. Published caption: "HCC invading the inferior vena cava. Contrast enhanced axial CT scan shows a central filling defect in the inferior vena cava (long arrow). Large peripheral enhancing hepatocellular carcinoma compressing the right kidney is also shown (short arrow)."
+
+## rad1-2612262143ed4-046
+- Image rocov2-train-038422: Hung CC et al. (2008), CC BY, via PubMed Central (PMC2254204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2254204>. Published caption: "Abdominal computed tomography showing multiple liver abscesses of a 28-year-old male homosexual who presented with right upper quadrant pain, vomiting, and watery diarrhea for 4 days.Diagnosis of amebic liver abscess was confirmed by positive PCR for Entamoeba"
+
+## rad1-2612262143ed4-056
+- Image rocov2-train-005227: Zacarias MS et al. (2020), CC BY, via PubMed Central (PMC7458557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458557>. Published caption: "Numerous liver cysts and signs of portal hypertension with perigastric collaterals (arrow). A magnetic resonance elastography test (at 5.9 kPa) revealed fibrosis. Such findings are suggestive of congenital hepatic fibrosis."
+
+## rad1-2612262143ed4-057
+- Image rocov2-train-033381: Shah R et al. (2017), CC BY, via PubMed Central (PMC5438238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438238>. Published caption: "Computed tomography (CT) abdomen demonstrating large free intraperitoneal air (arrow) consistent with bowel perforation."
+
+## rad1-2612262143ed4-065
+- Image rocov2-train-015814: Mahmood SN et al. (2021), CC BY, via PubMed Central (PMC7886598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7886598>. Published caption: "CT abdomen (axial view) with multiple infarcts in the spleen: largest lesion is 4.1 cm partially exophytic suspicious for hemorrhage into prior infarct. CT, computed tomography."
+
+## rad1-2612262143ed4-067
+- Image rocov2-train-046118: Glover NM et al. (2021), CC BY, via PubMed Central (PMC8373193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8373193>. Published caption: "Plain film of the abdomen upon initial evaluation in the emergency department to indicate position of foreign bodies, approximately one day after the patient received magnetic resonance imaging (MRI). Left arrow indicates foreign bodies within the stomach, whi"
+
+## rad1-2612262143ed4-074
+- Image rocov2-train-019802: Idaewor P et al. (2021), CC BY, via PubMed Central (PMC8051532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051532>. Published caption: "Contrast-enhanced sagittal image demonstrates diffuse circumferential thickening of the descending and proximal sigmoid colon with associated pericolonic fat stranding, in keeping with ongoing colitis. Considering the limitation due to unprepared CT scan for b"
+
+## rad1-2612262143ed4-075
+- Image rocov2-train-036351: Shussman N et al. (2014), CC BY, via PubMed Central (PMC3920990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3920990>. Published caption: "Image from a computed tomography of a desmoid tumor in a patient with familial adenomatous polyposis. The tumor is marked by the arrows. The tumor has developed many years after staged total proctocolectomy with end ileostomy. A surgical attempt to resect the "
+
+## rad1-2612262143ed4-076
+- Image rocov2-train-021501: Saif MW et al. (2017), CC BY, via PubMed Central (PMC5786351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5786351>. Published caption: "Computed tomography (CT) scan of the abdomen showing a big mass in the body and tail of the pancreas. CT scan examination showed an 8 x 10 cm mass in the body and part of the tail of the pancreas with hypodense non-enhancing areas suggestive of necrosis or cys"
+
+## rad1-2612262143ed4-081
+- Image rocov2-train-040865: Lambe G et al. (2021), CC BY, via PubMed Central (PMC7921502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921502>. Published caption: "Coronal CT abdomen showing a distended gallbladder and pericholecystic fat stranding consistent with acute cholecystitis."
+
+## rad1-2612262143ed4-084
+- Image rocov2-train-026540: Hasan B et al. (2017), CC BY, via PubMed Central (PMC5444912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5444912>. Published caption: "Computed tomography (CT) of abdomen showing fat stranding surrounding the pancreatic tail (red circle) consistent with acute pancreatitis."
+
+## rad1-2612262143ed4-087
+- Image rocov2-train-026386: Shimura M et al. (2021), CC BY, via PubMed Central (PMC8167905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167905>. Published caption: "Preoperative enhanced CT imaging of case 1. The arrow indicates the main tumor. The arrowhead indicates the right hepatic artery (RHA). A tumor of the gallbladder infiltrated to the liver parenchyma and spread to the cystic and common hepatic duct with contact"
+
+## rad1-2612262143ed4-090
+- Image rocov2-train-049199: Erdas E et al. (2018), CC BY, via PubMed Central (PMC6157200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157200>. Published caption: "CT scan performed during the oncological follow-up. The diaphragmatic hernia was clearly visible but has not been described in the radiological report. Left side diaphragmatic defect (lower arrow); abdominal viscera in the left hemithorax (upper arrow)."
+
+## rad1-2612262143ed4-096
+- Image rocov2-train-000088: Upadhyay A et al. (2017), CC BY, via PubMed Central (PMC5390630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390630>. Published caption: "Dilated multiple loops of proximal small bowel with collapsed distal loops of small bowel consistent with small bowel obstruction (case  1)."

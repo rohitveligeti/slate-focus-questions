@@ -403,3 +403,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-079
 - Image rocov2-train-044318: Patel C et al. (2016), CC BY, via PubMed Central (PMC4751677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751677>. Published caption: "Computed tomography angiogram of abdomen and pelvis. 1 Intra-abdominal pregnancy. 2 Hematoma in cul-de-sac. 3 Uterus"
+
+## rad1-2612262143ed4-044
+- Image rocov2-train-013970: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Coronal T2-weighted MR image of a 42-year-old female with mature cystic teratoma shows chemical shift artefact both inside the tumour and in the borders. A low signal intensity band (arrow) is seen on the cranial border of the cyst with a high intensity band o"
+
+## rad1-2612262143ed4-061
+- Image rocov2-train-025285: Buckley B et al. (2016), CC BY, via PubMed Central (PMC4956632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4956632>. Published caption: "Endovaginal ultrasound images in a 26-year-old woman with hirsuitism and elevated body mass index. Numerous small cysts line up on the periphery of the ovary producing a “string-of-pearls” appearance (inset). The small cysts are arranged in a subcapsular distr"
+
+## rad1-2612262143ed4-079
+- Image rocov2-train-051400: Salman S et al. (2018), CC BY, via PubMed Central (PMC6022265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022265>. Published caption: "MRI image of myoma before surgery."
+
+## rad1-2612262143ed4-089
+- Image rocov2-valid-006126: Celli V et al. (2022), CC BY, via PubMed Central (PMC9140978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140978>. Published caption: "Superficial symmetrical internal adenomyosis: sagittal T2-weighted image representing a disseminated sub-endometrial tiny cyst without JZ hypertrophy in both anterior and posterior uterine wall."

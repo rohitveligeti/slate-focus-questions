@@ -2872,3 +2872,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-100
 - Image rocov2-train-029623: Qasim Z (2011), CC BY, via PubMed Central (PMC3226573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3226573>. Published caption: "CTPA image showing similar saddle embolus (white arrows) in right pulmonary artery of the same patient."
+
+## rad1-2612262143ed4-012
+- Image rocov2-test-008887: Tsai J et al. (2021), CC BY, via PubMed Central (PMC8671051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671051>. Published caption: "Bedside transesophageal echocardiogram (TEE) with pericardial effusion. A transgastric short-axis view demonstrated right atrial and right ventricular collapse during the majority of the cardiac cycle with a significant reduction of venous flow."
+
+## rad1-2612262143ed4-018
+- Image rocov2-train-050241: Desch S et al. (2011), CC BY, via PubMed Central (PMC3182906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182906>. Published caption: "Late enhancement CMR imaging showing infarcted myocardium (red contours) in a patient with lateral STEMI due to occluded left circumflex artery. The central hypointense core within the infarct represents microvascular obstruction (yellow contours)."
+
+## rad1-2612262143ed4-024
+- Image rocov2-train-040847: Darbari A et al. (2021), CC BY, via PubMed Central (PMC8379707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8379707>. Published caption: "DSA images of left-sided E-ICA aneurysm with two arrows. One upper arrow is pointing to the large outline of thrombus and lower arrow is showing the wide neck of aneurysm. DSA, digital subtraction angiography; E-ICA, extra-cranial internal carotid artery"
+
+## rad1-2612262143ed4-028
+- Image rocov2-valid-003949: Barakat M et al. (2022), CC BY, via PubMed Central (PMC8943441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943441>. Published caption: "CT pulmonary angiography showing bilateral pulmonary embolism"
+
+## rad1-2612262143ed4-030
+- Image rocov2-train-004890: Fukuda W et al. (2020), CC BY, via PubMed Central (PMC7758588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7758588>. Published caption: "Fig. 1 Coronal image demonstrating extensive thrombus of both iliac veins with thrombus extension to the inferior vena cava, the previously deployed infrarenal inferior vena cava filter, and beyond. The top of the IVC thrombus is at the left renal vein (white "
+
+## rad1-2612262143ed4-047
+- Image rocov2-train-011679: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "Penetrating atherosclerotic ulcer in a 72-year-old man, with subsequent intramural hematoma (asterisk). This case illustrates again that an intramural hematoma can appear with both a classic dissection and a penetrating ulcer, blurring the distinction between "
+
+## rad1-2612262143ed4-053
+- Image rocov2-test-002490: Alrifae GMH et al. (2022), CC BY, via PubMed Central (PMC9547375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547375>. Published caption: "A bicaval view by trans-thoracic echocardiogram which represents a cauliflower mass in the right atrium with a pedicle in the middle, which raised suspicion of myxoma covered with a thrombus"
+
+## rad1-2612262143ed4-059
+- Image rocov2-train-009286: Matteo J et al. (2018), CC BY, via PubMed Central (PMC6318114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318114>. Published caption: "Thrombus formation demonstrated by left external iliac venogram. A left external iliac venogram through the right common femoral vein access demonstrates intraluminal filling defects consistent with the thrombus. The iliac vein was measured in preparation for "
+
+## rad1-2612262143ed4-070
+- Image rocov2-test-001180: Malik J et al. (2022), CC BY, via PubMed Central (PMC9406731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406731>. Published caption: "Pseudoaneurysm of an arteriovenous graft causing stenosis.Legend: Arteriovenous graft is affected by a large pseudoaneurysm, part of which compresses the graft itself (arrow). An unaffected part of the graft is on the right side. This is a less frequent etiolo"
+
+## rad1-2612262143ed4-072
+- Image rocov2-train-012391: Guevara C et al. (2017), CC BY, via PubMed Central (PMC5465274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5465274>. Published caption: "Computed tomography angiography. Dissection of the left vertebral artery with irregular lumen and stenosis (arrow) compare with normal right vertebral artery (arrowhead)."
+
+## rad1-2612262143ed4-091
+- Image rocov2-train-057974: Jin X et al. (2012), CC BY, via PubMed Central (PMC5358245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358245>. Published caption: "Chest computed tomography showed diffused thrombus in the central and both main pulmonary arteries."
+
+## rad1-2612262143ed4-092
+- Image rocov2-train-042525: Heller T et al. (2010), CC BY, via PubMed Central (PMC2990051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2990051>. Published caption: "Ultrasound at presentation for the patient, showing large pericardial effusion and right ventricular collapse."
+
+## rad1-2612262143ed4-095
+- Image rocov2-train-027681: Gomez-Rojas O et al. (2020), CC BY, via PubMed Central (PMC7568148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7568148>. Published caption: "Cerebral angiography showing a dissection flap extending across the C1 loop and to the foramen magnum. Subintimal clot is seen medially in the vessel wall with 50% loss of lumen in the V4 segment. This abrupt change in the caliber of the left vertebral artery "
+
+## rad1-2612262143ed4-097
+- Image rocov2-train-047186: Al-Tkrit A et al. (2020), CC BY, via PubMed Central (PMC7714725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714725>. Published caption: "CT chest angiogram showed complex pericardial effusion compatible with hemopericardium."
+
+## rad1-2612262143ed4-099
+- Image rocov2-test-000426: Bouhaddoune Y et al. (2021), CC BY, via PubMed Central (PMC8627143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627143>. Published caption: "axial computed tomography pulmonary angiogram image showing pulmonary embolism of the right pulmonary artery"
+
+## rad1-2612262143ed4-100
+- Image rocov2-train-033637: Nkoke C et al. (2017), CC BY, via PubMed Central (PMC5715493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5715493>. Published caption: "Echocardiogram of a subject with pericardial effusion"

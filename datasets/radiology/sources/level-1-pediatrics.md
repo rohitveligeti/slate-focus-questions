@@ -496,3 +496,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-056
 - Image rocov2-valid-004041: Murray-Ramcharan M et al. (2022), CC BY, via PubMed Central (PMC9528922) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528922>. Published caption: "Initial X-ray of the left elbow with medial epicondyle fracture (white arrow)"
+
+## rad1-2612262143ed4-014
+- Image rocov2-train-021187: Andronikou S et al. (2017), CC BY, via PubMed Central (PMC5608781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608781>. Published caption: "Contrast-enhanced axial CT of the chest in a 5-year-old boy demonstrates an effusion (black arrows) associated with an air-space process. The patchy low-density areas with less enhancement in the consolidated lung are in keeping with necrotising pneumonia (whi"
+
+## rad1-2612262143ed4-029
+- Image rocov2-train-019067: Cantinotti M et al. (2011), CC BY, via PubMed Central (PMC3268750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268750>. Published caption: "Chest Computed Tomography. Innumerable tiny, well-defined, miliary nodules throughout the lungs, and bronchovascular structures, a consolidation with air bronchogram in the posterior segment of the right upper lobe and an initial consolidation in the lateral s"
+
+## rad1-2612262143ed4-034
+- Image rocov2-train-008537: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 3-year-old child with visual difficulties. Axial FLAIR image show a supra-sellar lesion extending to the temporal lobes along the optic tracts (arrows) with moderate mass effect, compatible with optic glioma. FLAIR hyperintensity is also noted in the left me"
+
+## rad1-2612262143ed4-083
+- Image rocov2-train-007275: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Penile hypospadias with meatal stenosis in a 10-year-old male presenting with a short phallus and thin urinary stream. An oblique VCUG image reveals a uniformly dilated urethra up to the tip (arrows) and abrupt narrowing of the urinary stream at the hypospadia"

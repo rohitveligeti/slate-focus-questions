@@ -2029,3 +2029,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-090
 - Image rocov2-train-004322: Saseendar S et al. (2009), CC BY, via PubMed Central (PMC2775722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2775722>. Published caption: "Pre-reduction radiograph showing subglenoid inferior dislocation with humerus parallel to the chest wall."
+
+## rad1-2612262143ed4-004
+- Image rocov2-train-021532: Gottschalk AW et al. (2009), CC BY, via PubMed Central (PMC2631494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2631494>. Published caption: "T1-weighted image of the patient's right heel. T1 images do not amplify the brightness of low-density tissue, and therefore do not risk obscuring pathologic findings in more dense tissues, such as tendon and bone. On the image above, arrows follow the complete"
+
+## rad1-2612262143ed4-005
+- Image rocov2-train-034646: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Calcinosis universalis in dermatopolymyositis. Frontal X-ray of the shoulder and arm showing diffuse calcifications in the skin, subcutaneous tissue, fasciae, and muscles. Note the leaf-like distribution of the calcifications."
+
+## rad1-2612262143ed4-015
+- Image rocov2-valid-008982: Compagnoni R et al. (2021), CC BY, via PubMed Central (PMC8548447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8548447>. Published caption: "Residual calcification (Gärtner type 1). This patient was clinically and radiographically assessed 10  years after diagnosis. The x-ray showed the absence of arthritic signs"
+
+## rad1-2612262143ed4-017
+- Image rocov2-train-035987: Limenis E et al. (2021), CC BY, via PubMed Central (PMC8278612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278612>. Published caption: "Frontal radiograph of the left hand in a 14 year old male patient with hyperparathyroidism demonstrates acro-osteolysis (arrowheads), subperiosteal resorption at the middle phalanges (small arrows), brown tumors (large arrows) and diffuse osteopenia"
+
+## rad1-2612262143ed4-021
+- Image rocov2-train-012968: Chamseddine AH et al. (2020), CC BY, via PubMed Central (PMC7669257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669257>. Published caption: "(a, b) CT Scan axial cuts of both shoulders showing bilateral anterior dislocation, with the humeral head locked over the anterior glenoid rim, Hill-Sachs lesion of approximately 20% of the humeral head (red arrow), and fracture of the coracoid tip displaced t"
+
+## rad1-2612262143ed4-027
+- Image rocov2-train-034135: von Engelhardt LV et al. (2010), CC BY, via PubMed Central (PMC2906436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2906436>. Published caption: "Saggital PD-weighted TSE MRI of the same patient depicted in Figure 5. A dislocated fragment lying in the intercondylar notch (short white arrow) corresponds to the full thickness cartilage defect at the central part of the patella (short black arrow)."
+
+## rad1-2612262143ed4-045
+- Image rocov2-train-011400: Zhang Y et al. (2021), CC BY, via PubMed Central (PMC8091684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8091684>. Published caption: "Pelvic X-ray in a patient with a chondrosarcoma (after biopsy) involving the superior and inferior pubis"
+
+## rad1-2612262143ed4-051
+- Image rocov2-train-046443: Saini A et al. (2021), CC BY, via PubMed Central (PMC7937740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937740>. Published caption: "MRI right knee (Sagittal T2 Fat Suppression sequence): Large Knee Effusion with no abnormal bone marrow signal or fluid collection to suggest abscess."
+
+## rad1-2612262143ed4-052
+- Image rocov2-valid-003197: Kompoliti E et al. (2021), CC BY, via PubMed Central (PMC8544666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8544666>. Published caption: "A 55-year-old male patient with long standing wrist pain and limited range of motion. Scapholunate ligament disruption (large open arrow), radiolunate joint space narrowing (small open arrow) and mid-carpal osteoarthritis (arrows) are diagnostic of a SLAC wris"
+
+## rad1-2612262143ed4-054
+- Image rocov2-train-036981: Martin B et al. (2016), CC BY, via PubMed Central (PMC6243343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243343>. Published caption: "Anteroposterior radiograph of the patient’s left knee showing lateral tibiofibular dislocation. The arrow highlights the lack of tibiofibular overlap. “Red dot” indicates an abnormality identified by the radiographer"
+
+## rad1-2612262143ed4-064
+- Image rocov2-train-002473: Mohamed S et al. (2006), CC BY, via PubMed Central (PMC3097635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097635>. Published caption: "Pelvic radiograph showing area of marked sclerosis, with wide zone of transition and cortical irregularity involving the left ischial tuberosity (thin arrow). Areas of lucencies are seen in the adjacent soft tissue (arrowheads)."
+
+## rad1-2612262143ed4-066
+- Image rocov2-train-015338: Nguyen M et al. (2016), CC BY, via PubMed Central (PMC5101108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101108>. Published caption: "Axial CT ChestAn axial CT of the chest with IV Contrast demonstrating destructive changes at the left SCJ and first costochondral junction with fluid collection and air measuring up to 6.5 cm consistent with septic joint and osteomyelitis."
+
+## rad1-2612262143ed4-082
+- Image rocov2-test-009768: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "59-year-old female with psoriatic arthritis. Hand radiographs show marginal erosions in the distal interphalangeal joints of the index and middle fingers (yellow arrows). Mild periosteal reaction is seen at the middle finger DIP joints."

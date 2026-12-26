@@ -688,3 +688,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-089
 - Image rocov2-valid-004512: Silverman B et al. (2022), CC BY, via PubMed Central (PMC9155590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9155590>. Published caption: "Anterior posterior (AP) view of erect thoracolumbar scoliosis series with severe levoscoliosis centered at the cervicothoracic junction, moderate dextroscoliosis of the upper thoracic spine and mild levoscoliosis of the lower thoracic spine."
+
+## rad1-2612262143ed4-001
+- Image rocov2-train-025000: Barbara DW et al. (2012), CC BY, via PubMed Central (PMC3449433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3449433>. Published caption: "AP and lateral thoracolumbar spine X-Rays demonstrating S-shaped scoliosis of the cervical and thoracic spine with left lower cervical and upper thoracic curves and right mid and lower thoracic curves. Increased thoracic kyphosis and lumbar lordosis is present"
+
+## rad1-2612262143ed4-026
+- Image rocov2-train-031537: Weng YJ et al. (2010), CC BY, via PubMed Central (PMC2848136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848136>. Published caption: "A giant pseudomeningocele noted after surgery for C5-C6 recurrent disk herniation. A 53-year-old male underwent cervical laminectomy and discectomy for C5--C6 recurrent disk herniation. After surgery, a giant cervical pseudomeningocele (length, 11 cm; width, 5"
+
+## rad1-2612262143ed4-037
+- Image rocov2-train-048510: Kensinger ME et al. (2021), CC BY, via PubMed Central (PMC8216575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216575>. Published caption: "Sagittal CT of the abdomen at the level of the lumbar spine. Sagittal image of the abdomen at the level of the mid lumbar spine utilizing bone windows. This demonstrates findings of chronic discitis/osteomyelitis at the L2/L3 level with evidence of a small pre"
+
+## rad1-2612262143ed4-085
+- Image rocov2-train-030104: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8136454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136454>. Published caption: "Repeat CT scan of the spine without contrast. The image shows severe kyphosis of the thoracic spine. There is a compression fracture of the T2 vertebral body with sclerosis and this is mild compression deformity. There are also severe compression deformities o"

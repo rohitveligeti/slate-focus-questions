@@ -3859,3 +3859,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-094
 - Image rocov2-test-004483: Kawachi J et al. (2021), CC BY, via PubMed Central (PMC8641432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641432>. Published caption: "Chest radiograph of pneumothorax in coronavirus disease 2019 (patient 1)."
+
+## rad1-2612262143ed4-006
+- Image rocov2-train-053498: Laghi FA et al. (2021), CC BY, via PubMed Central (PMC7958108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7958108>. Published caption: "Right hemidiaphragm paralysis due to phrenic nerve invasion by apical pulmonary metastasis from colorectal carcinoma. Coronal CT image shows right apical mass (star) and right hemidiaphragm elevation.Case coutesy of Assoc Prof Frank Gaillard, Radiopaedia.org, "
+
+## rad1-2612262143ed4-013
+- Image rocov2-train-040298: Kou A et al. (2021), CC BY, via PubMed Central (PMC8057123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8057123>. Published caption: "Computerized tomography of the chest. Bilateral pleural effusions (yellow arrows) with consolidation and possible metastases (red arrows)."
+
+## rad1-2612262143ed4-019
+- Image rocov2-train-034339: de Melo ASA et al. (2017), CC BY, via PubMed Central (PMC5746881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5746881>. Published caption: "A 22-year-old male gunshot victim. Axial CT scan of the chest showing left anterior pneumothorax (arrowheads), with foci of contusion at the periphery of the ipsilateral lung (arrows) and small pleural effusion (asterisk)."
+
+## rad1-2612262143ed4-023
+- Image rocov2-train-008422: Almutairi A et al. (2018), CC BY, via PubMed Central (PMC5976941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5976941>. Published caption: "CT axial image shows a large cyst in the right lower lobe representing parenchymal hydatid cyst (yellow arrow); there is also a large cyst with air seen in the left lower lobe representing hydatid cyst in the left lung (green arrow)."
+
+## rad1-2612262143ed4-031
+- Image rocov2-test-009837: Elmouhib A et al. (2022), CC BY, via PubMed Central (PMC8802554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802554>. Published caption: "Axial no enhanced high-resolution CT (lung window) demonstrates extensive ground-glass opacities in a peripheral and central distribution, typical appearance of COVID-19 pneumonia, with more than 75% of the lung involved."
+
+## rad1-2612262143ed4-035
+- Image rocov2-train-020266: Saha S et al. (2021), CC BY, via PubMed Central (PMC8157819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8157819>. Published caption: "Portable anteroposterior chest X-ray showing alveolar opacity, consolidation, and air bronchogram in the right upper, middle, and lower lung zones. There was significant cardiomegaly. The bilateral costophrenic angles are sharp without any evidence of pleural "
+
+## rad1-2612262143ed4-040
+- Image rocov2-train-040276: Sethi SM et al. (2021), CC BY, via PubMed Central (PMC7873461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873461>. Published caption: "Chest x-ray showing right pneumothorax."
+
+## rad1-2612262143ed4-043
+- Image rocov2-train-030435: Kate A et al. (2009), CC BY, via PubMed Central (PMC2876704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876704>. Published caption: "High-resolution computed tomography of thorax showing loculated multiseptate pneumothorax on the right side"
+
+## rad1-2612262143ed4-048
+- Image rocov2-train-050176: Aygun C et al. (2009), CC BY, via PubMed Central (PMC5139752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139752>. Published caption: "PA chest radiograph of the case 1: a large pleural effusion was seen in the right hemithorax."
+
+## rad1-2612262143ed4-049
+- Image rocov2-train-057409: McCoy CE et al. (2018), CC BY, via PubMed Central (PMC6230340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230340>. Published caption: "Chest radiograph demonstrating left tension pneumothorax (horizontal black arrow) with near- complete collapse of the left lung as well as significant subcutaneous emphysema (horizontal white arrow) to the left chest wall and neck. Also noted is a chest tube t"
+
+## rad1-2612262143ed4-050
+- Image rocov2-train-027724: Lee HN et al. (2021), CC BY, via PubMed Central (PMC8092799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8092799>. Published caption: "A 37-year-old woman with pulmonary TB with positive sputum MTB/RIF.Sputum acid-fast bacilli was negative, but sputum Xpert MTB/RIF was positive. Chest CT shows consolidation with multiple centrilobular nodules in the right upper lobe. Rapid TB medication was i"
+
+## rad1-2612262143ed4-055
+- Image rocov2-train-035619: Borges NH et al. (2020), CC BY, via PubMed Central (PMC8133711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133711>. Published caption: "CT scan performed at admission, showing Hampton’s hump, a well-defined pulmonary pleural-based opacity representing hemorrhage and necrotic lung tissue in a region of pulmonary infarction caused by acute pulmonary embolism."
+
+## rad1-2612262143ed4-060
+- Image rocov2-test-008242: Antala D et al. (2022), CC BY, via PubMed Central (PMC9034466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034466>. Published caption: "Chest X-ray showing right lower lobe infiltrate consistent with pneumonia."
+
+## rad1-2612262143ed4-063
+- Image rocov2-train-052846: Maebayashi T et al. (2017), CC BY, via PubMed Central (PMC5721517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5721517>. Published caption: "Positron emission tomography–computed tomography: There is radionuclide accumulation in the portion where the en bloc mass forms an esophageal tumor compressing the membranous portion of the trachea and lymph node metastasis is present, but there is no evidenc"
+
+## rad1-2612262143ed4-078
+- Image rocov2-train-025834: Vertelney H et al. (2021), CC BY, via PubMed Central (PMC8373172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8373172>. Published caption: "Computed tomography of the chest, coronal view. Massive hemithorax measuring 12.7 × 7.7 × 13.8 centimeters, (B) with leftward mediastinal shift (D) and occlusion of the right mainstem bronchus (A) with significant mass effect onto a patent superior vena cava ("
+
+## rad1-2612262143ed4-088
+- Image rocov2-train-023139: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "The left lower lobe collapses medially and posteriorly to lie behind the heart. It classically displays a triangular opacity, which may be visible through the cardiac shadow or may overlie it, giving the heart an unusually straight lateral border. Silhouetting"
+
+## rad1-2612262143ed4-093
+- Image rocov2-train-013368: Aljehani Y et al. (2018), CC BY, via PubMed Central (PMC6230628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230628>. Published caption: "Mediastinal view of CT chest showing right‐sided pleural effusion"
+
+## rad1-2612262143ed4-094
+- Image rocov2-train-007910: Almafreji I et al. (2020), CC BY, via PubMed Central (PMC7560778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7560778>. Published caption: "CXR - AP view. Ground glass opacification and patchy airspace shadows are seen peripherally in the right middle and lower lung zones (red arrows) and increased attenuation seen peripherally in the left middle lung zone (blue arrow). These features were suspici"
+
+## rad1-2612262143ed4-098
+- Image rocov2-train-031297: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 59 years old. MDCT shows ground-glass opacity in the right lung associated with interlobular and intralobular septal thickening, characterized by the crazy-paving pattern (arrowheads) and some consolidation foci (arrows). Positive RT-PCR for SARS"

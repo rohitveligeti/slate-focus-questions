@@ -1756,3 +1756,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-066
 - Image rocov2-test-008396: Mbodji AB et al. (2022), CC BY, via PubMed Central (PMC9441295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441295>. Published caption: "Axial section of brain CT scan without injection showing a right internal capsular infarct."
+
+## rad1-2612262143ed4-010
+- Image rocov2-train-000009: Kim JM et al. (2021), CC BY, via PubMed Central (PMC8408423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8408423>. Published caption: "Computed tomography of the head on Day 22 shows dilated left lateral ventricle with parenchymal hemorrhage in the right frontal lobe (black arrows) and intraventricular hemorrhage (white arrow) despite ventriculostomy tubes."
+
+## rad1-2612262143ed4-016
+- Image rocov2-train-036122: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Porencephalic cyst. Axial T2-weighted MRI showing a cyst-like lesion in the left occipital lobe, with a signal intensity similar to that of the CSF (arrow). Note the communication with the ventricular system (arrowhead) and that the edges of the lesion are com"
+
+## rad1-2612262143ed4-020
+- Image rocov2-train-052429: Ribeiro BNF et al. (2021), CC BY, via PubMed Central (PMC8475170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475170>. Published caption: "Metastases in a patient with clear cell renal cell carcinoma. Contrast- enhanced axial T1-weighted MRI sequence showing an expansile lesion, with contrast uptake, in the right thalamus, as well as other multiple lesions on both sides (arrowheads)."
+
+## rad1-2612262143ed4-033
+- Image rocov2-train-054145: Patel R et al. (2012), CC BY, via PubMed Central (PMC3542926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542926>. Published caption: "CT head without contrast: 25 mm basilar artery aneurysm with partial thrombosis and no evidence of rupture."
+
+## rad1-2612262143ed4-038
+- Image rocov2-train-006023: Iliescu IA (2015), CC BY, via PubMed Central (PMC4556906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4556906>. Published caption: "Chronic subdural haematoma with a recent bleeding of right brain hemisphere (CT scan); what should be noted is the mixed, hypo- hyperdense aspect of the haematoma and the erase of the circle movements of the right brain hemisphere as an effect of the compressi"
+
+## rad1-2612262143ed4-042
+- Image rocov2-valid-008612: Jadhav SS et al. (2022), CC BY, via PubMed Central (PMC9224917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224917>. Published caption: "Brain MRI plain sagittal T2-weighted image shows dilated ventricular system with the fourth ventricle communicating with a large posterior fossa cyst compressing the brain stem anteriorly and pushing the hypoplastic cerebellar hemisphere superiorly."
+
+## rad1-2612262143ed4-058
+- Image rocov2-train-010210: Sapra A et al. (2020), CC BY, via PubMed Central (PMC7489789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489789>. Published caption: "Diagnostic cerebral angiogram shows a high-grade stenosis involving the right middle cerebral artery (white arrow). A ridge network of right-sided collateral vessels consistent with a Moyamoya appearance is noted (red circle)"
+
+## rad1-2612262143ed4-073
+- Image rocov2-train-025351: Ali K et al. (2021), CC BY, via PubMed Central (PMC8064425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8064425>. Published caption: "Axial view of FLAIR MRIThe arrows signal parasagittal gyriform hyperintensity with bilateral distribution, consistent with PRESFLAIR: fluid-attenuated inversion recovery; MRI: magnetic resonance imaging; PRES: posterior reversible encephalopathy syndrome"
+
+## rad1-2612262143ed4-086
+- Image rocov2-train-046683: Herynek V et al. (2015), CC BY, via PubMed Central (PMC4246608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4246608>. Published caption: "A T2-weighted magnetic resonance image of a patient with a high-grade glioma IV (glioblastoma multiforme in the left hemisphere). The regions of interest in the white matter (WM), caudate nucleus (CN), putamen (Put), globus pallidus (GP) and thalamus (Th) cont"

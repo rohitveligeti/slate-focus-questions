@@ -1393,3 +1393,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262139bb0-097
 - Image rocov2-train-004666: Yang DH (2012), CC BY, via PubMed Central (PMC4411889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4411889>. Published caption: "The axial contrast-enhanced CT image showing a wedge-shaped infarction (arrow) involving the right kidney."
+
+## rad1-2612262143ed4-007
+- Image rocov2-valid-004526: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 5: Coronal view non-contrast showing fluid/gas level with fluid collection in the perinephric area in the setting of EPN consistent with abscess formation. Day five of hospital admission.EPN: emphysematous pyelonephritis"
+
+## rad1-2612262143ed4-041
+- Image rocov2-train-052228: Ahmad RM et al. (2020), CC BY, via PubMed Central (PMC7529132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529132>. Published caption: "Computed tomography scan of abdomen and pelvis with contrast shows interval development of a 2.8-cm left adrenal nodule with imaging characteristics consistent with an adenoma (arrow)."
+
+## rad1-2612262143ed4-068
+- Image rocov2-train-041445: Kassas JM et al. (2021), CC BY, via PubMed Central (PMC8214727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214727>. Published caption: "Transverse CT FindingsThis non-contrast CT scan from a transverse perspective reveals a tumor occupying a large portion of the bladder (highlighted by red arrow). Left-sided lymphadenopathy and vesicular fat infiltration are also visualized."
+
+## rad1-2612262143ed4-069
+- Image rocov2-train-037636: Almeida MF et al. (2014), CC BY, via PubMed Central (PMC3913202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3913202>. Published caption: "Coronal reconstructed CT image shows large lobulated mass of heterogenous attenuation invading the right liver (horizontal arrow). The right adrenal gland is expanded and completely replaced by the tumor (vertical arrow)."
+
+## rad1-2612262143ed4-077
+- Image rocov2-train-030996: Tröbs RB (2009), CC BY, via PubMed Central (PMC2905530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905530>. Published caption: "Peri- and pararenal hematoma after traumatic renal rupture (CT Scan)"
+
+## rad1-2612262143ed4-080
+- Image rocov2-train-039733: Porten S et al. (2008), CC BY, via PubMed Central (PMC2441842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2441842>. Published caption: "Urethral diverticulum on MRI (T2 weighted, fast spin echo). Patient presented with dyspareunia, urinary urgency and a normal physical exam. VCUG showed no evidence of urethral diverticulum. MRI revealed the correct diagnosis."
