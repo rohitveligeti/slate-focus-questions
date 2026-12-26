@@ -1639,3 +1639,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-095
 - Image rocov2-valid-001612: Lazenby C et al. (2022), CC BY, via PubMed Central (PMC8848636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8848636>. Published caption: "Transverse view of gastric intussusception"
+
+## rad1-2612261915812-012
+- Image rocov2-train-048054: Pearson AC et al. (2008), CC BY, via PubMed Central (PMC2605455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2605455>. Published caption: "Computed tomography demonstrating pneumatosis intestinalis within the walls of the small and large bowel (arrows)."
+
+## rad1-2612261915812-017
+- Image rocov2-train-003659: Lyapichev KA et al. (2017), CC BY, via PubMed Central (PMC5556984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5556984>. Published caption: "Abdominal and pelvic CT scan. Marked hepatomegaly and splenomegaly are identified. Spleen demonstrates numerous areas of heterogeneous hypoenhancement."
+
+## rad1-2612261915812-020
+- Image rocov2-valid-002928: Sandomenico F et al. (2022), CC BY, via PubMed Central (PMC9025054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025054>. Published caption: "Gallbladder perforation: transmural defect of the gallbladder wall (black arrow) with pericholecystic effusion (head arrows) and perihepatic peritoneal collection, suggestive of biliary peritonitis (white arrows)."
+
+## rad1-2612261915812-030
+- Image rocov2-valid-002822: Anand S et al. (2021), CC BY, via PubMed Central (PMC8702393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702393>. Published caption: "CT abdomen (coronal view) showing portal vein thrombosis"
+
+## rad1-2612261915812-032
+- Image rocov2-train-036614: Timilsina S et al. (2019), CC BY, via PubMed Central (PMC6695235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6695235>. Published caption: "Cross-sectional image of CT abdomen with blue arrow showing the inflammation surrounding the pancreas compatible with acute pancreatitis."
+
+## rad1-2612261915812-040
+- Image rocov2-train-048974: Adioui T et al. (2014), CC BY, via PubMed Central (PMC4046527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4046527>. Published caption: "Magnetic resonance image showing a complete stop at the biliary bifurcation compatible with a Klatskin tumor associated to common bile duct stones."
+
+## rad1-2612261915812-045
+- Image rocov2-valid-002314: Dubovský M et al. (2022), CC BY, via PubMed Central (PMC9308901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308901>. Published caption: "CT scan - axial plane. The hematoma in the left retroperitoneum was of size 170 x 125 x 120 mm, attached to the left musculus psoas major, with present active bleeding"
+
+## rad1-2612261915812-046
+- Image rocov2-valid-004870: Kania BE et al. (2021), CC BY, via PubMed Central (PMC8635680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8635680>. Published caption: "Computed tomography (CT) abdomen and pelvis with contrast. The blue arrow indicates a septated hypodense mass in the right liver lobe, most likely representative of an abscess."
+
+## rad1-2612261915812-052
+- Image rocov2-valid-007851: Akyüz B (2022), CC BY, via PubMed Central (PMC9536805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536805>. Published caption: "Acute appendicitis (arrow) can be observed."
+
+## rad1-2612261915812-058
+- Image rocov2-test-003199: Gaudel P et al. (2022), CC BY, via PubMed Central (PMC9375519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375519>. Published caption: "Computed tomography of the abdomen/pelvis with contrast: mild hepatomegaly, moderate splenomegaly, and a nondistended gallbladder."
+
+## rad1-2612261915812-064
+- Image rocov2-train-046179: Cantrell CK et al. (2018), CC BY, via PubMed Central (PMC6063383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6063383>. Published caption: "Large central cholangiocarcinoma with impingement on left portal vein bifurcation."
+
+## rad1-2612261915812-066
+- Image rocov2-train-048067: Mukthinuthalapati VVPK et al. (2019), CC BY, via PubMed Central (PMC6485526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485526>. Published caption: "Computed tomography (CT) of the abdomen and pelvis with intravenous contrast on admission, showing hepatomegaly (marked by arrows)"
+
+## rad1-2612261915812-070
+- Image rocov2-test-009033: Mohammadian M et al. (2022), CC BY, via PubMed Central (PMC9467494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467494>. Published caption: "Second computed tomography of the abdomen showing enlarging mesenteric abscess extending from left to right lower quadrant"
+
+## rad1-2612261915812-079
+- Image rocov2-valid-008886: Nakagawa N et al. (2022), CC BY, via PubMed Central (PMC9163585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9163585>. Published caption: "Computed tomography findings showing hepatic morphological changes and splenomegaly."
+
+## rad1-2612261915812-083
+- Image rocov2-train-042505: Akoh JA et al. (2014), CC BY, via PubMed Central (PMC4208581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4208581>. Published caption: "CT scan showing extensive retroperitoneal haemorrhage involving both psoas muscles (left (B) more than right (A) at this level)."
+
+## rad1-2612261915812-085
+- Image rocov2-train-003886: Otaibi W et al. (2015), CC BY, via PubMed Central (PMC4528872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528872>. Published caption: "Ultrasound: multiple junctional folds, cholelithiasis. Gallbladder is borderline enlarged."
+
+## rad1-2612261915812-086
+- Image rocov2-train-039870: Jiang H et al. (2021), CC BY, via PubMed Central (PMC8173221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8173221>. Published caption: "Pre-operative CT scan showing parastomal hernia (yellow arrow)."
+
+## rad1-2612261915812-090
+- Image rocov2-train-053750: Alwaeli H et al. (2020), CC BY, via PubMed Central (PMC7772107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7772107>. Published caption: "Abdominal CT scan showing interstitial edema of the pancreas with the homogenous enhancement of the pancreatic parenchyma and mild inﬂammatory changes (fat stranding)"
+
+## rad1-2612261915812-094
+- Image rocov2-train-036342: Jain S et al. (2017), CC BY, via PubMed Central (PMC5454585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5454585>. Published caption: "Splenomegaly with dilated splenic vein"

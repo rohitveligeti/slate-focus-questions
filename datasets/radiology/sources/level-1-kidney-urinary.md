@@ -637,3 +637,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-092
 - Image rocov2-train-023535: Modi P et al. (2009), CC BY, via PubMed Central (PMC2779970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779970>. Published caption: "A computed tomography showing crossed fused ectopia. The ectopic kidney is situated anterolateral to the orthotopic kidney"
+
+## rad1-2612261915812-006
+- Image rocov2-train-043558: Tenkorang S et al. (2017), CC BY, via PubMed Central (PMC5493845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493845>. Published caption: "Coronal enhanced computed tomography urography showing severe hydroureteronephrosis associated with two giant left ureteral stones and a left inferior calyceal stone"
+
+## rad1-2612261915812-007
+- Image rocov2-test-000218: Wang FQ et al. (2022), CC BY, via PubMed Central (PMC8944081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944081>. Published caption: "Preoperative CT scan demonstrated extremely severe hydronephrosis and multiple right renal calculi"
+
+## rad1-2612261915812-022
+- Image rocov2-train-001992: Kacem K et al. (2014), CC BY, via PubMed Central (PMC4102049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102049>. Published caption: "Postcontrast CT scan showed bilateral adrenal tumors (⇒)."
+
+## rad1-2612261915812-027
+- Image rocov2-train-022562: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "End-stage hydronephrosis with cortical thinning. Measurement of pelvic dilatation on the US image is illustrated by ‘+’ and a dashed line."
+
+## rad1-2612261915812-031
+- Image rocov2-train-059018: Ahallal Y et al. (2011), CC BY, via PubMed Central (PMC3350101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350101>. Published caption: "Pelvic MRI showing a seminal vesicle cyst."
+
+## rad1-2612261915812-037
+- Image rocov2-train-054737: McAdams S et al. (2016), CC BY, via PubMed Central (PMC4996574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996574>. Published caption: "Noncontrast CT demonstrating nongravity-dependent calcifications at the left ureteropelvic junction with accompanying hydronephrosis."
+
+## rad1-2612261915812-043
+- Image rocov2-valid-005309: Liakos N et al. (2022), CC BY, via PubMed Central (PMC9441187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441187>. Published caption: "CT-abdomen, native sequence, ureteral stone in the medial portion of the left ureter (6-mm, 1100 Hounsfield units), coronal view."
+
+## rad1-2612261915812-047
+- Image rocov2-train-040049: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3754401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754401>. Published caption: "Figure 1: Ascending urethrogram: Horizontal arrow showing utricle cyst, solid arrow showing distal bulbar stricture"
+
+## rad1-2612261915812-048
+- Image rocov2-test-004593: Degener T et al. (2021), CC BY, via PubMed Central (PMC8578817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578817>. Published caption: "CT Abdomen Pelvis with a large multi‐septated prostate abscess"
+
+## rad1-2612261915812-063
+- Image rocov2-train-041394: Talebpour Amiri F et al. (2016), CC BY, via PubMed Central (PMC4918779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4918779>. Published caption: "Cystogram showed severe dilation of the bladder and ureter bilateral reflux and rectal fistula"
+
+## rad1-2612261915812-078
+- Image rocov2-train-032066: Kapogiannis F et al. (2020), CC BY, via PubMed Central (PMC7430685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430685>. Published caption: "Plain X-ray KUB shows large stone burden in the urinary bladder and the prostate gland. KUB: kidneys, ureters and bladder"

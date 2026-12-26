@@ -1345,3 +1345,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-099
 - Image rocov2-train-009068: Puertas-Abreu E et al. (2012), CC BY, via PubMed Central (PMC3295660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295660>. Published caption: "Pericardial effusion with pleural effusion."
+
+## rad1-2612261915812-009
+- Image rocov2-train-017288: Carvalho PM et al. (2009), CC BY, via PubMed Central (PMC2806398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806398>. Published caption: "CT scan. Atheroma plaques in all arterial vascular beds focused (inferior limbs)."
+
+## rad1-2612261915812-016
+- Image rocov2-test-003878: Strýčková A et al. (2022), CC BY, via PubMed Central (PMC9436625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436625>. Published caption: "Fluttering aortic thrombosis on CT angiography (case no. 2)."
+
+## rad1-2612261915812-023
+- Image rocov2-train-015402: Değer KC et al. (2016), CC BY, via PubMed Central (PMC4856251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856251>. Published caption: "Abdominal CT angiography showing splenic artery aneurysm."
+
+## rad1-2612261915812-026
+- Image rocov2-valid-008994: Nagdev G et al. (2022), CC BY, via PubMed Central (PMC9206766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206766>. Published caption: "Coronary angiography showing evidence of critical stenosis (80%) in the right coronary artery territory.RCA: right coronary artery"
+
+## rad1-2612261915812-034
+- Image rocov2-train-046126: Kos N et al. (2019), CC BY, via PubMed Central (PMC6481135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6481135>. Published caption: "Chronic total occlusion (CTO) of the proximal right coronary artery (RCA) segment."
+
+## rad1-2612261915812-035
+- Image rocov2-train-013487: Li Y et al. (2018), CC BY, via PubMed Central (PMC5779746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5779746>. Published caption: "A. computed tomography scan showing a mass in both atria. The black arrow shows the myxoma in the right atrium and the left atrium."
+
+## rad1-2612261915812-039
+- Image rocov2-valid-003896: Apostolova Y et al. (2021), CC BY, via PubMed Central (PMC8614051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614051>. Published caption: "Contrast-enhanced CT scan of patient 1: IVC thrombosis (bottom arrow) and collateral abdominal veins (top, notched arrow) are clearly visible"
+
+## rad1-2612261915812-049
+- Image rocov2-train-041439: Chetwood A et al. (2010), CC BY, via PubMed Central (PMC3023898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3023898>. Published caption: "Trans-oesophageal ECHO image demonstrating thrombus within the left ventricle"
+
+## rad1-2612261915812-051
+- Image rocov2-train-016913: Kolinsky DC et al. (2017), CC BY, via PubMed Central (PMC5965178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965178>. Published caption: "Anterior-posterior chest radiograph demonstrating massively enlarged cardiac silhouette suggestive of a large pericardial effusion"
+
+## rad1-2612261915812-077
+- Image rocov2-train-033526: Shamim S et al. (2010), CC BY, via PubMed Central (PMC2988179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988179>. Published caption: "Dissecting aneurysm of descending aorta with false lumen (black arrow)"
+
+## rad1-2612261915812-091
+- Image rocov2-train-057425: Waqar S et al. (2009), CC BY, via PubMed Central (PMC2769372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769372>. Published caption: "Injection of the left coronary system showed ostial coronary disease associated with a pressure drop across the lesion."
+
+## rad1-2612261915812-099
+- Image rocov2-train-055120: Obagi A et al. (2021), CC BY, via PubMed Central (PMC8255049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255049>. Published caption: "AP/CRA view of the LAD showing 95% stenosis in mid-segment (arrow)AP: anterior-posterior; CRA: cranial; LAD: left anterior descending"

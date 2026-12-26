@@ -931,3 +931,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-094
 - Image rocov2-train-047753: Dauchy FA et al. (2009), CC BY, via PubMed Central (PMC2823166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823166>. Published caption: "CT scan with soft tissue window showing a 7 × 5 cm left psoas abscess (asterisk). The left infected implant has been removed."
+
+## rad1-2612261915812-001
+- Image rocov2-train-032465: Hussain MH et al. (2020), CC BY, via PubMed Central (PMC7451089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7451089>. Published caption: "X-ray (oblique view) shows an extra-articular, comminuted fracture of the neck of the fifth metacarpal with volar angulation"
+
+## rad1-2612261915812-010
+- Image rocov2-valid-008776: Abbas DB et al. (2022), CC BY, via PubMed Central (PMC8907408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8907408>. Published caption: "A sagittal view of the MRI of patient’s left Achilles demonstrates an acute, complete, Achilles rupture (circled in red) ~4 cm above the calcaneal insertion."
+
+## rad1-2612261915812-021
+- Image rocov2-test-009776: Rozis M et al. (2022), CC BY, via PubMed Central (PMC9249369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249369>. Published caption: "Stress view in dorsiflexion and external rotation. Both medial and tibiofibular clear space has profoundly increased, demonstrating massive instability of the syndesmosis."
+
+## rad1-2612261915812-033
+- Image rocov2-train-046206: Hamidian Jahromi A et al. (2013), CC BY, via PubMed Central (PMC3955500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955500>. Published caption: "Plain pelvic x-ray (AP view) of the patient on admission showing extensive pelvic fractures"
+
+## rad1-2612261915812-044
+- Image rocov2-train-050885: Ohanisian L et al. (2019), CC BY, via PubMed Central (PMC6510660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6510660>. Published caption: "Sagittal CT demonstrating a right comminuted scapular fracture. CT: computed tomography"
+
+## rad1-2612261915812-050
+- Image rocov2-train-015157: Li X et al. (2010), CC BY, via PubMed Central (PMC2939628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2939628>. Published caption: "Anterior-Posterior radiograph demonstrating a three part intertrochanteric hip fracture on the right side. Discontinuety of the medial contex is seen with the less trochanter fracture fragment."
+
+## rad1-2612261915812-053
+- Image rocov2-train-055131: Wu F et al. (2013), CC BY, via PubMed Central (PMC3800673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800673>. Published caption: "Mason 1 radial head fracture."
+
+## rad1-2612261915812-056
+- Image rocov2-train-048824: Kazakos K et al. (2009), CC BY, via PubMed Central (PMC2803872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803872>. Published caption: "Radiograph showing a transverse fracture of the middle-third of the right humerus with anterior dislocation of the glenohumeral joint."
+
+## rad1-2612261915812-071
+- Image rocov2-train-010119: Bilal A et al. (2016), CC BY, via PubMed Central (PMC4802017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4802017>. Published caption: "Multiple abscesses. Patient had multiple small abscesses on presentation. Two small abscesses located in close proximity are shown here."
+
+## rad1-2612261915812-076
+- Image rocov2-train-055613: Wood L et al. (2021), CC BY, via PubMed Central (PMC8127196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8127196>. Published caption: "A 71-year-old woman with history of metastatic breast cancer with multiple lytic lesions (arrows) (a Major finding) on EOS imaging"
+
+## rad1-2612261915812-082
+- Image rocov2-train-026581: Messer MS et al. (2018), CC BY, via PubMed Central (PMC6029463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029463>. Published caption: "A T2 coronal MRI of the patient's left knee demonstrating a grade III lateral collateral ligament tear with retraction."
+
+## rad1-2612261915812-084
+- Image rocov2-train-034476: Isik M et al. (2013), CC BY, via PubMed Central (PMC3750239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750239>. Published caption: "Radiologic image of complete glenohumeral dislocation and fracture line."

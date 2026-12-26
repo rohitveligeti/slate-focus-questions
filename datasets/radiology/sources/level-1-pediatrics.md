@@ -214,3 +214,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261826e3b-084
 - Image rocov2-train-057008: Jariwala MP et al. (2018), CC BY, via PubMed Central (PMC6107029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107029>. Published caption: "Diffuse pulmonary hemorrhage in 3-year-old presenting with pulmonary-renal syndrome diagnosed as MPA."
+
+## rad1-2612261915812-038
+- Image rocov2-test-002731: Boddu SK et al. (2022), CC BY, via PubMed Central (PMC9452693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9452693>. Published caption: "X-Rays of bilateral femurs show shaft fractures (arrows), generalized osteopenia, and metaphyseal changes of rickets (cupping, fraying, and splaying)."
+
+## rad1-2612261915812-059
+- Image rocov2-test-007930: Samelis PV et al. (2022), CC BY, via PubMed Central (PMC8868030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8868030>. Published caption: "Birth-associated fracture of the right femur; sufficient callus formation at the age of two weeks.Arrow indicates the healed fracture of the right femur."
+
+## rad1-2612261915812-087
+- Image rocov2-test-007319: Reinicke T et al. (2022), CC BY, via PubMed Central (PMC8846374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846374>. Published caption: "Barium enema suggestive of Hirschsprung's disease.Diffuse small-caliber left colon to the level of the mid transverse colon with saw-tooth irregularity likely representing a long segment of Hirschsprung's disease."

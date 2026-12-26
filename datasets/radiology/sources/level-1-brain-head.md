@@ -730,3 +730,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-087
 - Image rocov2-train-034200: De Tommasi A et al. (2007), CC BY, via PubMed Central (PMC1934909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1934909>. Published caption: "Sagittal T1 weighed MR showing the polycystic fronto-parietal tumour."
+
+## rad1-2612261915812-002
+- Image rocov2-train-020286: Bokhari R et al. (2013), CC BY, via PubMed Central (PMC3625557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3625557>. Published caption: "Sagittal T1-WI demonstrating 20 × 25 × 30 mm intensely enhancing fourth ventricular tumor with obstructive hydrocephalus."
+
+## rad1-2612261915812-004
+- Image rocov2-train-037173: Jackson DG et al. (2021), CC BY, via PubMed Central (PMC8019499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019499>. Published caption: "Magnetic resonance imaging showing pituitary macroadenoma with suprasellar extension and optic chiasm compression"
+
+## rad1-2612261915812-015
+- Image rocov2-train-020578: Cossu F (2010), CC BY, via PubMed Central (PMC2999594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2999594>. Published caption: "Hoyeraal-Hreidarsson Syndrome. Cerebellar hypoplasia in a Sardinian 6-month-old male with T+B-NK- SCID; missense mutation of DKC1 gene encoding dyskerin (X-linked Hoyeraal-Hreidarsson syndrome)."
+
+## rad1-2612261915812-025
+- Image rocov2-valid-001698: Lamsal S et al. (2022), CC BY, via PubMed Central (PMC9053359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9053359>. Published caption: "Diagnostic Cerebral Angiogram of a Right Internal Carotid Artery AneurysmA diagnostic cerebral angiogram through the right internal carotid artery demonstrates a wide-neck aneurysm of the cavernous segment (black arrow)."
+
+## rad1-2612261915812-041
+- Image rocov2-train-041806: Ferro JM et al. (2021), CC BY, via PubMed Central (PMC8357668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357668>. Published caption: "Uncountable microbleeds in a fatal case of thrombotic thrombocytopenic purpura"
+
+## rad1-2612261915812-092
+- Image rocov2-train-018634: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Contrast-enhanced axial T1-weighted MRI sequence showing a macroadenoma invading the cavernous sinus, although not altering the caliber of the left carotid artery."

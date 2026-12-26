@@ -253,3 +253,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-050
 - Image rocov2-train-048528: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Coronal CT section of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis shaped like a crown or halo around the dens."
+
+## rad1-2612261915812-024
+- Image rocov2-train-010800: Sudha SP et al. (2017), CC BY, via PubMed Central (PMC5874956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874956>. Published caption: "(a) Typical polka dot appearance of a hemangioma (b) Extension of the hemangioma close to the spinal canal (c) Myelogram 2d‐Spinal cord."
+
+## rad1-2612261915812-055
+- Image rocov2-train-010655: Egídio de Sousa I et al. (2021), CC BY, via PubMed Central (PMC8159304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159304>. Published caption: "Sagittal T1 MRI revealing hypointense epidural and prevertebral abscesses."
+
+## rad1-2612261915812-061
+- Image rocov2-valid-008162: Brown HL et al. (2021), CC BY, via PubMed Central (PMC8548933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8548933>. Published caption: "Preoperative axial cross-sectional T2 magnetic resonance imaging of the L4-L5 level. The facet cyst is visible on the left facet joint."
+
+## rad1-2612261915812-062
+- Image rocov2-train-028590: Donovan EK et al. (2020), CC BY, via PubMed Central (PMC7672889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7672889>. Published caption: "Baseline T1 (left) MRI sequences showing soft tissue metastasis at T6 with epidural soft tissue component and edema and extension to spinal cord in Patient A"
+
+## rad1-2612261915812-065
+- Image rocov2-train-034069: Gabel BC et al. (2015), CC BY, via PubMed Central (PMC4494538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4494538>. Published caption: "Preoperative anteroposterior x-ray. This is a preoperative anteroposterior x-ray demonstrating a fracture dislocation of the L5 vertebrae relative to S1. There is significant lateral listhesis apparent."

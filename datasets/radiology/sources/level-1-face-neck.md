@@ -526,3 +526,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226182996d-060
 - Image rocov2-train-054422: Padmashree S et al. (2013), CC BY, via PubMed Central (PMC3681214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3681214>. Published caption: "Part of the OPG showing the presence of radiopaque foreign body in the region of right mental foramen."
+
+## rad1-2612261915812-005
+- Image rocov2-train-024803: Srinivasan B et al. (2011), CC BY, via PubMed Central (PMC3420567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420567>. Published caption: "MRI demonstrating tumour in the right parotid gland."
+
+## rad1-2612261915812-008
+- Image rocov2-train-047798: Shivakumar N et al. (2020), CC BY, via PubMed Central (PMC7689807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689807>. Published caption: "MRI scan with the white arrow highlighting crescent T1 hyperintensity of the medial wall of the left internal carotid artery, suggestive of an intramural haematoma"
+
+## rad1-2612261915812-028
+- Image rocov2-train-049275: Mishra A et al. (2021), CC BY, via PubMed Central (PMC8269997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269997>. Published caption: "CT neck showed large thyroid mass with multiple hypodense area and fluid-filled content highly suggestive of necrosis or abscess (marked area). There was tracheal deviation."
+
+## rad1-2612261915812-029
+- Image rocov2-train-001312: Modabber A et al. (2013), CC BY, via PubMed Central (PMC3729713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3729713>. Published caption: "The coronal view of a 24-year-old patient shows an isolated zygomatical fracture on the right side. Red arrows demonstrate the fracture lines."
+
+## rad1-2612261915812-057
+- Image rocov2-train-054002: Salam T et al. (2012), CC BY, via PubMed Central (PMC3423819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423819>. Published caption: "A coronal CT scan of a left maxillary mucocele eroding through the orbital floor and medial antral wall."
+
+## rad1-2612261915812-073
+- Image rocov2-train-005788: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "A lateral radiograph of the neck showing a collection of air in the prevertebral soft tissue space due to esophageal perforation secondary to a difficult intubation (arrow)"
+
+## rad1-2612261915812-080
+- Image rocov2-valid-004577: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8559581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559581>. Published caption: "CT neck with IV contrast. Axial contrast-enhanced CT of the neck shows a hypodense subocclusive thrombus within the right internal jugular vein (black arrow)CT: computed tomography; IV: intravenous"
+
+## rad1-2612261915812-081
+- Image rocov2-train-052524: Kang SH et al. (2015), CC BY, via PubMed Central (PMC4350827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350827>. Published caption: "Medial bulging of the lateral nasal wall with obstructive septal deviation in an adult patient with cystic fibrosis, causing symptoms of bilateral nasal obstruction."
