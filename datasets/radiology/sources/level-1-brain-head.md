@@ -364,3 +364,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-091
 - Image rocov2-train-059040: Siasios I et al. (2015), CC BY, via PubMed Central (PMC4625808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4625808>. Published caption: "Pre-operative brain MRI FLAIR sequence which shows the peritumoral edema."
+
+## rad1-26122616190a6-005
+- Image rocov2-train-048638: Bridwell RE et al. (2020), CC BY, via PubMed Central (PMC7703702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7703702>. Published caption: "Axial slice of T2 magnetic resonance imaging demonstrating bilateral subacute subdural hematomas (blue arrows) with confirmed intracranial hypotension from cerebral spinal fluid leak."
+
+## rad1-26122616190a6-013
+- Image rocov2-train-044717: McNally ME et al. (2012), CC BY, via PubMed Central (PMC5649892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649892>. Published caption: "MRI brain (transversal) reveals obstructive hydrocephalus caused by an enhancing pineal gland mass (large arrow) and leptomeningeal carcinomatosis (LC) (small arrow)."
+
+## rad1-26122616190a6-017
+- Image rocov2-train-035870: Ugwuanyi DC et al. (2020), CC BY, via PubMed Central (PMC7519969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519969>. Published caption: "Axial non-contrast brain CT showing acute epidural haemorrhage in the right parietal region."
+
+## rad1-26122616190a6-031
+- Image rocov2-train-054016: Vaphiades MS et al. (2014), CC BY, via PubMed Central (PMC3941145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941145>. Published caption: "Axial T1 MRI shows evidence of a small left parietooccipital infarction yet the patient was determined to be an unsafe driver."
+
+## rad1-26122616190a6-069
+- Image rocov2-train-024112: Al-Mondhiry J et al. (2020), CC BY, via PubMed Central (PMC7683143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683143>. Published caption: "Contrast MRI brain (T2 FLAIR) showing right frontal subacute and left occipital chronic infarctions."
+
+## rad1-26122616190a6-070
+- Image rocov2-train-053997: Hodolic M et al. (2014), CC BY, via PubMed Central (PMC4110078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110078>. Published caption: "Positron emission tomography-computed tomography axial slice: Meningioma in the anterior cranial fossa that incidentally took-up 18F-fluorocholine (SUVmax 3.7)."

@@ -661,3 +661,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-097
 - Image rocov2-valid-001647: Bellamkonda A et al. (2022), CC BY, via PubMed Central (PMC9138484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138484>. Published caption: "Chest X-ray exhibiting cardiomegaly with mild congestive failure pattern."
+
+## rad1-26122616190a6-029
+- Image rocov2-train-043057: Howlett PJ et al. (2015), CC BY, via PubMed Central (PMC4502272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4502272>. Published caption: "Thrombus visualized in the left atrial appendage is marked with an arrow (unpublished)."
+
+## rad1-26122616190a6-037
+- Image rocov2-train-033981: Dinoto E et al. (2021), CC BY, via PubMed Central (PMC8188776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8188776>. Published caption: "Diagnostic Intraoperative angiography showing thrombus in superior mesenteric artery."
+
+## rad1-26122616190a6-038
+- Image rocov2-valid-002599: Bonou MS et al. (2022), CC BY, via PubMed Central (PMC8947477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947477>. Published caption: "Echocardiogram, modified four chamber view: The tumor in RV has been enlarged occupying the majority of the chamber."
+
+## rad1-26122616190a6-039
+- Image rocov2-valid-005026: Offman R et al. (2022), CC BY, via PubMed Central (PMC9436501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436501>. Published caption: "A computed tomography angiogram revealing the large pericardial cyst in an axial cut outlined by the arrows."
+
+## rad1-26122616190a6-041
+- Image rocov2-valid-009501: Ikram C et al. (2022), CC BY, via PubMed Central (PMC9346307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9346307>. Published caption: "Transesopheagal echocardiography showing a large mass, occupying nearly all the left atrium (blue arrow) and mitral obstruction."
+
+## rad1-26122616190a6-050
+- Image rocov2-train-001254: Yuminaga Y et al. (2012), CC BY, via PubMed Central (PMC3277481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3277481>. Published caption: "Aortogram demonstrating a large right common iliac artery aneurysm with simultaneous contrast opacification of his inferior vena cava."
+
+## rad1-26122616190a6-058
+- Image rocov2-test-009490: Sasipattarapong P et al. (2022), CC BY, via PubMed Central (PMC8881232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881232>. Published caption: "CT thorax demonstrating innominate artery aneurysm"
+
+## rad1-26122616190a6-059
+- Image rocov2-train-004700: Mohamed A (2021), CC BY, via PubMed Central (PMC8382598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8382598>. Published caption: "is showing a transoesophageal echocardiogram with evidence of huge left atrial thrombus"
+
+## rad1-26122616190a6-072
+- Image rocov2-train-023482: Adler C et al. (2018), CC BY, via PubMed Central (PMC5977127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977127>. Published caption: "Axial contrast-enhanced arterial phase image demonstrating a crescent-shaped intramural hematoma (curved arrow) in the descending aorta."
+
+## rad1-26122616190a6-079
+- Image rocov2-train-018909: Celik SU et al. (2015), CC BY, via PubMed Central (PMC4616609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616609>. Published caption: "Catheter venography image shows an inferior vena cava filter (black arrow) distal to the large filling defect (tumor thrombus, white arrow) in the inferior vena cava."
+
+## rad1-26122616190a6-083
+- Image rocov2-train-044196: Kaplan A et al. (2017), CC BY, via PubMed Central (PMC5965164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965164>. Published caption: "Percutaneous coronary intervention shows an occlusion in the right coronary artery."
+
+## rad1-26122616190a6-087
+- Image rocov2-train-004854: Al-Hakkak SMM et al. (2019), CC BY, via PubMed Central (PMC6706607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6706607>. Published caption: "CT Scan show laminated membrane ruptured LV Hydatid cyst."
+
+## rad1-26122616190a6-088
+- Image rocov2-train-050194: van Breugel JM et al. (2015), CC BY, via PubMed Central (PMC4696245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4696245>. Published caption: "Angiogram of the left lower limb. The red line indicates the location of the vascular malformation"
+
+## rad1-26122616190a6-091
+- Image rocov2-train-014582: Vera-Sarmiento HL et al. (2021), CC BY, via PubMed Central (PMC7885147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885147>. Published caption: "Parasternal right ventricular inflow view showing mobile thrombus (arrow)."

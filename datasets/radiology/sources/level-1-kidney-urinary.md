@@ -355,3 +355,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-098
 - Image rocov2-train-024032: Sato S et al. (2021), CC BY, via PubMed Central (PMC7838220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7838220>. Published caption: "Plain CT image of the abdomen. Note the hematoma excluding the left kidney (arrow head)"
+
+## rad1-26122616190a6-020
+- Image rocov2-train-031039: Panagiotakis GI et al. (2012), CC BY, via PubMed Central (PMC3338380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338380>. Published caption: "Pre-operative contrast-enhanced retrograde cystography. The incarcerated urinary bladder into the scrotum is shown."
+
+## rad1-26122616190a6-024
+- Image rocov2-train-017262: Zahir M et al. (2013), CC BY, via PubMed Central (PMC3600282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600282>. Published caption: "CT image showing bilateral renal cyst."
+
+## rad1-26122616190a6-033
+- Image rocov2-test-004577: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 3: Axial non-contrast view showing interval worsening in right renal emphysematous pyelonephritis with increased air throughout the kidney. Day three of hospital admission.EPN: emphysematous pyelonephritis"
+
+## rad1-26122616190a6-051
+- Image rocov2-train-005088: Ali HOE et al. (2021), CC BY, via PubMed Central (PMC8121607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121607>. Published caption: "CT showing confirmed a large malignant looking left renal mass with central necrosis."
+
+## rad1-26122616190a6-066
+- Image rocov2-train-050471: Cunha MFMD et al. (2020), CC BY, via PubMed Central (PMC7427654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7427654>. Published caption: "Bilateral multiple angiomyolipomas seen by magnetic resonance imaging in a 35-year-old male patient with tuberous sclerosis complex."
+
+## rad1-26122616190a6-073
+- Image rocov2-test-004834: Kobayashi K et al. (2022), CC BY, via PubMed Central (PMC8889350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8889350>. Published caption: "CT showed the recurrence of the renal cyst, measuring 148 mm in diameter."
+
+## rad1-26122616190a6-074
+- Image rocov2-train-021601: Kempker R et al. (2009), CC BY, via PubMed Central (PMC2769355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769355>. Published caption: "Abdominal CT scan revealing a large, complex cystic mass with multiple enhancing septations and septae calcifications arising from the right kidney."
+
+## rad1-26122616190a6-081
+- Image rocov2-test-009073: Santillán D et al. (2021), CC BY, via PubMed Central (PMC8547566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547566>. Published caption: "Preoperative CT scan shows incomplete staghorn calculi in right iliac fossa transplanted kidney and right native and flank transplanted kidneys dilated by ureteral stone"

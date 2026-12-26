@@ -109,3 +109,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-088
 - Image rocov2-train-049990: Prasad GR et al. (2017), CC BY, via PubMed Central (PMC5224763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224763>. Published caption: "Figure7: Pneumatosis intestinalis in a patient of NEC. White arrow showed portal venous gas. Black arrow linear or string sign. Hollow white arrow showed soap bubble sign."
+
+## rad1-26122616190a6-021
+- Image rocov2-train-037123: Abdulhamid I et al. (2009), CC BY, via PubMed Central (PMC2809071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2809071>. Published caption: "Computed tomography scan of the chest showing multiple cystic lesions of congenital pulmonary adenomatoid malformation in the right lower lobe (arrow)."
+
+## rad1-26122616190a6-057
+- Image rocov2-test-000574: Alallah JS et al. (2022), CC BY, via PubMed Central (PMC9428618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428618>. Published caption: "Right upper lobe collapse"
+
+## rad1-26122616190a6-060
+- Image rocov2-train-000179: Ben Hamida H et al. (2016), CC BY, via PubMed Central (PMC5117283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5117283>. Published caption: "Figure 1: Contrast study showing right sided stomach and duodenal obstruction."
+
+## rad1-26122616190a6-061
+- Image rocov2-train-055573: Gallucci M et al. (2017), CC BY, via PubMed Central (PMC5747121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5747121>. Published caption: "HRCT of a 3-year-old child showing several cylindrical bronchiectasis of the lower left lobe. The arrow indicates the classic “signet ring sign”"
+
+## rad1-26122616190a6-068
+- Image rocov2-valid-007620: Ahmed A et al. (2021), CC BY, via PubMed Central (PMC8783570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783570>. Published caption: "Axial T1 demonstrating signal intensity at insular cortices bilaterally (yellow arrows) along with bilateral parietal cephalohematomas (purple arrows)."
+
+## rad1-26122616190a6-080
+- Image rocov2-train-049662: Thakur A et al. (2009), CC BY, via PubMed Central (PMC2809459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2809459>. Published caption: "Distal cologram showing blind ending rectum with faecoloma"

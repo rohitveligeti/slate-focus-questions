@@ -283,3 +283,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-067
 - Image rocov2-valid-003710: Almukhtar FM et al. (2021), CC BY, via PubMed Central (PMC8575328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575328>. Published caption: "Sagittal computed tomography scan showing left superior extraconal cystic mass (red arrow) compressing the globe causing dystopia and proptosis."
+
+## rad1-26122616190a6-023
+- Image rocov2-valid-001654: Begerock AM et al. (2022), CC BY, via PubMed Central (PMC9500158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500158>. Published caption: "The right zygomatic fracture (arrow)."
+
+## rad1-26122616190a6-034
+- Image rocov2-train-052518: Cariati P et al. (2016), CC BY, via PubMed Central (PMC5045698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045698>. Published caption: "Floor of the mouth and pterygomandibular space abscess."
+
+## rad1-26122616190a6-056
+- Image rocov2-train-002971: DeCroos FC et al. (2011), CC BY, via PubMed Central (PMC3168817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168817>. Published caption: "Repeat axial CT scan (hospital day 4) shows a right inferior orbital abscess"

@@ -814,3 +814,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-096
 - Image rocov2-train-036171: Cunha BA et al. (2017), CC BY, via PubMed Central (PMC5615276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615276>. Published caption: "Chest computed tomography (CT) scan showing marked splenomegaly."
+
+## rad1-26122616190a6-001
+- Image rocov2-train-041882: Clark SM et al. (2020), CC BY, via PubMed Central (PMC7819457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7819457>. Published caption: "CT abdomen and pelvis with IV contrast demonstrating splenomegaly with largest diameter of 32.7 cm in the craniocaudal direction."
+
+## rad1-26122616190a6-008
+- Image rocov2-train-030184: Shah AA et al. (2021), CC BY, via PubMed Central (PMC8287320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8287320>. Published caption: "Coronal view of a computed tomography scan of the abdomen and pelvis (enhanced with oral contrast). Arrows point to filling defects resulting from gallstones in the small‐bowel lumen"
+
+## rad1-26122616190a6-015
+- Image rocov2-valid-000581: Faryad S et al. (2022), CC BY, via PubMed Central (PMC9157610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9157610>. Published caption: "Axial CT abdomen with contrast showing subcapsular perisplenic hematoma (red arrow)."
+
+## rad1-26122616190a6-019
+- Image rocov2-train-043399: Hauser G et al. (2014), CC BY, via PubMed Central (PMC4602785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602785>. Published caption: "Multiple choledocholithiasis."
+
+## rad1-26122616190a6-028
+- Image rocov2-train-056492: Smiti S et al. (2010), CC BY, via PubMed Central (PMC2844752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844752>. Published caption: "Peritoneal carcinomatosis. Omental caking (arrow) and ascites (arrowhead) are seen on an axial, contrast-enhanced CT scan of the abdomen, in a 55-year-old woman, a known case of carcinoma ovary with raised CA-125 levels"
+
+## rad1-26122616190a6-045
+- Image rocov2-train-004304: Qiu H et al. (2015), CC BY, via PubMed Central (PMC4246630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4246630>. Published caption: "Abdominal computed tomography scan revealing lower intestinal obstruction."
+
+## rad1-26122616190a6-046
+- Image rocov2-train-001571: Amoateng M et al. (2021), CC BY, via PubMed Central (PMC8053063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053063>. Published caption: "C.T. abdomen coronal view revealing the liver abscess."
+
+## rad1-26122616190a6-055
+- Image rocov2-test-007152: Caruso G et al. (2021), CC BY, via PubMed Central (PMC8668994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668994>. Published caption: "CT Images. Arrows indicate intussusception or “target sign”."
+
+## rad1-26122616190a6-062
+- Image rocov2-train-009610: Fortinsky KJ et al. (2014), CC BY, via PubMed Central (PMC4283353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283353>. Published caption: "Hepatocellular tumor measuring 24 cm with portal vein tumor thrombosis and satellite tumors in the right lobe."
+
+## rad1-26122616190a6-063
+- Image rocov2-test-009651: Varre JS et al. (2021), CC BY, via PubMed Central (PMC8557323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557323>. Published caption: "Abdominal CT scan (coronal plane) with the large impacted gallstone causing gastric outlet obstruction proximally with no small bowel dilation distally."
+
+## rad1-26122616190a6-067
+- Image rocov2-train-016578: Nashed C et al. (2010), CC BY, via PubMed Central (PMC2976516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2976516>. Published caption: "Endoscopic retrograde cholangiopancreatography (ERCP) showing focal stricture of the common hepatic duct at the level of entry in to the cystic duct."
+
+## rad1-26122616190a6-075
+- Image rocov2-valid-002949: Allawati M et al. (2021), CC BY, via PubMed Central (PMC8542912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8542912>. Published caption: "Coronal CT scan showing lipoma"
+
+## rad1-26122616190a6-076
+- Image rocov2-train-018362: Mulla M et al. (2010), CC BY, via PubMed Central (PMC2890918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890918>. Published caption: "MRI echo T2 w spin echo image shows CRM - peritoneal reflection (arrow pink). Note the eccentric left lateral wall tumour (yellow arrow). Note the CRM is not involved in this case"
+
+## rad1-26122616190a6-095
+- Image rocov2-train-041104: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5161501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5161501>. Published caption: "Right lobe hepatocellular carcinoma pre-resection"

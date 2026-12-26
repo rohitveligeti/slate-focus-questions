@@ -115,3 +115,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-055
 - Image rocov2-train-052987: Rogoveanu O et al. (2013), CC BY, via PubMed Central (PMC4034297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034297>. Published caption: "CT aspect. Dextro-converse scoliosis; bone thorax deformation. Pulmonary fibrosis."
+
+## rad1-26122616190a6-002
+- Image rocov2-train-011493: Sarlak AY et al. (2009), CC BY, via PubMed Central (PMC2633314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633314>. Published caption: "Eight-year-old girl with Lenke type 3BN scoliosis (Patient no 1). Preoperative anteroposterior radiograph shows 60.2° main thoracic curve and 44.8° lumbar curve."
+
+## rad1-26122616190a6-007
+- Image rocov2-valid-009747: Babici D et al. (2021), CC BY, via PubMed Central (PMC8735709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735709>. Published caption: "Sagittal MRI of the lumbar spine.Large paracentral L4-5 disc herniation (red arrow)."
+
+## rad1-26122616190a6-016
+- Image rocov2-valid-006376: Musa G et al. (2022), CC BY, via PubMed Central (PMC9584580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9584580>. Published caption: "Preoperative sagittal MRI. It shows the L5 anterolisthesis with complete disc collapse and anterior disc herniation (blue arrow) with no modic changes. There was no stenosis of the spinal canal."
+
+## rad1-26122616190a6-077
+- Image rocov2-train-002219: Gotfryd AO et al. (2016), CC BY, via PubMed Central (PMC4872921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4872921>. Published caption: "Magnetic resonance imaing showing complete rupture of posterior ligaments (supra and interspinous) between T11 and T12"
+
+## rad1-26122616190a6-092
+- Image rocov2-train-000326: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "PA Cong. Scoliosis Patient #5 with Removed Intervertebral Discs Marked."

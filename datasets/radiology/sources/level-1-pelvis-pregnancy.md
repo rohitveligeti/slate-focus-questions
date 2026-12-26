@@ -85,3 +85,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-043
 - Image rocov2-train-016498: Kinjo Y et al. (2018), CC BY, via PubMed Central (PMC5863329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863329>. Published caption: "Ultrasonographic findings of the fetus at 14 weeks of gestation. A fetal intra-abdominal cyst (34 × 24 mm in size) and oligohydramnios are observed."
+
+## rad1-26122616190a6-042
+- Image rocov2-test-001828: Giménez-Peralta I et al. (2022), CC BY, via PubMed Central (PMC9478114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9478114>. Published caption: "Typical appearance of an ovary with polycystic morphology."
+
+## rad1-26122616190a6-084
+- Image rocov2-train-015279: Handley KF et al. (2020), CC BY, via PubMed Central (PMC7755558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755558>. Published caption: "Sagittal pelvic magnetic resonance imaging demonstrating the cervical ectopic pregnancy with measurement of the gestational tissue mass (91 mm × 75 mm)."

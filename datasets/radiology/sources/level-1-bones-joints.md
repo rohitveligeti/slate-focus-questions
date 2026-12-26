@@ -403,3 +403,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261618136-071
 - Image rocov2-train-013056: Baig MN et al. (2017), CC BY, via PubMed Central (PMC5773270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773270>. Published caption: "X-ray of osteochondroma.Arrow showing the osteochondroma on plantar surface of 1st metatarsal."
+
+## rad1-26122616190a6-003
+- Image rocov2-train-021081: Al Absi E et al. (2010), CC BY, via PubMed Central (PMC2836133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2836133>. Published caption: "MRI Axial T1 Weighted image of the shoulder showing a large lipomatous tumour in the sub-deltoid region."
+
+## rad1-26122616190a6-006
+- Image rocov2-train-011668: Liu Y et al. (2021), CC BY, via PubMed Central (PMC8376387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8376387>. Published caption: "A 47-year-old male patient suffers an acute acromioclavicular (AC) dislocation (left side; anteroposterior view) in a road traffic accident."
+
+## rad1-26122616190a6-010
+- Image rocov2-train-031632: Chiu E et al. (2020), CC BY, via PubMed Central (PMC7496493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496493>. Published caption: "X-ray right hip shows a right atypical femoral fracture. The lateral cortical periosteal thickening and oblique fracture is more pronounced."
+
+## rad1-26122616190a6-025
+- Image rocov2-train-029873: McWalter P et al. (2009), CC BY, via PubMed Central (PMC2813635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813635>. Published caption: "Initial MRI with the classical bone marrow edema picture of the right femoral head and neck."
+
+## rad1-26122616190a6-027
+- Image rocov2-train-047522: Varoglu AO et al. (2017), CC BY, via PubMed Central (PMC5510145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510145>. Published caption: "Coronal T2-weighted MR image of both hips shows well-demarcated areas of osteonecrosis (arrowheads) in the both femoral heads and bone marrow oedema in the right femoral heads."
+
+## rad1-26122616190a6-032
+- Image rocov2-train-040840: Ito H et al. (2014), CC BY, via PubMed Central (PMC4100493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100493>. Published caption: "Radiographic findings of a 39-year-old woman. A preoperative radiograph showing acetabular dysplasia of the right hip."
+
+## rad1-26122616190a6-035
+- Image rocov2-train-046771: Ahmad S et al. (2015), CC BY, via PubMed Central (PMC5349345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349345>. Published caption: "Plain radiograph of the child showing anterior obturator dislocation of right hip."
+
+## rad1-26122616190a6-043
+- Image rocov2-train-034814: Thyagarajan DS et al. (2009), CC BY, via PubMed Central (PMC2907001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907001>. Published caption: "The radiographic appearance of the three-part fracture of the proximal humerus"
+
+## rad1-26122616190a6-044
+- Image rocov2-valid-009743: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "76-year-old female with erosive arthritis. Severe osteoarthritis of most of the distal and proximal interphalangeal joints with central erosions and seagull appearance."
+
+## rad1-26122616190a6-047
+- Image rocov2-train-012386: Azarpira N et al. (2011), CC BY, via PubMed Central (PMC3170342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170342>. Published caption: "Plain radiograph showing a tumor characterized by a fracture in the mid-shaft of the right humerus with a large soft tissue mass."
+
+## rad1-26122616190a6-048
+- Image rocov2-train-058942: Gouse M et al. (2013), CC BY, via PubMed Central (PMC3867956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867956>. Published caption: "Radiograph at first presentation showing fracture lateral end of right clavicle and sternoclavicular dislocation—the floating clavicle."
+
+## rad1-26122616190a6-052
+- Image rocov2-train-012760: Misiorowski W et al. (2017), CC BY, via PubMed Central (PMC5671544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671544>. Published caption: "Case 4: heterogenic tumor, coming out of the pubic bone and filling nearly half of the small pelvis, compressing bladder (arrow)"
+
+## rad1-26122616190a6-054
+- Image rocov2-train-055943: Koester T et al. (2020), CC BY, via PubMed Central (PMC7852405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7852405>. Published caption: "Sagittal MRI slice (T1 fat suppression) of the left knee showed massive synovitis where the thorn fragment was located."
+
+## rad1-26122616190a6-064
+- Image rocov2-train-030361: Lavery KP et al. (2016), CC BY, via PubMed Central (PMC5016963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5016963>. Published caption: "A T2-weighted MRI with reactive edema surrounding an os trigonum"
+
+## rad1-26122616190a6-078
+- Image rocov2-train-057402: Alomran AS (2010), CC BY, via PubMed Central (PMC2957226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2957226>. Published caption: "Radiograph of the pelvis showing bilateral fracture of neck of femur."
+
+## rad1-26122616190a6-090
+- Image rocov2-train-042659: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Osgood–Schlatter disease. Sagittal proton density with fat saturation image shows enlarged and oedematous patellar tendon insertion (arrow), bone marrow oedema of the tibial tuberosity and HFP oedema"
+
+## rad1-26122616190a6-094
+- Image rocov2-train-005450: Marchie A et al. (2009), CC BY, via PubMed Central (PMC2907003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907003>. Published caption: "Radiograph of the shoulder showing type III dislocation of the acromioclavicular joint"
