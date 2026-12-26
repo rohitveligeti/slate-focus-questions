@@ -238,3 +238,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-100
 - Image rocov2-test-005028: Smith E et al. (2022), CC BY, via PubMed Central (PMC9079233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9079233>. Published caption: "CT abdomen pelvis on admission.Axial slice of CT abdomen pelvis on admission demonstrating large, impacted gallstone within distal duodenum."
+
+## rad1-261226161402e-010
+- Image rocov2-valid-007604: Alratrout H et al. (2022), CC BY, via PubMed Central (PMC8956143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956143>. Published caption: "Abdominal computerized tomography (CT) scan with pneumatosis intestinalis of the right colon (arrows) (lung window)"
+
+## rad1-261226161402e-027
+- Image rocov2-train-019356: Binmahfouz AS et al. (2016), CC BY, via PubMed Central (PMC6243302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243302>. Published caption: "Axial contrast-enhanced CT scan of the abdomen demonstrating multiple spilt gallstones within Morison's pouch (arrows)."
+
+## rad1-261226161402e-031
+- Image rocov2-train-000046: Bayanzay K et al. (2020), CC BY, via PubMed Central (PMC7725488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725488>. Published caption: "CT of the abdomen showing hepatomegaly"
+
+## rad1-261226161402e-034
+- Image rocov2-train-057828: Zenaidi H et al. (2020), CC BY, via PubMed Central (PMC7467618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467618>. Published caption: "axial view of a CT scan of the abdomen showing a lipoma of 6cm of diameter filling the rectum and being the lead point to a colorectal intussusception (yellow arrow)"
+
+## rad1-261226161402e-041
+- Image rocov2-train-050135: Nikolopoulos I et al. (2014), CC BY, via PubMed Central (PMC4098984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4098984>. Published caption: "CT abdomen and pelvis coronal view with IV contrast illustrating right sided femoral hernia containing small bowel and small bowel obstruction."
+
+## rad1-261226161402e-048
+- Image rocov2-train-028830: Piachas A et al. (2021), CC BY, via PubMed Central (PMC8190684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190684>. Published caption: "Computed tomography angiography at 24 months depicted spontaneous thrombosis of the common hepatic artery aneurysm (arrows)"
+
+## rad1-261226161402e-057
+- Image rocov2-valid-004754: Kumar S et al. (2021), CC BY, via PubMed Central (PMC8716128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716128>. Published caption: "Contrast-enhanced computed tomography (CECT) abdomen showing abscess in psoas major and quadratus lumborum muscles."
+
+## rad1-261226161402e-058
+- Image rocov2-train-001840: Rosa F et al. (2020), CC BY, via PubMed Central (PMC7520866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7520866>. Published caption: "CT appearance of an abdominal wall DT (arrow) in a 26-year-old male patient affected by Gardner syndrome with previous total colectomy"
+
+## rad1-261226161402e-060
+- Image rocov2-test-007451: Alshehri AO et al. (2021), CC BY, via PubMed Central (PMC8752347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752347>. Published caption: "Coronal CT image demonstrates the gallstone (arrow) within the lumen of the sigmoid colon. CT: computed tomography"
+
+## rad1-261226161402e-063
+- Image rocov2-train-037915: Dufour I et al. (2021), CC BY, via PubMed Central (PMC8184337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184337>. Published caption: "Sagittal section of noninjected CT abdominal scanner demonstrating herniation of liver segment III through the linea alba."
+
+## rad1-261226161402e-068
+- Image rocov2-train-003623: Unal E et al. (2016), CC BY, via PubMed Central (PMC4805612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805612>. Published caption: "Splenic infection. Axial contrast-enhanced CT of a 35-year-old man with acute myeloblastic leukemia shows low-attenuated multiple focal lesions (arrowheads) representing splenic candidiasis"
+
+## rad1-261226161402e-069
+- Image rocov2-train-002816: Kunstadt EB et al. (2017), CC BY, via PubMed Central (PMC5965159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965159>. Published caption: "Axial view from computed tomography of abdomen and pelvis showing a 2cm foreign body in the stomach."
+
+## rad1-261226161402e-075
+- Image rocov2-train-035657: Tsalis K et al. (2005), CC BY, via PubMed Central (PMC1187929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1187929>. Published caption: "CT scan showing left adrenal gland tumor 10 cm in diameter, having homogenous intensity. No liver lesion is visualized."
+
+## rad1-261226161402e-085
+- Image rocov2-test-007955: Chen CC et al. (2022), CC BY, via PubMed Central (PMC9177220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177220>. Published caption: "Axial view of abdominal computed tomography. Residual gallstone in the gallbladder with pneumobilia."
+
+## rad1-261226161402e-099
+- Image rocov2-train-030988: Manian U et al. (2009), CC BY, via PubMed Central (PMC3614750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614750>. Published caption: "Computed Tomography (portal venous phase images) showing small segmental splenic infarcts (10-20% volume)."

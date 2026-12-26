@@ -31,3 +31,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-058
 - Image rocov2-valid-009279: Nelson LW et al. (2022), CC BY, via PubMed Central (PMC9303160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9303160>. Published caption: "Sagittal view (MRI) of the right adnexal cyst. Note its simple appearance."
+
+## rad1-261226161402e-032
+- Image rocov2-train-049661: Wani I et al. (2010), CC BY, via PubMed Central (PMC2884461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884461>. Published caption: "Computed tomography scan showing large cyst in the abdomen arising from the right adenexa"

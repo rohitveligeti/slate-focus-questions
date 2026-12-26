@@ -55,3 +55,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-086
 - Image rocov2-train-024922: Faheem M et al. (2011), CC BY, via PubMed Central (PMC3174127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3174127>. Published caption: "MRI scan showing the teratoma at the level of the lumbosacral region."
+
+## rad1-261226161402e-022
+- Image rocov2-train-048780: Kamijo K et al. (2021), CC BY, via PubMed Central (PMC8436888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8436888>. Published caption: "X‐ray of the abdomen indicates severe scoliosis"
+
+## rad1-261226161402e-051
+- Image rocov2-train-004068: Walid MS (2009), CC BY, via PubMed Central (PMC3318884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318884>. Published caption: "MRI T2 of the cervical spine showing multilevel spondylosis and moderate cord impingement at C3-C4."
+
+## rad1-261226161402e-079
+- Image rocov2-train-035523: Youssef C et al. (2021), CC BY, via PubMed Central (PMC7935266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935266>. Published caption: "Sagittal T2 sequence magnetic resonance imaging scan showing severe spinal cord impingement by anterior compressive disease spanning C4 to C6 (yellow arrows)."
+
+## rad1-261226161402e-082
+- Image rocov2-train-000325: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "MRI T2-weighted Sequence, Coronal Plane Image. Congenital Scoliosis from Hemivertebra Patient # 21. MRI demonstrates convex zone deficiency in the vertebral body growth plate."

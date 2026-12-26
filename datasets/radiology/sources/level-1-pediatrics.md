@@ -25,3 +25,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-065
 - Image rocov2-train-003460: Thabet MH et al. (2013), CC BY, via PubMed Central (PMC3725977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725977>. Published caption: "Plain X-ray, anteroposterior view: a button battery foreign body in the stomach."
+
+## rad1-261226161402e-021
+- Image rocov2-train-057170: Hörl M et al. (2021), CC BY, via PubMed Central (PMC7813692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813692>. Published caption: "Transthoracic echocardiography, parasternal short-axis view. Giant aneurysm (A = 10 mm) of the LAD in a 3-year-old girl with Kawasaki disease"
+
+## rad1-261226161402e-043
+- Image rocov2-test-009697: Dayasiri K et al. (2022), CC BY, via PubMed Central (PMC9579550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579550>. Published caption: "Healing intrauterine fractures"

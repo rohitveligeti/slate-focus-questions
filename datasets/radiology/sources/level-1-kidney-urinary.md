@@ -106,3 +106,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-099
 - Image rocov2-train-008977: Watanabe R et al. (2017), CC BY, via PubMed Central (PMC5734084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734084>. Published caption: "B) Enhanced computed tomography also showed a slight right hydronephrosis."
+
+## rad1-261226161402e-029
+- Image rocov2-train-059769: David RA et al. (2018), CC BY, via PubMed Central (PMC5930196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5930196>. Published caption: "Magnetic resonance image of our first patient showing the complex cystic left renal mass."
+
+## rad1-261226161402e-030
+- Image rocov2-valid-003567: Noda M et al. (2021), CC BY, via PubMed Central (PMC8560432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8560432>. Published caption: "CT scan findings of the muscle‐invasive bladder cancer before RARC."
+
+## rad1-261226161402e-052
+- Image rocov2-train-048907: Sinha S et al. (2014), CC BY, via PubMed Central (PMC4207237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4207237>. Published caption: "Figure 1:CECT abdomen in case 1 showing the large right renal tumour with necrotic areas, abutting the liver."
+
+## rad1-261226161402e-056
+- Image rocov2-test-000428: Fink BA et al. (2022), CC BY, via PubMed Central (PMC8881273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881273>. Published caption: "CT transverse imaging seven months prior to presentation. Arrows show the 5.8 x 3.9 x 8.7 cm left perinephric hematoma"
+
+## rad1-261226161402e-064
+- Image rocov2-train-020386: Whitworth J et al. (2017), CC BY, via PubMed Central (PMC5243871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5243871>. Published caption: "Abdominal magnetic resonance imaging scan of probands showing multiple renal cysts and pulmonary bullae"
+
+## rad1-261226161402e-080
+- Image rocov2-train-005764: Ferari C et al. (2020), CC BY, via PubMed Central (PMC7539112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7539112>. Published caption: "Coronal CT image showing evidence of diminished emphysematous pyelonephritis (red arrow) compared to Figure 1."
+
+## rad1-261226161402e-086
+- Image rocov2-train-018754: Mirza A et al. (2021), CC BY, via PubMed Central (PMC8105114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105114>. Published caption: "Coronal view of the CT scan showing hydronephrosis and clot in the transplanted ureter."
+
+## rad1-261226161402e-094
+- Image rocov2-train-056473: Medina-Piñón I et al. (2018), CC BY, via PubMed Central (PMC5833194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5833194>. Published caption: "Right-sided pyelonephritis with abscess and ipsilateral renal vein thrombosis (white arrow)."
+
+## rad1-261226161402e-098
+- Image rocov2-train-013600: Najoui M et al. (2013), CC BY, via PubMed Central (PMC3617614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3617614>. Published caption: "KUB showing two giant prostatic calculi"

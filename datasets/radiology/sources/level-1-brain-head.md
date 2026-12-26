@@ -142,3 +142,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-075
 - Image rocov2-train-012775: Marzuillo P et al. (2013), CC BY, via PubMed Central (PMC3598247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598247>. Published caption: "The arrow shows Arnold Chiari malformation type 1."
+
+## rad1-261226161402e-001
+- Image rocov2-train-058585: Chen J et al. (2020), CC BY, via PubMed Central (PMC7746377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746377>. Published caption: "Case 3, head CT imaging: one patient had brainstem hemorrhage with ventricular cast and hydrocephalus."
+
+## rad1-261226161402e-003
+- Image rocov2-test-008637: Jadhav SS et al. (2022), CC BY, via PubMed Central (PMC9224917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224917>. Published caption: "Brain MRI plain axial fluid-attenuated inversion recovery (FLAIR) image shows dilated bilateral lateral ventricles with generalised cerebral oedema."
+
+## rad1-261226161402e-004
+- Image rocov2-train-015016: Ranjan R et al. (2010), CC BY, via PubMed Central (PMC3087994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087994>. Published caption: "Coronal section of the contrast-enhanced magnetic resonance imaging image showing heterogenous enhancement of the tumor"
+
+## rad1-261226161402e-005
+- Image rocov2-train-053958: Lane RJ et al. (2013), CC BY, via PubMed Central (PMC3639158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639158>. Published caption: "Patient 11. T2 weighted saggital MRI brain and cervical cord showing marked Chiari 1 malformation and large cervical syrinx."
+
+## rad1-261226161402e-007
+- Image rocov2-train-048704: Rupareliya C et al. (2017), CC BY, via PubMed Central (PMC5493472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493472>. Published caption: "Magnetic Resonance Imaging of BrainArrows point toward the area of infarct."
+
+## rad1-261226161402e-023
+- Image rocov2-train-053310: Mandaliya R et al. (2014), CC BY, via PubMed Central (PMC5358278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358278>. Published caption: "MRI of the brain shows acute and subacute infarcts in the frontal, parietal and occipital lobes."
+
+## rad1-261226161402e-033
+- Image rocov2-train-007839: Ye B et al. (2013), CC BY, via PubMed Central (PMC3678532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3678532>. Published caption: "T1-weighted magnetic resonance imaging (MRI) section through the brain shows single brain metastasis from lung disease."
+
+## rad1-261226161402e-036
+- Image rocov2-test-000910: Fatmi SS et al. (2022), CC BY, via PubMed Central (PMC9045799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045799>. Published caption: "MRI BrainMRI image showing patchy acute infarctions with associated petechial hemorrhage and areas of leptomeningeal enhancement within the left frontal lobe and parietal lobe marked with arrows."
+
+## rad1-261226161402e-053
+- Image rocov2-valid-001547: Feng Y et al. (2022), CC BY, via PubMed Central (PMC9276195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276195>. Published caption: "Patient's imaging data during the fifth ICH. The head CT showed right ICH in the same position, which penetrated the bilateral ventricular system. CT = computer tomography, ICH = intracerebral hemorrhage."
+
+## rad1-261226161402e-070
+- Image rocov2-train-049693: Bhat AR et al. (2010), CC BY, via PubMed Central (PMC3089918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3089918>. Published caption: "T1WI coronal MRI brain of an orchard worker showing multicentric glioma"
+
+## rad1-261226161402e-092
+- Image rocov2-train-056376: Shankar Hari M et al. (2010), CC BY, via PubMed Central (PMC2923168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923168>. Published caption: "Computed tomography image showing significant edema predominantly in the supratentorial region."

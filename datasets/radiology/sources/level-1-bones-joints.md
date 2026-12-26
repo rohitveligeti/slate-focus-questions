@@ -139,3 +139,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-089
 - Image rocov2-test-007106: Said MKM et al. (2021), CC BY, via PubMed Central (PMC8575725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575725>. Published caption: "Patellofemoral joint osteoarthritis in the skyline view. The patellofemoral joints are degenerated, and the space between the patellofemoral joints is narrow"
+
+## rad1-261226161402e-008
+- Image rocov2-train-001576: Rahimi H et al. (2013), CC BY, via PubMed Central (PMC3860652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860652>. Published caption: "Comminuted Central Fracture-Dislocation"
+
+## rad1-261226161402e-039
+- Image rocov2-train-014625: Okudan B et al. (2018), CC BY, via PubMed Central (PMC5790970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5790970>. Published caption: "Magnetic resonance image confirming the stress fracture line in the proximal tibia."
+
+## rad1-261226161402e-059
+- Image rocov2-valid-009740: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "57-year-old female with rheumatoid arthritis. Moderate demineralization with scattered erosions in the carpal bones (yellow arrowheads) as well as distal radius and ulna (blue circle) are noted."
+
+## rad1-261226161402e-065
+- Image rocov2-valid-005472: Davis RA et al. (2022), CC BY, via PubMed Central (PMC9211754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9211754>. Published caption: "Radiograph demonstrating a basicervical femoral neck fracture"
+
+## rad1-261226161402e-071
+- Image rocov2-train-045989: Llullaku SS et al. (2010), CC BY, via PubMed Central (PMC2882903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882903>. Published caption: "Preoperative plain abdominal x-ray in erect position. Metallic foreign body (pin) under right superior pubic ramus is seen. No air-fluid levels suggesting intestinal obstruction are seen."
+
+## rad1-261226161402e-074
+- Image rocov2-test-004895: Nebuwa EJ et al. (2021), CC BY, via PubMed Central (PMC8562701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8562701>. Published caption: "CT scan showing the intramuscular hematoma. CT: computed tomography"
+
+## rad1-261226161402e-083
+- Image rocov2-train-034812: Khan YA et al. (2013), CC BY, via PubMed Central (PMC3754400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754400>. Published caption: "Figure 4: Plain radiograph - left upper limb: enchondromas involving proximal humerus and distal radius."
+
+## rad1-261226161402e-090
+- Image rocov2-test-006202: Konarski W et al. (2022), CC BY, via PubMed Central (PMC9407887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9407887>. Published caption: "Ganglion cysts (dotted line) compressing the ulnar nerve (arrows)."

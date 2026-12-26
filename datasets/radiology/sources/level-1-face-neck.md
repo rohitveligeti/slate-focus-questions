@@ -97,3 +97,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-095
 - Image rocov2-train-019779: Hammed S et al. (2021), CC BY, via PubMed Central (PMC7972952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7972952>. Published caption: "Contrast computed tomography of the neck – Axial view: Thin-walled cyst medial to the sternocleidomastoid muscle. It compresses the Carotid Sheath and is displacing the trachea and oesophagus to the left."
+
+## rad1-261226161402e-011
+- Image rocov2-test-000916: Donati G et al. (2022), CC BY, via PubMed Central (PMC9149988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9149988>. Published caption: "Axial CT scan. Left mastoid cortex osteoma (asterisk) with trabeculae in the deepest component (arrow)."
+
+## rad1-261226161402e-044
+- Image rocov2-valid-005023: Maspero C et al. (2022), CC BY, via PubMed Central (PMC8947424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947424>. Published caption: "Orthopantomography showing foreign body in the left external auditory canal."
+
+## rad1-261226161402e-045
+- Image rocov2-test-001344: Alsalamah RK et al. (2021), CC BY, via PubMed Central (PMC8684363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684363>. Published caption: "A lateral neck soft tissue x-ray showing a foreign body (arrow) in the hypopharynx with a linear radiolucency in the retropharyngeal space representing free air"
+
+## rad1-261226161402e-046
+- Image rocov2-train-047486: Garofalo P et al. (2016), CC BY, via PubMed Central (PMC5204116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5204116>. Published caption: "CT facial scan that shows the aspect of an endosinusal foreign body."
+
+## rad1-261226161402e-047
+- Image rocov2-test-006367: Akbas M et al. (2022), CC BY, via PubMed Central (PMC8800632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800632>. Published caption: "Ectopic second premolar tooth and accompanying lesion."
+
+## rad1-261226161402e-076
+- Image rocov2-train-013850: Sharma SB et al. (2012), CC BY, via PubMed Central (PMC3542898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542898>. Published caption: "Lateral neck radiographic image (barium swallow study) of a patient who developed retropharyngeal abscess secondary to fish bone ingestion trauma."

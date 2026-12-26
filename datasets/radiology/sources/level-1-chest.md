@@ -214,3 +214,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-096
 - Image rocov2-train-023678: Turshudzhyan A et al. (2020), CC BY, via PubMed Central (PMC7816189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816189>. Published caption: "CT chest: left lower lobe consolidation/atelectasis (red arrow) with obscuration of proximal left lower lobe bronchus and mildly enlarged mediastinal nodes."
+
+## rad1-261226161402e-002
+- Image rocov2-valid-008507: Chohan F et al. (2021), CC BY, via PubMed Central (PMC8572535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572535>. Published caption: "Pneumothorax seen on the right side"
+
+## rad1-261226161402e-012
+- Image rocov2-train-042228: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Streptococcus pneumonia: thin section CT shows segmental consolidation and GGO in left lower lobe"
+
+## rad1-261226161402e-015
+- Image rocov2-train-001876: Agarwal A et al. (2012), CC BY, via PubMed Central (PMC3279325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279325>. Published caption: "CT chest showing bilateral pleural effusions and clear lung parenchyma."
+
+## rad1-261226161402e-016
+- Image rocov2-test-003015: Niitsu T et al. (2021), CC BY, via PubMed Central (PMC8651622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8651622>. Published caption: "CT scan showing pneumothorax and centrilobular nodular shadows with ipsilateral increasing pleural effusion."
+
+## rad1-261226161402e-020
+- Image rocov2-train-037763: Govaere E et al. (2005), CC BY, via PubMed Central (PMC1276800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1276800>. Published caption: "Chest X-ray shows persisting total atelectasis of the right lung. Note the marked loss of volume on the right, pronounced shift of the mediastinum to the right, and compensatory overexpansion of the left lung."
+
+## rad1-261226161402e-026
+- Image rocov2-train-002168: Vijayakumar B et al. (2010), CC BY, via PubMed Central (PMC2900746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900746>. Published caption: "X-ray picture of the patient showing subcutaneous emphysema (marked by arrow) but no pneumothorax"
+
+## rad1-261226161402e-028
+- Image rocov2-train-055734: Yu Y et al. (2013), CC BY, via PubMed Central (PMC3847506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3847506>. Published caption: "Chest computed tomography scan and barium swallow examination indicated esophageal rupture. Arrow: barium entered into thoracic cavity through the ruptured esophagus. A: anterior. R: right."
+
+## rad1-261226161402e-035
+- Image rocov2-train-026618: Tran DH et al. (2021), CC BY, via PubMed Central (PMC8285670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285670>. Published caption: "CT of the ChestCT of the chest (lung window) illustrating multifocal pneumonia secondary to human metapneumovirus (hMPV)."
+
+## rad1-261226161402e-037
+- Image rocov2-test-001033: Kaffashian MR et al. (2022), CC BY, via PubMed Central (PMC9214747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9214747>. Published caption: "COVID-19 pneumonia: section CT shows bilateral GGO"
+
+## rad1-261226161402e-038
+- Image rocov2-train-005079: Banham-Hall EJ et al. (2009), CC BY, via PubMed Central (PMC2740000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740000>. Published caption: "CT scan. Perihilar lymphadenopathy demonstrated on CT in keeping with metastatic carcinoma."
+
+## rad1-261226161402e-049
+- Image rocov2-train-041123: Yanagawa N et al. (2020), CC BY, via PubMed Central (PMC7456004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7456004>. Published caption: "Computed tomography revealed a well-demarcated tumor, 1.8 × 1.3 cm in size, located in the left lower lung (white arrow)"
+
+## rad1-261226161402e-054
+- Image rocov2-train-030639: Rahalkar M et al. (2008), CC BY, via PubMed Central (PMC2768640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768640>. Published caption: "Chest radiograph on day 2. Note the left lung collapse"
+
+## rad1-261226161402e-055
+- Image rocov2-train-049615: Grcevich LO et al. (2021), CC BY, via PubMed Central (PMC7920395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920395>. Published caption: "Chest x-ray showing tension pneumothorax. Case courtesy of Dr. Ana Brusic, Radiopaedia.org, rID: 60551."
+
+## rad1-261226161402e-066
+- Image rocov2-train-015842: Qureshi AS et al. (2021), CC BY, via PubMed Central (PMC8133772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133772>. Published caption: "Chest X-ray showing near-total opacification of the right upper lobe with atelectasis and tracheal deviation towards the right (arrow)"
+
+## rad1-261226161402e-072
+- Image rocov2-train-037956: Josse JM et al. (2012), CC BY, via PubMed Central (PMC3350289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350289>. Published caption: "Sagittal view of a Posterior Mediastinal Hematoma measuring 5.9 cm × 5.8 cm × 21 cm, identified via CT scan upon patient presentation to MGH."
+
+## rad1-261226161402e-077
+- Image rocov2-train-037216: Wong M et al. (2019), CC BY, via PubMed Central (PMC6509999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6509999>. Published caption: "Frontal view chest X‐ray. Atelectasis of the left lung base. The right lung is clear with some over inflation relative to the left lung"
+
+## rad1-261226161402e-081
+- Image rocov2-train-043094: Ambrose M et al. (2016), CC BY, via PubMed Central (PMC4863129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863129>. Published caption: "A computed tomography (CT) scan showed a multi-loculated left pleural effusion."
+
+## rad1-261226161402e-084
+- Image rocov2-train-047579: Niccoli L et al. (2015), CC BY, via PubMed Central (PMC4465479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4465479>. Published caption: "Thoracic HRCT. Bilateral subpleural fibrosis with pleural thickening and presence of plaques (arrows) suggesting asbestosis"
+
+## rad1-261226161402e-087
+- Image rocov2-test-000096: Yadav S (2022), CC BY, via PubMed Central (PMC9428106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428106>. Published caption: "Chest radiograph (P-A view) showing consolidation on the left upper and lower lobes and right upper lobe"
+
+## rad1-261226161402e-089
+- Image rocov2-train-025995: Williams CM et al. (2021), CC BY, via PubMed Central (PMC8273027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8273027>. Published caption: "PET scan demonstrates hypermetabolic mass (white arrow) within mediastinum. It is invading pericardium and causing pericardial effusion. PET, positron emission tomography"
+
+## rad1-261226161402e-095
+- Image rocov2-train-023444: Ikeri NZ et al. (2016), CC BY, via PubMed Central (PMC4899587) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4899587>. Published caption: "Chest X-ray showing left upper lobe collapse and mediastinal shift to the ipsilateral side."
+
+## rad1-261226161402e-100
+- Image rocov2-train-028192: Aga Z et al. (2016), CC BY, via PubMed Central (PMC4754474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4754474>. Published caption: "Chest X-ray displaying pneumomediastinum (indicated by black arrows) and left-sided pleural effusion."

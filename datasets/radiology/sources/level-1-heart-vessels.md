@@ -241,3 +241,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261530834-097
 - Image rocov2-test-004476: Berrichi S et al. (2021), CC BY, via PubMed Central (PMC8524807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8524807>. Published caption: "Axial sequence of a contrast-enhanced CT in mediastinal window showing a filling defect (arrow) in the left lobar pulmonary artery suggestive of pulmonary embolism."
+
+## rad1-261226161402e-006
+- Image rocov2-train-025328: Quiroz E et al. (2018), CC BY, via PubMed Central (PMC6174758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6174758>. Published caption: "Computed tomography of the chest demonstrating pericardial effusion."
+
+## rad1-261226161402e-009
+- Image rocov2-train-046321: Bedanie G et al. (2021), CC BY, via PubMed Central (PMC8110295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110295>. Published caption: "CT chest showing aortic dissection with an intimal flap."
+
+## rad1-261226161402e-013
+- Image rocov2-train-046317: Bellino A et al. (2020), CC BY, via PubMed Central (PMC7434253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434253>. Published caption: "Computed tomography axial section showing a large splenic artery aneurysm (arrow). There is also significant hemoperitoneum surrounding the liver and spleen (asterisks)."
+
+## rad1-261226161402e-014
+- Image rocov2-test-008935: George JM et al. (2021), CC BY, via PubMed Central (PMC8671066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671066>. Published caption: "Arch aortogram demonstrating complete occlusion of the innominate artery (black arrow) with delayed filling and severe stenosis of the left common carotid artery (white arrow)."
+
+## rad1-261226161402e-017
+- Image rocov2-train-009800: Kirsch M et al. (2017), CC BY, via PubMed Central (PMC5309401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5309401>. Published caption: "Chest radiograph (anteroposterior view) shows no pulmonary infiltrates or effusions, no pneumothorax, and no cardiac congestion but an enlarged heart with a water-bottle configuration."
+
+## rad1-261226161402e-018
+- Image rocov2-valid-006792: Hamad MK et al. (2021), CC BY, via PubMed Central (PMC8659552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8659552>. Published caption: "Coronal maximum intensity projection (MIP) image of pulmonary angiogram shows embolus (white arrow) in the anterior branch of the left main pulmonary artery"
+
+## rad1-261226161402e-019
+- Image rocov2-train-023653: Dong F et al. (2016), CC BY, via PubMed Central (PMC5021652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021652>. Published caption: "The angiogram shows a pseudo-aneurysm (white arrow) in the middle part of the right internal carotid artery at the nasopharyngeal level with the adjacent parent vessel, exhibiting moderate stenosis"
+
+## rad1-261226161402e-024
+- Image rocov2-train-033438: Kobayashi Y et al. (2015), CC BY, via PubMed Central (PMC4434537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4434537>. Published caption: "Preoperative CT images of the iliac aneurysm: Case 1."
+
+## rad1-261226161402e-025
+- Image rocov2-test-001476: Amaqdouf S et al. (2022), CC BY, via PubMed Central (PMC8626156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626156>. Published caption: "Venous Doppler ultrasound showed a thrombus in the left common femoral vein."
+
+## rad1-261226161402e-040
+- Image rocov2-valid-004656: Choinski KN et al. (2022), CC BY, via PubMed Central (PMC9259443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259443>. Published caption: "Computed tomography angiography (CTA) displaying coronal view of a saccular, 2.4 × 2.9 × 2.5 cm, mycotic aneurysm of the descending thoracic aorta."
+
+## rad1-261226161402e-042
+- Image rocov2-train-017260: Adnan MM et al. (2014), CC BY, via PubMed Central (PMC4142629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4142629>. Published caption: "A 4-chamber view demonstrating a closer view of a large Thrombus"
+
+## rad1-261226161402e-050
+- Image rocov2-train-028367: Alhasan A et al. (2009), CC BY, via PubMed Central (PMC3290053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3290053>. Published caption: "CT of the abdomen showing the PDA aneurysm."
+
+## rad1-261226161402e-061
+- Image rocov2-train-004440: Rings L et al. (2020), CC BY, via PubMed Central (PMC7528602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7528602>. Published caption: "Thoracic computer tomography showing a pediculated-floating 2 cm thrombus (arrow) in the aortic arch (zone 0), representing the origin of the peripheral embolization"
+
+## rad1-261226161402e-062
+- Image rocov2-test-002768: Hlaing SS et al. (2022), CC BY, via PubMed Central (PMC9202491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202491>. Published caption: "Sagittal chest CT scan with arrows showing thrombus in SVC and azygos vein"
+
+## rad1-261226161402e-067
+- Image rocov2-train-018358: Williams AB et al. (2021), CC BY, via PubMed Central (PMC7947979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7947979>. Published caption: "CTA demonstrating an axial view of contrast enhancement within the region of the left cavernosal artery, indicative of an arterial pseudoaneurysm (red arrow)."
+
+## rad1-261226161402e-073
+- Image rocov2-train-031079: Mazzei JC et al. (2018), CC BY, via PubMed Central (PMC5965125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965125>. Published caption: "Parasternal long-axis view of left atrial myxoma (arrow)."
+
+## rad1-261226161402e-078
+- Image rocov2-train-047576: Davies AJ et al. (2017), CC BY, via PubMed Central (PMC5439245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5439245>. Published caption: "Digital subtraction angiography confirming embolized patent foramen ovale occlusion device within abdominal aorta."
+
+## rad1-261226161402e-088
+- Image rocov2-train-011458: Khattak F et al. (2018), CC BY, via PubMed Central (PMC6220749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6220749>. Published caption: "PA chest X-ray showed fractured right atrial lead (blue arrow)."
+
+## rad1-261226161402e-091
+- Image rocov2-train-013922: Asghar MS et al. (2020), CC BY, via PubMed Central (PMC7676952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676952>. Published caption: "Computerized tomography scan of the chest (coronal view) showing pericardial tumor of 5.06x2.82 cm along with some mediastinal lymph nodes."
+
+## rad1-261226161402e-093
+- Image rocov2-train-046988: Dalvin M et al. (2019), CC BY, via PubMed Central (PMC6556803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6556803>. Published caption: "CTA showing right common femoral artery pseudoaneurysm."
+
+## rad1-261226161402e-096
+- Image rocov2-train-055783: Syed MH et al. (2021), CC BY, via PubMed Central (PMC8231956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8231956>. Published caption: "Interim development of an infra-renal mycotic aneurysm measuring 2.5 cm."
+
+## rad1-261226161402e-097
+- Image rocov2-train-030855: Verma S et al. (2010), CC BY, via PubMed Central (PMC3017930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017930>. Published caption: "Coronary angiogram in left anterior oblique (LAO) 40° view showing total occlusion of RCA with absent distal flow"
