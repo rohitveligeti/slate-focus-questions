@@ -685,3 +685,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-094
 - Image rocov2-train-020969: Nael A et al. (2014), CC BY, via PubMed Central (PMC3934455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3934455>. Published caption: "Chest X-ray shows chest soft tissue calcification (arrow heads) and calcification along the left upper arm blood vessels (arrows)."
+
+## rad1-261226232956d-010
+- Image rocov2-train-022319: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 2-month-old patient. Axial T2-weighted MRI slice showing diffuse, symmetric cerebellar hypoplasia (arrows), with prominence of the CSF spaces in the posterior fossa."

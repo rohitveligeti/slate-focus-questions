@@ -1654,3 +1654,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-099
 - Image rocov2-train-036003: Bansal M et al. (2014), CC BY, via PubMed Central (PMC4335117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4335117>. Published caption: "OPG X-ray revealed multiple radiolucent lesions and foating teeth"
+
+## rad1-261226232956d-001
+- Image rocov2-train-007367: Hidaka H et al. (2014), CC BY, via PubMed Central (PMC4059481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059481>. Published caption: "Radiograph of the neck showing a denture lodged in the pharygo-larynx (arrow)."
+
+## rad1-261226232956d-012
+- Image rocov2-test-008060: Alnami RA et al. (2022), CC BY, via PubMed Central (PMC9550210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550210>. Published caption: "Sagittal CT image of the neck showing a well-defined retropharyngeal lesion with fat density (arrow).CT: computed tomography."
+
+## rad1-261226232956d-017
+- Image rocov2-train-053801: Namad T et al. (2013), CC BY, via PubMed Central (PMC3880721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880721>. Published caption: "Neck CT: A reveals a large heterogeneous mass that has replaced the left lobe of the thyroid gland."
+
+## rad1-261226232956d-023
+- Image rocov2-train-014680: Barbeiro CO et al. (2021), CC BY, via PubMed Central (PMC8253510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253510>. Published caption: "Panoramic radiography showing a unilocular radiolucent lesion associated with tooth #18 displaced into the maxillary sinus."
+
+## rad1-261226232956d-046
+- Image rocov2-train-059928: Ramasamy K et al. (2021), CC BY, via PubMed Central (PMC8339886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339886>. Published caption: "Computed tomography revealed bulky greater horns of the hyoid bone which is in close proximity with body of fourth cervical vertebrae"
+
+## rad1-261226232956d-054
+- Image rocov2-test-000548: Jaffet MF et al. (2022), CC BY, via PubMed Central (PMC9472472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9472472>. Published caption: "CT chest axial view showing a large ill-defined left supraclavicular mass (area pointed at by the three arrows)"
+
+## rad1-261226232956d-062
+- Image rocov2-train-059101: Tsukahara K et al. (2013), CC BY, via PubMed Central (PMC3686065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3686065>. Published caption: "CT findings. In both the left and right sphenoid sinuses, soft tissue shadows accompanying skull base damage are apparent."
+
+## rad1-261226232956d-070
+- Image rocov2-train-039307: Trybek G et al. (2021), CC BY, via PubMed Central (PMC8073557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073557>. Published caption: "Impaction of four third molars on orthopantomogram (OPG)."

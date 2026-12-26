@@ -607,3 +607,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-078
 - Image rocov2-train-007520: Sahiner L et al. (2019), CC BY, via PubMed Central (PMC6466941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6466941>. Published caption: "Huge adnexal mass."
+
+## rad1-261226232956d-051
+- Image rocov2-test-005891: St Louis M et al. (2022), CC BY, via PubMed Central (PMC9400835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400835>. Published caption: "Abdominal and pelvic CTArrow denotes ovarian mass."

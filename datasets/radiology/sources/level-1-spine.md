@@ -970,3 +970,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-067
 - Image rocov2-train-038537: Ozpeynirci Y et al. (2017), CC BY, via PubMed Central (PMC5807022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5807022>. Published caption: "Case 1The AP view showing a spinal dural AVF supplied by the left L1 radicular artery and opacification of the great radicular artery of Adamkiewicz (white arrow) and the draining veins (black arrow).AP: anteroposterior; AVF: arteriovenous fistula"
+
+## rad1-261226232956d-029
+- Image rocov2-train-030502: Tawk S et al. (2018), CC BY, via PubMed Central (PMC6032465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032465>. Published caption: "Reformatted sagittal CT scan image of the chest (bone window), showing extensive erosion involving the anterior aspect of three mid thoracic vertebral bodies (arrows). Note the subtle interrupted sclerotic margins as well as slight loss of height of the interv"
+
+## rad1-261226232956d-092
+- Image rocov2-train-029630: Varikkodan I et al. (2021), CC BY, via PubMed Central (PMC8312997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312997>. Published caption: "Lumbar spine X-ray showing small lytic foci involving the superior half of the L4 vertebral body with an ill-defined cortex along the anterosuperior aspect (black arrow), and mild reduction of L3-4-disc space."

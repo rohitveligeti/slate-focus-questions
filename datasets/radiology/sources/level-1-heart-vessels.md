@@ -3607,3 +3607,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-080
 - Image rocov2-train-019127: Gabsi M et al. (2021), CC BY, via PubMed Central (PMC8051224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051224>. Published caption: "right anterior oblique caudal showing critical stenotic lesion of the proximal segment in the left anterior descending artery and a totally occluded Cx artery"
+
+## rad1-261226232956d-008
+- Image rocov2-test-001969: Harrison S (2022), CC BY, via PubMed Central (PMC8898869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898869>. Published caption: "CT abdomen axial view with arterial contrast. Arrow pointing to the right atrial mass. RA = right atrium; RV = right ventricle; VS = interventricular septum; LV = left ventricle; LA = left atrium; DA = descending aorta."
+
+## rad1-261226232956d-028
+- Image rocov2-train-015796: Al-Khalaila ON et al. (2021), CC BY, via PubMed Central (PMC8056236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8056236>. Published caption: "Transthoracic echocardiography parasternal short axis view showing elongated chaotic highly mobile echo density attached to normally structured tricuspid valve."
+
+## rad1-261226232956d-064
+- Image rocov2-train-014986: Pallangyo P et al. (2016), CC BY, via PubMed Central (PMC5135777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5135777>. Published caption: "Computed tomography angiography (coronal view) of the thoracic region displaying tortuosity and dilatation of the azygos vein. 1 azygos vein, 2 hemiazygos vein, 3 aorta"
+
+## rad1-261226232956d-065
+- Image rocov2-valid-002332: Porwal KH et al. (2022), CC BY, via PubMed Central (PMC9166473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166473>. Published caption: "Transoesophageal echocardiogram demonstrating posteriorly directed eccentric jet of severe mitral regurgitation including flow reversal into the left lower pulmonary vein."
+
+## rad1-261226232956d-071
+- Image rocov2-train-008585: Wong AHC et al. (2021), CC BY, via PubMed Central (PMC8171129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171129>. Published caption: "Selective angiogram of superior mesenteric artery shows a fistula (arrow) between the middle segment of superior mesenteric artery (arrowhead) and superior mesenteric vein (star). There is also poor arterial flow to the distal SMA branches."
+
+## rad1-261226232956d-077
+- Image rocov2-train-024471: Ajayi NO et al. (2017), CC BY, via PubMed Central (PMC5488059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5488059>. Published caption: "Coronary angiogram in the right anterior oblique view showing the filling of the posterior descending artery of an obstructed right coronary artery (RCA) by grade 1 collateral vessel (red arrows) originating from the septal branch of the left anterior descendi"
+
+## rad1-261226232956d-078
+- Image rocov2-train-051965: Chang Y et al. (2015), CC BY, via PubMed Central (PMC4328876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4328876>. Published caption: "A 68 y/o male with Fabry variant demonstrates delayed myocardial enhancement and wall thickening (>16mm) in multiple LV segment, including segment 7,8, 10, 11 and 12 (red arrows). (Other segments were also involved, but not shown in this image.)"
+
+## rad1-261226232956d-093
+- Image rocov2-train-018632: Williams MC et al. (2015), CC BY, via PubMed Central (PMC4442169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4442169>. Published caption: "CT coronary angiography curved planar reconstruction of the left anterior descending coronary artery showing an atherosclerotic plaque with calcified and non-calcified components. The location of this plaque, which spans the origin of the first diagonal vessel"
+
+## rad1-261226232956d-096
+- Image rocov2-train-038608: Ayub MT et al. (2020), CC BY, via PubMed Central (PMC7582066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7582066>. Published caption: "Cardiac MR RVOT view showing large PAA."

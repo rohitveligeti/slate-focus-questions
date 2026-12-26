@@ -2323,3 +2323,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-085
 - Image rocov2-train-000575: Taous A et al. (2016), CC BY, via PubMed Central (PMC4885705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4885705>. Published caption: "Magnetic resonance imaging. Gadolinium-enhanced axial T1 image showing a meningeal enhancement at the left parietal lobe"
+
+## rad1-261226232956d-005
+- Image rocov2-train-049750: Karimzadeh P (2015), CC BY, via PubMed Central (PMC4322494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4322494>. Published caption: "Abnormal Signal in Bilateral Basal Ganglia and Brain Atrophy in an MRI from a 4-year-old boy with propionic-acidemia"
+
+## rad1-261226232956d-007
+- Image rocov2-train-015312: Kalia V et al. (2010), CC BY, via PubMed Central (PMC2963744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963744>. Published caption: "Axial T2W MRI of the brain shows symmetric areas of hyperintensity involving the dentate nuclei (arrow) and dorsal pons (arrowhead)"
+
+## rad1-261226232956d-019
+- Image rocov2-test-008155: Kullab S et al. (2022), CC BY, via PubMed Central (PMC8969910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8969910>. Published caption: "CT brain FLAIR axial view shows multi-locular ring-enhancing lesion in the frontoparietal region surrounding FLAIR hyper-intensity.FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-261226232956d-026
+- Image rocov2-train-059491: Judd O et al. (2009), CC BY, via PubMed Central (PMC2809469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2809469>. Published caption: "MRI of brain. Note space occupying lesions to cerebellum."
+
+## rad1-261226232956d-055
+- Image rocov2-train-049335: Chandradevan R et al. (2019), CC BY, via PubMed Central (PMC6701904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701904>. Published caption: "Brain MRI showing right corona radiata and right basal ganglia ischemic lesion (green arrows) in T2-weighted MRI (coronal plane)MRI: magnetic resonance imaging"
+
+## rad1-261226232956d-056
+- Image rocov2-train-059294: D'Ignazio T et al. (2021), CC BY, via PubMed Central (PMC8357512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357512>. Published caption: "Brain CT demonstrating hydrocephalus and pneumocephalus."
+
+## rad1-261226232956d-060
+- Image rocov2-train-038427: Granger A et al. (2020), CC BY, via PubMed Central (PMC7652026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652026>. Published caption: "Hyperintensities Within the Inferior Olivary Nuclei on Axial T2-Weighted Magnetic Resonance Imaging"
+
+## rad1-261226232956d-066
+- Image rocov2-test-004628: Fritsch M et al. (2021), CC BY, via PubMed Central (PMC8505279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505279>. Published caption: "Example of bilateral, paramedian ischemic lesion in the thalamus (DWI imaging)"
+
+## rad1-261226232956d-068
+- Image rocov2-train-053093: Chieffi S et al. (2017), CC BY, via PubMed Central (PMC5449448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5449448>. Published caption: "Brain MRI of GP Bilateral lesion of the occipital cortex, slightly greater on the right side, with involvement of the adjacent parietal lobes."
+
+## rad1-261226232956d-069
+- Image rocov2-test-003938: Ahmed SA et al. (2022), CC BY, via PubMed Central (PMC9486750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486750>. Published caption: "Brain CT shows right parietal infract."
+
+## rad1-261226232956d-076
+- Image rocov2-train-011898: Trainor M et al. (2021), CC BY, via PubMed Central (PMC8088673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8088673>. Published caption: "Brain T1-weighted MRI with a thickened and infiltrated infundibulum"
+
+## rad1-261226232956d-079
+- Image rocov2-train-042733: Feidert A (2020), CC BY, via PubMed Central (PMC7449631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449631>. Published caption: "Three-dimensional T1 weighted sequence with axial reformatting. Enlarged left parieto-occipital lobe with a cortex with decreased signal intensity (white arrows)."
+
+## rad1-261226232956d-083
+- Image rocov2-train-042407: Alqahtani A et al. (2017), CC BY, via PubMed Central (PMC5485299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5485299>. Published caption: "Coronal enhanced T1 weighted image showing intensely enhancing mass invading the skull table."
+
+## rad1-261226232956d-084
+- Image rocov2-train-038022: Khazaei M et al. (2021), CC BY, via PubMed Central (PMC7952167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952167>. Published caption: "Brain MRI (FLAIR) in the sagittal plane showing hyperintensity in the right temporal lobe."
+
+## rad1-261226232956d-097
+- Image rocov2-train-011571: Gupta A et al. (2021), CC BY, via PubMed Central (PMC8043217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043217>. Published caption: "NCCT head showing hydrocephalus and midline shift - view 1NCCT: noncontrast computed tomography"

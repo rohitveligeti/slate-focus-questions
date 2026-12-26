@@ -2719,3 +2719,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-084
 - Image rocov2-train-042273: Tonogai I et al. (2021), CC BY, via PubMed Central (PMC8010456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010456>. Published caption: "Lateral plain radiographic view of the left ankle obtained preoperatively showing the enlarged posterior talar process in the posterior ankle."
+
+## rad1-261226232956d-003
+- Image rocov2-valid-005513: Pacheco CHA et al. (2022), CC BY, via PubMed Central (PMC9477477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477477>. Published caption: "Simple X-rays of the lower limbs: lesions compatible with amorphous calcifications of soft tissues of the external aspect of the mid and lower third of the legs."
+
+## rad1-261226232956d-004
+- Image rocov2-train-052998: Jawad N et al. (2015), CC BY, via PubMed Central (PMC6159136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159136>. Published caption: "Admission chest X-ray showing a large soft-tissue mass containing heterogeneous calcification in the region of the left shoulder joint."
+
+## rad1-261226232956d-018
+- Image rocov2-train-056154: Elsheikh AA et al. (2017), CC BY, via PubMed Central (PMC5694994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5694994>. Published caption: "Anteroposterior radiographs of the left shoulder showing calcification over the greater tuberosity and subacromial space as well as classic hyperostotic lesions in the scapular blade."
+
+## rad1-261226232956d-021
+- Image rocov2-train-033590: Spetsieris N et al. (2018), CC BY, via PubMed Central (PMC5779756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5779756>. Published caption: "Coronal fat-suppressed T2-weighted image shows an infiltrating soft tissue mass of high signal intensity involving the anterior and lateral compartment of left femur and the internal adductor muscles of the right femur. Subcutaneous stranding is present.[4]"
+
+## rad1-261226232956d-040
+- Image rocov2-train-050733: Graci C et al. (2015), CC BY, via PubMed Central (PMC4306397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306397>. Published caption: "Lateral X-ray of the distal right humerus showing a dense bony protuberance arising from the distal aspect of the humerus on the posterior surface without periosteal reaction."
+
+## rad1-261226232956d-042
+- Image rocov2-train-035300: Chebbi W et al. (2014), CC BY, via PubMed Central (PMC4137595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137595>. Published caption: "Technetium-99m MDP bone scintigraphy of the anterior pelvis shows increased uptake in the right sacroiliac joint (arrow)."
+
+## rad1-261226232956d-052
+- Image rocov2-test-004071: Kougioumtzis IE et al. (2021), CC BY, via PubMed Central (PMC8742247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742247>. Published caption: "Coronal view of the left wrist (MRI; T1W image). The lesion (yellow asterisk) shows a homogenous low signal, slightly lower to the adjacent muscle.MRI: magnetic resonance imaging; T1W: T1-weighted"
+
+## rad1-261226232956d-081
+- Image rocov2-train-030875: Asopa V et al. (2013), CC BY, via PubMed Central (PMC3872399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3872399>. Published caption: "On arrival AP radiograph of the injured right wrist demonstrating the abnormal appearance of the ulnar styloid: it is lying adjacent to the ulnar notch of the radius."
+
+## rad1-261226232956d-090
+- Image rocov2-train-046708: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "CT scan showing periosteal reaction in metaphysis of left humerus."
+
+## rad1-261226232956d-099
+- Image rocov2-train-051098: Kraniotis P et al. (2011), CC BY, via PubMed Central (PMC3076253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3076253>. Published caption: "Axial spin-echo T1-weighted image; MRI scan taken at the time of antibiotic treatment initiation. The right piriformis muscle is enlarged. The surrounding fat planes are intact."

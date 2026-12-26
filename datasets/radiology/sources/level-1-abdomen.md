@@ -5275,3 +5275,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-100
 - Image rocov2-train-021071: Oyasiji T et al. (2009), CC BY, via PubMed Central (PMC2803897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803897>. Published caption: "CT Abdomen showing the mass in the proximal small bowel."
+
+## rad1-261226232956d-002
+- Image rocov2-train-032822: Liu H et al. (2020), CC BY, via PubMed Central (PMC7535561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535561>. Published caption: "PAR (arrows) was measured as 0.71 in the first case. PAR = peritoneal-to-abdominal height ratio."
+
+## rad1-261226232956d-009
+- Image rocov2-train-024383: Ustek S et al. (2010), CC BY, via PubMed Central (PMC2892687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892687>. Published caption: "Abdomen CT with free intra-abdominal air."
+
+## rad1-261226232956d-011
+- Image rocov2-train-019166: Karia M et al. (2015), CC BY, via PubMed Central (PMC4637478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4637478>. Published caption: "Computerised tomography colonography demonstrating a grossly distended gallbladder with a thickened medial wall measuring up to 1 cm."
+
+## rad1-261226232956d-014
+- Image rocov2-train-033090: Costa R et al. (2014), CC BY, via PubMed Central (PMC4269308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4269308>. Published caption: "Computerized tomography showing a liver mass."
+
+## rad1-261226232956d-020
+- Image rocov2-train-003377: Nakajima A et al. (2008), CC BY, via PubMed Central (PMC2615780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2615780>. Published caption: "Computed tomography showed an unevenly enhanced mass 10 cm in diameter in the patient's left upper abdomen."
+
+## rad1-261226232956d-025
+- Image rocov2-train-025568: Munir B et al. (2014), CC BY, via PubMed Central (PMC4255055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4255055>. Published caption: "Name: axial LAVA PV following gadolinium administration in the portal venous phase. Description: enhancement of the septations was observed following the administration of gadolinium on the axial T1 image with fat saturation."
+
+## rad1-261226232956d-030
+- Image rocov2-train-059432: Fatemi SR et al. (2014), CC BY, via PubMed Central (PMC4166642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166642>. Published caption: "Abdominal computed tomography showing an 8 × 5 ×  7 cm heterogeneous lesion with indefinite borders invading to the proximal part of small bowel in retroperitoneal space."
+
+## rad1-261226232956d-031
+- Image rocov2-train-022366: Amin M et al. (2018), CC BY, via PubMed Central (PMC6230341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230341>. Published caption: "Abdominal radiograph demonstrating an interval new collection of the mercury in the right hemi-pelvis (red arrowhead) and interval decrease in the collection of mercury in the appendiceal lumen (red arrow)."
+
+## rad1-261226232956d-033
+- Image rocov2-test-005034: De Jesus O et al. (2022), CC BY, via PubMed Central (PMC9473727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9473727>. Published caption: "Abdominal CT scan axial image shows a 10 cm dilatation involving the ascending and transverse colon (yellow arrows)"
+
+## rad1-261226232956d-047
+- Image rocov2-train-012764: Matsumoto A et al. (2015), CC BY, via PubMed Central (PMC4747958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4747958>. Published caption: "Abdominal computed tomography. A multiplex ring-formed mass connected with the small intestine."
+
+## rad1-261226232956d-048
+- Image rocov2-test-000141: Kerosky ZP et al. (2022), CC BY, via PubMed Central (PMC9403261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403261>. Published caption: "Contrasted abdominal CT showing diffuse omental thickening (indicated by arrow)."
+
+## rad1-261226232956d-049
+- Image rocov2-train-041524: Hassani KI et al. (2009), CC BY, via PubMed Central (PMC2705345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705345>. Published caption: "Abdominal computed tomography (CT) scan (axial) with intravenous contrast demonstrating an important hemoperitoneum with densities around the spleen and the right lobe of the liver."
+
+## rad1-261226232956d-050
+- Image rocov2-train-017575: Hoshino K et al. (2012), CC BY, via PubMed Central (PMC3407625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407625>. Published caption: "Abdominal computed tomography scan revealed multiple enlarged lymph nodes (arrows)."
+
+## rad1-261226232956d-053
+- Image rocov2-train-038220: Biswas S et al. (2014), CC BY, via PubMed Central (PMC4009998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009998>. Published caption: "Note the bullet in the left upper quadrant of the abdomen."
+
+## rad1-261226232956d-057
+- Image rocov2-train-009611: Lourenço S et al. (2020), CC BY, via PubMed Central (PMC7733777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733777>. Published caption: "Abdomino-pelvic CT: gastric distension and aerobilia (white arrow)."
+
+## rad1-261226232956d-058
+- Image rocov2-train-029509: Medani M et al. (2009), CC BY, via PubMed Central (PMC2803952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803952>. Published caption: "CT abdomen showing the large intra-gastric lithobezoar."
+
+## rad1-261226232956d-061
+- Image rocov2-test-004311: van Lieshout AS et al. (2022), CC BY, via PubMed Central (PMC8927704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8927704>. Published caption: "MRI scan at recurrence shows a mass in the anal canal bulging out of the anus."
+
+## rad1-261226232956d-067
+- Image rocov2-valid-000069: Chen X et al. (2021), CC BY, via PubMed Central (PMC8674657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8674657>. Published caption: "Magnetic resonance imaging (MRI) revealed a 3 × 2.6-cm soft tissue mass in the anterior abdominal wall."
+
+## rad1-261226232956d-074
+- Image rocov2-train-046962: Oliveira C et al. (2013), CC BY, via PubMed Central (PMC3835416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835416>. Published caption: "Abdominopelvic magnetic resonance imaging. Axial T2-weighted image. Heterogeneous soft-tissue thickening of the greater omentum (“omental cake”) (arrow). Moderate ascites (arrowhead)."
+
+## rad1-261226232956d-080
+- Image rocov2-train-020928: Alfreijat et al. (2017), CC BY, via PubMed Central (PMC5471572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5471572>. Published caption: "Multiple fluid-filled loops of small bowel with air-fluid levels and dilation most prominently within the right lower quadrant."
+
+## rad1-261226232956d-082
+- Image rocov2-train-037012: Shively J et al. (2020), CC BY, via PubMed Central (PMC7444847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444847>. Published caption: "Axial CT scan showing a large amount of blood (arrow) in the lesser sac"
+
+## rad1-261226232956d-091
+- Image rocov2-train-058845: Bauer K et al. (2017), CC BY, via PubMed Central (PMC5554818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554818>. Published caption: "ERCP with gallbladder and widened bile duct"
+
+## rad1-261226232956d-094
+- Image rocov2-valid-004081: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Axial portal venous CT demonstrates a fistula between gallbladder and duodenum (white arrow)."
+
+## rad1-261226232956d-095
+- Image rocov2-train-056201: Huang HL et al. (2013), CC BY, via PubMed Central (PMC3849536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3849536>. Published caption: "Computed axial tomography scans of the abdomen showing marked thickening of the wall of the terminal ileum, cecum, ascending colon, descending colon, and rectum with perifocal fat stranding. These finding are compatible with the findings of the colonoscopy."
+
+## rad1-261226232956d-098
+- Image rocov2-train-007071: Inayat F et al. (2017), CC BY, via PubMed Central (PMC5633262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5633262>. Published caption: "MRI abdomen. On MRI abdomen, retroperitoneal and para-aortic lymph nodes appeared enlarged up to 1.3 centimeters. A 1.2-cm para-aortic lymph node was also seen just inferior to the duodenum. No mesenteric lymphadenopathy was present and there was no focal lesi"

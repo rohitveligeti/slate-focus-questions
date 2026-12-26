@@ -1870,3 +1870,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226232471b-096
 - Image rocov2-test-005618: Brock GM et al. (2022), CC BY, via PubMed Central (PMC9363503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9363503>. Published caption: "Bladder ultrasound demonstrating echogenic gas in the bladder wall."
+
+## rad1-261226232956d-036
+- Image rocov2-train-021820: Yang WZ et al. (2020), CC BY, via PubMed Central (PMC7674897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7674897>. Published caption: "Enhanced CT."
+
+## rad1-261226232956d-037
+- Image rocov2-train-056398: Pal DK et al. (2016), CC BY, via PubMed Central (PMC4852054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852054>. Published caption: "Figure 2:MCUG showing reflux in the whole length of left ureter with a normal bladder."
+
+## rad1-261226232956d-039
+- Image rocov2-train-034450: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC7939540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7939540>. Published caption: "Coronal-CT scan of abdomen with contrast demonstrating a large, left-sided retroperitoneal mass (red arrow) arising from left renal vein with invasion of left kidney and inferior vena cava extending into the right atrium (blue arrow)CT: Computed Tomography"
+
+## rad1-261226232956d-087
+- Image rocov2-train-044903: Rehder P et al. (2014), CC BY, via PubMed Central (PMC4166646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166646>. Published caption: "CT scan (early excretory phase) showing leakage of contrast solution from the proximal urethra into the surrounding tissues (white arrow). This typifies a urethral injury with the intact bladder."
+
+## rad1-261226232956d-100
+- Image rocov2-train-007282: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Prostatic utricle. Oblique RGU image reveals a blind-ending outpouching, filled with the contrast, arising from the prostatic urethra (arrow). The anterior urethra appears normal"
