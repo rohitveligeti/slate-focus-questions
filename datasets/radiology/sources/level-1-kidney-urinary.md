@@ -568,3 +568,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-080
 - Image rocov2-train-037341: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2783124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783124>. Published caption: "Cystogram showing marked trabecular thickening."
+
+## rad1-261226182173b-005
+- Image rocov2-train-043424: Sumida K et al. (2013), CC BY, via PubMed Central (PMC3644260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3644260>. Published caption: "Abdominal computed tomography shows an enlarged liver and kidneys with multiple cysts in case 1."
+
+## rad1-261226182173b-018
+- Image rocov2-train-012916: Raut A et al. (2020), CC BY, via PubMed Central (PMC7752578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752578>. Published caption: "CT scan (coronal view) Multiple variable‐sized cystic lesions are seen (arrows) involving all poles of both kidneys. No calcification, septation, or enhancing solid components seen within the cyst"
+
+## rad1-261226182173b-024
+- Image rocov2-train-043988: Sosnowska-Sienkiewicz P et al. (2021), CC BY, via PubMed Central (PMC7914655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914655>. Published caption: "The duplicated collecting system and the fifth-degree vesicoureteral reflux on the right side were presented in the micturating cystourethrography."
+
+## rad1-261226182173b-036
+- Image rocov2-train-031729: Schlussel AT et al. (2013), CC BY, via PubMed Central (PMC3638526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638526>. Published caption: "Extension of right kidney mass into the lumen of the inferior vena cava. Arrow annotates the inferior vena cava and tumor thrombus."
+
+## rad1-261226182173b-092
+- Image rocov2-train-021645: Yasuoka S et al. (2018), CC BY, via PubMed Central (PMC6250451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6250451>. Published caption: "Contrast-enhanced abdominal CT revealed a poorly enhanced tumor of 55 mm in diameter in the inferior pole of the right kidney. CT = computed tomography."
+
+## rad1-261226182173b-095
+- Image rocov2-train-031478: Moazzam MS et al. (2010), CC BY, via PubMed Central (PMC2938503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938503>. Published caption: "CECT-scan of abdomen showing tumour arising from the right adrenal gland with streaking of fat posterior to the tumour suggesting haemorrhage (arrow)"

@@ -1150,3 +1150,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-086
 - Image rocov2-train-044595: Nguyen P et al. (2020), CC BY, via PubMed Central (PMC7489329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489329>. Published caption: "CT thorax showing pericardial effusion (red arrow) and bilateral pleural effusion (white arrow)."
+
+## rad1-261226182173b-009
+- Image rocov2-train-031917: Pawlukiewicz AJ et al. (2020), CC BY, via PubMed Central (PMC7431306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431306>. Published caption: "Transverse view of CT angiography of the chest showing a large aortic aneurysm with dissection, with an arrow delineating the dissection flap."
+
+## rad1-261226182173b-010
+- Image rocov2-train-016605: Sollie ZW et al. (2021), CC BY, via PubMed Central (PMC7984891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984891>. Published caption: "Axial view of the computed tomography angiogram of the chest revealing a large circumferential pericardial effusion"
+
+## rad1-261226182173b-014
+- Image rocov2-train-028762: Chaudhari D et al. (2013), CC BY, via PubMed Central (PMC4208385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4208385>. Published caption: "Hepatic angiography showing right hepatic artery aneurysm (1.2 × 1.0 cm) and left hepatic artery aneurysm (5 × 6 mm)."
+
+## rad1-261226182173b-015
+- Image rocov2-train-054354: Sant'Ana JPE et al. (2021), CC BY, via PubMed Central (PMC8214494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214494>. Published caption: "Chest TC showing pericardial effusion and pleural effusion on the right hemithorax."
+
+## rad1-261226182173b-017
+- Image rocov2-train-001129: He C et al. (2013), CC BY, via PubMed Central (PMC3673813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3673813>. Published caption: "Digital subtracted angiogram showed a 3×5cm fusiform aneurysm arising from the proximal left axillary artery (arrowed)"
+
+## rad1-261226182173b-030
+- Image rocov2-train-015395: Elkholy KO et al. (2021), CC BY, via PubMed Central (PMC7942390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7942390>. Published caption: "OM1 thrombosis. Angiogram image shows disease in the distal OM1 (notice abrupt discontinuation of the contrast material; white arrow).OM1, obtuse marginal artery 1"
+
+## rad1-261226182173b-039
+- Image rocov2-train-039309: Al Sinani A et al. (2021), CC BY, via PubMed Central (PMC8346263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346263>. Published caption: "Left lower limb venogram showing extensive acute thrombosis involving left popliteal and femoral veins"
+
+## rad1-261226182173b-049
+- Image rocov2-train-049108: Alsara O et al. (2013), CC BY, via PubMed Central (PMC3876687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3876687>. Published caption: "Coronary angiography with a right anterior oblique (RAO)/caudal projection. Arrow points to severe isolated ostial stenosis of left main coronary artery."
+
+## rad1-261226182173b-054
+- Image rocov2-train-012571: Yildiz S et al. (2013), CC BY, via PubMed Central (PMC3580909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3580909>. Published caption: "Contrast-enhanced sagittal chest CT using the mediastinal window settings demonstrates active contrast material leak from the hematoma located in the posterior mediastinum, and this is considered as aortic rupture."
+
+## rad1-261226182173b-059
+- Image rocov2-train-037061: Graidis C et al. (2014), CC BY, via PubMed Central (PMC3996044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3996044>. Published caption: "The right coronary artery was totally occluded (red arrow pointing to the lesion) with a residual thrombus."
+
+## rad1-261226182173b-069
+- Image rocov2-train-039009: Boulmay B et al. (2007), CC BY, via PubMed Central (PMC1931497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1931497>. Published caption: "White blood 4 chamber view shows bilateral pleural effusions, pericardial effusion, right atrial and right ventricular enlargement. There is a multilobed tumor mass in the right atrium (A) and right ventricle (V)."
+
+## rad1-261226182173b-071
+- Image rocov2-valid-007140: Kubo R et al. (2022), CC BY, via PubMed Central (PMC9522959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9522959>. Published caption: "Contrast-enhanced chest computed tomography image. The circle indicates the pulmonary vein thrombosis"
+
+## rad1-261226182173b-075
+- Image rocov2-train-025781: Ng TG et al. (2021), CC BY, via PubMed Central (PMC8075827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075827>. Published caption: "Axial image at a slightly lower level shows an aneurysm (curved black arrow) projecting from the anterior wall of the proximal descending aorta with gas bubbles (white arrow) along the left lateral wall."

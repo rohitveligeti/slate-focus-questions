@@ -778,3 +778,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-084
 - Image rocov2-train-015709: Nelius T et al. (2011), CC BY, via PubMed Central (PMC3189466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3189466>. Published caption: "X-ray of the pelvis (anterior-posterior) showing pathological fracture of the left femur neck (arrow)."
+
+## rad1-261226182173b-002
+- Image rocov2-train-059618: Olivera Arencibia Y et al. (2018), CC BY, via PubMed Central (PMC6317091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6317091>. Published caption: "Right Femur X-Ray showing acute femur fracture (black arrow)."
+
+## rad1-261226182173b-012
+- Image rocov2-train-044753: Mohan K et al. (2018), CC BY, via PubMed Central (PMC6384034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6384034>. Published caption: "Axial magnetic resonance image of right knee showing lateral patellar dislocation (white arrow), bony avulsion of medial patellofemoral ligament (purple arrow) and a raised sulcus angle (red arrow)."
+
+## rad1-261226182173b-013
+- Image rocov2-train-000536: Datt R et al. (2021), CC BY, via PubMed Central (PMC8038924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038924>. Published caption: "CT scan (axial section) of the left shoulder showing the anteriorly dislocated humeral head (arrow head) locked over the anterior glenoid (asterisk mark) with a large Hill-Sachs lesion (white arrow)."
+
+## rad1-261226182173b-023
+- Image rocov2-train-048595: Shahin Y et al. (2009), CC BY, via PubMed Central (PMC2740164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740164>. Published caption: "Plain X-ray of the pelvis showing a dislocated left hip with a broken wire in the left hip."
+
+## rad1-261226182173b-029
+- Image rocov2-test-007939: Lawrence OJ et al. (2022), CC BY, via PubMed Central (PMC9393040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9393040>. Published caption: "Anteroposterior radiograph of the right shoulder. The arrow indicates anterior dislocation of the humeral head."
+
+## rad1-261226182173b-056
+- Image rocov2-train-010255: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Ganglion cyst adjacent to the anterior horn of the lateral meniscus.Axial FS T2-WI showing a multiloculated cyst adjacent to the anterior horn of the lateral meniscus (black arrowhead)."
+
+## rad1-261226182173b-061
+- Image rocov2-valid-001079: Jeuken RM et al. (2021), CC BY, via PubMed Central (PMC8551419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8551419>. Published caption: "Anteroposterior pelvic plain radiograph showing the neck fracture of the cemented Exeter stem."
+
+## rad1-261226182173b-066
+- Image rocov2-train-059243: Chagou A et al. (2014), CC BY, via PubMed Central (PMC4315476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4315476>. Published caption: "Radiography of monteggia fracture"
+
+## rad1-261226182173b-077
+- Image rocov2-train-045220: Ibn Majdoub Hassani K et al. (2013), CC BY, via PubMed Central (PMC3852814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852814>. Published caption: "Pelvic X-ray showing a right ischio pubic rami fracture."
+
+## rad1-261226182173b-083
+- Image rocov2-train-025129: Karuppal R et al. (2014), CC BY, via PubMed Central (PMC4857746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4857746>. Published caption: "Pre-operative X-ray showing congenital radial head dislocation with the radius bowed anteriorly.The capitulum is hypoplastic."
+
+## rad1-261226182173b-085
+- Image rocov2-train-016933: O'connor-Read L et al. (2007), CC BY, via PubMed Central (PMC1876239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876239>. Published caption: "An AP radiograph demonstrating bilateral anterior shoulder dislocations."
+
+## rad1-261226182173b-097
+- Image rocov2-train-020438: Liu YP et al. (2014), CC BY, via PubMed Central (PMC3955554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955554>. Published caption: "A bilateral femoral head necrosis Patient, whose left hip is very gross, but the right side is basically good and the femoral head did not depressed"

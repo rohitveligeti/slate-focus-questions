@@ -181,3 +181,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-017
 - Image rocov2-valid-000095: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "An infant with chondrodysplasia punctata. Multiple puncta are seen in the tarsal bones and the phalanges"
+
+## rad1-261226182173b-008
+- Image rocov2-train-012005: Lee M et al. (2019), CC BY, via PubMed Central (PMC6497202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6497202>. Published caption: "Anteroposterior plain radiograph of the chest, demonstrating disc-shaped foreign body. The en face view suggests but does not prove likely esophageal location."
+
+## rad1-261226182173b-026
+- Image rocov2-train-046226: Kaissi AA et al. (2016), CC BY, via PubMed Central (PMC5268028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268028>. Published caption: "AP radiograph of the pelvis showed bilateral dislocation of the hips associated with massive acetabulo-femoral dysplasia. AP radiograph = Anterior-posterior radiograph."
+
+## rad1-261226182173b-032
+- Image rocov2-train-008352: Roychoudhury S et al. (2017), CC BY, via PubMed Central (PMC5752999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752999>. Published caption: "Anteroposterior chest radiograph showing pneumothorax on the right side, pneumopericardium, and subcutaneous emphysema over right axillary region."
+
+## rad1-261226182173b-055
+- Image rocov2-train-029170: Tamirat M et al. (2020), CC BY, via PubMed Central (PMC8054458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054458>. Published caption: "Chest X-ray film showing global cardiomegaly, with big heart compressing the lung fields bilaterally"

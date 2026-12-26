@@ -448,3 +448,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-091
 - Image rocov2-test-009277: Zhou L et al. (2022), CC BY, via PubMed Central (PMC9124110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124110>. Published caption: "Male 50 years old, left thyroid papillary carcinoma, size 15.5∗13∗13.2 mm, central lymph node metastases."
+
+## rad1-261226182173b-007
+- Image rocov2-train-049232: Mordini L et al. (2021), CC BY, via PubMed Central (PMC8005016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005016>. Published caption: "This radiograph shows tooth#24 horizontal fracture and radiolucency in the anterior mandible, as a result of a blow received from the patient playing boxing."
+
+## rad1-261226182173b-022
+- Image rocov2-train-017602: Al-Khalisi N et al. (2016), CC BY, via PubMed Central (PMC5106346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106346>. Published caption: "Coronal CT shows isolated bilateral coronoid process fracture"
+
+## rad1-261226182173b-034
+- Image rocov2-train-052948: Mohebbi MR et al. (2017), CC BY, via PubMed Central (PMC5965452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965452>. Published caption: "Computed tomography shows left orbital floor blowout fracture with herniation of the orbital fat, inferior rectus muscle and inferior oblique muscle into the left maxillary sinus (arrow)."
+
+## rad1-261226182173b-046
+- Image rocov2-train-034628: Huang F et al. (2017), CC BY, via PubMed Central (PMC5965241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965241>. Published caption: "Computed tomography image of an eight millimeter stone within the right Wharton’s duct (arrow)."
+
+## rad1-261226182173b-053
+- Image rocov2-train-052116: Bathula SS et al. (2020), CC BY, via PubMed Central (PMC7540412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7540412>. Published caption: "Thyroid cartilage fracture. Multiple thyroid cartilage comminuted fractures at the laryngeal prominence are shown in arrow."
+
+## rad1-261226182173b-062
+- Image rocov2-train-049352: Alkhouri S et al. (2021), CC BY, via PubMed Central (PMC8380460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380460>. Published caption: "CT scan of the Merkel cell carcinoma, axial view"
+
+## rad1-261226182173b-063
+- Image rocov2-train-049384: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Squamous cell carcinoma of the left maxillary sinus. Contrast-enhanced CT image showing an ill-demarcated, heterogeneously enhanced bulky mass with extensive bony destruction (arrows)."
+
+## rad1-261226182173b-064
+- Image rocov2-train-013068: Roy M et al. (2017), CC BY, via PubMed Central (PMC5259659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259659>. Published caption: "Sagittal oblique reformatted view from CT angiogram again depicts the intraluminal thrombus within the left internal carotid artery (white arrow)."
+
+## rad1-261226182173b-074
+- Image rocov2-train-047005: Mottola G et al. (2008), CC BY, via PubMed Central (PMC2621131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2621131>. Published caption: "CT Scan with contrast. Tumour mass affecting glottic and supraglottic larynx, which involved the thyroid cartilage and the paralaryngeal space. In the context of the mass presence of calcification areas."
+
+## rad1-261226182173b-078
+- Image rocov2-train-041603: Jensen AD et al. (2011), CC BY, via PubMed Central (PMC3038940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038940>. Published caption: "Extensive ameloblastic carcinoma originating from the left maxilla: axial, contrast-enhanced T1 weighted MRI."

@@ -1408,3 +1408,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-085
 - Image rocov2-valid-004542: Reistrup H et al. (2021), CC BY, via PubMed Central (PMC8897609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897609>. Published caption: "Magnetic resonance imaging scan showing the rectal tumor."
+
+## rad1-261226182173b-003
+- Image rocov2-train-022751: Popoola AA et al. (2014), CC BY, via PubMed Central (PMC4009314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009314>. Published caption: "Cystogram showing contrast extravasation into the abdomen and a pair of artery forceps lying in abdominopelvic region."
+
+## rad1-261226182173b-011
+- Image rocov2-valid-002823: Dayco J et al. (2022), CC BY, via PubMed Central (PMC9090140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090140>. Published caption: "Computed tomography of the abdomen showing innumerable cysts throughout the entire liver (arrow), giving a surface of the moon appearance."
+
+## rad1-261226182173b-016
+- Image rocov2-train-008323: Raguz I et al. (2021), CC BY, via PubMed Central (PMC8007179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8007179>. Published caption: "Computed tomography with sigmoid colon and solid tissue in hernia sac (A)."
+
+## rad1-261226182173b-028
+- Image rocov2-train-058778: Petrosyan M et al. (2009), CC BY, via PubMed Central (PMC2734930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734930>. Published caption: "Upper GI demonstrates obstruction at the 3rd portion of the duodenum. Arrow indicates the cut-off sign."
+
+## rad1-261226182173b-031
+- Image rocov2-test-009062: Pawa R et al. (2023), CC BY, via PubMed Central (PMC9453323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9453323>. Published caption: "Computed tomography of large walled‐off necrosis prior to endoscopic intervention"
+
+## rad1-261226182173b-035
+- Image rocov2-valid-004289: van Lieshout AS et al. (2022), CC BY, via PubMed Central (PMC8927704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8927704>. Published caption: "MRI scan at first presentation shows a tumor mass of 2 cm located 11 cm proximal to the anal verge at the right side of the rectum."
+
+## rad1-261226182173b-037
+- Image rocov2-train-047841: Kasem A et al. (2005), CC BY, via PubMed Central (PMC1261538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1261538>. Published caption: "MRI showing cystic and solid lesion in the pancreas."
+
+## rad1-261226182173b-041
+- Image rocov2-train-053613: Bhandarkar D et al. (2010), CC BY, via PubMed Central (PMC2938719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938719>. Published caption: "CT scan showing a large, multilocular splenic abscess"
+
+## rad1-261226182173b-042
+- Image rocov2-test-008270: Sánchez-Gollarte A et al. (2021), CC BY, via PubMed Central (PMC8549386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549386>. Published caption: "CT scan revealing hypodense areas corresponding to pancreatic necrosis (green arrow)."
+
+## rad1-261226182173b-045
+- Image rocov2-test-003356: Khafaji RA et al. (2021), CC BY, via PubMed Central (PMC8727498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727498>. Published caption: "Coronal CT image demonstrates a fusiform fat-density lesion (arrow) adjacent to the descending colon representing epiploic appendagitis.CT: computed tomography"
+
+## rad1-261226182173b-048
+- Image rocov2-train-032491: Kamocki ZK et al. (2014), CC BY, via PubMed Central (PMC4156181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156181>. Published caption: "Tumor of the head of the pancreas on computed tomography scan."
+
+## rad1-261226182173b-050
+- Image rocov2-train-056788: Gurung R et al. (2021), CC BY, via PubMed Central (PMC8099492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099492>. Published caption: "Abdominal radiography at erect position demonstrated multiple air fluid levels with prominent valvulae conniventes, which represents a small bowel obstruction."
+
+## rad1-261226182173b-052
+- Image rocov2-train-056990: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Perforated appendicitis. Plain CT scan shows a dilated appendix with an appendicolith (arrowhead) and periappendiceal abscess formation (arrow)"
+
+## rad1-261226182173b-058
+- Image rocov2-train-057518: Mouaqit O et al. (2013), CC BY, via PubMed Central (PMC3725171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725171>. Published caption: "US images showing ruptured hydatid cysts of the liver."
+
+## rad1-261226182173b-065
+- Image rocov2-train-028061: Sakuraba S et al. (2017), CC BY, via PubMed Central (PMC5733239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5733239>. Published caption: "Computed tomography indicated a tumor measuring 65 × 50 mm in the stomach, which was suspected to have invaded into the pancreas, but no metastatic lesions were detected. T: tumor; SA: splenic."
+
+## rad1-261226182173b-067
+- Image rocov2-train-053908: Cissé M et al. (2010), CC BY, via PubMed Central (PMC2820005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2820005>. Published caption: "Abdominal CT scan showing a giant splenic pseudocyst with net lining, and a diameter of 20 cm."
+
+## rad1-261226182173b-068
+- Image rocov2-train-042783: Zheng L et al. (2021), CC BY, via PubMed Central (PMC7906226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906226>. Published caption: "CT of the abdomen on re-admission, the red arrow indicates the “vortex sign” that marks volvulus."
+
+## rad1-261226182173b-080
+- Image rocov2-train-006871: Goubault P et al. (2015), CC BY, via PubMed Central (PMC4486646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4486646>. Published caption: "Pre-operative CT-scan. Incisional hernia containing the gallbladder (arrow) and digestive structure (star)."
+
+## rad1-261226182173b-086
+- Image rocov2-valid-006019: Batayyah E et al. (2022), CC BY, via PubMed Central (PMC9012633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012633>. Published caption: "Gastrografin swallow study showing gastric outlet obstruction with mild gastroesophageal reflux as seen on fluoroscopy."
+
+## rad1-261226182173b-087
+- Image rocov2-train-000261: Schröpfer E et al. (2009), CC BY, via PubMed Central (PMC2769295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769295>. Published caption: "Plain abdominal radiography of patient 2: Distension of the large bowel and gas-fluid-levels as signs for a large bowel obstruction."
+
+## rad1-261226182173b-093
+- Image rocov2-train-006227: Elm'hadi C et al. (2015), CC BY, via PubMed Central (PMC4545985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4545985>. Published caption: "Axial CT showing intussusception at the ascending colon with wall thickening"

@@ -616,3 +616,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-059
 - Image rocov2-valid-006028: Jalali KS et al. (2022), CC BY, via PubMed Central (PMC9450432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450432>. Published caption: "A CT-venogram of the head showing extensive acute dural sinus thrombosis (red arrow)."
+
+## rad1-261226182173b-019
+- Image rocov2-train-001057: Jin H et al. (2015), CC BY, via PubMed Central (PMC4628357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4628357>. Published caption: "Diffusion weighted imaging of the magnetic resonance axial images showed high signal of the right basal ganglia and corona radiata indicating acute ischemic infarction (arrow)"
+
+## rad1-261226182173b-021
+- Image rocov2-train-025167: Ma H et al. (2021), CC BY, via PubMed Central (PMC7837823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837823>. Published caption: "Cerebral CT revealed hematoma in the area of right frontal lobe."
+
+## rad1-261226182173b-038
+- Image rocov2-train-023618: Dakay K et al. (2018), CC BY, via PubMed Central (PMC7398312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7398312>. Published caption: "MRI brain [fast low angle shot (FLASH) sequence] demonstrated intraventricular hemorrhage; no causative underlying vascular lesion was identified"
+
+## rad1-261226182173b-044
+- Image rocov2-valid-001517: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9015058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015058>. Published caption: "Mild gliosis associated with encephalomalacia (arrow)."
+
+## rad1-261226182173b-060
+- Image rocov2-train-058852: Sys C et al. (2015), CC BY, via PubMed Central (PMC5015623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5015623>. Published caption: "Meningioma located in the anterior temporal lobe and extending into the left orbit causing proptosis of the left eye and compression of the left optic nerve."
+
+## rad1-261226182173b-070
+- Image rocov2-train-002300: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Septo-optic dysplasia. A 30-year-old female with headache and constant dizziness. Coronal T2-weighted MRI scan showing absence of the septum pellucidum and hypoplasia of the optic chiasm (arrow)."
+
+## rad1-261226182173b-072
+- Image rocov2-train-011554: Lewis O et al. (2017), CC BY, via PubMed Central (PMC5587938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5587938>. Published caption: "Noncontrast head computed tomography (CT) showing diffuse cerebral edema, with hyperattenuated cisterns and cerebral sulci."
+
+## rad1-261226182173b-076
+- Image rocov2-train-055088: Kumar A et al. (2021), CC BY, via PubMed Central (PMC8257462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257462>. Published caption: "Computed tomography of the brain showing an infarction in the right cerebellum"
+
+## rad1-261226182173b-082
+- Image rocov2-train-002889: Weisbrod L et al. (2021), CC BY, via PubMed Central (PMC8389884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389884>. Published caption: "MRI brain FLAIR sequence demonstrating ventriculomegaly in the bilateral lateral ventricles with associated transependymal edema. MRI, magnetic resonance imaging; FLAIR, fluid-attenuated inversion recovery."
+
+## rad1-261226182173b-098
+- Image rocov2-train-032857: Zaheer F et al. (2013), CC BY, via PubMed Central (PMC3860018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860018>. Published caption: "A 3 cm wide left occipital metastatic mass with oedema of the white matter."

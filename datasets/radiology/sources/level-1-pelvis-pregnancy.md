@@ -151,3 +151,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261815c73-083
 - Image rocov2-valid-005265: Sun RC et al. (2022), CC BY, via PubMed Central (PMC8931197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931197>. Published caption: "Oblique sagittal T2 weighted fetal MR images demonstrate the large FIF spanning the host twin perineum, with markedly edematous legs of the parasitic twin within the abdominal cavity of the host."
+
+## rad1-261226182173b-090
+- Image rocov2-train-044414: Arkadopoulos N et al. (2011), CC BY, via PubMed Central (PMC3257196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3257196>. Published caption: "Abdominal CT scan-arrow showing thrombosed right ovarian vein."

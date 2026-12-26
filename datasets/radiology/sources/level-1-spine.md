@@ -214,3 +214,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-090
 - Image rocov2-train-034394: Mattei TA et al. (2011), CC BY, via PubMed Central (PMC3263543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263543>. Published caption: "T2-weighted sagittal MRI demonstrating a 2-level CSM with predominantly anterior compression due to soft disc herniation."
+
+## rad1-261226182173b-094
+- Image rocov2-train-049754: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with back pain and pancytopenia. Lateral thoracolumbar X-ray reveals multiple collapsed vertebrae."
