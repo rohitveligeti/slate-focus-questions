@@ -2200,3 +2200,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-074
 - Image rocov2-train-039210: Puzzitiello RN et al. (2018), CC BY, via PubMed Central (PMC6087580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6087580>. Published caption: "T2-weighted MRI of the right knee demonstrating patella alta and a full thickness tear of his proximal patellar tendon, two months following injury and one month prior to this patient's primary procedure. Insall-Salvati Index = 1.4, Caton-Deschamps Index = 1.3"
+
+## rad1-261226215690a-010
+- Image rocov2-test-006617: Keppler L et al. (2022), CC BY, via PubMed Central (PMC9210701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210701>. Published caption: "Tibial plateau fracture in a female patient after implantation of a cementless medial UKR, right knee. The fracture line can be found along the tibial keel slot (arrow)"
+
+## rad1-261226215690a-011
+- Image rocov2-train-002824: Davis DL (2019), CC BY, via PubMed Central (PMC6472867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472867>. Published caption: "Isolated type 3 lunotriquetral coalition complicated by ulnar impaction syndrome. Subtle sclerosis and subchondral cyst formation (short white arrow) is present in a central location along the ulnocarpal surface of the lunotriquetral coalition, in addition to "
+
+## rad1-261226215690a-012
+- Image rocov2-train-047532: Boelch SP et al. (2015), CC BY, via PubMed Central (PMC4633560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4633560>. Published caption: "Standard lateral elbow radiograph of a 26-year-old woman 30 months after cautious broaching of large calcific lesions in calcinosis universalis associated with juvenile Dermatomyositis of the musculus triceps brachii and its tendon plus resection of an ulcerat"
+
+## rad1-261226215690a-017
+- Image rocov2-valid-009907: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 44-year-old man who had fallen from an overhead duct onto his right forearm, evolving to pain and deformity. Anteroposterior X-ray of the right elbow showing a Bado type III Monteggia fracture-dislocation, characterized by a fracture in the proximal third of"
+
+## rad1-261226215690a-034
+- Image rocov2-train-017484: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4780689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780689>. Published caption: "Lateral radiograph of a patient showing a patellar fracture on the left side after TKA"
+
+## rad1-261226215690a-037
+- Image rocov2-valid-009328: Van Tol AL et al. (2022), CC BY, via PubMed Central (PMC9287961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9287961>. Published caption: "Sagittal T1, sagittal T2, axial T2, with addition of sagittal STIR and resolve sequences. There is increased signal in the right piriformis muscle consistent with myositis (circled)"
+
+## rad1-261226215690a-066
+- Image rocov2-train-017674: Ralston SH et al. (2019), CC BY, via PubMed Central (PMC6522384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6522384>. Published caption: "X‐ray features of PDB. Pelvic radiograph from a patient with PDB affecting the upper right femur showing alternating areas of osteolysis and osteosclerosis in the greater and lesser trochanters and femoral neck; loss of distinction between the cortex and medul"

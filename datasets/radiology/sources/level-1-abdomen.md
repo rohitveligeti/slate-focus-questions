@@ -4132,3 +4132,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-092
 - Image rocov2-valid-002532: Kato H et al. (2022), CC BY, via PubMed Central (PMC9440518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440518>. Published caption: "Magnetic resonance imaging 1 week after contrast-enhanced computed tomography showing the tumor emboli extending to the confluence of the superior mesenteric vein/splenic vein"
+
+## rad1-261226215690a-001
+- Image rocov2-valid-007294: Williams C et al. (2022), CC BY, via PubMed Central (PMC9238108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238108>. Published caption: "CT abdomen and pelvis without contrast revealing hepatosplenomegaly"
+
+## rad1-261226215690a-013
+- Image rocov2-train-043617: Goda F et al. (2010), CC BY, via PubMed Central (PMC2844363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844363>. Published caption: "Contrast-enhanced abdominal CT. The thrombosis located in the superior mesenteric vein with portal vein (arrow) without cavernous formation."
+
+## rad1-261226215690a-016
+- Image rocov2-train-045853: Matsuura H et al. (2021), CC BY, via PubMed Central (PMC8437202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437202>. Published caption: "Enhanced computed tomography (CT) reveals a large amount of free air in the abdomen without any signs of gastrointestinal perforation."
+
+## rad1-261226215690a-018
+- Image rocov2-train-010807: Sassi C et al. (2017), CC BY, via PubMed Central (PMC6159274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159274>. Published caption: "Case 4. A 57-year-old female receiving chemotherapy, including cetuximab after surgery, and radiotherapy for colorectal cancer. Restaging total-body CT scan; coronal oblique reformatted image; lung window. Moderate amount of intramural gas involving the caecum"
+
+## rad1-261226215690a-021
+- Image rocov2-train-015973: Casazza I et al. (2013), CC BY, via PubMed Central (PMC3881441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3881441>. Published caption: "Ultrasonography scan of liver showing multilocular anechoic cystic lesion made up of multiple cysts that ranged from 10 to 45 mm in diameter occupying whole left hepatic lobe. Biliary and vascular structures are displaced but not involved."
+
+## rad1-261226215690a-026
+- Image rocov2-test-004395: Manabe T et al. (2022), CC BY, via PubMed Central (PMC8903566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903566>. Published caption: "Diagnosis of postoperative perineal hernia by computed tomography is defined as the downward displacement of the intestine beyond the line described by computed tomography from the inferior margin of the pubis to the end of the coccyx"
+
+## rad1-261226215690a-029
+- Image rocov2-test-006493: Ahmed M et al. (2021), CC BY, via PubMed Central (PMC8526065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526065>. Published caption: "Endoscopic retrograde cholangiopancreatography.Bile leak (yellow arrow), cystic duct (red arrow), common bile duct (green arrow), and stent (blue arrow)."
+
+## rad1-261226215690a-031
+- Image rocov2-train-006978: Shahidi M et al. (2019), CC BY, via PubMed Central (PMC6436364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6436364>. Published caption: "CT abdomen/pelvis of patient 3. Representative CT showing numerous tubular structures within the liver filled with gas extending to the subcapsular liver surface, felt to be secondary to a perforated diverticulum in the sigmoid colon and secondary abscess."
+
+## rad1-261226215690a-035
+- Image rocov2-train-047222: Sinha MK et al. (2021), CC BY, via PubMed Central (PMC7863074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863074>. Published caption: "Axial maximum intensity projection (MIP) image of the abdomen showing abrupt termination of the distal branches of the splenic artery (arrow) supplying the infarcted area most probably indicating an embolic occlusion."
+
+## rad1-261226215690a-036
+- Image rocov2-train-005574: Khan MZ et al. (2020), CC BY, via PubMed Central (PMC7417087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417087>. Published caption: "Contrast-enhanced CT scan. Contrast-enhanced CT showing intrahepatic and extrahepatic bile duct dilations with a black arrow pointing out fibrovascular bundles. Photo from Levy AD, Rohrmann CA, Murakata LA, Lonergan GJ. Caroli's Disease: Radiologic Spectrum wi"
+
+## rad1-261226215690a-039
+- Image rocov2-test-001043: Li N et al. (2022), CC BY, via PubMed Central (PMC8742855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742855>. Published caption: "Contrast enhanced axial CT abdomen of a 56-year-old female with a history of carcinoma of the breast shows multiple, irregular low-density areas with heterogenous enhancement in the liver, suggesting metastasis. Note the enlarged retrocrural (double dashed arr"
+
+## rad1-261226215690a-042
+- Image rocov2-test-001592: Shidahara H et al. (2022), CC BY, via PubMed Central (PMC9339449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339449>. Published caption: "Positron emission tomography–computed tomography shows a tumor with abnormal accumulation of fluorodeoxyglucose at liver S7/8"
+
+## rad1-261226215690a-047
+- Image rocov2-train-028963: Paraskeva A et al. (2020), CC BY, via PubMed Central (PMC7669422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669422>. Published caption: "CT revealed the presence of abscess formation (red arrow) at the superficial and intermediate muscle layer of the posterior abdominal wall (latissimus dorsi, external oblique and internal oblique muscle) without involvement of the deep muscle layer (quadratus "
+
+## rad1-261226215690a-051
+- Image rocov2-train-003937: Lakhani DA et al. (2021), CC BY, via PubMed Central (PMC8111443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111443>. Published caption: "Prior CT abdomen and pelvis without intravenous contrast (performed 6 months prior to presentation) demonstrates presence of vermiform appendix (white arrow) in an incisional hernia sac. Of note: The image also includes, right polycystic kidney and transplante"
+
+## rad1-261226215690a-054
+- Image rocov2-train-004333: Xie ZY et al. (2018), CC BY, via PubMed Central (PMC6304930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304930>. Published caption: "In a 45-year-old male patient, MPR image of 75 keV showed poorly differentiated antrum cancer (T4aN1). The white arrow shows the serous surface invasion of the stomach. The space between the stomach and the pancreas was clear."
+
+## rad1-261226215690a-062
+- Image rocov2-train-010824: Posadas K et al. (2018), CC BY, via PubMed Central (PMC6027424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6027424>. Published caption: "Following cycle 18 with CAPOX-B, there was evidence of tumor progression in the CT scans on the basis of the Response Evaluation Criteria in Solid Tumors (RECIST) guideline version 1.1. Axial contrast-enhanced CT scans demonstrate enlarging heterogeneous hepat"
+
+## rad1-261226215690a-067
+- Image rocov2-train-039705: Altshuler E (2021), CC BY, via PubMed Central (PMC8169009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169009>. Published caption: "CT that was used to diagnose lymphoma. Visible is a periaortic infiltrating mass (arrow) and mildly reactive lymph nodes. Note that lymph nodes are non-confluent, the aorta is not displaced anteriorly, the bones are intact, and there is no psoas muscle disloca"
+
+## rad1-261226215690a-070
+- Image rocov2-train-043620: Karampinas PK et al. (2011), CC BY, via PubMed Central (PMC3542941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542941>. Published caption: "Plain anteroposterior radiograph showing the pelvis 5 minutes after per rectum administration of gastrografin. A rectal perforation allows gastrografin to escape into the pelvic cavity."
+
+## rad1-261226215690a-071
+- Image rocov2-train-012638: Agarwal N et al. (2009), CC BY, via PubMed Central (PMC2726548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726548>. Published caption: "Contrast enhanced computed tomography showing traumatic hernia in the same patient. Supra-umbilical defect in the midline anterior abdominal wall (maximum diameter 5 cm), with herniation of small bowel loops and mesentery through it, with extensive interstitia"
+
+## rad1-261226215690a-074
+- Image rocov2-train-019050: Chabok A et al. (2021), CC BY, via PubMed Central (PMC8258726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8258726>. Published caption: "A patient with lower left abdominal pain. This computed tomography scan of the lower abdomen shows colonic wall thickening in the proximal sigmoid colon, diverticula (arrow), and pericolic fat stranding. A diagnosis of uncomplicated diverticulitis was made."
+
+## rad1-261226215690a-077
+- Image rocov2-train-010235: Doley RP et al. (2010), CC BY, via PubMed Central (PMC5139874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139874>. Published caption: "CECT abdomen axial image reveals complete transection between head and neck of pancreas with a rounded hypoechoic mass suggestive of hematoma separating the two fractured fragments (arrows). Note the fluid surrounding the hematoma (arrow heads)."
+
+## rad1-261226215690a-082
+- Image rocov2-valid-004618: Lawler C et al. (2021), CC BY, via PubMed Central (PMC8712203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712203>. Published caption: "CT with contrast transverse images show nonenhancement of portal venous system consistent with complete thrombosis of portal venous system (Black arrows)."
+
+## rad1-261226215690a-083
+- Image rocov2-test-006985: Jończyk-Potoczna K et al. (2022), CC BY, via PubMed Central (PMC9523007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9523007>. Published caption: "Magnetic Resonance Imaging (MRI) examination of the abdominal cavity, T2-weighted coronal image. Massive hepatosplenomegaly (the liver and spleen are marked with blue and orange arrows, respectively) and granulomatous lesions in the liver and spleen resulting "
+
+## rad1-261226215690a-086
+- Image rocov2-train-008766: Gaduputi V et al. (2012), CC BY, via PubMed Central (PMC5051126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051126>. Published caption: "Coronal section of a Non-Contrast CAT scan of the abdomen revealing mural gas lucencies (black arrow) in the cecum, ascending and proximal portion of the transverse colon suggestive of extensive bowel necrosis."
+
+## rad1-261226215690a-088
+- Image rocov2-train-009930: Rawla P et al. (2017), CC BY, via PubMed Central (PMC5660763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660763>. Published caption: "Computed Tomography (CT) of the abdomen done at admission with intravenous and oral contrast: the yellow arrow shows a high-density fluid filled large defect in the superior aspect of the spleen consistent with splenic infarct."

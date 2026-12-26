@@ -1906,3 +1906,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-095
 - Image rocov2-train-040729: Kennett S et al. (2010), CC BY, via PubMed Central (PMC3229705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3229705>. Published caption: "Transverse section from the cranial CT scan of JM. The darker area is consistent with infarction in the territory of the right middle cerebral artery. The lesion involves regions of the parietal, temporal, and frontal lobes (note that the bright outline circle"
+
+## rad1-261226215690a-003
+- Image rocov2-train-021577: Soleman J et al. (2021), CC BY, via PubMed Central (PMC8084800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8084800>. Published caption: "Bifocal (suprasellar/pineal) germ cell tumor (BGCT): sagittal T1-contrast-enhanced MRI of a 13-year-old boy presenting with obstructive hydrocephalus and diabetes insipidus. MRI shows a “bifocal–pineal and suprasellar” tumor. A shunt was placed. CSF and blood "
+
+## rad1-261226215690a-005
+- Image rocov2-train-046610: Pillai B et al. (2020), CC BY, via PubMed Central (PMC7550031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550031>. Published caption: "T2 weighted magnetic resonance imaging (MRI) of the head in axial view. This is a T2 weighted magnetic resonance imaging (MRI) of the head in axial view that is showing the anteroposterior extent of the cyst of the cavum septum pellucidum along with the cavum "
+
+## rad1-261226215690a-022
+- Image rocov2-train-007021: El-Sheikh S et al. (2018), CC BY, via PubMed Central (PMC6318117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318117>. Published caption: "Magnetic resonance imaging (MRI) images diffusion-weighted imaging/apparent diffusion coefficient (DWI/ADC) showing an acute infarct in the left occipitoparietal, left thalamic, and right occipital region involving both the posterior cerebral artery (PCA) terr"
+
+## rad1-261226215690a-025
+- Image rocov2-train-036589: Anisau A et al. (2019), CC BY, via PubMed Central (PMC6509955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6509955>. Published caption: "CT of the skull, bone window, coronal reformatted image. Air bubbles at sinus cavernosus (white arrow). Normal pneumatisation of the sphenoid sinuses and absence of a fracture."
+
+## rad1-261226215690a-030
+- Image rocov2-train-036119: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Neuroglial cyst. Axial FLAIR MRI sequence showing a cyst-like formation in the white matter of the right frontal lobe with signal intensity similar to that of the CSF and without surrounding edema (arrow)."
+
+## rad1-261226215690a-049
+- Image rocov2-test-003793: Laaidi A et al. (2022), CC BY, via PubMed Central (PMC8977935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8977935>. Published caption: "CT scan imaging showing left frontal epidural abscess with enhancement of the lesion's rim after addition of contrast material with an orbital abscess."
+
+## rad1-261226215690a-057
+- Image rocov2-valid-009212: Shaabi A et al. (2021), CC BY, via PubMed Central (PMC8627705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627705>. Published caption: "The plain CT brain showed acute left parietal epidural hematoma at the convexity of the left parietal bone (pointed in the image), measuring 9.7 x 5.2 x 8.4 cm in maximum AP, CC, and transverse dimensions with significant mass effect and a midline shift of 4 m"
+
+## rad1-261226215690a-060
+- Image rocov2-train-008534: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 52-year-old male with known diagnosis of small cell lung carcinoma and new onset seizures. Increased FLAIR signal is noted in the mesial temporal lobes, left greater than right without mass effect or volume loss. Based on positive serum anti Hu antibodies an"

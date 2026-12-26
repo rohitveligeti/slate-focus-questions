@@ -3061,3 +3061,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-088
 - Image rocov2-valid-002749: Saleh M et al. (2022), CC BY, via PubMed Central (PMC9038985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038985>. Published caption: "Still shot post-contrast MR angiogram in the axial view. Residual right branch pulmonary stenosis after TOF repair. RPA: right pulmonary artery; LPA: left pulmonary artery (dilated)"
+
+## rad1-261226215690a-007
+- Image rocov2-train-035955: Marin A et al. (2015), CC BY, via PubMed Central (PMC4509713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4509713>. Published caption: "Volume-rendered MR aortography in a TS patient with previous aortic dissection and the residual coarctation (white arrow) and aortic aneurysm of descending thoracic aorta (white arrowhead) following surgical repair."
+
+## rad1-261226215690a-009
+- Image rocov2-train-035942: Sifrig B et al. (2018), CC BY, via PubMed Central (PMC6248841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248841>. Published caption: "Occluded Superior Vena Cava (SVC).Central venogram of the SVC demonstrating stenosis of the superior vena cava (red arrow) and distal SVC total occlusion (yellow arrow). Multiple dilated collateral vessels are shown draping over the heart including the small c"
+
+## rad1-261226215690a-041
+- Image rocov2-valid-003213: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "Long segment left internal artery occlusion in a 70-year-old male patient brought in by ambulance with multiple injuries following a motor vehicle accident. Coronal multidetector CT angiographic image shows tapering occlusion of the left internal carotid arter"
+
+## rad1-261226215690a-044
+- Image rocov2-valid-004452: Masarone D et al. (2021), CC BY, via PubMed Central (PMC8699946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699946>. Published caption: "Short-axis view at trans thoracic echocardiography, one month after heart transplantation. Note the small pericardial effusion in the lateral position (red arrow)."
+
+## rad1-261226215690a-048
+- Image rocov2-train-033979: Dinoto E et al. (2021), CC BY, via PubMed Central (PMC8188776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8188776>. Published caption: "Preoperative CT-angiography showing superior mesenteric artery (SMA) origin stenosis and occlusion after 2 cm from the origin."
+
+## rad1-261226215690a-050
+- Image rocov2-train-006728: Bain GI et al. (2010), CC BY, via PubMed Central (PMC3063347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3063347>. Published caption: "Arteriogram. AA: axillary artery. (SA: Subclavian artery). Arrow depicts penetration of the axillary artery by the prominent medial screw. A pseudoaneurysm has formed. The axillary artery is filled with contrast distal to the pseudoaneurysm"
+
+## rad1-261226215690a-052
+- Image rocov2-train-024771: Li BT et al. (2014), CC BY, via PubMed Central (PMC4470240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4470240>. Published caption: "Transthoracic echocardiogram. Large pericardial effusion, right atrial and ventricular diastolic collapse consistent with cardiac tamponade."
+
+## rad1-261226215690a-068
+- Image rocov2-train-008201: Ray CE et al. (2007), CC BY, via PubMed Central (PMC1796545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1796545>. Published caption: "25-year old woman involved in a rollover motor vehicle collision. On admission to the hospital, a screening four-vessel angiogram revealed a pseudoaneurysm of the left vertebral artery at the level of the C1–C2 disc space. Follow-up angiography performed 7 day"
+
+## rad1-261226215690a-072
+- Image rocov2-train-019396: Patel TK et al. (2012), CC BY, via PubMed Central (PMC3480004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3480004>. Published caption: "Transesophageal echocardiographic image of a large thrombus (arrow) on a WATCHMAN device several months after anticoagulation was discontinued."
+
+## rad1-261226215690a-080
+- Image rocov2-train-013071: Jehangir W et al. (2015), CC BY, via PubMed Central (PMC4471754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4471754>. Published caption: "MRA head showing a right intracranial internal carotid artery stenosis, with marked focal stenosis along the proximal supraclinoid segment, moderate stenosis along its distal supraclinoid segment with marked stenosis along the origin of the right A1 segment."
+
+## rad1-261226215690a-087
+- Image rocov2-valid-004027: Chye AM et al. (2022), CC BY, via PubMed Central (PMC9395697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395697>. Published caption: "Pericardial effusion after 6 cycles of pembrolizumab (Case 2)."

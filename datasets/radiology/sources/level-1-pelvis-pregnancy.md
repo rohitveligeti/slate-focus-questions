@@ -442,3 +442,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-068
 - Image rocov2-train-060073: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 47-year-old woman with a pelvic mass. Sagittal T2W MRI image shows an enlarged heterogeneous uterus containing multiple nodules (arrows). Hysterectomy and histology showed that this was diffuse leiomyomatosis. There was no evidence of extra-uterine spread"
+
+## rad1-261226215690a-061
+- Image rocov2-train-021870: Noci I et al. (2016), CC BY, via PubMed Central (PMC4996991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996991>. Published caption: "Pelvic magnetic resonance image. Sagittal T2-weighted magnetic resonance image showing endometrial cancer as heterogeneous intermediate-signal intensity lesion (white asterisk) disrupting the normal high-signal intensity endometrium and infiltrating less than "

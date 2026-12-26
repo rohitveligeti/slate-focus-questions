@@ -4177,3 +4177,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-098
 - Image rocov2-train-022668: Akdogan RE et al. (2021), CC BY, via PubMed Central (PMC7798182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7798182>. Published caption: "CXR showing persistent right-sided pneumothorax, pneumomediastinum, and the supraclavicular diffuse subcutaneous emphysema with a bilateral chest tube."
+
+## rad1-261226215690a-008
+- Image rocov2-train-047348: Nachulewicz P et al. (2016), CC BY, via PubMed Central (PMC5008550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5008550>. Published caption: "Control computed tomography after chemotherapy—massive pleural effusion in left pleural space."
+
+## rad1-261226215690a-020
+- Image rocov2-train-000250: Reddy GB et al. (2020), CC BY, via PubMed Central (PMC7430135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430135>. Published caption: "Chest X-ray findings of COVID-19 pneumonia: frontal radiograph of the chest demonstrates low lung volumes with bilateral perihilar ground glass opacities and peripheral airspace consolidations (blue arrows) in a predominately mid and lower lobe distribution."
+
+## rad1-261226215690a-027
+- Image rocov2-train-052272: Haddad FG et al. (2017), CC BY, via PubMed Central (PMC5433628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5433628>. Published caption: "Contrast abdominal computed tomography (CT) scan. Coronal view showing an elevated left hemidiaphragm and a large hiatal hernia containing the stomach. The osseous structures demonstrate severe lumbar levoscoliosis and degenerative changes of the spine. Modera"
+
+## rad1-261226215690a-033
+- Image rocov2-train-028042: Lee D et al. (2020), CC BY, via PubMed Central (PMC7761652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7761652>. Published caption: "A case of typical malignant pleural effusion (asterisk) in a 73-year-old female on chest CT. Over 1 cm enlarged lymph nodes are noted in ipsilateral paracardiac fat (white arrows). Multiple contrast enhanced pleural nodular thickenings are also noted (white an"
+
+## rad1-261226215690a-055
+- Image rocov2-train-003198: Armstrong T et al. (2020), CC BY, via PubMed Central (PMC7709073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709073>. Published caption: "Axial CT scan with contrast of the lower thorax on re-admission.The right lower lobe parenchyma demonstrates central low density geographic fluid collections raising the in keeping with secondary necrotizing pneumonia associated with the empyema."
+
+## rad1-261226215690a-058
+- Image rocov2-train-054856: Jiang WY et al. (2019), CC BY, via PubMed Central (PMC6664747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6664747>. Published caption: "Sagittal CT scan of the sternum showing the sternal fracture without dislocation"
+
+## rad1-261226215690a-059
+- Image rocov2-train-052129: Duzgun SA et al. (2020), CC BY, via PubMed Central (PMC7681181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681181>. Published caption: "Bacterial super-infection in COVID-19 pneumonia. CT scan was obtained in a patient previously diagnosed with COVID-19 pneumonia upon clinical deterioration. Axial CT image shows bilateral peribronchovascular nodular GGOs, centrilobular nodular opacities, and c"
+
+## rad1-261226215690a-065
+- Image rocov2-train-001133: Topcu AC et al. (2020), CC BY, via PubMed Central (PMC8043807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043807>. Published caption: "Computed tomography angiogram demonstrating aortic isthmus pseudoaneurysm, mediastinal hematoma and left hemothorax after blunt trauma."
+
+## rad1-261226215690a-069
+- Image rocov2-valid-003343: Imamović A et al. (2022), CC BY, via PubMed Central (PMC9171738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9171738>. Published caption: "preoperative CT imaging revealed a massive diaphragmatic herniation into the left thorax. As visible on the CT image dextrocardia was present and abdominal organs compressed the left lung resulting in massive dyspnoea of the presented patient (arrow)"
+
+## rad1-261226215690a-076
+- Image rocov2-train-038790: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Sarcoidosis. High-resolution CT scan showing numerous tiny lung nodules with a perilymphatic and interlobular septal distribution (arrow)."
+
+## rad1-261226215690a-078
+- Image rocov2-test-003905: Imai R et al. (2022), CC BY, via PubMed Central (PMC9367020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9367020>. Published caption: "A 70-year-old man, who developed respiratory failure during antibiotic therapy for Staphylococcus aureus bacteremia, was diagnosed with acute respiratory distress syndrome. High-resolution CT at diagnosis showed bilateral diffuse reticulation with geographic a"
+
+## rad1-261226215690a-079
+- Image rocov2-train-048499: Glotzer OS et al. (2014), CC BY, via PubMed Central (PMC4145743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145743>. Published caption: "The CT study performed upon emergency department arrival. The heart and mediastinum are dramatically displaced to the left. The heart has migrated posteriorly to rest on the atelectatic left lower lobe of the lung (black arrows). The white arrows demarcate the"
+
+## rad1-261226215690a-081
+- Image rocov2-train-006832: Guimaraes MD et al. (2014), CC BY, via PubMed Central (PMC4331823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331823>. Published caption: "A 24-year-old man on chemotherapy for non-Hodgkin lymphoma presenting with thrombocytopenia and hemoptysis. Axial unenhanced CT image of the thorax showing diffuse bilateral ground-glass opacities, compatible with alveolar hemorrhage."
+
+## rad1-261226215690a-084
+- Image rocov2-train-049082: Mohamed Y et al. (2020), CC BY, via PubMed Central (PMC7484493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7484493>. Published caption: "An axial chest CT from a 47-year-old woman with COVİD-19 pneumonia. Non-contrast-enhanced chest CT image showing multiple peripheral ground-glass opacities distributed in the bilateral multiple lobular and subsegmental areas"
+
+## rad1-261226215690a-085
+- Image rocov2-train-029177: Abu Hishmeh M et al. (2018), CC BY, via PubMed Central (PMC6206516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6206516>. Published caption: "Chest CT with IV contrast after drainage of one liter. No vascular malformations, active bleeding, or other sources of hemothorax were identified. Left-sided pleural effusion was noted to have different Hounsfield unit when compared to the aorta and pulmonary "
+
+## rad1-261226215690a-090
+- Image rocov2-train-039946: Manabe T et al. (2021), CC BY, via PubMed Central (PMC7933319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7933319>. Published caption: "Chest radiograph taken before surgery shows right hydrothorax"

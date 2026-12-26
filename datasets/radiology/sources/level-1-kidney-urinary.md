@@ -1477,3 +1477,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-099
 - Image rocov2-train-041253: Zangan SM et al. (2011), CC BY, via PubMed Central (PMC3263573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263573>. Published caption: "Characteristic large intravesical filling defect (arrow) on voiding cystourethrogram consistent with ureterocele."
+
+## rad1-261226215690a-004
+- Image rocov2-train-011089: Issa N et al. (2021), CC BY, via PubMed Central (PMC8344107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8344107>. Published caption: "A computed tomographic scan of the abdomen without intravenous contrast shows severely enlarged polycystic liver (arrowheads) and a polycystic kidney transplant in the left lower quadrant (arrow). The cystic allograft volume is 1244 ml."
+
+## rad1-261226215690a-006
+- Image rocov2-train-014985: Zhang F et al. (2020), CC BY, via PubMed Central (PMC7523868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523868>. Published caption: "Preoperative KUB x-ray showed an entire coiled D-J stent with a giant stone in the bladder. D-J stent = double-J stent, KUB = kidney ureter bladder."
+
+## rad1-261226215690a-014
+- Image rocov2-train-017449: Choh NA et al. (2010), CC BY, via PubMed Central (PMC2931141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931141>. Published caption: "Contrast-enhanced CT of abdomen shows replacement of the right kidney by fat with a large central hyperdense calculus. A small posterior perinephric collection is noted extending into the adjacent psoas. Thin residual strands of renal tissue are noted"
+
+## rad1-261226215690a-015
+- Image rocov2-test-004578: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 5: Axial view non-contrast showing fluid/gas level with fluid collection in the perinephric area in the setting of EPN consistent with abscess formation. Day five of hospital admission.EPN: emphysematous pyelonephritis"
+
+## rad1-261226215690a-024
+- Image rocov2-train-013284: Bhavsar A et al. (2014), CC BY, via PubMed Central (PMC4160650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4160650>. Published caption: "Prostate cancer. Axial T2WI showing a right anterior transitional zone tumor within the midgland, likely also involving a portion of the anterior fibromuscular stroma. Notice that the tumor creates a slight anterior bulge (arrowheads). According to the TNM sta"
+
+## rad1-261226215690a-038
+- Image rocov2-train-006171: Başdaş C et al. (2016), CC BY, via PubMed Central (PMC5088327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5088327>. Published caption: "The intravenous urography shows the dilated left lower moiety with an abrupt transition to nondilated ureter at the pelviureteric junction consistent with pelviureteric junction obstruction of the lower moiety. The upper moiety is nondilated."
+
+## rad1-261226215690a-040
+- Image rocov2-train-049540: Edigin E et al. (2019), CC BY, via PubMed Central (PMC6707826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707826>. Published caption: "Non-contrast CT: Xanthogranulomatous emphysematous pyelonephritis w/large abscess. The top arrow identifies nephrolithiasis and emphysematous pyelonephritis. The bottom arrow identifies the associated perinephric abscess with extension into the pelvic cavity."
+
+## rad1-261226215690a-043
+- Image rocov2-train-027301: Patel KR et al. (2021), CC BY, via PubMed Central (PMC8159324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159324>. Published caption: "Sagittal View of the Right-sided Renal Mass Sagittal computed tomography (CT) image showing a large multilobulated 12.8 cm x 9.3 cm solid and cystic right-sided renal mass. The white arrow points towards the normal portion of the kidney. The black arrow points"
+
+## rad1-261226215690a-053
+- Image rocov2-train-054310: Goyal NK et al. (2013), CC BY, via PubMed Central (PMC3693178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3693178>. Published caption: "Contrast-enhanced CT image of a patient showing multiloculated prostatic abscesses involving almost whole of the prostate. Patient with prior failed TRUS-guided aspirationgo responded well after TURP."
+
+## rad1-261226215690a-056
+- Image rocov2-train-022827: Moloney F et al. (2014), CC BY, via PubMed Central (PMC4124848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124848>. Published caption: "Intravenous urogram (bladder image obtained 15 minutes following contrast administration). There is an infiltrative mass lesion involving the bladder wall on the right. This was confirmed to be a urothelial cell carcinoma following biopsy at cystoscopy."
+
+## rad1-261226215690a-063
+- Image rocov2-train-029594: Stormont G et al. (2020), CC BY, via PubMed Central (PMC7430536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430536>. Published caption: "Follow-up voiding cystourethrogram. Voiding cystourethrogram demonstrating right grade 1 vesicoureteral reflux. The red arrow points to the right ureter."
+
+## rad1-261226215690a-075
+- Image rocov2-train-026174: Ouchani M et al. (2021), CC BY, via PubMed Central (PMC8483394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483394>. Published caption: "Abdominal CT scan, after contrast product injection, showing retroperitoneal fibrosis with a perivascular fibrous sheath and bilateral hydronephrosis."
+
+## rad1-261226215690a-089
+- Image rocov2-train-012086: Lee JSZ et al. (2021), CC BY, via PubMed Central (PMC8286918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286918>. Published caption: "Axial contrast-enhanced CT image of recurrent renal cell carcinoma at a partial nephrectomy site at the mid-pole of the right kidney, as demonstrated by nodular enhancement (yellow arrow) at the site of the partial nephrectomy, usually hypodense (white arrow)"

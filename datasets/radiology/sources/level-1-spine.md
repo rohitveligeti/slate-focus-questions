@@ -754,3 +754,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-083
 - Image rocov2-train-032400: Haddad E et al. (2015), CC BY, via PubMed Central (PMC4435850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4435850>. Published caption: "An abnormal moderately hyperintense on T2, hypointense T1, central intramedullary signal interesting almost all the cervical and dorsal spine respecting the terminal cone, and showing a contrast-enhanced periphery including a possible small necrotic remodeling"
+
+## rad1-261226215690a-002
+- Image rocov2-train-055869: Flisberg P et al. (2009), CC BY, via PubMed Central (PMC2803801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803801>. Published caption: "Magnetic resonance images of a true epidural lipomatosis. A T1-weighted cross-sectional image of a true epidural lipomatosis at the lumbar level of LEL 3 (according to Borré). There is a large intraspinal space, which is filled by an excessive amount of epidur"
+
+## rad1-261226215690a-023
+- Image rocov2-train-053628: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "Saggital T2 W image shows herniation of cerebellar tonsil(curved arrow in a) into the cervical canal (10mm) with syringomyelia (straight arrow)involving whole of spinal cord in a case of Chiari I with holochord syrinx in an 8 year child"
+
+## rad1-261226215690a-028
+- Image rocov2-train-057942: Wert J et al. (2021), CC BY, via PubMed Central (PMC8216312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216312>. Published caption: "Plasmacytoma with spinal cord compression. Sagittal view of thoracic spine via T2 MRI. Red arrow indicating large plasmacytoma at the level of T7-T8. Yellow arrow indicating lack of contrast indicating cord compression as a result of the plasmacytoma"
+
+## rad1-261226215690a-045
+- Image rocov2-train-046225: Kaissi AA et al. (2016), CC BY, via PubMed Central (PMC5268028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268028>. Published caption: "AP radiograph of the spine showed cervico-thoracic kyphoscoliosis with a Cobbs angle of 90°. Note the puzzle like cervico-thoracic spine associated with underdeveloped pedicles (arrow). AP radiograph = Anterior-posterior radiograph."

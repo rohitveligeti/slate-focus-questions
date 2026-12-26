@@ -1276,3 +1276,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-100
 - Image rocov2-test-009874: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule that was completely cystic. Nodules that are completely cystic, predominantly cystic, or spongiform are not scored for other categories, therefore automatically receiving a final score of 0 and classified as TR1."
+
+## rad1-261226215690a-019
+- Image rocov2-train-012954: Elmorsy K et al. (2020), CC BY, via PubMed Central (PMC7135686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7135686>. Published caption: "Preoperative panoramic radiograph showing an ectopic eruption of the right maxillary third molar in a superior position near pterygomaxillary fissure inside the right maxillary sinus and surrounded by well-defined hyperdense lesion obliterating the right maxil"
+
+## rad1-261226215690a-032
+- Image rocov2-train-031661: Lazott LW et al. (2007), CC BY, via PubMed Central (PMC1828150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1828150>. Published caption: "Sagittal T2 weighted MRI with fat saturation techniques revealing marked increase in the prevertebral soft tissue prominence secondary to an enlarging hematoma (large arrow). Note the severe compromise of the oropharyngeal airway (small arrow)."
+
+## rad1-261226215690a-046
+- Image rocov2-valid-002463: Bridwell RE et al. (2022), CC BY, via PubMed Central (PMC8917820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8917820>. Published caption: "Axial slice of a CT with contrast of the sinuses demonstrating complete opacification of parasinuses and nasal cavity with aggressive osseous changes (white arrow) and diffuse fat stranding with concern for invasive sinusitis with pre- and post-septal orbital "
+
+## rad1-261226215690a-064
+- Image rocov2-train-031397: Wu H et al. (2018), CC BY, via PubMed Central (PMC5774807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774807>. Published caption: "A 52-year-old woman with papillary thyroid carcinoma.Longitudinal sonogram showing a 45-mm, ill-defined, hypoechoic solid nodule in the right thyroid lobe. A linear echogenic focus with reverse-triangle artifact (solid arrow), and a round echogenic focus with "
+
+## rad1-261226215690a-073
+- Image rocov2-train-012351: Alves IDS et al. (2021), CC BY, via PubMed Central (PMC8029935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029935>. Published caption: "Axial CT of the face showing a longitudinal fracture of the upper right first molar (red arrow) with signs of endodontic treatment (yellow arrows) in some teeth. Note also the periapical disease in the upper left first molar (blue arrow)."
