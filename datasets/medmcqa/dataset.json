@@ -1,0 +1,139 @@
+{
+  "id": "medmcqa",
+  "name": "MedMCQA",
+  "description": "Quick-recall medical questions from Indian postgraduate entrance exams (AIIMS, NEET-PG) and mock tests.",
+  "version": "1.0.0",
+  "license": "Apache-2.0 (as labeled by the dataset's authors)",
+  "attribution": "MedMCQA, Pal et al. 2022. Filtered and edited.",
+  "sourceURL": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
+  "factChecked": false,
+  "releaseStatus": "private-testing",
+  "packs": [
+    {
+      "id": "medicine",
+      "name": "Medicine",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "surgery",
+      "name": "Surgery",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "pathology",
+      "name": "Pathology",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "pharmacology",
+      "name": "Pharmacology",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "microbiology",
+      "name": "Microbiology",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "physiology",
+      "name": "Physiology",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "biochemistry",
+      "name": "Biochemistry",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "gynaecology-obstetrics",
+      "name": "Gynaecology & Obstetrics",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "social-preventive-medicine",
+      "name": "Social & Preventive Medicine",
+      "version": 1,
+      "recommended": false
+    },
+    {
+      "id": "pediatrics",
+      "name": "Pediatrics",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "ophthalmology",
+      "name": "Ophthalmology",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "ent",
+      "name": "ENT",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "dental",
+      "name": "Dental",
+      "version": 1,
+      "recommended": false
+    },
+    {
+      "id": "forensic-medicine",
+      "name": "Forensic Medicine",
+      "version": 1,
+      "recommended": false
+    },
+    {
+      "id": "radiology",
+      "name": "Radiology",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "psychiatry",
+      "name": "Psychiatry",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "orthopaedics",
+      "name": "Orthopaedics",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "anaesthesia",
+      "name": "Anaesthesia",
+      "version": 1,
+      "recommended": true
+    },
+    {
+      "id": "mixed",
+      "name": "Mixed",
+      "version": 1,
+      "recommended": false
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "version": 1,
+      "recommended": true
+    }
+  ]
+}
