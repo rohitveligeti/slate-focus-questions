@@ -484,3 +484,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-065
 - Image rocov2-train-003229: Bretterbauer KM et al. (2015), CC BY, via PubMed Central (PMC4374331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4374331>. Published caption: "Arterial phase of the computerized tomography showing the ruptured kidney with the central renal angiomyolipoma with retroperitoneal hematoma and precaval right renal artery. 116 × 87 mm (150 × 150 DPI)."
+
+## rad1-26122617209fb-008
+- Image rocov2-train-058563: Fernando MH et al. (2017), CC BY, via PubMed Central (PMC5628229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628229>. Published caption: "X‐ray KUB (3 years prior to presentation) showing a large bladder stone 5.5 × 5.6 cm."
+
+## rad1-26122617209fb-024
+- Image rocov2-train-028334: Yasui T et al. (2020), CC BY, via PubMed Central (PMC7487790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7487790>. Published caption: "Contrast-enhanced computed tomography showed that tumor invading the left renal vein (arrow)"
+
+## rad1-26122617209fb-029
+- Image rocov2-test-008191: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Adrenal myelolipoma in a 60-year-old woman. Unenhanced axial CT image showing a mass containing macroscopic fat (arrow) in the left adrenal gland."
+
+## rad1-26122617209fb-037
+- Image rocov2-train-024498: El Ammari JE et al. (2011), CC BY, via PubMed Central (PMC3350049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350049>. Published caption: "CT scan showing urinoma, contrast extravasation (arrow) with a right pelvicaliceal dilatation."
+
+## rad1-26122617209fb-049
+- Image rocov2-train-000816: Herskowitz MM et al. (2017), CC BY, via PubMed Central (PMC5438847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438847>. Published caption: "CT scan at the time of admission taken at the level of the kidneys reveals bilateral hydronephrosis, the right greater than the left."
+
+## rad1-26122617209fb-061
+- Image rocov2-train-016271: Amacher SA et al. (2021), CC BY, via PubMed Central (PMC7913388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913388>. Published caption: "Contrast-enhanced abdominal CT scan, with a bilateral hypo-perfused renal cortex and an adequately perfused renal medulla = “reverse rim sign”. This finding is pathognomonic for acute renal cortical necrosis"

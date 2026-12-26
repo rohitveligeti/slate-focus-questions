@@ -979,3 +979,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-082
 - Image rocov2-train-053761: Amano Y et al. (2012), CC BY, via PubMed Central (PMC3438740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3438740>. Published caption: "25-year-old male with acute myocarditis. T2-weighted MRI shows myocardial edema associated with acute myocarditis (arrows). The edema predominantly involves the epicardial or transmural myocardium in the lateral wall."
+
+## rad1-26122617209fb-001
+- Image rocov2-train-052216: Huette P et al. (2020), CC BY, via PubMed Central (PMC7758117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7758117>. Published caption: "Angio-computed tomography scan on axial view showing an acute Type A aortic dissection with compression of the true lumen."
+
+## rad1-26122617209fb-003
+- Image rocov2-train-018229: Thaker S et al. (2018), CC BY, via PubMed Central (PMC6089478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089478>. Published caption: "Computed tomography.Computed tomography portraying circumferential pericardial effusion (arrows)."
+
+## rad1-26122617209fb-006
+- Image rocov2-train-019588: Wang HW et al. (2016), CC BY, via PubMed Central (PMC4818795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4818795>. Published caption: "Aortic aneurysm at proximal descending aorta in coronal scanning (arrow)."
+
+## rad1-26122617209fb-009
+- Image rocov2-train-043013: Summachiwakij S et al. (2012), CC BY, via PubMed Central (PMC3407757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407757>. Published caption: "Computed tomography (CT; axial view) of the chest showing left-sided pleural effusion and a calcified pericardium (arrows)."
+
+## rad1-26122617209fb-025
+- Image rocov2-train-031080: Mazzei JC et al. (2018), CC BY, via PubMed Central (PMC5965125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965125>. Published caption: "Apical four-chamber view of left atrial myxoma (arrow)."
+
+## rad1-26122617209fb-028
+- Image rocov2-test-005626: Menon BE et al. (2021), CC BY, via PubMed Central (PMC8669075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669075>. Published caption: "Selective angiography of the right common iliac artery demonstrates an arteriovenous malformation that corresponds to the flow voids seen on the MRI in Fig. 6"
+
+## rad1-26122617209fb-042
+- Image rocov2-train-040404: Au-Yong I et al. (2010), CC BY, via PubMed Central (PMC2843665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843665>. Published caption: "Axial CT images demonstrating the SMA pseudoaneurysm compressing the fourth part of the duodenum (arrow)."
+
+## rad1-26122617209fb-046
+- Image rocov2-test-001467: Gayed A et al. (2022), CC BY, via PubMed Central (PMC9040126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040126>. Published caption: "Inferior VenacavagramInferior venacavagram demonstrating large nonocclusive thrombus (arrowheads) extending from the ligated right renal vein (arrow)."
+
+## rad1-26122617209fb-053
+- Image rocov2-train-040591: Thyagarajan B et al. (2015), CC BY, via PubMed Central (PMC4581496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581496>. Published caption: "Left ventriculography with contrast showing left ventricular aneurysm."
+
+## rad1-26122617209fb-054
+- Image rocov2-train-010494: Lee KB et al. (2009), CC BY, via PubMed Central (PMC2766748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766748>. Published caption: "Arteriogram before embolization, showing a pseudoaneurysm of medical superior genicular artery."
+
+## rad1-26122617209fb-055
+- Image rocov2-valid-003616: Abdelkarim O et al. (2022), CC BY, via PubMed Central (PMC9244856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9244856>. Published caption: "Computed tomography showing a large bilobed posterolateral left ventricular pseudoaneurysm."
+
+## rad1-26122617209fb-056
+- Image rocov2-train-029074: Spangler R et al. (2014), CC BY, via PubMed Central (PMC4306086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306086>. Published caption: "Ultrasound image diagnostic for abdominal aortic aneurysm."
+
+## rad1-26122617209fb-066
+- Image rocov2-train-013443: Jahanshahi F et al. (2021), CC BY, via PubMed Central (PMC7981632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981632>. Published caption: "Abdominopelvic CT scan with oral and IV contrast, axial view: a floating thrombus in aortic artery lumen with transverse diameter of 16 mm"
+
+## rad1-26122617209fb-077
+- Image rocov2-train-002742: Rahman T et al. (2021), CC BY, via PubMed Central (PMC7954197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7954197>. Published caption: "The proximal and mid-portion of the LAD artery contained 99% and 40% stenosis, respectively, with TIMI 1 flow. LAD: left anterior descending; TIMI: thrombolysis in myocardial infarction"
+
+## rad1-26122617209fb-078
+- Image rocov2-train-030254: Sarcon A et al. (2015), CC BY, via PubMed Central (PMC4710112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4710112>. Published caption: "Two-dimensional transthoracic echocardiogram demonstrating large biventricular mural thrombi."
+
+## rad1-26122617209fb-080
+- Image rocov2-train-012129: Senthil Kumaran S et al. (2021), CC BY, via PubMed Central (PMC8244580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8244580>. Published caption: "CT of the chest with contrast (axial view) showing posterolateral loculated pericardial effusion, which measures 36 mm."
+
+## rad1-26122617209fb-082
+- Image rocov2-train-046323: Bedanie G et al. (2021), CC BY, via PubMed Central (PMC8110295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110295>. Published caption: "CT abdomen showing type B aortic dissection with true and false lumens separated by an intimal flap at the level of kidneys (renal arteries)."
+
+## rad1-26122617209fb-087
+- Image rocov2-train-055669: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "CT chest soft tissue window showing pericardial effusion."
+
+## rad1-26122617209fb-089
+- Image rocov2-test-009557: Tokonami A et al. (2022), CC BY, via PubMed Central (PMC8863119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863119>. Published caption: "Pericardial effusion on the initial CT (arrows)CT: computed tomography"
+
+## rad1-26122617209fb-091
+- Image rocov2-train-042054: Rosenbohm A et al. (2017), CC BY, via PubMed Central (PMC5623666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5623666>. Published caption: "Pericardial effusion (arrow) in short axis view."

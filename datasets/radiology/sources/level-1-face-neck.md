@@ -376,3 +376,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-019
 - Image rocov2-train-049388: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Diffuse large B-cell lymphoma of the left maxillary sinus. Contrast-enhanced CT image showing a homogeneously enhanced lesion accompanied by remaining sinus walls as a linear structure within the tumor (arrows)."
+
+## rad1-26122617209fb-007
+- Image rocov2-train-006599: Davidovic LB et al. (2005), CC BY, via PubMed Central (PMC552324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC552324>. Published caption: "Selective carotid angiography showed carotid body paraganglioma. The typical separation (''lyre sign") of external and internal carotid arteries, are presented."
+
+## rad1-26122617209fb-015
+- Image rocov2-train-028696: Kunimatsu A et al. (2017), CC BY, via PubMed Central (PMC5540006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540006>. Published caption: "Olfactory neuroblastoma in a 38-year-old man. Coronal post-contrast, fat-suppressed, T1-weighted image shows homogenously enhancing tumor in the right nasal cavity with intracranial extension (arrow)."
+
+## rad1-26122617209fb-030
+- Image rocov2-train-032221: Consolaro A et al. (2020), CC BY, via PubMed Central (PMC7437146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437146>. Published caption: "Chronic periapical lesion compatible with periapical granuloma associated with aseptic pulp necrosis caused by products of tissue necrosis."
+
+## rad1-26122617209fb-040
+- Image rocov2-valid-000354: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 63-year-old man. Axial unenhanced CT image showing concurrent inferior orbital fracture."
+
+## rad1-26122617209fb-041
+- Image rocov2-train-002736: Colaianni CA et al. (2016), CC BY, via PubMed Central (PMC4778159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4778159>. Published caption: "Admission computed tomographic scan illustrating avulsion of teeth and fracture of alveolar ridge."
+
+## rad1-26122617209fb-043
+- Image rocov2-train-035461: Sinha R et al. (2017), CC BY, via PubMed Central (PMC5835382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5835382>. Published caption: "Orthopantomograph showing resorption of the mandibular arch and pathological fracture in the right lower border of mandible."
+
+## rad1-26122617209fb-057
+- Image rocov2-train-016354: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Cataract. B-scan reveals a cataractous lens (small arrow) associated with organized vitreous hemorrhage (big arrow) in an elderly, diabetic patient"
+
+## rad1-26122617209fb-068
+- Image rocov2-valid-002283: Tarsitano A et al. (2021), CC BY, via PubMed Central (PMC8658100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8658100>. Published caption: "CT scan showing the incidental finding of a small osteoma located in the floor of the left maxillary sinus (white arrow)."

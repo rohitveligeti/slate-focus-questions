@@ -634,3 +634,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-079
 - Image rocov2-train-039626: Sukeik M et al. (2009), CC BY, via PubMed Central (PMC2803971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803971>. Published caption: "AP view showing minimally displaced fracture of proximal humerus."
+
+## rad1-26122617209fb-005
+- Image rocov2-train-059394: Burnei C et al. (2011), CC BY, via PubMed Central (PMC3227137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227137>. Published caption: "Fracture that extend to greater trochanter and to diaphysis."
+
+## rad1-26122617209fb-013
+- Image rocov2-train-014277: Seagger RM et al. (2009), CC BY, via PubMed Central (PMC2907005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907005>. Published caption: "Plain AP radiograph of right shoulder. A ‘Neer’ 2-part fracture is seen"
+
+## rad1-26122617209fb-020
+- Image rocov2-train-016017: von Rüden C et al. (2011), CC BY, via PubMed Central (PMC3044106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3044106>. Published caption: "Post-traumatic CT scan shows closed olecranon fracture classified as Mayo type IIIb fracture."
+
+## rad1-26122617209fb-022
+- Image rocov2-valid-009364: Lomelino Pinheiro S et al. (2021), CC BY, via PubMed Central (PMC8526269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526269>. Published caption: "FDG-PET revealed multiple lesions with intense FDG uptake due to malignant disease (thyroid, mediastinal lymph nodes, lungs, bone, muscle, heart, liver, and adrenal)."
+
+## rad1-26122617209fb-026
+- Image rocov2-train-050582: Agarwalla A et al. (2018), CC BY, via PubMed Central (PMC6098914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6098914>. Published caption: "Preoperative sagittal view of MRI demonstrating tibial tubercle avulsion fracture (red asterisk), distal patellar tendon rupture (blue asterisk), and hematoma formation (yellow asterisk) at the site of injury."
+
+## rad1-26122617209fb-032
+- Image rocov2-train-004392: Tanaka S et al. (2019), CC BY, via PubMed Central (PMC6664512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6664512>. Published caption: "Radiograph of the initial left femoral neck fracture."
+
+## rad1-26122617209fb-033
+- Image rocov2-train-024078: Abraham AM et al. (2011), CC BY, via PubMed Central (PMC3079707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3079707>. Published caption: "Knee effusion in longitudinal supra-patellar view (hypoechoic area between the two markers)."
+
+## rad1-26122617209fb-035
+- Image rocov2-test-005819: Goyal R et al. (2022), CC BY, via PubMed Central (PMC8887687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8887687>. Published caption: "Radiograph of the right foot showing a displaced fracture of the calcaneum with irregular and sclerosed fracture margins."
+
+## rad1-26122617209fb-047
+- Image rocov2-train-032458: Shu HT et al. (2021), CC BY, via PubMed Central (PMC7854336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854336>. Published caption: "Coronal T2-weighted MRI of the left knee in patient 1Coronal T2-weighted MRI of the left knee demonstrating LCL tear (red arrow)."
+
+## rad1-26122617209fb-073
+- Image rocov2-train-021150: Tripathy SK et al. (2020), CC BY, via PubMed Central (PMC7779139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7779139>. Published caption: "Anteroposterior radiograph of pelvis with both hip joints showed sacroiliac arthritis and symphysis pubis widening of 15 mm"
+
+## rad1-26122617209fb-075
+- Image rocov2-train-055194: Neill SC et al. (2012), CC BY, via PubMed Central (PMC3438063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3438063>. Published caption: "Lateral view of the right knee showing an avulsion fracture of the lower pole of the patella."
+
+## rad1-26122617209fb-076
+- Image rocov2-train-049591: Ryan S et al. (2017), CC BY, via PubMed Central (PMC5574225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574225>. Published caption: "Sagittal MRI of right knee with chronic osteomyelitis from distal femur diaphysis to most distal aspect."

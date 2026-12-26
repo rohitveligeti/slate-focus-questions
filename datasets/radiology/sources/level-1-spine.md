@@ -169,3 +169,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-014
 - Image rocov2-valid-007267: Alshamrani AM et al. (2021), CC BY, via PubMed Central (PMC8643015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8643015>. Published caption: "Coronal computed tomography image of the spine demonstrating complete lateral dislocation of the lumbar spine (arrow)"
+
+## rad1-26122617209fb-023
+- Image rocov2-train-000228: Avci I et al. (2021), CC BY, via PubMed Central (PMC7948315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948315>. Published caption: "cervical CT axial view: increased angulation of the right C1 anterior arch fracture (blue arrow)"
+
+## rad1-26122617209fb-027
+- Image rocov2-test-006931: Zhang Y et al. (2022), CC BY, via PubMed Central (PMC9337944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337944>. Published caption: "KUB and pelvic XR of this patient shows characteristic severe scoliosis often seen in RS."
+
+## rad1-26122617209fb-048
+- Image rocov2-train-016905: Gerszten PC et al. (2016), CC BY, via PubMed Central (PMC5059158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059158>. Published caption: "Case Example of a Four-Level ACDF Using the Optio-C ImplantA 65-year-old man presented with progressive cervical spondylotic myelopathy with a sagittal T2 weighted MRI demonstrating four levels of cervical stenosis."

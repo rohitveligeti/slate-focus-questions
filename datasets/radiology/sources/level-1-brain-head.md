@@ -520,3 +520,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-074
 - Image rocov2-test-001505: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9015058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015058>. Published caption: "A: Encephalomalacia of the left frontoparietal lobes corresponding to a previous infarction of the left MCA territory. B: Associated skull vault thickening."
+
+## rad1-26122617209fb-011
+- Image rocov2-test-009354: Madhusankha KHD et al. (2021), CC BY, via PubMed Central (PMC8549576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549576>. Published caption: "Non-contrast CT brain axial cuts showing subarachnoid hemorrhage"
+
+## rad1-26122617209fb-012
+- Image rocov2-valid-009093: Shetty SP et al. (2022), CC BY, via PubMed Central (PMC9449334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449334>. Published caption: "Axial NECT shows an extradural hemorrhage in the right parietal region. NECT: non-contrast-enhanced computed tomography"
+
+## rad1-26122617209fb-034
+- Image rocov2-train-040978: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2964787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964787>. Published caption: "Coronal T1-weighted postcontrast MR image showing empty delta sign due to superior sagittal sinus thrombosis"
+
+## rad1-26122617209fb-044
+- Image rocov2-train-007766: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Meningioma. Contrast-enhanced, axial T1-weighted MRI sequence, showing a homogeneous meningioma (arrow), with intense enhancement, located in the posterior fossa and encroaching upon the adjacent cerebellar parenchyma."
+
+## rad1-26122617209fb-062
+- Image rocov2-train-017194: Dag ZO et al. (2014), CC BY, via PubMed Central (PMC4182000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4182000>. Published caption: "Left lateral sinus thrombosis on magnetic resonance."
+
+## rad1-26122617209fb-070
+- Image rocov2-train-022757: Shan K et al. (2017), CC BY, via PubMed Central (PMC5314602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5314602>. Published caption: "A brain computed tomography image showing the thrombus in the left middle cerebral artery (arrow)"

@@ -1174,3 +1174,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-077
 - Image rocov2-test-007891: Akyüz B (2022), CC BY, via PubMed Central (PMC9536805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536805>. Published caption: "CT shows right hepatic lobe subcapsular abscess (arrowheads)."
+
+## rad1-26122617209fb-002
+- Image rocov2-train-028468: Chakrabarti S et al. (2015), CC BY, via PubMed Central (PMC4350530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350530>. Published caption: "Computed tomography (CT) image of the same two ruptured unilocular hydatid cysts with the clearly visible cyst walls collapsed away from the liver. This is known as the “serpent sign.”"
+
+## rad1-26122617209fb-016
+- Image rocov2-train-052766: Yamauchi N et al. (2020), CC BY, via PubMed Central (PMC7661620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7661620>. Published caption: "CT scans of the abdomen. A fatty mass (indicated by the red arrow), 36 mm in diameter, with a long peduncle was found in the small intestine. The pseudo-kidney sign was noted, and intussusception appeared to be present"
+
+## rad1-26122617209fb-017
+- Image rocov2-train-043358: Marcella C et al. (2018), CC BY, via PubMed Central (PMC6234434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6234434>. Published caption: "An approximately 3.9∗2.8 cm gastrointestinal tumor on the lesser curvature of the stomach body seen on enhanced CT imaging (white arrow)."
+
+## rad1-26122617209fb-018
+- Image rocov2-test-000665: Serrano Santiago VE et al. (2022), CC BY, via PubMed Central (PMC9113736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113736>. Published caption: "CT of the chest/abdomen showing severe splenomegaly"
+
+## rad1-26122617209fb-021
+- Image rocov2-train-022347: Eze VN (2016), CC BY, via PubMed Central (PMC6180850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Cross-sectional ultrasound showing small bowel intussusceptionwith a “targetoid” appearance measuring 5.5 × 4.1 cm."
+
+## rad1-26122617209fb-038
+- Image rocov2-valid-008742: Khanna K et al. (2022), CC BY, via PubMed Central (PMC9514005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9514005>. Published caption: "CT scan with IV contrast showing multiple liver abscesses extending from the right to the left lobe of the liver. CT: computed tomography"
+
+## rad1-26122617209fb-039
+- Image rocov2-train-003719: Vos CG et al. (2011), CC BY, via PubMed Central (PMC3157163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157163>. Published caption: "CT angiography demonstrating a large retroperitoneal hematoma (H) with evident mass effect and contrast extravasation (arrow)."
+
+## rad1-26122617209fb-045
+- Image rocov2-train-052200: Schutt RC et al. (2013), CC BY, via PubMed Central (PMC3546898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3546898>. Published caption: "Computed tomography scan of the abdomen demonstrating metastatic solitary fibrous tumor involvement of the liver."
+
+## rad1-26122617209fb-050
+- Image rocov2-train-019375: Biswas S et al. (2006), CC BY, via PubMed Central (PMC1712221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1712221>. Published caption: "Pre operative pic 3 showing splenic lymphoma."
+
+## rad1-26122617209fb-052
+- Image rocov2-train-028641: Zerti HM et al. (2021), CC BY, via PubMed Central (PMC8418819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418819>. Published caption: "Axial CT demonstrates a large hematoma in the periduodenal region with a focus on active extravasation (blue arrow)."
+
+## rad1-26122617209fb-058
+- Image rocov2-train-053709: Ibtisam K et al. (2021), CC BY, via PubMed Central (PMC8148086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8148086>. Published caption: "Axial section of abdominal CT scan showing a splenic abscess."
+
+## rad1-26122617209fb-060
+- Image rocov2-train-058784: Tse G et al. (2016), CC BY, via PubMed Central (PMC6180871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180871>. Published caption: "A coronal section of the CT scan showing the caecum (C) herniating through the foramen of Winslow (arrow), lying below the stomach (S)."
+
+## rad1-26122617209fb-064
+- Image rocov2-train-055187: Lal N et al. (2016), CC BY, via PubMed Central (PMC5101381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101381>. Published caption: "CT scan demonstrating large bowel obstruction with arrows showing cut-off at splenic flexure."
+
+## rad1-26122617209fb-067
+- Image rocov2-train-004334: Xie ZY et al. (2018), CC BY, via PubMed Central (PMC6304930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304930>. Published caption: "In a 74-year-old female patient, MPR image of 75 keV showed highly differentiated antrum cancer (T3N2). The serous surface was clear."
+
+## rad1-26122617209fb-074
+- Image rocov2-train-041525: Hassani KI et al. (2009), CC BY, via PubMed Central (PMC2705345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705345>. Published caption: "Abdominal CT (axial) with contrast demonstrated a large density around the duodenum, the fluid densities were felt to represent a hematoma. (Black arrowhead)."
+
+## rad1-26122617209fb-081
+- Image rocov2-test-002895: Allawati M et al. (2021), CC BY, via PubMed Central (PMC8542912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8542912>. Published caption: "Coronal CT scan showing intussusception"
+
+## rad1-26122617209fb-086
+- Image rocov2-train-001569: Amoateng M et al. (2021), CC BY, via PubMed Central (PMC8053063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053063>. Published caption: "C.T. abdomen revealing abscess in the 7th segment of the liver."

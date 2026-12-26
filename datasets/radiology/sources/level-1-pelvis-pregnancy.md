@@ -127,3 +127,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-068
 - Image rocov2-train-013963: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Transverse sonogram of a 14-year-old female with mature cystic teratoma demonstrates a cystic Rokitansky nodule (arrows) in a cystic mass. Note that there is echogenic debris at the gravity-dependent portion of the cyst"
+
+## rad1-26122617209fb-014
+- Image rocov2-train-040797: Surya M et al. (2016), CC BY, via PubMed Central (PMC6180853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180853>. Published caption: "Axial non-contrast CT scan of the pelvis showing a vesical calculus (horizontal arrow) and a vaginolith (vertical arrow) surrounding the vaginal foreign body (arrowheads)."
+
+## rad1-26122617209fb-063
+- Image rocov2-train-005037: Xiang L et al. (2014), CC BY, via PubMed Central (PMC4219764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219764>. Published caption: "An 8-week fetus associated with a small (less than one-third of the chorionic sac circumference) subchorionic hematoma (arrows) [26]."

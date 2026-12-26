@@ -1108,3 +1108,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617150d7-084
 - Image rocov2-train-020685: Rajdev K et al. (2020), CC BY, via PubMed Central (PMC7816758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816758>. Published caption: "Chest X-ray showing moderate right-sided apicolateral pneumothorax (depicted by red arrow)."
+
+## rad1-26122617209fb-004
+- Image rocov2-valid-008730: Monti M et al. (2022), CC BY, via PubMed Central (PMC9179013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179013>. Published caption: "Chest CT scan: the arrows show bilateral lobar and segmental pulmonary embolism."
+
+## rad1-26122617209fb-010
+- Image rocov2-train-028737: Zhu H et al. (2015), CC BY, via PubMed Central (PMC4564623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564623>. Published caption: "CT examination confirmed a unilateral right pleural effusion and small lung nodules (transverse computed tomographic image of patient's chest demonstrating posterior right chest effusion)."
+
+## rad1-26122617209fb-019
+- Image rocov2-train-035907: Cassone MA et al. (2020), CC BY, via PubMed Central (PMC7676779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676779>. Published caption: "A 70% large right-sided pneumothorax (arrows) with left-sided mediastinal shift and extensive subcutaneous emphysema (“gingko leaf sign”)."
+
+## rad1-26122617209fb-031
+- Image rocov2-train-017941: Simaioforidis V et al. (2008), CC BY, via PubMed Central (PMC2586631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2586631>. Published caption: "CT demonstrates left pneumo-haemothorax with subcutaneous emphysema."
+
+## rad1-26122617209fb-036
+- Image rocov2-train-040694: Saha S et al. (2011), CC BY, via PubMed Central (PMC3195860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195860>. Published caption: "Large superior mediastinal abscess with multiple air pockets on CT scan."
+
+## rad1-26122617209fb-051
+- Image rocov2-train-023214: Zhan X et al. (2021), CC BY, via PubMed Central (PMC7881640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881640>. Published caption: "The CT of a male ILD patient in his 50s, who was anti-EJ positive, showing ground glass opacity, and traction bronchiectasis"
+
+## rad1-26122617209fb-059
+- Image rocov2-train-027335: Nwaedozie ST et al. (2020), CC BY, via PubMed Central (PMC7723393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7723393>. Published caption: "CT of the chest reveals a small-to-moderate loculated left pleural effusion with left basilar atelectasis (arrowhead)There is no CT evidence of pulmonary embolism. CT: computed tomography"
+
+## rad1-26122617209fb-065
+- Image rocov2-train-046077: Gokhale S (2009), CC BY, via PubMed Central (PMC2766883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766883>. Published caption: "Fibroadenoma. Transvere image reveals a typical larger transverse than anteroposterior diameter, homogenous echotexture, and a thin capsule (arrowheads)"
+
+## rad1-26122617209fb-069
+- Image rocov2-train-038839: Taniguchi H et al. (2011), CC BY, via PubMed Central (PMC3095904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3095904>. Published caption: "A chest radiograph showed atelectasis of the left lung."
+
+## rad1-26122617209fb-071
+- Image rocov2-train-057144: Isono T et al. (2021), CC BY, via PubMed Central (PMC8339249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339249>. Published caption: "Chest radiography revealed consolidation in the right lower lung field at the initial visit."
+
+## rad1-26122617209fb-072
+- Image rocov2-train-024162: Pasquali M et al. (2017), CC BY, via PubMed Central (PMC6159176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159176>. Published caption: "CT scan (axial multiplanar reformatted, abdominal window): Circumferential pneumatosis of the oesophageal wall."
+
+## rad1-26122617209fb-079
+- Image rocov2-train-000727: Tsujimoto N et al. (2015), CC BY, via PubMed Central (PMC4468172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4468172>. Published caption: "Measurement of total amount of pleural effusion.The amount of pleural effusion is calculated from the distance between the parietal and visceral pleura layers by drawing a vertical line (Fig 1)."
+
+## rad1-26122617209fb-083
+- Image rocov2-train-004250: Neofytou K et al. (2013), CC BY, via PubMed Central (PMC3707261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707261>. Published caption: "Chest X-ray showing right-sided pneumothorax. There is no intraperitoneal free air."
+
+## rad1-26122617209fb-084
+- Image rocov2-train-053441: Toutai C et al. (2020), CC BY, via PubMed Central (PMC7846958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846958>. Published caption: "Chest CT angiogram shows embolic occlusion of the right pulmonary artery (arrow)CT: computed tomography"
+
+## rad1-26122617209fb-085
+- Image rocov2-test-007816: Dhakal B et al. (2022), CC BY, via PubMed Central (PMC9207084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207084>. Published caption: "Chest X-ray PA view.Legend: Arrow showing heterogenous opacity with air bronchogram (consolidation) with absence of miliary shadowing."
+
+## rad1-26122617209fb-088
+- Image rocov2-train-017198: Khan K et al. (2020), CC BY, via PubMed Central (PMC7781868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781868>. Published caption: "Initial chest X-ray with red arrow pointing at the left sided pleural effusion"
+
+## rad1-26122617209fb-090
+- Image rocov2-valid-001852: Abello Vaamonde JA et al. (2022), CC BY, via PubMed Central (PMC9307268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307268>. Published caption: "Frontal chest CT at admission: right pleural effusion occupying 100% of the lung."
