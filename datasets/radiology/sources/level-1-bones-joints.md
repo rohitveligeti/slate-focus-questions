@@ -184,3 +184,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-095
 - Image rocov2-test-000473: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9227729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9227729>. Published caption: "Magnetic resonance imaging of the chest showing osteomyelitis in the manubrium (arrow) with associated phlegmonous change and evidence of septic arthritis (arrow) in the left sternoclavicular joint"
+
+## rad1-2612261625c75-003
+- Image rocov2-train-029786: Nakamoto JC et al. (2011), CC BY, via PubMed Central (PMC3504270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504270>. Published caption: "Plain coronal radiograph suggesting fracture at the waist of the scaphoid (arrow) and widening of the radial aspect of the distal radial epiphysis (∗)."
+
+## rad1-2612261625c75-010
+- Image rocov2-valid-005907: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC9254712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254712>. Published caption: "CT scan showing a displaced fracture (A) and retrosternal hematoma (B) in the body of the sternum"
+
+## rad1-2612261625c75-035
+- Image rocov2-train-048093: Good DW et al. (2011), CC BY, via PubMed Central (PMC3199280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3199280>. Published caption: "Fracture-dislocation of right hip (Case 1)."
+
+## rad1-2612261625c75-049
+- Image rocov2-train-044861: Leenknegt B et al. (2019), CC BY, via PubMed Central (PMC6337048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6337048>. Published caption: "X-ray of the humerus: Fracture of the proximal humeral diaphysis (arrow) with a hazy appearance and a wide transition zone."
+
+## rad1-2612261625c75-071
+- Image rocov2-train-025005: Ennaciri B et al. (2015), CC BY, via PubMed Central (PMC4765334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765334>. Published caption: "Radiograph of the right hand showing distal interphalangeal joint dislocation of the 5th finger"
+
+## rad1-2612261625c75-075
+- Image rocov2-train-013871: Iqbal SM et al. (2018), CC BY, via PubMed Central (PMC6260197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6260197>. Published caption: "Chondrocalcinosis of knee joint."
+
+## rad1-2612261625c75-081
+- Image rocov2-train-021349: Ergül Y et al. (2011), CC BY, via PubMed Central (PMC3101766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101766>. Published caption: "X-ray examination shows necrosis, osteomyelitis, and abscess formation in the left caput femoris"

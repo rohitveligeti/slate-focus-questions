@@ -139,3 +139,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-080
 - Image rocov2-train-057022: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "Orthopentamogram of the 9 years old male with cleido-cranial dysplasia showing deciduous retained teeth, numerous supernumerary teeth and dental age lagging behind chronological age"
+
+## rad1-2612261625c75-008
+- Image rocov2-train-039470: Aydin E et al. (2006), CC BY, via PubMed Central (PMC1458354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1458354>. Published caption: "Coronal magnetic resonance imaging demonstrating a frontal mucocele and an orbital cystic mass."
+
+## rad1-2612261625c75-027
+- Image rocov2-train-047901: Hoffmann TK (2021), CC BY, via PubMed Central (PMC8003522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003522>. Published caption: "Image from contrast-enhanced CT of the neck from a patient with transglottic cT. 4a squamous cell carcinoma of the larynx (yellow asterisk = tumour, arrow = cartilage infiltration)."
+
+## rad1-2612261625c75-030
+- Image rocov2-train-044481: Gupta SS et al. (2009), CC BY, via PubMed Central (PMC2765183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765183>. Published caption: "Common cavity. Axial HRCT image shows a common cavity (arrow), in which there is no differentiation between the cochlea and vestibule with a resultant cystic cavity"
+
+## rad1-2612261625c75-039
+- Image rocov2-valid-007923: Gima E et al. (2022), CC BY, via PubMed Central (PMC9508323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508323>. Published caption: "Coronal view of the patient’s CT PNSThe osteoma is indicated by the green arrow.MT: middle turbinate; UP: uncinate process; CT: computed tomography; PNS: paranasal sinus"
+
+## rad1-2612261625c75-042
+- Image rocov2-valid-009580: Vinciguerra A et al. (2022), CC BY, via PubMed Central (PMC9330305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9330305>. Published caption: "Axial CT scan showing compression of the Eustachian tube by a cholesterol granuloma (white arrow)."
+
+## rad1-2612261625c75-052
+- Image rocov2-train-026995: Feller L et al. (2009), CC BY, via PubMed Central (PMC2649913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649913>. Published caption: "Sagittal CT cut showing the extensive destruction of the left maxilla, and the left paranasal tissues. The left orbit is filled with tumorous tissue."

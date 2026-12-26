@@ -169,3 +169,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-098
 - Image rocov2-train-059189: Elmoheen A et al. (2020), CC BY, via PubMed Central (PMC7437116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437116>. Published caption: "CT KUB showing right moderate to severe hydronephrosis (red arrow).CT KUB, computed tomography of the kidney and the urinary bladder"
+
+## rad1-2612261625c75-007
+- Image rocov2-test-006422: Lim W et al. (2022), CC BY, via PubMed Central (PMC8947949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947949>. Published caption: "CT scan of the abdomen and pelvis showing bilateral obstructing stones at the ureteropelvic junction."
+
+## rad1-2612261625c75-012
+- Image rocov2-train-042169: Tan SY et al. (2021), CC BY, via PubMed Central (PMC8346266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346266>. Published caption: "CT abdomen revealed left RCC (red arrow).RCC: Renal cell carcinoma."
+
+## rad1-2612261625c75-013
+- Image rocov2-train-003139: Roose R et al. (2018), CC BY, via PubMed Central (PMC6032476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032476>. Published caption: "Axial non-contrast CT scan in supine position. A spiculated bladders stone, or ‘Jackstone’, is seen posteriorly in the bladder."
+
+## rad1-2612261625c75-018
+- Image rocov2-valid-008125: Fikri J et al. (2021), CC BY, via PubMed Central (PMC8675583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675583>. Published caption: "MRI shows hydronephrosis of the left kidney with a large mass within it centrally and further satellite lesions.MRI: magnetic resonance imaging."
+
+## rad1-2612261625c75-054
+- Image rocov2-test-008673: Rodriguez P et al. (2022), CC BY, via PubMed Central (PMC8846263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846263>. Published caption: "CT scan (coronal plane) of the abdomen and pelvis. White arrowhead shows tumor arising from the prostate invading the pelvis. CT, computed tomography"
+
+## rad1-2612261625c75-056
+- Image rocov2-train-043870: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Primary renal lymphoma. Contrast-enhanced CT of the abdomen showing multiple, bilateral renal nodules with hypoattenuation in relation to the renal parenchyma (asterisks)."
+
+## rad1-2612261625c75-063
+- Image rocov2-train-033248: Garrido-Abad P et al. (2019), CC BY, via PubMed Central (PMC6541150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6541150>. Published caption: "Voiding cystourethrography revealed small contained urethral leaks (black arrows)."
+
+## rad1-2612261625c75-064
+- Image rocov2-train-025611: Tallai B et al. (2021), CC BY, via PubMed Central (PMC7805526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805526>. Published caption: "Left retrograde pyelography showing multiple filling defects in almost all caliceal ends. Arrows demonstrate the lobster claw sign as the characteristic radiology feature of renal papillary necrosis."
+
+## rad1-2612261625c75-077
+- Image rocov2-train-001989: Lian J et al. (2021), CC BY, via PubMed Central (PMC8093061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093061>. Published caption: "Enhanced image of left kidney cancer in the excretory phase."
+
+## rad1-2612261625c75-080
+- Image rocov2-train-046315: Patiala B (2009), CC BY, via PubMed Central (PMC2766882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766882>. Published caption: "Non-seminomatous germ cell tumors. Color Doppler shows a focal lesion with increased vascularity (arrow)"
+
+## rad1-2612261625c75-082
+- Image rocov2-train-029677: Salem B (2008), CC BY, via PubMed Central (PMC2614942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614942>. Published caption: "Computerized tomography of the abdomen showing 3.8 cm abscess in the anterior cortex of the right kidney."
+
+## rad1-2612261625c75-084
+- Image rocov2-train-000841: Spence RA et al. (2013), CC BY, via PubMed Central (PMC3713358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3713358>. Published caption: "Axial CT image demonstrating primary plasmacytoma of the kidney."
+
+## rad1-2612261625c75-091
+- Image rocov2-train-024254: Riaz K et al. (2013), CC BY, via PubMed Central (PMC3639687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639687>. Published caption: "Computed tomography of abdomen (coronal view) showing right kidney mid pole mass turned out as renal cell carcinoma upon radical nephrectomy."

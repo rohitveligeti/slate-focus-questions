@@ -187,3 +187,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-076
 - Image rocov2-test-003922: Hsu CC et al. (2022), CC BY, via PubMed Central (PMC9276179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276179>. Published caption: "Sagittal view of T1-weighted sellar MRI: a pituitary macroadenoma with mild displacement of the optic chiasm. MRI = magnetic resonance imaging."
+
+## rad1-2612261625c75-001
+- Image rocov2-train-012997: Koreki A et al. (2012), CC BY, via PubMed Central (PMC3482600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3482600>. Published caption: "Right putaminal hemorrhage in a patient with post-stroke mania."
+
+## rad1-2612261625c75-002
+- Image rocov2-train-022839: Hussain FS et al. (2016), CC BY, via PubMed Central (PMC5031924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031924>. Published caption: "Preoperative CT head showing a depressed skull fracture and associated subdural hematoma"
+
+## rad1-2612261625c75-019
+- Image rocov2-train-033448: Huiszoon WB et al. (2012), CC BY, via PubMed Central (PMC3517487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517487>. Published caption: "CT showing a subarachnoid and intraventricular hemorrhage and pneumocephalus."
+
+## rad1-2612261625c75-022
+- Image rocov2-train-002887: Weisbrod L et al. (2021), CC BY, via PubMed Central (PMC8389884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389884>. Published caption: "Axial non-contrasted CT head demonstrating diffuse subarachnoid hemorrhage throughout the basilar cisterns (white arrow) and enlargement of the ventricular temporal horns (yellow arrow). CT, computed tomography."
+
+## rad1-2612261625c75-025
+- Image rocov2-test-007553: Tanaka Y et al. (2022), CC BY, via PubMed Central (PMC8881121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881121>. Published caption: "Brain MRI image. Brain MRI on admission in Case 1 shows a new infarction in the upper right cortex"
+
+## rad1-2612261625c75-040
+- Image rocov2-train-040979: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2964787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964787>. Published caption: "Maximum-intensity projection (MIP) MR venography image shows nonvizualization of the anterior portion of the superior sagittal sinus due to thrombosis"
+
+## rad1-2612261625c75-048
+- Image rocov2-test-001445: Kiamos A et al. (2022), CC BY, via PubMed Central (PMC9132597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132597>. Published caption: "MRI of the brain demonstrating ventriculitis with thickening of the subependymal lining along the lateral ventricles and pus layering within the ventricular system"
+
+## rad1-2612261625c75-085
+- Image rocov2-train-001374: Alves VPV et al. (2021), CC BY, via PubMed Central (PMC8475166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475166>. Published caption: "Case 5. Brain CT of a 49-year-old man with COVID-19 showing multiple lobar and basal ganglia hematomas (arrows)."
+
+## rad1-2612261625c75-096
+- Image rocov2-train-039380: Duclos C et al. (2016), CC BY, via PubMed Central (PMC5039911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5039911>. Published caption: "CT scan at admission. Initial CT scan taken at admission, showing right temporal parenchymal hematoma, diffuse subarachnoid haemorrhage in the left hemisphere, and diffuse axonal injury"

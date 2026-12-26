@@ -79,3 +79,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-079
 - Image rocov2-train-035695: Mehdipour-Dastjerdi R et al. (2018), CC BY, via PubMed Central (PMC6131336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6131336>. Published caption: "Longitudinal extensive transverse myelitis (LETM)"
+
+## rad1-2612261625c75-016
+- Image rocov2-test-009872: Brociek-Piłczyńska A et al. (2022), CC BY, via PubMed Central (PMC8796561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796561>. Published caption: "Chest radiograph showing marked kyphosis"
+
+## rad1-2612261625c75-029
+- Image rocov2-test-005056: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 fat saturation weighing: Hyperintense L5-S1 vertebrae and surrounding tissue, showing spondylodiscitis (yellow arrow). There is slight anterolisthesis of L5 upon S1."
+
+## rad1-2612261625c75-046
+- Image rocov2-train-013717: Mubark I et al. (2021), CC BY, via PubMed Central (PMC7870112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870112>. Published caption: "Sagittal cuts of the cervical spine CT scan demonstrating unilateral facet dislocation at the C6-C7 level. Case courtesy of Associate Prof. Frank Gaillard, rID: 35609"
+
+## rad1-2612261625c75-076
+- Image rocov2-train-058200: Goldfine C et al. (2018), CC BY, via PubMed Central (PMC5965116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965116>. Published caption: "Magnetic resonance imaging (T2 weighted) in sagittal view demonstrating spontaneous spinal epidural hematoma from the foramen magnum to cervical spine level 7 as indicated by the arrow."

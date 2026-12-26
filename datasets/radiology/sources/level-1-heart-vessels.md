@@ -364,3 +364,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-099
 - Image rocov2-train-030161: Herfarth HH et al. (2009), CC BY, via PubMed Central (PMC2659789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2659789>. Published caption: "Pericardial effusion in a 47-year-old patient with active Crohn's disease."
+
+## rad1-2612261625c75-009
+- Image rocov2-valid-001037: Sinfield S et al. (2022), CC BY, via PubMed Central (PMC8864782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864782>. Published caption: "CTA chest coronal view demonstrating acute aortic dissection in setting of chronic aortic dilation (blue arrow)"
+
+## rad1-2612261625c75-015
+- Image rocov2-valid-009582: Childers J et al. (2022), CC BY, via PubMed Central (PMC9348832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9348832>. Published caption: "Computed tomography angiogram of the chest showing intraluminal thrombus in the distal thoracic aorta."
+
+## rad1-2612261625c75-028
+- Image rocov2-train-002519: Shariff MA et al. (2015), CC BY, via PubMed Central (PMC4377465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4377465>. Published caption: "Presentation 3. CT-scan showing tumor of the intra-atrial septum in the left atrium, nongated scan."
+
+## rad1-2612261625c75-032
+- Image rocov2-valid-007492: Alfahhad MF et al. (2021), CC BY, via PubMed Central (PMC8684804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684804>. Published caption: "Axial contrast-enhanced CT image demonstrating aneurysmal dilatation of the left common iliac artery (arrow) with surrounding hematoma"
+
+## rad1-2612261625c75-034
+- Image rocov2-test-000265: Anuforo AC et al. (2021), CC BY, via PubMed Central (PMC8585574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8585574>. Published caption: "Coronal view of CT angiography of the chest showing aneurysmal dilatation of the aortic root approaching 6 cm with extensive DeBakey type 1 dissection"
+
+## rad1-2612261625c75-041
+- Image rocov2-train-010660: Rados M et al. (2010), CC BY, via PubMed Central (PMC3423678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423678>. Published caption: "Selective angiography before embolization shows the arteriocavernous fistula (marked with an arrow)."
+
+## rad1-2612261625c75-043
+- Image rocov2-train-024743: Durhan G et al. (2020), CC BY, via PubMed Central (PMC7658283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7658283>. Published caption: "Axial chest CT image in the mediastinal window shows pseudoaneurysm formation and wall erosion in ascending aorta (red arrow)"
+
+## rad1-2612261625c75-044
+- Image rocov2-train-004727: Mir WAY et al. (2021), CC BY, via PubMed Central (PMC8389860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389860>. Published caption: "Pre-thrombectomy venogram showing thrombus in the left iliac vein extending to the femoral vein (black arrow)."
+
+## rad1-2612261625c75-057
+- Image rocov2-train-028115: Marginean A et al. (2021), CC BY, via PubMed Central (PMC8137417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8137417>. Published caption: "CT angiogram of the left lower extremity demonstrating thrombus with near-complete occlusion of the CFA (arrow).CFA, common femoral artery; CT computed tomography"
+
+## rad1-2612261625c75-069
+- Image rocov2-train-007975: Xien YL et al. (2020), CC BY, via PubMed Central (PMC7992403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7992403>. Published caption: "water bottle sign of pericardial effusion"
+
+## rad1-2612261625c75-074
+- Image rocov2-train-017921: Hood P et al. (2018), CC BY, via PubMed Central (PMC6075626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075626>. Published caption: "Aberrant right subclavian artery (yellow arrow) and the aortic intramural hematoma (red arrow)."
+
+## rad1-2612261625c75-083
+- Image rocov2-train-010746: Alabdallah K et al. (2020), CC BY, via PubMed Central (PMC7425834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7425834>. Published caption: "Coronary angiography showing 90% stenosis of the proximal left anterior descending artery (arrowhead)"
+
+## rad1-2612261625c75-090
+- Image rocov2-train-056815: Sato M et al. (2020), CC BY, via PubMed Central (PMC7573191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7573191>. Published caption: "Chest radiography showed a cardiothoracic ratio of 66 % with cardiac enlargement and bilateral pleural effusions, which were greater on the right. Lung lesions were not clearly visible."
+
+## rad1-2612261625c75-092
+- Image rocov2-train-018784: van de Glind GJ et al. (2010), CC BY, via PubMed Central (PMC2909732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909732>. Published caption: "Ultrasound of the heart showing a round left intra-atrial tumour mass, compromising almost the whole left atrium."

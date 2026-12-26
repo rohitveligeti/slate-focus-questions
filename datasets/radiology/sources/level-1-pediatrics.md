@@ -46,3 +46,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-071
 - Image rocov2-train-007958: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 25-week fetus with the left congenital diaphragmatic hernia. Fetal CMR FIESTA four-chamber view image shows the stomach herniated into the left chest (arrow) and the heart pushed to the right side (open arrow)"
+
+## rad1-2612261625c75-033
+- Image rocov2-train-002140: Agrawal Y et al. (2016), CC BY, via PubMed Central (PMC5108851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5108851>. Published caption: "Chest X-ray revealing right lung agenesis and dextrocardia."
+
+## rad1-2612261625c75-053
+- Image rocov2-train-044193: Chiang SC et al. (2020), CC BY, via PubMed Central (PMC7422994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422994>. Published caption: "CXR at D7 in a newborn with a positive Pompe newborn screening result. Mild cardiomegaly was noted."
+
+## rad1-2612261625c75-095
+- Image rocov2-train-027085: Saeki I et al. (2017), CC BY, via PubMed Central (PMC5366199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366199>. Published caption: "The upper gastrointestinal contrast study finding (supine position). The proximal duodenum was markedly dilated, which suggested duodenal obstruction."

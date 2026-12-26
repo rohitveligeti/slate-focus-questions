@@ -316,3 +316,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-100
 - Image rocov2-train-044191: Sajid F et al. (2021), CC BY, via PubMed Central (PMC8437086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437086>. Published caption: "CT scan of the chest with contrast (axial image) shows traction bronchiectasis (yellow arrow) and subpleural reticulations (red arrowhead) in the right lung base that is suggestive of progressive fibrosis"
+
+## rad1-2612261625c75-005
+- Image rocov2-train-016654: Berdai MA et al. (2017), CC BY, via PubMed Central (PMC5339537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5339537>. Published caption: "Thoracic computed tomography showing pneumomediastinum, subcutaneous emphysema, and minimal pneumothorax."
+
+## rad1-2612261625c75-011
+- Image rocov2-train-008239: Brims F (2021), CC BY, via PubMed Central (PMC8391310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8391310>. Published caption: "FDG−PET of a 68-year-old female whose husband worked as a carpenter, demonstrating circumferential pleural thickening with increased FDG activity and loculated malignant pleural effusion."
+
+## rad1-2612261625c75-014
+- Image rocov2-train-045054: Allencherril J et al. (2017), CC BY, via PubMed Central (PMC5603107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5603107>. Published caption: "CT of chest with contrast showing 10 × 13 cm soft tissue mass in the left anterior lower hemithorax, from the left anterior 6th rib to the EO muscle and left pericardium, inseparable from LV myocardium."
+
+## rad1-2612261625c75-021
+- Image rocov2-train-001361: Singh S et al. (2013), CC BY, via PubMed Central (PMC5649930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649930>. Published caption: "CT scan image demonstrating pleural effusion and nodularity."
+
+## rad1-2612261625c75-023
+- Image rocov2-valid-003582: Viana R et al. (2022), CC BY, via PubMed Central (PMC8688662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8688662>. Published caption: "Middle lobe consolidation with polylobulated morphology on chest computed tomography"
+
+## rad1-2612261625c75-026
+- Image rocov2-train-022238: Sakran N et al. (2017), CC BY, via PubMed Central (PMC5523536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5523536>. Published caption: "CT scan showing huge hiatal hernia and upside-down stomach."
+
+## rad1-2612261625c75-036
+- Image rocov2-train-010197: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan of a 63-year-old male patient with a 7-day history of dyspnea and episodes of fever who tested positive for SARS-CoV-2 on RTPCR, showing bilateral peripheral pulmonary consolidations (arrows)."
+
+## rad1-2612261625c75-037
+- Image rocov2-train-046717: Dixit R et al. (2009), CC BY, via PubMed Central (PMC2876700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876700>. Published caption: "CT scan thorax showing soft-tissue density mass (carcinoid tumor) at medial segment of the right lower lobe"
+
+## rad1-2612261625c75-038
+- Image rocov2-train-035173: Pilate SA et al. (2011), CC BY, via PubMed Central (PMC3160360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3160360>. Published caption: "Initial chest x-ray showing a left tension pneumothorax with shift of the mediastinum to the right, pleural effusion left, basal dorsolateral rib fractures. There's also air visible under the right diaphragm (arrow)."
+
+## rad1-2612261625c75-045
+- Image rocov2-train-004790: Kulkarni S et al. (2008), CC BY, via PubMed Central (PMC2700430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700430>. Published caption: "Suprasternal approach for biopsy of superior medaistinal mass. Histopathological analysis revealed germ cell tumour"
+
+## rad1-2612261625c75-051
+- Image rocov2-train-024388: Cao D et al. (2011), CC BY, via PubMed Central (PMC3182831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182831>. Published caption: "Reformatted reconstruction showed adipose mass occluding the right main bronchus and right lung atelectasis."
+
+## rad1-2612261625c75-060
+- Image rocov2-train-014207: Arıkan Akdağlı S et al. (2014), CC BY, via PubMed Central (PMC4454048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454048>. Published caption: "Invasive aspergillosis infection showing nodular densities, some with cavitation and air crescent signs."
+
+## rad1-2612261625c75-070
+- Image rocov2-valid-004039: Myatt T et al. (2021), CC BY, via PubMed Central (PMC8610485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610485>. Published caption: "Chest radiograph of patient with arrows showing diffuse pulmonary edema"
+
+## rad1-2612261625c75-088
+- Image rocov2-train-020842: Brogi E et al. (2017), CC BY, via PubMed Central (PMC5745967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5745967>. Published caption: "Ultrasound technique to measure the pleural effusion (in centimeters), from chest wall to pulmonary parenchyma (dashed line)"
+
+## rad1-2612261625c75-089
+- Image rocov2-train-018768: Joel S et al. (2020), CC BY, via PubMed Central (PMC7648955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648955>. Published caption: "X-ray AP view of thorax showing tumor mass in the right lung"
+
+## rad1-2612261625c75-094
+- Image rocov2-train-039834: Vogel-Claussen J et al. (2009), CC BY, via PubMed Central (PMC2737537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737537>. Published caption: "Portable AP chest radiograph of a 67 year old patient with pulmonary edema, small bilateral pleural effusions, and cardiomegaly five days post myocardial infarction."
+
+## rad1-2612261625c75-097
+- Image rocov2-train-005957: Mansour W et al. (2017), CC BY, via PubMed Central (PMC5558638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558638>. Published caption: "Chest US prior to thoracentesis demonstrating anechoic pleural fluid (B). A = collapsed lung parenchyma; C = liver."

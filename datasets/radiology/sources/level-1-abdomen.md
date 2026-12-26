@@ -355,3 +355,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261620821-097
 - Image rocov2-train-022348: Eze VN (2016), CC BY, via PubMed Central (PMC6180850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Longitudinal view of intussuscepted bowel on ultrasound measuring 8.2 cm."
+
+## rad1-2612261625c75-004
+- Image rocov2-train-001436: Sagalov A et al. (2021), CC BY, via PubMed Central (PMC8435294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435294>. Published caption: "CT abdomen and pelvis showing a small bowel obstruction as evidenced by the inflammatory stranding and tethered loops"
+
+## rad1-2612261625c75-006
+- Image rocov2-valid-009664: Ngum R et al. (2021), CC BY, via PubMed Central (PMC8670407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8670407>. Published caption: "Abdominal ultrasound showing a gallstone (arrowhead)"
+
+## rad1-2612261625c75-017
+- Image rocov2-valid-002706: Chiang HC et al. (2021), CC BY, via PubMed Central (PMC8502374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502374>. Published caption: "The computed tomography of the abdomen demonstrated venous air in portal veins, thickened gastric fundus wall with gastric pneumatosis"
+
+## rad1-2612261625c75-020
+- Image rocov2-train-039953: Tan SP et al. (2007), CC BY, via PubMed Central (PMC1910602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1910602>. Published caption: "Imaging of the abdomen (cross sectional). CT scan showing tumour of the transverse colon (white arrow) presenting within a left inguinoscrotal hernia."
+
+## rad1-2612261625c75-024
+- Image rocov2-train-014042: Majbar AM et al. (2014), CC BY, via PubMed Central (PMC3937430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3937430>. Published caption: "Hydatid cyst of the left liver with typical multivesicular image."
+
+## rad1-2612261625c75-031
+- Image rocov2-test-006831: Chakhachiro D et al. (2022), CC BY, via PubMed Central (PMC8963363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963363>. Published caption: "CT scan of the abdomen with intravenous contrast shows liver abscess of the left lobe with multiple fluid levels on the sagittal plane (white arrow)"
+
+## rad1-2612261625c75-047
+- Image rocov2-train-051106: Morelli U et al. (2009), CC BY, via PubMed Central (PMC2652470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2652470>. Published caption: "Preoperative CT scan. It shows the gastric adenocarcinoma of the antrum, involving both anterior and posterior gastric walls."
+
+## rad1-2612261625c75-050
+- Image rocov2-train-004300: Nenekidis I et al. (2011), CC BY, via PubMed Central (PMC3065407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065407>. Published caption: "Chest x-rays. The arrow denotes the presence of air bubbles in the chest compatible with herniated viscera in the chest cavity."
+
+## rad1-2612261625c75-055
+- Image rocov2-train-006279: Vu S et al. (2018), CC BY, via PubMed Central (PMC5965136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965136>. Published caption: "Computed tomography of the abdomen and pelvis, coronal view, demonstrating the Foley catheter with balloon in the gastric antrum (arrow), with resulting gastric outlet obstruction and colonic distension (arrowheads)."
+
+## rad1-2612261625c75-058
+- Image rocov2-train-059868: Mahdi B et al. (2011), CC BY, via PubMed Central (PMC3290886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3290886>. Published caption: "Contrast barium radiography showing an obstructed third part of the duodenum. Proximal to the obstruction a dilated duodenal bulb and stomach was found: classically known as “double bubble” sign"
+
+## rad1-2612261625c75-059
+- Image rocov2-train-019374: Biswas S et al. (2006), CC BY, via PubMed Central (PMC1712221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1712221>. Published caption: "Pre operative pic 2 showing splenic lymphoma."
+
+## rad1-2612261625c75-061
+- Image rocov2-train-040427: Ousadden A et al. (2009), CC BY, via PubMed Central (PMC2803866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803866>. Published caption: "Abdominal CT scan revealing a cystic tumor of the pancreatic head and body."
+
+## rad1-2612261625c75-062
+- Image rocov2-train-001536: Lee CY et al. (2017), CC BY, via PubMed Central (PMC5286859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5286859>. Published caption: "Abdominal contrast-enhanced computed tomography (CT) and histopathology. Abdominal contrast-enhanced CT on day 10 of admission revealed increased inflammation surrounding the rectum, suggestive of proctitis (arrow)"
+
+## rad1-2612261625c75-065
+- Image rocov2-test-001860: Aslam H et al. (2022), CC BY, via PubMed Central (PMC8918115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918115>. Published caption: "CT abdomen showing wedge-shaped splenic infarct."
+
+## rad1-2612261625c75-066
+- Image rocov2-train-046148: Corsino C et al. (2018), CC BY, via PubMed Central (PMC6075493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075493>. Published caption: "Axial computed tomography of the abdomen shows “swirl sign” indicative of internal hernia (red arrow)."
+
+## rad1-2612261625c75-067
+- Image rocov2-test-002622: Danielson EJ et al. (2022), CC BY, via PubMed Central (PMC9521170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521170>. Published caption: "CT image demonstrating a large ventral hernia (asterisk) with overlying abscess and prominent associated soft tissue gas (arrow)"
+
+## rad1-2612261625c75-068
+- Image rocov2-train-044568: Yetkinel S et al. (2017), CC BY, via PubMed Central (PMC5662830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662830>. Published caption: "Thoracoabdominal magnetic resonance imaging showing irreducible Bochdalek hernia."
+
+## rad1-2612261625c75-073
+- Image rocov2-train-004637: Ichikawa T et al. (2021), CC BY, via PubMed Central (PMC8041535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8041535>. Published caption: "Computed tomography findings on admission. Contrast-enhanced coronal abdominal computed tomography showed a left 5.7 cm adrenal mass (red dots) and a large retroperitoneal hemorrhage."
+
+## rad1-2612261625c75-078
+- Image rocov2-train-010760: Bains L et al. (2017), CC BY, via PubMed Central (PMC5244721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5244721>. Published caption: "MRI showing mucocele of gall bladder (coronal plane)"
+
+## rad1-2612261625c75-079
+- Image rocov2-valid-005605: Zishan MA et al. (2022), CC BY, via PubMed Central (PMC9098343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098343>. Published caption: "Pre-operative coronal CT images demonstrating the faecaloma."
+
+## rad1-2612261625c75-086
+- Image rocov2-train-021803: Holmås K et al. (2014), CC BY, via PubMed Central (PMC4184646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184646>. Published caption: "Abdominal CT scan showed a 7.3 × 7.5 cm inhomogeneous abscess in liver segment 6. A therapeutic pigtail catheter was inserted."
+
+## rad1-2612261625c75-087
+- Image rocov2-test-007070: Sharma R et al. (2021), CC BY, via PubMed Central (PMC8530502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8530502>. Published caption: "Abdominal USG demonstrating hydropic gallbladder (yellow oval) containing a gallstone (red arrow)"
+
+## rad1-2612261625c75-093
+- Image rocov2-train-038150: Tajima H et al. (2015), CC BY, via PubMed Central (PMC4356297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356297>. Published caption: "Abdominal computed tomography image following previous hospital admission. A cystic tumor of 10 cm in diameter in the pancreatic tail (with calcification) and multiple liver tumors were detected."
