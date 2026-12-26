@@ -577,3 +577,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-084
 - Image rocov2-valid-004325: Davy SW et al. (2021), CC BY, via PubMed Central (PMC9185849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9185849>. Published caption: "Sclerotic pathological wedge compression fractures of T6 and T7 secondary to metastatic disease on sagittal reconstruction of staging CT thorax in patient with primary non-small cell lung cancer correlating with uptake in bone scan in Figure 5."
+
+## rad1-26122621254a9-011
+- Image rocov2-train-014756: Singh PK et al. (2008), CC BY, via PubMed Central (PMC2572605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572605>. Published caption: "Sagittal MR image showing a huge prevertebral tubercular abscess extending from D6 to D12 levels with severe destruction vertebral bodies of D7 to D12 resulting in anterior angulation of spinal column leading to kinking of spinal cord at D7/8 and D10/11 with s"
+
+## rad1-26122621254a9-022
+- Image rocov2-train-027222: Ogura Y et al. (2011), CC BY, via PubMed Central (PMC3065437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065437>. Published caption: "MR images of the hemangioma. The huge hemangioma extending from the subcutaneous region to the paraspinal muscles and the retroperitoneal space was observed at T6-L1 primarily on the left side. Invasion into the spinal canal and compression of the dura by the "
+
+## rad1-26122621254a9-040
+- Image rocov2-train-036628: Wang HW et al. (2021), CC BY, via PubMed Central (PMC8126897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8126897>. Published caption: "Regional kyphotic angle (RKA) was quantified using Cobb's angle, which was formed by lines drawn at the superior endplate of the vertebra above the fracture and inferior endplate of the vertebra below the fracture lateral radiograph."
+
+## rad1-26122621254a9-050
+- Image rocov2-train-036432: Hongo M et al. (2018), CC BY, via PubMed Central (PMC5835278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5835278>. Published caption: "Magnetic resonance imaging after removal of OALL showing spinal canal stenosis due to ossification of the posterior longitudinal ligament at C4-5."
+
+## rad1-26122621254a9-071
+- Image rocov2-valid-003566: Foli-Andersen PJ et al. (2022), CC BY, via PubMed Central (PMC8786451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786451>. Published caption: "Sagittal T2-weighted magnetic resonance imaging of the spinal cord 1 week after onset of neurological symptoms demonstrated a longitudinal spinal cord lesion of the gray matter at the cervical level C3–C5. See arrows. These findings were consistent with rhombe"
+
+## rad1-26122621254a9-076
+- Image rocov2-train-051579: Tomaszewski R et al. (2021), CC BY, via PubMed Central (PMC8228604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8228604>. Published caption: "CT scan (transverse plane) of a boy aged 15.2 years (patient: P.P.) obtained after admission to the A&E room. Avulsed fragment of right condyle displaced medially by 4.0 mm. Dislocation of odontoid to the left."
+
+## rad1-26122621254a9-088
+- Image rocov2-valid-002897: Bara GA et al. (2022), CC BY, via PubMed Central (PMC9163478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9163478>. Published caption: "MRI scan in T1 sequence with gadolinium contrast agent showing dorsal epidural enhancement consistent with an epidural abscess"
+
+## rad1-26122621254a9-092
+- Image rocov2-valid-001148: Malinovic M et al. (2021), CC BY, via PubMed Central (PMC8547379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547379>. Published caption: "Preoperative MRI.Preoperative MRI indicating mild cord atrophy from C2 to C4, moderate stenosis at C2-C3 and C5-C7, and severe stenosis at C3-C5 (indicated by the arrow). In addition, disc herniation was noted at C4-C5 and C6-C7."

@@ -3403,3 +3403,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-093
 - Image rocov2-test-005681: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "Chest CT scan showing features consistent with hydatid cysts in the left lobe of the liver, with irregular calcification at the periphery."
+
+## rad1-26122621254a9-014
+- Image rocov2-train-007518: Vinegrad N et al. (2021), CC BY, via PubMed Central (PMC8290566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8290566>. Published caption: "Radiological image. A computed tomography section of the patient, showing diffuse fatty infiltrates in the liver and a small pleural effusion on the left, which was unchanged with respect to previous imaging studies. There is a small surgical site infiltration"
+
+## rad1-26122621254a9-015
+- Image rocov2-train-006447: Randhawa G et al. (2020), CC BY, via PubMed Central (PMC7417117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417117>. Published caption: "CT of the abdomen with contrast. The study reveals diffuse metastatic disease found throughout the liver and a heterogeneous mass with areas of necrosis at the distal body and tail of the pancreas. These findings are consistent with a metastatic pancreatic car"
+
+## rad1-26122621254a9-018
+- Image rocov2-train-055021: Anderson HB et al. (2021), CC BY, via PubMed Central (PMC8341219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8341219>. Published caption: "MRI of the abdomen showing iron overload in the liver and spleen. The calculated iron concentration in the liver measured 148 µmol/g (normal iron concentration in the liver is less than 36 µmol/g).MRI: magnetic resonance imaging"
+
+## rad1-26122621254a9-031
+- Image rocov2-train-025453: Hazama A et al. (2018), CC BY, via PubMed Central (PMC6257653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6257653>. Published caption: "Computed tomography (CT) scan of the abdomen and pelvis.CT scan of the abdomen and pelvis demonstrating a large cystic mass in the retroperitoneal and pelvic cavities, displacing bowel rightward and compressing the left kidney."
+
+## rad1-26122621254a9-037
+- Image rocov2-train-004290: Lavingia K et al. (2018), CC BY, via PubMed Central (PMC6011133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6011133>. Published caption: "Adrenal-protocol CT abdomen, coronal demonstrates a 5 × 6.7 × 7 cm right adrenal mass (white arrows) with areas of calcification. Hounsfield units (HU): nonenhanced 36 HU (>10 HU indeterminate for adenoma), enhanced 84 HU, and delayed 73 HU. Absolute washout 2"
+
+## rad1-26122621254a9-045
+- Image rocov2-train-003195: Armstrong T et al. (2020), CC BY, via PubMed Central (PMC7709073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709073>. Published caption: "PA chest radiograph taken at presentation demonstrating a right-sided pleural effusion tracking in the oblique and horizontal fissures as well as a sub-diaphragmatic collection with air-fluid level. Note the superior margin of the air crescent following the pe"
+
+## rad1-26122621254a9-048
+- Image rocov2-train-026227: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8349697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349697>. Published caption: "CTA abdomen and pelvis on POD#30 showing the infarct involving the spleen (red arrow) without any obvious abscess.CTA, computed tomography angiography; POD, post-operative day"
+
+## rad1-26122621254a9-053
+- Image rocov2-test-000173: Dieckmann KP et al. (2022), CC BY, via PubMed Central (PMC9121896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9121896>. Published caption: "MRI of a typical residual mass resulting from chemotherapy of left-sided metastatic seminoma: 5 cm para-aortic mass (patient R8 in Table 1 ). T1-weighted imaging, fat-suppressed mode, coronal section. AA, abdominal aorta; IVC, inferior vena cava; LRV, left ren"
+
+## rad1-26122621254a9-056
+- Image rocov2-train-044784: Elnaggar M et al. (2020), CC BY, via PubMed Central (PMC7682540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682540>. Published caption: "Computed tomography scan of the abdomen and pelvis with intravenous contrast, coronal view, in a 57-year-old man who presented with a one-day history of abdominal pain, nausea, and vomiting.Coronal view of a computed tomography scan of the abdomen and pelvis w"
+
+## rad1-26122621254a9-067
+- Image rocov2-train-044176: Field Z et al. (2020), CC BY, via PubMed Central (PMC7584302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584302>. Published caption: "Magnetic resonance cholangiopancreatography (MRCP)Stones (marked with arrow) and sludge within a contracted gallbladder. Gallbladder wall measuring 3 mm, the upper limit of normal. Diffuse signal changes of the liver consistent with iron overload. No focal liv"
+
+## rad1-26122621254a9-078
+- Image rocov2-train-036785: O'Kane AM et al. (2008), CC BY, via PubMed Central (PMC2577644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577644>. Published caption: "Contrast-enhanced computed tomography scan demonstrating mild dilatation of the ileum proximal to the level of the intussusception with a 'telescoping' appearance of the small bowel intussusception distal to this area (T)."
+
+## rad1-26122621254a9-080
+- Image rocov2-train-019577: Ito D et al. (2016), CC BY, via PubMed Central (PMC4837561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837561>. Published caption: "Abdominal enhanced computed tomography showed a sigmoid colostomy (because of Miles operation), a tumor located in the hepatic flexure (white arrows show), and lymph node metastasis. However, distant metastasis was not observed"
+
+## rad1-26122621254a9-082
+- Image rocov2-train-047943: Quadri HS et al. (2017), CC BY, via PubMed Central (PMC5540948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540948>. Published caption: "Intravenous and oral contrast material-enhanced computed tomography (CT) showing an adenocarcinoma producing irregular wall thickening of the proximal body of the stomach (arrow) with adjacent omental spread of tumor (arrowheads)."
+
+## rad1-26122621254a9-083
+- Image rocov2-train-048203: Chan KP (2018), CC BY, via PubMed Central (PMC5965149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965149>. Published caption: "Computed tomography of the abdomen and pelvis showing a centrally necrotic mass of 9.3.x 11.6 × 9.3 cm that was closely related to the small bowel loops as indicated by the white arrow, later determined to be a gastrointestinal stromal tumor."
+
+## rad1-26122621254a9-085
+- Image rocov2-train-044713: Yunoki K et al. (2017), CC BY, via PubMed Central (PMC5804644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804644>. Published caption: "Abdominal magnetic resonance imaging. T1-weighted magnetic resonance image revealing a large (10.0 cm) tumor in the left adrenal gland extending into the inferior vena cava (circle) with the proximal position at the level of the hepatic vein"
+
+## rad1-26122621254a9-086
+- Image rocov2-train-025993: Aguirre Pascual E et al. (2017), CC BY, via PubMed Central (PMC6159283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159283>. Published caption: "Axial CT arterial phase image shows hypoattenuating left flank mass corresponding to the wandering spleen. The splenic pedicle is twisted (white arrow), giving a whirled appearance that confirms the diagnosis of torsion. The central structure of the whirl is t"
+
+## rad1-26122621254a9-093
+- Image rocov2-test-000292: Zdrojewska M et al. (2022), CC BY, via PubMed Central (PMC9230179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230179>. Published caption: "Adrenal lymphangioma. Abdomen CT, transverse cross-section, after eight years."

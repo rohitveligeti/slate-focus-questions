@@ -322,3 +322,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-077
 - Image rocov2-train-004829: Dilbaz B et al. (2014), CC BY, via PubMed Central (PMC3934392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3934392>. Published caption: "MR imaging demonstrating pus within a distended vagina, endometrial and endocervical canal, and posterior vaginal extraperitoneal leakage (p). A complete mid-transverse vaginal septum was confirmed surgically. Sagittal T2-weighted fast spin echo (FSE) image sh"
+
+## rad1-26122621254a9-081
+- Image rocov2-test-005499: Said MR et al. (2021), CC BY, via PubMed Central (PMC8823274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8823274>. Published caption: "Magnetic resonance imaging picture of a juvenile cystic adenomyosis in the posterior wall of the uterus (orange arrow) of the same patient in Figure 1. The picture is showing the endometrial strip separate from the cyst (green arrow)."
+
+## rad1-26122621254a9-084
+- Image rocov2-test-005599: Asaturova A et al. (2022), CC BY, via PubMed Central (PMC9222151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222151>. Published caption: "Transvaginal ultrasound examination (2020) of the left ovarian teratoma. The left ovary showed a solid tumor (3.5 × 3.0 × 3.4 cm) with increased echogenicity and clear smooth contour, without vascularization zones (1: tumor; 2: remaining ovarian tissue; previo"
+
+## rad1-26122621254a9-087
+- Image rocov2-train-007892: Phillips CH et al. (2015), CC BY, via PubMed Central (PMC5424419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424419>. Published caption: "36 year-old G2P1A1 female with a history of infertility × 3 years, presenting for baseline assessment of tubal patency prior to initiation of ART. HSG demonstrates normal contour of the endometrial cavity. The left fallopian tube opacifies normally and demonst"

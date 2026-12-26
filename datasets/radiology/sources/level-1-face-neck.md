@@ -994,3 +994,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-068
 - Image rocov2-train-024374: Nelson PC et al. (2020), CC BY, via PubMed Central (PMC7745643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7745643>. Published caption: "Post-Gd axial T1-weighted MR image with fat saturation shows enhancement of bilateral posterior sclera extending to the adjacent optic nerve sheath (arrows); findings are consistent with scleritis. Also noted is mild ill-defined enhancement in retro-conal fat "
+
+## rad1-26122621254a9-009
+- Image rocov2-test-000550: Rajaram Mohan K et al. (2022), CC BY, via PubMed Central (PMC8820500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8820500>. Published caption: "The axial section of CBCTIt revealed a single radiopaque cystic lesion seen on the left side with buccal expansion and not crossing the midline around a horizontally impacted 23. Loculation is seen on the buccal periphery with a buccal cortical breach seen on "
+
+## rad1-26122621254a9-019
+- Image rocov2-test-008783: Yamada L et al. (2022), CC BY, via PubMed Central (PMC8908570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8908570>. Published caption: "Upper extremity deep vein thrombosis in the left internal jugular vein after esophagectomy with retrosternal reconstruction. Contrast-enhanced CT on the fourth postoperative day and the open arrows indicate an intraluminal filling defect in the left internal j"
+
+## rad1-26122621254a9-024
+- Image rocov2-train-014665: Guzmán-Letelier M et al. (2017), CC BY, via PubMed Central (PMC5303338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303338>. Published caption: "Panoramic X-ray view at initial presentation. Note the irregular pericoronal radiolucency associated to partial bony impacted tooth 3.8 in vertical position (2B Pell and Gregory). Pericoronal distal widened space compatible with paradental inflammatory cyst."
+
+## rad1-26122621254a9-028
+- Image rocov2-test-000543: R R et al. (2022), CC BY, via PubMed Central (PMC9073406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9073406>. Published caption: "Axial T1 postcontrast sequence reveals thick, an irregular peripheral rim of enhancement in the right paravertebral region of the base of the skull and enhancing adjacent bone marrow of atlas vertebra representing skull base osteomyelitis with abscess formatio"
+
+## rad1-26122621254a9-044
+- Image rocov2-train-001292: Dankbaar JW et al. (2015), CC BY, via PubMed Central (PMC4569601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569601>. Published caption: "Orbital cellulitis: Axial ce. CT image in a soft tissue window showing opacification of the left ethmoid sinuses (E), infiltration and thickening of the eyelid (short white arrow) indicative of preseptal cellulitis, and infiltration of the postseptal/orbital f"
+
+## rad1-26122621254a9-055
+- Image rocov2-train-031395: Wu H et al. (2018), CC BY, via PubMed Central (PMC5774807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774807>. Published caption: "A 41-year-old man with multinodular goiter.Longitudinal sonogram shows an 36-mm, smooth, mixed isoechoic nodule in the right thyroid lobe. Echogenic focus is located at the margin of solid component (solid arrow); comet-tail artifact is located within the cyst"

@@ -1231,3 +1231,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-091
 - Image rocov2-train-023508: Santos J et al. (2008), CC BY, via PubMed Central (PMC2553898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553898>. Published caption: "Hematoma after open right partial nephrectomy. Mass with attenuation of 60HU that extends from postoperative bed to the perinephric space."
+
+## rad1-26122621254a9-006
+- Image rocov2-test-006674: El Haj Chehade A et al. (2022), CC BY, via PubMed Central (PMC8741495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8741495>. Published caption: "CT scan of the abdomen bilateral extensive kidney cystic disease consistent with patient's history of ADPKD."
+
+## rad1-26122621254a9-007
+- Image rocov2-train-011788: Faizah M et al. (2012), CC BY, via PubMed Central (PMC3432225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432225>. Published caption: "Twelve year-old boy who was diagnosed earlier with congenital adrenal hyperplasia at the age of 2 and was on steroid treatment. An ultrasound of the testis was performed because of resistance to steroid therapy. It shows multiple hypoechoic lesions within the "
+
+## rad1-26122621254a9-026
+- Image rocov2-valid-006607: Fanai V et al. (2022), CC BY, via PubMed Central (PMC9020276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020276>. Published caption: "Computed tomography (CECT) of the abdomen showing massive left perinephric subcapsular hematoma (7.8 x 4.7 x 15.3 cm) without peritoneal collection."
+
+## rad1-26122621254a9-030
+- Image rocov2-train-058181: Petros FG et al. (2016), CC BY, via PubMed Central (PMC4996598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996598>. Published caption: "CT scan of abdomen and pelvis with IV contrast axial section showing perinephric hematoma, which deformed and compressed the kidney anteriorly. Arrow points to an area of active extravasation of contrast within the hematoma. Arrow head points to 1.1 cm obstruc"
+
+## rad1-26122621254a9-038
+- Image rocov2-train-048612: Anne M et al. (2013), CC BY, via PubMed Central (PMC5649784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649784>. Published caption: "Axial CT (with oral and intravenous contrast enhancement) showing a 6.7 × 6.9 cm heterogeneous exophytic mass with areas of central low attenuation arising from the lower pole of the right kidney, with areas of central necrosis."
+
+## rad1-26122621254a9-089
+- Image rocov2-valid-004176: Reed B et al. (2022), CC BY, via PubMed Central (PMC9200433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200433>. Published caption: "The right testicle was recognized as a 27 × 37 mm heterogeneous mass in the right groin, demonstrating no blood flow. The epididymis was also found bulky. The findings were consistent with the clinical diagnosis of TT in the background of UT."
+
+## rad1-26122621254a9-091
+- Image rocov2-train-039812: Businger A et al. (2009), CC BY, via PubMed Central (PMC2740287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740287>. Published caption: "Contrast-enhanced CT scan of the abdomen shows a well-defined, highly vascularized renal tumor. The mass extends towards the renal pelvis and the right kidney is laterally displaced. Tumor borders are indicated by arrows."

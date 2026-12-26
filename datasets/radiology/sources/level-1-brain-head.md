@@ -1525,3 +1525,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-086
 - Image rocov2-test-009468: Edwards AM et al. (2021), CC BY, via PubMed Central (PMC8776524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776524>. Published caption: "MRI brain with subacute infarct and associated edema (arrow) around left MCA. No evidence of hemorrhage or new acute infarct is demonstrated. MRI: magnetic resonance imaging; MCA: middle cerebral artery"
+
+## rad1-26122621254a9-017
+- Image rocov2-test-008183: Ostreni I et al. (2022), CC BY, via PubMed Central (PMC9428415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428415>. Published caption: "Axial Post-Contrast T1. There is extension laterally into the parasagittal deep frontal and parietal parasagittal (yellow arrows) white matter. There is associated internal cystic change (white arrows) within the mass as well as mild mass effect upon the later"
+
+## rad1-26122621254a9-027
+- Image rocov2-test-007398: Dahlberg D et al. (2022), CC BY, via PubMed Central (PMC9166426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166426>. Published caption: "Magnetic resonance image (MRI) of cystic glioblastoma. A T1-weighted MRI obtained after intravenous infusion of a gadolinium-based contrast agent shows a contrast-enhancing cystic glioblastoma in the right temporal lobe. The arrow indicates the cyst. Arrowhead"
+
+## rad1-26122621254a9-029
+- Image rocov2-test-007551: Borni M et al. (2022), CC BY, via PubMed Central (PMC8866106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8866106>. Published caption: "Axial non–enhanced computed tomography (CT) scan in parenchymal window showing a right extraaxial anterior temporal parasellar lesion (red arrow) probably originating from the anterior clinoid process with cranial extension holding calcifications (yellow arrow"
+
+## rad1-26122621254a9-032
+- Image rocov2-valid-002166: Shaikh AS et al. (2021), CC BY, via PubMed Central (PMC8718300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718300>. Published caption: "MRI of brain with and without contrast showing right lateral frontal intra-axial heterogenous enhancing mass measuring 4.4 x 4.0 x 3.7 cm with surrounding edema and right to left midline shift"
+
+## rad1-26122621254a9-034
+- Image rocov2-test-008793: Subramani M et al. (2021), CC BY, via PubMed Central (PMC8654143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654143>. Published caption: "T2 Axial Flair MRI Brain With Persistent Frontal Sinusitis"
+
+## rad1-26122621254a9-043
+- Image rocov2-train-008718: Wiseman K et al. (2021), CC BY, via PubMed Central (PMC8501465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501465>. Published caption: "Computed tomography scan of the head without contrast showing an evolution of the left cerebellar infarct with patchy low attenuation in the left cerebellum that appears slightly smaller compared to prior CT."
+
+## rad1-26122621254a9-049
+- Image rocov2-valid-006307: Huang Z et al. (2022), CC BY, via PubMed Central (PMC9592362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592362>. Published caption: "Axial head CT revealed a 3.4 cm × 2.5 cm well-defined slightly hyperdense mass without peritumoral edema in the left cerebellar hemisphere. CT = computed tomography."
+
+## rad1-26122621254a9-054
+- Image rocov2-train-015118: Shayganfar A et al. (2020), CC BY, via PubMed Central (PMC7752627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752627>. Published caption: "Right cerebellar hemorrhagic mass with peripheral edema in CT scan without contrast"
+
+## rad1-26122621254a9-059
+- Image rocov2-train-030861: Green LM et al. (2021), CC BY, via PubMed Central (PMC8157654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8157654>. Published caption: "Sagittal T2 MRI image through the third ventricle, cerebral aqueduct and fourth ventricle showing typical findings for LIAS. Note the convex shape of the tuber cinereum and lamina terminalis, dilated third ventricle, stenosis of the distal aqueduct and normal "
+
+## rad1-26122621254a9-063
+- Image rocov2-train-060082: Hafez RF et al. (2010), CC BY, via PubMed Central (PMC2942884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2942884>. Published caption: "Stereotactic MRI + contrast pre-gamma knife surgery for glomus jugulare tumor extends to the atlas vertebrae level."
+
+## rad1-26122621254a9-079
+- Image rocov2-train-055876: Elsawaf Y et al. (2020), CC BY, via PubMed Central (PMC7790325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7790325>. Published caption: "Pre-embolization MRI of the brain MRI of the brain depicting a dysplastic superficial intra-axial aneurysm arising at the distal left middle cerebral artery (MCA) branch with hemorrhage of the left posterior frontal lobe anterior to the central sulcus (white a"

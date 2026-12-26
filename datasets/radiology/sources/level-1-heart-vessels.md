@@ -2620,3 +2620,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-058
 - Image rocov2-train-035558: Habertheuer A et al. (2013), CC BY, via PubMed Central (PMC4228485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4228485>. Published caption: "Preoperative magnetic resonance imaging. Left ventricular outflow tract. Giant left ventricular aneurysm of the lateral wall, strictly confined to the submitral region between anterolateral and posteromedial papillary muscle. Narrow aneurysma neck stretching i"
+
+## rad1-26122621254a9-001
+- Image rocov2-test-002302: Dá Mesquita Faustino F et al. (2022), CC BY, via PubMed Central (PMC9464420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464420>. Published caption: "Thoracic computed tomography angiography image in the axial plane at the level of the right cardiac structures, identifying the air-fluid level in the lumen of the right atrium and the right ventricle-pulmonary trunk transition (arrows), compatible with gas em"
+
+## rad1-26122621254a9-002
+- Image rocov2-test-003760: Vu VH et al. (2021), CC BY, via PubMed Central (PMC8331313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8331313>. Published caption: "The spiral computed tomography angiogram obtained with highly concentrated contrast material and high flow technique showed multiple pulmonary emboli that partially occluded the right lower lobar pulmonary artery (∗), the right lower lobar superior/apical segm"
+
+## rad1-26122621254a9-005
+- Image rocov2-train-058170: Cantador AA et al. (2016), CC BY, via PubMed Central (PMC5073389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073389>. Published caption: "Axial section CT angiography showing the measuring of the aneurysm sac. Note the stent within the sac."
+
+## rad1-26122621254a9-023
+- Image rocov2-valid-003600: Černík D et al. (2022), CC BY, via PubMed Central (PMC9523162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9523162>. Published caption: "Occlusion of left carotid stent on digital subtraction angiography."
+
+## rad1-26122621254a9-036
+- Image rocov2-train-039704: Xu J et al. (2014), CC BY, via PubMed Central (PMC3974594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3974594>. Published caption: "Iodine enhanced computerized tomography of the patient’s chest. Sagittal view confirmed a large filling defect in the right ventricle extended into the right pulmonary artery (arrow), rending almost complete occlusion of the right ventricular outflow tract."
+
+## rad1-26122621254a9-046
+- Image rocov2-train-040762: He YQ et al. (2014), CC BY, via PubMed Central (PMC4616288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616288>. Published caption: "Images of conventional 64-row MSCT of the first patient. Image of the diastolic short axis shows a low-density shadow of filling defects at the LV apex (∗ delineates the contour of the thrombus; white arrows indicate the borders of the thrombus). LV = left ven"
+
+## rad1-26122621254a9-051
+- Image rocov2-valid-009239: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC8942038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8942038>. Published caption: "Sagittal view computed tomography angiography (CTA) of the abdomen and pelvis with a yellow arrow showing moderate median arcuate ligament compression of the celiac artery resulting in moderate ostial stenosis and post-stenotic dilatation"
+
+## rad1-26122621254a9-052
+- Image rocov2-train-021770: Quencer KB et al. (2018), CC BY, via PubMed Central (PMC5977133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977133>. Published caption: "58-year-old male with a pseudoaneurysm caused by PTBD that was treated with coil embolization. This patient had a history of ampullary carcinoma for which he underwent Whipple procedure complicated by bile leak at the choledochojejunostomy site. PTBD was place"
+
+## rad1-26122621254a9-064
+- Image rocov2-train-027606: Ottevanger R et al. (2020), CC BY, via PubMed Central (PMC7487324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7487324>. Published caption: "Coronal images of the CT-scan revealing the foreign body trapped in both pulmonal arteries, consistent with a CVC remnant with a possible false route in the right lung. CT, computed tomography; CVC, Central venous catheters."
+
+## rad1-26122621254a9-068
+- Image rocov2-train-058791: John G et al. (2014), CC BY, via PubMed Central (PMC4087299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4087299>. Published caption: "Computed tomography showing significant (grade 5) reflux of contrast media in the inferior vena cava (white arrow) and hepatic veins (black arrows) seen in a 75-year-old man diagnosed with pulmonary embolism and right-ventricular dysfunction."
+
+## rad1-26122621254a9-073
+- Image rocov2-train-016387: Gündüz Y et al. (2021), CC BY, via PubMed Central (PMC8283471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283471>. Published caption: "At the admission chest CTs of this case (58 years age, male, with hypertension and coronary artery disease), there was pericardial effusion in coronal section. This case also died despite all kinds of treatment.White arrows: pericardial effusion."

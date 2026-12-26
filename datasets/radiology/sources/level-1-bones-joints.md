@@ -1735,3 +1735,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-088
 - Image rocov2-train-024229: Siavashi B et al. (2009), CC BY, via PubMed Central (PMC2803996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803996>. Published caption: "Anteroposterior x-ray view of pelvis shows right femoral neck fracture. X Ray, after falling of patient."
+
+## rad1-26122621254a9-041
+- Image rocov2-valid-002219: Samuelson ER et al. (2022), CC BY, via PubMed Central (PMC9410995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410995>. Published caption: "Axial T2 MRI of the left shoulder demonstrating hyperintensity throughout the infraspinatus muscle, consistent with myositis."
+
+## rad1-26122621254a9-047
+- Image rocov2-train-039026: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 20-year-old human immunodeficiency virus-negative female presented with chronic hip pain, which progressively worsened over 3 months. Coronal T1-weighted fat sat post-contrasted magnetic resonance imaging of the pelvis demonstrates rim-enhancing masses withi"
+
+## rad1-26122621254a9-060
+- Image rocov2-train-001991: Mariaux S et al. (2018), CC BY, via PubMed Central (PMC5893005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5893005>. Published caption: "September 2013, after multiple debridements and arthroscopic washout and synovectomy, X-ray showing severe gonarthritis."
+
+## rad1-26122621254a9-062
+- Image rocov2-valid-007148: Li P et al. (2021), CC BY, via PubMed Central (PMC8597261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8597261>. Published caption: "A case of self-dynamism: breakage of the distal screw (white arrow) followed by a fracture of the nail (shadow arrow)"
+
+## rad1-26122621254a9-065
+- Image rocov2-train-015574: Davarinos N et al. (2014), CC BY, via PubMed Central (PMC3971558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971558>. Published caption: "Anteroposterior radiographs of the pelvis demonstrating the right superior pubic fracture 5 years after the RTA."
+
+## rad1-26122621254a9-074
+- Image rocov2-test-000259: Gomez DN et al. (2022), CC BY, via PubMed Central (PMC9017913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9017913>. Published caption: "T2 weighted image showing a persistent spinoglenoid cyst of the shoulder following initial surgery. There is further atrophy of the infraspinatus muscle compared to the earlier MRI pre-operatively."

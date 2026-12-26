@@ -3388,3 +3388,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-097
 - Image rocov2-train-045591: Kumar R et al. (2020), CC BY, via PubMed Central (PMC7465735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465735>. Published caption: "Post-contrast axial images of the CT abdomen and pelvis study at the level of the lung bases (lung window) demonstrating bilateral, peripheral areas of consolidation and ground glass opacities, as well as parenchymal bands. Findings are consistent with Covid-1"
+
+## rad1-26122621254a9-003
+- Image rocov2-train-034598: Woussen S et al. (2016), CC BY, via PubMed Central (PMC5854456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854456>. Published caption: "CT of the chest confirming a pneumomediastinum (hollow black arrowhead, hollow black arrow and hollow white arrow) associated with diffuse subcutaneous emphysema (solid white arrow), pneumo(retro)peritoneum (solid black arrow) and pneumothorax (solid black arr"
+
+## rad1-26122621254a9-004
+- Image rocov2-train-007257: Esquibel A et al. (2017), CC BY, via PubMed Central (PMC5632861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5632861>. Published caption: "Chest X-ray after thoracentesis showing large right pneumothorax with collapse of the lung into the hilar region. Large right hemithorax air-fluid level. Increased airspace consolidation within the left lower lobe."
+
+## rad1-26122621254a9-008
+- Image rocov2-train-039793: Nakhla SG et al. (2016), CC BY, via PubMed Central (PMC4837257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837257>. Published caption: "Computerized tomography (CT) scans of chest revealed a large mass/conglomerate lymphadenopathy measuring 6.6 cm × 14.5 cm × 7 cm in the anterior inferior mediastinum extending to involve the anterior right hemithorax, along the pleural surface, associated with"
+
+## rad1-26122621254a9-010
+- Image rocov2-valid-006234: Kolleri JJ et al. (2021), CC BY, via PubMed Central (PMC8723702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723702>. Published caption: "Chest X-ray showing significant resolution of the bilateral pneumothorax with residual subcutaneous emphysema (yellow arrow)."
+
+## rad1-26122621254a9-012
+- Image rocov2-train-043647: Hashmi R (2019), CC BY, via PubMed Central (PMC6352052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6352052>. Published caption: "Contrast enhanced CT of the chest of a 64 years old male smoker with a large mass (asterisk) in the apical portion of the right lung shows absence of contrast in the right brachiocephalic vein (white arrow) suggesting tumor thrombus. Other vessels are well opa"
+
+## rad1-26122621254a9-013
+- Image rocov2-train-018059: Nieder C et al. (2013), CC BY, via PubMed Central (PMC3643865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643865>. Published caption: "Computed tomography scan in a patient with clear cell kidney cancer and uncomplicated bone pain (bone lesions not causing neurological complaints and without a high risk of pathological fracture), extra-osseous extension present (white arrow), known lung and a"
+
+## rad1-26122621254a9-016
+- Image rocov2-train-044333: Chen Y et al. (2021), CC BY, via PubMed Central (PMC8506035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8506035>. Published caption: "Pneumothorax was presented after the removal of the chest tube in x-ray (red arrow)."
+
+## rad1-26122621254a9-020
+- Image rocov2-train-043123: Siricilla M et al. (2014), CC BY, via PubMed Central (PMC4244944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244944>. Published caption: "CT scan of the chest after chemotherapy with reduction in size of the tumor."
+
+## rad1-26122621254a9-021
+- Image rocov2-test-005237: Keka-Sylaj A et al. (2022), CC BY, via PubMed Central (PMC8969283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8969283>. Published caption: "Axial contrast-enhanced computed tomography indicating the heterogeneous nature of the tumor with vital solid areas and central necrotizing areas. Blood vessels and aerogenic structures are shifted, but no signs of macroscopic invasion are observed. There are "
+
+## rad1-26122621254a9-025
+- Image rocov2-train-036972: Atiyat R et al. (2021), CC BY, via PubMed Central (PMC8011285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8011285>. Published caption: "Chest X-ray displayed bilateral mid-lung opacities, with the right greater than the left, consistent with multifocal pneumonia"
+
+## rad1-26122621254a9-033
+- Image rocov2-test-001655: Kochhar S et al. (2022), CC BY, via PubMed Central (PMC8807452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807452>. Published caption: "Chest CT without contrast showing honeycombing-lesion of pulmonary fibrosis (red arrow)."
+
+## rad1-26122621254a9-035
+- Image rocov2-train-040985: Nishimura K et al. (2021), CC BY, via PubMed Central (PMC8491798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491798>. Published caption: "Contour extraction for SBRTAn automatic contouring function installed in Velocity software was used for acquiring tumor volume in this study. A threshold value of a CT value was -250 HU. In addition, one experienced radiation oncologist excluded blood vessels "
+
+## rad1-26122621254a9-039
+- Image rocov2-valid-001605: Czarnecka AM et al. (2021), CC BY, via PubMed Central (PMC8744603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8744603>. Published caption: "Response to preoperative BRAFi/MEKi therapy—the extent of the metastatic tumor in the left axilla before (A) and after (B) targeted therapy (Figure by Pawel Rogala)."
+
+## rad1-26122621254a9-042
+- Image rocov2-train-039355: Naz S et al. (2020), CC BY, via PubMed Central (PMC7536294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7536294>. Published caption: "Chest X-ray shows diffuse multi-lobar infiltrates consistent with acute respiratory distress syndrome."
+
+## rad1-26122621254a9-057
+- Image rocov2-train-045643: Fu EQ et al. (2014), CC BY, via PubMed Central (PMC4131771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131771>. Published caption: "Computed tomography scan of the chest showed partial atelectasis of the right lower lobe (arrow) before treatment. (13 October 2011)."
+
+## rad1-26122621254a9-058
+- Image rocov2-test-003265: Damázio LOA et al. (2022), CC BY, via PubMed Central (PMC8993179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993179>. Published caption: "A 70-year-old man with a 7-day history of fever, dyspnea, and productive cough in the second month post-transplantation. CT scan showing airspace consolidations in both lower lobes. The laboratory investigation of the etiologic agent was inconclusive."
+
+## rad1-26122621254a9-066
+- Image rocov2-train-002483: Ogura Y et al. (2013), CC BY, via PubMed Central (PMC3636110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3636110>. Published caption: "A chest x-ray taken 20 minutes after extubation. A chest x-ray film taken twenty minutes after extubation shows a massive hemothorax in the left lung field."
+
+## rad1-26122621254a9-069
+- Image rocov2-test-000461: Khan N et al. (2022), CC BY, via PubMed Central (PMC8921382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921382>. Published caption: "CT angiogram was negative for pulmonary embolism, however, did show multifocal airspace opacities consistent with COVID-19, small to moderate sized pericardial effusion."
+
+## rad1-26122621254a9-070
+- Image rocov2-train-001037: Allen CM et al. (2010), CC BY, via PubMed Central (PMC2954374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954374>. Published caption: "Aspergillosis. Angioinvasive disease chest X-ray is the most common, manifesting as thick-walled cavitary lesions predominating in the upper lobes, with air-crescents surrounding areas of desquamated infarcted lung. Here, we see all the described features on c"
+
+## rad1-26122621254a9-072
+- Image rocov2-train-028415: Lage JGB et al. (2017), CC BY, via PubMed Central (PMC5524479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5524479>. Published caption: "Chest X-ray showing bilateral veiling of costophrenic sinus, with pleural effusion up to half of the right hemithorax, normal aorta and global heart enlargement (++++/4+)."
+
+## rad1-26122621254a9-075
+- Image rocov2-test-005177: Iovine E et al. (2022), CC BY, via PubMed Central (PMC9024723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9024723>. Published caption: "Frontal CT scan of the chest. A bulky and partially calcified mass originating from the anterior mediastinum and expanding into the right hemithorax is seen. The multi-chambered appearance of the mass appears similar to that observed on chest ultrasound. The m"
+
+## rad1-26122621254a9-090
+- Image rocov2-train-037424: Hussain MS et al. (2021), CC BY, via PubMed Central (PMC8405423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405423>. Published caption: "Computed tomography (CT) axial view of lungs the morning after feeding. Small pneumothorax seen with green arrow, and iatrogenic hydrothorax highlighted with red arrowhead"
+
+## rad1-26122621254a9-094
+- Image rocov2-train-057059: Paris E et al. (2016), CC BY, via PubMed Central (PMC5056261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5056261>. Published caption: "Large pleural effusion in the right hemithorax with probable collapse of right middle and lower lung lobes."
+
+## rad1-26122621254a9-095
+- Image rocov2-train-025395: Kunihiro Y et al. (2021), CC BY, via PubMed Central (PMC8093369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093369>. Published caption: "A 29-year-old man with bacterial pneumonia under treatment for acute leukemia. High-resolution computed tomography shows patchy ground-glass attenuation with bronchovascular bundle thickening (arrow)"

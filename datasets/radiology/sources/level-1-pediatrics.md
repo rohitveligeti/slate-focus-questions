@@ -421,3 +421,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226212503b-007
 - Image rocov2-test-004415: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Left oblique rib view of a 3-year-old girl with multiple rib fractures (white arrows) in various stages of healing. There is a more acute fracture of the left eighth rib with minimal callus formation (black arrow) and a chronic healing second fracture in this "
+
+## rad1-26122621254a9-061
+- Image rocov2-train-037682: Roebuck DJ et al. (2020), CC BY, via PubMed Central (PMC7686033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686033>. Published caption: "Inhaled foreign body in a 20-month-old female who choked on a piece of fruit. CT shows a fragment of fruit (arrow) and its stalk (arrowhead) at the bifurcation of the left main bronchus. Note also the decreased attenuation of the left lung."
+
+## rad1-26122621254a9-077
+- Image rocov2-train-009208: Cassart M (2017), CC BY, via PubMed Central (PMC6251471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6251471>. Published caption: "Left diaphragmatic hernia content. Axial T2-weighted sequence on a 33 week-old foetus with left diaphragmatic hernia. The content of the hernia is well characterized showing the stomach (white arrow), the spleen (arrow head), the kidney (dotted arrow), the sma"
