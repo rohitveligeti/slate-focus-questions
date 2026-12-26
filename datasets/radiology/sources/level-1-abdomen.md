@@ -3172,3 +3172,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-097
 - Image rocov2-train-043864: Fajardo L et al. (2016), CC BY, via PubMed Central (PMC5210036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210036>. Published caption: "Gallbladder involvement by lymphoma. Axial CT of the abdomen, showing marked parietal thickening of the gallbladder (broad arrow), together with periportal lymphomatous infiltration (narrow arrow)."
+
+## rad1-2612262124a08-014
+- Image rocov2-train-054676: Bodhit AN et al. (2011), CC BY, via PubMed Central (PMC3542897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542897>. Published caption: "Axial CT of the abdomen revealing extensive left renal hematoma and laceration (white arrow). Also note the splenic laceration with subcapsular hematoma (black arrow)."
+
+## rad1-2612262124a08-020
+- Image rocov2-train-039713: Knefati M et al. (2021), CC BY, via PubMed Central (PMC8236337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236337>. Published caption: "CT abdomen/pelvis of the patient’s spleen. The image shows active extravasation (single arrow) and hematoma (double arrow)CT: computed tomography"
+
+## rad1-2612262124a08-024
+- Image rocov2-train-038401: Li DG et al. (2018), CC BY, via PubMed Central (PMC5997427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997427>. Published caption: "Recurrent diffuse large B-cell lymphoma. Computed tomography (CT) demonstrating retroperitoneal adenopathy (arrows)."
+
+## rad1-2612262124a08-026
+- Image rocov2-valid-001701: Pipal DK et al. (2022), CC BY, via PubMed Central (PMC9167646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167646>. Published caption: "Noncontrast CT sagittal view depicting herniation of the abdominal contents into the scrotum.CT: computed tomography"
+
+## rad1-2612262124a08-031
+- Image rocov2-train-025909: Solmaz Tuncer A et al. (2012), CC BY, via PubMed Central (PMC3546451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3546451>. Published caption: "On post-contrast axial CT image a giant gallstone is seen occupying the 3rd and 4th portions of the duodenum."
+
+## rad1-2612262124a08-034
+- Image rocov2-valid-008845: Plummer PD et al. (2022), CC BY, via PubMed Central (PMC9159641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9159641>. Published caption: "Coronal computerized tomography (CT) scan. Red arrows show gross hemoperitoneum. White arrow shows splenomegaly. Yellow arrows show enlarged abdominal lymph nodes."
+
+## rad1-2612262124a08-048
+- Image rocov2-test-007311: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen showing an axial view of paraumbilical hernia containing bowel, causing proximal small bowel dilatation."
+
+## rad1-2612262124a08-057
+- Image rocov2-valid-005533: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "Axial CT abdomen and pelvis imaging showing an enlarged spleen with evidence of acute segmental infarction with well-defined hypodensities."
+
+## rad1-2612262124a08-059
+- Image rocov2-valid-002739: Shijubou N et al. (2022), CC BY, via PubMed Central (PMC9012575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012575>. Published caption: "Abdominal computed tomography findings. Abdominal computed tomography findings of hepatocellular carcinoma. An enlarged mass was then found in hepatic segment 8 (arrow)."
+
+## rad1-2612262124a08-060
+- Image rocov2-train-035828: Fiorillo C et al. (2021), CC BY, via PubMed Central (PMC7867285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7867285>. Published caption: "CT scan demonstrating wall thickening colorectal cancer (CRC) of the right colon (white arrow)."
+
+## rad1-2612262124a08-070
+- Image rocov2-train-010520: Ninomiya S et al. (2013), CC BY, via PubMed Central (PMC3623466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623466>. Published caption: "Computed tomography showed a tumor located at the antrum of the stomach (arrow), with no invasion of the primary tumor to adjacent structures and no distant metastasis."
+
+## rad1-2612262124a08-071
+- Image rocov2-train-010584: Lee LS et al. (2012), CC BY, via PubMed Central (PMC3485516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485516>. Published caption: "Mucinous cystic neoplasm (arrow) on MRI abdomen."
+
+## rad1-2612262124a08-081
+- Image rocov2-train-022935: Vudayagiri L et al. (2020), CC BY, via PubMed Central (PMC7449633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449633>. Published caption: "Perforated appendicitis on abdominal CT scan"
+
+## rad1-2612262124a08-088
+- Image rocov2-train-027910: Calaway AC et al. (2016), CC BY, via PubMed Central (PMC4996588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996588>. Published caption: "Antegrade cholangiogram showing “hourglass” conformation of the gall bladder with filling defect representing the stone at the neck of the cystic duct (arrow) with absent antegrade flow."
+
+## rad1-2612262124a08-090
+- Image rocov2-train-006095: Rashid F et al. (2008), CC BY, via PubMed Central (PMC2630321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2630321>. Published caption: "Abdominal x-ray showing the foreign body in right iliac fossa."
+
+## rad1-2612262124a08-096
+- Image rocov2-valid-001935: Sato K et al. (2022), CC BY, via PubMed Central (PMC9537032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537032>. Published caption: "Contrast-enhanced computed tomography on arrival which shows multilocular abscess cavities with a mild enhancement."
+
+## rad1-2612262124a08-098
+- Image rocov2-train-019957: Kurtzman N et al. (2021), CC BY, via PubMed Central (PMC7872600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872600>. Published caption: "Transverse computed tomography of the abdomen and pelvis of 37-year-old male with intermittent fever and vague abdominal pain with ruptured appendicitis (arrow)."
+
+## rad1-2612262124a08-099
+- Image rocov2-train-033246: Benjelloun el B et al. (2013), CC BY, via PubMed Central (PMC4021980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4021980>. Published caption: "Gallbladder perforation due to acalculouscholecystitis seen at CT"

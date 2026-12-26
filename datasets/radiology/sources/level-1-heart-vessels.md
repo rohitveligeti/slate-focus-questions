@@ -2473,3 +2473,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-088
 - Image rocov2-test-005081: Opitz I et al. (2022), CC BY, via PubMed Central (PMC9317831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317831>. Published caption: "Transthoracic echocardiography showing the thrombus through the foramen ovale (red arrow)."
+
+## rad1-2612262124a08-001
+- Image rocov2-train-038256: Bhogal S et al. (2018), CC BY, via PubMed Central (PMC6037334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037334>. Published caption: "Computed tomography showing evidence of dissection in the ascending and descending aorta as shown by arrows."
+
+## rad1-2612262124a08-002
+- Image rocov2-test-006487: Machado M et al. (2022), CC BY, via PubMed Central (PMC9567234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9567234>. Published caption: "CT scan of the abdomen and pelvis with an aortic abdominal aneurysm and thrombus (arrow)CT: computed tomography"
+
+## rad1-2612262124a08-004
+- Image rocov2-train-008425: Hyatt E et al. (2019), CC BY, via PubMed Central (PMC6325093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6325093>. Published caption: "Axial computed tomography angiography (CTA) through the lower abdomen shows an abdominal aortic aneurysm with a T2E (white arrow) arising from an adjacent lumbar artery"
+
+## rad1-2612262124a08-037
+- Image rocov2-valid-001879: Aslam H et al. (2022), CC BY, via PubMed Central (PMC8918115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918115>. Published caption: "CT abdomen showing thrombus along the wall of abdominal aorta."
+
+## rad1-2612262124a08-038
+- Image rocov2-train-001309: Zaalouk TM et al. (2021), CC BY, via PubMed Central (PMC8142407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142407>. Published caption: "Doppler venous system of noncompressible right common femoral vein partial thrombosis (T). CFV, common femoral vein; FA, femoral artery; T, thrombus"
+
+## rad1-2612262124a08-042
+- Image rocov2-train-026798: Oberoi M et al. (2021), CC BY, via PubMed Central (PMC8080855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8080855>. Published caption: "Transthoracic echocardiogram showing apical thrombus in the dilated left ventricle"
+
+## rad1-2612262124a08-049
+- Image rocov2-test-009247: Khasnavis S et al. (2022), CC BY, via PubMed Central (PMC9247740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9247740>. Published caption: "Transthoracic echocardiogram on September 2021. Red arrows point to large pericardial effusion."
+
+## rad1-2612262124a08-056
+- Image rocov2-train-026866: Tigkiropoulos K et al. (2017), CC BY, via PubMed Central (PMC5723941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723941>. Published caption: "CT with intravenous contrast showed a 5,5 cm saccular aneurysm of descending thoracic aorta."
+
+## rad1-2612262124a08-063
+- Image rocov2-valid-008841: Hlayhel A et al. (2022), CC BY, via PubMed Central (PMC8791664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8791664>. Published caption: "CT thoracic angiogram showing actively bleeding aberrant right subclavian artery perforating into the esophagus (red arrow)."
+
+## rad1-2612262124a08-066
+- Image rocov2-train-023385: Abdel-Hadi O et al. (2021), CC BY, via PubMed Central (PMC7801534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7801534>. Published caption: "Presenting chest radiograph with a large calcified aortic aneurysm and rib notching in the right upper zone (Black Arrows)"
+
+## rad1-2612262124a08-074
+- Image rocov2-train-022350: Khoufi EAA (2021), CC BY, via PubMed Central (PMC8308999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8308999>. Published caption: "soft and calcific coronary artery disease involving the proximal LAD associated with sever stenosis"
+
+## rad1-2612262124a08-075
+- Image rocov2-train-032997: Ogita M et al. (2018), CC BY, via PubMed Central (PMC5821969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5821969>. Published caption: "The left anterior oblique coronary angiography view showed severe calcified stenosis of the proximal segment of the right coronary artery (RCA) with anomalous origin."
+
+## rad1-2612262124a08-086
+- Image rocov2-train-037840: Salimi J et al. (2021), CC BY, via PubMed Central (PMC7994004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7994004>. Published caption: "CTA of proximal splenic aneurysm."
+
+## rad1-2612262124a08-095
+- Image rocov2-train-001213: Ahmad J et al. (2021), CC BY, via PubMed Central (PMC8482215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482215>. Published caption: "Segment of computed tomography (CT) of the thorax demonstrating cardiomegaly."

@@ -1576,3 +1576,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-098
 - Image rocov2-train-030721: Dadoniene J et al. (2016), CC BY, via PubMed Central (PMC4705745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4705745>. Published caption: "Osteosclerotic tumour in the right femur head revealed during the whole body computerised tomography (year 2014)"
+
+## rad1-2612262124a08-008
+- Image rocov2-train-027905: Dülgeroğlu TC et al. (2015), CC BY, via PubMed Central (PMC4553191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4553191>. Published caption: "X-ray showing finger dislocation."
+
+## rad1-2612262124a08-010
+- Image rocov2-train-058202: Stillson JE et al. (2021), CC BY, via PubMed Central (PMC8237283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237283>. Published caption: "Right femur lateral radiograph demonstrating pathologic fracture through previous site of diaphyseal osteomyelitis."
+
+## rad1-2612262124a08-013
+- Image rocov2-train-013286: Somford MP et al. (2009), CC BY, via PubMed Central (PMC2817495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817495>. Published caption: "The subtrochanteric fracture through the lateral cortex thickening with a medial spike."
+
+## rad1-2612262124a08-021
+- Image rocov2-test-004165: Shingaki K et al. (2022), CC BY, via PubMed Central (PMC9492443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9492443>. Published caption: "Pelvis X-ray.Multiple fractures (arrowheads) are found on both sides of the pelvis on the X-ray."
+
+## rad1-2612262124a08-022
+- Image rocov2-train-050581: Agarwalla A et al. (2018), CC BY, via PubMed Central (PMC6098914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6098914>. Published caption: "Preoperative lateral X-ray with knee at 30° flexion demonstrated tibial tubercle avulsion fracture extending into the joint space with two primary fragments: (i) anterior tibial plateau and (ii) tibial tubercle."
+
+## rad1-2612262124a08-032
+- Image rocov2-train-043581: Naik D et al. (2011), CC BY, via PubMed Central (PMC3056374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056374>. Published caption: "USG shows a cyst (arrow) with a scolex (arrowhead) and surrounding abscess (curved arrow)"
+
+## rad1-2612262124a08-046
+- Image rocov2-train-016789: Iwakura T et al. (2013), CC BY, via PubMed Central (PMC3671522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671522>. Published caption: "Radiograph showing an unstable trochanteric fracture of the right femur classified as 31-A2.2 according to the Orthopaedic Trauma Association classification."
+
+## rad1-2612262124a08-053
+- Image rocov2-test-005325: Sayed AA et al. (2022), CC BY, via PubMed Central (PMC9064714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9064714>. Published caption: "Magnetic resonance image of the left shoulder showing a cyst communicating with the glenohumeral joint fluid via a defect of the acromioclavicular joint (red arrow)"
+
+## rad1-2612262124a08-064
+- Image rocov2-train-056169: Huang Y et al. (2013), CC BY, via PubMed Central (PMC3601021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601021>. Published caption: "X-ray of the left hip and femur: a left subcapital femoral neck fracture (black arrow) can be seen."
+
+## rad1-2612262124a08-067
+- Image rocov2-train-037696: Beck B et al. (2021), CC BY, via PubMed Central (PMC8073721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073721>. Published caption: "Coronal plane MRI of T2 weighted image of 2nd metatarsal stress fracture (as indicated by the green arrow) in 14-year-old ballet student training 25–30 h per week."
+
+## rad1-2612262124a08-079
+- Image rocov2-train-050462: Guerrero P et al. (2009), CC BY, via PubMed Central (PMC2732599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732599>. Published caption: "There is complete avulsion of the MPFL at the femoral attachment and a tear at the patellar attachment."

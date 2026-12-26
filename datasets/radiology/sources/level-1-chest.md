@@ -3124,3 +3124,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-094
 - Image rocov2-train-018938: Castle G et al. (2020), CC BY, via PubMed Central (PMC7717485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7717485>. Published caption: "Cavitating right septic pulmonary embolism with lymphadenopathy."
+
+## rad1-2612262124a08-003
+- Image rocov2-train-046573: Salah O et al. (2020), CC BY, via PubMed Central (PMC7544614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544614>. Published caption: "Right-sided pneumothorax with midline shift toward the left side"
+
+## rad1-2612262124a08-017
+- Image rocov2-train-055827: Hannawi S et al. (2021), CC BY, via PubMed Central (PMC7952884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952884>. Published caption: "Bilateral multilobar ground-glass opacification and consolidations, preferentially peripheral and subpleural."
+
+## rad1-2612262124a08-018
+- Image rocov2-train-036685: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "An axial CT scan shows air embolism with air in the pulmonary artery following the withdrawal of a central venous line (arrow)."
+
+## rad1-2612262124a08-019
+- Image rocov2-valid-004002: Chaudhry IUH (2021), CC BY, via PubMed Central (PMC8626570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626570>. Published caption: "Chest X-Ray showing mass in right hemithorax."
+
+## rad1-2612262124a08-023
+- Image rocov2-test-001647: Alasmari BG et al. (2022), CC BY, via PubMed Central (PMC9512311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9512311>. Published caption: "Coronal section of the abdomen and chest CT exhibiting situs inversus totalis (dextrocardia demonstrated by a black arrow and peritoneal organ inversion demonstrated by white arrows)"
+
+## rad1-2612262124a08-027
+- Image rocov2-test-008567: Lodhi SH et al. (2022), CC BY, via PubMed Central (PMC9009749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009749>. Published caption: "CT chest coronal view shows lower lobe predominant bronchiectasis, heart deviated to the right with extreme right lung destruction (red arrow)"
+
+## rad1-2612262124a08-028
+- Image rocov2-test-001312: Ahmed M et al. (2022), CC BY, via PubMed Central (PMC9559358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559358>. Published caption: "CT of the chest showing bilateral diffuse consolidation with centrilobular nodules, in keeping with alveolar space disease."
+
+## rad1-2612262124a08-029
+- Image rocov2-train-046392: Shimizu J et al. (2021), CC BY, via PubMed Central (PMC7960051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7960051>. Published caption: "Plain chest radiograph plain chest radiograph (AP view) showing hypoplasia of the clavicles—a characteristic feature of cleidocranial dysplasia (arrows)."
+
+## rad1-2612262124a08-040
+- Image rocov2-train-050174: Iyer R et al. (2013), CC BY, via PubMed Central (PMC3750274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750274>. Published caption: "Computed tomography scan of the thorax demonstrating an acute thrombus within the right lower lobe pulmonary artery in keeping with a pulmonary embolus and a large right pleural effusion."
+
+## rad1-2612262124a08-041
+- Image rocov2-train-054535: Taenaka H et al. (2017), CC BY, via PubMed Central (PMC5804640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804640>. Published caption: "Contrast-enhanced computed tomography of the chest on admission. Red arrows show thrombi occupying the pulmonary arteries bilaterally"
+
+## rad1-2612262124a08-043
+- Image rocov2-train-036247: Fathinul F et al. (2009), CC BY, via PubMed Central (PMC3097759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097759>. Published caption: "FDG PET scan (coronal view. Grade 3 to 4 symmetrical F-18 FDG uptake of the pectoralis major muscle) [Image courtesy of Centre for Molecular Imaging, Peter MacCallum Cancer Centre, East Melbourne, Victoria, Australia]."
+
+## rad1-2612262124a08-047
+- Image rocov2-train-045011: Vaughan A et al. (2007), CC BY, via PubMed Central (PMC1929085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1929085>. Published caption: "Left and right craniocaudal mammogram views from a 35 year-old patient who presented with bilateral palpable breast masses. She was found to have metastatic disease to her breast from a lung neuroendocrine carcinoma."
+
+## rad1-2612262124a08-051
+- Image rocov2-train-017116: Ismail Z et al. (2021), CC BY, via PubMed Central (PMC8351253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351253>. Published caption: "Computed tomography angiography of the chest. Representative cross-sectional view. Saddle pulmonary embolus indicated by yellow arrow."
+
+## rad1-2612262124a08-052
+- Image rocov2-valid-009098: Zhao R et al. (2022), CC BY, via PubMed Central (PMC9086487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9086487>. Published caption: "Computed tomography scan showing the primary lung tumor (arrow)."
+
+## rad1-2612262124a08-065
+- Image rocov2-train-045287: Browne KM et al. (2009), CC BY, via PubMed Central (PMC2737793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737793>. Published caption: "A IV contrast enhanced CT scan of the thorax, demonstrating bilateral severe pleural effusions and right pleural chest drain insertion."
+
+## rad1-2612262124a08-077
+- Image rocov2-valid-002128: Esmayil H et al. (2021), CC BY, via PubMed Central (PMC8590086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590086>. Published caption: "Pathology-proven papilloma presenting as a large retroareolar mass on ultrasound (yellow arrow)."
+
+## rad1-2612262124a08-082
+- Image rocov2-train-021067: Mallett JW et al. (2021), CC BY, via PubMed Central (PMC8022680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022680>. Published caption: "Preoperative chest X-ray. The rightward tracheal shift (orange) due to compression from the left-sided thymoma (red) is shown."
+
+## rad1-2612262124a08-084
+- Image rocov2-train-042002: Gurumurthy B et al. (2021), CC BY, via PubMed Central (PMC7930897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930897>. Published caption: "Halo sign. Axial CT thorax of a 40-year-old COVID pneumonia patient showing multiple bilateral patchy consolidations with surrounding ground-glass opacities as indicated by the arrow"
+
+## rad1-2612262124a08-089
+- Image rocov2-train-000824: Nasrin S et al. (2016), CC BY, via PubMed Central (PMC4827182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4827182>. Published caption: "CT pulmonary angiography showing thrombus. CT pulmonary angiogram shows filling defects in descending branch of left pulmonary artery (arrow heads) extending up to segmental arteries, suggesting thrombus."
+
+## rad1-2612262124a08-091
+- Image rocov2-valid-002225: Strange CD et al. (2021), CC BY, via PubMed Central (PMC8762255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762255>. Published caption: "32 year old man with thymoma and myasthenia gravis. Contrast-enhanced CT shows right prevascular mediastinal mass (arrow)."
+
+## rad1-2612262124a08-097
+- Image rocov2-train-025018: Hillenbrand A et al. (2006), CC BY, via PubMed Central (PMC1675993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1675993>. Published caption: "CT scan on admission. Fracture of the ninth right rib with hematothorax and emphysema."
+
+## rad1-2612262124a08-100
+- Image rocov2-train-018178: Liu MC et al. (2020), CC BY, via PubMed Central (PMC7655732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655732>. Published caption: "Esophageal perforation with the contrast leak contained in left focal para-mediastinal space."

@@ -1411,3 +1411,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-100
 - Image rocov2-train-020866: Abuoliat ZA et al. (2017), CC BY, via PubMed Central (PMC5812534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5812534>. Published caption: "Brain magnetic resonance image (MRI T1W1) showing subacute hematoma of splenium of corpus callosum"
+
+## rad1-2612262124a08-009
+- Image rocov2-train-058963: Duncan JS et al. (2013), CC BY, via PubMed Central (PMC4429894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429894>. Published caption: "Multiple cerebral metastases, with contrast enhancement and surrounding edema."
+
+## rad1-2612262124a08-011
+- Image rocov2-train-055719: Coughlan F et al. (2017), CC BY, via PubMed Central (PMC5510975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510975>. Published caption: "Axial non-contrast computed tomography scan of the brain. Showing bilateral acute-on-chronic subdural haemorrhages."
+
+## rad1-2612262124a08-044
+- Image rocov2-test-001456: Borggrefe J et al. (2022), CC BY, via PubMed Central (PMC9601196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9601196>. Published caption: "Iodine map of dual layer computed tomography showing a contrast-enhancing glioblastoma (WHO IV) located in the left-sided temporooccipital gyrus."
+
+## rad1-2612262124a08-058
+- Image rocov2-train-026098: Matsushita Y et al. (2021), CC BY, via PubMed Central (PMC8378284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378284>. Published caption: "Magnetic resonance imaging (MRI) on admission.Gadolinium (Gd)-enhanced T1-weighted  MRI showed a large tumor in the left cerebello-pontine angle."
+
+## rad1-2612262124a08-073
+- Image rocov2-train-016658: Kesserwani H (2020), CC BY, via PubMed Central (PMC7540180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7540180>. Published caption: "MRI: (DWI) demonstrating ischemic infarct of striate cortex, V1, and associated visual association cortex, V2 (white arrow)MRI: Magnetic Resonance Image; DWI: Diffusion-Weighted Imaging"
+
+## rad1-2612262124a08-076
+- Image rocov2-test-009253: Harkins A et al. (2022), CC BY, via PubMed Central (PMC8885217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885217>. Published caption: "Computed tomography of the orbits with intravenous contrast, axial image, demonstrating a large right frontal arteriovenous malformation (arrow)."
+
+## rad1-2612262124a08-087
+- Image rocov2-train-042722: Fadoukhair Z et al. (2011), CC BY, via PubMed Central (PMC3201612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3201612>. Published caption: "Sagittal T1 flair showing an expansive tumor that affects the right parietal bone in a 42-years old patient with primary non Hodgkin's lymphoma of the cranial vault"
+
+## rad1-2612262124a08-094
+- Image rocov2-valid-009363: Ibrahim IG et al. (2022), CC BY, via PubMed Central (PMC9486728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486728>. Published caption: "A contrast-enhanced T1 axial MRI showed a cranial epidural abscess. on the left side of the epidural space."

@@ -403,3 +403,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-099
 - Image rocov2-test-000092: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "A 2-month-old infant with infantile cortical hyperostosis (Caffey disease). Radiograph shows cortical hyperostosis in the left femur and right tibia"
+
+## rad1-2612262124a08-007
+- Image rocov2-train-001990: Qureshi IA et al. (2014), CC BY, via PubMed Central (PMC4448748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4448748>. Published caption: "X-ray showing bifid femur with fibular agenesis."

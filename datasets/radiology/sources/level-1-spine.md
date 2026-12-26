@@ -526,3 +526,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-087
 - Image rocov2-test-004010: Huang D et al. (2022), CC BY, via PubMed Central (PMC9040688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040688>. Published caption: "Axial CT with angiography image at the C3 level showing a right-sided epidural hematoma with an associated sac and cord compression in a left anterolateral direction"
+
+## rad1-2612262124a08-035
+- Image rocov2-valid-004119: Neupane D et al. (2022), CC BY, via PubMed Central (PMC9403169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403169>. Published caption: "T1-weighted postcontrast MRI showing spinal hemangioblastoma at C2/C3/C4 cervical vertebrae level (arrow)."
+
+## rad1-2612262124a08-036
+- Image rocov2-valid-008733: Colamaria A et al. (2021), CC BY, via PubMed Central (PMC8551600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8551600>. Published caption: "T2-weighted magnetic resonance image showing intradural cystic lesion with an intrinsic nodular component causing compression of the spinal cord."
+
+## rad1-2612262124a08-039
+- Image rocov2-valid-001062: Kovuri P et al. (2022), CC BY, via PubMed Central (PMC9109735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9109735>. Published caption: "T1 flair sagittal section showing L3-L4 facet joint septic arthritis with epidural abscess (arrow) and posterior para-vertebral cellulitis/myositis"
+
+## rad1-2612262124a08-045
+- Image rocov2-train-017157: Dean A et al. (2019), CC BY, via PubMed Central (PMC6411342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6411342>. Published caption: "Lumbar MRI with new deformity. Sagittal T2-weighted MRI showing increased compression and anterior wedging of L4 vertebral body with subsequent kyphosis."
+
+## rad1-2612262124a08-083
+- Image rocov2-test-005866: Lee JS et al. (2022), CC BY, via PubMed Central (PMC9592479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592479>. Published caption: "Bowel entrapment within a lumbar fracture."

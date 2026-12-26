@@ -898,3 +898,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-075
 - Image rocov2-train-035733: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Maxillary occlusal radiograph showing two impacted supernumerary teeth. One on the right side is associated with a radiolucency having sclerotic border suggestive of dentigerous cyst."
+
+## rad1-2612262124a08-012
+- Image rocov2-train-038519: Sasaki A et al. (2016), CC BY, via PubMed Central (PMC5071171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5071171>. Published caption: "Axial T2-weighted image showing a heterogeneous, hyper-intense, cystic lesion in the right parotid."
+
+## rad1-2612262124a08-015
+- Image rocov2-valid-003685: Yamamoto S et al. (2022), CC BY, via PubMed Central (PMC8722306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8722306>. Published caption: "Panoramic image obtained during the initial visit showing left mandibular body (white arrowhead) and right condylar head (white arrow) fracture"
+
+## rad1-2612262124a08-016
+- Image rocov2-train-020799: Kassam K et al. (2014), CC BY, via PubMed Central (PMC4184633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184633>. Published caption: "CT showing fracture of the orbital floor with muscle herniating into the defect."
+
+## rad1-2612262124a08-025
+- Image rocov2-valid-004417: Taori P et al. (2022), CC BY, via PubMed Central (PMC9482384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482384>. Published caption: "Preoperative radiograph showing horizontal root fracture at the junction of apical and middle third of maxillary left central incisor"
+
+## rad1-2612262124a08-033
+- Image rocov2-train-054184: Asif S et al. (2019), CC BY, via PubMed Central (PMC6758960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6758960>. Published caption: "MRI of the face showing large infiltrative soft tissue lesion with extensive surrounding enhancement (DLBCL and superimposed osteomyelitis).MRI - magnetic resonance imaging; DLBCL - diffuse large B-cell lymphoma"
+
+## rad1-2612262124a08-050
+- Image rocov2-train-020870: Løes S et al. (2008), CC BY, via PubMed Central (PMC2429902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2429902>. Published caption: "Axial CT scan of the maxilla showing the tumour and destruction of the alveolar process palatinal to tooth 22 (Arrow)."
+
+## rad1-2612262124a08-055
+- Image rocov2-train-009601: Crane H et al. (2020), CC BY, via PubMed Central (PMC7235050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7235050>. Published caption: "OPT from case 1 showing bilateral mandibular lesions and a cystic lesion associated with the displaced upper left 8 (UL8)"
+
+## rad1-2612262124a08-062
+- Image rocov2-train-053378: Soror NN et al. (2021), CC BY, via PubMed Central (PMC8378301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378301>. Published caption: "Cranial MRI axial section showing the infiltrating right orbit tumor.MRI: magnetic resonance imaging"
+
+## rad1-2612262124a08-069
+- Image rocov2-valid-005294: Eubank TA et al. (2021), CC BY, via PubMed Central (PMC8668347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668347>. Published caption: "Patient 3 MRI image mucromycosis growth in sinuses."
+
+## rad1-2612262124a08-080
+- Image rocov2-train-030654: Ferrazzo KL et al. (2013), CC BY, via PubMed Central (PMC3870132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870132>. Published caption: "Subchondral cysts called Ely's cysts (arrows)."
+
+## rad1-2612262124a08-085
+- Image rocov2-train-005180: Jain AG et al. (2019), CC BY, via PubMed Central (PMC6592461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6592461>. Published caption: "Retro-orbital hematoma and severe orbital proptosis (red arrow)"

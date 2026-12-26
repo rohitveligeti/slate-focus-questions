@@ -283,3 +283,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-065
 - Image rocov2-train-031310: Tanaka Y et al. (2020), CC BY, via PubMed Central (PMC7744177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744177>. Published caption: "Magnetic resonance imaging (MRI) findings of primary disease. T2-weighted MRI showing locally advanced cervical cancer that extended into the endometrium."
+
+## rad1-2612262124a08-054
+- Image rocov2-valid-005382: Tanabe S et al. (2022), CC BY, via PubMed Central (PMC8765578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765578>. Published caption: "Transvaginal ultrasound image of the ovarian tumor. Transvaginal ultrasound showing a 10-cm-large monoblastic ovarian tumor. Yellow arrows: ovarian tumor; yellow circle: cystic component; red arrows: cyst"
+
+## rad1-2612262124a08-068
+- Image rocov2-train-059761: Chen WC et al. (2020), CC BY, via PubMed Central (PMC7677649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7677649>. Published caption: "Pelvic angiography image depicted a hypervascular tumor with abundant blood supply."
+
+## rad1-2612262124a08-072
+- Image rocov2-train-043099: Al-Oufi D et al. (2021), CC BY, via PubMed Central (PMC8020610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020610>. Published caption: "Pelvic radiograph showing a radio-opaque object (yellow arrow), most likely representing a disk battery foreign body at the lower part of the pelvic cavity (vagina)."

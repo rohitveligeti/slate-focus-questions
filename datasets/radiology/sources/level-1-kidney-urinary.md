@@ -1159,3 +1159,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621239dc-089
 - Image rocov2-valid-008681: Zhang LW et al. (2022), CC BY, via PubMed Central (PMC9277858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277858>. Published caption: "The arrow indicates rupture and bleeding of the mucosal artery of the renal pelvis"
+
+## rad1-2612262124a08-005
+- Image rocov2-train-025546: Philippou P et al. (2010), CC BY, via PubMed Central (PMC2955059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955059>. Published caption: "Computed tomography of the kidneys, ureter and bladder, prior to percutaneous nephrolithotomy. Note a two centimetre stone located at the left renal pelvis."
+
+## rad1-2612262124a08-006
+- Image rocov2-valid-004524: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 1 : Coronal non-contrast view showing collections of air identified throughout the renal parenchyma on the right. Day one of hospital admission.EPN: emphysematous pyelonephritis"
+
+## rad1-2612262124a08-030
+- Image rocov2-train-016878: Caserta NMG et al. (2021), CC BY, via PubMed Central (PMC7863710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863710>. Published caption: "Unenhanced sagittal CT showing a hernia containing an intestinal loop and part of the bladder, together with a calculus (arrow) in the herniated portion."
+
+## rad1-2612262124a08-061
+- Image rocov2-train-042051: Uçar M et al. (2018), CC BY, via PubMed Central (PMC6225073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6225073>. Published caption: "Three-dimensional MR urography with T2-weighted images; filling defects in right proximal ureter (bold arrow), causing ureteral obstruction and moderate pyelocaliceal upstream dilation (thin arrow)."
+
+## rad1-2612262124a08-078
+- Image rocov2-train-005763: Ferari C et al. (2020), CC BY, via PubMed Central (PMC7539112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7539112>. Published caption: "Transverse abdominal CT image showing evidence of bladder fungal ball with emphysematous cystitis (red arrow)."
+
+## rad1-2612262124a08-092
+- Image rocov2-train-046722: Garcia RG (2016), CC BY, via PubMed Central (PMC4811219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4811219>. Published caption: "MR image, T2 sequence. Arrow: A biopsy-proven 2.2 cm clear cell carcinoma on the left kidney."
+
+## rad1-2612262124a08-093
+- Image rocov2-valid-008851: Kato T et al. (2022), CC BY, via PubMed Central (PMC9436682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436682>. Published caption: "Abdominal CT performed during the first visit. The axial view reveals right hydronephrosis at the center of the body."
