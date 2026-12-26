@@ -58,3 +58,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-096
 - Image rocov2-train-009859: Mendoza-Zubieta V et al. (2016), CC BY, via PubMed Central (PMC4976193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976193>. Published caption: "Pelvis X-ray with diffuse demineralization, marked decrease in cortical long bone, cysts, and brown tumors (arrows) and multiple pathological fractures for severe osteitis fibrous cystic."
+
+## rad1-26122615209e0-005
+- Image rocov2-train-013288: Somford MP et al. (2009), CC BY, via PubMed Central (PMC2817495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817495>. Published caption: "Subtrochanteric fracture in the same patient as Figures 5 and 6 on the contra-lateral side. The fracture has the exact same pattern."
+
+## rad1-26122615209e0-009
+- Image rocov2-train-030437: Zogbi DR et al. (2014), CC BY, via PubMed Central (PMC4273953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273953>. Published caption: "Preoperative X-Ray (AP) of patient with fracture of the distal third of the humeral shaft."
+
+## rad1-26122615209e0-017
+- Image rocov2-test-001401: Ostermann RC et al. (2022), CC BY, via PubMed Central (PMC8779502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8779502>. Published caption: "Plain radiography of the right shoulder with inferior dislocation: the arm is fixed in abduction under the inferior glenoid rim (black arrows), the greater tuberosity is fractured (red arrows)."
+
+## rad1-26122615209e0-028
+- Image rocov2-test-008695: Boudon A et al. (2022), CC BY, via PubMed Central (PMC8859878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8859878>. Published caption: "Magnetic resonance imaging of the right hand, transversal view: red arrow shows tenosynovitis of superficial and deep flexor tendons; blue arrows show carpal bones erosions"
+
+## rad1-26122615209e0-057
+- Image rocov2-train-047109: Schuette HB et al. (2020), CC BY, via PubMed Central (PMC7772110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7772110>. Published caption: "Preoperative RadiographAn anteroposterior radiograph of the right hip demonstrating a displaced intertrochanteric femur fracture with subtrochanteric extension in a patient with a BMI of 31 kg/m2"
+
+## rad1-26122615209e0-062
+- Image rocov2-train-045611: Ennaciri B et al. (2015), CC BY, via PubMed Central (PMC4575704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575704>. Published caption: "Anteroposterior radiograph of the left knee showing comminuted distal femur fracture with bone loss"
+
+## rad1-26122615209e0-069
+- Image rocov2-train-008185: Pundkare GT et al. (2018), CC BY, via PubMed Central (PMC6092543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092543>. Published caption: "Lateral radiograph view showing Classification Type B.1. Volar dislocation of multiple metacarpals along with concomitant fracture at the base of ring metacarpal shaft."
+
+## rad1-26122615209e0-070
+- Image rocov2-train-023601: Miri O et al. (2018), CC BY, via PubMed Central (PMC6305014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6305014>. Published caption: "MRI, T2 sequence of the left knee: important joint effusion."
+
+## rad1-26122615209e0-085
+- Image rocov2-train-005830: Horikawa A et al. (2011), CC BY, via PubMed Central (PMC3207305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3207305>. Published caption: "Preoperative computed tomography demonstrating marked trochleodysplasia of the femur, with a sulcus angle of 170°."

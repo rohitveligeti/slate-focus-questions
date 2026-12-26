@@ -61,3 +61,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-100
 - Image rocov2-train-028741: Maria V et al. (2013), CC BY, via PubMed Central (PMC3655517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3655517>. Published caption: "Rupture of the lower pole of the spleen, partial posterior rupture of the spleen, and intraperitoneal hemorrhage."
+
+## rad1-26122615209e0-040
+- Image rocov2-train-041120: Duan YF et al. (2014), CC BY, via PubMed Central (PMC4006448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006448>. Published caption: "CT reveals a large tumor (arrows) in the right lobe of the liver along with an adjacent intraperitoneal hyperdense fluid collection (black asterisk)."
+
+## rad1-26122615209e0-041
+- Image rocov2-train-023429: Rahmouni S et al. (2020), CC BY, via PubMed Central (PMC7752396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752396>. Published caption: "Axial CT of the abdomen shows hepatomegaly (arrow) and splenomegaly (arrowhead)"
+
+## rad1-26122615209e0-043
+- Image rocov2-test-007308: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen/pelvis showing a dilated, fluid-filled appendix with an appendicolith at the proximal aspect in keeping with acute appendicitis."
+
+## rad1-26122615209e0-046
+- Image rocov2-train-052422: Eastment J et al. (2018), CC BY, via PubMed Central (PMC6240701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6240701>. Published caption: "Sagittal plane slice from the patient’s commuted tomography abdominal scan. The stomach is distended and enters the parastomal hernia sac with air fluid levels present."
+
+## rad1-26122615209e0-048
+- Image rocov2-valid-005490: Alsaghyir AA et al. (2022), CC BY, via PubMed Central (PMC8980250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980250>. Published caption: "Lateral view showing Leiomyosarcoma compressing on nearby structures as pointed in the arrow."
+
+## rad1-26122615209e0-050
+- Image rocov2-train-005273: Arnfield E et al. (2016), CC BY, via PubMed Central (PMC6195925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195925>. Published caption: "Axial portal venous phase CT image showing gastric mucosal thickening and pneumatosis (arrow)."
+
+## rad1-26122615209e0-051
+- Image rocov2-train-033883: Saradna A et al. (2017), CC BY, via PubMed Central (PMC5773273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773273>. Published caption: "Ultrasound showing significant proximal common bile duct dilatation measuring 2.1 cmA stone within the proximal to mid-common bile duct measuring 8.9 mm in short axis by 15.1 mm in long axis is visualized."
+
+## rad1-26122615209e0-053
+- Image rocov2-train-047299: Hasheminasab Zavareh R et al. (2016), CC BY, via PubMed Central (PMC5139943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139943>. Published caption: "Contrast-enhanced abdominal computed tomography showed extension of the mass to IVC (black arrow) and ascitis."
+
+## rad1-26122615209e0-063
+- Image rocov2-train-014499: Soni S et al. (2011), CC BY, via PubMed Central (PMC3065404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065404>. Published caption: "A sausage-shaped mass (arrow key) represents the intussuscepted segment. The fat density seen in the centre represents mesenteric fat."
+
+## rad1-26122615209e0-073
+- Image rocov2-train-019655: Goonawardhana D et al. (2021), CC BY, via PubMed Central (PMC8055229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055229>. Published caption: "Coronal CT image of abdomen with arrows demonstrating a fistulous connection between the gallbladder and duodenum, and a large gallstone in the second part of the duodenum."
+
+## rad1-26122615209e0-074
+- Image rocov2-train-050415: Ram P et al. (2016), CC BY, via PubMed Central (PMC5080465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080465>. Published caption: "Abdominal X-ray showing severe colonic dilation due to pseudoobstruction."
+
+## rad1-26122615209e0-075
+- Image rocov2-train-027518: Zaaroor M et al. (2016), CC BY, via PubMed Central (PMC5123388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5123388>. Published caption: "Multiple retroperitoneal lymphnodes in patient with pancreatic cancer"
+
+## rad1-26122615209e0-078
+- Image rocov2-train-015815: Mahmood SN et al. (2021), CC BY, via PubMed Central (PMC7886598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7886598>. Published caption: "CT abdomen (sagittal view) with multiple infarcts in the spleen. CT, computed tomography."
+
+## rad1-26122615209e0-086
+- Image rocov2-train-053616: Lai CC et al. (2020), CC BY, via PubMed Central (PMC7532557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532557>. Published caption: "Zone 1 retroperitoneal hematoma"
+
+## rad1-26122615209e0-087
+- Image rocov2-train-048896: Behranwala KA et al. (2009), CC BY, via PubMed Central (PMC2740088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740088>. Published caption: "Preoperative CT scan showing acute intestinal obstruction with small bowel dilatation (arrow points towards the mass caused by the inflammation of the appendices epiploic)."
+
+## rad1-26122615209e0-088
+- Image rocov2-valid-003380: Galanis I et al. (2022), CC BY, via PubMed Central (PMC9288229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288229>. Published caption: "PET-CT image showing the pancreatic tumor (white arrow)"
+
+## rad1-26122615209e0-096
+- Image rocov2-train-039994: Zetter DR et al. (2020), CC BY, via PubMed Central (PMC7566983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566983>. Published caption: "CT of the abdomen and pelvis axial view showing hepatosplenomegaly"

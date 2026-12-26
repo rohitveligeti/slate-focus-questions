@@ -46,3 +46,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-097
 - Image rocov2-test-004700: Wong J et al. (2022), CC BY, via PubMed Central (PMC9375518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375518>. Published caption: "An axial CT head scan showing acute bilateral superior cerebellar infarcts (arrows)."
+
+## rad1-26122615209e0-006
+- Image rocov2-test-009099: de Oliveira Santana MA et al. (2022), CC BY, via PubMed Central (PMC9045463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045463>. Published caption: "Brain CT showing ventriculomegaly. CT: computed tomography"
+
+## rad1-26122615209e0-008
+- Image rocov2-train-058836: Cope TE et al. (2015), CC BY, via PubMed Central (PMC4518744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4518744>. Published caption: "Unenhanced CT scan of head at the time of the first infarction. The area of haemorrhage involves almost the whole right temporal lobe, and extends into right parietal regions."
+
+## rad1-26122615209e0-021
+- Image rocov2-train-045567: Alabdulsalam A et al. (2014), CC BY, via PubMed Central (PMC4164299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4164299>. Published caption: "T1-weighted, gadolinium-enhanced axial magnetic resonance image, showing a well-demarcated intensely enhancing subependymal lesion occluding the lumen of the fourth ventricle and causing moderate peritumoral edema."
+
+## rad1-26122615209e0-030
+- Image rocov2-train-036771: Sieg EP et al. (2016), CC BY, via PubMed Central (PMC5115844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5115844>. Published caption: "Initial MRI obtained at the time of diagnosis. Initial T1 sagittal MRI again showing a sellar mass with a small cystic component in the superior aspect."
+
+## rad1-26122615209e0-031
+- Image rocov2-train-006813: Cezar-Junior AB et al. (2020), CC BY, via PubMed Central (PMC7748374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748374>. Published caption: "Brain CT-scan showing SAH associated with ventricular hemorrhage."
+
+## rad1-26122615209e0-052
+- Image rocov2-test-008807: Kazi SE et al. (2022), CC BY, via PubMed Central (PMC8906197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906197>. Published caption: "CT of the head showing chronic infarction of the left basal ganglia/corona radiata and the insula and frontal opercular region (6/2021)"
+
+## rad1-26122615209e0-055
+- Image rocov2-train-001185: Sachdev A et al. (2010), CC BY, via PubMed Central (PMC3021828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021828>. Published caption: "A vein of Galen malformation"
+
+## rad1-26122615209e0-056
+- Image rocov2-test-004222: Khalid A et al. (2022), CC BY, via PubMed Central (PMC9419626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419626>. Published caption: "Sagittal T2 weighted spin echo MRI image of the midline brain demonstrating descent of the cerebellar tonsils 6 mm below the foramen magnum in keeping with Chiari type I malformation (arrow)"
+
+## rad1-26122615209e0-059
+- Image rocov2-train-043662: Walid MS (2009), CC BY, via PubMed Central (PMC3311450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3311450>. Published caption: "Sagittal view of head MRI T1 showing the pituitary macroadenoma."
+
+## rad1-26122615209e0-077
+- Image rocov2-valid-007170: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8723723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723723>. Published caption: "Computed tomography, sagittal section, showing evidence of cerebellar tonsillar herniation through foramen magnum. (Red arrow showing the level of the foramen magnum.)"
+
+## rad1-26122615209e0-080
+- Image rocov2-train-037794: Baugh AD et al. (2013), CC BY, via PubMed Central (PMC3860046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860046>. Published caption: "Left parietal skull fracture with second of two left-sided epidural hematomas, pneumocephalus and overlying scalp contusion."
+
+## rad1-26122615209e0-081
+- Image rocov2-valid-001727: Hunt CM et al. (2022), CC BY, via PubMed Central (PMC9585819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9585819>. Published caption: "A T2 weighted axial MRI showing a 2.5cm meningioma (arrow) causing mass effect, with edema present."
+
+## rad1-26122615209e0-084
+- Image rocov2-valid-003494: Ekhator C et al. (2022), CC BY, via PubMed Central (PMC9482800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482800>. Published caption: "Tumor location in the corpus callosum"
+
+## rad1-26122615209e0-100
+- Image rocov2-train-045610: Ratti M et al. (2013), CC BY, via PubMed Central (PMC3786068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3786068>. Published caption: "Coronal T2WI MR. Intra and suprasellar “snowman-shaped” mass showing mixed intensity signal with hypointense focus of hemorrhage present within the lesion (arrow). The tumor invades the cavernous sinus (arrowhead)."

@@ -4,3 +4,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-095
 - Image rocov2-valid-001267: Marimuthu V et al. (2022), CC BY, via PubMed Central (PMC9511436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9511436>. Published caption: "Bladder sign showing the contrast-filled bladder pushed to the left, implying a massive right retroperitoneal hemorrhage (arrow)"
+
+## rad1-26122615209e0-038
+- Image rocov2-train-059264: Basit A et al. (2020), CC BY, via PubMed Central (PMC7523547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523547>. Published caption: "CT of the abdomen (coronal section) showing bilateral OVT as indicated by the red arrows. CT: computed tomography; OVT: ovarian vein thrombosis; AO: abdominal aorta; IVC: inferior vena cava; LRV: left renal vein"
+
+## rad1-26122615209e0-054
+- Image rocov2-train-037790: Bojanic C et al. (2021), CC BY, via PubMed Central (PMC8241462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8241462>. Published caption: "Ruptured left breast implant on MRI as demonstrated by the linguine sign (indicated by green arrow)."
+
+## rad1-26122615209e0-064
+- Image rocov2-train-041726: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Focal adenomyosis: Sagittal T2-weighed image; focal asymmetric thickening of the junctional zone forming an ill-defined area of low signal intensity (black arrow)"
+
+## rad1-26122615209e0-089
+- Image rocov2-train-009155: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 26-year-old woman with genital tuberculosis. HSG shows a large uterine cavity due to a fibromatouse uterus, obstruction of the corneal portion of the left tube and pipe stem appearance of the right tube (arrows)."
+
+## rad1-26122615209e0-090
+- Image rocov2-train-013966: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Transverse sonogram of an 18-year-old female with fat-fluid level in a mature cystic teratoma. Supernatant hyperechoic sebum forms a layer with dependent hypoechoic aqueous fluid"

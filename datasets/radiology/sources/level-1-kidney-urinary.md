@@ -52,3 +52,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-091
 - Image rocov2-test-007404: Patousis A et al. (2022), CC BY, via PubMed Central (PMC9447475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447475>. Published caption: "CT scan confirms bilateral adrenal hemorrhage. Adrenal congestion with adrenal thickening and periadrenal stranding. The adrenal hematoma appears oval with surrounding stranding of the periadrenal fat."
+
+## rad1-26122615209e0-004
+- Image rocov2-train-035154: Albadawi H et al. (2016), CC BY, via PubMed Central (PMC5177999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5177999>. Published caption: "CT scan showing the left renal stone."
+
+## rad1-26122615209e0-026
+- Image rocov2-train-045072: Mahfoud T et al. (2013), CC BY, via PubMed Central (PMC3852514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852514>. Published caption: "Tumor of the right anterolateral wall of the urinary bladder"
+
+## rad1-26122615209e0-061
+- Image rocov2-test-002160: Rahoui M et al. (2022), CC BY, via PubMed Central (PMC9289330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289330>. Published caption: "MRI showing the cyst of the right seminal vesicle."
+
+## rad1-26122615209e0-082
+- Image rocov2-train-001988: Lian J et al. (2021), CC BY, via PubMed Central (PMC8093061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093061>. Published caption: "Enhanced image of left renal carcinoma in the renal medulla stage."

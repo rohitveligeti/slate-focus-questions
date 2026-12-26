@@ -7,3 +7,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-028
 - Image rocov2-train-020380: Dominguez MC et al. (2018), CC BY, via PubMed Central (PMC5846321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846321>. Published caption: "Chest X-ray of a neonate born at 25 weeks of gestation with a birth weight of 900 g, showing atelectasis of the right upper lobe. The endotracheal tube is positioned correctly (arrow)."
+
+## rad1-26122615209e0-037
+- Image rocov2-train-049101: ALaryani RA et al. (2021), CC BY, via PubMed Central (PMC8403247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403247>. Published caption: "Axial computed tomography (bone window) of nose and paranasal sinuses showing bilateral choanal atresia (arrows)."
+
+## rad1-26122615209e0-072
+- Image rocov2-valid-007853: He Y et al. (2022), CC BY, via PubMed Central (PMC9280888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280888>. Published caption: "Radiograph of the neonate’s chest and abdomen showing generalized edema and tense distended abdomen with a mount of ascites."

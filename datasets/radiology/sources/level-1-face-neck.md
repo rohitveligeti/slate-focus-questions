@@ -22,3 +22,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-075
 - Image rocov2-train-019089: Gosein MA et al. (2016), CC BY, via PubMed Central (PMC4973052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4973052>. Published caption: "Axial contrast enhanced CT at the level of C1. Left parotid arteriovenous malformation with a left external carotid artery branch feeding vessel (straight arrow), along with an enlarged draining vein (curved arrow)"
+
+## rad1-26122615209e0-010
+- Image rocov2-test-009141: She PF et al. (2021), CC BY, via PubMed Central (PMC8575683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575683>. Published caption: "CT imaging demonstrating a foreign body (arrow)"
+
+## rad1-26122615209e0-013
+- Image rocov2-train-037982: Johnston NR et al. (2010), CC BY, via PubMed Central (PMC2938498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938498>. Published caption: "Axial computed tomography scan with contrast showing ethmoid sinus disease and proptosis"
+
+## rad1-26122615209e0-014
+- Image rocov2-train-038389: Meijs AC et al. (2021), CC BY, via PubMed Central (PMC8421286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421286>. Published caption: "68 Ga-DOTATATE PET-CT scan demonstrating increased uptake in a right-sided vagal body tumour and a left-sided carotid body tumour in patient 2"
+
+## rad1-26122615209e0-016
+- Image rocov2-test-005877: Agrawal P et al. (2022), CC BY, via PubMed Central (PMC9440348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440348>. Published caption: "Coronal cut showing right mandibular angle fracture (arrow)."
+
+## rad1-26122615209e0-032
+- Image rocov2-train-053534: Verim A et al. (2014), CC BY, via PubMed Central (PMC4131105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131105>. Published caption: "Sagittal MRI view of glomangiopericytoma extending along the olfactory fissure area."
+
+## rad1-26122615209e0-042
+- Image rocov2-train-049393: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Malignant peripheral nerve sheath tumor of the right maxillary sinus. T2-weighted image showing a heterogeneously hypo- to hyperintense lesion (arrow)."
+
+## rad1-26122615209e0-047
+- Image rocov2-train-009689: Fındık Y et al. (2015), CC BY, via PubMed Central (PMC4368001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4368001>. Published caption: "CBCT view of the ectopic third molar."
+
+## rad1-26122615209e0-049
+- Image rocov2-train-059910: Srivanitchapoom C et al. (2018), CC BY, via PubMed Central (PMC6247437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247437>. Published caption: "Contrast-enhanced CT scan showed the abscess confined at the ventral aspect of the tongue with sublingual space cellulitis (thick arrow) and marked swelling of anterior floor of mouth was demonstrated (thin arrow)."
+
+## rad1-26122615209e0-076
+- Image rocov2-valid-000440: Rastegar H et al. (2022), CC BY, via PubMed Central (PMC9377968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377968>. Published caption: "The tips of the arrows show the smooth and well-defined borders of the mucous retention cyst."

@@ -25,3 +25,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-099
 - Image rocov2-train-054857: Dar RA et al. (2011), CC BY, via PubMed Central (PMC3350001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350001>. Published caption: "X-ray of chest and cervical spine (PA view) showing left cervical rib with fracture (arrow)."
+
+## rad1-26122615209e0-029
+- Image rocov2-train-036191: Tahir I et al. (2021), CC BY, via PubMed Central (PMC7779833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7779833>. Published caption: "Axial CT showing bilateral transverse fracture of L4 pedicle."
+
+## rad1-26122615209e0-083
+- Image rocov2-train-019857: Kaloostian PE et al. (2012), CC BY, via PubMed Central (PMC3474216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474216>. Published caption: "CT of the neck demonstrating erosive metastatic tumor of the C4 vertebral body."

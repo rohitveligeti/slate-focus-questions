@@ -55,3 +55,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261513248-089
 - Image rocov2-train-043412: Moldovan H et al. (2021), CC BY, via PubMed Central (PMC8305998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8305998>. Published caption: "Image of transthoracic echocardiography showing the presence of a massive embolus in the right atrium and through the tricuspid valve."
+
+## rad1-26122615209e0-002
+- Image rocov2-train-016143: Novotný R et al. (2016), CC BY, via PubMed Central (PMC4745350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745350>. Published caption: "Juxtarenal abdominal aortic aneurysm 66 × 150 mm."
+
+## rad1-26122615209e0-011
+- Image rocov2-train-030217: Abdelmahmuod EA et al. (2021), CC BY, via PubMed Central (PMC8405528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405528>. Published caption: "CT chest showed left side pulmonary embolism"
+
+## rad1-26122615209e0-019
+- Image rocov2-train-004071: Sadat U et al. (2007), CC BY, via PubMed Central (PMC1851946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1851946>. Published caption: "Distal subtraction angiogram shows a distal peroneal pseudoaneurysm and a mid peroneal aneurysmal dilatation."
+
+## rad1-26122615209e0-020
+- Image rocov2-train-023063: Komarov R et al. (2020), CC BY, via PubMed Central (PMC7454630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7454630>. Published caption: "Giant aneurysm of the left coronary artery trunk in a 7-year-old child with Kawasaki disease."
+
+## rad1-26122615209e0-022
+- Image rocov2-train-005077: Banham-Hall EJ et al. (2009), CC BY, via PubMed Central (PMC2740000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740000>. Published caption: "Echocardiographic image. Confirmation of a large pericardial effusion shown on this echo image by the red arrow."
+
+## rad1-26122615209e0-024
+- Image rocov2-train-039162: Awada Z et al. (2019), CC BY, via PubMed Central (PMC6407719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6407719>. Published caption: "Contrast-enhanced computed tomography (axial view) showing contrast material extravasation from gastroduodenal artery pseudoaneurysm"
+
+## rad1-26122615209e0-034
+- Image rocov2-train-023478: Adler C et al. (2018), CC BY, via PubMed Central (PMC5977127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977127>. Published caption: "Coronal image of right common femoral artery occlusion (arrow) with distal reconstitution (curved arrow) following traumatic injury to the pelvis."
+
+## rad1-26122615209e0-036
+- Image rocov2-train-017006: Masuda S et al. (2018), CC BY, via PubMed Central (PMC6177029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6177029>. Published caption: "Transthoracic echocardiogram in a two-chamber view shows a 40 × 27-mm pseudoaneurysm (white arrow), connecting with the left ventricle around the apex of the heart. LV, left ventricle."
+
+## rad1-26122615209e0-039
+- Image rocov2-train-051071: Rivera-Morales MD et al. (2021), CC BY, via PubMed Central (PMC8449517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449517>. Published caption: "Computed tomography pulmonary angiography showing a left atrial appendage thrombus (yellow arrow)."
+
+## rad1-26122615209e0-060
+- Image rocov2-test-009710: Malakan Rad E et al. (2022), CC BY, via PubMed Central (PMC9152834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9152834>. Published caption: "Chest X-ray of the patient showing cardiomegaly and pulmonary congestion"
+
+## rad1-26122615209e0-065
+- Image rocov2-test-008233: Ghazarian A et al. (2022), CC BY, via PubMed Central (PMC9527981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527981>. Published caption: "CT angiography chest showing agenesis of left branch of pulmonary artery."
+
+## rad1-26122615209e0-066
+- Image rocov2-test-000117: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC9271363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271363>. Published caption: "TEE showing 7-mm presumed fibroelastoma present on the aortic valve (yellow arrow)TEE: transesophageal echocardiogram"
+
+## rad1-26122615209e0-068
+- Image rocov2-train-014892: Al-Jahdali H (2010), CC BY, via PubMed Central (PMC2864281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2864281>. Published caption: "Contrast-enhanced computed tomography scans of the chest demonstrated a right lower lobe pulmonary artery aneurysm (white arrow)."
+
+## rad1-26122615209e0-091
+- Image rocov2-train-034207: Saghi G et al. (2013), CC BY, via PubMed Central (PMC3810222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3810222>. Published caption: "Cardiac magnetic resonance image, heart four chambers view showing right ventricle thrombus (arrow)"
+
+## rad1-26122615209e0-093
+- Image rocov2-valid-004743: Manes TJ et al. (2022), CC BY, via PubMed Central (PMC9001867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001867>. Published caption: "Computed tomographic angiography of the chest (coronal view).Computed tomographic angiography of the chest showing multiple emboli (orange arrows) in the upper and lower lobes bilaterally."
+
+## rad1-26122615209e0-094
+- Image rocov2-test-008763: Alexopoulou-Prounia L et al. (2021), CC BY, via PubMed Central (PMC8714306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714306>. Published caption: "Computed tomography angiography indicates the 1 cm in length reverse taper infrarenal neck of the abdominal aortic aneurysm. No excessive calcium was shown."
+
+## rad1-26122615209e0-098
+- Image rocov2-train-047290: Gonuguntla VT et al. (2021), CC BY, via PubMed Central (PMC8487396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487396>. Published caption: "Computer tomography scan on admission with large pericardial effusion."
