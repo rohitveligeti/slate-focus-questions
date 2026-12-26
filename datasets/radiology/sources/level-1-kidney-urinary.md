@@ -1915,3 +1915,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-091
 - Image rocov2-train-023306: Hossain MR et al. (2013), CC BY, via PubMed Central (PMC3603619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603619>. Published caption: "Contrast-enhanced abdominal computed tomography (CECT) scan in axial view revealed a large, well-circumscribed mildly enhancing adrenal mass (8 × 6 × 5 cm approx.) having few internal calcifications at left suprarenal region, which had displaced left kidney sl"
+
+## rad1-2612262340ee7-020
+- Image rocov2-train-029605: De La Cruz A et al. (2021), CC BY, via PubMed Central (PMC8115194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8115194>. Published caption: "CT abdomen showing punctate left renal lower pole calcification (blue arrow)."
+
+## rad1-2612262340ee7-026
+- Image rocov2-train-007284: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "A huge anterior urethral diverticulum arising from the bulbar urethra in a 10-year-old male child. The boy had a history of a swelling at the penoscrotal region during micturition. An oblique VCUG image reveals a large ventral diverticulum (*) with a narrow ne"

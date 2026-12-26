@@ -5479,3 +5479,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-100
 - Image rocov2-train-018030: Zhang Y et al. (2014), CC BY, via PubMed Central (PMC3861473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861473>. Published caption: "Case 1. Fluoroscopy image shows a stricture (red arrow) at the fusion position of the distal common bile duct (CBD) and pancreatic duct and dilation of the CBD."
+
+## rad1-2612262340ee7-006
+- Image rocov2-train-007859: Dulger AC et al. (2012), CC BY, via PubMed Central (PMC5051125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051125>. Published caption: "Ascites apperance on CT of the abdomen."
+
+## rad1-2612262340ee7-010
+- Image rocov2-train-020235: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5045331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045331>. Published caption: "CT of the abdomen. A CT scan of the abdomen without contrast showing a 1.6-cm hypodense lesion at the inferior aspect of the right hepatic lobe."
+
+## rad1-2612262340ee7-023
+- Image rocov2-train-029120: Tazi MF et al. (2013), CC BY, via PubMed Central (PMC3645951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3645951>. Published caption: "CT image of the abdomen shows a large retroperitoneal pelvic mass."
+
+## rad1-2612262340ee7-029
+- Image rocov2-train-000405: Nyberg L et al. (2017), CC BY, via PubMed Central (PMC5470176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5470176>. Published caption: "Moderate radiological SM with a well-defined fatty mass in the jejunal mesentery without mass effect (1p), hyperattenuation of the fat (3p), lympnodes (2p), halo (2p) and a pseudocapsule (1p)"
+
+## rad1-2612262340ee7-032
+- Image rocov2-test-002229: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8782632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782632>. Published caption: "CT scan of the abdomen.Red arrow: Dilated small bowel loop, 4 cm in diameter."
+
+## rad1-2612262340ee7-039
+- Image rocov2-test-002789: Suleimanov V et al. (2022), CC BY, via PubMed Central (PMC9516664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9516664>. Published caption: "Axial view of abdominal CT shows swollen appendix with fecolith in the lumen, surrounded by an inflammatory mass (blue arrow) and a pocket of pus (red arrow)"
+
+## rad1-2612262340ee7-041
+- Image rocov2-train-025697: Butt Z et al. (2018), CC BY, via PubMed Central (PMC5882144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882144>. Published caption: "Computed tomography of the abdomen with intravenous contrast showing a large 8 cm mesenteric mass (white arrow) with surrounding stranding and poorly defined borders"
+
+## rad1-2612262340ee7-043
+- Image rocov2-train-018100: Dehuri P et al. (2021), CC BY, via PubMed Central (PMC8380040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380040>. Published caption: "Image of axial section of CECT abdomen showing gastric wall thickening in the antropyloric region (red arrow) with enlarged perigastric lymph nodes (pink star)CECT - contrast-enhanced computed tomography"
+
+## rad1-2612262340ee7-044
+- Image rocov2-train-043767: Agassi AM et al. (2021), CC BY, via PubMed Central (PMC8269378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269378>. Published caption: "Axial CT image, with both IV and PO contrast, demonstrating thickened inflammatory changes in the ascending colon (orange arrow)"
+
+## rad1-2612262340ee7-045
+- Image rocov2-test-003309: Basukala S et al. (2022), CC BY, via PubMed Central (PMC9237932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9237932>. Published caption: "Ascending colon mass with fistulous connection to the anterior abdominal wall shown as arrows."
+
+## rad1-2612262340ee7-055
+- Image rocov2-train-006415: Khan K et al. (2018), CC BY, via PubMed Central (PMC6197709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197709>. Published caption: "CT abdomen axial another view showing dilated small bowels along with mesenteric swirling; target sign (yellow arrow)."
+
+## rad1-2612262340ee7-056
+- Image rocov2-train-001313: Rankin I et al. (2013), CC BY, via PubMed Central (PMC3816040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816040>. Published caption: "CT showing hepatic portal venous gas (Case 1)."
+
+## rad1-2612262340ee7-062
+- Image rocov2-train-022802: Cresser S et al. (2019), CC BY, via PubMed Central (PMC6280599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280599>. Published caption: "Admission CT scan demonstrating thick walled caecum with pericaecal inflammation."
+
+## rad1-2612262340ee7-063
+- Image rocov2-train-039155: Soulsby R et al. (2006), CC BY, via PubMed Central (PMC1698919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1698919>. Published caption: "Barium enema study showing leakage of barium from the hepatic flexure into duodenum."
+
+## rad1-2612262340ee7-064
+- Image rocov2-train-018018: Egashira S et al. (2016), CC BY, via PubMed Central (PMC5193184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5193184>. Published caption: "MRI of the abdomen. Arrows indicate multiple, subcutaneous nodules enhanced by intravenous contrast agent"
+
+## rad1-2612262340ee7-066
+- Image rocov2-train-029101: Ho LC et al. (2012), CC BY, via PubMed Central (PMC3954362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954362>. Published caption: "Computed tomography of abdomen showing the stick traversing the liver"
+
+## rad1-2612262340ee7-069
+- Image rocov2-train-024874: Abdulelah M et al. (2021), CC BY, via PubMed Central (PMC8312991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312991>. Published caption: "Pelvic CT scan revealing rectal wall thickening."

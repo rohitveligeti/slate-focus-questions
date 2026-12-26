@@ -2812,3 +2812,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-079
 - Image rocov2-train-057368: Cantrell CK et al. (2018), CC BY, via PubMed Central (PMC6089700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089700>. Published caption: "Anteroposterior radiograph of left knee at presentation showing lysis and subsidence of tibial component"
+
+## rad1-2612262340ee7-003
+- Image rocov2-train-019315: Sin HK et al. (2021), CC BY, via PubMed Central (PMC7808806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7808806>. Published caption: "Radiograph of the right shoulder before teriparatide therapy."
+
+## rad1-2612262340ee7-008
+- Image rocov2-train-049260: Ebeling PA et al. (2019), CC BY, via PubMed Central (PMC6609309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6609309>. Published caption: "Axial plane CT imaging in the bone window setting showing the right femoral head (white arrow) penetrating the right acetabulum and right lateral wall of the rectum. CT: Computed tomography."
+
+## rad1-2612262340ee7-018
+- Image rocov2-train-043148: Stravodimou A et al. (2012), CC BY, via PubMed Central (PMC3270548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270548>. Published caption: "The positron emission tomography-computed tomography (PET-CT) shows a widespread pathological uptake of radiotracer (F-FDG), including bones, kidneys, and an intraperitoneal pelvic mass."
+
+## rad1-2612262340ee7-021
+- Image rocov2-train-049301: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Axial CT in bone density, demonstrates a lytic expansible lesion with cortical breakthrough at the left iliac bone (arrows) and a smaller one at the left sacral wing at the level of S2 (arrowhead)."
+
+## rad1-2612262340ee7-031
+- Image rocov2-train-045957: Colleti Junior J et al. (2015), CC BY, via PubMed Central (PMC4505782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4505782>. Published caption: "Pelvis X-ray showing osteolytic lesions secondary to bone resorption (red arrows)."
+
+## rad1-2612262340ee7-033
+- Image rocov2-train-044443: Xu J et al. (2010), CC BY, via PubMed Central (PMC2995789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995789>. Published caption: "Pre-operative CT scan showing a pelvis mass (M) adjacent to the femoral artery (arrow) and femoral vein (arrowhead)."
+
+## rad1-2612262340ee7-034
+- Image rocov2-valid-009439: Inchingolo AD et al. (2021), CC BY, via PubMed Central (PMC8709258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709258>. Published caption: "Pelvis radiography in 2021 with a wide pubic symphysis (red arrow)."
+
+## rad1-2612262340ee7-035
+- Image rocov2-train-055339: Kataoka M et al. (2017), CC BY, via PubMed Central (PMC5632487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5632487>. Published caption: "Arthrography of the hip. There are many loose bodies in the left hip joint (honeycomb appearance: arrow)."
+
+## rad1-2612262340ee7-042
+- Image rocov2-train-030045: Özdemir M et al. (2021), CC BY, via PubMed Central (PMC8008460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008460>. Published caption: "Full-length standing anteroposterior radiograph of both lower extremities shows genu varum deformity and precocious osteoarthritic changes in both hip, knee and ankle joints."
+
+## rad1-2612262340ee7-052
+- Image rocov2-train-031202: Ebrahimi A et al. (2007), CC BY, via PubMed Central (PMC2045672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045672>. Published caption: "Plain x ray of the pelvis revealed marked lytic and sclerotic lesions involving the right hemipelvis."

@@ -2413,3 +2413,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-040
 - Image rocov2-train-037016: Dabbous Z et al. (2021), CC BY, via PubMed Central (PMC8428511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428511>. Published caption: "Case 2. Magnetic resonance image of the pituitary gland showing a mass lesion infiltrating the pituitary stalk."
+
+## rad1-2612262340ee7-004
+- Image rocov2-train-036049: Lu XJ et al. (2021), CC BY, via PubMed Central (PMC8202617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202617>. Published caption: "DWI. Cranial MRI images revealed left hyperintensity of the hippocampus on the DWI sequence. DWI = diffusion-weighted imaging, MRI = magnetic resonance imaging."
+
+## rad1-2612262340ee7-005
+- Image rocov2-train-023204: McMillan HJ et al. (2012), CC BY, via PubMed Central (PMC3551712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3551712>. Published caption: "MRI of the brain. MRI was performed on Patient 1 at 12 years of age. T1W1 sagittal image demonstrates prominent cerebellar atrophy involving superior and middle cerebellar folia. Axial images (not shown) revealed normal subcortical and cerebellar white matter."
+
+## rad1-2612262340ee7-015
+- Image rocov2-train-011393: Wang J et al. (2013), CC BY, via PubMed Central (PMC3677012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3677012>. Published caption: "Diffusion-weighted imaging obtained until 48 hours after the onset of symptoms showed high signal intensity bilaterally in paramedian thalami."
+
+## rad1-2612262340ee7-028
+- Image rocov2-train-041152: El Euch M et al. (2019), CC BY, via PubMed Central (PMC6754828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6754828>. Published caption: "MRI of the brain showing an expansive intrasellar process of 3.7cm"
+
+## rad1-2612262340ee7-040
+- Image rocov2-train-059059: Younas A et al. (2020), CC BY, via PubMed Central (PMC7785484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7785484>. Published caption: "MRI (T1W) showing atrophic right cerebral hemisphere with dilatation of the right lateral ventricle and extra-axial cerebrospinal fluid (CSF) spaces (black arrows)"
+
+## rad1-2612262340ee7-073
+- Image rocov2-train-007778: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Cerebellar atrophy in a chronic phenytoin user. Coronal T2-weighted MRI sequence showing marked atrophy of the cerebellum, disproportionate to that observed in the rest of the brain parenchyma, in an 18-year-old patient who had been treated with phenytoin sinc"

@@ -643,3 +643,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-095
 - Image rocov2-valid-007356: Panesar H et al. (2022), CC BY, via PubMed Central (PMC9166603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166603>. Published caption: "Heterogenous mass in the pouch of Douglas"
+
+## rad1-2612262340ee7-011
+- Image rocov2-train-050954: Akpinar F et al. (2014), CC BY, via PubMed Central (PMC4129669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129669>. Published caption: "Plain pelvic X-ray showing two copper-T devices."
+
+## rad1-2612262340ee7-047
+- Image rocov2-train-035551: Jameel K et al. (2021), CC BY, via PubMed Central (PMC8118189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8118189>. Published caption: "Transabdominal ultrasound showing 6 mm single small gestational sac with yolk sac of five weeks located in anterior part of lower uterine segment at cesarean scar, myometrium between bladder wall and gestational sac absent, and empty uterine cavity shown by re"

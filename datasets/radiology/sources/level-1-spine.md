@@ -988,3 +988,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-025
 - Image rocov2-train-054935: Barrios-Anderson A et al. (2021), CC BY, via PubMed Central (PMC8059481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059481>. Published caption: "Sagittal CT myelogram demonstrating OPLL from C2-5 in the cervical spine. The arrows indicate few areas of ossification visible on the image slice.CT, computed tomography; OPLL, ossification of the posterior longitudinal ligament"
+
+## rad1-2612262340ee7-001
+- Image rocov2-valid-006353: Yeung KH et al. (2022), CC BY, via PubMed Central (PMC9275276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275276>. Published caption: "The Cobb angle measurement. Cobb angle is the vertebrae that are most tilted relative to the horizontal at upper and lower levels of each curve are measured; This scoliotic subject has a thoracic curve: upper end level = T5, apex = T7, lower end level = T11, c"
+
+## rad1-2612262340ee7-002
+- Image rocov2-train-049835: Kalagi D et al. (2019), CC BY, via PubMed Central (PMC6675969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6675969>. Published caption: "MRI of pelvis with contrast showing a large encapsulated mass located at the presacral region from S1 to S3 measures 7.5 × 6.6 × 9.7 cm in transverse, AP, and long axis respectively."

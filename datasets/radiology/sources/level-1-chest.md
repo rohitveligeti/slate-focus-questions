@@ -5491,3 +5491,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-089
 - Image rocov2-train-033028: Younes I et al. (2020), CC BY, via PubMed Central (PMC7815297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815297>. Published caption: "Chest X-ray shows bilateral infiltrates as shown by arrows"
+
+## rad1-2612262340ee7-012
+- Image rocov2-train-048728: Kubeček O et al. (2016), CC BY, via PubMed Central (PMC5000476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5000476>. Published caption: "PET/CT showing FDG-avid lesion 19 × 14 mm in the left mammary gland"
+
+## rad1-2612262340ee7-013
+- Image rocov2-test-002548: Donato UM et al. (2022), CC BY, via PubMed Central (PMC9573803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573803>. Published caption: "Chest CT findings of a 56-year-old female patient: coronal non-contrast CT section 1 cm diameter right middle lobe nodule"
+
+## rad1-2612262340ee7-014
+- Image rocov2-train-015188: Dei-Adomakoh YA et al. (2020), CC BY, via PubMed Central (PMC8042802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042802>. Published caption: "HRCT, lung window: worsening bilateral ground glass opacification with associated reticulations"
+
+## rad1-2612262340ee7-017
+- Image rocov2-valid-002292: Nakano Y et al. (2022), CC BY, via PubMed Central (PMC9428367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428367>. Published caption: "Results of chest computed tomography (day 1) showing right lower lobe infiltration"
+
+## rad1-2612262340ee7-019
+- Image rocov2-train-010078: Exposito J et al. (2019), CC BY, via PubMed Central (PMC6793595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6793595>. Published caption: "Computed tomography (CT) of the chest. Numerous enlarged lymph nodes can be seen within the mediastinum. The largest is in the sub-carinal area measuring 3.1 cm x 4.0 cm. The second largest is in the right peritracheal area measuring 2.1 cm x 2.6 cm. Enlarged "
+
+## rad1-2612262340ee7-025
+- Image rocov2-train-044117: Haberal MA et al. (2021), CC BY, via PubMed Central (PMC8420840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8420840>. Published caption: "Diffuse subcutaneous emphysema and bilateral parenchymal diffuse ground glass appearance on posteroanterior chest radiography."
+
+## rad1-2612262340ee7-030
+- Image rocov2-train-033886: Santone A et al. (2021), CC BY, via PubMed Central (PMC7917767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7917767>. Published caption: "HRCT scan of a COVID-19 patient. The image revealed a lesion in the form of “crazy paving” seen in the right lung lower lobe with peripheral distribution (yellow arrow) and ground glass opacity seen in the left lower lobe (yellow circles) peripheral and centra"
+
+## rad1-2612262340ee7-059
+- Image rocov2-train-024280: Vakde T et al. (2014), CC BY, via PubMed Central (PMC4082171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082171>. Published caption: "Post-intubation chest X-ray demonstrating diffuse bilateral alveolar infiltrates left more than right."
+
+## rad1-2612262340ee7-060
+- Image rocov2-train-014439: Taniguchi D et al. (2016), CC BY, via PubMed Central (PMC5053964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5053964>. Published caption: "CT scan showed that a fistula (thick arrow) had developed on the left side cartilage portion of the trachea. A circular stapler (thin arrow) was also found at the fistula portion"
+
+## rad1-2612262340ee7-067
+- Image rocov2-test-007143: Anand R et al. (2022), CC BY, via PubMed Central (PMC9090303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090303>. Published caption: "Continuation of CT in Figure 1, with better demonstration of extravasated oral contrast and air within the mediastinum"
+
+## rad1-2612262340ee7-071
+- Image rocov2-test-004461: Gbande P et al. (2021), CC BY, via PubMed Central (PMC8749406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749406>. Published caption: "Ultrasonography image showing a large heterogeneous echogenic mass (white star) at base of right pleura."
+
+## rad1-2612262340ee7-074
+- Image rocov2-train-012993: Jayakrishnan B et al. (2021), CC BY, via PubMed Central (PMC8051218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051218>. Published caption: "CT pulmonary angiogram axial lung window demonstrating a well-defined right lung lateral opacity (White arrow head)"
+
+## rad1-2612262340ee7-075
+- Image rocov2-test-000391: Garcia-Carretero R et al. (2021), CC BY, via PubMed Central (PMC8654078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654078>. Published caption: "Chest X-ray. A plain chest X-ray showing a solitary pulmonary nodule 2 cm in diameter (arrow) in the right mid-lung"

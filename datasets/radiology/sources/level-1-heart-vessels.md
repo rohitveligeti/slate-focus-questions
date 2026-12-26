@@ -3715,3 +3715,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-099
 - Image rocov2-test-004170: Frost JP et al. (2021), CC BY, via PubMed Central (PMC8522136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8522136>. Published caption: "Fluoroscopic image with contrast injection (during procedure)Contrast injection into the hepatic arterial vasculature demonstrating vasospasm of the hepatic arterial vessels (black arrows). This is caused by vasopressor support given to the patient whilst unde"
+
+## rad1-2612262340ee7-024
+- Image rocov2-test-002708: Saleh M et al. (2022), CC BY, via PubMed Central (PMC9038985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038985>. Published caption: "Four-chamber MRI SSFP cine in a patient post-TOF repair. There is significant right ventricular hypertrophy and dilatation (red asterisk). The interventricular septum is also shifted towards the left ventricle (yellow arrow)"
+
+## rad1-2612262340ee7-027
+- Image rocov2-train-010667: Koester S et al. (2016), CC BY, via PubMed Central (PMC4781933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781933>. Published caption: "CT-scan showing enlarged pulmonary artery (red arrow)."
+
+## rad1-2612262340ee7-036
+- Image rocov2-train-053896: Corno AF et al. (2013), CC BY, via PubMed Central (PMC3860890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860890>. Published caption: "CT angiography scan showing the continuation of the interrupted inferior vena cava into the azygos vein with a narrow connection (arrow) in a patient with hypoplastic right ventricle. AV, azygos vein; IVC, inferior vena cava; LV, left ventricle; RV, right vent"
+
+## rad1-2612262340ee7-038
+- Image rocov2-train-049684: Abdelazeem B et al. (2021), CC BY, via PubMed Central (PMC8047735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047735>. Published caption: "Transthoracic echocardiogram revealed biatrial enlargement."
+
+## rad1-2612262340ee7-049
+- Image rocov2-train-023495: Nazir MS et al. (2021), CC BY, via PubMed Central (PMC8387804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8387804>. Published caption: "Computed Tomography Coronary Angiography Axial Multiplanar Reformat of the Right Coronary ArteryComputed tomography coronary angiography demonstrates the slitlike, proximal intramural course of the right coronary artery, with an acute take-off (arrow)"
+
+## rad1-2612262340ee7-050
+- Image rocov2-test-004333: Alhasan F et al. (2022), CC BY, via PubMed Central (PMC9350931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9350931>. Published caption: "Dilation of Right VentricleDilated right ventricle (RV) on computed tomography scan. RV:left ventricle (LV) >1, consistent with RV strain."
+
+## rad1-2612262340ee7-051
+- Image rocov2-train-057515: Xiao M et al. (2021), CC BY, via PubMed Central (PMC7870212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870212>. Published caption: "Filling defect observed in the inferior vena cava (↑)."
+
+## rad1-2612262340ee7-053
+- Image rocov2-train-044449: Tzimas P et al. (2011), CC BY, via PubMed Central (PMC3034930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3034930>. Published caption: "TEE image showing a very large echogenic mass in the right atrium."
+
+## rad1-2612262340ee7-054
+- Image rocov2-train-019946: Lau JT et al. (2017), CC BY, via PubMed Central (PMC5965176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965176>. Published caption: "CTA sagittal view showing “carotid string sign” (yellow arrow) referring to the thin string of intravenous contrast material distal to the stenotic focus in the internal carotid artery."
+
+## rad1-2612262340ee7-057
+- Image rocov2-train-029700: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Pneumopericardium. A thin line of air is appreciated between the pericardium layers (arrow). Bilateral parenchymal contusions were also present."
+
+## rad1-2612262340ee7-065
+- Image rocov2-train-031438: Porsche R et al. (2021), CC BY, via PubMed Central (PMC7981662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981662>. Published caption: "Exemplary transversal image from contrast medium enhanced thoracic computed tomography; large ventricular septal defect with shunt between the left and right ventricular outflow tract indicated by red arrows"
+
+## rad1-2612262340ee7-068
+- Image rocov2-train-024425: Roten R et al. (2017), CC BY, via PubMed Central (PMC5965186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965186>. Published caption: "Computed tomography of the chest with contrast-filled aortoesophageal fistula (arrow)."
+
+## rad1-2612262340ee7-070
+- Image rocov2-train-022980: Grapow MT et al. (2011), CC BY, via PubMed Central (PMC3110114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3110114>. Published caption: "Initial CT-scan showing the ascending (red arrow) and descending aorta (green arrow). The ascending aorta appears to be significantly more dilated as it should be."
+
+## rad1-2612262340ee7-072
+- Image rocov2-train-010357: Tahir H et al. (2015), CC BY, via PubMed Central (PMC4352732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352732>. Published caption: "Echocardiogram showing dilated LV and EF of 10%."

@@ -1759,3 +1759,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-097
 - Image rocov2-train-031883: Aldasouqi S et al. (2009), CC BY, via PubMed Central (PMC2841467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841467>. Published caption: "Ultrasound of the thyroid showing an intense vascularity on color Doppler that is consistent with an “inferno”."
+
+## rad1-2612262340ee7-007
+- Image rocov2-train-020009: Root R et al. (2017), CC BY, via PubMed Central (PMC5965234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965234>. Published caption: "Coronal computed tomography of the brain without contrast demonstrating bilateral air tracking into the subcutaneous temporal tissue (arrows)."
+
+## rad1-2612262340ee7-009
+- Image rocov2-train-023568: Alromaih SR et al. (2021), CC BY, via PubMed Central (PMC8272891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272891>. Published caption: "Coronal section of bone-window CT showing an expansile mass of 1.7 × 3.7 × 3.0 cm with central calcification and egg-shell border. The mass is obstructing the left nasal airway and causing compression over the septum."
+
+## rad1-2612262340ee7-016
+- Image rocov2-train-002449: Alonso-Ezpeleta O et al. (2014), CC BY, via PubMed Central (PMC4002354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4002354>. Published caption: "Panoramic radiograph revealing the presence of radiopaque material (endodontic sealer) within the mandibular canal. Tooth 45 has been extracted."
+
+## rad1-2612262340ee7-022
+- Image rocov2-test-006682: Rossi NA et al. (2022), CC BY, via PubMed Central (PMC9458503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458503>. Published caption: "Computed tomographic (CT) neck with contrast. Coronal view showing the exophytic mass (red arrow) extending medially towards the uvula within the oropharynx"
+
+## rad1-2612262340ee7-037
+- Image rocov2-train-027125: Mohanty N et al. (2013), CC BY, via PubMed Central (PMC3686074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3686074>. Published caption: "Lateral oblique projection of the body of the mandible showing a multilocular radiolucency, extending from first premolar to the angle of the mandible."
+
+## rad1-2612262340ee7-046
+- Image rocov2-train-055599: Canine C et al. (2017), CC BY, via PubMed Central (PMC5965239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965239>. Published caption: "Axial computed tomography of the mastoid shows near complete opacifications of bilateral mastoid air cells with coalescence and erosions (blue arrows). Fluid is seen surrounding the ossicles of the left middle ear (red arrow)."
+
+## rad1-2612262340ee7-048
+- Image rocov2-test-007945: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Axial CT acquisition reconstructed with soft tissues algorithm showing a left retinal detachment. Evidence of folded membranes with hyperdense fluid in the subretinal space (white arrows). The detachment converges posteriorly on the optic disc (asterisk)"
+
+## rad1-2612262340ee7-058
+- Image rocov2-valid-004122: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8794462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794462>. Published caption: "Computed tomography axial view of the head demonstrates extensive emphysema in almost all of the compartments of the visualized neck (white arrows). We also saw bilateral intra-orbital emphysema."
+
+## rad1-2612262340ee7-061
+- Image rocov2-train-037352: Mufeed A et al. (2014), CC BY, via PubMed Central (PMC4339576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4339576>. Published caption: "Radiograph showing presence of multiple radiopaque masses and retained permanent incisor"
