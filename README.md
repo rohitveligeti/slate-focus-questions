@@ -28,6 +28,13 @@ Question datasets for the Slate Focus app. The app reads `catalog.json`, shows t
 
 The files are public, so the app needs no GitHub token. Never put one in the app. GitHub limits heavy traffic, so move the files to a CDN before the app has many users.
 
+### Images and new questions
+
+- A pack with images has `imagesPath` in the catalog. A question's image is `<raw base>/<imagesPath><imageName>.jpg`. Always show `imageCredit`.
+- `imageCount` and `imageBytes` give the download size to show the user.
+- The `radiology` dataset grows through the day. When a pack's `version` rises above the saved one, download the pack JSON again, check `sha256`, and fetch only the images the device does not have. Question ids never change, so keep the user's answer history by id.
+- `automation/` holds the instructions and tools that make these questions. Images already used are listed in `automation/used.json`.
+
 ## Add a dataset
 
 1. Create `datasets/<id>/` with `dataset.json`, `retired.json` (`[]`), `SOURCES.md`, `LICENSE` and `packs/`.

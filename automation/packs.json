@@ -1,0 +1,12 @@
+{
+ "chest-xray": {"name": "Chest X-ray", "weight": 14, "sections": ["x-ray/chest", "x-ray/heart"]},
+ "chest-ct": {"name": "Chest CT", "weight": 11, "sections": ["ct/chest", "ct/heart"]},
+ "abdomen": {"name": "Abdomen", "weight": 18, "sections": ["ct/abdomen", "x-ray/abdomen", "mri/abdomen"]},
+ "kidney-urinary": {"name": "Kidney and Urinary", "weight": 7, "sections": ["ct/kidney-and-urinary", "x-ray/kidney-and-urinary", "mri/kidney-and-urinary"]},
+ "brain": {"name": "Brain and Head", "weight": 17, "sections": ["mri/brain-and-head", "ct/brain-and-head"]},
+ "spine": {"name": "Spine", "weight": 7, "sections": ["mri/spine", "x-ray/spine", "ct/spine"]},
+ "bones-joints": {"name": "Bones and Joints", "weight": 15, "sections": ["x-ray/bones-and-joints", "mri/bones-and-joints", "ct/bones-and-joints"]},
+ "ultrasound": {"name": "Ultrasound", "weight": 13, "sections": ["ultrasound/abdomen", "ultrasound/heart", "ultrasound/kidney-and-urinary", "ultrasound/pregnancy-and-pelvis-female", "ultrasound/neck-and-face"]},
+ "neck-face": {"name": "Neck and Face", "weight": 4, "sections": ["ct/neck-and-face", "mri/neck-and-face"]},
+ "vessels-ir": {"name": "Vessels and IR", "weight": 8, "sections": ["angiography/blood-vessels", "angiography/abdomen", "angiography/brain-and-head", "ct/blood-vessels"]}
+}

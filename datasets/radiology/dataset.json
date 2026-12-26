@@ -1,0 +1,19 @@
+{
+  "id": "radiology",
+  "name": "Radiology Images",
+  "description": "Two-step board-style questions on real scans, made by AI and checked by a second AI. New questions are added through the day.",
+  "version": "1.0.0",
+  "license": "Images: CC BY (credit on each question). Question text: no license granted yet.",
+  "attribution": "Images from open-access articles in PubMed Central, through ROCOv2 (Rückert et al. 2024).",
+  "sourceURL": "https://doi.org/10.1038/s41597-024-03496-6",
+  "factChecked": false,
+  "releaseStatus": "beta",
+  "packs": [
+    {
+      "id": "chest-xray",
+      "name": "Chest X-ray",
+      "version": 1,
+      "recommended": true
+    }
+  ]
+}

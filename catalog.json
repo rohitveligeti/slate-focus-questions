@@ -21,7 +21,10 @@
           "path": "datasets/medmcqa/packs/medicine.json",
           "questionCount": 5987,
           "bytes": 4092105,
-          "sha256": "5a2917abcd7f2c3d7a2be702caff2d853cb20d44957a7605affb3b6f840bfb39"
+          "sha256": "5a2917abcd7f2c3d7a2be702caff2d853cb20d44957a7605affb3b6f840bfb39",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "surgery",
@@ -31,7 +34,10 @@
           "path": "datasets/medmcqa/packs/surgery.json",
           "questionCount": 5695,
           "bytes": 3782094,
-          "sha256": "7ce1236c7ee01585f4345e1290410e6f189bfa22dd19f4d7e5243765b25ad1c7"
+          "sha256": "7ce1236c7ee01585f4345e1290410e6f189bfa22dd19f4d7e5243765b25ad1c7",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "anatomy",
@@ -41,7 +47,10 @@
           "path": "datasets/medmcqa/packs/anatomy.json",
           "questionCount": 5688,
           "bytes": 3553579,
-          "sha256": "a049609b3a77b4aa31511162bb0664f1683965d8cc8481c690c5f4b5fd8db3df"
+          "sha256": "a049609b3a77b4aa31511162bb0664f1683965d8cc8481c690c5f4b5fd8db3df",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "pathology",
@@ -51,7 +60,10 @@
           "path": "datasets/medmcqa/packs/pathology.json",
           "questionCount": 5236,
           "bytes": 3603815,
-          "sha256": "58e942aa97cf38a06496479e9002705f261b3c42333d76b774aa4943d96aad68"
+          "sha256": "58e942aa97cf38a06496479e9002705f261b3c42333d76b774aa4943d96aad68",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "pharmacology",
@@ -61,7 +73,10 @@
           "path": "datasets/medmcqa/packs/pharmacology.json",
           "questionCount": 4820,
           "bytes": 2930847,
-          "sha256": "5e992f5e6bb8dab6efaf7c39440d20be6fe7c7e8b36604a866f9c6b0bf147d7b"
+          "sha256": "5e992f5e6bb8dab6efaf7c39440d20be6fe7c7e8b36604a866f9c6b0bf147d7b",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "microbiology",
@@ -71,7 +86,10 @@
           "path": "datasets/medmcqa/packs/microbiology.json",
           "questionCount": 4081,
           "bytes": 2648289,
-          "sha256": "8db28028c88f56301433a21e367a8e5fb78996693ae121bab6bc98ea17efa7b8"
+          "sha256": "8db28028c88f56301433a21e367a8e5fb78996693ae121bab6bc98ea17efa7b8",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "physiology",
@@ -81,7 +99,10 @@
           "path": "datasets/medmcqa/packs/physiology.json",
           "questionCount": 4070,
           "bytes": 2552098,
-          "sha256": "65cd4e14379b24439e0c0d49da2d3ca2d136e6dc53458f981ab470ff9e1e1f34"
+          "sha256": "65cd4e14379b24439e0c0d49da2d3ca2d136e6dc53458f981ab470ff9e1e1f34",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "biochemistry",
@@ -91,7 +112,10 @@
           "path": "datasets/medmcqa/packs/biochemistry.json",
           "questionCount": 3905,
           "bytes": 2497831,
-          "sha256": "818676aded162029a831e23d360af1ab413cf531a98b6b757aa9cc70fe47742b"
+          "sha256": "818676aded162029a831e23d360af1ab413cf531a98b6b757aa9cc70fe47742b",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "gynaecology-obstetrics",
@@ -101,7 +125,10 @@
           "path": "datasets/medmcqa/packs/gynaecology-obstetrics.json",
           "questionCount": 3861,
           "bytes": 2674826,
-          "sha256": "50836a739fe96d3afa608d728c183dd2fcf44a3d2b0b868f5ceafa75a9e97d50"
+          "sha256": "50836a739fe96d3afa608d728c183dd2fcf44a3d2b0b868f5ceafa75a9e97d50",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "social-preventive-medicine",
@@ -111,7 +138,10 @@
           "path": "datasets/medmcqa/packs/social-preventive-medicine.json",
           "questionCount": 3703,
           "bytes": 2355834,
-          "sha256": "e2c746b9c5bb646d4984455323a6ee99aeb6e35cab7e00bfef53aa7ab54e4d9a"
+          "sha256": "e2c746b9c5bb646d4984455323a6ee99aeb6e35cab7e00bfef53aa7ab54e4d9a",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "pediatrics",
@@ -121,7 +151,10 @@
           "path": "datasets/medmcqa/packs/pediatrics.json",
           "questionCount": 3134,
           "bytes": 2043643,
-          "sha256": "9cb223e7a1a82429cfe079286296cc74400eb4fc4ad2678842961c447a61400b"
+          "sha256": "9cb223e7a1a82429cfe079286296cc74400eb4fc4ad2678842961c447a61400b",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "ophthalmology",
@@ -131,7 +164,10 @@
           "path": "datasets/medmcqa/packs/ophthalmology.json",
           "questionCount": 2379,
           "bytes": 1542919,
-          "sha256": "5a5c9fb79849dc853276113b299d6a391ceae6920270457966f6aeaeafd26b01"
+          "sha256": "5a5c9fb79849dc853276113b299d6a391ceae6920270457966f6aeaeafd26b01",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "ent",
@@ -141,7 +177,10 @@
           "path": "datasets/medmcqa/packs/ent.json",
           "questionCount": 1973,
           "bytes": 1213898,
-          "sha256": "360e4c3e908e052f1e137d11ec3f11003764a2e00fbe967df5654152f04bcd2d"
+          "sha256": "360e4c3e908e052f1e137d11ec3f11003764a2e00fbe967df5654152f04bcd2d",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "dental",
@@ -151,7 +190,10 @@
           "path": "datasets/medmcqa/packs/dental.json",
           "questionCount": 1844,
           "bytes": 1117638,
-          "sha256": "50574f369dbc1df5662c68c52ac4bf593f22c08beef4e2580f120e26b41085d7"
+          "sha256": "50574f369dbc1df5662c68c52ac4bf593f22c08beef4e2580f120e26b41085d7",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "forensic-medicine",
@@ -161,7 +203,10 @@
           "path": "datasets/medmcqa/packs/forensic-medicine.json",
           "questionCount": 1735,
           "bytes": 1087243,
-          "sha256": "150ae795e80e765d6b5497f8d5c1c39444e9e2c379c2c53c2e2c841331a663d7"
+          "sha256": "150ae795e80e765d6b5497f8d5c1c39444e9e2c379c2c53c2e2c841331a663d7",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "radiology",
@@ -171,7 +216,10 @@
           "path": "datasets/medmcqa/packs/radiology.json",
           "questionCount": 1545,
           "bytes": 930838,
-          "sha256": "0411d3a20f591ce855e71c351abeeecef310faedf93ba71a058f7bd7680e3e82"
+          "sha256": "0411d3a20f591ce855e71c351abeeecef310faedf93ba71a058f7bd7680e3e82",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "psychiatry",
@@ -181,7 +229,10 @@
           "path": "datasets/medmcqa/packs/psychiatry.json",
           "questionCount": 1556,
           "bytes": 1016969,
-          "sha256": "a4c1651b8dc5b3faf70b88721ca7fff2b7a4fb575ca57f5622633438d3041838"
+          "sha256": "a4c1651b8dc5b3faf70b88721ca7fff2b7a4fb575ca57f5622633438d3041838",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "orthopaedics",
@@ -191,7 +242,10 @@
           "path": "datasets/medmcqa/packs/orthopaedics.json",
           "questionCount": 1245,
           "bytes": 825134,
-          "sha256": "7bd4896fd6ee2689b6348cea7591628af90abb4b5f612c4f3d42f9db6995275b"
+          "sha256": "7bd4896fd6ee2689b6348cea7591628af90abb4b5f612c4f3d42f9db6995275b",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "anaesthesia",
@@ -201,7 +255,10 @@
           "path": "datasets/medmcqa/packs/anaesthesia.json",
           "questionCount": 1202,
           "bytes": 773131,
-          "sha256": "df430f9baf8914a07674d7342af0eb3b68a4acd7c6b35a53da769cc3903f8267"
+          "sha256": "df430f9baf8914a07674d7342af0eb3b68a4acd7c6b35a53da769cc3903f8267",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "mixed",
@@ -211,7 +268,10 @@
           "path": "datasets/medmcqa/packs/mixed.json",
           "questionCount": 1149,
           "bytes": 781745,
-          "sha256": "a447fde5e1d4ddab8618b13f8fa4e40eedbf6f0a1d66c6d25b47251b76df2804"
+          "sha256": "a447fde5e1d4ddab8618b13f8fa4e40eedbf6f0a1d66c6d25b47251b76df2804",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
         },
         {
           "id": "skin",
@@ -221,7 +281,37 @@
           "path": "datasets/medmcqa/packs/skin.json",
           "questionCount": 617,
           "bytes": 424141,
-          "sha256": "99fbd94403d5537d9531ae8899279cb030a33a3256431730175bb02ef84ae302"
+          "sha256": "99fbd94403d5537d9531ae8899279cb030a33a3256431730175bb02ef84ae302",
+          "imageCount": 0,
+          "imageBytes": 0,
+          "imagesPath": null
+        }
+      ]
+    },
+    {
+      "id": "radiology",
+      "name": "Radiology Images",
+      "description": "Two-step board-style questions on real scans, made by AI and checked by a second AI. New questions are added through the day.",
+      "version": "1.0.0",
+      "license": "Images: CC BY (credit on each question). Question text: no license granted yet.",
+      "attribution": "Images from open-access articles in PubMed Central, through ROCOv2 (Rückert et al. 2024).",
+      "sourceURL": "https://doi.org/10.1038/s41597-024-03496-6",
+      "factChecked": false,
+      "releaseStatus": "beta",
+      "questionCount": 3,
+      "packs": [
+        {
+          "id": "chest-xray",
+          "name": "Chest X-ray",
+          "version": 1,
+          "recommended": true,
+          "path": "datasets/radiology/packs/chest-xray.json",
+          "questionCount": 3,
+          "bytes": 4000,
+          "sha256": "26734b647011076db7db7fe9f60f4741f775b20710094c1bbd208d86e204b41b",
+          "imageCount": 3,
+          "imageBytes": 216776,
+          "imagesPath": "datasets/radiology/images/"
         }
       ]
     }

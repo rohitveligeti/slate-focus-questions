@@ -1,0 +1,23 @@
+{
+"rocov2-test-000943": {"status": "rejected", "article": "PMC8600159"},
+"rocov2-test-001031": {"status": "rejected", "article": "PMC8918236"},
+"rocov2-test-004316": {"status": "rejected", "article": "PMC9132562"},
+"rocov2-test-004853": {"status": "used", "article": "PMC9216224", "question": "rad-26122614-cxr-01"},
+"rocov2-test-006607": {"status": "rejected", "article": "PMC8958113"},
+"rocov2-test-007131": {"status": "rejected", "article": "PMC8865986"},
+"rocov2-train-001039": {"status": "rejected", "article": "PMC2954374"},
+"rocov2-train-009818": {"status": "rejected", "article": "PMC7656189"},
+"rocov2-train-012045": {"status": "rejected", "article": "PMC5410121"},
+"rocov2-train-025695": {"status": "rejected", "article": "PMC8384384"},
+"rocov2-train-029031": {"status": "rejected", "article": "PMC2813113"},
+"rocov2-train-033810": {"status": "used", "article": "PMC4020557", "question": "rad-26122614-cxr-06"},
+"rocov2-train-038004": {"status": "used", "article": "PMC6024161", "question": "rad-26122614-cxr-04"},
+"rocov2-train-039496": {"status": "rejected", "article": "PMC8043257"},
+"rocov2-train-039933": {"status": "rejected", "article": "PMC6174791"},
+"rocov2-train-053385": {"status": "rejected", "article": "PMC7436537"},
+"rocov2-train-058779": {"status": "rejected", "article": "PMC7847404"},
+"rocov2-valid-000031": {"status": "rejected", "article": "PMC9482422"},
+"rocov2-valid-002441": {"status": "rejected", "article": "PMC8959281"},
+"rocov2-valid-004742": {"status": "rejected", "article": "PMC8770969"},
+"rocov2-valid-007814": {"status": "rejected", "article": "PMC8638927"}
+}

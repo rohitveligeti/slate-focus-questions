@@ -35,8 +35,11 @@ for info in sorted((ROOT / "datasets").glob("*/dataset.json")):
             if q.get("id") in retired: errors.append(f"{q['id']} is retired but still in {path.name}")
             if q.get("imageName") and not (folder / "images" / f"{q['imageName']}.jpg").exists():
                 errors.append(f"{q['id']}: missing image")
+        images = [folder / "images" / f"{q['imageName']}.jpg" for q in questions if q.get("imageName")]
         packs.append({**p, "path": path.relative_to(ROOT).as_posix(), "questionCount": len(questions),
-                      "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()})
+                      "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(), "imageCount": len(images),
+                      "imageBytes": sum(i.stat().st_size for i in images if i.exists()),
+                      "imagesPath": f"datasets/{d['id']}/images/" if images else None})
     datasets.append({**{k: v for k, v in d.items() if k != "packs"},
                      "questionCount": sum(p["questionCount"] for p in packs), "packs": packs})
 
