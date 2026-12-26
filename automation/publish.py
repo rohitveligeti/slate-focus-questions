@@ -43,4 +43,5 @@ for i in (rej.read_text("utf-8").split() if rej.exists() else []):
     if i in cand and i not in used: used[i] = {"status": "rejected", "article": cand[i]["article"]}
 (ROOT / "automation" / "used.json").write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in sorted(used.items())) + "\n}\n", "utf-8")
 (DS / "dataset.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", "utf-8")
+(DS / "image-sizes.json").write_text(json.dumps({**json.loads((DS / "image-sizes.json").read_text("utf-8")), **{p.stem: p.stat().st_size for p in (DS / "images").glob("*.jpg")}}, indent=0, sort_keys=True) + "\n", "utf-8")
 print("added", sum(added.values()), added); sys.exit(subprocess.call([sys.executable, str(ROOT / "scripts" / "build.py")]))

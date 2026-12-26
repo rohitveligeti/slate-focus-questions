@@ -17,8 +17,10 @@ NORMAL = re.compile(r"^(?:a )?normal (?:[\w-]+ ){0,4}(?:x-?ray|radiograph|ct|mri
 def main():
     ap = argparse.ArgumentParser(description=__doc__); ap.add_argument("--out", required=True); ap.add_argument("--n", type=int, default=160); ap.add_argument("--pack")
     a = ap.parse_args(); out = pathlib.Path(a.out); (out / "images").mkdir(parents=True, exist_ok=True); (out / "sheets").mkdir(exist_ok=True)
-    used = json.loads((ROOT / "automation" / "used.json").read_text("utf-8")); run = datetime.datetime.now(datetime.timezone.utc).strftime("%y%m%d%H"); rnd = random.Random(run)
-    arts = {v["article"] for v in used.values() if v.get("status") == "used"}
+    used = json.loads((ROOT / "automation" / "used.json").read_text("utf-8"))
+    for f in (ROOT / "automation" / "ledger").glob("*.json"): used.update(json.loads(f.read_text("utf-8"))["images"])
+    run = datetime.datetime.now(datetime.timezone.utc).strftime("%y%m%d%H"); rnd = random.Random(run)
+    arts = {v.get("article") for v in used.values() if v.get("status") == "used"}
     names = [a.pack] if a.pack else list(PACKS); total = sum(PACKS[p]["weight"] for p in names); picked = []
     for p in names:
         rows = []
