@@ -208,3 +208,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262017f26-021
 - Image rocov2-train-040506: Munoz JL et al. (2018), CC BY, via PubMed Central (PMC6129320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129320>. Published caption: "Transvaginal ultrasound: ultrasound imaging of viable cervical ectopic pregnancy. The fetus and placenta appear to be inferior or distal to the internal cervical os. The external os had about 1 cm of functional length."
+
+## rad1-2612262020e1a-046
+- Image rocov2-test-009616: Jabi R et al. (2021), CC BY, via PubMed Central (PMC8654626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654626>. Published caption: "transversal cut:MRI show strangulation of a pregnant uterus through an orifice of 6 cm, resulting in a strangulated hernia of a pregnant uterus at the umbilical level, with."
+
+## rad1-2612262020e1a-049
+- Image rocov2-train-022100: Recker F et al. (2021), CC BY, via PubMed Central (PMC7985120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7985120>. Published caption: "Fetus with cystic hygroma and measurement of the crown–rump length in the first trimester (TA view)"
+
+## rad1-2612262020e1a-075
+- Image rocov2-train-012076: Topal U et al. (2018), CC BY, via PubMed Central (PMC6197703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197703>. Published caption: "Cyst of the Canal of Nuck of Ultrasonography view."

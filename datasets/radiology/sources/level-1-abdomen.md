@@ -2209,3 +2209,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-066
 - Image rocov2-train-057651: Choi PW (2017), CC BY, via PubMed Central (PMC5516733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516733>. Published caption: "Axial CT image shows distended proximal bowel loop and collapsed distal loop (white arrow) at a transition zone (black arrow) between the uterus (asterisk) and the rectum (star)."
+
+## rad1-2612262020e1a-004
+- Image rocov2-train-024160: Pasquali M et al. (2017), CC BY, via PubMed Central (PMC6159176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159176>. Published caption: "CT scan (coronal multiplanar reformatted, abdominal window): Massive pneumatosis of small bowel and gastric walls, voluminous portomesenteric venous gas and mild fat stranding between loops of bowel."
+
+## rad1-2612262020e1a-012
+- Image rocov2-train-032375: Issa H et al. (2010), CC BY, via PubMed Central (PMC5139833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139833>. Published caption: "Percutaneous cholangiogram showing gallstones and common bile duct stones."
+
+## rad1-2612262020e1a-024
+- Image rocov2-train-053473: Kao YK et al. (2020), CC BY, via PubMed Central (PMC7478680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478680>. Published caption: "Axial section of computed tomography demonstrates duplicated layers of the bowel forming concentric rings, also called target sign. I = intussusception."
+
+## rad1-2612262020e1a-025
+- Image rocov2-train-043975: Mizouni A et al. (2020), CC BY, via PubMed Central (PMC7498729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7498729>. Published caption: "ERCP showing intra and extra ductal dilatation secondary to an occluding stone in the CBD formed around surgical clip (white arrow)."
+
+## rad1-2612262020e1a-030
+- Image rocov2-valid-007739: Symeonidis D et al. (2022), CC BY, via PubMed Central (PMC9439879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439879>. Published caption: "Computed tomography scan image showing acute necrotizing pancreatitis involving the body and tail of the pancreas (green arrow), with acute peripancreatic fluid collections (white arrow)."
+
+## rad1-2612262020e1a-031
+- Image rocov2-valid-008181: Chang CY et al. (2022), CC BY, via PubMed Central (PMC8909445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909445>. Published caption: "Computed tomography of the abdomen showing a large non-enhancing hypodense liver lesion, suggestive of a liver abscess."
+
+## rad1-2612262020e1a-032
+- Image rocov2-train-004151: White-Gittens IC et al. (2017), CC BY, via PubMed Central (PMC5768316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5768316>. Published caption: "Abdominal computed tomography, axial plane. Left inguinal hernia with narrow neck (arrow) contains dilated small bowel loops. Infiltration of fat, engorgement of herniated vessels and fluid are also noted."
+
+## rad1-2612262020e1a-033
+- Image rocov2-train-008857: Kelly MD et al. (2008), CC BY, via PubMed Central (PMC2244600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2244600>. Published caption: "Contrast enema showing abrupt cut off in the ascending colon due to caecal volvulus."
+
+## rad1-2612262020e1a-045
+- Image rocov2-test-000290: Zdrojewska M et al. (2022), CC BY, via PubMed Central (PMC9230179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230179>. Published caption: "Adrenal cortical adenoma. Abdomen CT, transverse cross-section."
+
+## rad1-2612262020e1a-052
+- Image rocov2-test-009407: Abidoye O et al. (2022), CC BY, via PubMed Central (PMC9328752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328752>. Published caption: "Computed tomography (CT) of the abdomen, with axial view showing (green arrow) splenomegaly"
+
+## rad1-2612262020e1a-057
+- Image rocov2-train-046810: Brady AP (2017), CC BY, via PubMed Central (PMC5265198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265198>. Published caption: "Hypervascular pancreatic metastasis from renal cell carcinoma (arrow), not reported on CT; lung and mediastinal nodal metastases identified and reported (satisfaction of search error)"
+
+## rad1-2612262020e1a-059
+- Image rocov2-test-000337: Udaka T et al. (2022), CC BY, via PubMed Central (PMC8825247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8825247>. Published caption: "(Case 1) Contrast-enhanced computed tomography showed a heterogeneous tumor in the second portion of the duodenum (arrow)."
+
+## rad1-2612262020e1a-060
+- Image rocov2-train-031554: Nabais C et al. (2013), CC BY, via PubMed Central (PMC3660164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3660164>. Published caption: "Computed tomography image (coronal view) showing a cholecystoduodenal fistula (arrow)."
+
+## rad1-2612262020e1a-061
+- Image rocov2-train-047640: Priya H et al. (2013), CC BY, via PubMed Central (PMC3599389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599389>. Published caption: "Superselective catheterization of the cystic artery showed extravasation of dye into a sac like structure which was thought to be a pseudoaneurysm."
+
+## rad1-2612262020e1a-062
+- Image rocov2-train-052420: Eastment J et al. (2018), CC BY, via PubMed Central (PMC6240701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6240701>. Published caption: "A transverse plane view of the patient’s abdomino-pelvic commuted tomography scan. The parastomal hernia sac is to the right of midline and contains the distal stomach. The parastomal hernia defect measured 43 mm."
+
+## rad1-2612262020e1a-065
+- Image rocov2-train-051371: Narala B et al. (2021), CC BY, via PubMed Central (PMC8191687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8191687>. Published caption: "CT abdomen/pelvis with contrast exhibiting mild pancreatitis with hepatic steatosis."
+
+## rad1-2612262020e1a-074
+- Image rocov2-train-034535: Kaynak C et al. (2021), CC BY, via PubMed Central (PMC7959875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7959875>. Published caption: "Abdomen computed tomography image: intraparenchymal hemorrhage-hematoma area in the left liver lobe with heterogeneous character around 8 cm (white arrows)"
+
+## rad1-2612262020e1a-077
+- Image rocov2-train-051410: Araki A et al. (2012), CC BY, via PubMed Central (PMC3492030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492030>. Published caption: "Abdominal computed tomography. Abdominal computed tomography showed a 3.0-cm low-density tumor in the ileum, suggesting a diagnosis of intestinal lipoma."
+
+## rad1-2612262020e1a-083
+- Image rocov2-train-013070: Windsor TA et al. (2018), CC BY, via PubMed Central (PMC6075479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075479>. Published caption: "Example of the “target” sign (arrow) of intussusception as seen on the patient’s computed tomography."
+
+## rad1-2612262020e1a-086
+- Image rocov2-train-038235: Lubikowski J et al. (2019), CC BY, via PubMed Central (PMC6833182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6833182>. Published caption: "Computed tomography (CT) scan showing right liver lobe ischemia and abscess 2 months following laparoscopic cholecystectomy with combined bile duct and right hepatic artery injury"
+
+## rad1-2612262020e1a-087
+- Image rocov2-valid-005738: Daoud S et al. (2021), CC BY, via PubMed Central (PMC8723771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723771>. Published caption: "CT scan demonstrating splenomegaly (white arrow)"
+
+## rad1-2612262020e1a-091
+- Image rocov2-test-001307: Teixeira H et al. (2022), CC BY, via PubMed Central (PMC8985450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8985450>. Published caption: "CT scan of the abdomen. Axial plane showing an ileo-colic intussusception with the classic ‘bulls-eye’ appearance (arrow)."
+
+## rad1-2612262020e1a-094
+- Image rocov2-train-016967: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4502316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4502316>. Published caption: "CT abdomen/pelvis demonstrating multiple abscesses in the liver with air fluid levels."
+
+## rad1-2612262020e1a-095
+- Image rocov2-train-052412: Meir E et al. (2020), CC BY, via PubMed Central (PMC7501666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7501666>. Published caption: "Initial presentation with a huge mass that occupies the whole colonic lumen and causes a colocolic intussusception (arrow)"
+
+## rad1-2612262020e1a-098
+- Image rocov2-train-053190: Wong L et al. (2020), CC BY, via PubMed Central (PMC7610031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7610031>. Published caption: "Intussusception seen on CT."

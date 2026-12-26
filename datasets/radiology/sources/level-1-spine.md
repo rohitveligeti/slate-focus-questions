@@ -364,3 +364,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-049
 - Image rocov2-train-056873: Ravago MA et al. (2021), CC BY, via PubMed Central (PMC8412849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412849>. Published caption: "Coronal reformatted view shows fracture through T9 vertebral body (arrowhead) with small air bubbles (arrow) in the left paraspinal region."
+
+## rad1-2612262020e1a-054
+- Image rocov2-train-022904: Ozaki A et al. (2016), CC BY, via PubMed Central (PMC4902418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4902418>. Published caption: "An x-ray showing L-1 compression fracture of the patient (arrow)."
+
+## rad1-2612262020e1a-076
+- Image rocov2-train-005951: Masteller MA et al. (2012), CC BY, via PubMed Central (PMC3437616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437616>. Published caption: "CT of case report 1 showing location of thoracic fracture."

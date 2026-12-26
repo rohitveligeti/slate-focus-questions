@@ -271,3 +271,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-061
 - Image rocov2-train-046361: Bauman Z et al. (2015), CC BY, via PubMed Central (PMC4477220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4477220>. Published caption: "Upper gastrointestinal small bowel follow-through at 4 hours showing dilated loops of proximal small bowel and no progression of contrast through to the colon, suggestive of small bowel obstruction."
+
+## rad1-2612262020e1a-042
+- Image rocov2-train-052214: Brizola E et al. (2017), CC BY, via PubMed Central (PMC5496728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496728>. Published caption: "Female patient with osteogenesis imperfecta type 4. Radiographic image of the thoracolumbar spine showing multiple vertebral fractures."
+
+## rad1-2612262020e1a-072
+- Image rocov2-train-003650: Lemire EG (2007), CC BY, via PubMed Central (PMC1948010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1948010>. Published caption: "Greenstick type fracture of the mid-shaft of right tibia."

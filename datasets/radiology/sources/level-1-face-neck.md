@@ -673,3 +673,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-056
 - Image rocov2-train-041649: Saratziotis A et al. (2014), CC BY, via PubMed Central (PMC4244941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244941>. Published caption: "Axial view of the CT scan of the paranasal sinus showing the osteoma of the medial wall of the left-sided maxillary sinus."
+
+## rad1-2612262020e1a-009
+- Image rocov2-train-053290: Bar-Yaakov N et al. (2014), CC BY, via PubMed Central (PMC4189841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189841>. Published caption: "Horizontal head CT showing a metallic foreign body in the right apex."
+
+## rad1-2612262020e1a-041
+- Image rocov2-train-049390: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Olfactory neuroblastoma of the right nasal cavity. Contrast-enhanced CT image showing a homogeneously enhanced lesion in the right olfactory cleft (arrow)."
+
+## rad1-2612262020e1a-069
+- Image rocov2-train-022991: Jerjes W et al. (2010), CC BY, via PubMed Central (PMC2882907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882907>. Published caption: "Recurrence and locoregional spread-bilateral cervical lymphadenopathy of an oral cancer patient."

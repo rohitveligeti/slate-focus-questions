@@ -1819,3 +1819,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-063
 - Image rocov2-train-002913: Rao S et al. (2020), CC BY, via PubMed Central (PMC7418494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7418494>. Published caption: "Apical four-chamber view by transthoracic echocardiogram at admission showing the large pericardial effusion"
+
+## rad1-2612262020e1a-011
+- Image rocov2-train-004349: Fidalgo García M et al. (2014), CC BY, via PubMed Central (PMC4020547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020547>. Published caption: "Chest TC, pericardial effusion, and left pleural effusion."
+
+## rad1-2612262020e1a-015
+- Image rocov2-test-004674: Andreoli C et al. (2021), CC BY, via PubMed Central (PMC8749390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749390>. Published caption: "Coronary angiography: proximal right coronary artery aneurism with dilatation at the mid-tract, a 70% stenosis at the crux and TIMI three flow."
+
+## rad1-2612262020e1a-017
+- Image rocov2-train-030619: Pini R et al. (2009), CC BY, via PubMed Central (PMC2804681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804681>. Published caption: "Angio-CT-Scan. False aneurysm of the proximal portion of the interosseous artery (IA)."
+
+## rad1-2612262020e1a-019
+- Image rocov2-test-008821: Ojo OE et al. (2022), CC BY, via PubMed Central (PMC9279463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9279463>. Published caption: "chest X-ray P/A view showing bulged pulmonary conus, cardiomegaly with CTR (cardiothoracic ratio) of 0.8 and pulmonary plethora"
+
+## rad1-2612262020e1a-021
+- Image rocov2-train-054870: Pata R et al. (2021), CC BY, via PubMed Central (PMC8279906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279906>. Published caption: "CT of the abdomen and pelvis with contrast in the horizontal plane with the red arrow pointing to deep vein thrombosis of right femoral vein"
+
+## rad1-2612262020e1a-022
+- Image rocov2-train-026659: Hartung MP et al. (2011), CC BY, via PubMed Central (PMC3060856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3060856>. Published caption: "SSFP thoracic MRA. Non-contrast-enhanced SSFP MRA in a patient with a saccular aortic arch aneurysm (arrow)."
+
+## rad1-2612262020e1a-034
+- Image rocov2-train-051403: Khurana D et al. (2009), CC BY, via PubMed Central (PMC2824937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824937>. Published caption: "Digital Subtraction Angiography (DSA) showing left ICA occlusion"
+
+## rad1-2612262020e1a-036
+- Image rocov2-train-000915: Romero-Bermejo FJ et al. (2011), CC BY, via PubMed Central (PMC3263479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263479>. Published caption: "Severe pericardial effusion in subcostal transthoracic view."
+
+## rad1-2612262020e1a-048
+- Image rocov2-train-040703: Koubaissi SA et al. (2020), CC BY, via PubMed Central (PMC7752463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752463>. Published caption: "Sagittal view of the same chest X‐ray showing an 11 cm dissecting ascending aortic aneurysm with blood leakage into its false lumen"
+
+## rad1-2612262020e1a-058
+- Image rocov2-valid-001058: El Koussa R et al. (2022), CC BY, via PubMed Central (PMC8858421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8858421>. Published caption: "Angiogram showing greater than 50% stenosis of the vertebral artery (arrow)"
+
+## rad1-2612262020e1a-071
+- Image rocov2-train-058429: Funayama N et al. (2017), CC BY, via PubMed Central (PMC5643103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643103>. Published caption: "Baseline coronary angiography showed severe luminal stenosis of the mid left circumflex artery (head arrow)."
+
+## rad1-2612262020e1a-079
+- Image rocov2-train-056044: Sauneuf B et al. (2009), CC BY, via PubMed Central (PMC2769345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769345>. Published caption: "Angiogram of the left carotid artery. Acute stenosis due to dissection (white arrow)."
+
+## rad1-2612262020e1a-085
+- Image rocov2-test-009957: Watase H et al. (2022), CC BY, via PubMed Central (PMC9170377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170377>. Published caption: "Pericardial effusion on the initial computed tomography"

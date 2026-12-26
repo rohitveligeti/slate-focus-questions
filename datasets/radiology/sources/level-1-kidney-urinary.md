@@ -835,3 +835,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-053
 - Image rocov2-train-006318: Spettel S et al. (2011), CC BY, via PubMed Central (PMC3236405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3236405>. Published caption: "Voiding cystourethrogram: Patient 3 with spinal cord injury showing a dilated proximal urethra to external urethral sphincter (arrow), also left ureteral reflux."
+
+## rad1-2612262020e1a-001
+- Image rocov2-test-008306: Sromicki J et al. (2022), CC BY, via PubMed Central (PMC9300500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9300500>. Published caption: "CT scan demonstrating a loose intracalyceal stone in the right kidney (arrow) and papillary calcifications in both kidneys"
+
+## rad1-2612262020e1a-005
+- Image rocov2-train-054255: Moritoki Y et al. (2012), CC BY, via PubMed Central (PMC3384936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384936>. Published caption: "Cystogram showed a trabeculated bladder with fairly poor capacity and grade IV reflux."
+
+## rad1-2612262020e1a-020
+- Image rocov2-train-031604: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 55-year-old female patient with known ADPKD and PLD. Axial plane T2W fat-saturated MR image shows multiple bilateral renal cysts with hemorrhagic cysts (arrows) and peribiliary cysts (arrowheads) in the liver"
+
+## rad1-2612262020e1a-023
+- Image rocov2-train-023469: Bongetti EK et al. (2021), CC BY, via PubMed Central (PMC7813071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813071>. Published caption: "Computerized tomography scan of the abdomen and pelvis. Bilateral renal tumors are seen (arrows). Right tumor is 2 cm in diameter and left 3.6 cm diameter"
+
+## rad1-2612262020e1a-028
+- Image rocov2-train-016876: Caserta NMG et al. (2021), CC BY, via PubMed Central (PMC7863710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863710>. Published caption: "Cystourethrography showing a right inguinal hernia containing part of the bladder visible only in the post-micturition phase. Image courtesy of Dr. Paulo Wiermann."
+
+## rad1-2612262020e1a-047
+- Image rocov2-train-052956: Tazi MF et al. (2009), CC BY, via PubMed Central (PMC2740239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740239>. Published caption: "CT showing tumour located in the anterior front of the bladder with well defined bounds."
+
+## rad1-2612262020e1a-050
+- Image rocov2-train-017448: Mbouché LO et al. (2019), CC BY, via PubMed Central (PMC6537023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6537023>. Published caption: "Plain abdominal radiograph showing the urethral calculus (case 1)."
+
+## rad1-2612262020e1a-051
+- Image rocov2-train-032655: Middela S et al. (2009), CC BY, via PubMed Central (PMC2740104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740104>. Published caption: "CT showing an inversely placed kidney with stone in the renal pelvis."
+
+## rad1-2612262020e1a-055
+- Image rocov2-train-010178: Upputalla R et al. (2015), CC BY, via PubMed Central (PMC4306212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306212>. Published caption: "CT scan of abdomen on admission. Blue arrow indicates presence of urinoma."

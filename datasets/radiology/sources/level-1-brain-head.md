@@ -997,3 +997,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-051
 - Image rocov2-train-035120: Albano S et al. (2021), CC BY, via PubMed Central (PMC8051531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051531>. Published caption: "CT angiogram of the head with contrast. The arrow indicates proximal left middle cerebral artery occlusion."
+
+## rad1-2612262020e1a-016
+- Image rocov2-train-058880: Nicastro N et al. (2013), CC BY, via PubMed Central (PMC3606746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606746>. Published caption: "Cerebral T1-weighted MRI showing diffuse leptomeningeal carcinomatosis."
+
+## rad1-2612262020e1a-029
+- Image rocov2-train-059619: Olivera Arencibia Y et al. (2018), CC BY, via PubMed Central (PMC6317091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6317091>. Published caption: "Brain MRI revealed multiple bilateral acute cerebral infarcts (black arrows) with restricted diffusion areas in a “starfield” pattern favoring fat emboli."
+
+## rad1-2612262020e1a-037
+- Image rocov2-valid-002866: Zhang J et al. (2021), CC BY, via PubMed Central (PMC8766335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8766335>. Published caption: "MRI of a patient with anti-NMDAR encephalitis showing bilateral hippocampal lesions (arrow)."
+
+## rad1-2612262020e1a-056
+- Image rocov2-valid-001927: Bhutada AS et al. (2022), CC BY, via PubMed Central (PMC8942087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8942087>. Published caption: "Hospital day 4 CT of the head. The orange triangle points to the hypodense region showing the progression of bilateral cerebral edema worse than the previous day."
+
+## rad1-2612262020e1a-066
+- Image rocov2-train-025621: Nayfe R et al. (2017), CC BY, via PubMed Central (PMC5574295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574295>. Published caption: "MRI brain with contrast showing intra-axial centered abscess (arrow) in the right thalamic region with associated right to left midline shift and downward herniation."

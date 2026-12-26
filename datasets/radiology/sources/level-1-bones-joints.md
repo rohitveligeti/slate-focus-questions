@@ -1183,3 +1183,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262021965-057
 - Image rocov2-train-016443: Omer RF et al. (2016), CC BY, via PubMed Central (PMC4970814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970814>. Published caption: "X-ray of right hand showing massive soft tissue mass, periosteal reaction and bone cavities in line with eumycetoma appearance."
+
+## rad1-2612262020e1a-010
+- Image rocov2-train-045232: Curran MG et al. (2021), CC BY, via PubMed Central (PMC7900576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900576>. Published caption: "Lateral radiograph of the left leg showing a comminuted fracture of the tibia + fibula with metalwork from previous knee arthrodesis in situ."
+
+## rad1-2612262020e1a-013
+- Image rocov2-test-009408: Solaiman RH et al. (2022), CC BY, via PubMed Central (PMC9375131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375131>. Published caption: "Radiograph of the pelvis and hip showing proximal femoral shaft lucencies indicative of stress fractures"
+
+## rad1-2612262020e1a-039
+- Image rocov2-train-051112: Fazilleau F et al. (2014), CC BY, via PubMed Central (PMC4024428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4024428>. Published caption: "MRI frontal view showing lipoma among flexors tendons and extending to the carpal tunnel."
+
+## rad1-2612262020e1a-040
+- Image rocov2-test-006841: Arulprashanth A et al. (2022), CC BY, via PubMed Central (PMC9284045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284045>. Published caption: "MRI scan of the distal radius showing a Campanacci grade 3 GCT at the distal radius with a pathological fracture."
+
+## rad1-2612262020e1a-067
+- Image rocov2-train-024232: Harding J et al. (2013), CC BY, via PubMed Central (PMC3556889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556889>. Published caption: "Example of a femoral neck fracture shown on the Bristol hip view."
+
+## rad1-2612262020e1a-068
+- Image rocov2-valid-005158: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "Pelvic x-ray of a 46-year-old male. The late finding of tuberculous sacroiliitis is characterized by degenerative changes in the left sacroiliac joint (arrows)"
+
+## rad1-2612262020e1a-090
+- Image rocov2-train-037356: Shultz C et al. (2020), CC BY, via PubMed Central (PMC7415110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7415110>. Published caption: "AP radiograph of the right hip demonstrating a subcapital femoral neck fracture."
