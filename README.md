@@ -4,6 +4,10 @@ Question datasets for the Slate Focus app. The app reads `catalog.json`, shows t
 
 **Status: beta.** The MedMCQA questions are not fact-checked, and some answers are wrong or outdated. They are for study practice only, not medical advice. Each dataset keeps its own license and credits in its folder. Rights holders can open an issue to have content removed.
 
+<!-- progress -->
+**Radiology images:** **2.3% done** `░░░░░░░░░░░░░░░░░░░░` 1,204 of 53,204 images reviewed, 529 questions made. [Details](PROGRESS.md)
+<!-- progress -->
+
 ## Layout
 
     catalog.json                 every dataset and pack (generated, do not edit)
@@ -35,6 +39,7 @@ The files are public, so the app needs no GitHub token. Never put one in the app
 - The number of answer choices varies by question (4 to 7 today, 10 at most), so draw one button per entry in `options`.
 - A pack's `level` is 1 (name the diagnosis) or 2 (a second step, such as the next test).
 - The `radiology` dataset grows through the day. When a pack's `version` rises above the saved one, download the pack JSON again, check `sha256`, and fetch only the images the device does not have. Question ids never change, so keep the user's answer history by id.
+- `automation/progress.json` says how much of the image library is done, overall and per deck (`decks[].packId` matches a pack `id`). `percentDone` is null for a deck with no image folder of its own.
 - `automation/` holds the instructions and tools that make these questions. Images already used are listed in `automation/used.json`.
 
 ## Add a dataset

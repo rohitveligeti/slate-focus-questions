@@ -5,7 +5,8 @@ reset it to origin/main. W is a work folder outside the clone. See LEVEL1.md.
   level1.py build W             read questions.jsonl and unusable.txt, make blind-test folders test0, test1...
   level1.py grade W             read each testN/answers.json, write passed.json
   level1.py publish W           add up to 100 passed questions, record every image, push
-  level1.py progress            how much of the library is done"""
+  level1.py progress            how much of the library is done
+  level1.py refresh             rewrite progress.json, PROGRESS.md and the README line"""
 import argparse, collections, csv, datetime, io, json, os, pathlib, random, re, shutil, subprocess, sys, time, urllib.request, uuid
 from concurrent.futures import ThreadPoolExecutor
 
@@ -126,10 +127,30 @@ def grade(W):
             else: P.append(dict(q, confidence=conf))
     dump(W / "passed.json", {"passed": P, "failed": F}); print(f"{len(P)} passed, {len(F)} failed, {len(Q) - len(done)} untested")
 
+# Which library folders feed each deck. Pediatrics has no folder of its own: its images are spread over the others.
+DECKS = {"chest": ["chest"], "abdomen": ["abdomen"], "kidney-urinary": ["kidney-and-urinary"], "brain-head": ["brain-and-head"], "spine": ["spine"], "bones-joints": ["bones-and-joints"],
+         "pelvis-pregnancy": ["pregnancy-and-pelvis-female"], "face-neck": ["neck-and-face", "dental"], "heart-vessels": ["heart", "blood-vessels"], "pediatrics": []}
+SCANS = {"x-ray": "X-ray", "ct": "CT", "mri": "MRI", "ultrasound": "Ultrasound", "angiography": "Angiography", "pet": "PET"}
 def progress():
-    st = collections.Counter(); led = ledger(); total = 0
-    for r in rows(): total += 1; st[led.get(r["id"], {}).get("status", "left")] += 1
-    return {"images": total, "used": st["used"], "unusable": st["unusable"] + st["rejected"], "in_progress": st["claimed"], "left": st["left"], "updated": now().isoformat(timespec="minutes")}
+    """Percent done = images a run has judged (used or unusable) out of all images. Claimed images do not count yet."""
+    led = ledger(); body = collections.defaultdict(collections.Counter); scan = collections.defaultdict(collections.Counter); every = collections.Counter()
+    for f in sorted(LIB.glob("*/*.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            st = {"rejected": "unusable", "used": "used", "unusable": "unusable", "claimed": "claimed"}.get(led.get(r["id"], {}).get("status"), "left")
+            if not r["image_path"] and st not in ("used", "unusable"): continue
+            for c in (body[f.stem], scan[f.parent.name], every): c[st] += 1; c["images"] += 1
+    def line(c): d = c["used"] + c["unusable"]; return {"percentDone": round(100 * d / c["images"], 1) if c["images"] else None, "images": c["images"], "reviewed": d, "used": c["used"], "unusable": c["unusable"], "left": c["images"] - d}
+    def questions(pid): f = DS / "packs" / f"{pid}.json"; return len(json.loads(f.read_text("utf-8"))) if f.exists() else 0
+    decks = [{"packId": f"level-1-{a}", "name": AREAS[a], **line(sum((body[x] for x in b), collections.Counter())), "questions": questions(f"level-1-{a}")} for a, b in DECKS.items()]
+    return {"dataset": "radiology", "updated": now().strftime("%Y-%m-%dT%H:%M:%SZ"), **line(every), "questions": sum(questions(f.stem) for f in (DS / "packs").glob("*.json")), "decks": decks,
+            "unsorted": {"name": "Body area not sorted yet", **line(body["unclear-from-caption"])}, "scanTypes": [{"name": SCANS.get(k, k.capitalize()), **line(v)} for k, v in sorted(scan.items(), key=lambda t: -t[1]["images"])]}
+def write_progress():
+    p = progress(); dump(ROOT / "automation/progress.json", p); bar = lambda x: "`" + "█" * round(x / 5) + "░" * (20 - round(x / 5)) + "`"
+    head = f"**{p['percentDone']}% done** {bar(p['percentDone'])} {p['reviewed']:,} of {p['images']:,} images reviewed, {p['questions']:,} questions made."
+    def table(L, q): return "\n".join(["| | Done | | Reviewed | Used | Unusable | Left |" + (" Questions |" if q else ""), "|---|---:|---|---:|---:|---:|---:|" + ("---:|" if q else "")] + [f"| {x['name']} | {x['percentDone']}% | {bar(x['percentDone'])} | {x['reviewed']:,} of {x['images']:,} | {x['used']:,} | {x['unusable']:,} | {x['left']:,} |" + (f" {x.get('questions', '')} |" if q else "") for x in L if x["percentDone"] is not None])
+    ped = next(d for d in p["decks"] if d["percentDone"] is None)
+    (ROOT / "PROGRESS.md").write_text(f"# Radiology progress\n\n{head}\n\nUpdated {p['updated'].replace('T', ' ')[:16]} UTC. This page is rebuilt each time questions are added. An image counts as done once it has a question or is marked unusable ([list](image-library/rocov2/unusable.csv)).\n\n## By deck\n\n{table(p['decks'] + [p['unsorted']], True)}\n\nThe {ped['name']} deck has {ped['questions']} questions. Its images come from the other rows, so it has no percent of its own. Images in the unsorted row join a deck when a question is written. A question can land in a different deck than its image's row.\n\n## By scan type\n\n{table(p['scanTypes'], False)}\n", "utf-8")
+    f = ROOT / "README.md"; t = f.read_text("utf-8"); m = "<!-- progress -->"; assert t.count(m) == 2; x, _, z = t.split(m); f.write_text(f"{x}{m}\n**Radiology images:** {head} [Details](PROGRESS.md)\n{m}{z}", "utf-8")
 
 def publish(W, limit=100):
     R = json.loads((W / "run.json").read_text("utf-8")); C = R["images"]; bad = json.loads((W / "built.json").read_text("utf-8"))["bad"]; G = json.loads((W / "passed.json").read_text("utf-8")); run = R["run"]
@@ -167,16 +188,17 @@ def publish(W, limit=100):
             w = csv.writer(f, lineterminator="\n"); w.writerow(["id", "reason", "meaning", "note"])
             for k, v in sorted(ledger().items()):
                 if v["status"] in ("unusable", "rejected"): z = v.get("reason", "set aside earlier"); w.writerow([k, z, REASONS.get(z, ""), v.get("note", "")])
-        dump(ROOT / "automation/progress.json", progress()); names = [f"datasets/radiology/images/rad1-{run}-{k:03d}.jpg" for k in range(1, len(take) + 1)]
-        git("add", "--sparse", *names); git("add", "datasets/radiology/packs", "datasets/radiology/sources", "datasets/radiology/dataset.json", "datasets/radiology/image-sizes.json", "automation/ledger", "automation/progress.json", "image-library/rocov2/unusable.csv", *([str(p.relative_to(ROOT)) for p in LIB.glob("*/*.csv")] if gone else []))
+        write_progress(); names = [f"datasets/radiology/images/rad1-{run}-{k:03d}.jpg" for k in range(1, len(take) + 1)]
+        git("add", "--sparse", *names); git("add", "datasets/radiology/packs", "datasets/radiology/sources", "datasets/radiology/dataset.json", "datasets/radiology/image-sizes.json", "automation/ledger", "automation/progress.json", "PROGRESS.md", "README.md", "image-library/rocov2/unusable.csv", *([str(p.relative_to(ROOT)) for p in LIB.glob("*/*.csv")] if gone else []))
         lost = git("diff", "--cached", "--name-only", "--diff-filter=D").stdout.split()
         if len(lost) > len(gone) or any(not x.startswith("image-library/rocov2/images/") for x in lost): sys.exit(f"Refusing to push: {len(lost)} unexpected deletions, such as {lost[:3]}")
         r = subprocess.run([sys.executable, str(ROOT / "scripts/build.py")], capture_output=True, text=True)
         if r.returncode: sys.exit(r.stdout + r.stderr)
         git("add", "catalog.json")
-    retry(step, f"Add {len(take)} level 1 questions (run {run})"); print("PUBLISHED", len(take), dict(out)); print((ROOT / "automation/progress.json").read_text())
+    retry(step, f"Add {len(take)} level 1 questions (run {run})"); p = json.loads((ROOT / "automation/progress.json").read_text("utf-8")); print("PUBLISHED", len(take), dict(out)); print(f"{p['percentDone']}% done, {p['left']:,} images left")
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("cmd", choices=["pick", "build", "grade", "publish", "progress"]); ap.add_argument("work", nargs="?"); ap.add_argument("--n", type=int, default=260); a = ap.parse_args()
-    if a.cmd == "progress": print(json.dumps(progress()))
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("cmd", choices=["pick", "build", "grade", "publish", "progress", "refresh"]); ap.add_argument("work", nargs="?"); ap.add_argument("--n", type=int, default=260); a = ap.parse_args()
+    if a.cmd == "progress": print(json.dumps(progress(), indent=1))
+    elif a.cmd == "refresh": write_progress()
     else: W = pathlib.Path(a.work).resolve(); pick(W, a.n) if a.cmd == "pick" else {"build": build, "grade": grade, "publish": publish}[a.cmd](W)
