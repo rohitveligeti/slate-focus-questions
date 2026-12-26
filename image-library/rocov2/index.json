@@ -7,505 +7,590 @@
    "scanType": "CT",
    "bodyArea": "Abdomen",
    "images": 5005,
-   "path": "ct/abdomen.csv"
+   "path": "ct/abdomen.csv",
+   "imageFiles": 4463
   },
   {
    "scanType": "CT",
    "bodyArea": "Chest",
    "images": 4631,
-   "path": "ct/chest.csv"
+   "path": "ct/chest.csv",
+   "imageFiles": 4260
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Chest",
    "images": 4102,
-   "path": "x-ray/chest.csv"
+   "path": "x-ray/chest.csv",
+   "imageFiles": 3797
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Bones and joints",
    "images": 2976,
-   "path": "x-ray/bones-and-joints.csv"
+   "path": "x-ray/bones-and-joints.csv",
+   "imageFiles": 2794
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Heart",
    "images": 2797,
-   "path": "ultrasound/heart.csv"
+   "path": "ultrasound/heart.csv",
+   "imageFiles": 1757
   },
   {
    "scanType": "MRI",
    "bodyArea": "Brain and head",
    "images": 2777,
-   "path": "mri/brain-and-head.csv"
+   "path": "mri/brain-and-head.csv",
+   "imageFiles": 2527
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Unclear from caption",
    "images": 2516,
-   "path": "x-ray/unclear-from-caption.csv"
+   "path": "x-ray/unclear-from-caption.csv",
+   "imageFiles": 2359
   },
   {
    "scanType": "CT",
    "bodyArea": "Unclear from caption",
    "images": 2310,
-   "path": "ct/unclear-from-caption.csv"
+   "path": "ct/unclear-from-caption.csv",
+   "imageFiles": 2025
   },
   {
    "scanType": "CT",
    "bodyArea": "Neck and face",
    "images": 2256,
-   "path": "ct/neck-and-face.csv"
+   "path": "ct/neck-and-face.csv",
+   "imageFiles": 2073
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Dental",
    "images": 2027,
-   "path": "x-ray/dental.csv"
+   "path": "x-ray/dental.csv",
+   "imageFiles": 1963
   },
   {
    "scanType": "MRI",
    "bodyArea": "Unclear from caption",
    "images": 2004,
-   "path": "mri/unclear-from-caption.csv"
+   "path": "mri/unclear-from-caption.csv",
+   "imageFiles": 1775
   },
   {
    "scanType": "CT",
    "bodyArea": "Kidney and urinary",
    "images": 1914,
-   "path": "ct/kidney-and-urinary.csv"
+   "path": "ct/kidney-and-urinary.csv",
+   "imageFiles": 1695
   },
   {
    "scanType": "CT",
    "bodyArea": "Brain and head",
    "images": 1667,
-   "path": "ct/brain-and-head.csv"
+   "path": "ct/brain-and-head.csv",
+   "imageFiles": 1486
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Neck and face",
    "images": 1298,
-   "path": "x-ray/neck-and-face.csv"
+   "path": "x-ray/neck-and-face.csv",
+   "imageFiles": 1224
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Unclear from caption",
    "images": 1255,
-   "path": "ultrasound/unclear-from-caption.csv"
+   "path": "ultrasound/unclear-from-caption.csv",
+   "imageFiles": 816
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Abdomen",
    "images": 1131,
-   "path": "x-ray/abdomen.csv"
+   "path": "x-ray/abdomen.csv",
+   "imageFiles": 1054
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Heart",
    "images": 993,
-   "path": "angiography/heart.csv"
+   "path": "angiography/heart.csv",
+   "imageFiles": 875
   },
   {
    "scanType": "MRI",
    "bodyArea": "Bones and joints",
    "images": 993,
-   "path": "mri/bones-and-joints.csv"
+   "path": "mri/bones-and-joints.csv",
+   "imageFiles": 882
   },
   {
    "scanType": "MRI",
    "bodyArea": "Spine",
    "images": 989,
-   "path": "mri/spine.csv"
+   "path": "mri/spine.csv",
+   "imageFiles": 892
   },
   {
    "scanType": "MRI",
    "bodyArea": "Neck and face",
    "images": 924,
-   "path": "mri/neck-and-face.csv"
+   "path": "mri/neck-and-face.csv",
+   "imageFiles": 833
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 876,
-   "path": "ultrasound/pregnancy-and-pelvis-female.csv"
+   "path": "ultrasound/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 555
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Abdomen",
    "images": 850,
-   "path": "ultrasound/abdomen.csv"
+   "path": "ultrasound/abdomen.csv",
+   "imageFiles": 607
   },
   {
    "scanType": "CT",
    "bodyArea": "Heart",
    "images": 836,
-   "path": "ct/heart.csv"
+   "path": "ct/heart.csv",
+   "imageFiles": 746
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Neck and face",
    "images": 806,
-   "path": "ultrasound/neck-and-face.csv"
+   "path": "ultrasound/neck-and-face.csv",
+   "imageFiles": 551
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Spine",
    "images": 708,
-   "path": "x-ray/spine.csv"
+   "path": "x-ray/spine.csv",
+   "imageFiles": 665
   },
   {
    "scanType": "CT",
    "bodyArea": "Dental",
    "images": 676,
-   "path": "ct/dental.csv"
+   "path": "ct/dental.csv",
+   "imageFiles": 604
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Blood vessels",
    "images": 669,
-   "path": "angiography/blood-vessels.csv"
+   "path": "angiography/blood-vessels.csv",
+   "imageFiles": 605
   },
   {
    "scanType": "CT",
    "bodyArea": "Bones and joints",
    "images": 646,
-   "path": "ct/bones-and-joints.csv"
+   "path": "ct/bones-and-joints.csv",
+   "imageFiles": 583
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Kidney and urinary",
    "images": 612,
-   "path": "x-ray/kidney-and-urinary.csv"
+   "path": "x-ray/kidney-and-urinary.csv",
+   "imageFiles": 558
   },
   {
    "scanType": "MRI",
    "bodyArea": "Abdomen",
    "images": 606,
-   "path": "mri/abdomen.csv"
+   "path": "mri/abdomen.csv",
+   "imageFiles": 526
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Brain and head",
    "images": 587,
-   "path": "x-ray/brain-and-head.csv"
+   "path": "x-ray/brain-and-head.csv",
+   "imageFiles": 539
   },
   {
    "scanType": "CT",
    "bodyArea": "Blood vessels",
    "images": 567,
-   "path": "ct/blood-vessels.csv"
+   "path": "ct/blood-vessels.csv",
+   "imageFiles": 504
   },
   {
    "scanType": "CT",
    "bodyArea": "Spine",
    "images": 564,
-   "path": "ct/spine.csv"
+   "path": "ct/spine.csv",
+   "imageFiles": 513
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Kidney and urinary",
    "images": 547,
-   "path": "ultrasound/kidney-and-urinary.csv"
+   "path": "ultrasound/kidney-and-urinary.csv",
+   "imageFiles": 379
   },
   {
    "scanType": "MRI",
    "bodyArea": "Heart",
    "images": 514,
-   "path": "mri/heart.csv"
+   "path": "mri/heart.csv",
+   "imageFiles": 464
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Heart",
    "images": 475,
-   "path": "x-ray/heart.csv"
+   "path": "x-ray/heart.csv",
+   "imageFiles": 435
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Abdomen",
    "images": 419,
-   "path": "angiography/abdomen.csv"
+   "path": "angiography/abdomen.csv",
+   "imageFiles": 384
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Bones and joints",
    "images": 394,
-   "path": "ultrasound/bones-and-joints.csv"
+   "path": "ultrasound/bones-and-joints.csv",
+   "imageFiles": 227
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Unclear from caption",
    "images": 369,
-   "path": "angiography/unclear-from-caption.csv"
+   "path": "angiography/unclear-from-caption.csv",
+   "imageFiles": 328
   },
   {
    "scanType": "MRI",
    "bodyArea": "Kidney and urinary",
    "images": 366,
-   "path": "mri/kidney-and-urinary.csv"
+   "path": "mri/kidney-and-urinary.csv",
+   "imageFiles": 320
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Blood vessels",
    "images": 359,
-   "path": "ultrasound/blood-vessels.csv"
+   "path": "ultrasound/blood-vessels.csv",
+   "imageFiles": 234
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Chest",
    "images": 345,
-   "path": "ultrasound/chest.csv"
+   "path": "ultrasound/chest.csv",
+   "imageFiles": 218
   },
   {
    "scanType": "MRI",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 321,
-   "path": "mri/pregnancy-and-pelvis-female.csv"
+   "path": "mri/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 286
   },
   {
    "scanType": "CT",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 282,
-   "path": "ct/pregnancy-and-pelvis-female.csv"
+   "path": "ct/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 244
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Brain and head",
    "images": 281,
-   "path": "ultrasound/brain-and-head.csv"
+   "path": "ultrasound/brain-and-head.csv",
+   "imageFiles": 201
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Kidney and urinary",
    "images": 231,
-   "path": "angiography/kidney-and-urinary.csv"
+   "path": "angiography/kidney-and-urinary.csv",
+   "imageFiles": 205
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Brain and head",
    "images": 188,
-   "path": "angiography/brain-and-head.csv"
+   "path": "angiography/brain-and-head.csv",
+   "imageFiles": 170
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Neck and face",
    "images": 188,
-   "path": "angiography/neck-and-face.csv"
+   "path": "angiography/neck-and-face.csv",
+   "imageFiles": 172
   },
   {
    "scanType": "MRI",
    "bodyArea": "Blood vessels",
    "images": 165,
-   "path": "mri/blood-vessels.csv"
+   "path": "mri/blood-vessels.csv",
+   "imageFiles": 137
   },
   {
    "scanType": "MRI",
    "bodyArea": "Chest",
    "images": 161,
-   "path": "mri/chest.csv"
+   "path": "mri/chest.csv",
+   "imageFiles": 147
   },
   {
    "scanType": "MRI",
    "bodyArea": "Dental",
    "images": 158,
-   "path": "mri/dental.csv"
+   "path": "mri/dental.csv",
+   "imageFiles": 144
   },
   {
    "scanType": "Other",
    "bodyArea": "Unclear from caption",
    "images": 135,
-   "path": "other/unclear-from-caption.csv"
+   "path": "other/unclear-from-caption.csv",
+   "imageFiles": 116
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Chest",
    "images": 129,
-   "path": "angiography/chest.csv"
+   "path": "angiography/chest.csv",
+   "imageFiles": 116
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Blood vessels",
    "images": 118,
-   "path": "x-ray/blood-vessels.csv"
+   "path": "x-ray/blood-vessels.csv",
+   "imageFiles": 107
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Bones and joints",
    "images": 103,
-   "path": "angiography/bones-and-joints.csv"
+   "path": "angiography/bones-and-joints.csv",
+   "imageFiles": 94
   },
   {
    "scanType": "Other",
    "bodyArea": "Abdomen",
    "images": 103,
-   "path": "other/abdomen.csv"
+   "path": "other/abdomen.csv",
+   "imageFiles": 98
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Spine",
    "images": 103,
-   "path": "ultrasound/spine.csv"
+   "path": "ultrasound/spine.csv",
+   "imageFiles": 65
   },
   {
    "scanType": "Other",
    "bodyArea": "Chest",
    "images": 92,
-   "path": "other/chest.csv"
+   "path": "other/chest.csv",
+   "imageFiles": 82
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Spine",
    "images": 78,
-   "path": "angiography/spine.csv"
+   "path": "angiography/spine.csv",
+   "imageFiles": 69
   },
   {
    "scanType": "PET",
    "bodyArea": "Unclear from caption",
    "images": 70,
-   "path": "pet/unclear-from-caption.csv"
+   "path": "pet/unclear-from-caption.csv",
+   "imageFiles": 65
   },
   {
    "scanType": "X-ray",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 67,
-   "path": "x-ray/pregnancy-and-pelvis-female.csv"
+   "path": "x-ray/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 65
   },
   {
    "scanType": "PET",
    "bodyArea": "Neck and face",
    "images": 65,
-   "path": "pet/neck-and-face.csv"
+   "path": "pet/neck-and-face.csv",
+   "imageFiles": 63
   },
   {
    "scanType": "Other",
    "bodyArea": "Neck and face",
    "images": 54,
-   "path": "other/neck-and-face.csv"
+   "path": "other/neck-and-face.csv",
+   "imageFiles": 47
   },
   {
    "scanType": "Ultrasound",
    "bodyArea": "Dental",
    "images": 54,
-   "path": "ultrasound/dental.csv"
+   "path": "ultrasound/dental.csv",
+   "imageFiles": 36
   },
   {
    "scanType": "PET",
    "bodyArea": "Chest",
    "images": 41,
-   "path": "pet/chest.csv"
+   "path": "pet/chest.csv",
+   "imageFiles": 40
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 39,
-   "path": "angiography/pregnancy-and-pelvis-female.csv"
+   "path": "angiography/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 38
   },
   {
    "scanType": "PET",
    "bodyArea": "Bones and joints",
    "images": 39,
-   "path": "pet/bones-and-joints.csv"
+   "path": "pet/bones-and-joints.csv",
+   "imageFiles": 39
   },
   {
    "scanType": "Other",
    "bodyArea": "Bones and joints",
    "images": 36,
-   "path": "other/bones-and-joints.csv"
+   "path": "other/bones-and-joints.csv",
+   "imageFiles": 32
   },
   {
    "scanType": "Other",
    "bodyArea": "Kidney and urinary",
    "images": 36,
-   "path": "other/kidney-and-urinary.csv"
+   "path": "other/kidney-and-urinary.csv",
+   "imageFiles": 32
   },
   {
    "scanType": "Other",
    "bodyArea": "Brain and head",
    "images": 34,
-   "path": "other/brain-and-head.csv"
+   "path": "other/brain-and-head.csv",
+   "imageFiles": 31
   },
   {
    "scanType": "PET",
    "bodyArea": "Abdomen",
    "images": 30,
-   "path": "pet/abdomen.csv"
+   "path": "pet/abdomen.csv",
+   "imageFiles": 27
   },
   {
    "scanType": "PET",
    "bodyArea": "Brain and head",
    "images": 28,
-   "path": "pet/brain-and-head.csv"
+   "path": "pet/brain-and-head.csv",
+   "imageFiles": 25
   },
   {
    "scanType": "Angiography",
    "bodyArea": "Dental",
    "images": 19,
-   "path": "angiography/dental.csv"
+   "path": "angiography/dental.csv",
+   "imageFiles": 18
   },
   {
    "scanType": "Other",
    "bodyArea": "Heart",
    "images": 18,
-   "path": "other/heart.csv"
+   "path": "other/heart.csv",
+   "imageFiles": 17
   },
   {
    "scanType": "Other",
    "bodyArea": "Spine",
    "images": 18,
-   "path": "other/spine.csv"
+   "path": "other/spine.csv",
+   "imageFiles": 15
   },
   {
    "scanType": "PET",
    "bodyArea": "Dental",
    "images": 17,
-   "path": "pet/dental.csv"
+   "path": "pet/dental.csv",
+   "imageFiles": 15
   },
   {
    "scanType": "PET",
    "bodyArea": "Spine",
    "images": 17,
-   "path": "pet/spine.csv"
+   "path": "pet/spine.csv",
+   "imageFiles": 16
   },
   {
    "scanType": "PET",
    "bodyArea": "Kidney and urinary",
    "images": 14,
-   "path": "pet/kidney-and-urinary.csv"
+   "path": "pet/kidney-and-urinary.csv",
+   "imageFiles": 14
   },
   {
    "scanType": "Other",
    "bodyArea": "Dental",
    "images": 13,
-   "path": "other/dental.csv"
+   "path": "other/dental.csv",
+   "imageFiles": 10
   },
   {
    "scanType": "Other",
    "bodyArea": "Blood vessels",
    "images": 5,
-   "path": "other/blood-vessels.csv"
+   "path": "other/blood-vessels.csv",
+   "imageFiles": 5
   },
   {
    "scanType": "Other",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 4,
-   "path": "other/pregnancy-and-pelvis-female.csv"
+   "path": "other/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 3
   },
   {
    "scanType": "PET",
    "bodyArea": "Blood vessels",
    "images": 1,
-   "path": "pet/blood-vessels.csv"
+   "path": "pet/blood-vessels.csv",
+   "imageFiles": 1
   },
   {
    "scanType": "PET",
    "bodyArea": "Heart",
    "images": 1,
-   "path": "pet/heart.csv"
+   "path": "pet/heart.csv",
+   "imageFiles": 1
   },
   {
    "scanType": "PET",
    "bodyArea": "Pregnancy and pelvis (female)",
    "images": 1,
-   "path": "pet/pregnancy-and-pelvis-female.csv"
+   "path": "pet/pregnancy-and-pelvis-female.csv",
+   "imageFiles": 1
   }
- ]
+ ],
+ "imageFiles": 53204
 }

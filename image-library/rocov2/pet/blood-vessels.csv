@@ -1,2 +1,2 @@
-id,caption,credit,doi,source_url,mentions_marks,mentions_child,rocov2_id,hf_file,hf_row
-rocov2-train-014247,Fluorine-18 fluorodeoxyglucose (f-FDG) positron emission tomography (PET) computerized tomography (CT) showing hypermetabolic IVC thrombus.,"Dusaud M et al. (2015), CC BY, via PubMed Central (PMC4426900)",10.1155/2015/160560,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426900,False,False,ROCOv2_2023_train_014247,train-00006-of-00027.parquet,880
+id,caption,credit,doi,source_url,mentions_marks,mentions_child,rocov2_id,hf_file,hf_row,image_path
+rocov2-train-014247,Fluorine-18 fluorodeoxyglucose (f-FDG) positron emission tomography (PET) computerized tomography (CT) showing hypermetabolic IVC thrombus.,"Dusaud M et al. (2015), CC BY, via PubMed Central (PMC4426900)",10.1155/2015/160560,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426900,False,False,ROCOv2_2023_train_014247,train-00006-of-00027.parquet,880,images/pet/blood-vessels/01/rocov2-train-014247.jpg

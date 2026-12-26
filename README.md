@@ -13,7 +13,7 @@ Question datasets for the Slate Focus app. The app reads `catalog.json`, shows t
       images/                    optional, <imageName>.jpg
       retired.json               ids of removed questions
       SOURCES.md, LICENSE
-    image-library/               sorted image index for writing questions (not used by the app)
+    image-library/               sorted radiology images for writing questions (not used by the app)
     schema/question.schema.json  question format
     scripts/build.py             checks everything and rebuilds catalog.json
     scripts/retire.py            removes bad questions by id
@@ -33,3 +33,10 @@ The files are public, so the app needs no GitHub token. Never put one in the app
 1. Create `datasets/<id>/` with `dataset.json`, `retired.json` (`[]`), `SOURCES.md`, `LICENSE` and `packs/`.
 2. Start every question id with a prefix no other dataset uses, and never reuse an id.
 3. Run `python3 scripts/build.py`, then commit. Raise a pack's `version` whenever its questions change.
+
+## Cloning
+
+The image library makes a full clone several GB. To skip it:
+
+    git clone --filter=blob:none --sparse https://github.com/rohitveligeti/slate-focus-questions
+    cd slate-focus-questions && git sparse-checkout set datasets schema scripts
