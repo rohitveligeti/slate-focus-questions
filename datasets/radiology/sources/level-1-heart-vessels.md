@@ -490,3 +490,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-096
 - Image rocov2-train-031372: Magdás A et al. (2021), CC BY, via PubMed Central (PMC8161442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161442>. Published caption: "2D transthoracic echocardiography, parasternal short axis view at the level of papillary muscles—visualization of apical-septal (AS) and -lateral (AL) thrombi in the anterior part of the left ventricle."
+
+## rad1-2612261614554-003
+- Image rocov2-valid-007874: Dalai S et al. (2021), CC BY, via PubMed Central (PMC8799402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8799402>. Published caption: "DSA showing a large wide-necked aneurysm of the left ICA.DSA: digital subtraction angiogram; ICA: internal carotid artery"
+
+## rad1-2612261614554-005
+- Image rocov2-train-022266: Quenzer F et al. (2017), CC BY, via PubMed Central (PMC5965203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965203>. Published caption: "Computed tomography of the chest in coronal view demonstrating a Stanford Type B aortic dissection (arrow)."
+
+## rad1-2612261614554-007
+- Image rocov2-test-000690: Keita P et al. (2022), CC BY, via PubMed Central (PMC9165929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9165929>. Published caption: "CT pulmonary embolus (PE) with filling defect within the main pulmonary artery (arrow)CT: computed tomography"
+
+## rad1-2612261614554-023
+- Image rocov2-valid-007183: Chowdhury L et al. (2022), CC BY, via PubMed Central (PMC9351630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9351630>. Published caption: "A transesophageal echocardiogram performed early during the patient’s hospitalization showed a hypermobile vegetation along the anterior mitral valve leaflet (circled) confirming suspected infective endocarditis."
+
+## rad1-2612261614554-027
+- Image rocov2-valid-002469: Aung PP et al. (2022), CC BY, via PubMed Central (PMC9449342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449342>. Published caption: "CT imaging showing a sagittal view of the intramural hematoma tracking proximally from the arch of the aorta and distally (red arrows)."
+
+## rad1-2612261614554-038
+- Image rocov2-valid-007387: Suwal A et al. (2022), CC BY, via PubMed Central (PMC9293272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9293272>. Published caption: "Venous contrast study showing thrombus (arrow) and flow obstruction at the thoracic outlet."
+
+## rad1-2612261614554-044
+- Image rocov2-valid-002577: Tilahun T et al. (2021), CC BY, via PubMed Central (PMC8512945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512945>. Published caption: "CT-scan of the heart with a communication of the left ventricle with aneurysm"
+
+## rad1-2612261614554-047
+- Image rocov2-valid-004874: Sharma A et al. (2021), CC BY, via PubMed Central (PMC8643244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8643244>. Published caption: "100% obstruction of the first obtuse marginal artery (OM1) by a thrombus"
+
+## rad1-2612261614554-050
+- Image rocov2-train-032862: Roto D et al. (2018), CC BY, via PubMed Central (PMC6136560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136560>. Published caption: "Subxiphoid window on bedside echocardiography demonstrating a large pericardial effusion (indicated by the ∗) associated with right ventricular (RV) and right atrial (RA) collapse (indicated by the arrows)."
+
+## rad1-2612261614554-054
+- Image rocov2-train-022429: Khalid S et al. (2018), CC BY, via PubMed Central (PMC5878095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5878095>. Published caption: "Extension of the right ovarian thrombus into the inferior vena cava at its insertion site (arrow)."
+
+## rad1-2612261614554-064
+- Image rocov2-train-006055: Sherren PB et al. (2009), CC BY, via PubMed Central (PMC2804570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804570>. Published caption: "Coronal chest CT demonstrating most of the axial findings including the prominent pneumopericardium and displacement of the heart into the right hemithorax."
+
+## rad1-2612261614554-070
+- Image rocov2-train-048135: da Silva MOM et al. (2021), CC BY, via PubMed Central (PMC8422057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8422057>. Published caption: "shows the iliac artery thrombosis"
+
+## rad1-2612261614554-078
+- Image rocov2-train-017236: Patel S et al. (2008), CC BY, via PubMed Central (PMC2584657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584657>. Published caption: "Bilateral magnetic resonance angiograms delineating the anatomy of the aneurysm and some surrounding tissue structures."
+
+## rad1-2612261614554-083
+- Image rocov2-train-012534: Voiculeț C et al. (2016), CC BY, via PubMed Central (PMC5141405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141405>. Published caption: "Right coronary artery with significant stenosis in second segment"
+
+## rad1-2612261614554-086
+- Image rocov2-train-042730: Saadoun R et al. (2021), CC BY, via PubMed Central (PMC8125819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8125819>. Published caption: "Ultrasound of the left side of the neck. It shows the sternocleidomastoid muscle (star), the thrombotic left internal jugular vein (blue arrow), and the left common carotid artery (red arrow)."
+
+## rad1-2612261614554-087
+- Image rocov2-train-032283: Zughaib MT et al. (2021), CC BY, via PubMed Central (PMC8432422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432422>. Published caption: "CT chest demonstrating a new dissection of the ascending thoracic aorta with false lumen adjacent to the true lumen. Arrow in figure pointing to dissection."
+
+## rad1-2612261614554-091
+- Image rocov2-train-010313: Kim JY et al. (2021), CC BY, via PubMed Central (PMC8142415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142415>. Published caption: "Chest computed tomography (CT) showing multiple pulmonary emboli (arrow)"
+
+## rad1-2612261614554-092
+- Image rocov2-test-002227: Landa E et al. (2022), CC BY, via PubMed Central (PMC8963726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963726>. Published caption: "Extensive aortic dissection extending to the iliac arteries"

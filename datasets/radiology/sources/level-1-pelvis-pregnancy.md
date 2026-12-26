@@ -61,3 +61,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-091
 - Image rocov2-train-008511: Decleer W et al. (2021), CC BY, via PubMed Central (PMC7863694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863694>. Published caption: "Longitudinal MRI image of the pelvis showing the extensiveness of the parasitic leiomyoma (red arrow: section line between abdominal wall and tumour)."
+
+## rad1-2612261614554-045
+- Image rocov2-train-009093: Nasim S et al. (2020), CC BY, via PubMed Central (PMC7710341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710341>. Published caption: "CT scan showing a well-defined cystic area anterior to the sacrum, displacing the rectum towards the left CT, computed tomography"
+
+## rad1-2612261614554-057
+- Image rocov2-train-055706: Listijono DR et al. (2021), CC BY, via PubMed Central (PMC7960069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7960069>. Published caption: "Ultrasound image of a right-sided cornual ectopic pregnancy."
+
+## rad1-2612261614554-090
+- Image rocov2-valid-004197: Mayuga TJ et al. (2022), CC BY, via PubMed Central (PMC9288656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288656>. Published caption: "Doppler ultrasound of interstitial ectopic pregnancy. There is peripheral and internal flow on color Doppler indicated by the white arrows in a characteristic “ring of fire pattern.”"

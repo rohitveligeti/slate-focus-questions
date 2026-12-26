@@ -79,3 +79,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-098
 - Image rocov2-train-003841: Upadhyay S et al. (2010), CC BY, via PubMed Central (PMC2938499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938499>. Published caption: "Chest X-ray demonstrating massive cardiomegaly with oligemic appearing lung fields"
+
+## rad1-2612261614554-046
+- Image rocov2-train-049340: Iracily DP et al. (2021), CC BY, via PubMed Central (PMC8437770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437770>. Published caption: "Chest X-ray at the age of 4 months showed intestines in the left thoracic cavity, leading to a diaphragmatic hernia."
+
+## rad1-2612261614554-068
+- Image rocov2-test-000948: Kielaite D et al. (2022), CC BY, via PubMed Central (PMC9144227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9144227>. Published caption: "Ventriculomegaly of the left lateral ventricle."
+
+## rad1-2612261614554-073
+- Image rocov2-train-028969: Goyal S et al. (2020), CC BY, via PubMed Central (PMC7526158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526158>. Published caption: "Chest x-ray showing collapse, consolidation and mediastinal shift of left lung due to long standing vegetative FB"

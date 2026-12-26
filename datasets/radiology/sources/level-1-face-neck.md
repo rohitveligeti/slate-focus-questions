@@ -193,3 +193,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-097
 - Image rocov2-train-042745: Ved R et al. (2016), CC BY, via PubMed Central (PMC5099476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099476>. Published caption: "Arterial phase CT neck: axial view of neck haematoma demonstrating compression of the intubated trachea."
+
+## rad1-2612261614554-011
+- Image rocov2-valid-002282: Tarsitano A et al. (2021), CC BY, via PubMed Central (PMC8658100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8658100>. Published caption: "Plain radiography showing a peripheral osteoma involving the mandibular body."
+
+## rad1-2612261614554-017
+- Image rocov2-train-046248: Todsen T et al. (2018), CC BY, via PubMed Central (PMC6174334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6174334>. Published caption: "A static ultrasound image with a Burr-Hole N11C5s BK Ultrasound transducer of a left-side peritonsillar abscess seen as the measured hypoechoic area."
+
+## rad1-2612261614554-032
+- Image rocov2-train-052371: Vanden Bossche S et al. (2017), CC BY, via PubMed Central (PMC6032638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032638>. Published caption: "Axial CT image in bone window at the level of the nasal cavity shows the bilateral anterior intranasal mass, compatible with a bilateral dacryocystocele."
+
+## rad1-2612261614554-036
+- Image rocov2-train-049385: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Non-intestinal type adenocarcinomas of the right maxillary sinus. T2-weighted image showing a heterogeneously hyperintense lesion (arrow)."
+
+## rad1-2612261614554-052
+- Image rocov2-train-028924: Jothi EA et al. (2014), CC BY, via PubMed Central (PMC4122065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122065>. Published caption: "CT image shows the axial section of both temporal bones. The arrow indicates the tumor mass situated anterior to the right pinna involving outer part of the right external auditory canal."
+
+## rad1-2612261614554-056
+- Image rocov2-train-009541: Grinnell M et al. (2019), CC BY, via PubMed Central (PMC6409038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6409038>. Published caption: "Axial CT image revealing retromandibular right deep lobe parotid abscess."
+
+## rad1-2612261614554-058
+- Image rocov2-test-009325: Habibullah A et al. (2022), CC BY, via PubMed Central (PMC9462955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9462955>. Published caption: "Unilateral choanal atresia. This is an axial cut CT scan of a four-year-old male child showing left-sided mixed choanal atresia with a deviated nasal septum to the left side"
+
+## rad1-2612261614554-071
+- Image rocov2-valid-008645: Dalton E et al. (2022), CC BY, via PubMed Central (PMC9135465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135465>. Published caption: "Axial computed tomography image displaying the wire bristle with evidence of esophageal perforation"
+
+## rad1-2612261614554-076
+- Image rocov2-valid-003895: Alsayegh HA et al. (2021), CC BY, via PubMed Central (PMC8616029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616029>. Published caption: "Panoramic radiograph of the mandible demonstrating an asymmetric enlargement of the right mandibular condyle and elongation of the right mandibular neck. Dental malocclusion on the right side can be seen."
+
+## rad1-2612261614554-081
+- Image rocov2-train-041648: Saratziotis A et al. (2014), CC BY, via PubMed Central (PMC4244941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244941>. Published caption: "Coronal view of the CT scan of the paranasal sinus showing the osteoma of the medial wall of the left-sided maxillary sinus."
+
+## rad1-2612261614554-085
+- Image rocov2-test-003302: Nikunj A et al. (2022), CC BY, via PubMed Central (PMC9045546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045546>. Published caption: "Preoperative radiograph showing bilateral anterosuperior condylar dislocation"

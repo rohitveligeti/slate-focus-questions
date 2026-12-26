@@ -490,3 +490,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-100
 - Image rocov2-train-018587: Setiawan E et al. (2021), CC BY, via PubMed Central (PMC8053222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053222>. Published caption: "Initial Chest X-Ray showed massive pleural effusion on the right pleural cavity."
+
+## rad1-2612261614554-006
+- Image rocov2-train-045400: Kaul P et al. (2008), CC BY, via PubMed Central (PMC2408924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2408924>. Published caption: "MR scan demonstrating a large cystic mass in right anterior hemithorax."
+
+## rad1-2612261614554-008
+- Image rocov2-train-038432: Hussain SA et al. (2021), CC BY, via PubMed Central (PMC8086741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086741>. Published caption: "Large area of consolidation in the right lower lobe with patchy airspace opacification in the left lower lobe"
+
+## rad1-2612261614554-009
+- Image rocov2-train-011212: von Wichert P et al. (2015), CC BY, via PubMed Central (PMC4381659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381659>. Published caption: "Thorax CT shows cylindrical bronchiectasis and thick bronchial walls. Lung parenchyma is mostly unchanged. (Department of Radiology of Philipps-University Marburg)"
+
+## rad1-2612261614554-010
+- Image rocov2-valid-004560: Iwai K et al. (2022), CC BY, via PubMed Central (PMC8849505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849505>. Published caption: "Contrast-enhanced CTThe trachea distal to the intubation tube collapsed due to compression by the tumor."
+
+## rad1-2612261614554-015
+- Image rocov2-valid-007997: Aldehaim AY et al. (2022), CC BY, via PubMed Central (PMC8802277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802277>. Published caption: "Chest X ray on day 1 of admission, showing extensive bilateral consolidations"
+
+## rad1-2612261614554-018
+- Image rocov2-train-012196: Meera G et al. (2010), CC BY, via PubMed Central (PMC3002416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3002416>. Published caption: "Right middle lobe syndrome"
+
+## rad1-2612261614554-020
+- Image rocov2-train-000334: Miyashita N et al. (2009), CC BY, via PubMed Central (PMC2680832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680832>. Published caption: "24-year-old man with M. pneumoniae pneumonia. CT shows centrilobular nodules (tree-in-bud appearance, arrows). Bronchial wall thickening is also seen."
+
+## rad1-2612261614554-024
+- Image rocov2-train-030945: Taweesedt PT et al. (2021), CC BY, via PubMed Central (PMC7854316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854316>. Published caption: "Chest X-ray showing moderate left pleural effusion (red arrow)."
+
+## rad1-2612261614554-026
+- Image rocov2-train-018096: Kaur J et al. (2018), CC BY, via PubMed Central (PMC5966692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5966692>. Published caption: "The patient's mediastinal bronchogenic cyst in 2004, measuring 4.5 × 6.5 cm."
+
+## rad1-2612261614554-035
+- Image rocov2-test-004426: Tufanoğlu FH et al. (2022), CC BY, via PubMed Central (PMC9009876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009876>. Published caption: "Axial chest CT shows cavitary subpleural nodules (open yellow arrows) and residual pneumothorax (open red arrow)."
+
+## rad1-2612261614554-040
+- Image rocov2-train-028617: Kato F et al. (2021), CC BY, via PubMed Central (PMC8129925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8129925>. Published caption: "Enhanced computed tomography image. Tumor visualized in the lumen of the lower-third thoracic esophagus (arrow)."
+
+## rad1-2612261614554-042
+- Image rocov2-train-027892: Ozawa Y et al. (2018), CC BY, via PubMed Central (PMC5756428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5756428>. Published caption: "A case involving a metastatic tumor derived from renal cell carcinoma. The center of the lesion (C) was located on the lateral side of the ipsilateral PCPV (arrow)"
+
+## rad1-2612261614554-059
+- Image rocov2-test-008280: Palmucci S et al. (2021), CC BY, via PubMed Central (PMC8700038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700038>. Published caption: "A patient with diagnosis of Wegener’s disease. CT image shows multiple bilateral lung nodules (arrowheads), with air bronchogram sign."
+
+## rad1-2612261614554-060
+- Image rocov2-train-055983: Pastré J et al. (2017), CC BY, via PubMed Central (PMC5244452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5244452>. Published caption: "Initial computed tomography (CT) scan showing: a, large rounded pulmonary benign leiomyoma; b, pleural effusion; c, passive lung atelectasis."
+
+## rad1-2612261614554-063
+- Image rocov2-valid-002010: Shimomura M et al. (2021), CC BY, via PubMed Central (PMC8563164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8563164>. Published caption: "Chest computed tomography showing a 3.4 cm cavitary pulmonary nodule in the right upper lobe as clinical T2aN0M0 stage IB squamous cell carcinoma"
+
+## rad1-2612261614554-075
+- Image rocov2-valid-005108: Manudhane G et al. (2022), CC BY, via PubMed Central (PMC9439716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439716>. Published caption: "X-ray of the chest showing diffuse bronchopneumonia in right and left lungs (see arrows)"
+
+## rad1-2612261614554-079
+- Image rocov2-train-036371: Szturmowicz M et al. (2020), CC BY, via PubMed Central (PMC7399882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399882>. Published caption: "Trans-axial lung window CT scan in patient with non-tuberculous mycobacteria lung disease (NTM-LD) and chronic obstructive pulmonary disease (COPD) shows emphysema and multiple thick-walled cavities in both upper lobes."
+
+## rad1-2612261614554-088
+- Image rocov2-train-042778: Georgakopoulou VE et al. (2020), CC BY, via PubMed Central (PMC7526968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526968>. Published caption: "Chest X-ray on admission showing a large left pleural effusion"
+
+## rad1-2612261614554-093
+- Image rocov2-train-042040: Rahman AA et al. (2009), CC BY, via PubMed Central (PMC2632616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2632616>. Published caption: "Chest X-ray (PA view): Re-accumulation of massive left sided pleural effusion (arrow)."
+
+## rad1-2612261614554-094
+- Image rocov2-train-023945: Abu-Zaid A et al. (2013), CC BY, via PubMed Central (PMC3697234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3697234>. Published caption: "A chest plain radiograph (X-ray) showing bilateral pleural effusion, partial bibasilar atelectasis, and linear pleural calcifications involving the right lung."

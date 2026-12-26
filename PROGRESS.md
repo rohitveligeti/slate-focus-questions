@@ -1,6 +1,6 @@
 # Radiology progress
 
-**4.6% done** `█░░░░░░░░░░░░░░░░░░░` 2,450 of 53,204 images reviewed, 1,024 questions made.
+**5.1% done** `█░░░░░░░░░░░░░░░░░░░` 2,710 of 53,204 images reviewed, 1,118 questions made.
 
 Updated 2026-12-26 16:31 UTC. This page is rebuilt each time questions are added. An image counts as done once it has a question or is marked unusable ([list](image-library/rocov2/unusable.csv)).
 
@@ -8,27 +8,27 @@ Updated 2026-12-26 16:31 UTC. This page is rebuilt each time questions are added
 
 | | Done | | Reviewed | Used | Unusable | Left | Questions |
 |---|---:|---|---:|---:|---:|---:|---:|
-| Chest | 6.1% | `█░░░░░░░░░░░░░░░░░░░` | 524 of 8,660 | 217 | 307 | 8,136 | 163 |
-| Abdomen | 5.5% | `█░░░░░░░░░░░░░░░░░░░` | 393 of 7,159 | 168 | 225 | 6,766 | 188 |
-| Kidney and Urinary | 6.9% | `█░░░░░░░░░░░░░░░░░░░` | 220 of 3,203 | 112 | 108 | 2,983 | 86 |
-| Brain and Head | 4.3% | `█░░░░░░░░░░░░░░░░░░░` | 216 of 4,979 | 101 | 115 | 4,763 | 86 |
-| Spine | 4.0% | `█░░░░░░░░░░░░░░░░░░░` | 90 of 2,235 | 35 | 55 | 2,145 | 33 |
-| Bones and Joints | 4.7% | `█░░░░░░░░░░░░░░░░░░░` | 219 of 4,651 | 94 | 125 | 4,432 | 92 |
-| Pelvis and Pregnancy | 3.7% | `█░░░░░░░░░░░░░░░░░░░` | 44 of 1,192 | 11 | 33 | 1,148 | 20 |
-| Face and Neck | 3.2% | `█░░░░░░░░░░░░░░░░░░░` | 248 of 7,753 | 120 | 128 | 7,505 | 64 |
-| Heart and Vessels | 5.0% | `█░░░░░░░░░░░░░░░░░░░` | 293 of 5,888 | 102 | 191 | 5,595 | 163 |
-| Body area not sorted yet | 2.7% | `█░░░░░░░░░░░░░░░░░░░` | 203 of 7,484 | 64 | 139 | 7,281 |  |
+| Chest | 6.6% | `█░░░░░░░░░░░░░░░░░░░` | 573 of 8,660 | 238 | 335 | 8,087 | 183 |
+| Abdomen | 6.2% | `█░░░░░░░░░░░░░░░░░░░` | 441 of 7,159 | 186 | 255 | 6,718 | 209 |
+| Kidney and Urinary | 7.2% | `█░░░░░░░░░░░░░░░░░░░` | 230 of 3,203 | 114 | 116 | 2,973 | 89 |
+| Brain and Head | 4.8% | `█░░░░░░░░░░░░░░░░░░░` | 238 of 4,979 | 107 | 131 | 4,741 | 91 |
+| Spine | 4.4% | `█░░░░░░░░░░░░░░░░░░░` | 99 of 2,235 | 38 | 61 | 2,136 | 34 |
+| Bones and Joints | 5.0% | `█░░░░░░░░░░░░░░░░░░░` | 233 of 4,651 | 98 | 135 | 4,418 | 101 |
+| Pelvis and Pregnancy | 4.6% | `█░░░░░░░░░░░░░░░░░░░` | 55 of 1,192 | 15 | 40 | 1,137 | 23 |
+| Face and Neck | 3.6% | `█░░░░░░░░░░░░░░░░░░░` | 281 of 7,753 | 136 | 145 | 7,472 | 75 |
+| Heart and Vessels | 5.5% | `█░░░░░░░░░░░░░░░░░░░` | 323 of 5,888 | 113 | 210 | 5,565 | 181 |
+| Body area not sorted yet | 3.2% | `█░░░░░░░░░░░░░░░░░░░` | 237 of 7,484 | 73 | 164 | 7,247 |  |
 
-The Pediatrics deck has 26 questions. Its images come from the other rows, so it has no percent of its own. Images in the unsorted row join a deck when a question is written. A question can land in a different deck than its image's row.
+The Pediatrics deck has 29 questions. Its images come from the other rows, so it has no percent of its own. Images in the unsorted row join a deck when a question is written. A question can land in a different deck than its image's row.
 
 ## By scan type
 
 | | Done | | Reviewed | Used | Unusable | Left |
 |---|---:|---|---:|---:|---:|---:|
-| CT | 5.7% | `█░░░░░░░░░░░░░░░░░░░` | 1,090 of 19,196 | 531 | 559 | 18,106 |
-| X-ray | 3.7% | `█░░░░░░░░░░░░░░░░░░░` | 581 of 15,560 | 232 | 349 | 14,979 |
-| MRI | 4.4% | `█░░░░░░░░░░░░░░░░░░░` | 396 of 8,933 | 162 | 234 | 8,537 |
-| Ultrasound | 4.0% | `█░░░░░░░░░░░░░░░░░░░` | 227 of 5,646 | 59 | 168 | 5,419 |
-| Angiography | 4.5% | `█░░░░░░░░░░░░░░░░░░░` | 138 of 3,074 | 35 | 103 | 2,936 |
-| Other | 2.5% | `░░░░░░░░░░░░░░░░░░░░` | 12 of 488 | 4 | 8 | 476 |
-| PET | 2.0% | `░░░░░░░░░░░░░░░░░░░░` | 6 of 307 | 1 | 5 | 301 |
+| CT | 6.3% | `█░░░░░░░░░░░░░░░░░░░` | 1,215 of 19,196 | 582 | 633 | 17,981 |
+| X-ray | 4.1% | `█░░░░░░░░░░░░░░░░░░░` | 633 of 15,560 | 252 | 381 | 14,927 |
+| MRI | 4.9% | `█░░░░░░░░░░░░░░░░░░░` | 435 of 8,933 | 171 | 264 | 8,498 |
+| Ultrasound | 4.5% | `█░░░░░░░░░░░░░░░░░░░` | 253 of 5,646 | 68 | 185 | 5,393 |
+| Angiography | 5.0% | `█░░░░░░░░░░░░░░░░░░░` | 153 of 3,074 | 39 | 114 | 2,921 |
+| Other | 2.7% | `█░░░░░░░░░░░░░░░░░░░` | 13 of 488 | 5 | 8 | 475 |
+| PET | 2.6% | `█░░░░░░░░░░░░░░░░░░░` | 8 of 307 | 1 | 7 | 299 |

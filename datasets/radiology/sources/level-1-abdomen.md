@@ -565,3 +565,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-089
 - Image rocov2-train-060031: Barker R et al. (2013), CC BY, via PubMed Central (PMC3639685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639685>. Published caption: "Computed tomography (CT) of the abdomen demonstrating a left-sided spigelian hernia with incarcerated loop of small bowel (white arrow points to loop of small bowel incarcerated)."
+
+## rad1-2612261614554-012
+- Image rocov2-train-030816: Salih AA et al. (2020), CC BY, via PubMed Central (PMC7719476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719476>. Published caption: "CT of the abdomen showing perisplenic hematoma (white arrow) and hemoperitoneum (black arrow)."
+
+## rad1-2612261614554-014
+- Image rocov2-train-026000: Di Vincenzo AO et al. (2021), CC BY, via PubMed Central (PMC8008465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008465>. Published caption: "Axial post-contrast CT scan in portal venous phase shows a subcentimetric appendicolith inside the abscess."
+
+## rad1-2612261614554-016
+- Image rocov2-train-003816: Fatima Z et al. (2018), CC BY, via PubMed Central (PMC6021184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6021184>. Published caption: "CT abdomen with contrast.CT abdomen with contrast reveals moderate hepatosplenomegaly with the red arrow pointing towards hypodense lesions in the spleen.CT: Computed tomography"
+
+## rad1-2612261614554-019
+- Image rocov2-test-007086: Da Cunha T et al. (2021), CC BY, via PubMed Central (PMC8709563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709563>. Published caption: "CT abdomen pelvis shows large lamellated stone in the distal descending colon."
+
+## rad1-2612261614554-021
+- Image rocov2-train-001298: Antonakis F et al. (2016), CC BY, via PubMed Central (PMC4783575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4783575>. Published caption: "Preoperative computed tomography of the upside-down stomach of a 73-year-old male with the gastroesophageal junction being fully dislocated into the thoracic cavity (arrow)."
+
+## rad1-2612261614554-028
+- Image rocov2-test-005524: Alsaghyir AA et al. (2022), CC BY, via PubMed Central (PMC8980250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980250>. Published caption: "CT scan (axial view).The red arrow shows Leiomyosarcoma invading the nearby structures"
+
+## rad1-2612261614554-029
+- Image rocov2-train-009713: Tauseef A et al. (2021), CC BY, via PubMed Central (PMC8364734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364734>. Published caption: "CT abdominal imaging with contrast showing acute interstitial pancreatitis (marked with an arrowhead)."
+
+## rad1-2612261614554-030
+- Image rocov2-train-044589: Shadhu K et al. (2018), CC BY, via PubMed Central (PMC6112942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6112942>. Published caption: "Coronal section of the CT scan showing the right lumbar hernia of the same patient as in Figure 1. CT = computed tomography."
+
+## rad1-2612261614554-031
+- Image rocov2-train-023573: Saita M et al. (2012), CC BY, via PubMed Central (PMC3350181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350181>. Published caption: "Contrast examination of the ileus tube shows total obstruction of the ileum by the mass."
+
+## rad1-2612261614554-037
+- Image rocov2-test-006071: Dagistanli S et al. (2022), CC BY, via PubMed Central (PMC9076038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076038>. Published caption: "The invaginated intestinal segment at the cecum-ascending colon level in the lower-right quadrant of the abdomen (Red Arrow: Ileocolic intussusception)"
+
+## rad1-2612261614554-048
+- Image rocov2-train-034428: Amitrano L et al. (2009), CC BY, via PubMed Central (PMC3033127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033127>. Published caption: "Portal vein cavernoma."
+
+## rad1-2612261614554-049
+- Image rocov2-train-014585: Zukiwskyj M et al. (2016), CC BY, via PubMed Central (PMC4805160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805160>. Published caption: "CT colonography depicting contained rectal perforation.The Foley catheter tip is seen in rectum as well as localized peri-rectal air."
+
+## rad1-2612261614554-051
+- Image rocov2-train-006774: Singal R et al. (2011), CC BY, via PubMed Central (PMC3097568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097568>. Published caption: "Contrast enhanced computed tomography of the abdomen showed herniation of the bowel loops through the abdominal wall defect into the subcutaneous tissues"
+
+## rad1-2612261614554-055
+- Image rocov2-train-028467: Chakrabarti S et al. (2015), CC BY, via PubMed Central (PMC4350530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350530>. Published caption: "Computed tomography (CT) image of two large, unilocular hepatic hydatid cysts."
+
+## rad1-2612261614554-061
+- Image rocov2-valid-005582: Graupera B et al. (2022), CC BY, via PubMed Central (PMC9317774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317774>. Published caption: "Power Doppler transvaginal ultrasound shows an appendiceal mucocele as a well-defined, thin-walled cystic mass with pear-shaped morphology with echogenic content and no vascularization."
+
+## rad1-2612261614554-065
+- Image rocov2-train-000485: Pararas N et al. (2021), CC BY, via PubMed Central (PMC7959874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7959874>. Published caption: "Pre-operative PET-CT showing the descending colon metastasis (arrow) from the squamous cell lung carcinoma.PET-CT: positron emission tomography-computed tomography."
+
+## rad1-2612261614554-069
+- Image rocov2-train-029837: Ejikeme C et al. (2021), CC BY, via PubMed Central (PMC8270552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270552>. Published caption: "CT scan of the abdomen shows new areas of non-enhancement within the pancreatic tail, compatible with necrosis."
+
+## rad1-2612261614554-077
+- Image rocov2-train-035067: Kanai R et al. (2021), CC BY, via PubMed Central (PMC7875629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875629>. Published caption: "An abdominal computed tomography revealed fecalomas in the transverse colon (arrow), bowel distension from the jejunum to the transverse colon, and moderate ascites."
+
+## rad1-2612261614554-082
+- Image rocov2-test-002448: Shrestha N et al. (2022), CC BY, via PubMed Central (PMC8861133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8861133>. Published caption: "Gallstone (arrow) causing bowel obstruction."
+
+## rad1-2612261614554-084
+- Image rocov2-train-018469: Huynh R et al. (2020), CC BY, via PubMed Central (PMC7778506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7778506>. Published caption: "CT scan demonstrating a dilated colonic loop with air-fluid levels and swirling of the mesentery, indicative of a large bowel obstruction secondary to a volvulus."
+
+## rad1-2612261614554-089
+- Image rocov2-train-052137: Salloum S (2020), CC BY, via PubMed Central (PMC7455435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455435>. Published caption: "Abdominal ultrasonography shows target sign due to large ileocolic intussusception"

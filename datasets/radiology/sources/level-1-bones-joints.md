@@ -277,3 +277,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-095
 - Image rocov2-train-018975: Freitas A et al. (2016), CC BY, via PubMed Central (PMC4863867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863867>. Published caption: "Radiography in frog position of the right hip, with anterior fracture dislocation or avulsion of the apophysis of the greater trochanter."
+
+## rad1-2612261614554-001
+- Image rocov2-train-054983: Labek G et al. (2009), CC BY, via PubMed Central (PMC2823328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823328>. Published caption: "Case no. 2: implant failure and dislocation of the second Duraloc Constrained Inlay."
+
+## rad1-2612261614554-002
+- Image rocov2-train-027156: Genena A et al. (2020), CC BY, via PubMed Central (PMC7431303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431303>. Published caption: "Preoperative lateral radiograph of the right ankle demonstrating pan-talar dislocation (arrow)"
+
+## rad1-2612261614554-039
+- Image rocov2-train-033490: Vande Berg B et al. (2016), CC BY, via PubMed Central (PMC6100418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100418>. Published caption: "Frontal radiograph of shoulder showing double contour of humeral head (“trough sign”) (arrow) due to an reverse Hill-Sachs lesion secondary to history of posterior dislocation."
+
+## rad1-2612261614554-041
+- Image rocov2-test-008151: Valiton V et al. (2022), CC BY, via PubMed Central (PMC8883139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883139>. Published caption: "Plain radiography with anteroposterior pelvic projection showing a Garden IV left hip fracture with complete displacement (white arrow)."
+
+## rad1-2612261614554-043
+- Image rocov2-train-014408: Messaoudi N et al. (2021), CC BY, via PubMed Central (PMC8416393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8416393>. Published caption: "Standard X-ray showing a lytic lesion with cortical thinning and pathologic fracture in the left proximal humerus (red arrow)."
+
+## rad1-2612261614554-066
+- Image rocov2-train-056820: Herregods N et al. (2016), CC BY, via PubMed Central (PMC6100675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100675>. Published caption: "Axial STIR image in a 15-year-old boy with enthesitis-related arthritis demonstrates enthesitis of the left gluteus maximus insertion (arrow)."
+
+## rad1-2612261614554-067
+- Image rocov2-train-046311: Schuh A et al. (2009), CC BY, via PubMed Central (PMC2820287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2820287>. Published caption: "Plain radiograph of the pelvis shows a dislocated right hip."
+
+## rad1-2612261614554-074
+- Image rocov2-train-018983: Saleh ES (2021), CC BY, via PubMed Central (PMC7819700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7819700>. Published caption: "Axial MRI view showing the right obturator internus intramuscular myxoma."
+
+## rad1-2612261614554-080
+- Image rocov2-train-057958: Kovilazhikathu Sugathan H et al. (2012), CC BY, via PubMed Central (PMC3384938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384938>. Published caption: "Chronic Type 3 ACJ dislocation."

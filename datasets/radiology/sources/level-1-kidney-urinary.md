@@ -259,3 +259,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-094
 - Image rocov2-train-006696: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Diffuse large B-cell lymphoma filling the left perirenal space and laterally displacing the kidney. The best clue to the diagnosis is that patent vessels can be seen passing through the mass (arrows)"
+
+## rad1-2612261614554-025
+- Image rocov2-train-006882: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2804014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804014>. Published caption: "X-ray of abdomen, taken on 29 November 2001, showed several vesical calculi."
+
+## rad1-2612261614554-053
+- Image rocov2-train-059828: Brogna A et al. (2011), CC BY, via PubMed Central (PMC3142232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3142232>. Published caption: "Myelolipoma identified by CT. Contrast-enhanced CT scan of the upper abdomen shows a large heterogeneous mass covering the upper left retroperitoneal space."
+
+## rad1-2612261614554-072
+- Image rocov2-train-035857: Ueda T et al. (2021), CC BY, via PubMed Central (PMC8255282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255282>. Published caption: "Enhanced CT showing a 2‐cm mass lesion with slight and uneven enhancement in right kidney. Arrows: tumor."

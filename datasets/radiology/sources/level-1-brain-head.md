@@ -259,3 +259,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261613755-086
 - Image rocov2-test-005545: Gohal SO et al. (2021), CC BY, via PubMed Central (PMC8785805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785805>. Published caption: "T1-weighted MR image with a contrast-enhancement shows cerebral abscess (arrow).MR: magnetic resonance"
+
+## rad1-2612261614554-004
+- Image rocov2-train-038913: Iencean SM et al. (2008), CC BY, via PubMed Central (PMC3018963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018963>. Published caption: "Middle cerebral right artery stroke: Subacute infarction of the right MCA territory, a type of vascular intracranial hypertension"
+
+## rad1-2612261614554-013
+- Image rocov2-train-012422: Tahir R et al. (2018), CC BY, via PubMed Central (PMC6122669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6122669>. Published caption: "Computed tomography of the head. Computed tomography (CT) of the head demonstrating asymmetric subarachnoid hemorrhage in the left ambient and quadrigeminal cisterns (blue arrow) with early hydrocephalus."
+
+## rad1-2612261614554-022
+- Image rocov2-train-002523: El-Bilbeisi H et al. (2010), CC BY, via PubMed Central (PMC2994169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994169>. Published caption: "Sagittal MRI brain with enlarged pituitary and suprasellar cyst."
+
+## rad1-2612261614554-034
+- Image rocov2-train-046876: Bokhari R et al. (2012), CC BY, via PubMed Central (PMC3443652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443652>. Published caption: "Sagittal T1-weighted magnetic resonance image demonstrating obstructive hydrocephalus due to congenital aqueductal stenosis."
+
+## rad1-2612261614554-062
+- Image rocov2-train-031358: Arboix A et al. (2012), CC BY, via PubMed Central (PMC3394108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3394108>. Published caption: "Hemorrhagic cardioembolic infarction in a patient with a spectacular shrinking deficit syndrome visualized in the brain MRI study (spin-echo hyperintensity T1-weighted image)."
