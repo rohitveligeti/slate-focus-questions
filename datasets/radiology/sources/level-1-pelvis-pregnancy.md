@@ -463,3 +463,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-083
 - Image rocov2-train-020573: Kino E et al. (2018), CC BY, via PubMed Central (PMC5985985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5985985>. Published caption: "Ultrasound examinations on day 21 after FLP showed severe hydrops fetalis with skin edema, pericardial effusion, and ascites in fetus A (ex‐donor). Edematous placenta was also noted."
+
+## rad1-2612262157df4-016
+- Image rocov2-valid-003622: Alqurashi RM et al. (2022), CC BY, via PubMed Central (PMC8727944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727944>. Published caption: "Right ovary. Ultrasound scan of abnormally enlarged right ovary, depicting multiple cystic masses."
+
+## rad1-2612262157df4-064
+- Image rocov2-train-055192: Elsarrag SZ et al. (2015), CC BY, via PubMed Central (PMC4623578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4623578>. Published caption: "Computed tomography scan showing an enlarged uterus containing low attenuation tissue with significant amount of gas, consistent with uterine necrosis (arrow)."
+
+## rad1-2612262157df4-073
+- Image rocov2-valid-001036: Dundr P et al. (2022), CC BY, via PubMed Central (PMC9140206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140206>. Published caption: "Magnetic resonance (MRI, T2)—sagittal section. Hypersignal tumor 73 mm × 44 mm × 49 mm with apparent neovascularization in the lower uterine body and uterine cervix. The MRI image is suspicious for a sarcomatoid tumor. Intrauterine device in situ. Pelvic lymph"
+
+## rad1-2612262157df4-078
+- Image rocov2-train-007724: Damodharan K (2016), CC BY, via PubMed Central (PMC6195931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195931>. Published caption: "Coronal maximum intensity projection reconstructed images of the CT angiogram clearly demonstrates the pseudoaneurysm of the ascending portion of the right uterine artery (short arrow) compared with normal appearance of the left uterine artery (curved arrow). "
+
+## rad1-2612262157df4-091
+- Image rocov2-train-059291: Tsuji M et al. (2020), CC BY, via PubMed Central (PMC7655246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655246>. Published caption: "Magnetic resonance imaging was performed 2 years after uterine artery embolization. The leiomyomas grew smaller."

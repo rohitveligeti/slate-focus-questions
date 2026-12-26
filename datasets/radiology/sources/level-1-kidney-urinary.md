@@ -1546,3 +1546,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-098
 - Image rocov2-test-008674: Rodriguez P et al. (2022), CC BY, via PubMed Central (PMC8846263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846263>. Published caption: "CT scan (transverse view) of the abdomen and pelvis White arrowhead shows urinary bladder, and white arrow shows tumor arising from the prostate compressing the base of the urinary bladder and extending posteriorly towards the rectum. CT, computed tomography"
+
+## rad1-2612262157df4-001
+- Image rocov2-train-033711: Edwards A et al. (2019), CC BY, via PubMed Central (PMC6329208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329208>. Published caption: "Voiding cystourethrogram showing bilateral grade 3 vesicoureteral reflux with a large, smooth-walled bladder.The calyceal configuration is normal without evidence of clubbing, which might have suggested renal parenchymal scarring.This is an original, unpublish"
+
+## rad1-2612262157df4-012
+- Image rocov2-valid-009798: Hasel K et al. (2022), CC BY, via PubMed Central (PMC8776477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776477>. Published caption: "Computed tomography (CT) scan of the abdomen and pelvis showing left kidney and extensive expansion into the left retroperitoneum, psoas muscle, and possibly even the left posterior abdominal wall with multiple loculated abscesses."
+
+## rad1-2612262157df4-017
+- Image rocov2-train-000857: Li SJ et al. (2021), CC BY, via PubMed Central (PMC8405820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405820>. Published caption: "Renal cell carcinoma with Mayo level II tumour thrombus and infrarenal bland thrombus. Coronal CT demonstrates occlusive enhancing tumour thrombus (arrow) extending from the right renal vein into the suprarenal IVC. Infrarenal IVC (arrowhead) and iliac vessels"
+
+## rad1-2612262157df4-031
+- Image rocov2-test-000032: Mirza N et al. (2022), CC BY, via PubMed Central (PMC9284839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284839>. Published caption: "Computed tomography image of the abdomen showing adrenal mass on axial plane. Image showing heterogenous 7.7 cm lesion (white line measure) appearing to be arising from left adrenal glands in contact with the upper pole of left kidney with areas of hypodensity"
+
+## rad1-2612262157df4-051
+- Image rocov2-train-035927: Ebenhan T et al. (2015), CC BY, via PubMed Central (PMC6332425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332425>. Published caption: "PET image displayed in anterior view of 68Ga-DKFZ-PSMA-11 in a 92-yr-old male with limited disease at presentation (weight = 65 kg; history of rising PSA levels post orchidectomy for prostate; no prior 18F-FDG-PET or 99mTc-MDP-SPECT carried out). Prostate canc"
+
+## rad1-2612262157df4-054
+- Image rocov2-train-040215: Dias Filho AC et al. (2018), CC BY, via PubMed Central (PMC6050558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6050558>. Published caption: "Coronal view of computed tomography at the nephrographic phase two years after the operation. One observes mild to moderate left pyeloectasis and good cortical contrast uptake."
+
+## rad1-2612262157df4-066
+- Image rocov2-train-022830: Moloney F et al. (2014), CC BY, via PubMed Central (PMC4124848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124848>. Published caption: "CT of kidneys (coronal nephrographic phase image) demonstrates an enhancing mass lesion arising from the lower pole of the left kidney consistent with a histologically confirmed renal cell carcinoma."
+
+## rad1-2612262157df4-076
+- Image rocov2-train-023840: Lu J et al. (2012), CC BY, via PubMed Central (PMC3305464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305464>. Published caption: "Two months after second TUR, CT showed that the tumor recurrence again at the anterior wall and the neck, invading urethra downward."
+
+## rad1-2612262157df4-084
+- Image rocov2-train-041682: Hoeh B et al. (2021), CC BY, via PubMed Central (PMC8381645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381645>. Published caption: "Micturition-cystourography of a 74-year-old patient suffering of an infra/intersphincteric urethral stricture following robotic-assisted radical prostatectomy (2016) and adjuvant radiation (2017) therapy for prostate cancer. Urethroplasty with mucosal ventral-"
+
+## rad1-2612262157df4-098
+- Image rocov2-train-012009: Altobelli E et al. (2012), CC BY, via PubMed Central (PMC3517837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517837>. Published caption: "Abdomen CT scan: left urinoma, left ureteral stone, and left double J stent."

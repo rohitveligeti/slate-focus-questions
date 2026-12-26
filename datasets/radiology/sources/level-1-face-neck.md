@@ -1309,3 +1309,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-099
 - Image rocov2-train-003729: Lewis DL et al. (2014), CC BY, via PubMed Central (PMC4006571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006571>. Published caption: "Bedside ultrasound of case patient using linear probe, sagittal view. A distinct abscess (single arrow) is apparent in the subcutaneous tissue overlying the maxilla (double arrows). The single arrow points to the abscess, which is distinguished as a well-circu"
+
+## rad1-2612262157df4-004
+- Image rocov2-train-027522: Gabelloni M et al. (2020), CC BY, via PubMed Central (PMC7692594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7692594>. Published caption: "Segmentation of axial T2-weighted magnetic resonance (MR) image of a 61-year-old woman with a pleomorphic adenoma of the right parotid gland."
+
+## rad1-2612262157df4-023
+- Image rocov2-train-003822: Laugel-Haushalter V et al. (2014), CC BY, via PubMed Central (PMC3885557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3885557>. Published caption: "Dental anomalies encountered in Coffin-Lowry syndrome.This panoramic radiograph shows oligodontia (more than six permanent missing teeth (white stars: 12, 22, 41, 31, 45, 35, 47, 37). The deformations observed on this panoramic radiograph are linked to movemen"
+
+## rad1-2612262157df4-027
+- Image rocov2-train-060048: Rampi A et al. (2021), CC BY, via PubMed Central (PMC8003646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003646>. Published caption: "Patient 2: A coronal CT scan showing a wide erosion of midline structures (septum and turbinates), including a palatal perforation treated with a correctly shaped palatal obturator."
+
+## rad1-2612262157df4-028
+- Image rocov2-train-051057: Bloom WR et al. (2019), CC BY, via PubMed Central (PMC6634274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6634274>. Published caption: "CT scan without contrast of the orbits confirming the presence of a retained intraocular foreign body in the right eye.Red arrow points to the presence of an intraocular foreign body in the right eye."
+
+## rad1-2612262157df4-041
+- Image rocov2-train-011976: Ghai S et al. (2021), CC BY, via PubMed Central (PMC8446145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8446145>. Published caption: "27-Year-old female with 14 mm PTC in left isthmus of thyroid gland. The nodule has a right angle/obtuse angle contact with the trachea which suggests a high risk of invasion into trachea. In addition, there is gross ETE noted anteriorly with disruption of the "
+
+## rad1-2612262157df4-080
+- Image rocov2-train-014560: Meher-Homji Z et al. (2017), CC BY, via PubMed Central (PMC5361631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5361631>. Published caption: "Post-contrast CT scan of the neck showing the left common carotid artery (A) and left internal jugular vein (B). Arrows indicate the extent of the thrombosis and the filling defect of the left internal jugular vein at the level of the thyroid cartilage, extend"
+
+## rad1-2612262157df4-083
+- Image rocov2-train-046175: Li Q et al. (2019), CC BY, via PubMed Central (PMC6358413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6358413>. Published caption: "Axial CT of the paranasal sinuses showing the tumor mass affecting the right-sided nasal cavity and nasopharynx. A new bone-like material can be seen in the nasopharynx, without bony erosion involvement of the nasal septum, orbital, and skull base. CT = comput"

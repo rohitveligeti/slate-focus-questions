@@ -787,3 +787,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-097
 - Image rocov2-valid-000742: Rainone GJ et al. (2022), CC BY, via PubMed Central (PMC9588281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588281>. Published caption: "L4 burst fracture"
+
+## rad1-2612262157df4-010
+- Image rocov2-train-059604: Leong N et al. (2021), CC BY, via PubMed Central (PMC7894363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894363>. Published caption: "Floating vertebra sign and teardrop sign.Sagittal CT cervical spine of a 77-year-old man following a high energy motor vehicle accident shows 100% translation of the C6 on C7 vertebral bodies, which is consistent with a grade IV anterolisthesis. The appearance"
+
+## rad1-2612262157df4-035
+- Image rocov2-train-057421: Nathani A et al. (2015), CC BY, via PubMed Central (PMC4325201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4325201>. Published caption: "Sagittal CT view shows evidence of pseudarthrosis, lucency around screws at C3 and C7, and anterolisthesis of C2 in relation to C3, with the C2 vertebra overriding the superior aspect of the metallic plate."
+
+## rad1-2612262157df4-069
+- Image rocov2-train-024678: Schiedo RM et al. (2017), CC BY, via PubMed Central (PMC5415381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415381>. Published caption: "T2 weighted MRI of the lumbar spine without contrast revealing a hyperflexion injury with rupture of the interspinous ligaments and ligamentum flavum at the L2-L3. The increased signal intensity is consistent with the formation of a hematoma sac."
+
+## rad1-2612262157df4-071
+- Image rocov2-valid-005021: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 weighting: A medullar bone oedema is seen on either side of the L5-S1 disk. Small collections surround L5-S1 with the largest being 20mm in diameter located on the left psoas muscle with a wall that was intensified by the contrast. "
+
+## rad1-2612262157df4-072
+- Image rocov2-train-033018: Cohen A et al. (2011), CC BY, via PubMed Central (PMC3191348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3191348>. Published caption: "Pre-operative coronal computed tomography (CT) image of our patient, a 70-year-old man with marked thoracolumbar scoliosis, degenerative osteoarthritic changes characterized by high-grade osteophytes, endplate sclerosis and significant inter-vertebral disc spa"
+
+## rad1-2612262157df4-089
+- Image rocov2-train-017793: Jacobson RE et al. (2017), CC BY, via PubMed Central (PMC5364091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364091>. Published caption: "MRI sagittal view demonstrating kyphotic angulation after progressive collapse of an untreated vertebral compression fracture"
+
+## rad1-2612262157df4-095
+- Image rocov2-valid-000292: Reed S et al. (2022), CC BY, via PubMed Central (PMC8896950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8896950>. Published caption: "Plain film radiograph of the patient. Anteroposterior plain-film radiograph of the patient performed prior to his initial presentation. Significant sacroiliitis is seen with sclerosis and partial ankylosis of the sacroiliac joints demonstrated bilaterally."
+
+## rad1-2612262157df4-096
+- Image rocov2-train-039768: Muscal E et al. (2011), CC BY, via PubMed Central (PMC3141717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141717>. Published caption: "Sagittal T2-weighted MRI of the cervical spine demonstrates widening of the atlantodental interval, cervical canal stenosis without spinal cord signal changes, and pannus formation (arrow)."

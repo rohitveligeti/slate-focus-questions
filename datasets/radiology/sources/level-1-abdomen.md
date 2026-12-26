@@ -4258,3 +4258,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-100
 - Image rocov2-train-048972: van Rijn RR et al. (2017), CC BY, via PubMed Central (PMC5608837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608837>. Published caption: "Postmortem CT in a girl age 6 years 11 months with an adhesion ileus. Coronal reconstruction shows the presence of collapsed small-bowel loops in the right upper abdomen (arrow). On autopsy an adhesion ileus was confirmed"
+
+## rad1-2612262157df4-002
+- Image rocov2-train-012489: Ashby PF et al. (2017), CC BY, via PubMed Central (PMC5820011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820011>. Published caption: "Magnetic resonance imaging of the abdomen.The magnetic resonance imaging (MRI) of the abdomen demonstrated a 15.3 cm x 12.5 cm x 14.1 cm heterogeneous mass straddling the right and left lobe of the liver. There was also peripheral enhancement consistent with h"
+
+## rad1-2612262157df4-014
+- Image rocov2-train-054915: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2955231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955231>. Published caption: "Noncontrast enhanced transverse CT image showing a large fat density mass in the right adrenal with some denser components in it; left hemidiaphragm shows posterolateral defect with luminal contrast filled stomach and small intestine and spleen posterior to it"
+
+## rad1-2612262157df4-018
+- Image rocov2-train-044847: Lee J et al. (2021), CC BY, via PubMed Central (PMC8183780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183780>. Published caption: "Abdominal computed tomography findings. Edematous gall bladder wall thickening without stones."
+
+## rad1-2612262157df4-024
+- Image rocov2-train-052021: Saito A et al. (2021), CC BY, via PubMed Central (PMC8099007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099007>. Published caption: "CT with angiogram of abdomen and pelvis (axial view). The white arrow points at a fluid level within the previously described mass represents active bleeding into a hematoma. The contrast enhancement of the fluid level suggests this is an active bleed."
+
+## rad1-2612262157df4-036
+- Image rocov2-train-025021: Hillenbrand A et al. (2006), CC BY, via PubMed Central (PMC1675993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1675993>. Published caption: "Massive intestinal herniation one week after admission."
+
+## rad1-2612262157df4-037
+- Image rocov2-train-026438: Kavanagh DO et al. (2012), CC BY, via PubMed Central (PMC3270543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270543>. Published caption: "T2-weighted saggital view. Patient underwent a conventional abdominoperineal excision with primary closure of the pelvic floor. Images are obtained in a supine position with the patient performing a Valsalva. There is abnormal descent (>1 cm) of the pelvic flo"
+
+## rad1-2612262157df4-044
+- Image rocov2-train-017027: Chatzoulis G et al. (2008), CC BY, via PubMed Central (PMC2394533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2394533>. Published caption: "Computed tomography appearance of giant splenic hemangioma and liver hemangiomatosis. Cavernous hemangioma of the spleen and multiple hepatic cavernous hemangiomas displayed in a computed tomography hypodense image after IV contrast injection and peripheral, c"
+
+## rad1-2612262157df4-055
+- Image rocov2-train-042954: Wong BS et al. (2010), CC BY, via PubMed Central (PMC2925354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2925354>. Published caption: "A computed tomography scan of the patient's abdomen and pelvis revealed an extensive, loculated fluid collection (arrow) encircling the distal rectum (*) with surrounding inflammation, consistent with a perirectal abscess. Additionally, a thickening of the wal"
+
+## rad1-2612262157df4-058
+- Image rocov2-test-005505: Schön F et al. (2022), CC BY, via PubMed Central (PMC9321157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9321157>. Published caption: "Pancreatic cancer (arrow). Correctly identified by one radiologist without and by all three radiologists with given clinical information (Conspicuous pancreas lesion seen in abdominal ultrasound. Laryngeal carcinoma several years ago.)."
+
+## rad1-2612262157df4-061
+- Image rocov2-train-047146: Rajesh S et al. (2015), CC BY, via PubMed Central (PMC4620257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620257>. Published caption: "Axial CECT image of a patient with EHPVO showing multiple tiny paracholedochal collaterals appearing as continuous enhancement of one of the biliary radicals in right hepatic lobe (arrows) mimicking cholangiocarcinoma (pseudocholangiocarcinoma sign). Splenic i"
+
+## rad1-2612262157df4-070
+- Image rocov2-valid-003690: Matli VVK et al. (2022), CC BY, via PubMed Central (PMC8793321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8793321>. Published caption: "Octreoscan: Blue pointed arrowheads show marked increase uptake within the diffusely enlarged pancreas and pancreatic mass compatible with neuroendocrine tumor. Short white arrows show increased uptake in the right kidney and spleen which are normal findings i"
+
+## rad1-2612262157df4-075
+- Image rocov2-train-029836: Ejikeme C et al. (2021), CC BY, via PubMed Central (PMC8270552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270552>. Published caption: "CT scan of the abdomen without contrast revealed acute interstitial edematous pancreatitis primarily involving the pancreas body and tail."
+
+## rad1-2612262157df4-092
+- Image rocov2-train-036964: Corr PD (2012), CC BY, via PubMed Central (PMC3350042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350042>. Published caption: "Supine abdomen demonstrates extensive pelvic vascular calcification. However no radio-opaque calculi are present. The bowel gas pattern was initially considered to be normal, but closer inspection demonstrates pneumatosis intestinalis within the cecal wall (ar"
+
+## rad1-2612262157df4-097
+- Image rocov2-train-008767: Gaduputi V et al. (2012), CC BY, via PubMed Central (PMC5051126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051126>. Published caption: "Coronal section of a Non-Contrast CAT scan of the abdomen revealing mural gas lucencies (white arrows) in the cecum, ascending and proximal portion of the transverse colon suggestive of extensive bowel necrosis."
+
+## rad1-2612262157df4-099
+- Image rocov2-train-025729: Hiram-Karasmanis R et al. (2010), CC BY, via PubMed Central (PMC2857854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2857854>. Published caption: "Abdominal wall edema. Unenhanced axial computed tomography scan through the mid-abdomen demonstrates extensive fluid tracking between abdominal wall muscle layers and coursing along anterior margins within subcutaneous fat (arrows)."
+
+## rad1-2612262157df4-100
+- Image rocov2-train-004949: Islam S et al. (2021), CC BY, via PubMed Central (PMC8405173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405173>. Published caption: "CT scan of abdomen and pelvis with intravenous contrast showing a grade Ⅲ liver injury through segment Ⅷ (blue arrow showing penetration of the skin and subcutaneous tissue of anterior abdominal wall; the purple and yellow arrows showing the non-enhancing low "

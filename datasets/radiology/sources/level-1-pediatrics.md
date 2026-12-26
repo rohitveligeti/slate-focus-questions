@@ -541,3 +541,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-095
 - Image rocov2-train-019118: Schierz IAM et al. (2020), CC BY, via PubMed Central (PMC7501675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7501675>. Published caption: "Plain abdominal radiogram shows distended small bowel loops, distal obstruction, and absent rectal gasification, consisting with total colonic aganglionosis. There are no peritoneal free fluid or air and no associated skeletal anomalies or maturation defects, "
+
+## rad1-2612262157df4-034
+- Image rocov2-train-020379: Dominguez MC et al. (2018), CC BY, via PubMed Central (PMC5846321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846321>. Published caption: "Chest X-ray of a neonate born at 29 weeks of gestation with a birth weight of 745 g, showing complete atelectasis of the left lung resulting from selective intubation, the distal end of the endotracheal tube being located in the right bronchus (arrow)."
+
+## rad1-2612262157df4-082
+- Image rocov2-test-000091: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "A 5-year-old child with multiple epiphyseal dysplasia, autosomal dominant type. Radiographs show delayed, disorganized epiphyseal ossification including small and round capital femoral epiphyses and irregular epiphyseal ossification of the knee"
+
+## rad1-2612262157df4-086
+- Image rocov2-train-024616: Nusrat M et al. (2018), CC BY, via PubMed Central (PMC6188159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188159>. Published caption: "Abdominal plain X-ray shows a generalized distention of the loops of the large intestine. Typical findings of Hirschsprung disease were seen. (Consent was obtained to publish this radiograph)."

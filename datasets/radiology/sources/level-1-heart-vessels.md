@@ -3127,3 +3127,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-096
 - Image rocov2-train-039835: Vogel-Claussen J et al. (2009), CC BY, via PubMed Central (PMC2737537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737537>. Published caption: "Short axis delayed enhancement inversion recovery MR image with phase correction after 55 minutes (SSFP-GRE) post intravenous gadolinium injection shows the large inferolateral and inferoseptal acute myocardial infarction (arrowheads) with a persistent large a"
+
+## rad1-2612262157df4-019
+- Image rocov2-train-028791: Umesh G et al. (2008), CC BY, via PubMed Central (PMC2569916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2569916>. Published caption: "CXR showing cardiomegaly with ball in cage mechanical prosthesis."
+
+## rad1-2612262157df4-033
+- Image rocov2-valid-007724: Roche AM et al. (2022), CC BY, via PubMed Central (PMC8995053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8995053>. Published caption: "Neck CT angiogram shows coronal maximal intensity projection. Note the irregular beaded narrowing of the mid to distal cervical right ICA consistent with fibromuscular dysplasia."
+
+## rad1-2612262157df4-048
+- Image rocov2-train-021709: Foster B et al. (2021), CC BY, via PubMed Central (PMC7978392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7978392>. Published caption: "Cardiac MRI. Short axis steady-state free precession image demonstrating large pericardial effusion (short arrows) with blooming along the visceral and parietal pericardium (long arrows) due to hemosiderin deposition in the setting of a hemorrhagic effusion."
+
+## rad1-2612262157df4-049
+- Image rocov2-train-052872: Mok KL (2016), CC BY, via PubMed Central (PMC4983798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983798>. Published caption: "Pulmonary embolism. In this apical four-chamber view, echogenic blood clots (red arrows) in the right atrium protruding into the right ventricle through the tricuspid valve during diastole are seen in a patient with confirmed massive pulmonary embolism(RA righ"
+
+## rad1-2612262157df4-088
+- Image rocov2-train-029698: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Thoracic aortic pseudoaneurysm in the context of blunt chest trauma. Sagittal reconstruction of arterial phase MDCT demonstrates an abnormal contour of the thoracic aorta. A sacculation filled with iodinated contrast material involving the anterior aspect of t"

@@ -1975,3 +1975,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-073
 - Image rocov2-train-038694: Wan H et al. (2009), CC BY, via PubMed Central (PMC2660297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2660297>. Published caption: "Typical MRI scan changes in GH adenoma. Coronal T1-weighted postcontrast MRI scan at upper left and right, obtained in Patient 3, a 33-year-old man who presented with GH adenomas and acromegaly 7 years before undergoing MASEP GKRS. (Figure 5) An enhancing mass"
+
+## rad1-2612262157df4-005
+- Image rocov2-test-009100: de Oliveira Santana MA et al. (2022), CC BY, via PubMed Central (PMC9045463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045463>. Published caption: "CT brain after the insertion of the VP shunt re-demonstrating ventriculomegaly. CT: computed tomography; VP: ventriculoperitoneal"
+
+## rad1-2612262157df4-011
+- Image rocov2-test-004800: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 31 years-old male with an acute subdural hematoma (arrows) following a road traffic accident. Note the midline shift (A) and compression of the frontal (B) and occipital (C) horns of the lateral ventricle suggesting mass effect"
+
+## rad1-2612262157df4-015
+- Image rocov2-train-036120: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Cerebral cryptococcosis. Axial T2-weighted MRI showing hyperintense, cyst-like formations with a soap-bubble appearance, distributed throughout the basal ganglia, in the periventricular and subcortical white matter (arrows), featuring gelatinous pseudocysts."
+
+## rad1-2612262157df4-020
+- Image rocov2-train-059534: Varlotto J et al. (2015), CC BY, via PubMed Central (PMC4742010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4742010>. Published caption: "Brain invasion as noted by loss of fat plane (arrows) between tumor and normal brain"
+
+## rad1-2612262157df4-022
+- Image rocov2-train-043263: von Ranke FM et al. (2017), CC BY, via PubMed Central (PMC5347503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347503>. Published caption: "A 12-year-old boy with tuberous sclerosis complex. Axial T2-weighted image shows cortical tubers as well-circumscribed areas of high signal intensity (white arrows) and subependymal nodules along the ventricular surface (black arrowheads). Note radial migratio"
+
+## rad1-2612262157df4-029
+- Image rocov2-train-000254: Reddy GB et al. (2020), CC BY, via PubMed Central (PMC7430135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430135>. Published caption: "Intracranial hemorrhage in a 60-year-old: Axial non-contrast CT scan demonstrates intraparenchymal hemorrhage within the right basal ganglia and thalamus, with associated intraventricular extension, dilatation, and midline shift (blue arrow)."
+
+## rad1-2612262157df4-032
+- Image rocov2-train-038246: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5513739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5513739>. Published caption: "Anterior view right internal carotid artery injection through the microcatheter (single arrow) is performed beyond the occlusion. There is a tandem occlusion of the distal internal carotid artery (double arrow) involving the intracranial internal carotid arter"
+
+## rad1-2612262157df4-039
+- Image rocov2-valid-004981: Abdelzaher A et al. (2022), CC BY, via PubMed Central (PMC8744377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8744377>. Published caption: "Parenchymal hemorrhage. 43-year-old man with COVID-19 transferred to ICU, developed acute myocardial infarction, and received thrombolytic therapy. He suddenly deteriorated and was found with bilaterally fixed and dilated pupils. Axial non-contrast CT of the b"
+
+## rad1-2612262157df4-042
+- Image rocov2-train-008645: Roskal-Wałek J et al. (2021), CC BY, via PubMed Central (PMC8481314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481314>. Published caption: "Brain MRI (T2-weighted sequence, sagittal view) shows lesions (arrows) in the trunk and the genu of the corpus callosum consistent with the diagnosis of Susac syndrome. Some of the lesions have typical spoke-like appearance"
+
+## rad1-2612262157df4-060
+- Image rocov2-train-014763: Asa SL et al. (2021), CC BY, via PubMed Central (PMC8196981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8196981>. Published caption: "Magnetic resonance imaging of mammosomatotroph tumor. The sella turcica is enlarged and contains a tumor that compresses the normal gland upwards and to the left; the tumor infiltrates laterally to invade the right cavernous sinus (white arrow)."
+
+## rad1-2612262157df4-067
+- Image rocov2-train-054068: Thakur R et al. (2018), CC BY, via PubMed Central (PMC5843387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843387>. Published caption: "Lateral projection angiogram from a left vertebral artery injection reveals a compact arteriovenous malformation nidus in the posterior fossa (arrow) with an enlarged early draining vein (double arrow)."Left" indicates the patient's left side."
+
+## rad1-2612262157df4-068
+- Image rocov2-train-013788: Lehrer EJ et al. (2018), CC BY, via PubMed Central (PMC6213912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6213912>. Published caption: "A T1 post-contrast axial magnetic resonance image of a contrast-enhancing tumor (circled in red). This patient is a 57-year-old female with metastatic breast carcinoma. The image and presentation are consistent with a brain metastasis."
+
+## rad1-2612262157df4-090
+- Image rocov2-train-027532: Younes S et al. (2013), CC BY, via PubMed Central (PMC3747382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747382>. Published caption: "Cerebral MRI showed persistent multiple aneurysms 6 months after treatment."
+
+## rad1-2612262157df4-094
+- Image rocov2-train-053726: Shah P et al. (2018), CC BY, via PubMed Central (PMC7746026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746026>. Published caption: "Figure 2 A: MRI of the Brain without ContrastA: T2 weighted sagittal image demonstrating a colloid cyst measuring 1.3 cm by 1.3 cm at the level of the Foramen of Monro."

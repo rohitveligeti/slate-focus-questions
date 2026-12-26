@@ -4276,3 +4276,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-093
 - Image rocov2-train-022601: Judson MA (2021), CC BY, via PubMed Central (PMC8268437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268437>. Published caption: "Chest CT scan image of a patient with pulmonary sarcoidosis demonstrating lung opacities from granulomatous inflammation around pulmonary vessels (thin arrows). Scatter parenchymal nodules and hilar adenopathy are seen, especially on the right (thick arrow)."
+
+## rad1-2612262157df4-003
+- Image rocov2-train-038781: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Hepatic hydrothorax. Coronal reformatted contrast-enhanced CT scan in a woman with liver cirrhosis showing gross right-sided pleural effusion (arrow). Also noted is presence of ascites, cirrhotic changes in liver (L) and splenomegaly (S)."
+
+## rad1-2612262157df4-006
+- Image rocov2-train-003324: Moloney F et al. (2013), CC BY, via PubMed Central (PMC3784231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3784231>. Published caption: "CT thorax with intravenous contrast in a 50-year-old male patient with Castleman disease. A 5 cm well-circumscribed, lobulated mass lesion with homogenously intense contrast enhancement is seen in the left posterior pleural space in a paraspinal location (arro"
+
+## rad1-2612262157df4-007
+- Image rocov2-valid-008092: Olson E et al. (2022), CC BY, via PubMed Central (PMC9506674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506674>. Published caption: "Computed tomography scan of the chest without contrast showing small bilateral pulmonary effusions (red arrows)"
+
+## rad1-2612262157df4-008
+- Image rocov2-train-010634: Shomaf M et al. (2014), CC BY, via PubMed Central (PMC4528857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528857>. Published caption: "Computed tomography scan of chest showing saddle-shaped filling defect in the main pulmonary trunk extending into the left main pulmonary artery and its segmental branches, and no pulmonary nodules or pleural effusion were present."
+
+## rad1-2612262157df4-013
+- Image rocov2-test-005704: Nel M et al. (2022), CC BY, via PubMed Central (PMC8878790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8878790>. Published caption: "Frontal PA chest radiograph in a 3-year-old boy with confirmed pulmonary TB demonstrating right middle zone consolidation and cavitation (straight black arrow) containing an air-fluid level, as well as narrowing of the bronchus intermedius (curved black arrow)"
+
+## rad1-2612262157df4-021
+- Image rocov2-train-001036: Allen CM et al. (2010), CC BY, via PubMed Central (PMC2954374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954374>. Published caption: "Aspergillosis. Mycetomas are the least common, but can complicate cavitary Mycobacterium tuberculosis or Pneumocystis carinii pneumonia. The computed tomography here represents a mycetoma in a tuberculous cavity. Note the traction bronchiectasis and loss of vo"
+
+## rad1-2612262157df4-025
+- Image rocov2-train-058100: Rajendram R et al. (2020), CC BY, via PubMed Central (PMC7702202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7702202>. Published caption: "Consolidated lung in a mechanically ventilated patient with intrapulmonary shunt. Consolidated lung in a mechanically ventilated patient with intrapulmonary shunt. Lung ultrasound demonstrating a large area of consolidated lung (C) surrounded by a moderate ple"
+
+## rad1-2612262157df4-026
+- Image rocov2-train-054472: Torres PPTES et al. (2018), CC BY, via PubMed Central (PMC6198837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198837>. Published caption: "Patient with acute myeloid leukemia and invasive pulmonary aspergillosis. Axial chest tomography with maximum intensity projection reconstruction showing centrilobular opacities grouped in a tree-in-bud arrangement (arrow)."
+
+## rad1-2612262157df4-043
+- Image rocov2-train-059342: Patel S et al. (2020), CC BY, via PubMed Central (PMC7431299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431299>. Published caption: "Axial CT angiogram of the chest featuring a distorted mediastinal anatomy and pleural cavity due to a massive hiatal hernia. Retrosuperior displacement of the aorta (purple arrow) and inferior vena cava (red arrow) without compression of critical vasculature i"
+
+## rad1-2612262157df4-050
+- Image rocov2-train-039825: Ng TG et al. (2021), CC BY, via PubMed Central (PMC8162139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8162139>. Published caption: "Initial chest radiograph showing large, left-sided opacity consistent with a moderate, left-sided pleural effusion and an underlying infiltrate with atelectasis. There were also increased densities in the left upper lobe as well. In addition, extensive mediast"
+
+## rad1-2612262157df4-052
+- Image rocov2-train-059763: Alaref A et al. (2021), CC BY, via PubMed Central (PMC8038870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038870>. Published caption: "Axial post-contrast T1 subtraction. There is an invasive ductal cancer in the upper outer quadrant of the right breast (green arrow) in an 80-year-old female appearing as an enhancing lesion with irregular spiculated margins."
+
+## rad1-2612262157df4-053
+- Image rocov2-train-006044: Voutsadakis IA et al. (2009), CC BY, via PubMed Central (PMC2810454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810454>. Published caption: "CT arteriography at the carina showing occlusion of the right pulmonary artery due to external compression from a mass of 6.8 cm and atelectasis. No intraarterial thrombus is seen. Left pulmonary artery is nearly completely occluded from lymph node mass of 2.3"
+
+## rad1-2612262157df4-056
+- Image rocov2-train-053174: Khatib S et al. (2021), CC BY, via PubMed Central (PMC8439404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439404>. Published caption: "CT chest with contrast, axial view CT chest shows large confluent right hilar mass, mass-like pleural thickening in addition to nodular pleural thickening throughout the right hemithorax. Large right-sided pleural effusion with significant mass-effect and comp"
+
+## rad1-2612262157df4-057
+- Image rocov2-train-058335: Iadevaia C et al. (2017), CC BY, via PubMed Central (PMC5623063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5623063>. Published caption: "High-resolution computed tomography: cylindrical bronchiectasis, mucous plugging, and centrilobular nodules, a tree-in-bud pattern"
+
+## rad1-2612262157df4-059
+- Image rocov2-train-028473: Hefeda M (2020), CC BY, via PubMed Central (PMC7691695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7691695>. Published caption: "Patient with COVID-19 pneumonia, 8 days after appearance of symptoms with ground glass infiltration and reticulations"
+
+## rad1-2612262157df4-062
+- Image rocov2-train-031948: Horiguchi T et al. (2021), CC BY, via PubMed Central (PMC8353463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8353463>. Published caption: "Chest CT image on initial presentation (10 years before the onset of Budd–Chiari syndrome) showing an anterior mediastinal tumor mass with a low-density area. The pathological diagnosis was invasive thymoma (type B2). She underwent systemic chemotherapy (CAMP "
+
+## rad1-2612262157df4-063
+- Image rocov2-train-058960: Parker J et al. (2011), CC BY, via PubMed Central (PMC5139848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139848>. Published caption: "CT images taken after admission. The large hernia within the mediastinum is visible with surrounding air."
+
+## rad1-2612262157df4-079
+- Image rocov2-train-008173: Andrei S et al. (2020), CC BY, via PubMed Central (PMC7482381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482381>. Published caption: "Chest X-rays at the moment of ICU admission, after tracheal intubation and mechanical ventilation initiation. Alveolar consolidation of the entire right lung and the lower lobe of the left lung are seen"
+
+## rad1-2612262157df4-081
+- Image rocov2-train-001191: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7500727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500727>. Published caption: "CT Chest (Coronal View)Bilateral patchy ground-glass opacities without intraluminal defects, cardiomegaly, or pleural effusions."
+
+## rad1-2612262157df4-085
+- Image rocov2-valid-006074: Maison-Fomotar M et al. (2021), CC BY, via PubMed Central (PMC8544983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8544983>. Published caption: "Computed tomography image of the chest showing bilateral dense consolidations and right-sided pleural effusion in 77-year-old man with severe acute respiratory syndrome coronavirus 2 who was later found to be co-infected with Bordetella hinzii. A, anterior; P,"
+
+## rad1-2612262157df4-087
+- Image rocov2-train-025827: Fletcher A et al. (2017), CC BY, via PubMed Central (PMC5418028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5418028>. Published caption: "Axial computerized tomography of the chest. Computerized tomography of the chest reveals right middle lobe and right lower lobe tree-in-bud opacities (arrow), consistent with infectious bronchiolitis."

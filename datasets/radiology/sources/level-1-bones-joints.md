@@ -2251,3 +2251,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621577a8-079
 - Image rocov2-test-001085: Sulewski A et al. (2021), CC BY, via PubMed Central (PMC8709043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709043>. Published caption: "Changes found in a T2-weighted sequence in a 62-year-old man: delineation of the necrosis towards the femoral neck (orange arrow) and destruction of the anterior femoral head with impression of the cortical bone (white arrow)."
+
+## rad1-2612262157df4-009
+- Image rocov2-train-056326: Takasago T et al. (2014), CC BY, via PubMed Central (PMC4295342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4295342>. Published caption: "Radiograph showing redisplacement of the fracture and intrapelvic migration of the lag screw through the femoral head and the medial wall of the acetabulum."
+
+## rad1-2612262157df4-030
+- Image rocov2-train-044241: Lidder S et al. (2009), CC BY, via PubMed Central (PMC2767143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767143>. Published caption: "A radiograph of the right lateral hip showing the dislocated right Exeter total hip replacement, with the prosthetic femoral head articulating freely within a neoacetabulum."
+
+## rad1-2612262157df4-038
+- Image rocov2-train-028382: Rytter S et al. (2012), CC BY, via PubMed Central (PMC3380240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3380240>. Published caption: "Multiple cysts within the popliteus muscle. Sagittal proton fat-saturated MR image of the right knee without effusion or synovitis in a 56-year-old male floor layer. The lesions represent an abnormal extension of the popliteus tendon synovial recess."
+
+## rad1-2612262157df4-040
+- Image rocov2-train-052262: Furuya H et al. (2014), CC BY, via PubMed Central (PMC4261791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4261791>. Published caption: "X-ray shows that the left femoral head is laterally displaced to the acetabulum, which is consistent with posterior dislocation of the hip."
+
+## rad1-2612262157df4-045
+- Image rocov2-train-009970: Agar A et al. (2021), CC BY, via PubMed Central (PMC7897399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897399>. Published caption: "A 90-year-old female patient with a simple fall, left hip intertrochanteric fracture (type 4 according to Evans classification and type A2 according to AO classification). PFN applied to the patient.PNF: proximal femoral nailing."
+
+## rad1-2612262157df4-046
+- Image rocov2-train-009805: Al-Khatib Y et al. (2021), CC BY, via PubMed Central (PMC8405411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405411>. Published caption: "Anterior-posterior X-ray showing the left glenohumeral joint post-reduction with the avulsion fracture of the greater tuberosity still visible.The avulsion fracture of the greater tuberosity is still visible (A), and the left glenohumeral joint post-reduction "
+
+## rad1-2612262157df4-047
+- Image rocov2-train-054614: Nazir HM et al. (2017), CC BY, via PubMed Central (PMC5613360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5613360>. Published caption: "Frontal chest radiograph showing cardiomegaly, sloping slender fifth and sixth posterior ribs (white arrows). The absence of lateral and medial end of both clavicles (red arrow) with a tiny bone fragment was seen in the acromial end of both clavicles (yellow a"
+
+## rad1-2612262157df4-065
+- Image rocov2-train-039070: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous myositis of the forearm. Axial, fat-suppressed, T2W MRI shows high signal intensity within the muscle bellies as well as between the various flexor muscles. There is also increased T2 signal within the adjacent subcutaneous tissue"
+
+## rad1-2612262157df4-074
+- Image rocov2-train-015619: Yoon JS et al. (2018), CC BY, via PubMed Central (PMC6151251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151251>. Published caption: "A biceps medial subluxation without a subscapularis full-thickness tear, right shoulder. A subscapularis partial-thickness tear (white arrow head) within the bicipital groove was identified."
+
+## rad1-2612262157df4-077
+- Image rocov2-valid-003064: Benndorf M et al. (2022), CC BY, via PubMed Central (PMC8854272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8854272>. Published caption: "Grade II. A 54-year-old woman. One larger ill-defined lytic bone tumor is observed (solid arrow). Distal to this lesion are several round/oval smaller lytic lesions of varying size (dashed arrows). This is a moth-eaten pattern of bone destruction, i.e., Lodwic"
+
+## rad1-2612262157df4-093
+- Image rocov2-train-049277: Fokter SK et al. (2021), CC BY, via PubMed Central (PMC8050927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8050927>. Published caption: "Emergency room X-ray of the left hip with fractured modular femoral neck 3 years after primary THA"
