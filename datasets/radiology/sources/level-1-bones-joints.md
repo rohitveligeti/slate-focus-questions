@@ -2068,3 +2068,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-082
 - Image rocov2-test-009768: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "59-year-old female with psoriatic arthritis. Hand radiographs show marginal erosions in the distal interphalangeal joints of the index and middle fingers (yellow arrows). Mild periosteal reaction is seen at the middle finger DIP joints."
+
+## rad1-2612262155a7d-001
+- Image rocov2-train-016336: Wajnsztejn A et al. (2018), CC BY, via PubMed Central (PMC6256734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6256734>. Published caption: "Front radiography showing reverse shoulder periarthroplasty fracture"
+
+## rad1-2612262155a7d-007
+- Image rocov2-valid-008678: Stefanou N et al. (2022), CC BY, via PubMed Central (PMC9468759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9468759>. Published caption: "Sagittal T2-weighted image with increased signal of the cyst lying just lateral to the semimembranosus tendon in the popliteal fossa.Selected sample MRI studies demonstrate the size of the cyst in relation to adjacent anatomical structures."
+
+## rad1-2612262155a7d-022
+- Image rocov2-test-000102: Mahdal M et al. (2022), CC BY, via PubMed Central (PMC9139707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139707>. Published caption: "X-ray image of aseptic loosening of the distal stem of the humeral intercalary endoprosthesis. Resection of the metastasis revealed it was a uterine sarcoma solitary metastatic lesion of the left humerus. After 23 months, there was aseptic loosening. Due to th"
+
+## rad1-2612262155a7d-034
+- Image rocov2-train-031631: Chiu E et al. (2020), CC BY, via PubMed Central (PMC7496493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496493>. Published caption: "X-ray left hip shows a left atypical femoral fracture (AFF) in the proximal femur. The cortical periosteal thickening is adjacent to the faint translucent fracture that is extending from the lateral cortex into the medulla."
+
+## rad1-2612262155a7d-047
+- Image rocov2-train-020895: Aslam F et al. (2018), CC BY, via PubMed Central (PMC5937516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937516>. Published caption: "Axial T1 fat-saturated magnetic resonance imaging (MRI) of the foot obtained with gadolinium contrast administration demonstrated marginal erosions at the great toe interphalangeal joint, associated synovitis, and bone marrow enhancement (black arrows). Erosiv"
+
+## rad1-2612262155a7d-051
+- Image rocov2-train-015339: Nguyen M et al. (2016), CC BY, via PubMed Central (PMC5101108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101108>. Published caption: "Coronal CT ChestA coronal CT of the chest with IV contrast demonstrating destructive changes at the left SCJ and first costochondral junction with fluid collection and air measuring up to 6.5 cm consistent with septic joint and osteomyelitis."
+
+## rad1-2612262155a7d-052
+- Image rocov2-train-002407: Poll LW et al. (2010), CC BY, via PubMed Central (PMC2958966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2958966>. Published caption: "Same foot as in Figure 5. MRI sagittal STIR-sequence shows a circumscript edema with skin thickening at the midfoot and the anterior tarsus, with bone marrow edema in the navicular and medial cuneiform bones (white arrows), and edema of adjacent soft tissues ("
+
+## rad1-2612262155a7d-053
+- Image rocov2-test-006317: Ochi J et al. (2022), CC BY, via PubMed Central (PMC9068663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068663>. Published caption: "MRI of a 16-year-old boy with unstable OCD in the medial femoral condyle in the right knee. A sagittal FS-PDWI shows a rim of fluid signal intensity surrounding the OCD lesion (arrow). There is also cyst formation in the parent bone (arrowhead). Subtle bone ma"
+
+## rad1-2612262155a7d-054
+- Image rocov2-train-033520: Weinrauch P et al. (2014), CC BY, via PubMed Central (PMC4158561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158561>. Published caption: "Postoperative radiograph after right Birmingham Hip Resurfacing. Left hip demonstrates features consistent with cam type femoroacetabular impingement and secondary osteoarthritis."
+
+## rad1-2612262155a7d-065
+- Image rocov2-valid-003069: Alharbi A et al. (2022), CC BY, via PubMed Central (PMC9577534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577534>. Published caption: "Coronal proton density fat-saturation MR image exhibits partial undersurface tear of the middle portion of the deltoid muscle (white arrow) at its acromial insertion, in association with a massive retracted full-thickness tear of the supraspinatus tendon. Note"
+
+## rad1-2612262155a7d-083
+- Image rocov2-valid-007551: Keshtkarjahromi M et al. (2021), CC BY, via PubMed Central (PMC8666190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666190>. Published caption: "Magnetic resonance imaging (MRI) of the right femur in axial inversion recovery sequence image demonstrates extensive signal abnormality within the right hip muscles which shows features of muscle edema (green arrow). The orange arrow demonstrates the normal m"
+
+## rad1-2612262155a7d-085
+- Image rocov2-train-017320: Li AE et al. (2016), CC BY, via PubMed Central (PMC4805622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805622>. Published caption: "Coronal PD-weighted image of the pubic symphysis in a 34-year-old man with cam-type FAI and athletic pubalgia. There are linear fluid signal intensity clefts bilaterally, larger on the left, indicative of tears of the adductor longus tendon origins"
+
+## rad1-2612262155a7d-093
+- Image rocov2-valid-009908: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 53-year-old man who had fallen from a height of 2 m, evolving to pain, edema, and restricted movement in the left wrist. Anteroposterior X-ray of the wrist showing a fracture of the scaphoid neck (thick arrow), in addition to densification and edema of the s"
+
+## rad1-2612262155a7d-095
+- Image rocov2-train-039528: Barreto AR et al. (2012), CC BY, via PubMed Central (PMC3508535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3508535>. Published caption: "Axial T2-weighted fat-suppressed MRI depicted a low signal line within the fabella consistent with fracture (white arrow)."
+
+## rad1-2612262155a7d-100
+- Image rocov2-train-039065: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous arthritis of the wrist. Coronal, fat-suppressed T2W MRI shows hyperintense bone marrow edema involving the distal radius, scaphoid, lunate and triquetrum. Note increased joint fluid in the distal radioulnar and radiocarpal joints and erosion of the"

@@ -3916,3 +3916,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-098
 - Image rocov2-train-031297: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 59 years old. MDCT shows ground-glass opacity in the right lung associated with interlobular and intralobular septal thickening, characterized by the crazy-paving pattern (arrowheads) and some consolidation foci (arrows). Positive RT-PCR for SARS"
+
+## rad1-2612262155a7d-004
+- Image rocov2-train-034376: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295575>. Published caption: "High-resolution computed tomography scan with cystic bronchiectasis showing bronchial dilation, lack of bronchial tapering and visibility of airways within 1 cm of the pleural surface (abutting the mediastinal pleural surface)"
+
+## rad1-2612262155a7d-009
+- Image rocov2-train-014174: European Society of Radiology (ESR) (2021), CC BY, via PubMed Central (PMC8214066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214066>. Published caption: "Lung ultrasonography, in comparison to Fig. 3, there is an increased density of B-lines (white arrows) indicating an interstitial syndrome of the lung with irregular, discontinuous pleural line with a small subpleural consolidation (bold white arrow)"
+
+## rad1-2612262155a7d-023
+- Image rocov2-train-026940: Matani S et al. (2015), CC BY, via PubMed Central (PMC4528870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528870>. Published caption: "Computed tomography scan 1 week after the surgery—large right and moderate left pleural effusions."
+
+## rad1-2612262155a7d-027
+- Image rocov2-train-036188: Abuserewa ST et al. (2021), CC BY, via PubMed Central (PMC8345019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345019>. Published caption: "CT chest without contrast showing large right-sided encysted pleural effusion (red arrow) with collapsed lung (blue arrow)"
+
+## rad1-2612262155a7d-028
+- Image rocov2-train-019215: Packwood R et al. (2020), CC BY, via PubMed Central (PMC7434230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434230>. Published caption: "Computed tomography of the chest two days after admission demonstrating extensive, bilateral multifocal pneumonia most notable in the lower lobes (arrows)."
+
+## rad1-2612262155a7d-029
+- Image rocov2-train-052540: Yalavarthy UC et al. (2008), CC BY, via PubMed Central (PMC2365966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2365966>. Published caption: "CT scan of the chest. Bronchial wall thickening and dilatation predominantly in the lower lung zones consistent with bronchiectasis can be seen."
+
+## rad1-2612262155a7d-041
+- Image rocov2-train-011911: Nieves Condoy JF et al. (2020), CC BY, via PubMed Central (PMC7769725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769725>. Published caption: "Mediastinum computed tomography. Arterial phase.Chest adenopathy in the right mediastinum that conditions displacement of the larynx and esophagus as well as compression of the brachiocephalic trunk (star) and right pulmonary artery with obstruction of more th"
+
+## rad1-2612262155a7d-048
+- Image rocov2-train-014907: Delgado D et al. (2020), CC BY, via PubMed Central (PMC7732047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732047>. Published caption: "Coronal reconstruction of chest computed tomography showing at least three pleural plaques with inner calcifications. Diaphragmatic location is considered almost as a pathognomonic sign of the disease. It is worth noting that sparing of costophrenic angles sup"
+
+## rad1-2612262155a7d-049
+- Image rocov2-test-000559: Pratas M et al. (2022), CC BY, via PubMed Central (PMC8885277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885277>. Published caption: "Contrast-enhanced computer tomography (CECT) with axial reformat shows a bulky anterior mediastinal mass (black asterisk) encasing and compressing the superior vena cava (white arrow), resulting in superior vena cava syndrome. The mass also deviates from the a"
+
+## rad1-2612262155a7d-060
+- Image rocov2-train-002927: Vetrugno L et al. (2020), CC BY, via PubMed Central (PMC7422672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422672>. Published caption: "Chest CT imaging appearance of severe COVID-19 pneumonia and acute respiratory distress syndrome (ARDS). High-resolution CT image of a COVID-19 patient admitted to intensive care unit shows bilateral areas of consolidation predominantly affecting the dependent"
+
+## rad1-2612262155a7d-062
+- Image rocov2-train-013281: Radzikowska E (2020), CC BY, via PubMed Central (PMC7982411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7982411>. Published caption: "High-resolution computed tomography (HRCT) scan of a pulmonary Langerhans cell histiocytosis (PLCH) patient. Multiple cystic lesions, frequently confluent with bizarre shapes."
+
+## rad1-2612262155a7d-063
+- Image rocov2-train-046654: Gillespie M et al. (2020), CC BY, via PubMed Central (PMC7434282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434282>. Published caption: "Crazy-paving pattern noted on computed tomography chest of coronavirus disease 2019 patient as manifested by multiple, patchy ground-glass opacities with reticular and interlobular septal thickening and intralobular lines in the coronal plane. Crazy-paving pat"
+
+## rad1-2612262155a7d-069
+- Image rocov2-train-029158: Granina E et al. (2020), CC BY, via PubMed Central (PMC7434505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434505>. Published caption: "Extensive tumour in the right upper and right middle lobes. Obliteration of the right upper lobe bronchus. There may be some superimposed atelectasis and/or pneumonia. Tumour is contiguous with the right hilum and there is significant adenopathy in the mediast"
+
+## rad1-2612262155a7d-076
+- Image rocov2-train-032989: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Aspergilloma. A 58-year-old male sarcoidosis patient also had known long-standing fibrosis. Routine CXR revealed opacities in the apical segments of both lungs. CT showed large content known fibrotic cysts apically with crescent-shaped air (short arrows) anter"
+
+## rad1-2612262155a7d-080
+- Image rocov2-train-026607: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "CT-histologic correlation in fibrotic hypersensitivity pneumonitis (HP). (a) Coronal CT image shows lower lung–predominant reticular and ground-glass abnormality. The findings of mosaic attenuation and peribronchovascular predominance are highly suggestive of "
+
+## rad1-2612262155a7d-089
+- Image rocov2-test-009188: Rigger W et al. (2021), CC BY, via PubMed Central (PMC8616682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616682>. Published caption: "Noncontrasted coronal CT images showing a pocket of air in the mediastinum left lateral to the esophagus (red arrow) consistent with esophageal perforation. Green arrow identifies an NG tube within the esophageal lumen."
+
+## rad1-2612262155a7d-091
+- Image rocov2-train-048047: Swarup MS et al. (2020), CC BY, via PubMed Central (PMC7564854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7564854>. Published caption: "A 14-year-old female presenting with a left breast swelling. Axial post-contrast computed tomography image shows a large chest wall abscess involving the left pectoralis muscle with involvement of the costal cartilage and 5th rib. A similar but smaller collect"

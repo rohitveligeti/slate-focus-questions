@@ -1177,3 +1177,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-071
 - Image rocov2-train-030088: Ko KWS et al. (2021), CC BY, via PubMed Central (PMC7805088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805088>. Published caption: "Magnetic resonance imaging of an 82-year-old man with right orbital MALToma presenting as painless orbital swelling. Coronal T1-weighted post-contrast image shows a homogeneous moderately contrast-enhancing MALToma in the right superior rectus muscle (open arr"
+
+## rad1-2612262155a7d-015
+- Image rocov2-train-034099: Deantonio L et al. (2008), CC BY, via PubMed Central (PMC2559840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2559840>. Published caption: "Axial FDG-PET/CT image of a patient with nasopharyngeal undifferentiated carcinoma. The computed tomography gross tumor volume (CT-GTV) and the positron emission tomography (PET)-GTV are highlighted with red and light blue contours, respectively. For treatment"
+
+## rad1-2612262155a7d-018
+- Image rocov2-train-050558: Xian Z et al. (2021), CC BY, via PubMed Central (PMC8389974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389974>. Published caption: "Preoperative plain and enhanced MRI of the nasopharynx display that the right parapharyngeal space extends to the nasopharyngeal cavity, there is a cystic isolow signal intensity on T1WI and high signal intensity on T2WI, and fat suppression shows high signal "
+
+## rad1-2612262155a7d-020
+- Image rocov2-valid-008663: Huang D et al. (2022), CC BY, via PubMed Central (PMC9187252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187252>. Published caption: "CT face without intravenous contrast with a sagittal view. Hard palate fracture (yellow arrow) and multiple bullet fragments at the sphenoid sinuses, ethmoid air cells, nasal cavity, posterior nasopharynx mucosa, and hard palate."
+
+## rad1-2612262155a7d-031
+- Image rocov2-valid-001646: Finsterer J (2021), CC BY, via PubMed Central (PMC8608676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608676>. Published caption: "Tongue root cyst in a m.3243A>G carrier. Axial, T1-weighted MRI image of the collum showing a hyperintense lesion in the right tongue root, interpreted as thin- and smooth-walled, pre-epiglottic cyst with 1 cm in diameter and protein-rich content, which did no"
+
+## rad1-2612262155a7d-032
+- Image rocov2-train-033910: Yoon JH et al. (2020), CC BY, via PubMed Central (PMC7018006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7018006>. Published caption: "Representative image of tumor segmentation using thyroid US.A diagonal region-of-interest (ROI) was drawn along the tumor border (red line) for feature extraction."
+
+## rad1-2612262155a7d-088
+- Image rocov2-train-028102: Bazaadut S et al. (2010), CC BY, via PubMed Central (PMC2913787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913787>. Published caption: "MRI of the neck showing an enlarged lymph node (long arrow) and a bulge in the right tonsillar fossa (short arrow) suspicious for primary tumour."
+
+## rad1-2612262155a7d-090
+- Image rocov2-train-059560: Zhang XL et al. (2014), CC BY, via PubMed Central (PMC4151646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4151646>. Published caption: "Ultrasound scan of a papillary thyroid microcarcinoma (PTMC) in a 50-year-old female. A hypoechoic nodule, 0.52×0.65 cm in size, was observed in the right lobe. The PTMC has an unclear boundary, an irregular shape and a ratio of length/width of ≥1."
+
+## rad1-2612262155a7d-096
+- Image rocov2-valid-007334: Emeršič N et al. (2021), CC BY, via PubMed Central (PMC8710718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710718>. Published caption: "Magnetic resonance imaging of the girl's mandible (T1 TSE fat sat contrast medium sequence) showed areas of bone necrosis (star) with peripheral reactive bone contrast enhancement (arrows) and enhancement of the soft tissue edema (arrowheads)."
+
+## rad1-2612262155a7d-097
+- Image rocov2-train-017112: Xu Y et al. (2021), CC BY, via PubMed Central (PMC8162000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8162000>. Published caption: "Paranasal sinusitis"
+
+## rad1-2612262155a7d-099
+- Image rocov2-test-008427: Soimu G et al. (2022), CC BY, via PubMed Central (PMC9271348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271348>. Published caption: "Solid ameloblastoma mimicking apical periodontitis. Well-defined unilocular radiolucency in the anterior mandible extending from the left lateral incisor to the right first premolar, causing displacement of lower incisors and right canine."

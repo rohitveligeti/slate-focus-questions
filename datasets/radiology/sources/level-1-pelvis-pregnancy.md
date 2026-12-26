@@ -415,3 +415,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-089
 - Image rocov2-valid-006126: Celli V et al. (2022), CC BY, via PubMed Central (PMC9140978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140978>. Published caption: "Superficial symmetrical internal adenomyosis: sagittal T2-weighted image representing a disseminated sub-endometrial tiny cyst without JZ hypertrophy in both anterior and posterior uterine wall."
+
+## rad1-2612262155a7d-021
+- Image rocov2-train-057001: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Ovarian dermoid with torsion. Contrast-enhanced CT scan shows a large right ovarian dermoid with high-density peritoneal fluid due to hemorrhage (arrow), strongly suggesting the presence of associated torsion. There were signs of torsion on Doppler USG as well"
+
+## rad1-2612262155a7d-038
+- Image rocov2-train-020529: Takai M et al. (2012), CC BY, via PubMed Central (PMC3524777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3524777>. Published caption: "Transvaginal ultrasonography. Transvaginal ultrasonography showed a multilocular cystic lesion without a solid part in the pelvic cavity."
+
+## rad1-2612262155a7d-092
+- Image rocov2-test-006129: Nguyen KP et al. (2022), CC BY, via PubMed Central (PMC8984062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8984062>. Published caption: "Transabdominal sagittal view of the pelvis with color Doppler, inferior to the uterus, demonstrates the right ovary (solid white arrow) with normal vascular flow. However, the left ovary (dashed white arrow), displaced by a large anechoic simple cyst, does not"

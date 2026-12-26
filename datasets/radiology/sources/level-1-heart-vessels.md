@@ -2920,3 +2920,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-100
 - Image rocov2-train-033637: Nkoke C et al. (2017), CC BY, via PubMed Central (PMC5715493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5715493>. Published caption: "Echocardiogram of a subject with pericardial effusion"
+
+## rad1-2612262155a7d-002
+- Image rocov2-test-001090: Alizadeh B et al. (2021), CC BY, via PubMed Central (PMC8614089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614089>. Published caption: "Transthoracic echocardiogram. The heart is seen surrounded by a very large pericardial effusion, without any sign of tamponade sign (15 mm left side & 18 mm right side)"
+
+## rad1-2612262155a7d-037
+- Image rocov2-train-029153: Goedemé J et al. (2021), CC BY, via PubMed Central (PMC8489990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489990>. Published caption: "Axial arterial-phase chest computed tomography scan at the level of the aortic arch. A hypodense filling defect, consistent with a floating thrombus, can be seen in the opacified aorta."
+
+## rad1-2612262155a7d-039
+- Image rocov2-train-010238: McCarthy CJ et al. (2016), CC BY, via PubMed Central (PMC5126790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126790>. Published caption: "A 35-year-old woman had an incidental finding of air in the right ventricle on non-contrast CT abdomen performed for renal stone evaluation. The patient was asymptomatic and an IV line had been placed approximately 1 hour earlier."
+
+## rad1-2612262155a7d-046
+- Image rocov2-train-058665: Shatla IM et al. (2020), CC BY, via PubMed Central (PMC7647840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7647840>. Published caption: "The blue arrow points to the hypertrophied septum while the yellow arrow points to the pericardium, both demonstrating delayed enhancement after gadolinium uptake. These findings were diagnostic of severe hypertrophic cardiomyopathy in the setting of pericardi"
+
+## rad1-2612262155a7d-064
+- Image rocov2-train-040529: Sandelis-Pérez JE et al. (2020), CC BY, via PubMed Central (PMC7499336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499336>. Published caption: "Axial view of CT abdomen and pelvis with IV contrast. There is a pseudoaneurysm from the left hepatic artery going to the segment II, measuring approximately 1.4 cm × 1.8 cm × 1.9 cm. Also, pertinent for an extensive hemoperitoneum particularly around the live"
+
+## rad1-2612262155a7d-066
+- Image rocov2-train-009105: Myerson SG (2012), CC BY, via PubMed Central (PMC3305609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305609>. Published caption: "Right ventricular outflow tract view showing fore-shortened right ventricle (RV) and a pulmonary valve with moderate-severe stenosis. The high velocity jet of the stenosis can be seen (arrowed). PA = main pulmonary artery."
+
+## rad1-2612262155a7d-067
+- Image rocov2-train-004670: Nicolay S et al. (2015), CC BY, via PubMed Central (PMC6032815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032815>. Published caption: "Angiography, lateral view, arterial phase, of the right ICA of a 43-year-old patient shows a large extravasation (arrows) in the anterior part of the nasal cavity, coming from the AEA in connection with the OA. In this case, no endovascular embolization was un"
+
+## rad1-2612262155a7d-077
+- Image rocov2-valid-004898: Giglio V et al. (2022), CC BY, via PubMed Central (PMC9556204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9556204>. Published caption: "Axial contrast-enhanced CT images (CTA neck) (expiratory) demonstrate severe stenosis of the left brachiocephalic vein (purple arrow) with compression of the vein between the manubrium and the origin of the left common carotid artery. Anteroposterior (AP) diam"
+
+## rad1-2612262155a7d-078
+- Image rocov2-valid-005198: Moulder Z et al. (2022), CC BY, via PubMed Central (PMC8931818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931818>. Published caption: "CT angiogram coronal maximum intensity projection (MIP, 0.625 mm slice thickness) reconstruction image shows a long-tapered stenosis in the left ICA, originating beyond the carotid bulb (straight arrows). This is in keeping with a dissection. Normal ICA on the"

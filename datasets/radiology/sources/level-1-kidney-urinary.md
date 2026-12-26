@@ -1411,3 +1411,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-080
 - Image rocov2-train-039733: Porten S et al. (2008), CC BY, via PubMed Central (PMC2441842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2441842>. Published caption: "Urethral diverticulum on MRI (T2 weighted, fast spin echo). Patient presented with dyspareunia, urinary urgency and a normal physical exam. VCUG showed no evidence of urethral diverticulum. MRI revealed the correct diagnosis."
+
+## rad1-2612262155a7d-030
+- Image rocov2-train-039024: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 33-year-old male, with human immunodeficiency virus and previous tuberculosis status unknown, presented with newly diagnosed Addison’s disease. Coronal uncontrasted computed tomography of the abdomen centred over the kidneys revealed a small, echogenic, near"
+
+## rad1-2612262155a7d-033
+- Image rocov2-train-000878: Floyd MS et al. (2010), CC BY, via PubMed Central (PMC2987956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987956>. Published caption: "Horizontal sections of the right side of the scrotum showing reverberation artefact in a "stepladder" sign from a ruptured prosthesis shell."
+
+## rad1-2612262155a7d-050
+- Image rocov2-train-040479: Jung HS et al. (2015), CC BY, via PubMed Central (PMC4396541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4396541>. Published caption: "Contrast-enhanced abdominal computed tomography shows a heterogeneously enhancing left adrenal mass (4.8 × 5.7 cm) with irregular internal tumor necrosis (white arrow). There was no abnormality in the right adrenal gland (not shown)."
+
+## rad1-2612262155a7d-068
+- Image rocov2-train-015463: Lee SD et al. (2011), CC BY, via PubMed Central (PMC3056206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056206>. Published caption: "Computed tomography after abdominal trauma reveals left renal injury (grade IV, black arrow) and perirenal hematoma (white arrow)."

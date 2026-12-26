@@ -700,3 +700,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-085
 - Image rocov2-train-030104: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8136454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136454>. Published caption: "Repeat CT scan of the spine without contrast. The image shows severe kyphosis of the thoracic spine. There is a compression fracture of the T2 vertebral body with sclerosis and this is mild compression deformity. There are also severe compression deformities o"
+
+## rad1-2612262155a7d-003
+- Image rocov2-train-034928: Vordemvenne T et al. (2020), CC BY, via PubMed Central (PMC7760871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7760871>. Published caption: "Sagittal picture of a displaced vertebral body fracture of a 17-year-old female patient after a fall from a horse. The analysis shows bulging into box 1."
+
+## rad1-2612262155a7d-008
+- Image rocov2-train-015867: Mahajan UV et al. (2021), CC BY, via PubMed Central (PMC8019583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019583>. Published caption: "MRI of Cervical Spine. A mid-sagittal MRI T2 sequence of the cervical spine demonstrating multiple vertebral bodies that have auto-fused (white arrows.) Lying between these fused segments are multiple levels of disc bulges (blue arrows) causing significant cor"
+
+## rad1-2612262155a7d-035
+- Image rocov2-test-000814: Wensley KE et al. (2021), CC BY, via PubMed Central (PMC8712225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712225>. Published caption: "CT image demonstrating the horizontal T12 fracture to be irregular (blue arrow) with the reduction in vertebral body height, and no evidence of bony union. In keeping with the diagnosis of DISH, there is annulus fibrosus and central discal calcification (yello"
+
+## rad1-2612262155a7d-042
+- Image rocov2-train-034007: Moghazy D et al. (2014), CC BY, via PubMed Central (PMC4234994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234994>. Published caption: "Computed tomography of the abdomen/pelvis with contrast showing a heterogenous 4-cm mass involving the body and pedicle of the L3 vertebra on the right; there is severe loss of vertebral body height and retropulsion of bony fragments into the spinal canal, cre"
+
+## rad1-2612262155a7d-043
+- Image rocov2-train-021518: Li Z et al. (2013), CC BY, via PubMed Central (PMC3776745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776745>. Published caption: "Preoperative CT scan shows a lesion located at the posterior elements of the C7 vertebra.There is an expansile lesion with cortical destruction and surrounding sclerosis. The boundaries are unclear and mottled densities of calcification can be seen within the "
+
+## rad1-2612262155a7d-079
+- Image rocov2-train-014594: Shatsky JB et al. (2016), CC BY, via PubMed Central (PMC4913000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4913000>. Published caption: "Midaxial sagittal cervical spine CT showing a slightly distracted Type II dens fracture without additional cervical spine fracture."

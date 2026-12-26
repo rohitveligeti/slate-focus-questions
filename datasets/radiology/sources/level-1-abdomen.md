@@ -3913,3 +3913,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-096
 - Image rocov2-train-000088: Upadhyay A et al. (2017), CC BY, via PubMed Central (PMC5390630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390630>. Published caption: "Dilated multiple loops of proximal small bowel with collapsed distal loops of small bowel consistent with small bowel obstruction (case  1)."
+
+## rad1-2612262155a7d-005
+- Image rocov2-train-025567: Munir B et al. (2014), CC BY, via PubMed Central (PMC4255055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4255055>. Published caption: "Name of image: CT coronal reformat with intravenous contrast. Description: contrast enhanced CT confirmed the presence of a large complex cystic mass. The origin of the mass was in close proximity to the pancreas, liver, and stomach. No biliary or pancreatic d"
+
+## rad1-2612262155a7d-011
+- Image rocov2-train-016264: Schmutz K et al. (2020), CC BY, via PubMed Central (PMC7434244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434244>. Published caption: "Coronal computed tomography with intravenous contrast demonstrating marked colonic distention (white arrow) and hydronephrosis (black arrow)."
+
+## rad1-2612262155a7d-012
+- Image rocov2-train-034494: Villagrán R et al. (2016), CC BY, via PubMed Central (PMC5069330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069330>. Published caption: "Portal cavernomatosis. CT scan axial section at 20 months after PMVT"
+
+## rad1-2612262155a7d-013
+- Image rocov2-valid-004939: Koppula BR et al. (2022), CC BY, via PubMed Central (PMC9179927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179927>. Published caption: "Metformin effect. Anterior MIP FDG PET image of the abdomen. Oral hypoglycemics such as metformin act in part by excreting glucose into the gut (black arrow). This can result in diffuse gut activity (primarily colonic) which can obscure small colorectal sites "
+
+## rad1-2612262155a7d-014
+- Image rocov2-test-002517: Kuwahara K et al. (2022), CC BY, via PubMed Central (PMC9090553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090553>. Published caption: "SOO patients were defined as those who had abdominal bloating symptoms and had CT findings of bowel obstruction at the stoma outlet and intestinal dilatation.White arrow head: bowel obstruction at the stoma, ☆: dilated intestines."
+
+## rad1-2612262155a7d-024
+- Image rocov2-train-014113: Ghersin I et al. (2017), CC BY, via PubMed Central (PMC5793151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5793151>. Published caption: "Coronal multiplanar reformat from a contrast enhanced abdominal CT, demonstrates a markedly enlarged spleen with a span of 22 cm (black arrow with measurement), with multiple peripheral well-defined wedge-shaped hypodensities, highly suggestive of multiple spl"
+
+## rad1-2612262155a7d-026
+- Image rocov2-valid-005680: Rampersad FS et al. (2022), CC BY, via PubMed Central (PMC8958046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958046>. Published caption: "Coronal heavily T2-weighted half Fourier single-shot turbo spin-echo sequence (HASTE) demonstrates multiple well-defined low T2 signal foci (dashed arrow) representing gallstones within the distended gallbladder with intra and extra-hepatic biliary duct dilati"
+
+## rad1-2612262155a7d-036
+- Image rocov2-train-053446: Luz JH et al. (2017), CC BY, via PubMed Central (PMC5295188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295188>. Published caption: "Magnetic Resonance before DEB TACE. A 62 year-old male with alcoholic liver cirrhosis and a large HCC in the right hepatic lobe. At magenetic resonance the lesion is hypervascular with its central portion showing some areas of no contrast enhancement suggestiv"
+
+## rad1-2612262155a7d-040
+- Image rocov2-train-034179: Lupsor-Platon M et al. (2021), CC BY, via PubMed Central (PMC7918928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7918928>. Published caption: "Hepatic steatosis. The 2D-US examination is showing an enlarged liver, with increased echogenicity and posterior beam attenuation, with a slightly inhomogeneous structure of fine granularity, without any FLLs. Even if this aspect is highly suggestive of hepati"
+
+## rad1-2612262155a7d-055
+- Image rocov2-test-007077: Ackerman D et al. (2022), CC BY, via PubMed Central (PMC9339259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339259>. Published caption: "Preoperative CT scan demonstrating thick-walled, mildly enhancing complex fluid collection anterior to the sigmoid colon consistent with a perisigmoid abscess of diverticular origin.CT: computed tomography"
+
+## rad1-2612262155a7d-057
+- Image rocov2-train-042836: Zizzo M et al. (2015), CC BY, via PubMed Central (PMC4504646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504646>. Published caption: "CT scan of upper abdomen showing a reduction of subcapsular hepatic hematoma (hypodense area indicated by the arrows), mainly on the surface of the right lobe of liver. There are no sources of active bleeding. CT = computed tomography."
+
+## rad1-2612262155a7d-058
+- Image rocov2-train-054898: Pronesti VM et al. (2018), CC BY, via PubMed Central (PMC6248875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248875>. Published caption: "Abdominal wall Spigelian hernia.Computed tomography (CT) scan abdomen showing colonic extension from the hepatic flexure back inferolaterally into a Spigelian hernia with mild fat stranding. The white arrow shows the hernia penetrating through the abdominal wa"
+
+## rad1-2612262155a7d-059
+- Image rocov2-train-052079: Kennelly CC et al. (2014), CC BY, via PubMed Central (PMC4528887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528887>. Published caption: "Liver magnetic resonance cholangiopancreatography.The space-occupying lesion seen on ultrasound (white arrow), consistent with a pyogenic liver abscess, can be seen in the right lobe of the liver; multiple dilated intrahepatic biliary ducts (white arrow head) "
+
+## rad1-2612262155a7d-061
+- Image rocov2-train-033618: Desikan SP et al. (2020), CC BY, via PubMed Central (PMC7543161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7543161>. Published caption: "Axial T2 HASTE with fat saturation magnetic resonance image shows multiple intrahepatic T2 hyperintense lesions (white arrows), compatible with hepatic metastatic disease. Multiple dilated intrahepatic bile ducts (white arrowheads) noted as well."
+
+## rad1-2612262155a7d-070
+- Image rocov2-train-043994: Nagarakanti S et al. (2020), CC BY, via PubMed Central (PMC7584323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584323>. Published caption: "CT abdomen and pelvis with contrast after drainage and two days of antifungals. Abscess in the right psoas and paravertebral muscles measuring 8 x 9 cm x 8 cm extending posterolaterally to involve the right external and internal oblique muscles. CT: computed t"
+
+## rad1-2612262155a7d-071
+- Image rocov2-train-042448: Ali M et al. (2018), CC BY, via PubMed Central (PMC6384046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6384046>. Published caption: "Acute appendicitis without perforation. Axial image without contrast shows the swollen appendix with appendicolith (arrow). Periappendiceal inflammatory changes seen."
+
+## rad1-2612262155a7d-072
+- Image rocov2-train-020466: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "DC for checking the lumen of distal colon. : DC shows leakage of contrast from the site of anastomosis after resection of a malignant growth of recto sigmoid in an old person. Based on this observation the closure of colostomy was deferred for some more time"
+
+## rad1-2612262155a7d-075
+- Image rocov2-test-007820: Zaafouri H et al. (2022), CC BY, via PubMed Central (PMC8977942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8977942>. Published caption: "The computed tomography findings showed severe AP with extensive inflammatory stranding around the pancreas, free fluid in the left paracolic gutters (grade E of Balthazar classification), and a gallbladder stone with no evidence of biliary dilatation or free "
+
+## rad1-2612262155a7d-086
+- Image rocov2-train-009168: Fujita T et al. (2014), CC BY, via PubMed Central (PMC4057582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057582>. Published caption: "Emergency contrast-enhanced CT after hemorrhagic shock shows a well-visualized pseudoaneurysm in the right abdominal wall near the PEG tube site (arrow)."
+
+## rad1-2612262155a7d-098
+- Image rocov2-train-013805: Eitler K et al. (2021), CC BY, via PubMed Central (PMC7981884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981884>. Published caption: "PTD-cholangiogram: The suspicion of Bismuth-Corlette stage II Klatskin tumour arose because a subocclusive stenosis of the extrahepatic bile duct was proven"

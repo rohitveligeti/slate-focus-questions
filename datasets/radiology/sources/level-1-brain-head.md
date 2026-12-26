@@ -1783,3 +1783,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-086
 - Image rocov2-train-046683: Herynek V et al. (2015), CC BY, via PubMed Central (PMC4246608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4246608>. Published caption: "A T2-weighted magnetic resonance image of a patient with a high-grade glioma IV (glioblastoma multiforme in the left hemisphere). The regions of interest in the white matter (WM), caudate nucleus (CN), putamen (Put), globus pallidus (GP) and thalamus (Th) cont"
+
+## rad1-2612262155a7d-006
+- Image rocov2-train-046609: Pillai B et al. (2020), CC BY, via PubMed Central (PMC7550031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550031>. Published caption: "T2 weighted magnetic resonance imaging (MRI) of the head in coronal view. This is a T2 weighted magnetic resonance imaging (MRI) of the head in coronal view that is showing the full longitudinal extent of the cyst of the cavum septum pellucidum et vergae. Late"
+
+## rad1-2612262155a7d-010
+- Image rocov2-train-016051: Krupp W et al. (2012), CC BY, via PubMed Central (PMC3351746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3351746>. Published caption: "Coronal reconstruction of computed tomography (CT) scan reveals the lack of the outer table and the thinning of the inner table due to the expansive intradiploic cystic mass. Intratumoral calcification is shown on the right side."
+
+## rad1-2612262155a7d-016
+- Image rocov2-train-017323: Ying GW et al. (2021), CC BY, via PubMed Central (PMC8335967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8335967>. Published caption: "Noncontrast head CT in axial plane preceding surgical decompression showing a large left frontal lobe mass measuring 4.5 x 5.2 cm with anterior and inferior acute intraparenchymal hemorrhage and significant surrounding edema and mass effect."
+
+## rad1-2612262155a7d-017
+- Image rocov2-valid-001488: Agapoff Iv JR (2021), CC BY, via PubMed Central (PMC8568535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8568535>. Published caption: "Computerized tomography (CT) axial head without contrast showing intraparenchymal hemorrhage and secondary mass effect."
+
+## rad1-2612262155a7d-019
+- Image rocov2-valid-000594: Yang S et al. (2022), CC BY, via PubMed Central (PMC9267306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9267306>. Published caption: "Head CT (18 h after symptom onset) showed ischemic infarcts in the left parieto-occipital lobe and thalamus (arrow)."
+
+## rad1-2612262155a7d-025
+- Image rocov2-train-001373: Alves VPV et al. (2021), CC BY, via PubMed Central (PMC8475166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475166>. Published caption: "Case 4. Brain CT of a 56-year-old woman with COVID-19 showing a hematoma in the vermis and right cerebellar hemisphere (white arrow), together with a hyperdense area throughout the ipsilateral sigmoid and transverse sinuses (black arrow) suggestive of dural si"
+
+## rad1-2612262155a7d-044
+- Image rocov2-train-037299: Robalo Nunes T et al. (2021), CC BY, via PubMed Central (PMC8172311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8172311>. Published caption: "Brain MRI: T1, after gadolinium administration; arrows: multiple cryptococcoma."
+
+## rad1-2612262155a7d-045
+- Image rocov2-test-004794: Carcamo B et al. (2022), CC BY, via PubMed Central (PMC9144744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9144744>. Published caption: "Patient 2: MRI shows confluent encephalomalacia gliosis in the left temporal and occipital lobes. There was no evidence of mass or pathologic enhancement 8 years from diagnosis and 4 years off therapy."
+
+## rad1-2612262155a7d-056
+- Image rocov2-test-001363: McKinley A et al. (2022), CC BY, via PubMed Central (PMC9318890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9318890>. Published caption: "T2W MRI (axial) conducted at 36 months from original presentation demonstrating a right sided subdural collection consistent radiologically to a hygroma (arrow)."
+
+## rad1-2612262155a7d-073
+- Image rocov2-train-023944: Lallani SB et al. (2021), CC BY, via PubMed Central (PMC8139600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139600>. Published caption: "CT brain without contrast showing abscess and catheter.CT of the brain without contrast is shown with the abscess (*) penetrated by the catheter (arrow), through which vancomycin was injected for direct intra-abscess antibiotic treatment.CT: computed tomograph"
+
+## rad1-2612262155a7d-081
+- Image rocov2-train-016330: Bartoli M et al. (2020), CC BY, via PubMed Central (PMC7566041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566041>. Published caption: "Magnetic resonance imaging (MRI) shows lacunar thalamic infarcts symmetrically located within the polar and paramedian vascular territories of both thalami. Lesions are well-demarcated and isointense to cerebrospinal fluid as observed in chronic settings. The "
+
+## rad1-2612262155a7d-084
+- Image rocov2-train-049439: Lombardo MV et al. (2012), CC BY, via PubMed Central (PMC3522057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522057>. Published caption: "Structural MRI scan of patient AG. AG has partial agenesis of the corpus callosum (AgCC) and a clinical diagnosis of an autism spectrum condition (ASC). AG also showed signs of colpocephaly; dilation of the posterior aspect of the lateral ventricles."
+
+## rad1-2612262155a7d-087
+- Image rocov2-train-026355: Khan F et al. (2021), CC BY, via PubMed Central (PMC8482202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482202>. Published caption: "Non-contrast brain computed tomography (CT) at first emergency room visit revealed an asymmetric hyperdensity of the left transverse sinus (dense vein sign), consistent with acute thrombosis with no associated parenchymal edema or hemorrhage."
+
+## rad1-2612262155a7d-094
+- Image rocov2-train-042735: Feidert A (2020), CC BY, via PubMed Central (PMC7449631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449631>. Published caption: "Three-dimensional FLAIR sequence with axial reformatting. Increased signal intensities around the left occipital horn consistent with astrogliosis (white arrows).FlAIR: fluid-attenuated inversion recovery."

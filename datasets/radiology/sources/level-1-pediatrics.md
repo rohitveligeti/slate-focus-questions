@@ -508,3 +508,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262143ed4-083
 - Image rocov2-train-007275: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Penile hypospadias with meatal stenosis in a 10-year-old male presenting with a short phallus and thin urinary stream. An oblique VCUG image reveals a uniformly dilated urethra up to the tip (arrows) and abrupt narrowing of the urinary stream at the hypospadia"
+
+## rad1-2612262155a7d-074
+- Image rocov2-train-009209: Cassart M (2017), CC BY, via PubMed Central (PMC6251471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6251471>. Published caption: "Oesophageal atresia. Sagittal T2-weighted sequence on the midline of a foetus referred for hydramnios. The fMRI demonstrates the proximal blind pouch (arrow) and the long distal oesophagus (arrow head). This examination allows predicting an end to end surgical"
+
+## rad1-2612262155a7d-082
+- Image rocov2-valid-004391: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Five-year-old-male with a distal radial diaphyseal fracture with callus formation (white arrow) indicating a healing fracture on an AP view of the right forearm. This is a low-specificity fracture for non-accidental injury."
