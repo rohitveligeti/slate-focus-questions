@@ -1765,3 +1765,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-100
 - Image rocov2-train-042180: Kollu VS et al. (2021), CC BY, via PubMed Central (PMC8189539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189539>. Published caption: "CT Abdomen and Pelvis Showing Renal Calculi at the Distal Left Ureter Causing Severe Left-sided Hydroureteronephrosis. There is a Multiloculated Fluid Collection in the Left Perinephric Space Representing Possible Perinephric Abscess."
+
+## rad1-2612262237589-002
+- Image rocov2-train-022543: Di Grazia E et al. (2017), CC BY, via PubMed Central (PMC5399741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5399741>. Published caption: "Coronal CT scan showing pretreatment staghorn left kidney stone."
+
+## rad1-2612262237589-006
+- Image rocov2-train-048173: Yaegashi H et al. (2015), CC BY, via PubMed Central (PMC4652441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4652441>. Published caption: "Contrast-enhanced computed tomography examination prior to treatment. A tumor with a 13-cm diameter was detected in the left kidney"
+
+## rad1-2612262237589-024
+- Image rocov2-train-046826: Gulsen F et al. (2011), CC BY, via PubMed Central (PMC3139914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3139914>. Published caption: "Gray-scale ultrasound image reveals a hypoechoic solid mass within the left testis."
+
+## rad1-2612262237589-064
+- Image rocov2-train-035485: Zaghbib S et al. (2021), CC BY, via PubMed Central (PMC8159194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159194>. Published caption: "Thickening of the right lateral wall of the bladder enhancing at arterial time on CT scan (arrow)."
+
+## rad1-2612262237589-065
+- Image rocov2-train-045938: Kousoulas L et al. (2013), CC BY, via PubMed Central (PMC3600271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600271>. Published caption: "Postoperative CT imaging (day 47) showing in axial form the thrombosis of the left renal vein (arrow)."
+
+## rad1-2612262237589-069
+- Image rocov2-train-052882: Erodotou M et al. (2020), CC BY, via PubMed Central (PMC7421747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7421747>. Published caption: "Cystography showing the bladder filled with contrast (arrow-below) without diffusion of the contrast inside the vesicourachal diverticulum (arrow-above), probably due to infection and a small opening of its lumen."
+
+## rad1-2612262237589-074
+- Image rocov2-test-003215: Lahmar A et al. (2022), CC BY, via PubMed Central (PMC9389469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389469>. Published caption: "Transverse view of the patient’s abdominal computed tomography revealing an upper right polar renal tumor process with isodense contours, enhancing heterogeneously after injection of contrast agent"
+
+## rad1-2612262237589-080
+- Image rocov2-train-017618: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2740240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740240>. Published caption: "Cystography, performed on 18 September 2008, shows hourglass urinary bladder. The suprapubic Foley catheter is emerging from superior compartment of hourglass bladder. The balloon of urethral Foley catheter is located in the inferior compartment of hourglass b"
+
+## rad1-2612262237589-085
+- Image rocov2-valid-009460: Takeuchi Y et al. (2021), CC BY, via PubMed Central (PMC8621876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8621876>. Published caption: "T2-weighted magnetic resonance image demonstrating the tumor mainly with low signal intensity (arrow). The tumor shows a capsule-like rim at the left lobe of the prostate, suggesting that it is partially invading the rectal wall (arrow)."

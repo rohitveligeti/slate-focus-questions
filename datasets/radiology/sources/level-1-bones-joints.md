@@ -2584,3 +2584,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-093
 - Image rocov2-test-002999: Trager RJ et al. (2022), CC BY, via PubMed Central (PMC9575271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575271>. Published caption: "Anteroposterior right hip radiograph, demonstrating a large pedunculated bony excrescence arising from the right ischial ramus. The mass is seen to be continuous with the medullary canal and cortex of the ischium, a pathognomonic feature of osteochondroma. An "
+
+## rad1-2612262237589-003
+- Image rocov2-train-018913: Murshed KA et al. (2021), CC BY, via PubMed Central (PMC7981765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981765>. Published caption: "Plain X‐ray shows a well‐demarcated radiolucent lytic lesion in the metaphysis of the distal femur (blue arrow). There is no soft tissue involvement"
+
+## rad1-2612262237589-028
+- Image rocov2-train-033040: Ishikura H et al. (2021), CC BY, via PubMed Central (PMC8152131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8152131>. Published caption: "A plain lateral radiograph of the left hip at the patient’s first visit showing periprosthetic fracture of the left femur (arrow)"
+
+## rad1-2612262237589-075
+- Image rocov2-valid-004727: Alarfaj HM et al. (2021), CC BY, via PubMed Central (PMC8653854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653854>. Published caption: "Right shoulder radiograph showing a healed right proximal humerus fracture in the varus position with a deformed scapular neck consistent with an old fracture (arrows)."
+
+## rad1-2612262237589-081
+- Image rocov2-train-035718: Shazadeh Safavi P et al. (2017), CC BY, via PubMed Central (PMC5342891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5342891>. Published caption: "Preoperative anteroposterior (AP) view of the left foot demonstrating non-displaced fracture of the proximal phalanx of the first toe and subluxation with fracture of the base of the second metatarsal (‘fleck sign’) indicative of Lisfranc injury"

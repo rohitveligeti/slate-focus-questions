@@ -4909,3 +4909,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-097
 - Image rocov2-valid-000372: Shrestha PS et al. (2022), CC BY, via PubMed Central (PMC9329705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329705>. Published caption: "MRI of the abdomen and pelvis without contrast showing evidence of thrombus portal vein (black arrow)."
+
+## rad1-2612262237589-014
+- Image rocov2-valid-006703: Zhang C et al. (2022), CC BY, via PubMed Central (PMC8593262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8593262>. Published caption: "Axial CT with IV contrast demonstrating multiple round fluid collections in the spleen (arrows)."
+
+## rad1-2612262237589-015
+- Image rocov2-train-020255: Albano D et al. (2021), CC BY, via PubMed Central (PMC8192650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8192650>. Published caption: "59-year-old woman with history of hysterectomy, bilateral salpingo-oophorectomy and segmental resection of distal left ureter for uterine leiomyosarcoma, and tumor relapse at first CT follow-up after 3 months from surgery and then treated with chemotherapy (do"
+
+## rad1-2612262237589-017
+- Image rocov2-train-027081: Chang WC et al. (2014), CC BY, via PubMed Central (PMC3933662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933662>. Published caption: "Small bowel faeces sign.Coronal MDCT image shows faeces-like material mixed with gas bubbles and fluid at the distal small bowel (SB). The finding is frequently seen proximal to the site of obstruction. Mesenteric fatty infiltration (arrows) and small amount o"
+
+## rad1-2612262237589-019
+- Image rocov2-train-059794: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "SMV thrombosis. A 57-year-old female with known history of hepatitis B-related cirrhosis and Behcet’s disease presented to ED with severe abdominal pain and melena. Post-contrast curved MPR CT image shows thrombosed SMV (arrows) with associating severe mesente"
+
+## rad1-2612262237589-026
+- Image rocov2-train-024891: Giambelluca D et al. (2019), CC BY, via PubMed Central (PMC6386757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6386757>. Published caption: "Acute epiploic appendagitis in a 43-year-old man with presumptive clinical diagnosis of colonic diverticulitis. Axial non-contrast CT image shows a pericolonic fat-density lesion (arrow) that abuts anteriorly the colon-sigmoid junction in the left iliac fossa"
+
+## rad1-2612262237589-039
+- Image rocov2-train-031609: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 40-year-old female patient with known breast cancer. Axial plane post-contrast CT image shows a unilocular cystic lesion located in the subcapsular area of the segment 4 (arrows). The location was found to be typical for CHFC. The cyst was stable on 2-year f"
+
+## rad1-2612262237589-048
+- Image rocov2-train-059205: Brizi MG et al. (2021), CC BY, via PubMed Central (PMC8292294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8292294>. Published caption: "Interstistial acute pancreatitis in 17-year-old man, after cannabinoids abuse: axial IV contrast-enhanced CT scan shows mild diffuse enlargement of the whole pancreatic gland with poorly defined contours (arrow); the enhancement of the pancreatic parenchyma is"
+
+## rad1-2612262237589-049
+- Image rocov2-train-025661: Furuhashi T et al. (2020), CC BY, via PubMed Central (PMC7399013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399013>. Published caption: "EUS imaging. Endoscopic ultrasonography demonstrated a solid tumor in the proximal gallbladder that seemed to invade the hepatic parenchyma adjacent to the gallbladder (see the arrows). The dotted line indicates the size of the mass"
+
+## rad1-2612262237589-055
+- Image rocov2-train-054329: Agarwal SR et al. (2009), CC BY, via PubMed Central (PMC2930302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930302>. Published caption: "CT abdomen (coronal section) showing a large caudate lobe liver mass involving the gall bladder and common bile duct at porta with intrahepatic biliary radical (IHBR) dilatation"
+
+## rad1-2612262237589-061
+- Image rocov2-valid-000687: Wang GS et al. (2021), CC BY, via PubMed Central (PMC8531012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531012>. Published caption: "Complications of CT pneumoperitoneum. The arrow shows subcutaneous emphysema in the patient."
+
+## rad1-2612262237589-062
+- Image rocov2-train-028318: Haug HM et al. (2019), CC BY, via PubMed Central (PMC6288317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6288317>. Published caption: "Patient 2 prior to surgery. Free air around the perforated stomach encircled by the peritoneum."
+
+## rad1-2612262237589-067
+- Image rocov2-train-006326: Panduranga P et al. (2010), CC BY, via PubMed Central (PMC2964707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964707>. Published caption: "Contrast-enhanced axial computed tomography scan shows clot in superior mesenteric vein (A, arrow heads), portal vein (B, right arrow heads) and splenic veins (C, left arrow heads) in a patient with polycythemia rubra vera and mobile right heart thrombus."
+
+## rad1-2612262237589-071
+- Image rocov2-train-025711: Mavroeidis VK et al. (2013), CC BY, via PubMed Central (PMC3707284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707284>. Published caption: "Dilatation of the duodenum (arrow)."
+
+## rad1-2612262237589-073
+- Image rocov2-train-056993: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Crohn's disease. Contrast-enhanced CT scan shows distal ileal loops with long segment circumferential wall thickening (short arrow) and adjacent fat stranding and skip lesions. The normal appendix is also seen (long arrow)"
+
+## rad1-2612262237589-076
+- Image rocov2-train-036047: Groudan K et al. (2021), CC BY, via PubMed Central (PMC7849917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7849917>. Published caption: "CT showing marked wall thickening involving the cecum and right hemicolon, consistent with neutropenic enterocolitis."
+
+## rad1-2612262237589-077
+- Image rocov2-train-032532: Stamatiou K et al. (2009), CC BY, via PubMed Central (PMC2803963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803963>. Published caption: "Block of enlarged lymph node filling almost the entire right retroperitoneal space infiltrating the psoas muscle."
+
+## rad1-2612262237589-089
+- Image rocov2-test-008071: Khan Z (2022), CC BY, via PubMed Central (PMC9162902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162902>. Published caption: "Computerized tomography scan of abdomen and pelvis, showing swollen and oedematous pancreatitis consistent with acute pancreatitis"
+
+## rad1-2612262237589-090
+- Image rocov2-train-003960: Plummer R et al. (2018), CC BY, via PubMed Central (PMC5924989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5924989>. Published caption: "CT findings consistent with epiploic appendagitis including an ovoid fat density structure with surrounding peripheral inflammatory change (red arrow)."
+
+## rad1-2612262237589-093
+- Image rocov2-valid-003257: Nguyen P et al. (2022), CC BY, via PubMed Central (PMC8776403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776403>. Published caption: "CT consistent with small bowel intussusception and inflammatory changes at the mesentery."

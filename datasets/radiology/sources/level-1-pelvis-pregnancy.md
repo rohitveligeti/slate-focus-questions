@@ -571,3 +571,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-092
 - Image rocov2-valid-002685: López de Sa A et al. (2021), CC BY, via PubMed Central (PMC8606074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606074>. Published caption: "Sagittal reformatted CT image (iv contrast, portal phase). Large hypoattenuating well delineated mass located in the cervicovaginal area. There is a subserosal leiomyoma on the uterine fundus (arrowhead) and the endometrial cavity is not dilated. Bladder and r"
+
+## rad1-2612262237589-032
+- Image rocov2-train-053035: Rudaitis V et al. (2021), CC BY, via PubMed Central (PMC8311842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311842>. Published caption: "Transvaginal grayscale ultrasound image of the uterus in sagittal plane demonstrates tubular hypoechoic areas within myometrium (white arrow), while colour Doppler shows the lesion of vascular origin (black arrows)"
+
+## rad1-2612262237589-063
+- Image rocov2-train-009151: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 38-year-old woman with genital tuberculosis. Hysterosalpingogram shows bilateral tubal occlusion at the isthmic portion of the fallopian tubes (arrows). Uterine cavity has normal size and shape"

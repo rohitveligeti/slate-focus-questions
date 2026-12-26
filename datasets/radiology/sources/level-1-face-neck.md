@@ -1492,3 +1492,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-065
 - Image rocov2-train-039608: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5659302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5659302>. Published caption: "Coronal short tau inversion recovery magnetic resonance imaging reveals a multiloculated, hyperintense fluid collection in the soft tissue lateral to the mandible and zygomatic arch (arrow). Note the separate hypointense collection in the masticator space ante"
+
+## rad1-2612262237589-005
+- Image rocov2-train-051634: Gallet P et al. (2012), CC BY, via PubMed Central (PMC3457608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3457608>. Published caption: "Initial lesion, CT scan: the tumor (T) is centered on the olfactory cleft (o), pushing the septum (s). The invasion of the middle turbinate and the presence of intratumoral calcifications (∗) could indicate the presence of chordoma. Ethmoidal attic (→) and max"
+
+## rad1-2612262237589-012
+- Image rocov2-train-026855: Hamilton S et al. (2021), CC BY, via PubMed Central (PMC8253480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253480>. Published caption: "CT scan of soft tissue of neck with contrast demonstrating a solid nodule in the superficial portion left parotid gland measuring 3.56 x 2.67 cm that appeared to be homogeneous and had a well-defined margin."
+
+## rad1-2612262237589-034
+- Image rocov2-train-008955: Cho JW et al. (2016), CC BY, via PubMed Central (PMC5050230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5050230>. Published caption: "Computed tomography after 1 year postoperatively. Bony ankylosis was confirmed on the left TMJ"
+
+## rad1-2612262237589-036
+- Image rocov2-valid-005976: Inman BL et al. (2021), CC BY, via PubMed Central (PMC8791540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8791540>. Published caption: "Transverse image of pre-platysmal abscess and a large retropharyngeal abscess measuring 6.67 cm x 4.28 cm in the transverse plane with rightward mass effect on the trachea White Arrow: Large retropharyngeal abscess measuring 6.67 cm x 4.28 cm. Grey Arrow: Righ"
+
+## rad1-2612262237589-037
+- Image rocov2-train-031394: Wu H et al. (2018), CC BY, via PubMed Central (PMC5774807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774807>. Published caption: "A 46-year-old woman with degenerated multinodular goiter.Longitudinal sonogram shows a 35 mm, smooth, cystic anechoic nodule in the left thyroid lobe. Echogenic foci with comet-tail artifact freely distributed (solid arrow) (Type 1). The patient underwent surg"
+
+## rad1-2612262237589-038
+- Image rocov2-train-056128: Faras F et al. (2014), CC BY, via PubMed Central (PMC4259141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4259141>. Published caption: "CT axial cut: left parotid gland enlargement with heterogeneous density, multiple different sized intraglandular lymph nodes."
+
+## rad1-2612262237589-083
+- Image rocov2-train-036499: Mete A et al. (2015), CC BY, via PubMed Central (PMC4438462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438462>. Published caption: "Axial fat sat T1-weighted MRI which showed ovoid shaped hyperintensity at right retrobulbar-extraconal region consistent with subperiostal haematoma."

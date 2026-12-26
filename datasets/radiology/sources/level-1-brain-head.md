@@ -2203,3 +2203,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-075
 - Image rocov2-train-044439: Wagdi P (2011), CC BY, via PubMed Central (PMC5358124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358124>. Published caption: "MRI sequence of a severe lesion in the area subtended by the middle cerebral artery. The injury was sustained before PFO closure, most probably due to paradoxical embolism after documented deep venous thrombosis in a 25-year-old woman."
+
+## rad1-2612262237589-001
+- Image rocov2-train-038846: Sun G et al. (2021), CC BY, via PubMed Central (PMC7907243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7907243>. Published caption: "The space occupying effect of cerebral hemorrhage makes the pressure of the hematoma higher than that of the brain tissue and forces the surrounding brain tissue to shift until the pressure of the hematoma equals that of the brain tissue."
+
+## rad1-2612262237589-010
+- Image rocov2-test-007176: Gruber I et al. (2021), CC BY, via PubMed Central (PMC8709952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709952>. Published caption: "T1 MP-RAGE 3D weighted sagittal contrast-enhanced MRI sequence before definitive radiotherapy. MRI showed a 7.2 × 6.8 × 5.5 cm tumor with destruction of the skull and suspected infiltration of the dura mater and superior sagittal sinus. Biopsies showed cutaneo"
+
+## rad1-2612262237589-013
+- Image rocov2-train-056899: Jana M et al. (2010), CC BY, via PubMed Central (PMC3003857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003857>. Published caption: "Axial CECT of brain reveals absence of the septum pellucidum (arrow) and squared configuration of the frontal horns of the lateral ventricles"
+
+## rad1-2612262237589-023
+- Image rocov2-train-059433: Amelot A et al. (2015), CC BY, via PubMed Central (PMC4497660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4497660>. Published caption: "MRI performed for a seventy-three-year-old man presented to the emergency department with bilateral muscular weakness members, cognitive disorders and KPS of 60.The T1W sequence with gadolinium injection showed a large bifrontal GBM invading the corpus callosu"
+
+## rad1-2612262237589-044
+- Image rocov2-train-042238: Gosein M et al. (2020), CC BY, via PubMed Central (PMC7864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7864691>. Published caption: "Axial contrast-enhanced CT brain image in a 68-year-old man with known prostate carcinoma osseous metastases (not shown), demonstrating a hypoattenuating mass with a large enhancing peripheral nodule (arrow), predominantly involving the left cerebellar hemisph"
+
+## rad1-2612262237589-084
+- Image rocov2-train-001360: Gutta R et al. (2021), CC BY, via PubMed Central (PMC8285992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285992>. Published caption: "Progression of radiation necrosis Interval increase in size of the enhancing lesions within the right temporal lobe with related increase in surrounding T2/FLAIR hyperintense signal and increase in mass effect upon the right lateral ventricle and midline shift"

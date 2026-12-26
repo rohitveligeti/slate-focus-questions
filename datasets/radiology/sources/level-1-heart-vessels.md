@@ -3427,3 +3427,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-099
 - Image rocov2-test-002852: Baral N et al. (2021), CC BY, via PubMed Central (PMC9107826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107826>. Published caption: "Left heart catheterization revealed a 95% occlusion of the RCA at the ostium (red arrow) and mild haziness in the previously deployed stent (yellow arrow) in proximal RCA."
+
+## rad1-2612262237589-004
+- Image rocov2-train-050598: Da Silva RC et al. (2021), CC BY, via PubMed Central (PMC8018225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8018225>. Published caption: "Transthoracic echocardiogram showed normal left ventricular function and large circumferential pericardial effusion."
+
+## rad1-2612262237589-007
+- Image rocov2-train-008078: Sugawara Y et al. (2016), CC BY, via PubMed Central (PMC5069928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069928>. Published caption: "A 30 × 30-mm mass in the left atrium on contrast-enhanced computed tomography of the chest (black arrow)"
+
+## rad1-2612262237589-008
+- Image rocov2-train-058237: Maleux G et al. (2011), CC BY, via PubMed Central (PMC3090327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3090327>. Published caption: "Thoracic aortic CT-scan at admission reveals a classic Stanford type B aortic dissection without clear false lumen dilatation."
+
+## rad1-2612262237589-018
+- Image rocov2-train-033799: Kanlic EM et al. (2010), CC BY, via PubMed Central (PMC2933643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933643>. Published caption: "Angiogram of thigh vessels in young female patient on bicycle who was hit by car one hour before admission. She was in hemorrhagic shock, with peripheral pulses and sensation present, with unstable femoral shaft fracture and with clinical presentation of thigh"
+
+## rad1-2612262237589-020
+- Image rocov2-train-008453: Kadoya Y et al. (2017), CC BY, via PubMed Central (PMC5496138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496138>. Published caption: "Initial angiogram. Initial angiography showed severe stenosis of the left common iliac artery (red arrows) and total occlusion of the left external iliac artery (arrowheads). The common femoral artery was delayed-enhanced via collateral circulation (yellow arr"
+
+## rad1-2612262237589-031
+- Image rocov2-test-007245: Elmusa E et al. (2022), CC BY, via PubMed Central (PMC9552853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552853>. Published caption: "CT chest angiogram demonstrating complex hyperattenuating pericardial effusion, with contrast seen adjacent to the right (red arrow). A focal filling defect was also appreciated within the right atrium, measuring 1.9 cm (blue arrow). A moderate-sized left-side"
+
+## rad1-2612262237589-046
+- Image rocov2-train-006261: Sayin MR et al. (2011), CC BY, via PubMed Central (PMC5358230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358230>. Published caption: "Coronary angiogram revealed all coronary arteries from three separate ostiums in the right sinus of valsalva."
+
+## rad1-2612262237589-052
+- Image rocov2-train-059014: Kulkarni DV et al. (2014), CC BY, via PubMed Central (PMC4279784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279784>. Published caption: "Transthoracic echocardiography: 5-chamber view shows a large malaligned nonrestrictive subaortic VSD (thin arrow)."
+
+## rad1-2612262237589-056
+- Image rocov2-train-019984: Djordjevic I et al. (2009), CC BY, via PubMed Central (PMC2649145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649145>. Published caption: "Contrast-enhanced magnetic resonance image of the large blood vessels showing a large filling defect in the pulmonary artery trunk and complete occlusion of the right branch with a discreet increase in signal intensity after contrast injection (arrows)."
+
+## rad1-2612262237589-060
+- Image rocov2-valid-008528: Bisbee CA et al. (2022), CC BY, via PubMed Central (PMC9302553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302553>. Published caption: "Axial view of a CT chest showing an eccentric, partially calcified, hypodense nodule (1.1 x 1.4 cm, white arrow) abutting and encroaching into the lower SVCCT: Computed Tomography, SVC: Superior Vena Cava"
+
+## rad1-2612262237589-079
+- Image rocov2-valid-004905: Eranki A et al. (2022), CC BY, via PubMed Central (PMC8760512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760512>. Published caption: "Apical four chamber view demonstrating partially avulsed papillary muscle."
+
+## rad1-2612262237589-082
+- Image rocov2-train-004241: Alrajraji M et al. (2016), CC BY, via PubMed Central (PMC4994233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4994233>. Published caption: "CT study, an axial cut: the arrows points at, A: right hepatic artery psuedoaneurysm B: Stent C: common hepatic artery"
+
+## rad1-2612262237589-086
+- Image rocov2-train-023375: Ahmed T et al. (2021), CC BY, via PubMed Central (PMC8071825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071825>. Published caption: "Transthoracic echocardiogram two-dimensional subcostal view of the heart showing moderate size circumferential pericardial effusion without tamponade (yellow arrows). LA, Left atrium; LV, left ventricle; RA, right atrium; RV, right ventricle."
+
+## rad1-2612262237589-088
+- Image rocov2-train-050163: Chandrasekharan R et al. (2011), CC BY, via PubMed Central (PMC3089794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3089794>. Published caption: "High-resolution computed tomographic image of the patient's chest showing the saddle embolus."
+
+## rad1-2612262237589-094
+- Image rocov2-train-043800: Almani MU et al. (2020), CC BY, via PubMed Central (PMC7834556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834556>. Published caption: "TTE (long para-sternal axis view): anterior pericardial effusion. White arrow showing pericardial effusion compressing the right ventricle; TTE: transthoracic echocardiogram; RV: right ventricle, LV: left ventricle; A: aortic root."

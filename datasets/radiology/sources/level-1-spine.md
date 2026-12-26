@@ -928,3 +928,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-100
 - Image rocov2-train-019915: Sheng OC et al. (2021), CC BY, via PubMed Central (PMC8466974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466974>. Published caption: "Lumbosacral magnetic resonance imaging without contrast, axial view. V: vertebrae, K: kidney, arrow: epidural hematoma occupies the spinal canal and compresses the spinal cord"
+
+## rad1-2612262237589-035
+- Image rocov2-train-051602: Goldstein A et al. (2018), CC BY, via PubMed Central (PMC6188173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188173>. Published caption: "Parasagittal magnetic resonance imaging (MRI) of lesion.T1 weighted MRI of cervical spine with parasagittal image showing a hypointense mass in posterior elements from C2 to C4 measuring approximately 3.5 cm x 1.7 cm x 1.6 cm."
+
+## rad1-2612262237589-047
+- Image rocov2-train-013660: Maki S et al. (2021), CC BY, via PubMed Central (PMC7879611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7879611>. Published caption: "Magnetic resonance imaging using sagittal short T1 inversion recovery (STIR) sequence showed an intramedullary signal change at C4/5 with disc injury. Prevertebral soft-tissue edema and injury of the interspinous ligament, and narrowed canal also are evident"
+
+## rad1-2612262237589-054
+- Image rocov2-valid-008953: Obaed NG et al. (2022), CC BY, via PubMed Central (PMC9437419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9437419>. Published caption: "MRI of the spine.Spine MRI showing C3 lesion with posterior extension to the ventral and lateral epidural spaces encircling the spinal cord associated with cord compression, edema, and expansion (top arrow). There is an extensive osseous metastatic disease wit"
+
+## rad1-2612262237589-072
+- Image rocov2-valid-005022: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast CT: Contrast CT-scan showing spondylodiscitis of L5-S1, with infiltration into the soft tissue surrounding S1. Additionally, a 9.7cm fistula can be seen, starting at the intervertebral disk of L5-S1 (yellow arrow) to the vagina."

@@ -643,3 +643,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-077
 - Image rocov2-train-034008: Rosina E et al. (2021), CC BY, via PubMed Central (PMC7885235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885235>. Published caption: "Abdomen ultrasound scan of the patient’s liver showing the hepatoblastoma. The figure shows a scan of the abdominal ultrasonography of the patient: it revealed a solid mass of 4 × 3 cm in the left lobe of the liver, with well-defined edges, ovular and bilobate"
+
+## rad1-2612262237589-041
+- Image rocov2-valid-004856: Özcan HN et al. (2022), CC BY, via PubMed Central (PMC8941063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8941063>. Published caption: "An 11-year-old girl was admitted with abdominal pain in the last two days. On physical examination, she had abdominal tenderness. On US, there was a suspicious appearance of intussusception. Contrast-enhanced coronal reformatted CT image shows increased wall t"

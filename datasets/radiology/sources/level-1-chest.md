@@ -4996,3 +4996,90 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262233d3e-098
 - Image rocov2-train-054071: Das K et al. (2021), CC BY, via PubMed Central (PMC8491180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491180>. Published caption: "A 52-year-old man who developed Middle East respiratory syndrome coronavirus. Frontal chest radiograph obtained on day 8 shows bilateral multifocal patchy airspace disease with predominant hemiopacification of the left lung; chest radiographic score is 14 with"
+
+## rad1-2612262237589-009
+- Image rocov2-train-025291: Berbecar VT et al. (2017), CC BY, via PubMed Central (PMC5259596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259596>. Published caption: "CT scan cross section: anterior mediastinal mass, upper quadrant, with irregular shape, heterogenous iodophilia; it has small areas of necrosis; axial dimension approx 49/29 mm and 50 mm craniocaudal; it is situated between the ascendant aorta and the trunk of"
+
+## rad1-2612262237589-011
+- Image rocov2-train-052340: Gangwani MK et al. (2018), CC BY, via PubMed Central (PMC5991926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5991926>. Published caption: "Image showing computerized tomgraphy scan. Bilateral opacities that are consistent with pleural effusions (white arrows). Image also shows pericardial thickening, indicated by the blue arrow."
+
+## rad1-2612262237589-016
+- Image rocov2-valid-005081: Yang J et al. (2022), CC BY, via PubMed Central (PMC8819866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8819866>. Published caption: "Chest CT images of patients diagnosed with BHD syndrome. Multiple well-circumscribed, thin-walled lung cysts of willow-like, oval, and irregular shapes and varying sizes can be seen. The lung cysts are in the mediastinal subpleural and interlobular fissure are"
+
+## rad1-2612262237589-021
+- Image rocov2-train-011989: Mohning MP et al. (2019), CC BY, via PubMed Central (PMC6636264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6636264>. Published caption: "Straight edge sign in the same patient shown in Figure 9. This sign refers to a sharply demarcated transition between fibrotic and non-fibrotic parenchyma observed on coronal images."
+
+## rad1-2612262237589-022
+- Image rocov2-train-017346: Baral D et al. (2015), CC BY, via PubMed Central (PMC4510255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4510255>. Published caption: "CT scan 4 months ago showing infiltrates in the left lower lung."
+
+## rad1-2612262237589-025
+- Image rocov2-train-029703: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Tension pneumothorax. Axial MDCT in lung window at the level of the pulmonary trunk shows increased volume of the right hemithorax due to a large pneumothorax. This finding reduces the ipsilateral pulmonary volume and shifts the mediastinum to the left. A smal"
+
+## rad1-2612262237589-027
+- Image rocov2-valid-006208: Jiang R et al. (2022), CC BY, via PubMed Central (PMC9510622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9510622>. Published caption: "Contrast-enhanced CT scan demonstrating a solid tissue mass originating from the superior segment of the right lower lobe measuring 20 × 16 mm that invades the right lower pulmonary vein extending into the LA (blue arrow)."
+
+## rad1-2612262237589-029
+- Image rocov2-train-027398: Hashmi R (2018), CC BY, via PubMed Central (PMC5765337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765337>. Published caption: "Contrast-enhanced CT of the chest of an 18-year-old shows a large anterior mediastinal mass (asterisk), which was subsequently diagnosed to be a germ cell tumour. The linear vascular structure (arrow) entering the posterior aspect of the superior vena cava is "
+
+## rad1-2612262237589-030
+- Image rocov2-test-009314: Jadhav SS et al. (2022), CC BY, via PubMed Central (PMC9270097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270097>. Published caption: "Chest x-ray posteroanterior view shows multiple cavitary lesions in bilateral upper zones and right mid-zone. Air-spaced opacities scattered throughout the bilateral (Right > Left) lung parenchyma. Tractional bronchiectatic changes in the right upper and lower"
+
+## rad1-2612262237589-033
+- Image rocov2-test-007644: Suzuki M et al. (2022), CC BY, via PubMed Central (PMC9125401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9125401>. Published caption: "Preoperative coronal computed tomography. The chest tube has migrated approximately 10 cm into the left lower lobe (arrow). No massive intrapulmonary hemorrhage, pneumothorax, or pneumomediastinum is observed.PA: pulmonary artery"
+
+## rad1-2612262237589-040
+- Image rocov2-train-036284: Hamada N et al. (2021), CC BY, via PubMed Central (PMC8362874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362874>. Published caption: "Foreign bodies filled in the trachea and esophagus on chest computed tomography"
+
+## rad1-2612262237589-042
+- Image rocov2-valid-008287: Khurana S et al. (2022), CC BY, via PubMed Central (PMC9217678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217678>. Published caption: "Chest CT (sagittal view) demonstrating two left lower lobe cavitary lesions."
+
+## rad1-2612262237589-043
+- Image rocov2-test-008640: Varadarajan V et al. (2021), CC BY, via PubMed Central (PMC8606587) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606587>. Published caption: "A chest CT of a 35-year-old woman with no significant past medical history presenting with progressive dyspnea, chest pain, and hemoptysis showing typical ground-glass opacities and consolidation, which is seen in COVID-19. The patient was confirmed of COVID-1"
+
+## rad1-2612262237589-045
+- Image rocov2-train-002922: Vetrugno L et al. (2020), CC BY, via PubMed Central (PMC7422672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422672>. Published caption: "Confluent B-lines. Multiple confluent B-lines (asterisks) and occupying ≥ 50% of the field of view define the “rocket launch” sign or “glass rockets.” This is associated with more overt interstitial syndrome. Additional file 1: Clip S1: Anterior parasagittal s"
+
+## rad1-2612262237589-050
+- Image rocov2-test-001335: Raffali MA et al. (2021), CC BY, via PubMed Central (PMC8571798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571798>. Published caption: "Chest Radiography Showing Diffuse Miliary Changes of the Lungs"
+
+## rad1-2612262237589-051
+- Image rocov2-train-044735: Larcher R et al. (2017), CC BY, via PubMed Central (PMC5500973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500973>. Published caption: "Thoracic CT scan showing a cavitary community-acquired pneumonia due to A. pittii with the three others cavitations and nodules of the right lower lobe, three days after admission"
+
+## rad1-2612262237589-053
+- Image rocov2-valid-003297: Damázio LOA et al. (2022), CC BY, via PubMed Central (PMC8993179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993179>. Published caption: "A 34-year-old man who developed cough and fever in the fifth month post-transplant. CT scan showing parenchymal consolidation in the lingula. Note the discrete ground-glass opacities in the lower lung lobes and the small focus of consolidation in the left lowe"
+
+## rad1-2612262237589-057
+- Image rocov2-train-048376: Martinez O et al. (2021), CC BY, via PubMed Central (PMC7872591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872591>. Published caption: "Transverse computed tomography thorax identifying peripherally inserted central catheter line perforation of right innominate vein, located superiorly and extraluminal in right upper mediastinum (arrow) with a large left pleural effusion."
+
+## rad1-2612262237589-058
+- Image rocov2-train-010202: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Typical viral pneumonia pattern for on high-resolution CT of the chest, with bilateral ground-glass opacities."
+
+## rad1-2612262237589-059
+- Image rocov2-train-016942: Dzefi-Tettey K et al. (2020), CC BY, via PubMed Central (PMC8042805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042805>. Published caption: "57- year -old female, breast cancer patient had fever, chest pain and cough for 9 days, Axial non-contrast enhanced CT Scan of the chest, lung window showed left segmental consolidation with air bronchograms (Arrow), minimal pleural effusion and minimal consol"
+
+## rad1-2612262237589-066
+- Image rocov2-train-017514: Harmon TS et al. (2019), CC BY, via PubMed Central (PMC6669023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6669023>. Published caption: "Initial chest radiograph. An initial chest radiograph of the patient demonstrates diffuse and bilateral pulmonary opacities (red arrows), significant for acute respiratory distress syndrome. At this time, the etiology for acute influenza A virus is unknown, bu"
+
+## rad1-2612262237589-068
+- Image rocov2-test-009384: Sansone F et al. (2021), CC BY, via PubMed Central (PMC8534634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534634>. Published caption: "Pleural effusion in a 16-year-old boy, showing fine echoes, extending 2 cm (doted green line) from parietal pleura (down-pointing thin arrows) to the diaphragm (up-pointing thin arrows). An atelectatic compressed lung is visible at the bottom of the picture as"
+
+## rad1-2612262237589-070
+- Image rocov2-train-055217: Tannous T et al. (2021), CC BY, via PubMed Central (PMC8012258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012258>. Published caption: "CT scan of the chest without contrast showing pulmonary cavities in a patient with SCLC.CT, computed tomography; SCLC, small cell lung cancer"
+
+## rad1-2612262237589-078
+- Image rocov2-valid-005465: Schön F et al. (2022), CC BY, via PubMed Central (PMC9321157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9321157>. Published caption: "Subpleural bronchial carcinoma in the left lower lobe (arrow). Correctly identified by one radiologist without and by all three radiologists with given clinical information (Pain left hip with radiation into thoracic wall. Limited mobilization, reduced appetit"
+
+## rad1-2612262237589-087
+- Image rocov2-train-058903: Chams N et al. (2020), CC BY, via PubMed Central (PMC7403483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7403483>. Published caption: "COVID-19 positive patient chest computed tomography (CT). This figure is original and illustrates the findings from (76). It demonstrates bilateral, predominately peripheral, patchy ground-glass opacities consistent with multi-lobar pneumonia."
+
+## rad1-2612262237589-091
+- Image rocov2-train-010701: Ahmad Alhiyari M et al. (2021), CC BY, via PubMed Central (PMC7785952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7785952>. Published caption: "HRCT chest showing bilateral interlobular septal thickening (green arrow), traction bronchiectasis (red arrows), and honeycombing (yellow arrow) with scattered reticular and ground-glass infiltrations (blue arrow), mainly at the lower lung fields and bilateral"
+
+## rad1-2612262237589-092
+- Image rocov2-train-019388: Nichols J et al. (2015), CC BY, via PubMed Central (PMC4345244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4345244>. Published caption: "Chest X-ray AP view: opacity at left base consistent with a moderate left-sided pleural effusion; pacemaker leads appear to be present in the right ventricle."
+
+## rad1-2612262237589-095
+- Image rocov2-train-049085: Mohamed Y et al. (2020), CC BY, via PubMed Central (PMC7484493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7484493>. Published caption: "An axial chest CT from a 60-year-old man with COVİD-19 pneumonia. Non-contrast-enhanced chest CT image demonstrated extensive ground-glass opacities seen in both lungs, involving almost all lower lobes, giving a white lung appearance, with air bronchograms"
+
+## rad1-2612262237589-096
+- Image rocov2-train-055157: Prasad R et al. (2011), CC BY, via PubMed Central (PMC3109837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109837>. Published caption: "The chest X-ray after he presented to us showed homogenous opacities with bilateral pleural effusion"
