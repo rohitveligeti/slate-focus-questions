@@ -307,3 +307,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-096
 - Image rocov2-train-035479: Slaoui A et al. (2015), CC BY, via PubMed Central (PMC4733483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4733483>. Published caption: "Cross section of a pelvic MRI showing a urethral leiomyoma"
+
+## rad1-26122616178d9-014
+- Image rocov2-test-007148: Hussain K et al. (2022), CC BY, via PubMed Central (PMC9514100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9514100>. Published caption: "CT Scan of abdomen showing right renal pelvis calculus."
+
+## rad1-26122616178d9-021
+- Image rocov2-test-000962: Alshehri RA et al. (2022), CC BY, via PubMed Central (PMC9500468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500468>. Published caption: "Coronal non-enhanced CT image showing clearly the multicystic nature of the large right kidney mass (arrow)"
+
+## rad1-26122616178d9-025
+- Image rocov2-train-025615: Kamaraj SG et al. (2020), CC BY, via PubMed Central (PMC7455810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455810>. Published caption: "CT showing severe PUJO, ruptured with compressive urinoma. P: pelvis, U: compressive urinoma."
+
+## rad1-26122616178d9-035
+- Image rocov2-test-005352: Liakos N et al. (2022), CC BY, via PubMed Central (PMC9441187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441187>. Published caption: "CT-abdomen, native sequence, ureteral stone in the medial portion of the left ureter (6-mm diameter, 1100 Hounsfield units), axial view."
+
+## rad1-26122616178d9-060
+- Image rocov2-test-008690: Zhang P et al. (2022), CC BY, via PubMed Central (PMC9202100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202100>. Published caption: "CT images of patients. The red arrow indicates the right testicular tumor, and the yellow arrow indicates the left cryptorchidism"
+
+## rad1-26122616178d9-062
+- Image rocov2-train-046189: George P et al. (2008), CC BY, via PubMed Central (PMC2766895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766895>. Published caption: "MRI of the lower abdomen and pelvis (coronal fat-suppressed image) shows an ectopic pelvic location of the kidney (arrow). The prostate gland is not visualized"

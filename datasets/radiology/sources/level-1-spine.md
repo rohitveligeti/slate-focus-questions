@@ -106,3 +106,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-030
 - Image rocov2-train-025145: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Sagittal MRI STIR showing communication of aneurysmal sac with L4/5 disc (arrow) with endplate destruction. STIR, short tau inversion-recovery."
+
+## rad1-26122616178d9-072
+- Image rocov2-train-059210: Park YS et al. (2013), CC BY, via PubMed Central (PMC3874360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874360>. Published caption: "Bilateral sacroiliitis with right sacroiliac joint collection."
+
+## rad1-26122616178d9-075
+- Image rocov2-train-002582: Zhang T et al. (2016), CC BY, via PubMed Central (PMC4736612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736612>. Published caption: "Preoperative magnetic resonance image of a 43 year old male patient with lumbosacral tuberculosis"

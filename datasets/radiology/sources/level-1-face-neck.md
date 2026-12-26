@@ -253,3 +253,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-098
 - Image rocov2-train-005280: Butterfield M et al. (2015), CC BY, via PubMed Central (PMC4380385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380385>. Published caption: "In the coronal view, the abscess (arrow) can be seen within the carotid sheath, separating the jugular vein (v) from the carotid artery (a)."
+
+## rad1-26122616178d9-008
+- Image rocov2-test-005389: Ibramsah AB et al. (2021), CC BY, via PubMed Central (PMC8714046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714046>. Published caption: "Axial cut of CT scan shows right globe rupture with posteriorly dislocated crystalline lens (red arrow)."
+
+## rad1-26122616178d9-009
+- Image rocov2-train-036296: Thong HK et al. (2020), CC BY, via PubMed Central (PMC7813980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813980>. Published caption: "CT scan of the neck (axial view) with a stone (white arrow) seen in the Wharton's duct"
+
+## rad1-26122616178d9-016
+- Image rocov2-train-054528: Miller RP et al. (2021), CC BY, via PubMed Central (PMC8010354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010354>. Published caption: "Evidence of right maxillary sinusitis with extension through the orbital floor (CT Sinus; coronal view)."
+
+## rad1-26122616178d9-055
+- Image rocov2-test-007353: Kamarudin NA et al. (2022), CC BY, via PubMed Central (PMC9452055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9452055>. Published caption: "CECT scan of the neck showing a well-defined hypodense lesion (arrow) at the left subglottic region representing subchordal cyst"
+
+## rad1-26122616178d9-061
+- Image rocov2-train-032440: Roskies M et al. (2015), CC BY, via PubMed Central (PMC4628333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4628333>. Published caption: "Parathyroid adenoma with cystic internal change. Example of surgically and pathologically proven parathyroid adenoma (arrow) extending to the right tracheo-esophageal groove"
+
+## rad1-26122616178d9-067
+- Image rocov2-test-000425: Edwards M et al. (2022), CC BY, via PubMed Central (PMC9206849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206849>. Published caption: "Sagittal CT image of the chest. Tracheal stenosis (yellow arrow tip) is visible at the inferior C7 and T1 vertebral levels."
+
+## rad1-26122616178d9-078
+- Image rocov2-train-052788: Vengaloor Thomas T et al. (2021), CC BY, via PubMed Central (PMC8392822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8392822>. Published caption: "Computed tomography images of necrotic lymph nodes (necrotic lymph nodes in right level 3). Black arrow pointing towards the necrosis."

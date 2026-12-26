@@ -73,3 +73,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-044
 - Image rocov2-train-007513: Li Y et al. (2021), CC BY, via PubMed Central (PMC8183528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183528>. Published caption: "Subchorionic haematoma in the first trimester. A hypoechoic crescent-shaped area separates the uterine wall and chorion (arrow)."
+
+## rad1-26122616178d9-031
+- Image rocov2-train-022931: Moawad GN et al. (2016), CC BY, via PubMed Central (PMC4761390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4761390>. Published caption: "Transvaginal ultrasound. Red arrow: endometrial stripe of 2.4 cm and no visible intrauterine pregnancy. Yellow arrow: right adnexal mass/ectopic pregnancy."
+
+## rad1-26122616178d9-058
+- Image rocov2-train-039177: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "bilateral multilocular cystic masses in a patient with Ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"

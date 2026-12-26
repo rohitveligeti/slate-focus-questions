@@ -310,3 +310,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-077
 - Image rocov2-train-025675: Young M et al. (2021), CC BY, via PubMed Central (PMC8336517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336517>. Published caption: "CTA demonstrating left parietal arteriovenous malformation (arrow)CTA: computed tomography angiography"
+
+## rad1-26122616178d9-002
+- Image rocov2-train-035679: Katyal N et al. (2017), CC BY, via PubMed Central (PMC5832393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5832393>. Published caption: "Computed Tomography (CT) Head on Day 9CT shows the known right frontal intracerebral hemorrhage, but now with new left frontal intracerebral hemorrhage  (47.8 cc)."
+
+## rad1-26122616178d9-012
+- Image rocov2-test-009149: Smith L et al. (2022), CC BY, via PubMed Central (PMC9427261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427261>. Published caption: "Noncontrast CT brain performed at the time of initial presentation, revealing established infarcts in the left MCA and ACA territories."
+
+## rad1-26122616178d9-020
+- Image rocov2-train-018644: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Sagittal T1-weighted MRI sequence showing an intrahypothalamic hamartoma (arrow) in a child with gelastic seizures."
+
+## rad1-26122616178d9-030
+- Image rocov2-train-022841: Hussain FS et al. (2016), CC BY, via PubMed Central (PMC5031924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031924>. Published caption: "CT head with contrast showing right frontal intraparenchymal brain abscess formation"
+
+## rad1-26122616178d9-038
+- Image rocov2-train-021408: Ya'qoub L et al. (2018), CC BY, via PubMed Central (PMC6047835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6047835>. Published caption: "MRI of the brain showing infarction in the left frontal, left parietal, and left caudate area, concerning for cardiac embolization. There is also a midline shift of 5 mm. MRI - Magnetic Resonance Imaging."
+
+## rad1-26122616178d9-044
+- Image rocov2-train-037761: Paktinat M et al. (2018), CC BY, via PubMed Central (PMC6121210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6121210>. Published caption: "Fusion of the cerebellar hemispheres with agenesis of vermis"
+
+## rad1-26122616178d9-057
+- Image rocov2-train-036670: de Silva RN et al. (2019), CC BY, via PubMed Central (PMC6585307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6585307>. Published caption: "Axial T2-fluid-attenuated inversion recovery (FLAIR) image of the brain, showing high signal in the middle cerebellar peduncles, in a case of fragile X tremor-ataxia syndrome (FXTAS)."
+
+## rad1-26122616178d9-064
+- Image rocov2-train-022726: Mizrahi CJ et al. (2015), CC BY, via PubMed Central (PMC4331469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331469>. Published caption: "T1-weighted gadolinium-enhanced MRI revealed a tuberculum sellae meningioma measuring approximately 1.7 cm × 1.9 cm × 1.3 cm."
+
+## rad1-26122616178d9-077
+- Image rocov2-test-002308: Ghazwani SM et al. (2022), CC BY, via PubMed Central (PMC8855496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8855496>. Published caption: "Axial MR fat-suppressed image showing a well-defined lesion (arrow) with suppressed signal intensity in the left Sylvian fissure in keeping with lipoma.MR: magnetic resonance"
+
+## rad1-26122616178d9-083
+- Image rocov2-train-026643: Kesserwani H (2021), CC BY, via PubMed Central (PMC7912157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912157>. Published caption: "MRI-DWI showing left posterior parietal lobe cortical ischemic infarct (blue arrow)MRI: magnetic resonance imaging; DWI: diffusion-weighted imaging"

@@ -682,3 +682,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-099
 - Image rocov2-train-006794: Stern MD et al. (2014), CC BY, via PubMed Central (PMC4141584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4141584>. Published caption: "A 19 weeks pregnant patient with CD, Coronal FIESTA: signs of active disease: mesenteric congestion (arrow) and large bowel mural thickening and edema (dotted arrow)."
+
+## rad1-26122616178d9-015
+- Image rocov2-train-021866: Limas C et al. (2009), CC BY, via PubMed Central (PMC2783114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783114>. Published caption: "Intestinal obstruction with air-fluid levels, distended and oedematous intestinal loops is showed in the upright x-ray."
+
+## rad1-26122616178d9-017
+- Image rocov2-train-058807: Velasco-Tirado V et al. (2016), CC BY, via PubMed Central (PMC4973166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4973166>. Published caption: "Computerized tomography showing hepatic hydatid cysts."
+
+## rad1-26122616178d9-018
+- Image rocov2-test-004083: Rico F et al. (2022), CC BY, via PubMed Central (PMC9076160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076160>. Published caption: "Coronal section of CT abdomen/pelvis with contrast showing perforation involving the terminal ileum.The blue arrow is pointing to the FB-BPP. The FB-BPP is not visible in the sagittal and the cross-section CT scan."
+
+## rad1-26122616178d9-029
+- Image rocov2-train-026140: Abunnaja S et al. (2014), CC BY, via PubMed Central (PMC4150516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4150516>. Published caption: "Axial CT view: intercostal hernia between 10th rib and 11th rib at left midaxillary line (white arrow)."
+
+## rad1-26122616178d9-041
+- Image rocov2-train-057913: Darcy DG et al. (2015), CC BY, via PubMed Central (PMC4631877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4631877>. Published caption: "Coronal view with PO and IV contrast showing dilated loops of small bowel with wall thickening and pneumatosis denoting ischemia."
+
+## rad1-26122616178d9-042
+- Image rocov2-train-004703: Tsirikos AI et al. (2008), CC BY, via PubMed Central (PMC2246147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2246147>. Published caption: "A barium contrast study shows dilatation of the stomach and the proximal duodenum, and occlusion of the third part of the duodenum by the SMA (white arrow)."
+
+## rad1-26122616178d9-045
+- Image rocov2-valid-007130: Rivera R et al. (2022), CC BY, via PubMed Central (PMC9170509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170509>. Published caption: "Abdominopelvic CT showing pleural effusions, lymphadenopathies, hepatosplenomegaly, and ascites."
+
+## rad1-26122616178d9-046
+- Image rocov2-train-000486: Pararas N et al. (2021), CC BY, via PubMed Central (PMC7959874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7959874>. Published caption: "Pre-operative PET-CT showing the single liver metastasis (arrow) from the lung squamous cell carcinoma, in segment VIII.PET-CT: positron emission tomography-computed tomography."
+
+## rad1-26122616178d9-047
+- Image rocov2-train-005228: Zacarias MS et al. (2020), CC BY, via PubMed Central (PMC7458557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458557>. Published caption: "Patient with cystic fibrosis. Image shows atrophy and fatty replacement of the pancreas (arrowheads) with gross calcifications in the cephalic region (arrow)."
+
+## rad1-26122616178d9-048
+- Image rocov2-train-036911: Yawar B et al. (2021), CC BY, via PubMed Central (PMC8496563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8496563>. Published caption: "Axial CT scan showing acute necrotising pancreatitis. See non-enhancing low attenuation areas (white arrows) and extraluminal gas bubbles (blue arrows)."
+
+## rad1-26122616178d9-051
+- Image rocov2-train-041623: Tochigi T et al. (2018), CC BY, via PubMed Central (PMC5868871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5868871>. Published caption: "This is Hinchey stage III disease. Computed tomography image shows perforated diverticulitis of sigmoid colon with free air that caused generalized peritonitis. A two‐stage procedure, Hartmann's procedure was carried out"
+
+## rad1-26122616178d9-065
+- Image rocov2-train-019143: Dwivedi AN et al. (2013), CC BY, via PubMed Central (PMC3655084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3655084>. Published caption: "Sagittal reformatted image showed the pathology and anatomical location of the malignant cholecystocolic fistula."
+
+## rad1-26122616178d9-071
+- Image rocov2-train-030109: Iwazawa J et al. (2008), CC BY, via PubMed Central (PMC2768641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768641>. Published caption: "Plain axial CT scan shows a massive retroperitoneal hematoma (arrow) around the pancreatic head"
+
+## rad1-26122616178d9-073
+- Image rocov2-train-008909: Argov O et al. (2013), CC BY, via PubMed Central (PMC3548697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3548697>. Published caption: "Axial CT scan showing infarcts in the spleen (right arrow) and the left kidney (left arrow)."
+
+## rad1-26122616178d9-074
+- Image rocov2-train-007217: Karpova RV et al. (2021), CC BY, via PubMed Central (PMC7750443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7750443>. Published caption: "CT scan of the preoperative period. There is the dumbbell-shaped cyst of 4.3*3.1*3.7 cm with heterogeneous structure in the hepatic segment VII."
+
+## rad1-26122616178d9-079
+- Image rocov2-train-014001: Tang JY et al. (2008), CC BY, via PubMed Central (PMC2613396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2613396>. Published caption: "CT scan demonstrating mechanical small bowel obstruction."
+
+## rad1-26122616178d9-080
+- Image rocov2-train-017498: Asif AA et al. (2020), CC BY, via PubMed Central (PMC7752742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752742>. Published caption: "CT scan of abdomen showing pancreatitis and peripancreatic fluid collections"
+
+## rad1-26122616178d9-088
+- Image rocov2-train-027781: Houghton EJ et al. (2018), CC BY, via PubMed Central (PMC6044201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6044201>. Published caption: "Computed tomography presented acute peri-pancreatic collections and necrosis"
+
+## rad1-26122616178d9-090
+- Image rocov2-test-002474: Bath H et al. (2022), CC BY, via PubMed Central (PMC9302551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302551>. Published caption: "CT of abdomen pelvis with contrast Arrow is demonstrating pancreatitis."

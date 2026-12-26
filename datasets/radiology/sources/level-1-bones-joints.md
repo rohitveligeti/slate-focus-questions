@@ -337,3 +337,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-089
 - Image rocov2-train-034798: Hammad A et al. (2015), CC BY, via PubMed Central (PMC4689044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689044>. Published caption: "Magnetic resonance imaging scan of the left knee, taken at the day of the acute presentation, showing the leg fasciitis and myositis"
+
+## rad1-26122616178d9-001
+- Image rocov2-train-047863: Karabinas PK et al. (2010), CC BY, via PubMed Central (PMC3194033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3194033>. Published caption: "AP x-ray of the elbow joint demonstrating the fracture of the distal third of the humerus at the site of bone decompression."
+
+## rad1-26122616178d9-007
+- Image rocov2-train-014937: Niikura T et al. (2012), CC BY, via PubMed Central (PMC3541794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3541794>. Published caption: "Preoperative radiograph of the fractured right clavicle demonstrating atrophic nonunion."
+
+## rad1-26122616178d9-011
+- Image rocov2-train-019326: Gupta R et al. (2007), CC BY, via PubMed Central (PMC2989123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989123>. Published caption: "Preoperative radiographs showing transverse fracture of 2nd metacarpal; and fracture neck of 3rd and 4th metacarpals"
+
+## rad1-26122616178d9-036
+- Image rocov2-train-022902: Ozaki A et al. (2016), CC BY, via PubMed Central (PMC4902418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4902418>. Published caption: "An x-ray showing the metacarpal bone fracture at right fifth bone of the patient on the day of the injury (arrow)."
+
+## rad1-26122616178d9-053
+- Image rocov2-train-050070: Custodio-Cabello S et al. (2021), CC BY, via PubMed Central (PMC7905962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7905962>. Published caption: "Magnetic resonance scan of Merkel cell carcinoma"
+
+## rad1-26122616178d9-059
+- Image rocov2-test-005716: Samitier G et al. (2022), CC BY, via PubMed Central (PMC9051664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9051664>. Published caption: "Preoperative radiographic fluoroscopic image of the shoulder (anteroposterior view). Acromioclavicular fracture-dislocation."
+
+## rad1-26122616178d9-063
+- Image rocov2-train-053284: Khan SK et al. (2008), CC BY, via PubMed Central (PMC2409352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2409352>. Published caption: "Anteroposterior view showing pure lateral elbow dislocation."
+
+## rad1-26122616178d9-066
+- Image rocov2-train-007918: Kerbaj J et al. (2016), CC BY, via PubMed Central (PMC4890333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4890333>. Published caption: "Abscess of the left adductor muscle (sagital section)"
+
+## rad1-26122616178d9-069
+- Image rocov2-train-031876: Kurnaz R et al. (2018), CC BY, via PubMed Central (PMC5920261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5920261>. Published caption: "Radiographic image of the humeral head fractures and dislocation."
+
+## rad1-26122616178d9-076
+- Image rocov2-train-046061: Theodorou D et al. (2011), CC BY, via PubMed Central (PMC3108943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108943>. Published caption: "Coronal T2-weighted MRI of left groin Intramuscular myxoma."
+
+## rad1-26122616178d9-081
+- Image rocov2-train-059467: Aujla RS et al. (2008), CC BY, via PubMed Central (PMC2614950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614950>. Published caption: "Pre-operative axial computer tomography image of the left shoulder. It shows the ragged bone edges which is indicative of an acromial stress fracture."

@@ -610,3 +610,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-100
 - Image rocov2-train-056413: Bonaiti G et al. (2015), CC BY, via PubMed Central (PMC4461751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4461751>. Published caption: "Fibrocavitary form of Mycobacterium avium lung disease."
+
+## rad1-26122616178d9-003
+- Image rocov2-train-016581: Patti L et al. (2017), CC BY, via PubMed Central (PMC5660768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660768>. Published caption: "Massive subcutaneous free air, pneumoperitoneum, and small right apical pneumothorax."
+
+## rad1-26122616178d9-010
+- Image rocov2-test-000018: Hassan M et al. (2022), CC BY, via PubMed Central (PMC8800424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800424>. Published caption: "Large left-sided pneumothorax with typical COVID-19 lungs infiltrate"
+
+## rad1-26122616178d9-024
+- Image rocov2-train-045652: Acharya AB et al. (2020), CC BY, via PubMed Central (PMC7580465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580465>. Published caption: "Left sided tension pneumothorax."
+
+## rad1-26122616178d9-027
+- Image rocov2-valid-000071: Nikoomanesh K et al. (2022), CC BY, via PubMed Central (PMC9126429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126429>. Published caption: "Computed tomography of the chest demonstrating a large right-sided pleural effusion with near-complete right lung collapse and a mediastinal shift of thoracic structures to the left."
+
+## rad1-26122616178d9-028
+- Image rocov2-train-036260: Zafar R et al. (2017), CC BY, via PubMed Central (PMC5616218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5616218>. Published caption: "Computed tomography showing large left lower lobe consolidation."
+
+## rad1-26122616178d9-034
+- Image rocov2-test-006111: Alharbi HH et al. (2022), CC BY, via PubMed Central (PMC9356543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356543>. Published caption: "Chest X-ray. Anteroposterior supine portable chest X-ray shows left-sided pneumonia (red arrow)"
+
+## rad1-26122616178d9-037
+- Image rocov2-train-010786: Tutor JD et al. (2020), CC BY, via PubMed Central (PMC7752408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752408>. Published caption: "Axial lung window CT image shows an air‐filled cystic lesion within the left lower lobe. The lesion demonstrates a slightly thick wall and a subtle internal linear septation (arrow)"
+
+## rad1-26122616178d9-040
+- Image rocov2-train-037457: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7496036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496036>. Published caption: "CT-thorax obtained at admission showing a gas-filled cavitary lesion (red arrow) surrounded by consolidation, in the upper lobe of the right lung"
+
+## rad1-26122616178d9-043
+- Image rocov2-train-031483: Chandrasekar CR et al. (2008), CC BY, via PubMed Central (PMC2276598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2276598>. Published caption: "Axial T1-weighted MR image showing an elastofibroma as a soft tissue mass deep to the muscles and adjacent to the chest wall."
+
+## rad1-26122616178d9-052
+- Image rocov2-train-053325: Valentin L et al. (2013), CC BY, via PubMed Central (PMC3799548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3799548>. Published caption: "Contrast-enhanced CT scan of the chest on admission revealed multiple low-attenuation necrotic lymph nodes (free-hand-circle) and gas-containing mediastinal collection, representing a mediastinal abscess (arrow)."
+
+## rad1-26122616178d9-054
+- Image rocov2-train-002979: Zhou S et al. (2015), CC BY, via PubMed Central (PMC4564953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564953>. Published caption: "Chest computed tomography showing a tumor located around bronchus of the left upper lobe"
+
+## rad1-26122616178d9-056
+- Image rocov2-train-014906: Delgado D et al. (2020), CC BY, via PubMed Central (PMC7732047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732047>. Published caption: "Coronal reconstruction of chest computed tomography showing at least two pleural plaques with inner calcifications on the anterolateral wall of the right hemithorax."
+
+## rad1-26122616178d9-082
+- Image rocov2-test-005694: Pittet T et al. (2022), CC BY, via PubMed Central (PMC8862144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862144>. Published caption: "Pre-operative axial computed-tomography image of patient 1. The diagnosis of pseudarthrosis is clear as we can't see any bone bridges between the two halves."
+
+## rad1-26122616178d9-085
+- Image rocov2-train-007323: AlGhunaim EM et al. (2019), CC BY, via PubMed Central (PMC6408993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6408993>. Published caption: "Another image of the CT chest (axial) in the lower chest showing cuts with massive hemothorax."
+
+## rad1-26122616178d9-086
+- Image rocov2-train-031319: Nasralla A et al. (2021), CC BY, via PubMed Central (PMC8379832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8379832>. Published caption: "CXR showing the left pleural effusion"
+
+## rad1-26122616178d9-087
+- Image rocov2-train-016534: Vien LP et al. (2020), CC BY, via PubMed Central (PMC7781711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781711>. Published caption: "Axial chest CT showed a sentinel pocket of gas adjacent to the right bronchial anastomotic site (black caret); an anterior pneumothorax (blue arrows) is also seen."

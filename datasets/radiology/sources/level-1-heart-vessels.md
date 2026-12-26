@@ -583,3 +583,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-095
 - Image rocov2-test-009452: Asfour I et al. (2022), CC BY, via PubMed Central (PMC9380753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380753>. Published caption: "Distal left main coronary artery stenosis of 90%"
+
+## rad1-26122616178d9-004
+- Image rocov2-train-037619: Azhar AS et al. (2016), CC BY, via PubMed Central (PMC5078629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5078629>. Published caption: "Coronal maximum intensity projection computed tomography of the aorta (Ao) showing a paravalvular mycotic pseudoaneurysm stemming from the aortic root (arrow)."
+
+## rad1-26122616178d9-005
+- Image rocov2-train-028171: Huang H et al. (2021), CC BY, via PubMed Central (PMC7912834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912834>. Published caption: "Coronary computed tomography angiography found diffuse coronary stenosis"
+
+## rad1-26122616178d9-006
+- Image rocov2-test-003179: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "68-year-old male with bilateral BCVI and major thoracic injuries following a motor vehicle accident. Axial multidetector CT angiographic image shows bilateral distal cervical internal carotid artery dissection."
+
+## rad1-26122616178d9-013
+- Image rocov2-valid-008255: Rahman AU et al. (2021), CC BY, via PubMed Central (PMC8627680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627680>. Published caption: "Large circumferential pericardial effusion surrounding the heart, as seen in the parasternal long axis."
+
+## rad1-26122616178d9-019
+- Image rocov2-train-024938: Yousaf M et al. (2021), CC BY, via PubMed Central (PMC8349084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349084>. Published caption: "Pulmonary artery aneurysm noted within right upper lobe cavity."
+
+## rad1-26122616178d9-022
+- Image rocov2-train-038245: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5513739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5513739>. Published caption: "Lateral digital subtraction angiography image of the right common carotid artery shows complete occlusion of the extracranial internal carotid artery (arrow)."
+
+## rad1-26122616178d9-023
+- Image rocov2-train-020023: Kular S et al. (2017), CC BY, via PubMed Central (PMC6159248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159248>. Published caption: "Selective splenic artery angiogram with splaying of the upper pole splenic artery branches owing to haematoma and three pseudoaneurysms (arrows)."
+
+## rad1-26122616178d9-026
+- Image rocov2-valid-000734: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC8944936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944936>. Published caption: "CT angiography of the ascending aorta with the white arrowing pointing at the large 15mm free-floating thrombus"
+
+## rad1-26122616178d9-032
+- Image rocov2-valid-004310: Monda E et al. (2022), CC BY, via PubMed Central (PMC9222193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222193>. Published caption: "Cardiac magnetic resonance imaging showing a severe aortic root dilation in a patient with Marfan syndrome."
+
+## rad1-26122616178d9-033
+- Image rocov2-train-017440: Afzal A et al. (2018), CC BY, via PubMed Central (PMC6329617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329617>. Published caption: "CCTA showing an anomalous vessel arising from the proximal left circumflex artery and giving rise to a 9.7 cm coronary artery aneurysm. CCTA: coronary computed tomography angiography"
+
+## rad1-26122616178d9-039
+- Image rocov2-train-048342: Sudjaritruk T et al. (2011), CC BY, via PubMed Central (PMC3039579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039579>. Published caption: "Computerized tomography angiography of the lower extremities showed occlusion of the lower third of the right external iliac artery and its branches."
+
+## rad1-26122616178d9-068
+- Image rocov2-train-026867: Tigkiropoulos K et al. (2017), CC BY, via PubMed Central (PMC5723941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723941>. Published caption: "CT depicted an aortobronchial fistula with intrapulmonary hematoma."
+
+## rad1-26122616178d9-070
+- Image rocov2-test-009289: Mao A et al. (2022), CC BY, via PubMed Central (PMC9273176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273176>. Published caption: "Color Doppler ultrasound of the right vertebral artery. Color Doppler ultrasound showed an intraluminal thrombus (blue arrow) in the right vertebral artery, likely related to an underlying dissection."
+
+## rad1-26122616178d9-089
+- Image rocov2-train-014452: Lasek-Bal A et al. (2015), CC BY, via PubMed Central (PMC4417224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4417224>. Published caption: "Occlusion of left internal carotid artery."

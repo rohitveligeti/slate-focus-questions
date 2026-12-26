@@ -94,3 +94,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261616ac3-086
 - Image rocov2-train-057026: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "PA view head of 9 years old male with cleidocranial dysplasia showing open metopic fontanelle and suture with numerous Wormian bones"
+
+## rad1-26122616178d9-049
+- Image rocov2-train-014991: Sivakumar K (2008), CC BY, via PubMed Central (PMC2810818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810818>. Published caption: "Case 1 - Barium meal picture showing organoaxial volvulus"
+
+## rad1-26122616178d9-050
+- Image rocov2-train-050617: Dagklis T et al. (2013), CC BY, via PubMed Central (PMC3590505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590505>. Published caption: "Fetal MRI imaging of aneurysm of vein of Galen."
+
+## rad1-26122616178d9-084
+- Image rocov2-train-058796: Gupta MD et al. (2011), CC BY, via PubMed Central (PMC3262515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262515>. Published caption: "X-ray skull showing evidence of craniosynostosis (arrows) of frontal and coronal sutures."
