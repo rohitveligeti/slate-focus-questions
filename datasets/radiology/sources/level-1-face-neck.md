@@ -1252,3 +1252,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-058
 - Image rocov2-train-006970: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating the presence of left middle concha bullosa (arrow). No septal deviation or sinusitis is present. Note the size difference in the middle conchae, with the left middle concha larger than the right middle concha."
+
+## rad1-2612262156138-010
+- Image rocov2-train-005558: Siupsinskiene N et al. (2018), CC BY, via PubMed Central (PMC6020505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020505>. Published caption: "The contrast-enhanced axial CT scan shows the nonhomogeneous tumor within the left parapharyngeal space with a narrowing pharyngeal lumen (arrow). Note the normal fat contour in the right prestyloid compartment (asterisk)."
+
+## rad1-2612262156138-036
+- Image rocov2-test-006171: Ortega AJ et al. (2022), CC BY, via PubMed Central (PMC8844255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844255>. Published caption: "MRI of the face.Impression: Proptotic left globe with left intraorbital cellulitis. There is evidence of a 0.5 x 1.3 x 1.3 cm (transverse, anteroposterior, and craniocaudal dimension) subperiosteal abscess (orange arrow) within the inferomedial aspect of the l"
+
+## rad1-2612262156138-053
+- Image rocov2-valid-008910: Cheng S et al. (2022), CC BY, via PubMed Central (PMC9448950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448950>. Published caption: "Soft tissue structures were measured by computed tomography (CT) at the axial section of a 58-year-old female dysthyroid optic neuropathy (DON) patient. The axial section at the midglobe level showed the interzygomatic line (IZ) (labeled line a) and maximum ho"
+
+## rad1-2612262156138-069
+- Image rocov2-train-009876: Tashi S et al. (2016), CC BY, via PubMed Central (PMC4956626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4956626>. Published caption: "RMS of the left ITF in a 5-year-old boy. Axial CECT image shows an enhancing mass in the left ITF (asterisk) extending via the PMF (curved arrow) into the left PPF (thin straight arrow). The tumour extends via the IOF (thick arrow) into the left orbit. The lef"
+
+## rad1-2612262156138-075
+- Image rocov2-train-006973: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating right middle concha bullosa (superior arrow) and right maxillary sinusitis (inferior arrow). No nasal septal deviation is present. Note the difference in size of the right middle concha compared to the left middle concha."
+
+## rad1-2612262156138-096
+- Image rocov2-train-023659: Merante-Boschin I et al. (2009), CC BY, via PubMed Central (PMC2726549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726549>. Published caption: "Computed tomography scan on admission (at thoracic inlet level) showing signs of cervical-mediastinal hematoma (black arrows) in the right prevertebral and paratracheal space. A marked midline shifting and compression of the trachea is evident."
+
+## rad1-2612262156138-097
+- Image rocov2-train-035233: Bhatt G et al. (2014), CC BY, via PubMed Central (PMC3970248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970248>. Published caption: "Repeat CT scan of the mandible. Repeat CT scan of the mandible showed changes along the external and internal surface of the mandible (arrow) with production of new bone along the body extending to the mandibular angle thought to be secondary to osteonecrosis "
+
+## rad1-2612262156138-100
+- Image rocov2-test-009874: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule that was completely cystic. Nodules that are completely cystic, predominantly cystic, or spongiform are not scored for other categories, therefore automatically receiving a final score of 0 and classified as TR1."

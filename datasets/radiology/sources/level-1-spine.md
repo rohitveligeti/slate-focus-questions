@@ -745,3 +745,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-076
 - Image rocov2-train-044425: Huber MK et al. (2021), CC BY, via PubMed Central (PMC8487640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487640>. Published caption: "T1-weighted MRI image of the thoracic spine. T. 1-weighted MRI image of the thoracic spine showing (1) an increasing retropulsion and epidural extraosseous metastasis causing moderate canal stenosis and cord compression. Increase in size of osseous metastatic "
+
+## rad1-2612262156138-013
+- Image rocov2-train-028928: Gao H et al. (2020), CC BY, via PubMed Central (PMC7402913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7402913>. Published caption: "Lateral cervical spine radiograph showed a large flowing hyperostosis extended from the anterior aspect of C2 to C6, marked at the C4/C5 vertebrae (arrow). There was also a small niche shadow (arrowhead) on the posterior wall of the pharynx."
+
+## rad1-2612262156138-063
+- Image rocov2-train-013718: Mubark I et al. (2021), CC BY, via PubMed Central (PMC7870112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870112>. Published caption: "T2 sagittal cuts of an MRI (the same case as in Figure 2) demonstrating a complete rupture of the ligamentum flavum at C6-7 with related short-segment posterior epidural hematoma, and disrupted ALL at C7 with pre-vertebral hematoma, also showing the extent of "
+
+## rad1-2612262156138-083
+- Image rocov2-train-032400: Haddad E et al. (2015), CC BY, via PubMed Central (PMC4435850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4435850>. Published caption: "An abnormal moderately hyperintense on T2, hypointense T1, central intramedullary signal interesting almost all the cervical and dorsal spine respecting the terminal cone, and showing a contrast-enhanced periphery including a possible small necrotic remodeling"

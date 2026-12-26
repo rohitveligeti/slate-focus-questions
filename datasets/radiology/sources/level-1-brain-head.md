@@ -1879,3 +1879,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-059
 - Image rocov2-train-013750: Aiyer R et al. (2017), CC BY, via PubMed Central (PMC5682054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682054>. Published caption: "Sagittal reformatted postcontrast FSPGR images demonstrating filling defect within the left sigmoid sinus and a clearer view of the jugular vein. Arrow demonstrates thrombus within the distal sigmoid sinus and internal jugular vein."
+
+## rad1-2612262156138-011
+- Image rocov2-train-052427: Ribeiro BNF et al. (2021), CC BY, via PubMed Central (PMC8475170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475170>. Published caption: "Creutzfeldt–Jakob disease in a patient with rapidly progressive cognitive decline. Axial FLAIR MRI sequence showing bilateral areas of hyperintensity in the thalamus (arrows), as well as in the caudate and lentiform nuclei (asterisks)."
+
+## rad1-2612262156138-047
+- Image rocov2-train-053197: Raval M et al. (2012), CC BY, via PubMed Central (PMC3506459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506459>. Published caption: "CT scan image of the brain of CASE 2 after 2 weeks of initial presentation suggesting partial resolution of the hemorrhage and no further progression or new hemorrhages coinciding with the clinical improvement."
+
+## rad1-2612262156138-057
+- Image rocov2-train-041774: Haider AS et al. (2018), CC BY, via PubMed Central (PMC5929888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929888>. Published caption: "Coronal reconstructed image from the computed tomography angiogram confirms the right M1 segment middle cerebral artery occlusion (arrow). Also noted are the right superior hypophyseal and anterior communicating artery aneurysms (double arrows)"
+
+## rad1-2612262156138-060
+- Image rocov2-train-050703: Kienzler JC et al. (2020), CC BY, via PubMed Central (PMC7336443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7336443>. Published caption: "Illustrative Case. Preoperative MRI of patient Nr. 18, showing a parietooccipital left sided intra-axial lesion with infiltration of the splenium of the corpus callosum. The lesion is centrally necrotic with dense contrast enhancement around the margins. The m"
+
+## rad1-2612262156138-067
+- Image rocov2-train-047939: Ramdhani NA et al. (2010), CC BY, via PubMed Central (PMC2944193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2944193>. Published caption: "Axial computed tomography scan of the brain at day nine after presentation. There are contrast enhancement of (a) the right caudate nucleus, (b) the right medial geniculate nucleus and thalamus, and (c) the cerebellar tentorium. These enhancements are consiste"
+
+## rad1-2612262156138-068
+- Image rocov2-train-056250: Campos LG et al. (2021), CC BY, via PubMed Central (PMC8177683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177683>. Published caption: "Cryptococcomas caused by Cryptococcus gattii. Gadolinium contrastenhanced sagittal T1-weighted MRI sequence showing a hypointense lesion with peripheral ring enhancement in the bulb (arrow), with signs of edema in the surrounding tissues."
+
+## rad1-2612262156138-084
+- Image rocov2-train-021825: Yaginuma K et al. (2020), CC BY, via PubMed Central (PMC7495812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495812>. Published caption: "Computed tomography performed 2 wks after admission showing overall high‐density lesions in the cerebral cortex and hemorrhage in the bilateral basal ganglia (arrows)"
+
+## rad1-2612262156138-093
+- Image rocov2-train-008090: Wali AR et al. (2016), CC BY, via PubMed Central (PMC5037063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5037063>. Published caption: "T2 weighted axial MRI through the suprasellar cistern. Bilateral optic nerve enlargement consistent with optic nerve gliomas. No significant mass effect on adjacent vasculature."
+
+## rad1-2612262156138-095
+- Image rocov2-train-040729: Kennett S et al. (2010), CC BY, via PubMed Central (PMC3229705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3229705>. Published caption: "Transverse section from the cranial CT scan of JM. The darker area is consistent with infarction in the territory of the right middle cerebral artery. The lesion involves regions of the parietal, temporal, and frontal lobes (note that the bright outline circle"

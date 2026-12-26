@@ -4060,3 +4060,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-089
 - Image rocov2-test-007456: Djokic M et al. (2022), CC BY, via PubMed Central (PMC9322391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322391>. Published caption: "Contrast enhanced CT of the abdomen demonstrates a well demarcated retroperitoneal tumor posterior to the pancreatic head. Notice the presence of the macroscopic fat (black arrow), a characteristic finding consistent with teratoma."
+
+## rad1-2612262156138-002
+- Image rocov2-train-005728: Choudhry MS et al. (2020), CC BY, via PubMed Central (PMC7678762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7678762>. Published caption: "Coronal contrast computed tomography (CT) obtained during venous portal phase shows altered liver parenchyma with hypertrophy of caudate lobe (black arrow). Left pleural effusion (yellow *) and massive ascites (red *) can also be seen."
+
+## rad1-2612262156138-003
+- Image rocov2-train-018576: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "Cystic echinococcosis type CE3b in a 54-year-old male patient with right upper quadrant pain. Axial contrast-enhanced CT reveals a large hepatic cyst in right hepatic lobe (black arrow) with solid matrix in the center (asterisk) and peripherally located daught"
+
+## rad1-2612262156138-005
+- Image rocov2-valid-002096: Gurung R et al. (2022), CC BY, via PubMed Central (PMC9465489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465489>. Published caption: "Selected image in the axial section of a contrast CT of the abdomen demonstrating a large complex non-fat containing cystic mass with multiple smaller locules of cysts with enhancing septations within, suggesting a multilocular cystic mass. There is no calcifi"
+
+## rad1-2612262156138-008
+- Image rocov2-train-038641: Valle J et al. (2012), CC BY, via PubMed Central (PMC3355033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3355033>. Published caption: "Contrast-enhanced computed tomographic scan of the abdomen revealing splenic subcapsular hematoma with loss of normal structure and normal density of the lower pole, consistent with acute spontaneous splenic rupture."
+
+## rad1-2612262156138-015
+- Image rocov2-train-059113: Ahmed K et al. (2016), CC BY, via PubMed Central (PMC5325505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5325505>. Published caption: "Thoraco-abdominal computed tomography scan performed one hour after the occurrence of the abdominal distension. It revealed a massive pneumoperitoneum, without intraperitoneal effusion, pneumothorax or pneumomediastinum"
+
+## rad1-2612262156138-017
+- Image rocov2-train-046119: Glover NM et al. (2021), CC BY, via PubMed Central (PMC8373193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8373193>. Published caption: "Computed tomography of the abdomen and pelvis demonstrating foreign bodies that appear to be in the stomach with extensive artifact due to metallic foreign bodies. Bottom arrow points to two foreign bodies, which were reported to be two AA batteries per the pa"
+
+## rad1-2612262156138-020
+- Image rocov2-train-052939: Kimura K et al. (2020), CC BY, via PubMed Central (PMC7695321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7695321>. Published caption: "Representative images with region of interest drawn in the Pan-NEN tumor (arrow) and normal pancreatic parenchyma (arrowhead) at the arterial phase."
+
+## rad1-2612262156138-023
+- Image rocov2-train-025405: Devgun P et al. (2013), CC BY, via PubMed Central (PMC3747401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747401>. Published caption: "Coronal CT image demonstrates pnemo periotneum in the right upper quadrant of the abdomen, above the liver (arrow). Multiple large “cysts” are seen within multiple loops of small bowel (dashed arrows), consistent with “pneumatosis cystoides intestinalis” seen "
+
+## rad1-2612262156138-027
+- Image rocov2-train-045825: Turcotte ME et al. (2021), CC BY, via PubMed Central (PMC8169379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169379>. Published caption: "CT abdomen. CT of the chest, abdomen, and pelvis performed after Cycle 1 of CHOP (cyclophosphamide, doxorubicin hydrochloride, vincristine sulfate, and prednisone) showed anasarca with ascites and pleural effusion. Notably, as seen on this representative image"
+
+## rad1-2612262156138-042
+- Image rocov2-train-036522: Foster RJ et al. (2015), CC BY, via PubMed Central (PMC6159162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159162>. Published caption: "Intravenous contrast-enhanced (portal venous phase) multidetector CT axial image demonstrating a swollen oedematous pancreas (red arrows) with adjacent free fluid and fat stranding. Note is made of the normal and non-opacified paraumbilical vein (yellow arrow)"
+
+## rad1-2612262156138-048
+- Image rocov2-valid-006382: Javaid HW et al. (2021), CC BY, via PubMed Central (PMC8795222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8795222>. Published caption: "CT abdomen pelvis with and without contrast showing hepatomegaly, splenomegaly, and diffuse retroperitoneal lymphadenopathy"
+
+## rad1-2612262156138-051
+- Image rocov2-test-002177: Ranieri G et al. (2022), CC BY, via PubMed Central (PMC9008354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008354>. Published caption: "Abdomen CT scan. Single thin arrow, the head pancreatic tumor; short broad arrow, tumor involvement of the superior duodenal-pancreatic artery; twin open arrows, tumor involvement of the portal vein near to the spleno-portal axis."
+
+## rad1-2612262156138-052
+- Image rocov2-valid-001171: Ciprian G (2022), CC BY, via PubMed Central (PMC9034849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034849>. Published caption: "CT of the abdomen showing splenomegaly up to 19.5 cm with hypodensities at the periphery consistent with splenic infarcts."
+
+## rad1-2612262156138-054
+- Image rocov2-valid-003201: Bakri K et al. (2022), CC BY, via PubMed Central (PMC9398992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9398992>. Published caption: "Initial CT abdomen and pelvis in the axial view. CT abdomen and pelvis showed gallbladder distention (solid arrow) and increased prominence of the common bile duct (dashed arrow). No obstructing stone or mass."
+
+## rad1-2612262156138-059
+- Image rocov2-train-008926: Landa E et al. (2020), CC BY, via PubMed Central (PMC7805503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805503>. Published caption: "CT scan showing an inflammatory change located within the pancreatic head consistent with pancreatitis."
+
+## rad1-2612262156138-062
+- Image rocov2-test-001790: Maliyakkal AM et al. (2022), CC BY, via PubMed Central (PMC8884540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884540>. Published caption: "Repeat ultrasound of the abdomen. The ultrasound image is showing an increase in the size of the gas-forming liver abscess (repeated after the fifth day of aspiration). Note the transformation of the contents of the abscess to liquid hypoechoic fluid (white ar"
+
+## rad1-2612262156138-064
+- Image rocov2-valid-000102: Iwata K et al. (2022), CC BY, via PubMed Central (PMC9302270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302270>. Published caption: "Six months after pylorus‐preserving pancreatoduodenectomy combined with extended lymph node dissection, the patient complained of abdominal pain and bloating. Computer tomography (CT) scans showed systemically metastasized to liver and peritoneum"
+
+## rad1-2612262156138-070
+- Image rocov2-train-044061: Pamarthy R et al. (2020), CC BY, via PubMed Central (PMC7410023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410023>. Published caption: "A CT image showing massively dilated small bowel in a patient with SSc. Duodenum dilated up to 8 cm. Features of “hidebound” seen in jejunum. In addition, incidentally seen is a percutaneous jejunostomy tube placed for nutritional support. SSc, systemic sclero"
+
+## rad1-2612262156138-072
+- Image rocov2-train-023858: Mandaliya R et al. (2014), CC BY, via PubMed Central (PMC5051140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051140>. Published caption: "Contrast-enhanced CT scan of the abdomen reveals a 5 × 6 × 7 cm complex cystic mass in the region of uncinate process of pancreatic head with an enhancing capsule and a small hyperdensity consistent with pseudoaneurysm of a peripancreatic vessel with active bl"
+
+## rad1-2612262156138-076
+- Image rocov2-valid-006404: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Abdominal x-ray following water-soluble contrast meal.A large obstructing gallstone (blue arrow) can be seen within the duodenum with a small amount of contrast bypassing the obstruction (red arrow). Retention of contrast can be seen within the stomach (yellow"
+
+## rad1-2612262156138-080
+- Image rocov2-train-020249: Yagi Y et al. (2014), CC BY, via PubMed Central (PMC4030041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030041>. Published caption: "Enhanced MRI T1-weighted image. Between the sigmoid colon and the urinary bladder, the solid tumor was connected via the fistula, showing a dumbbell-shaped appearance. The sigmoid colon tumor protruded into the urinary bladder lumen (arrows) via the colovescal"
+
+## rad1-2612262156138-085
+- Image rocov2-test-005865: Fleites O et al. (2021), CC BY, via PubMed Central (PMC8734532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8734532>. Published caption: "Abdominal radiograph (KUB) obtained 13 days after the first exploratory laparotomy, showing loops of the small bowel dilated by gas, fluid, and contrast, indicative of persistent SBO.KUB, kidney-ureter-bladder; SBO, small bowel obstruction"
+
+## rad1-2612262156138-090
+- Image rocov2-train-006204: Patel J et al. (2017), CC BY, via PubMed Central (PMC5837166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837166>. Published caption: "CT abdomen showing pancreatic atrophy with multiple sub-centimeter calcifications consistent with severe chronic pancreatitis: arrow points to dilated pancreatic duct with stones in it."
+
+## rad1-2612262156138-092
+- Image rocov2-valid-002532: Kato H et al. (2022), CC BY, via PubMed Central (PMC9440518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440518>. Published caption: "Magnetic resonance imaging 1 week after contrast-enhanced computed tomography showing the tumor emboli extending to the confluence of the superior mesenteric vein/splenic vein"

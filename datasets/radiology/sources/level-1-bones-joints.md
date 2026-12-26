@@ -2173,3 +2173,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-088
 - Image rocov2-train-013394: Al Saadi AS et al. (2008), CC BY, via PubMed Central (PMC2412891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2412891>. Published caption: "MRI scan. T1; Axial image, diffuse swelling is seen involving the left iliopsoas muscle showing heterogeneous signal intensity being iso-, hypo- and hyper-intense mostly due to late subacute haemorrhage. No associated retroperitoneal collection is seen."
+
+## rad1-2612262156138-021
+- Image rocov2-test-000572: Wagner M et al. (2022), CC BY, via PubMed Central (PMC9304667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9304667>. Published caption: "Vancouver B2 periprosthetic fracture after a fall 8 weeks after surgery."
+
+## rad1-2612262156138-024
+- Image rocov2-valid-003246: Ehrl D et al. (2022), CC BY, via PubMed Central (PMC9031327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031327>. Published caption: "CT-Scan of a 25 year old male who presented with a chondroblastic osteosarcoma of the left proximal humerus, infiltrating the left glenohumeral joint and the muscles of the upper arm and rotator cuff, including latissimus dorsi and both pectoral muscles (stage"
+
+## rad1-2612262156138-029
+- Image rocov2-test-000204: Carroll CJ et al. (2022), CC BY, via PubMed Central (PMC8929215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929215>. Published caption: "Sagittal fat-suppressed proton density-weighted magnetic resonance imaging shows a left transverse patellar fracture (arrow) after the dislocation occurred at physical therapy."
+
+## rad1-2612262156138-031
+- Image rocov2-valid-004336: Hong CH et al. (2022), CC BY, via PubMed Central (PMC8949153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8949153>. Published caption: "Conventional radiography was performed 4 months after the final operation. The white arrow indicates an incomplete transverse fracture in the lateral cortex of the right femur."
+
+## rad1-2612262156138-038
+- Image rocov2-train-027835: Onada Y et al. (2016), CC BY, via PubMed Central (PMC4967432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967432>. Published caption: "Radiograph showing an ACJ dislocation (white arrow) with distal clavicle fragment displaced upwards (white arrowhead). Upon close examination, a cortical bone discontinuity at the CP medial apex is observed (black arrowhead)."
+
+## rad1-2612262156138-058
+- Image rocov2-train-025936: Yao W et al. (2021), CC BY, via PubMed Central (PMC7677287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7677287>. Published caption: "A 47-year-old female amateur marathon runner with 9 years of running experience, a running pace of 6:40 min/s/km, a weekly running distance of 50 km, and a rearfoot strike pattern. Axial fs-T2WI showing continuous walking and an increased signal in the anterio"
+
+## rad1-2612262156138-071
+- Image rocov2-train-035510: von Engelhardt LV et al. (2010), CC BY, via PubMed Central (PMC2873463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873463>. Published caption: "Coronal PD-weighted TSE MRI of a 68-year-old woman. Tibial medial MRI shows a full-thickness defect of the cartilage with denudation of the bone (black arrow). This finding is defined as a grade 4 disorder. Signal heterogeneities within the cartilage at the la"
+
+## rad1-2612262156138-073
+- Image rocov2-train-057889: Szaro P et al. (2020), CC BY, via PubMed Central (PMC7431516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431516>. Published caption: "A 22-year-old soccer player presented with chronic anterior ankle pain. There was no history of specific ankle trauma leading to suspicion of anterior impingement. MRI showed anterior impingement with osteophytes (arrows) and bone marrow edema"
+
+## rad1-2612262156138-074
+- Image rocov2-train-039210: Puzzitiello RN et al. (2018), CC BY, via PubMed Central (PMC6087580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6087580>. Published caption: "T2-weighted MRI of the right knee demonstrating patella alta and a full thickness tear of his proximal patellar tendon, two months following injury and one month prior to this patient's primary procedure. Insall-Salvati Index = 1.4, Caton-Deschamps Index = 1.3"

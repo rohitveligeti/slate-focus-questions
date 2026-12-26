@@ -1453,3 +1453,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-082
 - Image rocov2-train-035516: Reid SL et al. (2014), CC BY, via PubMed Central (PMC4102019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102019>. Published caption: "Portal venous phase (split bolus) CT urogram at time of staging. This shows an obstructing, synchronous, enhancing 16 mm soft tissue lesion in the lower third of the right ureter. Arrows demonstrate hydroureter above obstruction."
+
+## rad1-2612262156138-014
+- Image rocov2-valid-006453: Johns AM et al. (2021), CC BY, via PubMed Central (PMC8713586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713586>. Published caption: "CT abdomen and pelvis without contrast demonstrating high density (40 HU), 2 cm left adrenal incidentaloma."
+
+## rad1-2612262156138-025
+- Image rocov2-train-035428: Ghafoori M et al. (2013), CC BY, via PubMed Central (PMC3955518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955518>. Published caption: "Axial T2w. image of prostate gland: A hyposignal tumoral mass is noted at the right side of prostate. The capsule of prostate is disrupted with invasion of tumor to periprostatic fat, neurovascular bundle and Denonvillier’s fascia."
+
+## rad1-2612262156138-033
+- Image rocov2-train-046388: Cavoli GL et al. (2020), CC BY, via PubMed Central (PMC7657046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7657046>. Published caption: "Axial T1-weighted MRI section: multiple cysts in both kidneys; most of them are hypointense (simple cysts) and some of them are hyperintense (blood breakdown products or proteinaceous or colloid contents). Cysts in liver."
+
+## rad1-2612262156138-049
+- Image rocov2-train-048043: Rathbun JR et al. (2020), CC BY, via PubMed Central (PMC7822378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822378>. Published caption: "Coronal contrast-enhanced CT in nephrographic phase demonstrating left hydroureteronephrosis (*). Dilated left ureter noted to pass through inguinal canal (double arrows) and into the left hemiscrotum containing a stone (single arrow)."
+
+## rad1-2612262156138-066
+- Image rocov2-train-020937: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2803993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803993>. Published caption: "Cystogram (10 September 1993) shows Urocoil stent has migrated proximally into urinary bladder."
+
+## rad1-2612262156138-077
+- Image rocov2-test-000521: Li H et al. (2022), CC BY, via PubMed Central (PMC8870978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870978>. Published caption: "Multifocal prostate cancer seen as hypointense lesions on T2-weighted imaging (star), obscuring the boundaries between peripheral and transition zone, making zonal segmentation challenging."
+
+## rad1-2612262156138-086
+- Image rocov2-train-022572: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "End-stage chronic kidney disease with increased echogenicity, homogenous architecture without visible differentiation between parenchyma and renal sinus and reduced kidney size. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed li"
+
+## rad1-2612262156138-099
+- Image rocov2-train-041253: Zangan SM et al. (2011), CC BY, via PubMed Central (PMC3263573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263573>. Published caption: "Characteristic large intravesical filling defect (arrow) on voiding cystourethrogram consistent with ureterocele."

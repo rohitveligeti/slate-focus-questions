@@ -3034,3 +3034,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-087
 - Image rocov2-train-026301: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 8. Four chamber bSSFP cine image. Small pericardial effusion without significant pericardial thickening or pericardial enhancement. There was no evidence of ventricular interdependence. Interval resolution of the bilateral small pleural effusions had occu"
+
+## rad1-2612262156138-001
+- Image rocov2-train-028405: Zhou Z et al. (2021), CC BY, via PubMed Central (PMC8483881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483881>. Published caption: "The section of the abdominal aortic aneurysm with the largest diameter. The region within the red line represents blood flow (red arrow). The region between the blue line and the red line represents the intra-luminal thrombus (blue arrow)."
+
+## rad1-2612262156138-006
+- Image rocov2-train-043600: Geringer J et al. (2019), CC BY, via PubMed Central (PMC6458875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6458875>. Published caption: "Computed tomography (CT) abdomen and pelvis demonstrating an occlusive thrombus in the abdominal aorta distal to the mesenteric artery. There is thrombus extension into the common iliac arteries with reconstitution of flow distally via collaterals."
+
+## rad1-2612262156138-007
+- Image rocov2-test-007558: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9213089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9213089>. Published caption: "Scimitar syndrome. All venous drainage from the right lung is connected (arrow) to the inferior vena cava (IVC) at the entrance in the right atrium (RA). Reconstructed maximum intensity projection image from contrast-enhanced CMR angiography."
+
+## rad1-2612262156138-012
+- Image rocov2-train-015639: Jadav RS et al. (2020), CC BY, via PubMed Central (PMC7449614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449614>. Published caption: "Abdominal CT scan with contrast. Coronal view: showing irregular noncalcified thrombus in the distal infrarenal segment of the vessel significantly narrowing the effective lumen of the abdominal aorta. CT: computed tomography"
+
+## rad1-2612262156138-022
+- Image rocov2-test-006133: Tsampasian V et al. (2021), CC BY, via PubMed Central (PMC8573867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8573867>. Published caption: "Classification of aneurysms based on uptake of ultrasmall superparamagnetic particles of iron oxide (USPIO). MRI is performed at baseline then 24 h following intravenous administration of USPIO. USPIO causes a reduction in T2* and can be quantified by comparin"
+
+## rad1-2612262156138-032
+- Image rocov2-train-039453: Saghir I et al. (2018), CC BY, via PubMed Central (PMC6343859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6343859>. Published caption: "Computed tomography (CAT) scan showing the giant right coronary artery (RCA) aneurysm (red arrows) with partial central thrombosis (asterisk) and intimal calcification (green arrowhead).RV: Right ventricle; RA: Right atrium; LV: Left ventricle; LA: Left atrium"
+
+## rad1-2612262156138-035
+- Image rocov2-train-000690: Samaras P et al. (2008), CC BY, via PubMed Central (PMC2478651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478651>. Published caption: "Celiac angiogram. The celiac angiogram shows a pseudoaneurysm (arrow) of the proper hepatic artery located next to the origin of the gastroduodenal artery, which is occluded by the chemotherapy infusion catheter (arrowheads). The right hepatic artery is missin"
+
+## rad1-2612262156138-040
+- Image rocov2-valid-002157: Endo T et al. (2022), CC BY, via PubMed Central (PMC9116587) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116587>. Published caption: "Transesophageal echocardiogram of cardiac amorphous tumor within the LVOT; intraoperative TEE revealed similar findings as a TTE in the outpatient setting; the hyperechoic sphere-like lesion can be identified within the LVOT in the mid-esophageal bicaval view "
+
+## rad1-2612262156138-088
+- Image rocov2-valid-002749: Saleh M et al. (2022), CC BY, via PubMed Central (PMC9038985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038985>. Published caption: "Still shot post-contrast MR angiogram in the axial view. Residual right branch pulmonary stenosis after TOF repair. RPA: right pulmonary artery; LPA: left pulmonary artery (dilated)"

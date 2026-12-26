@@ -523,3 +523,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215676c-074
 - Image rocov2-train-012587: Dos Santos IGG et al. (2018), CC BY, via PubMed Central (PMC6034718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034718>. Published caption: "Conventional X-ray of the abdomen, in the supine position with vertical rays, of a preterm newborn showing intestinal pneumatosis (black arrows) and air in the portal system (white arrow). The newborn evolved to death at 31 days of age."
+
+## rad1-2612262156138-046
+- Image rocov2-test-007078: Sanchez A et al. (2022), CC BY, via PubMed Central (PMC8906957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906957>. Published caption: "CXR on day 6 of life display granular infiltrates, consistent with hyaline membrane disease (arrows)CXR - chest x-ray"
+
+## rad1-2612262156138-056
+- Image rocov2-test-007649: Ahmed A et al. (2021), CC BY, via PubMed Central (PMC8783570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783570>. Published caption: "Axial T2 FLAIR demonstrating subtle increased intensity involving posterior insular cortices bilaterally (yellow arrows) along with bilateral parietal cephalohematomas (purple arrows).FLAIR: Fluid-attenuated inversion recovery"
+
+## rad1-2612262156138-078
+- Image rocov2-train-035702: Chen HD et al. (2014), CC BY, via PubMed Central (PMC4064280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4064280>. Published caption: "Case 3. A 2-month-old female exhibited delayed meconium passage and abdominal distension and vomiting at 10 days after birth. Barium enema revealed an atresia at the splenic side of the colon (yellow arrow), and an air shadow at the ileum (red arrow) indicatin"
+
+## rad1-2612262156138-082
+- Image rocov2-train-003640: Tey KJ et al. (2020), CC BY, via PubMed Central (PMC7701481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7701481>. Published caption: "Ultrasound scan of the neck taken exactly at the same level as Figure 2a when patient was crying shows typical “starry sky appearance” suggestive of ectopic thymus (as shown by white arrows) at suprasternal region with patent bilateral internal jugular veins ("
+
+## rad1-2612262156138-089
+- Image rocov2-train-055353: Semple T et al. (2017), CC BY, via PubMed Central (PMC5497953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5497953>. Published caption: "Chest radiograph demonstrating widespread coarse interstitial markings, atelectasis, and regions of hyperexpansion (particularly at the left lung base), typical of bronchopulmonary dysplasia. Note also the right upper lobe consolidation and malposition of the "
