@@ -739,3 +739,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-090
 - Image rocov2-test-002474: Bath H et al. (2022), CC BY, via PubMed Central (PMC9302551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302551>. Published caption: "CT of abdomen pelvis with contrast Arrow is demonstrating pancreatitis."
+
+## rad1-2612261618136-007
+- Image rocov2-train-030481: Wichelmann TA et al. (2020), CC BY, via PubMed Central (PMC7781883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781883>. Published caption: "CT Abdomen and Pelvis (axial view) demonstrating gastric wall thickening and significant ascites. Incidental cysts can be visualized in the liver and spleen."
+
+## rad1-2612261618136-017
+- Image rocov2-train-038812: Brandt PH et al. (2019), CC BY, via PubMed Central (PMC6333078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333078>. Published caption: "CT scan of the abdomen demonstrates hepatomegaly and splenomegaly"
+
+## rad1-2612261618136-018
+- Image rocov2-valid-004505: Ikeda H et al. (2022), CC BY, via PubMed Central (PMC8831320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831320>. Published caption: "Enhanced computed tomography of the liver two months prior to the patient’s admission.Several cysts (white arrows) are visible in the liver; however, no infectious finding is detected."
+
+## rad1-2612261618136-031
+- Image rocov2-test-008036: Yacoub MS et al. (2022), CC BY, via PubMed Central (PMC9110076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110076>. Published caption: "Axial view of abdominal CT angiography showing splenomegaly. Enlarged spleen measuring 18 cm shown within the yellow borders."
+
+## rad1-2612261618136-032
+- Image rocov2-train-050086: Major CK et al. (2021), CC BY, via PubMed Central (PMC8212532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212532>. Published caption: "Coronal computed tomography scan showing a right-sided obturator hernia (denoted by the blue arrow)"
+
+## rad1-2612261618136-041
+- Image rocov2-train-023860: Mandaliya R et al. (2014), CC BY, via PubMed Central (PMC5051140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051140>. Published caption: "Abdominal angiography demonstrates an actively bleeding large pseudoaneurysm in the peripancreatic vessel arcade likely in the branch of pancreaticoduodenal artery."
+
+## rad1-2612261618136-042
+- Image rocov2-train-030531: Gajendran M et al. (2011), CC BY, via PubMed Central (PMC3213015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3213015>. Published caption: "Computed tomography (CT) scan showing right portal vein thrombosis."
+
+## rad1-2612261618136-044
+- Image rocov2-train-023900: Bakirov I et al. (2020), CC BY, via PubMed Central (PMC7533056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533056>. Published caption: "All 3 components of the haematoma: yellow arrow showing the RSH, blue arrow showing the pelvic extension and the black arrow showing the retroperitoneal part surrounding the left ureter."
+
+## rad1-2612261618136-045
+- Image rocov2-train-030430: Samdani T et al. (2007), CC BY, via PubMed Central (PMC1976312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1976312>. Published caption: "Emergency CT scan showing small bowel dilation with a point of abrupt change in calibre and angulation in the distal jejunal loop. The small bowel distal to this point was collapsed."
+
+## rad1-2612261618136-051
+- Image rocov2-train-017322: Sidhu JS et al. (2019), CC BY, via PubMed Central (PMC6561512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6561512>. Published caption: "CT abdomen/pelvis: abdominal wall cellulitis with an abscess at PEG insertion site. CT, computed tomography; PEG, percutaneous endoscopic gastrostomy"
+
+## rad1-2612261618136-052
+- Image rocov2-train-006061: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8063158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063158>. Published caption: "CT scan of the abdomen and pelvis showing massive intra-abdominal bleeding related to renal cell carcinoma (the arrow is pointing toward the intra-abdominal bleeding)"
+
+## rad1-2612261618136-059
+- Image rocov2-train-011245: Disibeyaz S et al. (2007), CC BY, via PubMed Central (PMC1933541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1933541>. Published caption: "Endoscopic Papillary Balloon Dilation. Dilation of the ectopic opening with a 8 mm diameter biliary dilation balloon. Note the stone next to the balloon."
+
+## rad1-2612261618136-060
+- Image rocov2-train-008748: Manojlović D et al. (2021), CC BY, via PubMed Central (PMC8369286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369286>. Published caption: "Axial contrast-enhanced abdominal computed tomography (CT) images of the left paraduodenal hernia in a 39-year-old man."
+
+## rad1-2612261618136-061
+- Image rocov2-train-000259: Lassiter N et al. (2020), CC BY, via PubMed Central (PMC7676770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676770>. Published caption: "Image of this patient’s computed tomography with the foreign body located near the gastroesophageal junction (arrow)."
+
+## rad1-2612261618136-065
+- Image rocov2-train-022718: Budimir I et al. (2015), CC BY, via PubMed Central (PMC5649949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649949>. Published caption: "ERCP showing a subtotal stenosis of the common bile duct 3 cm in length with expressed prestenotic dilatation of both hepatic ducts and intrahepatic bile ducts."
+
+## rad1-2612261618136-069
+- Image rocov2-test-000648: Okeke R et al. (2022), CC BY, via PubMed Central (PMC9098363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098363>. Published caption: "Splenic infarct visualized."
+
+## rad1-2612261618136-074
+- Image rocov2-test-008893: Destro F et al. (2021), CC BY, via PubMed Central (PMC8624601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8624601>. Published caption: "Abdominal X-ray and signs of intestinal obstruction."
+
+## rad1-2612261618136-075
+- Image rocov2-train-003363: Wang M et al. (2021), CC BY, via PubMed Central (PMC7813122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813122>. Published caption: "Multiple large liver metastases with central necrosis and peripheral enhancement, with largest lesion in Segment V measuring up to 7.5x6.2cm"
+
+## rad1-2612261618136-078
+- Image rocov2-train-051576: Dasari BV et al. (2011), CC BY, via PubMed Central (PMC3022561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022561>. Published caption: "Computed tomography scan of the abdomen and pelvis (axial section) demonstrating the diverticular abscess extending anterior to rectum."
+
+## rad1-2612261618136-083
+- Image rocov2-train-051607: Pitiakoudis M et al. (2009), CC BY, via PubMed Central (PMC2740060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740060>. Published caption: "Contrast enhanced axial CT shows a well defined, lobulated cystic mass with internal septations at the neck of pancreas. Concomitant findings are cholelithiasis and an adenoma of the left adrenal."
+
+## rad1-2612261618136-085
+- Image rocov2-train-015654: Al-Salem AH (2011), CC BY, via PubMed Central (PMC3200071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200071>. Published caption: "Abdominal CT scan showing a large splenic abscess occupying the whole spleen in a child with sickle cell anemia."
+
+## rad1-2612261618136-089
+- Image rocov2-train-037188: Randhawa J et al. (2021), CC BY, via PubMed Central (PMC8106461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106461>. Published caption: "Post-contrast axial section at the level of the superior mesenteric vein shows the dilated superior mesenteric vein with a hypodense thrombus (arrow)."
+
+## rad1-2612261618136-093
+- Image rocov2-test-002327: Ibarra Stone KA et al. (2022), CC BY, via PubMed Central (PMC8904128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8904128>. Published caption: "Computed tomography that shows massive hepatomegaly (29 cm) and splenomegaly (16 cm)."
+
+## rad1-2612261618136-094
+- Image rocov2-train-003802: Aydin I et al. (2013), CC BY, via PubMed Central (PMC3659514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3659514>. Published caption: "Computed tomography image showing a herniated bowel loop in the obturator foramen on the left."
+
+## rad1-2612261618136-096
+- Image rocov2-train-036171: Cunha BA et al. (2017), CC BY, via PubMed Central (PMC5615276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615276>. Published caption: "Chest computed tomography (CT) scan showing marked splenomegaly."

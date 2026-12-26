@@ -370,3 +370,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-081
 - Image rocov2-train-059467: Aujla RS et al. (2008), CC BY, via PubMed Central (PMC2614950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614950>. Published caption: "Pre-operative axial computer tomography image of the left shoulder. It shows the ragged bone edges which is indicative of an acromial stress fracture."
+
+## rad1-2612261618136-001
+- Image rocov2-test-004656: Djiepmo F et al. (2022), CC BY, via PubMed Central (PMC8867737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8867737>. Published caption: "X-ray of plantar enthesophyte. The X-ray of the calcaneus shows a heel spur with an inflammatory reaction surrounding the insertion of the inferior aponeurosis (arrow)"
+
+## rad1-2612261618136-003
+- Image rocov2-test-008707: Stefanou N et al. (2022), CC BY, via PubMed Central (PMC9468759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9468759>. Published caption: "Axial T2-weighted image that shows the pedicle of the cyst adherent to posterior capsule.Selected sample MRI studies demonstrate the size of the cyst in relation to adjacent anatomical structures."
+
+## rad1-2612261618136-005
+- Image rocov2-train-059616: Lahham S et al. (2015), CC BY, via PubMed Central (PMC4703187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4703187>. Published caption: "Ultrasound image of the sternum, with the red labeling the two ends of a displaced sternal fracture."
+
+## rad1-2612261618136-020
+- Image rocov2-train-005947: Parker J et al. (2011), CC BY, via PubMed Central (PMC3118210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118210>. Published caption: "Pelvic radiograph view showing fracture to his left proximal femur."
+
+## rad1-2612261618136-025
+- Image rocov2-test-008068: Alzahrani MA et al. (2022), CC BY, via PubMed Central (PMC9587903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587903>. Published caption: "Bilateral neck of femur fracture x-ray"
+
+## rad1-2612261618136-038
+- Image rocov2-test-004176: Wireko FW et al. (2022), CC BY, via PubMed Central (PMC9077201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9077201>. Published caption: "X-ray of the right knee showing osteoarthritis with suprapatellar joint effusion and evidence of chondrocalcinosis."
+
+## rad1-2612261618136-046
+- Image rocov2-test-003889: Usman M et al. (2021), CC BY, via PubMed Central (PMC8590463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590463>. Published caption: "Right Acetabular fracture with Medial migration of the Femoral Head (Coronal view)"
+
+## rad1-2612261618136-047
+- Image rocov2-train-054696: Tan T et al. (2015), CC BY, via PubMed Central (PMC5393140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5393140>. Published caption: "Weight bearing radiograph of the left knee showing progressive varus collapse of the medial tibial plateau."
+
+## rad1-2612261618136-063
+- Image rocov2-test-000427: Olivier T et al. (2022), CC BY, via PubMed Central (PMC8982694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8982694>. Published caption: "Joint effusion seen as a bulging synovial recess in front of the clavicular end (upward and outward oblique transverse plane). C: clavicle, S: sternum"
+
+## rad1-2612261618136-066
+- Image rocov2-train-030696: Del Vecchio JJ et al. (2013), CC BY, via PubMed Central (PMC3758518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3758518>. Published caption: "Plain radiographic lateral ankle view showing a collapse of the talar head and neck with resorption of the talus."
+
+## rad1-2612261618136-071
+- Image rocov2-train-013056: Baig MN et al. (2017), CC BY, via PubMed Central (PMC5773270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773270>. Published caption: "X-ray of osteochondroma.Arrow showing the osteochondroma on plantar surface of 1st metatarsal."

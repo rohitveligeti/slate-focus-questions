@@ -340,3 +340,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-083
 - Image rocov2-train-026643: Kesserwani H (2021), CC BY, via PubMed Central (PMC7912157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912157>. Published caption: "MRI-DWI showing left posterior parietal lobe cortical ischemic infarct (blue arrow)MRI: magnetic resonance imaging; DWI: diffusion-weighted imaging"
+
+## rad1-2612261618136-010
+- Image rocov2-train-012166: Costa RB et al. (2017), CC BY, via PubMed Central (PMC5671696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671696>. Published caption: "Axial T2-weighted image demonstrating heterogeneous mass in the right parasagittal parietal lobe with extensive surrounding vasogenic edema."
+
+## rad1-2612261618136-012
+- Image rocov2-valid-008451: Costa IN et al. (2022), CC BY, via PubMed Central (PMC9491679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491679>. Published caption: "Brain CTHaemorrhagic lesion (arrow) in the left lenticulocapsular region and tetraventricular haemorrhage with ectasia of the left ventricular system and moderate hydrocephalus"
+
+## rad1-2612261618136-015
+- Image rocov2-train-044877: Stasiak M et al. (2020), CC BY, via PubMed Central (PMC7565931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565931>. Published caption: "Pituitary microadenoma (arrows) visible in the MRI of the proband."
+
+## rad1-2612261618136-019
+- Image rocov2-train-000997: Griffin G et al. (2021), CC BY, via PubMed Central (PMC7875645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875645>. Published caption: "Magnetic resonance imaging (MRI). Fluid-attenuated inversion recovery (FLAIR) sequence shows the encephalomalacia from the right middle cerebral artery (MCA) infarct."
+
+## rad1-2612261618136-027
+- Image rocov2-train-006898: Traficante DC et al. (2016), CC BY, via PubMed Central (PMC4773536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4773536>. Published caption: "Computed tomography coronal image showing right subdural hematoma with midline shift."
+
+## rad1-2612261618136-076
+- Image rocov2-train-015224: Thomas M et al. (2019), CC BY, via PubMed Central (PMC6695243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6695243>. Published caption: "MRI brain showing pituitary macroadenoma. MRI: magnetic resonance imaging"
+
+## rad1-2612261618136-080
+- Image rocov2-train-054608: Chaudhuri JR et al. (2016), CC BY, via PubMed Central (PMC5392192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392192>. Published caption: "Post thrombolysis CT scan of brain shows hemorrhagic transformation"
+
+## rad1-2612261618136-091
+- Image rocov2-train-059040: Siasios I et al. (2015), CC BY, via PubMed Central (PMC4625808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4625808>. Published caption: "Pre-operative brain MRI FLAIR sequence which shows the peritumoral edema."

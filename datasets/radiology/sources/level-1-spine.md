@@ -112,3 +112,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-075
 - Image rocov2-train-002582: Zhang T et al. (2016), CC BY, via PubMed Central (PMC4736612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736612>. Published caption: "Preoperative magnetic resonance image of a 43 year old male patient with lumbosacral tuberculosis"
+
+## rad1-2612261618136-055
+- Image rocov2-train-052987: Rogoveanu O et al. (2013), CC BY, via PubMed Central (PMC4034297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034297>. Published caption: "CT aspect. Dextro-converse scoliosis; bone thorax deformation. Pulmonary fibrosis."

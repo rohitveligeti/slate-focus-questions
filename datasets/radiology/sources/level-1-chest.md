@@ -658,3 +658,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-087
 - Image rocov2-train-016534: Vien LP et al. (2020), CC BY, via PubMed Central (PMC7781711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781711>. Published caption: "Axial chest CT showed a sentinel pocket of gas adjacent to the right bronchial anastomotic site (black caret); an anterior pneumothorax (blue arrows) is also seen."
+
+## rad1-2612261618136-008
+- Image rocov2-train-038808: Nasri S et al. (2021), CC BY, via PubMed Central (PMC8384390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8384390>. Published caption: "CT scan showing the tumor containing calcifications and invading of mediastinum"
+
+## rad1-2612261618136-009
+- Image rocov2-train-029765: Kawagoe I et al. (2020), CC BY, via PubMed Central (PMC7490311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7490311>. Published caption: "CT scan showing the location of the giant anterior mediastinal tumor. Arrow 1, right innominate vein; arrow 2, superior vena cava (SVC); arrow 3, left innominate vein; arrow 4, elevated left diaphragm"
+
+## rad1-2612261618136-011
+- Image rocov2-train-015507: Kim YS et al. (2012), CC BY, via PubMed Central (PMC3538609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3538609>. Published caption: "Chest CT post-OLT: Large right-sided hydropneumothorax with underlying visceral and parietal pleural thickening and fibrosis."
+
+## rad1-2612261618136-014
+- Image rocov2-train-040027: Malota M et al. (2011), CC BY, via PubMed Central (PMC3177884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177884>. Published caption: "The first chest x-ray. We find a pneumothorax on the right with a subtotal lung collapse."
+
+## rad1-2612261618136-022
+- Image rocov2-train-001594: Prabasara K et al. (2021), CC BY, via PubMed Central (PMC8301274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8301274>. Published caption: "Chest X-ray PA shows bilateral pleural effusions.PA: posteroanterior."
+
+## rad1-2612261618136-024
+- Image rocov2-train-019294: Nematihonar B et al. (2021), CC BY, via PubMed Central (PMC8300980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8300980>. Published caption: "The chest CT scan showing typical GGO features in COVID-19 pneumonia"
+
+## rad1-2612261618136-029
+- Image rocov2-train-024020: Khan AN et al. (2010), CC BY, via PubMed Central (PMC2883201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2883201>. Published caption: "A radiograph taken for the right shoulder shows old healed granulomatous disease at the right apex of the lung associated with calcified right hilar lymph nodes"
+
+## rad1-2612261618136-030
+- Image rocov2-train-050846: Ardalan MR et al. (2011), CC BY, via PubMed Central (PMC3125360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3125360>. Published caption: "CT scan shows the typical radiological presentation of miliary tuberculosis."
+
+## rad1-2612261618136-039
+- Image rocov2-train-008444: Hashmi R (2017), CC BY, via PubMed Central (PMC5482921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482921>. Published caption: "Contrast enhanced CT of the chest obtained at the level of tracheal bifurcation shows a large mediastinal mass (asterisk) anterior and to the left of the main pulmonary trunk in a patient with non-Hodgkin lymphoma"
+
+## rad1-2612261618136-049
+- Image rocov2-test-001346: Pink K (2022), CC BY, via PubMed Central (PMC9376031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9376031>. Published caption: "A chest radiograph demonstrating a radiopaque metallic dental bridge which is swallowed and trapped in the proximal third of the thoracic esophagus. Arrow pointed at the foreign body."
+
+## rad1-2612261618136-050
+- Image rocov2-train-004055: Rai SP et al. (2010), CC BY, via PubMed Central (PMC2946723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946723>. Published caption: "CT scan of chest showing endobronchial mass obstructing left main bronchus and collapse consolidation of left lung"
+
+## rad1-2612261618136-053
+- Image rocov2-train-036902: Awofisoye OI et al. (2021), CC BY, via PubMed Central (PMC8033192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8033192>. Published caption: "chest CT scan: axial view showing pneumomediastinum and a thin rim of pneumothorax"
+
+## rad1-2612261618136-054
+- Image rocov2-train-053384: Gruber-Moesenbacher U et al. (2021), CC BY, via PubMed Central (PMC8099806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099806>. Published caption: "CT scan showing the large tumor in the left lung of patient 1"
+
+## rad1-2612261618136-056
+- Image rocov2-train-036730: Rahalkar MD et al. (2009), CC BY, via PubMed Central (PMC2747409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747409>. Published caption: "Chest radiograph on day 2. Note the left lung collapse"
+
+## rad1-2612261618136-068
+- Image rocov2-train-004010: Di Franco M et al. (2017), CC BY, via PubMed Central (PMC5343829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343829>. Published caption: "Pulmonary invasive Aspergillosis in a patient with anti-neutrophil cytoplasmic antibody (ANCA)-associated vasculitis."
+
+## rad1-2612261618136-070
+- Image rocov2-train-050119: Amini S et al. (2018), CC BY, via PubMed Central (PMC6099027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099027>. Published caption: "Mediastinal view of lung CT scan shows massive pleural effusion and multiple intra pleural hydatid cysts"
+
+## rad1-2612261618136-073
+- Image rocov2-train-021936: Liu W et al. (2021), CC BY, via PubMed Central (PMC8137064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8137064>. Published caption: "Chest CT on June 13 showed pneumonia."
+
+## rad1-2612261618136-079
+- Image rocov2-valid-004679: Kutywayo KH et al. (2021), CC BY, via PubMed Central (PMC8599044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599044>. Published caption: "CT chest, abdomen and pelvis sagittal view: left-sided empyema and splenic abscess."
+
+## rad1-2612261618136-081
+- Image rocov2-test-007268: Sheikhy K et al. (2022), CC BY, via PubMed Central (PMC8797812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797812>. Published caption: "Computed tomography of the chest in 36-year-old male patient presented with history of severe coughing, dyspnea, and productive salty sputum. Note the ruptured cysts into the left lobar bronchus"
+
+## rad1-2612261618136-082
+- Image rocov2-train-008419: Dasa O et al. (2016), CC BY, via PubMed Central (PMC4976168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976168>. Published caption: "CT-angiogram of the lung showing severe emphysema and near complete collapse of right middle lobe."
+
+## rad1-2612261618136-086
+- Image rocov2-train-047909: Hayes GE et al. (2016), CC BY, via PubMed Central (PMC5753080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753080>. Published caption: "CT scan demonstrating CFPA with fibrosis and cavitation of the left lung resulting in significant volume loss in the left hemi-thorax."
+
+## rad1-2612261618136-087
+- Image rocov2-train-029659: Ismail M et al. (2016), CC BY, via PubMed Central (PMC5642777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642777>. Published caption: "Chest x-ray showing moderate to severe pulmonary edema with borderline heart size."
+
+## rad1-2612261618136-090
+- Image rocov2-test-006050: Khatib S et al. (2021), CC BY, via PubMed Central (PMC8523197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8523197>. Published caption: "Chest CT scan with contrast.Chest CT scan with contrast showing moderate left-sided hydropneumothorax, red arrow points to pneumothorax component, and blue arrow points to hemothorax component."
+
+## rad1-2612261618136-092
+- Image rocov2-train-039108: Khan Y et al. (2019), CC BY, via PubMed Central (PMC6702431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6702431>. Published caption: "Chest x ray preoperatively showing left sided effusion."
+
+## rad1-2612261618136-099
+- Image rocov2-test-002217: Nemet M et al. (2022), CC BY, via PubMed Central (PMC9428410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428410>. Published caption: "Chest X-ray of patient 2 prior to intrapleural fibrinolytic therapy. The red arrow shows a near-complete right hemithorax white-out secondary to a massive pleural effusion."
+
+## rad1-2612261618136-100
+- Image rocov2-train-039178: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "chest X-ray showing right pleural effusion in a patient with ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"

@@ -103,3 +103,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-084
 - Image rocov2-train-058796: Gupta MD et al. (2011), CC BY, via PubMed Central (PMC3262515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262515>. Published caption: "X-ray skull showing evidence of craniosynostosis (arrows) of frontal and coronal sutures."
+
+## rad1-2612261618136-084
+- Image rocov2-train-057025: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "Lateral cephalogram of 9 years old male with cleido-cranial dysplasia, showing parietal frontal and occipital bossing"
+
+## rad1-2612261618136-088
+- Image rocov2-train-049990: Prasad GR et al. (2017), CC BY, via PubMed Central (PMC5224763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224763>. Published caption: "Figure7: Pneumatosis intestinalis in a patient of NEC. White arrow showed portal venous gas. Black arrow linear or string sign. Hollow white arrow showed soap bubble sign."

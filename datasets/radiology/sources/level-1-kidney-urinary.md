@@ -325,3 +325,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-062
 - Image rocov2-train-046189: George P et al. (2008), CC BY, via PubMed Central (PMC2766895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766895>. Published caption: "MRI of the lower abdomen and pelvis (coronal fat-suppressed image) shows an ectopic pelvic location of the kidney (arrow). The prostate gland is not visualized"
+
+## rad1-2612261618136-002
+- Image rocov2-train-022819: Minnee RC et al. (2017), CC BY, via PubMed Central (PMC5474263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5474263>. Published caption: "CT scan with coronal image of ectopic left pelvic kidney showing the middle polar artery."
+
+## rad1-2612261618136-004
+- Image rocov2-train-011886: Brown N et al. (2019), CC BY, via PubMed Central (PMC6745128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6745128>. Published caption: "Longitudinal view of a right kidney showing a calculus (white arrow) with posterior clean shadowing (triangles)."
+
+## rad1-2612261618136-021
+- Image rocov2-train-005248: Gajendran I et al. (2019), CC BY, via PubMed Central (PMC6741396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741396>. Published caption: "Single arrow: 3.9 cm likely simple cyst with thin septation seen in the left kidney. Double arrows: the right kidney is not visualized."
+
+## rad1-2612261618136-034
+- Image rocov2-train-025547: Philippou P et al. (2010), CC BY, via PubMed Central (PMC2955059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955059>. Published caption: "Abdominal computed tomography scan prior to angiography. A large left perinephric haematoma with active extravasation of contrast is identified (arrows)."
+
+## rad1-2612261618136-035
+- Image rocov2-train-022835: Saarinen HJ et al. (2016), CC BY, via PubMed Central (PMC4862219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4862219>. Published caption: "An invasive angiography of the left renal artery performed on the fifth day of hospitalization. The stenotic part is marked with an asterisk, followed by a dilated aneurysmatic part marked with an arrow"
+
+## rad1-2612261618136-058
+- Image rocov2-train-018189: Fonseka CL et al. (2016), CC BY, via PubMed Central (PMC4797127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4797127>. Published caption: "Non-contrast CT kidneys showing bilateral nephrolithiasis"
+
+## rad1-2612261618136-062
+- Image rocov2-train-009345: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8480224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480224>. Published caption: "Computed tomography (CT) of abdomen/pelvis with contrast showing diffuse bilateral renal and splenic infarcts (arrows)"
+
+## rad1-2612261618136-064
+- Image rocov2-train-025813: Lakmichi MA et al. (2011), CC BY, via PubMed Central (PMC3215540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215540>. Published caption: "TDM showing a right kidney mass in a patient who consulted for sciatica leading to the discovery of a renal cell carcinoma"
+
+## rad1-2612261618136-072
+- Image rocov2-train-006690: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Delayed-phase CT in a patient with calyceal rupture following lithotripsy shows fluid in the perinephric space (arrow) and extravasation of contrast (arrowhead) in keeping with active urine leak"
+
+## rad1-2612261618136-098
+- Image rocov2-train-024032: Sato S et al. (2021), CC BY, via PubMed Central (PMC7838220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7838220>. Published caption: "Plain CT image of the abdomen. Note the hematoma excluding the left kidney (arrow head)"

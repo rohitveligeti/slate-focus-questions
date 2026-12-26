@@ -274,3 +274,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-078
 - Image rocov2-train-052788: Vengaloor Thomas T et al. (2021), CC BY, via PubMed Central (PMC8392822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8392822>. Published caption: "Computed tomography images of necrotic lymph nodes (necrotic lymph nodes in right level 3). Black arrow pointing towards the necrosis."
+
+## rad1-2612261618136-026
+- Image rocov2-train-028657: Ryan MF et al. (2013), CC BY, via PubMed Central (PMC3816032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816032>. Published caption: "CT image showing a slice of a large posterior cervical lipoma which spanned from the patient's occiput through the length of the patient's cervical spine."
+
+## rad1-2612261618136-036
+- Image rocov2-valid-000844: Parosanu A et al. (2022), CC BY, via PubMed Central (PMC9537597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537597>. Published caption: "A well-defined tumor with calcification was identified in the left parotid gland"
+
+## rad1-2612261618136-067
+- Image rocov2-valid-003710: Almukhtar FM et al. (2021), CC BY, via PubMed Central (PMC8575328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575328>. Published caption: "Sagittal computed tomography scan showing left superior extraconal cystic mass (red arrow) compressing the globe causing dystopia and proptosis."

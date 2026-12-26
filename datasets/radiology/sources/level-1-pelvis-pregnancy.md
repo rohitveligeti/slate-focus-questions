@@ -79,3 +79,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-058
 - Image rocov2-train-039177: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "bilateral multilocular cystic masses in a patient with Ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"
+
+## rad1-2612261618136-006
+- Image rocov2-train-023639: Dorn C et al. (2014), CC BY, via PubMed Central (PMC4039653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4039653>. Published caption: "Abdominal computed tomography scan with primary tumor (14 × 10 × 12 cm) in close relation to the uterus, with peritoneal nodules and ascites (white arrow)."
+
+## rad1-2612261618136-043
+- Image rocov2-train-016498: Kinjo Y et al. (2018), CC BY, via PubMed Central (PMC5863329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863329>. Published caption: "Ultrasonographic findings of the fetus at 14 weeks of gestation. A fetal intra-abdominal cyst (34 × 24 mm in size) and oligohydramnios are observed."

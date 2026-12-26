@@ -625,3 +625,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616178d9-089
 - Image rocov2-train-014452: Lasek-Bal A et al. (2015), CC BY, via PubMed Central (PMC4417224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4417224>. Published caption: "Occlusion of left internal carotid artery."
+
+## rad1-2612261618136-013
+- Image rocov2-train-016038: Pessinaba S et al. (2018), CC BY, via PubMed Central (PMC6132129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132129>. Published caption: "Chest X‐ray showing cardiomegaly and a convexity of the left middle arch, and a bilateral semilunar opacity corresponding to the dilatation of the trunk of pulmonary artery and its branches"
+
+## rad1-2612261618136-016
+- Image rocov2-train-007936: Kerenick D et al. (2018), CC BY, via PubMed Central (PMC6230363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230363>. Published caption: "Computed tomography showing thrombus in the aortic arch (arrow)."
+
+## rad1-2612261618136-023
+- Image rocov2-train-039419: Singhi AK et al. (2010), CC BY, via PubMed Central (PMC2921528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2921528>. Published caption: "X-ray chest in postero-anterior view showing cardiomegaly and increased pulmonary blood flow, dilated right atrium and dilated pulmonary artery"
+
+## rad1-2612261618136-028
+- Image rocov2-train-057451: Li YM et al. (2020), CC BY, via PubMed Central (PMC7793765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7793765>. Published caption: "Bedside transthoracic echocardiography revealed massive pericardial effusion (red arrows: pericardial fluid sonolucent area)."
+
+## rad1-2612261618136-033
+- Image rocov2-test-008110: Mrad IB et al. (2021), CC BY, via PubMed Central (PMC8641631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641631>. Published caption: "angiogram showing a tight stenosis of the external iliac artery 1 cm just proximal to the anastomosis of the renal transplant (red arrow)"
+
+## rad1-2612261618136-037
+- Image rocov2-train-036999: Shaikh N et al. (2018), CC BY, via PubMed Central (PMC5866903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866903>. Published caption: "Coronary angiography showing 100% occlusion of the mid-right coronary artery."
+
+## rad1-2612261618136-040
+- Image rocov2-train-003031: Glazier JJ et al. (2018), CC BY, via PubMed Central (PMC6079505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6079505>. Published caption: "Occlusive dissection of the left main coronary artery."
+
+## rad1-2612261618136-048
+- Image rocov2-train-059272: Afari ME et al. (2016), CC BY, via PubMed Central (PMC4980526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980526>. Published caption: "Selective angiography of the left subclavian artery revealed 90% ostial stenosis."
+
+## rad1-2612261618136-057
+- Image rocov2-train-019510: Gomes R et al. (2009), CC BY, via PubMed Central (PMC2736930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2736930>. Published caption: "Transthoracic echocardiography of the apical pseudoaneurysm. Four-chamber view demonstrates a large discontinuity of the ventricular wall in the apex, with the image resembling a "mushroom cloud"."
+
+## rad1-2612261618136-077
+- Image rocov2-train-032192: Moynihan H et al. (2021), CC BY, via PubMed Central (PMC8417098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8417098>. Published caption: "Fluoroscopy with contrast demonstrating patent bilateral renal arteries and distal infrarenal aorto-occlusive disease with major filling defect (Red arrow). Image courtesy of Kristian O. Loveridge, D.O."
+
+## rad1-2612261618136-095
+- Image rocov2-train-039868: Aljassim NA et al. (2020), CC BY, via PubMed Central (PMC7644799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7644799>. Published caption: "Posterior and anterior pericardial effusion (E), The vegitation attached to mital valve and submital apperatus (M)."
+
+## rad1-2612261618136-097
+- Image rocov2-valid-001647: Bellamkonda A et al. (2022), CC BY, via PubMed Central (PMC9138484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138484>. Published caption: "Chest X-ray exhibiting cardiomegaly with mild congestive failure pattern."
