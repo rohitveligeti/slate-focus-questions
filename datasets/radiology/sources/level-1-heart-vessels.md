@@ -3673,3 +3673,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-088
 - Image rocov2-train-047668: Ajaja MR et al. (2020), CC BY, via PubMed Central (PMC7664151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7664151>. Published caption: "echocardiogram demonstrating a left ventricular mass in a 62-year-old asymptomatic male patient"
+
+## rad1-2612262337178-019
+- Image rocov2-train-037923: Apitzsch JC et al. (2014), CC BY, via PubMed Central (PMC3997340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997340>. Published caption: "Axial view of the chest, soft tissue-windowing.The exiting contrast medium can very well be seen in the dehiscent sternum, directly posterior to the sternal skin clips (white arrow)."
+
+## rad1-2612262337178-038
+- Image rocov2-train-045114: Jones AL (2018), CC BY, via PubMed Central (PMC6156119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6156119>. Published caption: "CT angiogram. Scan taken 10 days post-admission. The scan shows calcified plaques involving both carotid bifurcations larger on the right than the left.CT: computed tomography"
+
+## rad1-2612262337178-045
+- Image rocov2-train-012148: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295551>. Published caption: "Demonstration of situs inversus. (A) Subcostal view showing the aorta (Ao) and the inferior vena cava (IVC) in relation to the spine: the aorta (more pulsatile) is at the right while the IVC (collapsible) is on the left (visceral situs inversus). The liver is "
+
+## rad1-2612262337178-050
+- Image rocov2-train-038468: Vollroth M et al. (2013), CC BY, via PubMed Central (PMC3608116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3608116>. Published caption: "Echocardiogram shows severe mitral valve regurgitation."
+
+## rad1-2612262337178-051
+- Image rocov2-train-004282: Darwazah AK et al. (2016), CC BY, via PubMed Central (PMC4947334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4947334>. Published caption: "Coronary angiography showing a collateral branch (small arrow) from the right coronary artery (RCA) to the hilum of the right lung"
+
+## rad1-2612262337178-058
+- Image rocov2-train-013712: Jain R et al. (2018), CC BY, via PubMed Central (PMC6314822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314822>. Published caption: "TEE showing mass in the subchordal apparatus of the anterior mitral leaflet. TEE: transthoracic echocardiogram"
+
+## rad1-2612262337178-059
+- Image rocov2-train-025248: Man Harun S et al. (2006), CC BY, via PubMed Central (PMC3097614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097614>. Published caption: "2D reconstruction showing hypoplastic aortic arch (arrowheads) with coarctation of aorta (arrow)."
+
+## rad1-2612262337178-060
+- Image rocov2-train-022530: Gupta M et al. (2010), CC BY, via PubMed Central (PMC3056621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056621>. Published caption: "Time of flight MRI angiography shows absence of both vertebral arteries with a persistent primitive hypoglossal artery (white arrow) arising from the left internal carotid artery (arrowhead)"
+
+## rad1-2612262337178-070
+- Image rocov2-train-033608: Kenny JF et al. (2015), CC BY, via PubMed Central (PMC4307712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307712>. Published caption: "Parasternal long view of the heart with the free-floating clot (arrow) visualized in the dilated right ventricle (RV).LA, left atrium; LV, left ventricle; AO, aortic outflow"
+
+## rad1-2612262337178-074
+- Image rocov2-train-020127: Khalid S et al. (2018), CC BY, via PubMed Central (PMC5856408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5856408>. Published caption: "Cardiac MRI: asymmetrical left ventricular hypertrophy characterized by basal, mid inferoseptal, and apical thickness (arrow)MRI - magnetic resonance imaging."
+
+## rad1-2612262337178-094
+- Image rocov2-train-035099: Sinha SK et al. (2017), CC BY, via PubMed Central (PMC5274676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5274676>. Published caption: "Super dominant RCA arising from right sinus in left anterior oblique view."
+
+## rad1-2612262337178-096
+- Image rocov2-train-048538: Alwattar W et al. (2021), CC BY, via PubMed Central (PMC8459506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8459506>. Published caption: "Conventional angiography showing narrowing of the left subclavian artery (yellow arrow) extended to the branching point of the left vertebral artery (green arrow) and followed by widening of the left subclavian artery"
+
+## rad1-2612262337178-098
+- Image rocov2-train-053436: Cheng DC et al. (2010), CC BY, via PubMed Central (PMC3231092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3231092>. Published caption: "A sub-image from a B-mode sonographic image sequence. There are plaques on both near and far walls. (Sequence S1: Male, 36 yr old)."
+
+## rad1-2612262337178-099
+- Image rocov2-test-004170: Frost JP et al. (2021), CC BY, via PubMed Central (PMC8522136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8522136>. Published caption: "Fluoroscopic image with contrast injection (during procedure)Contrast injection into the hepatic arterial vasculature demonstrating vasospasm of the hepatic arterial vessels (black arrows). This is caused by vasopressor support given to the patient whilst unde"

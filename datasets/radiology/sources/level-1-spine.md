@@ -982,3 +982,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-055
 - Image rocov2-train-043227: Nerlich AG et al. (2021), CC BY, via PubMed Central (PMC8096010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096010>. Published caption: "CT scan of the lumbar vertebra showing a localised irregularly-shaped osseous defect of L2 (arrow)."
+
+## rad1-2612262337178-024
+- Image rocov2-train-012617: Liuhong W et al. (2013), CC BY, via PubMed Central (PMC3857984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857984>. Published caption: "Contrast-enhanced sagittal MR T1-weighted imaging shows marked enhancement of the mass."
+
+## rad1-2612262337178-025
+- Image rocov2-train-054935: Barrios-Anderson A et al. (2021), CC BY, via PubMed Central (PMC8059481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059481>. Published caption: "Sagittal CT myelogram demonstrating OPLL from C2-5 in the cervical spine. The arrows indicate few areas of ossification visible on the image slice.CT, computed tomography; OPLL, ossification of the posterior longitudinal ligament"

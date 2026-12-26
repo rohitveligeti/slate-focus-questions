@@ -622,3 +622,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-081
 - Image rocov2-train-028544: Clure C et al. (2018), CC BY, via PubMed Central (PMC6080739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080739>. Published caption: "Magnetic resonance image (MRI) of the cervical mass. Magnetic resonance imaging, sagittal view. Arrow indicates cervical mass with elevated T2 signal encircling the external cervical os."
+
+## rad1-2612262337178-035
+- Image rocov2-train-012439: Chandramohan K et al. (2007), CC BY, via PubMed Central (PMC1876459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876459>. Published caption: "Preoperative CT scan showing pelvic mass; Contrast enhanced CT scan showing lobulated mass lesion in pelvis compressing anterior wall of sigmoid colon and located posteriosuperior to the urinary bladder."
+
+## rad1-2612262337178-043
+- Image rocov2-train-059148: Wiafe YA et al. (2020), CC BY, via PubMed Central (PMC7532851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532851>. Published caption: "showing placenta about 1.3cm from the internal cervical os"
+
+## rad1-2612262337178-054
+- Image rocov2-train-053751: von-Waagner W et al. (2014), CC BY, via PubMed Central (PMC4065691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065691>. Published caption: "MRI sagittal plane. 23 cm (craniocaudal) mass exhibits midrange T2 weighted signal superiorly with diminished T2 weighted signal at its inferior position. White arrow showing the mass abutting the posterior wall of the vagina. Dashed arrow showing the rectum w"
+
+## rad1-2612262337178-062
+- Image rocov2-train-037654: Suzuki S et al. (2021), CC BY, via PubMed Central (PMC7813024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813024>. Published caption: "Magnetic resonance image at 34 wk of gestation (sagittal, T2‐weighted). The uterine fibroid (white arrow) is located on the maternal cranial side"
+
+## rad1-2612262337178-083
+- Image rocov2-test-002646: López de Sa A et al. (2021), CC BY, via PubMed Central (PMC8606074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606074>. Published caption: "Axial CT image (IV contrast, portal phase). A large mass occupying the central part of the pelvis. It is a predominantly hypoattenuating mass with many thin septations and a thick well-delineated “capsule”. No invasion of the bladder or rectal wall was detecte"
+
+## rad1-2612262337178-087
+- Image rocov2-train-040507: Munoz JL et al. (2018), CC BY, via PubMed Central (PMC6129320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129320>. Published caption: "T2 weighted pelvic MRI: approximately 6.5 x 4.5 x 5 cm amniotic sac with embryo, centered in the cervix."
+
+## rad1-2612262337178-095
+- Image rocov2-valid-007356: Panesar H et al. (2022), CC BY, via PubMed Central (PMC9166603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166603>. Published caption: "Heterogenous mass in the pouch of Douglas"

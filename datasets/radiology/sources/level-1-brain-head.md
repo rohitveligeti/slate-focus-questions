@@ -2395,3 +2395,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-096
 - Image rocov2-test-007519: Alfakhri AS et al. (2022), CC BY, via PubMed Central (PMC9268493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9268493>. Published caption: "Coronal T1-weighted MRI of the pituitary gland with contrast showed a hypoenhancing nodular lesion at the midline of the anterior pituitary, with mild eccentric to the right"
+
+## rad1-2612262337178-002
+- Image rocov2-valid-007878: Yousaf MIK et al. (2022), CC BY, via PubMed Central (PMC8912171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912171>. Published caption: "T1 (sagittal view) showing low-lying cerebellar tonsils (green arrow)"
+
+## rad1-2612262337178-006
+- Image rocov2-train-026696: Belaidi L et al. (2021), CC BY, via PubMed Central (PMC8382279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8382279>. Published caption: "Gadolinium-enhanced T1-weighted magnetic resonance imaging. Right frontal extra-axial formation: the size was 9 mm and there was no mass effect"
+
+## rad1-2612262337178-015
+- Image rocov2-train-037032: Gandhi M et al. (2009), CC BY, via PubMed Central (PMC2900036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900036>. Published caption: "Lateral skull x-ray showing Tram Track calcifications in the left frontoparietal region"
+
+## rad1-2612262337178-026
+- Image rocov2-train-029546: Bhatt VR et al. (2014), CC BY, via PubMed Central (PMC4039103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4039103>. Published caption: "MRI of brain with and without gadolinium-based contrast demonstrating contrast enhancing lesion within the right occipital lobe."
+
+## rad1-2612262337178-027
+- Image rocov2-train-028761: Bhattacharjee S (2020), CC BY, via PubMed Central (PMC7546106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7546106>. Published caption: "Axial T2 Weighted Fluid Attenuated Inversion Recovery (FLAIR) Magnetic Resonance Imaging (MRI) shows Increased Signal of the Inferior Olivary nucleus of the Right Hemi-medulla (black arrow) Suggestive of the Hypertrophic Olivary Degeneration."
+
+## rad1-2612262337178-040
+- Image rocov2-train-037016: Dabbous Z et al. (2021), CC BY, via PubMed Central (PMC8428511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428511>. Published caption: "Case 2. Magnetic resonance image of the pituitary gland showing a mass lesion infiltrating the pituitary stalk."

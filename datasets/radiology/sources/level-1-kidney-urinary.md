@@ -1894,3 +1894,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-078
 - Image rocov2-train-052792: Liu XJ et al. (2010), CC BY, via PubMed Central (PMC2824745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824745>. Published caption: "Unenhanced CT scan showing a 5.4 × 7.0 cm, homogenous, low-density (27 HU) mass of the left adrenal."
+
+## rad1-2612262337178-023
+- Image rocov2-train-056443: Geiger KW et al. (2020), CC BY, via PubMed Central (PMC7431987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431987>. Published caption: "CT showing left renal mass (red arrow)"
+
+## rad1-2612262337178-028
+- Image rocov2-train-024467: Snajdar E et al. (2021), CC BY, via PubMed Central (PMC8059675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059675>. Published caption: "Initial CT urology during admission for gross hematuria, sagittal view demonstrating presence of calcified bladder mass.CT, computed tomography"
+
+## rad1-2612262337178-052
+- Image rocov2-train-052141: George L et al. (2017), CC BY, via PubMed Central (PMC5723964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723964>. Published caption: "Coronal T1-weighted MRI image showing absence of renal tissue (arrows)."
+
+## rad1-2612262337178-057
+- Image rocov2-train-036825: Jalbani IK et al. (2016), CC BY, via PubMed Central (PMC5017075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5017075>. Published caption: "Axial images of contrast enhanced CT, showing normal transplanted liver, spleen, left kidney and right adrenal mass abutting liver (arrow)."
+
+## rad1-2612262337178-088
+- Image rocov2-train-001117: Tomelleri A et al. (2018), CC BY, via PubMed Central (PMC5992291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5992291>. Published caption: "Computed tomography scan of the abdomen revealing solid tissue surrounding the right kidney (commonly referred to as “hairy kidney”) [red arrow] and circumferential peri-aortic sheathing (“coated aorta”)."
+
+## rad1-2612262337178-090
+- Image rocov2-train-010211: Goel A et al. (2009), CC BY, via PubMed Central (PMC2779975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779975>. Published caption: "Combined antegrade and retrograde urethrogram in a patient with penobulbous junction stricture. Retrograde urethrogram shows complete obliteration of urethral lumen at the penobulbar junction. Antegrade urethrogram delineates the proximal urethral segment till"
+
+## rad1-2612262337178-091
+- Image rocov2-train-023306: Hossain MR et al. (2013), CC BY, via PubMed Central (PMC3603619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603619>. Published caption: "Contrast-enhanced abdominal computed tomography (CECT) scan in axial view revealed a large, well-circumscribed mildly enhancing adrenal mass (8 × 6 × 5 cm approx.) having few internal calcifications at left suprarenal region, which had displaced left kidney sl"

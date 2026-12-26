@@ -5407,3 +5407,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-099
 - Image rocov2-valid-003120: Sergi M et al. (2022), CC BY, via PubMed Central (PMC9198446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198446>. Published caption: "Increased spleen size, caudalized and with reduced enhancement after MDC. Noted also intra-abdominal overflow."
+
+## rad1-2612262337178-004
+- Image rocov2-train-056487: Chen H et al. (2015), CC BY, via PubMed Central (PMC5624666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624666>. Published caption: "CT showing moderate pneumoperitoneum (arrow) and perihepatic fluid (arrow head)."
+
+## rad1-2612262337178-010
+- Image rocov2-train-038372: Akella J et al. (2011), CC BY, via PubMed Central (PMC5139758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139758>. Published caption: "Abdominal computed tomogram with arrows pointing to air in the portal tract and bubbles outlining the stomach."
+
+## rad1-2612262337178-013
+- Image rocov2-train-038502: Nouira K et al. (2007), CC BY, via PubMed Central (PMC3614658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614658>. Published caption: "Power Doppler showing flow signals in and around the nodule of the segment 6 of the liver."
+
+## rad1-2612262337178-014
+- Image rocov2-train-056691: Nappo G et al. (2020), CC BY, via PubMed Central (PMC7737276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7737276>. Published caption: "68Ga-DOTA-peptide (namely 68GaDOTATOC) PET-CT scan revealing a pathological uptake of the radiopharmaceutical in the pancreatic lesion"
+
+## rad1-2612262337178-022
+- Image rocov2-valid-006781: Lee J et al. (2022), CC BY, via PubMed Central (PMC9113507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113507>. Published caption: "CT of the abdomen and pelvis showing lymphadenopathy (indicated by red arrows) in the retroperitoneum, with left para-aortic nodes as large as 2 cm and with multiple nodes at the base of the small bowel mesentery and multiple right and left para-aortic nodes"
+
+## rad1-2612262337178-030
+- Image rocov2-train-026837: Erz L et al. (2021), CC BY, via PubMed Central (PMC8418269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418269>. Published caption: "Sagittal CT with mass measuring ~9 cm × 7.5 cm."
+
+## rad1-2612262337178-031
+- Image rocov2-train-011805: Barbosa OA et al. (2015), CC BY, via PubMed Central (PMC5624671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624671>. Published caption: "Abdominal tomography with intravenous contrast revealing intense thickening of the gastric wall with diffuse narrowing in the pre-pyloric region (asterisk)."
+
+## rad1-2612262337178-033
+- Image rocov2-train-035519: Frontario SC et al. (2016), CC BY, via PubMed Central (PMC5019921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5019921>. Published caption: "CT scan shows marked enlargement of the spleen and heterogeneous composition and demonstrates low attenuation masses."
+
+## rad1-2612262337178-034
+- Image rocov2-test-004310: Ali M et al. (2022), CC BY, via PubMed Central (PMC9364062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364062>. Published caption: "Computed tomography scan of the abdomen in coronal image showing dilated stomach (straight arrow) and dilated second portion of the duodenum (curved arrow with pointer)."
+
+## rad1-2612262337178-036
+- Image rocov2-train-031258: Kashani A et al. (2017), CC BY, via PubMed Central (PMC5444241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5444241>. Published caption: "Positron emission/computed tomography scan reveals a large, intense metabolically active, low-density lesion with central photopenic area in the liver and an intense metabolically active area at the gastroesophageal junction."
+
+## rad1-2612262337178-041
+- Image rocov2-train-005963: Chaudhari D et al. (2013), CC BY, via PubMed Central (PMC3683444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3683444>. Published caption: "Case 2—CT scan abdomen pelvis with infiltrating ill-defined liver mass involving the portal confluence and spleen mass (black arrows)."
+
+## rad1-2612262337178-049
+- Image rocov2-train-011689: Rahmat K et al. (2006), CC BY, via PubMed Central (PMC3097637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097637>. Published caption: "Magnetic Resonance Imaging (MRI) sequence (coronal view). The mixed signal intensity mass (black arrow) appears separate from the portal vein and the arterial branches."
+
+## rad1-2612262337178-055
+- Image rocov2-test-007302: Gordon E et al. (2021), CC BY, via PubMed Central (PMC8549330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549330>. Published caption: "68Ga-DOTATATE PET surveillance imaging post-surgery demonstrating multiple liver metastases"
+
+## rad1-2612262337178-056
+- Image rocov2-valid-003046: Soussan H et al. (2021), CC BY, via PubMed Central (PMC8569648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569648>. Published caption: "CT scan showing dilated colon and intestine in the sagittal section."
+
+## rad1-2612262337178-063
+- Image rocov2-train-009834: Paul A et al. (2020), CC BY, via PubMed Central (PMC7599053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7599053>. Published caption: "Contrast-enhanced CT scan of the abdomen showing gallbladder mass with infiltration into liver"
+
+## rad1-2612262337178-069
+- Image rocov2-train-039151: Miller JA et al. (2015), CC BY, via PubMed Central (PMC4532904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532904>. Published caption: "A CT image of dependent air in the bowel wall of Patient 2."
+
+## rad1-2612262337178-071
+- Image rocov2-train-017579: Rehman S et al. (2009), CC BY, via PubMed Central (PMC2740047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740047>. Published caption: "Enhanced CT scan of abdomen and pelvis demonstrating a well defined soft-tissue mass arising from the jejunum."
+
+## rad1-2612262337178-073
+- Image rocov2-train-049119: Biswas S et al. (2014), CC BY, via PubMed Central (PMC4010002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010002>. Published caption: "CT image of the abdomen. (1) The solid arrow indicates dislodgement of the internal bumper of the PEG tube into the abdominal wall outside the peritoneum. (2) The hollow arrow shows subcutaneous collection of fluid and air in the abdominal wall."
+
+## rad1-2612262337178-076
+- Image rocov2-train-043624: Madhab G et al. (2014), CC BY, via PubMed Central (PMC5736958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5736958>. Published caption: "Sagittal reconstructed CT scanning of the same patient as Figure 1 shows narrowed AMA of about 20° between SMA (double arrows) and aorta (*). Narrowed 3rd part of duodenum is seen (long arrow)"
+
+## rad1-2612262337178-080
+- Image rocov2-train-042293: Majidirad F et al. (2021), CC BY, via PubMed Central (PMC8514218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514218>. Published caption: "Barium enema showing dilatation of the left colon"
+
+## rad1-2612262337178-082
+- Image rocov2-train-029077: Spangler R et al. (2014), CC BY, via PubMed Central (PMC4306086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306086>. Published caption: "CT scan showing an inflamed appendix."
+
+## rad1-2612262337178-092
+- Image rocov2-train-010911: Tanrikulu Y et al. (2009), CC BY, via PubMed Central (PMC2808324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2808324>. Published caption: "Image of partial denture at left upper quadrant of the plain abdominal radiograph on admission day."
+
+## rad1-2612262337178-093
+- Image rocov2-valid-004818: Abuzaina K et al. (2022), CC BY, via PubMed Central (PMC9388264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388264>. Published caption: "Axial image of contrast enhanced CT shows cluster of small bowel (red arrow) which encapsulated by peritoneum (blue arrow)."
+
+## rad1-2612262337178-100
+- Image rocov2-train-018030: Zhang Y et al. (2014), CC BY, via PubMed Central (PMC3861473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861473>. Published caption: "Case 1. Fluoroscopy image shows a stricture (red arrow) at the fusion position of the distal common bile duct (CBD) and pancreatic duct and dilation of the CBD."

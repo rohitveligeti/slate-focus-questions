@@ -694,3 +694,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-090
 - Image rocov2-train-027163: Garg RK et al. (2008), CC BY, via PubMed Central (PMC2614945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614945>. Published caption: "Lateral skull radiograph showing open skull sutures, large fontanels, multiple wormian bones and underdeveloped paranasal sinuses."
+
+## rad1-2612262337178-008
+- Image rocov2-train-041031: Shikhare SN et al. (2015), CC BY, via PubMed Central (PMC6180832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180832>. Published caption: "Full-length radiograph of the lower limb shows complete absence of the right fibula with genu valgus deformity of the right knee."
+
+## rad1-2612262337178-032
+- Image rocov2-train-049102: ALaryani RA et al. (2021), CC BY, via PubMed Central (PMC8403247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403247>. Published caption: "Axial section through cranial T2 MRI showing holoprosencephaly (white arrow) and schizencephaly (black arrow)."
+
+## rad1-2612262337178-065
+- Image rocov2-train-038506: Xu Y et al. (2021), CC BY, via PubMed Central (PMC7837816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837816>. Published caption: "The chest computer tomography angiographic shows that the left pulmonary artery originates from the right pulmonary artery and goes around behind the trachea to the left (white arrow). The mediastinum is slightly pushed to the right of the chest."
+
+## rad1-2612262337178-086
+- Image rocov2-valid-005444: Fischer J et al. (2022), CC BY, via PubMed Central (PMC9130017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130017>. Published caption: "Skeletal survey revealing truncation of the caudal sacrum."

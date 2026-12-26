@@ -1717,3 +1717,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-095
 - Image rocov2-test-005419: Hussain T et al. (2022), CC BY, via PubMed Central (PMC9519657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9519657>. Published caption: "CT scan of a patient with a base of tongue OPSCC with right cervical lymph node metastasis with clinical features of extranodal extension which were confirmed by pathology (white arrow)"
+
+## rad1-2612262337178-003
+- Image rocov2-train-046276: Ndiaye C et al. (2016), CC BY, via PubMed Central (PMC5141548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141548>. Published caption: "Lateral X-ray: lateral view showing rounded opacity in sagittal plane."
+
+## rad1-2612262337178-011
+- Image rocov2-train-023220: Moro A et al. (2018), CC BY, via PubMed Central (PMC5863316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863316>. Published caption: "CT scan showing the orbital involvement with the lateral wall of the orbit infiltration."
+
+## rad1-2612262337178-017
+- Image rocov2-train-045698: Senchak A et al. (2012), CC BY, via PubMed Central (PMC3521414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3521414>. Published caption: "T2 weighted MRI with gadolinium showing enhancing mass in left lateral nasal wall and maxillary sinus."
+
+## rad1-2612262337178-029
+- Image rocov2-train-010129: Lee NC et al. (2021), CC BY, via PubMed Central (PMC7872869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872869>. Published caption: "CT image with contrast showing left medial rectus swelling. CT = computed tomography. Red arrow denotes the left medial rectus."
+
+## rad1-2612262337178-039
+- Image rocov2-train-013335: Barghan S et al. (2016), CC BY, via PubMed Central (PMC4947649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4947649>. Published caption: "A coronal view shows tonsilloliths within the tonsils."
+
+## rad1-2612262337178-046
+- Image rocov2-train-023426: Psoma E et al. (2016), CC BY, via PubMed Central (PMC5130329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5130329>. Published caption: "CT showing a soft tissue mass from the right nasal cavity extending to the posterior ethmoid air cells. Inflammatory changes are present to the right sphenoid sinus."
+
+## rad1-2612262337178-047
+- Image rocov2-train-036580: Shekhar MG et al. (2010), CC BY, via PubMed Central (PMC4968181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4968181>. Published caption: "Periapical radiograph showing DE on 62 and an unerupted supernumerary tooth"
+
+## rad1-2612262337178-048
+- Image rocov2-train-044841: Testini M et al. (2012), CC BY, via PubMed Central (PMC3383489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3383489>. Published caption: "Contrast enhanced CT scan, coronal reconstructed image. A thyroid mass extending from the submandibular and submental regions to the parapharyngeal space and superior mediastinum is evident."
+
+## rad1-2612262337178-053
+- Image rocov2-train-030050: Kacem HH et al. (2014), CC BY, via PubMed Central (PMC4218639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4218639>. Published caption: "Orbital MRI; Coronal view of T2-weighted MRI Hyperintense cerebrospinal fluid-intensity dilated sheath surrounding normal optic nerves (bull's eye)"
+
+## rad1-2612262337178-061
+- Image rocov2-train-011922: Ali IK et al. (2016), CC BY, via PubMed Central (PMC4999156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4999156>. Published caption: "Panoramic Radiograph Multiple radiolucencies involving the maxilla and mandible bilaterally, unerupted and displaced permanent teeth along with involvement of bilateral coronoid process."
+
+## rad1-2612262337178-064
+- Image rocov2-train-009111: Albuquerque do Nascimento LL et al. (2016), CC BY, via PubMed Central (PMC4960323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4960323>. Published caption: "Panoramic radiograph: diverse dental development anomalies, such as maxillary anterior crowding and impacted teeth."
+
+## rad1-2612262337178-075
+- Image rocov2-train-027111: Tregubenko P et al. (2021), CC BY, via PubMed Central (PMC8259892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259892>. Published caption: "CT scan of the neck showed a soft tissue mass (arrow) on the left piriform sinus and vallecula (arrowhead) extending inferiorly to the false vocal cords (out of view)."
+
+## rad1-2612262337178-081
+- Image rocov2-train-041324: Jehangir W et al. (2021), CC BY, via PubMed Central (PMC8205574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8205574>. Published caption: "CT neck showing encasement and marked narrowing of the left cervical internal carotid artery."
+
+## rad1-2612262337178-097
+- Image rocov2-train-031883: Aldasouqi S et al. (2009), CC BY, via PubMed Central (PMC2841467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841467>. Published caption: "Ultrasound of the thyroid showing an intense vascularity on color Doppler that is consistent with an “inferno”."

@@ -2797,3 +2797,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262333cd6-097
 - Image rocov2-train-009933: Jagadishwer Rao K et al. (2007), CC BY, via PubMed Central (PMC2989506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989506>. Published caption: "X-ray of the pelvis showing coxa breva with subluxed remnant of head of femur with deformed and bifurcated neck"
+
+## rad1-2612262337178-020
+- Image rocov2-train-038663: Mohebbi MR et al. (2017), CC BY, via PubMed Central (PMC5965227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965227>. Published caption: "Lateral radiograph of the left knee showing posterior subluxation of the tibia with posterior displacement of the tibial polyethylene spacer (arrows)."
+
+## rad1-2612262337178-037
+- Image rocov2-train-031294: Ghali A et al. (2021), CC BY, via PubMed Central (PMC8219463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219463>. Published caption: "An X-ray of the left elbow demonstrating fusion of proximal radius to the distal humerus."
+
+## rad1-2612262337178-044
+- Image rocov2-valid-006583: Bansal K et al. (2022), CC BY, via PubMed Central (PMC9373833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9373833>. Published caption: "Bilateral proximal femoral deformity with a ground-glass appearance."
+
+## rad1-2612262337178-067
+- Image rocov2-valid-001454: Zaizi A et al. (2022), CC BY, via PubMed Central (PMC8802051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802051>. Published caption: "Anterior-posterior X-ray of the pelvis showing an osteolytic lesion of right superior pubic rami."
+
+## rad1-2612262337178-079
+- Image rocov2-train-057368: Cantrell CK et al. (2018), CC BY, via PubMed Central (PMC6089700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089700>. Published caption: "Anteroposterior radiograph of left knee at presentation showing lysis and subsidence of tibial component"
