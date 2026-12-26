@@ -3346,3 +3346,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-096
 - Image rocov2-train-044063: Pamarthy R et al. (2020), CC BY, via PubMed Central (PMC7410023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410023>. Published caption: "A CT scan showing dilated small bowel without a transition point (suggesting intestinal pseudo-obstruction) in patient with adenocarcinoma of prostate (nonmetastatic)."
+
+## rad1-261226212503b-014
+- Image rocov2-test-005272: Tago M et al. (2022), CC BY, via PubMed Central (PMC8908078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8908078>. Published caption: "Abdominal contrast‐enhanced computed tomography findings. Abdominal contrast‐enhanced computed tomography images showing massive splenomegaly with a dilated splenic vein (arrowhead) and enlarged para‐aortic lymph nodes (arrows)"
+
+## rad1-261226212503b-015
+- Image rocov2-valid-000251: Schweitzer D et al. (2021), CC BY, via PubMed Central (PMC8521232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8521232>. Published caption: "Transversal CT image: Distention of the colon of 10 cm, intestinal pneumatosis is indicated by 2 arrows."
+
+## rad1-261226212503b-026
+- Image rocov2-train-053222: Sams C et al. (2019), CC BY, via PubMed Central (PMC7592479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7592479>. Published caption: "A 14-year-old male with abdominal pain who was diagnosed with complicated appendicitis (same patient as Figure 3). Axial CT image demonstrates an appendicolith within the lumen of the dilated appendix. There is a surrounding air and fluid containing collection"
+
+## rad1-261226212503b-030
+- Image rocov2-train-037452: Hendry J et al. (2015), CC BY, via PubMed Central (PMC4300307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4300307>. Published caption: "CT scan demonstrating retro-peritoneal tumour. Abdominal CT scan from Case 3 highlighting retroperitoneal mass on ipsilateral side to original primary tumour. RPLND yielded a 120x85x40mm mass which was histologically confirmed as metastatic Leydig cell tumour."
+
+## rad1-261226212503b-039
+- Image rocov2-train-000097: Hampson F et al. (2011), CC BY, via PubMed Central (PMC3107690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3107690>. Published caption: "Upper abdominal CT scan with IV contrast enhancement 10 days post bypass procedure, showing a large irregular abscess containing gas and semi-solid material in the upper abdomen (short arrows). Note the upper margin of the gastric staple line (long arrow). The"
+
+## rad1-261226212503b-040
+- Image rocov2-valid-002295: Elangovan S et al. (2022), CC BY, via PubMed Central (PMC8900640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900640>. Published caption: "Barium meal follow-up of the patient showing luminal obstruction of the small bowel"
+
+## rad1-261226212503b-043
+- Image rocov2-valid-008885: Chen S et al. (2022), CC BY, via PubMed Central (PMC9601233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9601233>. Published caption: "Hepatocellular carcinoma in the non-cirrhotic liver in a 65-year-old male patient. B-mode ultrasound (BMUS) displayed a hyperechoic focal liver lesion in the right lobe of the non-cirrhotic liver, with an ill-defined margin and irregular shape (A). Dotted colo"
+
+## rad1-261226212503b-048
+- Image rocov2-train-026825: Molino C et al. (2014), CC BY, via PubMed Central (PMC3895687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895687>. Published caption: "CT scan at the diagnosis. Contrast CTscan of the abdomen demonstrating an enlargement of the common bile duct (14 mm in diameter, see black arrow) and of the of the gallbladder with an inhomogeneous material into the lumen compatible with biliary sludge and mi"
+
+## rad1-261226212503b-050
+- Image rocov2-train-033080: Hamid R et al. (2021), CC BY, via PubMed Central (PMC8190144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190144>. Published caption: "Gallbladder ultrasound showing no evidence of gallstones, but demonstrating gallbladder wall thickening, and pericholecystic fluid."
+
+## rad1-261226212503b-051
+- Image rocov2-test-008349: Kommineni SK et al. (2022), CC BY, via PubMed Central (PMC9187274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187274>. Published caption: "CT of the abdomen and pelvis with contrast showing 3.2 x 3.8 x 2.7 cm irregularly marginated peripherally enhancing fluid collection in the left mid abdominal mesentery with prominent surrounding inflammation consistent with abscess. A white short arrow shows "
+
+## rad1-261226212503b-057
+- Image rocov2-train-003533: Kaba A et al. (2021), CC BY, via PubMed Central (PMC7936886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7936886>. Published caption: "11 cm gas and fluid collection between the liver and diaphragm consistent with abscess (blue arrows) with perihepatic free fluid (yellow arrows)."
+
+## rad1-261226212503b-059
+- Image rocov2-test-006992: Foster P et al. (2022), CC BY, via PubMed Central (PMC9209401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209401>. Published caption: "Repeat CT suspects worsening pancreatitis with possible necrosis (circled)."
+
+## rad1-261226212503b-061
+- Image rocov2-train-059792: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Bland thrombus. A 49-year-old female with known antiphospholipid antibody syndrome (APS) now presenting with severe right upper quadrant pain and elevated liver function tests. Axial post-contrast abdominal CT image demonstrates diffuse acute thrombosis of the"
+
+## rad1-261226212503b-065
+- Image rocov2-train-009906: Gavrić A et al. (2019), CC BY, via PubMed Central (PMC6722354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6722354>. Published caption: "Axial contrast-enhanced computed tomography depicting an intramural hematoma of the sigmoid colon of 70 × 45 × 50 mm and hyperdense material in the lumen consistent with hemorrhagic content."
+
+## rad1-261226212503b-071
+- Image rocov2-train-019369: Alrahmani L et al. (2018), CC BY, via PubMed Central (PMC5852906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5852906>. Published caption: "Computer tomography imaging with intravascular contrast performed on postpartum day 1. There is twisting of the mesentery and focal mesenteric edema in the mid lower abdomen. The findings are consistent with sigmoid volvulus."
+
+## rad1-261226212503b-079
+- Image rocov2-train-024287: Fatima H et al. (2021), CC BY, via PubMed Central (PMC8325783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325783>. Published caption: "MRCP of the abdomen, radial view. Cholelithiasis was noted without features of acute cholecystitis, i.e., gallbladder wall thickening or pericholecystic fluid. The 2 - 3 mm filling defect at the distal common duct is in keeping with a gallstone.MRCP: magnetic "
+
+## rad1-261226212503b-082
+- Image rocov2-train-056596: Wei K et al. (2021), CC BY, via PubMed Central (PMC8074119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8074119>. Published caption: "Anatomical borderline resectability, contrast enhanced CT scan, and coronary reformatting. Pancreatic head cancer with contact to superior mesenteric vein/portal vein confluence (white circle), vascular reconstruction technically possible."
+
+## rad1-261226212503b-090
+- Image rocov2-train-056894: Hedfi M et al. (2016), CC BY, via PubMed Central (PMC5268795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268795>. Published caption: "CT scan showing cystic lesion of the pancreas. Thin walled lesion without segmentation with homogenous fluid content"
+
+## rad1-261226212503b-093
+- Image rocov2-test-005681: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "Chest CT scan showing features consistent with hydatid cysts in the left lobe of the liver, with irregular calcification at the periphery."

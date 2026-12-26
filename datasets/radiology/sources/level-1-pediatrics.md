@@ -415,3 +415,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-039
 - Image rocov2-valid-007292: Reinicke T et al. (2022), CC BY, via PubMed Central (PMC8846374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846374>. Published caption: "Esophageal atresia with tracheoesophageal fistula.The feeding tube terminates in the proximal esophagus, with bowel gas noted throughout the abdomen. The appearance was suggestive of esophageal atresia with associated tracheoesophageal fistula."
+
+## rad1-261226212503b-005
+- Image rocov2-train-046659: Murphy GRF et al. (2017), CC BY, via PubMed Central (PMC5805276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5805276>. Published caption: "Figs. 1-A and 1-B The left upper limb of a child with unilateral radial dysplasia, before surgery."
+
+## rad1-261226212503b-007
+- Image rocov2-test-004415: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Left oblique rib view of a 3-year-old girl with multiple rib fractures (white arrows) in various stages of healing. There is a more acute fracture of the left eighth rib with minimal callus formation (black arrow) and a chronic healing second fracture in this "

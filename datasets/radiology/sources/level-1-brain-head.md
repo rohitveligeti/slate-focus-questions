@@ -1501,3 +1501,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-100
 - Image rocov2-train-034127: Cavalheiro S et al. (2015), CC BY, via PubMed Central (PMC4564452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564452>. Published caption: "Intraventricular hemorrhage after endoscopic biopsy of a quadrigeminal plate lesion—pilocytic astrocytoma"
+
+## rad1-261226212503b-003
+- Image rocov2-test-003254: Patel SA et al. (2022), CC BY, via PubMed Central (PMC9286304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286304>. Published caption: "Diffusion-weighted MRI of the brain showing increased signal intensity in the region of the left frontal operculum (arrow), which indicates an acute stroke. Decreased signal intensity in the region of the right frontal operculum (arrowhead) is from a chronic i"
+
+## rad1-261226212503b-010
+- Image rocov2-test-001282: Oyedeji O et al. (2022), CC BY, via PubMed Central (PMC9559515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559515>. Published caption: "Axial MRI SWI sequence showing innumerable foci of signal attenuation in the descending cortical tracts consistent with “starfield” appearance of fat embolism"
+
+## rad1-261226212503b-020
+- Image rocov2-train-001372: Alves VPV et al. (2021), CC BY, via PubMed Central (PMC8475166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475166>. Published caption: "Case 3. Brain CT of a 56-year-old man with COVID-19 showing an intraparenchymal hematoma in the anterior pole of the left temporal lobe (white arrow), together with subarachnoid hemorrhage (red arrow). The patient also had an acute ischemic stroke in the left "
+
+## rad1-261226212503b-023
+- Image rocov2-test-006464: Lee KS et al. (2022), CC BY, via PubMed Central (PMC8827391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8827391>. Published caption: "A large right ruptured MCA aneurysm was treated with a total of 19 coils. The red arrow points to an incidental right paraclinoid unruptured aneurysm"
+
+## rad1-261226212503b-062
+- Image rocov2-train-037093: Salimi J et al. (2017), CC BY, via PubMed Central (PMC5643875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643875>. Published caption: "Brain magnetic resonance imaging without contrast shows an abnormal bright signal in the periventricular white matter in both cerebral hemispheres, in favor of microvascular ischemic changes (black arrows). Also, acute infarction can be seen in the right insul"
+
+## rad1-261226212503b-067
+- Image rocov2-test-007591: Korbecki J et al. (2022), CC BY, via PubMed Central (PMC9599209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9599209>. Published caption: "Magnetic resonance imaging (MRI) scan of the brain with the glioblastoma multiforme (GBM) tumor. The image highlights the three study zones: (1) peritumoral area, (2) enhancing tumor region and (3) tumor core. Axial, T1-weighted MRI scans of a 64-year-old pati"
+
+## rad1-261226212503b-083
+- Image rocov2-valid-002170: Donabedian PL et al. (2022), CC BY, via PubMed Central (PMC8895878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8895878>. Published caption: "T2-weighted MRI of the brain without contrast taken on day of life 14, showing bilateral outpouchings of the posterior contours of the globes consistent with posterior colobomas"
+
+## rad1-261226212503b-086
+- Image rocov2-test-009468: Edwards AM et al. (2021), CC BY, via PubMed Central (PMC8776524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776524>. Published caption: "MRI brain with subacute infarct and associated edema (arrow) around left MCA. No evidence of hemorrhage or new acute infarct is demonstrated. MRI: magnetic resonance imaging; MCA: middle cerebral artery"

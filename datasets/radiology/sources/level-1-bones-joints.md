@@ -1699,3 +1699,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-095
 - Image rocov2-train-039066: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Tuberculous arthritis of the metacarpophalangeal joint. Coronal, fat-suppressed T2W MRI shows hyperintense bone marrow edema on both sides of the third metacarpophalangeal joint with joint fluid effusion. The margin of the subchondral cortical bone of the head"
+
+## rad1-261226212503b-001
+- Image rocov2-valid-009500: Cerny J et al. (2022), CC BY, via PubMed Central (PMC8666612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666612>. Published caption: "CT scan showing a Vancouver C type diaphyseal fracture of the right femur. The revision hip arthroplasty with a cemented stem remaining intact."
+
+## rad1-261226212503b-002
+- Image rocov2-test-001946: Rodríguez Pérez D et al. (2021), CC BY, via PubMed Central (PMC8551416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8551416>. Published caption: "Anteroposterior hip radiograph showing prosthetic hip dislocation."
+
+## rad1-261226212503b-027
+- Image rocov2-train-003339: Vyas P et al. (2020), CC BY, via PubMed Central (PMC7430545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430545>. Published caption: "Periprosthetic patellar fracture, merchant view"
+
+## rad1-261226212503b-031
+- Image rocov2-test-009628: Sharma A et al. (2022), CC BY, via PubMed Central (PMC9524718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9524718>. Published caption: "Pre-operative (at the time of presentation, two years after injury) x-ray showing dislocation of the fifth metatarsophalangeal joint"
+
+## rad1-261226212503b-044
+- Image rocov2-train-047252: Al Kaissi A et al. (2007), CC BY, via PubMed Central (PMC2194708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2194708>. Published caption: "(patient 2). Radiographic examination of the femora showed thick, and dense, endosteal hyperostosis more marked at the mid-diaphyses. The medullary canals were narrow but patent, and the endosteal surface was irregular (arrow)."
+
+## rad1-261226212503b-046
+- Image rocov2-train-024885: Agnollitto PM et al. (2017), CC BY, via PubMed Central (PMC5487234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5487234>. Published caption: "32-year-old male patient with a history of neurofibromatosis, presenting with pain in the left leg and enlargement of the left gluteal region. Contrast-enhanced axial T1-weighted slice showing an expansile dumbbell-shaped formation (arrows) on the sciatic nerv"
+
+## rad1-261226212503b-053
+- Image rocov2-train-014731: Kataoka M et al. (2021), CC BY, via PubMed Central (PMC7877116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7877116>. Published caption: "A case of type F. Fracture was occurred at the greater trochanter at 3 months postoperatively"
+
+## rad1-261226212503b-066
+- Image rocov2-train-056203: MacLean S et al. (2013), CC BY, via PubMed Central (PMC3964674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3964674>. Published caption: "Lateral x-ray of the knee showing a focal lytic lesion in the patella with overlying soft tissue swelling and minor periosteal reaction; features consistent with a Brodie’s abscess"
+
+## rad1-261226212503b-074
+- Image rocov2-valid-000337: Gowd AK et al. (2022), CC BY, via PubMed Central (PMC9399470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399470>. Published caption: "Anteroposterior radiographic image of a pelvis demonstrating bone edema (red arrow) and sclerotic changes in the pubic symphysis consistent with osteitis pubis."
+
+## rad1-261226212503b-078
+- Image rocov2-train-031594: Goss TP et al. (2012), CC BY, via PubMed Central (PMC3537574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3537574>. Published caption: "Anteroposterior radiograph of the left shoulder demonstrating a Type V lateral clavicle fracture with slight superior displacement of the proximal segment. The CC ligament was intact and attached to the inferior clavicle fracture fragment."
+
+## rad1-261226212503b-080
+- Image rocov2-train-000237: Morio F et al. (2021), CC BY, via PubMed Central (PMC8189802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189802>. Published caption: "The plain radiograph of initial visit to our hospital at 7 years before surgery. Osteoarthritic changes in both hips without acetabular dysplasia were identified."
+
+## rad1-261226212503b-088
+- Image rocov2-train-024229: Siavashi B et al. (2009), CC BY, via PubMed Central (PMC2803996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803996>. Published caption: "Anteroposterior x-ray view of pelvis shows right femoral neck fracture. X Ray, after falling of patient."

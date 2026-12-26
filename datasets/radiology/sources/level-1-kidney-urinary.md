@@ -1216,3 +1216,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-099
 - Image rocov2-train-036140: Odak M et al. (2020), CC BY, via PubMed Central (PMC7681755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681755>. Published caption: "MRI of the abdomen without contrast showing a large heterogeneous mass arising from the superior aspect of the left kidney (red circle). Dense area (white arrow) contrasting with hypodense area (red arrow) suggesting the presence of fat and hypervascularity, i"
+
+## rad1-261226212503b-021
+- Image rocov2-train-047564: Washington S et al. (2016), CC BY, via PubMed Central (PMC5021480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021480>. Published caption: "CT A/P demonstrating significant injuries in the pelvis including bladder injury with contrast extravasation and open book pelvic fractures. A: bladder filled with contrast. B: contrast extravasation anteriorly. C: fracture of the pubic ramus."
+
+## rad1-261226212503b-052
+- Image rocov2-train-012706: Esen T et al. (2013), CC BY, via PubMed Central (PMC3649239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3649239>. Published caption: "A 51-year-old male patient with a cT2 mass located on the posteromedial aspect of the left kidney. His operation was initiated in a minimally invasive fashion. However, open conversion was necessary because of the size and posterior location of the tumor. Fina"
+
+## rad1-261226212503b-069
+- Image rocov2-train-053553: Muttarak M et al. (2012), CC BY, via PubMed Central (PMC3432226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432226>. Published caption: "IVP shows a characteristic appearance of HSK in a 48-year-old man who presented with abdominal pain. The two kidneys lie vertically on either side of the midline, and are joined at their lower poles by an opacified parenchymal isthmus (arrows). The right renal"
+
+## rad1-261226212503b-089
+- Image rocov2-train-016528: Behaeghe M et al. (2018), CC BY, via PubMed Central (PMC6183326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6183326>. Published caption: "Coronal view of a contrast-enhanced computed tomography shows the upper renal moiety, which is dilated. Due to long-standing hydronephrosis in the upper pole there is a significant secondary parenchymal loss (white arrow)."
+
+## rad1-261226212503b-091
+- Image rocov2-train-023508: Santos J et al. (2008), CC BY, via PubMed Central (PMC2553898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553898>. Published caption: "Hematoma after open right partial nephrectomy. Mass with attenuation of 60HU that extends from postoperative bed to the perinephric space."

@@ -565,3 +565,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-073
 - Image rocov2-train-049717: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging Without Contrast of the Lumbar SpineAxial image of the lumbar spine revealing decreased size of the abscesses (see arrows) in the psoas muscles bilaterally"
+
+## rad1-261226212503b-004
+- Image rocov2-train-008740: Chan DY et al. (2018), CC BY, via PubMed Central (PMC6099513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099513>. Published caption: "X‐ray spine anterior–posterior view of a patient with severe spasticity treated with an intrathecal baclofen pump. Note the associated severe scoliosis. In view of the distortion, the X‐ray was reviewed for orientation of the pump at the right lower quadrant o"
+
+## rad1-261226212503b-035
+- Image rocov2-train-005665: Weber U et al. (2012), CC BY, via PubMed Central (PMC3446505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446505>. Published caption: "Backfill, follow-up MRI after five years (T1SE sequence). Five years later, the same patient as in Figure 3 shows marked progression of structural lesions in both SIJ with ankylosis in previous areas of backfill (arrows). MRI, magnetic resonance imaging; SIJ, "
+
+## rad1-261226212503b-076
+- Image rocov2-train-044299: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5652888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5652888>. Published caption: "A 38-year-old male with acute calcific tendinitis.Sagittal contrast enhanced computed tomography (CT) scan of the neck (bone window) demonstrating amorphous dystrophic calcifications anterior to cervical spine C1 and C2 levels (yellow arrow)."
+
+## rad1-261226212503b-084
+- Image rocov2-valid-004325: Davy SW et al. (2021), CC BY, via PubMed Central (PMC9185849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9185849>. Published caption: "Sclerotic pathological wedge compression fractures of T6 and T7 secondary to metastatic disease on sagittal reconstruction of staging CT thorax in patient with primary non-small cell lung cancer correlating with uptake in bone scan in Figure 5."

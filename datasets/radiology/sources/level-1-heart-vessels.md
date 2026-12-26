@@ -2602,3 +2602,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-091
 - Image rocov2-valid-006462: Alrefaee A et al. (2022), CC BY, via PubMed Central (PMC9250348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250348>. Published caption: "Transthoracic echocardiogram without contrast agent, demonstrating left ventricular apical thrombus (red arrow)"
+
+## rad1-261226212503b-012
+- Image rocov2-train-058684: Fradley MG et al. (2012), CC BY, via PubMed Central (PMC3375156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375156>. Published caption: "IVUS of the RCA showing evidence of coronary artery dissection (intimal flap marked with white arrow) which delineates the true and false lumens. C: IVUS catheter; FL: false lumen; IVUS: intravascular ultrasound; RCA: right coronary artery; TL: true lumen."
+
+## rad1-261226212503b-022
+- Image rocov2-test-006341: Weitzer F et al. (2022), CC BY, via PubMed Central (PMC8813902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8813902>. Published caption: "Patient no. 43, 68-year-old female, met the FUO criteria. F-18 FDG PET/CT torso imaging shows longitudinal uptake along the aorta and the large vessels, pathognomonic for giant cell arteritis (arrows). Patient showed only minimal clinical symptoms for vasculit"
+
+## rad1-261226212503b-034
+- Image rocov2-train-019246: Lin K et al. (2018), CC BY, via PubMed Central (PMC6007447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6007447>. Published caption: "Computed tomography of the abdomen showing mild cardiomegaly, old infarction on the anterior-inferior wall of the left ventricle. There is a 37.47 mm hypodense calcified thrombus along the left ventricular apex (white arrow)."
+
+## rad1-261226212503b-041
+- Image rocov2-train-016833: Son MJ et al. (2021), CC BY, via PubMed Central (PMC7914414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914414>. Published caption: "A case of left ventricular free-wall rupture in an 84-year-old male patient who presented with cardiogenic shock. Note the rupture site (arrow) and pericardial hematoma (E). LA and LV indicate left atrium and ventricle, respectively."
+
+## rad1-261226212503b-042
+- Image rocov2-train-038780: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Portopulmonary hypertension. Chest radiograph of a case of portopulmonary hypertension in a patient with cirrhosis showing dilated central pulmonary arteries and pruning of peripheral pulmonary vessels suggestive of pulmonary arterial hypertension."
+
+## rad1-261226212503b-058
+- Image rocov2-train-035558: Habertheuer A et al. (2013), CC BY, via PubMed Central (PMC4228485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4228485>. Published caption: "Preoperative magnetic resonance imaging. Left ventricular outflow tract. Giant left ventricular aneurysm of the lateral wall, strictly confined to the submitral region between anterolateral and posteromedial papillary muscle. Narrow aneurysma neck stretching i"

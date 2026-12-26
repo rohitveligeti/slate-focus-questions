@@ -964,3 +964,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-086
 - Image rocov2-valid-008417: Soimu G et al. (2022), CC BY, via PubMed Central (PMC9271348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271348>. Published caption: "Solid ameloblastoma mimicking apical periodontitis. Well-defined unilocular radiolucency in the anterior mandible extending from the left lateral incisor to the right second premolar, causing teeth displacement and root resorption (Courtesy: Drs. Roberto Basto"
+
+## rad1-261226212503b-013
+- Image rocov2-test-003390: Chaabani I et al. (2022), CC BY, via PubMed Central (PMC8787719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8787719>. Published caption: "Panoramic radiography showing a cystic image occupying the entire symphyseal region and extending to the right and left parasymphyseal regions, associated with an impacted 43 in horizontal position close to the basilar border"
+
+## rad1-261226212503b-019
+- Image rocov2-train-016975: Eltawansy SA et al. (2015), CC BY, via PubMed Central (PMC4364112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4364112>. Published caption: "Thrombosis of the right internal jugular vein is noted (white arrow). There is hyperemia of the vein wall, and the vein is dilated to 2.9 × 2.4 cm. There is extension of the thrombus into the subclavian vein. There is extension of thrombus into the innominate "
+
+## rad1-261226212503b-024
+- Image rocov2-train-040812: Jaksha AF et al. (2016), CC BY, via PubMed Central (PMC5040157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040157>. Published caption: "Chronic rhinosinusitis without nasal polyps (CRSsNP).Coronal CT scan of CRSsNP limited to the left maxillary and anterior ethmoid sinuses secondary to a point of obstruction within the left ostiomeatal complex."
+
+## rad1-261226212503b-025
+- Image rocov2-valid-005334: Siotou K et al. (2022), CC BY, via PubMed Central (PMC9406841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406841>. Published caption: "Ectopic eruption of upper left canine."
+
+## rad1-261226212503b-029
+- Image rocov2-test-005457: Sandasecra S et al. (2022), CC BY, via PubMed Central (PMC9271320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271320>. Published caption: "CT (coronal plane) of the thyroid gland with extension into the mediastinum.Yellow arrow indicates dilated right proximal external and internal jugular vein, orange arrow indicates dilated left internal carotid artery, red arrow indicates displaced trachea to "
+
+## rad1-261226212503b-047
+- Image rocov2-valid-006146: Ortega AJ et al. (2022), CC BY, via PubMed Central (PMC8844255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844255>. Published caption: "CT of the orbit sella with contrast.Impression: Status post left-sided enucleation with interval development of a large intraorbital hematoma (orange arrow), measuring approximately 67 x 57 mm in maximal anteroposterior and transverse diameter."
+
+## rad1-261226212503b-054
+- Image rocov2-train-014506: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Preseptal cellulitis with abscess: axial STIR image shows abnormal hyperintense signal in the preseptal region in subcutaneous plane. STIR - short tau inversion recovery"
+
+## rad1-261226212503b-063
+- Image rocov2-train-053892: Miura T et al. (2010), CC BY, via PubMed Central (PMC5139720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139720>. Published caption: "CT findings of the thyroid tumor. Thyroid tumor in the left lobe (arrows) and the left cervical lymph node swelling (arrowhead) are detected in contrast-enhanced CT. This thyroid tumor is a heterogeneously low-density tumor with an unclear border. The trachea "
+
+## rad1-261226212503b-064
+- Image rocov2-train-009126: Keinänen A et al. (2021), CC BY, via PubMed Central (PMC7977568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977568>. Published caption: "Panoramic tomography of a patient with missing teeth and periodontal instability, with severe marginal bone loss (up to apical third of the roots, marked with *). On the left there is also tumour-induced bone destruction (star), which in this case does not inv"
+
+## rad1-261226212503b-068
+- Image rocov2-train-024374: Nelson PC et al. (2020), CC BY, via PubMed Central (PMC7745643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7745643>. Published caption: "Post-Gd axial T1-weighted MR image with fat saturation shows enhancement of bilateral posterior sclera extending to the adjacent optic nerve sheath (arrows); findings are consistent with scleritis. Also noted is mild ill-defined enhancement in retro-conal fat "

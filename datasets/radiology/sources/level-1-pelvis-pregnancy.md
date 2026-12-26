@@ -310,3 +310,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-090
 - Image rocov2-valid-005966: Chow L et al. (2021), CC BY, via PubMed Central (PMC8590682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590682>. Published caption: "46-year-old woman with FIGO stage 1 vulvar adenoid cystic carcinoma of the left Bartholin gland. Axial PET-CT shows an intensely FDG-avid soft tissue mass (arrow). There was no evidence of lymphadenopathy or distant metastases (not shown). The pathologic stagi"
+
+## rad1-261226212503b-036
+- Image rocov2-test-001525: Pieper CC et al. (2022), CC BY, via PubMed Central (PMC9249771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249771>. Published caption: "19-year-old male with peripheral/genital edema and chylothorax. Coronal contrast-enhanced MR-lymphangiogram of the inguinal region showing extensive lymphatic reflux from the inguinal nodal injection sites into superficial lymphatics of both legs, of the abdom"
+
+## rad1-261226212503b-056
+- Image rocov2-train-009161: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 30-year-old woman with genital tuberculosis. Hysterosalpingogram demonstrates a bilateral tubal occlusion and intravasation of contrast medium in the uterine wall and pelvis (arrows). Uterine cavity appears normal"
+
+## rad1-261226212503b-072
+- Image rocov2-valid-006101: Nguyen KP et al. (2022), CC BY, via PubMed Central (PMC8984062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8984062>. Published caption: "Transabdominal sagittal view demonstrates the uterus outlined in calipers (U). The view anterior to the uterus demonstrates an anechoic simple cyst. The dashed white arrow demonstrates a hyperechoic rim of displaced ovarian parenchyma with a paucity of follicl"
+
+## rad1-261226212503b-077
+- Image rocov2-train-004829: Dilbaz B et al. (2014), CC BY, via PubMed Central (PMC3934392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3934392>. Published caption: "MR imaging demonstrating pus within a distended vagina, endometrial and endocervical canal, and posterior vaginal extraperitoneal leakage (p). A complete mid-transverse vaginal septum was confirmed surgically. Sagittal T2-weighted fast spin echo (FSE) image sh"

@@ -3307,3 +3307,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262125fd6-098
 - Image rocov2-train-023135: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "Plate atelectasis/discoid atelectasis (arrow) is common following thoraco-abdominal surgery and administration of a general anesthetic"
+
+## rad1-261226212503b-006
+- Image rocov2-train-043071: Nangolo HT et al. (2014), CC BY, via PubMed Central (PMC4407935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4407935>. Published caption: "Chest CT Scan of showing lung masses (blue arrows) and multiple nodules consistent with metastatic lung disease from Hepatocellcarcinoma"
+
+## rad1-261226212503b-008
+- Image rocov2-train-057827: Xia T et al. (2014), CC BY, via PubMed Central (PMC4602428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602428>. Published caption: "A 17-year-old man presented with a history of cough for about 2 months. Enhanced CT scan shows that the anterior middle mediastinal tumor had mild-to-intermediate heterogeneous enhancement, and adjacent large vessels were encased and displaced (arrow)."
+
+## rad1-261226212503b-009
+- Image rocov2-train-029904: Vazquez-Colon CN et al. (2021), CC BY, via PubMed Central (PMC8235998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8235998>. Published caption: "CT image chest without contrast.Multiseptated large right pneumothorax (dotted arrow), septations not shown. Advanced findings of CF with bilateral bronchiectasis (solid arrows) and concomitant ground glass infection (curved arrow).CF, cystic fibrosis"
+
+## rad1-261226212503b-011
+- Image rocov2-train-027685: Sodhi P et al. (2020), CC BY, via PubMed Central (PMC7734701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7734701>. Published caption: "CTA of the chest demonstrating mild-to-moderate R pleural effusion (green arrow), small left pleural effusion (blue arrow), pulmonary vascular congestion consistent with pulmonary edema (yellow arrow), and enlarged heart with dilated LV. Obstructive lung disea"
+
+## rad1-261226212503b-016
+- Image rocov2-train-050002: Daccord C et al. (2016), CC BY, via PubMed Central (PMC4890320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4890320>. Published caption: "Typical high-resolution computed tomography (HRCT) pattern of usual interstitial pneumonia (UIP).The image shows subpleural and basal predominance of reticular opacities associated with traction bronchiectasis and honeycomb change (clustered cystic airspaces w"
+
+## rad1-261226212503b-017
+- Image rocov2-train-059341: Patel S et al. (2020), CC BY, via PubMed Central (PMC7431299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431299>. Published caption: "Chest radiograph revealing a massive herniation of intra-abdominal contents. Abdominal contents herniating (green outline) above the level of the diaphragm (yellow arrows) into the thorax are observed. The air-fluid level of the stomach (red arrow) is identifi"
+
+## rad1-261226212503b-018
+- Image rocov2-train-059762: Alaref A et al. (2021), CC BY, via PubMed Central (PMC8038870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038870>. Published caption: "Sagittal post-contrast T1 subtraction. There is an invasive ductal cancer in the upper outer quadrant of the right breast (green arrow) in an 80-year-old female appearing as an enhancing lesion with spiculated irregular margins."
+
+## rad1-261226212503b-028
+- Image rocov2-train-013583: Rogowitz E et al. (2013), CC BY, via PubMed Central (PMC3806362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806362>. Published caption: "Coronal CT scan image elucidates a mediastinal mass with extension into the right atrium (black arrow) with complete encasement and compression of the SVC. The tumor extends to the confluence of the IVC in the right atrium causing dilatation of the intraabdomi"
+
+## rad1-261226212503b-032
+- Image rocov2-train-035353: Lambe G et al. (2022), CC BY, via PubMed Central (PMC7988374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7988374>. Published caption: "Axial non-contrast CT shows a 9-mm nodule in the right lower lobe. Subsequent histopathology is consistent with an atypical carcinoid tumour"
+
+## rad1-261226212503b-033
+- Image rocov2-test-009706: Bin Waqar SH et al. (2022), CC BY, via PubMed Central (PMC8979575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8979575>. Published caption: "Computed Tomography (CT) of chest with contrast (axial view) showing 6.8x4.1x6.4 cm pleural mass (*) highlighted with blue dashes, with large pleural effusion causing compression atelectasis (red arrow) and mediastinal shift to left (black arrow)."
+
+## rad1-261226212503b-037
+- Image rocov2-valid-008496: Dubey R et al. (2022), CC BY, via PubMed Central (PMC9284477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284477>. Published caption: "Axial HRCT scan of a 52-year-old male revealed pneumothorax on the right side. A cavitary lesion with irregular margins and few internal septations was detected in the right middle lobe, indicating the likelihood of a fungal infection within the cavity. A cult"
+
+## rad1-261226212503b-038
+- Image rocov2-valid-007957: Del Grande F et al. (2022), CC BY, via PubMed Central (PMC8870800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870800>. Published caption: "A 72-year-old male patient with grade 2 costochondral junction chondrosarcoma. Contrast-enhanced axial chest CT shows a large (90 mm) soft tissue mass at the right costochondral junction with small calcifications, necrotic areas, mediastinal invasion and right"
+
+## rad1-261226212503b-045
+- Image rocov2-train-011616: Khaliq M et al. (2020), CC BY, via PubMed Central (PMC7444962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444962>. Published caption: "A COVID-19 RT-PCR-positive male patient with apprehensions and no respiratory symptoms. CT shows small irregular patches of ground-glass opacities in bilateral lower lung fields (boxes)CT: computed tomography; COVID-19: coronavirus disease 2019; RT-PCR: revers"
+
+## rad1-261226212503b-049
+- Image rocov2-train-004517: Basharkhah A et al. (2021), CC BY, via PubMed Central (PMC8005523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005523>. Published caption: "Tumor arising from the paravertebral dorsal portion of the left 7th rib with infiltration of the transverse process and vertebral body. This extent required en bloc resection of the ribs 6–8 and additional removal of the costovertebral joint and hemilaminectom"
+
+## rad1-261226212503b-055
+- Image rocov2-train-054473: Torres PPTES et al. (2018), CC BY, via PubMed Central (PMC6198837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198837>. Published caption: "Patient with fibrosing mediastinitis. Contrast-enhanced coronal tomography of the chest, with a mediastinal window setting and maximum intensity projection reconstruction, showing a right-sided subcarinal, hilar infiltrative lesion (arrow), obliterating the pu"
+
+## rad1-261226212503b-060
+- Image rocov2-train-005621: Lønborg J et al. (2013), CC BY, via PubMed Central (PMC3600993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600993>. Published caption: "A frontal chest x-ray showing changes consistent sarcoidosis. There is bilateral bulky hilar and paratracheal lymphadenopathy together with extensive, confluent reticulonodular opacities with a characteristic distribution in the mid and upper zones."
+
+## rad1-261226212503b-070
+- Image rocov2-valid-008314: Halim I et al. (2021), CC BY, via PubMed Central (PMC8549391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549391>. Published caption: "Computed tomography image (coronal view) showing a small lung abscess with air–fluid level (arrow) in the upper lobe of the right lung. Also, note the periarticular abscess around the right shoulder joint (arrowhead) that resulted from septic arthritis."
+
+## rad1-261226212503b-073
+- Image rocov2-train-031327: Santamaria F et al. (2013), CC BY, via PubMed Central (PMC3598347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598347>. Published caption: "High-resolution computed tomography of the lung, showing massive atelectasis of the left lung with signs of intraparenchymal air trapping."
+
+## rad1-261226212503b-075
+- Image rocov2-train-002192: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2938521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938521>. Published caption: "Coronal reformat computed tomographic image showing a defect in the left hemidiaphragm with the stomach containing the nasogastric tube within the defect (upward arrow), with the stomach being dilated superior to it inside the left hemithorax (downward arrow)"
+
+## rad1-261226212503b-081
+- Image rocov2-train-032987: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Chronic necrotizing (semi-invasive) aspergillosis. A 70-year-old female with long-standing asthma was treated with steroids. She was treated for pneumonia but still had rising CRP from 140 to 170mg/L. CT revealed a cavitary nodule in the right upper lobe with "
+
+## rad1-261226212503b-085
+- Image rocov2-train-008238: Brims F (2021), CC BY, via PubMed Central (PMC8391310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8391310>. Published caption: "Non-contrast enhanced computed tomography of the chest in a 79-year-old man involved in the mining of crocidolite demonstrating nodular thickening of the pleura in the right base. Image guided fine need aspiration confirmed the presence of epithelioid mesothel"
+
+## rad1-261226212503b-087
+- Image rocov2-valid-003813: Meloy P et al. (2022), CC BY, via PubMed Central (PMC9074839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9074839>. Published caption: "Portable chest radiograph indicating right perihilar, right lower lobe, and left lower lung airspace opacities (red arrows), consistent with multi-segment or viral pneumonia."
+
+## rad1-261226212503b-092
+- Image rocov2-train-022419: Bona D et al. (2017), CC BY, via PubMed Central (PMC5715490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5715490>. Published caption: "Chest x‐ray shows the presence of pneumopericardium and a thin right subphrenic sickle air without evidence of pneumothorax."
+
+## rad1-261226212503b-094
+- Image rocov2-train-042237: Gosein M et al. (2020), CC BY, via PubMed Central (PMC7864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7864691>. Published caption: "Axial CT chest (pulmonary window) of an 80-year-old man with known advanced prostate cancer demonstrating several pulmonary metastases with a predominantly nodular pattern; largest nodule indicated on the left side (arrow)."
+
+## rad1-261226212503b-095
+- Image rocov2-train-020378: Sarwani A et al. (2021), CC BY, via PubMed Central (PMC8350906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350906>. Published caption: "Chest x-ray of case 2 showing bilateral infiltrates consistent with COVID-19 pneumonia."
+
+## rad1-261226212503b-096
+- Image rocov2-train-023563: Lo SM et al. (2021), CC BY, via PubMed Central (PMC7883475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883475>. Published caption: "Chest radiograph showed left pneumothorax without trachea deviation."
+
+## rad1-261226212503b-097
+- Image rocov2-train-045591: Kumar R et al. (2020), CC BY, via PubMed Central (PMC7465735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465735>. Published caption: "Post-contrast axial images of the CT abdomen and pelvis study at the level of the lung bases (lung window) demonstrating bilateral, peripheral areas of consolidation and ground glass opacities, as well as parenchymal bands. Findings are consistent with Covid-1"
