@@ -406,3 +406,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-092
 - Image rocov2-train-018784: van de Glind GJ et al. (2010), CC BY, via PubMed Central (PMC2909732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909732>. Published caption: "Ultrasound of the heart showing a round left intra-atrial tumour mass, compromising almost the whole left atrium."
+
+## rad1-26122616126cf-003
+- Image rocov2-train-038255: Bhogal S et al. (2018), CC BY, via PubMed Central (PMC6037334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037334>. Published caption: "Computed tomography showing aortic dissection with arrows pointing towards the intimal tear in the aortic arch separating the true lumen (T) from the false lumen (F)."
+
+## rad1-26122616126cf-023
+- Image rocov2-test-001475: Al-Shammari AA et al. (2022), CC BY, via PubMed Central (PMC9343630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9343630>. Published caption: "Chest x-ray showing cardiomegaly with a prominent atrium."
+
+## rad1-26122616126cf-036
+- Image rocov2-train-056916: Mahé G et al. (2015), CC BY, via PubMed Central (PMC4671337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4671337>. Published caption: "Results of computerized-tomodensitometric angiography: occlusion of the right internal iliac artery. Arrow, occlusion of the right internal iliac artery."
+
+## rad1-26122616126cf-038
+- Image rocov2-test-007581: Almajed MR et al. (2022), CC BY, via PubMed Central (PMC9366026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366026>. Published caption: "CT scan of the chest in coronal view demonstrates a large pericardial effusion (red arrow) and bilateral pleural effusions (blue arrows)."
+
+## rad1-26122616126cf-043
+- Image rocov2-train-042864: Selim M et al. (2020), CC BY, via PubMed Central (PMC7586417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7586417>. Published caption: "Splenic artery angiogram revealing two splenic artery aneurysms"
+
+## rad1-26122616126cf-045
+- Image rocov2-train-051650: Tse G et al. (2015), CC BY, via PubMed Central (PMC6159128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159128>. Published caption: "Four-chamber late gadolinium enhancement imaging confirming the left ventricular aneurysm and the apical transmural myocardial fibrosis."
+
+## rad1-26122616126cf-054
+- Image rocov2-train-016292: Krasnici S et al. (2013), CC BY, via PubMed Central (PMC3717289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3717289>. Published caption: "Polytrauma CT scan. Extravasation of contrast agent in left subclavian artery indicating rupture."
+
+## rad1-26122616126cf-055
+- Image rocov2-test-008328: Ghumman GM et al. (2022), CC BY, via PubMed Central (PMC8920814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920814>. Published caption: "Left anterior oblique (LAO) view of angiography with cranial (CRA) angulation showing proximal stenosis of LAD (black arrow)"
+
+## rad1-26122616126cf-063
+- Image rocov2-train-029858: Tin S et al. (2021), CC BY, via PubMed Central (PMC8448168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8448168>. Published caption: "Left ventricular angiogram demonstrating the left ventricle (LV) ballooning (Takotsubo cardiomyopathy or apical ballooning syndrome)"
+
+## rad1-26122616126cf-067
+- Image rocov2-train-049917: Alipourparsa S et al. (2014), CC BY, via PubMed Central (PMC4124836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124836>. Published caption: "Selective pulmonary angiography revealed proximal occlusion of right pulmonary."
+
+## rad1-26122616126cf-072
+- Image rocov2-valid-006417: Rabiee P et al. (2022), CC BY, via PubMed Central (PMC9050997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9050997>. Published caption: "Chest X-ray showing pulmonary artery dilation, right ventricular enlargement and scoliosis"
+
+## rad1-26122616126cf-075
+- Image rocov2-train-040741: Harmon TS et al. (2018), CC BY, via PubMed Central (PMC6279009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279009>. Published caption: "Significant Venous Outflow Thrombosis.The yellow arrows show thrombosis throughout the venous outflow."
+
+## rad1-26122616126cf-088
+- Image rocov2-train-006543: Elzanaty A et al. (2019), CC BY, via PubMed Central (PMC6783213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6783213>. Published caption: "CT chest scan, coronal view, showing aortic dissection"
+
+## rad1-26122616126cf-094
+- Image rocov2-train-049918: Song S et al. (2017), CC BY, via PubMed Central (PMC5488311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5488311>. Published caption: "Two-dimensional transthoracic echocardiogram showing a large pericardial effusion in the apical view."
+
+## rad1-26122616126cf-096
+- Image rocov2-test-001154: Khan B et al. (2021), CC BY, via PubMed Central (PMC9107882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107882>. Published caption: "Coronary Angiography Right Anterior Oblique caudal view shows significant occlusion of ostial LAD artery."

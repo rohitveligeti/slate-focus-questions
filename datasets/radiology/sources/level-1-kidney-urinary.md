@@ -208,3 +208,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-091
 - Image rocov2-train-024254: Riaz K et al. (2013), CC BY, via PubMed Central (PMC3639687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639687>. Published caption: "Computed tomography of abdomen (coronal view) showing right kidney mid pole mass turned out as renal cell carcinoma upon radical nephrectomy."
+
+## rad1-26122616126cf-006
+- Image rocov2-valid-005547: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9053367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9053367>. Published caption: "An IVU shows a right-sided complete double collecting system with ectopic insertion of the right upper moiety (black arrows). IVU: intravenous urogram."
+
+## rad1-26122616126cf-007
+- Image rocov2-train-059345: Malone J et al. (2021), CC BY, via PubMed Central (PMC8373179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8373179>. Published caption: "Coronal computed tomography image showing calculus filling entirety of right renal pelvis (arrows)."
+
+## rad1-26122616126cf-014
+- Image rocov2-train-024362: Rossi M et al. (2014), CC BY, via PubMed Central (PMC4070645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4070645>. Published caption: "Digital subtraction angiography. Selective left renal injection through a transbrachial multipurpose 5-Fr catheter, with rapid injection of a wide-necked aneurysm originating from an upper-pole anterior segmental artery."
+
+## rad1-26122616126cf-025
+- Image rocov2-train-012083: Lee JSZ et al. (2021), CC BY, via PubMed Central (PMC8286918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286918>. Published caption: "Arterial phase CT image of a pseudoaneurysm (white arrow) post-laparoscopic partial nephrectomy of the lower pole of the left kidney"
+
+## rad1-26122616126cf-056
+- Image rocov2-train-020135: Parekh JD et al. (2018), CC BY, via PubMed Central (PMC6003794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003794>. Published caption: "Coronal CT image showing thickened left ureter (white arrow) and moderate hydronephrosis of the left kidney (red arrow)CT: computed tomography"
+
+## rad1-26122616126cf-058
+- Image rocov2-train-035372: Krishnamoorthy S et al. (2010), CC BY, via PubMed Central (PMC2878421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878421>. Published caption: "Renal angiogram confirming the ruptured artery"
+
+## rad1-26122616126cf-071
+- Image rocov2-train-011715: El Ghoneimy MN et al. (2009), CC BY, via PubMed Central (PMC2785831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2785831>. Published caption: "KUB showing stones in a horseshoe kidney with stones extending in the isthmus."
+
+## rad1-26122616126cf-082
+- Image rocov2-train-009136: Cobley J et al. (2018), CC BY, via PubMed Central (PMC5937608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937608>. Published caption: "Contrast enhanced CT scan of renal tract, in coronal plane showing appearance of matrix stone throughout the right kidney."

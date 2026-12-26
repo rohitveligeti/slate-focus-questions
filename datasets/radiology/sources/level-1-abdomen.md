@@ -424,3 +424,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-093
 - Image rocov2-train-038150: Tajima H et al. (2015), CC BY, via PubMed Central (PMC4356297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356297>. Published caption: "Abdominal computed tomography image following previous hospital admission. A cystic tumor of 10 cm in diameter in the pancreatic tail (with calcification) and multiple liver tumors were detected."
+
+## rad1-26122616126cf-012
+- Image rocov2-valid-000005: Tsutsui M et al. (2021), CC BY, via PubMed Central (PMC8702344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702344>. Published caption: "A giant retroperitoneal tumor."
+
+## rad1-26122616126cf-026
+- Image rocov2-train-024242: Colak T et al. (2013), CC BY, via PubMed Central (PMC3830857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3830857>. Published caption: "Abdominal CT scan revealed intra-abdominal mass—gossypiboma."
+
+## rad1-26122616126cf-028
+- Image rocov2-train-020522: Malham GM et al. (2012), CC BY, via PubMed Central (PMC3504397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504397>. Published caption: "Abdominal axial computed tomography (CT) showing intraperitoneal free air following unrecognized bowel perforation."
+
+## rad1-26122616126cf-032
+- Image rocov2-train-039076: Tomita N et al. (2021), CC BY, via PubMed Central (PMC8286959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286959>. Published caption: "Intra-abdominal desmoid tumor"
+
+## rad1-26122616126cf-033
+- Image rocov2-train-055285: Nakamura S et al. (2008), CC BY, via PubMed Central (PMC2478653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478653>. Published caption: "Abdominal computed tomography scan showing an inhomogenous soft tissue mass that is target- or sausage-shaped in an ileo-colonic intussusception caused by intestinal tuberculosis (Arrow)."
+
+## rad1-26122616126cf-039
+- Image rocov2-valid-002521: Bath H et al. (2022), CC BY, via PubMed Central (PMC9302551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302551>. Published caption: "MRI of the abdomen with contrast. Arrow is demonstrating pancreatitis."
+
+## rad1-26122616126cf-040
+- Image rocov2-train-021328: Schoellhammer HF et al. (2015), CC BY, via PubMed Central (PMC4404004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4404004>. Published caption: "On initial presentation the patient was found to have multiple hypodense hepatic metastases in segments 2 and 4A as well as segments 5-7 and the burden of disease was deemed not resectable."
+
+## rad1-26122616126cf-041
+- Image rocov2-train-020303: Chen YW et al. (2013), CC BY, via PubMed Central (PMC3794740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3794740>. Published caption: "Six similar-sized region of interest (ROI) areas (1 mm2) are shown for measuring the CT perfusion BF of target HCC (ROI 1–3) and the adjacent non-tumor liver parenchyma (ROI 4–6)."
+
+## rad1-26122616126cf-046
+- Image rocov2-train-058195: Yao J et al. (2013), CC BY, via PubMed Central (PMC3789049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789049>. Published caption: "CT scan of the abdomen revealing a large complex cystic and solid mass in the body and tail of the pancreas. CT, computed tomography."
+
+## rad1-26122616126cf-049
+- Image rocov2-train-004064: Warner B et al. (2016), CC BY, via PubMed Central (PMC5138485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5138485>. Published caption: "CT showing liver abscess formation within the liver."
+
+## rad1-26122616126cf-051
+- Image rocov2-train-054451: El Khoury M et al. (2017), CC BY, via PubMed Central (PMC5494411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494411>. Published caption: "CT scan of the abdomen, showing a calcified hydatid liver cyst, with a fistulous track extending to the thoracic skin level."
+
+## rad1-26122616126cf-065
+- Image rocov2-train-015485: Kishiki T et al. (2015), CC BY, via PubMed Central (PMC4515260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515260>. Published caption: "A gastrointestinal series with barium contrast showing dilated loops of the small bowel in the upper quadrant, delay of contrast, or the point of obstruction (arrow)."
+
+## rad1-26122616126cf-066
+- Image rocov2-train-056998: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Meckel's diverticulitis: Contrast-enhanced CT scan shows a dilated tubular structure (arrow), arising from the terminal ileum with surrounding inflammatory changes in the mesentery"
+
+## rad1-26122616126cf-068
+- Image rocov2-train-013752: Lokavarapu MJ et al. (2021), CC BY, via PubMed Central (PMC8515911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8515911>. Published caption: "CECT abdomen showing a huge mesenteric cyst extending into the right inguinal region CECT - contrast-enhanced computerized tomography"
+
+## rad1-26122616126cf-069
+- Image rocov2-train-026152: Singh P et al. (2020), CC BY, via PubMed Central (PMC7516696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7516696>. Published caption: "CTA abdomen on admission showing a large right hepatic subcapsular hematoma measuring 14 cm × 3.6 cm in size with active arterial extravasation."
+
+## rad1-26122616126cf-076
+- Image rocov2-train-008700: Liao CY et al. (2017), CC BY, via PubMed Central (PMC5554390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554390>. Published caption: "Abdominal computed tomography showed a huge, ruptured hepatocellular carcinoma with haemoperitoneum."
+
+## rad1-26122616126cf-077
+- Image rocov2-train-050765: Rubay D et al. (2019), CC BY, via PubMed Central (PMC6701889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701889>. Published caption: "CT scan of the abdomen and pelvis showing the Left Obturator Hernia (Coronal view)."
+
+## rad1-26122616126cf-079
+- Image rocov2-train-019525: Reis FR et al. (2015), CC BY, via PubMed Central (PMC4725400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725400>. Published caption: "CT angiography, arterial phase in cirrhotic patient, with portal thrombosis and rectal bleeding caused by rectal and sigmoid varices (arrow)."
+
+## rad1-26122616126cf-081
+- Image rocov2-train-052667: Rosat A et al. (2016), CC BY, via PubMed Central (PMC5267917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267917>. Published caption: "Expansive mesenteric hematoma"
+
+## rad1-26122616126cf-083
+- Image rocov2-train-042325: Ahmed K et al. (2014), CC BY, via PubMed Central (PMC3971513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971513>. Published caption: "Preoperative CT scan demonstrating incarcerated femoral hernia containing a perforated appendix."
+
+## rad1-26122616126cf-085
+- Image rocov2-train-054934: de Jong DM et al. (2020), CC BY, via PubMed Central (PMC7730134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7730134>. Published caption: "CT of the abdomen showing compression of the bile duct by the pancreatic stone."
+
+## rad1-26122616126cf-086
+- Image rocov2-valid-001117: Campbell C et al. (2022), CC BY, via PubMed Central (PMC9479624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9479624>. Published caption: "CT scan of abdomen showing a distended gastric pouch (yellow asterisk) secondary to gastric outlet obstruction."
+
+## rad1-26122616126cf-091
+- Image rocov2-train-051428: Coufal NG et al. (2011), CC BY, via PubMed Central (PMC3114431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114431>. Published caption: "CT at initial presentation indicating intussusception of a short segment of small bowel."
+
+## rad1-26122616126cf-092
+- Image rocov2-train-008529: Bédat B et al. (2017), CC BY, via PubMed Central (PMC5260084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5260084>. Published caption: "Arterial phase contrast CT showing an acute pancreatitis with edema around the pancreas (red arrows)"
+
+## rad1-26122616126cf-097
+- Image rocov2-train-034699: Keese D et al. (2019), CC BY, via PubMed Central (PMC6606722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6606722>. Published caption: "Sonography in the transverse plane of the right lower abdominal quadrant revealed the typical “target sign” of intussusception with a diameter of 27 mm, focal bowel wall thickening and fluid between the two bowel walls."

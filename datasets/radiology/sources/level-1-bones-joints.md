@@ -205,3 +205,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-081
 - Image rocov2-train-021349: Ergül Y et al. (2011), CC BY, via PubMed Central (PMC3101766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101766>. Published caption: "X-ray examination shows necrosis, osteomyelitis, and abscess formation in the left caput femoris"
+
+## rad1-26122616126cf-009
+- Image rocov2-test-005575: Ghabban KM et al. (2022), CC BY, via PubMed Central (PMC9249996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249996>. Published caption: "Axial CT scan of right knee showing fracture of patella at lateral border (arrow) with depression of auricular surface (asterisk)."
+
+## rad1-26122616126cf-010
+- Image rocov2-train-037987: Murphy JD et al. (2021), CC BY, via PubMed Central (PMC8487633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487633>. Published caption: "Axial view of preoperative CT scan of the right shoulder demonstrating a four-part proximal humerus (PH) posterior fracture-dislocation."
+
+## rad1-26122616126cf-016
+- Image rocov2-train-010256: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Lateral meniscus cyst.Coronal FS T2-WI showing a horizontal lateral meniscus tear (white arrowhead) with extension to a small lateral meniscal cyst (black arrow)."
+
+## rad1-26122616126cf-018
+- Image rocov2-train-006867: Deviandri R et al. (2021), CC BY, via PubMed Central (PMC7937821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937821>. Published caption: "Pre operative X ray. AC joint dislocation Rockwood type V."
+
+## rad1-26122616126cf-050
+- Image rocov2-train-033705: Tung TS (2016), CC BY, via PubMed Central (PMC4997074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4997074>. Published caption: "CT scan at the level of the left 4th toe illustrating fracture malunion and dorsal dislocation at the MTP joint."
+
+## rad1-26122616126cf-060
+- Image rocov2-train-008945: Hernigou P et al. (2020), CC BY, via PubMed Central (PMC7670135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670135>. Published caption: "Area of high‐intensity signal on T2‐weighted images of osteonecrosis (arrow) on MRI."
+
+## rad1-26122616126cf-061
+- Image rocov2-train-055545: Nehme AH et al. (2017), CC BY, via PubMed Central (PMC5723947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723947>. Published caption: "Displaced right acetabular fracture dislocation with anterior column fracture associated with a central migration of the right femoral head."
+
+## rad1-26122616126cf-064
+- Image rocov2-train-043844: Ioannou M et al. (2009), CC BY, via PubMed Central (PMC2769434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769434>. Published caption: "Preoperative T1-weighted MR image demonstrates a multinodular tumor of the posterior tibial nerve."

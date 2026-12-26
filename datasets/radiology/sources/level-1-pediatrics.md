@@ -55,3 +55,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-095
 - Image rocov2-train-027085: Saeki I et al. (2017), CC BY, via PubMed Central (PMC5366199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366199>. Published caption: "The upper gastrointestinal contrast study finding (supine position). The proximal duodenum was markedly dilated, which suggested duodenal obstruction."
+
+## rad1-26122616126cf-031
+- Image rocov2-train-032286: Lien R et al. (2017), CC BY, via PubMed Central (PMC5594067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5594067>. Published caption: "At 1 day of age, congenital pyloric atresia and narrow thymus shadow in her middle mediastinum were noted on a plain X-ray."
+
+## rad1-26122616126cf-098
+- Image rocov2-train-018456: Ullah I et al. (2021), CC BY, via PubMed Central (PMC7920235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920235>. Published caption: "Chest X-ray before pleural tap showing massive right-sided pleural effusion"

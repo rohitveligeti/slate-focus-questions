@@ -214,3 +214,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-096
 - Image rocov2-train-039380: Duclos C et al. (2016), CC BY, via PubMed Central (PMC5039911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5039911>. Published caption: "CT scan at admission. Initial CT scan taken at admission, showing right temporal parenchymal hematoma, diffuse subarachnoid haemorrhage in the left hemisphere, and diffuse axonal injury"
+
+## rad1-26122616126cf-001
+- Image rocov2-train-025600: de Oliveira MF et al. (2013), CC BY, via PubMed Central (PMC5619520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619520>. Published caption: "23 year-old subject with massive brain calcinosis, but only with mild symptoms, suggesting a high level of resilience for brain calcinosis."
+
+## rad1-26122616126cf-019
+- Image rocov2-train-041805: Ferro JM et al. (2021), CC BY, via PubMed Central (PMC8357668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357668>. Published caption: "Acute stroke in a patient with paroxysmal nocturnal hemoglobinuria, showing an right hemispheric acute and a left frontal chronic infarct on MR DWI sequence"
+
+## rad1-26122616126cf-021
+- Image rocov2-train-039703: Lo Bianco M et al. (2020), CC BY, via PubMed Central (PMC7408450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7408450>. Published caption: "Retrocerebellar cystic ectasia in axial T2 weighted section."
+
+## rad1-26122616126cf-027
+- Image rocov2-valid-007221: Bazer DA et al. (2022), CC BY, via PubMed Central (PMC9402360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9402360>. Published caption: "MRI diffusion weighted imaging with acute infarcts in the splenium of the corpus callosum and the posterior superior frontal lobe."
+
+## rad1-26122616126cf-029
+- Image rocov2-train-034175: Rasmussen M et al. (2014), CC BY, via PubMed Central (PMC3914360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914360>. Published caption: "CT scan demonstrating the fronto-temporal subdural haematoma over the left hemisphere."
+
+## rad1-26122616126cf-030
+- Image rocov2-test-007754: Ito S et al. (2022), CC BY, via PubMed Central (PMC9169283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9169283>. Published caption: "Computed Tomography scan of the patient at admission. Computed Tomography showing subarachnoid hemorrhage"
+
+## rad1-26122616126cf-044
+- Image rocov2-test-008813: Sidow NO et al. (2022), CC BY, via PubMed Central (PMC9289422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289422>. Published caption: "Head CT shows 3 cm diameter hyperdense parenchymal hematoma in the rightperiventriculary and basalganglia. And bifrontal periventricular diffuse hypodensity suggestive of chronic ischemiacchanges"
+
+## rad1-26122616126cf-048
+- Image rocov2-train-032478: Spallone A et al. (2020), CC BY, via PubMed Central (PMC7403940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7403940>. Published caption: "Multiple racemose cysts within the third and fourth ventricles (white arrows)."
+
+## rad1-26122616126cf-073
+- Image rocov2-train-018637: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Craniopharyngioma. Non-contrast-enhanced CT scan showing calcifications (arrows) within the lesion, which constitute an important finding for diagnostic imaging."
+
+## rad1-26122616126cf-090
+- Image rocov2-train-023753: Hermstad E et al. (2010), CC BY, via PubMed Central (PMC2823146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823146>. Published caption: "CT image of patients skull fractures and fragmentation with acute intracerebral hemorrhage and midline shift"

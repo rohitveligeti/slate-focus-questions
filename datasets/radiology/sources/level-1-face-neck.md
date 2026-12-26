@@ -157,3 +157,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-052
 - Image rocov2-train-026995: Feller L et al. (2009), CC BY, via PubMed Central (PMC2649913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649913>. Published caption: "Sagittal CT cut showing the extensive destruction of the left maxilla, and the left paranasal tissues. The left orbit is filled with tumorous tissue."
+
+## rad1-26122616126cf-022
+- Image rocov2-test-008711: Warda F et al. (2022), CC BY, via PubMed Central (PMC8794687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794687>. Published caption: "Enhanced coronal computed tomography image demonstrating severe narrowing of the trachea (white asterisk) by bilateral thyroid lobe tumor (red asterisks)."
+
+## rad1-26122616126cf-037
+- Image rocov2-train-029343: Al-Zaher NN et al. (2011), CC BY, via PubMed Central (PMC3058089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3058089>. Published caption: "An axial CT-scan image confirming the presence of a solid mass lesion (acinic cell carcinoma) within the right parotid gland."
+
+## rad1-26122616126cf-078
+- Image rocov2-train-041942: Bendiouri R et al. (2021), CC BY, via PubMed Central (PMC8176300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176300>. Published caption: "Sagittal CECT scan showing a jugular vein thrombosis (arrow head) penetrated by a metal density foreign body (white arrow)."
+
+## rad1-26122616126cf-080
+- Image rocov2-train-033069: Venkitaraman R et al. (2007), CC BY, via PubMed Central (PMC2186337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2186337>. Published caption: "Computerised Tomograph of the orbit showing the lacrimal sac tumour with contrast enhancement."

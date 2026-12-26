@@ -91,3 +91,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-076
 - Image rocov2-train-058200: Goldfine C et al. (2018), CC BY, via PubMed Central (PMC5965116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965116>. Published caption: "Magnetic resonance imaging (T2 weighted) in sagittal view demonstrating spontaneous spinal epidural hematoma from the foramen magnum to cervical spine level 7 as indicated by the arrow."
+
+## rad1-26122616126cf-017
+- Image rocov2-test-004442: Kvaščevičius L et al. (2022), CC BY, via PubMed Central (PMC9427069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427069>. Published caption: "CT of the pelvis (axial view). The arrows indicate the intrasacral tumor obturating the spinal canal and sacral foramina.CT, computed tomography"
+
+## rad1-26122616126cf-035
+- Image rocov2-train-049715: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging with Contrast of the Lumbar SpineAxial image of the lumbar spine revealing multiple abscesses (see arrows) in the psoas muscles with prevertebral inflammation"

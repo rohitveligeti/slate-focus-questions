@@ -367,3 +367,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-097
 - Image rocov2-train-005957: Mansour W et al. (2017), CC BY, via PubMed Central (PMC5558638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558638>. Published caption: "Chest US prior to thoracentesis demonstrating anechoic pleural fluid (B). A = collapsed lung parenchyma; C = liver."
+
+## rad1-26122616126cf-002
+- Image rocov2-train-001664: Jiang AG et al. (2013), CC BY, via PubMed Central (PMC3671823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671823>. Published caption: "Enhanced chest computed tomography (CT) scan revealing filling defects in the right main pulmonary artery and left lower pulmonary artery branch, as well as bilateral pleural effusion."
+
+## rad1-26122616126cf-004
+- Image rocov2-train-025316: Kohutek F et al. (2016), CC BY, via PubMed Central (PMC5102718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5102718>. Published caption: "CT-guided needle biopsy of pulmonary metastasis of splenic angiosarcoma (20 G Trucut needle)."
+
+## rad1-26122616126cf-005
+- Image rocov2-train-048840: Sharma M et al. (2020), CC BY, via PubMed Central (PMC7828748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7828748>. Published caption: "Computed tomography chest showing pneumomediastinum (blue arrow), subcutaneous emphysema (red arrow), and diffuse bilateral airspace disease (green arrow)"
+
+## rad1-26122616126cf-008
+- Image rocov2-valid-002918: Shaikh N et al. (2021), CC BY, via PubMed Central (PMC8529628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529628>. Published caption: "Computed tomography of the chest showing tension pneumomediastinum with pneumothorax"
+
+## rad1-26122616126cf-011
+- Image rocov2-train-030317: Al Mosa AFH et al. (2018), CC BY, via PubMed Central (PMC6106908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6106908>. Published caption: "Chest X-ray showing worsening of the pneumothorax despite presence of a chest tube."
+
+## rad1-26122616126cf-013
+- Image rocov2-train-020824: Yamakawa H et al. (2021), CC BY, via PubMed Central (PMC8432201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432201>. Published caption: "A case of RA-ILD in which the complication of nontuberculous mycobacterial pulmonary disease (Mycobacterium kansasii infection) developed. Chest computed tomography showed consolidation along with honeycombing."
+
+## rad1-26122616126cf-015
+- Image rocov2-train-019451: Ali MI et al. (2021), CC BY, via PubMed Central (PMC7917432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7917432>. Published caption: "CT scan showing solitary fibrous pleural tumor."
+
+## rad1-26122616126cf-020
+- Image rocov2-train-046604: Chloros D et al. (2009), CC BY, via PubMed Central (PMC2803888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803888>. Published caption: "Plain chest radiograph showing a large homogenous tumour-like opacity in the upper lung zone near the right hilum."
+
+## rad1-26122616126cf-024
+- Image rocov2-train-012733: Jin D et al. (2020), CC BY, via PubMed Central (PMC7598786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598786>. Published caption: "Enhanced CT showed malignant tumor in the middle and upper mediastinum on the left side."
+
+## rad1-26122616126cf-034
+- Image rocov2-train-021737: Taniguchi A et al. (2018), CC BY, via PubMed Central (PMC5986047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5986047>. Published caption: "Chest computed tomography shows bilateral pleural fluid and rib fracture."
+
+## rad1-26122616126cf-042
+- Image rocov2-train-005787: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "A small-bore feeding tube has been misplaced into the left lower lobe bronchus, causing left lower lobe consolidation (solid white arrow)"
+
+## rad1-26122616126cf-047
+- Image rocov2-train-016471: Minato T et al. (2016), CC BY, via PubMed Central (PMC4775781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775781>. Published caption: "Preoperative CT image of the chest. Multiple rib fractures and a right hemopneumothorax."
+
+## rad1-26122616126cf-052
+- Image rocov2-train-038466: Jing R et al. (2021), CC BY, via PubMed Central (PMC7804903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7804903>. Published caption: "CT chest with no contrast showing multifocal pneumonia"
+
+## rad1-26122616126cf-057
+- Image rocov2-train-023878: Kameda T et al. (2021), CC BY, via PubMed Central (PMC7803468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803468>. Published caption: "A lung ultrasound image of community-acquired pneumonia. A large lobar consolidation with irregular and serrated margins; the area of consolidation includes sonographic air bronchogram (arrows)"
+
+## rad1-26122616126cf-059
+- Image rocov2-train-015477: Miles SE et al. (2008), CC BY, via PubMed Central (PMC2553409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553409>. Published caption: "CT scan of the thorax demonstrating "folded lung" or Blesovsky's syndrome in association with diffuse pleural thickening."
+
+## rad1-26122616126cf-070
+- Image rocov2-train-044800: Pourmand A et al. (2013), CC BY, via PubMed Central (PMC3683440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3683440>. Published caption: "Tension pneumothorax. (a) Cervical emphysema."
+
+## rad1-26122616126cf-074
+- Image rocov2-valid-008614: Goemanne S et al. (2022), CC BY, via PubMed Central (PMC9612512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9612512>. Published caption: "Thoracic CT scan of case 1: bilateral pneumatoceles and necrotizing pneumonia."
+
+## rad1-26122616126cf-084
+- Image rocov2-test-009299: Pallangyo P et al. (2022), CC BY, via PubMed Central (PMC8830129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830129>. Published caption: "Chest x-ray (PA view) displaying consolidation on right middle to lower lung zones with areas showing bronchograms"
+
+## rad1-26122616126cf-087
+- Image rocov2-train-004756: Rodrigues C et al. (2021), CC BY, via PubMed Central (PMC7955781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7955781>. Published caption: "Chest radiography showing wide hernia of the hiatus May, 2020.The arrows show the stomach within the thoracic cavity."
+
+## rad1-26122616126cf-089
+- Image rocov2-train-033390: Goh RYH et al. (2019), CC BY, via PubMed Central (PMC6501262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6501262>. Published caption: "Computed tomography pulmonary angiogram revealed bilateral pulmonary emboli (green arrows)."
+
+## rad1-26122616126cf-093
+- Image rocov2-train-052387: Shuvy M et al. (2006), CC BY, via PubMed Central (PMC1397845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1397845>. Published caption: "Chest CT scan. Chest CT scan of the patient showing massive right side pleural effusion with atelctasis of the lung."
+
+## rad1-26122616126cf-095
+- Image rocov2-train-004350: Tenneti P et al. (2018), CC BY, via PubMed Central (PMC6034760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034760>. Published caption: "CT scan chest (May 2014)Relapsed Ewing's sarcoma in the lungs with multiple pulmonary nodules, the largest being 11.8 x 9.8 mm (arrow on right)CT: computed tomography"

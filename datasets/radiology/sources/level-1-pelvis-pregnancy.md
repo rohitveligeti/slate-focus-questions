@@ -52,3 +52,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261625c75-072
 - Image rocov2-train-029600: Syed S et al. (2021), CC BY, via PubMed Central (PMC8504196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504196>. Published caption: "Ultrasound pelvis showing left paraovarian cyst (blue arrow) and left ovary visualized separately (red arrow)."
+
+## rad1-26122616126cf-053
+- Image rocov2-train-021987: Monzen Y et al. (2013), CC BY, via PubMed Central (PMC3789496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789496>. Published caption: "T2-weighted MR imaging demonstrated a tumor originating from the left peripheral zone of the prostate (arrow)."
+
+## rad1-26122616126cf-062
+- Image rocov2-train-025033: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Leiomyoma of the broad ligament in a 30-year-old woman. Axial T2- weighted imaging showing a hypointense tumor (asterisk) demarked from both ovaries (arrows) and the uterus (triangle)."
