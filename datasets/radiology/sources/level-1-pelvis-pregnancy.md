@@ -91,3 +91,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-084
 - Image rocov2-train-015279: Handley KF et al. (2020), CC BY, via PubMed Central (PMC7755558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755558>. Published caption: "Sagittal pelvic magnetic resonance imaging demonstrating the cervical ectopic pregnancy with measurement of the gestational tissue mass (91 mm × 75 mm)."
+
+## rad1-2612261620373-017
+- Image rocov2-test-004405: Botros K et al. (2021), CC BY, via PubMed Central (PMC8547369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547369>. Published caption: "Right ovarian cyst with multiple septations"
+
+## rad1-2612261620373-080
+- Image rocov2-test-005426: Tanabe S et al. (2022), CC BY, via PubMed Central (PMC8765578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765578>. Published caption: "Computed tomography (CT) of the ovarian tumor. Abdominal computed tomography showing a 10-cm-large monoblastic ovarian tumor. Yellow arrows: ovarian tumor"

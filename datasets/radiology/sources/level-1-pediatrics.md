@@ -127,3 +127,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-080
 - Image rocov2-train-049662: Thakur A et al. (2009), CC BY, via PubMed Central (PMC2809459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2809459>. Published caption: "Distal cologram showing blind ending rectum with faecoloma"
+
+## rad1-2612261620373-074
+- Image rocov2-valid-008147: Hara T et al. (2021), CC BY, via PubMed Central (PMC8700714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700714>. Published caption: "Daughter cyst. The specific imaging features are exclusively observed in fetal ovarian cysts, but not in other intra-abdominal cyst diseases."

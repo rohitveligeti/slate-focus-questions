@@ -856,3 +856,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-095
 - Image rocov2-train-041104: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5161501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5161501>. Published caption: "Right lobe hepatocellular carcinoma pre-resection"
+
+## rad1-2612261620373-003
+- Image rocov2-train-059883: Bhansakarya R et al. (2020), CC BY, via PubMed Central (PMC7580398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580398>. Published caption: "CT scan of cystic abdominopelvic mass."
+
+## rad1-2612261620373-006
+- Image rocov2-train-054482: Shapey IM et al. (2012), CC BY, via PubMed Central (PMC3954306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954306>. Published caption: "Axial computed tomography showing free intraperitoneal air (A) in the upper abdomen, suggestive of gastrointestinal perforation"
+
+## rad1-2612261620373-015
+- Image rocov2-train-024859: Katakura Y et al. (2012), CC BY, via PubMed Central (PMC5051127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051127>. Published caption: "Abdominal CT revealed distal biliary obstruction, and a lesion approximately 3 cm diameter mass lesion located at the head of the pancreas at the first diagnosis (arrow)."
+
+## rad1-2612261620373-022
+- Image rocov2-train-041620: Al Armashi AR et al. (2021), CC BY, via PubMed Central (PMC8443236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8443236>. Published caption: "Repeated CT scan of the abdomen. CT scan of the abdomen with IV contrast demonstrated necrotizing hemorrhagic pancreatitis, progression of intraabdominal edema, and hemoperitoneum. CT: computed tomography"
+
+## rad1-2612261620373-033
+- Image rocov2-train-032499: Tsang CF (2021), CC BY, via PubMed Central (PMC8084435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8084435>. Published caption: "Coronal CT image demonstrates gallstones (blue arrow) (only one gallstone shown on this image) in a loop of small bowel in the right lower quadrant."
+
+## rad1-2612261620373-039
+- Image rocov2-test-004087: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Axial CT non-contrast gallstone within the lumen of the duodenum (white arrow)."
+
+## rad1-2612261620373-041
+- Image rocov2-train-029944: Hupfeld L et al. (2014), CC BY, via PubMed Central (PMC4065711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065711>. Published caption: "CT scan of perforated diverticulitis with diverticula (thin arrows) and free abdominal air (thick arrows)."
+
+## rad1-2612261620373-042
+- Image rocov2-valid-008402: Yogo K et al. (2022), CC BY, via PubMed Central (PMC9086021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9086021>. Published caption: "Contrast-enhanced computed tomography revealed that the small intestine (arrow), which had an edematous wall with poor contrast enhancement, had invaginated into the remnant stomach"
+
+## rad1-2612261620373-044
+- Image rocov2-valid-005749: Idrissi A et al. (2022), CC BY, via PubMed Central (PMC9123389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123389>. Published caption: "CT scan showing the paraesophageal hernia recurrence.Coronal scan showing the intrathoracic hernial sac (red arrow)."
+
+## rad1-2612261620373-047
+- Image rocov2-valid-003954: Prien C et al. (2022), CC BY, via PubMed Central (PMC9020807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020807>. Published caption: "CT demonstrating a giant colonic lipoma with intussusception of the ascending colon (black arrow)"
+
+## rad1-2612261620373-050
+- Image rocov2-test-003868: Talwar D et al. (2022), CC BY, via PubMed Central (PMC8846408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846408>. Published caption: "Contrast-enhanced computed tomography of the abdomen showing thrombosis of the main portal vein"
+
+## rad1-2612261620373-051
+- Image rocov2-valid-009371: Shah Z et al. (2022), CC BY, via PubMed Central (PMC9205448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205448>. Published caption: "Moderate-sized intraperitoneal hematoma in the right hemiabdomen, between the duodenal C-loop and the transverse colon hepatic flexure, measuring 92 x 78 x 89 mm"
+
+## rad1-2612261620373-052
+- Image rocov2-valid-003614: Gaskin DA et al. (2022), CC BY, via PubMed Central (PMC8847009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847009>. Published caption: "Coronal view of abdominal CT scan showing colorectal intussusception."
+
+## rad1-2612261620373-056
+- Image rocov2-test-002544: Aldosari DM et al. (2022), CC BY, via PubMed Central (PMC8830589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830589>. Published caption: "Axial CT image showing the presence of right-sided inguinal hernia (arrow).CT, computed tomography"
+
+## rad1-2612261620373-065
+- Image rocov2-train-000663: Iwashita Y et al. (2005), CC BY, via PubMed Central (PMC3016475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016475>. Published caption: "Computed tomographic scan shows a metastatic liver tumour (arrow)"
+
+## rad1-2612261620373-066
+- Image rocov2-test-004998: Mahamid A et al. (2022), CC BY, via PubMed Central (PMC8950596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8950596>. Published caption: "CT scan with incisional hernia in the right abdominal horizontal incision."
+
+## rad1-2612261620373-068
+- Image rocov2-train-024595: Buechter M et al. (2017), CC BY, via PubMed Central (PMC5352972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5352972>. Published caption: "ERC of a patient with IgG4-associated autoimmune cholangitis showing intra- (black arrows) and extrahepatic strictures (white arrow) of the biliary tract (mixed type)."
+
+## rad1-2612261620373-078
+- Image rocov2-valid-008316: Kutty SA et al. (2022), CC BY, via PubMed Central (PMC9481208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481208>. Published caption: "Contrast-enhanced CT scan showing a heterogeneously enhancing mass lesion involving the head of the pancreas (arrow) and the second part of the duodenum (D2) with cystic spaces (triangle)"
+
+## rad1-2612261620373-085
+- Image rocov2-train-017240: Plahuta I et al. (2019), CC BY, via PubMed Central (PMC6452480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6452480>. Published caption: "A CT scan in 2016 showed a tumor‐altered left part of the liver (white arrows), with an 8‐cm‐diameter HCC. Note the massive hemoperitoneum (black triangle). CT, computed tomography; HCC, hepatocellular carcinoma"
+
+## rad1-2612261620373-098
+- Image rocov2-train-051436: Saka R et al. (2015), CC BY, via PubMed Central (PMC4508281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508281>. Published caption: "Abdominal CT at previous clinic. This CT was performed 5 weeks before he admitted to our hospital. Retrospectively, intussusception could be pointed out (arrow)."

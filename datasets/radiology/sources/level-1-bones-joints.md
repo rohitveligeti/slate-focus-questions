@@ -454,3 +454,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-094
 - Image rocov2-train-005450: Marchie A et al. (2009), CC BY, via PubMed Central (PMC2907003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907003>. Published caption: "Radiograph of the shoulder showing type III dislocation of the acromioclavicular joint"
+
+## rad1-2612261620373-004
+- Image rocov2-train-059407: Mencia MM et al. (2021), CC BY, via PubMed Central (PMC8289400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289400>. Published caption: "Radiograph of the pelvis with the external fixator applied. The blue arrow shows the transverse acetabular fracture extending into the sacroiliac joint, and the red arrow shows the widening of the pubic symphysis)."
+
+## rad1-2612261620373-005
+- Image rocov2-train-034390: Persiani P et al. (2017), CC BY, via PubMed Central (PMC5440129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5440129>. Published caption: "Fracture/avulsion of olecranon apophysis (Mayo III) in a female patient (14 years old)."
+
+## rad1-2612261620373-008
+- Image rocov2-train-004754: Nasser K et al. (2021), CC BY, via PubMed Central (PMC7872601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872601>. Published caption: "Chest computed tomography showing a displaced sternal fracture (arrow)."
+
+## rad1-2612261620373-016
+- Image rocov2-train-042236: Gosein M et al. (2020), CC BY, via PubMed Central (PMC7864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7864691>. Published caption: "Axial post contrast CT of the pelvis shows a lytic left iliac wing metastatic deposit (arrow) in an 84-year-old man with long-standing bone metastases in castration-resistant metastatic prostate carcinoma."
+
+## rad1-2612261620373-027
+- Image rocov2-train-044073: Bukhari S et al. (2020), CC BY, via PubMed Central (PMC7725568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725568>. Published caption: "X-ray of the shoulder showing spiral fracture of proximal diaphysis of the humerus with displacement and angulation of the distal fractured bone."
+
+## rad1-2612261620373-049
+- Image rocov2-train-017512: Sood A et al. (2009), CC BY, via PubMed Central (PMC2637257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2637257>. Published caption: "Anterioposterior radiograph of the pelvis showing bilateral completely displaced intracapsular fractures of the neck of femur."
+
+## rad1-2612261620373-070
+- Image rocov2-train-010370: Heng K (2016), CC BY, via PubMed Central (PMC4785174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4785174>. Published caption: "CT thorax coronal view. CT thorax showing comminuted fracture of the left scapula body and left chest wall soft tissue swelling"
+
+## rad1-2612261620373-077
+- Image rocov2-valid-006779: Cibura C et al. (2022), CC BY, via PubMed Central (PMC9043154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043154>. Published caption: "81-Year-old male (ID 7) preoperative anterior–posterior view with a both column acetabular fracture"
+
+## rad1-2612261620373-086
+- Image rocov2-train-057855: Shimada N et al. (2018), CC BY, via PubMed Central (PMC6029437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029437>. Published caption: "Case 1: radiograph demonstrates a type 2 coronoid fracture."
+
+## rad1-2612261620373-087
+- Image rocov2-train-051161: Tagomori H et al. (2018), CC BY, via PubMed Central (PMC5949174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5949174>. Published caption: "Preoperative radiograph showing osteoarthritis secondary to developmental dysplasia of the hips."

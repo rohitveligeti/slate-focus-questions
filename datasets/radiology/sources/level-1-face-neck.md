@@ -292,3 +292,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-056
 - Image rocov2-train-002971: DeCroos FC et al. (2011), CC BY, via PubMed Central (PMC3168817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168817>. Published caption: "Repeat axial CT scan (hospital day 4) shows a right inferior orbital abscess"
+
+## rad1-2612261620373-002
+- Image rocov2-train-026998: Feller L et al. (2009), CC BY, via PubMed Central (PMC2649913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649913>. Published caption: "Axial CT cut showing the extent of the heterogeneous tumour."
+
+## rad1-2612261620373-009
+- Image rocov2-train-052602: Gupta S et al. (2021), CC BY, via PubMed Central (PMC8475738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475738>. Published caption: "Coronal CT of sinuses confirms the presence of an ectopic nasal tooth (*), extending from the incisive canal (red arrow) into the nasal cavity."
+
+## rad1-2612261620373-058
+- Image rocov2-train-005279: Butterfield M et al. (2015), CC BY, via PubMed Central (PMC4380385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380385>. Published caption: "Hypointense retropharyngeal abscess tracking inferiorly into the mediastinum (arrows)."
+
+## rad1-2612261620373-064
+- Image rocov2-train-052515: Yenigun A et al. (2017), CC BY, via PubMed Central (PMC5735683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5735683>. Published caption: "Magnetic resonance image (T-2) of angiofibroma localized in the sphenoid sinus."
+
+## rad1-2612261620373-067
+- Image rocov2-test-006901: Bhat SV et al. (2022), CC BY, via PubMed Central (PMC9440992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440992>. Published caption: "OPG revealing a left condylar neck fracture. OPG: OrthopantomogramThe arrow shows the left condylar neck fracture"

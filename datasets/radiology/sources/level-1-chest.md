@@ -808,3 +808,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-099
 - Image rocov2-valid-003572: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8873461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873461>. Published caption: "CT of the chest, abdomen and pelvis showing bilateral pleural effusions"
+
+## rad1-2612261620373-007
+- Image rocov2-valid-007335: Smith C et al. (2022), CC BY, via PubMed Central (PMC9356666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356666>. Published caption: "Large left pneumothorax with complete left lung collapse"
+
+## rad1-2612261620373-011
+- Image rocov2-train-010094: Baddouh N et al. (2018), CC BY, via PubMed Central (PMC6120337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6120337>. Published caption: "Anteroposterior chest X-ray showing a foreign body in the upper thoracic esophagus."
+
+## rad1-2612261620373-012
+- Image rocov2-train-057887: Minematsu N et al. (2010), CC BY, via PubMed Central (PMC2892490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892490>. Published caption: "Computed tomography showed a large tumor behind the ascending aorta and pulmonary artery and compressing the right and left atria."
+
+## rad1-2612261620373-023
+- Image rocov2-test-007098: Yunus Shah M et al. (2022), CC BY, via PubMed Central (PMC9374115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9374115>. Published caption: "X-ray of the chest and abdomen showing herniation of bowel loops into the left side of the chest with the collapsed left lung."
+
+## rad1-2612261620373-026
+- Image rocov2-train-004799: Burel J et al. (2021), CC BY, via PubMed Central (PMC8360261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8360261>. Published caption: "Parietal dehiscence. Left upper lobe parenchyma herniation (black arrow)"
+
+## rad1-2612261620373-028
+- Image rocov2-train-044705: Fukai R et al. (2017), CC BY, via PubMed Central (PMC5494395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494395>. Published caption: "Computed tomography showed a large, well‐circumscribed mass with pleural effusions."
+
+## rad1-2612261620373-036
+- Image rocov2-train-040862: Hurst JR (2018), CC BY, via PubMed Central (PMC6024675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6024675>. Published caption: "Right lower lobe consolidation in a patient with known chronic obstructive pulmonary disease (COPD): pneumonia or exacerbation?"
+
+## rad1-2612261620373-038
+- Image rocov2-valid-006081: Alharbi HH et al. (2022), CC BY, via PubMed Central (PMC9356543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356543>. Published caption: "Computed tomography of the chest with contrast. Anterior segment of left lower lung lobe consolidation (red arrow) with central necrosis and  formation of multilocular cystic cavitation(blue arrow)."
+
+## rad1-2612261620373-040
+- Image rocov2-valid-000204: Arya V et al. (2022), CC BY, via PubMed Central (PMC9012569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012569>. Published caption: "Chest CT showing left upper lobe collapse consolidation along with cavitation."
+
+## rad1-2612261620373-053
+- Image rocov2-train-022663: Nagao A et al. (2021), CC BY, via PubMed Central (PMC7859131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7859131>. Published caption: "Left breast cancer. Contrast-enhanced computed tomography showing the tumor projecting to the skin, approximately 9.3 cm in diameter"
+
+## rad1-2612261620373-054
+- Image rocov2-train-021739: Das G et al. (2012), CC BY, via PubMed Central (PMC3420480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420480>. Published caption: "Pleural effusion while being on carbimazole."
+
+## rad1-2612261620373-059
+- Image rocov2-train-014923: Borrelli M et al. (2021), CC BY, via PubMed Central (PMC8193095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8193095>. Published caption: "Chest CT scan showing bilateral consolidations in a 17 year old boy affected by SARS-CoV-2."
+
+## rad1-2612261620373-062
+- Image rocov2-test-008040: Aldehaim AY et al. (2022), CC BY, via PubMed Central (PMC8802277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802277>. Published caption: "At day 24, chest computed tomography scan showing new bilateral ground-glass opacities scattered in lung field and progression in fibrotic lung changes with interstitial thickening and traction bronchiectasis"
+
+## rad1-2612261620373-072
+- Image rocov2-train-038786: Sureka B et al. (2015), CC BY, via PubMed Central (PMC4527268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4527268>. Published caption: "Pneumonia. Axial CT scan lung window section showing left lung consolidation (arrow). Sputum culture demonstrated Staphylococcus aureus."
+
+## rad1-2612261620373-079
+- Image rocov2-train-043908: Abootalebi SN et al. (2021), CC BY, via PubMed Central (PMC8051522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051522>. Published caption: "Chest computer tomography revealing significant emphysematous. A: pneumothorax; B: pneumomediastinum; and C: subcutaneous emphysema."
+
+## rad1-2612261620373-089
+- Image rocov2-train-054582: Kashyap S et al. (2014), CC BY, via PubMed Central (PMC4147266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4147266>. Published caption: "CT thorax showing left upper lobe collapse and infiltrations in the lower lobe due to EBTB."
+
+## rad1-2612261620373-092
+- Image rocov2-test-006624: Hirai N et al. (2022), CC BY, via PubMed Central (PMC9240168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9240168>. Published caption: "Chest CT scan. Right advanced pneumothorax and left atelectasis and pneumonia visible"
+
+## rad1-2612261620373-097
+- Image rocov2-train-052338: Gangwani MK et al. (2018), CC BY, via PubMed Central (PMC5991926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5991926>. Published caption: "Image showing the chest X-ray. Right-sided pleural effusion with the angle obiterated (white arrow)"
+
+## rad1-2612261620373-099
+- Image rocov2-valid-003157: Menakuru SR et al. (2021), CC BY, via PubMed Central (PMC8802664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802664>. Published caption: "Radiography showing bilateral airspace disease typical of COVID-19"

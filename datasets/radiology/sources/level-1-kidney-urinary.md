@@ -379,3 +379,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-081
 - Image rocov2-test-009073: Santillán D et al. (2021), CC BY, via PubMed Central (PMC8547566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547566>. Published caption: "Preoperative CT scan shows incomplete staghorn calculi in right iliac fossa transplanted kidney and right native and flank transplanted kidneys dilated by ureteral stone"
+
+## rad1-2612261620373-020
+- Image rocov2-train-035252: Ansari K et al. (2011), CC BY, via PubMed Central (PMC3275640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3275640>. Published caption: "Preoperative intravenous pyelogram showing left hydroureteronephrosis."
+
+## rad1-2612261620373-031
+- Image rocov2-train-044862: Leenknegt B et al. (2019), CC BY, via PubMed Central (PMC6337048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6337048>. Published caption: "CT of thorax and abdomen: Enhancing lesion at the site of the fracture (long arrow). Exophytic mass at the mid and lower pole of the right kidney (short arrow)."
+
+## rad1-2612261620373-043
+- Image rocov2-train-004889: Morales-Roselló J et al. (2012), CC BY, via PubMed Central (PMC3395183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3395183>. Published caption: "Transabdominal ultrasound showing a dysplastic (multicystic) kidney (arrow)."
+
+## rad1-2612261620373-069
+- Image rocov2-train-018734: Trehan RK et al. (2007), CC BY, via PubMed Central (PMC2211490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2211490>. Published caption: "X-ray showing foreign body deep in bladder."
+
+## rad1-2612261620373-071
+- Image rocov2-test-002840: Lee PS et al. (2022), CC BY, via PubMed Central (PMC9492981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9492981>. Published caption: "CT image of left perinephric hematoma.CT: computed tomography."
+
+## rad1-2612261620373-082
+- Image rocov2-train-036786: Tőke J et al. (2021), CC BY, via PubMed Central (PMC8144642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8144642>. Published caption: "Left adrenal tumour, 9.5 cm in its largest diameter. Unenhanced computed tomographic scan. Native density 40 Hounsfield unit."
+
+## rad1-2612261620373-088
+- Image rocov2-test-006461: Rudra OS et al. (2022), CC BY, via PubMed Central (PMC9177235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177235>. Published caption: "Non-contrast CT scan showing calcific calculus in right pelvic-ureteric junction measuring 15mm x 5mm with right hydronephrosis. CT: computed tomography"

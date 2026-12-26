@@ -130,3 +130,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-092
 - Image rocov2-train-000326: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "PA Cong. Scoliosis Patient #5 with Removed Intervertebral Discs Marked."
+
+## rad1-2612261620373-010
+- Image rocov2-train-042667: Peng Y et al. (2015), CC BY, via PubMed Central (PMC4549871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4549871>. Published caption: "Measurement of the sagittal inversion angle of the processus aboralis fracture block; the angle in the example shown was 30°"
+
+## rad1-2612261620373-014
+- Image rocov2-train-032291: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC8212910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212910>. Published caption: "Axial computed tomography image. Small blue arrows demonstrate the comminution of the fractured vertebral body."
+
+## rad1-2612261620373-060
+- Image rocov2-valid-003052: Christensen BR et al. (2022), CC BY, via PubMed Central (PMC9033532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033532>. Published caption: "Pathologic fracture of the lumbar spine.Pathologic compression fracture of L2 with retropulsion resulting in moderate spinal canal stenosis and mild right L2/L3 neuroforaminal narrowing."
+
+## rad1-2612261620373-061
+- Image rocov2-train-037040: Dang T et al. (2020), CC BY, via PubMed Central (PMC7220002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220002>. Published caption: "Magnetic resonance imaging of sagittal plane of cervical spine showing fourth and fifth cervical osteomyelitis (arrow) upon admission."
+
+## rad1-2612261620373-081
+- Image rocov2-test-007177: Lopez O et al. (2022), CC BY, via PubMed Central (PMC8884465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884465>. Published caption: "Numerous intradural drop metastases causing severe spinal canal stenosis with compression of the distal spinal cord and cauda equina nerve roots."
+
+## rad1-2612261620373-091
+- Image rocov2-train-007395: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "CT image from SPECT/CT demonstrating marked degenerative arthrosis at right L5/S1 facet (white arrow)."

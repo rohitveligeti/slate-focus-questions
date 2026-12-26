@@ -703,3 +703,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-091
 - Image rocov2-train-014582: Vera-Sarmiento HL et al. (2021), CC BY, via PubMed Central (PMC7885147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885147>. Published caption: "Parasternal right ventricular inflow view showing mobile thrombus (arrow)."
+
+## rad1-2612261620373-001
+- Image rocov2-train-025142: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Non-contrast axial CT image showing an aneurysm with erosion of the anterior vertebral body and a soft tissue collection posterior to the aneurysm between the psoas muscle and the spine (arrow)."
+
+## rad1-2612261620373-013
+- Image rocov2-train-005201: Fornazari VAV et al. (2021), CC BY, via PubMed Central (PMC8029929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029929>. Published caption: "Coronal CT angiography of the abdomen with iodinated contrast, in the arterial phase, showing pseudoaneurysm to the left of the infrarenal abdominal aorta (arrow)."
+
+## rad1-2612261620373-019
+- Image rocov2-train-007620: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7686931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686931>. Published caption: "CT with pulmonary embolism protocol. The image shows severe bilateral pulmonary embolism with associated right heart strain with compression of the left ventricle. Red arrows: pulmonary embolism. CT: computed tomography"
+
+## rad1-2612261620373-021
+- Image rocov2-train-023376: Ahmed T et al. (2021), CC BY, via PubMed Central (PMC8071825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071825>. Published caption: "Chest CT scan axial view showing moderate-to-large pericardial effusion (yellow arrows)."
+
+## rad1-2612261620373-025
+- Image rocov2-train-003407: Nagori EK et al. (2021), CC BY, via PubMed Central (PMC8485964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8485964>. Published caption: "Catheter directed contrast evaluation of left popliteal artery occlusion prior to thrombolysis."
+
+## rad1-2612261620373-029
+- Image rocov2-train-034458: Qiu Y et al. (2021), CC BY, via PubMed Central (PMC7982422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7982422>. Published caption: "Digital subtraction angiography (DSA) imaging of patient. The figure displayed the severe carotid stenosis (arrow) in the left internal carotid artery."
+
+## rad1-2612261620373-030
+- Image rocov2-train-050240: Desch S et al. (2011), CC BY, via PubMed Central (PMC3182906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182906>. Published caption: "Late enhancement CMR imaging showing infarcted myocardium (red contours) in a patient with inferior/inferoseptal STEMI due to occluded right coronary artery."
+
+## rad1-2612261620373-034
+- Image rocov2-train-003986: White JL et al. (2017), CC BY, via PubMed Central (PMC5965434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965434>. Published caption: "Coronal computed tomogram of pseudoaneurysm (+) in descending thoracic aorta (*)."
+
+## rad1-2612261620373-035
+- Image rocov2-train-014664: Bhogal P et al. (2021), CC BY, via PubMed Central (PMC8211580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8211580>. Published caption: "Cross sectional CT angiogram of the neck showing free floating thrombus in the proximal ICA resulting in severe stenosis of the ICA (white arrow)"
+
+## rad1-2612261620373-046
+- Image rocov2-train-010298: O'Connor JV et al. (2009), CC BY, via PubMed Central (PMC2749011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749011>. Published caption: "Arch aortogram depicting thrombosed left subclavian artery (arrow) distal to the left vertebral artery (arrowhead)."
+
+## rad1-2612261620373-048
+- Image rocov2-train-030001: Iwata S et al. (2021), CC BY, via PubMed Central (PMC8429537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8429537>. Published caption: "A preoperative chest radiograph. Chest radiograph showing the pacemaker lead perforating the right ventricle (yellow arrow)"
+
+## rad1-2612261620373-063
+- Image rocov2-valid-002566: Faraj R et al. (2022), CC BY, via PubMed Central (PMC8978105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978105>. Published caption: "Chest x-ray showing mildly enlarged cardiomegaly with signs of pulmonary artery hypertension and biatrial enlargement."
+
+## rad1-2612261620373-076
+- Image rocov2-train-046079: DeMaio K et al. (2021), CC BY, via PubMed Central (PMC8184975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184975>. Published caption: "DSA in the LAO projection highlights pseudoaneurysm of the superior arch (green arrow) and extravasation from the inferior arch (red arrow)"
+
+## rad1-2612261620373-083
+- Image rocov2-train-000884: Oda O et al. (2011), CC BY, via PubMed Central (PMC3285044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3285044>. Published caption: "A computed tomography angiogram shows stenosis of the superior mesenteric artery (arrow)."
+
+## rad1-2612261620373-084
+- Image rocov2-train-034967: Cakar MA et al. (2009), CC BY, via PubMed Central (PMC3311447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3311447>. Published caption: "Left atrial myxoma projection into the left ventricle during diastole."
+
+## rad1-2612261620373-093
+- Image rocov2-valid-005854: Orsi CA et al. (2022), CC BY, via PubMed Central (PMC9381168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9381168>. Published caption: "Intraoperative fluoroscopy illustrating infra-renal, abdominal aortic aneurysm prior to graft placement."
+
+## rad1-2612261620373-094
+- Image rocov2-train-026863: Busaleh F et al. (2021), CC BY, via PubMed Central (PMC8191643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8191643>. Published caption: "Echocardiogram subcostal short axis at the level of the papillary muscle showing pericardial effusion."
+
+## rad1-2612261620373-095
+- Image rocov2-train-004641: Hislop M et al. (2014), CC BY, via PubMed Central (PMC4590902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4590902>. Published caption: "MRI angiogram of the popliteal fossa showing complete occlusion of the popliteal artery in the left leg."
+
+## rad1-2612261620373-096
+- Image rocov2-train-036494: Bencheikh Y et al. (2016), CC BY, via PubMed Central (PMC5854994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854994>. Published caption: "Gadolinium chelates enhanced MR angiography confirming the stenosis of the tapered left internal carotid artery (arrowheads)."

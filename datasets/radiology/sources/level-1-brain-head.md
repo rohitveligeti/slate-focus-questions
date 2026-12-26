@@ -382,3 +382,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122616190a6-070
 - Image rocov2-train-053997: Hodolic M et al. (2014), CC BY, via PubMed Central (PMC4110078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110078>. Published caption: "Positron emission tomography-computed tomography axial slice: Meningioma in the anterior cranial fossa that incidentally took-up 18F-fluorocholine (SUVmax 3.7)."
+
+## rad1-2612261620373-018
+- Image rocov2-train-030348: Zeleňák K et al. (2021), CC BY, via PubMed Central (PMC8229281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8229281>. Published caption: "Detection of right middle cerebral artery occlusion by artificial intelligence from CTA. Collateral score = 2."
+
+## rad1-2612261620373-024
+- Image rocov2-valid-004761: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 67 years-old female with subarachnoid hemorrhage (arrows) and intraventricular extension in the occipital horns of the lateral ventricle bilaterally (A-B)"
+
+## rad1-2612261620373-032
+- Image rocov2-train-012040: Marcin Sierra M et al. (2017), CC BY, via PubMed Central (PMC5479594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5479594>. Published caption: "Single parenchymal cysticerci in right parietal lobe (MRI Fast Imaging Employing Steady-state Acquisition, FIESTA)."
+
+## rad1-2612261620373-037
+- Image rocov2-train-059631: Terada T (2009), CC BY, via PubMed Central (PMC2803907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803907>. Published caption: "MRI findings. An intracranial tumor is present in the brain base next to the clavus."
+
+## rad1-2612261620373-045
+- Image rocov2-train-051068: Faisal MJ et al. (2021), CC BY, via PubMed Central (PMC8403460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403460>. Published caption: "Computed tomography scan of the head showing the metallic foreign body with surrounding pneumocephalus"
+
+## rad1-2612261620373-055
+- Image rocov2-train-043544: Thompson RJ et al. (2015), CC BY, via PubMed Central (PMC4307725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307725>. Published caption: "T2 weighted magnetic resonance imaging of Patient 3 on hospital day 4 with massive right-sided temporo-occipital intraparenchymal hemorrhage."
+
+## rad1-2612261620373-057
+- Image rocov2-train-054463: Wang Y et al. (2013), CC BY, via PubMed Central (PMC3827383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827383>. Published caption: "Pre-operative stenosis of MCA indicated by DSA (arrow)."
+
+## rad1-2612261620373-073
+- Image rocov2-train-021051: Aerts I et al. (2006), CC BY, via PubMed Central (PMC1586012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1586012>. Published caption: "Aspect of trilateral retinoblastoma (MRI)."
+
+## rad1-2612261620373-075
+- Image rocov2-train-044583: Mansour J et al. (2016), CC BY, via PubMed Central (PMC5098685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5098685>. Published caption: "Magnetic resonance imaging scan shows the dramatic signal attenuation in the region of a large metastatic mass within the cranial vault coupled with resultant vasogenic edema."
+
+## rad1-2612261620373-090
+- Image rocov2-train-018635: Eduardo DDS et al. (2018), CC BY, via PubMed Central (PMC5846324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846324>. Published caption: "Adamantinomatous craniopharyngioma. Contrast-enhanced MRI scan showing a cystic component (long arrow) and a solid component (short arrow), both of which show some degree of contrast enhancement."
+
+## rad1-2612261620373-100
+- Image rocov2-train-030926: Rakhra A et al. (2021), CC BY, via PubMed Central (PMC8019322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019322>. Published caption: "CT head, axial view. 1.0 cm hemorrhage at the gray-white junction of the posterior superior mesial right parietal lobe with surrounding edema."
