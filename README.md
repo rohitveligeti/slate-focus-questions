@@ -13,6 +13,7 @@ Question datasets for the Slate Focus app. The app reads `catalog.json`, shows t
       images/                    optional, <imageName>.jpg
       retired.json               ids of removed questions
       SOURCES.md, LICENSE
+    image-library/               sorted image index for writing questions (not used by the app)
     schema/question.schema.json  question format
     scripts/build.py             checks everything and rebuilds catalog.json
     scripts/retire.py            removes bad questions by id

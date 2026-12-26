@@ -1,0 +1,2 @@
+id,caption,credit,doi,source_url,mentions_marks,mentions_child,rocov2_id,hf_file,hf_row
+rocov2-train-060125,"PET scan showing hypermetabolic secondary lesions at the peritoneum and the vaginal cuff.PET, positron emission tomography","Tsarna E et al. (2020), CC BY, via PubMed Central (PMC7749808)",10.7759/cureus.11586,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749808,False,False,ROCOv2_2023_train_060125,train-00026-of-00027.parquet,2177

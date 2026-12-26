@@ -1,0 +1,2 @@
+id,caption,credit,doi,source_url,mentions_marks,mentions_child,rocov2_id,hf_file,hf_row
+rocov2-train-009595,"PET-CT demonstrated a focus of avidity at the known cerebellopontine lesion, as well as in the posterior inferior wall and papillary muscle of the left ventricle of the heart.","Andrews JR et al. (2011), CC BY, via PubMed Central (PMC3085326)",10.1155/2011/729854,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3085326,False,False,ROCOv2_2023_train_009595,train-00004-of-00027.parquet,683
