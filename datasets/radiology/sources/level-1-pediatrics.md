@@ -577,3 +577,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-039
 - Image rocov2-train-031613: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 12-day-old newborn with prenatally diagnosed right kidney cysts underwent an abdominal MRI examination. Coronal plane T2W MR image shows multiple cysts completely replacing the right kidney parenchyma (arrows). There was no discernible renal parenchyma aside"
+
+## rad1-26122621582d0-046
+- Image rocov2-test-005154: Higano NS et al. (2022), CC BY, via PubMed Central (PMC8921108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921108>. Published caption: "Typical appearance of bronchopulmonary dysplasia (BPD). Anteroposterior (AP) chest radiograph of a girl born at 25 weeks of gestation who is now post-menstrual age 36 weeks (11 weeks old) with severe BPD. The girl is still intubated and has a ductus arteriosus"

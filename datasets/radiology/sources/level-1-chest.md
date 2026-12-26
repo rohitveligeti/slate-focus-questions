@@ -4531,3 +4531,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-100
 - Image rocov2-valid-009041: Berrichi S et al. (2021), CC BY, via PubMed Central (PMC8504072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504072>. Published caption: "Axial lung window showing ground-glass opacities with interlobular septal thickening realizing a crazy paving pattern, as well as right lung peripheral pulmonary consolidation.SARS-Cov-2 RT-PCR positive, CT findings consistent with COVID-19 pneumonia CO-RADS 6"
+
+## rad1-26122621582d0-006
+- Image rocov2-train-041733: Kanji R et al. (2020), CC BY, via PubMed Central (PMC7752482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752482>. Published caption: "This chest X‐ray shows a large right‐sided pneumothorax with a degree of mediastinal shift suggesting tensioning (The chest X‐ray you should never see!). Furthermore, features of a pneumomediastinum are present including the continuous diaphragm sign, air arou"
+
+## rad1-26122621582d0-007
+- Image rocov2-train-056280: Gaia C et al. (2020), CC BY, via PubMed Central (PMC7388438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7388438>. Published caption: "A 21-year-old man with dyspnea, cough and thoracic pain in the last two days, without fever and without history of COVID-19 exposure. CT shows a large area of consolidation with air bronchogram involving the lower lobe of the left lung suggesting bacterial lob"
+
+## rad1-26122621582d0-015
+- Image rocov2-train-029706: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Signs of rupture of the diaphragm. Coronal MDCT reconstruction. A massive left diaphragmatic hernia with herniation of the stomach and left colon content is seen in a patient who suffered a car accident. It decreases left pulmonary volume and shifts the medias"
+
+## rad1-26122621582d0-016
+- Image rocov2-test-001778: Zhou W et al. (2021), CC BY, via PubMed Central (PMC8570766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570766>. Published caption: "Case 2: A 55-year-old woman with mixed mucinous breast carcinoma (MMBC) presented with a hypoechoic mass (1.9 × 1.6 × 1.5cm) in the right breast. The mass presented with an irregular shape and some punctate calcifications (white arrow)."
+
+## rad1-26122621582d0-025
+- Image rocov2-valid-000663: Risal R et al. (2022), CC BY, via PubMed Central (PMC9356580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356580>. Published caption: "Marked worsening of airspace opacities in the right lung with consolidation in the right mid and lower lung and possible right pleural effusion."
+
+## rad1-26122621582d0-040
+- Image rocov2-train-021186: Andronikou S et al. (2017), CC BY, via PubMed Central (PMC5608781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608781>. Published caption: "Longitudinal US of the right chest in a 5-year-old boy confirms a clinically suspected empyema by demonstrating a complex effusion containing internal loculations and fibrin strands (white arrows). There was no movement of the lung edge and the patient require"
+
+## rad1-26122621582d0-042
+- Image rocov2-train-029285: Callaham S et al. (2020), CC BY, via PubMed Central (PMC7511068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7511068>. Published caption: "Posteroanterior (PA) chest radiograph reveals radiopaque spring in left main bronchus without associated pulmonary consolidation or atelectasis. No effusions or discrete parenchymal masses are evident."
+
+## rad1-26122621582d0-048
+- Image rocov2-train-033297: Prasad R et al. (2009), CC BY, via PubMed Central (PMC2862516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2862516>. Published caption: "Chest radiograph after two year of antitubercular treatment showing increased cavitation along with fungus ball and progression of disease to right side"
+
+## rad1-26122621582d0-052
+- Image rocov2-train-057824: Xia T et al. (2014), CC BY, via PubMed Central (PMC4602428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602428>. Published caption: "A 16-year-old man complained of left-side thoracic pain and shortness of breath for about 1 month. The tumor showed the heterogeneous enhancement in the posterior left chest wall (white arrow) and destruction of the rib adjacent to the tumor (black arrow)."
+
+## rad1-26122621582d0-064
+- Image rocov2-train-044295: Tana C et al. (2021), CC BY, via PubMed Central (PMC7911338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7911338>. Published caption: "Computed tomography (CT) typical findings of sarcoidosis. The axial HRCT scan of the left lung in a patient with pulmonary sarcoidosis shows the typical perilymphatic distribution of micronodules along the peribronchovascular (blue arrows), subpleural intersti"
+
+## rad1-26122621582d0-066
+- Image rocov2-valid-003457: D'Ambrosio PD et al. (2022), CC BY, via PubMed Central (PMC9440271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440271>. Published caption: "Empyema post-pleurodesis on chest CT scan. Caption: Chest CT scan (axial) after talc pleurodesis, showing a right malignant pleural effusion loculated, pleural calcification secondary to talc, pleural thickening, and intervening gas suggestive of empyema."
+
+## rad1-26122621582d0-067
+- Image rocov2-train-052484: Austin S et al. (2021), CC BY, via PubMed Central (PMC8349082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349082>. Published caption: "CT of the chest remarkable for a new right lower lobe consolidation and re-accumulation of right-sided pleural effusion, with a background of emphysema, and peripherally oriented ground-glass opacities with sub-pleural sparing in the lungs, likely related to f"
+
+## rad1-26122621582d0-070
+- Image rocov2-train-010204: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Atypical viral pneumonia pattern on high-resolution CT of the chest, with multiple centrilobular pulmonary nodules accompanied by parenchymal consolidation with air bronchograms. The patient had a confirmed diagnosis of pulmonary tuberculosis."
+
+## rad1-26122621582d0-075
+- Image rocov2-train-018037: Staring G et al. (2021), CC BY, via PubMed Central (PMC8481132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481132>. Published caption: "Upright posterior–anterior chest radiograph. Upright posterior–anterior chest radiograph revealing a right spontaneous pneumothorax during menses (katamênios in greek). The subtle extrapulmonary increased lucency of the pneumothorax is outlined by the visceral"
+
+## rad1-26122621582d0-077
+- Image rocov2-train-036794: Crean A et al. (2008), CC BY, via PubMed Central (PMC3785362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785362>. Published caption: "Post contrast axial CT image of the Castleman mass. Enhancement is fairly uniform and again a calcified focus is seen. Even though this is an arterial phase acquisition the intense vascularity of the mass is less well appreciated than on the dynamic MRI sequen"
+
+## rad1-26122621582d0-078
+- Image rocov2-valid-004680: Ruwisch J et al. (2022), CC BY, via PubMed Central (PMC9152446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9152446>. Published caption: "Maximal intensity projection (MIP) of multi-planar reconstruction computed tomographic angiography at admission day. Multiple septic embolic lesions appearing as nodules are present predominantly in the subpleural as well as peribronchovascular area, while clo"
+
+## rad1-26122621582d0-079
+- Image rocov2-train-002896: Lin KP et al. (2021), CC BY, via PubMed Central (PMC8364998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364998>. Published caption: "Computed axial tomography image in axial view of the lungs on admission demonstrated diffuse bilateral ground‐glass airspace disease consistent with COVID‐19 pneumonia"
+
+## rad1-26122621582d0-084
+- Image rocov2-train-020416: Ageely G et al. (2020), CC BY, via PubMed Central (PMC7448233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448233>. Published caption: "A 72-year old man referred to MDD meeting with a diagnosis of sarcoidosis. HRCT pattern favored chronic HP; however, the case was deemed unclassifiable after multidisciplinary discussion as no exposure was elicited and due to the high clinical probability of I"
+
+## rad1-26122621582d0-085
+- Image rocov2-train-002093: Liew Z et al. (2017), CC BY, via PubMed Central (PMC5237202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5237202>. Published caption: "Pre-operative chest high-resolution computed tomography scan showing severe bronchiectasis of the right lung and hyper-expansion of the left lung with mediastinal shift to the right, but relatively minor bronchectasis"
+
+## rad1-26122621582d0-093
+- Image rocov2-train-008056: Rosas CHS et al. (2020), CC BY, via PubMed Central (PMC7720671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720671>. Published caption: "Ultrasound of the right breast showing an oval, hypoechoic, circumscribed mass, with no posterior acoustic features and with orientation parallel to the skin. Core needle biopsy confirmed the diagnosis of lactating adenoma."
+
+## rad1-26122621582d0-096
+- Image rocov2-train-015361: Nguyen QD et al. (2020), CC BY, via PubMed Central (PMC7522052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522052>. Published caption: "Breast MRILeft breast enhancing irregular masses corresponding with the mammographic sites of biopsy-proven invasive ductal carcinoma (IDC), measuring 15 mm at 12 o'clock subareolar region (red circle) and measuring 10 mm at 1 o'clock region, 5 cm from nipple "
+
+## rad1-26122621582d0-097
+- Image rocov2-train-022117: Shin HS et al. (2020), CC BY, via PubMed Central (PMC7535045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535045>. Published caption: "Primary multidrug-resistant tuberculosis with 58-year-old woman.Lung window setting of thin section CT shows centrilobular nodules and tree-in-bud lesions in right lower lobe, lingula and left lower lobe. Lobar or segmental consolidation and ground glass opaci"
+
+## rad1-26122621582d0-099
+- Image rocov2-train-042222: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "COVID-19pneumonia: parahilar GGO without round configuration and bilateral pleural effusion, despite indeterminate findings for COVID-19 pneumonia, RT-PCR test was positive for COVID-19"

@@ -1402,3 +1402,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-090
 - Image rocov2-train-044287: Ahmad Sarji S et al. (2006), CC BY, via PubMed Central (PMC3097612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097612>. Published caption: "Fungal sinusitis of a four-year-old girl with myeloid leukaemia. CT of the sinuses revealed opacification of the maxillary sinuses with bone destruction of the medial wall. Mucor species was isolated from maxillary sinus washout."
+
+## rad1-26122621582d0-010
+- Image rocov2-valid-007895: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Coronal reconstruction showing the presence of retrobulbar emphysema due to a fracture of the right lamina papyracea, visible as air within the upper right orbit, that mimics the appearance of an eyebrow (asterisk). This is an important indirect sign of orbita"
+
+## rad1-26122621582d0-011
+- Image rocov2-train-026686: Nthumba PM (2011), CC BY, via PubMed Central (PMC3173382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3173382>. Published caption: "Coronal CT scan showing extent of tumor. Arrows indicate tumor extending into the contralateral mandible and apparently abutting the maxillary sinus. Neither the right mandible nor the maxilla was invaded by the tumor. The entire left hemimandible was involved"
+
+## rad1-26122621582d0-019
+- Image rocov2-train-023589: Trinh JM et al. (2021), CC BY, via PubMed Central (PMC7870833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870833>. Published caption: "Axial CT slice showing a P16+ tumour of the base of tongue (arrowheads) and a typical cystic node without extra-nodal extension in the IIa left area (arrow) of a 53-year-old female with no history of tobacco or alcohol abuse."
+
+## rad1-26122621582d0-043
+- Image rocov2-valid-006313: Alkhaldi AS et al. (2022), CC BY, via PubMed Central (PMC8863901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863901>. Published caption: "Coronal enhanced CT image of the head and neck showing opacification of the left lateral inferior to the mastoid area with rim enhancement, medial to the sternocleidomastoid muscle, a typical picture commonly seen with Bezold’s abscess."
+
+## rad1-26122621582d0-081
+- Image rocov2-valid-006479: Arshad W et al. (2022), CC BY, via PubMed Central (PMC9339092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339092>. Published caption: "“Actinomycosis involving the maxilla in a 56-year-old man. Axial contrast-enhanced CT image (bone window) shows irregular erosive bone destruction with irregular fragments of dense bone in the center of lysis, findings indicate chronic osteomyelitis”."
+
+## rad1-26122621582d0-090
+- Image rocov2-train-023722: Krüger M et al. (2013), CC BY, via PubMed Central (PMC3725788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725788>. Published caption: "Case  3—preoperative OPTG. Beside multiple carious lesions the present X-ray examination reveals signs of chronic periodontal disease with a general loss of horizontal bone level, liberation of both dental roots, and bifurcations. The local maximum of destruct"

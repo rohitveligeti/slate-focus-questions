@@ -1633,3 +1633,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-089
 - Image rocov2-test-008647: Sangey TI et al. (2022), CC BY, via PubMed Central (PMC9448560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448560>. Published caption: "Contrast sagittal section shows a large hematoma at the left retroperitoneal region (blue arrow), the normal-appearing left kidney (thin red arrow), and an exophytic left upper pole renal mass (red arrowhead)."
+
+## rad1-26122621582d0-014
+- Image rocov2-train-009874: Rami M et al. (2011), CC BY, via PubMed Central (PMC3201596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3201596>. Published caption: "TDM aspect of a renal hydatid cyst after injection of contrast"
+
+## rad1-26122621582d0-022
+- Image rocov2-valid-006927: Kolachana SM et al. (2022), CC BY, via PubMed Central (PMC8865364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865364>. Published caption: "Axial computed tomography scan of the abdomen with contrast showing reduced enhancement of the anterior and caudal portion of the left kidney (white arrow) consistent with infarction."
+
+## rad1-26122621582d0-026
+- Image rocov2-train-022448: Minocha V et al. (2014), CC BY, via PubMed Central (PMC4065736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065736>. Published caption: "Computed tomography (CT) scan of the abdomen/pelvis without contrast revealing bilateral enlarged and edematous kidneys."
+
+## rad1-26122621582d0-035
+- Image rocov2-train-032996: Sionov BV et al. (2021), CC BY, via PubMed Central (PMC7993970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993970>. Published caption: "Antegrade pyelogram demonstrating bilateral hydronephrosis without passage of contrast to the bladder."
+
+## rad1-26122621582d0-041
+- Image rocov2-train-053552: Muttarak M et al. (2012), CC BY, via PubMed Central (PMC3432226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432226>. Published caption: "Abdominal radiograph in a 50-year-old man who presented with abdominal pain shows medial deviation of the lower poles of both kidneys and the visible isthmus (arrows). There are multiple stones in the left kidney and stones in the lower pole locate medially wh"
+
+## rad1-26122621582d0-053
+- Image rocov2-train-007847: Kua Ch et al. (2008), CC BY, via PubMed Central (PMC3097740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097740>. Published caption: "Axial image of contrasted CT scan of the abdomen showing a large obstructing calculus (*) at the left pelvi-ureteric junction, causing gross left hydronephrosis with gas (arrow) noted within the left pelvicalyceal system."
+
+## rad1-26122621582d0-056
+- Image rocov2-train-017450: Choh NA et al. (2010), CC BY, via PubMed Central (PMC2931141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931141>. Published caption: "Contrast-enhanced CT of abdomen shows replacement of right kidney by fat with a large central hyperdense calculus. A small posterior perinephric collection is noted extending into the adjacent psoas. Thin residual strands of renal tissue are noted"
+
+## rad1-26122621582d0-091
+- Image rocov2-train-052852: Libert F et al. (2016), CC BY, via PubMed Central (PMC6102943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6102943>. Published caption: "Right testicular CCRCC metastasis in a 69-year-old man. Longitudinal US of the right testicular upper pole showing a slightly heterogeneous and hyperechoic tumor, containing multiple anechoic areas and bounded by a non-continuous hypoechoic halo."
+
+## rad1-26122621582d0-100
+- Image rocov2-train-010551: Oueida Z et al. (2011), CC BY, via PubMed Central (PMC5649692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649692>. Published caption: "CT scan of the abdomen showing wedge-shaped hypodensities in both kidneys bilaterally consistent with renal infarcts."

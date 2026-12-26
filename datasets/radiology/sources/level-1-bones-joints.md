@@ -2404,3 +2404,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-096
 - Image rocov2-train-052850: Leroux J et al. (2015), CC BY, via PubMed Central (PMC4620820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620820>. Published caption: "Axial T1 weighted with gadolinium of the pelvis. Hyperintense signal of ilium and sacrum on each side of the right sacroiliac joint and effusion (more noticeable at the anterior aspect of the sacroiliac joint) are typical of sacroiliitis."
+
+## rad1-26122621582d0-001
+- Image rocov2-train-004394: Tanaka S et al. (2019), CC BY, via PubMed Central (PMC6664512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6664512>. Published caption: "Radiograph shows a periprosthetic femoral fracture. A transverse fracture line around the stem tip progresses across the femur."
+
+## rad1-26122621582d0-002
+- Image rocov2-train-013133: Kenanidis E et al. (2020), CC BY, via PubMed Central (PMC7410513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410513>. Published caption: "Postoperative anteroposterior pelvis radiograph demonstrating dislocation of cemented constrained liner of the left total hip arthroplasty"
+
+## rad1-26122621582d0-020
+- Image rocov2-train-007904: Greggio NA et al. (2010), CC BY, via PubMed Central (PMC2892653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892653>. Published caption: "Bilateral joint effusion and bone marrow oedema are disappeared. The right femoral head shows a regular articular surface but with aspects of midollary sclerosis. Partial aspect of fragmentation on the left femoral capital necrosis."
+
+## rad1-26122621582d0-034
+- Image rocov2-train-004245: Omoumi P (2016), CC BY, via PubMed Central (PMC6100670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100670>. Published caption: "MR arthrogram of a 54-year-old male with chronic shoulder instability, showing hypoplasia of posterior glenoid with labral and cartilaginous hypertrophy. There is posterior detachment of the posterior labrum (long arrow) and paralabral cysts formation (short a"
+
+## rad1-26122621582d0-057
+- Image rocov2-train-031171: Butt H et al. (2021), CC BY, via PubMed Central (PMC8448272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8448272>. Published caption: "Anterior-Posterior (AP) radiograph depicts the classic periosteal elevation resulting in the Codman triangle. It also highlights the periosteal reaction resulting in cloud-like bone formation.The tumor seen involves the metaphyseal region of the humerus with e"
+
+## rad1-26122621582d0-059
+- Image rocov2-train-057544: Delagrammaticas DE et al. (2016), CC BY, via PubMed Central (PMC5093237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093237>. Published caption: "Axial cut of a T2 weighted MRI obtained at follow-up which demonstrates an acute fracture of the medial facet of the patella and characteristic edema of the lateral femoral condyle."
+
+## rad1-26122621582d0-060
+- Image rocov2-train-000686: Li MK et al. (2017), CC BY, via PubMed Central (PMC5606104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5606104>. Published caption: "Anteroposterior left ACJ radiograph at three months after LARS July 2016 implantation demonstrating relapse of ACJ dislocation and heterotopic ossification medial to the medial clavicular screw."
+
+## rad1-26122621582d0-065
+- Image rocov2-train-013996: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "GLAD (Glenolabral articular disruption). It is a combination of labral tear (blue arrow) and a piece of adjacent cartilage (yellow arrow) that has been stripped off the glenoid articular surface. It predisposes the shoulder joint to development of osteoarthrit"
+
+## rad1-26122621582d0-071
+- Image rocov2-train-058579: Hoonpongsimanont W et al. (2018), CC BY, via PubMed Central (PMC5965150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965150>. Published caption: "Coronal computed tomography image at level of the knee joint demonstrates an abscess (dashed outline with asterisk) in the medial subcutaneous tissues superficial to the muscle planes. The overlying skin thickening (arrow) reflects cellulitis."
+
+## rad1-26122621582d0-073
+- Image rocov2-train-054465: Gärdin A et al. (2013), CC BY, via PubMed Central (PMC4222571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4222571>. Published caption: "Proton density weighted turbo spin-echo image of the right Achilles tendon prior to eccentric training in a 45-year-old man with chronic Achilles tendinosis. There is a fusiform thickening of the mid-portion of the Achilles tendon with increased intratendinous"
+
+## rad1-26122621582d0-074
+- Image rocov2-train-016626: Takazawa Y et al. (2013), CC BY, via PubMed Central (PMC3844589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844589>. Published caption: "Proton magnetic resonance image (sagittal view) of case 2 demonstrating hemorrhage and focal discontinuity, consistent with a rupture of the left patellar tendon."

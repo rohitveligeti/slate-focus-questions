@@ -850,3 +850,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-080
 - Image rocov2-test-009948: Tieppo Francio V et al. (2022), CC BY, via PubMed Central (PMC8950403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8950403>. Published caption: "Lumbar spine magnetic resonance T1 image (MRI) with yellow arrows demonstrating superior endplate vertebral compression fractures of the L1, L2 and L4. In particular, the prominent bone marrow edema of the L4 vertebral endplate is consistent with an acute/suba"
+
+## rad1-26122621582d0-009
+- Image rocov2-train-013954: Ramirez-Arenalde MA et al. (2021), CC BY, via PubMed Central (PMC8301725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8301725>. Published caption: "Chest X-ray, portable of a patient with Birk-Barrel SyndromeBilateral perihilar opacities with right upper lobe atelectasis. Abnormal curvature of spine consistent with severe dextroscoliosis."
+
+## rad1-26122621582d0-038
+- Image rocov2-valid-000068: Douedi S et al. (2022), CC BY, via PubMed Central (PMC9057318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9057318>. Published caption: "Magnetic resonance imaging of the cervical spine showing signal abnormalities of the cord involving the central aspect with inflammatory etiologies consistent with neuromyelitis optica (red arrows)."
+
+## rad1-26122621582d0-045
+- Image rocov2-valid-007970: Balouch B et al. (2022), CC BY, via PubMed Central (PMC9336864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336864>. Published caption: "Sclerotic bony densities in the spine consistent with metastatic prostate carcinoma (Yellow arrows)."
+
+## rad1-26122621582d0-062
+- Image rocov2-train-054751: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2740093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740093>. Published caption: "T2-weighted magnetic resonance imaging sequence that was made post intervention, showed severe impingement on the spinal cord at the level of C7. Dramatic progression of the kyphosis to 90 degrees had occurred. In addition significant hypoplasia of the cervica"

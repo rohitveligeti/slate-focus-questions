@@ -3211,3 +3211,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-092
 - Image rocov2-train-058671: Cainap SS et al. (2021), CC BY, via PubMed Central (PMC8392323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8392323>. Published caption: "Pediatric ARVC in a 10-year-old male confirmed by Cardiac MRI. The right ventricle has a thin wall with fibro-fatty infiltration and development of an aneurysm; the RV volume is increased [72]. (Case courtesy of Dr Vlad Barskiy, Radiopaedia.org, rID: 69431)."
+
+## rad1-26122621582d0-004
+- Image rocov2-train-028338: Butz T et al. (2009), CC BY, via PubMed Central (PMC2767155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767155>. Published caption: "Magnetic resonance imaging (4-chamber view, turbo field echo [TFE]) confirmed the extended pericardial effusion without signs of cardiac tamponade, and a slightly thickened pericardium (see SD3 and SD4)."
+
+## rad1-26122621582d0-005
+- Image rocov2-train-003786: Ahmed I (2009), CC BY, via PubMed Central (PMC2827053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827053>. Published caption: "Aortic dissection involving the thoracic aortic arch at the mid portion in the posterior aspect of the arch (thick arrow). Thoracic aorta was of normal caliber (27.3 mm)."
+
+## rad1-26122621582d0-008
+- Image rocov2-valid-006250: Inoue A et al. (2021), CC BY, via PubMed Central (PMC8611688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611688>. Published caption: "Wet beriberi. A 70-year-old male presented with dyspnoea, nausea and appetite loss in the emergency room. He presented with normal blood pressure (101/71 mmHg) but tachycardia (heart rate: 107 bpm). Arterial blood gas analysis revealed acidosis (pH: 7.256 [nor"
+
+## rad1-26122621582d0-012
+- Image rocov2-train-052972: Goldann C et al. (2020), CC BY, via PubMed Central (PMC7471964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7471964>. Published caption: "Extensive venous malformation in a 39-year old female patient. The composed T2-weighted STIR image in the coronal plane shows a subparaneurial involvement of the sciatic nerve (n), the gluteal (m) and hamstring (h) muscles, the rectum (r), the genital area (g)"
+
+## rad1-26122621582d0-013
+- Image rocov2-train-041190: Burton JO et al. (2012), CC BY, via PubMed Central (PMC3444369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3444369>. Published caption: "Apical four-chamber ECHO demonstrating: a 3.5 cm pericardial effusion apically (at the cursor) and more than 4 cm around the anterior wall; right atrial collapse from resulting tamponade and; although there was no evidence of left ventricular hypertrophy, the "
+
+## rad1-26122621582d0-017
+- Image rocov2-train-039124: Conners LM et al. (2018), CC BY, via PubMed Central (PMC5828416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828416>. Published caption: "Computed tomographic venogram shows direct visualization of thrombus within the right internal jugular vein in another patient, marked by black arrow [6]. Red arrows mark normal flow voids. Reprinted from [6]."
+
+## rad1-26122621582d0-031
+- Image rocov2-train-035562: Wu Q et al. (2021), CC BY, via PubMed Central (PMC7856724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856724>. Published caption: "Superior mesenteric angiogram demonstrating collateral circulation and hepatic artery pseudoaneurysm. Note anterior/posterior pancreaticoduodenal arch (white dotted arrows), gastroduodenal artery (black solid arrows), and pseudoaneurysm (white solid arrows)"
+
+## rad1-26122621582d0-032
+- Image rocov2-valid-003452: Saleem M et al. (2022), CC BY, via PubMed Central (PMC9233934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9233934>. Published caption: "CTA of the chest showing no evidence of pulmonary embolism and enlarged diameter of pulmonary artery consistent with pulmonary hypertension.CTA: computed tomography angiography"
+
+## rad1-26122621582d0-036
+- Image rocov2-train-034319: Ramachandran S et al. (2020), CC BY, via PubMed Central (PMC7465750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465750>. Published caption: "Coronal 3D time-resolved gadolinium enhanced MR angiography (TWIST) demonstrating the presence of an AVM with avid contrast enhancement. The brachial artery is dilated and there are large venous lakes and dilated draining veins are noted in the arm. 3D, three-"
+
+## rad1-26122621582d0-044
+- Image rocov2-train-011676: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "Unenhanced CT of the aorta in a 58-year-old woman with acute chest pain. A spontaneous dense semicircular structure can be seen in the ascending aorta, representing an acute intramural hematoma with wall thrombus (arrows in A-B). A small extension of this intr"
+
+## rad1-26122621582d0-076
+- Image rocov2-train-055341: Vergales JE et al. (2013), CC BY, via PubMed Central (PMC3780346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3780346>. Published caption: "Recurrent coarctation shown in this 1-year old patient who previously underwent repair by subclavian flap aortoplasty. The white arrow demonstrates the absent left subclavian artery, while the black arrow demonstrates the recurrent coarctation. Balloon angiopl"
+
+## rad1-26122621582d0-087
+- Image rocov2-train-041333: Fulton N et al. (2017), CC BY, via PubMed Central (PMC5359150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359150>. Published caption: "3-chamber post contrast T1-w inversion recovery image shows a triple layered pattern of enhancement with an inner layer of dark thrombus (arrowhead), middle layer of LGE due to enhancing fibrous tissue (straight arrow) and an outer layer of dark normal myocard"
+
+## rad1-26122621582d0-092
+- Image rocov2-train-059764: Primi B et al. (2016), CC BY, via PubMed Central (PMC5102616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5102616>. Published caption: "Linear foreign body (arrow) within the femoral artery just distal to the bifurcation of the superficial femoral artery (SFA) and the deep femoral artery (DFA), consistent with retained needle, as seen on point-of-care ultrasound."
+
+## rad1-26122621582d0-095
+- Image rocov2-test-003116: Akinmoladun JA et al. (2022), CC BY, via PubMed Central (PMC8933448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933448>. Published caption: "four chamber view of the heart of a fetus at 24-week GA; the block and slim arrows show hypoplastic left ventricle and left atrium respectively; the findings are consistent with hypoplastic left heart syndrome, a lethal congenital anomaly (RV= right ventricle,"

@@ -520,3 +520,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-082
 - Image rocov2-train-034027: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Interstitial ectopic pregnancy by transvaginal ultrasound. The arrow indicates the ‘interstitial line,’ extending from the endometrium to the cornua, abutting the suspicious mass"
+
+## rad1-26122621582d0-037
+- Image rocov2-train-039112: Dangle PP et al. (2008), CC BY, via PubMed Central (PMC2566572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2566572>. Published caption: "CT scan of pelvis showing a large locally destructive mass lesion. Showing a right sided large heterogeneous pelvic mass with an area of central necrosis with evidence of bone destruction (right acetabular invasion) and distal rectal involvement."
+
+## rad1-26122621582d0-061
+- Image rocov2-train-034155: Shimizu A et al. (2021), CC BY, via PubMed Central (PMC7784732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7784732>. Published caption: "Abdominal MRI of case 1. An MRI scan revealed a UL 13 cm in diameter. Although the pelvic plexus itself could not be visualized, the size and the posterior‐base location of the tumor was thought to compress the pelvic plexus in this patient."
+
+## rad1-26122621582d0-080
+- Image rocov2-train-060071: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 45-year-old woman with a large, asymptomatic abdominal mass. Axial CT scan image shows a 30-cm heterogeneous mass (arrowheads) that extends up to the epigastrium. The right ovarian vein is dilated (arrow) and there is mild right hydronephrosis. There is also"
+
+## rad1-26122621582d0-086
+- Image rocov2-train-009152: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 38-year-old woman with genital tuberculosis. Hysterosalpingogram shows bilateral tubal occlusion in the distal portion (arrows). Uterine cavity is normal. Intravasation of contrast medium into the pelvic vein is evident"

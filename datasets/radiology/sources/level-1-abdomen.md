@@ -4513,3 +4513,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-097
 - Image rocov2-train-023150: Subramony R et al. (2015), CC BY, via PubMed Central (PMC4530916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530916>. Published caption: "Follow-up radiologic ultrasound showing presence of mild intrahepatic biliary ductal dilatation as well as a large cystic mass with internal echoes and debris confirmed as a choledochal cyst. The gallbladder with multiple gallbladder stones or polyps is also p"
+
+## rad1-26122621582d0-003
+- Image rocov2-train-037316: Algashaamy K et al. (2018), CC BY, via PubMed Central (PMC6180998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180998>. Published caption: "Case 2: PET imaging study confirmed massive splenomegaly, spleen measuring 31 cm in craniocaudal dimension, and with diffusely hypermetabolic activity, SUV 5.6, considered to be in keeping with lymphomatous involvement. There were also numerous subcapsular wed"
+
+## rad1-26122621582d0-018
+- Image rocov2-train-053933: Winter AG et al. (2014), CC BY, via PubMed Central (PMC3954162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954162>. Published caption: "Non-contrast computed tomography scan of adrenal glands.CT scan of adrenal glands; white arrows indicate severely enlarged, hyperdense, adrenal glands bilaterally consistent with adrenal hemorrhage."
+
+## rad1-26122621582d0-021
+- Image rocov2-train-052303: Kaiwar C et al. (2017), CC BY, via PubMed Central (PMC5521080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5521080>. Published caption: "Axial venous phase MRI showing an enhancing 1.5 cm cystic mass consistent with pancreatic neuroendocrine tumor in the tail of the pancreas (red arrow)"
+
+## rad1-26122621582d0-023
+- Image rocov2-train-049989: Prasad GR et al. (2017), CC BY, via PubMed Central (PMC5224763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224763>. Published caption: "Figure 6: A case of gastric perforation showing pneumoperitoneum. Thick black arrow showed gas in front of liver making it lucent. Thin small arrows captured ligamentum teres. White arrow showed gas under central tendon (cupola sign). Hollow white arrow showed"
+
+## rad1-26122621582d0-027
+- Image rocov2-train-002322: Xia HT et al. (2015), CC BY, via PubMed Central (PMC5058990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5058990>. Published caption: "Magnetic resonance cholangiopancreatography image showing the normal type of pancreaticobiliary duct junction in a 38-year-old man presenting with adult choledochal cyst, which was confirmed at surgery."
+
+## rad1-26122621582d0-028
+- Image rocov2-train-059206: Brizi MG et al. (2021), CC BY, via PubMed Central (PMC8292294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8292294>. Published caption: "Pseudocyst: 61 years old man, with history of alcohol abuse and hospitalized for necrotizing pancreatitis. Contrast-enhanced CT scan after 4 weeks from the onset, show a hyperdense collection in the retroperitoneum, behind the head of the pancreas and the duod"
+
+## rad1-26122621582d0-029
+- Image rocov2-valid-002253: Sultan MA et al. (2021), CC BY, via PubMed Central (PMC8610430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610430>. Published caption: "Coronal CT image.Selected computed tomography image of the upper abdomen in the coronal plane demonstrating the contrast-filled stomach (arrow) rotated along its vertical axis, conferring the diagnosis of organoaxial gastric volvulus."
+
+## rad1-26122621582d0-030
+- Image rocov2-train-026740: Burley NB et al. (2021), CC BY, via PubMed Central (PMC8212850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212850>. Published caption: "Computed tomography of abdomen. Computed tomography of abdomen and pelvis with intravenous contrast demonstrating hepatomegaly with a span of 25 cm (yellow arrows). When compared to prior imaging studies obtained 10 months prior, the patient’s hepatomegaly was"
+
+## rad1-26122621582d0-033
+- Image rocov2-test-001042: Li N et al. (2022), CC BY, via PubMed Central (PMC8742855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742855>. Published caption: "Contrast enhanced axial CT abdomen of a 90-year-old female with a history of hepatitis C infection, abdominal pain, abnormal liver function tests and elevated Alpha fetoprotein (AFP) shows a large, poorly defined lesion with areas of low attenuation (circled) "
+
+## rad1-26122621582d0-047
+- Image rocov2-train-059796: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Budd-Chiari syndrome. A 29-year-old female with known Behcet’s disease presented with acute and severe right upper quadrant pain and abdominal distension. Abdominal US study showed fresh thrombus within the hepatic veins (not shown). Subsequent venous phase ax"
+
+## rad1-26122621582d0-049
+- Image rocov2-train-018737: Sanda M et al. (2011), CC BY, via PubMed Central (PMC3168393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168393>. Published caption: "Clear thickening of the gallbladder wall cannot be seen on abdominal ultrasonography, but echoes from biliary debris can be seen inside a highly tense and enlarged gallbladder. Clear elevated lesions and calculi cannot be seen in the gallbladder."
+
+## rad1-26122621582d0-050
+- Image rocov2-test-003662: Zang X et al. (2022), CC BY, via PubMed Central (PMC9537471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537471>. Published caption: "Contrast-enhanced CT of the whole abdomen revealed liver cirrhosis, splenomegaly, ascites, and portal hypertension. Varicose veins in the lower part of the esophagus. Varicose veins around the fundus of the stomach and around the spleen (2 July)."
+
+## rad1-26122621582d0-051
+- Image rocov2-valid-008618: Taibi S et al. (2021), CC BY, via PubMed Central (PMC8590388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590388>. Published caption: "Control CT axial section after antibiotic therapy showing a stable aspect of the splenic abscess. CT: computed tomography"
+
+## rad1-26122621582d0-054
+- Image rocov2-train-033801: Guelfguat M et al. (2016), CC BY, via PubMed Central (PMC6180876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180876>. Published caption: "Thick maximum intensity projection CT image demonstrates a toothbrush (arrows) crossing the gastroesophageal junction. This long object (at least 17 cm) failed to descend into the stomach. As the patient feared endoscopy, which would normally be the initial ap"
+
+## rad1-26122621582d0-055
+- Image rocov2-train-056808: Papadopoulou I et al. (2011), CC BY, via PubMed Central (PMC3068103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3068103>. Published caption: "Axial computed tomography image. Large, gas-filled retroperitoneal abscess (white arrows) with the tip of the stent inside the collection (arrowhead)."
+
+## rad1-26122621582d0-058
+- Image rocov2-test-003569: Franken R et al. (2021), CC BY, via PubMed Central (PMC7914078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914078>. Published caption: "Duodenal diverticulitis with retroperitoneal perforation: (a) coronal CT scans at admission, (b) after 8 days of conservative treatment, and (c) after six weeks. The retroperitoneal air slowly resolves while the inflamed duodenal diverticulum (arrow) regains i"
+
+## rad1-26122621582d0-063
+- Image rocov2-train-041213: Prette PR et al. (2018), CC BY, via PubMed Central (PMC6326128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6326128>. Published caption: "Magnetic resonance image of the abdomen in T1 with fat saturation after injection of contrast showing a large pseudoaneurysm of the splenic artery measuring 6.6 x 4.9 cm in contact with the posterior wall of the stomach."
+
+## rad1-26122621582d0-068
+- Image rocov2-train-004224: Safi D et al. (2020), CC BY, via PubMed Central (PMC7603880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7603880>. Published caption: "CT scan of abdomen and pelvis showing colitis extending from the hepatic flexure to the rectum.Arrows show mild wall thickening of the sigmoid colon with mucosal hyper-enhancement, mild surrounding fat stranding, and mesenteric hyperemia."
+
+## rad1-26122621582d0-072
+- Image rocov2-train-038121: Sharma D et al. (2012), CC BY, via PubMed Central (PMC3512245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3512245>. Published caption: "Contrast enhanced coronal reformatted MDCT image shows the cholecystoduodenal fistula (thick-white arrow) and calculus (thin-black arrow) in dilated third part of duodenum. Dilated fluid filled stomach is also seen (star)."
+
+## rad1-26122621582d0-082
+- Image rocov2-train-052421: Eastment J et al. (2018), CC BY, via PubMed Central (PMC6240701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6240701>. Published caption: "A transverse plan view of the patient’s commuted tomorgraphy abdominal scan. The pylorus is collapsed and can be appreciated returning to the peritoneal cavity. This image is consistent with gastric outlet obstruction."
+
+## rad1-26122621582d0-083
+- Image rocov2-valid-008058: Safizadeh Shabestari SA et al. (2022), CC BY, via PubMed Central (PMC8939103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8939103>. Published caption: "Abdominal computed tomography in the axial plane showing diffuse thickening and edema of the body and tail of the pancreas with peripancreatic fat stranding and no evidence of pancreatic necrosis"
+
+## rad1-26122621582d0-088
+- Image rocov2-train-015082: Basbug M et al. (2012), CC BY, via PubMed Central (PMC3449436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3449436>. Published caption: "Computed Tomography image of gastric submucosal tumor. CT reveals an isodense and smooth contoured mass lesion that contained focal calcifications and was located on the greater gastric curvature in the left upper abdominal quadrant."
+
+## rad1-26122621582d0-089
+- Image rocov2-train-047310: Mousa H et al. (2021), CC BY, via PubMed Central (PMC8153524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8153524>. Published caption: "A 31-year-old woman presented with right iliac fossa and right-sided back pain for 1-month duration. She was afebrile, had no cough or night sweats but was anemic. Abdominal CT scan with intravenous contrast showed an inflammatory mass in the right iliac fossa"
+
+## rad1-26122621582d0-098
+- Image rocov2-train-038541: Shah MV et al. (2021), CC BY, via PubMed Central (PMC8155794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8155794>. Published caption: "CT of the abdomen and pelvis with contrast showing diffuse colonic wall thickening from the rectosigmoid to the proximal ascending colon consistent with pancolitis."

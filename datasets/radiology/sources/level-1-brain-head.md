@@ -2092,3 +2092,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262158f09-066
 - Image rocov2-train-010464: Kyaw K et al. (2017), CC BY, via PubMed Central (PMC5757095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5757095>. Published caption: "CT scan of the brain without contrast showing an infarct in the left occipital lobe."
+
+## rad1-26122621582d0-024
+- Image rocov2-valid-005179: Edzie EKM et al. (2022), CC BY, via PubMed Central (PMC9334949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9334949>. Published caption: "An axial non-enhanced CT scan of the brain showing an area of hypodensity at the right basal ganglia (small deep brain hypodensity) consistent with acute right basal ganglia infarct (shown with yellow arrow)."
+
+## rad1-26122621582d0-039
+- Image rocov2-test-000100: Szypowski W et al. (2022), CC BY, via PubMed Central (PMC8877999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877999>. Published caption: "Axial CT scan without contrast enhancement. Red arrows show two spots of unilateral typical deep cortical venous hemorrhages with minor surrounding oedema in the left frontal lobe of the brain. The frontal hemorrhage spot crosses the borders of arterial brain "
+
+## rad1-26122621582d0-069
+- Image rocov2-train-028782: Albasheer OB et al. (2021), CC BY, via PubMed Central (PMC8270568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270568>. Published caption: "Diffuse anterior, middle and posterior cerebral arterial thrombosis. Large ischemia involving the right cerebral hemisphere(red arrows) and left cerebral hemisphere (blue arrows) with midline shift, causing an uncal herniation"
+
+## rad1-26122621582d0-094
+- Image rocov2-test-006106: Malayala SV et al. (2021), CC BY, via PubMed Central (PMC8569692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569692>. Published caption: "MRI brain showing bilateral cerebellar white matter signal abnormalities in COVID-19 cerebellitis"
