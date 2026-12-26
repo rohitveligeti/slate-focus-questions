@@ -2677,3 +2677,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-099
 - Image rocov2-train-011288: Azimi-Ghomi O et al. (2021), CC BY, via PubMed Central (PMC8324253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8324253>. Published caption: "Angiogram of the right middle lobe demonstrating the arteriovenous malformation at the periphery of the lobe (arrow). The bilobed appearance and rapid venous filling can be noted."
+
+## rad1-2612262041548-007
+- Image rocov2-train-029492: Francisco FA et al. (2015), CC BY, via PubMed Central (PMC4567357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4567357>. Published caption: "HRCT with mediastinal window demonstrating extensive consolidations with calcium density and intermingled air bronchograms bilaterally distributed throughout the lungs."
+
+## rad1-2612262041548-011
+- Image rocov2-train-041391: Tejwani D et al. (2011), CC BY, via PubMed Central (PMC3038958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038958>. Published caption: "Chest computed tomography scan showing bilateral pneumothoraces, several pneumatoceles, bilateral airspace consolidation, and ground-glass opacity."
+
+## rad1-2612262041548-016
+- Image rocov2-train-024199: Iqbal M et al. (2021), CC BY, via PubMed Central (PMC8269992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269992>. Published caption: "Moderate to large pleural effusion on the right side of the chest (blue curved marking) and mediastinal widening (orange markings)."
+
+## rad1-2612262041548-020
+- Image rocov2-train-044284: Rodriguez-Guzman M et al. (2014), CC BY, via PubMed Central (PMC3935525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3935525>. Published caption: "Cervicothoracicangio-CT showing a moderate right pleural effusion with underlying passive atelectasis."
+
+## rad1-2612262041548-021
+- Image rocov2-train-000335: Miyashita N et al. (2009), CC BY, via PubMed Central (PMC2680832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680832>. Published caption: "39-year-old man with S. pneumoniae pneumonia. CT shows air-space consolidation in left lower lobe."
+
+## rad1-2612262041548-026
+- Image rocov2-train-037220: Abdalla AA et al. (2021), CC BY, via PubMed Central (PMC7954663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7954663>. Published caption: "Chest X-ray showing a moderate-sized right-sided pleural effusion"
+
+## rad1-2612262041548-028
+- Image rocov2-train-011809: Panyko A et al. (2020), CC BY, via PubMed Central (PMC7746014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746014>. Published caption: "Chest CT scan (axial plane) at the level of the lower mediastinum reveals a mass (P- pseudocyst) and right sided pleural effusion (PE).Heart (H), aorta (A)."
+
+## rad1-2612262041548-029
+- Image rocov2-train-020458: Tucker L et al. (2020), CC BY, via PubMed Central (PMC7686844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686844>. Published caption: "Axial CT chest shows bilateral basal predominant ground glass opacities, patchy left lower lobe consolidation, and left small pneumothorax (black arrows)."
+
+## rad1-2612262041548-039
+- Image rocov2-train-040332: Dromain C et al. (2012), CC BY, via PubMed Central (PMC3446357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446357>. Published caption: "Multifocal invasive ductal carcinoma in a 53-year-old woman with dense breasts. The ultrasound image clearly demonstrates a 26-mm hypoechoic mass with irregular margins highly suggestive of malignancy."
+
+## rad1-2612262041548-042
+- Image rocov2-train-055209: Butensky AM et al. (2016), CC BY, via PubMed Central (PMC5045639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045639>. Published caption: "Axial computed tomography image displayed in a bone window. The image shows left lateral 10th and left posterior 11th rib fractures (arrows)"
+
+## rad1-2612262041548-044
+- Image rocov2-train-038714: Kolta M et al. (2020), CC BY, via PubMed Central (PMC7453128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7453128>. Published caption: "Male patient, 35 years old, presented positive for COVID infection showing bilateral middle lung zones curvilinear subpleural atelectasis with peripheral consolidative patches"
+
+## rad1-2612262041548-048
+- Image rocov2-train-015825: Bardo DM et al. (2008), CC BY, via PubMed Central (PMC2780825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2780825>. Published caption: "Depending on the scan protocol, image data may be reconstructed to include the tissues outside of the scan FOV. In this instance, a spiclutaed, 1 cm lung cancer is discovered."
+
+## rad1-2612262041548-053
+- Image rocov2-train-058952: Jastrow KM et al. (2009), CC BY, via PubMed Central (PMC2642787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2642787>. Published caption: "Chest computer tomography showing right-sided lung hernia."
+
+## rad1-2612262041548-059
+- Image rocov2-train-041399: Jiang Y et al. (2013), CC BY, via PubMed Central (PMC3796391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3796391>. Published caption: "Serous effusions. CT showing the right pleural and abdominal effusions. CT, computed tomography."
+
+## rad1-2612262041548-060
+- Image rocov2-valid-000843: Landsman A et al. (2022), CC BY, via PubMed Central (PMC9187138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187138>. Published caption: "CT imaging showing a right lower lobe segmental pulmonary artery embolism."
+
+## rad1-2612262041548-063
+- Image rocov2-train-027777: Himuro N et al. (2015), CC BY, via PubMed Central (PMC4608956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4608956>. Published caption: "Initial chest computed tomography scan showing the mediastinal tumor measuring approximately 60 mm in length with right pleural effusion"
+
+## rad1-2612262041548-065
+- Image rocov2-train-029019: Bellomi M (2012), CC BY, via PubMed Central (PMC3404597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404597>. Published caption: "A solid nodule in the upper left lobe with regular, well-defined margins. This is a lung amartoma."
+
+## rad1-2612262041548-067
+- Image rocov2-train-009605: Kasamatsu Y et al. (2013), CC BY, via PubMed Central (PMC3656792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3656792>. Published caption: "Chest radiography on admission. Taken in the semi-sitting position. Shows cardiomegaly (cardiothoracic ratio, 55%), reduced radiolucency of both lung fields, and prominent pulmonary vascular markings."
+
+## rad1-2612262041548-068
+- Image rocov2-train-017420: Esposito D et al. (2017), CC BY, via PubMed Central (PMC5606941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5606941>. Published caption: "CT scan showing extensive bilateral consolidations in the lungs (Case 2)"
+
+## rad1-2612262041548-073
+- Image rocov2-train-006128: Ozkaya S et al. (2012), CC BY, via PubMed Central (PMC3488328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3488328>. Published caption: "CT showing a right paracardiac intrapulmonary mass lesion and pleural effusion."
+
+## rad1-2612262041548-076
+- Image rocov2-train-001405: Doujaiji B et al. (2010), CC BY, via PubMed Central (PMC2850187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2850187>. Published caption: "Chest x-ray on admission to ICU, showing right consolidation and pleural effusion."
+
+## rad1-2612262041548-091
+- Image rocov2-train-025886: Ranawaka N et al. (2013), CC BY, via PubMed Central (PMC3560203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3560203>. Published caption: "Chest x ray of the patient demonstrating diffuse pulmonary hemorrhages."
+
+## rad1-2612262041548-099
+- Image rocov2-test-006752: Ferdous A et al. (2021), CC BY, via PubMed Central (PMC8716121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716121>. Published caption: "Portable chest radiograph anterior-posterior (A/P) view showing pleural effusion (black arrows) and pulmonary infiltrations (yellow arrows)."

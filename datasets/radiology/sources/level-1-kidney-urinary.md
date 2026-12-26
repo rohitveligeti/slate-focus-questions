@@ -1006,3 +1006,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-098
 - Image rocov2-train-022571: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Chronic pyelonephritis with reduced kidney size and focal cortical thinning. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line."
+
+## rad1-2612262041548-019
+- Image rocov2-train-053257: Madokoro S et al. (2020), CC BY, via PubMed Central (PMC7098417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7098417>. Published caption: "Computed tomography (CT) on the 81st hospital day. CT revealed emphysematous cystitis (arrows)."
+
+## rad1-2612262041548-022
+- Image rocov2-train-056994: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Ureteric calculus. Plain CT scan shows a ‘soft tissue rim’ sign caused by edema of the ureteric wall surrounding a calculus at the site of impaction (arrow)"
+
+## rad1-2612262041548-040
+- Image rocov2-train-018826: Mistry R et al. (2008), CC BY, via PubMed Central (PMC2588443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2588443>. Published caption: "CT picture of a left lower pole renal tumour (T)."
+
+## rad1-2612262041548-050
+- Image rocov2-train-022567: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Staghorn calculi filling the entire collecting system and creating pronounced shadowing."
+
+## rad1-2612262041548-072
+- Image rocov2-test-004271: Cameira J et al. (2022), CC BY, via PubMed Central (PMC8896405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8896405>. Published caption: "Abdominopelvic CT scan showing the presence of renal abscesses, 7 cm on the left (white arrow) and 3 cm on the right. CT: computed tomography"
+
+## rad1-2612262041548-086
+- Image rocov2-train-031413: Vaidyanathan S et al. (2008), CC BY, via PubMed Central (PMC2600789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2600789>. Published caption: "X-ray of urinary bladder taken on 09 June 2008 reveals one large and two small calculi (arrow)."
+
+## rad1-2612262041548-097
+- Image rocov2-train-043795: Joshi P et al. (2021), CC BY, via PubMed Central (PMC8321762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321762>. Published caption: "Retrograde pyelogram showed a complete occlusion (~2 centimeters in length) of the proximal ureter. Contrast examination showed a tortuous proximal ureter with kinking."

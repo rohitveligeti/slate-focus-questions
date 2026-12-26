@@ -1180,3 +1180,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-061
 - Image rocov2-train-052448: Constantin F et al. (2017), CC BY, via PubMed Central (PMC5710022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5710022>. Published caption: "Preoperative Head MRI (blue arrow - orbital cellulitis, red arrow - sinusitis, yellow arrow - brain abscess)"
+
+## rad1-2612262041548-001
+- Image rocov2-train-010908: Chuang CC et al. (2017), CC BY, via PubMed Central (PMC5241871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241871>. Published caption: "Preoperative MRI of a 62-year-old female patient revealed a typical NFPA with a regularly shaped tumor."
+
+## rad1-2612262041548-002
+- Image rocov2-train-018136: Hou L et al. (2018), CC BY, via PubMed Central (PMC6311816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311816>. Published caption: "Similar marked hydrocephalus and colloid cyst seen from the coronal view."
+
+## rad1-2612262041548-003
+- Image rocov2-train-009249: Harris CL et al. (2021), CC BY, via PubMed Central (PMC8062233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8062233>. Published caption: "Computed tomography imaging of the brain demonstrating diffuse intraventricular hemorrhage with associated hydrocephalus."
+
+## rad1-2612262041548-032
+- Image rocov2-train-030414: da Silva JA et al. (2007), CC BY, via PubMed Central (PMC1933420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1933420>. Published caption: "Cranial MNR image in a sagittal plane, showing the orbitofrontal portion of the cyst."
+
+## rad1-2612262041548-035
+- Image rocov2-train-045679: Payne C et al. (2017), CC BY, via PubMed Central (PMC5292372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5292372>. Published caption: "Postcontrast axial T1 weighted MR image demonstrates avid heterogeneous enhancement in the solid component (dashed white arrow) with rim enhancement of the cystic component."
+
+## rad1-2612262041548-036
+- Image rocov2-test-000967: Ong YN (2022), CC BY, via PubMed Central (PMC9324527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9324527>. Published caption: "The red arrow shows a convex-shaped hyperdensity over the right frontal region indicating a right extra-axial hematoma on a non-contrast computed tomography of the brain."
+
+## rad1-2612262041548-043
+- Image rocov2-train-029634: Tan TM et al. (2007), CC BY, via PubMed Central (PMC2018712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2018712>. Published caption: "CT scan of the pituitary demonstrating haemorrhage. Patchy enhancement of the pituitary mass is seen indicating haemorrhage within the pituitary macroadenoma."
+
+## rad1-2612262041548-052
+- Image rocov2-train-059501: Oudghiri N et al. (2014), CC BY, via PubMed Central (PMC4372310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4372310>. Published caption: "Computerized tomography scan of the head demonstrating a midline shift and a large left sided subdural hematoma"
+
+## rad1-2612262041548-055
+- Image rocov2-train-000440: Vegunta R et al. (2021), CC BY, via PubMed Central (PMC7919759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919759>. Published caption: "Patient 1 imaging result. The image shows acute/subacute small to moderately sized right middle cerebral artery vascular territory infarct and small left middle cerebral artery vascular territory infarct"
+
+## rad1-2612262041548-061
+- Image rocov2-train-023108: Kashlan ON et al. (2011), CC BY, via PubMed Central (PMC3420442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420442>. Published caption: "Relatively T1-weighted gradient echo axial MRI with gadolinium contrast shows serpentine enhancement in depths of right sylvian fissure compatible with presumed vascular malformation."
+
+## rad1-2612262041548-085
+- Image rocov2-train-009988: Donahue ML et al. (2017), CC BY, via PubMed Central (PMC5457987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457987>. Published caption: "Brain MRI showing ventriculomegaly and thin corpus callosum."

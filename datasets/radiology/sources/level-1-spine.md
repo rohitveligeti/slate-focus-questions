@@ -454,3 +454,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-095
 - Image rocov2-train-034094: Sharma S et al. (2009), CC BY, via PubMed Central (PMC3318880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318880>. Published caption: "T2W saggital MR image of a 32 year old male showing long segment cord edema from C2-7 levels."
+
+## rad1-2612262041548-034
+- Image rocov2-train-008018: Tyagi A et al. (2019), CC BY, via PubMed Central (PMC6555215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6555215>. Published caption: "Sagittal Computed Tomography (CT) scan of the whole spine showing burst fracture at L5 (arrow) with canal compromise (Magerl A3)"
+
+## rad1-2612262041548-078
+- Image rocov2-train-030094: Nandasiri S et al. (2012), CC BY, via PubMed Central (PMC3511196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3511196>. Published caption: "CT scan dorsal spine showing left psoas abscess."
+
+## rad1-2612262041548-079
+- Image rocov2-test-005596: Yavorkovsky LL (2022), CC BY, via PubMed Central (PMC9458487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458487>. Published caption: "Magnetic resonance imaging of the spine showing pathologic fracture at T2 (arrow)"
+
+## rad1-2612262041548-082
+- Image rocov2-train-023717: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "Coronal CT of the cervical spine with type II odontoid fracture. Coronal non-contrast CT bone window of type II odontoid fracture."

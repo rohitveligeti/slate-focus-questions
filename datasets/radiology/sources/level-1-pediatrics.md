@@ -334,3 +334,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-097
 - Image rocov2-train-010930: Sarin YK (2010), CC BY, via PubMed Central (PMC3417996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3417996>. Published caption: "Figure 1: Plain X-ray abdomen shows distal bowel obstruction."
+
+## rad1-2612262041548-051
+- Image rocov2-train-001543: Lucia-Casadonte C et al. (2013), CC BY, via PubMed Central (PMC3736521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3736521>. Published caption: "Axial lung window CT image shows a large thin walled cyst (asterisk) with a single septation (arrow) in the left lower lobe that is proved to be a type I PPB."
+
+## rad1-2612262041548-075
+- Image rocov2-train-037198: Romano S et al. (2021), CC BY, via PubMed Central (PMC8256546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8256546>. Published caption: "Lateral radiograph at 6 months of age shows the almost complete destruction of T12 vertebral body, resulting in angular kyphosis above 50°"

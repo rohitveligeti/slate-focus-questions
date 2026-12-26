@@ -2128,3 +2128,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-086
 - Image rocov2-test-009405: Ramirez Damera R et al. (2022), CC BY, via PubMed Central (PMC8994673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8994673>. Published caption: "Coronal view of computed tomography with angiography of the chest showing a ventricular free wall rupture with extravasation of contrast from the left ventricle to the pericardial space (red arrow)."
+
+## rad1-2612262041548-004
+- Image rocov2-train-027049: Kingma KD et al. (2016), CC BY, via PubMed Central (PMC5107856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107856>. Published caption: "Splenic artery aneurysm with a tortuous aspect during embolisation procedure."
+
+## rad1-2612262041548-005
+- Image rocov2-test-002491: Kamei J et al. (2022), CC BY, via PubMed Central (PMC9167146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167146>. Published caption: "Abdominal CT.The duodenum (white arrow) is compressed between the superior mesenteric artery (yellow arrow) and abdominal aortic aneurysm (red arrow).CT: computed tomography"
+
+## rad1-2612262041548-008
+- Image rocov2-valid-007631: Prakash B et al. (2021), CC BY, via PubMed Central (PMC8648298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8648298>. Published caption: "The “yin-yang” sign. Doppler ultrasound demonstrates the “yin-yang” sign, which indicates bidirectional flow due to blood swirling within the aneurysmal sac."
+
+## rad1-2612262041548-009
+- Image rocov2-train-047851: Fotbolcu H et al. (2010), CC BY, via PubMed Central (PMC5592336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5592336>. Published caption: "Cardiac computed tomography confirming the left ventricle aneurysm (the arrows show the edge of the calcified left ventricle aneurysm)."
+
+## rad1-2612262041548-012
+- Image rocov2-train-014055: Nicolazzi MA et al. (2015), CC BY, via PubMed Central (PMC4985366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4985366>. Published caption: "Transthoracic echocardiography: parasternal long axis view showing large pericardial effusion."
+
+## rad1-2612262041548-013
+- Image rocov2-train-024696: Kammari CB et al. (2020), CC BY, via PubMed Central (PMC7361504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7361504>. Published caption: "Echocardiogram (Apical 2 chamber view) showing dilated left ventricle showing apical thrombus."
+
+## rad1-2612262041548-017
+- Image rocov2-train-002195: Antoniak R et al. (2017), CC BY, via PubMed Central (PMC5327782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5327782>. Published caption: "Superior mesenteric artery stenosis (arrow) as a consequence of MAL compression."
+
+## rad1-2612262041548-018
+- Image rocov2-train-045353: Norisada K et al. (2011), CC BY, via PubMed Central (PMC3053217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3053217>. Published caption: "A thrombus in the left autricular appendage. LA, left atrium; LAA, left auricular appendage. A thrombus (12 × 8 mm) was observed in the left auricular appendage (white arrow)."
+
+## rad1-2612262041548-024
+- Image rocov2-train-039030: Gargah T et al. (2010), CC BY, via PubMed Central (PMC2918613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2918613>. Published caption: "Conventional angiography showed a renal artery aneurysm."
+
+## rad1-2612262041548-037
+- Image rocov2-train-024957: Griffith C et al. (2021), CC BY, via PubMed Central (PMC7881939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881939>. Published caption: "Fusiform aneurysm (5.4 x 5.2 x 8 cm) of the right internal artery, left common iliac artery (2.9 x 2.6 cm)"
+
+## rad1-2612262041548-038
+- Image rocov2-train-011918: Hafeez A et al. (2018), CC BY, via PubMed Central (PMC5831956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831956>. Published caption: "CT angiography showing acute type B aortic dissection with severe narrowing of the true lumen (yellow arrow)."
+
+## rad1-2612262041548-058
+- Image rocov2-train-048854: Gao X et al. (2021), CC BY, via PubMed Central (PMC8339217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339217>. Published caption: "Computed tomography scan before intervention. Yellow arrow: dilated common bile duct, red arrow: true aneurysm of the common hepatic artery."
+
+## rad1-2612262041548-083
+- Image rocov2-train-033302: Peairs N et al. (2020), CC BY, via PubMed Central (PMC7434290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434290>. Published caption: "Computed tomography demonstrating dissection of the left internal carotid artery depicting “crescent sign” (arrow)."
+
+## rad1-2612262041548-087
+- Image rocov2-train-033648: Nabati M et al. (2016), CC BY, via PubMed Central (PMC5027168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5027168>. Published caption: "Posteroanterior chest X-ray illustrates cardiomegaly, pulmonary congestion, and widened superior mediastinum."
+
+## rad1-2612262041548-088
+- Image rocov2-train-001841: Sanusi M et al. (2013), CC BY, via PubMed Central (PMC3670194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3670194>. Published caption: "Coronary Angiogram showing Left Main Stem stenosis (white arrow) and proximal Left Anterior Descending Coronary Artery stenosis (black arrow)"
+
+## rad1-2612262041548-092
+- Image rocov2-test-007421: Suwal A et al. (2022), CC BY, via PubMed Central (PMC9293272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9293272>. Published caption: "Ultrasound of right brachiocephalic vein with thrombus (arrow)."
+
+## rad1-2612262041548-095
+- Image rocov2-train-021926: Atzeni F et al. (2018), CC BY, via PubMed Central (PMC5819573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819573>. Published caption: "CRMI: a patient with previous anterior myocardial infarction. Late enhancement imaging showed transmural infarction in the left anterior descending artery."

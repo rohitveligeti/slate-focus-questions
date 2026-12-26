@@ -1375,3 +1375,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-073
 - Image rocov2-train-034640: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Muscle calcifications in calcified muscle hematoma. Lateral X-ray of the leg showing a mass with predominantly peripheral soft-tissue calcifications, corresponding to a muscle hematoma with dystrophic calcifications."
+
+## rad1-2612262041548-010
+- Image rocov2-test-006408: Choemprayong S et al. (2021), CC BY, via PubMed Central (PMC8726029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8726029>. Published caption: "Plain radiograph image, which is used in task 5, showing fractured neck of left hip (femur) (A) and pelvis (pubic rami) (B)."
+
+## rad1-2612262041548-030
+- Image rocov2-train-011079: Yurdakul OV et al. (2018), CC BY, via PubMed Central (PMC5857328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5857328>. Published caption: "Coronal gadolinium-enhanced fat-suppressed T1-weighted MRI scan of the sacroiliac joints showing chronic degeneration and acute sacroiliitis."
+
+## rad1-2612262041548-084
+- Image rocov2-train-057923: Gopalarathinam R et al. (2016), CC BY, via PubMed Central (PMC4794578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4794578>. Published caption: "Xray of the right wrist showing diffuse narrowing of the radiocarpal and carpometacarpal joints of the wrist which is a characteristic finding in Still's disease. (Source:"
+
+## rad1-2612262041548-090
+- Image rocov2-train-054923: Khubaib MU et al. (2021), CC BY, via PubMed Central (PMC8425027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8425027>. Published caption: "MRI of the knee showing severe osteoarthritis. White arrow showing extensive loss of cartilage, blue arrow showing subchondral cyst, and black arrow showing osteophyte."
+
+## rad1-2612262041548-100
+- Image rocov2-valid-005589: Berger S et al. (2022), CC BY, via PubMed Central (PMC9574577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9574577>. Published caption: "Sagittal T2-weighted magnetic resonance image showing extent of venous malformation of the left forearm (blue arrows) and hand (white arrow)."

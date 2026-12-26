@@ -784,3 +784,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262037211-091
 - Image rocov2-train-023958: Termos S et al. (2017), CC BY, via PubMed Central (PMC5664328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664328>. Published caption: "Ultrasound neck showing a well-defined hypoechoic parathyroid adenoma (arrow)."
+
+## rad1-2612262041548-025
+- Image rocov2-train-020755: Ramanathan A et al. (2020), CC BY, via PubMed Central (PMC7562861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562861>. Published caption: "Axial section CT scan reveals maxillary sinusitis"
+
+## rad1-2612262041548-031
+- Image rocov2-test-009177: Chen SL et al. (2022), CC BY, via PubMed Central (PMC9137079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9137079>. Published caption: "The axial CT view of a patient with a deep neck infection and esophageal perforation. R retropharyngeal space; P parapharyngeal space; S submandibular space; air dissection (arrowhead)"
+
+## rad1-2612262041548-054
+- Image rocov2-train-002178: Ko HL et al. (2009), CC BY, via PubMed Central (PMC2785810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2785810>. Published caption: "Axial view of the orbital computerized tomographic scan showing the tumor encasing the optic nerve. Prominent bony destruction could not be observed."
+
+## rad1-2612262041548-056
+- Image rocov2-train-055206: Shetty P et al. (2018), CC BY, via PubMed Central (PMC6132149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132149>. Published caption: "Orthopantomogram showing the presence of an ectopic tooth in the orbital floor"
+
+## rad1-2612262041548-057
+- Image rocov2-train-011620: Darcis G et al. (2017), CC BY, via PubMed Central (PMC5501116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501116>. Published caption: "Mucosal leishmaniasis. CT scan showing left maxillary sinusitis and centimetric perforation of the nasal septal cartilage"
+
+## rad1-2612262041548-071
+- Image rocov2-train-021050: Aerts I et al. (2006), CC BY, via PubMed Central (PMC1586012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1586012>. Published caption: "MRI pattern of retinoblastoma with optic nerve involvement (sagittal enhanced T1-weighted sequence)."
+
+## rad1-2612262041548-074
+- Image rocov2-train-035933: Arunachalam P et al. (2010), CC BY, via PubMed Central (PMC2998670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2998670>. Published caption: "MRI showing cystic lesion on the left side in the sublingual region extending into the submental region, submandibular region, and the left parapharyngeal region up to the pharynx"
+
+## rad1-2612262041548-093
+- Image rocov2-train-031542: Singh D et al. (2021), CC BY, via PubMed Central (PMC7817231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7817231>. Published caption: "CT scan neck showing parotid abscess."
+
+## rad1-2612262041548-096
+- Image rocov2-train-051880: Lauffer P et al. (2020), CC BY, via PubMed Central (PMC7709059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709059>. Published caption: "Transverse sonographic image of the thyroid gland. In the left thyroid lobe, there is a hypoechoic, well-demarked lesion. Macrocalcifications are ventral and in the middle of the cyst."
