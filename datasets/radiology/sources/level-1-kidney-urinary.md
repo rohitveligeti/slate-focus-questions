@@ -1180,3 +1180,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-093
 - Image rocov2-valid-008851: Kato T et al. (2022), CC BY, via PubMed Central (PMC9436682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436682>. Published caption: "Abdominal CT performed during the first visit. The axial view reveals right hydronephrosis at the center of the body."
+
+## rad1-2612262125a3b-016
+- Image rocov2-train-021083: Dos Reis JMC et al. (2020), CC BY, via PubMed Central (PMC8218018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8218018>. Published caption: "Superselective catheterization of the interlobular artery showing pseudoaneurysm in a 66-year-old woman after videolaparoscopic partial nephrectomy."
+
+## rad1-2612262125a3b-046
+- Image rocov2-train-017044: Pandya VK et al. (2016), CC BY, via PubMed Central (PMC4756265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4756265>. Published caption: "A 56-year-old man with renal cell carcinoma in renal allograft. Findings: Coronal CT of the abdomen with intravenous contrast. Curved MPR reconstruction of delayed image showing normal contrast excretion in the renal allograft with heterogeneously enhancing ma"
+
+## rad1-2612262125a3b-081
+- Image rocov2-train-031007: Khanduri S et al. (2017), CC BY, via PubMed Central (PMC5440043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5440043>. Published caption: "A 41-year-old female patient with complaint of left flank pain.Intravenous contrast-enhanced coronal computed tomography scan section of the affected left kidney shows multiple simple unenhanced hypodense cysts separated by contrast-enhanced thinned out residu"
+
+## rad1-2612262125a3b-082
+- Image rocov2-train-022570: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Nephrotic syndrome. Hyperechoic kidney without demarcation of cortex and medulla."
+
+## rad1-2612262125a3b-086
+- Image rocov2-train-021359: Dieckmann KP et al. (2013), CC BY, via PubMed Central (PMC4028980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028980>. Published caption: "Grey scale ultrasonography of the testis with colour-coded duplex imaging. Note the hypo-echoic nodule at the cranial pole of the testis. Positive colour coded duplex signals indicate vascularisation of the tumour. Histologically, this tumour consisted of pure"
+
+## rad1-2612262125a3b-089
+- Image rocov2-train-026349: Acar Ö et al. (2014), CC BY, via PubMed Central (PMC3944210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3944210>. Published caption: "Coronal MR image of a 51-year-old male patient who has presented due to an incidentally diagnosed left renal mass. Tumor was measuring 2 cm in its greatest dimension and R.E.N.A.L. score was 8. He was managed by off-clamp RANSS. Eventual histopathologic diagno"
+
+## rad1-2612262125a3b-098
+- Image rocov2-train-039376: Choksi A et al. (2021), CC BY, via PubMed Central (PMC8486555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486555>. Published caption: "Intraoperative fluoroscopic cystography with images captured in the anterior-posterior view. Fluoroscopic images demonstrate the bladder perforation; however, with a single view, it is unclear whether the extravasation of contrast is intraperitoneal."

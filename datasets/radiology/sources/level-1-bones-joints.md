@@ -1609,3 +1609,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-079
 - Image rocov2-train-050462: Guerrero P et al. (2009), CC BY, via PubMed Central (PMC2732599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732599>. Published caption: "There is complete avulsion of the MPFL at the femoral attachment and a tear at the patellar attachment."
+
+## rad1-2612262125a3b-002
+- Image rocov2-train-027234: Pathak R et al. (2012), CC BY, via PubMed Central (PMC3419694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3419694>. Published caption: "Radiological finding. Anteroposterior view of the right arm showing a displaced comminuted fracture of the mid shaft of the humerus (thick white arrow). A fragment of the bone can be seen displaced medially (thin white arrow)."
+
+## rad1-2612262125a3b-003
+- Image rocov2-test-003164: Kompoliti E et al. (2021), CC BY, via PubMed Central (PMC8544666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8544666>. Published caption: "A 23-year-old male patient with a history of a scaphoid fracture 1 year prior to current imaging. PA radiograph showing pseudarthrosis (arrow), proximal pole osteosclerosis in keeping with osteonecrosis (open arrow) and cyst formation on both sides of the prev"
+
+## rad1-2612262125a3b-007
+- Image rocov2-train-017264: Hayashi D et al. (2010), CC BY, via PubMed Central (PMC2990999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2990999>. Published caption: "Simultaneous presence of a popliteal cyst and subgastrocnemius bursitis in a right knee. In this axial three-dimensional Dual Echo at Steady State image there is a communication through the gap between the medial head of gastrocnemius (†) and the semi-membrano"
+
+## rad1-2612262125a3b-014
+- Image rocov2-test-008753: Ansorge CH et al. (2022), CC BY, via PubMed Central (PMC9148226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9148226>. Published caption: "Follow-up X-ray demonstrating left hip dislocation at 4 weeks postop."
+
+## rad1-2612262125a3b-017
+- Image rocov2-train-034644: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Synovial osteochondromatosis. Frontal X-ray of the knee. The radiographic appearance is often diagnostic, showing numerous rounded calcified bodies within the joint space, usually measuring 1–20 mm in diameter, accompanied by joint effusion."
+
+## rad1-2612262125a3b-019
+- Image rocov2-train-017505: Mohammadi A et al. (2011), CC BY, via PubMed Central (PMC3079678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3079678>. Published caption: "Longitudinal sonogram shows a hyperechoic 6 mm wooden foreign body (long arrow) without posterior acoustic but with surrounding halo sign (arrowhead) due to soft tissue abscess in the forearm."
+
+## rad1-2612262125a3b-041
+- Image rocov2-train-015739: Popat R et al. (2020), CC BY, via PubMed Central (PMC7686009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686009>. Published caption: "Sourcil (Tönnis) angle. The right hip (green angle) represents normal Sourcil angle, whereas the left hip (red angle) represents increased Sourcil angle. Lateral translation of the femoral head is clearly visible in keeping with hip dysplasia"
+
+## rad1-2612262125a3b-043
+- Image rocov2-train-054344: Enocson A et al. (2012), CC BY, via PubMed Central (PMC3495198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3495198>. Published caption: "A patient suffering from a cut out of the antirotation screw (ARS) due to a non-union of the fracture"
+
+## rad1-2612262125a3b-073
+- Image rocov2-train-049758: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 9-year-old boy with ALL presenting with groin pain and limping. Pelvic X-Ray of this case reveals reduced height of femoral epiphysis with osteochondral fracture on the left side due to avascular necrosis (black arrow). Permeative lesion in both femoral prox"
+
+## rad1-2612262125a3b-077
+- Image rocov2-train-017539: van der Wal WA et al. (2011), CC BY, via PubMed Central (PMC3141698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141698>. Published caption: "X-ray of the left femur. Anteroposterior plain film of the upper left leg with typical osseous changes consistent with fibrous dysplasia and shepherd's crook deformity."
+
+## rad1-2612262125a3b-080
+- Image rocov2-test-008984: Iversen PO et al. (2022), CC BY, via PubMed Central (PMC9566668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566668>. Published caption: "Day 6 coronal MRI scan. A coronal T2 short inversion time inversion (STIR) image (Siemens 3T MRI scanner; Munich, Germany) was taken of the lower limbs and pelvis from approximately 5 cm above the iliac crest to approximately 10 cm below the knee joints on Day"
+
+## rad1-2612262125a3b-087
+- Image rocov2-valid-009695: Hedge G et al. (2021), CC BY, via PubMed Central (PMC8506166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8506166>. Published caption: "MRI Coronal T1 imaging of right hip demonstrating a linear low signal subchondral line in the superior femoral head consistent with subchondral insufficiency fracture."
+
+## rad1-2612262125a3b-088
+- Image rocov2-train-056499: Genovese EA et al. (2009), CC BY, via PubMed Central (PMC2803983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803983>. Published caption: "Proton Density FS-weighted sequence (TR/TE/Thick: 4011 ms/7,272 ms/4 mm) on oblique coronal plane, after administration of dimeglumine salt of gadopentetate acid diluted in saline solution at 2 mmol/l concentration. Supraspinatus tendon partial tear on articul"
+
+## rad1-2612262125a3b-094
+- Image rocov2-train-016791: Iwakura T et al. (2013), CC BY, via PubMed Central (PMC3671522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671522>. Published caption: "Radiograph showing nail breakage at the opening for the lag screw at 14 months after surgery. The fracture shows signs of nonunion with sclerosis of the bone ends."
+
+## rad1-2612262125a3b-095
+- Image rocov2-train-035890: Wolf O et al. (2021), CC BY, via PubMed Central (PMC7862175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7862175>. Published caption: "Axial CT slice in the scapular plane displaying glenoid retroversion of >30°, as often seen in dysplastic Walch C type glenoids. The greater tuberosity is detached from the humeral head in this four‐part proximal humeral fracture."

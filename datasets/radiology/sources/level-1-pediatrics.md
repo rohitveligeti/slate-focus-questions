@@ -406,3 +406,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-007
 - Image rocov2-train-001990: Qureshi IA et al. (2014), CC BY, via PubMed Central (PMC4448748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4448748>. Published caption: "X-ray showing bifid femur with fibular agenesis."
+
+## rad1-2612262125a3b-008
+- Image rocov2-test-006241: Liu J et al. (2022), CC BY, via PubMed Central (PMC9178103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9178103>. Published caption: "Humeral fracture. The infant was G2P1 with a gestational age of 39+2 weeks, forceps delivery, and birth weight of 4,000 g. The patient was admitted to the hospital 20 h after birth due to a 6-h fever. The diagnosis was intrauterine pneumonia. Physical examinat"
+
+## rad1-2612262125a3b-034
+- Image rocov2-train-020312: Uresti MA et al. (2017), CC BY, via PubMed Central (PMC5224755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224755>. Published caption: "Figure 2: Magnetic resonance angiography that shows mass with characteristics of a hemolymphangioma."

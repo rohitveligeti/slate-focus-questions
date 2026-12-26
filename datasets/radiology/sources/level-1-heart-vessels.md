@@ -2515,3 +2515,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-095
 - Image rocov2-train-001213: Ahmad J et al. (2021), CC BY, via PubMed Central (PMC8482215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482215>. Published caption: "Segment of computed tomography (CT) of the thorax demonstrating cardiomegaly."
+
+## rad1-2612262125a3b-005
+- Image rocov2-test-005778: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9210755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210755>. Published caption: "Scimitar syndrome. All venous drainage from the right lung is connected (arrow) to the inferior vena cava (IVC) at the entrance in the right atrium (RA). Reconstructed maximum intensity projection image from contrast-enhanced CMR angiography"
+
+## rad1-2612262125a3b-033
+- Image rocov2-train-056914: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5820010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820010>. Published caption: "Lateral projection image from a left internal carotid artery angiogram reveals the multilobulated posterior communicating artery region aneurysm along the left posterior carotid wall (arrow)."Left" indicates the patient's left side."
+
+## rad1-2612262125a3b-044
+- Image rocov2-train-036970: Shenoy G et al. (2020), CC BY, via PubMed Central (PMC7555268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555268>. Published caption: "An IV contrast-enhanced CT scan of the chest timed to evaluate the superior vena cava shows a thrombus along the port catheter (white arrows) involving up to half of the lumen, shown on coronal reconstruction. There is a small amount of the thrombus within the"
+
+## rad1-2612262125a3b-047
+- Image rocov2-test-003181: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "40-year-old male with suicide attempt and fall from height sustaining severe facial and skull base fractures. Diagnostic angiogram showed a large pseudoaneurysm arising from the cavernous left internal carotid artery (arrow) and carotid-cavernous fistula."
+
+## rad1-2612262125a3b-052
+- Image rocov2-train-014017: Dormand H et al. (2013), CC BY, via PubMed Central (PMC3651373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3651373>. Published caption: "SSFP sagittal oblique image following emergency repair of type A dissection- residual dissection in proximal arch extending into right common carotid artery. Communication between true and false lumens in proximal descending aorta is evident. Dissection flap h"
+
+## rad1-2612262125a3b-056
+- Image rocov2-train-017343: Fernandes PMP et al. (2021), CC BY, via PubMed Central (PMC7909965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7909965>. Published caption: "– Cardiac magnetic resonance imaging showing thromboembolism in the right pulmonary artery (red arrow) and an enlarged pulmonary artery trunk."
+
+## rad1-2612262125a3b-057
+- Image rocov2-train-033365: Grosse A et al. (2018), CC BY, via PubMed Central (PMC6066236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6066236>. Published caption: "Bronchial collateral arteries in patients with CTEPH.Axial MDCTA image shows bronchial collateral arteries (arrow) in a patient with wall-adherent intraluminal thrombi in the right pulmonary artery and left lower lobe artery."
+
+## rad1-2612262125a3b-058
+- Image rocov2-train-037889: Bibi M et al. (2021), CC BY, via PubMed Central (PMC8330387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330387>. Published caption: "Transthoracic echocardiography. Intrinsically normal heart and a large pericardial effusion (arrow)."
+
+## rad1-2612262125a3b-064
+- Image rocov2-valid-005960: Alshamiri KM et al. (2022), CC BY, via PubMed Central (PMC8818283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8818283>. Published caption: "An enhanced computed tomography scan of the chest was performed to evaluate shortness of breath and chest pain. This shows partial ectopia cordis with right ventricular outflow tract herniation. The heart is seen extending through a midline defect in the stern"
+
+## rad1-2612262125a3b-066
+- Image rocov2-train-008199: Ray CE et al. (2007), CC BY, via PubMed Central (PMC1796545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1796545>. Published caption: "25-year old woman involved in a rollover motor vehicle collision. On admission to the hospital, a screening four-vessel angiogram revealed a pseudoaneurysm of the left vertebral artery at the level of the C1–C2 disc space. Follow-up angiography performed 7 day"
+
+## rad1-2612262125a3b-071
+- Image rocov2-test-004372: Khan Z et al. (2022), CC BY, via PubMed Central (PMC9009539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009539>. Published caption: "Left atrial myxoma"
+
+## rad1-2612262125a3b-072
+- Image rocov2-train-037925: Apitzsch JC et al. (2014), CC BY, via PubMed Central (PMC3997340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997340>. Published caption: "Axial view of the chest, mediastinal windowing.Haematomas in the thorax. The exiting of contrast medium from the aortic root can be very well depicted (white arrow). Autposy later confirmed suture insufficiency of the aortic root."
+
+## rad1-2612262125a3b-079
+- Image rocov2-train-058907: Koban C et al. (2016), CC BY, via PubMed Central (PMC4899580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4899580>. Published caption: "Transesophageal echocardiography of a mitral valve prosthesis. A thrombus originating from the valve ring is visible (arrow)."
+
+## rad1-2612262125a3b-083
+- Image rocov2-train-047611: Saa L et al. (2019), CC BY, via PubMed Central (PMC6516627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6516627>. Published caption: "Left lower extremity popliteal artery exhibiting significant collateral arteries. Arrows depict popliteal artery occlusion without vascular flow."

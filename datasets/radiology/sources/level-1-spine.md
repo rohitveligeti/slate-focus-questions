@@ -541,3 +541,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-083
 - Image rocov2-test-005866: Lee JS et al. (2022), CC BY, via PubMed Central (PMC9592479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592479>. Published caption: "Bowel entrapment within a lumbar fracture."
+
+## rad1-2612262125a3b-026
+- Image rocov2-train-019527: Jacobson RE et al. (2017), CC BY, via PubMed Central (PMC5388364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5388364>. Published caption: "MRI of lumbar spine with L4-5 stenosis. T. 2 sagittal MRI of L4-5 stenosis secondary to hypertrophied yellow ligament posteriorly (dashed white arrows) and minimal grade I L4-5 anterolisthesis with disc protrusion posteriorly (solid white arrow). Note that on "
+
+## rad1-2612262125a3b-027
+- Image rocov2-train-021407: Goico-Alburquerque A et al. (2017), CC BY, via PubMed Central (PMC5618740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618740>. Published caption: "CT scan of the cervical spine reveals continuous and irregular hyperostosis alongside the anterior aspect of the cervical spine consistent with DISH."
+
+## rad1-2612262125a3b-037
+- Image rocov2-train-059009: Henderson FC et al. (2021), CC BY, via PubMed Central (PMC8009794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009794>. Published caption: "Lateral cervical spine x-ray demonstrates atlantoaxial instability (AAI) in Down syndrome. In this case, mild flexion of the neck demonstrates a widened atlanto-dental interval (solid bar) between the anterior tubercle of C1 (long arrow) and the odontoid proce"
+
+## rad1-2612262125a3b-039
+- Image rocov2-train-022952: Hermet M et al. (2012), CC BY, via PubMed Central (PMC3519695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3519695>. Published caption: "Magnetic imaging resonance scan showing persistent hypersignal of the right sacroiliac joint 3 months after diagnosis."

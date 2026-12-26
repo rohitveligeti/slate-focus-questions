@@ -3190,3 +3190,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-100
 - Image rocov2-train-018178: Liu MC et al. (2020), CC BY, via PubMed Central (PMC7655732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655732>. Published caption: "Esophageal perforation with the contrast leak contained in left focal para-mediastinal space."
+
+## rad1-2612262125a3b-001
+- Image rocov2-train-014777: Lim SL et al. (2020), CC BY, via PubMed Central (PMC7522179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522179>. Published caption: "CTA performed on previous admission (April 20, 2020) showing no evidence of pulmonary embolism but bilateral pleural effusion (red arrows)CTA, computed tomography angiogram"
+
+## rad1-2612262125a3b-004
+- Image rocov2-valid-004443: Kawachi J et al. (2021), CC BY, via PubMed Central (PMC8641432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641432>. Published caption: "Computed tomography of pneumothorax in coronavirus disease 2019 (patient 7)."
+
+## rad1-2612262125a3b-006
+- Image rocov2-train-001407: Doujaiji B et al. (2010), CC BY, via PubMed Central (PMC2850187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2850187>. Published caption: "Chest CT scan, three weeks after presentation, showing persistent right lower lobe consolidation."
+
+## rad1-2612262125a3b-009
+- Image rocov2-train-029286: Callaham S et al. (2020), CC BY, via PubMed Central (PMC7511068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7511068>. Published caption: "Lateral chest radiograph reveals radiopaque spring in left main bronchus without associated pulmonary consolidation or atelectasis. No effusions or discrete parenchymal masses are evident."
+
+## rad1-2612262125a3b-010
+- Image rocov2-valid-005914: Manickam R et al. (2022), CC BY, via PubMed Central (PMC8826945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8826945>. Published caption: "Computed tomography of chest showing pulmonary nodule. Even with the growth of nodule from its first diagnosis, it retains the non-cavitary and non-calcified features. The peripheral location of the nodule in the basilar segment of the left lower pulmonary lob"
+
+## rad1-2612262125a3b-012
+- Image rocov2-train-029832: Sverzellati N (2013), CC BY, via PubMed Central (PMC3643237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643237>. Published caption: "Definite UIP pattern. Transverse high-resolution computed tomography (HRCT) image shows subpleural basal honeycombing (more evident in the left lung) with traction bronchiectasis, reticular and ground-glass opacities."
+
+## rad1-2612262125a3b-015
+- Image rocov2-train-046768: Giordano D et al. (2018), CC BY, via PubMed Central (PMC6234415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6234415>. Published caption: "High-resolution computed tomography of the chest, coronal reconstruction, showing a marked wall thickening of the right main bronchus (asterisk), stenosis of the left main bronchus (black arrowheads), and segmental atelectasis in the upper lobe of the left lun"
+
+## rad1-2612262125a3b-018
+- Image rocov2-train-048815: Rascoe PA et al. (2011), CC BY, via PubMed Central (PMC3103988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3103988>. Published caption: "Typical CT appearance of an anterior chest wall chondrosarcoma arising from the chondrosternal junction, demonstrating prominent chondroid matrix mineralization resulting in a characteristic flocculent or “popcorn” pattern of calcification [6]."
+
+## rad1-2612262125a3b-023
+- Image rocov2-valid-006233: Kolleri JJ et al. (2021), CC BY, via PubMed Central (PMC8723702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723702>. Published caption: "Chest X-ray showing a larger rectangular radiopacity seen projecting over the root of the neck extending to the thoracic inlet in the midline concerning for a foreign body (green arrow), bilateral pneumothorax right larger than the left (red arrows ) with atel"
+
+## rad1-2612262125a3b-029
+- Image rocov2-train-033261: Mirra V et al. (2017), CC BY, via PubMed Central (PMC5465251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5465251>. Published caption: "High-resolution computed tomography findings from a 7-year-old girl with primary ciliary dyskinesia. The scan demonstrates an area of consolidation both in the lingula and in the middle lobe, the latter also including bronchiectasis."
+
+## rad1-2612262125a3b-032
+- Image rocov2-train-027575: de Jong LW et al. (2020), CC BY, via PubMed Central (PMC7646581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7646581>. Published caption: "Axial postmortem computed tomography (PMCT) image at the level of the chest showing a clear intrathoracic ballistic trajectory with an anterior entry hole and diastasis of the presternal skin and subcutaneous fat. Note the perforation of the sternum anteriorly"
+
+## rad1-2612262125a3b-042
+- Image rocov2-train-037531: Polverino F et al. (2020), CC BY, via PubMed Central (PMC7465477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465477>. Published caption: "Acute form of sarcoidosis. Posterior-anterior chest radiograph of a 35-year-old female with Löfgren’s syndrome demonstrating bilateral hilar adenopathy (arrows) without evidence of parenchymal lung involvement."
+
+## rad1-2612262125a3b-045
+- Image rocov2-valid-006184: Jafari S et al. (2022), CC BY, via PubMed Central (PMC9170385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170385>. Published caption: "Chest CT showing patchy peripheral ground-glass opacities, and scattered subsegmental atelectatic bands are compatible with COVID-19 pneumonia. A small amount of pneumothorax is seen in the right hemithorax particularly anteroinferiorly. Large emphysematous bu"
+
+## rad1-2612262125a3b-050
+- Image rocov2-train-045037: Bachh AA et al. (2008), CC BY, via PubMed Central (PMC3019347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3019347>. Published caption: "Post-treatment CT thorax showing decreased size of mycetoma with air crescent and increased fi brotic changes."
+
+## rad1-2612262125a3b-054
+- Image rocov2-train-053255: Madokoro S et al. (2020), CC BY, via PubMed Central (PMC7098417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7098417>. Published caption: "Computed tomography (CT) on arrival. CT revealed multiple left rib and sternal fractures with left-dominant bilateral hemothorax and anterior mediastinal hematoma. The figure shows extravasation of contrast medium (arrow)."
+
+## rad1-2612262125a3b-063
+- Image rocov2-train-055916: Patil SM et al. (2021), CC BY, via PubMed Central (PMC7960037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7960037>. Published caption: "CT chest with contrast revealing extensive left upper lobe and lingular pneumonia with small lef-sided partially loculated pleural effusion."
+
+## rad1-2612262125a3b-065
+- Image rocov2-train-026611: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "Pleuroparenchymal fibroelastosis in a 48-year-old woman. Coronal CT image shows dense subpleural consolidative abnormality with traction bronchiectasis and marked upper lobe volume loss."
+
+## rad1-2612262125a3b-068
+- Image rocov2-train-035800: Yang S et al. (2017), CC BY, via PubMed Central (PMC5678687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5678687>. Published caption: "Tumor on the chest wall before surgery."
+
+## rad1-2612262125a3b-070
+- Image rocov2-valid-004575: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8559581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559581>. Published caption: "CT axial of the chest with IV contrast. Select axial chest CT of the same patient delineates peripheral nodular and wedge-shaped opacities throughout both lungs corresponding to septic emboli. CT: computed tomography; IV: intravenous"
+
+## rad1-2612262125a3b-075
+- Image rocov2-train-031298: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 56 years old. MDCT shows ground-glass attenuation opacities, partially or surrounded by a consolidation ring, characterized by the reversed halo sign (arrowheads) in both lungs. Positive RT-PCR for SARS-CoV-2."
+
+## rad1-2612262125a3b-096
+- Image rocov2-train-005800: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "A portal supine chest radiograph showing surgical emphysema (solid white arrow) following placement of chest drain (curved arrow). Note the shallow pneumothorax (hollow white arrow). Surgical emphysema makes diagnosis of a pneumothorax difficult"
+
+## rad1-2612262125a3b-099
+- Image rocov2-train-035283: Gennatas S et al. (2013), CC BY, via PubMed Central (PMC3640977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3640977>. Published caption: "Chest CT showing disease response and a 50% left-sided pneumothorax. Staging CT scan following 4 weeks of treatment showing disease response and a 50% left-sided pneumothorax on ‘lung windows’."

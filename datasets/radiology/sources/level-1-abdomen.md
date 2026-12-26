@@ -3226,3 +3226,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-099
 - Image rocov2-train-033246: Benjelloun el B et al. (2013), CC BY, via PubMed Central (PMC4021980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4021980>. Published caption: "Gallbladder perforation due to acalculouscholecystitis seen at CT"
+
+## rad1-2612262125a3b-011
+- Image rocov2-train-045286: Browne KM et al. (2009), CC BY, via PubMed Central (PMC2737793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737793>. Published caption: "A CT scan of the abdomen with an oral contrast agent, demonstrating marked intra-abdominal lymph leakage postoperatively with organ compression and abdominal compartment syndrome."
+
+## rad1-2612262125a3b-020
+- Image rocov2-train-017248: Barat M et al. (2021), CC BY, via PubMed Central (PMC8268077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268077>. Published caption: "Computed tomography (CT) examination in a 73-year-old man with history of lung adenocarcinoma treated by surgery three years before. The patient was referred for progressive jaundice. No local recurrence of primary lung cancer was found. CT image of the abdome"
+
+## rad1-2612262125a3b-025
+- Image rocov2-train-025521: Masavkar S et al. (2012), CC BY, via PubMed Central (PMC3504224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504224>. Published caption: "CT scan of abdomen and lumbar spine-axial section showing bilateral iliopsoas abscesses reaching up to the prevertebral region with a few hyperdense areas and bony fragments within (white arrows). Also seen is the epidural component in the spinal canal (black "
+
+## rad1-2612262125a3b-028
+- Image rocov2-valid-000205: Gaisinskaya P et al. (2022), CC BY, via PubMed Central (PMC8944934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944934>. Published caption: "Computed tomography (CT) scan done at the time demonstrated a large left-sided hernia containing the sigmoid colon without evidence of stranding, inflammation, or obstruction. The right side was also noted to have a large hernia with the cecum and appendix in "
+
+## rad1-2612262125a3b-035
+- Image rocov2-train-005727: Poppe M et al. (2018), CC BY, via PubMed Central (PMC5965140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965140>. Published caption: "Coronal computed tomography with oral contrast showing oral contrast not completing its path through the bowel (thick black arrow), indicating presence of high-grade obstruction. Also visualized are large mesenteric lymph nodes (thin black arrows), peritoneal "
+
+## rad1-2612262125a3b-036
+- Image rocov2-train-020867: Kawamura YJ et al. (2015), CC BY, via PubMed Central (PMC4560142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560142>. Published caption: "CT demonstrating a large abdominal wall abscess containing air. There was no apparent connection between the abdominal wall abscess and the abdominal cavity, although the wall of the ascending colon adjacent to the abscess was thickened"
+
+## rad1-2612262125a3b-038
+- Image rocov2-train-059458: Hasan T et al. (2021), CC BY, via PubMed Central (PMC8321735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321735>. Published caption: "MRCP showing pseudocyst in the head of the pancreas (red arrow)The pseudocyst can be seen exerting mass effect over adjacent structures, causing dilatation of the pancreatic duct (blue arrow) and common bile duct (yellow arrow) - the double-duct sign, with ear"
+
+## rad1-2612262125a3b-048
+- Image rocov2-train-009078: Mushtaque M et al. (2008), CC BY, via PubMed Central (PMC2531089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531089>. Published caption: "Magnetic resonance imaging of patient's abdomen shortly after admission. Saggital Magnetic Resonance Image showing varices around the gallbladder as well as marked splenomegaly."
+
+## rad1-2612262125a3b-049
+- Image rocov2-train-033855: Ejtehadi F et al. (2017), CC BY, via PubMed Central (PMC5425843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5425843>. Published caption: "CT abdomen pelvis on admission showed a change in the morphology of the tubular cystic structure which was now vertical to transvers axis orientated with thickened walls and fat stranding suggestive of torsion or inflammation of the mucocele."
+
+## rad1-2612262125a3b-051
+- Image rocov2-train-024205: Lee AHH et al. (2019), CC BY, via PubMed Central (PMC6697923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6697923>. Published caption: "Computed tomography of the abdomen performed on presentation demonstrating findings consistent with uncomplicated acute pancreatitis. Axial view"
+
+## rad1-2612262125a3b-053
+- Image rocov2-train-003622: Unal E et al. (2016), CC BY, via PubMed Central (PMC4805612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805612>. Published caption: "Splenic subcapsular hematoma. Coronal contrast-enhanced CT image of a 18-year-old man demonstrates parenchymal, subcapsular splenic hematoma (arrow) and accompanying retroperitoneal hematoma (arrowheads). Devascularised left kidney is also noted"
+
+## rad1-2612262125a3b-059
+- Image rocov2-train-014490: Grudzińska E et al. (2021), CC BY, via PubMed Central (PMC7910828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910828>. Published caption: "Contrast-enhanced computed tomography (CT) image of the abdomen, axial section. Multiple jejunal lipomas (white arrows), distended jejunum (triangles), one of the diverticula (X) and intussuscepted jejunum with a lipoma as the leading point (black arrow)."
+
+## rad1-2612262125a3b-061
+- Image rocov2-valid-006917: Alqaisi S et al. (2022), CC BY, via PubMed Central (PMC9012597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012597>. Published caption: "Axial CT without intravenous or enteric contrast demonstrating focal small bowel wall thickening with adjacent partially calcified mesenteric soft tissue lesion (this represents a mesenteric met with desmoplastic reaction from tumor secretion of serotonin)CT, "
+
+## rad1-2612262125a3b-062
+- Image rocov2-train-031617: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 31-year-old male patient with known MEN-1 syndrome underwent CT scanning to detect manifestations of the syndrome. Axial plane post-contrast pancreatic phase CT image shows a predominantly cystic lesion in the pancreatic body (arrows). Focal contrast-enhanci"
+
+## rad1-2612262125a3b-074
+- Image rocov2-train-026885: Hirji SA et al. (2018), CC BY, via PubMed Central (PMC5892293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5892293>. Published caption: "Computed tomography image demonstrating the small bowel obstruction secondary to the phytobezoar. A transition point is seen in the midline lower abdomen in the region of the proximal ileum, with distended proximal small bowel loops containing fecalized materi"
+
+## rad1-2612262125a3b-076
+- Image rocov2-valid-007785: Kohlbrenner R et al. (2022), CC BY, via PubMed Central (PMC8825927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8825927>. Published caption: "Coronal contrast-enhanced CT after thrombolysis and rheolytic thrombectomy. Although improvement is seen at the portosplenic confluence (black arrow), a large clot burden remains (white arrows). A transhepatic vascular sheath and thrombolysis catheter are part"
+
+## rad1-2612262125a3b-078
+- Image rocov2-train-030204: Ruf CG et al. (2020), CC BY, via PubMed Central (PMC7517823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7517823>. Published caption: "Left-sided multi-chambered intraabdominal lymphocele arising after post-chemotherapy RPLND. Magnetic resonance imaging, T2-weighted imaging, coronal sectioning. This lymphocele resolved spontaneously within 3 months"
+
+## rad1-2612262125a3b-085
+- Image rocov2-train-056877: Takahashi MS et al. (2021), CC BY, via PubMed Central (PMC8475167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475167>. Published caption: "A seven-year-old patient with a history of resected right adrenal carcinoma. A follow-up conventional ultrasound scan had detected hypoechoic and heterogeneous nodules. Contrast-enhanced ultrasound showing lesions with early washout in relation to the liver pa"
+
+## rad1-2612262125a3b-090
+- Image rocov2-valid-005629: Ahmed SM et al. (2021), CC BY, via PubMed Central (PMC8668146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668146>. Published caption: "Coronal view of intussusception.The coronal view above demonstrates a long segment fat density in the lumen, from the proximal transverse colon to the distal descending colon, consistent with intussusception."
+
+## rad1-2612262125a3b-091
+- Image rocov2-valid-009708: Alnabwani D et al. (2022), CC BY, via PubMed Central (PMC8895439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8895439>. Published caption: "Chest CT without contrast sagittal view showing moderate patchy bilateral airspace disease most pronounced at the lung bases with areas of bronchiectasis (red arrow), cystic changes, and pneumoperitoneum (blue arrow)"
+
+## rad1-2612262125a3b-093
+- Image rocov2-valid-006900: Huang D et al. (2022), CC BY, via PubMed Central (PMC9535202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535202>. Published caption: "Sonographic image of the right upper quadrant Bedside POCUS image utilizing a low-frequency curvilinear probe at the right upper quadrant showing intraperitoneal free fluid in Morrison’s pouch in the setting of a newly diagnosed rectal mass lesion (red arrow)."
+
+## rad1-2612262125a3b-100
+- Image rocov2-valid-007285: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen showing peri-pancreatic inflammatory stranding in keeping with acute severe pancreatitis, with no evidence of necrosis."

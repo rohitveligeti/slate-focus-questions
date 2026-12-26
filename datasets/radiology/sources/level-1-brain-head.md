@@ -1435,3 +1435,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-094
 - Image rocov2-valid-009363: Ibrahim IG et al. (2022), CC BY, via PubMed Central (PMC9486728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486728>. Published caption: "A contrast-enhanced T1 axial MRI showed a cranial epidural abscess. on the left side of the epidural space."
+
+## rad1-2612262125a3b-013
+- Image rocov2-train-053665: Cesme DH et al. (2021), CC BY, via PubMed Central (PMC8075324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075324>. Published caption: "Radiosurgery planning in a case of vestibular schwannoma. The boundaries of the brainstem and cochlea (colored outlines) were defined to calculate the exposure dose"
+
+## rad1-2612262125a3b-021
+- Image rocov2-valid-006935: Lei B et al. (2021), CC BY, via PubMed Central (PMC8503991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8503991>. Published caption: "Three months after initial presentation, brain CT scanning showed intracranial hemorrhage"
+
+## rad1-2612262125a3b-022
+- Image rocov2-valid-000342: Wu JC et al. (2022), CC BY, via PubMed Central (PMC9126472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126472>. Published caption: "Non-contrast brain CT depicting epidural hematoma.The skull thickness (red arrow) should be measured in order to select the appropriately sized intraosseous needle to ensure skull penetration and to avoid injuring the parenchyma. If the scalp incision is not m"
+
+## rad1-2612262125a3b-024
+- Image rocov2-train-038847: Sun G et al. (2021), CC BY, via PubMed Central (PMC7907243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7907243>. Published caption: "In the keyhole endoscopy group, the hematoma in the endoscopic channel has negative pressure relative to the remaining hematoma and brain tissue, thus forming a pressure gradient of “brain-hematoma-endoscopic channel”. Thus, the brain tissue further retracts, "
+
+## rad1-2612262125a3b-030
+- Image rocov2-train-017497: Ahmad Fauzi S et al. (2021), CC BY, via PubMed Central (PMC8483391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483391>. Published caption: "Sagittal CT image showing fracture of the roof of the sphenoid sinus.Arrow shows discontinuity and displacement of bone at the roof of sphenoid sinus indicating fracture of the roof of sphenoid sinus. CT: computed tomography."
+
+## rad1-2612262125a3b-055
+- Image rocov2-train-053595: Cotton E et al. (2018), CC BY, via PubMed Central (PMC6169535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169535>. Published caption: "MR Scan in January 2010. Coronal T1-weighted MR scan revealing a mass within the pituitary gland on the left (red arrow). The pituitary stalk is deviated to the right (blue arrow) as a result and the floor of the pituitary gland is sloping down to the left han"
+
+## rad1-2612262125a3b-060
+- Image rocov2-test-005229: Edzie EKM et al. (2022), CC BY, via PubMed Central (PMC9334949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9334949>. Published caption: "An axial non-enhanced CT scan of the brain showing an extensive area of hypodensity in the region of the left temporoparietal brain with associated sulcal flattening/effacement (wedge-shaped hypodensity extending to the edge of the brain) shown with red arrow,"
+
+## rad1-2612262125a3b-069
+- Image rocov2-train-024722: Liu Y et al. (2014), CC BY, via PubMed Central (PMC4069069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4069069>. Published caption: "Enhanced MRI scan shows tuberculous, ring-shaped, signal-intensified lesions in bilateral frontal and parietal lobes, centrum semiovale, peri-lateral ventricular region, basal ganglia regions, thalamus, brainstem and cerebellum."
+
+## rad1-2612262125a3b-092
+- Image rocov2-train-031941: Aherne NJ et al. (2008), CC BY, via PubMed Central (PMC2633279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633279>. Published caption: "MR features of intracranial pilomatrix carcinoma. Coronal T1 weighted image (post intravenous contrast) demonstrating invasion of skull base with extension into intracranial cavity on left side from a large volume enhancing tumour mass arising from the cutaneo"

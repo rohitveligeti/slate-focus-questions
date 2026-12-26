@@ -931,3 +931,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262124a08-085
 - Image rocov2-train-005180: Jain AG et al. (2019), CC BY, via PubMed Central (PMC6592461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6592461>. Published caption: "Retro-orbital hematoma and severe orbital proptosis (red arrow)"
+
+## rad1-2612262125a3b-031
+- Image rocov2-train-047612: Seruga T et al. (2015), CC BY, via PubMed Central (PMC4362610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4362610>. Published caption: "T2 weighted MR image in sagital plane before treatment shows 35 × 25 mm big lesion (white arrow) identified as submucosal cavernous haemagioma of the tongue. The lesion is expansive and does not involve the radix of the tongue."
+
+## rad1-2612262125a3b-040
+- Image rocov2-test-006170: Ortega AJ et al. (2022), CC BY, via PubMed Central (PMC8844255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844255>. Published caption: "CT of the orbit with contrast.Impression: Left orbital cellulitis likely secondary to extension from sinusitis. There is a 1.7 x 0.7 x 1.4 cm (anteroposterior x transverse x craniocaudal dimensions) hypo-enhancing ill-defined extraconal soft tissue lesion in t"
+
+## rad1-2612262125a3b-067
+- Image rocov2-train-046025: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "Subretinal haemorrhage. Axial US shows the subretinal space (asterisks) filled with an echogenic material consistent with blood"
+
+## rad1-2612262125a3b-084
+- Image rocov2-train-031396: Wu H et al. (2018), CC BY, via PubMed Central (PMC5774807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774807>. Published caption: "A 31-year-old woman with papillary thyroid carcinoma.Longitudinal sonogram shows a 5-mm, smooth, solid hypoechoic nodule in the right thyroid lobe. The echogenic focus (solid arrow) is located at the margin of intra-nodular micro-cyst. Comet-tail artifact was "
+
+## rad1-2612262125a3b-097
+- Image rocov2-train-023389: Hernandez JM et al. (2021), CC BY, via PubMed Central (PMC7870094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870094>. Published caption: "CT facial bones with contrast showing left-sided pre-septal cellulitis and probable subdermal fluid collection (yellow arrow)CT: computed tomography"
