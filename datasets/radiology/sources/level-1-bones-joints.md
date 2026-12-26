@@ -85,3 +85,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-085
 - Image rocov2-train-005830: Horikawa A et al. (2011), CC BY, via PubMed Central (PMC3207305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3207305>. Published caption: "Preoperative computed tomography demonstrating marked trochleodysplasia of the femur, with a sulcus angle of 170°."
+
+## rad1-2612261525fd4-003
+- Image rocov2-train-034638: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Muscle calcifications in cysticercosis. Frontal X-ray of the shoulder showing multiple dystrophic calcifications diffusely distributed in the muscle bellies, with a typical rice-grain-like morphology."
+
+## rad1-2612261525fd4-013
+- Image rocov2-train-047269: Holbert SE et al. (2020), CC BY, via PubMed Central (PMC7500731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500731>. Published caption: "Anterior-posterior (AP) X-ray of the left wrist showing comminuted distal radius fracture with dorsal angulation of the distal fragment and a displaced ulnar styloid fracture"
+
+## rad1-2612261525fd4-015
+- Image rocov2-train-039063: De Backer AI et al. (2009), CC BY, via PubMed Central (PMC2766888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766888>. Published caption: "Plain radiograph shows bony ankylosis of the left knee, secondary to prior surgical intervention for end-stage destructive tuberculous arthropathy"
+
+## rad1-2612261525fd4-039
+- Image rocov2-test-005284: Schlickewei C et al. (2022), CC BY, via PubMed Central (PMC9224582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224582>. Published caption: "A 57-year-old male patient presenting end-stage varus tibiotalar osteoarthritis."
+
+## rad1-2612261525fd4-065
+- Image rocov2-train-032593: Chung KJ et al. (2009), CC BY, via PubMed Central (PMC2766762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766762>. Published caption: "Radiograph showed bilateral anterior dislocation of both hip joints and disruption of the axial alignment at L4/5."
+
+## rad1-2612261525fd4-067
+- Image rocov2-train-016314: Okamoto S et al. (2010), CC BY, via PubMed Central (PMC2844364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844364>. Published caption: "An anteroposterior X-ray of the left hip showing the femoral neck fracture. The Devas classification showed that the fracture was a displaced type fracture."
+
+## rad1-2612261525fd4-082
+- Image rocov2-train-027155: Genena A et al. (2020), CC BY, via PubMed Central (PMC7431303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431303>. Published caption: "Preoperative antero-posterior radiograph of the right ankle demonstrating pan-talar dislocation (arrow)"

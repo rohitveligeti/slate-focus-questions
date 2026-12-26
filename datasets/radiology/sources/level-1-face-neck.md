@@ -49,3 +49,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-076
 - Image rocov2-valid-000440: Rastegar H et al. (2022), CC BY, via PubMed Central (PMC9377968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377968>. Published caption: "The tips of the arrows show the smooth and well-defined borders of the mucous retention cyst."
+
+## rad1-2612261525fd4-018
+- Image rocov2-train-048766: Mathew GA et al. (2015), CC BY, via PubMed Central (PMC4710884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4710884>. Published caption: "Tumour showing enhancement with contrast"
+
+## rad1-2612261525fd4-053
+- Image rocov2-test-005017: Kim HAJ et al. (2022), CC BY, via PubMed Central (PMC9575506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575506>. Published caption: "Locally advanced left thyroid tumor 2 months prior to initiation of lenvatinib therapy. T, tumor. Bulky tumor with invasion into the trachea is visualized (arrow)."
+
+## rad1-2612261525fd4-054
+- Image rocov2-valid-004654: Singh S et al. (2022), CC BY, via PubMed Central (PMC9464320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464320>. Published caption: "T1-weighted MRI head (coronal section) of Case Five showing right maxillary sinusitis and infiltration (red arrow)"
+
+## rad1-2612261525fd4-076
+- Image rocov2-train-030767: Anil S et al. (2012), CC BY, via PubMed Central (PMC3517821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517821>. Published caption: "Lateral oblique view of the mandible showing the extent of the tumor."

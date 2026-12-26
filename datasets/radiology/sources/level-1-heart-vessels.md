@@ -106,3 +106,96 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-098
 - Image rocov2-train-047290: Gonuguntla VT et al. (2021), CC BY, via PubMed Central (PMC8487396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487396>. Published caption: "Computer tomography scan on admission with large pericardial effusion."
+
+## rad1-2612261525fd4-002
+- Image rocov2-train-003627: Bhargava R (2019), CC BY, via PubMed Central (PMC6707494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707494>. Published caption: "Aneurysms on CT angiography: two contrast filled out pouchings (arrows) along right MCA and left supraclinoid ICA"
+
+## rad1-2612261525fd4-004
+- Image rocov2-train-003787: Ahmed I (2009), CC BY, via PubMed Central (PMC2827053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827053>. Published caption: "Aortic dissection extending into the left subclavian and axillary arteries and to the level of bifurcation of the common iliac artery (thick arrows)."
+
+## rad1-2612261525fd4-005
+- Image rocov2-train-023311: Gahagan JV et al. (2016), CC BY, via PubMed Central (PMC4996604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996604>. Published caption: "Chest radiograph shows dextrocardia."
+
+## rad1-2612261525fd4-007
+- Image rocov2-train-035047: Açar B et al. (2018), CC BY, via PubMed Central (PMC6037631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037631>. Published caption: "Left anterior oblique cranial view in the coronary angiogram, showing a giant left coronary aneurysm (arrow)."
+
+## rad1-2612261525fd4-010
+- Image rocov2-valid-003647: van der Zwan A et al. (2022), CC BY, via PubMed Central (PMC9233645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9233645>. Published caption: "Patient 2: DSA of growing right internal carotid artery aneurysm"
+
+## rad1-2612261525fd4-011
+- Image rocov2-valid-005094: Pham R et al. (2022), CC BY, via PubMed Central (PMC9520512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520512>. Published caption: "(Case 2). Chest CT demonstrated acute pulmonary embolism with saddle embolus in the right pulmonary artery (arrow)."
+
+## rad1-2612261525fd4-012
+- Image rocov2-train-055181: Jesrani G et al. (2020), CC BY, via PubMed Central (PMC7652369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652369>. Published caption: "Axial section of computed tomographic (CT) angiogram of lungs showing pleural effusion (green arrow) and thrombus (red arrow) in a segmental branch of the right pulmonary artery."
+
+## rad1-2612261525fd4-016
+- Image rocov2-valid-002345: Dá Mesquita Faustino F et al. (2022), CC BY, via PubMed Central (PMC9464420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464420>. Published caption: "Axial chest computed tomography angiography image at the level of the pulmonary trunk, identifying the air-fluid level in the lumen of the pulmonary trunk (arrow), compatible with gas embolism."
+
+## rad1-2612261525fd4-023
+- Image rocov2-train-048557: Marques LC et al. (2017), CC BY, via PubMed Central (PMC5344664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5344664>. Published caption: "Chest X-ray (posteroanterior). Marked cardiomegaly, rectified middle arch and free pulmonary fields."
+
+## rad1-2612261525fd4-024
+- Image rocov2-train-015242: Raval JJ et al. (2021), CC BY, via PubMed Central (PMC8201668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8201668>. Published caption: "An apical four-chamber view on transthoracic echocardiogram obtained on the day of the patient’s cardiopulmonary decline (HD #6) demonstrating a moderate-sized pericardial effusion (white arrows)"
+
+## rad1-2612261525fd4-025
+- Image rocov2-valid-001194: Helboob M et al. (2022), CC BY, via PubMed Central (PMC8808662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8808662>. Published caption: "CT angiogram showing right and left-sided popliteal artery occlusion (lateral view)."
+
+## rad1-2612261525fd4-026
+- Image rocov2-valid-002470: Aung PP et al. (2022), CC BY, via PubMed Central (PMC9449342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449342>. Published caption: "CT imaging showing an axial view of the intramural hematoma surrounding the lumen of the aorta (red arrows)."
+
+## rad1-2612261525fd4-030
+- Image rocov2-train-056152: Mouine NN et al. (2013), CC BY, via PubMed Central (PMC3643850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643850>. Published caption: "Transthoracic echocardiography long-axis view shows a giant left atrial myxoma fills almost the entire left atrium."
+
+## rad1-2612261525fd4-035
+- Image rocov2-test-009554: Leong LK et al. (2022), CC BY, via PubMed Central (PMC9070058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9070058>. Published caption: "Computed tomography angiogram showing a ruptured aortic arch saccular aneurysm (arrow)."
+
+## rad1-2612261525fd4-044
+- Image rocov2-train-001383: Bakirli I et al. (2021), CC BY, via PubMed Central (PMC8502242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502242>. Published caption: "Axial view computed tomography angiogram (CTA) image of the carotid arteries showing a thrombus in the right common carotid artery extending into carotid bifurcation."
+
+## rad1-2612261525fd4-048
+- Image rocov2-train-026455: Namburu L et al. (2021), CC BY, via PubMed Central (PMC8513724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8513724>. Published caption: "Computed tomography demonstrating saddle pulmonary embolism at the bifurcation of the pulmonary trunk (red arrows)."
+
+## rad1-2612261525fd4-049
+- Image rocov2-train-007458: Bendahmash A et al. (2020), CC BY, via PubMed Central (PMC7495816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495816>. Published caption: "Echocardiography of Case 4 showing Large thrombus seen in the left ventricle, attached to the anterior septum and anterior wall (wide base) with multiple lobes and some mobile extensions"
+
+## rad1-2612261525fd4-056
+- Image rocov2-valid-009374: Ramirez Damera R et al. (2022), CC BY, via PubMed Central (PMC8994673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8994673>. Published caption: "Transverse view of computed tomography with angiography of the chest showing a ventricular free wall rupture with extravasation of contrast from the left ventricle to the pericardial space (red arrow)."
+
+## rad1-2612261525fd4-060
+- Image rocov2-train-013591: Ho CW et al. (2020), CC BY, via PubMed Central (PMC7579808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7579808>. Published caption: "Diagnostic angiography of the left knee. A pseudoaneurysm with active extravasation (black arrow) was noted adjacent to the saphenous branch of the descending genicular artery (black arrowhead)"
+
+## rad1-2612261525fd4-062
+- Image rocov2-train-039462: Santana C et al. (2016), CC BY, via PubMed Central (PMC4811281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4811281>. Published caption: "Chest X-ray (posteroanterior view) (June 01, 2013) - enlarged pulmonary hila, reduced peripheral pulmonary vascularization; cardiomegaly with enlargement of the left middle arch (enlarged pulmonary artery)."
+
+## rad1-2612261525fd4-063
+- Image rocov2-train-047571: Firoozi A et al. (2017), CC BY, via PubMed Central (PMC5603125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5603125>. Published caption: "Thrombotic occlusion of femoral vein (patient in prone position)."
+
+## rad1-2612261525fd4-070
+- Image rocov2-test-001359: Rashid W et al. (2022), CC BY, via PubMed Central (PMC9521728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521728>. Published caption: "A venogram of the left subclavian venous system revealed subclavian vein stenosis and collaterals."
+
+## rad1-2612261525fd4-072
+- Image rocov2-train-055087: Kumar A et al. (2021), CC BY, via PubMed Central (PMC8257462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257462>. Published caption: "Computed tomography of the right lower extremity showing a tapered distal occlusion of all three blood vessels"
+
+## rad1-2612261525fd4-077
+- Image rocov2-valid-006882: Mattos MHE et al. (2022), CC BY, via PubMed Central (PMC8967315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967315>. Published caption: "Computed tomography scan showing a saccular aneurysm with parietal calcification of the left renal artery on the plane of the renal hilum, measuring 1.0cm x 1.0cm (axial plane)"
+
+## rad1-2612261525fd4-079
+- Image rocov2-train-014581: Vera-Sarmiento HL et al. (2021), CC BY, via PubMed Central (PMC7885147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885147>. Published caption: "Apical four-chamber view showing thrombus in right atrium (arrow) with mobile element (asterisk)."
+
+## rad1-2612261525fd4-091
+- Image rocov2-train-012900: Camuglia JE et al. (2010), CC BY, via PubMed Central (PMC2829517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829517>. Published caption: "CT angiogram of carotid vessels with complete occlusion (no contrast) of the right ICA (arrow)."
+
+## rad1-2612261525fd4-096
+- Image rocov2-valid-007908: Rendo M et al. (2022), CC BY, via PubMed Central (PMC9012324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012324>. Published caption: "Axial CT imaging revealing pulmonary embolism in the right lower lobe segmental pulmonary arteries (arrow)"
+
+## rad1-2612261525fd4-097
+- Image rocov2-train-022714: Zeitjian V et al. (2017), CC BY, via PubMed Central (PMC5748098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5748098>. Published caption: "CT chest coronal view (pericardial effusion denoted by ∗)."
+
+## rad1-2612261525fd4-098
+- Image rocov2-train-021605: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8085638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085638>. Published caption: "Cardiac magnetic resonance image in short axis view performed on the second day of admission demonstrating a thrombus in the left ventricle"
+
+## rad1-2612261525fd4-099
+- Image rocov2-train-035339: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The image from the echocardiogram demonstrating a 2.1 x 2.2 cm thrombus in the right atrium."
+
+## rad1-2612261525fd4-100
+- Image rocov2-train-037323: Rajendra N et al. (2010), CC BY, via PubMed Central (PMC2848682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848682>. Published caption: "Two-dimensional echo-4 chamber view showing left ventricular apical thrombus."

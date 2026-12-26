@@ -88,3 +88,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-100
 - Image rocov2-train-045610: Ratti M et al. (2013), CC BY, via PubMed Central (PMC3786068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3786068>. Published caption: "Coronal T2WI MR. Intra and suprasellar “snowman-shaped” mass showing mixed intensity signal with hypointense focus of hemorrhage present within the lesion (arrow). The tumor invades the cavernous sinus (arrowhead)."
+
+## rad1-2612261525fd4-006
+- Image rocov2-train-031976: Sandouno TM et al. (2021), CC BY, via PubMed Central (PMC8464216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8464216>. Published caption: "axial non contrast cerebral CT scan showing an acute fronto-parietal left subdural hematoma responsible for a mass effect on the left cerebral hemisphere and subfalcorial engagement"
+
+## rad1-2612261525fd4-017
+- Image rocov2-train-008179: Singhal N et al. (2010), CC BY, via PubMed Central (PMC3087987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087987>. Published caption: "Noncontrast axial CT scan showing the presence of colpocephaly with septal agenesis"
+
+## rad1-2612261525fd4-019
+- Image rocov2-train-024416: Nakadate Y et al. (2021), CC BY, via PubMed Central (PMC7869335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869335>. Published caption: "Preoperative brain magnetic resonance imaging. Arrow shows a vestibular schwannoma (16 × 13 mm) at the cerebellopontine angle"
+
+## rad1-2612261525fd4-020
+- Image rocov2-train-031566: Carroll AG et al. (2021), CC BY, via PubMed Central (PMC7869130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869130>. Published caption: "Axial T2 weighted image of the posterior fossa which demonstrates a mildly T2 hyperintense midline mass in the fourth ventricle, subsequently confirmed on histology to be a medulloblastoma."
+
+## rad1-2612261525fd4-031
+- Image rocov2-train-013462: Mormando M et al. (2020), CC BY, via PubMed Central (PMC7390838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7390838>. Published caption: "T2-weighted basal sagittal pituitary MRI performed at diagnosis. The red arrow indicates the sellar mass."
+
+## rad1-2612261525fd4-032
+- Image rocov2-train-044479: Jiang T et al. (2016), CC BY, via PubMed Central (PMC4983054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983054>. Published caption: "Image of the right cerebellar tumor, with moderate enhancement"
+
+## rad1-2612261525fd4-033
+- Image rocov2-train-007771: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Metastasis. Coronal T2-weighted MRI sequence. Patient with breast neoplasm presenting two lesions with perilesional edema."
+
+## rad1-2612261525fd4-058
+- Image rocov2-test-003935: Essien F et al. (2022), CC BY, via PubMed Central (PMC8807664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807664>. Published caption: "Cranial sagittal T1‐weighted magnetic resonance image showing an abscess formation in the right occipital region (blue arrow)"
+
+## rad1-2612261525fd4-064
+- Image rocov2-train-010847: Chawla R et al. (2009), CC BY, via PubMed Central (PMC2726521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726521>. Published caption: "Non-contrast computed tomography showing diffuse cerebral edema."
+
+## rad1-2612261525fd4-069
+- Image rocov2-train-030916: Lim W et al. (2021), CC BY, via PubMed Central (PMC8437087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437087>. Published caption: "MRI head showing left medullary infarction on axial view.MRI: magnetic resonance imaging."
+
+## rad1-2612261525fd4-075
+- Image rocov2-train-049694: Bhat AR et al. (2010), CC BY, via PubMed Central (PMC3089918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3089918>. Published caption: "Saggital MRI brain with a glioblastoma multiforme in a male farm worker"
+
+## rad1-2612261525fd4-095
+- Image rocov2-train-002890: Weisbrod L et al. (2021), CC BY, via PubMed Central (PMC8389884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389884>. Published caption: "MRI brain FLAIR sequence demonstrating enlargement of the bilateral temporal horns of the ventricles with associated transependymal edema. MRI, magnetic resonance imaging; FLAIR, fluid-attenuated inversion recovery."

@@ -112,3 +112,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-096
 - Image rocov2-train-039994: Zetter DR et al. (2020), CC BY, via PubMed Central (PMC7566983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566983>. Published caption: "CT of the abdomen and pelvis axial view showing hepatosplenomegaly"
+
+## rad1-2612261525fd4-040
+- Image rocov2-train-044763: Singal R et al. (2011), CC BY, via PubMed Central (PMC3227160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227160>. Published caption: "Contrast enhanced computed tomography of the abdomen is showing gall bladder empyema with perforation and formation of liver abscess."
+
+## rad1-2612261525fd4-042
+- Image rocov2-train-011937: Cohen JB et al. (2019), CC BY, via PubMed Central (PMC6609276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6609276>. Published caption: "Coronal view from computed tomography scan Blue arrows identify splenic hematoma"
+
+## rad1-2612261525fd4-045
+- Image rocov2-train-055529: Malaviarachchi S et al. (2021), CC BY, via PubMed Central (PMC7880827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880827>. Published caption: "Contrast-enhanced CT image of tumor displacing right kidney."
+
+## rad1-2612261525fd4-046
+- Image rocov2-train-032374: Issa H et al. (2010), CC BY, via PubMed Central (PMC5139833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139833>. Published caption: "Abdominal ultrasound showing multiple gallstones."
+
+## rad1-2612261525fd4-047
+- Image rocov2-test-007464: Christodoulou P et al. (2022), CC BY, via PubMed Central (PMC8942065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8942065>. Published caption: "Axial view of abdominal CT scan, yellow arrow indicates the presence of stomach into parastomal hernia."
+
+## rad1-2612261525fd4-055
+- Image rocov2-train-016496: Kiyani A et al. (2017), CC BY, via PubMed Central (PMC5965166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965166>. Published caption: "Mesenteroaxial volvulus was seen on a coronal CT of the chest and abdomen where the antrum (A) has migrated above the left diaphragm and is cephalad to the gastric body (B).CT, computed tomography"
+
+## rad1-2612261525fd4-057
+- Image rocov2-train-014357: Tana C et al. (2020), CC BY, via PubMed Central (PMC7565100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565100>. Published caption: "Splenic enlargement in a case of sarcoidosis, here with the presence of overt infarction (asterisk)."
+
+## rad1-2612261525fd4-059
+- Image rocov2-valid-005664: Ganta N et al. (2022), CC BY, via PubMed Central (PMC9528971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528971>. Published caption: "CECT abdomen showing splenomegaly (blue arrows)CECT: contrast-enhanced computed tomography"
+
+## rad1-2612261525fd4-061
+- Image rocov2-test-004785: Christenson RV et al. (2022), CC BY, via PubMed Central (PMC9440765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440765>. Published caption: "Contrast-enhanced axial section. Abdomen and Pelvis CT scan noting epiploic appendagitis at the distal descending colon."
+
+## rad1-2612261525fd4-068
+- Image rocov2-train-014947: Agus M et al. (2021), CC BY, via PubMed Central (PMC8184328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184328>. Published caption: "CT abdomen (axial) demonstrating subcapsular hematoma."
+
+## rad1-2612261525fd4-073
+- Image rocov2-train-006694: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "A right perinephric pseudocyst (short arrow). Note the substantial inflammation in the anterior pararenal space centred on the pancreas (long arrow) in a patient with acute pancreatitis"
+
+## rad1-2612261525fd4-084
+- Image rocov2-train-044062: Pamarthy R et al. (2020), CC BY, via PubMed Central (PMC7410023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410023>. Published caption: "An x-ray showing diffuse marked dilatation of the ascending and transverse colon measuring up to approximately 15 cm in a patient with amyloidosis."
+
+## rad1-2612261525fd4-087
+- Image rocov2-train-027932: Le TV et al. (2021), CC BY, via PubMed Central (PMC8236394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236394>. Published caption: "Right atrial compression by multiple massive hepatic cysts on computed tomography (arrow)."
+
+## rad1-2612261525fd4-094
+- Image rocov2-valid-007206: Ammar H et al. (2021), CC BY, via PubMed Central (PMC8683972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683972>. Published caption: "CT sagital image. Retroperitoneal hematoma " arrows""

@@ -13,3 +13,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-072
 - Image rocov2-valid-007853: He Y et al. (2022), CC BY, via PubMed Central (PMC9280888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280888>. Published caption: "Radiograph of the neonate’s chest and abdomen showing generalized edema and tense distended abdomen with a mount of ascites."
+
+## rad1-2612261525fd4-071
+- Image rocov2-train-031401: Apte A et al. (2020), CC BY, via PubMed Central (PMC7684987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7684987>. Published caption: "Distal colostogram demonstrating anatomy of anorectal malformation."
+
+## rad1-2612261525fd4-074
+- Image rocov2-test-009030: Tang X et al. (2022), CC BY, via PubMed Central (PMC8928670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8928670>. Published caption: "Chest x-ray shows accumulation of left-sided pleural effusions with decreased left lung volume"

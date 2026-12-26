@@ -121,3 +121,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-099
 - Image rocov2-train-038008: Atwal R et al. (2018), CC BY, via PubMed Central (PMC6024161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6024161>. Published caption: "Chest radiograph on day 6 of hospital admission showing a large right-sided pleural effusion."
+
+## rad1-2612261525fd4-001
+- Image rocov2-train-049688: Singh S et al. (2018), CC BY, via PubMed Central (PMC5986032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5986032>. Published caption: "Initial chest x‐ray on ED presentation with large left pleural effusion; evidence of right‐sided tracheal deviation."
+
+## rad1-2612261525fd4-008
+- Image rocov2-train-041785: Aktaş T et al. (2016), CC BY, via PubMed Central (PMC5074938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074938>. Published caption: "Twenty-six years old female patient with bilateral pleural effusion and consolidation with air bronchograms at the right lower lobe are seen in CT scanning of the chest"
+
+## rad1-2612261525fd4-009
+- Image rocov2-train-046716: Mulkareddy V et al. (2020), CC BY, via PubMed Central (PMC7549992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7549992>. Published caption: "CT chest showing bilateral pleural effusions (black arrows) and pulmonary edema."
+
+## rad1-2612261525fd4-021
+- Image rocov2-train-058946: Nasrullah A et al. (2017), CC BY, via PubMed Central (PMC5522014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5522014>. Published caption: "Computed tomography scan of the chest showing a large left-sided multiloculated pleural effusion with collapsed left lung"
+
+## rad1-2612261525fd4-022
+- Image rocov2-train-016889: Salem MN et al. (2020), CC BY, via PubMed Central (PMC7430657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430657>. Published caption: "CT chest with 1 cm hyper-density (red arrow) at the bifurcation of the left main bronchus extending into the left upper lobe concerning for an aspirated FB,FB, foreign body"
+
+## rad1-2612261525fd4-027
+- Image rocov2-train-010678: Rosat A et al. (2016), CC BY, via PubMed Central (PMC4862766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4862766>. Published caption: "Right chest hemopneumothorax"
+
+## rad1-2612261525fd4-028
+- Image rocov2-train-039073: Singh M et al. (2021), CC BY, via PubMed Central (PMC8196491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8196491>. Published caption: "Chest X-ray taken in the supine position showing the effusion"
+
+## rad1-2612261525fd4-029
+- Image rocov2-test-003623: Thomas A et al. (2022), CC BY, via PubMed Central (PMC9110040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110040>. Published caption: "Chest CT scan showing a 15 × 12 × 16 cm mass (yellow circle) extending into the chest wall and right axilla with heterogeneous enhancement and occupying the middle and upper right hemithorax."
+
+## rad1-2612261525fd4-036
+- Image rocov2-train-006863: Eszes N et al. (2014), CC BY, via PubMed Central (PMC3994877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3994877>. Published caption: "Chest CT image of total atelectasis of the left lung."
+
+## rad1-2612261525fd4-038
+- Image rocov2-test-008507: Park CH et al. (2022), CC BY, via PubMed Central (PMC8763602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8763602>. Published caption: "Chest contrast-enhanced CT showed massive hemothorax with multiple rib fractures including 10th, 11th ribs (arrow) with no active extravasation of contrast."
+
+## rad1-2612261525fd4-041
+- Image rocov2-train-004645: Sripavatakul K et al. (2011), CC BY, via PubMed Central (PMC3154170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3154170>. Published caption: "HRCT chest scan reveals thickening of interlobular septa with sub-pleural emphysema and tubular bronchiectasis of right lower lung."
+
+## rad1-2612261525fd4-043
+- Image rocov2-train-054783: McDonald LS et al. (2014), CC BY, via PubMed Central (PMC4022431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022431>. Published caption: "Coronal chest computerized tomography scan demonstrating subcutaneous free air throughout the chest secondary to a pneumothorax."
+
+## rad1-2612261525fd4-050
+- Image rocov2-train-054277: Halldorsson A et al. (2009), CC BY, via PubMed Central (PMC2803821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803821>. Published caption: "Chest X-ray showing a right infrahilar tumor."
+
+## rad1-2612261525fd4-052
+- Image rocov2-train-009061: Venesmaa S et al. (2013), CC BY, via PubMed Central (PMC5074813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074813>. Published caption: "Chest X-ray showing left-sided pleural effusion with a small apical pneumothorax indicative of a hemo-pneumothorax. Note subcutaneous air in left jugular region (arrow) and a small air-fluid level (arrowhead)."
+
+## rad1-2612261525fd4-066
+- Image rocov2-train-042364: Bhatt H et al. (2020), CC BY, via PubMed Central (PMC7556894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7556894>. Published caption: "Computed tomography (CT) angiogram of the chest (lung window) showing an evolving small, left lower lobe, pulmonary infarct (green arrow)"
+
+## rad1-2612261525fd4-078
+- Image rocov2-train-034404: Sheikh AB et al. (2021), CC BY, via PubMed Central (PMC8140727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8140727>. Published caption: "chest computed tomography of patient with COVID-19 pneumonia showing bilateral multifocal opacities in lungs"
+
+## rad1-2612261525fd4-080
+- Image rocov2-train-044202: Wan-Hsiu L et al. (2009), CC BY, via PubMed Central (PMC2769458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769458>. Published caption: "Chest radiograph at initial showing consolidation in bilateral upper lobes of the lung with multiple cavities and non-cavitary disease in the right middle lobe."
+
+## rad1-2612261525fd4-081
+- Image rocov2-train-045397: Kaul P et al. (2008), CC BY, via PubMed Central (PMC2408924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2408924>. Published caption: "Chest X ray (PA) view showing a large mediastinal mass occupying middle and lower zones of right chest and causing compressive atelectasis of middle lobe."

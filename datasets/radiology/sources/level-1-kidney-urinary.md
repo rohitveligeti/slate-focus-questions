@@ -64,3 +64,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-082
 - Image rocov2-train-001988: Lian J et al. (2021), CC BY, via PubMed Central (PMC8093061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093061>. Published caption: "Enhanced image of left renal carcinoma in the renal medulla stage."
+
+## rad1-2612261525fd4-037
+- Image rocov2-train-045797: Medda M et al. (2009), CC BY, via PubMed Central (PMC2776371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2776371>. Published caption: "Abdominal computed tomography scan showing a 22 × 15 cm right renal fat mass with a perirenal haematoma in the right kidney"
+
+## rad1-2612261525fd4-051
+- Image rocov2-train-033376: Hazimeh Y et al. (2021), CC BY, via PubMed Central (PMC8087872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087872>. Published caption: "CT scan of the abdomen. The image shows a bi-lobed mass (two arrows) in the left adrenal gland measuring 9 x 5.5 cm. Centrally, there are signs of low density indicating necrosis (two arrowheads)CT: computed tomography"
+
+## rad1-2612261525fd4-086
+- Image rocov2-train-027601: Stamatiou K et al. (2014), CC BY, via PubMed Central (PMC4227455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4227455>. Published caption: "Descending cystourethrogram showing severe stenosis of the penile urethra (arrow)."
+
+## rad1-2612261525fd4-088
+- Image rocov2-train-016430: Salvadó JA et al. (2016), CC BY, via PubMed Central (PMC4996627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996627>. Published caption: "CT scan showing subcapsular hematoma with compression of the kidney."
+
+## rad1-2612261525fd4-089
+- Image rocov2-train-053277: Agunloye AM et al. (2011), CC BY, via PubMed Central (PMC3155893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155893>. Published caption: "USS of left kidney showing a cortical cyst in inferior pole."
+
+## rad1-2612261525fd4-092
+- Image rocov2-train-034405: Bhatty T et al. (2012), CC BY, via PubMed Central (PMC3430667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3430667>. Published caption: "MRI showing bilateral polycystic kidneys with bleeding in left renal cyst."

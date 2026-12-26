@@ -31,3 +31,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-083
 - Image rocov2-train-019857: Kaloostian PE et al. (2012), CC BY, via PubMed Central (PMC3474216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474216>. Published caption: "CT of the neck demonstrating erosive metastatic tumor of the C4 vertebral body."
+
+## rad1-2612261525fd4-034
+- Image rocov2-test-007936: Abdullahi Mohamud M et al. (2022), CC BY, via PubMed Central (PMC9142627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142627>. Published caption: "Coronal CT scan shows hemivertebra and scoliosis."
+
+## rad1-2612261525fd4-083
+- Image rocov2-train-056694: Riahi H et al. (2018), CC BY, via PubMed Central (PMC6032692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032692>. Published caption: "Eosinophilic granuloma (solitary form of Langerhans’ cell histiocytosis). Lateral radiograph shows collapse of the vertebral body L1 (vertebra plana)."
+
+## rad1-2612261525fd4-090
+- Image rocov2-train-058069: Georgiadou D et al. (2010), CC BY, via PubMed Central (PMC2984376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984376>. Published caption: "MRI scan of the lumbar region that indicates a foreign body penetrating the body of the L2 and the spinal canal."
+
+## rad1-2612261525fd4-093
+- Image rocov2-train-049630: Agrawal A et al. (2007), CC BY, via PubMed Central (PMC2989527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989527>. Published caption: "Mid sagittal T2-weighted image of MRI of dorso-lumbar spine shows the post-traumatic khyphosis at the L1 level with syringomyelia"

@@ -19,3 +19,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122615209e0-090
 - Image rocov2-train-013966: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Transverse sonogram of an 18-year-old female with fat-fluid level in a mature cystic teratoma. Supernatant hyperechoic sebum forms a layer with dependent hypoechoic aqueous fluid"
+
+## rad1-2612261525fd4-014
+- Image rocov2-train-029362: Boujoual M et al. (2016), CC BY, via PubMed Central (PMC5072828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5072828>. Published caption: "Pelvic CT showing ovarian teratoma measuring 66x 53 mm with lobulated contours, fat density and calcifications"
+
+## rad1-2612261525fd4-085
+- Image rocov2-train-055597: Monib S et al. (2020), CC BY, via PubMed Central (PMC7837633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837633>. Published caption: "Left mediolateral mammogram showing the large phyllodes tumour occupying the lateral aspect of the breast."
