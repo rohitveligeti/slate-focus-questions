@@ -3388,3 +3388,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-089
 - Image rocov2-test-003342: Tsitlakidis C et al. (2021), CC BY, via PubMed Central (PMC8543884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8543884>. Published caption: "Arrow points to the right kidney. Arrowhead: thrombosed right ovarian vein. Dashed arrow: inferior vena cava. Figs. 1, 2, 3, 4: Halima Al-Amri (2020). Radiologic images of the patient, Sultan Qaboos University Hospital, Muscat, Oman"
+
+## rad1-2612262233d3e-006
+- Image rocov2-train-040619: Heinemann A et al. (2015), CC BY, via PubMed Central (PMC4545182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4545182>. Published caption: "A 71-year-old female patient was admitted in a hospital emergency room due to severe chest pain. On the day after acute cardiac failure occurred during coronary catheterization which had been performed due to abnormalities in ECG. Diagnosis aortic dissection t"
+
+## rad1-2612262233d3e-008
+- Image rocov2-train-010557: Spanò F et al. (2015), CC BY, via PubMed Central (PMC4546451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546451>. Published caption: "CMR, four chamber view SSFP cine image, showing a huge mass occupying the right atrium, without right ventricular in-flow obstruction"
+
+## rad1-2612262233d3e-018
+- Image rocov2-train-017008: Inoue O et al. (2013), CC BY, via PubMed Central (PMC3877876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3877876>. Published caption: "Preoperative chest CT. CT scan showing a large, thoracic aortic aneurysm (TAA) in the ascending aorta with a small aortic dissection that did not reach the sinus of Valsalva. The descending aorta was intact. There were no signs of rupture, such as pericardial "
+
+## rad1-2612262233d3e-033
+- Image rocov2-train-028037: Egini O et al. (2018), CC BY, via PubMed Central (PMC6178910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6178910>. Published caption: "Axial CTA of the chest showing a saddle embolus with extension into the branches of the pulmonary artery.CTA was performed using Siemens SOMATOM Perspective 128 slices. Images were obtained in a cranio-caudal direction following contrast injection at 3mls/s. C"
+
+## rad1-2612262233d3e-035
+- Image rocov2-train-020163: Sugimori H et al. (2021), CC BY, via PubMed Central (PMC8164258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164258>. Published caption: "Magnetic resonance imaging in case 4. Magnetic resonance imaging (sagittal view) in case 4 showing the morphology of the patient’s congenital heart disease. We found no persistent left superior vena cava or other congenital cardiovascular anomalies. The arrow "
+
+## rad1-2612262233d3e-047
+- Image rocov2-test-007238: Nkoke C et al. (2021), CC BY, via PubMed Central (PMC8627139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627139>. Published caption: "apical four chambers view showing a circumferential pericardial effusion with collapse of the right ventricle in diastole (white arrow); the surface of the heart has a shaggy appearance, with frond-like structures extending to the parietal pericardium, this ap"
+
+## rad1-2612262233d3e-064
+- Image rocov2-valid-005264: Muhamad T et al. (2022), CC BY, via PubMed Central (PMC8894663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8894663>. Published caption: "Central venography from the left approach demonstrates complete occlusion at the confluence of the left internal jugular and left subclavian veins (arrow). No contrast flow is seen in the left brachiocephalic vein. Collateral vessels are present."
+
+## rad1-2612262233d3e-066
+- Image rocov2-train-027682: Gomez-Rojas O et al. (2020), CC BY, via PubMed Central (PMC7568148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7568148>. Published caption: "Cerebral angiography shows right vertebral artery dissection right past the C3 level at which a small pseudoaneurysm is noted in the artery anterior wall. This pseudoaneurysm tapers into the dissection which extends just beyond the C2 loop. There is marked red"
+
+## rad1-2612262233d3e-069
+- Image rocov2-train-042784: Jourabchi N et al. (2012), CC BY, via PubMed Central (PMC3534203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3534203>. Published caption: "Two weeks after chemoembolization. Selection of the T8 intercostal artery. Note that a laterally projecting outpouching of stagnant contrast was noted, consistent with pseudoaneurysm. The opacifying portion of the pseudoaneurysm measured about 2-3 cm in size w"
+
+## rad1-2612262233d3e-074
+- Image rocov2-valid-007524: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9213089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9213089>. Published caption: "Candy cane view of a 12 year old after subclavian flap angioplasty repair of coarctation of the aorta with a moderate sized aneurysm formation."
+
+## rad1-2612262233d3e-086
+- Image rocov2-test-002184: Iqbal K (2022), CC BY, via PubMed Central (PMC9270093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270093>. Published caption: "Computed tomography scan of the neck with intravenous contrast (coronal view) revealed a right supraclavicular mass measuring 2.3 x 3.5 cm (arrow). It showed close relation to the right external jugular vein with short neck communication, and it likely represe"
+
+## rad1-2612262233d3e-095
+- Image rocov2-train-004258: Apostolakis EE et al. (2010), CC BY, via PubMed Central (PMC2857831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2857831>. Published caption: "Aortography showed an interruption (the so called "linear tear") of the normal contour of the thoracic aorta in the corresponding area. A protrusion of the aortic lumen in the inner curve of the aorta is indicating the disruption of the intima and beginning of"
+
+## rad1-2612262233d3e-099
+- Image rocov2-test-002852: Baral N et al. (2021), CC BY, via PubMed Central (PMC9107826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107826>. Published caption: "Left heart catheterization revealed a 95% occlusion of the RCA at the ostium (red arrow) and mild haziness in the previously deployed stent (yellow arrow) in proximal RCA."

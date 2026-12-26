@@ -565,3 +565,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-099
 - Image rocov2-valid-004215: Di Serafino M et al. (2022), CC BY, via PubMed Central (PMC9026765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9026765>. Published caption: "Pelvic congestion syndrome. US axial scan with colour-Doppler mode shows dilated veins in the right adnexa with reversed venous flow after Valsalva maneuver."
+
+## rad1-2612262233d3e-087
+- Image rocov2-train-050898: Vulasala SS et al. (2021), CC BY, via PubMed Central (PMC8412338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412338>. Published caption: "Post-contrast sagittal image demonstrates a complex cystic mass in the left adnexa with fat globule and smoothly enhancing peritoneum indicating chemical peritonitis (red arrows). No fat deposits were identified in the peritoneal cavity."
+
+## rad1-2612262233d3e-092
+- Image rocov2-valid-002685: López de Sa A et al. (2021), CC BY, via PubMed Central (PMC8606074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606074>. Published caption: "Sagittal reformatted CT image (iv contrast, portal phase). Large hypoattenuating well delineated mass located in the cervicovaginal area. There is a subserosal leiomyoma on the uterine fundus (arrowhead) and the endometrial cavity is not dilated. Bladder and r"

@@ -2557,3 +2557,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-098
 - Image rocov2-train-049278: Fokter SK et al. (2021), CC BY, via PubMed Central (PMC8050927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8050927>. Published caption: "Pelvic X-ray with modular neck fracture shown on the right and situation 1 year after fourth revision of the left THA, respectively"
+
+## rad1-2612262233d3e-005
+- Image rocov2-train-013131: Kenanidis E et al. (2020), CC BY, via PubMed Central (PMC7410513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410513>. Published caption: "Postoperative anteroposterior pelvis radiograph demonstrating dislocation of bipolar hemiarthroplasty of the left hip"
+
+## rad1-2612262233d3e-037
+- Image rocov2-train-000378: Jankharia B et al. (2009), CC BY, via PubMed Central (PMC2747406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747406>. Published caption: "Osteoid osteoma. Plain radiograph shows a typical metadiaphyseal cortical osteoid osteoma involving the upper end of the femur. The nidus is well seen (black arrow) along with the surrounding cortical thickening (white arrow)"
+
+## rad1-2612262233d3e-055
+- Image rocov2-train-046998: Murdoch DM et al. (2007), CC BY, via PubMed Central (PMC1829162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829162>. Published caption: "Coronal fat-suppressed T2-weighted magnetic resonance image of the left shoulder revealing diffuse synovitis and bursitis with a large joint effusion. Numerous loose bodies representing rice bodies and degenerative cystic changes within the humeral head were a"
+
+## rad1-2612262233d3e-058
+- Image rocov2-train-010249: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Meniscocapsular separation.Sagittal FS T2-WI shows a fluid-filled irregular delineated cleft at the junction of the posterior horn of the medial meniscus and the adjacent capsule (white arrow). Also note adjacent bone marrow edema within the tibia supporting a"
+
+## rad1-2612262233d3e-070
+- Image rocov2-train-000630: Neto N et al. (2016), CC BY, via PubMed Central (PMC4805620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805620>. Published caption: "Heterogeneous popliteal cyst in an 89-year-old woman with known total knee arthroplasty presenting with a palpable mass. Sagittal T2-weighted MRI shows a few septa and hypointense internal debris in an otherwise common Baker’s cyst. Despite the severity of art"
+
+## rad1-2612262233d3e-081
+- Image rocov2-test-009940: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 69-year-old man who had suffered an accident with a sander. Lateral X-ray of the wrist showing a volar Barton fracture, characterized by a partial fracture of the radius, extending to the joint (arrow), together with volar dislocation of the carpus and loss "
+
+## rad1-2612262233d3e-082
+- Image rocov2-test-006742: Bünemann PC et al. (2021), CC BY, via PubMed Central (PMC8598352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598352>. Published caption: "Initial X-ray of the fracture. After a stumble fall, the patient presented herself to an orthopedist. An anteroposterior X-ray of the pelvis was conducted and showed a fracture of the pelvis with a dislocation of the prosthesis."
+
+## rad1-2612262233d3e-088
+- Image rocov2-train-016979: Silvers CA et al. (2020), CC BY, via PubMed Central (PMC7781505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781505>. Published caption: "Achilles Tendon Tear in Transverse ViewTransverse sonographic image of Achilles tendon with fibrous disruption and surrounding anechoic fluid (white arrow) suggestive of hemorrhage. The finding of tendinous stranding and anechoic fluid suggestive of hemorrhage"
+
+## rad1-2612262233d3e-093
+- Image rocov2-test-002999: Trager RJ et al. (2022), CC BY, via PubMed Central (PMC9575271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575271>. Published caption: "Anteroposterior right hip radiograph, demonstrating a large pedunculated bony excrescence arising from the right ischial ramus. The mass is seen to be continuous with the medullary canal and cortex of the ischium, a pathognomonic feature of osteochondroma. An "

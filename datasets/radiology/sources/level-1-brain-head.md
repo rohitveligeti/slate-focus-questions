@@ -2182,3 +2182,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-080
 - Image rocov2-train-056249: Campos LG et al. (2021), CC BY, via PubMed Central (PMC8177683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177683>. Published caption: "Axial FLAIR MRI sequence showing heterogeneous, predominantly hyperintense lesions in the basal nuclei, consistent with gelatinous pseudocysts (arrows), a classical finding of cryptococcosis of the CNS. Note also the granuloma in the choroid plexus (short arro"
+
+## rad1-2612262233d3e-007
+- Image rocov2-train-011254: Bakhshi SK et al. (2021), CC BY, via PubMed Central (PMC8482807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482807>. Published caption: "Pre-operative digital subtraction angiogram (case 2)Pre-operative angiogram of the left vertebral artery, showing arteriovenous malformation in the left temporal region of a nidus measuring approximately 36 × 14 mm2 primarily fed by posterior cerebral artery."
+
+## rad1-2612262233d3e-014
+- Image rocov2-train-041775: Haider AS et al. (2018), CC BY, via PubMed Central (PMC5929888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929888>. Published caption: "Initial digital subtraction angiography image from a right internal carotid artery angiogram again reveals an M1 middle cerebral artery occlusion (arrow) on the right with leptomeningeal collaterals. Also confirmed are the right superior hypophyseal and anteri"
+
+## rad1-2612262233d3e-032
+- Image rocov2-train-019005: Musa J et al. (2021), CC BY, via PubMed Central (PMC8371149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371149>. Published caption: "Coronal T1 weighted image shows posterior fossa cystic abnormality communicating with the fourth ventricle and massive hydrocephalus."
+
+## rad1-2612262233d3e-036
+- Image rocov2-train-020429: Gerkes EH et al. (2016), CC BY, via PubMed Central (PMC4794526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4794526>. Published caption: "Heterogenous tumor within the right cerebello-pontine angle causing severe compression of the brainstem. This T2-weighted MRI image in the transversal plane illustrates the extrinsic nature of the lesion with a differential diagnosis of meningioma or Schwannom"
+
+## rad1-2612262233d3e-040
+- Image rocov2-test-005334: Borni M et al. (2021), CC BY, via PubMed Central (PMC8571934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571934>. Published caption: "axial non-enhanced brain CT scan showing a left basifrontal tumor measuring 50 x 45 mm in diameter reaching the ipsilateral temporal lobe; this mass had a triple fleshy component (blue arrow), cystic (red arrows) and scattered foci of calcification (yellow arr"
+
+## rad1-2612262233d3e-059
+- Image rocov2-train-013457: Teyateeti A et al. (2021), CC BY, via PubMed Central (PMC8034660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8034660>. Published caption: "An MRI demonstrates nodular leptomeningeal recurrences (2 nodules) at the left frontal lobe adjacent to the surgical cavity in a 62-year-old non-small cell lung cancer patient receiving brain metastasis resection and cavity stereotactic radiosurgery 2 months a"
+
+## rad1-2612262233d3e-075
+- Image rocov2-train-044439: Wagdi P (2011), CC BY, via PubMed Central (PMC5358124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358124>. Published caption: "MRI sequence of a severe lesion in the area subtended by the middle cerebral artery. The injury was sustained before PFO closure, most probably due to paradoxical embolism after documented deep venous thrombosis in a 25-year-old woman."

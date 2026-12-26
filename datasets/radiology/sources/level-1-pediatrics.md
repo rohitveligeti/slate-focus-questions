@@ -619,3 +619,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-097
 - Image rocov2-train-053506: Hauth E et al. (2017), CC BY, via PubMed Central (PMC5241985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241985>. Published caption: "Girl with pain on the tibia after jumping on the trampoline. Coronal STIR sequence shows a fracture (arrow) of the proximal tibia metaphysis with surrounding soft tissue damage"
+
+## rad1-2612262233d3e-002
+- Image rocov2-valid-001621: Weis M et al. (2021), CC BY, via PubMed Central (PMC8733701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8733701>. Published caption: "Delineation of chest radiographic thoracic area. Example of a newborn with left-sided congenital diaphragmatic hernia. CRTA was calculated as the sum of area of ipsilateral and contralateral lung. Segmentation was performed manually."
+
+## rad1-2612262233d3e-004
+- Image rocov2-valid-008676: Manan MR et al. (2022), CC BY, via PubMed Central (PMC9404682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9404682>. Published caption: "Osteogenesis imperfecta in a premature neonate. Endotracheal tube and umbilical arterial and venous catheters were well placed. The patient is on a ventilator. Multiple fractures incurred in utero at various stages of healing; many with malunion, angulation, a"
+
+## rad1-2612262233d3e-011
+- Image rocov2-train-007118: Otero J et al. (2017), CC BY, via PubMed Central (PMC5253479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253479>. Published caption: "Abdominal radiograph after subsequent air enema demonstrates a “meniscus sign” of intussusception."
+
+## rad1-2612262233d3e-028
+- Image rocov2-train-031621: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 9-year-old female patient with palpable epigastric mass was found to have a large cystic mass in the epigastrium on US examination (not shown). An abdominal CT study was planned for better assessment of the anatomic relationship of this lesion. Axial plane p"
+
+## rad1-2612262233d3e-034
+- Image rocov2-test-008989: Amelio GS et al. (2021), CC BY, via PubMed Central (PMC8700577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700577>. Published caption: "X-ray on the first day of life. Tension right-sided pneumothorax with the leftward shift of the mediastinum after surfactant administration."
+
+## rad1-2612262233d3e-044
+- Image rocov2-train-031292: Ghali A et al. (2021), CC BY, via PubMed Central (PMC8219463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219463>. Published caption: "Anteroposterior X-ray showing shortening of bilateral lower extremities with dysplasia of the right femur and bilateral acetabula. The left femur and bilateral fibula are not seen. Partial visualization of the bilateral tibia and the right talus is seen."
+
+## rad1-2612262233d3e-051
+- Image rocov2-train-009050: Priestley JRC et al. (2020), CC BY, via PubMed Central (PMC7422996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422996>. Published caption: "Non-contrast, T1-weighted abdominal MRI from DOL 68 showing the patient’s liver enlargement and irregular surface consistent with cirrhosis and multiple regenerative nodules (white arrows). The spleen is also enlarged, and there is abdominal distention seconda"
+
+## rad1-2612262233d3e-077
+- Image rocov2-train-034008: Rosina E et al. (2021), CC BY, via PubMed Central (PMC7885235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885235>. Published caption: "Abdomen ultrasound scan of the patient’s liver showing the hepatoblastoma. The figure shows a scan of the abdominal ultrasonography of the patient: it revealed a solid mass of 4 × 3 cm in the left lobe of the liver, with well-defined edges, ovular and bilobate"

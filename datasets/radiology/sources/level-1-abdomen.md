@@ -4846,3 +4846,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-096
 - Image rocov2-train-038957: Ehwarieme R et al. (2021), CC BY, via PubMed Central (PMC8491800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491800>. Published caption: "Computerized tomography of abdomen and pelvis with IV contrast.There were innumerable small hypodensities throughout the liver, new from a prior PET CT imaging five months prior. These were concerning for microabscesses from bacterial or fungal infection. Nons"
+
+## rad1-2612262233d3e-013
+- Image rocov2-test-003977: Sousa Martins R et al. (2022), CC BY, via PubMed Central (PMC8906563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906563>. Published caption: "Abdominal CT-scan showing massive hepatosplenomegaly seen in our patient before treatment."
+
+## rad1-2612262233d3e-017
+- Image rocov2-train-013414: Valsuani C et al. (2009), CC BY, via PubMed Central (PMC2803930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803930>. Published caption: "CT-scan of upper abdomen showing multiple hepatic lesions. Pre-treatment hepatic evaluation performed at the time of initial diagnosis by CT-scan showed multiple hepatic lesion ranging from 0.3 to 2.0 cm in both liver lobes"
+
+## rad1-2612262233d3e-019
+- Image rocov2-train-029984: Kishida N et al. (2014), CC BY, via PubMed Central (PMC4119182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119182>. Published caption: "Preoperative findings of T2-weighted magnetic resonance imaging (case 2). A cystic lesion, 17 cm in diameter, occupies almost half of the abdominal cavity on the slice shown. Septum-like structures are seen in the lesion."
+
+## rad1-2612262233d3e-021
+- Image rocov2-test-003617: Bachelani AM (2022), CC BY, via PubMed Central (PMC8944718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944718>. Published caption: "CT abdomen/pelvis 2 weeks after initial surgery demonstrating superior mesenteric vein thrombosis (arrow) and a loop of thickened small bowel consistent with ischemia."
+
+## rad1-2612262233d3e-023
+- Image rocov2-train-046282: Galgano JA et al. (2020), CC BY, via PubMed Central (PMC7682541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682541>. Published caption: "New sizable left retroperitoneal hematoma measuring 10.2 x 6.7 cm extending from the level of the renal mid poles into the iliopsoas region; areas of high density indicate that it is relatively fresh and ongoing hemorrhage cannot be excluded."
+
+## rad1-2612262233d3e-025
+- Image rocov2-test-002228: Revoredo F et al. (2022), CC BY, via PubMed Central (PMC9550352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550352>. Published caption: "CT scan showing a well-defined heterogeneous 6.7 cm mass with solid and cystic components arising from the head of the pancreas with enhancement of contrast in the solid component, and some areas with active bleeding (white arrow). The tumour was in direct pro"
+
+## rad1-2612262233d3e-030
+- Image rocov2-train-027597: Sarcon A et al. (2016), CC BY, via PubMed Central (PMC4871198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4871198>. Published caption: "Top arrow, abnormal right iliopsoas–intramuscular hemorrhage; Lower arrow, hemorrhage in the retroperitoneum; contralateral, normal left iliopsoas."
+
+## rad1-2612262233d3e-039
+- Image rocov2-train-003747: Zhou XC et al. (2012), CC BY, via PubMed Central (PMC3547804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3547804>. Published caption: "Contrast-enhanced CT showed eccentric wall thickening of the distal sigmoid colon with a significantly enhanced soft tissue density mass causing an apparent stenosis (arrow) and nodular low density shadow in the left side. CT, computed tomography."
+
+## rad1-2612262233d3e-041
+- Image rocov2-train-037056: Ohkura Y et al. (2015), CC BY, via PubMed Central (PMC4430898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4430898>. Published caption: "Enhanced CT scan. The cyst exhibited extrapancreatic growth with dilatation of the main pancreatic duct. The low-density area indicated by the arrows is the main pancreatic duct. There was neither a mass lesion nor a low-density area suggestive of pancreatic c"
+
+## rad1-2612262233d3e-042
+- Image rocov2-train-030674: Pannu HK et al. (2015), CC BY, via PubMed Central (PMC4584112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4584112>. Published caption: "Extraperitoneal free air. Sagittal CT image shows pneumatosis of the ascending colon and extraluminal air in the adjacent mesentery (asterisk). This extraperitoneal free air tracks in the anterior and posterior pararenal spaces (arrows) to the bare area of the"
+
+## rad1-2612262233d3e-046
+- Image rocov2-test-002251: Wong TC et al. (2022), CC BY, via PubMed Central (PMC9140157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140157>. Published caption: "Point-of-care ultrasonography image demonstrating the “whirlpool sign” (arrows) over the mesenteric vessels as indicated by their presentation in a spiral shape. Abdominal pain is the most common complaint in the emergency department (ED) [1,2]. Acute abdomina"
+
+## rad1-2612262233d3e-050
+- Image rocov2-train-016385: Kamran S et al. (2020), CC BY, via PubMed Central (PMC7656275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7656275>. Published caption: "Pre-chemotherapy staging PET scan shows a locally advanced gastric cancer.PET from skull to mid-thigh reveals extensive, diffuse hypermetabolism throughout the gastric wall compatible with a PET-avid infiltrating gastric neoplasm. Imaging revealed involvement "
+
+## rad1-2612262233d3e-053
+- Image rocov2-train-018262: Trivedi J et al. (2021), CC BY, via PubMed Central (PMC7973355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7973355>. Published caption: "Axial T2W images demonstrate a moderately high T2 signal mass in the right inguinal region (white arrow) which was contiguous with small bowel on serial images and in keeping with a right-sided small bowel containing inguinal hernia. The prostate is labeled by"
+
+## rad1-2612262233d3e-057
+- Image rocov2-valid-001667: Sadraei N et al. (2022), CC BY, via PubMed Central (PMC9085709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9085709>. Published caption: "Three-phasic CT scan in the arterial phase of a 45-year-old male, who was a known case of PSC, presented with jaundice.The heterogeneous mass lesion in the medial segment of LT lobe of the liver was associated with capsule retraction and delayed enhancement, i"
+
+## rad1-2612262233d3e-063
+- Image rocov2-train-018580: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "Hepatic schistosomiasis in a 20-year-old male patient with a history of gastrointestinal bleeding from 1 year ago. Ultrasound demonstrates a marked diffuse periportal thickening as a hyperechoic mantle encompassing the anechoic portal vein (white arrowheads) ("
+
+## rad1-2612262233d3e-068
+- Image rocov2-train-059138: Reddy R (2021), CC BY, via PubMed Central (PMC8489599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489599>. Published caption: "Longitudinal ultrasonography image demonstrating a well-defined collection (arrow) with a hypoechoic wall and internal contents that shows fine low-level echoes consistent with features of amoebic liver abscess.Note the distal acoustic enhancement posterior to"
+
+## rad1-2612262233d3e-078
+- Image rocov2-test-006598: Hinojosa V et al. (2022), CC BY, via PubMed Central (PMC8923726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923726>. Published caption: "CT with IV contrast of abdomen and pelvis. CT with IV contrast of abdomen and pelvis depicting a pancreatic pseudocyst at the tail measuring 5.1x3.9 cm and a pancreatic pseudocyst at the body lesion stable in size, measuring 4.3x2.6 cm (arrows)."
+
+## rad1-2612262233d3e-080
+- Image rocov2-train-053944: Akbulut S et al. (2018), CC BY, via PubMed Central (PMC6252177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6252177>. Published caption: "The axial CT image shows a collection consistent with a bilioma on the cross-sectional surface of the remnant liver"
+
+## rad1-2612262233d3e-085
+- Image rocov2-train-026715: Schilardi A et al. (2021), CC BY, via PubMed Central (PMC7813097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813097>. Published caption: "Color Doppler ultrasound showing the portal vein aneurysm with circular “yin‐yang” flow. Even though the color signal is detected partially, dynamic image showed “smoke effect” within the whole PVA, with no evidence of PVA thrombosis"
+
+## rad1-2612262233d3e-089
+- Image rocov2-train-004722: Dourra M et al. (2020), CC BY, via PubMed Central (PMC7455388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455388>. Published caption: "CT of the abdomen showing prominent splenomegaly measuring 15.9 cm (normal: ≤12 cm) along the anteroposterior diameter."
+
+## rad1-2612262233d3e-097
+- Image rocov2-valid-000372: Shrestha PS et al. (2022), CC BY, via PubMed Central (PMC9329705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329705>. Published caption: "MRI of the abdomen and pelvis without contrast showing evidence of thrombus portal vein (black arrow)."

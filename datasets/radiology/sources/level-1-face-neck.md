@@ -1480,3 +1480,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-094
 - Image rocov2-train-044298: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5652888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5652888>. Published caption: "A 38-year-old male with acute calcific tendinitis.Sagittal contrast enhanced computed tomography (CT) scan of the neck (soft tissue window) demonstrating retropharyngeal effusion spanning from cervical spine C1 to C5 levels (yellow arrows)."
+
+## rad1-2612262233d3e-010
+- Image rocov2-train-026834: Chueng K et al. (2012), CC BY, via PubMed Central (PMC3420434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420434>. Published caption: "Sagittal CT image of patient preoperatively. Note the classic “sniffing” position of patient to maximize air entry in the presence of an upper airway obstruction. White arrows point to significant gas formation in anterior cervical space."
+
+## rad1-2612262233d3e-031
+- Image rocov2-test-009661: Dalaqua M et al. (2022), CC BY, via PubMed Central (PMC8864690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864690>. Published caption: "Esthesioneuroblastoma. Gadolinium-enhanced sagittal T1WI showing a heterogeneously enhancing mass traversing the cribriform lamina, with intracranial and extracranial components (arrows). Corresponding DWI, T2WI, and FLAIR sequence (not presented) showing low "
+
+## rad1-2612262233d3e-048
+- Image rocov2-train-006473: Johnson JM et al. (2021), CC BY, via PubMed Central (PMC7813040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813040>. Published caption: "61‐y‐old man with benign mixed tumor (pleomorphic adenoma) of the left parotid gland. Fluorodeoxyglucose‐PET imaging approximately 1 h following radiotracer injection reveals modest lesion metabolism compared to background structures, with a maximum standardiz"
+
+## rad1-2612262233d3e-065
+- Image rocov2-train-039608: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5659302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5659302>. Published caption: "Coronal short tau inversion recovery magnetic resonance imaging reveals a multiloculated, hyperintense fluid collection in the soft tissue lateral to the mandible and zygomatic arch (arrow). Note the separate hypointense collection in the masticator space ante"

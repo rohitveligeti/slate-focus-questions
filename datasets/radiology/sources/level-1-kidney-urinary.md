@@ -1741,3 +1741,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-066
 - Image rocov2-train-049793: Triantafyllou S et al. (2018), CC BY, via PubMed Central (PMC6186872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6186872>. Published caption: "The abdominal CT scan which was performed after the initial assessment of the patient with the US confirmed the diagnosis of the left pelvic renal ectopia and the abscess formation in its upper pole (The arrow indicates the site of the abscess)"
+
+## rad1-2612262233d3e-001
+- Image rocov2-valid-004893: Hussain A et al. (2021), CC BY, via PubMed Central (PMC8592782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592782>. Published caption: "Coronal contrast-enhanced CT with intravenous and oral contrast demonstrates horseshoe kidney with nephrolithiasis bilaterally (white arrow). Of note, the iliac vein confluence is at the pelvic inlet, which is at the level of the S1 vertebral body (red arrow)."
+
+## rad1-2612262233d3e-027
+- Image rocov2-train-005545: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Ureteral duplication: Frontal radiograph from an intravenous urogram study shows bilateral complete ureteral duplication. The opening of the right upper moiety ureter is medial to the lower moiety ureter; there is ureterocele formation"
+
+## rad1-2612262233d3e-029
+- Image rocov2-train-012921: Lee YS et al. (2018), CC BY, via PubMed Central (PMC5905873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5905873>. Published caption: "Cystic dilated prostatic utricle found in 11 month old boy after 3rd episodes of left acute epididymitis.Left ejaculatory duct was inserted not into the urethra, but into the prostatic utricle. Left vasectomy was performed in this patient. *Arrow head: left ej"
+
+## rad1-2612262233d3e-045
+- Image rocov2-valid-004751: Carcamo B et al. (2022), CC BY, via PubMed Central (PMC9144744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9144744>. Published caption: "Patient 1: CT with contrast shows a large 11 × 7 cm left renal tumor with retroperitoneal infiltration, regional metastatic retroperitoneal adenopathy, and extension to renal vein and inferior vena cava. The patient also had innumerable solid circumscribed mas"
+
+## rad1-2612262233d3e-062
+- Image rocov2-train-003096: Vaidya R et al. (2013), CC BY, via PubMed Central (PMC3750268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750268>. Published caption: "Computed tomography of the abdomen showing left-sided hydronephrosis with indwelling left ureteral stent (red arrow). Tip of the percutaneous drain is visualized in the left lateral back (yellow arrow)."
+
+## rad1-2612262233d3e-076
+- Image rocov2-train-051584: Mohapatra A et al. (2016), CC BY, via PubMed Central (PMC4884594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4884594>. Published caption: "Testicular ultrasound. Longitudinal examination of the left testis demonstrates a heterogeneous mass, which has nearly replaced all normal testicular parenchyma. A small reactive hydrocele is present."
+
+## rad1-2612262233d3e-090
+- Image rocov2-train-053734: McCafferty G et al. (2017), CC BY, via PubMed Central (PMC5965426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965426>. Published caption: "Point-of-care ultrasound demonstrating emphysematous pyelonephritis. In this still image, air can be seen in the renal cortex as a hyperechoic focus (black arrow) with posterior “dirty shadowing” as a result of reverberation artifact."
+
+## rad1-2612262233d3e-100
+- Image rocov2-train-042180: Kollu VS et al. (2021), CC BY, via PubMed Central (PMC8189539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189539>. Published caption: "CT Abdomen and Pelvis Showing Renal Calculi at the Distal Left Ureter Causing Severe Left-sided Hydroureteronephrosis. There is a Multiloculated Fluid Collection in the Left Perinephric Space Representing Possible Perinephric Abscess."

@@ -4912,3 +4912,87 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122622286c6-095
 - Image rocov2-valid-003774: Mainali A et al. (2022), CC BY, via PubMed Central (PMC9307259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307259>. Published caption: "Portable Chest X-ray anteroposterior view showing a white-out right hemithorax suggestive of right hemothorax after DNase/tPA therapy (arrow).DNase: deoxyribonuclease; tPA: tissue plasminogen activator"
+
+## rad1-2612262233d3e-003
+- Image rocov2-train-016862: Barr RL et al. (2005), CC BY, via PubMed Central (PMC1277010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1277010>. Published caption: "Representative high resolution CT chest slices demonstrating collapse and severe bronchiectasis of the right upper lobe."
+
+## rad1-2612262233d3e-009
+- Image rocov2-test-002057: Roncati L et al. (2022), CC BY, via PubMed Central (PMC9032304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9032304>. Published caption: "Chest X-ray of case #2 showing bilateral pneumothorax, pneumomediastinum and massive subcutaneous thoraco-abdominal emphysema extended to the upper limbs and neck; a left pleural drainage, the orotracheal tube and spinal surgery outcomes are well observable to"
+
+## rad1-2612262233d3e-012
+- Image rocov2-valid-009919: Mariano J et al. (2022), CC BY, via PubMed Central (PMC9547668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547668>. Published caption: "Chest CT taken on day 1 of hospitalization. Imaging reveals right lower and right middle lobe airspace disease consistent with pneumonia. No evidence of pulmonary embolism. The arrows point toward the areas of consolidation."
+
+## rad1-2612262233d3e-015
+- Image rocov2-train-008445: Hashmi R (2017), CC BY, via PubMed Central (PMC5482921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482921>. Published caption: "Post contrast CT of chest of a patient with history of lymphoma shows a soft tissue density mass (asterisk) in the sub-carinal region suggesting lymphadenopathy. Note that the difference in the enhancement of the aorta and pulmonary trunk and its branches is d"
+
+## rad1-2612262233d3e-016
+- Image rocov2-train-048611: Anne M et al. (2013), CC BY, via PubMed Central (PMC5649784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649784>. Published caption: "MRI breast (T1, fat saturated, post-contrast subtraction image) showing the largest right breast mass (left arrow) which is heterogeneously enhancing, with central necrosis and the largest left breast mass (right arrow), also heterogeneously enhancing with cen"
+
+## rad1-2612262233d3e-020
+- Image rocov2-train-041502: Hayes D (2011), CC BY, via PubMed Central (PMC3162889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3162889>. Published caption: "High resolution CT scan of the chest demonstrating bilateral bronchiectasis (right more severe than left) in a patient who underwent right single lung transplantation in 1992 for alpha-1-antitrypsin deficiency and left single lung transplantation in 2003 for b"
+
+## rad1-2612262233d3e-022
+- Image rocov2-train-027588: Li D et al. (2017), CC BY, via PubMed Central (PMC5460787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460787>. Published caption: "Primary multidrug-resistant TB in a 39-year-old man.Lung window of a transverse thin-section CT scan (1.25-mm-section thickness) showing multiple consolidations, small centrilobular nodules, tree-in-buds and bronchiectasis (arrow). A cavity in consolidation at"
+
+## rad1-2612262233d3e-024
+- Image rocov2-train-021600: Ahmed AR et al. (2017), CC BY, via PubMed Central (PMC5804339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804339>. Published caption: "Chest radiograph showing multiple foci of consolidation representing multifocal pneumonia or possible pulmonary infarcts secondary to multiple pulmonary emboli."
+
+## rad1-2612262233d3e-026
+- Image rocov2-train-035326: Zubairi MBA et al. (2021), CC BY, via PubMed Central (PMC8432417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432417>. Published caption: "Axial CT scan (mediastinal window) performed one year previously.The metallic density with streak artifacts noted within the left main bronchus (black arrow). Left-sided empyema (black star) with adjacent left lower lobe atelectasis.CT: computed tomography"
+
+## rad1-2612262233d3e-038
+- Image rocov2-train-049452: Quispe-Cholan A et al. (2020), CC BY, via PubMed Central (PMC7590569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7590569>. Published caption: "Image of a 49-year-old patient with a history of HIV in treatment with HAART, 6th day of illness with fever and dyspnea. The pulmonary parenchymal window thin section computed tomography shows the presence of ground glass opacities in the bilateral anterosuper"
+
+## rad1-2612262233d3e-043
+- Image rocov2-train-054471: Torres PPTES et al. (2018), CC BY, via PubMed Central (PMC6198837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198837>. Published caption: "Patient with asthma and allergic bronchopulmonary aspergillosis. Axial tomography of the chest, with a lung window setting, showing predominantly central varicose bronchiectasis accompanied by bronchial parietal thickening (arrows)."
+
+## rad1-2612262233d3e-049
+- Image rocov2-train-032309: Ramirez A et al. (2017), CC BY, via PubMed Central (PMC5663324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5663324>. Published caption: "Axial CT image of the chest using soft tissue window levels. Multiple calcified bilateral lung nodules (white arrows). There are also noncalcified, pleural masses in the left cardiophrenic angle. Incidental note of small pericardial and pleural effusions.CT- C"
+
+## rad1-2612262233d3e-052
+- Image rocov2-test-000785: Yousef L et al. (2022), CC BY, via PubMed Central (PMC9317617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317617>. Published caption: "Chest X-ray, AP film, large homogenous density occupying most of the side of the hemithorax with a large amount of air fluid in the superior aspect, which was consistent with a large lung abscess. There was still some shift of the mediastinum to the right, wit"
+
+## rad1-2612262233d3e-054
+- Image rocov2-train-047784: Krusiński A et al. (2021), CC BY, via PubMed Central (PMC7803420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803420>. Published caption: "Axial chest computed tomography with the presence of innumerable small (2–4 mm) pulmonary nodules with a centrilobular predilection, consistent with miliary tuberculosis."
+
+## rad1-2612262233d3e-056
+- Image rocov2-train-029696: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Pulmonary lacerations. Axial MDCT in lung window at the level of pulmonary trunk. Multiple focus of pulmonary lacerations can be depicted, some of them are filled with air (pneumatocele, curved arrow), others filled with blood (hematocele-straight arrow), and "
+
+## rad1-2612262233d3e-060
+- Image rocov2-train-010118: Bilal A et al. (2016), CC BY, via PubMed Central (PMC4802017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4802017>. Published caption: "Abscess at presentation. The US image shows a relatively circumscribed hypoechoic area with internal echoes in retroareolar location. Posterior acoustic shadowing is also seen (arrows). It also demonstrated peripheral increased vascularity (not shown here), co"
+
+## rad1-2612262233d3e-061
+- Image rocov2-valid-008106: Fine GC et al. (2022), CC BY, via PubMed Central (PMC9221374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9221374>. Published caption: "Ganglioneuroma. Axial FDG PET-CT image of the chest shows a large, partially calcified tumor of the right posterior chest (white arrow). These tumors arise from intercostal nerves that connect to sympathetic thoracic ganglia and are typically benign."
+
+## rad1-2612262233d3e-067
+- Image rocov2-train-001059: Pol RA et al. (2008), CC BY, via PubMed Central (PMC2614979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614979>. Published caption: "Chest x-ray at the emergency department. Posterior-anterior conventional radiograph of the chest with an intrathoracic air-fluid collection. Air-bubble in stomach. Free-intraperitoneal air inferior of both hemidiaphragms. Image suspect of stomach/bowel perfora"
+
+## rad1-2612262233d3e-071
+- Image rocov2-test-002971: Villanueva DM et al. (2022), CC BY, via PubMed Central (PMC9308497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308497>. Published caption: "Chest radiograph.Chest radiograph depicting a large right pleural effusion causing opacification of the right hemithorax (arrowhead), with an associated shift of the heart and mediastinal structures into the left hemithorax (arrow)."
+
+## rad1-2612262233d3e-072
+- Image rocov2-train-057504: Nanguzgambo AB et al. (2008), CC BY, via PubMed Central (PMC2531090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531090>. Published caption: "Contrast enhanced axial CT-scan of the thorax showing the cystic mass at the level of the carina, now with air-fluid levels, compare fig 2. Also shows bilateral pleural effusions worse on right side (lung window setting)."
+
+## rad1-2612262233d3e-073
+- Image rocov2-test-004887: Musolino AM et al. (2021), CC BY, via PubMed Central (PMC8770918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8770918>. Published caption: "Grayscale lung ultrasound examination (transverse scan between intercostal fields; linear probe with 12 MHz frequency) of a 4-year-old boy with viral pneumonia – due to Coronavirus (non-COVID-19), Bocavirus, and Metapneumovirus coinfection- requiring respirato"
+
+## rad1-2612262233d3e-079
+- Image rocov2-train-002459: Baghizadeh A et al. (2017), CC BY, via PubMed Central (PMC5239841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5239841>. Published caption: "66-year-old female. Spiral CT scan below the level of left pulmonary artery (lung window). There is cavitary consolidation in posterior segment of right upper lobe (dotted arrow) along with adjacent nodular infiltration (thick arrow)."
+
+## rad1-2612262233d3e-083
+- Image rocov2-test-002973: Muhammad A et al. (2021), CC BY, via PubMed Central (PMC8604094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604094>. Published caption: "CT angiogram of the chest. No evidence of acute pulmonary embolism. Innumerable pulmonary nodules with underlying lymphangitic carcinomatosis in the bilateral lungs. Bilateral mediastinal and hilar lymphadenopathy. Likely represent metastatic disease. Arrows s"
+
+## rad1-2612262233d3e-084
+- Image rocov2-train-018218: Moulton KL et al. (2021), CC BY, via PubMed Central (PMC8035594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8035594>. Published caption: "Initial CTInitial CT scan demonstrated emphysematous changes in the right upper and middle lobes, compression atelectasis of the right lower lobe, mediastinal shift, and a relatively normal appearance of the left lung."
+
+## rad1-2612262233d3e-091
+- Image rocov2-test-006300: Silva M et al. (2021), CC BY, via PubMed Central (PMC7934290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934290>. Published caption: "Axial CT image without contrast showing dependent subpleural atelectasis (open arrows)."
+
+## rad1-2612262233d3e-094
+- Image rocov2-train-009737: de Oliveira RR et al. (2020), CC BY, via PubMed Central (PMC7458562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458562>. Published caption: "Ultrasonographic view of the left hemithorax shows subpleural consolidation. The echogenic aspect of a more extensive consolidation process resembles the liver texture, pulmonary hepatisation. The presence of dynamic air bronchograms corroborates the consolida"
+
+## rad1-2612262233d3e-096
+- Image rocov2-test-004044: Cömert RG et al. (2022), CC BY, via PubMed Central (PMC9536981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536981>. Published caption: "A 70-year-old female patient diagnosed with HCoV-OC43 pneumonia and chronic lymphocytic leukemia (CLL). According to the RSNA guidelines, CORADS score is given as 5. GGO (crazy paving) (black arrow) accompanied by interlobular and intralobular septal thickenin"
+
+## rad1-2612262233d3e-098
+- Image rocov2-train-054071: Das K et al. (2021), CC BY, via PubMed Central (PMC8491180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491180>. Published caption: "A 52-year-old man who developed Middle East respiratory syndrome coronavirus. Frontal chest radiograph obtained on day 8 shows bilateral multifocal patchy airspace disease with predominant hemiopacification of the left lung; chest radiographic score is 14 with"
