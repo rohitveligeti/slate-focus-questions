@@ -94,8 +94,8 @@ def build(W):
         if not 0 <= i < len(C): E.append(f"{i}: no such image"); continue
         if q["area"] not in AREAS: E.append(f"{i}: area must be one of {', '.join(AREAS)}")
         if len(q["clue"]) < 25: E.append(f"{i}: clue too short")
-        k = rnd.choice([6, 7, 8, 8]) - len(add[:8]); w = add[:8] + rnd.sample([x for x in o if x not in add], min(max(k, 0), len([x for x in o if x not in add])))
-        if len(w) < 6: E.append(f"{i}: only {len(w)} wrong options, needs 6 to 8"); continue
+        add = add[:6]; k = max(rnd.choice([5, 6]) - len(add), 0); w = list(add) + rnd.sample([x for x in o if x not in add], min(k, len([x for x in o if x not in add])))
+        if len(w) < 5: E.append(f"{i}: only {len(w)} wrong options, needs 5 or 6"); continue
         w.append(q["answer"]); rnd.shuffle(w); Q.append(dict(q, options=w, correctIndex=w.index(q["answer"]), question=f"What is the most likely diagnosis on this {q.get('view') or P['views'].get(q.get('pool'), 'scan')}?"))
         if len(set(x.lower() for x in w)) != len(w): E.append(f"{i}: repeated option")
         if max(map(len, w)) > 60: E.append(f"{i}: an option is over 60 characters")

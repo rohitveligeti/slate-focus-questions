@@ -29,9 +29,9 @@ Read `W/captions.txt` and look at every sheet in `W/sheets` (the red number is t
 
 - `answer`: the diagnosis **from the caption**, never from your own reading. If picture and caption disagree, the image is unusable.
 - `area`: chest, abdomen, kidney-urinary, brain-head, spine, bones-joints, pelvis-pregnancy, face-neck, pediatrics, heart-vessels.
-- `pool`: a list of wrong answers for that scan and region, in `automation/level1_pools.json`. The tool draws 6 to 8, for 7 to 9 choices in all.
+- `pool`: a list of wrong answers for that scan and region, in `automation/level1_pools.json`. The tool fills up to 5 or 6 wrong answers, for 6 or 7 choices in all.
 - `leave_out`: pool entries that could also be right, mean the same thing, or show in the same image. Copy the text exactly.
-- `add`: better wrong answers of your own (up to 8), always used. Without a fitting pool, leave `pool` out and give 6 to 8 here. Use real lookalikes of the same kind and region.
+- `add`: better wrong answers of your own (up to 6), always used. Without a fitting pool, leave `pool` out and give 5 or 6 here. Use real lookalikes of the same kind and region.
 - `clue`: one or two plain sentences on what in the image shows the answer. Claim only what the picture and caption show. Get left and right correct.
 - `view`: optional, such as "coronal CT of the abdomen". It must match the scan and must not give the answer away.
 - Use at most 6 questions with the same answer in one run. Leave extra good images out of both files, and they return to the pool.

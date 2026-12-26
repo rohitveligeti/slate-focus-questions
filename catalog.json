@@ -303,13 +303,13 @@
         {
           "id": "level-1-diagnosis",
           "name": "Level 1: What's the Diagnosis?",
-          "version": 1,
+          "version": 2,
           "recommended": true,
           "level": 1,
           "path": "datasets/radiology/packs/level-1-diagnosis.json",
           "questionCount": 100,
-          "bytes": 63028,
-          "sha256": "e8b2294d26cd72c565ad471c8c5f875e79a50bcfc3778631dc150d86a942e48e",
+          "bytes": 59639,
+          "sha256": "c50aac703e91ac07bf1ad87a4086b812176dfb45c19077c7e7733aad43297cf2",
           "imageCount": 100,
           "imageBytes": 5872571,
           "imagesPath": "datasets/radiology/images/"
