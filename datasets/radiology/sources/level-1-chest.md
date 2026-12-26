@@ -1840,3 +1840,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-098
 - Image rocov2-test-002487: Loroch A et al. (2021), CC BY, via PubMed Central (PMC8709235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709235>. Published caption: "Chest X-ray (anteroposterior view) revealing marked subcutaneous emphysema and pneumomediastinum (angel wing sign, green arrows) with a small left-sided pneumothorax."
+
+## rad1-26122619297a9-006
+- Image rocov2-valid-006691: Borisoff BD et al. (2022), CC BY, via PubMed Central (PMC9356667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356667>. Published caption: "CT angiogram showing saddle pulmonary embolus (arrow)."
+
+## rad1-26122619297a9-008
+- Image rocov2-train-043194: Ahmed AOE et al. (2021), CC BY, via PubMed Central (PMC8176475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176475>. Published caption: "Computed tomography (CT) examination of the chest showing extensive surgical emphysema (black arrows), pneumomediastinum (white arrows), and bilateral pneumothorax (arrowhead)."
+
+## rad1-26122619297a9-009
+- Image rocov2-train-055296: Karlo CA et al. (2010), CC BY, via PubMed Central (PMC3000416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3000416>. Published caption: "Axial computed tomography (CT) image showing the characteristic hypodense condition of the lesion compatible with a fat-containing tumor, in this case a subpleural lipoma."
+
+## rad1-26122619297a9-011
+- Image rocov2-valid-003413: Sawatari K et al. (2022), CC BY, via PubMed Central (PMC8760426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760426>. Published caption: "Positron emission tomography (PET) with 18F-fluorodeoxyglucose (FDG) shows the accumulation of the tracer in a tumor in the right upper lobe."
+
+## rad1-26122619297a9-028
+- Image rocov2-train-030499: Kitada M et al. (2013), CC BY, via PubMed Central (PMC3851541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3851541>. Published caption: "Chest computed tomography (CT) scan showed a lobulated tumor (75 × 57 × 80 mm) in the upper to middle mediastinum. The arrow shows compression of the esophagus."
+
+## rad1-26122619297a9-034
+- Image rocov2-train-039576: Widelock T et al. (2015), CC BY, via PubMed Central (PMC4426659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426659>. Published caption: "Axial chest computed tomography scan with intravenous contrast revealing right pleural effusion (white arrow) and left pleural effusion with consolidation (black arrow)."
+
+## rad1-26122619297a9-047
+- Image rocov2-test-000276: Chaughtai S et al. (2022), CC BY, via PubMed Central (PMC9356767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356767>. Published caption: "Subsequent computed tomography of the abdomen and pelvis showing left pleural effusion and compressive atelectasis on day nine."
+
+## rad1-26122619297a9-048
+- Image rocov2-train-005938: Ayas MF et al. (2021), CC BY, via PubMed Central (PMC8093108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093108>. Published caption: "CTA of the Chest Revealing Right Pulmonary Infiltration in the Right/Middle Lobe With Basilar Parapneumonic Effusion (Blue Arrow).CTA: computed tomography angiography"
+
+## rad1-26122619297a9-051
+- Image rocov2-valid-009444: Igai H et al. (2022), CC BY, via PubMed Central (PMC9376154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9376154>. Published caption: "Preoperative computed tomography (CT) revealed a 20‐mm diameter solid nodular shadow (arrowheads) in the posterior basal (S10) segment, which was strongly suspected to be a pulmonary metastasis from colorectal cancer"
+
+## rad1-26122619297a9-055
+- Image rocov2-train-049585: Takayasu H et al. (2016), CC BY, via PubMed Central (PMC5010542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010542>. Published caption: "A CT scan revealed the herniation of the stomach and the large and small intestine into the thoracic cavity"
+
+## rad1-26122619297a9-060
+- Image rocov2-train-033938: Singleton N et al. (2018), CC BY, via PubMed Central (PMC5857303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5857303>. Published caption: "Preoperative chest radiograph in a 64-year-old man with right-sided stenosis at C3/4 and C4/5 demonstrating an elevated right hemidiaphragm."
+
+## rad1-26122619297a9-061
+- Image rocov2-train-036259: Zafar R et al. (2017), CC BY, via PubMed Central (PMC5616218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5616218>. Published caption: "Chest x-ray showing right-sided pneumothorax."
+
+## rad1-26122619297a9-068
+- Image rocov2-train-010110: Alzayer H (2019), CC BY, via PubMed Central (PMC6526649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6526649>. Published caption: "Chest X‐ray showing a right hydropneumothorax with clear lung fields and no mediastinal fullness."
+
+## rad1-26122619297a9-069
+- Image rocov2-test-009949: Mariano J et al. (2022), CC BY, via PubMed Central (PMC9547668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547668>. Published caption: "CT pulmonary angiogram taken on day 2 of hospitalization.Imaging reveals bilateral pulmonary infiltrates and consolidations, greater in the right lower lobe. The arrows point toward areas of consolidation."
+
+## rad1-26122619297a9-074
+- Image rocov2-train-034407: Jadlowiec CC et al. (2014), CC BY, via PubMed Central (PMC4034723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034723>. Published caption: "Computer tomography showing protrusion of ascending colon into the right hemithorax."
+
+## rad1-26122619297a9-080
+- Image rocov2-train-031889: Kumar R et al. (2014), CC BY, via PubMed Central (PMC4006581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006581>. Published caption: "Cardiomegaly and increased pulmonary vascular markings."
+
+## rad1-26122619297a9-082
+- Image rocov2-train-037114: Aijaz Z et al. (2021), CC BY, via PubMed Central (PMC7893675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893675>. Published caption: "A chest X-ray revealed bilateral multiple dense masses of varying sizes and a small left-sided pleural effusion suggestive of metastasis"
+
+## rad1-26122619297a9-092
+- Image rocov2-valid-000313: Boriçi S et al. (2022), CC BY, via PubMed Central (PMC8652042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8652042>. Published caption: "Computed tomography of the myofibroblastic tumour of the lung"
+
+## rad1-26122619297a9-099
+- Image rocov2-valid-000203: Zeidan BS et al. (2021), CC BY, via PubMed Central (PMC8786583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786583>. Published caption: "CT scan of the chest: Development of pulmonary fibrosis and bronchiectasis with scarring present at the periphery of the lungs"

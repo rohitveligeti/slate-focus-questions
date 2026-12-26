@@ -1027,3 +1027,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-086
 - Image rocov2-train-027480: Rana R et al. (2020), CC BY, via PubMed Central (PMC7788007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788007>. Published caption: "X-ray showing Pipkin fracture-dislocation (arrow)"
+
+## rad1-26122619297a9-002
+- Image rocov2-train-027666: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7417326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417326>. Published caption: "Left humerus bone fracture with bullet fragment"
+
+## rad1-26122619297a9-005
+- Image rocov2-train-016144: Gupta P et al. (2016), CC BY, via PubMed Central (PMC5333700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333700>. Published caption: "Radiograph showing the fracture of tibia and fibula at junction of proximal two-third and distal one-third."
+
+## rad1-26122619297a9-015
+- Image rocov2-valid-009387: Tomar L et al. (2022), CC BY, via PubMed Central (PMC8884455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884455>. Published caption: "Lateral view radiograph of the left ankle shows posterior malleolar fracture (white arrow) with less than 25% involvement of tibiotalar articulation."
+
+## rad1-26122619297a9-020
+- Image rocov2-train-016811: Sood A et al. (2017), CC BY, via PubMed Central (PMC5317028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5317028>. Published caption: "Magnetic resonance imaging of myxofibrosarcoma with invasion into the underlying humerus."
+
+## rad1-26122619297a9-021
+- Image rocov2-valid-007493: Yadav AK et al. (2022), CC BY, via PubMed Central (PMC9252221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9252221>. Published caption: "X-ray showing A) Preoperative radiograph of the right hip joint with features of synovial chondromatosis, B) Fused right-sided sacroiliac joint, and C) 'Dagger' signs which are suggestive of ankylosing spondylitis."
+
+## rad1-26122619297a9-035
+- Image rocov2-valid-004582: Shah A et al. (2022), CC BY, via PubMed Central (PMC8754187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8754187>. Published caption: "An AP radiograph of the left hip demonstrating an intertrochanteric fracture."
+
+## rad1-26122619297a9-052
+- Image rocov2-train-023834: Aslan A et al. (2014), CC BY, via PubMed Central (PMC3918852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918852>. Published caption: "24-year-old female patient (second case) preoperative radiograph of the right femur subtrochanteric stress fractures."
+
+## rad1-26122619297a9-067
+- Image rocov2-train-042323: Patel ND et al. (2007), CC BY, via PubMed Central (PMC2213672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2213672>. Published caption: "CT scan of the hip. Note the fracture line involving the anterior column (A) and the posterior column (B)."
+
+## rad1-26122619297a9-079
+- Image rocov2-train-049891: Hong SH et al. (2009), CC BY, via PubMed Central (PMC2766750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766750>. Published caption: "A plain tibial anteroposterior radiograph of a 21 year-old man shows a proximal fibular stress fracture with some lateral angulation."
+
+## rad1-26122619297a9-088
+- Image rocov2-train-057760: Hootkani A et al. (2010), CC BY, via PubMed Central (PMC2908061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908061>. Published caption: "Radiograph taken 4 months before operation demonstrates displaced left femoral neck stress fracture and non-displaced right femoral neck stress fracture."

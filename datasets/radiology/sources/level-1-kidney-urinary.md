@@ -724,3 +724,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-099
 - Image rocov2-train-036496: Naranji I et al. (2013), CC BY, via PubMed Central (PMC3637467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637467>. Published caption: "Ultrasound with hydronephrosis and dilated pelvis."
+
+## rad1-26122619297a9-001
+- Image rocov2-train-015539: Felgendreff P et al. (2021), CC BY, via PubMed Central (PMC8481182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481182>. Published caption: "Coronal presentation of the caval region showing polycystic alterations in both kidneys on the CT scan (CT Revolution 256 slice, GE Healthcare, USA) before transplantation"
+
+## rad1-26122619297a9-097
+- Image rocov2-train-002827: Vaidyanathan S et al. (2012), CC BY, via PubMed Central (PMC3296613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3296613>. Published caption: "Case number: 2. X-ray of urinary bladder, taken on 11 June 2010, showed multiple calculi in urinary bladder. This patient did not develop autonomic dysreflexia when lithotripsy was performed under subarachnoid block."

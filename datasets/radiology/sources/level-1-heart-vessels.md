@@ -1495,3 +1495,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-096
 - Image rocov2-train-033406: Ghosh S et al. (2021), CC BY, via PubMed Central (PMC8133511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133511>. Published caption: "Parasternal long axis view showing rhabdomyoma arising from lateral wall of left ventricle and protruding into the left ventricular cavity"
+
+## rad1-26122619297a9-012
+- Image rocov2-train-034422: Yousuf T et al. (2015), CC BY, via PubMed Central (PMC4522992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4522992>. Published caption: "Initial echo on January 21, 2015 at 4:38 pm in subcostal view demonstrating large pericardial effusion, pericardial thickening and respiratory variations in the size of the left ventricle and inferior vena cava."
+
+## rad1-26122619297a9-013
+- Image rocov2-train-047170: Delaney FT et al. (2020), CC BY, via PubMed Central (PMC7447733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7447733>. Published caption: "Coronal CT image demonstrating a pseudoaneurysm of the right common femoral artery (red arrow) with associated soft tissue abscess in the right groin due to intravenous drug use"
+
+## rad1-26122619297a9-018
+- Image rocov2-train-041634: Mohamed MA et al. (2018), CC BY, via PubMed Central (PMC6082586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6082586>. Published caption: "Computed tomography with contrast (sagittal plane) of left lower extremity demonstrating occlusion of the proximal popliteal artery."
+
+## rad1-26122619297a9-019
+- Image rocov2-test-008250: van den Handel Vestergaard M et al. (2021), CC BY, via PubMed Central (PMC8651346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8651346>. Published caption: "Computed tomography showing coronary atherosclerosis in the left main and the left anterior descending artery."
+
+## rad1-26122619297a9-032
+- Image rocov2-valid-008485: Ganchinho Lucas S et al. (2021), CC BY, via PubMed Central (PMC8718965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718965>. Published caption: "Thoracoabdominal-pelvic CT: calcified atheromatosis of the entire aorta."
+
+## rad1-26122619297a9-033
+- Image rocov2-train-029154: Goedemé J et al. (2021), CC BY, via PubMed Central (PMC8489990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489990>. Published caption: "Sagittal reformatted arterial-phase chest computed tomography scan centered on the thoracic aorta. The floating thrombus can be delineated in the aortic arch, distal from the origin of the left subclavian artery."
+
+## rad1-26122619297a9-038
+- Image rocov2-train-037618: Azhar AS et al. (2016), CC BY, via PubMed Central (PMC5078629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5078629>. Published caption: "Coronal maximum intensity projection of the aorta (Ao) demonstrating a paravalvular mycotic pseudoaneurysm arising from the aortic root (arrow)."
+
+## rad1-26122619297a9-043
+- Image rocov2-test-006664: Di Giacomo LM et al. (2021), CC BY, via PubMed Central (PMC8569709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569709>. Published caption: "Angiography showing occlusion between subclavian and axillary artery."
+
+## rad1-26122619297a9-044
+- Image rocov2-valid-007731: Alzahrani RA et al. (2021), CC BY, via PubMed Central (PMC8669146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669146>. Published caption: "Sagittal image of abdominal CT angiography demonstrating dissection of the superior mesenteric artery (arrow)CT: computed tomography"
+
+## rad1-26122619297a9-046
+- Image rocov2-train-026514: Tiwary T et al. (2020), CC BY, via PubMed Central (PMC7681942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681942>. Published caption: "Computed tomography of the chest. Mediastinal window showing pericardial and pleural effusion (Day 3)"
+
+## rad1-26122619297a9-059
+- Image rocov2-train-024697: Kammari CB et al. (2020), CC BY, via PubMed Central (PMC7361504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7361504>. Published caption: "Echocardiogram (Apical 2 chamber view) showing dilated left ventricle with apical thrombus measurements."
+
+## rad1-26122619297a9-062
+- Image rocov2-train-049978: Bautista-Rodriguez C et al. (2018), CC BY, via PubMed Central (PMC6212474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6212474>. Published caption: "Transthoracic echocardiography showing severe cardiac tamponade. RA, right atrium; RV, right ventricle; LV, left ventricle; *severe pericardial effusion."
+
+## rad1-26122619297a9-066
+- Image rocov2-test-002426: Aung PP et al. (2022), CC BY, via PubMed Central (PMC9449342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449342>. Published caption: "CT imaging showing a coronal view of the intramural hematoma surrounding the descending thoracic aorta (red arrow)."
+
+## rad1-26122619297a9-081
+- Image rocov2-train-033605: Ramcharan MM et al. (2020), CC BY, via PubMed Central (PMC7566978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566978>. Published caption: "Angiogram showing right common iliac artery stenosis (arrow)"
+
+## rad1-26122619297a9-083
+- Image rocov2-train-001384: Bakirli I et al. (2021), CC BY, via PubMed Central (PMC8502242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502242>. Published caption: "Coronal view computed tomography angiogram (CTA) image shows thrombus in right common carotid artery extending into carotid bifurcation"
+
+## rad1-26122619297a9-086
+- Image rocov2-test-003816: El-Hussein M et al. (2022), CC BY, via PubMed Central (PMC9108748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9108748>. Published caption: "Aortic Dissection seen on CT Scan."
+
+## rad1-26122619297a9-093
+- Image rocov2-train-046949: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Selective RAO DSA demonstrating a left internal iliac artery aneurysm (yellow arrow)DSA: digital subtraction angiogram; RAO: right anterior oblique"
+
+## rad1-26122619297a9-094
+- Image rocov2-train-059273: Afari ME et al. (2016), CC BY, via PubMed Central (PMC4980526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980526>. Published caption: "Selective angiography of the right brachiocephalic artery revealed 70% stenosis of the right subclavian artery."
+
+## rad1-26122619297a9-095
+- Image rocov2-test-004712: Choinski KN et al. (2022), CC BY, via PubMed Central (PMC9259443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259443>. Published caption: "Aortogram displaying a saccular mycotic aneurysm off the descending thoracic aorta."
+
+## rad1-26122619297a9-100
+- Image rocov2-train-030938: Al-Zakhari R et al. (2021), CC BY, via PubMed Central (PMC8114849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114849>. Published caption: "Right coronary artery showed proximal chronic total occlusion (red arrow)"

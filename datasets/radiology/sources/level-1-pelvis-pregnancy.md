@@ -184,3 +184,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-089
 - Image rocov2-train-033123: Homaei Shandiz F et al. (2021), CC BY, via PubMed Central (PMC8271255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8271255>. Published caption: "Ovarian cystic mass with solid component"
+
+## rad1-26122619297a9-022
+- Image rocov2-train-013969: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Axial CT image of a 37-year-old female with a mature cystic teratoma shows a rounded Rokitansky nodule (arrowheads) made up of fat and a tooth-like structure in a high-density cystic mass"
+
+## rad1-26122619297a9-071
+- Image rocov2-train-046307: Rehman N et al. (2021), CC BY, via PubMed Central (PMC8214896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214896>. Published caption: "Magnetic resonance imaging (T1 weighted) shows a solid cystic ovarian mass with internal septations."

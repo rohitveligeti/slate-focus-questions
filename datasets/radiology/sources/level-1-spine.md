@@ -283,3 +283,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-094
 - Image rocov2-train-046266: McDade K et al. (2021), CC BY, via PubMed Central (PMC8086746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086746>. Published caption: "Sagittal view of retropharyngeal abscess, spanning from C2-T4 with maximum AP thickness of 7 mm."
+
+## rad1-26122619297a9-004
+- Image rocov2-train-050628: McMaster ME (2011), CC BY, via PubMed Central (PMC3213202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3213202>. Published caption: "A 15 year old girl with a right thoracic adolescent idiopathic scoliosis."
+
+## rad1-26122619297a9-031
+- Image rocov2-train-026956: Joyce EA et al. (2012), CC BY, via PubMed Central (PMC3295332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295332>. Published caption: "Sagital T 2-weighted MR image demonstrating a bilobed, well-defined cystic lesion in the presacral, precoccygeal and infracoccygeal location."
+
+## rad1-26122619297a9-076
+- Image rocov2-train-057943: Wert J et al. (2021), CC BY, via PubMed Central (PMC8216312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216312>. Published caption: "Plasmacytoma at the level of T8. Transverse view of thoracic spine via T2 MRI. Red arrow denoting the plasmacytoma within the central nervous system causing spinal cord compression"
+
+## rad1-26122619297a9-098
+- Image rocov2-train-025143: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Axial T2 scan showing erosion of anterior L4 vertebra and extending collection in the form a small abscess over the right paravertebral region within the right psoas muscle (arrow)."

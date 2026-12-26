@@ -802,3 +802,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-100
 - Image rocov2-valid-000178: Sarhan FMA et al. (2022), CC BY, via PubMed Central (PMC9121243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9121243>. Published caption: "Head Computed Tomography scan demonstrates an acute hemorrhage in the left frontal lobe with associated vasogenic edema and severe left-to-right midline shift."
+
+## rad1-26122619297a9-016
+- Image rocov2-train-028129: Khan AH et al. (2017), CC BY, via PubMed Central (PMC5703589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703589>. Published caption: "Computed tomography showing arachnoid cyst of the left frontal lobe. Cyst is denoted by a red star."
+
+## rad1-26122619297a9-017
+- Image rocov2-train-006908: McCormack EP et al. (2018), CC BY, via PubMed Central (PMC6263494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6263494>. Published caption: "Axial T2Preoperative brain MRI showing a multi-locular suprasellar cyst (solid white arrow) measuring approximately 1.6 x 1.8 x 2.4 cm"
+
+## rad1-26122619297a9-026
+- Image rocov2-train-049616: Grcevich LO et al. (2021), CC BY, via PubMed Central (PMC7920395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920395>. Published caption: "Epidural hematoma underlying a depressed skull fracture. Case courtesy of Dr. Michael P Hartung, Radiopaedia.org, rID: 74815."
+
+## rad1-26122619297a9-039
+- Image rocov2-valid-000697: Toumeh N et al. (2021), CC BY, via PubMed Central (PMC8682949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8682949>. Published caption: "Magnetic resonance imaging showing innumerable parenchymal brain abscesses"
+
+## rad1-26122619297a9-070
+- Image rocov2-train-050512: Allegri P et al. (2011), CC BY, via PubMed Central (PMC3306114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306114>. Published caption: "Herpes encephalitis, MRI section shows bilateral hyperdense lesions in the temporal and parietal lobes."
+
+## rad1-26122619297a9-073
+- Image rocov2-train-000597: Motamed Shariati M et al. (2012), CC BY, via PubMed Central (PMC4345430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4345430>. Published caption: "Brain MRV, sigmoid and lateral sinus in right side is not seen due to thrombosis."
+
+## rad1-26122619297a9-084
+- Image rocov2-train-028445: Tezcan Y et al. (2011), CC BY, via PubMed Central (PMC3423753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423753>. Published caption: "Brain MRI with a recurrent subcutaneous metastasis from hepatocellular carcinoma."
+
+## rad1-26122619297a9-090
+- Image rocov2-train-002548: Wang J et al. (2017), CC BY, via PubMed Central (PMC5406094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5406094>. Published caption: "CT demonstrating subarachnoid hemorrhage. CT = computed tomography."
+
+## rad1-26122619297a9-096
+- Image rocov2-train-032130: Abidi KT et al. (2020), CC BY, via PubMed Central (PMC7581136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7581136>. Published caption: "Brain Magnetic resonance imaging showing corpus callosum agenesis."

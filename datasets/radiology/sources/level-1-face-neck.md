@@ -574,3 +574,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-090
 - Image rocov2-train-002969: DeCroos FC et al. (2011), CC BY, via PubMed Central (PMC3168817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168817>. Published caption: "Axial CT scan (admission) shows bilateral periapical dental granulomas"
+
+## rad1-26122619297a9-025
+- Image rocov2-train-023586: Trinh JM et al. (2021), CC BY, via PubMed Central (PMC7870833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870833>. Published caption: "Axial CT slice showing well-defined contours of an exophytic P16+ tumour of the right palatine tonsil (arrow) in a 57-year-old male non-smoker."
+
+## rad1-26122619297a9-027
+- Image rocov2-train-039728: Sharouny H et al. (2014), CC BY, via PubMed Central (PMC4270643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4270643>. Published caption: "Figure shows a bone window axial cut view of the floor of the mouth CT-scan. A radiopaque submandibular stone (white arrow), and contrast extravasation into the surrounding soft tissues (red arrow) were well seen."
+
+## rad1-26122619297a9-030
+- Image rocov2-train-043857: Mukherjee CG et al. (2012), CC BY, via PubMed Central (PMC4155887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4155887>. Published caption: "Left floor of orbit fracture in CT scan"
+
+## rad1-26122619297a9-037
+- Image rocov2-train-015971: Ouattassi N et al. (2015), CC BY, via PubMed Central (PMC4546785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546785>. Published caption: "CT scan sagittal view that shows a retropharyngeal abscess with straightness of the cervical spine"
+
+## rad1-26122619297a9-041
+- Image rocov2-train-036608: Iino M et al. (2013), CC BY, via PubMed Central (PMC3914707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914707>. Published caption: "Preoperative CE-CT showing a large, destructive tumor located in the maxilla."
+
+## rad1-26122619297a9-053
+- Image rocov2-train-035631: Rainwater E et al. (2018), CC BY, via PubMed Central (PMC5959308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5959308>. Published caption: "Computed tomography maxillofacial imaging demonstrating large periapical abscesses adjacent to the maxillary teeth."
+
+## rad1-26122619297a9-056
+- Image rocov2-train-021815: Oyedokun TO et al. (2020), CC BY, via PubMed Central (PMC7676778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676778>. Published caption: "Sagittal view of a non-contrast computed tomography of the neck demonstrating an extensive retropharyngeal hematoma causing mass effect on the airway (arrow)."
+
+## rad1-26122619297a9-058
+- Image rocov2-test-003512: Sekar N et al. (2022), CC BY, via PubMed Central (PMC9189617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9189617>. Published caption: "Magnetic resonance imaging of the brain and paranasal sinuses showing right-sided periosteal abscess formation"
+
+## rad1-26122619297a9-065
+- Image rocov2-test-004709: Singh S et al. (2022), CC BY, via PubMed Central (PMC9464320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464320>. Published caption: "T1-weighted MRI head (axial section) of Case Five showing right maxillary sinusitis and infiltration (red arrow), and nasal septum deviation (green arrow)"

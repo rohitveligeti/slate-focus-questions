@@ -235,3 +235,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612261925fa9-044
 - Image rocov2-train-044774: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained on postnatal day 11. Diffuse pulmonary interstitial emphysema with growing pseudocystic changes in the right lung field can be seen on this X-ray."
+
+## rad1-26122619297a9-003
+- Image rocov2-train-030358: Macedo M et al. (2013), CC BY, via PubMed Central (PMC4872901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4872901>. Published caption: "Simple abdominal radiograph showing a foreign body"
+
+## rad1-26122619297a9-036
+- Image rocov2-train-060030: Sayuti KA et al. (2021), CC BY, via PubMed Central (PMC8302079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302079>. Published caption: "Pre-operative chest radiograph showed apparent dextrocardia and visceral situs inversus (evidenced by lower tip of feeding tube in the right-sided stomach with left-sided homogenous liver opacity)."
+
+## rad1-26122619297a9-045
+- Image rocov2-train-033817: Mirza B (2013), CC BY, via PubMed Central (PMC4420343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420343>. Published caption: "Figure 1: High variety Imperforate anus."
