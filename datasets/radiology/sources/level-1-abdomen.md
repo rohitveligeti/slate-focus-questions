@@ -4207,3 +4207,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-088
 - Image rocov2-train-009930: Rawla P et al. (2017), CC BY, via PubMed Central (PMC5660763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660763>. Published caption: "Computed Tomography (CT) of the abdomen done at admission with intravenous and oral contrast: the yellow arrow shows a high-density fluid filled large defect in the superior aspect of the spleen consistent with splenic infarct."
+
+## rad1-26122621577a8-007
+- Image rocov2-train-034887: Costaguta A et al. (2012), CC BY, via PubMed Central (PMC3477574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3477574>. Published caption: "Portal cholangiopathy: this 18-year-old-boy presented with fever and jaundice. He has been treated with endoscopic sclerosis of esophageal varices from the age of six, because of portal hypertension secondary to extrahepatic portal vein obstruction. Cholangio-"
+
+## rad1-26122621577a8-010
+- Image rocov2-valid-006289: Niaz S et al. (2022), CC BY, via PubMed Central (PMC8846304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846304>. Published caption: "CT scan of abdomen. CT: Computed tomography. Red arrows highlight the 6.5 cm x 6.2 cm pancreatic pseudocyst evidenced as a loculated cystic lesion identified in the region of the tail of the pancreas extending up to the gastrosplenic ligament"
+
+## rad1-26122621577a8-021
+- Image rocov2-test-006400: Nguyen MTT et al. (2021), CC BY, via PubMed Central (PMC8610472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610472>. Published caption: "Coronal view of the patient’s computed tomography, showing one of the two transition points (arrow) noted of the high-grade small bowel obstruction located in the right mid-abdomen. There was a small amount of free fluid in the dependent aspects of the abdomen"
+
+## rad1-26122621577a8-033
+- Image rocov2-train-008324: Takalkar A et al. (2008), CC BY, via PubMed Central (PMC2766900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766900>. Published caption: "A 63-year-old lady presenting with abdominal pain was found to have a retroperitoneal mass. Biopsy revealed follicular lymphoma. MIP image from a staging PET study shows widespread involvement, the retroperitoneal mass showing intense FDG uptake (arrow). Howev"
+
+## rad1-26122621577a8-034
+- Image rocov2-train-015183: van Dijk ST et al. (2017), CC BY, via PubMed Central (PMC5691097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5691097>. Published caption: "CT slide showing pericolic inflammation secondary to acute diverticulitis. Pericolic inflammation is measured using a mean region of interest (ROI) resulting in an area of inflammation of 23.65 cm2 with a mean Hounsfield unit of + 17.40"
+
+## rad1-26122621577a8-045
+- Image rocov2-train-036524: Foster RJ et al. (2015), CC BY, via PubMed Central (PMC6159162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159162>. Published caption: "MRI T2 weighted transverse sequence again showing multiple small gallstones (red arrows). The paraumbilical vein is now significantly distended, measuring approximately 4 cm maximally (yellow arrows). Centrally, there is subtle high signal suggestive of slow f"
+
+## rad1-26122621577a8-048
+- Image rocov2-train-018572: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "Acute viral hepatitis in a 59-year-old male patient with jaundice and elevated liver enzymes due to hepatitis A infection. Axial contrast-enhanced CT shows a contracted gallbladder with a thick hypoattenuating edematous wall and an enhancing mucosal layer (whi"
+
+## rad1-26122621577a8-050
+- Image rocov2-train-014230: Howley I et al. (2010), CC BY, via PubMed Central (PMC2966580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966580>. Published caption: "CT scan of the abdomen on post-operative day 9 demonstrating intra-hepatic abscess"
+
+## rad1-26122621577a8-057
+- Image rocov2-train-048200: Chan KP (2018), CC BY, via PubMed Central (PMC5965149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965149>. Published caption: "Computed tomography of the abdomen and pelvis at level of renal hilum showing a large, heterogeneous exophytic mass of 9.2 × 9.5 × 9 cm as indicated by the white arrow, later determined to be a gastrointestinal stromal tumor."
+
+## rad1-26122621577a8-059
+- Image rocov2-train-030537: Homs MY et al. (2013), CC BY, via PubMed Central (PMC3814044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3814044>. Published caption: "Germ cell tumor."
+
+## rad1-26122621577a8-064
+- Image rocov2-train-017976: Kitchens WH et al. (2011), CC BY, via PubMed Central (PMC3038967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038967>. Published caption: "Pre-operative mesenteric angiogram. Whereas the celiac and inferior mesenteric arteries were patent, cannulation of the superior mesenteric artery shown here reveals severe stenosis or occlusion of multiple SMA branches (black arrows) from extrinsic compressio"
+
+## rad1-26122621577a8-065
+- Image rocov2-valid-001098: Toda S et al. (2021), CC BY, via PubMed Central (PMC8588671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8588671>. Published caption: "CT image taken 14 weeks after the introduction of lenvatinib showing pneumatosis intestinalis of the ascending colon. The arrows are pointing to emphysema in the intestinal wall of the ascending colon"
+
+## rad1-26122621577a8-066
+- Image rocov2-valid-001055: Li N et al. (2022), CC BY, via PubMed Central (PMC8742855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742855>. Published caption: "Contrast enhanced axial CT abdomen of a 80-year-old female demonstrates a large, expansile, soft-tissue density mass (asterisk) posterior to the portal vein (dashed white arrows). Review of other images show the mass to be separate from the liver but distincti"
+
+## rad1-26122621577a8-078
+- Image rocov2-train-052299: Birla RP et al. (2008), CC BY, via PubMed Central (PMC2628898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2628898>. Published caption: "Reformatted CT scan of intramural haematoma of jejunum. This image reformatted in the coronal plane shows the full extent of the abnormal bowel (arrows). A relatively long segment of abnormal bowel (around 20 cm) is typical. There is free fluid around the sple"
+
+## rad1-26122621577a8-088
+- Image rocov2-train-020041: Shi D et al. (2018), CC BY, via PubMed Central (PMC6283228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6283228>. Published caption: "Examples of cup shapes in proximal lumens of GOO. The shape of the proximal lumen in the GOO could be regarded as funnel shape if the radian of the residual gastric cavity wall was ignored. GOO = gastric outlet obstruction."
+
+## rad1-26122621577a8-094
+- Image rocov2-train-051744: Kobayashi S et al. (2020), CC BY, via PubMed Central (PMC7565329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565329>. Published caption: "Intrahepatic portal vein thrombosis in an 84-year-old woman. In the portal venous phase of contrast-enhanced CT, the portal vein in the hepatic hilum shows linear hypodensity (arrows) and looks like bile duct dilatation. However, there are markedly enhanced mu"
+
+## rad1-26122621577a8-100
+- Image rocov2-train-048972: van Rijn RR et al. (2017), CC BY, via PubMed Central (PMC5608837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608837>. Published caption: "Postmortem CT in a girl age 6 years 11 months with an adhesion ileus. Coronal reconstruction shows the presence of collapsed small-bowel loops in the right upper abdomen (arrow). On autopsy an adhesion ileus was confirmed"

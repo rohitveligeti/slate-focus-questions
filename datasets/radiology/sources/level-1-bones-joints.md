@@ -2221,3 +2221,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-066
 - Image rocov2-train-017674: Ralston SH et al. (2019), CC BY, via PubMed Central (PMC6522384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6522384>. Published caption: "X‐ray features of PDB. Pelvic radiograph from a patient with PDB affecting the upper right femur showing alternating areas of osteolysis and osteosclerosis in the greater and lesser trochanters and femoral neck; loss of distinction between the cortex and medul"
+
+## rad1-26122621577a8-003
+- Image rocov2-valid-006942: Tsukamoto S et al. (2022), CC BY, via PubMed Central (PMC9139294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139294>. Published caption: "(a) Axial T1 fat-saturated MRI shows soft tissue mass with peripheral high signal and internal low signal in the muscle anterior to the right shoulder. (b) Axial contrast-enhanced CT scan shows a peripherally enhancing soft tissue mass located in the muscle, a"
+
+## rad1-26122621577a8-016
+- Image rocov2-train-053507: Hauth E et al. (2017), CC BY, via PubMed Central (PMC5241985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241985>. Published caption: "Sagittal PD fat saturated sequence shows marrow oedema of talus (arrow) without fracture signs in T1-weighted sequence in Fig. 5"
+
+## rad1-26122621577a8-018
+- Image rocov2-train-027866: Blum AG et al. (2021), CC BY, via PubMed Central (PMC7881081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881081>. Published caption: "Glomus tumour of the thumb in a 68-year-old man. Dynamic CTA with bone subtraction showing a small hypervascularised tumour (arrow) of the nail bed"
+
+## rad1-26122621577a8-020
+- Image rocov2-valid-009909: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 63-year-old woman who had fallen out of bed. Anteroposterior X-ray of the right hip showing a marked reduction in bone density with a complete fracture (thin arrow) affecting the greater and lesser trochanters. Note the involvement of the posteromedial corte"
+
+## rad1-26122621577a8-030
+- Image rocov2-train-050048: Poh F et al. (2014), CC BY, via PubMed Central (PMC4158253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158253>. Published caption: "Coronal T1-weighted fat-suppressed image postcontrast shows inferior extension of the rim-enhancing abscess along the medial aspect of the right thigh (white arrows). Note: associated bilateral dermal induration best seen in the perineum with abnormal enhancem"
+
+## rad1-26122621577a8-037
+- Image rocov2-test-008879: Toliopoulos A (2022), CC BY, via PubMed Central (PMC9080343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9080343>. Published caption: "MRI T2 Sequence Axial View FSEAxial view of the right hip at the level of greater trochanter. Hypersignal (Grade II muscle strain) in the obturator internus at the intrapelvic route, with the development of edema and fluid collections around and between its fi"
+
+## rad1-26122621577a8-047
+- Image rocov2-train-005540: Ziegeler K et al. (2020), CC BY, via PubMed Central (PMC7766736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7766736>. Published caption: "MRI in Familial Mediterranean fever (FMF). Sagittal T2 weighted with fat saturation image of an ankle of an 18 years old male with known FMF and exertional leg pain. There is characteristic enthesitis (black arrowhead) with extensive calcaneal bone marrow edem"
+
+## rad1-26122621577a8-049
+- Image rocov2-train-044168: Kobayashi H et al. (2016), CC BY, via PubMed Central (PMC5105269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5105269>. Published caption: "Computed tomography reveals a tumor without calcification or femur infiltration"
+
+## rad1-26122621577a8-075
+- Image rocov2-train-059632: Al Kaissi A et al. (2011), CC BY, via PubMed Central (PMC3203843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203843>. Published caption: "(Patient I). Anteroposterior pelvis radiograph showed complete dissolution of the left hemipelvis, with superior migration of the femoral head. At this stage we fixed the fracture with a long Gamma nail."
+
+## rad1-26122621577a8-079
+- Image rocov2-test-001085: Sulewski A et al. (2021), CC BY, via PubMed Central (PMC8709043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709043>. Published caption: "Changes found in a T2-weighted sequence in a 62-year-old man: delineation of the necrosis towards the femoral neck (orange arrow) and destruction of the anterior femoral head with impression of the cortical bone (white arrow)."

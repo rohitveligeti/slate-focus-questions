@@ -445,3 +445,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-061
 - Image rocov2-train-021870: Noci I et al. (2016), CC BY, via PubMed Central (PMC4996991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996991>. Published caption: "Pelvic magnetic resonance image. Sagittal T2-weighted magnetic resonance image showing endometrial cancer as heterogeneous intermediate-signal intensity lesion (white asterisk) disrupting the normal high-signal intensity endometrium and infiltrating less than "
+
+## rad1-26122621577a8-017
+- Image rocov2-train-018831: Sarkar K et al. (2017), CC BY, via PubMed Central (PMC6159174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159174>. Published caption: "MRI sag: axial and sagittal T2 weighted images show the septa and a mural nodule within. The cyst wall appears to be tightly adherent to the posterior wall of the rectum (R). Urinary bladder (UB) with catheter bulb (B) in situ noted. S, sacrum; P, pubic bone."
+
+## rad1-26122621577a8-025
+- Image rocov2-test-006792: Abdelhamed MH et al. (2021), CC BY, via PubMed Central (PMC8787295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8787295>. Published caption: "Pelvic ultrasound shows multiple ovarian follicles (arrows)A 14-year-old girl with congenital adrenal hyperplasia and poor hormonal control developed polycystic ovary syndrome (PCOS). Fourteen ovarian follicles fulfilling the PCOS diagnostic criteria are visib"
+
+## rad1-26122621577a8-035
+- Image rocov2-train-035166: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "Pelvic tuberculosis in patient with chronic genital TB. Uterine cavity is small, deformed with irregular contour. Both tubes are occluded. Several calcified lymph nodes in the pelvis and intravasation of contrast into the veins are visualized (22)."
+
+## rad1-26122621577a8-055
+- Image rocov2-train-055768: António AM et al. (2016), CC BY, via PubMed Central (PMC5325009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5325009>. Published caption: "Thoracoabdominopelvic contrast-enhanced CT scan (coronal reconstruction image) demonstrating bilateral expansive lesions in the ovaries (double arrows). They are predominantly cystic, with a solid, hyper-enhancing component, suggesting a bilateral cystadenocar"
+
+## rad1-26122621577a8-072
+- Image rocov2-train-024086: Lahiri A et al. (2008), CC BY, via PubMed Central (PMC2766896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766896>. Published caption: "Sagittal T2W MRI of the uterus shows features of adenomyosis (more marked in the lower uterine segment) with thickened junctional zone of the myometrium (arrowheads) and a small hyperintense myometrial cyst (curved arrow)"
+
+## rad1-26122621577a8-083
+- Image rocov2-train-020573: Kino E et al. (2018), CC BY, via PubMed Central (PMC5985985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5985985>. Published caption: "Ultrasound examinations on day 21 after FLP showed severe hydrops fetalis with skin edema, pericardial effusion, and ascites in fetus A (ex‐donor). Edematous placenta was also noted."

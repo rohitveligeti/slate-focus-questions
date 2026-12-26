@@ -1291,3 +1291,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-073
 - Image rocov2-train-012351: Alves IDS et al. (2021), CC BY, via PubMed Central (PMC8029935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029935>. Published caption: "Axial CT of the face showing a longitudinal fracture of the upper right first molar (red arrow) with signs of endodontic treatment (yellow arrows) in some teeth. Note also the periapical disease in the upper left first molar (blue arrow)."
+
+## rad1-26122621577a8-012
+- Image rocov2-train-012618: Asgary S (2011), CC BY, via PubMed Central (PMC3471588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3471588>. Published caption: "Preoperative radiograph of a mandibular first molar with a large apical lesion of the mesial root and furcal perforation repair subjected to IR."
+
+## rad1-26122621577a8-036
+- Image rocov2-valid-002439: Umar Z et al. (2022), CC BY, via PubMed Central (PMC9236687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236687>. Published caption: "CT soft tissue neck with contrast showing salivary gland tumor centered within the left parotid gland with stranding of the surrounding subcutaneous tissues including the preauricular area as well as inflammatory changes extending toward the cartilaginous segm"
+
+## rad1-26122621577a8-074
+- Image rocov2-train-008985: Han AY et al. (2016), CC BY, via PubMed Central (PMC5093268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093268>. Published caption: "Computed tomography scan of the neck without contrast showing enlarged bilateral lymph nodes. On the patient's left, the largest lymph node (4.1 × 2.7 cm; white arrow) has a central hypodensity (1.9 × 1.2 cm) consistent with fatty necrosis. Additionally, the r"
+
+## rad1-26122621577a8-077
+- Image rocov2-train-002897: Lee YL et al. (2012), CC BY, via PubMed Central (PMC3523584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523584>. Published caption: "A representative case of ascending-type NPC. Coronal spin echo-enhanced T1-weighted MR image shows nasopharyngeal tumor with upward invasion into left cavernous sinus and medial temporal lobe. Small subclinical lymph nodes are noted at left neck."
+
+## rad1-26122621577a8-089
+- Image rocov2-train-050483: Maharaj B et al. (2012), CC BY, via PubMed Central (PMC3734880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3734880>. Published caption: "Panoramic radiograph showing more abnormalities than Fig. 1. This radiograph shows three impacted third molar teeth (g). The right first maxillary molar tooth is missing (b). The crown of the left second mandibular molar tooth is missing and retained roots are"
+
+## rad1-26122621577a8-099
+- Image rocov2-train-003729: Lewis DL et al. (2014), CC BY, via PubMed Central (PMC4006571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006571>. Published caption: "Bedside ultrasound of case patient using linear probe, sagittal view. A distinct abscess (single arrow) is apparent in the subcutaneous tissue overlying the maxilla (double arrows). The single arrow points to the abscess, which is distinguished as a well-circu"

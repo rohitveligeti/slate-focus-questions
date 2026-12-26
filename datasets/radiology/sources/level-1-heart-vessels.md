@@ -3094,3 +3094,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-087
 - Image rocov2-valid-004027: Chye AM et al. (2022), CC BY, via PubMed Central (PMC9395697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395697>. Published caption: "Pericardial effusion after 6 cycles of pembrolizumab (Case 2)."
+
+## rad1-26122621577a8-004
+- Image rocov2-test-002366: Pavlou A et al. (2022), CC BY, via PubMed Central (PMC9076048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076048>. Published caption: "CTA of the chest demonstrating aneurysmal dilatation of the ascending thoracic aorta with a dissection flap extending to the proximal aortic arch (black arrow) as well as a large amount of hyperdense fluid within the pericardium suggestive of hemopericardium ("
+
+## rad1-26122621577a8-013
+- Image rocov2-train-033311: Tsigkas G et al. (2011), CC BY, via PubMed Central (PMC3174121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3174121>. Published caption: "Multidetector Computed Tomography Angiography (MDCTA): Axial plane demonstrates an intimal flap that separates the false (F) from the true lumen (T) in the ascending and descending aorta, diagnostic of a Stanford type A dissection."
+
+## rad1-26122621577a8-023
+- Image rocov2-train-049864: Pulling TM et al. (2008), CC BY, via PubMed Central (PMC2605764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2605764>. Published caption: "Selective injection of the aorta to RCA reverse saphenous vein graft. The tip of the catheter is seen at a mildly narrowed ostium (arrowhead), and the lumen of the saphenous vein graft aneurysm (large arrow) with areas of ulceration (small arrow) reproduce the"
+
+## rad1-26122621577a8-031
+- Image rocov2-train-055607: Chopra S et al. (2021), CC BY, via PubMed Central (PMC8173629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8173629>. Published caption: "CTA of the chest on the right shows a large heterogeneous low attenuation structure (marked by a black arrow) in the right main pulmonary artery and right upper interlobar pulmonary artery consistent with having a moderate-to-large thrombus burden. An eccentri"
+
+## rad1-26122621577a8-039
+- Image rocov2-valid-005598: Menon BE et al. (2021), CC BY, via PubMed Central (PMC8669075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669075>. Published caption: "Another case of a known arteriovenous fistula status post Onyx embolization"
+
+## rad1-26122621577a8-044
+- Image rocov2-train-055305: Liu Y et al. (2013), CC BY, via PubMed Central (PMC3669303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3669303>. Published caption: "Postero-anterior chest radiograph of the proband after permanent pacemaker implantation.It shows severe cardiomegaly with a cardiothoracic rate of 70.6%."
+
+## rad1-26122621577a8-069
+- Image rocov2-train-008080: Sugawara Y et al. (2016), CC BY, via PubMed Central (PMC5069928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069928>. Published caption: "Fourteen days after cardiac surgery, a thrombus had formed over the lateral left atrium wall (white arrow)"
+
+## rad1-26122621577a8-076
+- Image rocov2-train-034569: Chutinet A et al. (2014), CC BY, via PubMed Central (PMC4248841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4248841>. Published caption: "Transthoracic echocardiogram findings. A large (55 mm × 25 mm) mobile and lobulated heterogeneous echogenic mass with scatter calcification attached to interatrial septum and in and out protrusion of mitral annular plane, highly mobile with thrombus on top. Fi"
+
+## rad1-26122621577a8-090
+- Image rocov2-train-049121: Li PS et al. (2013), CC BY, via PubMed Central (PMC3639143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639143>. Published caption: "The axial view of computed tomographic angiography (CTA) revealed a dumbbell-shaped aorta (arrow) with hemothorax and hemomediastinum consistent with a ruptured thoracic aortic pseudoaneurysm."
+
+## rad1-26122621577a8-091
+- Image rocov2-train-041472: Russo RAG et al. (2018), CC BY, via PubMed Central (PMC6165863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6165863>. Published caption: "Angiography showing stenosis in the brachiocephalic trunk at the subclavian emergence (*). Occlusion of left carotid artery close to the aortic arch (arrow). Left dilated vertebral artery emerging from the aortic arch (LV). Female, 7 year-old patient with Taka"
+
+## rad1-26122621577a8-096
+- Image rocov2-train-039835: Vogel-Claussen J et al. (2009), CC BY, via PubMed Central (PMC2737537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737537>. Published caption: "Short axis delayed enhancement inversion recovery MR image with phase correction after 55 minutes (SSFP-GRE) post intravenous gadolinium injection shows the large inferolateral and inferoseptal acute myocardial infarction (arrowheads) with a persistent large a"

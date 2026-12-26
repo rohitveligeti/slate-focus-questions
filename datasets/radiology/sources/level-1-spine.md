@@ -766,3 +766,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-045
 - Image rocov2-train-046225: Kaissi AA et al. (2016), CC BY, via PubMed Central (PMC5268028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268028>. Published caption: "AP radiograph of the spine showed cervico-thoracic kyphoscoliosis with a Cobbs angle of 90°. Note the puzzle like cervico-thoracic spine associated with underdeveloped pedicles (arrow). AP radiograph = Anterior-posterior radiograph."
+
+## rad1-26122621577a8-014
+- Image rocov2-train-019849: Salinas-Torres VM (2016), CC BY, via PubMed Central (PMC5324983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5324983>. Published caption: "MRI showing cerebellar displacement with tonsillar herniation of 12mm below the foramen magnum consistent with Arnold-Chiari type II malformation, and a thoracolumbar meningomyelocele from T6 to L3"
+
+## rad1-26122621577a8-071
+- Image rocov2-train-049575: Law EK et al. (2014), CC BY, via PubMed Central (PMC4241257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241257>. Published caption: "Localised anteroposterior view of lumbosacral radiograph showing erosion of the lateral half of the right L4 pedicle (white arrow), lateral border of the vertebral body (open arrow), and associated bony sclerosis. Note the normal, symmetrical pedicles at L3 (d"
+
+## rad1-26122621577a8-080
+- Image rocov2-train-004458: Kaissi AA et al. (2019), CC BY, via PubMed Central (PMC6631250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6631250>. Published caption: "3D reconstruction CT scan in a-20-years-old-girl showed severe flattening, fusion, shrinkage and compression of the dissolved thoracic spine T3-T9. Vanishing bone extended to involve the right shoulder joint resulted in total drop of the right upper limb (arro"
+
+## rad1-26122621577a8-081
+- Image rocov2-test-000437: Yang B et al. (2022), CC BY, via PubMed Central (PMC9259101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259101>. Published caption: "(A) An 85-year-old woman with osteoporosis presented with lumbar pain for 2 days. DR revealed compression fractures of the L1 and L3. (B) T1-weighted image indicated low signal intensity within L1 and L3. (C) T2-STIR image indicated high signal intensity withi"
+
+## rad1-26122621577a8-086
+- Image rocov2-train-003345: Jacobson RE et al. (2017), CC BY, via PubMed Central (PMC5415382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415382>. Published caption: "Patient #1: Axial T2 MRI of herniated disc at C3-4 to right. The small white arrow shows the right posterolateral disc herniation. The darker lateral uncovertebral joints (UC) appear normal and keep the discectomy instruments confined within the central and pa"
+
+## rad1-26122621577a8-092
+- Image rocov2-train-043255: Davidson C et al. (2020), CC BY, via PubMed Central (PMC7752328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752328>. Published caption: "Sagittal section of CT Scan post‐CSF analysis, performed due to suspicion of neoplastic meningitis. Multiple vertebral metastases demonstrated"
+
+## rad1-26122621577a8-097
+- Image rocov2-valid-000742: Rainone GJ et al. (2022), CC BY, via PubMed Central (PMC9588281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588281>. Published caption: "L4 burst fracture"

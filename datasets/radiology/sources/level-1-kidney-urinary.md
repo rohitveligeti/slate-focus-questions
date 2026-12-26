@@ -1516,3 +1516,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-089
 - Image rocov2-train-012086: Lee JSZ et al. (2021), CC BY, via PubMed Central (PMC8286918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286918>. Published caption: "Axial contrast-enhanced CT image of recurrent renal cell carcinoma at a partial nephrectomy site at the mid-pole of the right kidney, as demonstrated by nodular enhancement (yellow arrow) at the site of the partial nephrectomy, usually hypodense (white arrow)"
+
+## rad1-26122621577a8-008
+- Image rocov2-train-058743: Alhajri F et al. (2009), CC BY, via PubMed Central (PMC2740213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740213>. Published caption: "Intravenous urography (15 minutes film) showing left ureteral triplication (single head arrow) with fusion of two ureters at the level of first sacral vertebra. Contralateral duplication with hydronephrosis (double arrow) of the upper moiety and the ureterocel"
+
+## rad1-26122621577a8-009
+- Image rocov2-test-008421: Singh M et al. (2022), CC BY, via PubMed Central (PMC9045731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045731>. Published caption: "CT the abdomen and pelvis without contrast The white arrow demonstrates left hydronephrosis with gas within the left renal collecting system with possible extension into renal parenchyma."
+
+## rad1-26122621577a8-015
+- Image rocov2-train-045460: Huang M et al. (2018), CC BY, via PubMed Central (PMC6196130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6196130>. Published caption: "Coronal view of computed tomography imaging of the abdomen demonstrating xanthogranulomatous pyelonephritis, with a positive bear’s paw sign and a large obstructive renal staghorn calculus (A). A fluid‐filled collection is also seen at the hilum of the spleen "
+
+## rad1-26122621577a8-026
+- Image rocov2-train-018270: Lenton J et al. (2008), CC BY, via PubMed Central (PMC2494999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2494999>. Published caption: "The nephrostogram shows the dilated lower moiety with an abrupt transition to non-dilated ureter at the pelvo-ureteric junction (arrow) consistent with pelvo-ureteric junction obstruction of the lower moiety. The upper moiety is non-dilated."
+
+## rad1-26122621577a8-027
+- Image rocov2-train-012707: Esen T et al. (2013), CC BY, via PubMed Central (PMC3649239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3649239>. Published caption: "A 59-year-old male patient who had undergone right radical nephrectomy due to renal cell carcinoma, 16 years ago. He was operated due to a cT2 mass originating from the upper pole of his solitary kidney. The mass was excised through the open route, under perfu"
+
+## rad1-26122621577a8-029
+- Image rocov2-train-055968: Singh M et al. (2021), CC BY, via PubMed Central (PMC8101683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8101683>. Published caption: "Abdominal plain radiograph shows a large radio-opaque shadow in the left renal fossa and multiple small radio-opaque shadows in the left pelvic region. These findings are consistent with multiple calculi."
+
+## rad1-26122621577a8-032
+- Image rocov2-train-029593: Stormont G et al. (2020), CC BY, via PubMed Central (PMC7430536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430536>. Published caption: "Initial voiding cystourethrogram. Voiding cystourethrogram demonstrating right grade 5 vesicoureteral reflux. The green arrow points to the dilated right renal pelvis, and the red arrow points to the dilated right ureter."
+
+## rad1-26122621577a8-038
+- Image rocov2-test-003423: Nahas RS et al. (2022), CC BY, via PubMed Central (PMC9334919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9334919>. Published caption: "Grayscale ultrasound of the right testis in long axis showing the parenchymal heterogeneous mass lesion with areas of cystic changes/necrosis. Note the peripheral normal testicular tissue."
+
+## rad1-26122621577a8-051
+- Image rocov2-train-007359: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3398309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3398309>. Published caption: "Computed tomography scan of the abdomen showing bilateral hydronephrosis and hydroureters. Computed tomography image showing bilateral hydronephrosis and hydroureters due to bladder outlet obstruction. The patient's creatinine was significantly elevated from p"
+
+## rad1-26122621577a8-098
+- Image rocov2-test-008674: Rodriguez P et al. (2022), CC BY, via PubMed Central (PMC8846263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846263>. Published caption: "CT scan (transverse view) of the abdomen and pelvis White arrowhead shows urinary bladder, and white arrow shows tumor arising from the prostate compressing the base of the urinary bladder and extending posteriorly towards the rectum. CT, computed tomography"

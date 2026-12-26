@@ -4225,3 +4225,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-090
 - Image rocov2-train-039946: Manabe T et al. (2021), CC BY, via PubMed Central (PMC7933319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7933319>. Published caption: "Chest radiograph taken before surgery shows right hydrothorax"
+
+## rad1-26122621577a8-002
+- Image rocov2-train-047644: Luo Y et al. (2013), CC BY, via PubMed Central (PMC3759280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759280>. Published caption: "CT result suggests multiple round masses in the paraspinal and thoracic regions and bilateral pleural effusions. On November 13, 2009, CT scan was performed, and the left arrow indicated pleural effusion, and the right arrow suggested rounded soft mass surroun"
+
+## rad1-26122621577a8-005
+- Image rocov2-train-014618: Nicosia L et al. (2021), CC BY, via PubMed Central (PMC7923077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7923077>. Published caption: "Spot magnification mammogram with a small cluster of pleomorphic microcalcification (arrow) suspicious for ductal carcinoma in situ (DCIS)/ductal intraepithelial neoplasia (DIN)."
+
+## rad1-26122621577a8-019
+- Image rocov2-valid-008250: Palmucci S et al. (2021), CC BY, via PubMed Central (PMC8700038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700038>. Published caption: "CT scan shows subpleural reticulation and architectural distortion in the lower lobes in an 81-year-old female with AAV. Small, rounded cysts with thick walls are distributed in concentric layers in the subpleural region of the lower left lobe (honeycombing)."
+
+## rad1-26122621577a8-043
+- Image rocov2-train-008956: Koirala A et al. (2020), CC BY, via PubMed Central (PMC7571596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571596>. Published caption: "Coronal computed tomography (CT) section showing mediastinal hematoma with contrast-filled pseudoaneurysm adjacent to bronchus intermedius and chest tube in right pleural space.A: mediastinal hematoma. B: contrast-filled pseudoaneurysm. C: chest tube in right "
+
+## rad1-26122621577a8-046
+- Image rocov2-train-028314: Haug HM et al. (2019), CC BY, via PubMed Central (PMC6288317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6288317>. Published caption: "Patient 1, prior to surgery. Herniation of the distended stomach into the thoracic cavity. The dilatation above and below diaphragm is shown."
+
+## rad1-26122621577a8-053
+- Image rocov2-valid-000577: Pratas M et al. (2022), CC BY, via PubMed Central (PMC8885277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885277>. Published caption: "Contrast-enhanced computer tomography (CECT) with coronal reformat shows a bulky anterior mediastinal mass (black asterisk) encasing and compressing the superior vena cava (white arrow), resulting in superior vena cava syndrome. The mass also deviates from the"
+
+## rad1-26122621577a8-054
+- Image rocov2-train-037072: Hamid M et al. (2018), CC BY, via PubMed Central (PMC6107042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107042>. Published caption: "CT chest coronal section showing right-sided pneumothorax (yellow arrow) at the site of the previous herniation with extensive subcutaneous emphysema (green arrowhead), pneumomediastinum (yellow star), and pneumopericardium (green arrow)CT: computed tomography"
+
+## rad1-26122621577a8-056
+- Image rocov2-train-036822: Malik B et al. (2021), CC BY, via PubMed Central (PMC8047761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047761>. Published caption: "CT of the chest (transverse view) at week six: extensive diffuse bilateral pulmonary ground-glass opacities and air-space disease with architectural distortion bronchiectasis are seen. COVID-19 pneumonia/scarring is also noted.Black arrowheads show ground-glas"
+
+## rad1-26122621577a8-058
+- Image rocov2-train-021895: Wang K et al. (2021), CC BY, via PubMed Central (PMC8173916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8173916>. Published caption: "Chest computed tomography (CT) scan of a 60-year-old woman with severe pneumonia demonstrated large areas of consolidation in the right lung, ill-defined consolidation in the left lung, partial tracheobronchial stenosis in both lungs, and polyglandular mediast"
+
+## rad1-26122621577a8-061
+- Image rocov2-train-040442: Das KM et al. (2021), CC BY, via PubMed Central (PMC8439343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439343>. Published caption: "Chest computed tomography of an 18-year-old male with COVID-19 infection. Male presented with fever shows multiple bilateral asymmetrical multifocal ground-glass opacity. with consolidation in the left inferior lingular segment with evidence of halo sign (arro"
+
+## rad1-26122621577a8-068
+- Image rocov2-train-011987: Mohning MP et al. (2019), CC BY, via PubMed Central (PMC6636264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6636264>. Published caption: "NSIP pattern with relatively homogeneous ground glass opacity, fine reticulation, and traction bronchiectasis. Subpleural sparing (arrow) is unusual for UIP but more specific for NSIP. NSIP, non-specific interstitial pneumonia; UIP, usual interstitial pneumoni"
+
+## rad1-26122621577a8-070
+- Image rocov2-valid-009492: Mantovani F et al. (2022), CC BY, via PubMed Central (PMC9260961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9260961>. Published caption: "Chest X-ray was acquired in the semi-sitting position and showed bilateral diffuse pulmonary infiltrates consistent with pulmonary edema and bilateral pleural effusion."
+
+## rad1-26122621577a8-082
+- Image rocov2-train-017515: Harmon TS et al. (2019), CC BY, via PubMed Central (PMC6669023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6669023>. Published caption: "Final chest radiograph. A final chest radiograph shows that pneumothoraces are not present. The imaging study continues to reveal persistent bilateral opacities (red arrows) as before, consistent with acute respiratory distress syndrome. A 20 French extracorpo"
+
+## rad1-26122621577a8-084
+- Image rocov2-valid-004033: Cömert RG et al. (2022), CC BY, via PubMed Central (PMC9536981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536981>. Published caption: "An 18-year-old female patient with parainfluenza (HPIV 3) pneumonia also with bone marrow transplantation due to acute lymphoblastic leukemia. According to the RSNA guidelines in “indetermine,” CORADS score given as 3. Diffuse centrilobular ground glass densit"
+
+## rad1-26122621577a8-085
+- Image rocov2-train-004916: Schneider KN et al. (2020), CC BY, via PubMed Central (PMC7144312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7144312>. Published caption: "Patient no 1, boy at age 9 year with asymptomatic right chylothorax 4 years after initial diagnosis of GSD."
+
+## rad1-26122621577a8-087
+- Image rocov2-train-053664: Okudan B et al. (2018), CC BY, via PubMed Central (PMC5996602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996602>. Published caption: "A 67-year-old male patient suffering from chest pain, cough, shortness of breath and extremity pain was referred to the department of radiology for imaging. Computed tomography of the chest showed a large mass in the right lung and biopsy cytology results were"
+
+## rad1-26122621577a8-093
+- Image rocov2-train-022601: Judson MA (2021), CC BY, via PubMed Central (PMC8268437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268437>. Published caption: "Chest CT scan image of a patient with pulmonary sarcoidosis demonstrating lung opacities from granulomatous inflammation around pulmonary vessels (thin arrows). Scatter parenchymal nodules and hilar adenopathy are seen, especially on the right (thick arrow)."

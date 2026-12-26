@@ -538,3 +538,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262156138-089
 - Image rocov2-train-055353: Semple T et al. (2017), CC BY, via PubMed Central (PMC5497953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5497953>. Published caption: "Chest radiograph demonstrating widespread coarse interstitial markings, atelectasis, and regions of hyperexpansion (particularly at the left lung base), typical of bronchopulmonary dysplasia. Note also the right upper lobe consolidation and malposition of the "
+
+## rad1-26122621577a8-095
+- Image rocov2-train-019118: Schierz IAM et al. (2020), CC BY, via PubMed Central (PMC7501675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7501675>. Published caption: "Plain abdominal radiogram shows distended small bowel loops, distal obstruction, and absent rectal gasification, consisting with total colonic aganglionosis. There are no peritoneal free fluid or air and no associated skeletal anomalies or maturation defects, "

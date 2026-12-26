@@ -1930,3 +1930,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261226215690a-060
 - Image rocov2-train-008534: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 52-year-old male with known diagnosis of small cell lung carcinoma and new onset seizures. Increased FLAIR signal is noted in the mesial temporal lobes, left greater than right without mass effect or volume loss. Based on positive serum anti Hu antibodies an"
+
+## rad1-26122621577a8-001
+- Image rocov2-train-026294: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 3. Diffusion weighted brain MRI showing multifocal infarctions consistent with embolism"
+
+## rad1-26122621577a8-006
+- Image rocov2-train-029824: Massironi S et al. (2014), CC BY, via PubMed Central (PMC4082280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082280>. Published caption: "Brain MR with contrast. This T1-weighted image detected multiple meningiomas enhancing intensely and homogeneously after administration of gadolinium."
+
+## rad1-26122621577a8-011
+- Image rocov2-test-003463: Randhawa HS et al. (2022), CC BY, via PubMed Central (PMC9095436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095436>. Published caption: "Axial T2 FLAIR image of a two-year-old child with developmental delay showing cystic encephalomalacia with adjacent gliosis (yellow arrow), volume loss, and ex-vacuo dilatation of the  occipital horn of the left lateral ventricle (white arrow)."
+
+## rad1-26122621577a8-022
+- Image rocov2-train-036118: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Pineal cyst. Contrast-enhanced axial T1-weighted MRI showing a cyst-like formation in the pineal gland region, with no evidence of septations or mural nodules (arrow), with a thin, smooth line of contrast enhancement along the margin (arrowhead)."
+
+## rad1-26122621577a8-024
+- Image rocov2-test-002020: Graf AM et al. (2022), CC BY, via PubMed Central (PMC9464447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464447>. Published caption: "MRI brain without contrast showing ischemia/infarction within the right midbrain, right pons, right brachium pontis, and right cerebellar hemisphere (circle).MRI, Magnetic Resonance Imaging"
+
+## rad1-26122621577a8-028
+- Image rocov2-train-053136: Beatty N et al. (2016), CC BY, via PubMed Central (PMC4781952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781952>. Published caption: "T2 COR SELLA (brain MRI with and without contrast). Red arrow indicating pituitary mass with evidence of internal hemorrhage."
+
+## rad1-26122621577a8-040
+- Image rocov2-train-011787: Faizah M et al. (2012), CC BY, via PubMed Central (PMC3432225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432225>. Published caption: "Three year-old boy with increased penile size. T1WI post-gadolinium sagittal MRI of the brain shows an enhancing pineal gland tumour (arrow). Histology was consistent with germinoma."
+
+## rad1-26122621577a8-041
+- Image rocov2-train-037511: Özgönül C et al. (2015), CC BY, via PubMed Central (PMC5082278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5082278>. Published caption: "Loss of current signal consistent with thrombosis in the right transverse sinus, sigmoid sinus and proximal jugular vein (yellow arrow)"
+
+## rad1-26122621577a8-042
+- Image rocov2-train-050006: Zoccarato M et al. (2021), CC BY, via PubMed Central (PMC8019972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019972>. Published caption: "Earlier brain CT scan of a 71-year-old man presenting with acute onset of right hemiparesis: note the disproportionate hypodense edematous area surrounding the hematoma, not in accordance with the very acute phase of hemorrhage. An underlying unknown HGG was d"
+
+## rad1-26122621577a8-052
+- Image rocov2-train-043036: Hirsch FW et al. (2021), CC BY, via PubMed Central (PMC8055638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055638>. Published caption: "Transverse quantitative T1 map of a 6-year-old boy with pilocytic astrocytoma in the right cerebellar hemisphere. High T1 values (2,800 ms) in cystic tumor compartments are coded in red, and very low values (480 ms) in solid tissue are coded in deep blue"
+
+## rad1-26122621577a8-060
+- Image rocov2-test-007530: Mendez Elizondo EF et al. (2021), CC BY, via PubMed Central (PMC8523342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8523342>. Published caption: "Posterior reversible encephalopathy syndrome in a 73-year-old woman with a history of rheumatoid arthritis and hypertension who was SARS-CoV-2 RT-PCR (+) with COVID-19 pneumonia and delirium.The figure shows cortico-subcortical occipital hyperintensities on th"
+
+## rad1-26122621577a8-062
+- Image rocov2-train-050215: Ariyaratnam S et al. (2010), CC BY, via PubMed Central (PMC2845142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845142>. Published caption: "T1 weighted magnetic resonance imaging of the head showing multiple foci of contrast enhancement (abscesses). Scan taken during the second admission showing lesions suspicious of abscesses near the grey-white junction of both cerebral hemispheres, and a small "
+
+## rad1-26122621577a8-063
+- Image rocov2-train-022453: Bataduwaarachchi VR et al. (2015), CC BY, via PubMed Central (PMC4552135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4552135>. Published caption: "Computed tomography image: transverse section of the brain 1 month after the onset of illness. This section shows the infarctions of the right cerebral cortex"
+
+## rad1-26122621577a8-067
+- Image rocov2-test-005677: Zhang L et al. (2022), CC BY, via PubMed Central (PMC9023863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023863>. Published caption: "Mechanism of hydrocephalus caused by thalamic glioma. The right thalamic tumor ( indicated) led to stenosis of the upper mouth of the midbrain aqueduct ( indicated), and the circulation of the hydrocephalus is blocked, resulting in obstructive hydrocephalus"
+
+## rad1-26122621577a8-073
+- Image rocov2-train-038694: Wan H et al. (2009), CC BY, via PubMed Central (PMC2660297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2660297>. Published caption: "Typical MRI scan changes in GH adenoma. Coronal T1-weighted postcontrast MRI scan at upper left and right, obtained in Patient 3, a 33-year-old man who presented with GH adenomas and acromegaly 7 years before undergoing MASEP GKRS. (Figure 5) An enhancing mass"
