@@ -601,3 +601,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-086
 - Image rocov2-train-037793: Baugh AD et al. (2013), CC BY, via PubMed Central (PMC3860046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860046>. Published caption: "Left temporal bone fracture, pneumocephalus and left-sided epidural hematoma."
+
+## rad1-2612261815c73-035
+- Image rocov2-train-002886: Weisbrod L et al. (2021), CC BY, via PubMed Central (PMC8389884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389884>. Published caption: "Axial non-contrasted CT head with evidence of intra-ventricular hemorrhage within the third ventricle and early ventriculomegaly (arrow). CT, computed tomography."
+
+## rad1-2612261815c73-044
+- Image rocov2-train-010422: Kostelich EJ et al. (2011), CC BY, via PubMed Central (PMC3340325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3340325>. Published caption: "A representative magnetic resonance image of a GBM patient at initial diagnosis."
+
+## rad1-2612261815c73-045
+- Image rocov2-train-014295: Salik I et al. (2021), CC BY, via PubMed Central (PMC8012058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012058>. Published caption: "MRI image of ischemic infarct of right basal ganglia with hemorrhagic transformation"
+
+## rad1-2612261815c73-053
+- Image rocov2-valid-003912: Hsu CC et al. (2022), CC BY, via PubMed Central (PMC9276179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276179>. Published caption: "Coronal view of T1-weighted sellar MRI: a pituitary macroadenoma, 2 cm in height, with both intrasellar and suprasellar components. MRI = magnetic resonance imaging."
+
+## rad1-2612261815c73-059
+- Image rocov2-valid-006028: Jalali KS et al. (2022), CC BY, via PubMed Central (PMC9450432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450432>. Published caption: "A CT-venogram of the head showing extensive acute dural sinus thrombosis (red arrow)."

@@ -145,3 +145,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-069
 - Image rocov2-test-002848: Wei ET et al. (2022), CC BY, via PubMed Central (PMC9114154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9114154>. Published caption: "Transabdominal view of the right pelvis demonstrates target endometrioma in the right adnexa with evidence of a fluid-fluid layer (white arrow)."
+
+## rad1-2612261815c73-058
+- Image rocov2-train-019722: Abubeker FA et al. (2021), CC BY, via PubMed Central (PMC8140421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8140421>. Published caption: "Sagittal section of the fetal chest and abdomen showing two fetal spines, a single distorted heart, and multicystic kidneys"
+
+## rad1-2612261815c73-083
+- Image rocov2-valid-005265: Sun RC et al. (2022), CC BY, via PubMed Central (PMC8931197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931197>. Published caption: "Oblique sagittal T2 weighted fetal MR images demonstrate the large FIF spanning the host twin perineum, with markedly edematous legs of the parasitic twin within the abdominal cavity of the host."

@@ -1291,3 +1291,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-100
 - Image rocov2-train-018278: Jamil A et al. (2021), CC BY, via PubMed Central (PMC7899286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899286>. Published caption: "Computed tomography angiography of the chest showing bilateral pulmonary embolism (yellow arrows)."
+
+## rad1-2612261815c73-002
+- Image rocov2-train-029563: Mazahreh F et al. (2021), CC BY, via PubMed Central (PMC8218250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8218250>. Published caption: "CT-pulmonary embolus protocol: saddle embolus with bilateral occlusive and non-occlusive emboli in both the right and left branches of the pulmonary artery"
+
+## rad1-2612261815c73-004
+- Image rocov2-train-036139: Odak M et al. (2020), CC BY, via PubMed Central (PMC7681755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681755>. Published caption: "CT of the chest performed on initial visit showing a moderate-sized right anterior pneumothorax (red arrow)."
+
+## rad1-2612261815c73-005
+- Image rocov2-train-041339: Kashyap A et al. (2011), CC BY, via PubMed Central (PMC3109838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109838>. Published caption: "CT of thorax showing bilateral pleural effusion with large anterior mediastinal mass and superior vena cava thrombosis"
+
+## rad1-2612261815c73-006
+- Image rocov2-train-057259: Swenson C et al. (2018), CC BY, via PubMed Central (PMC6286975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286975>. Published caption: "CT chest image showing cystic bronchiectasis in the right and left lower lobes."
+
+## rad1-2612261815c73-007
+- Image rocov2-train-032139: Vemuri MB et al. (2021), CC BY, via PubMed Central (PMC8350548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350548>. Published caption: "Chest x‐ray posteroanterior view showing left lower lobe consolidation with cavitation with foreign body in the left lower lobe bronchus"
+
+## rad1-2612261815c73-015
+- Image rocov2-train-034684: Bairagi A et al. (2010), CC BY, via PubMed Central (PMC2823147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823147>. Published caption: "Coronal computed tomography scan demonstrating hernia of the right diaphragm with right colon and right liver lobe in the right chest cavity"
+
+## rad1-2612261815c73-018
+- Image rocov2-train-013802: Eitler K et al. (2021), CC BY, via PubMed Central (PMC7981884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981884>. Published caption: "Chest X-ray of the patient with dextrocardia"
+
+## rad1-2612261815c73-020
+- Image rocov2-train-049431: Salawati EM (2021), CC BY, via PubMed Central (PMC8455969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8455969>. Published caption: "CT scan chest with contrast showed left lower lobe consolidation with air bronchogram"
+
+## rad1-2612261815c73-021
+- Image rocov2-test-002105: D'Addio E et al. (2022), CC BY, via PubMed Central (PMC8883880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883880>. Published caption: "Chest CT scan showing a complete atelectasis of the left lung and an interruption of the main left bronchus."
+
+## rad1-2612261815c73-022
+- Image rocov2-train-045910: Ng TG et al. (2021), CC BY, via PubMed Central (PMC8135069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8135069>. Published caption: "Chest radiograph showing a large left-sided apical pneumothorax with collapse of the left lung"
+
+## rad1-2612261815c73-028
+- Image rocov2-train-059269: Hamera L et al. (2020), CC BY, via PubMed Central (PMC7485917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485917>. Published caption: "Chest X-ray with arrow pointing to a large right-sided pleural effusion"
+
+## rad1-2612261815c73-031
+- Image rocov2-valid-001230: Kakar N et al. (2022), CC BY, via PubMed Central (PMC9164526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164526>. Published caption: "CT scan of head and neck. The image shows a 2-mm tear of the right mid esophagus with extensive pneumomediastinum and subcutaneous gas at the base of the neck. CT: computed tomography"
+
+## rad1-2612261815c73-032
+- Image rocov2-test-007789: Raza MA et al. (2022), CC BY, via PubMed Central (PMC9312374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9312374>. Published caption: "Right-sided tension pneumothorax"
+
+## rad1-2612261815c73-033
+- Image rocov2-train-039402: Laskaridis L et al. (2012), CC BY, via PubMed Central (PMC3542903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542903>. Published caption: "Case 2: CT scan revealing ipsilateral pleural effusion."
+
+## rad1-2612261815c73-038
+- Image rocov2-valid-005906: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC9254712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254712>. Published caption: "CT scan showing pulmonary contusion (arrow) in a patient with traumatic fracture of the sternum. Note also the pneumothorax and subcutaneous emphysema."
+
+## rad1-2612261815c73-040
+- Image rocov2-valid-009405: Sheth SA et al. (2022), CC BY, via PubMed Central (PMC9535689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535689>. Published caption: "Image of the patient's pulmonary embolism as assessed by chest computed tomography"
+
+## rad1-2612261815c73-048
+- Image rocov2-test-001621: Chellasamy RT et al. (2021), CC BY, via PubMed Central (PMC8740545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8740545>. Published caption: "Chest X-ray showing left-sided hemo-thorax with left clavicle, left first, second, and third rib fracture."
+
+## rad1-2612261815c73-054
+- Image rocov2-train-020791: Ali S et al. (2018), CC BY, via PubMed Central (PMC6171728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6171728>. Published caption: "CT Chest with contrast showing right posterior mediastinal cyst measuring 9.64 X 7.7 cm (April 2017)."
+
+## rad1-2612261815c73-072
+- Image rocov2-train-055266: Zarogoulidis P et al. (2021), CC BY, via PubMed Central (PMC7797910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797910>. Published caption: "Red arrows indicate the bronchial cyst."
+
+## rad1-2612261815c73-077
+- Image rocov2-valid-002418: Jain A et al. (2022), CC BY, via PubMed Central (PMC9203265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203265>. Published caption: "CT angiogram of the chest demonstrating large hiatal hernia with air-fluid levels in the axial plane."
+
+## rad1-2612261815c73-081
+- Image rocov2-valid-004387: June C et al. (2022), CC BY, via PubMed Central (PMC9205385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205385>. Published caption: "Bilateral pneumothorax (axial view)"
+
+## rad1-2612261815c73-087
+- Image rocov2-train-021939: Liu W et al. (2021), CC BY, via PubMed Central (PMC8137064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8137064>. Published caption: "Chest CT on June 13 showed the right pleural effusion."
+
+## rad1-2612261815c73-088
+- Image rocov2-valid-005640: Alhalabi M et al. (2022), CC BY, via PubMed Central (PMC9410614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410614>. Published caption: "Chest computed tomography revealed bilateral bronchiectasis."
+
+## rad1-2612261815c73-089
+- Image rocov2-train-047247: Nguyen SM et al. (2017), CC BY, via PubMed Central (PMC5630464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630464>. Published caption: "Computed tomography angiography demonstrating thrombi in lower lobe segmental arteries bilaterally"
+
+## rad1-2612261815c73-090
+- Image rocov2-train-013193: Jain P et al. (2009), CC BY, via PubMed Central (PMC2783080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783080>. Published caption: "Chest X-ray showing large left pneumothorax with collapsed lung."
+
+## rad1-2612261815c73-092
+- Image rocov2-train-045383: Salhab M et al. (2005), CC BY, via PubMed Central (PMC1192816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1192816>. Published caption: "CXR in expiration showing obvious left sided pneumothorax."
+
+## rad1-2612261815c73-093
+- Image rocov2-train-029571: Ali R et al. (2018), CC BY, via PubMed Central (PMC5984255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5984255>. Published caption: "Chest X-Ray Arrow showing right pleural effusion"

@@ -1339,3 +1339,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-099
 - Image rocov2-train-034361: Luhmann A et al. (2009), CC BY, via PubMed Central (PMC2769300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769300>. Published caption: "Ultrasound image showing features suggestive of intussusception."
+
+## rad1-2612261815c73-001
+- Image rocov2-train-031100: Zago TM et al. (2012), CC BY, via PubMed Central (PMC3425664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3425664>. Published caption: "Bicycle crash; multisclice CT showing the presence of abdominal free fluid, with intraparenchymal hematoma in the right lobe (grade IV hepatic injury), no blush of contrast in the arterial phase."
+
+## rad1-2612261815c73-008
+- Image rocov2-train-017280: Bazemore TC et al. (2016), CC BY, via PubMed Central (PMC5080505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080505>. Published caption: "Computed tomography scan of chest/abdomen/pelvis demonstrating splenic and left renal infarction."
+
+## rad1-2612261815c73-011
+- Image rocov2-train-031764: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Axial CECT image showing multiple collaterals in the gastric mucosa (arrowhead) and perigastric region (arrow). The patient also had a right lobe hepatocellular carcinoma (asterisk)"
+
+## rad1-2612261815c73-024
+- Image rocov2-train-050883: Poos HP et al. (2009), CC BY, via PubMed Central (PMC5139750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139750>. Published caption: "Computed tomography scan showed a cyst (11 × 8.5 cm) in the upper part of the spleen."
+
+## rad1-2612261815c73-025
+- Image rocov2-test-000593: Sousa Martins R et al. (2022), CC BY, via PubMed Central (PMC8844135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844135>. Published caption: "CT scan showing hepatosplenomegaly."
+
+## rad1-2612261815c73-036
+- Image rocov2-valid-004553: Ünal HÜ et al. (2022), CC BY, via PubMed Central (PMC9524449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9524449>. Published caption: "In computerized tomography, air-filled cysts in both submucosal and subserosal layers of the colonic wall."
+
+## rad1-2612261815c73-037
+- Image rocov2-valid-006572: Ichida T et al. (2022), CC BY, via PubMed Central (PMC9067969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9067969>. Published caption: "Axial CT image of the abdomen. It shows abdominal wall defect and the herniated small bowel and colon."
+
+## rad1-2612261815c73-042
+- Image rocov2-train-038332: Atiq MU et al. (2021), CC BY, via PubMed Central (PMC8514255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514255>. Published caption: "Cross section of the abdomen/pelvis CT scan with contrast showing splenomegaly (spleen measurement shown with a green line)"
+
+## rad1-2612261815c73-043
+- Image rocov2-train-016586: Garcia L et al. (2018), CC BY, via PubMed Central (PMC5891102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5891102>. Published caption: "Computed tomography scan of the abdomen of a 37‐year‐old woman with nausea, vomiting, and diarrhea. The scan, on hospital day 1, revealed a peripancreatic fluid collection (arrows) compatible with acute pancreatitis."
+
+## rad1-2612261815c73-046
+- Image rocov2-train-046003: Roulston KJ et al. (2018), CC BY, via PubMed Central (PMC6230755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230755>. Published caption: "Computed tomography scan of the chest, abdomen and pelvis revealing a large (8.6×8.5×14 cm) multi-septate liver abscess within the right lobe."
+
+## rad1-2612261815c73-049
+- Image rocov2-train-004551: Ong Mingjing N et al. (2021), CC BY, via PubMed Central (PMC8443272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8443272>. Published caption: "CT image showing distended bowel loops indicating bowel obstruction caused by the pelvic mass."
+
+## rad1-2612261815c73-050
+- Image rocov2-train-014654: Sureka B et al. (2016), CC BY, via PubMed Central (PMC4863188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863188>. Published caption: "Stercoral colitis. Axial CT image showing dilated colon with impacted fecal material, focal inflammatory wall thickening (black arrow) and fat stranding (white arrow)."
+
+## rad1-2612261815c73-052
+- Image rocov2-train-010304: Namikawa H et al. (2016), CC BY, via PubMed Central (PMC5075151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075151>. Published caption: "Contrast-enhanced whole-body CT image. A tumor of approximately 28 mm in diameter with poor enhancement was detected in the tail of the pancreas (black arrowheads)"
+
+## rad1-2612261815c73-057
+- Image rocov2-test-009339: Arya R et al. (2022), CC BY, via PubMed Central (PMC8901137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901137>. Published caption: "Axial non-contrast CT image showing the hyperdense subcapsular fluid collection indicating hematoma (arrow)"
+
+## rad1-2612261815c73-064
+- Image rocov2-train-044351: Leite TF et al. (2015), CC BY, via PubMed Central (PMC5051033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051033>. Published caption: "Esophagogram exhibiting extrinsic esophageal obstruction caused by the diverticulum."
+
+## rad1-2612261815c73-068
+- Image rocov2-train-000026: Mukherjee A et al. (2020), CC BY, via PubMed Central (PMC7410405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410405>. Published caption: "Previous CT scan of abdomen showing two pseudocysts in the pancreatic tail (white arrows)."
+
+## rad1-2612261815c73-069
+- Image rocov2-valid-006949: Mendonça C et al. (2022), CC BY, via PubMed Central (PMC8824240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8824240>. Published caption: "Abdominal and pelvic CT scan demonstrating psoas abscess collection"
+
+## rad1-2612261815c73-071
+- Image rocov2-test-002896: Allawati M et al. (2021), CC BY, via PubMed Central (PMC8542912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8542912>. Published caption: "Axial CT scan showing lipoma"
+
+## rad1-2612261815c73-073
+- Image rocov2-train-055505: Muhammad B et al. (2021), CC BY, via PubMed Central (PMC7850036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7850036>. Published caption: "Case two: a plain abdominal film showing dilated large bowel and the ‘inverted comma’ sign associated with caecal volvulus."
+
+## rad1-2612261815c73-076
+- Image rocov2-train-028828: Yoldas T et al. (2015), CC BY, via PubMed Central (PMC4377455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4377455>. Published caption: "Tomographic view of the intussuscepted transverse colon."
+
+## rad1-2612261815c73-078
+- Image rocov2-test-000507: Benesch MGK et al. (2022), CC BY, via PubMed Central (PMC9034944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034944>. Published caption: "Abdominal X-ray demonstrating extensive pneumatosis intestinalis in the right and transverse colon and greater omentum (yellow arrows). End colostomy stoma bag is seen in the left lower quadrant."
+
+## rad1-2612261815c73-082
+- Image rocov2-train-010583: Lee LS et al. (2012), CC BY, via PubMed Central (PMC3485516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485516>. Published caption: "Serous cystadenoma with central scar (arrow) on abdominal CT."
+
+## rad1-2612261815c73-085
+- Image rocov2-valid-004542: Reistrup H et al. (2021), CC BY, via PubMed Central (PMC8897609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897609>. Published caption: "Magnetic resonance imaging scan showing the rectal tumor."

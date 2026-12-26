@@ -427,3 +427,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-092
 - Image rocov2-train-025532: Coultas JA et al. (2015), CC BY, via PubMed Central (PMC4323061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4323061>. Published caption: "Contrast CT scan of the neck showing a thrombus in the left jugular vein (arrow)."
+
+## rad1-2612261815c73-034
+- Image rocov2-train-006972: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating bilateral maxillary sinusitis (arrows). The degree of sinus inflammation is more prominent in the right sinus. Concha bullosa or nasal septal deviation are not noted."
+
+## rad1-2612261815c73-055
+- Image rocov2-test-003653: Strautmane S et al. (2022), CC BY, via PubMed Central (PMC9607088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9607088>. Published caption: "Subocclusion in the proximal segment of the left internal carotid artery (red array) and 30% stenosis in the proximal segment of the right internal carotid artery (CTA) (yellow array)."
+
+## rad1-2612261815c73-060
+- Image rocov2-train-058892: Kosmidou P et al. (2020), CC BY, via PubMed Central (PMC7417134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417134>. Published caption: "Axial CT scan of the neck, displaying an extensive abscess at the level of the second cervical vertebra in the retropharyngeal space. Yellow arrows indicate the large extent."
+
+## rad1-2612261815c73-063
+- Image rocov2-train-055082: Takwoingi YM (2009), CC BY, via PubMed Central (PMC2767140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767140>. Published caption: "CT scan of the sinuses demonstrating a large septal perforation."
+
+## rad1-2612261815c73-065
+- Image rocov2-test-001037: Chan WK et al. (2021), CC BY, via PubMed Central (PMC8698578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698578>. Published caption: "Ultrasound image of PTC. ROI cropped by a rectangle frame drawn by the author. Region of interest (ROI), papillary thyroid carcinoma (PTC)."
+
+## rad1-2612261815c73-079
+- Image rocov2-train-026441: Birkholz T et al. (2010), CC BY, via PubMed Central (PMC2966579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966579>. Published caption: "Retropharyngeal hematoma (*) grossly dislocating the larynx (+) to the right at the level of the hyoid"
+
+## rad1-2612261815c73-091
+- Image rocov2-test-009277: Zhou L et al. (2022), CC BY, via PubMed Central (PMC9124110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124110>. Published caption: "Male 50 years old, left thyroid papillary carcinoma, size 15.5∗13∗13.2 mm, central lymph node metastases."

@@ -550,3 +550,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-098
 - Image rocov2-train-043425: Sumida K et al. (2013), CC BY, via PubMed Central (PMC3644260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3644260>. Published caption: "Abdominal computed tomography shows an enlarged liver and kidneys with multiple cysts in case 2."
+
+## rad1-2612261815c73-010
+- Image rocov2-valid-002806: Farlett R et al. (2022), CC BY, via PubMed Central (PMC9001874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001874>. Published caption: "Voiding cystourethrogram revealing grade 5 right-sided vesicoureteral reflux"
+
+## rad1-2612261815c73-030
+- Image rocov2-train-059019: Ahallal Y et al. (2011), CC BY, via PubMed Central (PMC3350101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350101>. Published caption: "MRI showing a tube-like structure meandering along the rear wall of the bladder corresponding to the distal ureter, a cyst in the seminal vesicle area and renal agenesis."
+
+## rad1-2612261815c73-041
+- Image rocov2-train-032994: Sionov BV et al. (2021), CC BY, via PubMed Central (PMC7993970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993970>. Published caption: "A "rendez-vous" antegrade pyelogram and cystogram via the nephrostomy and urethral catheter demonstrating the ureteral stricture above the primary Boari Flap."
+
+## rad1-2612261815c73-051
+- Image rocov2-train-015781: Aber A et al. (2011), CC BY, via PubMed Central (PMC3226425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3226425>. Published caption: "7 mm obstructing left PUJ calculus."
+
+## rad1-2612261815c73-056
+- Image rocov2-test-001981: Goodkin DA (2022), CC BY, via PubMed Central (PMC9210600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210600>. Published caption: "Computed tomography of the abdomen and pelvis. Arrow: adrenocortical carcinoma"
+
+## rad1-2612261815c73-080
+- Image rocov2-train-037341: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2783124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783124>. Published caption: "Cystogram showing marked trabecular thickening."

@@ -760,3 +760,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-074
 - Image rocov2-train-034362: Aydogan NH et al. (2013), CC BY, via PubMed Central (PMC3872102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3872102>. Published caption: "Foci of chondromatosis lesions localized in subacromial and subdeltoid regions."
+
+## rad1-2612261815c73-016
+- Image rocov2-train-049115: Khan AM et al. (2017), CC BY, via PubMed Central (PMC5721335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5721335>. Published caption: "CT Scan in Sagittal Section showing a coronal plane fracture of distal femur (Hoffa Fracture)."
+
+## rad1-2612261815c73-027
+- Image rocov2-train-016031: Ngom G et al. (2014), CC BY, via PubMed Central (PMC4430041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4430041>. Published caption: "Chest CT scan showing right posterior sternoclavicular joint dislocation"
+
+## rad1-2612261815c73-062
+- Image rocov2-train-042709: Wong TM et al. (2014), CC BY, via PubMed Central (PMC4234531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234531>. Published caption: "T2-weighted magnetic resonance imaging transverse plane of pelvis showed marked effusion over left hip joint."
+
+## rad1-2612261815c73-074
+- Image rocov2-train-007329: Tzioupis C et al. (2011), CC BY, via PubMed Central (PMC3055835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3055835>. Published caption: "Anteroposterior radiograph of the pelvis demonstrating a right subtrochanteric femoral fracture classified as 31-A3.3 under the AO Foundation (AO)/Orthopaedic Trauma Association (OTA) fracture classification system."
+
+## rad1-2612261815c73-075
+- Image rocov2-train-016590: Ockendon M et al. (2011), CC BY, via PubMed Central (PMC3200198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200198>. Published caption: "A Typical CT radiographic appearance of an osteoid osteoma in the proximal Humerus."
+
+## rad1-2612261815c73-084
+- Image rocov2-train-015709: Nelius T et al. (2011), CC BY, via PubMed Central (PMC3189466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3189466>. Published caption: "X-ray of the pelvis (anterior-posterior) showing pathological fracture of the left femur neck (arrow)."

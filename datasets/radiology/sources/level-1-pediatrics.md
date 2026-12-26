@@ -175,3 +175,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-038
 - Image rocov2-train-059321: Subbarao K (2008), CC BY, via PubMed Central (PMC2747425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747425>. Published caption: "Imperforate anus. Wangensteen's technique in the inverted position with a metallic marker. Gas outlines the rectum"
+
+## rad1-2612261815c73-013
+- Image rocov2-train-059316: Subbarao K (2008), CC BY, via PubMed Central (PMC2747425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747425>. Published caption: "Esophageal atresia. The blind pouch filled with Lipiodol is quite characteristic of this condition"
+
+## rad1-2612261815c73-017
+- Image rocov2-valid-000095: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "An infant with chondrodysplasia punctata. Multiple puncta are seen in the tarsal bones and the phalanges"

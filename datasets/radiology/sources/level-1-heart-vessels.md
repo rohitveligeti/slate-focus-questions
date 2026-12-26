@@ -1105,3 +1105,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122617295da-091
 - Image rocov2-test-008652: Marin A et al. (2022), CC BY, via PubMed Central (PMC9328114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328114>. Published caption: "Transesophageal echocardiography (TEE) showing the largest myxoma, 2 cm in size (red arrow)"
+
+## rad1-2612261815c73-003
+- Image rocov2-train-001627: LaFree A et al. (2021), CC BY, via PubMed Central (PMC7872603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872603>. Published caption: "Computed tomographic angiography of abdomen and lower extremities with extensive thrombosis of distal abdominal aorta (asterisk) and occlusion of bilateral iliac arteries (arrows)."
+
+## rad1-2612261815c73-009
+- Image rocov2-test-001454: Ram A et al. (2022), CC BY, via PubMed Central (PMC9391621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391621>. Published caption: "CT scan showing saccular aneurysm with thrombosed component"
+
+## rad1-2612261815c73-012
+- Image rocov2-train-036834: Gunatilake SS et al. (2014), CC BY, via PubMed Central (PMC4306077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306077>. Published caption: "Contrast-enhanced CT of chest showing pericardial effusion (white arrow), bilateral pleural effusions and left-sided lung consolidation (red arrow)."
+
+## rad1-2612261815c73-014
+- Image rocov2-train-033024: Wani NA et al. (2011), CC BY, via PubMed Central (PMC3099065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099065>. Published caption: "Axial plane thick multiplanar reformation CT angiography image showing pseudoaneurysm of the right branch of the hepatic artery (upward arrow)"
+
+## rad1-2612261815c73-019
+- Image rocov2-valid-007012: Pillai A et al. (2022), CC BY, via PubMed Central (PMC8850808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8850808>. Published caption: "DSA showing large partially thrombosed wide-necked cervical ICA aneurysm. DSA: digital subtraction angiography; ICA: internal carotid artery"
+
+## rad1-2612261815c73-023
+- Image rocov2-train-034173: Ruisi M et al. (2015), CC BY, via PubMed Central (PMC4356097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356097>. Published caption: "Short axis of aorta on TEE demonstrating dissection flap in lumen."
+
+## rad1-2612261815c73-026
+- Image rocov2-train-020296: Figlewicz MR et al. (2020), CC BY, via PubMed Central (PMC7455393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455393>. Published caption: "Coronal CT angiography demonstrating 1.8-cm left atrial appendage thrombus (arrow)"
+
+## rad1-2612261815c73-029
+- Image rocov2-train-033476: Shahani L et al. (2011), CC BY, via PubMed Central (PMC3099230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099230>. Published caption: "Computed tomography scan of the chest showing the right atrial mass and pericardial effusion."
+
+## rad1-2612261815c73-039
+- Image rocov2-valid-009019: Barnawi RM et al. (2022), CC BY, via PubMed Central (PMC8857318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857318>. Published caption: "CT abdominal angiography shows a filling defect (arrow) in the inferior vena cava representing a thrombus.CT: computed tomography"
+
+## rad1-2612261815c73-047
+- Image rocov2-train-017922: Hood P et al. (2018), CC BY, via PubMed Central (PMC6075626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075626>. Published caption: "Non-contrast enhanced axial computed tomography at the level of the aortic arch and demonstrates a hyperdense ring around the aorta (red arrow) representing an intramural hematoma."
+
+## rad1-2612261815c73-061
+- Image rocov2-train-056153: Mouine NN et al. (2013), CC BY, via PubMed Central (PMC3643850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643850>. Published caption: "Transthoracic echocardiography 4 cavity view shows a giant left atrial myxoma fills almost the entire left ventricular at diastole."
+
+## rad1-2612261815c73-066
+- Image rocov2-train-052555: Shaikh I et al. (2013), CC BY, via PubMed Central (PMC3806322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806322>. Published caption: "CT scan showing a thrombus extending from the internal jugular vein to the right atrium."
+
+## rad1-2612261815c73-067
+- Image rocov2-train-044849: Langenaeken T et al. (2021), CC BY, via PubMed Central (PMC8335990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8335990>. Published caption: "CT image of the LV lipoma"
+
+## rad1-2612261815c73-070
+- Image rocov2-test-005116: Kong A et al. (2021), CC BY, via PubMed Central (PMC8592315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592315>. Published caption: "Cardiac computed tomography with angiography showing a large 46 x 45 x 47 mm infero-basal aneurysm with a chronic thrombus and calcified wall."
+
+## rad1-2612261815c73-086
+- Image rocov2-train-044595: Nguyen P et al. (2020), CC BY, via PubMed Central (PMC7489329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489329>. Published caption: "CT thorax showing pericardial effusion (red arrow) and bilateral pleural effusion (white arrow)."
