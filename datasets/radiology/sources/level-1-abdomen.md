@@ -1888,3 +1888,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-091
 - Image rocov2-train-023764: Alzeerelhouseini HIA et al. (2021), CC BY, via PubMed Central (PMC8178083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8178083>. Published caption: "Abdominal CT scan showing a huge pancreatic pseudocyst occupying the body and tail of the pancreas."
+
+## rad1-2612262003b9f-009
+- Image rocov2-train-015388: Gonzalez HH et al. (2019), CC BY, via PubMed Central (PMC6516617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6516617>. Published caption: "Computed tomography (CT) abdomen and pelvis demonstrating splenomegaly (yellow arrow)."
+
+## rad1-2612262003b9f-014
+- Image rocov2-train-039571: Lashbrook DJ et al. (2006), CC BY, via PubMed Central (PMC1523371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1523371>. Published caption: "Case 1. Contrast-enhanced CT (CECT) demonstrates a splenic laceration extending to the splenic surface from a focal hypodense cyst-like lesion. There is a large perisplenic haematoma and abdominal free fluid."
+
+## rad1-2612262003b9f-018
+- Image rocov2-train-048483: Ai J et al. (2020), CC BY, via PubMed Central (PMC7571931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571931>. Published caption: "Abdominal contrast-enhanced computed tomography image displaying hepatomegaly (red area)."
+
+## rad1-2612262003b9f-022
+- Image rocov2-train-055659: Brodsky A et al. (2012), CC BY, via PubMed Central (PMC3514094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514094>. Published caption: "Abdominal computed tomography scan showing a transjugular intrahepatic portosystemic shunt (arrow) and a massive splenic infarct as a result of the splenic embolization."
+
+## rad1-2612262003b9f-026
+- Image rocov2-train-057411: Abraham M et al. (2021), CC BY, via PubMed Central (PMC8336330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336330>. Published caption: "Splenic arteriogram prior to embolization demonstrating gastric varices."
+
+## rad1-2612262003b9f-028
+- Image rocov2-train-050085: Major CK et al. (2021), CC BY, via PubMed Central (PMC8212532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212532>. Published caption: "Axial computed tomography image showing a right-sided obturator hernia (denoted by the blue arrow)"
+
+## rad1-2612262003b9f-030
+- Image rocov2-test-002781: Petzold G (2022), CC BY, via PubMed Central (PMC9369745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9369745>. Published caption: "B-Mode sonography with marked increase in fine echoes with poor or non-visualization of the intrahepatic vessel borders, diaphragm, and posterior right lobe of the liver. This finding is pathognomonic for steatosis."
+
+## rad1-2612262003b9f-032
+- Image rocov2-train-050088: Raashed S et al. (2015), CC BY, via PubMed Central (PMC4423092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423092>. Published caption: "Pseudoaneurysm of the right hepatic artery on angiogram."
+
+## rad1-2612262003b9f-038
+- Image rocov2-train-032706: Albiin N (2012), CC BY, via PubMed Central (PMC3462338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3462338>. Published caption: "Candidiasis with multiple microabscesses (a few are indicated with arrows) in both the liver and the spleen. The abscesses are in the portal-venous phase hypointense on T1."
+
+## rad1-2612262003b9f-041
+- Image rocov2-train-038707: Cuijpers ACM et al. (2021), CC BY, via PubMed Central (PMC7841211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7841211>. Published caption: "CT scan showing perforated appendix containing two appendicoliths."
+
+## rad1-2612262003b9f-044
+- Image rocov2-train-042863: Selim M et al. (2020), CC BY, via PubMed Central (PMC7586417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7586417>. Published caption: "CT scan revealing an unruptured hilar splenic artery aneurysm"
+
+## rad1-2612262003b9f-047
+- Image rocov2-train-043993: Nagarakanti S et al. (2020), CC BY, via PubMed Central (PMC7584323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584323>. Published caption: "CT abdomen/pelvis with contrast on admission. Multiloculated abscess 8 x 9 x 9 cm in the right psoas and quadratus lumborum musculature. CT: computed tomography"
+
+## rad1-2612262003b9f-049
+- Image rocov2-train-016903: McCreery R et al. (2019), CC BY, via PubMed Central (PMC6682232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6682232>. Published caption: "Computed tomography angiography (coronal view) demonstrating two rim-calcified gallstones within the proximal jejunum (black arrows)."
+
+## rad1-2612262003b9f-057
+- Image rocov2-train-020288: Gachabayov M et al. (2016), CC BY, via PubMed Central (PMC5097799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5097799>. Published caption: "CT abdomen, coronal plane showing huge cystic retroperitoneal lymphangioma."
+
+## rad1-2612262003b9f-058
+- Image rocov2-train-046131: A Sleiman Y et al. (2018), CC BY, via PubMed Central (PMC6203242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6203242>. Published caption: "Abdominal ultrasound showing a large splenic cyst containing homogenous internal echoes/debris."
+
+## rad1-2612262003b9f-062
+- Image rocov2-train-020765: Khairallah S et al. (2016), CC BY, via PubMed Central (PMC5325509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5325509>. Published caption: "Axial reconstruction of a portal-phase angio-CT showing portal aneurysm located in the portal bifurcation"
+
+## rad1-2612262003b9f-067
+- Image rocov2-train-036233: Abu Amr A et al. (2020), CC BY, via PubMed Central (PMC7497293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497293>. Published caption: "CT scan of the abdomen showing gas in the gallbladder (blue arrow) and necrosis involving the pancreas (red arrow)CT: computed tomography"
+
+## rad1-2612262003b9f-071
+- Image rocov2-train-001149: Fuchs A et al. (2021), CC BY, via PubMed Central (PMC8403485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403485>. Published caption: "Coronal CT demonstrating retroperitoneal hematoma at the level of the femoroacetabular joint.H, heart;L, liver; Sp, spleen; LK, left kidney; *, retroperitoneal hematoma; Ps, psoas muscle"
+
+## rad1-2612262003b9f-072
+- Image rocov2-train-017182: Ahmed MF et al. (2020), CC BY, via PubMed Central (PMC7417323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417323>. Published caption: "CT of the abdomen demonstrating a large 10 cm heterogeneous hypodensity in the post right hepatic lobe likely a liver abscess. The arrow points to area of interest."
+
+## rad1-2612262003b9f-080
+- Image rocov2-train-001907: Ulusan S et al. (2009), CC BY, via PubMed Central (PMC5139700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139700>. Published caption: "A postcontrast computed tomographic scan revealed a pelvic abscess with an air-fluid level."
+
+## rad1-2612262003b9f-082
+- Image rocov2-test-000342: Maeda C et al. (2022), CC BY, via PubMed Central (PMC9130358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130358>. Published caption: "Computed tomography (CT) findings upon admission. The CT scan demonstrates a peri-appendicular abscess (arrow)"
+
+## rad1-2612262003b9f-088
+- Image rocov2-train-014356: Tana C et al. (2020), CC BY, via PubMed Central (PMC7565100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565100>. Published caption: "Massive hepatomegaly in a patient with sarcoidosis."

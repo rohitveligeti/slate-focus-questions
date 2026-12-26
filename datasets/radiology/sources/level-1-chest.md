@@ -1897,3 +1897,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-099
 - Image rocov2-valid-000203: Zeidan BS et al. (2021), CC BY, via PubMed Central (PMC8786583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786583>. Published caption: "CT scan of the chest: Development of pulmonary fibrosis and bronchiectasis with scarring present at the periphery of the lungs"
+
+## rad1-2612262003b9f-015
+- Image rocov2-train-017180: Iovine E et al. (2021), CC BY, via PubMed Central (PMC8066390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066390>. Published caption: "Rib fracture in transverse scan along the major axis of the rib (white arrow)."
+
+## rad1-2612262003b9f-016
+- Image rocov2-train-042231: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Post primary pattern of tuberculosis: thin section CT shows bilateral tree-in-bud opacities and a cavitary masslike consolidation in the right upper lobe"
+
+## rad1-2612262003b9f-023
+- Image rocov2-train-034341: de Melo ASA et al. (2017), CC BY, via PubMed Central (PMC5746881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5746881>. Published caption: "Coronal CT reconstruction of the thorax showing traumatic diaphragmatic hernia on the left, with insinuation of the abdominal contents into the thoracic compartment, including the stomach and intestines."
+
+## rad1-2612262003b9f-029
+- Image rocov2-train-050620: Ergün R et al. (2017), CC BY, via PubMed Central (PMC5450867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5450867>. Published caption: "Bronchiectasis is seen at right paramediastinal area."
+
+## rad1-2612262003b9f-045
+- Image rocov2-valid-005143: Pourshahid S et al. (2022), CC BY, via PubMed Central (PMC9370069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9370069>. Published caption: "CXR on presentation showing multilobar pneumonia"
+
+## rad1-2612262003b9f-046
+- Image rocov2-train-004646: Sripavatakul K et al. (2011), CC BY, via PubMed Central (PMC3154170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3154170>. Published caption: "Chest radiography reveals pneumothorax of right lung."
+
+## rad1-2612262003b9f-055
+- Image rocov2-train-029018: Bellomi M (2012), CC BY, via PubMed Central (PMC3404597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404597>. Published caption: "A solid nodule in the upper left lobe with irregular margins. This is a T1 adenocarcinoma of the lung."
+
+## rad1-2612262003b9f-068
+- Image rocov2-valid-009290: Ostrowska M et al. (2022), CC BY, via PubMed Central (PMC9118738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9118738>. Published caption: "X-ray showing stage I sarcoidosis"
+
+## rad1-2612262003b9f-075
+- Image rocov2-test-001035: Ghazanfar H et al. (2022), CC BY, via PubMed Central (PMC9403217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403217>. Published caption: "Chest ultrasound showing pleural effusion (blue arrow), liver (orange arrow), and lung (green arrow)"

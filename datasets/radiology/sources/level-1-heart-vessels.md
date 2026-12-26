@@ -1555,3 +1555,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-100
 - Image rocov2-train-030938: Al-Zakhari R et al. (2021), CC BY, via PubMed Central (PMC8114849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114849>. Published caption: "Right coronary artery showed proximal chronic total occlusion (red arrow)"
+
+## rad1-2612262003b9f-001
+- Image rocov2-train-010265: Chaulagai B et al. (2021), CC BY, via PubMed Central (PMC7910651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910651>. Published caption: "Sagittal view showing aortic dissection in descending aorta"
+
+## rad1-2612262003b9f-005
+- Image rocov2-train-033703: Chung-Esaki H et al. (2012), CC BY, via PubMed Central (PMC3542936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542936>. Published caption: "CT angiogram of the chest demonstrating bilateral pulmonary embolus."
+
+## rad1-2612262003b9f-034
+- Image rocov2-test-001354: Okubo R et al. (2021), CC BY, via PubMed Central (PMC8557330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557330>. Published caption: "CT at the time of admission shows irregular shape of the aneurysm."
+
+## rad1-2612262003b9f-035
+- Image rocov2-valid-009529: Leong LK et al. (2022), CC BY, via PubMed Central (PMC9070058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9070058>. Published caption: "Echocardiography showing pericardial effusion and tamponade signs."
+
+## rad1-2612262003b9f-039
+- Image rocov2-train-040704: Wilson NR et al. (2020), CC BY, via PubMed Central (PMC7500742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500742>. Published caption: "One-view upright anterior-posterior chest radiograph. The image shows cardiomegaly with large cardiac silhouette, and low lung volumes. Red arrows highlight enlarged right ventricle"
+
+## rad1-2612262003b9f-042
+- Image rocov2-train-000307: Tuck N et al. (2021), CC BY, via PubMed Central (PMC8396413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396413>. Published caption: "CT scan with sagittal view of inferior vena cava thrombus"
+
+## rad1-2612262003b9f-050
+- Image rocov2-train-013503: Abdullah B (2009), CC BY, via PubMed Central (PMC3097726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097726>. Published caption: "Takayasu’s arteritis showing complete occlusion of the aorta distal to the renals (arrow) with large lumbar and inferior mesenteric artery (IMA) collaterals."
+
+## rad1-2612262003b9f-051
+- Image rocov2-test-008778: Vinod VC et al. (2022), CC BY, via PubMed Central (PMC9575144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575144>. Published caption: "Transverse plane contrast CT of the abdomen and pelvis, with a red arrow depicting partial thrombosis of the superior mesenteric artery. Distended, fluid-filled bowel loops are also visualized."
+
+## rad1-2612262003b9f-059
+- Image rocov2-valid-005071: Kong A et al. (2021), CC BY, via PubMed Central (PMC8592315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592315>. Published caption: "Left ventriculography showing a large left ventricular infero-basal aneurysm with a 2.8 cm neck."
+
+## rad1-2612262003b9f-078
+- Image rocov2-test-002736: Sidhu NS et al. (2022), CC BY, via PubMed Central (PMC8901139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901139>. Published caption: "Coronary angiogram in left anterior oblique (LAO) view showing critical stenosis in mid and distal right coronary artery (RCA)"
+
+## rad1-2612262003b9f-081
+- Image rocov2-train-057062: Gao M et al. (2018), CC BY, via PubMed Central (PMC5882404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882404>. Published caption: "Two-dimensional echocardiography in the apical 4 chamber view showing a mass compatible with a large thrombus on the endocardial surface of the apex of the left ventricle."
+
+## rad1-2612262003b9f-083
+- Image rocov2-test-002226: Landa E et al. (2022), CC BY, via PubMed Central (PMC8963726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963726>. Published caption: "Extensive aortic dissection as seen on CT angiogram. CT: computed tomography"
+
+## rad1-2612262003b9f-084
+- Image rocov2-train-000218: Osakwe N et al. (2020), CC BY, via PubMed Central (PMC7676276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676276>. Published caption: "CT angiogram with saddle embolus."
+
+## rad1-2612262003b9f-086
+- Image rocov2-train-055155: Ohki M (2012), CC BY, via PubMed Central (PMC3420719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420719>. Published caption: "Transverse contrast-enhanced CT of the chest showing an enlarged aortic saccular aneurysm, protruding downward, surrounded by a hematoma in the aortopulmonary window."
+
+## rad1-2612262003b9f-087
+- Image rocov2-train-012127: Senthil Kumaran S et al. (2021), CC BY, via PubMed Central (PMC8244580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8244580>. Published caption: "Transthoracic echocardiographic imaging showing moderate-sized posterior pericardial effusion."
+
+## rad1-2612262003b9f-089
+- Image rocov2-train-038046: Ponnapalli A et al. (2021), CC BY, via PubMed Central (PMC7981775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981775>. Published caption: "Computerized Tomography (CT) demonstrating large pericardial effusion"
+
+## rad1-2612262003b9f-090
+- Image rocov2-valid-008598: Kaeley N et al. (2022), CC BY, via PubMed Central (PMC9399661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399661>. Published caption: "CT aortogram showing Stanford type A aortic dissection (arrow) (coronal view)"

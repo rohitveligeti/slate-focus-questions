@@ -190,3 +190,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-071
 - Image rocov2-train-046307: Rehman N et al. (2021), CC BY, via PubMed Central (PMC8214896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214896>. Published caption: "Magnetic resonance imaging (T1 weighted) shows a solid cystic ovarian mass with internal septations."
+
+## rad1-2612262003b9f-077
+- Image rocov2-train-033128: Simon V et al. (2021), CC BY, via PubMed Central (PMC8325097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325097>. Published caption: "Pelvic magnetic resonance imaging, in sagittal T2-weighted sequence.A large 12 cm leiomyoma of left lateral cervical sidewall, FIGO 8, filling the pelvis."

@@ -601,3 +601,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-065
 - Image rocov2-test-004709: Singh S et al. (2022), CC BY, via PubMed Central (PMC9464320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464320>. Published caption: "T1-weighted MRI head (axial section) of Case Five showing right maxillary sinusitis and infiltration (red arrow), and nasal septum deviation (green arrow)"
+
+## rad1-2612262003b9f-008
+- Image rocov2-test-009665: David J et al. (2022), CC BY, via PubMed Central (PMC8885230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885230>. Published caption: "Maxillofacial computed tomography with axial view reconstruction demonstrating hooked foreign body (arrow)."
+
+## rad1-2612262003b9f-012
+- Image rocov2-valid-004243: Walsh M et al. (2022), CC BY, via PubMed Central (PMC9004408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004408>. Published caption: "Coronal CT image of the right ectopic tooth at the antrum of the right maxillary sinus."
+
+## rad1-2612262003b9f-017
+- Image rocov2-test-003180: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "42-year-old male with left vertebral artery injury. Axial image multidetector CT angiographic image shows eccentric left vertebral artery intramural hematoma causing moderate eccentric narrowing of the arterial lumen."
+
+## rad1-2612262003b9f-020
+- Image rocov2-valid-002002: Qureshi PAAA et al. (2022), CC BY, via PubMed Central (PMC9245335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9245335>. Published caption: "Contrast-enhanced computed tomography (CT) of the neck (sagittal view)Amorphous calcification is seen anterior to the dens (red arrow) associated with prevertebral effusion (green arrow)."
+
+## rad1-2612262003b9f-037
+- Image rocov2-train-015970: Ouattassi N et al. (2015), CC BY, via PubMed Central (PMC4546785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546785>. Published caption: "CT scan axial view that shows a right parapharyngeal abscess"
+
+## rad1-2612262003b9f-061
+- Image rocov2-train-006275: Sánchez-López JD et al. (2018), CC BY, via PubMed Central (PMC6343969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6343969>. Published caption: "CT scan with osteosclerosis and bone sequestration areas, related to advanced stage BRONJ (red arrow)."
+
+## rad1-2612262003b9f-064
+- Image rocov2-train-041696: Alston K et al. (2021), CC BY, via PubMed Central (PMC8478693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478693>. Published caption: "Axial-view computed tomography image demonstrating midline shift and tonsillar abscess on the left (yellow oval)"
+
+## rad1-2612262003b9f-079
+- Image rocov2-train-016812: Aksoy F et al. (2009), CC BY, via PubMed Central (PMC2803970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803970>. Published caption: "Bilateral choanal atresia is seen in axial plane computer tomography of the paranasal sinuses."

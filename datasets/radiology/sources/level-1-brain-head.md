@@ -829,3 +829,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-096
 - Image rocov2-train-032130: Abidi KT et al. (2020), CC BY, via PubMed Central (PMC7581136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7581136>. Published caption: "Brain Magnetic resonance imaging showing corpus callosum agenesis."
+
+## rad1-2612262003b9f-011
+- Image rocov2-valid-009592: Alsahan A et al. (2021), CC BY, via PubMed Central (PMC8635036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8635036>. Published caption: "CT brain axial view: significant bilateral subacute subdural hematoma with significant mass effect on the brain cortex with effacement of the sulci and brain edema."
+
+## rad1-2612262003b9f-013
+- Image rocov2-test-007950: Tomar L et al. (2022), CC BY, via PubMed Central (PMC8934014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934014>. Published caption: "MRI brain with focal areas of hyperintense signal on DWI with signal drop seen in the left frontal periventricular region and left insular cortex, suggesting acute infarct (white arrow)DWI: diffusion-weighted imaging"
+
+## rad1-2612262003b9f-021
+- Image rocov2-test-001261: Al Dallal HA et al. (2021), CC BY, via PubMed Central (PMC8666961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666961>. Published caption: "A magnetic resonance imaging of the cervical spine showing a Chiari I malformation (red arrow) with a 5.8 mm displacement of the cerebellar vermis through the foramen magnum."
+
+## rad1-2612262003b9f-025
+- Image rocov2-train-018135: Hou L et al. (2018), CC BY, via PubMed Central (PMC6311816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311816>. Published caption: "The marked lateral ventricle hydrocephalus secondary to a 16 x 15 x 15 mm colloid cyst within the third ventricle seen on CT scan at admission from the sagittal view."
+
+## rad1-2612262003b9f-048
+- Image rocov2-train-031404: Giugni AS et al. (2013), CC BY, via PubMed Central (PMC3608263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3608263>. Published caption: "MRI of pituitary (coronal view) (arrows showing the macroadenoma and stalk deviation)."
+
+## rad1-2612262003b9f-053
+- Image rocov2-train-024827: Epker JL et al. (2010), CC BY, via PubMed Central (PMC2836994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2836994>. Published caption: "Severe cerebral edema with compression of the ventricles."
+
+## rad1-2612262003b9f-054
+- Image rocov2-train-038203: Denzer F et al. (2012), CC BY, via PubMed Central (PMC3408334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3408334>. Published caption: "Arachnoidal cysts. MRI Scan of the brain. Coronar, T2-weighted. Cerebellar dysplasia is seen on the right side. The arrow indicates a large arachnoidal cyst."
+
+## rad1-2612262003b9f-063
+- Image rocov2-train-012957: Al Kaissi A et al. (2014), CC BY, via PubMed Central (PMC3926397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3926397>. Published caption: "(Patient 1) Sagittal T2 TSE image shows agenesis of the corpus callosum (white arrow)."
+
+## rad1-2612262003b9f-065
+- Image rocov2-train-024689: Brown E et al. (2016), CC BY, via PubMed Central (PMC4775791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775791>. Published caption: "Axial MR image (T2 weighted, fat saturated) showing the vestibular schwannoma affecting the left vestibulocochlear nerve."

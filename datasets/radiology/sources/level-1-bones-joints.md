@@ -1057,3 +1057,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-088
 - Image rocov2-train-057760: Hootkani A et al. (2010), CC BY, via PubMed Central (PMC2908061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908061>. Published caption: "Radiograph taken 4 months before operation demonstrates displaced left femoral neck stress fracture and non-displaced right femoral neck stress fracture."
+
+## rad1-2612262003b9f-006
+- Image rocov2-train-038821: Amini R et al. (2016), CC BY, via PubMed Central (PMC4983335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983335>. Published caption: "Radiograph demonstrating dislocated metacarpal-phalangeal joint of the first digit."
+
+## rad1-2612262003b9f-019
+- Image rocov2-train-009804: Al-Khatib Y et al. (2021), CC BY, via PubMed Central (PMC8405411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405411>. Published caption: "Anterior-posterior X-ray showing the anteriorly dislocated right glenohumeral joint.The head of the humerus (A) is dislocated anterior to the glenoid (B)."
+
+## rad1-2612262003b9f-031
+- Image rocov2-train-032711: Fotiadis E et al. (2009), CC BY, via PubMed Central (PMC2769472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769472>. Published caption: "Anteroposterior (a) and oblique (b) foot radiographs illustrate medial subtalar dislocation of the right foot."
+
+## rad1-2612262003b9f-036
+- Image rocov2-test-006350: Fathi Mahmoud H et al. (2022), CC BY, via PubMed Central (PMC9020964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020964>. Published caption: "Magnetic resonance imaging T2 sequence, sagittal view showing an increased signal intensity of the retrocalcaneal bursa with marked fibrosis anterior to the Achilles tendon (red asterisks)."
+
+## rad1-2612262003b9f-040
+- Image rocov2-train-010960: Döring AC et al. (2016), CC BY, via PubMed Central (PMC5098071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5098071>. Published caption: "Anterior-posterior X-ray pelvis: displaced neck of femur fracture (right)."
+
+## rad1-2612262003b9f-043
+- Image rocov2-train-002434: Wood TJ et al. (2016), CC BY, via PubMed Central (PMC4858445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4858445>. Published caption: "Coronal T2-weighted magnetic resonance imaging of both hips showing collapse of the left femoral head, and a focal area of osteonecrosis in the right femoral head."
+
+## rad1-2612262003b9f-052
+- Image rocov2-train-008190: Wright E et al. (2020), CC BY, via PubMed Central (PMC7667614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7667614>. Published caption: "Axial section demonstrating a scapular spine fracture prior to EXOGENÒ therapy EXOGENÒ Ultrasound Bone Healing System, Bioventus, Durham NC, Netherlands"
+
+## rad1-2612262003b9f-060
+- Image rocov2-train-006425: Laun R et al. (2015), CC BY, via PubMed Central (PMC4686843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4686843>. Published caption: "Same patient: preoperative CT scans, demonstrating the Mason Type III radial head fracture. No associated bony injuries could be detected."

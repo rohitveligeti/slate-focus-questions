@@ -244,3 +244,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-045
 - Image rocov2-train-033817: Mirza B (2013), CC BY, via PubMed Central (PMC4420343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420343>. Published caption: "Figure 1: High variety Imperforate anus."
+
+## rad1-2612262003b9f-003
+- Image rocov2-train-014610: Kassem MW et al. (2018), CC BY, via PubMed Central (PMC5896872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5896872>. Published caption: "Sagittal T1-weighted MRI of a child with a VGAM (red arrow)Also note the enlarged torcular herophili (TH) (green arrow).MRI: magnetic resonance imaging; VGAM: vein of Galen aneurysmal malformation."

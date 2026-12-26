@@ -295,3 +295,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-098
 - Image rocov2-train-025143: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Axial T2 scan showing erosion of anterior L4 vertebra and extending collection in the form a small abscess over the right paravertebral region within the right psoas muscle (arrow)."
+
+## rad1-2612262003b9f-004
+- Image rocov2-train-026366: Parks RD et al. (2018), CC BY, via PubMed Central (PMC6153096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6153096>. Published caption: "Preoperative posteroanterior (PA) 36-inch standing scoliosis radiograph."
+
+## rad1-2612262003b9f-010
+- Image rocov2-train-029678: Salem B (2008), CC BY, via PubMed Central (PMC2614942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614942>. Published caption: "Computerized tomography of the pelvis showing rim enhancing abscess in the right paraspinous muscles with early extension into the vertebra."
+
+## rad1-2612262003b9f-024
+- Image rocov2-train-012931: Kato T et al. (2021), CC BY, via PubMed Central (PMC7890608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7890608>. Published caption: "Magnetic resonance imaging of the synsacrum during the first visit. Sagittal T2-weighted image showing tethered spinal cord syndrome and syringomyelia (arrowheads)"
+
+## rad1-2612262003b9f-070
+- Image rocov2-valid-001172: Alfaraj D et al. (2022), CC BY, via PubMed Central (PMC8725633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725633>. Published caption: "MRI scan lumbar spine. Showing L2 compression fracture with significant height reduction"
+
+## rad1-2612262003b9f-073
+- Image rocov2-train-017582: Polis B et al. (2016), CC BY, via PubMed Central (PMC5086345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086345>. Published caption: "CT scan of fractured VB (axial)"

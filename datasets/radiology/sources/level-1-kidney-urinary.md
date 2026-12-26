@@ -730,3 +730,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122619297a9-097
 - Image rocov2-train-002827: Vaidyanathan S et al. (2012), CC BY, via PubMed Central (PMC3296613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3296613>. Published caption: "Case number: 2. X-ray of urinary bladder, taken on 11 June 2010, showed multiple calculi in urinary bladder. This patient did not develop autonomic dysreflexia when lithotripsy was performed under subarachnoid block."
+
+## rad1-2612262003b9f-002
+- Image rocov2-valid-000088: Katsimperis S et al. (2022), CC BY, via PubMed Central (PMC9239294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239294>. Published caption: "KUB x-ray demonstrating the stone KUB: kidney, ureter, and bladder"
+
+## rad1-2612262003b9f-007
+- Image rocov2-test-002905: Malhotra G et al. (2022), CC BY, via PubMed Central (PMC9561942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9561942>. Published caption: "X-ray KUBThe X-ray KUB (kidney, ureter, and bladder) is suggestive of multiple large left renal calculi with arrows pointing towards multiple calculi"
+
+## rad1-2612262003b9f-027
+- Image rocov2-valid-001364: Hammond EJ et al. (2022), CC BY, via PubMed Central (PMC9566666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566666>. Published caption: "CT transverse view demonstrating obstructive ureteral calculi. CT: computed tomography"
+
+## rad1-2612262003b9f-033
+- Image rocov2-train-053868: Lopes M et al. (2013), CC BY, via PubMed Central (PMC3875119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3875119>. Published caption: "Abdominal computerized tomography with IV contrast, revealing a right kidney with a choraliform stone and a large perirenal abscess."
+
+## rad1-2612262003b9f-056
+- Image rocov2-train-030747: Vemireddy LP et al. (2021), CC BY, via PubMed Central (PMC8169008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169008>. Published caption: "Right renal artery angiogram showing stenosis of the right renal artery (red arrow) close to the origin from descending aorta"
+
+## rad1-2612262003b9f-066
+- Image rocov2-train-034729: Aziz el M et al. (2015), CC BY, via PubMed Central (PMC4634018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634018>. Published caption: "Pelvic computed tomography shows bladder stone (2 cm)"
+
+## rad1-2612262003b9f-069
+- Image rocov2-test-001119: Alaoui Mhammedi W et al. (2022), CC BY, via PubMed Central (PMC9578383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9578383>. Published caption: "T2 FAT SAT MRI sequence image showing left hydro-uretero-nephrosis secondary to ureteral stenosis. The stenosis is in communication with a spiculated lesion of the left parametrium."
+
+## rad1-2612262003b9f-074
+- Image rocov2-train-039556: Kumar A et al. (2015), CC BY, via PubMed Central (PMC5438011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438011>. Published caption: "Ultrasound showing subcapsular hematoma causing direct compression of renal parenchyma (arrow)."
+
+## rad1-2612262003b9f-076
+- Image rocov2-train-027349: Prabhuswamy VK et al. (2013), CC BY, via PubMed Central (PMC3673348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3673348>. Published caption: "Retrograde cystourethrogram showing stricture of bulbomembranous junction with dilated prostatic urethra with calculus."
+
+## rad1-2612262003b9f-085
+- Image rocov2-train-051794: Altaf A et al. (2020), CC BY, via PubMed Central (PMC7815496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815496>. Published caption: "Acute obstructing calculi in the distal left ureter"
