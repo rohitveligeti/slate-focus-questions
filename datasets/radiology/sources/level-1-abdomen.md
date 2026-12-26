@@ -4009,3 +4009,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-082
 - Image rocov2-train-051990: Haddad FG et al. (2018), CC BY, via PubMed Central (PMC6157651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157651>. Published caption: "Abdominal computed tomography (CT) scan, sagittal view, showing dilatation of the biliopancreatic limb of the REYGB with SB intussusception (arrow) through the jejunojejunostomy. REYGB: Roux-en-Y gastric bypass surgery; SB: small bowel."
+
+## rad1-261226215676c-006
+- Image rocov2-train-012939: Tun NT et al. (2013), CC BY, via PubMed Central (PMC5649929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649929>. Published caption: "CT of abdomen and pelvis without contrast showing massive splenomegaly measuring 22.8 cm."
+
+## rad1-261226215676c-007
+- Image rocov2-train-055059: Falqueto A et al. (2018), CC BY, via PubMed Central (PMC6124585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124585>. Published caption: "Contrast-enhanced CT scan showing a massive solid-cystic lesion in the head of the pancreas, measuring 40 mm (white arrow), together with liver lesions with aspects characteristic of secondary implants (black arrows). Appearance of pancreatic adenocarcinoma."
+
+## rad1-261226215676c-024
+- Image rocov2-train-030243: Tymon-Rosario J et al. (2019), CC BY, via PubMed Central (PMC6699377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699377>. Published caption: "Patient's computed tomography (CT) scan of the abdomen and pelvis after her two surgeries looking for collections that remained. Red arrows demonstrate complex perihepatic and perisplenic ascites with peritoneal enhancement concerning for postoperative purulen"
+
+## rad1-261226215676c-033
+- Image rocov2-train-004489: Parza K et al. (2021), CC BY, via PubMed Central (PMC8214500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214500>. Published caption: "Computed tomography (CT) abdomen and pelvis with contrast (axial view). Dilated and inflamed gallbladder consistent with acute cholecystitis.Gallbladder wall thickening (blue arrow)."
+
+## rad1-261226215676c-034
+- Image rocov2-train-035559: Asotibe JC et al. (2020), CC BY, via PubMed Central (PMC7497770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497770>. Published caption: "CT abdomen/pelvis with IV contrast and arrows showing multiple loculated fluid collections concerning for pancreatic pseudocysts vs abscesses.Smaller arrow is pointing to the pancreas while larger arrows are pointing to the fluid collections."
+
+## rad1-261226215676c-041
+- Image rocov2-test-000006: Ohta S et al. (2022), CC BY, via PubMed Central (PMC8957394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957394>. Published caption: "Computed tomography on day 26Follow-up enhanced computed tomography on day 26 revealed no apparent progression of left iliopsoas hematoma, and no extravasation of contrast media was seen."
+
+## rad1-261226215676c-052
+- Image rocov2-test-000522: Khrais A et al. (2022), CC BY, via PubMed Central (PMC8923042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923042>. Published caption: "RUQ US demonstrating mild GB wall thickening (arrow) without evidence of gallstones. RUQ - right upper quadrant; US - ultrasound; GB - gallbladder"
+
+## rad1-261226215676c-060
+- Image rocov2-train-026889: Sambursky JA et al. (2018), CC BY, via PubMed Central (PMC6003802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003802>. Published caption: "Chest radiograph, day 5 of admission.Radiologic upright film of the chest demonstrates right-sided, free intraperitoneal air (red arrow). Possible gastric bubble visualized cannot rule out left-sided, free intraperitoneal air. No evidence of other acute change"
+
+## rad1-261226215676c-064
+- Image rocov2-train-018575: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "Cystic echinococcosis type CL in a 32-year-old female patient with upper abdominal discomfort. Axial contrast-enhanced CT image shows two large cystic lesions with thin walls in segment VII and VIII of the liver (white arrow). Ultrasound (not shown) revealed a"
+
+## rad1-261226215676c-066
+- Image rocov2-train-036784: O'Kane AM et al. (2008), CC BY, via PubMed Central (PMC2577644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577644>. Published caption: "Contrast-enhanced computed tomography scan demonstrating a mass arising from the pelvis with a tubular appearance consistent with small bowel intussusception and mucosal oedema."
+
+## rad1-261226215676c-070
+- Image rocov2-test-001789: Maliyakkal AM et al. (2022), CC BY, via PubMed Central (PMC8884540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884540>. Published caption: "Gray-scale ultrasound of the liver. The ultrasound image is showing a highly reflective bright shadow of the gas-containing abscess (white arrow) and normal adjacent liver parenchyma (blue arrow)"
+
+## rad1-261226215676c-072
+- Image rocov2-train-003852: Tsagouli P et al. (2011), CC BY, via PubMed Central (PMC4411893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4411893>. Published caption: "A 70-year-old woman with two lesions of hepatocellular carcinoma. Contrast-enhanced CT scan shows two hepatocellular masses in segment V (treated before with RFA) and II, under the ribs."
+
+## rad1-261226215676c-075
+- Image rocov2-train-008153: Kelekis NL et al. (2010), CC BY, via PubMed Central (PMC2856538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2856538>. Published caption: "Contrast-enhanced spiral CT shows a large gap at the stomach wall (arrowheads) with lack of enhancement and spillage of oral contrast in the peritoneal cavity. The spleen is uniformly hypodense with thrombus (arrow) in the lumen of the calcified splenic artery"
+
+## rad1-261226215676c-079
+- Image rocov2-train-011110: Mota MMDS et al. (2018), CC BY, via PubMed Central (PMC6290739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290739>. Published caption: "Mature teratoma in a 23-year-old female. CT scan showing a retroperitoneal mass with fat components, cystic areas, and calcifications (arrow). These findings, especially the fat component, are suggestive of a germ-cell origin. Note the anterior displacement of"
+
+## rad1-261226215676c-080
+- Image rocov2-train-036525: Foster RJ et al. (2015), CC BY, via PubMed Central (PMC6159162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159162>. Published caption: "Intravenous contrast-enhanced (portal venous phase) multidetector CT axial image showing the thrombosed paraumbilical vein (yellow arrows), which measures 3.8 cm in maximal dimensions. No identifiable internal flow was evident either on the arterial phase or t"
+
+## rad1-261226215676c-083
+- Image rocov2-train-054442: O'Connor OJ et al. (2011), CC BY, via PubMed Central (PMC3263658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263658>. Published caption: "Large upper rectal adenocarcinoma with possible involvement of the bladder wall there is a large aneurysm-type carcinoma (arrow) of the rectum present with stranding of the fat between the tumor and the bladder which is concerning for bladder involvement which"
+
+## rad1-261226215676c-089
+- Image rocov2-test-007456: Djokic M et al. (2022), CC BY, via PubMed Central (PMC9322391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322391>. Published caption: "Contrast enhanced CT of the abdomen demonstrates a well demarcated retroperitoneal tumor posterior to the pancreatic head. Notice the presence of the macroscopic fat (black arrow), a characteristic finding consistent with teratoma."

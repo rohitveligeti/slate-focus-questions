@@ -4039,3 +4039,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-095
 - Image rocov2-train-029176: Abu Hishmeh M et al. (2018), CC BY, via PubMed Central (PMC6206516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6206516>. Published caption: "Large Left-Sided pleural effusion with tracheal deviation to the contralateral side. Also sternal wires from previous open-heart surgery are noted."
+
+## rad1-261226215676c-002
+- Image rocov2-train-045487: Serra W et al. (2007), CC BY, via PubMed Central (PMC2020460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2020460>. Published caption: "Chest Spiral TC (with and without contrast agent) showed multiples filling defects of principal branches, due to acute and chronic pulmonary embolism."
+
+## rad1-261226215676c-011
+- Image rocov2-train-034403: Wu VW et al. (2013), CC BY, via PubMed Central (PMC5714561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5714561>. Published caption: "A CT slice at the center of the planning target volume (PTV) showing the locations of the four reference points for a central lung cancer case. Points A, B, and C were situated at the anterior, posterior, and medial borders of PTV, respectively, which were in "
+
+## rad1-261226215676c-013
+- Image rocov2-train-013329: Briggs JH et al. (2009), CC BY, via PubMed Central (PMC2740277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740277>. Published caption: "Computed tomography of the chest showing bilateral pleural effusions without other significant thoracic disease."
+
+## rad1-261226215676c-015
+- Image rocov2-valid-006872: Fabien J et al. (2022), CC BY, via PubMed Central (PMC9565912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9565912>. Published caption: "Bilateral Elastofibroma DorsiBilateral soft tissue masses (indicated by red arrows) present in the upper back immediately deep to the trapezius and latissimus dorsi muscles and posterior to the serratus musculature. The right mass measures 7.3 x 3.1 x 6.5 cm. "
+
+## rad1-261226215676c-017
+- Image rocov2-train-037458: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7496036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496036>. Published caption: "CT-thorax obtained one week after treatment initiation showing stable right upper lobe cavitary lesion (red arrow) with surrounding consolidation"
+
+## rad1-261226215676c-019
+- Image rocov2-valid-009911: Jahir T et al. (2022), CC BY, via PubMed Central (PMC9130116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130116>. Published caption: "CT of the chest without contrast on admission showing bilateral pleural effusion (arrows)CT: computed tomography"
+
+## rad1-261226215676c-021
+- Image rocov2-train-019686: Ledda RE et al. (2021), CC BY, via PubMed Central (PMC8328081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328081>. Published caption: "Axial CT image demonstrates enlarged main stem bronchi and thin-walled central bronchiectasis consistent with Mounier-Kuhn syndrome."
+
+## rad1-261226215676c-022
+- Image rocov2-train-021561: Nahhal S et al. (2020), CC BY, via PubMed Central (PMC7805497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805497>. Published caption: "CT of the chest without contrast showing. Mild bilateral pleural effusion (red stars); ground-glass opacities with crazy paving aspect predominantly peripheral in distribution (blue stars)"
+
+## rad1-261226215676c-027
+- Image rocov2-train-037711: Alhamad EH (2009), CC BY, via PubMed Central (PMC2804728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804728>. Published caption: "Case 1. High-resolution computed tomography (HRCT) scan at the basal portion of the lungs demonstrating ground-glass attenuation, reticular opacities, traction bronchiectasis, with honeycombing throughout both lungs."
+
+## rad1-261226215676c-029
+- Image rocov2-train-030496: Alomaish H et al. (2021), CC BY, via PubMed Central (PMC8423282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423282>. Published caption: "Lung cancer and CT pattern typical for UIP.Axial CT image at the level of the middle lobe and lingula demonstrates a lingular lung cancer (stage IV) and CT features consistent with typical UIP (traction bronchiectasis and subpleural honeycombing)."
+
+## rad1-261226215676c-031
+- Image rocov2-train-057060: Paris E et al. (2016), CC BY, via PubMed Central (PMC5056261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5056261>. Published caption: "Computed tomography scan showing right-sided middle and lower lobe pulmonary consolidations with a moderately sized right-sided pleural effusion. There was no evidence of underlying malignancy."
+
+## rad1-261226215676c-039
+- Image rocov2-train-001032: Allen CM et al. (2010), CC BY, via PubMed Central (PMC2954374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954374>. Published caption: "Mycobacterium tuberculosis (TB). TB mediastinal lymph nodes are typically markedly enlarged and of low attenuation on computed tomography, often demonstrating rim enhancement following contrast administration, as in this case"
+
+## rad1-261226215676c-046
+- Image rocov2-train-020945: Meijer EFJ et al. (2020), CC BY, via PubMed Central (PMC7344504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7344504>. Published caption: "Low-dose chest CT showing extensive centralized and peripheral bilateral ground glass opacities with left-sided consolidations and bilateral fibrotic bands. No pleural effusion. No vascular enlargement and no specific suggestions of aspergillosis."
+
+## rad1-261226215676c-050
+- Image rocov2-train-048155: Gu L et al. (2016), CC BY, via PubMed Central (PMC4988761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4988761>. Published caption: "Chest CT of a 16-year-old male survival patient.On day 40 after disease onset, chest CT showed a typical crescent sign and halo sign indicative of invasive pulmonary aspergillosis. The patient recovered from invasive pulmonary aspergillosis after voriconazole "
+
+## rad1-261226215676c-065
+- Image rocov2-train-013618: Zhao Y et al. (2010), CC BY, via PubMed Central (PMC2987927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987927>. Published caption: "Sample figure title. Contrast-enhanced computed tomographic scan of the thorax shows blood in the right pleural space and compression atelectasis of the right lung. Note also the high-density nodules (arrow) located right lower lobe and left lower lobe, possib"
+
+## rad1-261226215676c-067
+- Image rocov2-train-002910: Le Guen M et al. (2007), CC BY, via PubMed Central (PMC2556736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2556736>. Published caption: "Bedside chest radiography performed immediately after admission. Bilateral pneumothorax (large arrows), pneumomediastinum (thin arrows) and extensive subcutaneous emphysema are visible."
+
+## rad1-261226215676c-069
+- Image rocov2-train-007546: Bernadette NN et al. (2017), CC BY, via PubMed Central (PMC5591923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591923>. Published caption: "Chest X-ray one month later. This picture was taken the day of his arrival at our hospital. The empyema is loculated, the foreign body is still present in the chest, and the radiological signs of esophageal perforation are more obvious."
+
+## rad1-261226215676c-073
+- Image rocov2-train-013845: Naddaf S et al. (2020), CC BY, via PubMed Central (PMC7566064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566064>. Published caption: "Chest X-ray at admission indicate bilateral pulmonary edema and normal heart silhouette"
+
+## rad1-261226215676c-077
+- Image rocov2-train-009248: Harris CL et al. (2021), CC BY, via PubMed Central (PMC8062233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8062233>. Published caption: "Computed tomography imaging of the chest without contrast demonstrating bilateral pneumonia highly suspicious of COVID-19."
+
+## rad1-261226215676c-081
+- Image rocov2-valid-004032: Cömert RG et al. (2022), CC BY, via PubMed Central (PMC9536981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536981>. Published caption: "A 31-year-old male patient with influenza B pneumonia was also diagnosed with known end-stage renal disease. The score was evaluated as 2 according to CORADS classification and in the atypical group according to the RSNA guidelines. Soft tissue density centril"
+
+## rad1-261226215676c-086
+- Image rocov2-train-014366: Zanza C et al. (2021), CC BY, via PubMed Central (PMC7908596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908596>. Published caption: "Computed tomography scan imaging of acute respiratory distress syndrome (ARDS) associated with COVID-19 and pulmonary emboli: pulmonary embolus across the bifurcation of the pulmonary trunk is noted, as indicated by the arrow."

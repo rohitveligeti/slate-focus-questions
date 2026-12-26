@@ -2152,3 +2152,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-086
 - Image rocov2-train-030017: Rasoli S et al. (2012), CC BY, via PubMed Central (PMC3293004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3293004>. Published caption: "Axial computerized tomography (CT) at six months after the injury. The image shows a non-united, displaced, and isolated fracture of the body of the triquetrum."
+
+## rad1-261226215676c-001
+- Image rocov2-train-013135: Kenanidis E et al. (2020), CC BY, via PubMed Central (PMC7410513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410513>. Published caption: "Postoperative anteroposterior pelvis radiograph demonstrating dislocation of a cemented dual-mobility cup of the left total hip arthroplasty"
+
+## rad1-261226215676c-040
+- Image rocov2-test-000956: Truong MH et al. (2022), CC BY, via PubMed Central (PMC9550429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550429>. Published caption: "X-ray image of the pelvis. The image shows the pelvic fractures and the right femur nail."
+
+## rad1-261226215676c-045
+- Image rocov2-train-039525: Barreto AR et al. (2012), CC BY, via PubMed Central (PMC3508535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3508535>. Published caption: "Lateral plain film of the left knee revealed a transverse radiolucent line with irregular borders across an ossified fabella (arrowheads) consistent with a complete fracture of the fabella."
+
+## rad1-261226215676c-048
+- Image rocov2-valid-006303: Weitzer F et al. (2022), CC BY, via PubMed Central (PMC8813902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8813902>. Published caption: "Patient no. 172, 60-year-old male, met the FUO criteria. F-18 FDG PET/CT whole-body imaging shows pathological uptake ad the right hip joint (arrow). Previous clinical examinations suggested activated osteoarthrosis. Biopsy and blood cultures performed after F"
+
+## rad1-261226215676c-051
+- Image rocov2-train-034318: Ramachandran S et al. (2020), CC BY, via PubMed Central (PMC7465750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465750>. Published caption: "Axial STIR demonstrating a large AVM measuring 8 × 6 × 20 cm in the flexor compartment of the left forearm, extending from proximal to the elbow joint to the distal forearm. This was surrounded by a large volume of connective tissue. No intraosseous involvemen"
+
+## rad1-261226215676c-061
+- Image rocov2-train-045236: Finnan RP et al. (2008), CC BY, via PubMed Central (PMC2576047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576047>. Published caption: "Presenting AP pelvis radiograph demonstrating the open-book pelvic fracture with right, nondisplaced superior and inferior rami fractures, symphyseal diastasis of 4 cm and complete disruption of the right sacroiliac joint."
+
+## rad1-261226215676c-088
+- Image rocov2-train-013394: Al Saadi AS et al. (2008), CC BY, via PubMed Central (PMC2412891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2412891>. Published caption: "MRI scan. T1; Axial image, diffuse swelling is seen involving the left iliopsoas muscle showing heterogeneous signal intensity being iso-, hypo- and hyper-intense mostly due to late subacute haemorrhage. No associated retroperitoneal collection is seen."

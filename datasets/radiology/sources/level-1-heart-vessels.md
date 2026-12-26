@@ -2995,3 +2995,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-092
 - Image rocov2-train-025665: Hand WR et al. (2011), CC BY, via PubMed Central (PMC3505951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505951>. Published caption: "TEE image of the aortic valve (AV) and root in mid-esophageal long axis view. The dissection is visible just distal to the sinotubular junction. Notice that the intimal flap (IF) traverses the width of the proximal aorta."
+
+## rad1-261226215676c-003
+- Image rocov2-train-046952: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "One-year follow-up CTA abdomen and pelvis axial image (level of L4) showing excluded AAA, which is stable in size at 9.6 cm (yellow arrow)AAA: abdominal aortic aneurysm; CTA: computed tomography angiography"
+
+## rad1-261226215676c-004
+- Image rocov2-test-001019: Sinfield S et al. (2022), CC BY, via PubMed Central (PMC8864782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864782>. Published caption: "CTA chest axial cut demonstrating stable fusiform aneurysmal dilation of ascending thoracic aorta measuring 5.8 cm in maximum transverse diameter, mildly increased from previous CT 4 mo prior. No evidence of aortic dissection or hematoma"
+
+## rad1-261226215676c-010
+- Image rocov2-valid-002374: Timal RJ et al. (2022), CC BY, via PubMed Central (PMC9401088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9401088>. Published caption: "Venography: Patient (ICD 47) undergoing venography at follow-up.* Implantable cardioverter-defibrillator; black arrow: right atrial and right ventricular leads;+ indicates extensive collateral veins; white arrow: central vein stenosis."
+
+## rad1-261226215676c-026
+- Image rocov2-valid-006300: Sirajuddin A et al. (2021), CC BY, via PubMed Central (PMC8262179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262179>. Published caption: "Postmyocardial infarction pericarditis (Dressler syndrome) in a 58-year-old woman who returned to the emergency department for chest pain 12 days after discharge following an acute MI. Short-axis 4-mm-thick minimum intensity projection (MinIP) image shows tran"
+
+## rad1-261226215676c-053
+- Image rocov2-test-004319: Fanti JA et al. (2022), CC BY, via PubMed Central (PMC9393872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9393872>. Published caption: "Diagnostic angiogram demonstrates the Arteriovenous fistula (AVF) of the superficial temporal artery and vein. Point A shows a bridging vessel of 1.96 mm between the artery on the right and the vein on the left. Point B is the planned region of embolization wi"
+
+## rad1-261226215676c-054
+- Image rocov2-train-034636: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Popliteal artery aneurysm. Lateral X-ray of the knee showing peripheral oval-shaped calcifications along the course of the popliteal artery, which presents dilation consistent with an aneurysm."
+
+## rad1-261226215676c-056
+- Image rocov2-train-038193: Ghaye B (2016), CC BY, via PubMed Central (PMC6100664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100664>. Published caption: "Embolization into the pulmonary arteries of acrylic cement leak after vertebroplasty."
+
+## rad1-261226215676c-062
+- Image rocov2-train-049863: Pulling TM et al. (2008), CC BY, via PubMed Central (PMC2605764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2605764>. Published caption: "Axial image from CTA demonstrating a 3.9 cm aneurysm of the proximal aspect of the saphenous vein graft in the right AV groove (white arrow). Contrast opacification is seen in the lumen with mass effect on the adjacent native RCA (black arrow). Contrast can be"
+
+## rad1-261226215676c-071
+- Image rocov2-train-026943: Ahamed MF et al. (2008), CC BY, via PubMed Central (PMC2700462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700462>. Published caption: "A frontal chest radiograph of a 15-year-old Saudi girl with scimitar syndrome, demonstrating a scimitar sign (msv), focal herniation of liver (m) mimicking a right paraspinal mass or sequestration, slightly opaque and small right hemithorax with nonvisualizati"
+
+## rad1-261226215676c-078
+- Image rocov2-train-002333: Koshy CG et al. (2011), CC BY, via PubMed Central (PMC3056373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056373>. Published caption: "Lateral representative DSA image, of the left external carotid artery shows the embolized branch of the lingual artery seen as a glue-cast (straight arrow) and a hypertrophied anterior branch (curved arrow) from the terminal external carotid artery, supplying "
+
+## rad1-261226215676c-084
+- Image rocov2-train-048500: Glotzer OS et al. (2014), CC BY, via PubMed Central (PMC4145743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145743>. Published caption: "This CT study was performed shortly after arrival to the emergency room and shows the pericardium in an unnatural shape with the left ventricle herniating through the tear that runs vertically up the lateral aspect of the sac (white arrows)."
+
+## rad1-261226215676c-085
+- Image rocov2-train-010948: Ho S et al. (2016), CC BY, via PubMed Central (PMC5045327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045327>. Published caption: "Primary Aortoenteric Fistula (PAEF)Axial contrast-enhanced (IV only) CT image, obtained a few slices inferior to Figure 1, shows an abdominal aortic aneurysm (AAA) measuring up to 11 cm and presence of a fistula leading into the duodenum (arrow)."
+
+## rad1-261226215676c-087
+- Image rocov2-train-026301: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 8. Four chamber bSSFP cine image. Small pericardial effusion without significant pericardial thickening or pericardial enhancement. There was no evidence of ventricular interdependence. Interval resolution of the bilateral small pleural effusions had occu"

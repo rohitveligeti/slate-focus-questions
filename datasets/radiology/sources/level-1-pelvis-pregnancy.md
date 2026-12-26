@@ -433,3 +433,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-084
 - Image rocov2-train-026526: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Complete obstruction of uterine cavity with glove’s finger appearance. Pelvic calcification (probably lymph node calcification) is detected"
+
+## rad1-261226215676c-025
+- Image rocov2-test-003621: Alqurashi RM et al. (2022), CC BY, via PubMed Central (PMC8727944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727944>. Published caption: "Left ovary. Ultrasound scan of abnormally enlarged left ovary, depicting multiple cystic masses."
+
+## rad1-261226215676c-030
+- Image rocov2-train-056884: Shigemi D et al. (2017), CC BY, via PubMed Central (PMC5331295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5331295>. Published caption: "Pelvic magnetic resonance imaging (T2-weighted image) before the third surgery of Case  2. Right ovarian tumors are detected (multiple cystic, 6.3 × 4.9 cm in diameter)."
+
+## rad1-261226215676c-068
+- Image rocov2-train-060073: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 47-year-old woman with a pelvic mass. Sagittal T2W MRI image shows an enlarged heterogeneous uterus containing multiple nodules (arrows). Hysterectomy and histology showed that this was diffuse leiomyomatosis. There was no evidence of extra-uterine spread"

@@ -727,3 +727,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-074
 - Image rocov2-valid-003397: Algahtani AY et al. (2022), CC BY, via PubMed Central (PMC9527564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527564>. Published caption: "Magnetic resonance imaging scan sagittal view showed stenosis at C4/5.Magnetic resonance imaging scan after six moths showed worsening of cervical stenosis at level above proximal junction level C4/5."
+
+## rad1-261226215676c-028
+- Image rocov2-test-006707: Cheng Y et al. (2022), CC BY, via PubMed Central (PMC9470857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9470857>. Published caption: "Plain radiograph showed the measurement of the anterior vertebral height (AVH) of the new fractured vertebral body, the posterior vertebral height (PVH1) of the adjacent cranial vertebral body, and the posterior vertebral height (PVH2) of the adjacent caudal v"
+
+## rad1-261226215676c-038
+- Image rocov2-train-047523: Sexton C et al. (2013), CC BY, via PubMed Central (PMC3716026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3716026>. Published caption: "A lateral thoracic spine radiograph shows multiple severe vertebral body compression fractures (small arrows), vertebra plana, also characteristic of multiple myeloma. At T11 and T12 (open arrows), mild vertebral sclerosis is a result of treatment and healing."
+
+## rad1-261226215676c-042
+- Image rocov2-train-044302: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5652888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5652888>. Published caption: "A 53-year-old female with acute calcific tendinitis.Sagittal non-contrast computed tomography (CT) scan of the neck (bone window) demonstrating amorphous dystrophic calcifications anterior to cervical spine C1 and C2 levels (yellow arrow)."
+
+## rad1-261226215676c-049
+- Image rocov2-train-015454: Khoo HW et al. (2016), CC BY, via PubMed Central (PMC4806280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4806280>. Published caption: "MRI of the thoracic and lumbar spine revealed spondylodiscitis in the thoracolumbar spine, worst at the T10-T11 level (white arrow) where there is associated paravertebral and epidural components with compression of the spinal cord. There is also oedema seen i"
+
+## rad1-261226215676c-063
+- Image rocov2-train-002061: Alyasin S et al. (2015), CC BY, via PubMed Central (PMC4427779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427779>. Published caption: "Flat upright X-ray that shows normal chest and scoliosis in thoracolumbar region."
+
+## rad1-261226215676c-076
+- Image rocov2-train-044425: Huber MK et al. (2021), CC BY, via PubMed Central (PMC8487640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487640>. Published caption: "T1-weighted MRI image of the thoracic spine. T. 1-weighted MRI image of the thoracic spine showing (1) an increasing retropulsion and epidural extraosseous metastasis causing moderate canal stenosis and cord compression. Increase in size of osseous metastatic "

@@ -1441,3 +1441,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-081
 - Image rocov2-train-013602: Najoui M et al. (2013), CC BY, via PubMed Central (PMC3617614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3617614>. Published caption: "Urethral stenosis"
+
+## rad1-261226215676c-014
+- Image rocov2-train-031611: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 56-year-old female patient with known ADPKD. Axial plane postcontrast CT image shows enlarged kidneys with innumerable cysts and a solid mass in the right kidney (arrow). Histopathological examination after surgery revealed papillary type renal cell carcinom"
+
+## rad1-261226215676c-018
+- Image rocov2-train-059971: Mohan A et al. (2017), CC BY, via PubMed Central (PMC5663783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5663783>. Published caption: "Voiding cystourethrography showing dog ear herniation of bladder"
+
+## rad1-261226215676c-032
+- Image rocov2-train-025109: Tahaineh S et al. (2017), CC BY, via PubMed Central (PMC5554693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554693>. Published caption: "Sagittal T2- weighted MRI of the scrotum shows large intratesticular multilocular complex cystic lesion. Some of the cysts showed fluid fluid levels. The remaining testicular tissue appears of heterogeneous hyperintense signal with mild surrounding hydrocele"
+
+## rad1-261226215676c-082
+- Image rocov2-train-035516: Reid SL et al. (2014), CC BY, via PubMed Central (PMC4102019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102019>. Published caption: "Portal venous phase (split bolus) CT urogram at time of staging. This shows an obstructing, synchronous, enhancing 16 mm soft tissue lesion in the lower third of the right ureter. Arrows demonstrate hydroureter above obstruction."

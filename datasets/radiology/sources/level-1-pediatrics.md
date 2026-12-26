@@ -517,3 +517,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-076
 - Image rocov2-train-042015: Simoncic M et al. (2014), CC BY, via PubMed Central (PMC4230561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4230561>. Published caption: "Chest x-ray after birth demonstrates large round tumour in the right hemithorax. (6 × 7 cm) with deviation of mediastinal structures to the left. Soft tissues of the thoracic wall are oedematous."
+
+## rad1-261226215676c-047
+- Image rocov2-train-037765: Hellmund A et al. (2016), CC BY, via PubMed Central (PMC4792474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792474>. Published caption: "Transverse section of the fetal thorax at 19 weeks of gestation demonstrating a large macrozystic congenital pulmonary airway malformation (CPAM) with severe mediastinal shift.MTR (Mass-to-thorax ratio): 26.9 / 42.3 = 0.63."
+
+## rad1-261226215676c-074
+- Image rocov2-train-012587: Dos Santos IGG et al. (2018), CC BY, via PubMed Central (PMC6034718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034718>. Published caption: "Conventional X-ray of the abdomen, in the supine position with vertical rays, of a preterm newborn showing intestinal pneumatosis (black arrows) and air in the portal system (white arrow). The newborn evolved to death at 31 days of age."

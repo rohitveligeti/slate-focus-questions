@@ -1228,3 +1228,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-064
 - Image rocov2-train-027342: Chen SL et al. (2021), CC BY, via PubMed Central (PMC8468266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8468266>. Published caption: "The axial view of CT from a patient with multiple deep neck spaces involved. There were abscess formations in retropharyngeal space, parapharyngneal space, submandibular space, and parotid space. (R: retropharyngeal space; P: parapharyngeal space; S: submandib"
+
+## rad1-261226215676c-023
+- Image rocov2-train-016361: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Choroidal melanoma. The same case as in Figure 11 shows a tumor, with choroidal excavation (arrow). The tumor shows a bilobed or cottage-loaf appearance, which is caused by waisting (arrowhead) as it breaks through Bruch's membrane"
+
+## rad1-261226215676c-035
+- Image rocov2-test-003519: Reddy R (2021), CC BY, via PubMed Central (PMC8747990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747990>. Published caption: "High-resolution ultrasonography image of the submandibular gland demonstrating steinstrasse in the Wharton’s duct causing mild dilatation consistent with features of submandibular sialolithiasis. Note the stacked calculi (numbers), dilated Wharton’s duct with "
+
+## rad1-261226215676c-037
+- Image rocov2-test-003953: Gilmore M et al. (2022), CC BY, via PubMed Central (PMC8885227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885227>. Published caption: "Coronal view T2 short T1 inversion recovery magnetic resonance image with arrow depicting hyperintense supraclavicular lesion consistent with lymphatic malformation."
+
+## rad1-261226215676c-043
+- Image rocov2-train-049175: Ishikawa S et al. (2016), CC BY, via PubMed Central (PMC5149105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149105>. Published caption: "Preoperative magnetic resonance imaging, axial view. There is a 12- × 10- × 10-mm cystic lesion of the upper lip with high signal intensity on T2-weighted images. There is a clearly demarcated border between the lesion and the surrounding tissues."
+
+## rad1-261226215676c-044
+- Image rocov2-train-007880: Anwar MJ et al. (2017), CC BY, via PubMed Central (PMC5669535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5669535>. Published caption: "CAT scan of the skull and orbit showing non-enhancing, low-density, cystic lesion at the inferomedial margin of the left orbit (red arrow)CAT: computerized axial tomography"
+
+## rad1-261226215676c-055
+- Image rocov2-train-025159: Khan MZ et al. (2021), CC BY, via PubMed Central (PMC7898552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7898552>. Published caption: "CTA of the patient. The presence of cholesteatoma (black arrow) can be noted in the left middle ear cavity, visible as an opacification. Compare with normal-appearing malleus (yellow arrow) and the middle ear on the right side. CTA: computed tomography angiogr"
+
+## rad1-261226215676c-057
+- Image rocov2-train-045839: Jensen AD et al. (2012), CC BY, via PubMed Central (PMC3407497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407497>. Published caption: "51 year old patient with adenoid cystic carcinoma extending from the right maxillary sinus into the right orbit and cavernous sinus, contrast-enhanced, T1-weighted MRI for treatment planning."
+
+## rad1-261226215676c-058
+- Image rocov2-train-006970: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating the presence of left middle concha bullosa (arrow). No septal deviation or sinusitis is present. Note the size difference in the middle conchae, with the left middle concha larger than the right middle concha."

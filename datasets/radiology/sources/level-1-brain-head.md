@@ -1855,3 +1855,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122621565ef-069
 - Image rocov2-train-008536: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 63-year-old female who presented with 2 years history of cognitive decline, mainly in semantic and visual recognition functions. On axial FLAIR image, there is asymmetric temporal lobe atrophy without gliosis, right greater than left. Based on cognitive test"
+
+## rad1-261226215676c-005
+- Image rocov2-train-053724: Shah P et al. (2018), CC BY, via PubMed Central (PMC7746026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746026>. Published caption: "Figure 1 A: CT of the Brain without ContrastA: Axial image demonstrating dilated lateral ventricles with transependymal edema"
+
+## rad1-261226215676c-008
+- Image rocov2-train-005946: Gilsdorf CB et al. (2020), CC BY, via PubMed Central (PMC7676768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676768>. Published caption: "Axial view of noncontrast computed tomography of the brain depicting a right-sided acute-on-chronic subdural hematoma (arrow) with right-to-left midline shift and ventricular obliteration (double arrow) in a 64-year-old female with history of non-small-cell lu"
+
+## rad1-261226215676c-009
+- Image rocov2-train-048412: Sasani M et al. (2009), CC BY, via PubMed Central (PMC2740260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740260>. Published caption: "Immediate postoperative CT scans show acute hemorrhage in the right cerebellum fulia."
+
+## rad1-261226215676c-012
+- Image rocov2-train-017048: Jog AP et al. (2020), CC BY, via PubMed Central (PMC7523542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523542>. Published caption: "Non-contrast CT head. Large acute hemorrhage in the right centrum semiovale measuring approximately 5.7 x 3.8 x 3.8 cm resulting in inferior displacement and effacement of the right lateral ventricle and approximately 8 mm of right-to-left midline shift."
+
+## rad1-261226215676c-016
+- Image rocov2-test-000599: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC8630944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8630944>. Published caption: "Hemangioblastoma. Sagittal MRI scan of a patient with Von Hippel-Lindau syndrome. Contrast-enhanced T1 sequence showing an expansile lesion, with intense contrast enhancement, in the posterior region of the cervical spine (arrow) and another hemangioblastoma i"
+
+## rad1-261226215676c-020
+- Image rocov2-train-033233: Edzie EK et al. (2021), CC BY, via PubMed Central (PMC8065308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065308>. Published caption: "An axial non-enhanced CT scan of the brain of a 56-year-old man, hypertensive for 12 years, seen with a sudden onset of left hemiplegia and aphasia, showing an extensive area of hypodensity in the region of the right temporoparietal brain (blue arrow) with a c"
+
+## rad1-261226215676c-036
+- Image rocov2-valid-007516: Borni M et al. (2022), CC BY, via PubMed Central (PMC8866106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8866106>. Published caption: "CT angiography showing the saccular aneurysm (red arrow) that measured 1.7 cm in maximal dimension. Enhancement was similar to the arterial network and there was a significant communication with the internal cavernous carotid artery. No additional aneurysms we"
+
+## rad1-261226215676c-059
+- Image rocov2-train-013750: Aiyer R et al. (2017), CC BY, via PubMed Central (PMC5682054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682054>. Published caption: "Sagittal reformatted postcontrast FSPGR images demonstrating filling defect within the left sigmoid sinus and a clearer view of the jugular vein. Arrow demonstrates thrombus within the distal sigmoid sinus and internal jugular vein."
