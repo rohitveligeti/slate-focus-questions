@@ -748,3 +748,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-073
 - Image rocov2-train-031800: Torun MT et al. (2015), CC BY, via PubMed Central (PMC4672106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4672106>. Published caption: "A 4 × 3 cm cystic mass filling the epiglottic vallecula and obstructing the airway."
+
+## rad1-2612262034a81-005
+- Image rocov2-valid-006887: Bhat SV et al. (2022), CC BY, via PubMed Central (PMC9440992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440992>. Published caption: "OPG image obtained at presentation. Orthopantomogram (OPG) revealing a right parasymphysis and left subcondylar fracture (arrows)"
+
+## rad1-2612262034a81-010
+- Image rocov2-test-005944: Rajnekar R et al. (2022), CC BY, via PubMed Central (PMC9249066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249066>. Published caption: "Preoperative radiograph of tooth 21Preoperative radiograph showing fracture line running obliquely from the buccal to the palatal aspect of tooth 21."
+
+## rad1-2612262034a81-032
+- Image rocov2-test-008221: Kamisawa T (2022), CC BY, via PubMed Central (PMC8826784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8826784>. Published caption: "MRI of IgG4-related dacryoadenitis showing bilateral swelling of lacrimal glands (arrows) and retrobulbar inflammation (arrowhead)."
+
+## rad1-2612262034a81-045
+- Image rocov2-train-057892: Van Hoe S et al. (2021), CC BY, via PubMed Central (PMC8034399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8034399>. Published caption: "Idiopathic osteosclerosis. Axial CT showing a sclerotic lesion with somewhat spiculated margins (arrows). No low-attenuation rim is seen."
+
+## rad1-2612262034a81-056
+- Image rocov2-train-046963: Mat Lazim N (2018), CC BY, via PubMed Central (PMC6203238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6203238>. Published caption: "CT scan of the neck showed a heterogenous, well encapsulated tumor which located between the carotid artery and the vagal nerve."

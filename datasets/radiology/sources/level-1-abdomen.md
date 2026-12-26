@@ -2560,3 +2560,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-081
 - Image rocov2-train-045823: Cakir IM et al. (2021), CC BY, via PubMed Central (PMC8083889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8083889>. Published caption: "Axial computed tomography. Cystic lesion in liver segment 6 (arrow)."
+
+## rad1-2612262034a81-002
+- Image rocov2-valid-004052: Abduh MS et al. (2022), CC BY, via PubMed Central (PMC8951099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951099>. Published caption: "Axial CT scan with delayed contrast phase shows 4 × 3 cm hypo-dense lesion (black arrow) with air fluid level (blue arrow) in segment six which is characteristic of liver abscess."
+
+## rad1-2612262034a81-007
+- Image rocov2-test-006501: Vieira B et al. (2022), CC BY, via PubMed Central (PMC9167937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167937>. Published caption: "CT abdomen showing abdominal wall hernia containing a loop of small intestine (green arrow)."
+
+## rad1-2612262034a81-011
+- Image rocov2-test-008271: Sánchez-Gollarte A et al. (2021), CC BY, via PubMed Central (PMC8549386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549386>. Published caption: "CT scan showing gas collection (blue arrow) and a thrombus inside the portal vein (red arrow). These findings characterize emphysematous pancreatitis and phylephlebitis."
+
+## rad1-2612262034a81-015
+- Image rocov2-train-045135: Roberts KJ et al. (2012), CC BY, via PubMed Central (PMC3954267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954267>. Published caption: "The mass is demonstrated in the hatched area and seen to cause obstruction of the portal vein (solid arrow). Numerous varices are seen (dashed arrow) that reform the intrahepatic portal vein."
+
+## rad1-2612262034a81-018
+- Image rocov2-train-023901: Bakirov I et al. (2020), CC BY, via PubMed Central (PMC7533056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533056>. Published caption: "1-RSH, 2. Left abdominal wall haematoma, 3- mild dilated right ureter 7.5 mm, 4- dilated left ureter 10.5 mm."
+
+## rad1-2612262034a81-020
+- Image rocov2-train-009692: Cawich SO et al. (2013), CC BY, via PubMed Central (PMC3860138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860138>. Published caption: "Axial slice of a CT scan of a patient with a large pancreatic pseudocyst (PP) demonstrating its apposition onto the posterior wall of the body of the stomach (S)."
+
+## rad1-2612262034a81-028
+- Image rocov2-train-027233: Fujita H et al. (2021), CC BY, via PubMed Central (PMC7810803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7810803>. Published caption: "Contrast-enhanced CT. Multiple low-density areas in the liver were revealed. Cystoid nodes and irregular tumors with internal high density were found"
+
+## rad1-2612262034a81-038
+- Image rocov2-train-018997: Kumaraswamy J et al. (2020), CC BY, via PubMed Central (PMC7495955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495955>. Published caption: "An abdominal CT scan showing a 13.7 x 5.6 x 9.5 cm hepatic subcapsular hematoma"
+
+## rad1-2612262034a81-050
+- Image rocov2-train-027100: Yagihashi Y et al. (2011), CC BY, via PubMed Central (PMC3350296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350296>. Published caption: "Magnetic resonance imaging showing a large simple cystic retroperitoneal mass."
+
+## rad1-2612262034a81-052
+- Image rocov2-train-019249: D'Angelo G et al. (2016), CC BY, via PubMed Central (PMC4970252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970252>. Published caption: "Abdominal ultrasound noted an intussusception, giving the typical “target” sign"
+
+## rad1-2612262034a81-055
+- Image rocov2-valid-004282: Marzouk M et al. (2022), CC BY, via PubMed Central (PMC8933144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933144>. Published caption: "Erect abdominal radiograph showing dilated small bowel loops with multiple air-fluid levels suggestive of small bowel obstruction."
+
+## rad1-2612262034a81-058
+- Image rocov2-train-037676: Sinha V et al. (2020), CC BY, via PubMed Central (PMC7553725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7553725>. Published caption: "A cut section from contrast-enhanced CT whole abdomen showing the location of the cyst (arrowhead)"
+
+## rad1-2612262034a81-061
+- Image rocov2-train-040867: Lambe G et al. (2021), CC BY, via PubMed Central (PMC7921502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921502>. Published caption: "Coronal CT abdomen showing more calcified gallstones in the distal common bile duct (red arrow)."
+
+## rad1-2612262034a81-063
+- Image rocov2-train-051273: Abbasi D et al. (2018), CC BY, via PubMed Central (PMC6280234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280234>. Published caption: "CTA abdomen showing hyperdense area of hemorrhage."
+
+## rad1-2612262034a81-066
+- Image rocov2-train-029112: Hsu CY et al. (2009), CC BY, via PubMed Central (PMC2769275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769275>. Published caption: "CT scan of a large well-defined mosaic mass lesion in right hepatic lobe with early contrast medium filling and washout with central necrosis, measuring about 12 cm in diameter."
+
+## rad1-2612262034a81-067
+- Image rocov2-train-053052: Bulut N et al. (2017), CC BY, via PubMed Central (PMC5642873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642873>. Published caption: "Hydatid cyst in right lobe liver on CT scan."
+
+## rad1-2612262034a81-070
+- Image rocov2-train-017880: Mukku VK et al. (2019), CC BY, via PubMed Central (PMC6556798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6556798>. Published caption: "Coronal view of CT scan with orange arrow showing a 33 mm diaphragmatic defect with liver herniation, 5.8 x 4.6 x 3.9cm."
+
+## rad1-2612262034a81-077
+- Image rocov2-train-037187: Randhawa J et al. (2021), CC BY, via PubMed Central (PMC8106461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106461>. Published caption: "Axial image showing extension of a thrombus into the right branch of the portal vein and a few periportal collaterals (arrows)."
+
+## rad1-2612262034a81-078
+- Image rocov2-train-048233: Thrainsdottir H et al. (2014), CC BY, via PubMed Central (PMC4266757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4266757>. Published caption: "A computed tomography scan of the abdomen. Large cystic tumor in the tail of the pancreas along with moderate splenomegaly."
+
+## rad1-2612262034a81-079
+- Image rocov2-train-049088: Milne DM et al. (2021), CC BY, via PubMed Central (PMC8189269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189269>. Published caption: "CT of the abdomen showing epigastric hernia containing transverse colon.CT: computed tomography"
+
+## rad1-2612262034a81-083
+- Image rocov2-valid-002968: Leung C et al. (2022), CC BY, via PubMed Central (PMC8862156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862156>. Published caption: "Coronal CT Abdomen and PelvisInitial CT abdomen and pelvis on presentation to Emergency Department with A = extraluminal gas showing perforation, B = thickened rectosigmoid junction, and C = gas under diaphragm"
+
+## rad1-2612262034a81-085
+- Image rocov2-train-045805: Giakoustidis A et al. (2014), CC BY, via PubMed Central (PMC4295412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4295412>. Published caption: "A CT image demonstrating the recurrent incisional hernia containing bowel loops."
+
+## rad1-2612262034a81-088
+- Image rocov2-train-046335: Afshar R et al. (2009), CC BY, via PubMed Central (PMC2840961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840961>. Published caption: "Spiral CT scan shows abscess"
+
+## rad1-2612262034a81-090
+- Image rocov2-train-058949: Wang Z et al. (2021), CC BY, via PubMed Central (PMC8225451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8225451>. Published caption: "Diagnosis of gastrointestinal stromal tumor with multislice spiral CT (picture source:"
+
+## rad1-2612262034a81-094
+- Image rocov2-train-017686: Ke QH et al. (2017), CC BY, via PubMed Central (PMC5569422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5569422>. Published caption: "CT with intravenous contrast demonstrates a hepatic hemangioma and free high attenuation fluid around the liver and spleen (arrow). CT = computed tomography."
+
+## rad1-2612262034a81-096
+- Image rocov2-valid-005679: Rampersad FS et al. (2022), CC BY, via PubMed Central (PMC8958046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958046>. Published caption: "Long-axis ultrasound images of the gallbladder with multiple, well-defined hyperechoic foci and posterior acoustic shadowing in keeping with cholelithiasis (arrow)There were no sonographic features of cholecystitis."

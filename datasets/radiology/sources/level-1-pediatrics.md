@@ -316,3 +316,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-082
 - Image rocov2-train-053467: Yavuz S et al. (2021), CC BY, via PubMed Central (PMC8362863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362863>. Published caption: "Chest radiography revealed newly developed left-sided pneumothorax."
+
+## rad1-2612262034a81-043
+- Image rocov2-train-017196: Reddy Mh R (2011), CC BY, via PubMed Central (PMC5034084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034084>. Published caption: "Chest (PA view) showed increased radiopacity of the skeletal bone of the chest and enlargement of cardia"
+
+## rad1-2612262034a81-051
+- Image rocov2-test-001057: Abuzneid YS et al. (2022), CC BY, via PubMed Central (PMC8783755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783755>. Published caption: "Dilated bowel loops with a radioopaque foreign body (indicated with an arrow)."
+
+## rad1-2612262034a81-060
+- Image rocov2-train-052133: Akramov NR et al. (2021), CC BY, via PubMed Central (PMC8133155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133155>. Published caption: "Contrast-enhanced CT scan obtained at the patient's age of 6 months. A large, solid, expansive tumor replaced the left kidney. There was no enlargement of lymph nodes, and the right kidney showed no tumor signs."
+
+## rad1-2612262034a81-097
+- Image rocov2-train-052722: Trabelsi A et al. (2020), CC BY, via PubMed Central (PMC7436640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7436640>. Published caption: "epiphyseal separation fracture type II of Salter and Harris"

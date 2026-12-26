@@ -427,3 +427,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-064
 - Image rocov2-valid-003102: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Cross view of the abscess at T5 level (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"
+
+## rad1-2612262034a81-008
+- Image rocov2-train-001541: Bin Majid O et al. (2021), CC BY, via PubMed Central (PMC8282152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8282152>. Published caption: "Plain AP radiograph of the patient showing congenital scoliosis and elevated left scapula. AP: anteroposterior"
+
+## rad1-2612262034a81-017
+- Image rocov2-train-057277: Gangadhar K et al. (2012), CC BY, via PubMed Central (PMC3350255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350255>. Published caption: "Coronal T2 weighted MR image showing multiple variable sized intra- and extradural dumbbell-shaped tumours in cervical and upper thoracic region suggestive of spinal and extraspinal neurofibromas."
+
+## rad1-2612262034a81-021
+- Image rocov2-train-057601: Yun-Hai S et al. (2015), CC BY, via PubMed Central (PMC4617846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4617846>. Published caption: "A sacral meningocele: the conus medullaris is located low at the level of L5, and there is associated syringomyelia"
+
+## rad1-2612262034a81-089
+- Image rocov2-test-005358: Taujan GC et al. (2022), CC BY, via PubMed Central (PMC9547343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547343>. Published caption: "X‐ray with showing multiple vertebral fractures"

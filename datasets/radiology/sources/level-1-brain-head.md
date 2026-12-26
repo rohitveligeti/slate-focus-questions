@@ -1141,3 +1141,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-061
 - Image rocov2-train-048016: Gooneratne IK et al. (2010), CC BY, via PubMed Central (PMC2924517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924517>. Published caption: "CT brain – right occipital infarct"
+
+## rad1-2612262034a81-006
+- Image rocov2-train-005290: Ghoneim A et al. (2021), CC BY, via PubMed Central (PMC7869125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869125>. Published caption: "SWI of MRI brain showing haemorrhage within the right substantia nigra (black arrow). In addition to multiple micro-haemorrhages within bilateral frontal and temporal lobes (white arrows)."
+
+## rad1-2612262034a81-022
+- Image rocov2-test-007559: Connor SG et al. (2022), CC BY, via PubMed Central (PMC9518740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9518740>. Published caption: "There is an acute left frontal parenchymal haemorrhage, which presents a similar distribution to the area of diffusion restriction identified on MRI in 2016."
+
+## rad1-2612262034a81-026
+- Image rocov2-train-046735: Tabibkhooei A et al. (2021), CC BY, via PubMed Central (PMC7879972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7879972>. Published caption: "Brain CT scan, showing left fronto-temporo-parietal subacute haematoma with midline shift."
+
+## rad1-2612262034a81-049
+- Image rocov2-train-012295: Nakhl F et al. (2010), CC BY, via PubMed Central (PMC2958331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2958331>. Published caption: "T1-weighted MR images with gadolinium. Nonhomogeneously enhancing right parietal tumor"
+
+## rad1-2612262034a81-073
+- Image rocov2-test-009888: Shah D et al. (2022), CC BY, via PubMed Central (PMC9390951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9390951>. Published caption: "Right-sided extradural hematoma (straight arrow) and subfalcine herniation (curved arrow)."
+
+## rad1-2612262034a81-076
+- Image rocov2-test-001127: Donato UM et al. (2022), CC BY, via PubMed Central (PMC9400923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400923>. Published caption: "Head CTPrimary CT Impression: Left basilar skull fracture communicating with the ipsilateral mastoid air cells."

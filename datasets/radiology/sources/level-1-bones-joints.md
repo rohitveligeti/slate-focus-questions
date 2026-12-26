@@ -1324,3 +1324,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-054
 - Image rocov2-train-008186: Pundkare GT et al. (2018), CC BY, via PubMed Central (PMC6092543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092543>. Published caption: "Lateral radiograph view showing Classification Type C.1. Divergent dislocations of multiple metacarpals with concomitant metacarpal shaft fractures."
+
+## rad1-2612262034a81-001
+- Image rocov2-train-000076: Baig SA et al. (2018), CC BY, via PubMed Central (PMC6197539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197539>. Published caption: "MRI left hip T1T1 MRI image encircled, showing osteonecrosis in the femoral headband-like lesion.MRI: Magnetic resonance imaging"
+
+## rad1-2612262034a81-012
+- Image rocov2-train-057996: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC5158086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5158086>. Published caption: "Anterior elbow dislocation along with the lateral epicondyle fracture."
+
+## rad1-2612262034a81-039
+- Image rocov2-train-044532: Umer M et al. (2017), CC BY, via PubMed Central (PMC5732632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5732632>. Published caption: "Bone lesion with a chondroid matrix, case of a chondrosarcoma."
+
+## rad1-2612262034a81-042
+- Image rocov2-train-032462: Shu HT et al. (2021), CC BY, via PubMed Central (PMC7854336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854336>. Published caption: "Sagittal T2-weighted MRI of the left knee in patient 2Sagittal T2-weighted MRI of the left knee demonstrating complete rupture of the ACL (red arrow)."
+
+## rad1-2612262034a81-048
+- Image rocov2-train-014263: Nthumba PM et al. (2011), CC BY, via PubMed Central (PMC3200093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200093>. Published caption: "Pathological fracture of the left hip, with contralateral osteolytic lesions."
+
+## rad1-2612262034a81-072
+- Image rocov2-train-055923: Daniels CJ et al. (2014), CC BY, via PubMed Central (PMC3994219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3994219>. Published caption: "Antero-posterior X-ray elbow view. Note the approximately 2mm displacement of the radial head. Mason Type II Fracture."
+
+## rad1-2612262034a81-074
+- Image rocov2-train-017056: Szymanski S et al. (2021), CC BY, via PubMed Central (PMC8143814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8143814>. Published caption: "Radiograph with white arrow pointing to ulnar deviation of the fifth metacarpophalangeal due to an “extra-octave” fracture."
+
+## rad1-2612262034a81-093
+- Image rocov2-train-012286: Amir MA et al. (2015), CC BY, via PubMed Central (PMC4590399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4590399>. Published caption: "Axillary view shows locked Left posterior shoulder dislocation."
+
+## rad1-2612262034a81-095
+- Image rocov2-train-002443: Gundogdu B et al. (2016), CC BY, via PubMed Central (PMC5002286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002286>. Published caption: "Pelvic X-ray showing bilateral grade III-IV sacroiliitis."
+
+## rad1-2612262034a81-098
+- Image rocov2-train-042662: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "Ganglion. Sagittal proton density with fat saturation demonstrates a multilocular ganglion cyst (arrows) within HFP in a patient with anterior pain and oedema of the HFP"

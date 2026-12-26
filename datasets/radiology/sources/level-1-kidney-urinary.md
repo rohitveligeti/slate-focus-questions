@@ -964,3 +964,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-078
 - Image rocov2-valid-000055: Bakir M et al. (2022), CC BY, via PubMed Central (PMC9484758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484758>. Published caption: "Pelvic CT scan. The scan shows loculated prostatic abscesses (dashed circle)."
+
+## rad1-2612262034a81-054
+- Image rocov2-train-017914: Izekor BE et al. (2021), CC BY, via PubMed Central (PMC8123921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8123921>. Published caption: "Infiltrative left renal mass highlighted with hydronephrosis"
+
+## rad1-2612262034a81-065
+- Image rocov2-valid-002143: Kerr PS et al. (2022), CC BY, via PubMed Central (PMC8951711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951711>. Published caption: "Axial slice of a computed tomography abdomen/pelvis showing a large stone burden in a solitary pelvic kidney"
+
+## rad1-2612262034a81-075
+- Image rocov2-train-008256: El Hamrouni I et al. (2017), CC BY, via PubMed Central (PMC5854244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854244>. Published caption: "Longitudinal US image of the left testis shows multiple small hypoechoic nodules (< 2–3 mm) corresponding to TBC granulomas in a miliary pattern."
+
+## rad1-2612262034a81-092
+- Image rocov2-valid-000303: Zdrojewska M et al. (2022), CC BY, via PubMed Central (PMC9230179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230179>. Published caption: "Pheochromocytoma. Abdomen CT, transverse cross-section."

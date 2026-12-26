@@ -2050,3 +2050,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-085
 - Image rocov2-train-013919: Bui PV et al. (2016), CC BY, via PubMed Central (PMC4942679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4942679>. Published caption: "Transthoracic echocardiography (TTE) performed on day one of the hospitalization. The image shows a pericardial effusion."
+
+## rad1-2612262034a81-009
+- Image rocov2-train-017303: Rezaie A et al. (2010), CC BY, via PubMed Central (PMC2829631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829631>. Published caption: "CT scan showing pericardial (dashed arrow) and bilateral pleural effusion (solid arrows)."
+
+## rad1-2612262034a81-013
+- Image rocov2-train-033749: Mohamed MA et al. (2018), CC BY, via PubMed Central (PMC5849348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849348>. Published caption: "Transverse section demonstrating the aortic dissection at the level of the kidneys bilaterally."
+
+## rad1-2612262034a81-024
+- Image rocov2-test-001337: Raffali MA et al. (2021), CC BY, via PubMed Central (PMC8571798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571798>. Published caption: "Chest Computed Tomography Showing Coronal View of the Left Ventricular Apical Thrombus"
+
+## rad1-2612262034a81-029
+- Image rocov2-train-049037: Pfortmueller CA et al. (2014), CC BY, via PubMed Central (PMC4122413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122413>. Published caption: "52 year old man presenting with acute chest pain.Contrast enhanced CTA showed a type-b aortic dissection."
+
+## rad1-2612262034a81-030
+- Image rocov2-train-033607: Ramcharan MM et al. (2020), CC BY, via PubMed Central (PMC7566978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566978>. Published caption: "An angiogram showing right popliteal artery occlusion (arrow)"
+
+## rad1-2612262034a81-031
+- Image rocov2-train-037817: Chapra AF et al. (2021), CC BY, via PubMed Central (PMC8136297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136297>. Published caption: "Transthoracic echocardiogram showing large pericardial effusion"
+
+## rad1-2612262034a81-034
+- Image rocov2-train-028986: Brakohiapa EKK et al. (2017), CC BY, via PubMed Central (PMC5579422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5579422>. Published caption: "Plain chest radiograph demonstrating transverse thoracic diameter and transverse cardiac diameter measurements in a patient with cardiomegaly"
+
+## rad1-2612262034a81-035
+- Image rocov2-train-022930: Craxford S et al. (2013), CC BY, via PubMed Central (PMC3741949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741949>. Published caption: "Angiography demonstrating a pseudoaneurysm of the anterior tibial artery."
+
+## rad1-2612262034a81-037
+- Image rocov2-train-022124: Gavens E et al. (2011), CC BY, via PubMed Central (PMC3167181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3167181>. Published caption: "CT scan of the thoracic aorta demonstrating a mycotic aneurysm in the descending thoracic aorta."
+
+## rad1-2612262034a81-040
+- Image rocov2-test-000442: Hooda Z et al. (2022), CC BY, via PubMed Central (PMC9375653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375653>. Published caption: "Papillary fibroelastoma seen on trans-esophageal echocardiogram as a pedunculated mass on the aortic valve measuring 16 × 8 mm."
+
+## rad1-2612262034a81-046
+- Image rocov2-train-042948: Iacco A et al. (2012), CC BY, via PubMed Central (PMC3318220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318220>. Published caption: "Transesophageal echocardiography showing left atrial myxoma."
+
+## rad1-2612262034a81-059
+- Image rocov2-train-047219: Khalid M et al. (2018), CC BY, via PubMed Central (PMC5969790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969790>. Published caption: "Computed tomography scan of the pelvis showing pseudoaneurysm of the right common femoral artery (arrow)"
+
+## rad1-2612262034a81-064
+- Image rocov2-train-022918: Anderson O et al. (2008), CC BY, via PubMed Central (PMC2600648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2600648>. Published caption: "Hepatic angiogram. Black arrow, pseudoaneurysm."
+
+## rad1-2612262034a81-082
+- Image rocov2-valid-004753: Bigarella MP et al. (2022), CC BY, via PubMed Central (PMC9133281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9133281>. Published caption: "Doppler ultrasound of the right external iliac artery showing a 10.6 × 9.4 cm pseudoaneurysm with turbulent flow to the posterior iliopsoas region, compatible with rupture"
+
+## rad1-2612262034a81-084
+- Image rocov2-train-037930: Kamei H et al. (2018), CC BY, via PubMed Central (PMC6087570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6087570>. Published caption: "Transesophageal echocardiography. A transesophageal echocardiography of the mother's heart showed a movable thrombus on the aortic valve at 22 weeks of gestation. The size of the biggest thrombus was 26 × 8 mm (arrows)."
+
+## rad1-2612262034a81-087
+- Image rocov2-valid-001201: Moore CM et al. (2022), CC BY, via PubMed Central (PMC9392423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392423>. Published caption: "Venogram showing a thrombus in the proximal left innominate vein (red arrow)."

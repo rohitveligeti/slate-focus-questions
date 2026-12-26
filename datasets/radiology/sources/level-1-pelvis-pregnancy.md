@@ -235,3 +235,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122620291d5-013
 - Image rocov2-test-009617: Jabi R et al. (2021), CC BY, via PubMed Central (PMC8654626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654626>. Published caption: "sagittal cut:MRI show strangulation of a pregnant uterus through an orifice of 6 cm, resulting in a strangulated hernia of a pregnant uterus at the umbilical level, with the."
+
+## rad1-2612262034a81-019
+- Image rocov2-train-033440: Arroud M et al. (2009), CC BY, via PubMed Central (PMC2702966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702966>. Published caption: "The pelvic T1-weighted magnetic resonance imaging in the transversal slice showing a presacral mass with cystic content"
+
+## rad1-2612262034a81-081
+- Image rocov2-train-034023: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Tubal ectopic pregnancy by transvaginal ultrasound. The arrow indicates the ectopic gestation with a surrounding hyperechoic ring, called the ‘bagel’ or ‘tubal’ sign"
