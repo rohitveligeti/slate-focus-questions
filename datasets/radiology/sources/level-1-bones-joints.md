@@ -1486,3 +1486,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-069
 - Image rocov2-train-029044: Davis SJ et al. (2017), CC BY, via PubMed Central (PMC6169932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169932>. Published caption: "Pocket-sized ultrasound sagittal view of the Achilles rupture."
+
+## rad1-2612262124fa1-001
+- Image rocov2-train-033995: Oliva F et al. (2017), CC BY, via PubMed Central (PMC6056250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6056250>. Published caption: "CT scan left leg confirms leg fracture and synostosis"
+
+## rad1-2612262124fa1-002
+- Image rocov2-train-042509: Nozaka K et al. (2014), CC BY, via PubMed Central (PMC4059730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059730>. Published caption: "Preoperative radiographs. The femoral diaphyseal fracture (OTA 1, 32-C1.3)."
+
+## rad1-2612262124fa1-011
+- Image rocov2-train-046285: Dhar SA et al. (2008), CC BY, via PubMed Central (PMC2584650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584650>. Published caption: "Showing the subtrochanteric fracture in the porotic bone."
+
+## rad1-2612262124fa1-025
+- Image rocov2-train-034515: Bandi S et al. (2020), CC BY, via PubMed Central (PMC7593213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7593213>. Published caption: "Radiograph marked transverse displacement of the distal phalanx (blue arrow), with small soft tissue gas noted at the fracture site (yellow arrow)"
+
+## rad1-2612262124fa1-026
+- Image rocov2-train-057498: Karaarslan AA et al. (2016), CC BY, via PubMed Central (PMC4761662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4761662>. Published caption: "X-ray of a bilateral simultaneous traumatic obturator dislocation of both hip joints."
+
+## rad1-2612262124fa1-030
+- Image rocov2-train-029045: Davis SJ et al. (2017), CC BY, via PubMed Central (PMC6169932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169932>. Published caption: "Hospital ultrasound sagittal view of the Achilles rupture."
+
+## rad1-2612262124fa1-036
+- Image rocov2-train-034639: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Muscle calcifications in myositis ossificans. Lateral X-ray of the thigh showing calcifications with cortical and medullary spaces outlining the fibers of the muscle belly."
+
+## rad1-2612262124fa1-038
+- Image rocov2-train-048437: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4792637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792637>. Published caption: "Plain preoperative radiograph (anteroposterior view) of the left hip showing arthritis of hip."
+
+## rad1-2612262124fa1-073
+- Image rocov2-train-025293: Kanata S et al. (2018), CC BY, via PubMed Central (PMC5831315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831315>. Published caption: "Initial posttraumatic anteroposterior radiograph of the left femur. Congenital hip disease and spiral shaft fracture of the proximal third of the femur are revealed."

@@ -2932,3 +2932,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-097
 - Image rocov2-test-005947: Ahmed A et al. (2022), CC BY, via PubMed Central (PMC9107919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107919>. Published caption: "Chest X‐ray revealed a moderate right‐sided pleural effusion"
+
+## rad1-2612262124fa1-009
+- Image rocov2-train-046575: Salah O et al. (2020), CC BY, via PubMed Central (PMC7544614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544614>. Published caption: "Large pneumothorax on the left side"
+
+## rad1-2612262124fa1-020
+- Image rocov2-valid-003820: Klasnja S et al. (2022), CC BY, via PubMed Central (PMC9600333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600333>. Published caption: "Ground-glass opacities on chest CT in a patient with COVID-19-related pneumonia."
+
+## rad1-2612262124fa1-022
+- Image rocov2-test-009446: Yadav S (2022), CC BY, via PubMed Central (PMC9393323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9393323>. Published caption: "Chest radiograph posteroanterior (PA) view suggestive of consolidations at the upper lobe of the right lung with indistinct borders."
+
+## rad1-2612262124fa1-028
+- Image rocov2-train-018243: Chebraoui Y et al. (2020), CC BY, via PubMed Central (PMC7519790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519790>. Published caption: "chest CT scan: excavated lesions of the pulmonary apex very suggestive of tuberculosis"
+
+## rad1-2612262124fa1-042
+- Image rocov2-valid-001676: Ajmal M et al. (2022), CC BY, via PubMed Central (PMC8925978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8925978>. Published caption: "Chest x-ray showing diffuse bilateral pulmonary opacities suggesting the development of ARDSARDS: acute respiratory distress syndrome"
+
+## rad1-2612262124fa1-045
+- Image rocov2-train-007126: Egozcue-Dionisi M et al. (2012), CC BY, via PubMed Central (PMC3782346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3782346>. Published caption: "Antero-posterior chest x-ray on admission showing right-sided pleural effusion."
+
+## rad1-2612262124fa1-047
+- Image rocov2-valid-008890: Khan HRA et al. (2022), CC BY, via PubMed Central (PMC9200295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200295>. Published caption: "CT chest showing isolated infiltrates and consolidation in both lungs."
+
+## rad1-2612262124fa1-050
+- Image rocov2-train-004707: Das J et al. (2009), CC BY, via PubMed Central (PMC2900114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900114>. Published caption: "Chest radiograph showing homogenous opacity in left lung field with mediastinal shift towards the left side suggesting left-sided lung collapse."
+
+## rad1-2612262124fa1-058
+- Image rocov2-train-048817: Chen CH et al. (2016), CC BY, via PubMed Central (PMC5128003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5128003>. Published caption: "The chest CT shows left upper lung consolidation"
+
+## rad1-2612262124fa1-061
+- Image rocov2-test-002574: Shah S et al. (2022), CC BY, via PubMed Central (PMC9127377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9127377>. Published caption: "CT of the foreign body in the airway"
+
+## rad1-2612262124fa1-064
+- Image rocov2-train-032990: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Metastasis. Pulmonary nodules with small and large cavitary components (arrows) are shown, which were metastases from an adenocarcinoma in the pancreas (not shown)."
+
+## rad1-2612262124fa1-074
+- Image rocov2-train-002264: Harridine J et al. (2021), CC BY, via PubMed Central (PMC8437209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437209>. Published caption: "CT thorax demonstrating extensive surgical emphysema, bilateral subcutaneous chest drains, and a right-sided pneumothorax"
+
+## rad1-2612262124fa1-079
+- Image rocov2-valid-005100: Gujarathi R et al. (2022), CC BY, via PubMed Central (PMC9277946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277946>. Published caption: "CT scan of the chest with contrast (axial view) showing right-sided pleural effusion"
+
+## rad1-2612262124fa1-084
+- Image rocov2-train-055785: Odak M et al. (2021), CC BY, via PubMed Central (PMC8019537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019537>. Published caption: "Chest X-ray showing right lower lobe lobar consolidation (blue arrow)"
+
+## rad1-2612262124fa1-087
+- Image rocov2-train-050383: Hamers LA et al. (2013), CC BY, via PubMed Central (PMC3603614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603614>. Published caption: "Chest radiography showing unilateral pleural effusion."
+
+## rad1-2612262124fa1-089
+- Image rocov2-valid-002359: Sabir R et al. (2022), CC BY, via PubMed Central (PMC9356649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356649>. Published caption: "Chest X-ray anteroposterior view demonstrating left pleural effusion"
+
+## rad1-2612262124fa1-090
+- Image rocov2-train-013455: Akimoto M et al. (2011), CC BY, via PubMed Central (PMC3335636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335636>. Published caption: "Chest X-ray showing pleural effusion 53 days postburn."

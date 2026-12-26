@@ -268,3 +268,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-075
 - Image rocov2-train-001301: Villegas E et al. (2014), CC BY, via PubMed Central (PMC4041893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4041893>. Published caption: "Transvaginal scan. Tubal ectopic pregnancy and hemoperitoneum."
+
+## rad1-2612262124fa1-043
+- Image rocov2-test-002301: Hwang B et al. (2022), CC BY, via PubMed Central (PMC8784177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8784177>. Published caption: "US scan of left groin showing a 59 × 25 × 13 mm anechoic thin-walled cystic structure in the canal of Nuck."
+
+## rad1-2612262124fa1-063
+- Image rocov2-train-059240: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "A 24-year-old woman with a history of 3 years infertility. HSG shows a septate uterus with a left blind hemivagina(atretica) and left renal agenesis (Herlyn-Werner- Wunderlich syndrome)."

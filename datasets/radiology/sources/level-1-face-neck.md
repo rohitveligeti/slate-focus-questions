@@ -844,3 +844,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-078
 - Image rocov2-test-000918: Chalard F et al. (2022), CC BY, via PubMed Central (PMC8873326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873326>. Published caption: "Acute viral right parotitis. Enlarged, hypervascularized parotid on ultrasonography"
+
+## rad1-2612262124fa1-029
+- Image rocov2-train-019850: Adetayo OA et al. (2015), CC BY, via PubMed Central (PMC4347360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4347360>. Published caption: "Preoperative axial computed tomographic image exhibiting characteristic ground-glass opacification of fibrous dysplasia involving the left frontal, temporal, and sphenoid bones."
+
+## rad1-2612262124fa1-071
+- Image rocov2-test-009334: Erwin DZ et al. (2022), CC BY, via PubMed Central (PMC8923046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923046>. Published caption: "CT neck with contrast White arrow demonstrates the left fourth branchial cleft cyst tracking towards the left pyriform sinus."

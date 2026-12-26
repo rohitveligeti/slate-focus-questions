@@ -1285,3 +1285,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-086
 - Image rocov2-train-059192: Salloum S et al. (2019), CC BY, via PubMed Central (PMC6333077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333077>. Published caption: "Head CT with contrast arrows indicate the thrombosis within the right transverse sinus; minimal contrast is seen past the thrombosis indicating near‐complete obstruction of the vessel"
+
+## rad1-2612262124fa1-005
+- Image rocov2-train-023843: Preston AH et al. (2016), CC BY, via PubMed Central (PMC4856248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856248>. Published caption: "Dense Weight Imaging (DWI) sequence view showing infarction in left territory."
+
+## rad1-2612262124fa1-012
+- Image rocov2-valid-000639: Wong H et al. (2022), CC BY, via PubMed Central (PMC9288079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288079>. Published caption: "MRI brain axial T2 sequence demonstrates the typical findings of tuberous sclerosis (TS), including subcortical T2 high signal tubers and subependymal nodules lining the lateral ventricles"
+
+## rad1-2612262124fa1-014
+- Image rocov2-train-007768: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Hemangioblastoma. Contrast-enhanced axial T1-weighted MRI sequence showing a solid-cystic lesion, with intense enhancement of the solid portion, affecting the right cerebellar hemisphere."
+
+## rad1-2612262124fa1-015
+- Image rocov2-train-020369: Sonavane A et al. (2010), CC BY, via PubMed Central (PMC2840972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840972>. Published caption: "Hypodense extra axial lesion with peripheral rim enhancement measuring approximately 4.4 × 3.5 × 3.0 cm suggestive of abscess"
+
+## rad1-2612262124fa1-017
+- Image rocov2-train-044691: Traficante D et al. (2016), CC BY, via PubMed Central (PMC4961663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4961663>. Published caption: "MRI brain, saggital view. Note the hyperintensity extending from the frontal sinus to the abscess cavity"
+
+## rad1-2612262124fa1-027
+- Image rocov2-train-049265: Glebauskiene B et al. (2018), CC BY, via PubMed Central (PMC6000872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6000872>. Published caption: "Invasive pituitary adenoma."
+
+## rad1-2612262124fa1-031
+- Image rocov2-train-054526: Vazzana N et al. (2014), CC BY, via PubMed Central (PMC4241306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241306>. Published caption: "Axial nonenhanced cranial CT scan performed on admission, showing bilateral subdural hematoma with signs of recent bleeding."
+
+## rad1-2612262124fa1-039
+- Image rocov2-test-007566: Bukhari MK et al. (2021), CC BY, via PubMed Central (PMC8724019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8724019>. Published caption: "MRI of the brain with T2 weighted image shows small infarctions at the right thalamus."
+
+## rad1-2612262124fa1-040
+- Image rocov2-train-041804: Ferro JM et al. (2021), CC BY, via PubMed Central (PMC8357668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357668>. Published caption: "Thrombosis of the left lateral sinus (arrow) with a 67 year old male with essential thrombocythemia, presenting with headache and papilledema"
+
+## rad1-2612262124fa1-041
+- Image rocov2-test-002117: Seetahal-Maraj P et al. (2021), CC BY, via PubMed Central (PMC8606177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606177>. Published caption: "Sagittal T1-weighted MRI showing dilatation of the ventricular system, with stenosis at the floor of the fourth ventricle (arrow)"
+
+## rad1-2612262124fa1-046
+- Image rocov2-train-003629: Bhargava R (2019), CC BY, via PubMed Central (PMC6707494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707494>. Published caption: "Diffuse axonal injury: multiple hemorrhagic contusions in both cerebral hemispheres, corpus callosum and diffuse cerebral edema"
+
+## rad1-2612262124fa1-056
+- Image rocov2-test-004764: Eerdekens R et al. (2021), CC BY, via PubMed Central (PMC8556460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8556460>. Published caption: "T2-weighted magnetic resonance imaging showing infarcted area (asterisk)"
+
+## rad1-2612262124fa1-078
+- Image rocov2-train-031247: Hashmi A et al. (2019), CC BY, via PubMed Central (PMC6713241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6713241>. Published caption: "Sagittal non-contrast computed tomography (CT) of the thrombus demonstrating a cord sign"

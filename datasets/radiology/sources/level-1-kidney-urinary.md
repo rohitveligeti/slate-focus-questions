@@ -1099,3 +1099,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-087
 - Image rocov2-train-032116: Mellas S et al. (2012), CC BY, via PubMed Central (PMC3506901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506901>. Published caption: "CT of the abdomen showing giant hydronephrosis."
+
+## rad1-2612262124fa1-008
+- Image rocov2-train-036497: Naranji I et al. (2013), CC BY, via PubMed Central (PMC3637467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637467>. Published caption: "Persisting hydronephrosis on ultrasound with debris."
+
+## rad1-2612262124fa1-018
+- Image rocov2-train-008827: Shafi RMA et al. (2018), CC BY, via PubMed Central (PMC6282118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6282118>. Published caption: "Sagittal images from CT pelvis showing pencil extending from the bladder dome (which is tented superiorly) through the prostatic urethra then through a perforation in the bulbar urethra."
+
+## rad1-2612262124fa1-019
+- Image rocov2-valid-007987: Lu D et al. (2022), CC BY, via PubMed Central (PMC9204873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9204873>. Published caption: "Nonenhanced pelvic CT scan. Notes: The red arrow shows a large stone (approximately 9.0 cm × 9.0 cm) in the neobladder"
+
+## rad1-2612262124fa1-024
+- Image rocov2-test-003109: Rashid U et al. (2021), CC BY, via PubMed Central (PMC8675570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675570>. Published caption: "Coronal view: Left obstructing ureteropelvic junction calculi and bilateral hydronephrosis"
+
+## rad1-2612262124fa1-052
+- Image rocov2-train-006699: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Retroperitoneal blood in the perinephric space secondary to haemorrhage from a large angiomyolipoma, evident as a fatty cleft in the right kidney (arrows). Only a small amount of kidney can be seen on the medial side"
+
+## rad1-2612262124fa1-053
+- Image rocov2-train-043593: Hevia V et al. (2016), CC BY, via PubMed Central (PMC4761352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4761352>. Published caption: "CT scan showing a large right renal cancer with IVC thrombus above hepatic veins but below diaphragm (IIIc)"
+
+## rad1-2612262124fa1-076
+- Image rocov2-train-059188: Elmoheen A et al. (2020), CC BY, via PubMed Central (PMC7437116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437116>. Published caption: "CT KUB showing right moderate to severe hydronephrosis (red arrow) and perinephric fat strandings.CT KUB, computed tomography of the kidney and the urinary bladder"
+
+## rad1-2612262124fa1-083
+- Image rocov2-test-002788: Suleimanov V et al. (2022), CC BY, via PubMed Central (PMC9516664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9516664>. Published caption: "Plain abdominal X-ray showing dilated bowel loops. The blue arrow indicates a radiopaque shadow in the pelvis, suggestive of a bladder stone."
+
+## rad1-2612262124fa1-085
+- Image rocov2-train-022563: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Hydronephrosis with dilated anechoic pelvis and calyces, along with cortical atrophy. The width of a calyx is measured on the US image in the longitudinal scan plane, and illustrated by ‘+’ and a dashed line."

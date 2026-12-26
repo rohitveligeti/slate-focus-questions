@@ -367,3 +367,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-036
 - Image rocov2-train-040875: Redjil N et al. (2015), CC BY, via PubMed Central (PMC4546717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546717>. Published caption: "The wrist lateral radiograph showing epiphyseal separation fractures of the radius"
+
+## rad1-2612262124fa1-007
+- Image rocov2-train-009987: Donahue ML et al. (2017), CC BY, via PubMed Central (PMC5457987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457987>. Published caption: "CXR/KUB showing double‐bubble sign of duodenal atresia, elevated left hemidiaphragm. Transposed umbilical venous lines secondary to mesocardia."
+
+## rad1-2612262124fa1-065
+- Image rocov2-valid-006154: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Pneumatosis (arrow)."

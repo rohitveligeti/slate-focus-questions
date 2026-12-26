@@ -2335,3 +2335,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-096
 - Image rocov2-train-021298: Li C et al. (2018), CC BY, via PubMed Central (PMC6200469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6200469>. Published caption: "Computed tomography pulmonary angiography revealed multiple pulmonary embolisms, including a complete embolism of the left pulmonary artery (PA) and partial in the branches of the right PA."
+
+## rad1-2612262124fa1-003
+- Image rocov2-train-011674: Salgado R (2016), CC BY, via PubMed Central (PMC6100680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100680>. Published caption: "Type-B aortic dissection in a 65-year-old man. Note the dissection flap in the descending aorta (arrow), with no involvement of the ascending aorta."
+
+## rad1-2612262124fa1-004
+- Image rocov2-test-007312: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT angiogram showing a coronal view of a large 7.5 cm infrarenal abdominal aortic aneurysm with incidental right-sided large renal cyst."
+
+## rad1-2612262124fa1-016
+- Image rocov2-train-047665: Zahra U et al. (2021), CC BY, via PubMed Central (PMC7894216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894216>. Published caption: "Computed tomographic pulmonary angiography.RPA - right pulmonary artery - occlusive pulmonary thromboembolus involving right pulmonary artery and subsequent branches."
+
+## rad1-2612262124fa1-021
+- Image rocov2-train-046929: Khorgami MR et al. (2017), CC BY, via PubMed Central (PMC5849592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849592>. Published caption: "Long-axis view in echocardiography, showing severe concentric hypertrophic cardiomyopathy with significant subaortic obstruction."
+
+## rad1-2612262124fa1-033
+- Image rocov2-train-028350: Kuchynka P et al. (2015), CC BY, via PubMed Central (PMC4508386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508386>. Published caption: "Contrast-enhanced CT image depicting left atrial myxoma attached to the interatrial septum."
+
+## rad1-2612262124fa1-034
+- Image rocov2-valid-007835: Li Y et al. (2021), CC BY, via PubMed Central (PMC8634395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8634395>. Published caption: "Left ventricular angiography using a pigtail catheter shows ventricular aneurysm formation."
+
+## rad1-2612262124fa1-037
+- Image rocov2-train-043799: Almani MU et al. (2020), CC BY, via PubMed Central (PMC7834556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834556>. Published caption: "CT chest: moderate- to large-sized pericardial effusion. Black arrow showing pericardial effusion; RV: right ventricle; LV: left ventricle; A: aorta; CT: computed tomography."
+
+## rad1-2612262124fa1-044
+- Image rocov2-train-026389: Kesieme EB et al. (2014), CC BY, via PubMed Central (PMC4258210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4258210>. Published caption: "Shows extensive thrombus formation in the popliteal vein"
+
+## rad1-2612262124fa1-060
+- Image rocov2-train-027595: Ferraris LE et al. (2020), CC BY, via PubMed Central (PMC7717080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7717080>. Published caption: "CT scan coronal view: upper mesenteric artery thrombosis (arrow)"
+
+## rad1-2612262124fa1-067
+- Image rocov2-train-008396: Kuruvilla A et al. (2017), CC BY, via PubMed Central (PMC5588806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5588806>. Published caption: "Sagittal view of computer tomography angiography showing focal stenosis at proximal part of the celiac axis."
+
+## rad1-2612262124fa1-072
+- Image rocov2-train-033748: Mohamed MA et al. (2018), CC BY, via PubMed Central (PMC5849348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849348>. Published caption: "Transverse section demonstrating the aortic dissection near the liver (right)."
+
+## rad1-2612262124fa1-075
+- Image rocov2-train-022123: Gavens E et al. (2011), CC BY, via PubMed Central (PMC3167181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3167181>. Published caption: "CT scan of the abdominal aorta demonstrating a mycotic aneurysm below the renal arteries."
+
+## rad1-2612262124fa1-077
+- Image rocov2-train-032618: Rai M et al. (2020), CC BY, via PubMed Central (PMC7445423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445423>. Published caption: "CT chest shows moderate sized pericardial effusion (green arrows)."
+
+## rad1-2612262124fa1-082
+- Image rocov2-train-040983: Izzat MB et al. (2021), CC BY, via PubMed Central (PMC7981677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981677>. Published caption: "Chest CT angiography showing defects in the right (long arrows) and left (arrow heads) pulmonary arteries in keeping with bilateral chronic pulmonary thromboemboli"
+
+## rad1-2612262124fa1-086
+- Image rocov2-train-041915: Basnet S et al. (2017), CC BY, via PubMed Central (PMC5396431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5396431>. Published caption: "CT scan transverse view with hyperdense pericardial effusion."
+
+## rad1-2612262124fa1-088
+- Image rocov2-test-008620: Kaeley N et al. (2022), CC BY, via PubMed Central (PMC9399661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399661>. Published caption: "CT aortogram showing Stanford type A aortic dissection (arrow) (axial view)"

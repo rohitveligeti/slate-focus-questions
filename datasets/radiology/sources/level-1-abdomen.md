@@ -2947,3 +2947,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-084
 - Image rocov2-train-040295: Sabzi F et al. (2017), CC BY, via PubMed Central (PMC5749331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749331>. Published caption: "Herniation of abdominal organs into right hemithorax"
+
+## rad1-2612262124fa1-006
+- Image rocov2-test-002211: Sultan MA et al. (2021), CC BY, via PubMed Central (PMC8610430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610430>. Published caption: "Axial CT image.Selected computed tomography image of the chest in the axial plane demonstrating the contrast-filled stomach (arrow) herniated in the thoracic cavity."
+
+## rad1-2612262124fa1-013
+- Image rocov2-train-051385: Muroni M et al. (2010), CC BY, via PubMed Central (PMC2936927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936927>. Published caption: "Computed tomography image showing the right diaphragmatic hernia."
+
+## rad1-2612262124fa1-023
+- Image rocov2-train-057078: Frese T et al. (2009), CC BY, via PubMed Central (PMC2803961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803961>. Published caption: "2 Computed tomographic appearance of the echinococcal cyst in hepatic segment VIII."
+
+## rad1-2612262124fa1-032
+- Image rocov2-train-036258: Khan F et al. (2021), CC BY, via PubMed Central (PMC8221659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221659>. Published caption: "CT scan showing a large fecaloma (white arrowhead).CT: computed tomography"
+
+## rad1-2612262124fa1-035
+- Image rocov2-test-001788: Maliyakkal AM et al. (2022), CC BY, via PubMed Central (PMC8884540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884540>. Published caption: "CT scan of the abdomen with IV contrast (axial view)IV: IntravenousThe white arrow is showing  gas-containing liver abscess appearing as a hypodense cavity"
+
+## rad1-2612262124fa1-048
+- Image rocov2-valid-006528: Probert S et al. (2022), CC BY, via PubMed Central (PMC8920799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920799>. Published caption: "CT coronal view showing the right-sided inguinal hernia, containing the appendix."
+
+## rad1-2612262124fa1-049
+- Image rocov2-valid-007122: Kandhi S et al. (2022), CC BY, via PubMed Central (PMC9203249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203249>. Published caption: "Another computerized tomographic images of abdomen (coronal view) showing severe sigmoid dilation due to constipation on pelvic area with bladder collapse"
+
+## rad1-2612262124fa1-051
+- Image rocov2-train-038558: Wong LH et al. (2020), CC BY, via PubMed Central (PMC7774515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7774515>. Published caption: "Representative image from upper gastrointestinal series showing abrupt cutoff of oral contrast in the mid-transverse duodenum, suggestive of superior mesenteric artery syndrome."
+
+## rad1-2612262124fa1-054
+- Image rocov2-test-004569: Gray TT et al. (2022), CC BY, via PubMed Central (PMC8976451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8976451>. Published caption: "Abdominal CT scan demonstrating the splenic cyst"
+
+## rad1-2612262124fa1-055
+- Image rocov2-train-001802: Cherian J et al. (2016), CC BY, via PubMed Central (PMC4974568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4974568>. Published caption: "Contrast-enhanced computed tomography of the abdomen showing multiple liver abscesses with arrow pointing at largest abscess measuring 7.6 cm × 4.8 cm × 4.2 cm."
+
+## rad1-2612262124fa1-057
+- Image rocov2-train-021063: Jamorabo D et al. (2014), CC BY, via PubMed Central (PMC3978400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3978400>. Published caption: "Axial view of splenic rupture and hematoma."
+
+## rad1-2612262124fa1-062
+- Image rocov2-valid-008995: Mohammadian M et al. (2022), CC BY, via PubMed Central (PMC9467494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467494>. Published caption: "Initial computed tomography of the abdomen showing portal vein thrombosis"
+
+## rad1-2612262124fa1-068
+- Image rocov2-train-025776: Mirali H et al. (2021), CC BY, via PubMed Central (PMC8238496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238496>. Published caption: "Axial view of abdominal CT scan (arterial phase)The image showed multiple nodular lesions corresponding to hemangiomatosis of the spleen; we also noticed the modifications of the liver contours. CT: computed tomography"
+
+## rad1-2612262124fa1-069
+- Image rocov2-test-001651: Sadraei N et al. (2022), CC BY, via PubMed Central (PMC9085709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9085709>. Published caption: "Three-phasic CT scan in the portovenous phase of a 34-year-old female, which is a known case of PSC, referred for liver transplantation. The beaded appearance of biliary tree is noted.PSC: primary sclerosing cholangitis"
+
+## rad1-2612262124fa1-070
+- Image rocov2-train-059717: Peng IT et al. (2018), CC BY, via PubMed Central (PMC6016175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016175>. Published caption: "Pretransplantation CT scan showed a large area of infarction in the right lobe of the liver (arrows)."
+
+## rad1-2612262124fa1-080
+- Image rocov2-train-014815: Gundara JS et al. (2010), CC BY, via PubMed Central (PMC2989371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989371>. Published caption: "CT demonstrating left liver abscess."
+
+## rad1-2612262124fa1-081
+- Image rocov2-train-045463: Wang YQ et al. (2014), CC BY, via PubMed Central (PMC4012710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4012710>. Published caption: "Contrast enhanced CT confirmed portal vein thrombosis formation."

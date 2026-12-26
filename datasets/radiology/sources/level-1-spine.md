@@ -493,3 +493,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262120163-059
 - Image rocov2-train-011101: Ferrara LA (2012), CC BY, via PubMed Central (PMC3287027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287027>. Published caption: "Radiographic representation of cervical spondylosis."
+
+## rad1-2612262124fa1-010
+- Image rocov2-train-003817: Abilash K et al. (2017), CC BY, via PubMed Central (PMC5630057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630057>. Published caption: "CT cervical spine: sagittal view showing fracture-dislocation of C6 vertebra with facet joint subluxation at C6/C7."
+
+## rad1-2612262124fa1-059
+- Image rocov2-train-050725: Obeidat Y et al. (2020), CC BY, via PubMed Central (PMC7430549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430549>. Published caption: "CT of the abdomen and pelvis with contrast showing marked irregularity of the endplates at the L3-L4 level and mild irregularity of the endplates at the L4-L5 level suggestive of osteomyelitis/discitis."
+
+## rad1-2612262124fa1-066
+- Image rocov2-valid-003998: Huang D et al. (2022), CC BY, via PubMed Central (PMC9040688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040688>. Published caption: "Sagittal T2 enhanced cervical MRI showing posterior epidural heterogenous collection representing an epidural hematoma extending from the C2-3 level to the T3 level with moderate flattening of the cord"
