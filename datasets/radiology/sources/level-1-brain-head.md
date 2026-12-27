@@ -2929,3 +2929,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-092
 - Image rocov2-valid-002075: Matera E et al. (2022), CC BY, via PubMed Central (PMC9139940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139940>. Published caption: "MRI brain imaging showing hypoplasia of the brainstem."
+
+## rad1-26122700136a0-010
+- Image rocov2-train-028713: Kataria S et al. (2020), CC BY, via PubMed Central (PMC7671168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7671168>. Published caption: "Coronal FLAIR T-2 weighted image of the patient’s brain demonstrating multiple periventricular plaques with long axis perpendicular to the corpus callosum (blue arrows).FLAIR: Fluid attenuated inversion recovery."
+
+## rad1-26122700136a0-011
+- Image rocov2-train-054034: Idowu BM (2018), CC BY, via PubMed Central (PMC5799632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799632>. Published caption: "Lateral plain radiograph of the skull showing diffuse osteolytic lesions scattered all over the calvarium"
+
+## rad1-26122700136a0-021
+- Image rocov2-test-001819: Maryala S et al. (2021), CC BY, via PubMed Central (PMC8608668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608668>. Published caption: "MRI brain: post-contrast sagittal sequence showing pachymeningeal enhancement."
+
+## rad1-26122700136a0-022
+- Image rocov2-test-005120: Eid M et al. (2022), CC BY, via PubMed Central (PMC9486606) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486606>. Published caption: "T2-weighted MRI showing high-signal subcortical band in the cerebellar hemispheres."
+
+## rad1-26122700136a0-041
+- Image rocov2-train-033480: Kloss BT et al. (2011), CC BY, via PubMed Central (PMC3180359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180359>. Published caption: "CT without contrast demonstrates a soft tissue attenuation mass filling the sella with adjacent bone remodeling (arrow)."
+
+## rad1-26122700136a0-045
+- Image rocov2-valid-000890: Ghogare AS et al. (2021), CC BY, via PubMed Central (PMC8786577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786577>. Published caption: "CT Brain showing bilateral cerebral atrophy in the form of enlarged cerebral ventricles and widened sulci (indicated by the colored arrows)."
+
+## rad1-26122700136a0-048
+- Image rocov2-train-026399: Knight CT et al. (2021), CC BY, via PubMed Central (PMC8481101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481101>. Published caption: "T1 postcontrast axial image centered through the optic chiasm demonstrates large enhancing mass in the optic chiasm extending into the bilateral lateral geniculate nuclei within the thalamus."
+
+## rad1-26122700136a0-087
+- Image rocov2-train-015313: Kalia V et al. (2010), CC BY, via PubMed Central (PMC2963744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963744>. Published caption: "Axial T2W MRI of the brain shows symmetric areas of hyperintensity involving the splenium of the corpus callosum (arrow)"

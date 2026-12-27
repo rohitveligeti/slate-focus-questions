@@ -3310,3 +3310,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-095
 - Image rocov2-train-038239: Azzopardi EA et al. (2009), CC BY, via PubMed Central (PMC2649054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649054>. Published caption: "MRI appearance of thenar eminence ganglion."
+
+## rad1-26122700136a0-005
+- Image rocov2-train-015249: Moloney BM et al. (2017), CC BY, via PubMed Central (PMC6159169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159169>. Published caption: "X-ray imaging revealed a large bony growth originating from the distal femur in the popliteal fossa."
+
+## rad1-26122700136a0-006
+- Image rocov2-train-056770: Alexander L et al. (2021), CC BY, via PubMed Central (PMC7872868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872868>. Published caption: "X-ray image of the left foot. Red arrows in the image show the soft enlargement of the affected digit, but the underlying bone is normal with no obvious hypertrophic changes."
+
+## rad1-26122700136a0-014
+- Image rocov2-train-000616: Kumar T et al. (2020), CC BY, via PubMed Central (PMC7703450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7703450>. Published caption: "MRI of the right hand, T1 weighted image showing a well-defined multilobulated mass."
+
+## rad1-26122700136a0-028
+- Image rocov2-train-040165: Huri G (2011), CC BY, via PubMed Central (PMC3504291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504291>. Published caption: "Radiological view of thumb: soft-tissue swelling and lysis of the distal phalanx of thumb."
+
+## rad1-26122700136a0-029
+- Image rocov2-train-009348: Kherfani A et al. (2014), CC BY, via PubMed Central (PMC4258217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4258217>. Published caption: "The caracteristic candle wax condensation of the proximal femur below the calcar in the CT scan"
+
+## rad1-26122700136a0-031
+- Image rocov2-train-038700: Rustagi A et al. (2021), CC BY, via PubMed Central (PMC8323439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8323439>. Published caption: "MRI showing the mass involving the calcaneum and subcutaneous tissue. MRI: Magnetic Resonance Imaging"
+
+## rad1-26122700136a0-033
+- Image rocov2-train-016405: McCarthy C et al. (2016), CC BY, via PubMed Central (PMC5200959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5200959>. Published caption: "PET-CT confirms the presence of an FDG avid soft tissue mass in the left trapezius muscle"
+
+## rad1-26122700136a0-036
+- Image rocov2-train-032760: Vaishya R et al. (2015), CC BY, via PubMed Central (PMC4524749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4524749>. Published caption: "Anteroposterior radiograph of the left shoulder (Case #1) showing a large lytic lesion involving the whole humeral head and proximal humerus with indistinct cortices and uniform radiolucency."
+
+## rad1-26122700136a0-060
+- Image rocov2-valid-004521: Aladaileh M et al. (2022), CC BY, via PubMed Central (PMC9403025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403025>. Published caption: "Contrast-enhanced MRI with huge clavicular mass."
+
+## rad1-26122700136a0-083
+- Image rocov2-train-032289: Cherix S et al. (2014), CC BY, via PubMed Central (PMC4088300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4088300>. Published caption: "Coronal-reformatted CT image demonstrating multiple bilateral NOFs of both the distal femurs and proximal tibias."

@@ -2545,3 +2545,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-081
 - Image rocov2-train-056058: Luan CW et al. (2021), CC BY, via PubMed Central (PMC7922535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7922535>. Published caption: "An axial view of a computed tomography scan reveals a mass, indicated by a white arrow, in the entire nasopharynx with ill-defined margins and heterogenous enhancement but that did not extend to the lateral pharyngeal space."
+
+## rad1-26122700136a0-008
+- Image rocov2-test-008710: Warda F et al. (2022), CC BY, via PubMed Central (PMC8794687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794687>. Published caption: "Enhanced coronal computed tomography image demonstrating a large thyroid mass (red asterisk) with invasion of the superior mediastinum. The airway (white asterisk) is displaced outside the field of view of this image."
+
+## rad1-26122700136a0-042
+- Image rocov2-train-049069: Tsironi K et al. (2019), CC BY, via PubMed Central (PMC6784474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6784474>. Published caption: "Pretreatment panoramic radiograph showing an impacted mandibular left molar associated with a rather large, well circumscribed, unilocular radiolucent lesion. The root is almost fully developed."
+
+## rad1-26122700136a0-049
+- Image rocov2-train-038675: Keles E et al. (2012), CC BY, via PubMed Central (PMC3474214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474214>. Published caption: "Neck MRI with contrast (axial view); hyperintense, heterogeneous nodular lesion with sharp contours, located in right level II and anterior of carotid sheath, pushes the vascular forms to the posterior, without an invasion to the nearby strap muscles."
+
+## rad1-26122700136a0-057
+- Image rocov2-train-045753: Kobayashi J et al. (2012), CC BY, via PubMed Central (PMC3414787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3414787>. Published caption: "CT scan at relapse. Osteolysis observed at left side lower canine, the first premolar, the second premolar equivalent to department gingiva."
+
+## rad1-26122700136a0-059
+- Image rocov2-train-001054: Kashyap RR et al. (2011), CC BY, via PubMed Central (PMC3335520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335520>. Published caption: "Ill-defined hazy radiolucency with multiple calcified specks and resorption of roots of 17, 18."
+
+## rad1-26122700136a0-074
+- Image rocov2-train-052369: Vanden Bossche S et al. (2017), CC BY, via PubMed Central (PMC6032638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032638>. Published caption: "Axial CT image shows a bilateral soft tissue mass (arrows) at the level of the medial canthus, which is formed by the dilated lacrimal sac."
+
+## rad1-26122700136a0-079
+- Image rocov2-train-023357: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 66-year-old female patient, with underinserted electrode. CBCT paraaxial maximum intensity projection image shows extracochlear location of electrode contacts 9 to 12"
+
+## rad1-26122700136a0-082
+- Image rocov2-train-011063: Bhuta BA et al. (2013), CC BY, via PubMed Central (PMC3856155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3856155>. Published caption: "Coronal CT scan revealing hyperplasia of the right mandibular condyle, medial pterygoid (black asterisk), lateral pterygoid (arrowhead), masseter (white asterisk), and temporalis muscle (white arrow)."
+
+## rad1-26122700136a0-084
+- Image rocov2-train-053261: Sharma G et al. (2011), CC BY, via PubMed Central (PMC3335525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335525>. Published caption: "Panoramic radiograph showing 43 transmigrating towards left side."
+
+## rad1-26122700136a0-088
+- Image rocov2-train-049016: Peddada K et al. (2018), CC BY, via PubMed Central (PMC6304639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304639>. Published caption: "Axial T2 weighted image through the left orbit demonstrating irregular thickening of the posterior and medial wall of the left globe."

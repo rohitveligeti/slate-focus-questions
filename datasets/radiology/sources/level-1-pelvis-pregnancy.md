@@ -856,3 +856,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-088
 - Image rocov2-train-002870: Malak M et al. (2015), CC BY, via PubMed Central (PMC4452342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4452342>. Published caption: "Ultrasonography at 30 weeks showing a complex adnexal mass."
+
+## rad1-26122700136a0-004
+- Image rocov2-train-042410: Ilyas M et al. (2019), CC BY, via PubMed Central (PMC6637778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6637778>. Published caption: "Post-contrast magnetic resonance image showing the enhancing fistulous tract (arrow) from the right end of the abdominal incision traversing through the abdominal cavity to the uterine wall"
+
+## rad1-26122700136a0-025
+- Image rocov2-train-001708: Boghossian V et al. (2007), CC BY, via PubMed Central (PMC2117014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2117014>. Published caption: "MRI of pelvis showing right lower quadrant mass compressing external iliac vessels."
+
+## rad1-26122700136a0-034
+- Image rocov2-train-015640: Doukhopelnikoff A et al. (2017), CC BY, via PubMed Central (PMC5707779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707779>. Published caption: "— Abdominal CT scan: frontal section. Voluminous uterus (white arrow), liver metastasis (between lobe 5 and 8, yellow arrow) and mesenteric metastasis (red arrows)."
+
+## rad1-26122700136a0-053
+- Image rocov2-train-003798: Guo YL et al. (2014), CC BY, via PubMed Central (PMC4081416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081416>. Published caption: "Computed tomography scan of the pelvic mass (size, 9.4×7.3 cm)."
+
+## rad1-26122700136a0-055
+- Image rocov2-test-009283: Hsu I et al. (2022), CC BY, via PubMed Central (PMC8857828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857828>. Published caption: "An ultrasonographic picture showing a sagittal view of the uterus and cervix. The left arrow indicates fluid accumulation in the uterine cavity, and the right arrow indicates a lesion measuring 9.8 × 7.0 mm at the lower uterine segment - a Caesarean section sc"
+
+## rad1-26122700136a0-062
+- Image rocov2-train-008971: Rampersad FS et al. (2021), CC BY, via PubMed Central (PMC8189540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189540>. Published caption: "Sagittal CT reformat image with rectal contrast, showing the fat and soft tissue density uterine mass (white arrow) located anterior to the rectum and indenting the posterior wall of the urinary bladder."
+
+## rad1-26122700136a0-064
+- Image rocov2-train-021616: Ashrafganjoei T et al. (2014), CC BY, via PubMed Central (PMC4330658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4330658>. Published caption: "AbdominoPelvic MRI showing a large mass containing fetus in right adnexa in close contact with uterus."
+
+## rad1-26122700136a0-090
+- Image rocov2-valid-001464: Ghorpade R et al. (2022), CC BY, via PubMed Central (PMC9403212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403212>. Published caption: "CT scan of the abdomen and pelvis showing complex air bubbles in the uterine cavity (white arrow) suggesting a fistulous tract between the uterine cavity and the small intestine."

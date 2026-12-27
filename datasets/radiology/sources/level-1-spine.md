@@ -1186,3 +1186,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-038
 - Image rocov2-valid-003160: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Axial C4-C5 level myelo-CT showing contrast outside the subarachnoid space (red arrow), as evidence of a right-sided C4-C5 CSF fistula."
+
+## rad1-26122700136a0-086
+- Image rocov2-train-034578: Demetrious J (2007), CC BY, via PubMed Central (PMC2253541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253541>. Published caption: "Axial T2 Weighted Image reveals hyperintense signal corresponding to Alar Ligament sprain disruption (White Arrow)."
+
+## rad1-26122700136a0-094
+- Image rocov2-train-014754: Singh PK et al. (2008), CC BY, via PubMed Central (PMC2572605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572605>. Published caption: "T2 weighted sagittal section showing massive prevertebral collection pushing the aorta anteriorly resulting in severe narrowing of aorta at mid thoracic level (arrowheads)."

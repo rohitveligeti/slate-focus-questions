@@ -6949,3 +6949,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-094
 - Image rocov2-train-050443: Ahmed Shaheen A et al. (2021), CC BY, via PubMed Central (PMC8492294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8492294>. Published caption: "Coronal CT image with IV contrast demonstrating inflammatory changes of the terminal ileum which has a thickened wall."
+
+## rad1-26122700136a0-002
+- Image rocov2-train-005726: Syed SB et al. (2021), CC BY, via PubMed Central (PMC8141276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8141276>. Published caption: "Diffuse hypoattenuation of the pancreatic parenchyma with peripancreatic fat stranding. Non-enhancing homogeneous fluid adjacent to the tail of the pancreas and within the left pararenal space (red arrows)."
+
+## rad1-26122700136a0-003
+- Image rocov2-train-041469: Sioda NA et al. (2020), CC BY, via PubMed Central (PMC7493805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7493805>. Published caption: "CT Angiogram arrow showing deviation of superior mesenteric artery to the left secondary to mass effect from large intra-abdominal mass. The 2nd branch of the SMA favored to represent the right colic branch courses anteriorly into and throughout the mass."
+
+## rad1-26122700136a0-016
+- Image rocov2-train-026810: Marletta S et al. (2021), CC BY, via PubMed Central (PMC8131285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8131285>. Published caption: "Ultrasound: multiple focal liver lesions appearing markedly inhomogeneous. Same lesions show fluid component"
+
+## rad1-26122700136a0-024
+- Image rocov2-train-053079: Ahmad SS et al. (2010), CC BY, via PubMed Central (PMC2874571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2874571>. Published caption: "Abdominal CT scan showing area of low attenuation in right lobe of liver."
+
+## rad1-26122700136a0-026
+- Image rocov2-train-040641: Puryer J et al. (2016), CC BY, via PubMed Central (PMC5806942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5806942>. Published caption: "Radiographic tracking view, confirming the archwire fragment location in the colon, during its safe passage through the GIT."
+
+## rad1-26122700136a0-046
+- Image rocov2-train-047206: Liu K et al. (2014), CC BY, via PubMed Central (PMC3994556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3994556>. Published caption: "Computed tomography of the abdomen (with contrast agent). A well-defined oval lesion is seen immediately adjacent to the gastric corpus and left adrenal gland area. A linear septum can also be seen."
+
+## rad1-26122700136a0-061
+- Image rocov2-train-031949: Horiguchi T et al. (2021), CC BY, via PubMed Central (PMC8353463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8353463>. Published caption: "Abdominal CT image on the first visit to our hospital showing a large right hepatic mass of irregular density with indistinct borders. Abundant ascites was also detected."
+
+## rad1-26122700136a0-067
+- Image rocov2-train-041981: Ali Z et al. (2020), CC BY, via PubMed Central (PMC7781574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781574>. Published caption: "CT scan coronal view: arrows indicate extensive infiltration of the stomach wall with the malignant process"
+
+## rad1-26122700136a0-070
+- Image rocov2-train-048243: Leaning M (2021), CC BY, via PubMed Central (PMC7994005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7994005>. Published caption: "MRI scan of the patient, showing a distended gallbladder with low T1 and T2 content demonstrating no internal enhancement."
+
+## rad1-26122700136a0-078
+- Image rocov2-train-038935: Gabriel A et al. (2019), CC BY, via PubMed Central (PMC6726340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6726340>. Published caption: "CT of the abdomen and pelvis demonstrating extensive retroperitoneal lymphadenopathy. Outlined in green is the largest node in the retrocaval area measuring 3.4 cm"
+
+## rad1-26122700136a0-080
+- Image rocov2-train-032485: Seeliger B et al. (2013), CC BY, via PubMed Central (PMC4586817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4586817>. Published caption: "Case 1. Ultrasonography revealing a polypoid intraluminal echogenic nonshadowing gallbladder structure."
+
+## rad1-26122700136a0-089
+- Image rocov2-test-009704: Almas T et al. (2022), CC BY, via PubMed Central (PMC9110976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110976>. Published caption: "CT scan of the patient's abdomen showing a transition point in the terminal ileum (red arrow), with mesenteric band cut-off. (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-26122700136a0-092
+- Image rocov2-test-000980: Zafar M et al. (2022), CC BY, via PubMed Central (PMC9366242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366242>. Published caption: "Fluoroscopic view of the abdomen-pelvis. The jejunal extension shows curled up segment within the stomach (yellow arrow)."
+
+## rad1-26122700136a0-093
+- Image rocov2-train-059934: Vlachos K et al. (2011), CC BY, via PubMed Central (PMC3128041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3128041>. Published caption: "Axial contrast enhanced CT demonstrates a well marginated fat attenuation of the mesentery surrounding the mesenteric vessels. A halo of fat is preserved around the mesenteric vessels and nodules. The lesion is closely related to the adjacent opacified small b"
+
+## rad1-26122700136a0-095
+- Image rocov2-train-024168: Tessier DJ et al. (2005), CC BY, via PubMed Central (PMC3004112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3004112>. Published caption: "Computerized tomography (CT) scan demonstrating massive gallbladder extending to the pelvic brim"
+
+## rad1-26122700136a0-096
+- Image rocov2-train-032048: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4381724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381724>. Published caption: "Pancreatogram demonstrating pancreatic colonic fistula."
+
+## rad1-26122700136a0-097
+- Image rocov2-train-017298: Ali HM (2017), CC BY, via PubMed Central (PMC6159183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159183>. Published caption: "Sagittal multiplanar reformation CT image acquired during the arterial phase demonstrates the medial (internal) lobe of the spleen (red arrows), extending medially displacing the upper pole of the left kidney (white arrow) downwards and gently indenting poster"
+
+## rad1-26122700136a0-100
+- Image rocov2-train-006381: Urita Y et al. (2009), CC BY, via PubMed Central (PMC2716679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2716679>. Published caption: "Abdominal plain radiograph of case 2 on admission showed multiple dilated gas-filled small-bowel loops, with no dilatation of the colon one day after undergoing surgical treatment."

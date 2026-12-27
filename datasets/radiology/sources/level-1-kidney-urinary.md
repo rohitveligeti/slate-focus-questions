@@ -2266,3 +2266,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-046
 - Image rocov2-train-026775: Heißler O et al. (2018), CC BY, via PubMed Central (PMC6151332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151332>. Published caption: "Filling defect in the left lower pole calix in retrograde pyelography."
+
+## rad1-26122700136a0-020
+- Image rocov2-train-042935: Bami S et al. (2015), CC BY, via PubMed Central (PMC4313679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4313679>. Published caption: "Contrast enhanced abdominopelvic CT scan. Coronal reformation demonstrating left renal hypoplasia with compensatory right renal hypertrophy. The right adrenal gland is heavily calcified."
+
+## rad1-26122700136a0-051
+- Image rocov2-train-027074: van der Vlies CH et al. (2011), CC BY, via PubMed Central (PMC3170179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170179>. Published caption: "Computed tomography with intravenous contrast: transection of the renal artery without contrast in the left kidney."
+
+## rad1-26122700136a0-056
+- Image rocov2-test-002371: Zeb E et al. (2021), CC BY, via PubMed Central (PMC8598115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598115>. Published caption: "Large right retroperitoneal loculated fluid collection superior to the right pelvic kidney with no internal gaseous contents."
+
+## rad1-26122700136a0-058
+- Image rocov2-train-029042: Muttarak M et al. (2007), CC BY, via PubMed Central (PMC3097681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097681>. Published caption: "Oblique coronal US scan of the kidney of another patient with uncomplicated AML shows a hyperechoic mass (cursors) in the upper pole."
+
+## rad1-26122700136a0-072
+- Image rocov2-train-057838: Stamatiou K et al. (2014), CC BY, via PubMed Central (PMC4317724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317724>. Published caption: "Transabdominal Ultrasound: Abnormal Thickening of Luminal Bladder, With Presence of Nodules."
+
+## rad1-26122700136a0-075
+- Image rocov2-valid-005199: Muheilan M et al. (2022), CC BY, via PubMed Central (PMC9592149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592149>. Published caption: "Computed tomography on presentation showing a bladder mass (arrow)."
+
+## rad1-26122700136a0-081
+- Image rocov2-train-052114: Shah S et al. (2017), CC BY, via PubMed Central (PMC6159234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159234>. Published caption: "Sagittal T2 weighted MRI image showing dilated left ureter."
+
+## rad1-26122700136a0-085
+- Image rocov2-train-033965: Yokokawa D et al. (2021), CC BY, via PubMed Central (PMC7921339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921339>. Published caption: "A computed tomography scan showing gases within the bladder and bladder wall"
+
+## rad1-26122700136a0-098
+- Image rocov2-train-006676: Inagaki Y et al. (2021), CC BY, via PubMed Central (PMC8040231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040231>. Published caption: "X-ray examination results 20 h after admission revealed residual radiopaque dye used for computed tomography (CT) in the dilated bladder"

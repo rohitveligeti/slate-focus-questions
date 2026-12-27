@@ -4411,3 +4411,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-097
 - Image rocov2-test-001792: Yamamoto Y et al. (2022), CC BY, via PubMed Central (PMC8993950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993950>. Published caption: "Chest X-ray showed a high cardiothoracic ratio of 63%"
+
+## rad1-26122700136a0-001
+- Image rocov2-test-003828: Tsou MT et al. (2022), CC BY, via PubMed Central (PMC8928543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8928543>. Published caption: "Multidetector computed tomography (MDCT) demonstrated the quantification of CACS. Semi-automatic quantification of CACS burden using Agatston scoring. *Orange color regions indicate visceral fat tissue. White arrows indicate coronary calcification lesions."
+
+## rad1-26122700136a0-009
+- Image rocov2-train-057623: Ramirez-Marrero MA et al. (2012), CC BY, via PubMed Central (PMC3420561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420561>. Published caption: "Coronal plane showing the anomalous venous drainage (white arrow)."
+
+## rad1-26122700136a0-018
+- Image rocov2-train-035393: Selwanos PPS et al. (2020), CC BY, via PubMed Central (PMC7658281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7658281>. Published caption: "Transthoracic two-dimensional echocardiography, apical 4 chamber view showing a huge right atrial mass (about 8 × 7 cm), filling the whole cavity of the right atrium"
+
+## rad1-26122700136a0-032
+- Image rocov2-train-008095: Taha ME et al. (2019), CC BY, via PubMed Central (PMC6481114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6481114>. Published caption: "Computed tomography (CT) of the chest showing the enlarged ascending aorta measuring 4.6 × 4.3 cm. AAo, ascending aorta; PA, pulmonary artery."
+
+## rad1-26122700136a0-037
+- Image rocov2-train-035444: Markota D et al. (2014), CC BY, via PubMed Central (PMC4008345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008345>. Published caption: "Selective coronary angiography shows multiple fistulae from the middle and distal right coronary artery to the left ventricle (arrows)."
+
+## rad1-26122700136a0-047
+- Image rocov2-train-047281: Migneault D et al. (2015), CC BY, via PubMed Central (PMC4350959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350959>. Published caption: "Cardiac ultrasound, subxiphoid view showing a dilated right ventricle (RV)."
+
+## rad1-26122700136a0-065
+- Image rocov2-train-045254: Hall C et al. (2009), CC BY, via PubMed Central (PMC2803843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803843>. Published caption: "An angiogram showing an injury distal to the left common femoral artery close to its bifurcation, and adjacent to the profunda femoral artery."
+
+## rad1-26122700136a0-068
+- Image rocov2-train-022850: De Portu G et al. (2013), CC BY, via PubMed Central (PMC4010041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010041>. Published caption: "Ultrasound parasternal short axis view showing the aortic valve with the circular well circumscribed hyperechoic area, consistent with a vegetation or valvular mass."
+
+## rad1-26122700136a0-099
+- Image rocov2-train-016711: Vachiat A et al. (2016), CC BY, via PubMed Central (PMC5370358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5370358>. Published caption: "Parasternal long-axis view showing apical and midcavity ballooning (green arrow) and basal hypercontractility (yellow arrows)."
