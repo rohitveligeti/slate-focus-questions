@@ -1246,3 +1246,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-058
 - Image rocov2-train-031293: Ghali A et al. (2021), CC BY, via PubMed Central (PMC8219463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219463>. Published caption: "X-ray showing severe deformity of bilateral feet with severe hindfoot varus bilaterally. There are 6 phalanges in the right foot, 2 of them articulating with the first toe metatarsal. There are 6 metatarsals and 6 phalanges in the left foot."
+
+## rad1-26122701487e4-043
+- Image rocov2-train-043379: Van Camp L et al. (2016), CC BY, via PubMed Central (PMC6100666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100666>. Published caption: "Transcranial ultrasound, day 16, coronal plane. Discrete enlargement of the third ventricle and lateral ventricles. Persistent cavum septum pellucidum, normal variant (arrow)."
+
+## rad1-26122701487e4-067
+- Image rocov2-train-029043: Verma V et al. (2020), CC BY, via PubMed Central (PMC7711642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7711642>. Published caption: "X-ray skull lateral view showing open fontanelles, obtuse mandibular angle and non-pneumatised sinuses. Also noted is acro-osteolysis of the clavicle"

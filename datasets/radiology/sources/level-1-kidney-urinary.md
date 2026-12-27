@@ -3463,3 +3463,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-096
 - Image rocov2-train-000260: Inoue Y et al. (2021), CC BY, via PubMed Central (PMC8413217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8413217>. Published caption: "Preoperative RP. The right ureter shifted medial (red arrows) compared with the normal position"
+
+## rad1-26122701487e4-074
+- Image rocov2-train-056969: Thummar HG et al. (2017), CC BY, via PubMed Central (PMC5516680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516680>. Published caption: "Coronal CT urography image showing filling defect in the left upper ureter; the right ureter appears unremarkable."
+
+## rad1-26122701487e4-078
+- Image rocov2-train-043566: Rubero J et al. (2021), CC BY, via PubMed Central (PMC7872484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872484>. Published caption: "CT scan showing large right testicular mass (red circle)CT, Computed tomography."
+
+## rad1-26122701487e4-087
+- Image rocov2-train-007387: Stizzo M et al. (2017), CC BY, via PubMed Central (PMC5535698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5535698>. Published caption: "Scrotal MRI (sagittal): urethroscrotal fistula (black arrow) with catheter rolled in the scrotal sac, balloon (white arrow)."
+
+## rad1-26122701487e4-095
+- Image rocov2-train-036855: Amasyali AS et al. (2017), CC BY, via PubMed Central (PMC5727557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5727557>. Published caption: "UPJO in solitary kidney with intrarenal pelvis in urography images by CT scan."
+
+## rad1-26122701487e4-096
+- Image rocov2-train-055012: Hamid R et al. (2015), CC BY, via PubMed Central (PMC4398927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4398927>. Published caption: "Retrograde pyelography demonstrating a midureteric stricture and proximal dilated ureter."
+
+## rad1-26122701487e4-097
+- Image rocov2-train-013986: He M et al. (2021), CC BY, via PubMed Central (PMC8217005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8217005>. Published caption: "IVP of a 11-year-old boy with bilateral ureteral polyps showing filling defects (red arrows) in bilateral proximal ureter"

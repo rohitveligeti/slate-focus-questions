@@ -1954,3 +1954,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-045
 - Image rocov2-train-009172: Bordon G et al. (2014), CC BY, via PubMed Central (PMC4065683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065683>. Published caption: "Sagital CT scan shows the bullet lodged at the S2 level."
+
+## rad1-26122701487e4-007
+- Image rocov2-train-027485: Gavriliu ST et al. (2015), CC BY, via PubMed Central (PMC4656946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656946>. Published caption: "The posterior-anterior view shows a minimal scoliotic deviation of 16 degrees Cobb. On the left side, latero-somatic, a L3-L5 non-segmented bar is suggested"
+
+## rad1-26122701487e4-019
+- Image rocov2-train-043126: Morimoto T et al. (2015), CC BY, via PubMed Central (PMC4337180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4337180>. Published caption: "Sagittal T2-weighted magnetic resonance imaging showed a tethering cord with a fatty filum terminale (white arrow)."
+
+## rad1-26122701487e4-030
+- Image rocov2-valid-004247: AlRefaei B et al. (2022), CC BY, via PubMed Central (PMC9219126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9219126>. Published caption: "T1-weighted postcontrast MRI in sagittal view showing metastases called drop metastasis (blue arrows) to the medullary cone region"
+
+## rad1-26122701487e4-065
+- Image rocov2-train-015659: Barbetakis N et al. (2010), CC BY, via PubMed Central (PMC2848034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848034>. Published caption: "Magnetic resonance imaging was consistent with a disruption of the anterior longitudinal ligament and anterior protrusion of the intervertebral disc (black arrow)."
+
+## rad1-26122701487e4-077
+- Image rocov2-train-031950: Green BN et al. (2006), CC BY, via PubMed Central (PMC1526441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1526441>. Published caption: "T2 weighted sagittal MRI demonstrating a loss of normal height and signal involving the L4–L5 disc and a broad-based paracentral disc bulge that contacted the thecal sac (arrow). L5-S1 disc degeneration was also present."

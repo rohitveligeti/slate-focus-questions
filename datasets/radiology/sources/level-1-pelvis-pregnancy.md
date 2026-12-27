@@ -1759,3 +1759,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-100
 - Image rocov2-test-004389: Bentaleb D et al. (2022), CC BY, via PubMed Central (PMC8958459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958459>. Published caption: "Median sagittal view of the suprapubic pelvic ultrasonography done on our patient, showing a cervical mass of heterogenous echopattern (white arrow), with visualization of the feeding artery in Doppler mode (arrowhead)."
+
+## rad1-26122701487e4-050
+- Image rocov2-train-040982: Davie S et al. (2016), CC BY, via PubMed Central (PMC5124684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5124684>. Published caption: "MRI demonstrating placental invasion into the myometrium (arrow)."
+
+## rad1-26122701487e4-090
+- Image rocov2-train-012596: Iserte PP et al. (2015), CC BY, via PubMed Central (PMC4583239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4583239>. Published caption: "Transvaginal ultrasound described an enlarged uterus with endometrial thickening, confined to endometrial cavity. Important vascularisation detail, by applying colour Doppler."
+
+## rad1-26122701487e4-099
+- Image rocov2-train-050016: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "Axial portal venous phase contrast-enhanced CT image of the upper vagina demonstrating a mixed attenuation mass with patchy avid contrast enhancement."

@@ -4759,3 +4759,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-097
 - Image rocov2-train-042899: Piri Çınar B et al. (2018), CC BY, via PubMed Central (PMC5820443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820443>. Published caption: "Hyperintensity in splenium of corpus callosum."
+
+## rad1-26122701487e4-004
+- Image rocov2-train-007161: Kalita J et al. (2008), CC BY, via PubMed Central (PMC2771959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771959>. Published caption: "Cranial MRI, T2 sequence shows hyperintense subcortical lesion in left parietooccipital region in a patient with chronic lymphocytic leukemia, following fluderabine therapy"
+
+## rad1-26122701487e4-010
+- Image rocov2-test-007819: Park G et al. (2022), CC BY, via PubMed Central (PMC9205274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205274>. Published caption: "T1-weighted MRI of the brain showing hyperintensity in the right putamen and caudate nucleus (arrow)."
+
+## rad1-26122701487e4-012
+- Image rocov2-train-010285: Alghamdi K et al. (2021), CC BY, via PubMed Central (PMC8487248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487248>. Published caption: "T1-weighted brain MRI post-contrast axial view shows a large sellar/supraseller mass engulfing the anterior aspect of the circle of the Willis and extending to the third ventricle."
+
+## rad1-26122701487e4-014
+- Image rocov2-test-000573: Park G et al. (2022), CC BY, via PubMed Central (PMC9428942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428942>. Published caption: "Axial MRI of the head and neck demonstrating a filling defect in the left jugular bulb (red arrow)"
+
+## rad1-26122701487e4-025
+- Image rocov2-train-027692: Chencheri N et al. (2021), CC BY, via PubMed Central (PMC8439402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439402>. Published caption: "MRI brain axial T2-weighted image showing hyperintensities in the dentate nuclei (arrow)."
+
+## rad1-26122701487e4-036
+- Image rocov2-train-007942: Zis P et al. (2013), CC BY, via PubMed Central (PMC3655452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3655452>. Published caption: "Magnetic resonance venography revealing narrowing of the right transverse sinus without the development of excessive collateral circulation."
+
+## rad1-26122701487e4-041
+- Image rocov2-train-051198: Marín-Fernández AB et al. (2016), CC BY, via PubMed Central (PMC4808322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808322>. Published caption: "AP head arteriography. CCF before treatment with endovascular approach."
+
+## rad1-26122701487e4-058
+- Image rocov2-train-012751: de Bree R et al. (2006), CC BY, via PubMed Central (PMC1557797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1557797>. Published caption: "MRI (axial view) showed the subcutaneous temporal metastasis with intact underlying bone."
+
+## rad1-26122701487e4-061
+- Image rocov2-train-017382: Paliwal VK et al. (2008), CC BY, via PubMed Central (PMC2771986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771986>. Published caption: "CECT brain showing large iso- to hypodense, poorly enhancing left fronto parietal, with areas of calcifications"
+
+## rad1-26122701487e4-086
+- Image rocov2-train-011875: Alshammari J et al. (2012), CC BY, via PubMed Central (PMC3520714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3520714>. Published caption: "T2-weighted sagittal images showing erosion of the posterior wall of the clivus and hyperintensity suggestive of cerebral spinal fluid, with a fluid level in the sphenoid sinus. Note also, the presence of pneumocephalus with air in the subarachnoid spaces and "
+
+## rad1-26122701487e4-089
+- Image rocov2-train-013307: Braun T et al. (2015), CC BY, via PubMed Central (PMC4688980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4688980>. Published caption: "Cerebral MR angiography indicates the obliteration pathology in the anterior circulation; the middle cerebral arteries are bilaterally rudimentary visible (arrows)"

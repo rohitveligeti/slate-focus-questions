@@ -5089,3 +5089,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-094
 - Image rocov2-train-058818: Rajesh R et al. (2014), CC BY, via PubMed Central (PMC4090560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090560>. Published caption: "Intraoral periapical radiograph showing permanent mandibular second molar locked beneath first permanent molar."
+
+## rad1-26122701487e4-009
+- Image rocov2-train-017138: Münevveroğlu AP et al. (2012), CC BY, via PubMed Central (PMC3461625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3461625>. Published caption: "Panoramic radiography showing the radiolucent area."
+
+## rad1-26122701487e4-020
+- Image rocov2-train-027711: Nachtsheim L et al. (2020), CC BY, via PubMed Central (PMC7752436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752436>. Published caption: "Axial CT scan with contrast. The arrow points toward the parotid lesion on the left side"
+
+## rad1-26122701487e4-023
+- Image rocov2-valid-008513: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8520139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520139>. Published caption: "Preoperative CT scan: axial view shows 4.7 x 3.5 cm left ethmoid lobulated hyperdense lesion."
+
+## rad1-26122701487e4-035
+- Image rocov2-train-014696: Alamin MA et al. (2021), CC BY, via PubMed Central (PMC8464083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8464083>. Published caption: "C.T. Head scan with contrast (coronal view) showing partial opacification of the right ethmoid (blue arrow-head) and right maxillary (red arrow-head) sinuses. CT: Computed Tomography."
+
+## rad1-26122701487e4-037
+- Image rocov2-train-037842: Fernando BS et al. (2007), CC BY, via PubMed Central (PMC2225420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2225420>. Published caption: "Axial CT scan demonstrating marked right enophthalmos."
+
+## rad1-26122701487e4-040
+- Image rocov2-train-040806: Sentürk MF et al. (2013), CC BY, via PubMed Central (PMC3776546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776546>. Published caption: "Preoperative panoramic radiograph showing multiple impacted teeth and bone expansion."
+
+## rad1-26122701487e4-049
+- Image rocov2-train-051405: Dawasaz AA et al. (2012), CC BY, via PubMed Central (PMC3533613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3533613>. Published caption: "Orthopantomograph showing unilateral impacted partially formed and fused double premolars associated with, but separate from an impacted premolar."
+
+## rad1-26122701487e4-059
+- Image rocov2-train-032686: El Mekkaoui A et al. (2012), CC BY, via PubMed Central (PMC3473978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3473978>. Published caption: "Video-fluoroscopy showing a lack of passage of contrast medium beyond the piriform sinuses towards the distal esophagus"
+
+## rad1-26122701487e4-063
+- Image rocov2-train-020872: Velez I et al. (2011), CC BY, via PubMed Central (PMC3350266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350266>. Published caption: "Case 2. Lytic lesion right maxilla."
+
+## rad1-26122701487e4-070
+- Image rocov2-train-023221: Moro A et al. (2018), CC BY, via PubMed Central (PMC5863316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863316>. Published caption: "CT scan showing the neoplasm extended into the maxillary sinus and the temporal and infratemporal fossa."
+
+## rad1-26122701487e4-082
+- Image rocov2-train-058681: Bakheet M et al. (2021), CC BY, via PubMed Central (PMC8182967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8182967>. Published caption: "CT scan axial cut showing a large homogenous mass extending across the left nasal cavity."
+
+## rad1-26122701487e4-085
+- Image rocov2-train-031087: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) in the mandibular left quadrants, apical to LL6 (case 7)"

@@ -6754,3 +6754,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-093
 - Image rocov2-train-042786: Liang JJ et al. (2012), CC BY, via PubMed Central (PMC5358302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358302>. Published caption: "Transesophageal echocardiogram showing a 2 cm mobile mass on the atrial surface of the posterior mitral valve leaflet consistent with a vegetation."
+
+## rad1-26122701487e4-001
+- Image rocov2-train-044030: Qi Y et al. (2016), CC BY, via PubMed Central (PMC5070738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5070738>. Published caption: "Multiple-line type of the intimal flap on an axial CT image."
+
+## rad1-26122701487e4-021
+- Image rocov2-train-059712: Jamshidi N et al. (2020), CC BY, via PubMed Central (PMC7474008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474008>. Published caption: "Fluoroscopic image showing the migrated position of the sheath fragment extending from the popliteal artery into the tibioperoneal trunk"
+
+## rad1-26122701487e4-032
+- Image rocov2-train-050130: Yokoyama K et al. (2021), CC BY, via PubMed Central (PMC7988126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7988126>. Published caption: "Transesophageal echocardiogram. Transesophageal echocardiogram shows the mass (arrow) projecting into the left atrium"
+
+## rad1-26122701487e4-033
+- Image rocov2-train-047819: Schoenberg B et al. (2020), CC BY, via PubMed Central (PMC7676781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676781>. Published caption: "Point-of-care ultrasound in parasternal long view of the heart revealing a hyperechoic structure on the posterior leaflet of the mitral valve representing calcification (black arrow) and left atrial enlargement (white star)."
+
+## rad1-26122701487e4-034
+- Image rocov2-train-058352: Sreejith P et al. (2010), CC BY, via PubMed Central (PMC2966983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966983>. Published caption: "NCCT thorax showing the thickened pericardium"
+
+## rad1-26122701487e4-047
+- Image rocov2-train-053706: Ibtisam K et al. (2021), CC BY, via PubMed Central (PMC8148086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8148086>. Published caption: "The short parasternal axis reveals bulky vegetation on the tricuspid valve."
+
+## rad1-26122701487e4-057
+- Image rocov2-train-020844: Cavallo AU et al. (2020), CC BY, via PubMed Central (PMC7505909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505909>. Published caption: "CCT MPR showing the right (red arrow) and left (yellow arrow) coronary arteries originating from the right coronary ostium (asterisk)"
+
+## rad1-26122701487e4-071
+- Image rocov2-train-020245: Seker Koçkara A et al. (2013), CC BY, via PubMed Central (PMC3690743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3690743>. Published caption: "CT angiography showing type A interrupted aortic arch distal to the left subclavian artery."
+
+## rad1-26122701487e4-072
+- Image rocov2-train-035928: Kumar P et al. (2010), CC BY, via PubMed Central (PMC3017925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017925>. Published caption: "Cardiac CT scan picture showing the vegetation in right ventricle (arrow)"
+
+## rad1-26122701487e4-088
+- Image rocov2-test-005844: Johnson JN et al. (2022), CC BY, via PubMed Central (PMC9251594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251594>. Published caption: "Case 1. Cine balanced steady state free precession (bSSFP) 4 chamber at end-diastole. There is brief right atrial (RA) compression (arrow) present"
+
+## rad1-26122701487e4-098
+- Image rocov2-train-041643: Tugulan C et al. (2021), CC BY, via PubMed Central (PMC8238100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238100>. Published caption: "Preoperative ultrasound transesophageal echo-cardiography shows the thickened mitral valve obstructing cardiac vascular flow."

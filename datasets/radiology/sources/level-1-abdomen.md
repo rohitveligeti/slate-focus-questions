@@ -11491,3 +11491,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-098
 - Image rocov2-test-002933: Sugita H et al. (2022), CC BY, via PubMed Central (PMC8828790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828790>. Published caption: "CT scan showed severe dilation of intrahepatic bile duct."
+
+## rad1-26122701487e4-002
+- Image rocov2-train-044048: Marcucci V et al. (2020), CC BY, via PubMed Central (PMC7673953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7673953>. Published caption: "Free air within the peritoneal space indicated by the red arrow."
+
+## rad1-26122701487e4-011
+- Image rocov2-train-036484: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7445095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445095>. Published caption: "Upper GI series using gas showing organo-axial malrotation of the stomach."
+
+## rad1-26122701487e4-013
+- Image rocov2-valid-003324: McCormack SM et al. (2022), CC BY, via PubMed Central (PMC9397543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397543>. Published caption: "X-ray of the abdomen and pelvis without contrast, supine position, lateral view displaying diffuse ascites (white arrowheads) and pneumoperitoneum (white arrows)."
+
+## rad1-26122701487e4-015
+- Image rocov2-train-046597: Acıpayam C et al. (2014), CC BY, via PubMed Central (PMC4239440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4239440>. Published caption: "Free air beneath the diaphragm at abdominal x-ray film"
+
+## rad1-26122701487e4-017
+- Image rocov2-train-045593: Zacharia GS et al. (2014), CC BY, via PubMed Central (PMC4085976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085976>. Published caption: "Barium esophagogram showing mid-esophageal stricture"
+
+## rad1-26122701487e4-022
+- Image rocov2-train-057663: Cocco G et al. (2021), CC BY, via PubMed Central (PMC8065386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065386>. Published caption: "Short-axis sonogram with a convex transducer shows a hypoechoic, nodular mass (white arrow), located on the peritoneal superface, and inside the rectus abdominis (Ra) muscle. sc: subcutaneous tissue."
+
+## rad1-26122701487e4-028
+- Image rocov2-train-051843: Ali TA et al. (2021), CC BY, via PubMed Central (PMC8501236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501236>. Published caption: "Ultrasound image showing a gallbladder polyp (yellow arrow)"
+
+## rad1-26122701487e4-038
+- Image rocov2-valid-009337: Sng YP et al. (2022), CC BY, via PubMed Central (PMC9276273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276273>. Published caption: "Arrow: CT revealed a 2.16 × 1.92 cm enhancing nodule over ampulla vater region. CT = computed tomography."
+
+## rad1-26122701487e4-042
+- Image rocov2-train-032031: Lim KC et al. (2017), CC BY, via PubMed Central (PMC5965206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965206>. Published caption: "Computed tomography showing “misty mesentery” fat stranding (arrow) surrounding mesenteric vessels with ascites"
+
+## rad1-26122701487e4-045
+- Image rocov2-train-023127: Borazan E et al. (2015), CC BY, via PubMed Central (PMC4532937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532937>. Published caption: "A hypodense mass lesion in the head of the pancreas."
+
+## rad1-26122701487e4-046
+- Image rocov2-train-008545: Scorpio R et al. (2008), CC BY, via PubMed Central (PMC2810826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810826>. Published caption: "Extraluminal air with bezoar"
+
+## rad1-26122701487e4-051
+- Image rocov2-train-004049: Bouassida M et al. (2012), CC BY, via PubMed Central (PMC3527018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3527018>. Published caption: "CT scan: well-marginated, encapsulated, heterogeneous mass, at the tail of the pancreas"
+
+## rad1-26122701487e4-053
+- Image rocov2-train-038349: Ruan XJ et al. (2017), CC BY, via PubMed Central (PMC5709007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5709007>. Published caption: "Computed tomography (CT) scan showing a high-density nodular shadow in the cecal cavity, approximately 0.8 cm×1.5 cm in size."
+
+## rad1-26122701487e4-056
+- Image rocov2-train-023928: Mert A et al. (2021), CC BY, via PubMed Central (PMC8059666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059666>. Published caption: "Ovoid lesion 14x7 mm in diameter, which reached out to anterior from the meso of colon, in lower tip of descending colon in the left lower quadrant, and inflammatory changes in the adjacent fat tissue."
+
+## rad1-26122701487e4-060
+- Image rocov2-train-030690: Kalpande S et al. (2016), CC BY, via PubMed Central (PMC5106774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106774>. Published caption: "CT scan showing appendicular lump. Arrow showed an ill-defined hypo-dense peripherally enhancing collection about 4 × 3.65 cm in the right iliac fossa. Few air locules with asymmetric mural thickening of ileum, caecum, and ileocaecal junction"
+
+## rad1-26122701487e4-062
+- Image rocov2-train-032023: Kant KM et al. (2010), CC BY, via PubMed Central (PMC2833307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2833307>. Published caption: "CT of the abdomen showing a solitary circular mass in the small bowel with surrounding fat infiltration."
+
+## rad1-26122701487e4-064
+- Image rocov2-test-008724: Budhathoki P et al. (2022), CC BY, via PubMed Central (PMC9284470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284470>. Published caption: "Computed tomography of abdomen and pelvis showing enlarged lymph nodes (red arrow) in upper retroperitoneum and gastric hepatic ligament"
+
+## rad1-26122701487e4-069
+- Image rocov2-train-047145: Rajesh S et al. (2015), CC BY, via PubMed Central (PMC4620257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620257>. Published caption: "Axial CECT image showing nondependent focus of portal venous gas (arrow) with mesenteric stranding and ascites."
+
+## rad1-26122701487e4-076
+- Image rocov2-valid-002461: Chou JW et al. (2021), CC BY, via PubMed Central (PMC8616713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616713>. Published caption: "Digital angiography showing a contrast extravasation (arrow) from one of the branches of the superior mesenteric artery, confirming a bleeding Meckel's diverticulum."
+
+## rad1-26122701487e4-079
+- Image rocov2-train-054652: Raza M et al. (2013), CC BY, via PubMed Central (PMC3636075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3636075>. Published caption: "The picture shows severely injured liver."
+
+## rad1-26122701487e4-083
+- Image rocov2-train-030736: Yamana I et al. (2021), CC BY, via PubMed Central (PMC7808904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7808904>. Published caption: "CT showed an enhanced mass of 20 mm diameter that continued to the wall of ileum. A fat-dense area was enhanced around the mass."
+
+## rad1-26122701487e4-094
+- Image rocov2-train-038930: Umemura A et al. (2016), CC BY, via PubMed Central (PMC4745865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745865>. Published caption: "Enhanced CT examination revealed dilatation of the intrahepatic bile duct in the left hemiliver."

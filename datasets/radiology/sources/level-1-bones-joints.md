@@ -5032,3 +5032,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014804b-099
 - Image rocov2-train-018886: Sakamoto M et al. (2014), CC BY, via PubMed Central (PMC3971571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971571>. Published caption: "T2-weighted image showing a high intensity lesion with partial low signal intensity, which extends from the lateral aspect of the greater trochanter to the anterior intermuscle of the thigh."
+
+## rad1-26122701487e4-008
+- Image rocov2-train-055523: Kothari SS et al. (2010), CC BY, via PubMed Central (PMC2831910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831910>. Published caption: "A coronal computed tomography shows osteolytic lesion in the lower third of right femur."
+
+## rad1-26122701487e4-054
+- Image rocov2-train-052173: Bellemans M et al. (2021), CC BY, via PubMed Central (PMC8337121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8337121>. Published caption: "X-ray demonstrating the large nidus and the preservation of the proximal epiphysis. The important swelling of the fourth toe is well demonstrated."
+
+## rad1-26122701487e4-066
+- Image rocov2-train-020886: De Vleeschhouwer M et al. (2016), CC BY, via PubMed Central (PMC4884798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4884798>. Published caption: "Transverse T2-weighted gradient echo (DESS 3D) image through the patellofemoral joint clearly depicts extensive synovial proliferations in the medial and lateral recess (arrowheads)."
+
+## rad1-26122701487e4-073
+- Image rocov2-train-027405: Lädermann A et al. (2020), CC BY, via PubMed Central (PMC7794942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7794942>. Published caption: "Example of a right B2 glenoid. Observe the biconcave glenoid and the posterior subluxation of the humeral head."
+
+## rad1-26122701487e4-093
+- Image rocov2-train-042654: Draghi F et al. (2016), CC BY, via PubMed Central (PMC4877349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877349>. Published caption: "HFP acute trauma. MRI proton density with fat saturation image, after direct trauma, shows HFP fragmentation (arrows)"
+
+## rad1-26122701487e4-100
+- Image rocov2-train-016520: Vaz A et al. (2018), CC BY, via PubMed Central (PMC6124588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124588>. Published caption: "Axillary X-ray view showing a triangular ossicle distal to the acromion (arrow), separated by a line of uniform thickness, consistent with os acromiale."
