@@ -3295,3 +3295,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-057
 - Image rocov2-train-012120: Noriega Aldave AP et al. (2014), CC BY, via PubMed Central (PMC4227449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4227449>. Published caption: "Computed tomography of brain (bone window). Computed tomography brain scan showing multiple lytic lesions in the calvarium (arrow)."
+
+## rad1-2612270034f1f-025
+- Image rocov2-train-036135: Solmaz S et al. (2015), CC BY, via PubMed Central (PMC4805320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805320>. Published caption: "Axial fluid-attenuated inversion recovery magnetic resonance imaging images of the brain demonstrating the increased signal at the medial parts of both thalami."
+
+## rad1-2612270034f1f-050
+- Image rocov2-test-000941: Khair AM et al. (2022), CC BY, via PubMed Central (PMC9023167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023167>. Published caption: "Case 2: T2/FLAIR hyperintense lesions in the middle cerebellar peduncles with extension to the cerebellar white matter. FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-2612270034f1f-071
+- Image rocov2-train-006602: Ural UM et al. (2014), CC BY, via PubMed Central (PMC3926295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3926295>. Published caption: "MRI, T2-weighted coronal image: hyperintense signal on bilateral occipital and cerebellar regions."

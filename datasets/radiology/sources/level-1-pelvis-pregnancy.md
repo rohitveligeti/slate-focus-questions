@@ -1078,3 +1078,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-011
 - Image rocov2-train-040034: Narayan R et al. (2020), CC BY, via PubMed Central (PMC7719477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719477>. Published caption: "Sagittal MRI scan showing a mixed intensity mass with a stalk seen protruding through jaws into the amniotic fluid. The internal portion of mass emerging in relation to the hard palate and filling the oropharynx. There is no associated brain anomaly or intracr"
+
+## rad1-2612270034f1f-068
+- Image rocov2-train-005891: Tsivos D et al. (2009), CC BY, via PubMed Central (PMC2646695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2646695>. Published caption: "Retained placental product 2 weeks post CS."
+
+## rad1-2612270034f1f-084
+- Image rocov2-train-024505: Eliachevsky C et al. (2021), CC BY, via PubMed Central (PMC8010385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010385>. Published caption: "Transverse plane of pelvic MRI depicting the perianal mass."
+
+## rad1-2612270034f1f-087
+- Image rocov2-train-035312: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 11. A 33-year-old lady with narrowing and irregularity at the uterine isthmus secondary to cesarean scar"

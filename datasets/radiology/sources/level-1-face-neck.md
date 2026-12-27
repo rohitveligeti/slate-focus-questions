@@ -3106,3 +3106,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-059
 - Image rocov2-train-033758: AlAbdulsalam A et al. (2016), CC BY, via PubMed Central (PMC5203870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5203870>. Published caption: "Contrast-enhanced CT scan of the neck. A well circumscribed, focally enhancing mass is noted in the left pyriform sinus (arrow)."
+
+## rad1-2612270034f1f-008
+- Image rocov2-valid-000568: Rajaram Mohan K et al. (2022), CC BY, via PubMed Central (PMC8820500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8820500>. Published caption: "Digital orthopantomograph. It revealed a well-defined radiolucency in relation to impacted left permanent maxillary canine 23 and pathological migrated with an increased distal inclination of root of 22"
+
+## rad1-2612270034f1f-012
+- Image rocov2-test-000807: Al Arfaj D et al. (2022), CC BY, via PubMed Central (PMC9218808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9218808>. Published caption: "Paranasal axial CT scan shows right ethmoid sinus and nasal cavity mass with orbital and intracranial involvement."
+
+## rad1-2612270034f1f-013
+- Image rocov2-train-013051: Thankappan S et al. (2009), CC BY, via PubMed Central (PMC2765180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765180>. Published caption: "OPG shows a mixed radiopaque–radiolucent lesion (arrows) involving the body and ramus of the mandible"
+
+## rad1-2612270034f1f-014
+- Image rocov2-test-001280: Akkarapatum A et al. (2022), CC BY, via PubMed Central (PMC9453113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9453113>. Published caption: "Radiographic examination.The periapical radiograph demonstrating alveolar bone loss at tooth no. 36 and tooth no. 37."
+
+## rad1-2612270034f1f-015
+- Image rocov2-train-038746: Ibrahim U et al. (2017), CC BY, via PubMed Central (PMC5364085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364085>. Published caption: "MRI OrbitsGross enlargement of the bilateral lacrimal glands with displacement of the extraocular muscles and globes is seen."
+
+## rad1-2612270034f1f-029
+- Image rocov2-train-031934: Hu ZI et al. (2015), CC BY, via PubMed Central (PMC4581503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581503>. Published caption: "Axial postcontrast CT image through the thyroid gland demonstrates enlarged thyroid lobes that contain heterogeneously enhancing nodules bilaterally."
+
+## rad1-2612270034f1f-044
+- Image rocov2-train-050652: Elghissassi I et al. (2009), CC BY, via PubMed Central (PMC2740123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740123>. Published caption: "A left lateral choroidal mass with secondary retinal detachment on magnetic resonance imaging."
+
+## rad1-2612270034f1f-047
+- Image rocov2-train-051773: Gerogianni I et al. (2009), CC BY, via PubMed Central (PMC2803839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803839>. Published caption: "The computed tomography scan of the neck shows an enlarged right submaxillary lymph node."
+
+## rad1-2612270034f1f-049
+- Image rocov2-train-045101: San T et al. (2014), CC BY, via PubMed Central (PMC4266756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4266756>. Published caption: "Coronal computed tomography section showing bilateral middle and inferior turbinate pneumatization and nasal septal deviation to left."
+
+## rad1-2612270034f1f-052
+- Image rocov2-train-005724: Keogh I et al. (2017), CC BY, via PubMed Central (PMC5303848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303848>. Published caption: "Axial section of CT scan showing left-sided laryngeal asymmetry and homogenous soft tissue mass in the subglottic region."
+
+## rad1-2612270034f1f-072
+- Image rocov2-train-057605: Dressler S et al. (2010), CC BY, via PubMed Central (PMC2842968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842968>. Published caption: "Lateral cephalogram of patient 3 showing a skeletal Class III relationship."
+
+## rad1-2612270034f1f-075
+- Image rocov2-train-054282: Zeng B et al. (2016), CC BY, via PubMed Central (PMC5042395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5042395>. Published caption: "Panoramic radiograph of proband in family 7. He did not have any missing primary teeth congenitally (#51 and #61 had replaced by #11 and #21). However, 15 teeth were missing in the permanent dentition."
+
+## rad1-2612270034f1f-078
+- Image rocov2-train-027647: Minutello K et al. (2020), CC BY, via PubMed Central (PMC7746068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746068>. Published caption: "Figure 1: XR esophagram with barium swallow demonstrating an incomplete, anterior cricopharygeal esophageal web at the level of C5-C6"
+
+## rad1-2612270034f1f-080
+- Image rocov2-train-032182: Chua J et al. (2012), CC BY, via PubMed Central (PMC3350208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350208>. Published caption: "An irregular-surfaced ciliary body mass with heterogeneous echogenicity as seen on B-scan ultrasound imaging. There was no satellite lesion."

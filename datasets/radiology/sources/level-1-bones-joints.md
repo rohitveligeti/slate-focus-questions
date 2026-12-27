@@ -3694,3 +3694,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-062
 - Image rocov2-train-049894: Singh S et al. (2021), CC BY, via PubMed Central (PMC8345911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345911>. Published caption: "At time of hospital admission, anterior-posterior radiograph of the pelvis revealing worsening left hip subluxation with a Reimers migration index of 80%."
+
+## rad1-2612270034f1f-020
+- Image rocov2-train-022473: Sohi R et al. (2017), CC BY, via PubMed Central (PMC5768318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5768318>. Published caption: "The abdominal X-ray demonstrating bone metastasis.Source: A Dixit"
+
+## rad1-2612270034f1f-031
+- Image rocov2-train-042726: Izumiyama T et al. (2020), CC BY, via PubMed Central (PMC7468654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7468654>. Published caption: "Plain radiograph of the left elbow at 10 months since the administration of subcutaneous tocilizumab injection. The transparent area gradually decreased, and bone formation progressed from the peripheral area (arrow). The size of evident geode is 10.8 mm × 8.3"
+
+## rad1-2612270034f1f-042
+- Image rocov2-train-035919: Taghipour Zahir S et al. (2013), CC BY, via PubMed Central (PMC3857978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857978>. Published caption: "Non-contrast enhancement CT demonstrates an oval sclerotic, expansile lesion with spongy-form speckled calcification and a well-demarcated lesion involving the posterolateral side of the left first rib."
+
+## rad1-2612270034f1f-048
+- Image rocov2-train-037512: Khan H et al. (2013), CC BY, via PubMed Central (PMC3745924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745924>. Published caption: "Coronal T2-weighted MRI scan showing collection in subacromial bursa."

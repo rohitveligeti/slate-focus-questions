@@ -8095,3 +8095,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-066
 - Image rocov2-train-037766: Rodriguez JA et al. (2020), CC BY, via PubMed Central (PMC7655238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655238>. Published caption: "Chest X-ray: diffuse bilateral lung infiltrates with basilar predominance."
+
+## rad1-2612270034f1f-001
+- Image rocov2-train-051740: Lkhoyaali S et al. (2014), CC BY, via PubMed Central (PMC4017811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4017811>. Published caption: "Chest X-ray showing a large left pulmonary opacity."
+
+## rad1-2612270034f1f-002
+- Image rocov2-train-041265: Miskoff JA et al. (2018), CC BY, via PubMed Central (PMC6126779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6126779>. Published caption: "Computed tomography (CT) of the patient’s chest illustrating a pleural-based density in the right upper lobe measuring 3.3 cm x 3.7 cm (yellow arrow)."
+
+## rad1-2612270034f1f-004
+- Image rocov2-train-011355: Anand R et al. (2020), CC BY, via PubMed Central (PMC7755601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755601>. Published caption: "Transverse view of pneumopericardium, with the pericardium visible as a thin line bounding the air in the pericardial sac (red arrow). Mass effect on the left ventricle is present."
+
+## rad1-2612270034f1f-005
+- Image rocov2-train-005933: Islam S et al. (2020), CC BY, via PubMed Central (PMC7834549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834549>. Published caption: "Mammogram of left breast showing a 2.5 cm x 1.5 cm lobulated lesion (black arrow) in the lower quadrant with wire localization (blue arrow)"
+
+## rad1-2612270034f1f-009
+- Image rocov2-valid-006296: Liu S et al. (2022), CC BY, via PubMed Central (PMC9014600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9014600>. Published caption: "Chest X-ray showing large patellar high-density shadows in both lungs, significantly reduced pulmonary transmittance, and a widened hilum of both lungs"
+
+## rad1-2612270034f1f-011
+- Image rocov2-test-008773: Alsamman M et al. (2022), CC BY, via PubMed Central (PMC8933263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933263>. Published caption: "Computed tomography (CT) of the chest. Black arrow showing the cavitary lesion measuring approximately 3 cm in diameter"
+
+## rad1-2612270034f1f-017
+- Image rocov2-train-031648: Bansal RP et al. (2010), CC BY, via PubMed Central (PMC3009439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009439>. Published caption: "HRCT chest (mediastinal window) showing left apical mass (long arrow) at a lower level with engulfment of left subclavian artery (thick, short arrow)"
+
+## rad1-2612270034f1f-018
+- Image rocov2-train-042088: Giuffrè M et al. (2020), CC BY, via PubMed Central (PMC7712943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7712943>. Published caption: "Axial CT image shows ground-glass opacity superimposed by interlobular and intralobular septal thickening (asterisk)."
+
+## rad1-2612270034f1f-019
+- Image rocov2-valid-001078: Haridi M et al. (2022), CC BY, via PubMed Central (PMC9170362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170362>. Published caption: "Chest x-ray demonstrating right lung opacity. Arrow indicates the infiltrate"
+
+## rad1-2612270034f1f-028
+- Image rocov2-train-053620: Ayache MB et al. (2017), CC BY, via PubMed Central (PMC5494550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494550>. Published caption: "CT chest showing ground glass opacities predominantly on the left side (case 1)."
+
+## rad1-2612270034f1f-030
+- Image rocov2-test-002353: Sakhuja A et al. (2022), CC BY, via PubMed Central (PMC9060729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9060729>. Published caption: "Coronal section of CT scan of the chest showing cavitary lesion in the right upper lobe of chest"
+
+## rad1-2612270034f1f-033
+- Image rocov2-train-014354: Tana C et al. (2020), CC BY, via PubMed Central (PMC7565100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565100>. Published caption: "Subcarenal and hilar enlargement of lymph nodes with calcifications."
+
+## rad1-2612270034f1f-036
+- Image rocov2-train-036014: Kisku KH et al. (2008), CC BY, via PubMed Central (PMC2853047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853047>. Published caption: "CT Scannogram showing right side opaque hemi thorax with signs of volume loss."
+
+## rad1-2612270034f1f-043
+- Image rocov2-train-049882: Espinoza D et al. (2021), CC BY, via PubMed Central (PMC7891800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7891800>. Published caption: "CXR on admission showed diffuse bilateral infiltrates.CXR, chest X-ray"
+
+## rad1-2612270034f1f-046
+- Image rocov2-train-024202: Iqbal M et al. (2021), CC BY, via PubMed Central (PMC8269992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269992>. Published caption: "Highlighted area marks the complex mediastinal mass."
+
+## rad1-2612270034f1f-060
+- Image rocov2-train-006499: Nalawade YV (2009), CC BY, via PubMed Central (PMC2797739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2797739>. Published caption: "Lateral mammogram shows milk of calcium with layering (arrow)"
+
+## rad1-2612270034f1f-062
+- Image rocov2-train-013663: Qureshi SA et al. (2008), CC BY, via PubMed Central (PMC2607260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2607260>. Published caption: "CT thorax of this patient demonstrating pneumomediastinum."
+
+## rad1-2612270034f1f-064
+- Image rocov2-train-059836: Arfaoui H et al. (2021), CC BY, via PubMed Central (PMC8179993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8179993>. Published caption: "chest X-ray showing bilateral excavated opacities in the upper lungs"
+
+## rad1-2612270034f1f-073
+- Image rocov2-train-025305: Yobita S et al. (2021), CC BY, via PubMed Central (PMC7930558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930558>. Published caption: "Chest X-ray showing a 50 mm-sized mass in the lower left lung field (arrowheads)."
+
+## rad1-2612270034f1f-081
+- Image rocov2-test-001259: Horiguchi K et al. (2022), CC BY, via PubMed Central (PMC8772697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8772697>. Published caption: "Infiltrative shadow in the left lower lung field upon chest radiography. The black arrowhead indicates that abdominal organs have prolapsed into the thoracic cavity."
+
+## rad1-2612270034f1f-082
+- Image rocov2-valid-003891: Rajkarnikar R et al. (2022), CC BY, via PubMed Central (PMC9226742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9226742>. Published caption: "Chest X-ray showing elevated dome of left hemidiaphragm with cardiac silhouette towards the right side."

@@ -940,3 +940,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-035
 - Image rocov2-train-059734: Sheng Q et al. (2016), CC BY, via PubMed Central (PMC5265866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265866>. Published caption: "Contrast enema shows intestinal stricture in the ascending colon."
+
+## rad1-2612270034f1f-058
+- Image rocov2-train-024331: Alessa N et al. (2021), CC BY, via PubMed Central (PMC8491797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491797>. Published caption: "Radiological appearance of the cone-like-shaped epiphysis with short ribs.R: right."
+
+## rad1-2612270034f1f-065
+- Image rocov2-train-055621: Shakya VC et al. (2009), CC BY, via PubMed Central (PMC2827101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827101>. Published caption: "A supine abdominal radiograph showing large dilated bowel loop occupying more than half of the diameter of the abdomen."

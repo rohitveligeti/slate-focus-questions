@@ -1384,3 +1384,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-063
 - Image rocov2-valid-009177: Fatima M et al. (2022), CC BY, via PubMed Central (PMC9270092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270092>. Published caption: "T1-weighted MRI lumbar spine without contrast demonstrated L5-S1 disc space narrowing with posterior disc bulge."
+
+## rad1-2612270034f1f-022
+- Image rocov2-valid-002703: Risos K et al. (2022), CC BY, via PubMed Central (PMC9329150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329150>. Published caption: "Computed tomography coronal view of the thoracic spine from the initial visit. This demonstrates bony destruction of the T9 vertebral body."

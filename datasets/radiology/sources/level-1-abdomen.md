@@ -7963,3 +7963,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-065
 - Image rocov2-test-001921: Moore KJ et al. (2022), CC BY, via PubMed Central (PMC8946941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8946941>. Published caption: "Baseline unenhanced CT scan showing multiple liver metastases."
+
+## rad1-2612270034f1f-003
+- Image rocov2-train-003421: Ramkumar J et al. (2018), CC BY, via PubMed Central (PMC6259038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6259038>. Published caption: "CT Abdomen/Pelvis showing axial section of CT a large mass in the right upper quadrant measuring approximately 15 × 12 × 11 cm. A conspicuous fat fluid level is present, as well as partial rim calcification."
+
+## rad1-2612270034f1f-006
+- Image rocov2-train-018188: Hunter C et al. (2009), CC BY, via PubMed Central (PMC2767146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767146>. Published caption: "A computed tomography of a large intra-abdominal mass is seen with displacement of the surrounding structures."
+
+## rad1-2612270034f1f-016
+- Image rocov2-train-045755: Kobayashi J et al. (2012), CC BY, via PubMed Central (PMC3414787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3414787>. Published caption: "CT findings showed metastases to the liver, spine, mediastinal lymph nodes, and abdominal subcutaneous tissue (indicated by the red circle)."
+
+## rad1-2612270034f1f-021
+- Image rocov2-train-009705: Hefny AF et al. (2018), CC BY, via PubMed Central (PMC6197948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197948>. Published caption: "Plain erect abdominal X-ray showing huge fecal loading of the whole colon."
+
+## rad1-2612270034f1f-027
+- Image rocov2-train-035898: Paparoupa M et al. (2017), CC BY, via PubMed Central (PMC5449748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5449748>. Published caption: "X-ray presenting a cluster of four batteries, two button batteries, and two cylindrical ones in Right Lower Quadrant (RLQ) of abdomen."
+
+## rad1-2612270034f1f-032
+- Image rocov2-train-032756: Nowroozizadeh B et al. (2017), CC BY, via PubMed Central (PMC5705882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5705882>. Published caption: "Abdominal CTA showing a lobulated low-density soft tissue mass within the retroperitoneum with involvement of the bilateral psoas muscles."
+
+## rad1-2612270034f1f-035
+- Image rocov2-train-052854: Rasic P et al. (2020), CC BY, via PubMed Central (PMC7427900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7427900>. Published caption: "Axial contrast-enhanced portal phase CT image shows a single, low-attenuation, multilocular lesion in the segment VIII of the liver"
+
+## rad1-2612270034f1f-037
+- Image rocov2-train-043714: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Degree Ⅳ liver laceration. Black arrowhead – middle hepatic vein."
+
+## rad1-2612270034f1f-038
+- Image rocov2-train-051458: Subramanian S et al. (2009), CC BY, via PubMed Central (PMC2700600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700600>. Published caption: "A segment of small intestine is grossly thickened"
+
+## rad1-2612270034f1f-040
+- Image rocov2-train-032329: Haider A et al. (2021), CC BY, via PubMed Central (PMC8035965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8035965>. Published caption: "CT scan of the abdomen showing multiple distended small and large bowel loops."
+
+## rad1-2612270034f1f-041
+- Image rocov2-test-001132: V SK et al. (2022), CC BY, via PubMed Central (PMC9464356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464356>. Published caption: "Magnetic resonance imaging shows an absent pancreatic duct in the body and tail of the pancreas (yellow arrow) with a mass lesion (red arrow) at the distal common bile duct"
+
+## rad1-2612270034f1f-045
+- Image rocov2-train-007876: Benjelloun el B et al. (2009), CC BY, via PubMed Central (PMC2684097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684097>. Published caption: "X-ray shows multiple loops of dilated small bowel.with air- fluid levels."
+
+## rad1-2612270034f1f-051
+- Image rocov2-train-031762: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: ".Coronal MIP image showing a bunch of para-oesophageal collaterals (asterisk) being supplied by a dilated left gastric vein (arrows)"
+
+## rad1-2612270034f1f-053
+- Image rocov2-train-010913: Tanrikulu Y et al. (2009), CC BY, via PubMed Central (PMC2808324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2808324>. Published caption: "Image of partial denture at ileocecal region at lower computurizedc tomography."
+
+## rad1-2612270034f1f-054
+- Image rocov2-test-004900: Somasekar R et al. (2022), CC BY, via PubMed Central (PMC9168422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9168422>. Published caption: "CECT abdomen showing Grade 3 pancreatic body injury with loss of pancreatic tissue. CECT - contrast-enhanced computed tomography; black arrow - Grade 3 pancreatic injury"
+
+## rad1-2612270034f1f-055
+- Image rocov2-train-047645: Luo Y et al. (2013), CC BY, via PubMed Central (PMC3759280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759280>. Published caption: "CT result shows multiple lymph nodes in the peritoneal cavity and retroperitoneal area. An enlarged liver and soft tissue masses were observed in the left kidney. On November 13, 2009, CT scan was performed, and the left arrow indicated enlarged liver with hom"
+
+## rad1-2612270034f1f-059
+- Image rocov2-train-056805: Papadopoulou I et al. (2011), CC BY, via PubMed Central (PMC3068103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3068103>. Published caption: "Axial computed tomography image showing a low-density soft-tissue mass in the head of the pancreas, with a clear fat plane between the mass and the superior mesenteric vein."
+
+## rad1-2612270034f1f-063
+- Image rocov2-train-015994: Sadat U et al. (2007), CC BY, via PubMed Central (PMC1914049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1914049>. Published caption: "Contrast enhanced CT scan showing leak from the inferior pancreaticoduodenal arterial arcade with intramesenteric bleed."
+
+## rad1-2612270034f1f-067
+- Image rocov2-train-051836: Janquli M et al. (2021), CC BY, via PubMed Central (PMC8457308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8457308>. Published caption: "CT scan confirming the right adrenal mass (blue arrow)"
+
+## rad1-2612270034f1f-070
+- Image rocov2-train-030027: Sarikaya I et al. (2007), CC BY, via PubMed Central (PMC1941735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1941735>. Published caption: "PET/CT fusion image on transaxial section demonstrates a hypermetabolic lesion (SUVmax : 8.2, Patient number 14) in the segment 6 of the liver (arrow) which could not be detected by GP. Final pathology was consistent with CRC metastasis."
+
+## rad1-2612270034f1f-077
+- Image rocov2-valid-006916: Alqaisi S et al. (2022), CC BY, via PubMed Central (PMC9012597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012597>. Published caption: "Fused axial image from gallium dotatate PET-MRI demonstrating focal radiotracer uptake associated with the loop of small bowel represent primary small bowel carcinoid. PET, positron emission tomography; MRI, magnetic resonance imaging."
+
+## rad1-2612270034f1f-083
+- Image rocov2-train-051038: Bressan AK et al. (2016), CC BY, via PubMed Central (PMC5025602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025602>. Published caption: "Selective common hepatic arteriogram indicating a small branch of the right hepatic artery supplying the active site of bleeding (arrow)"
+
+## rad1-2612270034f1f-085
+- Image rocov2-valid-000066: Tian Y et al. (2021), CC BY, via PubMed Central (PMC8882680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8882680>. Published caption: "The patient was found to have a single liver mass during a regular physical examination in 2016."
+
+## rad1-2612270034f1f-088
+- Image rocov2-train-054671: Zepeda MR et al. (2021), CC BY, via PubMed Central (PMC8128537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128537>. Published caption: "Abdominal computed tomographic scan showing dilated small bowel loops with air fluid levels."
+
+## rad1-2612270034f1f-089
+- Image rocov2-train-058531: Ferreira Junior EG et al. (2019), CC BY, via PubMed Central (PMC6279997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279997>. Published caption: "MRI axial T1 without contrast. The arrow points to the isointense 4 cm marginated mass in the pancreas head."

@@ -4957,3 +4957,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-058
 - Image rocov2-train-017290: Carvalho PM et al. (2009), CC BY, via PubMed Central (PMC2806398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806398>. Published caption: "Abdominal CT scan. An angio CT scan showed calcic atheromatous plaques in the abdominal aorta and iliac arteries."
+
+## rad1-2612270034f1f-007
+- Image rocov2-valid-003476: Moss DE et al. (2022), CC BY, via PubMed Central (PMC9337784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337784>. Published caption: "TEE with four-chamber view illustrating a left atrial mass (red arrow) measuring 5 × 2 cm attached to the atrial septum prolapsing the mitral valve.TEE: transesophageal echocardiogram"
+
+## rad1-2612270034f1f-010
+- Image rocov2-train-040734: Kyabonaki JJ et al. (2013), CC BY, via PubMed Central (PMC4008278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008278>. Published caption: "Cardiac CT five years after the MRI scan. The right atrial cavity is now markedly enlarged, and the right ventricular cavity is almost obliterated. The left-sided cavities appear normal. RA: right atrium; RV: right ventricle; LA: left atrium; LV: left ventricl"
+
+## rad1-2612270034f1f-023
+- Image rocov2-train-025237: Dela Cruz M et al. (2014), CC BY, via PubMed Central (PMC4306056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306056>. Published caption: "Computed tomography angiogram of the chest exhibiting a left atrial filling defect (asterisk). Note the size of the RV in relation to the LV."
+
+## rad1-2612270034f1f-024
+- Image rocov2-train-005350: Szary C et al. (2021), CC BY, via PubMed Central (PMC7865955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7865955>. Published caption: "The coronal plane of a CT-V scan in a patient with left-sided inferior vena cava (IVC)."
+
+## rad1-2612270034f1f-026
+- Image rocov2-train-021144: Doris MK et al. (2016), CC BY, via PubMed Central (PMC5862023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5862023>. Published caption: "Example of a high-risk proximal left main stem plaque (red arrow) with evidence of positive remodelling and calcification."
+
+## rad1-2612270034f1f-034
+- Image rocov2-train-055030: Eckert J et al. (2015), CC BY, via PubMed Central (PMC4346923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4346923>. Published caption: "Native calcium scan with severe calcification of left main, left anterior descending (LAD) and the aorta."
+
+## rad1-2612270034f1f-039
+- Image rocov2-train-019624: Zheng Y et al. (2021), CC BY, via PubMed Central (PMC7822698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822698>. Published caption: "Transthoracic echocardiogram demonstrated the vegetation locating in the aortic valve (white arrow)."
+
+## rad1-2612270034f1f-056
+- Image rocov2-train-036087: Kashyap JR et al. (2021), CC BY, via PubMed Central (PMC8108404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8108404>. Published caption: "Coronary angiogram showing anomalous anastomotic channel arising from distal LAD and draining into left atria with a stenotic segment just before termination (white arrow).LAD: left anterior descending."
+
+## rad1-2612270034f1f-057
+- Image rocov2-train-027048: Kingma KD et al. (2016), CC BY, via PubMed Central (PMC5107856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107856>. Published caption: "9 mm contrast-filled dilatation of splenic artery (arrow) on initial CT."
+
+## rad1-2612270034f1f-066
+- Image rocov2-valid-008771: Waack A et al. (2022), CC BY, via PubMed Central (PMC9483646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483646>. Published caption: "Coronal view CT demonstrating the second migrated stent in the right interlobar pulmonary artery (white arrow)."
+
+## rad1-2612270034f1f-069
+- Image rocov2-train-027330: Bai X et al. (2021), CC BY, via PubMed Central (PMC8351160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351160>. Published caption: "Severe tricuspid regurgitation on color flow Doppler"
+
+## rad1-2612270034f1f-074
+- Image rocov2-train-033993: Bharati A et al. (2016), CC BY, via PubMed Central (PMC6243342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243342>. Published caption: "Cardiac MR image in the standard four-chamber view showing preserved RV volume (RV) and a large ventricular septal defect (v). The tricuspid leaflets (stars) are seen in proximity to the ventricular septal defect. LA, left atrium; LV, left ventricle; RA, right"

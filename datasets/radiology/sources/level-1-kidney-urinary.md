@@ -2566,3 +2566,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034e74-040
 - Image rocov2-train-044154: de Oliveira JL et al. (2011), CC BY, via PubMed Central (PMC3110373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3110373>. Published caption: "Pyelogram showing right kidney silence."
+
+## rad1-2612270034f1f-061
+- Image rocov2-train-042967: Jandou I et al. (2020), CC BY, via PubMed Central (PMC7726245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7726245>. Published caption: "CT of the bladder mass."
+
+## rad1-2612270034f1f-076
+- Image rocov2-train-059578: Plagakis S et al. (2016), CC BY, via PubMed Central (PMC4996582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996582>. Published caption: "Case 1—CT urogram; axial image showing the medial location of a congenital pelvic kidney, which is rotated with renal vein in the lateral position."
+
+## rad1-2612270034f1f-079
+- Image rocov2-train-042912: Amaranathan A et al. (2017), CC BY, via PubMed Central (PMC5318148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5318148>. Published caption: "Axial section of CECT abdomen showing stranding of left perinephric fat with multiple air pockets (arrow)."
+
+## rad1-2612270034f1f-086
+- Image rocov2-train-048598: Ahsaini M et al. (2013), CC BY, via PubMed Central (PMC3909696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909696>. Published caption: "Urinary tract X-ray without preparation: showing air in the bladder region"
