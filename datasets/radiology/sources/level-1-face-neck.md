@@ -2080,3 +2080,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-066
 - Image rocov2-train-046635: Chen D et al. (2013), CC BY, via PubMed Central (PMC3813809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3813809>. Published caption: "CT plain scan showing an oval, heterogeneous, well-defined mass in the left parotid gland."
+
+## rad1-261227000374e-004
+- Image rocov2-train-016690: Zia M et al. (2018), CC BY, via PubMed Central (PMC6053285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6053285>. Published caption: "Orthopantomogram showing large well-defined radiolucency on the left side of the mandible"
+
+## rad1-261227000374e-013
+- Image rocov2-valid-006950: Chean CS et al. (2021), CC BY, via PubMed Central (PMC8629006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8629006>. Published caption: "Coronal section of T2-weighted sequence of magnetic resonance imaging (MRI) of the orbits showing large tubular lesion in the extraconal space of the left orbit sparing the medial portion of the orbit with globe distortion."
+
+## rad1-261227000374e-027
+- Image rocov2-train-005094: Li H et al. (2020), CC BY, via PubMed Central (PMC7880123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880123>. Published caption: "Orbital fat inflammation and inflammatory cell infiltration in OPN. Sagittal contrast enhanced T1-weighted MRI showing orbit fat infiltration (arrowhead) and abnormal contrast enhancement on attachment point of the extraocular muscle (arrow)."
+
+## rad1-261227000374e-030
+- Image rocov2-valid-002432: O'Neill RJ et al. (2022), CC BY, via PubMed Central (PMC9246281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246281>. Published caption: "Barium swallow demonstrating 1.1-cm ZD."
+
+## rad1-261227000374e-048
+- Image rocov2-train-044546: Tan KS et al. (2016), CC BY, via PubMed Central (PMC6243358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243358>. Published caption: "The same lesion as it appears on sagittal reformatted image. It is broad-based, attached to the lingual surface of the epiglottis and free from the base of the tongue."
+
+## rad1-261227000374e-051
+- Image rocov2-train-043901: Barbosa EB et al. (2018), CC BY, via PubMed Central (PMC5889891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889891>. Published caption: "CT demonstrates lesion occupying ethmoid cells, nasal cavity, and maxillary sinus and extending through the lamina papyracea."
+
+## rad1-261227000374e-052
+- Image rocov2-train-015179: Bonilla-Abadía F et al. (2013), CC BY, via PubMed Central (PMC3655507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3655507>. Published caption: "Neck computed tomography shows lymph node clusters in the neck associated with bilateral increase in size of parotid tissue."

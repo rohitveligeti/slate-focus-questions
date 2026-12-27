@@ -6196,3 +6196,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-065
 - Image rocov2-train-053054: Bulut N et al. (2017), CC BY, via PubMed Central (PMC5642873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642873>. Published caption: "Pneumonic infiltration on chest X-ray."
+
+## rad1-261227000374e-001
+- Image rocov2-train-023799: Al-Sayed H et al. (2009), CC BY, via PubMed Central (PMC2801047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2801047>. Published caption: "Chest X-ray showing metallic bar"
+
+## rad1-261227000374e-003
+- Image rocov2-train-034661: Kitada M et al. (2013), CC BY, via PubMed Central (PMC3717047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3717047>. Published caption: "FDG-PET view. FDG-PET/CT scans disclosed a nodular lesion measuring 35 × 13 mm in size in the right S7 segment with a maximum standardized uptake value (SUVmax) of 8.4."
+
+## rad1-261227000374e-006
+- Image rocov2-train-028028: Smyth RJ et al. (2014), CC BY, via PubMed Central (PMC4026592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4026592>. Published caption: "Large right-sided mass with characteristic hilum overlay sign."
+
+## rad1-261227000374e-008
+- Image rocov2-train-047066: Sharma G et al. (2021), CC BY, via PubMed Central (PMC8428201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428201>. Published caption: "Axial section of T2 weighted MRI shows heterogeneously T2 hyperintense mass lesion (yellow arrow) and no intra-spinal communication was seen (white arrow)"
+
+## rad1-261227000374e-011
+- Image rocov2-train-049490: Farooque U et al. (2020), CC BY, via PubMed Central (PMC7544605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544605>. Published caption: "Chest x-ray. This is a chest x-ray in the posteroanterior (PA) view showing bilateral infiltrates in both lower and left middle zones of lungs in the peripheral distribution"
+
+## rad1-261227000374e-014
+- Image rocov2-train-054396: Zinzuwadia S et al. (2021), CC BY, via PubMed Central (PMC8111450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111450>. Published caption: "PET/CT demonstrating FDG-avid subcarinal lymphadenopathy (arrow)."
+
+## rad1-261227000374e-015
+- Image rocov2-train-013680: Ferreira Junior EG et al. (2019), CC BY, via PubMed Central (PMC6402233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6402233>. Published caption: "Thorax CT without contrast demonstrated subcutaneous emphysema after chest tube placement."
+
+## rad1-261227000374e-017
+- Image rocov2-train-000675: Bharat A et al. (2020), CC BY, via PubMed Central (PMC7676822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676822>. Published caption: "PET/CT showing FDG avid 1.2 x 3.8 x 2.1 cm mediastinal LN station 7 (red arrow) metastatic atypical carcinoid (max SUV of 12.7) and a hypermetabolic left breast mass (blue arrow) with a maximum SUV of 13PET/CT: positive emission tomography/computed tomography;"
+
+## rad1-261227000374e-022
+- Image rocov2-test-001078: Mariano M et al. (2022), CC BY, via PubMed Central (PMC9009997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009997>. Published caption: "Axial view of chest CT scan with contrast demonstrating multiple left axillary and subpectoral lymph nodes, the largest of which measured 3.3 x 1.9 cm (white arrow)."
+
+## rad1-261227000374e-024
+- Image rocov2-valid-007860: Adam R et al. (2022), CC BY, via PubMed Central (PMC9558490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9558490>. Published caption: "Maximum intensity projection (MIP) MRI image.Corresponding to the mammographic and ultrasound findings at the site of the surgical scar, there is an enhancing mass in the central inner right breast at posterior depth (white arrow) with pectoralis muscle invasi"
+
+## rad1-261227000374e-034
+- Image rocov2-train-014997: Govindarajan M et al. (2008), CC BY, via PubMed Central (PMC2766894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766894>. Published caption: "Plain CT scan shows a peripherally located left upper lobe mass with heterogeneous density, demonstrating a large area abutting the pleura (arrow), which is typically the preferred site for a biopsy"
+
+## rad1-261227000374e-042
+- Image rocov2-train-038010: Husai M et al. (2017), CC BY, via PubMed Central (PMC5359443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359443>. Published caption: "Contrast computed tomography confirmed a slowly enhancing mass with a smooth margin adjacent to the right side of the trachea in the pathway of the azygos arch."
+
+## rad1-261227000374e-045
+- Image rocov2-train-048434: Webb JL et al. (2020), CC BY, via PubMed Central (PMC7474560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474560>. Published caption: "Non-contrasted computed tomography noting circumferential thickening of distal esophagus (arrow)"
+
+## rad1-261227000374e-047
+- Image rocov2-train-021455: Prasad R et al. (2011), CC BY, via PubMed Central (PMC3109839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109839>. Published caption: "Computed tomographic scan of the thorax (CT thorax) revealing soft tissue mass in the right anterior chest wall with rib destruction and lytic lesions in lateral end of right clavicle and posterior end of fifth rib suggestive of metastaic deposits"
+
+## rad1-261227000374e-055
+- Image rocov2-train-005813: Oosting SF et al. (2010), CC BY, via PubMed Central (PMC2829594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829594>. Published caption: "Chest X-ray showing free intraperitoneal air."
+
+## rad1-261227000374e-057
+- Image rocov2-train-035875: Zainah H et al. (2013), CC BY, via PubMed Central (PMC3859033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3859033>. Published caption: "Chest CT scan showing pulmonary nodules."
+
+## rad1-261227000374e-058
+- Image rocov2-train-013034: Park J et al. (2014), CC BY, via PubMed Central (PMC3930396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3930396>. Published caption: "Representative cut of thoracic CT scan showing extranodal invasion of lymph nodes."
+
+## rad1-261227000374e-061
+- Image rocov2-valid-006719: Do TVC et al. (2021), CC BY, via PubMed Central (PMC8684541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684541>. Published caption: "Pulmonary nodule in January 2020"
+
+## rad1-261227000374e-064
+- Image rocov2-train-021425: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5519313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519313>. Published caption: "Chest X-ray showing multiple masses in the lung (arrows)."
+
+## rad1-261227000374e-074
+- Image rocov2-train-037703: Heng JS et al. (2015), CC BY, via PubMed Central (PMC4465708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4465708>. Published caption: "CT scan of chest (coronal section) showing bilateral cavitating lesions in the lung apices (indicated by arrows)."
+
+## rad1-261227000374e-084
+- Image rocov2-train-001331: Gapp J et al. (2017), CC BY, via PubMed Central (PMC5497924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5497924>. Published caption: "Tip of PICC in the right atrium approximately 5 cm distal to cavo-atrial junction as likely cause of NSVT in case 2."
+
+## rad1-261227000374e-087
+- Image rocov2-train-000205: Lam M et al. (2014), CC BY, via PubMed Central (PMC4156174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156174>. Published caption: "Computed tomography scan of the thorax showing a large lobulated mass in the right upper lobe, measuring 3.3×1.6 cm."
+
+## rad1-261227000374e-092
+- Image rocov2-valid-002869: Taylor E et al. (2022), CC BY, via PubMed Central (PMC9339376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339376>. Published caption: "Contrast-enhanced chest CT (4th day of tube thoracostomy) showing no full expansion of the right lung, subcutaneous emphysema, and bilateral areas of small nodular and linear opacities."

@@ -2638,3 +2638,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-064
 - Image rocov2-train-049728: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Maximum intensity projection susceptibility weighted image sequence (mIP SWI) MRI demonstrating haemosiderin deposition in the cerebral sulci."
+
+## rad1-261227000374e-019
+- Image rocov2-train-005561: Kalapurackal Mathai V et al. (2020), CC BY, via PubMed Central (PMC7442998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7442998>. Published caption: "Right cerebellar lesion."
+
+## rad1-261227000374e-038
+- Image rocov2-test-008681: Apolot D et al. (2022), CC BY, via PubMed Central (PMC9541090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541090>. Published caption: "Six-year-old male with focal seizures. Coronal T2 weighted brain MRI demonstrating an abnormally shaped left hippocampal head (globular) with a vertically oriented collateral sulcus (arrow) in a case of incomplete left hippocampal inversion"
+
+## rad1-261227000374e-053
+- Image rocov2-train-009268: Whitehead MT et al. (2013), CC BY, via PubMed Central (PMC3867890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867890>. Published caption: "Postcontrast coronal FSPGR T1WI (repetition time msec/echo time msec/inversion time msec, 19/9/375) depicting a parenchymal band that is isointense to gray matter crossing the third ventricle and connecting the medial hypothalami (arrow)."
+
+## rad1-261227000374e-072
+- Image rocov2-train-040906: Manhas A et al. (2016), CC BY, via PubMed Central (PMC4807918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4807918>. Published caption: "February Coronal MRICraniocervical junction mass"
+
+## rad1-261227000374e-080
+- Image rocov2-test-000541: R R et al. (2022), CC BY, via PubMed Central (PMC9073406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9073406>. Published caption: "Axial CT at the skull base reveals erosion of basisphenoid bone."

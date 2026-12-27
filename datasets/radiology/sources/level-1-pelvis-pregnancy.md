@@ -730,3 +730,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-057
 - Image rocov2-valid-005596: Menon BE et al. (2021), CC BY, via PubMed Central (PMC8669075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669075>. Published caption: "Grey scale sonographic image showing many of the features of PAS, including loss of the retroplacental hypoechoic zone, retroplacental myometrial thickness < 1 mm, and a lower uterine segment echogenic “bulge” (arrows)"
+
+## rad1-261227000374e-002
+- Image rocov2-train-021479: Ritchie ED et al. (2011), CC BY, via PubMed Central (PMC3123199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123199>. Published caption: "Coronal view. Penetrating object caudal to the bladder. 1 bladder. 2 spine. 3 penetrating object."
+
+## rad1-261227000374e-056
+- Image rocov2-train-050175: Iyer R et al. (2013), CC BY, via PubMed Central (PMC3750274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750274>. Published caption: "Magnetic resonance imaging scan of the pelvis demonstrating a large heterogeneous mass arising from the left ovary, extending from the sacrum to the abdominal rectus muscle."
+
+## rad1-261227000374e-075
+- Image rocov2-valid-008087: Beshai R et al. (2022), CC BY, via PubMed Central (PMC9023027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023027>. Published caption: "CT scan of abdomen and pelvis showed a large uterine mass with necrotic appearance (white arrow)CT: computed tomography"
+
+## rad1-261227000374e-086
+- Image rocov2-train-045494: Salhan B et al. (2013), CC BY, via PubMed Central (PMC3789444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789444>. Published caption: "Ultrasound scan showing fluid-filled uterus."
+
+## rad1-261227000374e-088
+- Image rocov2-train-035640: Salihi R et al. (2014), CC BY, via PubMed Central (PMC3988897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3988897>. Published caption: "Axial CT image after contrast administration shows heterogeneous iso- to hypoattenuating masses in the pouch of Douglas. Inside we can see some punctiform calcifications."
+
+## rad1-261227000374e-090
+- Image rocov2-train-018463: Aydin C et al. (2013), CC BY, via PubMed Central (PMC3867918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867918>. Published caption: "Echogenic bowel."

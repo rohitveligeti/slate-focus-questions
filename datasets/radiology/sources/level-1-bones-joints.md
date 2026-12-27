@@ -3031,3 +3031,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-051
 - Image rocov2-train-031215: Suntrup-Krueger S et al. (2015), CC BY, via PubMed Central (PMC4636768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4636768>. Published caption: "Axial T2-weighted MRI of the pelvis. It shows bilateral enlarged sciatic nerves (arrows) with increased signal intensity. Note that single fascicles are separated from each other but the fascicular structure of the nerve is preserved"
+
+## rad1-261227000374e-009
+- Image rocov2-test-005635: Amin S et al. (2022), CC BY, via PubMed Central (PMC9338774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9338774>. Published caption: "Magnetic resonance imaging (T2-weighted, coronal view) of the thighs showing high signals in muscles."
+
+## rad1-261227000374e-016
+- Image rocov2-train-059262: Saito H et al. (2021), CC BY, via PubMed Central (PMC7869393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869393>. Published caption: "Radiograph indicating a knot‐like appearance at the tip of the guidewire"
+
+## rad1-261227000374e-026
+- Image rocov2-train-026467: Ficek K et al. (2021), CC BY, via PubMed Central (PMC8425156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8425156>. Published caption: "Cyclops lesion"
+
+## rad1-261227000374e-033
+- Image rocov2-valid-000214: Carroll CJ et al. (2022), CC BY, via PubMed Central (PMC8929215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929215>. Published caption: "Axial fat-suppressed proton density-weighted magnetic resonance imaging from the initial evaluation in the emergency department shows disruption to the medial patellofemoral ligament-vastus medialis oblique complex in the left knee (arrow)."
+
+## rad1-261227000374e-068
+- Image rocov2-train-037529: Balioğlu MB et al. (2018), CC BY, via PubMed Central (PMC6079611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6079611>. Published caption: "Radiograph of the same bilateral clavicular hypoplasia patient at age 11, showing poor growth of the middle 1/3 of the right clavicle and the absence of the lateral end of the left clavicle. Narrowing of the chest can be seen."
+
+## rad1-261227000374e-071
+- Image rocov2-train-034710: Cherrad T et al. (2020), CC BY, via PubMed Central (PMC7676958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676958>. Published caption: "Anteroposterior plain films of the left knee showing an osteophytic protuberance in the neck of the fibula."

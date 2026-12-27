@@ -1069,3 +1069,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-014
 - Image rocov2-train-009173: Bordon G et al. (2014), CC BY, via PubMed Central (PMC4065683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065683>. Published caption: "Axial CT scan demonstrates the intracanal position of the bullet and no damage to the posterior arc of S1-S2 level."
+
+## rad1-261227000374e-054
+- Image rocov2-train-046999: Shah LM et al. (2011), CC BY, via PubMed Central (PMC3263660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263660>. Published caption: "Axial CT in soft tissue algorithm displays slightly hyperdense soft tissue in the ventrolateral epidural space filling the left neural foramen (yellow arrow) and causing mass effect on the thecal sac."
+
+## rad1-261227000374e-062
+- Image rocov2-train-033841: Valliani S et al. (2020), CC BY, via PubMed Central (PMC7781713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781713>. Published caption: "CT scan showing lytic bone lesions."

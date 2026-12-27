@@ -4024,3 +4024,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-047
 - Image rocov2-train-028681: Nina VJ et al. (2012), CC BY, via PubMed Central (PMC3277469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3277469>. Published caption: "An image of a chest computed tomography scan with intravenous contrast shows an enlarged cardiac silhouette with intra-atrial hypodensity."
+
+## rad1-261227000374e-023
+- Image rocov2-train-018356: Bhindi R et al. (2007), CC BY, via PubMed Central (PMC2063496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2063496>. Published caption: "Image obtained using intracardiac echocardiography (ICE): With colour flow mapping (arrow) of the interatrial septum demonstrating a large ASD with shunting."
+
+## rad1-261227000374e-036
+- Image rocov2-valid-003854: Făgărășan A et al. (2022), CC BY, via PubMed Central (PMC9097645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9097645>. Published caption: "Transthoracic echocardiography parasternal long axis view: hypertrophic cardiomyopathy predominantly septal (IVS-interventricular septum, LPW-left posterior ventricular wall, LA-left atrium, AoV-aortic valve)"
+
+## rad1-261227000374e-046
+- Image rocov2-test-006828: Trumello C et al. (2022), CC BY, via PubMed Central (PMC9605633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9605633>. Published caption: "Aortography of ascending aorta re-dilation after RAA."
+
+## rad1-261227000374e-059
+- Image rocov2-train-003662: Cowell N et al. (2021), CC BY, via PubMed Central (PMC7853728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7853728>. Published caption: "CTA of the right upper extremity demonstrating active bleed. CTA: computed tomography angiogram"
+
+## rad1-261227000374e-069
+- Image rocov2-train-006578: Pokharel S et al. (2016), CC BY, via PubMed Central (PMC4857254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4857254>. Published caption: "Computed tomography scan Abdomen (axial) showing struts of filter extending to adjacent structures after penetrating the wall of inferior vena cava. Arrow pointing to one of the anterior struts of inferior vena cava filter penetrating the duodenum"
+
+## rad1-261227000374e-070
+- Image rocov2-train-046449: Rathur A et al. (2021), CC BY, via PubMed Central (PMC8294994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294994>. Published caption: "Sagittal view of chest CT showing pneumopericardium (yellow arrow) and gastropericardial fistula (red arrow)."
+
+## rad1-261227000374e-073
+- Image rocov2-test-008777: Vinod VC et al. (2022), CC BY, via PubMed Central (PMC9575144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575144>. Published caption: "Transthoracic echocardiogram with parasternal long-axis view depicting an echogenic mobile structure tethered to the aortic valve."
+
+## rad1-261227000374e-076
+- Image rocov2-valid-007961: Al Riyami H et al. (2022), CC BY, via PubMed Central (PMC9345777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9345777>. Published caption: "Echocardiography (Apical four-chamber view showing thick anterior mitral leaflet)"
+
+## rad1-261227000374e-079
+- Image rocov2-train-026680: Afendoulis D et al. (2021), CC BY, via PubMed Central (PMC8455775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8455775>. Published caption: "Transoesophageal echocardiogram, short axis view, displaying the masses within both atria"
+
+## rad1-261227000374e-081
+- Image rocov2-train-045702: Romano V et al. (2021), CC BY, via PubMed Central (PMC8228640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8228640>. Published caption: "An example of patent foramen ovale, as observed in the subcostal view using color Doppler. The arrow indicates a small left-to-right atrial shunt."
+
+## rad1-261227000374e-082
+- Image rocov2-train-055402: Thiene G et al. (2007), CC BY, via PubMed Central (PMC2222049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2222049>. Published caption: "MRI in a patient affected by ARVC/D (long axis view of the right ventricle): note the transmural diffuse bright signal in the RV free wall on spin echo T1 (a) due to massive myocardial atrophy with fatty replacement (b)."
+
+## rad1-261227000374e-083
+- Image rocov2-test-001221: Rodriguez Guerra MA et al. (2022), CC BY, via PubMed Central (PMC9076055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076055>. Published caption: "POCUS showing a dilated cardiomyopathy evident in the apical four-chamber view. RV: right ventricle; LV: left ventricle; RA: right atrium; LA: left atrium"
+
+## rad1-261227000374e-089
+- Image rocov2-valid-005990: Aknouk M et al. (2022), CC BY, via PubMed Central (PMC8860702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860702>. Published caption: "Mitral Regurgitation (four-chamber view on echocardiogram)"

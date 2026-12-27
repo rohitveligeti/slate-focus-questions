@@ -2059,3 +2059,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-062
 - Image rocov2-train-034471: Chand R et al. (2020), CC BY, via PubMed Central (PMC7478770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478770>. Published caption: "CT scan of the abdomen and pelvis without contrast showing a low-attenuation mass in the left adrenal gland measuring 15.8 mm. An atrophic kidney is seen on the right side."
+
+## rad1-261227000374e-005
+- Image rocov2-valid-001827: Yoshitake S et al. (2022), CC BY, via PubMed Central (PMC9430971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9430971>. Published caption: "Ultrasound image showing 1.4 × 1.5 × 1.5 cm hypoechoic mass in the lower pole of right testicle."
+
+## rad1-261227000374e-031
+- Image rocov2-valid-001724: Shih JM (2021), CC BY, via PubMed Central (PMC8747989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747989>. Published caption: "Contrast-enhanced CT, transverse section of the kidneys. Contrast-enhanced computed tomography (CT) showed scattered regions of non-enhancement over bilateral kidneys (white arrows)."
+
+## rad1-261227000374e-039
+- Image rocov2-valid-007969: Balouch B et al. (2022), CC BY, via PubMed Central (PMC9336864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336864>. Published caption: "Markedly distended urinary bladder (Yellow arrow)."
+
+## rad1-261227000374e-041
+- Image rocov2-train-040970: Shirk C et al. (2017), CC BY, via PubMed Central (PMC5965201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965201>. Published caption: "Retrograde urethrogram demonstrating an irregular lumen of the midportion of the penile urethra with a small amount of contrast extravasation (arrow)."
+
+## rad1-261227000374e-043
+- Image rocov2-train-011706: Fonseca EKUN et al. (2018), CC BY, via PubMed Central (PMC6050556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6050556>. Published caption: "T2-weighted prostate MRI in sagittal view showing a diffusely enlarged prostate. Note also the indwelling bladder catheter displaced anteriorly."
+
+## rad1-261227000374e-065
+- Image rocov2-train-052568: Kim JH et al. (2014), CC BY, via PubMed Central (PMC3994548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3994548>. Published caption: "Preoperative computed tomography scan demonstrated multiple enhancing masses in the urinary bladder."
+
+## rad1-261227000374e-066
+- Image rocov2-train-059581: Plagakis S et al. (2016), CC BY, via PubMed Central (PMC4996582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996582>. Published caption: "Case 2—CT urogram; coronal image showing the lateral pelvic position of the renal transplant."

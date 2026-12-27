@@ -748,3 +748,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-041
 - Image rocov2-train-019051: Robbins CA (2021), CC BY, via PubMed Central (PMC8303124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8303124>. Published caption: "Standing X-ray of the 20-month-old child in Figure 1 with bilateral ITV; MDA right 22°, MDA left 16°."
+
+## rad1-261227000374e-007
+- Image rocov2-train-053787: Piette N et al. (2017), CC BY, via PubMed Central (PMC5662410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662410>. Published caption: "Foot radiographs revealed the presence of 7 complete rays (oblique plane)."
+
+## rad1-261227000374e-060
+- Image rocov2-train-045413: Kadavkolan AS et al. (2011), CC BY, via PubMed Central (PMC3109767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109767>. Published caption: "Oblique radiograph (arrow – omovertebral bar; H – Hypoplastic humerus)"
+
+## rad1-261227000374e-078
+- Image rocov2-train-020546: Smith JC et al. (2009), CC BY, via PubMed Central (PMC2726474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726474>. Published caption: "Anteroposterior radiograph demonstrating a moderate to large right-sided pleural fluid collection which is predominantly subpulmonic in location."

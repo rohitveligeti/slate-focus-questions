@@ -6136,3 +6136,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270002330-063
 - Image rocov2-train-012665: Bhandarwar AH et al. (2012), CC BY, via PubMed Central (PMC3506902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506902>. Published caption: "CT scan showing mass lesion in segment 4 abutting the left branch of portal vein."
+
+## rad1-261227000374e-010
+- Image rocov2-valid-002775: Sarkardeh M et al. (2022), CC BY, via PubMed Central (PMC8794570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794570>. Published caption: "Pneumoperitoneum in CT scan"
+
+## rad1-261227000374e-012
+- Image rocov2-valid-001837: Almuaytiq YM et al. (2022), CC BY, via PubMed Central (PMC8849507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849507>. Published caption: "Posteroanterior abdomen showing the stainless steel crown"
+
+## rad1-261227000374e-018
+- Image rocov2-train-015978: Ayoub K et al. (2018), CC BY, via PubMed Central (PMC6197568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197568>. Published caption: "Plain abdominal X-ray showing increased air-fluid levels without air in the rectum."
+
+## rad1-261227000374e-020
+- Image rocov2-train-043371: Saritas U et al. (2010), CC BY, via PubMed Central (PMC2881112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881112>. Published caption: "CT appearance. Pneumobilia in CT."
+
+## rad1-261227000374e-021
+- Image rocov2-test-005798: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Axial CT image through the pelvis shows ascites (white arrow)."
+
+## rad1-261227000374e-025
+- Image rocov2-valid-002829: Mofti AH et al. (2021), CC BY, via PubMed Central (PMC8649975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8649975>. Published caption: "Coronal CT image.Selected coronal computed tomography scan of the abdomen demonstrating a thin membrane (arrow) encasing small bowel loops."
+
+## rad1-261227000374e-028
+- Image rocov2-train-042395: Lee J et al. (2013), CC BY, via PubMed Central (PMC3652055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3652055>. Published caption: "Abdominal computed tomography (CT) revealed fluid accumulation in the paracolic gutter on the right side."
+
+## rad1-261227000374e-029
+- Image rocov2-train-028410: Smith A et al. (2012), CC BY, via PubMed Central (PMC3375071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375071>. Published caption: "Axial PET/CT fusion image demonstrates a large, intensely FDG avid mass in the region of the pancreas (green arrow)."
+
+## rad1-261227000374e-032
+- Image rocov2-valid-007139: Ireifej B et al. (2022), CC BY, via PubMed Central (PMC8931459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931459>. Published caption: "Computed tomography of abdomen showed a 2.8 × 3.3 × 3.5 solid partially calcified right retroperitoneal mass arising from the pancreatic head/duodenum and associated mild retroperitoneal lymphadenopathy"
+
+## rad1-261227000374e-035
+- Image rocov2-train-032638: Aggarwal A et al. (2009), CC BY, via PubMed Central (PMC2769396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769396>. Published caption: "CT abdomen showing splenic hypointense homogenous lesion."
+
+## rad1-261227000374e-037
+- Image rocov2-train-020716: Tikue A et al. (2020), CC BY, via PubMed Central (PMC7478767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478767>. Published caption: "Contrast enhanced axial image through the abdomen shows homogenous confluent mass at the pancreatic head (green arrows), with the duodenum (red arrow), and the surrounding lymphadenopathy (cyan arrows)."
+
+## rad1-261227000374e-040
+- Image rocov2-train-005961: Chaudhari D et al. (2013), CC BY, via PubMed Central (PMC3683444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3683444>. Published caption: "Case 1—MRI abdomen pelvis revealed 5.5 × 5.4 × 4.9 cm mass and biliary ductal dilatation from extrinsic compression (black arrow)."
+
+## rad1-261227000374e-044
+- Image rocov2-test-009439: El Aissaoui F et al. (2022), CC BY, via PubMed Central (PMC9275784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275784>. Published caption: "Upper gastrointestinal radiogram showing distended stomach with complete downstream digestive opacification"
+
+## rad1-261227000374e-049
+- Image rocov2-train-022482: Fernando AR et al. (2017), CC BY, via PubMed Central (PMC5667479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5667479>. Published caption: "Coronal section of NCCT abdomen showing dilated bowel loops with the mango seed (arrow)"
+
+## rad1-261227000374e-050
+- Image rocov2-test-003406: Wong KM et al. (2022), CC BY, via PubMed Central (PMC8950696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8950696>. Published caption: "Contrast-enhanced computed tomography of the abdomen and pelvis. Axial section demonstrating omental caking (white arrow)."
+
+## rad1-261227000374e-063
+- Image rocov2-train-048981: Ratti F et al. (2012), CC BY, via PubMed Central (PMC3305563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305563>. Published caption: "Confluent HCC lesions in the left lobe of liver."
+
+## rad1-261227000374e-067
+- Image rocov2-train-041255: Bentley BS et al. (2013), CC BY, via PubMed Central (PMC3625595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3625595>. Published caption: "Image from contrast enhanced abdominal CT scan confirming presence of mass lesion in the duodenum (arrow)."
+
+## rad1-261227000374e-077
+- Image rocov2-train-006995: Huanwen W et al. (2013), CC BY, via PubMed Central (PMC3771407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3771407>. Published caption: "Contrast-enhanced CT showed a heterogeneously enhanced mass (arrow) in the peripheral zone of the posterior right lobe of the liver."
+
+## rad1-261227000374e-085
+- Image rocov2-train-027599: Yildiz B et al. (2010), CC BY, via PubMed Central (PMC2855069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2855069>. Published caption: "CT scan showing focal thickening of the gastric antrum."
+
+## rad1-261227000374e-091
+- Image rocov2-train-028195: Wang H et al. (2018), CC BY, via PubMed Central (PMC6089479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089479>. Published caption: "Sagittal CT scan of the patient on admission showing free air in the peritoneal cavity (solid arrow)CT: computed tomography"
+
+## rad1-261227000374e-093
+- Image rocov2-train-016376: Thornton SL et al. (2015), CC BY, via PubMed Central (PMC4644057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644057>. Published caption: "White arrows demonstrate medial displacement of viscera. Free air is present."
