@@ -9439,3 +9439,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-097
 - Image rocov2-train-044977: Shinoda M et al. (2013), CC BY, via PubMed Central (PMC3654885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3654885>. Published caption: "Postoperative contrast-enhanced computed tomography findings. Six months after surgery, a computed tomography examination revealed multiple swollen lymph nodes around the abdominal aorta. One of the para-aortic lymph nodes located at the left side of the cauda"
+
+## rad1-26122700571c6-001
+- Image rocov2-test-004658: Mwila PK et al. (2022), CC BY, via PubMed Central (PMC9187984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187984>. Published caption: "multiple air fluid levels"
+
+## rad1-26122700571c6-002
+- Image rocov2-test-000288: Yum J et al. (2021), CC BY, via PubMed Central (PMC8610489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610489>. Published caption: "Computed tomography image from Case 2 depicting free intraperitoneal air (arrow)."
+
+## rad1-26122700571c6-009
+- Image rocov2-train-009014: Harhar M et al. (2021), CC BY, via PubMed Central (PMC7984941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984941>. Published caption: "Coronal abdominal CT scan showing a retroperitoneal mass (blue arrow) located in the lateral and retrocaval area with intimate contact with the inferior vena cava (blue star)."
+
+## rad1-26122700571c6-017
+- Image rocov2-train-033194: Patton TJ et al. (2016), CC BY, via PubMed Central (PMC4748093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4748093>. Published caption: "Abdominal CT (coronal view): 10 cm × 8.4 cm left-sided peritoneal mass (broad arrow) with significant inflammation of the pancreas (thin arrow)."
+
+## rad1-26122700571c6-029
+- Image rocov2-train-047601: Bramis K et al. (2012), CC BY, via PubMed Central (PMC3317835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3317835>. Published caption: "A left upper quadrant 17 cm originating from the stomach along with multiple secondary liver lesions."
+
+## rad1-26122700571c6-030
+- Image rocov2-train-053391: Williams NL et al. (2015), CC BY, via PubMed Central (PMC6319671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319671>. Published caption: "T1-weighted arterial phase contrast-enhanced axial MRI demonstrates heterogeneous enhancement of the well-defined mass (arrow)."
+
+## rad1-26122700571c6-033
+- Image rocov2-train-027275: Daimon A et al. (2016), CC BY, via PubMed Central (PMC5143715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143715>. Published caption: "Abdominal X-ray showed air-fluid level of small intestine and dilated intestine."
+
+## rad1-26122700571c6-034
+- Image rocov2-train-052751: Ali H et al. (2021), CC BY, via PubMed Central (PMC8330615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330615>. Published caption: "Active extravasation of dye due to the culprit vessel erosion by the ulcer (yellow arrow)."
+
+## rad1-26122700571c6-036
+- Image rocov2-test-002053: Vidal Panduro DA et al. (2022), CC BY, via PubMed Central (PMC9387875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9387875>. Published caption: "Abdominal CT-scan showed an alteration of pancreatic density with increased cephalic segment volume that included hypodense areas of necrotic aspect that contacted the duodenal wall."
+
+## rad1-26122700571c6-040
+- Image rocov2-train-043621: Karampinas PK et al. (2011), CC BY, via PubMed Central (PMC3542941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542941>. Published caption: "Plain anteroposterior radiograph showing the pelvis 7 minutes after per rectum administration of gastrografin. Gastrografin is escaping from the pelvic cavity through a fistula to the thigh."
+
+## rad1-26122700571c6-045
+- Image rocov2-train-049824: Khanduri S et al. (2021), CC BY, via PubMed Central (PMC8357019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357019>. Published caption: "CT demonstrating beaver tail liver."
+
+## rad1-26122700571c6-051
+- Image rocov2-train-048176: Oladiran O et al. (2018), CC BY, via PubMed Central (PMC6304853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304853>. Published caption: "Computed tomography scan of the abdomen showing 33.2 mm mass in the pancreatic body. Multiple bilateral renal masses can also be appreciated."
+
+## rad1-26122700571c6-053
+- Image rocov2-train-029581: Sadat U et al. (2007), CC BY, via PubMed Central (PMC2174482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2174482>. Published caption: "Venous phase of selective superior mesenteric artery angiogram showing large draining vein from the mass."
+
+## rad1-26122700571c6-056
+- Image rocov2-train-053977: Bozdag A et al. (2021), CC BY, via PubMed Central (PMC8195548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8195548>. Published caption: "Increase in the size of the pancreas. Non-contrast axial CT image showing an increase in pancreas' size. CT: computed tomography"
+
+## rad1-26122700571c6-060
+- Image rocov2-train-038061: Pacella JC et al. (2021), CC BY, via PubMed Central (PMC8054938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054938>. Published caption: "Follow-up abdominal CT scan. Decreased size (7.7 vs 8.1 cm) of the right-sided retroperitoneal mass."
+
+## rad1-26122700571c6-062
+- Image rocov2-train-004046: Toffaha A et al. (2021), CC BY, via PubMed Central (PMC7808804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7808804>. Published caption: "Abdomen CT scan with IV and oral contrast showing dilated appendicular tip (∗∗) and base (∗), with periappendiceal fat stranding (arrow) and enhancing wall."
+
+## rad1-26122700571c6-081
+- Image rocov2-train-026713: Schilardi A et al. (2021), CC BY, via PubMed Central (PMC7813097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813097>. Published caption: "Axial CT scan without contrast agent showing an hypodense lesion of the hepatic hilum"

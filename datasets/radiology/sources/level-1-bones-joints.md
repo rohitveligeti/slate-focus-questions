@@ -4201,3 +4201,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-099
 - Image rocov2-train-038218: Smiyan S et al. (2020), CC BY, via PubMed Central (PMC7416511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416511>. Published caption: "Transverse plane computed tomography image showing signs of destruction of the left sternoclavicular joint (arrow)"
+
+## rad1-26122700571c6-004
+- Image rocov2-train-056137: Tzaveas A et al. (2008), CC BY, via PubMed Central (PMC2590610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2590610>. Published caption: "Destruction of the distal part of the 5th metacarpal."
+
+## rad1-26122700571c6-010
+- Image rocov2-valid-008504: Lv H et al. (2022), CC BY, via PubMed Central (PMC8943936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943936>. Published caption: "Fat-suppressed T2 weighted image (sagittal view) showed a hyperintense lession,the size was 3.2 cm × 1.9 cm × 2.1 cm"
+
+## rad1-26122700571c6-038
+- Image rocov2-train-038978: Bode G et al. (2017), CC BY, via PubMed Central (PMC5549401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5549401>. Published caption: "Sonographical findings in a player of the U-17 team with acute PTS in the right knee. Structural changes like hypo-echogenic areas; neovascularization and tendon thickening were all detectable"

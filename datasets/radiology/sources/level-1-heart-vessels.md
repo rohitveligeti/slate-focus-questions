@@ -5695,3 +5695,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-091
 - Image rocov2-train-048535: Yassin AS et al. (2018), CC BY, via PubMed Central (PMC6120333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6120333>. Published caption: "Left ventriculogram in the right anterior oblique projection showing the ventricular ballooning suggestive of takotsubo cardiomyopathy."
+
+## rad1-26122700571c6-018
+- Image rocov2-train-043744: Colak MC et al. (2009), CC BY, via PubMed Central (PMC2740028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740028>. Published caption: "Preoperative echocardiographic evaluation shows atrial septal defect (arrow; between calipers; RA: right atrium, LA: left atrium)."
+
+## rad1-26122700571c6-021
+- Image rocov2-test-005972: Seifu SA et al. (2022), CC BY, via PubMed Central (PMC9350902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9350902>. Published caption: "Cardiac Magnetic Resonance Showing the Mass"
+
+## rad1-26122700571c6-041
+- Image rocov2-train-042885: Georgiadis GS et al. (2015), CC BY, via PubMed Central (PMC4689908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689908>. Published caption: "Patient's preoperative intra-arterial subtraction angiography revealing TASC D aortoiliac lesions."
+
+## rad1-26122700571c6-044
+- Image rocov2-train-056689: Acharya S et al. (2010), CC BY, via PubMed Central (PMC2988183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988183>. Published caption: "HRCT thorax showing dialated pulmonary artery"
+
+## rad1-26122700571c6-046
+- Image rocov2-train-020038: Simon T et al. (2011), CC BY, via PubMed Central (PMC3254217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3254217>. Published caption: "CT image of patient 5, who presented with unexplained fever. CT shows periaortic graft gas."
+
+## rad1-26122700571c6-049
+- Image rocov2-train-007651: Martins P et al. (2008), CC BY, via PubMed Central (PMC2577629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577629>. Published caption: "Subcostal view showing discordant ventriculoarterial connections together with the presence of parallel, rather than crossing, great arteries arising form the ventricles."
+
+## rad1-26122700571c6-050
+- Image rocov2-train-034542: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC7883589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883589>. Published caption: "TEE showing an echodensity in the aortic root (red arrow).TEE, transesophageal echocardiogram"
+
+## rad1-26122700571c6-052
+- Image rocov2-test-005100: Wang JJ et al. (2022), CC BY, via PubMed Central (PMC9523138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9523138>. Published caption: "Echocardiogram of the patient. The echocardiogram showed thickened interventricular septum and left ventricular posterior wall. Blue cross marked part: interventricular septum, thickness was 1.4 cm; Green cross marked part: posterior wall of left ventricle, th"
+
+## rad1-26122700571c6-055
+- Image rocov2-train-036791: Liebenberg JJ et al. (2016), CC BY, via PubMed Central (PMC5412665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5412665>. Published caption: "Dilated and distended inferior vena cava. No respiratory variation was observed."
+
+## rad1-26122700571c6-059
+- Image rocov2-train-017300: Davarpasand T et al. (2019), CC BY, via PubMed Central (PMC6560254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6560254>. Published caption: "Four-chamber view of two-dimensional transthoracic echocardiography, showing a diverticulum in the mid inferoseptal wall (arrow)"
+
+## rad1-26122700571c6-063
+- Image rocov2-train-056210: Asif T et al. (2017), CC BY, via PubMed Central (PMC5438235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438235>. Published caption: "Transesophageal echocardiogram (TEE) showing mitral valve vegetation (arrow)."
+
+## rad1-26122700571c6-065
+- Image rocov2-train-002713: Nicolay S et al. (2016), CC BY, via PubMed Central (PMC4729704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4729704>. Published caption: "This axial contrast-enhanced CT nicely illustrates a defect in the membranous portion of the IVS (arrow). This defect permits a communication between the ventricular cavities, and causes blood shunting from the high pressure left systemic circulation to the lo"
+
+## rad1-26122700571c6-069
+- Image rocov2-test-009455: Rabah H et al. (2022), CC BY, via PubMed Central (PMC9399253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399253>. Published caption: "Transesophageal Echocardiogram showing severe mitral regurgitation on color doppler ultrasound."
+
+## rad1-26122700571c6-071
+- Image rocov2-train-031252: Luther V et al. (2011), CC BY, via PubMed Central (PMC3177923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177923>. Published caption: "Echocardiogram (parasternal long axis view) showing large vegetation in the tissue prosthetic aortic valve (white arrow). LA = left atrium; LV = left ventricle; MV = mitral valve; RV = right ventricle."
+
+## rad1-26122700571c6-076
+- Image rocov2-train-032021: Margolis AM et al. (2009), CC BY, via PubMed Central (PMC2639604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639604>. Published caption: "Transesophageal echocardiogram (midesophageal view) with echodensities in the right atrial free wall, right ventricular free wall and atrioventricular groove (arrows)."
+
+## rad1-26122700571c6-085
+- Image rocov2-valid-007218: Elmusa E et al. (2022), CC BY, via PubMed Central (PMC9552853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552853>. Published caption: "Transesophageal echocardiogram with intra right atrial mass with mobile attachments."
+
+## rad1-26122700571c6-088
+- Image rocov2-train-002157: Knebel F et al. (2009), CC BY, via PubMed Central (PMC2667401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2667401>. Published caption: "TEE image showing an ASD and the color coded Dopper visualizing the left-to-right shunt."

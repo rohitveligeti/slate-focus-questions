@@ -3901,3 +3901,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-098
 - Image rocov2-train-056389: El Soufi H et al. (2021), CC BY, via PubMed Central (PMC7875643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875643>. Published caption: "Noncontrast coronal CT head showing right crescent-shaped subdural blood collection measuring up to 6 mm in thickness."
+
+## rad1-26122700571c6-005
+- Image rocov2-test-003202: Aldawsari FM et al. (2021), CC BY, via PubMed Central (PMC8713734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713734>. Published caption: "Unenhanced head CT demonstrating bilateral calcification in the basal ganglia. CT, Computed tomography."
+
+## rad1-26122700571c6-006
+- Image rocov2-train-054020: Mahdi Y et al. (2015), CC BY, via PubMed Central (PMC4416247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4416247>. Published caption: "Evolution after 2 courses of chemotherapy. Axial T2-weighted MR image redone objectives a huge heterogeneous orbito-cerebral mass, enhanced intensely after injection of contrast agent and associated to triventricular dilatation."
+
+## rad1-26122700571c6-011
+- Image rocov2-test-002641: Slaghour RM et al. (2022), CC BY, via PubMed Central (PMC9587756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587756>. Published caption: "Axial FLAIRLeft temporal cortical and subcortical lesion had incomplete suppression of the central aspect of the lesion (blue arrow) and a high-signal peripheral rim (black arrow)."
+
+## rad1-26122700571c6-022
+- Image rocov2-train-042732: Feidert A (2020), CC BY, via PubMed Central (PMC7449631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449631>. Published caption: "Three-dimensional T1 weighted sequence with axial reformatting. Enlarged left occipital lobe with a cortex with decreased signal intensity (white arrows)."
+
+## rad1-26122700571c6-028
+- Image rocov2-test-000685: Palorath A et al. (2021), CC BY, via PubMed Central (PMC8605915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605915>. Published caption: "Absence of the septum pellucidum (white arrow) and pointing of frontal horns (yellow arrow) seen on MRI of the brain."
+
+## rad1-26122700571c6-037
+- Image rocov2-train-057099: Hadid T et al. (2014), CC BY, via PubMed Central (PMC5649878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649878>. Published caption: "T1-weighted MRI image showing leptomeningeal enhancement (arrows)."
+
+## rad1-26122700571c6-047
+- Image rocov2-train-009269: Whitehead MT et al. (2013), CC BY, via PubMed Central (PMC3867890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867890>. Published caption: "Coronal FIESTA-C (repetition time msec/echo time, 10/4) demonstrating malrotation of the hippocampal heads (arrows)."
+
+## rad1-26122700571c6-057
+- Image rocov2-valid-007453: Liu X et al. (2022), CC BY, via PubMed Central (PMC9577604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577604>. Published caption: "Transverse magnetic resonance (MR) images of patient 7. T2-blade shows delayed myelination and enlargement of the lateral ventricles."

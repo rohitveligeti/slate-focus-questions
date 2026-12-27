@@ -1369,3 +1369,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-085
 - Image rocov2-train-012896: Sumiyoshi R et al. (2021), CC BY, via PubMed Central (PMC8131282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8131282>. Published caption: "Compression of the interior vena cava by the uterus and fetus"
+
+## rad1-26122700571c6-031
+- Image rocov2-train-021293: Ugalde I et al. (2017), CC BY, via PubMed Central (PMC5593225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5593225>. Published caption: "CT of the abdomen with contrast, transverse view: large hypodense bilateral pelvic mass."
+
+## rad1-26122700571c6-048
+- Image rocov2-train-012138: Giancotti A et al. (2011), CC BY, via PubMed Central (PMC3041998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3041998>. Published caption: "Sonogram showing fetal ascites"
+
+## rad1-26122700571c6-075
+- Image rocov2-train-025544: Laban M et al. (2016), CC BY, via PubMed Central (PMC5143713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143713>. Published caption: "Endometrial polyp identified by 2D TVUS in one of the participants."
+
+## rad1-26122700571c6-083
+- Image rocov2-train-050013: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "T2 weighted axial section of the pelvis with a small field of view. The well-circumscribed rounded mass in the region of the upper vagina demonstrates heterogeneous T2 signal. Loss of left posterolateral outer vaginal margin and signal change in the left parav"

@@ -2935,3 +2935,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-044
 - Image rocov2-train-012470: Cholin L et al. (2015), CC BY, via PubMed Central (PMC4578833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578833>. Published caption: "MRI showing low signal lesions invading the corpora cavernosa."
+
+## rad1-26122700571c6-008
+- Image rocov2-train-038326: Akbulut F et al. (2013), CC BY, via PubMed Central (PMC3806252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806252>. Published caption: "Kidney, ureter, and bladder (KUB) X-ray study showing migration of the double J stent into the urethra after extracorporeal shock wave lithotripsy (ESWL)."
+
+## rad1-26122700571c6-020
+- Image rocov2-test-002173: Alqahtani A et al. (2022), CC BY, via PubMed Central (PMC9071462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071462>. Published caption: "Axial CT of the abdomen showing the left adrenal mass in Patient 3 (white arrow)."
+
+## rad1-26122700571c6-035
+- Image rocov2-train-051197: Nomikos M et al. (2018), CC BY, via PubMed Central (PMC6340375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6340375>. Published caption: "Sagittal section of CT of the abdomen showing large retroperitoneal and subcutaneous pus collection arising from the left kidney."
+
+## rad1-26122700571c6-043
+- Image rocov2-train-024259: Yang Z et al. (2017), CC BY, via PubMed Central (PMC5734085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734085>. Published caption: "Gas surround the bladder wall on computed tomography."
+
+## rad1-26122700571c6-070
+- Image rocov2-train-008236: Hughes J et al. (2020), CC BY, via PubMed Central (PMC7603896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7603896>. Published caption: "Ureterogram with red arrow denoting contrast extravasation."
+
+## rad1-26122700571c6-080
+- Image rocov2-train-007435: El-Tholoth HS et al. (2018), CC BY, via PubMed Central (PMC5820683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820683>. Published caption: "MIBG scintigraphy—sagittal view showing bladder mass. MIBG, metaiodobenzylguanidine scan."

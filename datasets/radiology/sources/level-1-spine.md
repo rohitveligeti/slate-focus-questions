@@ -1639,3 +1639,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-056
 - Image rocov2-test-000688: Shin BS et al. (2022), CC BY, via PubMed Central (PMC8869914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8869914>. Published caption: "Sagittal T2-weighted spine magnetic resonance image demonstrates block vertebrae L4-5 (arrow) and sacral dysgenesis."
+
+## rad1-26122700571c6-066
+- Image rocov2-train-002669: Loriaut P et al. (2014), CC BY, via PubMed Central (PMC4140119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4140119>. Published caption: "Sagittal CT scan image showing bony destruction of L4 and L5 (Case 2)."
+
+## rad1-26122700571c6-067
+- Image rocov2-test-003113: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Axial C2-C3 level myelo-CT showing contrast outside the subarachnoid space (red arrow), as evidence of a right-sided C2-C3 CSF fistula."

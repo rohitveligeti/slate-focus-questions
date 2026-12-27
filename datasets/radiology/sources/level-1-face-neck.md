@@ -3949,3 +3949,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700552ed-100
 - Image rocov2-train-044671: Matsuo M et al. (2016), CC BY, via PubMed Central (PMC4901411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4901411>. Published caption: "Computed tomography indicating recurrence in the paratracheal lymph node. The paratracheal lymph node is indicated with an arrow"
+
+## rad1-26122700571c6-003
+- Image rocov2-train-009576: Reddy GS et al. (2013), CC BY, via PubMed Central (PMC3603617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603617>. Published caption: "Coronal CT scan section showing the lesion completely obliterating the left maxillary sinus."
+
+## rad1-26122700571c6-026
+- Image rocov2-train-038356: Vaidhyanath R et al. (2008), CC BY, via PubMed Central (PMC2467397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2467397>. Published caption: "T1 Coronal image: There is a well defined mass (long white arrow) inferior to the right parotid gland (short white arrow) & medial to the sternocleidomastoid muscle (arrowheads)."
+
+## rad1-26122700571c6-039
+- Image rocov2-train-008075: Vázquez OR et al. (2018), CC BY, via PubMed Central (PMC6076977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6076977>. Published caption: "Axial chest CT showing a hypodense, solid, infrahyoid mass extending to the superior mediastinum."
+
+## rad1-26122700571c6-042
+- Image rocov2-train-059054: Munakomi S et al. (2017), CC BY, via PubMed Central (PMC5437950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437950>. Published caption: "Computed tomography image revealing the presence of invasion of para-nasal sinuses by the lesion."
+
+## rad1-26122700571c6-068
+- Image rocov2-valid-003542: Chebbi K et al. (2022), CC BY, via PubMed Central (PMC8789470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8789470>. Published caption: "Panoramic radiography. The maxillary defect is shown with the circle above."
+
+## rad1-26122700571c6-072
+- Image rocov2-test-006467: Velasco LC et al. (2022), CC BY, via PubMed Central (PMC9422550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422550>. Published caption: "Computed tomography of the neck, axial view. Diffuse mucosal thickening of the larynx, obliteration of the paraglottic fat planes."
+
+## rad1-26122700571c6-073
+- Image rocov2-train-014312: Khandelwal S et al. (2014), CC BY, via PubMed Central (PMC4212168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4212168>. Published caption: "Orthopantomogram shows typical appearance of teeth affected with DD-I, with underdeveloped roots, narrow pulp chambers and periapical radiolucencies"
+
+## rad1-26122700571c6-079
+- Image rocov2-train-009351: Hassan HA et al. (2013), CC BY, via PubMed Central (PMC3583806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583806>. Published caption: "Patient 5. Magnetic resonance imaging showing a mass at the base of the tongue that markedly narrows and shifts the oropharynx laterally."
+
+## rad1-26122700571c6-084
+- Image rocov2-train-058857: Rizvi O et al. (2020), CC BY, via PubMed Central (PMC7450344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7450344>. Published caption: "Axial CT neck with contrast demonstrating a right subglottic mass."
