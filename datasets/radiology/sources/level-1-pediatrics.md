@@ -1210,3 +1210,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-082
 - Image rocov2-valid-004721: Uwaifo OO et al. (2022), CC BY, via PubMed Central (PMC9477129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477129>. Published caption: "X-ray shows the presence of an L-shaped object in the oral cavity on the day of admission."
+
+## rad1-2612270128199-047
+- Image rocov2-valid-006251: Inoue A et al. (2021), CC BY, via PubMed Central (PMC8611688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611688>. Published caption: "Paediatric case of scurvy demonstrated on radiography. A 4-year-old boy with autistic spectrum disorder suffered from left thigh pain. Anteroposterior radiographs demonstrated the heterogeneous and irregular appearance of the growth plate (black arrowheads) an"
+
+## rad1-2612270128199-091
+- Image rocov2-valid-008963: Michałus I et al. (2022), CC BY, via PubMed Central (PMC9369845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9369845>. Published caption: "A 5-year-old girl diagnosed with hypophosphatemic rickets; significant varus deformity of the lower extremities."

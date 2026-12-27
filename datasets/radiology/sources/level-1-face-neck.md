@@ -4810,3 +4810,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-084
 - Image rocov2-train-039318: Gupta S et al. (2013), CC BY, via PubMed Central (PMC3804287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3804287>. Published caption: "Dental pantomogram confirming congenitally absence of lower lateral incisors and upper midline supernumerary."
+
+## rad1-2612270128199-005
+- Image rocov2-train-029298: Foster H et al. (2021), CC BY, via PubMed Central (PMC8493511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8493511>. Published caption: "Axial CT post contrast: Soft tissue density mass involving the left maxillary sinus with associated bony erosion of the anterior and lateral walls."
+
+## rad1-2612270128199-017
+- Image rocov2-train-015325: Chawla S et al. (2011), CC BY, via PubMed Central (PMC5034080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034080>. Published caption: "OPG showing bilateral impacted mandibular canines and left maxillary impacted canine"
+
+## rad1-2612270128199-019
+- Image rocov2-train-011062: Bhuta BA et al. (2013), CC BY, via PubMed Central (PMC3856155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3856155>. Published caption: "Posteroanterior view of the skull showing appreciable generalized bony and soft tissue enlargement of the right face."
+
+## rad1-2612270128199-024
+- Image rocov2-train-010818: Munakata M et al. (2021), CC BY, via PubMed Central (PMC7921232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921232>. Published caption: "Measurement of nasal septum deviation. The angle between the anterior nasal spine from the crista galli (green line) and the line connecting the most prominent point of the nasal septum from the crista galli (blue line) represents the nasal septum deviation (r"
+
+## rad1-2612270128199-034
+- Image rocov2-test-005153: Shah SAY et al. (2022), CC BY, via PubMed Central (PMC9121332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9121332>. Published caption: "Orthopantomogram shows the absence of teeth in the mandible."
+
+## rad1-2612270128199-043
+- Image rocov2-valid-007711: Singh SP et al. (2021), CC BY, via PubMed Central (PMC8764427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8764427>. Published caption: "MRI axial section showing marked mucosal thickening of the right maxillary sinus"
+
+## rad1-2612270128199-045
+- Image rocov2-train-059982: Skoulakis C et al. (2010), CC BY, via PubMed Central (PMC2825506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2825506>. Published caption: "Axial CT scan with contrast of the neck showing the lesion with peripheral enhancement and hypodense necrotic center in the subcutaneous tissue of the posterior neck triangle."
+
+## rad1-2612270128199-049
+- Image rocov2-train-045690: Nishiyama T et al. (2014), CC BY, via PubMed Central (PMC4038829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4038829>. Published caption: "Axial CT images, revealing a small mass almost 5 mm in diameter at the left wall of the nasopharynx."
+
+## rad1-2612270128199-056
+- Image rocov2-test-007550: Huang H et al. (2021), CC BY, via PubMed Central (PMC8556010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8556010>. Published caption: "Non-contrast computed tomography scan of the neck showed a well-defined, mixed hyperdense and hypodense nodule, measuring 26 × 24 × 19 mm in the midline at the tongue base with focal ring calcification, suggestive of lingual thyroid. No thyroid gland was seen "
+
+## rad1-2612270128199-061
+- Image rocov2-train-057212: Rana V et al. (2011), CC BY, via PubMed Central (PMC5030507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5030507>. Published caption: "OPG showing missing 35 and 45"
+
+## rad1-2612270128199-068
+- Image rocov2-test-008171: Dionísio S et al. (2021), CC BY, via PubMed Central (PMC8588906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8588906>. Published caption: "CT scan - axial view. CT scan showing a homogeneous nodular mass of soft tissue with the erosion of the frontal maxillary apophysis extending into the nasal vestibule. CT: computed tomography"
+
+## rad1-2612270128199-070
+- Image rocov2-train-006945: Pontikides N et al. (2013), CC BY, via PubMed Central (PMC3600204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600204>. Published caption: "CT scan of the neck and mediastinum which revealed a mass originating from the thyroid gland, invading and severely obstructing the lumen of the trachea."
+
+## rad1-2612270128199-071
+- Image rocov2-train-053295: Bathoorn E et al. (2013), CC BY, via PubMed Central (PMC3565948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3565948>. Published caption: "Computed tomography of the head showing A: total opacification of the ethmoid sinus; B: swollen mucosa of the maxillary sinus; C: pre-orbital swelling."
+
+## rad1-2612270128199-092
+- Image rocov2-train-049912: Orlandi A et al. (2011), CC BY, via PubMed Central (PMC3117826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3117826>. Published caption: "Panoramic radiography showing generalized alveolysis."

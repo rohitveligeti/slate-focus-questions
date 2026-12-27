@@ -6496,3 +6496,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-100
 - Image rocov2-train-037823: Chapra AF et al. (2021), CC BY, via PubMed Central (PMC8136297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136297>. Published caption: "PET scan coronal section image showing increased uptake by a pericardial mass lesion (arrowhead)PET: positron emission tomography"
+
+## rad1-2612270128199-014
+- Image rocov2-train-059498: Güner A (2018), CC BY, via PubMed Central (PMC6246433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6246433>. Published caption: "Mid-esophageal 2-chamber view of transesophageal echocardiography, showing a round mass in the left atrium and a big mass filling the left atrial appendix (arrow)."
+
+## rad1-2612270128199-028
+- Image rocov2-train-001437: Sagalov A et al. (2021), CC BY, via PubMed Central (PMC8435294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435294>. Published caption: "CT angiography of the chest showing pulmonary artery dilation to 3.8 cm"
+
+## rad1-2612270128199-036
+- Image rocov2-valid-009530: Jenab Y et al. (2022), CC BY, via PubMed Central (PMC9194465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9194465>. Published caption: "Coronal maximum intensity projection computed tomography image shows dilated azygos vein (arrow) in right side of vertebral column and multiple venous collaterals in hilum of kidneys (asterisks)"
+
+## rad1-2612270128199-063
+- Image rocov2-train-008844: Jabri H et al. (2014), CC BY, via PubMed Central (PMC4129160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129160>. Published caption: "Chronic scarring of the right subclavian vein."
+
+## rad1-2612270128199-065
+- Image rocov2-train-029626: Martinez HR et al. (2021), CC BY, via PubMed Central (PMC8113776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8113776>. Published caption: "Two-dimensional, apical 4-chamber echocardiographic image depicting an enlarged ventricle with spherical geometry and bilateral atrial enlargement in a patient harboring dilated cardiomyopathy secondary to a pathogenic gene variant in the TTN gene."
+
+## rad1-2612270128199-078
+- Image rocov2-train-025236: Dela Cruz M et al. (2014), CC BY, via PubMed Central (PMC4306056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306056>. Published caption: "Representative image of pulmonary hypertension by bedside echocardiogram. The right ventricle (RV) is dilated and the intraventricular septum (dashed line) is bowing into the left ventricle (LV). (Courtesy of Geoffrey Hayden, MD)."
+
+## rad1-2612270128199-085
+- Image rocov2-valid-006495: Manole S et al. (2022), CC BY, via PubMed Central (PMC9600947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600947>. Published caption: "US showed a solid mass (arrows) located within the brachial artery wall, encasing the vessel."

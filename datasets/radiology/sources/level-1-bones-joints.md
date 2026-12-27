@@ -4813,3 +4813,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-096
 - Image rocov2-train-039646: Lynch TB et al. (2021), CC BY, via PubMed Central (PMC8049390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049390>. Published caption: "Anteroposterior radiograph of the right shoulder demonstrating a lytic lesion with cortical thinning affecting the distal clavicle."
+
+## rad1-2612270128199-006
+- Image rocov2-train-058676: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4744070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4744070>. Published caption: "Anteroposterior X-rays of the pelvis with both hips showing large, well-defined, expansile lytic lesion in the metaphysis of the proximal femur with a breach in the lateral cortex"
+
+## rad1-2612270128199-018
+- Image rocov2-valid-007812: Essien F et al. (2021), CC BY, via PubMed Central (PMC8666948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666948>. Published caption: "MRI right tibia‐fibula, coronal image, showing infiltrative enhancing lesion involving the distal tibia with satellite lesions suggested throughout the remainder of the tibia and central portion of the talus"
+
+## rad1-2612270128199-022
+- Image rocov2-train-047905: Shaarani SR et al. (2012), CC BY, via PubMed Central (PMC3505893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505893>. Published caption: "Lateral left knee X-ray showing a patella baja, fluid collection near the quadriceps tendon, and the presence of gas in the thigh, with query infection."
+
+## rad1-2612270128199-040
+- Image rocov2-train-024349: Arumugam E et al. (2015), CC BY, via PubMed Central (PMC4636194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4636194>. Published caption: "Radiograph of legs showing increased radio opacity"
+
+## rad1-2612270128199-041
+- Image rocov2-train-028788: Vukić V et al. (2021), CC BY, via PubMed Central (PMC7809853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809853>. Published caption: "The anteroposterior radiograph of left hand at the age of 14. Note the increased volar angulation of distal radius, wedge shaped carpus with proximally positioned lunate and a characteristic notch on the distal radius (white arrow), which are the features of t"
+
+## rad1-2612270128199-044
+- Image rocov2-train-023603: Kaynak G et al. (2013), CC BY, via PubMed Central (PMC3733015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733015>. Published caption: "A 53-year-old diabetic female patient with a Charcot foot.(Source: Archives of Istanbul University, Cerrahpaşa Medical Faculty, Department of Orthopedics and Traumatology.)"
+
+## rad1-2612270128199-075
+- Image rocov2-train-033045: Chouliaras V et al. (2021), CC BY, via PubMed Central (PMC8435209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435209>. Published caption: "Enhanced image of the MRI sagittal plane where the bone lesion can be seen arising from the femoral bone (yellow circle and arrow)."
+
+## rad1-2612270128199-099
+- Image rocov2-train-046707: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "X-ray of the left shoulder shows periosteal reaction with new bone formation."

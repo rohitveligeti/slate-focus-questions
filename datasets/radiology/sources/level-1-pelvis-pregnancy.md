@@ -1651,3 +1651,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-083
 - Image rocov2-valid-009470: Rudaitis V et al. (2022), CC BY, via PubMed Central (PMC9428636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428636>. Published caption: "Transvaginal grayscale ultrasound image of the uterus in sagittal plane demonstrates gestational sac (arrow) implanted in the niche of previous caesarean scar site, crossing serosal line (red line), while uterine cavity line (green line) remains intact"
+
+## rad1-2612270128199-021
+- Image rocov2-valid-009294: Chan A et al. (2022), CC BY, via PubMed Central (PMC8958868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958868>. Published caption: "Coronal post IV contrast MIP image showing fetal head with scaphocephaly (oblique arrow), fetal body within the left paracolic gutter (horizontal arrow), and early filling of the right ovarian vein (vertical arrow).MIP: maximum intensity projection"
+
+## rad1-2612270128199-090
+- Image rocov2-train-024528: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "MRI (coronal plane) showing ovary in inguinal region"

@@ -4474,3 +4474,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-069
 - Image rocov2-train-014472: Hashmi H et al. (2018), CC BY, via PubMed Central (PMC5977054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977054>. Published caption: "MRI brain showing calvarial mass lesion extending intracranially."
+
+## rad1-2612270128199-008
+- Image rocov2-valid-003594: Lee JEH et al. (2021), CC BY, via PubMed Central (PMC8788891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788891>. Published caption: "Axial T1-weighted (fat suppression) post-contrasted MRI of the brain.MRI of the brain showed thickened and enhancing pachymeninges (white arrows)."
+
+## rad1-2612270128199-012
+- Image rocov2-train-026400: Knight CT et al. (2021), CC BY, via PubMed Central (PMC8481101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481101>. Published caption: "T1 postcontrast sagittal image centered to the right optic nerve demonstrates a diffuse enlargement of the optic nerve with extension along the optic tract and optic chiasm. Flow void in the center of the mass is consistent with encasement of the supraclinoid "
+
+## rad1-2612270128199-026
+- Image rocov2-train-036630: Massi DG et al. (2017), CC BY, via PubMed Central (PMC5579453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5579453>. Published caption: "Sagittal FLAIR brain MRI showing (in red arrows) hypersignal lesions located in the left semi-oval center: A = anterior; P = posterior"
+
+## rad1-2612270128199-032
+- Image rocov2-train-040832: Cui B et al. (2017), CC BY, via PubMed Central (PMC5728793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728793>. Published caption: "Computed tomography shows the mass in the right temporal region with many calcified nodules and no erosion of the bone."
+
+## rad1-2612270128199-033
+- Image rocov2-test-000136: Yang CM (2022), CC BY, via PubMed Central (PMC9520636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520636>. Published caption: "Coronal magnetic resonance imaging with gadolinium contrast of the skull base. The arrow points to right skull base with enhancing lesion."
+
+## rad1-2612270128199-052
+- Image rocov2-test-001797: Ahmad M et al. (2021), CC BY, via PubMed Central (PMC8747981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747981>. Published caption: "Axial FLAIR demonstrating oculomotor nuclear lesion. FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-2612270128199-054
+- Image rocov2-train-006225: Paidipati Gopalkishna Murthy K (2014), CC BY, via PubMed Central (PMC4190267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190267>. Published caption: "Post-Gadolinium axial T1 weighted image showing lack of enhancement of the hypointense lesions involving the corpus callosum (white arrow)."
+
+## rad1-2612270128199-066
+- Image rocov2-train-045750: Iroka N et al. (2015), CC BY, via PubMed Central (PMC4356099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356099>. Published caption: "Atrophy of frontal and temporal lobes bilaterally left more prominent than right."
+
+## rad1-2612270128199-086
+- Image rocov2-valid-000021: Neto D et al. (2022), CC BY, via PubMed Central (PMC9249067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249067>. Published caption: "Brain MRI coronal T2 showing hyperintensity in the left anterior temporal lobe"
+
+## rad1-2612270128199-097
+- Image rocov2-test-009049: Meshref M et al. (2022), CC BY, via PubMed Central (PMC9577847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577847>. Published caption: "Non-contrast CT brain showed right tempro-parietal hypodense area denonting ischemic insult."

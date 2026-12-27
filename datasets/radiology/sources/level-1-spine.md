@@ -1864,3 +1864,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-068
 - Image rocov2-test-008934: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Transverse computed tomography demonstrating flattened anterior osteophytes which cause invasive phenomena and compress the upper airway. The arrow pointing to the osteophytes at the C3-C4 vertebral level."
+
+## rad1-2612270128199-035
+- Image rocov2-train-038539: Ozpeynirci Y et al. (2017), CC BY, via PubMed Central (PMC5807022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5807022>. Published caption: "Case 2DSA AP view demonstrates the fistula (white arrow) supplied by the left D6 segmental branch. A thin artery (black arrow), which is a contributor to the anterior spinal arterial circulation, seems to be originating just from the level of the fistula.DSA: "

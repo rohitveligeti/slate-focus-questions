@@ -3307,3 +3307,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129bb7-098
 - Image rocov2-train-008850: Souto KE et al. (2015), CC BY, via PubMed Central (PMC4795317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4795317>. Published caption: "- Adrenal mass"
+
+## rad1-2612270128199-010
+- Image rocov2-valid-007943: Pansari M et al. (2022), CC BY, via PubMed Central (PMC9076040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076040>. Published caption: "Heterogeneously enhancing mass in left kidney"
+
+## rad1-2612270128199-067
+- Image rocov2-valid-004817: Brodie Z et al. (2022), CC BY, via PubMed Central (PMC9573787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573787>. Published caption: "Axial view of non-contrast computed tomography of the abdomen and pelvis demonstrating adrenal mass (arrow)."
+
+## rad1-2612270128199-089
+- Image rocov2-train-044739: Li Q et al. (2015), CC BY, via PubMed Central (PMC4627350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627350>. Published caption: "Abnormal perinephric gas shadowing (arrow)"
+
+## rad1-2612270128199-094
+- Image rocov2-test-009286: Mantica G et al. (2021), CC BY, via PubMed Central (PMC8614939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614939>. Published caption: "CT Scan image showing right upper pole kidney TB lesions—coronal view."
+
+## rad1-2612270128199-096
+- Image rocov2-train-022564: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Same patient as in Figure 16 with measurement of the pelvis dilation in the transverse scan plane illustrated on the US image with ‘+’ and a dashed line."
