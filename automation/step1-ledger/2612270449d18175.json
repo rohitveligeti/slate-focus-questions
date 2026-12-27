@@ -1,67 +1,79 @@
 {
  "run": "2612270449d18175",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
   "rad1-26122700571c6-004": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-012": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-044": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction with no cause in the caption"
   },
   "rad1-26122700353e0-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-086": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-092": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "joint space loss and erosion with no cause in the caption"
   },
   "rad1-2612270012e3a-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-009": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified mass with no diagnosis in the caption"
   },
   "rad1-261227004912c-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lytic destruction with no cause in the caption"
+  },
+  "rad1-2612262233d3e-005": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 48%"
+  },
+  "rad1-2612261925fa9-086": {
+   "status": "failed",
+   "note": "confidence 56; also defensible: Breech position before birth; finding not visible; The hip abnormality is too subtle to identify with confidence, and no trauma history is given; dashboard injury and developmental dysplasia are both arguable."
+  },
+  "rad1-261226182173b-083": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; Arrow points to the capitellum region rather than clearly at the forearm bone abnormality"
+  },
+  "rad1-2612262020e1a-010": {
+   "status": "used",
+   "question": "step1-2612270449d18175-17",
+   "fact": "fractures-of-the-tibia-and-fibula-53c8ae"
+  },
+  "rad1-261226182224c-004": {
+   "status": "used",
+   "question": "step1-2612270449d18175-11",
+   "fact": "proximal-humerus-fracture-2634be"
+  },
+  "rad1-261226202563a-044": {
+   "status": "used",
+   "question": "step1-2612270449d18175-03",
+   "fact": "trapezium-fracture-c95a9e"
+  },
+  "rad1-26122621239dc-011": {
+   "status": "used",
+   "question": "step1-2612270449d18175-09",
+   "fact": "spiral-long-bone-fracture-d897b1"
+  },
+  "rad1-261226215690a-012": {
+   "status": "used",
+   "question": "step1-2612270449d18175-01",
+   "fact": "calcinosis-in-dermatomyositis-52ac6a"
+  },
+  "rad1-2612262045e18-092": {
+   "status": "used",
+   "question": "step1-2612270449d18175-10",
+   "fact": "capitellum-fracture-ff1f3e"
   },
   "rad1-26122701228ad-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449d18175-19",
+   "fact": "heterotopic-ossification-of-the-hip-78b0ae"
+  },
+  "rad1-261226182996d-071": {
+   "status": "used",
+   "question": "step1-2612270449d18175-04",
+   "fact": "acetabular-fracture-8a8c88"
   }
  }
 }

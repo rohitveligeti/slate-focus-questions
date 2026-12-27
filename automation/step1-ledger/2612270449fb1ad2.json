@@ -1,67 +1,63 @@
 {
  "run": "2612270449fb1ad2",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:48+00:00",
  "questions": {
-  "rad1-26122621239dc-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-062": {
-   "status": "claimed"
-  },
   "rad1-261227011003d-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-071": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-062": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-069": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a dark area in the pancreatic head, with no diagnosis"
   },
   "rad1-261226212503b-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612261620821-072": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-2612262027b41-051": {
+   "status": "failed",
+   "note": "also defensible: A tapeworm larva grew in the liver; text alone: right at 28% and 29%"
+  },
+  "rad1-26122616126cf-069": {
+   "status": "failed",
+   "note": "also defensible: A tapeworm larva grew in the liver"
+  },
+  "rad1-2612261826e3b-013": {
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-05",
+   "fact": "splenic-infarct-5cf147"
+  },
+  "rad1-26122621582d0-047": {
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-03",
+   "fact": "budd-chiari-syndrome-6302fe"
   },
   "rad1-2612262124fa1-023": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-18",
+   "fact": "hydatid-cyst-of-the-liver-efdade"
+  },
+  "rad1-26122700481b8-040": {
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-12",
+   "fact": "contrast-leaking-from-the-right-colon-5fac67"
   },
   "rad1-2612270110fdf-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-19",
+   "fact": "right-ventricular-dysfunction-f4bf5d"
+  },
+  "rad1-26122701481a3-062": {
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-10",
+   "fact": "cholecystoduodenal-fistula-590380"
+  },
+  "rad1-261226182996d-089": {
+   "status": "used",
+   "question": "step1-2612270449fb1ad2-09",
+   "fact": "portal-vein-thrombosis-eb89b9"
   }
  }
 }

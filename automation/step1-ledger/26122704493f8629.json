@@ -1,67 +1,88 @@
 {
  "run": "26122704493f8629",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-261227001218c-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-022": {
-   "status": "claimed"
-  },
   "rad1-2612270049603-071": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption describes the shape of the femoral necks with no cause"
   },
   "rad1-261227000371d-002": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction with no cause in the caption"
   },
   "rad1-2612270012386-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "normal look right after hip replacement"
   },
   "rad1-2612270110fdf-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-080": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue defect and thin bone with no cause in the caption"
   },
   "rad1-2612270029119-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "joint destruction with no cause in the caption"
   },
-  "rad1-2612270122af5-004": {
-   "status": "claimed"
+  "rad1-261226182173b-085": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 44%"
   },
-  "rad1-2612270027dcf-049": {
-   "status": "claimed"
+  "rad1-2612270055545-022": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 32%"
   },
   "rad1-26122617256b0-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Little finger; Lateral view does not clearly identify which finger is broken, and little finger is also an option"
+  },
+  "rad1-26122621565ef-007": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 32%"
+  },
+  "rad1-2612261925fa9-015": {
+   "status": "used",
+   "question": "step1-26122704493f8629-02",
+   "fact": "tibia-and-fibula-fractures-8c9713"
+  },
+  "rad1-26122616190a6-010": {
+   "status": "used",
+   "question": "step1-26122704493f8629-09",
+   "fact": "atypical-femoral-fracture-2aac38"
+  },
+  "rad1-2612262242a77-014": {
+   "status": "used",
+   "question": "step1-26122704493f8629-04",
+   "fact": "subacromial-bone-spur-38e540"
+  },
+  "rad1-2612262319dac-080": {
+   "status": "used",
+   "question": "step1-26122704493f8629-12",
+   "fact": "aseptic-loosening-of-a-hip-replacement-e4db64"
+  },
+  "rad1-2612270122af5-004": {
+   "status": "used",
+   "question": "step1-26122704493f8629-16",
+   "fact": "delta-phalanx-of-both-thumbs-e17ae6"
   },
   "rad1-dx-089": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704493f8629-19",
+   "fact": "simple-bone-cyst-21484c"
+  },
+  "rad1-2612270027dcf-049": {
+   "status": "used",
+   "question": "step1-26122704493f8629-17",
+   "fact": "giant-cell-tumor-of-bone-acd529"
+  },
+  "rad1-26122621254a9-062": {
+   "status": "used",
+   "question": "step1-26122704493f8629-07",
+   "fact": "broken-femoral-nail-and-screw-7855f1"
   }
  }
 }

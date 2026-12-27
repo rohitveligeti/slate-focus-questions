@@ -1,67 +1,70 @@
 {
  "run": "261227044990aec1",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612262135cc8-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-062": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-084": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-080": {
-   "status": "claimed"
-  },
   "rad1-2612262041548-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-030": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-016": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-031": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-048": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Gas pockets fill loose connective tissue"
   },
   "rad1-261226182173b-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Leak of enzyme-rich fluid"
   },
-  "rad1-26122620151fe-068": {
-   "status": "claimed"
+  "rad1-2612270122af5-030": {
+   "status": "failed",
+   "note": "The key does not answer the stem: turbulent airflow is a result of the tracheal polyp, not what 'best explains the finding at the arrow', so it wrongly implies that turbulence caused the polyp; the stem should ask about the effect."
+  },
+  "rad1-26122620151fe-048": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Failed fusion of pericardial spaces"
+  },
+  "rad1-26122622286c6-071": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 34%"
+  },
+  "rad1-2612262215b45-073": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122619297a9-048": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612262354373-062": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-26122700286f3-062": {
+   "status": "failed",
+   "note": "tester chose Skin that crackles when pressed"
+  },
+  "rad1-2612261620373-038": {
+   "status": "failed",
+   "note": "tester chose Scar tissue pulls the airways open; finding not visible; Cavities within consolidation also fit cavitating infarction, which is an option"
+  },
+  "rad1-261227012805a-016": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612270003e25-031": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612262135cc8-017": {
+   "status": "used",
+   "question": "step1-261227044990aec1-00",
+   "fact": "hydropneumothorax-f1ff29"
+  },
+  "rad1-26122621264f7-085": {
+   "status": "used",
+   "question": "step1-261227044990aec1-03",
+   "fact": "pulmonary-arteriovenous-malformation-575312"
+  },
+  "rad1-2612262124a08-084": {
+   "status": "used",
+   "question": "step1-261227044990aec1-06",
+   "fact": "covid-19-pneumonia-7970b5"
   }
  }
 }

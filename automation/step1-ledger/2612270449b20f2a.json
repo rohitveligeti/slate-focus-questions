@@ -1,67 +1,63 @@
 {
  "run": "2612270449b20f2a",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612261618136-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-044": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-083": {
-   "status": "claimed"
-  },
   "rad1-26122621262b3-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-019": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Flow is lost in the left AV groove; finding not visible; The arrowhead sits where the left-sided vessels appear interrupted while being filled by right coronary collaterals; an aneurysm is not clear from this single frame and an occlusion reading is defensible.; text alone: right at 25% and 32%"
   },
   "rad1-2612270034f1f-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inferior septum loses its blood supply"
   },
-  "rad1-2612262354373-057": {
-   "status": "claimed"
+  "rad1-2612262355530-027": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Arterial flow raises portal pressure; finding not visible"
   },
-  "rad1-26122619297a9-094": {
-   "status": "claimed"
+  "rad1-2612262041548-083": {
+   "status": "failed",
+   "note": "also defensible: Foam cells built up in the intima; text alone: right at 30% and 37%"
   },
-  "rad1-2612270202110-038": {
-   "status": "claimed"
+  "rad1-2612262246b51-044": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-03",
+   "fact": "carotid-artery-plaque-762207"
   },
-  "rad1-2612261620821-052": {
-   "status": "claimed"
+  "rad1-2612261618136-037": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-00",
+   "fact": "right-coronary-artery-occlusion-519b15"
   },
-  "rad1-26122700211e5-038": {
-   "status": "claimed"
+  "rad1-2612270022437-054": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-09",
+   "fact": "central-line-in-the-carotid-artery-8c5096"
+  },
+  "rad1-2612262030e14-022": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-12",
+   "fact": "large-partly-clotted-aneurysm-dcdbb3"
   },
   "rad1-261226232956d-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449b20f2a-19",
+   "fact": "fistula-between-the-superior-mesenteric-6b96e4"
+  },
+  "rad1-26122701224d4-026": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-02",
+   "fact": "hepatic-artery-arising-from-the-superior-52ce66"
+  },
+  "rad1-2612262246b51-031": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-01",
+   "fact": "aplasia-of-the-internal-carotid-artery-35c430"
+  },
+  "rad1-2612261620821-052": {
+   "status": "used",
+   "question": "step1-2612270449b20f2a-17",
+   "fact": "circumflex-coronary-artery-fistula-44e396"
   }
  }
 }

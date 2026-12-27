@@ -1,67 +1,42 @@
 {
  "run": "261227044901a2ee",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-261227011003d-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-075": {
-   "status": "claimed"
-  },
   "rad1-26122700545a0-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules in both lungs with no cause in the caption"
   },
   "rad1-2612262315cd8-024": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-100": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-088": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
   "rad1-2612261618136-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 33%; The caption describes a radiograph taken for the right shoulder, but the stem says the X-ray was done because of a cough, which implies a chest film."
+  },
+  "rad1-2612270034f1f-081": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Pleural fluid pushes the diaphragm down; A raised hemidiaphragm and a pleural (subpulmonic) effusion cannot be told apart on this single film, so two answers are defensible; The caption also reports an infiltrative shadow in the left lower lung field, so 'Blood flows past exudate-filled alveoli' fits a finding on this film and is a second defensible option; the expl"
+  },
+  "rad1-26122615209e0-012": {
+   "status": "failed",
+   "note": "also defensible: Abdominal organs squeeze the lung"
+  },
+  "rad1-2612262143ed4-035": {
+   "status": "failed",
+   "note": "also defensible: Thick alveolar scar slows gas diffusion; The caption describes only right-sided alveolar opacity, consolidation and air bronchogram with significant cardiomegaly and never says pneumonia; 'This is pneumonia' and 'exudate-filled alveoli' go beyond it, since right-sided cardiogenic oedema can look the same (PubMed, https://doi.org/10.1186/s1"
+  },
+  "rad1-26122700136a0-019": {
+   "status": "used",
+   "question": "step1-261227044901a2ee-16",
+   "fact": "cervicofacial-subcutaneous-emphysema-c433da"
+  },
+  "rad1-2612262045e18-063": {
+   "status": "used",
+   "question": "step1-261227044901a2ee-13",
+   "fact": "pulmonary-edema-64ebe9"
   }
  }
 }

@@ -1,67 +1,94 @@
 {
  "run": "2612270449e92ef9",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-26122701105c1-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-079": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-004": {
-   "status": "claimed"
-  },
   "rad1-2612270148932-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "contrast track from an artificial hip with no cause given"
   },
   "rad1-26122701105c1-046": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fingertip bone loss with no cause in the caption"
   },
   "rad1-2612262157df4-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-091": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-008": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated lag screw of a hip implant"
   },
   "rad1-261226232471b-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications around the hip with no cause in the caption"
   },
-  "rad1-2612261621f7b-011": {
-   "status": "claimed"
+  "rad1-2612262135cc8-013": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
-  "rad1-2612262125a3b-073": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-008": {
-   "status": "claimed"
+  "rad1-261226215690a-011": {
+   "status": "failed",
+   "note": "finding not visible; Arrows mark the ulnar impaction changes, not the lunotriquetral coalition that the only fitting option describes."
   },
   "rad1-2612270148d27-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 63; also defensible: Weak type I collagen makes bones brittle; finding not visible; Diffuse osteopenia, protrusio and deformity also fit osteogenesis imperfecta, which is an option"
+  },
+  "rad1-2612261621f7b-011": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-15",
+   "fact": "tibia-and-fibula-fractures-9962c1"
+  },
+  "rad1-2612262017f26-012": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-06",
+   "fact": "acromioclavicular-joint-dislocation-87c799"
+  },
+  "rad1-2612262124a08-008": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-12",
+   "fact": "finger-dislocation-027eef"
+  },
+  "rad1-26122621588e7-008": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-18",
+   "fact": "galeazzi-fracture-dislocation-eb50ab"
+  },
+  "rad1-261226202563a-003": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-05",
+   "fact": "olecranon-fracture-9c71e5"
+  },
+  "rad1-261227004211d-004": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-02",
+   "fact": "hallux-valgus-35efce"
+  },
+  "rad1-26122701223d8-038": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-10",
+   "fact": "lateral-clavicle-fracture-48d6c0"
+  },
+  "rad1-2612262125a3b-073": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-16",
+   "fact": "osteonecrosis-of-the-femoral-head-34e641"
+  },
+  "rad1-26122701105c1-026": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-00",
+   "fact": "small-bowel-obstruction-in-scleroderma-e7cd5d"
+  },
+  "rad1-26122622286c6-084": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-17",
+   "fact": "malunited-ankle-fracture-298aff"
+  },
+  "rad1-26122701102e7-091": {
+   "status": "used",
+   "question": "step1-2612270449e92ef9-09",
+   "fact": "charcot-foot-a464e1"
   }
  }
 }

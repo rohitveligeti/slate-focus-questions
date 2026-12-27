@@ -1,67 +1,62 @@
 {
  "run": "26122704492e3be5",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612270012860-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-078": {
-   "status": "claimed"
-  },
   "rad1-2612261815c73-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-038": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-091": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
   "rad1-261226212503b-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports herniation of abdominal contents above the diaphragm without naming the route, so the key 'Stomach passes through the hiatus' and the hiatal hernia explanation go beyond the caption; another diaphragmatic hernia is not excluded."
   },
-  "rad1-2612262143ed4-088": {
-   "status": "claimed"
+  "rad1-26122701224d4-067": {
+   "status": "failed",
+   "note": "also defensible: Air enters the pleura and cannot leave; finding not visible; text alone: right at 30% and 36%"
   },
-  "rad1-261227004912c-055": {
-   "status": "claimed"
+  "rad1-2612262156138-019": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 43%"
+  },
+  "rad1-2612262224c4e-078": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Injured capillaries bleed into alveoli; finding not visible; Subtle right upper opacity without clear volume loss; it is non-specific and neither atelectasis nor hemorrhage can be concluded"
+  },
+  "rad1-26122621274b9-015": {
+   "status": "used",
+   "question": "step1-26122704492e3be5-05",
+   "fact": "bilateral-pneumothorax-340b76"
+  },
+  "rad1-2612262340ee7-025": {
+   "status": "used",
+   "question": "step1-26122704492e3be5-06",
+   "fact": "massive-subcutaneous-emphysema-ae1cd1"
+  },
+  "rad1-2612261625c75-038": {
+   "status": "used",
+   "question": "step1-26122704492e3be5-11",
+   "fact": "tension-pneumothorax-48019a"
+  },
+  "rad1-2612262157df4-013": {
+   "status": "used",
+   "question": "step1-26122704492e3be5-08",
+   "fact": "soft-tissue-tuberculosis-with-osteomyeli-3681b5"
   },
   "rad1-2612262037211-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704492e3be5-19",
+   "fact": "right-pleural-effusion-0b25c4"
+  },
+  "rad1-2612262041548-091": {
+   "status": "used",
+   "question": "step1-26122704492e3be5-14",
+   "fact": "diffuse-alveolar-hemorrhage-62fcbd"
+  },
+  "rad1-26122620291d5-055": {
+   "status": "used",
+   "question": "step1-26122704492e3be5-15",
+   "fact": "hiatal-hernia-3ffe5a"
   }
  }
 }

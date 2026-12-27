@@ -1,67 +1,68 @@
 {
  "run": "26122704497fc5dd",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-261227014804b-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-024": {
-   "status": "claimed"
+  "rad1-dx-071": {
+   "status": "failed",
+   "note": "also defensible: A torn kidney bleeds into nearby fat"
   },
   "rad1-2612261915812-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 33%"
   },
-  "rad1-261226161402e-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-062": {
-   "status": "claimed"
+  "rad1-26122700216cd-024": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 34%"
   },
   "rad1-2612262120163-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-095": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-037": {
-   "status": "claimed"
-  },
-  "rad1-dx-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 29%"
   },
   "rad1-261226232956d-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704497fc5dd-17",
+   "fact": "tumor-extending-into-the-vena-cava-288c17"
   },
   "rad1-2612270002330-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704497fc5dd-18",
+   "fact": "bladder-rupture-3340a4"
   },
-  "rad1-2612270122988-081": {
-   "status": "claimed"
+  "rad1-2612261525fd4-037": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-15",
+   "fact": "ruptured-angiomyolipoma-of-the-kidney-7d2cd3"
+  },
+  "rad1-2612262233d3e-062": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-07",
+   "fact": "hydronephrosis-e42eca"
+  },
+  "rad1-2612270049eeb-012": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-11",
+   "fact": "venous-leak-from-the-penis-5cac54"
+  },
+  "rad1-2612261915812-048": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-09",
+   "fact": "prostate-abscesses-9e372c"
+  },
+  "rad1-261227014804b-060": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-00",
+   "fact": "emphysematous-cystitis-350542"
+  },
+  "rad1-2612262143ed4-077": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-10",
+   "fact": "perinephric-hematoma-fe135b"
+  },
+  "rad1-261226161402e-080": {
+   "status": "used",
+   "question": "step1-26122704497fc5dd-04",
+   "fact": "emphysematous-pyelonephritis-4a29da"
   }
  }
 }

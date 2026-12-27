@@ -1,67 +1,74 @@
 {
  "run": "2612270449098de2",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-26122621150eb-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-044": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-080": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-028": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-086": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-066": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-038": {
-   "status": "claimed"
+  "rad1-26122700274d4-050": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: The trachea can be pressed from outside"
   },
   "rad1-2612270034f1f-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-061": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Aortic branches can feed the lung; finding not visible; Non-contrast scan shows only a calcified ring at the right hilum; embolus, arterial wall calcification and a systemic (bronchial) artery aneurysm cannot be separated; text alone: right at 35% and 35%"
   },
   "rad1-26122700545a0-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given for 'Clot can block arteries to the gut' is false: it implies that no gut artery arises below the renal arteries, but the inferior mesenteric artery arises from the infrarenal aorta and is often involved by an infrarenal aneurysm (PubMed, https://doi.org/10.1007/s00270-013-0762-4), "
   },
   "rad1-261226215676c-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449098de2-17",
+   "fact": "active-bleeding-from-the-aortic-root-20988e"
   },
-  "rad1-26122700274d4-050": {
-   "status": "claimed"
+  "rad1-2612262003b9f-001": {
+   "status": "used",
+   "question": "step1-2612270449098de2-12",
+   "fact": "descending-thoracic-aortic-aneurysm-bc1080"
   },
-  "rad1-2612262337178-019": {
-   "status": "claimed"
+  "rad1-26122700592be-061": {
+   "status": "used",
+   "question": "step1-2612270449098de2-07",
+   "fact": "inferior-vena-cava-filter-with-a-missing-c80e01"
+  },
+  "rad1-2612261614554-044": {
+   "status": "used",
+   "question": "step1-2612270449098de2-15",
+   "fact": "left-ventricular-aneurysm-1ea0c4"
+  },
+  "rad1-2612262009a3c-044": {
+   "status": "used",
+   "question": "step1-2612270449098de2-02",
+   "fact": "tumor-in-the-inferior-vena-cava-5ad200"
+  },
+  "rad1-2612270034f1f-057": {
+   "status": "used",
+   "question": "step1-2612270449098de2-01",
+   "fact": "splenic-artery-aneurysm-73ca64"
+  },
+  "rad1-26122621150eb-049": {
+   "status": "used",
+   "question": "step1-2612270449098de2-00",
+   "fact": "superior-vena-cava-thrombosis-036c3b"
+  },
+  "rad1-2612262024b44-061": {
+   "status": "used",
+   "question": "step1-2612270449098de2-13",
+   "fact": "pneumopericardium-d51988"
+  },
+  "rad1-26122617209fb-066": {
+   "status": "used",
+   "question": "step1-2612270449098de2-09",
+   "fact": "thoracic-aortic-thrombus-717564"
+  },
+  "rad1-2612270148433-086": {
+   "status": "used",
+   "question": "step1-2612270449098de2-08",
+   "fact": "small-right-pulmonary-artery-2cbdce"
+  },
+  "rad1-26122616190a6-058": {
+   "status": "used",
+   "question": "step1-2612270449098de2-05",
+   "fact": "innominate-artery-aneurysm-07f373"
   }
  }
 }

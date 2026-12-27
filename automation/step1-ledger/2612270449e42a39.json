@@ -1,67 +1,57 @@
 {
  "run": "2612270449e42a39",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-26122700274d4-017": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-006": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-060": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-017": {
-   "status": "claimed"
+  "rad1-2612270012860-050": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "loss of gray-white borders with no cause in the caption"
   },
   "rad1-26122616178d9-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Strength of the left face and arm; The large infarct is in the lateral MCA territory on the patient's left, which mainly threatens language and the right face and arm. No option states this; right leg weakness fits only a subtle medial frontal change, and the left face and arm option is on the wrong side."
   },
-  "rad1-2612262125a3b-030": {
-   "status": "claimed"
+  "rad1-26122616126cf-073": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
   },
-  "rad1-2612270048b26-045": {
-   "status": "claimed"
+  "rad1-2612270035d77-060": {
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-26122701049c3-097": {
-   "status": "claimed"
+  "rad1-2612262003b9f-011": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 34%"
   },
-  "rad1-26122700429ad-045": {
-   "status": "claimed"
+  "rad1-2612262143ed4-033": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: A small penetrating artery ruptures; finding not visible; Unenhanced CT alone does not firmly separate a basilar aneurysm from a pontine hemorrhage, and both are options"
   },
-  "rad1-2612270012860-050": {
-   "status": "claimed"
+  "rad1-26122700274d4-017": {
+   "status": "used",
+   "question": "step1-2612270449e42a39-00",
+   "fact": "air-inside-the-skull-ed569c"
   },
-  "rad1-2612261530834-015": {
-   "status": "claimed"
+  "rad1-2612261826e3b-039": {
+   "status": "used",
+   "question": "step1-2612270449e42a39-07",
+   "fact": "intraventricular-hemorrhage-1b2fea"
+  },
+  "rad1-261226182224c-003": {
+   "status": "used",
+   "question": "step1-2612270449e42a39-01",
+   "fact": "intracerebral-hemorrhage-d3c713"
+  },
+  "rad1-261226163458a-016": {
+   "status": "used",
+   "question": "step1-2612270449e42a39-05",
+   "fact": "brain-metastases-836f61"
+  },
+  "rad1-26122621150eb-006": {
+   "status": "used",
+   "question": "step1-2612270449e42a39-08",
+   "fact": "scalp-hematoma-d86813"
   }
  }
 }

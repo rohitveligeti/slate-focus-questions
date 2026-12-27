@@ -1,67 +1,81 @@
 {
  "run": "2612270449f6c322",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:48+00:00",
  "questions": {
-  "rad1-26122616178d9-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-017": {
-   "status": "claimed"
-  },
   "rad1-2612262355772-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick stomach wall and ascites, no cause in the caption"
   },
   "rad1-2612262220634-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "part of a patient label is printed on the scan"
   },
   "rad1-26122616126cf-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-058": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "gas is mostly around the kidney and under the skin, not intraperitoneal"
   },
   "rad1-2612270003ea2-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening with no cause in the caption"
   },
-  "rad1-261227000374e-050": {
-   "status": "claimed"
+  "rad1-26122621588e7-066": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and liquefied dead tissue"
   },
-  "rad1-2612262355a03-055": {
-   "status": "claimed"
+  "rad1-2612262220634-084": {
+   "status": "failed",
+   "note": "tester chose Malignant cells from the stomach lining; also defensible: Neutrophils and liquefied dead tissue; Multiple nonspecific hypodense liver lesions: metastases, abscesses and cysts cannot be separated on this single image, so more than one option is defensible."
   },
-  "rad1-26122616178d9-018": {
-   "status": "claimed"
+  "rad1-2612270027dcf-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-2612262120163-051": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-2612270043fbd-019": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-2612261625c75-017": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: It carries bile to the duodenum; Central branching gas beside the left portal vein could be in bile ducts or portal vein; one slice does not settle it, so two answers are defensible"
+  },
+  "rad1-2612262319dac-047": {
+   "status": "used",
+   "question": "step1-2612270449f6c322-10",
+   "fact": "abdominal-hernia-between-the-ribs-ddea0b"
+  },
+  "rad1-2612262003b9f-041": {
+   "status": "used",
+   "question": "step1-2612270449f6c322-09",
+   "fact": "appendicitis-with-an-abscess-bdf34f"
+  },
+  "rad1-2612270048fb6-058": {
+   "status": "used",
+   "question": "step1-2612270449f6c322-14",
+   "fact": "bowel-to-skin-fistula-with-air-under-the-1cbfc5"
+  },
+  "rad1-26122616178d9-041": {
+   "status": "used",
+   "question": "step1-2612270449f6c322-00",
+   "fact": "bowel-ischemia-d8b4df"
+  },
+  "rad1-2612270002330-059": {
+   "status": "used",
+   "question": "step1-2612270449f6c322-03",
+   "fact": "swallowed-fruit-seed-with-widened-bowel-5e4cef"
+  },
+  "rad1-26122617209fb-067": {
+   "status": "used",
+   "question": "step1-2612270449f6c322-04",
+   "fact": "gastric-adenocarcinoma-1992e7"
   }
  }
 }

@@ -1,67 +1,84 @@
 {
  "run": "2612270449f1bcbc",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-261227002243c-008": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-054": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-078": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-030": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612261630c29-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-024": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-037": {
-   "status": "claimed"
+  "rad1-261227002243c-008": {
+   "status": "failed",
+   "note": "'Clot can travel to the brain's arteries' is a second right option: a catheter lying in the right subclavian artery and brachiocephalic trunk can cause thromboembolic stroke, a published complication of this exact misplacement, and the explanation wrongly limits that danger to a clot floating in a c"
   },
   "rad1-2612261525fd4-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; finding not visible; The arrowed vessel looks like the posterior tibial or peroneal artery, which does not continue as any listed artery; the dorsalis pedis answer needs the anterior tibial artery."
   },
-  "rad1-2612262246b51-035": {
-   "status": "claimed"
+  "rad1-2612262034a81-030": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
   },
   "rad1-261226182996d-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Calcium builds up in the intima; Brachiocephalic stenosis lowers right arm pressure and is caused by intimal calcified plaque, so options 0 and 4 are both defensible; High-grade stenosis of the left common carotid artery can itself send emboli to the brain, so 'Clot can travel to the brain's arteries' is a second right option, and the explanation wrongly limits this"
   },
   "rad1-2612270021c89-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122616158d9-100": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: One opening feeds all the heart muscle; finding not visible; The abnormality is unmarked and subtle; one angiogram view does not clearly separate a left anterior descending lesion from an anomalous coronary pattern; text alone: right at 26% and 27%"
+  },
+  "rad1-26122621269c7-016": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-26122619297a9-019": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-03",
+   "fact": "calcified-coronary-artery-plaques-6b7fcd"
+  },
+  "rad1-2612262017f26-037": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-15",
+   "fact": "left-ventricular-aneurysm-166ead"
+  },
+  "rad1-2612261630c29-048": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-12",
+   "fact": "carotid-artery-thrombus-4de8c2"
+  },
+  "rad1-2612262246b51-035": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-17",
+   "fact": "super-dominant-right-coronary-artery-90f1b6"
+  },
+  "rad1-2612262126cee-021": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-07",
+   "fact": "internal-iliac-artery-occlusion-3c7287"
+  },
+  "rad1-2612262340ee7-054": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-02",
+   "fact": "internal-carotid-artery-stenosis-1622f6"
+  },
+  "rad1-2612270122af5-024": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-13",
+   "fact": "active-bleeding-from-the-inferior-epigas-b8181f"
+  },
+  "rad1-2612262003b9f-078": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-04",
+   "fact": "right-atrial-thrombus-5f3657"
+  },
+  "rad1-26122700552ed-062": {
+   "status": "used",
+   "question": "step1-2612270449f1bcbc-09",
+   "fact": "coronary-to-bronchial-artery-communicati-16cdeb"
   }
  }
 }

@@ -1,67 +1,39 @@
 {
  "run": "26122704499c541e",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612262337178-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-016": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-061": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-088": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-089": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-083": {
-   "status": "claimed"
-  },
   "rad1-261226182173b-088": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Fat with internal strands and vessels at the right cardiophrenic angle could be a Morgagni hernia or epipericardial fat necrosis; a fatty tumor is not established by this image."
   },
   "rad1-26122616126cf-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 22% and 32%"
   },
-  "rad1-2612270042b20-008": {
-   "status": "claimed"
+  "rad1-26122700216cd-089": {
+   "status": "failed",
+   "note": "finding not visible; Single lobulated lung nodule: the image does not show that it lies in an artery; primary cancer or infection looks the same"
   },
-  "rad1-2612262224c4e-046": {
-   "status": "claimed"
+  "rad1-261226215690a-058": {
+   "status": "used",
+   "question": "step1-26122704499c541e-15",
+   "fact": "sternal-fracture-149606"
+  },
+  "rad1-2612262337178-021": {
+   "status": "used",
+   "question": "step1-26122704499c541e-00",
+   "fact": "pneumorrhachis-388f4c"
+  },
+  "rad1-2612270148148-061": {
+   "status": "used",
+   "question": "step1-26122704499c541e-04",
+   "fact": "pleural-effusion-c15fff"
+  },
+  "rad1-26122700546c0-008": {
+   "status": "used",
+   "question": "step1-26122704499c541e-06",
+   "fact": "pneumomediastinum-f19cd4"
   }
  }
 }

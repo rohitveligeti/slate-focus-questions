@@ -1,67 +1,72 @@
 {
  "run": "2612270449a84640",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-26122617256b0-053": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-074": {
-   "status": "claimed"
-  },
   "rad1-2612270128a91-058": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening and blood, no cause in the caption"
   },
   "rad1-26122701049c3-075": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no diagnosis in the caption"
   },
   "rad1-2612270054d22-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 29%"
   },
   "rad1-26122700353e0-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption gives no side or colon segment for the diverticulitis, yet the key (inferior mesenteric artery) depends on the explanation's claim that it is left-sided; if it were right-sided, 'Superior mesenteric artery' would be right."
   },
-  "rad1-26122701228ad-067": {
-   "status": "claimed"
+  "rad1-2612261513248-026": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 38%; The caption also reports fatty liver, so the liver is a second abnormal organ on this scan and 'Kupffer cells' is a second defensible answer to 'which cells normally belong to the abnormal organ'; the explanation never mentions the fatty liver."
+  },
+  "rad1-26122617209fb-060": {
+   "status": "failed",
+   "note": "also defensible: Inferior mesenteric artery; finding not visible; The arrow points at the mesenteric vessels/hernia neck and the colon is marked only 'C', so which structure is 'abnormal' is unclear; if read as distal colon the artery changes"
+  },
+  "rad1-2612261616ac3-084": {
+   "status": "failed",
+   "note": "also defensible: Infected fluid gets walled off"
+  },
+  "rad1-2612261616ac3-087": {
+   "status": "used",
+   "question": "step1-2612270449a84640-03",
+   "fact": "rectus-sheath-hematoma-21bb59"
+  },
+  "rad1-2612270110f7f-017": {
+   "status": "used",
+   "question": "step1-2612270449a84640-13",
+   "fact": "gas-inside-the-stomach-wall-cd3c7f"
+  },
+  "rad1-2612261613755-087": {
+   "status": "used",
+   "question": "step1-2612270449a84640-04",
+   "fact": "gallbladder-fistula-with-gastric-outlet-a26f8e"
+  },
+  "rad1-26122700570b5-025": {
+   "status": "used",
+   "question": "step1-2612270449a84640-14",
+   "fact": "dilated-small-bowel-loops-852ded"
+  },
+  "rad1-26122617256b0-053": {
+   "status": "used",
+   "question": "step1-2612270449a84640-00",
+   "fact": "abscesses-around-the-liver-and-spleen-74bd05"
+  },
+  "rad1-26122615209e0-078": {
+   "status": "used",
+   "question": "step1-2612270449a84640-12",
+   "fact": "splenic-infarct-256331"
+  },
+  "rad1-2612262020e1a-074": {
+   "status": "used",
+   "question": "step1-2612270449a84640-05",
+   "fact": "large-cold-area-in-the-right-lobe-of-the-63593b"
   }
  }
 }

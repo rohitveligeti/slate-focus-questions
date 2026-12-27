@@ -1,67 +1,59 @@
 {
  "run": "2612270449642c6b",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:48+00:00",
  "questions": {
-  "rad1-2612262355a03-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-010": {
-   "status": "claimed"
-  },
   "rad1-26122700484c0-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-073": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-068": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-043": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-008": {
-   "status": "claimed"
-  },
-  "rad1-dx-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-069": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only air along the greater curvature, no cause"
   },
   "rad1-2612270021e10-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "bullet in the pelvis"
   },
   "rad1-261226182173b-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "retained forceps"
+  },
+  "rad1-2612262354cff-070": {
+   "status": "failed",
+   "note": "also defensible: Scar tissue within the esophageal wall"
+  },
+  "rad1-2612260900aaa-001": {
+   "status": "failed",
+   "note": "also defensible: Scar tissue within the esophageal wall"
+  },
+  "rad1-2612270005409-045": {
+   "status": "failed",
+   "note": "also defensible: Loss of inhibitory neurons in the wall"
+  },
+  "rad1-2612270013fb3-068": {
+   "status": "used",
+   "question": "step1-2612270449642c6b-07",
+   "fact": "hiatal-hernia-3f7b10"
+  },
+  "rad1-2612262034a81-055": {
+   "status": "used",
+   "question": "step1-2612270449642c6b-16",
+   "fact": "small-bowel-obstruction-24e94e"
+  },
+  "rad1-2612262355a03-060": {
+   "status": "used",
+   "question": "step1-2612270449642c6b-00",
+   "fact": "giant-sigmoid-diverticulum-020c96"
+  },
+  "rad1-dx-025": {
+   "status": "used",
+   "question": "step1-2612270449642c6b-11",
+   "fact": "hydatid-cyst-of-the-liver-efdade"
+  },
+  "rad1-2612270025f03-078": {
+   "status": "used",
+   "question": "step1-2612270449642c6b-13",
+   "fact": "free-gas-from-a-perforated-bowel-e47da3"
   }
  }
 }

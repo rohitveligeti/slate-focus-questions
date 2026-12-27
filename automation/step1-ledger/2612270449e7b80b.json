@@ -1,67 +1,64 @@
 {
  "run": "2612270449e7b80b",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612270110f8b-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-090": {
-   "status": "claimed"
-  },
   "rad1-2612262120163-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-083": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-014": {
-   "status": "claimed"
-  },
-  "rad1-dx-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-077": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%; The explanation says the arrow marks the widened, urine-filled center of the left kidney, but the caption says the arrow marks the left ureteral obstruction."
   },
   "rad1-261227014814c-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 48%"
+  },
+  "rad1-26122700286f3-090": {
+   "status": "failed",
+   "note": "tester chose Internal pudendal artery"
+  },
+  "rad1-2612262157df4-017": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-02",
+   "fact": "kidney-tumor-growing-into-the-vena-cava-068986"
+  },
+  "rad1-dx-009": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-16",
+   "fact": "hydronephrosis-049f84"
+  },
+  "rad1-2612270012386-083": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-14",
+   "fact": "gas-in-the-corpus-spongiosum-d3c9ad"
+  },
+  "rad1-2612261630c29-020": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-05",
+   "fact": "pheochromocytoma-4d2214"
+  },
+  "rad1-26122616158d9-059": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-18",
+   "fact": "renal-replacement-lipomatosis-9688cf"
+  },
+  "rad1-26122701488a3-082": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-08",
+   "fact": "sigmoid-colon-tumor-with-a-colovesical-f-5872f5"
+  },
+  "rad1-26122700136a0-020": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-07",
+   "fact": "renal-hypoplasia-7b0ee1"
+  },
+  "rad1-2612270004f09-050": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-06",
+   "fact": "ureteral-leak-ad2aaa"
+  },
+  "rad1-2612261925fa9-093": {
+   "status": "used",
+   "question": "step1-2612270449e7b80b-13",
+   "fact": "bladder-cancer-ff212b"
   }
  }
 }

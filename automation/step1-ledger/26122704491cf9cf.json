@@ -1,67 +1,78 @@
 {
  "run": "26122704491cf9cf",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-26122621565ef-047": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-005": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-073": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-034": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-049": {
-   "status": "claimed"
-  },
   "rad1-2612270021e10-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-048": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny pontine nodule with no cause in the caption"
   },
   "rad1-26122621262b3-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a fluid-density cyst, not the type"
+  },
+  "rad1-26122622286c6-080": {
+   "status": "failed",
+   "note": "also defensible: Fluid full of neutrophils"
+  },
+  "rad1-26122620291d5-057": {
+   "status": "failed",
+   "note": "confidence 58; The image shows only a small, solid-looking enhancing nodule with no visible scolex or cyst. This is nonspecific (metastasis, meningioma, granuloma), and the stem gives no clue that supports a larva."
+  },
+  "rad1-2612261513248-039": {
+   "status": "failed",
+   "note": "tester chose Failed migration of fetal neurons; finding not visible; Diffuse T2 bright white matter also fits a leukodystrophy such as Canavan disease, so options 1 and 3 are both defensible"
   },
   "rad1-2612261826e3b-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Forming new memories; Lesion lies beside the temporal horn and hippocampus as well as the internal capsule, so the memory option is hard to exclude on this one slice"
   },
-  "rad1-261227000371d-073": {
-   "status": "claimed"
+  "rad1-26122700429ad-048": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-14",
+   "fact": "bilateral-hippocampal-lesions-d40ce6"
+  },
+  "rad1-2612262340ee7-073": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-06",
+   "fact": "cerebellar-atrophy-397e5a"
   },
   "rad1-26122621269c7-056": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704491cf9cf-19",
+   "fact": "frontal-lobe-herniation-through-the-crib-207bf0"
+  },
+  "rad1-261227014824b-005": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-01",
+   "fact": "cerebral-microbleeds-ccdbfa"
+  },
+  "rad1-2612261625c75-048": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-09",
+   "fact": "ventriculitis-7bb3c5"
+  },
+  "rad1-2612261614554-034": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-10",
+   "fact": "hydrocephalus-from-a-blocked-cerebral-aq-3ef3ca"
+  },
+  "rad1-261227000371d-073": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-18",
+   "fact": "hypophysitis-64a3ba"
+  },
+  "rad1-261227004211d-049": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-11",
+   "fact": "acute-necrotizing-encephalopathy-with-a-7349c8"
+  },
+  "rad1-26122621565ef-047": {
+   "status": "used",
+   "question": "step1-26122704491cf9cf-00",
+   "fact": "multiple-ischemic-strokes-f8a477"
   }
  }
 }

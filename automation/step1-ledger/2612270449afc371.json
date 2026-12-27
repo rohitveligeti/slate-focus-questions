@@ -1,67 +1,55 @@
 {
  "run": "2612270449afc371",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-2612261618136-051": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-009": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-063": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-025": {
-   "status": "claimed"
-  },
   "rad1-2612262155a7d-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-066": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-027": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: A hollow organ has perforated"
   },
   "rad1-26122621269c7-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270003e25-025": {
+   "status": "used",
+   "question": "step1-2612270449afc371-06",
+   "fact": "pneumoperitoneum-510a17"
+  },
+  "rad1-26122701224d4-027": {
+   "status": "used",
+   "question": "step1-2612270449afc371-10",
+   "fact": "distended-stomach-8adac5"
   },
   "rad1-26122620151fe-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449afc371-13",
+   "fact": "pancreatic-pseudocyst-3e3aab"
   },
   "rad1-2612270110fdf-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449afc371-14",
+   "fact": "portal-vein-draining-into-the-inferior-v-9fbc16"
+  },
+  "rad1-2612262041548-064": {
+   "status": "used",
+   "question": "step1-2612270449afc371-02",
+   "fact": "ventral-hernia-a4642e"
   },
   "rad1-2612262125fd6-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449afc371-15",
+   "fact": "bowel-obstruction-at-the-rectus-abdomini-c953e7"
   },
-  "rad1-2612261625c75-055": {
-   "status": "claimed"
+  "rad1-2612262126cee-009": {
+   "status": "used",
+   "question": "step1-2612270449afc371-03",
+   "fact": "pneumatosis-intestinalis-de64f6"
   },
-  "rad1-2612262354cff-025": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-036": {
-   "status": "claimed"
+  "rad1-261226201373d-063": {
+   "status": "used",
+   "question": "step1-2612270449afc371-04",
+   "fact": "pelvic-abscess-040802"
   }
  }
 }

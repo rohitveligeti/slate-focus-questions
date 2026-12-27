@@ -1,67 +1,80 @@
 {
  "run": "2612270449bc081b",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-26122619297a9-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-020": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-099": {
-   "status": "claimed"
-  },
   "rad1-2612270122988-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives dense bone with a bone-in-bone look but no diagnosis"
   },
   "rad1-2612262355796-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified body behind the knee with no cause"
   },
   "rad1-26122701488a3-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "slipped ceramic liner of an implant"
   },
   "rad1-26122701481a3-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bent femoral neck with no cause in the caption"
   },
   "rad1-2612270116d5a-019": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas around an implant with no cause in the caption"
   },
   "rad1-2612270148474-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "kneecap position measured after knee replacement"
   },
-  "rad1-26122701104e8-067": {
-   "status": "claimed"
+  "rad1-26122700545a0-084": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 32%"
+  },
+  "rad1-2612270129fbf-038": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 36%"
+  },
+  "rad1-26122701105c1-022": {
+   "status": "used",
+   "question": "step1-2612270449bc081b-15",
+   "fact": "medial-patellofemoral-ligament-tear-950dd7"
+  },
+  "rad1-26122619297a9-015": {
+   "status": "used",
+   "question": "step1-2612270449bc081b-00",
+   "fact": "posterior-malleolus-fracture-22dabe"
+  },
+  "rad1-2612262333cd6-052": {
+   "status": "used",
+   "question": "step1-2612270449bc081b-05",
+   "fact": "proximal-femur-fracture-c62ddd"
+  },
+  "rad1-26122621269c7-014": {
+   "status": "used",
+   "question": "step1-2612270449bc081b-10",
+   "fact": "unhealed-fracture-338fb1"
+  },
+  "rad1-2612270034f1f-020": {
+   "status": "used",
+   "question": "step1-2612270449bc081b-01",
+   "fact": "sclerotic-bone-metastases-776e49"
+  },
+  "rad1-261226182224c-066": {
+   "status": "used",
+   "question": "step1-2612270449bc081b-02",
+   "fact": "femoral-neck-stress-fracture-534b26"
   },
   "rad1-2612270116d5a-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449bc081b-18",
+   "fact": "charcot-arthropathy-of-the-hip-5a4c66"
   }
  }
 }

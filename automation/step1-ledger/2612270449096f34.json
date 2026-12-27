@@ -1,67 +1,66 @@
 {
  "run": "2612270449096f34",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-26122701223de-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-066": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-001": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
   "rad1-2612262220634-091": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-079": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-041": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-021": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pneumonitis with no cause in the caption, and a large mass on the other side"
   },
   "rad1-261226215676c-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause in the caption"
   },
   "rad1-26122700571c6-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-097": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy-paving pattern with no cause"
   },
   "rad1-2612262045e18-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-26122617295da-023": {
+   "status": "failed",
+   "note": "The caption reports only left upper lobe consolidation, so the statement 'This is left upper lobe pneumonia' goes beyond it."
+  },
+  "rad1-26122621582d0-097": {
+   "status": "failed",
+   "note": "also defensible: Pus and liquefied dead tissue"
+  },
+  "rad1-2612270021e10-001": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 60%"
+  },
+  "rad1-261226212896b-041": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-26122622286c6-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 30; also defensible: Granulomas with caseous centers; also defensible: Pus and liquefied dead tissue; Bilateral consolidation is non-specific; the image cannot tell fungal from tuberculous or suppurative pneumonia, so no single microscopic answer is supported"
+  },
+  "rad1-26122700571c6-012": {
+   "status": "used",
+   "question": "step1-2612270449096f34-16",
+   "fact": "bowel-bulging-through-the-right-chest-wa-571446"
   },
   "rad1-2612261614554-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449096f34-19",
+   "fact": "bronchogenic-cyst-a6c49a"
+  },
+  "rad1-2612260900aaa-014": {
+   "status": "used",
+   "question": "step1-2612270449096f34-06",
+   "fact": "lung-abscess-b177f1"
+  },
+  "rad1-26122616158d9-079": {
+   "status": "used",
+   "question": "step1-2612270449096f34-09",
+   "fact": "sarcoidosis-ec8e82"
   }
  }
 }

@@ -2303,3 +2303,184 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270434505096-17
 - As the femoral system develops the primitive sciatic artery regresses, and its remnants contribute to the inferior gluteal, popliteal and peroneal arteries. Sharma et al., Persistent Sciatic Artery and Vein with Iliac Vein Fenestration, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13280735/>
 - Image from rad1-2612261616ac3-049: Image: Sadat U et al. (2008), CC BY, via PubMed Central (PMC2494545). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2494545>. Published caption: "Popliteal artery aneurysm."
+
+## step1-2612270449b20f2a-03
+- In carotid atherosclerosis, oxidized LDL held in the intima leads to inflammation and foam cell formation, the basis of the fatty streak. Pathophysiology of atherosclerotic carotid disease <https://pubmed.ncbi.nlm.nih.gov/41248882/>
+- Image from rad1-2612262246b51-044: Image: Khandelwal N (2008), CC BY, via PubMed Central (PMC2747454). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747454>. Published caption: "Saggital MIP image of a CT angiogram shows significant ICA narrowing (arrow) due to a calcified plaque (arrowhead) in the bulb and at the origin"
+
+## step1-2612270449b20f2a-00
+- The posterior descending artery, a branch of the right coronary artery, supplies the inferior part of the interventricular septum. StatPearls, Coronary Arteriovenous Fistula <https://pubmed.ncbi.nlm.nih.gov/32119505/>
+- Image from rad1-2612261618136-037: Image: Shaikh N et al. (2018), CC BY, via PubMed Central (PMC5866903). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866903>. Published caption: "Coronary angiography showing 100% occlusion of the mid-right coronary artery."
+
+## step1-2612270449b20f2a-09
+- The carotid artery overlaps the internal jugular vein in the neck and is punctured by accident in up to 4% of internal jugular cannulations. Baidya et al., Comparative sonoanatomy for internal jugular vein cannulation <https://pubmed.ncbi.nlm.nih.gov/25630474/>
+- Image from rad1-2612270022437-054: Image: Waymack J et al. (2022), CC BY, via PubMed Central (PMC8885219). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885219>. Published caption: "Coronal view of a computed tomography angiogram depicting the central venous line coursing through the internal carotid artery and terminating at the aortic arch (arrow)."
+
+## step1-2612270449b20f2a-12
+- An aneurysm is a disease of the arterial media in which proteases, including matrix metalloproteinases, destroy matrix proteins, especially elastin. Physiopathology of aortic aneurysm (review, PubMed 12107925) <https://pubmed.ncbi.nlm.nih.gov/12107925/>
+- Image from rad1-2612262030e14-022: Image: Sasipattarapong P et al. (2022), CC BY, via PubMed Central (PMC8881232). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881232>. Published caption: "CT angiography abdomen demonstrating multiple infrarenal abdominal aortic aneurysms"
+
+## step1-2612270449b20f2a-19
+- Superior mesenteric arteriovenous fistula is a vascular anomaly that often presents with consequences of portal hypertension, such as varices. Shinagawa et al., Superior mesenteric arteriovenous fistula embolization, 2022 <https://pubmed.ncbi.nlm.nih.gov/35864426/>
+- Image from rad1-261226232956d-071: Image: Wong AHC et al. (2021), CC BY, via PubMed Central (PMC8171129). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171129>. Published caption: "Selective angiogram of superior mesenteric artery shows a fistula (arrow) between the middle segment of superior mesenteric artery (arrowhead) and superior mesenteric vein (star). There is also poor arterial flow to the distal SMA branches."
+
+## step1-2612270449b20f2a-02
+- When the common hepatic artery arises with the superior mesenteric artery from a hepatomesenteric trunk, it passes behind the portal vein. Izumiyama et al., Common hepatic artery branching from the superior mesenteric artery <https://pubmed.ncbi.nlm.nih.gov/42400743/>
+- Image from rad1-26122701224d4-026: Image: Cawich SO et al. (2022), CC BY, via PubMed Central (PMC9578919). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9578919>. Published caption: "Fluoroscopic images during selective mesenteric angiography showing the common hepatic artery (CHA) arising from the superior mesenteric artery (SMA) and then bifurcating into the left (LHA) and right (RHA) hepatic arteries."
+
+## step1-2612270449b20f2a-01
+- Developmental absence of the internal carotid artery results from an insult to the third aortic arch or dorsal aorta early in embryonic life. Unilateral developmental absence of internal carotid artery with contralateral middle cerebral artery occlusion <https://pubmed.ncbi.nlm.nih.gov/36705691/>
+- Image from rad1-2612262246b51-031: Image: Wilson C et al. (2017), CC BY, via PubMed Central (PMC5749946). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749946>. Published caption: "Axial 3D time of flight MRI of the head, noting absence of the carotid canal and internal carotid artery at the skull base (oval). For comparison, note the right-sided internal carotid artery (arrow) at the skull base."
+
+## step1-2612270449b20f2a-17
+- The circumflex artery runs in the left atrioventricular groove and gives off the obtuse marginal branches. Comprehensive Review of Coronary Artery Anatomy Relevant to Cardiac Surgery <https://pmc.ncbi.nlm.nih.gov/articles/PMC12060931/>
+- Image from rad1-2612261620821-052: Image: Tanaka Y et al. (2022), CC BY, via PubMed Central (PMC8881121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881121>. Published caption: "Coronary angiography image. Coronary angiogram on admission in Case 1 shows the total occlusion of the mid circumflex"
+
+## step1-2612270449671b43-03
+- Occlusion of the circumflex artery can cause a posterior infarction with ST elevation only in the posterior leads V7 to V9. Alsagaff et al., Isolated posterior ST-elevation myocardial infarction <https://pubmed.ncbi.nlm.nih.gov/36030271/>
+- Image from rad1-2612262017f26-009: Image: Amaqdouf S et al. (2021), CC BY, via PubMed Central (PMC8626648). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626648>. Published caption: "Coronary angiography: occlusion of the left circumflex artery. Cx: Left circumflex artery."
+
+## step1-2612270449671b43-07
+- A fistula between the external iliac artery and the bowel can cause massive, life-threatening gastrointestinal bleeding. Chin et al., Massive lower gastrointestinal bleeding from an external iliac artery fistula <https://pubmed.ncbi.nlm.nih.gov/19241902/>
+- Image from rad1-2612270022437-059: Image: Desai N et al. (2013), CC BY, via PubMed Central (PMC3886212). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3886212>. Published caption: "Superior mesenteric arteriogram (with injector device) demonstrates arteriojejunal fistula via the right external iliac artery."
+
+## step1-2612270449671b43-13
+- Severe narrowing or occlusion of a subclavian artery lowers pressure in that arm and can reverse flow in the vertebral artery on the same side. Salenius, Subclavian steal syndrome <https://pubmed.ncbi.nlm.nih.gov/22191201/>
+- Image from rad1-2612270021d9c-067: Image: Nd Perera G et al. (2012), CC BY, via PubMed Central (PMC3506433). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506433>. Published caption: "Aortic angiogram demonstrating absent flow in the left subclavian artery withnarrowing of the left common carotid artery."
+
+## step1-2612270449671b43-08
+- Vascular endothelial growth factor promotes vessel growth in solid tumors, and cells of cardiac myxoma have been shown to secrete it. Sakamoto et al., VEGF is an autocrine growth factor for cardiac myxoma cells <https://pubmed.ncbi.nlm.nih.gov/15118294/>
+- Image from rad1-2612262125fd6-063: Image: Panagiotou M et al. (2008), CC BY, via PubMed Central (PMC2383893). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2383893>. Published caption: "Coronary angiography. Coronary angiography, white arrow denote major atrial branch of the right coronary artery supplying the left atrial tumor mass, marked neovascularity with clusters of tortuous vessels, and blood pooling (light arrow)."
+
+## step1-2612270449671b43-11
+- Central catheters raise the risk of venous thrombosis, which is explained by Virchow's triad of stasis, endothelial injury and hypercoagulability. Ahmed et al., Comparative analysis of catheter-to-vein ratio definitions <https://pubmed.ncbi.nlm.nih.gov/42065602/>
+- Image from rad1-2612262220634-090: Image: Fernando R et al. (2016), CC BY, via PubMed Central (PMC6180852). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180852>. Published caption: "Digital subtraction angiogram performed during peripherally inserted central venous catheter insertion demonstrates a filling defect in the left brachiocephalic vein (black arrow), representing a thrombus. A left internal jugular vein central line is in situ (white arrow)."
+
+## step1-2612270449671b43-06
+- Coronary artery aneurysm is always associated with destruction of the tunica media. Nichols L et al. Coronary artery aneurysm: a review and hypothesis regarding etiology <https://pubmed.ncbi.nlm.nih.gov/18466032/>
+- Image from rad1-2612261826e3b-041: Image: Elsadany M et al. (2020), CC BY, via PubMed Central (PMC7423498). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7423498>. Published caption: "Left heart catheterization LAO caudal view showing left main coronary artery aneurysm.LAO: left anterior oblique"
+
+## step1-2612270449671b43-09
+- The ophthalmic artery, the main blood supply of the orbit, is the first branch of the internal carotid artery. Hayreh, Orbital vascular anatomy <https://pubmed.ncbi.nlm.nih.gov/17019411/>
+- Image from rad1-261226215690a-041: Image: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "Long segment left internal artery occlusion in a 70-year-old male patient brought in by ambulance with multiple injuries following a motor vehicle accident. Coronal multidetector CT angiographic image shows tapering occlusion of the left internal carotid artery."
+
+## step1-2612270449671b43-19
+- Mid-ventricular takotsubo cardiomyopathy has followed a dose of intravenous epinephrine, which supports catecholamine toxicity as its cause. Ioannou, Iatrogenic adrenaline induced mid-ventricular Takotsubo cardiomyopathy <https://pubmed.ncbi.nlm.nih.gov/35396675/>
+- Image from rad1-2612262315cd8-046: Image: Kolla KR et al. (2018), CC BY, via PubMed Central (PMC5908390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908390>. Published caption: "Left heart catheterization, showing ballooning of the mid-left ventricular cavity during systole"
+
+## step1-26122704496a8827-17
+- In cadaver dissections, the anterior tibial artery ran beside the fibula together with the deep peroneal (fibular) nerve. Rupp et al., Danger zones associated with fibular osteotomy <https://pubmed.ncbi.nlm.nih.gov/8169696/>
+- Image from rad1-261226201373d-008: Image: Zaazoue KA et al. (2022), CC BY, via PubMed Central (PMC9467485). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467485>. Published caption: "PseudoaneurysmCT angiography of the right lower extremity confirming the pseudoaneurysm arising from the proximal aspect of the anterior tibial artery (arrows)."
+
+## step1-26122704496a8827-11
+- Patients with midaortic syndrome, a stenosis of the abdominal aorta, typically present with hypertension caused by decreased renal perfusion. Durgin et al., Midaortic syndrome and renovascular hypertension <https://pubmed.ncbi.nlm.nih.gov/34930586/>
+- Image from rad1-2612270122af5-045: Image: Tanya Chun P et al. (2013), CC BY, via PubMed Central (PMC3792513). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3792513>. Published caption: "Coronal postcontrast twist sequence (time resolved gadolinium enhanced MRI) with multiphase following intravenous injection of gadopentetate dimeglumine. Arterial phase evaluation of the abdomen demonstrated a definite change in caliber of the abdominal aorta at the level of the midliver with narrowing of its subdiaphragmatic portion (long arrow). Additionally, between the IVC and the aorta, in the region of the left lobe of the liver, a vascular structure fills the left lobe of the liver (short arrow), communicating with a large left hepatic vein draining into the right atrium."
+
+## step1-26122704496a8827-08
+- In abdominal aortic aneurysms, matrix-degrading enzymes destroy elastin and collagen in the media and adventitia, with loss of smooth muscle cells and thinning of the wall. Hannawa KK et al., Gender differences in abdominal aortic aneurysms, Vascular 2009 <https://pubmed.ncbi.nlm.nih.gov/19426607/>
+- Image from rad1-2612262024b44-030: Image: Papadoulas S et al. (2021), CC BY, via PubMed Central (PMC8526147). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526147>. Published caption: "Computed tomography angiography showing an abdominal aortic aneurysm of 8 cm in diameter extending in both iliac arteries."
+
+## step1-26122704496bebd7-18
+- The right ventricle is built for low resistance, and the rise in afterload from a large pulmonary embolism can make it fail. Bryce et al., Pathophysiology of right ventricular failure in acute pulmonary embolism, 2019 <https://pubmed.ncbi.nlm.nih.gov/30758687/>
+- Image from rad1-2612261525fd4-048: Image: Namburu L et al. (2021), CC BY, via PubMed Central (PMC8513724). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8513724>. Published caption: "Computed tomography demonstrating saddle pulmonary embolism at the bifurcation of the pulmonary trunk (red arrows)."
+
+## step1-26122704496bebd7-14
+- Left ventricular thrombus is associated with a higher risk of systemic embolism and stroke. Management of left ventricular thrombus: a narrative review <https://pubmed.ncbi.nlm.nih.gov/33850917/>
+- Image from rad1-2612262034a81-024: Image: Raffali MA et al. (2021), CC BY, via PubMed Central (PMC8571798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571798>. Published caption: "Chest Computed Tomography Showing Coronal View of the Left Ventricular Apical Thrombus"
+
+## step1-26122704496bebd7-19
+- When portosystemic shunts let blood bypass the liver, nitrogenous substances such as ammonia, normally cleared by the liver, build up in the blood and are thought to cause encephalopathy. Portosystemic myelopathy: spastic paraparesis after portosystemic shunting, Scand J Gastroenterol 2006 <https://pubmed.ncbi.nlm.nih.gov/16638707/>
+- Image from rad1-2612270148bae-017: Image: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal MIP image demonstrating a dilated and tortuous splenorenal shunt (arrowheads) communicating between the splenic vein (interrupted arrow) and the left renal vein (asterisk)"
+
+## step1-26122704496bebd7-02
+- Vertebral body erosion can be caused by a chronic contained rupture of an aortic aneurysm. Vertebral Body Erosion by a Chronic Contained Rupture of Thoracoabdominal Aortic Aneurysm: Systematic Review, World Neurosurg 2022 <https://pubmed.ncbi.nlm.nih.gov/34737100/>
+- Image from rad1-2612262132f08-031: Image: Yuksekkaya R et al. (2013), CC BY, via PubMed Central (PMC3703373). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3703373>. Published caption: "Contrast-enhanced axial multidetector CT angiography image obtained at the level of thoracal 11th vertebra reveals chronic-contained aneurysm rupture of the aorta (*) with vertebral erosion and lysis. Draped aorta sign is present (arrow)."
+
+## step1-26122704496bebd7-08
+- The right coronary artery and its branches supply the right atrium, the right ventricle and the inferior wall of the left ventricle. Anatomy, Thorax, Heart, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-2612261630c29-044: Image: Moldovan H et al. (2021), CC BY, via PubMed Central (PMC8617843). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8617843>. Published caption: "CTA image showing right coronary artery obstruction (yellow arrow) and the endoluminal thrombus (filling defect in the ascending aorta—green arrow)."
+
+## step1-26122704496bebd7-15
+- Thrombosis of the inferior vena cava can present with bilateral lower extremity swelling. Hwang et al., Ascites Secondary to Inferior Vena Cava Thrombosis, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11230605/>
+- Image from rad1-26122620151fe-070: Image: Dieckmann KP et al. (2017), CC BY, via PubMed Central (PMC5359450). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359450>. Published caption: "Abdominal computerized tomography showing a large mass in the upper retroperitoneum compressing the vena cava. Thrombotic occlusion of vena cava with extension of intravascular clotting into both iliac veins."
+
+## step1-2612270449f1bcbc-03
+- Calcification in coronary atherosclerosis builds up in the intimal plaque and often accompanies death of smooth muscle cells and macrophages. Otsuka et al., Has our understanding of calcification in human coronary atherosclerosis progressed?, 2014 <https://pubmed.ncbi.nlm.nih.gov/24558104/>
+- Image from rad1-26122619297a9-019: Image: van den Handel Vestergaard M et al. (2021), CC BY, via PubMed Central (PMC8651346). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8651346>. Published caption: "Computed tomography showing coronary atherosclerosis in the left main and the left anterior descending artery."
+
+## step1-2612270449f1bcbc-15
+- A left ventricular aneurysm is defined as a distinct area of abnormal diastolic contour with systolic dyskinesia or paradoxical bulging. Normal coronary artery patient presenting with left ventricular aneurysm, Case Rep Med 2011 <https://pubmed.ncbi.nlm.nih.gov/21845194/>
+- Image from rad1-2612262017f26-037: Image: Kong A et al. (2021), CC BY, via PubMed Central (PMC8592315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592315>. Published caption: "Cardiac computed tomography with angiography of the chest showing a large left true ventricular aneurysm."
+
+## step1-2612270449f1bcbc-12
+- A free-floating thrombus of the internal carotid artery carries a high risk of early embolism to the brain. Castro E Silva et al. Free floating thrombus of the internal carotid artery: a case report <https://pubmed.ncbi.nlm.nih.gov/42433660/>
+- Image from rad1-2612261630c29-048: Image: Watanabe M et al. (2009), CC BY, via PubMed Central (PMC2737801). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737801>. Published caption: "Cerebral angiogram performed on 1 October 2003. The floating thrombus is observed at the left internal carotid artery (arrow)."
+
+## step1-2612270449f1bcbc-17
+- The proximal coronary arteries form when vessels from a plexus around the arterial trunk grow into the aortic wall. Review of coronary artery development, PMC8200569 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8200569/>
+- Image from rad1-2612262246b51-035: Image: Al-Sarraf N et al. (2021), CC BY, via PubMed Central (PMC8634322). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8634322>. Published caption: "Coronary angiography showing the three coronary arteries arising from single ostium with short LAD and occluded RCA and circumflex artery is shown."
+
+## step1-2612270449f1bcbc-07
+- The gluteus medius is supplied by the superior gluteal artery, the largest branch of the internal iliac artery. StatPearls: Anatomy, Bony Pelvis and Lower Limb, Gluteus Medius Muscle <https://www.ncbi.nlm.nih.gov/sites/books/NBK557509/?report=printable>
+- Image from rad1-2612262126cee-021: Image: Griffith C et al. (2021), CC BY, via PubMed Central (PMC7881939). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881939>. Published caption: "Lower in the pelvis, after bifurcation of both common iliac arteries, the internal iliac artery aneurysm visibly abutting the spine at the level of iliac crest"
+
+## step1-2612270449f1bcbc-02
+- Amaurosis fugax is brief vision loss in one eye, most often caused by an embolus from the carotid artery on the same side. Amaurosis fugax: risk factors and prevalence of significant carotid stenosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC5096748/>
+- Image from rad1-2612262340ee7-054: Image: Lau JT et al. (2017), CC BY, via PubMed Central (PMC5965176). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965176>. Published caption: "CTA sagittal view showing “carotid string sign” (yellow arrow) referring to the thin string of intravenous contrast material distal to the stenotic focus in the internal carotid artery."
+
+## step1-2612270449f1bcbc-13
+- The inferior epigastric artery is a branch of the external iliac artery and runs along the back of the rectus sheath. Inferior epigastric artery pseudoaneurysms <https://pmc.ncbi.nlm.nih.gov/articles/PMC4473860/>
+- Image from rad1-2612270122af5-024: Image: Desai N et al. (2013), CC BY, via PubMed Central (PMC3886212). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3886212>. Published caption: "Hand injection of the superior mesenteric artery with reflux into the aorta demonstrates contrast extravasation (arrow) from the right external iliac artery stump, in the region of the patient's pancreatic transplant. Additionally, there is significant mesenteric vasospasm."
+
+## step1-2612270449f1bcbc-04
+- The right coronary artery and its branches supply the right atrium, the right ventricle and the inferior wall of the left ventricle. Anatomy, Thorax, Heart, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-2612262003b9f-078: Image: Sidhu NS et al. (2022), CC BY, via PubMed Central (PMC8901139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901139>. Published caption: "Coronary angiogram in left anterior oblique (LAO) view showing critical stenosis in mid and distal right coronary artery (RCA)"
+
+## step1-2612270449f1bcbc-09
+- A large coronary-to-bronchial artery anastomosis can cause angina by coronary steal. St John Sutton MG et al. Coronary artery steal via large coronary artery to bronchial artery anastomosis <https://pubmed.ncbi.nlm.nih.gov/7426209/>
+- A coronary artery steal through such an anastomosis caused angina that was relieved by dividing the vessel. <https://pubmed.ncbi.nlm.nih.gov/6204407/>
+- Image from rad1-26122700552ed-062: Image: Alipourparsa S et al. (2014), CC BY, via PubMed Central (PMC4124836). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124836>. Published caption: "Rich collateral formations between left circumflex artery and right lung assumed as multiple fistulas."
+
+## step1-2612270449098de2-17
+- The semilunar valves and great arteries derive from the truncus arteriosus and the aortic sac. Embryological observations on double-outlet left ventricle <https://pubmed.ncbi.nlm.nih.gov/9323818/>
+- Image from rad1-261226215676c-004: Image: Sinfield S et al. (2022), CC BY, via PubMed Central (PMC8864782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864782>. Published caption: "CTA chest axial cut demonstrating stable fusiform aneurysmal dilation of ascending thoracic aorta measuring 5.8 cm in maximum transverse diameter, mildly increased from previous CT 4 mo prior. No evidence of aortic dissection or hematoma"
+
+## step1-2612270449098de2-12
+- The descending aorta forms from the midline dorsal aorta, made when the paired dorsal aortae fuse in the fourth week. Thoracic Aorta: Anatomy and Pathology <https://pmc.ncbi.nlm.nih.gov/articles/PMC10340427/>
+- Image from rad1-2612262003b9f-001: Image: Chaulagai B et al. (2021), CC BY, via PubMed Central (PMC7910651). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910651>. Published caption: "Sagittal view showing aortic dissection in descending aorta"
+
+## step1-2612270449098de2-07
+- A strut of an inferior vena cava filter can fracture and migrate to the heart, where it may perforate the right ventricle. Fractured inferior vena cava filter strut presenting with ST-segment elevation and cardiac tamponade, Tex Heart Inst J 2015 <https://pubmed.ncbi.nlm.nih.gov/25873837/>
+- Image from rad1-26122700592be-061: Image: Elmassry M et al. (2020), CC BY, via PubMed Central (PMC7491686). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7491686>. Published caption: "CT of the abdomen showing only five out of the six struts of the inferior vena cava filter with one strut missing."
+
+## step1-2612270449098de2-15
+- Thrombus can form inside the sac of a left ventricular aneurysm and then embolize. Calcified left ventricular aneurysm: Delayed thrombus formation leading to multiorgan thrombosis, Radiol Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/40129775/>
+- Image from rad1-2612261614554-044: Image: Tilahun T et al. (2021), CC BY, via PubMed Central (PMC8512945). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512945>. Published caption: "CT-scan of the heart with a communication of the left ventricle with aneurysm"
+
+## step1-2612270449098de2-02
+- Tumor thrombus that reaches the inferior vena cava and right atrium can cause sudden death from pulmonary embolism. Suzuki et al., Tumor thrombectomy for endometrial stromal sarcoma extending into the inferior vena cava and right atrium, Kyobu Geka 2008 <https://pubmed.ncbi.nlm.nih.gov/18268952/>
+- Image from rad1-2612262009a3c-044: Image: Nagy Z et al. (2015), CC BY, via PubMed Central (PMC4410167). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410167>. Published caption: "Preoperative CT scan: upper arrow pointing to the inferior vena cava with tumor thrombus, the arrow bellow pointing to the metastasis."
+
+## step1-2612270449098de2-01
+- A ruptured splenic artery aneurysm can bleed first into the omental bursa (lesser sac), where the clot holds it, and later into the peritoneal cavity. Xu GY et al. Splenic artery aneurysm with double-rupture phenomenon <https://pubmed.ncbi.nlm.nih.gov/40290701/>
+- Image from rad1-2612270034f1f-057: Image: Kingma KD et al. (2016), CC BY, via PubMed Central (PMC5107856). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107856>. Published caption: "9 mm contrast-filled dilatation of splenic artery (arrow) on initial CT."
+
+## step1-2612270449098de2-00
+- The caudal part of the right anterior cardinal vein and the right common cardinal vein develop into the normal right-sided superior vena cava. Persistent Left Superior Vena Cava: Clinical and Procedural Challenges, Cureus 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12064079/>
+- Image from rad1-26122621150eb-049: Image: Jackson I et al. (2021), CC BY, via PubMed Central (PMC8645413). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645413>. Published caption: "CT of the chest with SVC and subclavian thrombus."
+
+## step1-2612270449098de2-13
+- Air under tension in the pericardial sac compresses the heart and restricts venous return, which lowers cardiac output. Isolated Pneumopericardium: A Rare Manifestation of Penetrating Chest Trauma <https://pmc.ncbi.nlm.nih.gov/articles/PMC10155821/>
+- Image from rad1-2612262024b44-061: Image: Dafnios N et al. (2009), CC BY, via PubMed Central (PMC2712474). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712474>. Published caption: "Thoracic computed tomography scan demonstrating hydropneumopericardium (air and contrast material filling the pericardial sac) and bilateral pleural effusions."
+
+## step1-2612270449098de2-09
+- Thrombus in the descending thoracic aorta can embolize to visceral and limb arteries, causing mesenteric ischemia, renal infarction or limb ischemia. Descending thoracic aortic thrombosis: a case-based practical review (PMC13803114) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13803114>
+- Image from rad1-26122617209fb-066: Image: Jahanshahi F et al. (2021), CC BY, via PubMed Central (PMC7981632). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981632>. Published caption: "Abdominopelvic CT scan with oral and IV contrast, axial view: a floating thrombus in aortic artery lumen with transverse diameter of 16 mm"
+
+## step1-2612270449098de2-08
+- The sixth aortic arch contributes to the main pulmonary artery, its branches and the ductus arteriosus. Thoracic Aorta: Anatomy and Pathology, Diagnostics 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10340427/>
+- Image from rad1-2612270148433-086: Image: Mohapatra M et al. (2012), CC BY, via PubMed Central (PMC3485908). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485908>. Published caption: "CT angiography axial image depicts smaller calibre right pulmonary artery (arrow head), normal calibre left pulmonary artery (thin arrow), main pulmonary artery (MPA)."
+
+## step1-2612270449098de2-05
+- An aneurysm of the innominate artery can compress the trachea. Hong et al., Isolated Huge Innominate Artery Aneurysm Causing Tracheal Compression, J Chest Surg 2022 <https://pubmed.ncbi.nlm.nih.gov/35851042/>
+- Image from rad1-26122616190a6-058: Image: Sasipattarapong P et al. (2022), CC BY, via PubMed Central (PMC8881232). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881232>. Published caption: "CT thorax demonstrating innominate artery aneurysm"

@@ -1,67 +1,77 @@
 {
  "run": "26122704495665ef",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:48+00:00",
  "questions": {
-  "rad1-2612262143ed4-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-003": {
-   "status": "claimed"
-  },
   "rad1-2612270049eeb-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-032": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended stomach and bowel with no cause in the caption"
   },
   "rad1-2612270148b85-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged lymph nodes with no cause in the caption"
   },
   "rad1-2612270042188-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "contrast leak with no source in the caption"
   },
-  "rad1-2612270004f09-056": {
-   "status": "claimed"
+  "rad1-2612262224c4e-088": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Helicobacter pylori infection; text alone: right at 30% and 28%"
   },
-  "rad1-dx-075": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-018": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-031": {
-   "status": "claimed"
+  "rad1-2612262354373-003": {
+   "status": "failed",
+   "note": "The marked structure is an implanted gastric balloon with a visible valve, not an abnormal organ, so 'true of the abnormal structure' does not match the image."
   },
   "rad1-2612261613755-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Blood escapes from an injured vessel"
+  },
+  "rad1-261227000371d-046": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
   },
   "rad1-26122700552ed-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 26%"
+  },
+  "rad1-2612261826e3b-018": {
+   "status": "used",
+   "question": "step1-26122704495665ef-16",
+   "fact": "portal-venous-gas-d86f57"
+  },
+  "rad1-261226232471b-031": {
+   "status": "used",
+   "question": "step1-26122704495665ef-17",
+   "fact": "severe-constipation-with-a-stool-filled-acd4c3"
+  },
+  "rad1-2612270122af5-019": {
+   "status": "used",
+   "question": "step1-26122704495665ef-01",
+   "fact": "metastases-to-the-pancreas-and-both-adre-1c0973"
+  },
+  "rad1-2612262143ed4-025": {
+   "status": "used",
+   "question": "step1-26122704495665ef-00",
+   "fact": "diverticulitis-with-an-abscess-698965"
+  },
+  "rad1-dx-075": {
+   "status": "used",
+   "question": "step1-26122704495665ef-12",
+   "fact": "foreign-body-in-the-iliopsoas-a4348a"
+  },
+  "rad1-2612270004f09-056": {
+   "status": "used",
+   "question": "step1-26122704495665ef-11",
+   "fact": "bleeding-into-the-gluteal-muscles-f8c1c4"
+  },
+  "rad1-261226215690a-054": {
+   "status": "used",
+   "question": "step1-26122704495665ef-13",
+   "fact": "stomach-cancer-70353c"
   }
  }
 }

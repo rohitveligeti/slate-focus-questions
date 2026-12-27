@@ -1,67 +1,64 @@
 {
  "run": "26122704495a4fde",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:51+00:00",
  "questions": {
-  "rad1-2612262143ed4-069": {
-   "status": "claimed"
-  },
   "rad1-2612261815c73-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-054": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-052": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-002": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-073": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Minerals coat the surface of a device; text alone: right at 28% and 36%"
   },
   "rad1-2612261530834-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key and explanation give blunt trauma (a blow) as the cause, but the caption shows only contrast leaking through 2 bladder defects and gives no cause, and the stem mentions no injury; spontaneous and iatrogenic ruptures look the same, so the mechanism goes beyond the caption."
+  },
+  "rad1-2612270017c2a-073": {
+   "status": "failed",
+   "note": "confidence 74; finding not visible; Distended bladder is hard to tell from a large pelvic or ovarian cyst on one axial non-contrast slice"
+  },
+  "rad1-26122700286f3-049": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-02",
+   "fact": "encrusted-ureteral-stent-927eb8"
+  },
+  "rad1-2612262224c4e-011": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-09",
+   "fact": "renal-vein-thrombosis-edeefd"
+  },
+  "rad1-26122621565ef-068": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-15",
+   "fact": "bladder-trapped-in-the-pubic-symphysis-067ea3"
+  },
+  "rad1-2612261815c73-056": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-06",
+   "fact": "adrenocortical-carcinoma-7077c0"
+  },
+  "rad1-26122621254a9-026": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-16",
+   "fact": "subcapsular-hematoma-of-the-kidney-222656"
+  },
+  "rad1-2612261826e3b-078": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-07",
+   "fact": "renal-cell-carcinoma-80d375"
+  },
+  "rad1-2612262139bb0-017": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-12",
+   "fact": "renal-infarct-6e0e67"
+  },
+  "rad1-26122621269c7-042": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-14",
+   "fact": "torn-renal-collecting-system-45d0df"
+  },
+  "rad1-2612262041548-019": {
+   "status": "used",
+   "question": "step1-26122704495a4fde-10",
+   "fact": "emphysematous-cystitis-350542"
   }
  }
 }

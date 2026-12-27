@@ -1,67 +1,93 @@
 {
  "run": "2612270449a75741",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:48+00:00",
  "questions": {
-  "rad1-2612270034181-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-041": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-072": {
-   "status": "claimed"
-  },
   "rad1-261226182224c-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-078": {
-   "status": "claimed"
-  },
-  "rad1-dx-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign body with no organ named"
   },
   "rad1-2612262355a03-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "nail with no organ named"
   },
   "rad1-2612270148d27-017": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "bullets at two sites"
   },
   "rad1-26122701104e8-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "clumped loops with no cause in the caption"
   },
   "rad1-2612270054d22-048": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "gauze marker, the bowel segment is not clear on the image"
   },
   "rad1-26122700136a0-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "malpositioned feeding tube"
+  },
+  "rad1-261227014814c-072": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-261227000371d-015": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
+  },
+  "rad1-2612270017c2a-059": {
+   "status": "failed",
+   "note": "also defensible: Middle colic artery"
+  },
+  "rad1-2612261620821-091": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Lower sphincter fails to relax; Dilated esophagus with a smooth tapered lower end also looks like achalasia, possibly with an epiphrenic diverticulum; image does not settle it"
+  },
+  "rad1-dx-088": {
+   "status": "used",
+   "question": "step1-2612270449a75741-07",
+   "fact": "achalasia-aab01c"
+  },
+  "rad1-2612270202110-004": {
+   "status": "used",
+   "question": "step1-2612270449a75741-18",
+   "fact": "mesorectal-lymph-node-47b030"
+  },
+  "rad1-26122616178d9-042": {
+   "status": "used",
+   "question": "step1-2612270449a75741-13",
+   "fact": "superior-mesenteric-artery-syndrome-bfb315"
+  },
+  "rad1-2612270128199-053": {
+   "status": "used",
+   "question": "step1-2612270449a75741-04",
+   "fact": "duodenal-compression-by-the-superior-mes-18cdc6"
+  },
+  "rad1-2612262156138-076": {
+   "status": "used",
+   "question": "step1-2612270449a75741-16",
+   "fact": "gallbladder-fistula-with-gastric-outlet-a26f8e"
+  },
+  "rad1-2612270048fb6-083": {
+   "status": "used",
+   "question": "step1-2612270449a75741-14",
+   "fact": "fundoplication-wrap-that-moved-into-the-00338a"
+  },
+  "rad1-2612270034181-059": {
+   "status": "used",
+   "question": "step1-2612270449a75741-00",
+   "fact": "common-bile-duct-stones-5d2357"
+  },
+  "rad1-2612270021c89-041": {
+   "status": "used",
+   "question": "step1-2612270449a75741-01",
+   "fact": "colonic-obstruction-at-the-splenic-flexu-003cc0"
   }
  }
 }

@@ -1,67 +1,79 @@
 {
  "run": "26122704492e3517",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-26122619297a9-077": {
-   "status": "claimed"
-  },
   "rad1-2612270049eeb-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-030": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-045": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gastric thickening with no cause in the caption"
   },
   "rad1-2612270004f09-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-050": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal fragment in the liver"
   },
   "rad1-2612261630c29-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-095": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-261226212896b-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: High pressure in the portal vein; finding not visible; Row of dense foci is unexplained (stones in a diverticulum or appendix, contrast or tubing), so the diagnosis is not clear from the image"
+  },
+  "rad1-26122621150eb-045": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-26122621254a9-014": {
+   "status": "used",
+   "question": "step1-26122704492e3517-07",
+   "fact": "fatty-liver-01ac0a"
+  },
+  "rad1-2612270012860-009": {
+   "status": "used",
+   "question": "step1-26122704492e3517-11",
+   "fact": "free-air-under-the-diaphragm-8a850d"
+  },
+  "rad1-2612262224c4e-018": {
+   "status": "used",
+   "question": "step1-26122704492e3517-02",
+   "fact": "left-gastric-vein-varices-2c193d"
+  },
+  "rad1-2612262233d3e-030": {
+   "status": "used",
+   "question": "step1-26122704492e3517-03",
+   "fact": "foreign-body-in-the-iliopsoas-a4348a"
+  },
+  "rad1-26122700481b8-067": {
+   "status": "used",
+   "question": "step1-26122704492e3517-17",
+   "fact": "ventral-hernia-a4642e"
+  },
+  "rad1-2612261815c73-052": {
+   "status": "used",
+   "question": "step1-26122704492e3517-08",
+   "fact": "splenic-infarct-ecd0be"
+  },
+  "rad1-2612270021d9c-077": {
+   "status": "used",
+   "question": "step1-26122704492e3517-05",
+   "fact": "gas-in-the-portal-veins-1ee0fe"
+  },
+  "rad1-26122619297a9-077": {
+   "status": "used",
+   "question": "step1-26122704492e3517-00",
+   "fact": "large-bowel-obstruction-15a8c1"
+  },
+  "rad1-26122621274b9-095": {
+   "status": "used",
+   "question": "step1-26122704492e3517-15",
+   "fact": "cholecystoduodenal-fistula-b88c0b"
   },
   "rad1-261227012805a-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704492e3517-19",
+   "fact": "rectum-dilated-by-stool-ce45b2"
   }
  }
 }

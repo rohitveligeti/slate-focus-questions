@@ -1,67 +1,72 @@
 {
  "run": "2612270449fbe32f",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:48+00:00",
  "questions": {
-  "rad1-261227002820a-051": {
-   "status": "claimed"
+  "rad1-26122615209e0-046": {
+   "status": "failed",
+   "note": "tester chose Hole in an intraperitoneal organ"
   },
   "rad1-2612262125a3b-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-047": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-001": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-046": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612270042b20-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
   },
   "rad1-2612270049603-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
   },
-  "rad1-2612262030e14-038": {
-   "status": "claimed"
+  "rad1-26122621239dc-093": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
-  "rad1-26122621582d0-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-088": {
-   "status": "claimed"
+  "rad1-2612262125fd6-001": {
+   "status": "used",
+   "question": "step1-2612270449fbe32f-05",
+   "fact": "aortic-and-iliac-artery-aneurysms-54843e"
   },
   "rad1-261227001077c-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449fbe32f-15",
+   "fact": "gas-around-the-kidney-e29d2a"
   },
-  "rad1-26122621264f7-087": {
-   "status": "claimed"
+  "rad1-2612262120163-046": {
+   "status": "used",
+   "question": "step1-2612270449fbe32f-08",
+   "fact": "liver-metastases-3845ed"
   },
   "rad1-2612270021d9c-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449fbe32f-17",
+   "fact": "cavernous-transformation-of-the-portal-v-28920f"
   },
-  "rad1-2612261625c75-062": {
-   "status": "claimed"
+  "rad1-26122621582d0-029": {
+   "status": "used",
+   "question": "step1-2612270449fbe32f-13",
+   "fact": "gastric-volvulus-a54174"
   },
   "rad1-2612270148433-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449fbe32f-19",
+   "fact": "appendicolith-with-a-dilated-appendix-437ff7"
+  },
+  "rad1-2612261625c75-062": {
+   "status": "used",
+   "question": "step1-2612270449fbe32f-18",
+   "fact": "rectum-dilated-by-stool-ce45b2"
+  },
+  "rad1-2612270005409-056": {
+   "status": "used",
+   "question": "step1-2612270449fbe32f-07",
+   "fact": "tumor-with-octreotide-uptake-2cb3bd"
+  },
+  "rad1-261226215690a-074": {
+   "status": "used",
+   "question": "step1-2612270449fbe32f-03",
+   "fact": "colonic-diverticula-da2e88"
   }
  }
 }

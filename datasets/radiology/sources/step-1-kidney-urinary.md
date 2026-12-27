@@ -973,3 +973,112 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270434e35ec4-02
 - In renal lymphangiectasia, lymphatic vessels dilate in peripelvic, perirenal and intrarenal locations. Bilateral renal lymphangiectasia: Literature review of a rare entity, 2024 <https://pubmed.ncbi.nlm.nih.gov/38734432/>
 - Image from rad1-261227014824b-064: Image: Orouji Jokar T et al. (2021), CC BY, via PubMed Central (PMC8327252). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8327252>. Published caption: "CT findings of perirenal lymphangiectasia: arrows pointing to bilateral perinephric lymphangiectasia with more pronounced changes on the left"
+
+## step1-2612270449e7b80b-02
+- Renal cell carcinoma may extend into the venous system, with tumor thrombus in the inferior vena cava in about 4 to 10% of patients. Renal Cell Carcinoma with Vena Cava Invasion: Contemporary Oncovascular Management, 2026 <https://pubmed.ncbi.nlm.nih.gov/43082449/>
+- Image from rad1-2612262157df4-017: Image: Li SJ et al. (2021), CC BY, via PubMed Central (PMC8405820). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405820>. Published caption: "Renal cell carcinoma with Mayo level II tumour thrombus and infrarenal bland thrombus. Coronal CT demonstrates occlusive enhancing tumour thrombus (arrow) extending from the right renal vein into the suprarenal IVC. Infrarenal IVC (arrowhead) and iliac vessels show no contrast enhancement and are expanded in keeping with bland thrombus"
+
+## step1-2612270449e7b80b-16
+- Classically, a single renal artery from the abdominal aorta supplies the kidney on each side. Variant origin of superior polar artery and unusual hilar branching pattern of renal artery <https://pubmed.ncbi.nlm.nih.gov/21604249/>
+- Image from rad1-dx-009: Image: Arsene C et al. (2014), CC BY, via PubMed Central (PMC4000642). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4000642>. Published caption: "CT scan of the abdomen and pelvis showing a right staghorn calculus, right hydronephrosis with air in the collecting system, and perinephric stranding."
+
+## step1-2612270449e7b80b-14
+- The bulbourethral artery and the dorsal artery of the penis are the two terminal branches of the internal pudendal artery. Selvaggi G et al., A pilot retrospective CT angio study of the internal pudendal arteries in male bodies <https://pubmed.ncbi.nlm.nih.gov/34010105/>
+- Image from rad1-2612270012386-083: Image: Ibilibor C et al. (2018), CC BY, via PubMed Central (PMC6008951). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6008951>. Published caption: "Axial view of pelvic CT image demonstrating emphysematous changes in the bulb of the corpus spongiosum."
+
+## step1-2612270449e7b80b-05
+- Pheochromocytoma is a neuroendocrine tumor that originates from chromaffin cells of the adrenal medulla. Tsang et al., Pheochromocytomas in Multiple Endocrine Neoplasia Type 2 <https://pubmed.ncbi.nlm.nih.gov/26494388/>
+- Image from rad1-2612261630c29-020: Image: Kozaczuk S et al. (2015), CC BY, via PubMed Central (PMC4535675). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4535675>. Published caption: "Bilateral nodular lesions in the right and left adrenal glands (phaeochromocytoma) in abdominal computed tomography"
+
+## step1-2612270449e7b80b-18
+- In renal replacement lipomatosis, mature adipose tissue with fibrous septa replaces much of the kidney, whose own tissue is markedly atrophied. Renal Replacement Lipomatosis Presenting in the Setting of Ureteral Stricture (PMC8557040) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8557040/>
+- Image from rad1-26122616158d9-059: Image: Jesrani G et al. (2021), CC BY, via PubMed Central (PMC8380856). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380856>. Published caption: "Reconstructed coronal section of the non-contrast computed tomographic scan of abdomen demonstrating bilateral renal replacement lipomatosis (red arrow) and multiple renal calculi."
+
+## step1-2612270449e7b80b-08
+- Colovesical fistula causes pneumaturia, fecaluria and repeated urinary infections. StatPearls, Colovesical and Other Enterovesical Fistulas <https://www.statpearls.com/point-of-care/21792>
+- Image from rad1-26122701488a3-082: Image: Okamoto A et al. (2022), CC BY, via PubMed Central (PMC8683716). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683716>. Published caption: "The white arrow shows the fistula between the sigmoid colon and bladder."
+
+## step1-2612270449e7b80b-07
+- Renal hypoplasia is a common congenital condition with abnormally small kidneys that have fewer nephrons. Dong et al., Rac1 in nephron progenitor cells is essential for kidney development, Dev Biol 2025 <https://pubmed.ncbi.nlm.nih.gov/40653137/>
+- Image from rad1-26122700136a0-020: Image: Bami S et al. (2015), CC BY, via PubMed Central (PMC4313679). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4313679>. Published caption: "Contrast enhanced abdominopelvic CT scan. Coronal reformation demonstrating left renal hypoplasia with compensatory right renal hypertrophy. The right adrenal gland is heavily calcified."
+
+## step1-2612270449e7b80b-06
+- Ureteral leakage and urinomas are recognized urologic complications of hysterectomy. Tonolini M, Multidetector CT of expected findings and complications after hysterectomy <https://pubmed.ncbi.nlm.nih.gov/29626286/>
+- Image from rad1-2612270004f09-050: Image: Noh JJ et al. (2022), CC BY, via PubMed Central (PMC9225248). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9225248>. Published caption: "Sagittal image of urography CT (computed tomography) showing left distal ureteral contrast leakage with profuse amount of fluid collection in the abdominal cavity."
+
+## step1-2612270449e7b80b-13
+- The higher risk of bladder cancer in smokers is attributed to aromatic amines, known bladder carcinogens in tobacco smoke. Genotoxicity of tobacco smoke-derived aromatic amines and bladder cancer, FASEB J <https://pubmed.ncbi.nlm.nih.gov/23449930/>
+- Image from rad1-2612261925fa9-093: Image: Kadouri Y et al. (2020), CC BY, via PubMed Central (PMC7666685). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666685>. Published caption: "CT scan showing a huge bladder tumor invading the peri-bladder fat classified T3N0M0"
+
+## step1-26122704497fc5dd-17
+- Kidney and adrenal tumors that grow into the inferior vena cava can extend as far as the right atrium. Smith BM et al., Suprarenal vena caval occlusion. Principles of operative management <https://pubmed.ncbi.nlm.nih.gov/6732311/>
+- Image from rad1-261226232956d-039: Image: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC7939540). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7939540>. Published caption: "Coronal-CT scan of abdomen with contrast demonstrating a large, left-sided retroperitoneal mass (red arrow) arising from left renal vein with invasion of left kidney and inferior vena cava extending into the right atrium (blue arrow)CT: Computed Tomography"
+
+## step1-26122704497fc5dd-18
+- A full bladder is more prone to rupture from blunt trauma, and the dome is the part most often affected. Soares-Aquino C et al., Bladder injuries in pediatric age: a 12-year experience in a tertiary center <https://pubmed.ncbi.nlm.nih.gov/41116927/>
+- Image from rad1-2612270002330-020: Image: Sibira RM et al. (2021), CC BY, via PubMed Central (PMC8609184). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8609184>. Published caption: "Abdominopelvic CT scan showed extravasation of contrast from the bladder to the pelvis through left lateral bladder wall defect"
+
+## step1-26122704497fc5dd-15
+- Aneurysms within renal angiomyolipomas may rupture into the tumor or the pararenal space. Kikuchi et al., Embolization of spontaneous intratumoral hemorrhage in renal angiomyolipoma <https://pubmed.ncbi.nlm.nih.gov/25789276/>
+- Image from rad1-2612261525fd4-037: Image: Medda M et al. (2009), CC BY, via PubMed Central (PMC2776371). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2776371>. Published caption: "Abdominal computed tomography scan showing a 22 × 15 cm right renal fat mass with a perirenal haematoma in the right kidney"
+
+## step1-26122704497fc5dd-07
+- Hydronephrosis is dilation of the renal pelvis and calyces caused by obstructed urine flow. Kim SW, Management of hydronephrosis: a comprehensive review in pediatric urology perspective <https://pubmed.ncbi.nlm.nih.gov/42779558/>
+- Image from rad1-2612262233d3e-062: Image: Vaidya R et al. (2013), CC BY, via PubMed Central (PMC3750268). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750268>. Published caption: "Computed tomography of the abdomen showing left-sided hydronephrosis with indwelling left ureteral stent (red arrow). Tip of the percutaneous drain is visualized in the left lateral back (yellow arrow)."
+
+## step1-26122704497fc5dd-11
+- In erectile dysfunction caused by venous leakage, blood fails to accumulate in the corpora cavernosa because it drains abruptly from the penis. Di Serafino M et al., MRI-cavernosography: a new diagnostic tool for erectile dysfunction due to venous leakage <https://pubmed.ncbi.nlm.nih.gov/37443571/>
+- Image from rad1-2612270049eeb-012: Image: Hoppe H et al. (2022), CC BY, via PubMed Central (PMC8814092). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814092>. Published caption: "Contrast enhanced computed tomography cavernosography (maximum intensity projection) demonstrating major venous leakage from deep dorsal penile veins via bilateral periprostatic veins (arrows) draining into internal pudendal veins and bilateral iliohypogastric veins. Of interest, paired deep dorsal penile veins were found (arrowheads)"
+
+## step1-26122704497fc5dd-09
+- Under the microscope, tissue liquefied by an infection contains numerous neutrophils, and pus gives it a creamy yellow look. StatPearls, Necrosis, Cell (Liquefactive, Coagulative, Caseous, Fat, Fibrinoid, and Gangrenous) <https://www.ncbi.nlm.nih.gov/books/NBK430935/>
+- Image from rad1-2612261915812-048: Image: Degener T et al. (2021), CC BY, via PubMed Central (PMC8578817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578817>. Published caption: "CT Abdomen Pelvis with a large multi‐septated prostate abscess"
+
+## step1-26122704497fc5dd-00
+- Emphysematous cystitis is an infection of the urinary bladder by gas-producing pathogens. Grupper M et al., Emphysematous cystitis: illustrative case report and review of the literature <https://pubmed.ncbi.nlm.nih.gov/17220755/>
+- Image from rad1-261227014804b-060: Image: Bobba RK et al. (2004), CC BY, via PubMed Central (PMC524183). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC524183>. Published caption: "CT scan of the pelvis revealing gas in the bladder and the bladder wall."
+
+## step1-26122704497fc5dd-10
+- In blunt kidney injury, CT shows the type and severity of parenchymal damage and the extent of perirenal hemorrhage. Harris AC et al., CT findings in blunt renal trauma <https://pubmed.ncbi.nlm.nih.gov/11598258/>
+- Image from rad1-2612262143ed4-077: Image: Tröbs RB (2009), CC BY, via PubMed Central (PMC2905530). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905530>. Published caption: "Peri- and pararenal hematoma after traumatic renal rupture (CT Scan)"
+
+## step1-26122704497fc5dd-04
+- Escherichia coli, Klebsiella pneumoniae and Proteus are the organisms isolated most often in emphysematous pyelonephritis. Desai and Batura, A systematic review and meta-analysis of risk factors and treatment choices in emphysematous pyelonephritis <https://pubmed.ncbi.nlm.nih.gov/35103928/>
+- Image from rad1-261226161402e-080: Image: Ferari C et al. (2020), CC BY, via PubMed Central (PMC7539112). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7539112>. Published caption: "Coronal CT image showing evidence of diminished emphysematous pyelonephritis (red arrow) compared to Figure 1."
+
+## step1-26122704495a4fde-02
+- Ureteral stent encrustation involves a conditioning film, biofilm formation and mineral deposition on the stent. Tomer N et al., Ureteral stent encrustation: epidemiology, pathophysiology, management and current technology <https://pubmed.ncbi.nlm.nih.gov/32856981/>
+- Image from rad1-26122700286f3-049: Image: Tong E et al. (2022), CC BY, via PubMed Central (PMC9135782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135782>. Published caption: "A coronal CT image of a ureteric stent in situ showing encrustations. Case courtesy of Dr Chris O’Donnell, Radiopaedia.org"
+
+## step1-26122704495a4fde-09
+- In renal vein thrombosis, an early sign on ultrasound is globular enlargement of the kidney. Kayemba-Kay's, Spontaneous neonatal renal vein thrombosis: an overview, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7193072/>
+- Image from rad1-2612262224c4e-011: Image: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7561664). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7561664>. Published caption: "Renal vein thrombosis. A 38-year-old woman with known antiphospholipid antibody syndrome (APS) presents to ED with severe left flank pain and gross hematuria. Coronally reformatted post-contrast CT image demonstrates a large thrombus (arrows) in the left renal vein with minimal extension into the IVC"
+
+## step1-26122704495a4fde-15
+- After an anterior pelvic ring injury, the bladder can herniate into the pubic symphysis and become trapped when the gap is closed. Finnan RP et al., Bladder incarceration following anterior external fixation of a traumatic pubic symphysis diastasis <https://pubmed.ncbi.nlm.nih.gov/18928569/>
+- Image from rad1-26122621565ef-068: Image: Finnan RP et al. (2008), CC BY, via PubMed Central (PMC2576047). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576047>. Published caption: "Postoperative CT cystogram showing incomplete reduction of the symphysis with persistence of the bladder incarceration within the pubic symphysis. The herniated bladder has been outlined for clarity."
+
+## step1-26122704495a4fde-06
+- Adrenocortical carcinoma is a rare, aggressive cancer that arises from the adrenal cortex. Misra A et al., Contemporary management of adrenocortical carcinoma: a narrative review <https://pubmed.ncbi.nlm.nih.gov/42120273/>
+- Image from rad1-2612261815c73-056: Image: Goodkin DA (2022), CC BY, via PubMed Central (PMC9210600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210600>. Published caption: "Computed tomography of the abdomen and pelvis. Arrow: adrenocortical carcinoma"
+
+## step1-26122704495a4fde-16
+- A subcapsular hematoma can compress the kidney, which lowers its perfusion and activates the renin-angiotensin-aldosterone system. Ahmed AE et al., Page kidney resulting from traumatic subcapsular renal hematoma: a case report <https://pubmed.ncbi.nlm.nih.gov/41742979/>
+- Image from rad1-26122621254a9-026: Image: Fanai V et al. (2022), CC BY, via PubMed Central (PMC9020276). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020276>. Published caption: "Computed tomography (CECT) of the abdomen showing massive left perinephric subcapsular hematoma (7.8 x 4.7 x 15.3 cm) without peritoneal collection."
+
+## step1-26122704495a4fde-07
+- Renal cell carcinoma is a malignancy that originates from the renal tubular epithelium. Loss of Von Hippel-Lindau (VHL) Tumor Suppressor Gene Function: VHL-HIF Pathway review, 2021 <https://pubmed.ncbi.nlm.nih.gov/34575959/>
+- Image from rad1-2612261826e3b-078: Image: Parosanu A et al. (2022), CC BY, via PubMed Central (PMC9537597). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537597>. Published caption: "A computed tomography scan showed a left kidney mass (arrow) with features suggestive of primary renal cell carcinoma"
+
+## step1-26122704495a4fde-12
+- Acute renal infarction usually appears on CT as wedge-shaped dark areas of kidney, and atrial fibrillation was the most common cause in one series. Antopolsky M et al., Renal infarction in the ED: 10-year experience and review of the literature <https://pubmed.ncbi.nlm.nih.gov/21871764/>
+- Image from rad1-2612262139bb0-017: Image: Kolachana SM et al. (2022), CC BY, via PubMed Central (PMC8865364). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865364>. Published caption: "Coronal computed tomography scan of the abdomen with contrast showing reduced enhancement of the lower pole of the left kidney consistent with infarction."
+
+## step1-26122704495a4fde-14
+- Small collections of leaked urine around the kidney (urinomas) usually resolve because the urine is reabsorbed. Utility of Cystatin C in the Setting of Urinoma (PMC6176303) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6176303>
+- Urine that leaks into the abdominal cavity can raise serum creatinine without kidney damage, because its solutes diffuse back into the blood. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11694327/>
+- Image from rad1-26122621269c7-042: Image: Lee JSZ et al. (2021), CC BY, via PubMed Central (PMC8286918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286918>. Published caption: "Delayed excretory phase CT image of contrast extravasation into a urinoma (white arrow) following left ureteric injury during a left partial nephrectomy. The yellow arrow demonstrates the site of active contrast extravasation from the left pelvi-ureteric junction, which was injured during the operation. A nephrostomy catheter (red arrow) was sited to decompress the collecting system and to facilitate urinary drainage. The patient developed persistent pelvi-ureteric junction obstruction and required a completion left nephrectomy"
+
+## step1-26122704495a4fde-10
+- Emphysematous cystitis is an infection of the urinary bladder by gas-producing pathogens. Grupper M et al., Emphysematous cystitis: illustrative case report and review of the literature <https://pubmed.ncbi.nlm.nih.gov/17220755/>
+- Image from rad1-2612262041548-019: Image: Madokoro S et al. (2020), CC BY, via PubMed Central (PMC7098417). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7098417>. Published caption: "Computed tomography (CT) on the 81st hospital day. CT revealed emphysematous cystitis (arrows)."

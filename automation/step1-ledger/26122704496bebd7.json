@@ -1,67 +1,70 @@
 {
  "run": "26122704496bebd7",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612270011c2d-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-031": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-096": {
-   "status": "claimed"
-  },
   "rad1-2612261621f7b-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-018": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the article reports the mass in the vein as a sarcoma, not a plain clot"
   },
   "rad1-2612262124fa1-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-024": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Baroreceptors fire less often; The single image cannot separate an infected aneurysm from a contained rupture of an ordinary one, so the infection and falling-blood-pressure options are both defensible."
   },
   "rad1-2612262354cff-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cells in a valve can turn bone-like; text alone: right at 22% and 38%"
+  },
+  "rad1-261226212503b-041": {
+   "status": "failed",
+   "note": "The stem says the patient is 81 years old, but the caption says 84."
+  },
+  "rad1-2612261625c75-015": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 37%"
+  },
+  "rad1-2612261621f7b-096": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612270207a5d-004": {
+   "status": "failed",
+   "note": "confidence 73; also defensible: Venous pressure rises in both legs; finding not visible; The huge collection also displaces and could compress the vena cava, so raised leg venous pressure is arguable"
+  },
+  "rad1-2612262224c4e-082": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612261525fd4-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704496bebd7-18",
+   "fact": "right-heart-strain-from-pulmonary-emboli-29b947"
+  },
+  "rad1-2612262034a81-024": {
+   "status": "used",
+   "question": "step1-26122704496bebd7-14",
+   "fact": "left-ventricular-thrombus-276187"
   },
   "rad1-2612270148bae-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704496bebd7-19",
+   "fact": "splenorenal-shunt-ed9164"
+  },
+  "rad1-2612262132f08-031": {
+   "status": "used",
+   "question": "step1-26122704496bebd7-02",
+   "fact": "contained-rupture-of-an-aortic-aneurysm-95e9ce"
+  },
+  "rad1-2612261630c29-044": {
+   "status": "used",
+   "question": "step1-26122704496bebd7-08",
+   "fact": "right-atrial-thrombus-5f3657"
+  },
+  "rad1-26122620151fe-070": {
+   "status": "used",
+   "question": "step1-26122704496bebd7-15",
+   "fact": "blood-clot-in-the-inferior-vena-cava-851295"
   }
  }
 }

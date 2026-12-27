@@ -1,67 +1,61 @@
 {
  "run": "261227044999f404",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612262041548-021": {
-   "status": "claimed"
+  "rad1-2612261614554-063": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Matted hyphae with mucus and debris; text alone: right at 25% and 30%"
   },
   "rad1-dx-016": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-018": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-001": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-083": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-026": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-015": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 33%"
   },
   "rad1-2612262132f08-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 73; also defensible: A clot lodges in a lung artery"
   },
   "rad1-26122622286c6-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70"
   },
-  "rad1-2612270021d9c-076": {
-   "status": "claimed"
+  "rad1-261227002243c-058": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Lancet-shaped cocci in pairs; Two abnormal areas: emphysema plus a posterior right lower lobe opacity that could be read as pneumonia; no arrow says which is meant"
   },
-  "rad1-2612270029119-051": {
-   "status": "claimed"
+  "rad1-26122620151fe-083": {
+   "status": "failed",
+   "note": "also defensible: Malignant cells forming keratin"
   },
-  "rad1-2612261618136-073": {
-   "status": "claimed"
+  "rad1-26122700274d4-001": {
+   "status": "used",
+   "question": "step1-261227044999f404-05",
+   "fact": "azygos-lobe-1c894d"
   },
-  "rad1-26122621239dc-067": {
-   "status": "claimed"
+  "rad1-261227000374e-015": {
+   "status": "used",
+   "question": "step1-261227044999f404-10",
+   "fact": "subcutaneous-emphysema-0762fc"
   },
-  "rad1-2612261614554-063": {
-   "status": "claimed"
+  "rad1-2612270033928-062": {
+   "status": "used",
+   "question": "step1-261227044999f404-13",
+   "fact": "pneumomediastinum-a4251e"
+  },
+  "rad1-2612262041548-021": {
+   "status": "used",
+   "question": "step1-261227044999f404-00",
+   "fact": "pneumococcal-pneumonia-24ee0b"
+  },
+  "rad1-2612262034a81-071": {
+   "status": "used",
+   "question": "step1-261227044999f404-08",
+   "fact": "giant-bulla-f6415a"
+  },
+  "rad1-2612270116d5a-096": {
+   "status": "used",
+   "question": "step1-261227044999f404-12",
+   "fact": "diaphragmatic-hernia-8b41e4"
   }
  }
 }

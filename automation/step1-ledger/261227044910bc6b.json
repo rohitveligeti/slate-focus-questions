@@ -1,67 +1,49 @@
 {
  "run": "261227044910bc6b",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-2612262355772-018": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-080": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-002": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-001": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-057": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-091": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Lack of cathepsin K; finding not visible"
   },
   "rad1-261227012805a-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption lists only signs (obtuse mandible, open fontanelles, non-pneumatised sinuses) and names no disease, so the diagnosis of pycnodysostosis and the cathepsin K key go beyond the caption."
+  },
+  "rad1-26122700484c0-053": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 50%"
+  },
+  "rad1-26122700216cd-009": {
+   "status": "used",
+   "question": "step1-261227044910bc6b-11",
+   "fact": "deep-brain-stimulator-1d89c1"
+  },
+  "rad1-26122701049c3-007": {
+   "status": "used",
+   "question": "step1-261227044910bc6b-16",
+   "fact": "ventriculoperitoneal-shunt-eb9811"
+  },
+  "rad1-261227000371d-057": {
+   "status": "used",
+   "question": "step1-261227044910bc6b-06",
+   "fact": "lytic-bone-lesions-2f9595"
+  },
+  "rad1-26122702027e8-040": {
+   "status": "used",
+   "question": "step1-261227044910bc6b-04",
+   "fact": "calcified-falx-cerebri-93d831"
   },
   "rad1-261226201373d-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227044910bc6b-18",
+   "fact": "skull-fracture-405719"
   },
-  "rad1-2612270034181-007": {
-   "status": "claimed"
+  "rad1-2612270148474-047": {
+   "status": "used",
+   "question": "step1-261227044910bc6b-12",
+   "fact": "thickened-skull-with-osteoblastic-change-3ba864"
   }
  }
 }

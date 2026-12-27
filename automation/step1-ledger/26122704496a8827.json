@@ -1,67 +1,50 @@
 {
  "run": "26122704496a8827",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-261226182996d-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-049": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-008": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-060": {
-   "status": "claimed"
+  "rad1-26122619297a9-083": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: A tear let blood into the artery wall; finding not visible; The single slice does not separate carotid thrombosis from dissection, and both mechanisms are options."
   },
   "rad1-2612261530834-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; Angiography shows only the lumen and cannot tell a pseudoaneurysm from a true splenic artery aneurysm, so the statement about missing wall layers is not supported by the image."
   },
-  "rad1-2612270122af5-045": {
-   "status": "claimed"
+  "rad1-2612262139bb0-061": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Wall tension climbs as the radius grows; also defensible: Platelets and fibrin plug the lumen; finding not visible; Vertebral artery flow is not shown; the bulbous stump could be read as an aneurysm or a thrombotic occlusion, both of which are options; The caption describes occlusion in generalized atherosclerotic disease, where thrombus on plaque is a usual final s"
   },
-  "rad1-26122621577a8-091": {
-   "status": "claimed"
+  "rad1-2612262020e1a-079": {
+   "status": "failed",
+   "note": "also defensible: Wall tension climbs as the radius grows"
   },
-  "rad1-26122702027e8-050": {
-   "status": "claimed"
+  "rad1-261226182996d-011": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 47%"
   },
-  "rad1-26122619297a9-083": {
-   "status": "claimed"
+  "rad1-26122620151fe-029": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Tibial nerve"
   },
-  "rad1-261226232471b-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-090": {
-   "status": "claimed"
+  "rad1-2612261621f7b-008": {
+   "status": "failed",
+   "note": "also defensible: A tear let blood into the artery wall; text alone: right at 28% and 37%; The caption says only that the arrow points to the aneurysm and gives no site, so the diagnosis 'aneurysm of a neck artery', repeated in every distractor reason, goes beyond the caption."
   },
   "rad1-261226201373d-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704496a8827-17",
+   "fact": "anterior-tibial-artery-pseudoaneurysm-0c8347"
   },
-  "rad1-2612262220634-086": {
-   "status": "claimed"
+  "rad1-2612270122af5-045": {
+   "status": "used",
+   "question": "step1-26122704496a8827-11",
+   "fact": "narrowing-of-the-abdominal-aorta-da21cc"
   },
-  "rad1-2612262224c4e-097": {
-   "status": "claimed"
+  "rad1-2612262024b44-030": {
+   "status": "used",
+   "question": "step1-26122704496a8827-08",
+   "fact": "aortic-and-iliac-artery-aneurysms-54843e"
   }
  }
 }

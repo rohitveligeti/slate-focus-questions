@@ -1,67 +1,68 @@
 {
  "run": "2612270449dddaea",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:49+00:00",
  "questions": {
-  "rad1-2612270049eeb-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-014": {
-   "status": "claimed"
-  },
-  "rad1-dx-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-053": {
-   "status": "claimed"
-  },
   "rad1-2612262224c4e-007": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-096": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
   },
   "rad1-2612261616ac3-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-006": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-021": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 44%"
   },
   "rad1-261226161402e-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports only dilated lateral ventricles with generalised cerebral oedema; it names neither hydrocephalus nor its cause, so 'This is hydrocephalus' from poorly reabsorbed spinal fluid (rather than, for example, an obstruction) goes beyond the caption, and the explanation leaves out the oe"
+  },
+  "rad1-261227002793e-044": {
+   "status": "failed",
+   "note": "confidence 58; Arrows mark symmetric white matter T2 hyperintensity, which suggests a leukodystrophy or similar disease; none of the options explains that"
+  },
+  "rad1-dx-042": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-03",
+   "fact": "neurofibromatosis-type-2-8b7812"
+  },
+  "rad1-26122700571c6-028": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-18",
+   "fact": "absent-septum-pellucidum-8a790b"
+  },
+  "rad1-2612261826e3b-014": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-02",
+   "fact": "middle-cerebral-artery-occlusion-dffb35"
+  },
+  "rad1-2612270122af5-054": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-14",
+   "fact": "transverse-sinus-thrombosis-1c61ce"
+  },
+  "rad1-2612262155a7d-006": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-15",
+   "fact": "cyst-of-the-cavum-septum-pellucidum-190d50"
+  },
+  "rad1-26122620151fe-041": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-17",
+   "fact": "wilson-disease-5b7c78"
+  },
+  "rad1-2612270110410-028": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-13",
+   "fact": "holoprosencephaly-41d6b6"
+  },
+  "rad1-26122701487e4-086": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-04",
+   "fact": "cerebrospinal-fluid-leak-71bcf2"
+  },
+  "rad1-2612261513248-067": {
+   "status": "used",
+   "question": "step1-2612270449dddaea-10",
+   "fact": "neurocysticercosis-d659fa"
   }
  }
 }

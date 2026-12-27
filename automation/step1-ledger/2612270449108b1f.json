@@ -1,67 +1,57 @@
 {
  "run": "2612270449108b1f",
- "state": "working",
- "started": "2026-12-27T04:49:33+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:14:50+00:00",
  "questions": {
-  "rad1-2612270003e25-051": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-009": {
-   "status": "claimed"
+  "rad1-26122700545a0-081": {
+   "status": "failed",
+   "note": "also defensible: Blowing breath sounds over one spot; text alone: right at 25% and 33%"
   },
   "rad1-2612261513248-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Thin diaphragm lets organs ride high; text alone: right at 28% and 28%; The caption reports atelectasis as well as effusion, so the option 'Lost lung volume pulls the heart over' names the mechanism of a finding that is also in the caption and is a partly right second option; the explanation never mentions the reported atelectasis."
   },
-  "rad1-26122700552ed-072": {
-   "status": "claimed"
+  "rad1-2612270128199-009": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 36%"
   },
-  "rad1-2612262124fa1-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-059": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-091": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-081": {
-   "status": "claimed"
+  "rad1-2612262233d3e-067": {
+   "status": "failed",
+   "note": "tester chose Between the layers of the pericardium; Single frontal film: a large hiatal hernia gives the same retrocardiac level, so options 0 and 4 are both defensible; text alone: right at 28% and 28%"
   },
   "rad1-2612262037211-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Lost lung volume pulls the heart over"
   },
-  "rad1-26122622286c6-047": {
-   "status": "claimed"
+  "rad1-2612270003e25-051": {
+   "status": "used",
+   "question": "step1-2612270449108b1f-00",
+   "fact": "pleural-effusion-a49134"
   },
-  "rad1-261226182996d-040": {
-   "status": "claimed"
+  "rad1-26122615209e0-095": {
+   "status": "used",
+   "question": "step1-2612270449108b1f-01",
+   "fact": "pneumothorax-on-both-sides-c97a33"
   },
   "rad1-26122700286f3-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270449108b1f-19",
+   "fact": "eventration-of-the-right-diaphragm-aef588"
+  },
+  "rad1-26122700552ed-072": {
+   "status": "used",
+   "question": "step1-2612270449108b1f-06",
+   "fact": "pneumopericardium-69c642"
+  },
+  "rad1-26122621150eb-019": {
+   "status": "used",
+   "question": "step1-2612270449108b1f-13",
+   "fact": "pneumothorax-702b36"
+  },
+  "rad1-2612262124fa1-050": {
+   "status": "used",
+   "question": "step1-2612270449108b1f-07",
+   "fact": "collapse-of-the-left-lung-734bc2"
   }
  }
 }
