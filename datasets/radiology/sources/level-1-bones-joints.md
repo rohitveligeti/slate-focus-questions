@@ -3814,3 +3814,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-055
 - Image rocov2-train-056987: Ramos CG et al. (2009), CC BY, via PubMed Central (PMC2827096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827096>. Published caption: "Hip x-ray showing severe desctruction of periarticular bony destruction and deformity of the right hip."
+
+## rad1-261227004211d-001
+- Image rocov2-train-052300: Gomes DC et al. (2017), CC BY, via PubMed Central (PMC5429462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429462>. Published caption: "Plain x-ray of the thigh demonstrating a feathering pattern indicative of the presence of gas in the soft tissue"
+
+## rad1-261227004211d-004
+- Image rocov2-test-006084: Li G et al. (2022), CC BY, via PubMed Central (PMC9330551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9330551>. Published caption: "Radiograph of HV foot with radiographic parameters (HVA, IMA and HIA) captured by a radiographic scanner (Yuwell DR 60)."
+
+## rad1-261227004211d-009
+- Image rocov2-train-041874: Salik M et al. (2021), CC BY, via PubMed Central (PMC8369975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369975>. Published caption: "Lateral radiograph showing the lesion in the distal tibia involving the epiphysis, physis, and metaphysis"
+
+## rad1-261227004211d-015
+- Image rocov2-train-005056: Saadi SB et al. (2021), CC BY, via PubMed Central (PMC8505126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505126>. Published caption: "Periprosthetic femoral osteolysis caused by wear of an extended-chain crystallite polyethylene [10]."
+
+## rad1-261227004211d-035
+- Image rocov2-train-005525: Munir M et al. (2021), CC BY, via PubMed Central (PMC7935245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935245>. Published caption: "Right shoulder plain x-ray revealing bony destruction of scapula, (red arrow)."
+
+## rad1-261227004211d-062
+- Image rocov2-train-048404: Aldhilan AS (2014), CC BY, via PubMed Central (PMC4086045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086045>. Published caption: "Axial STIR of the elbow shows lower end of biceps tendon (arrow) inserted at the radial head (R). Note the inflamed bursa (star) anterior to the radial head"
+
+## rad1-261227004211d-066
+- Image rocov2-train-029212: Neelapala VS et al. (2010), CC BY, via PubMed Central (PMC2847990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847990>. Published caption: "Radiograph showing loose acetabular component 80 months after index surgery."
+
+## rad1-261227004211d-074
+- Image rocov2-train-038238: Azzopardi EA et al. (2009), CC BY, via PubMed Central (PMC2649054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649054>. Published caption: "Plain x-ray appearance of the degenerative changes in the first carpometacarpal joint."

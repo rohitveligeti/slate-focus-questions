@@ -3340,3 +3340,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-075
 - Image rocov2-train-051641: Jahandideh H et al. (2020), CC BY, via PubMed Central (PMC7803282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803282>. Published caption: "Severe nasal septal deviation to the right side causing narrowing of right middle meatus associated with bilateral concha bullosa."
+
+## rad1-261227004211d-012
+- Image rocov2-train-038809: Radhika M et al. (2011), CC BY, via PubMed Central (PMC3125646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3125646>. Published caption: "A large, unilocular radiolucency involving the right side of the mandible. Well-demarcated lesion involving 41–47 region. Destruction of buccal plate and lingual plate is seen. Extensive root resorption of 46 and 47 is seen. Lower border of mandible is intact"
+
+## rad1-261227004211d-020
+- Image rocov2-train-030177: Yoo T et al. (2016), CC BY, via PubMed Central (PMC4826937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826937>. Published caption: "Axial CT neck showing a lingual thyroid."
+
+## rad1-261227004211d-024
+- Image rocov2-train-010108: Mol RP (2010), CC BY, via PubMed Central (PMC3144435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3144435>. Published caption: "CT scan of the patient in Figure 1 showing extensive destruction of maxillae"
+
+## rad1-261227004211d-026
+- Image rocov2-valid-004799: Tos SM et al. (2022), CC BY, via PubMed Central (PMC9486536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486536>. Published caption: "Brain MRI showed right maxillary sinus mass extending to the nasal cavity and two small osteolytic skull lesions."
+
+## rad1-261227004211d-028
+- Image rocov2-train-037920: Merzouqi B et al. (2021), CC BY, via PubMed Central (PMC7970054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7970054>. Published caption: "Air density cavity in the retropharyngeal and retro-esophageal spaces."
+
+## rad1-261227004211d-064
+- Image rocov2-train-052370: Vanden Bossche S et al. (2017), CC BY, via PubMed Central (PMC6032638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032638>. Published caption: "On the coronal reformed CT image in bone window, the dilation of the nasolacrimal duct can be appreciated."
+
+## rad1-261227004211d-076
+- Image rocov2-test-005929: Hamid K et al. (2022), CC BY, via PubMed Central (PMC9233862) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9233862>. Published caption: "Computed tomography scan of the neck. Transverse section showing 3.1 × 3.3 cm abnormal soft tissue density and air density opacifying the oral pharyngeal and hypopharyngeal airway."
+
+## rad1-261227004211d-078
+- Image rocov2-train-015500: Gil-Julio H et al. (2012), CC BY, via PubMed Central (PMC3485483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485483>. Published caption: "Head CT image showing a malignant lesion in the left buccal mucosa."

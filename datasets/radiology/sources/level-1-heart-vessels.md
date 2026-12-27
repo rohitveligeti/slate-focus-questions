@@ -5128,3 +5128,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-082
 - Image rocov2-train-042857: Siddiqui MU et al. (2013), CC BY, via PubMed Central (PMC5358202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358202>. Published caption: "Short axis view at aortic valve showing right atrial mass."
+
+## rad1-261227004211d-011
+- Image rocov2-train-029204: Al-Musawi M et al. (2020), CC BY, via PubMed Central (PMC7431988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431988>. Published caption: "Mobile mass in left atrium"
+
+## rad1-261227004211d-027
+- Image rocov2-test-005466: Stoica AI et al. (2022), CC BY, via PubMed Central (PMC9413296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9413296>. Published caption: "Total-body CT scan—arterial phase, coronal view—demonstrating the mass being attached to the inferior atrial wall."
+
+## rad1-261227004211d-032
+- Image rocov2-train-019659: Cativo Calderon EH et al. (2017), CC BY, via PubMed Central (PMC5742444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742444>. Published caption: "Transthoracic echocardiogram 2D during end-diastolic phase, illustrating flattening of the interventricular septum (D-shaped left ventricle) secondary to right ventricle (RV) overload and increased pressure. Important left deviation of septum into the left ven"
+
+## rad1-261227004211d-044
+- Image rocov2-test-002772: Oikonomou K et al. (2022), CC BY, via PubMed Central (PMC9369578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9369578>. Published caption: "PET-CT scan showing periprosthetic infection of an aortobifemoral bypass (Department of Nuclear Medicine, University Medical Center Regensburg)."
+
+## rad1-261227004211d-046
+- Image rocov2-valid-004623: Andreoli C et al. (2021), CC BY, via PubMed Central (PMC8749390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749390>. Published caption: "CMR four chamber: rounded ipointense mass with clear borders, central hyperintensity and concentric trombotic layering. CMR, cardiac magnetic resonance."
+
+## rad1-261227004211d-048
+- Image rocov2-train-008001: Mopeli RK et al. (2020), CC BY, via PubMed Central (PMC8203073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203073>. Published caption: "Angiogram showing the torturous right bronchial artery (Indicated by arrow)"
+
+## rad1-261227004211d-052
+- Image rocov2-train-052772: Gillman LM et al. (2009), CC BY, via PubMed Central (PMC2734531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734531>. Published caption: "Resuscitative ultrasound image following a penetrating chest injury illustrating the presence of a pericardial tamponade from a hemopericardium (*). Arrowheads illustrate the wall of the right ventricle. RA – right atrium, LA – left atrium, LV – left ventricle"
+
+## rad1-261227004211d-055
+- Image rocov2-train-024858: Barvo MM et al. (2021), CC BY, via PubMed Central (PMC7971725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971725>. Published caption: "Highly mobile 5 cm vegetation on the tricuspid valve.TV, tricuspid valve; RV, right ventricle; LV, left ventricle; RA, right atrium; LA, left atrium"
+
+## rad1-261227004211d-057
+- Image rocov2-train-015532: Altoijry A et al. (2019), CC BY, via PubMed Central (PMC6436770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6436770>. Published caption: "Angiogram showing contrast extravasations from the left axillary artery."
+
+## rad1-261227004211d-065
+- Image rocov2-train-058113: Birişik F et al. (2021), CC BY, via PubMed Central (PMC8177717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177717>. Published caption: "Radiographic image of the medial type femoral artery calcification."
+
+## rad1-261227004211d-069
+- Image rocov2-train-036963: Mouratoglou S et al. (2014), CC BY, via PubMed Central (PMC4045051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045051>. Published caption: "Basal Short-Axis SSFP image in end-systolic phase showing leftward septal displacement."

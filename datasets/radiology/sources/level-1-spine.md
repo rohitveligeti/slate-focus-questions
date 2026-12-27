@@ -1444,3 +1444,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-078
 - Image rocov2-train-018330: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2769382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769382>. Published caption: "A-P spine lateral radiograph showed square shaped vertebrae."
+
+## rad1-261227004211d-022
+- Image rocov2-train-004265: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of the cervical spine revealing complete anterior sublaxation (C5 over C6 cervical vertebrae)."

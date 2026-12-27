@@ -8332,3 +8332,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-077
 - Image rocov2-valid-003004: Kurtz B et al. (2022), CC BY, via PubMed Central (PMC8988091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988091>. Published caption: "Noncontrast computed tomography with evidence of portal venous gas."
+
+## rad1-261227004211d-010
+- Image rocov2-train-004000: Pitta X et al. (2010), CC BY, via PubMed Central (PMC2999614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2999614>. Published caption: "Demonstration of the maximum dimensions of the mass, on CT axial plane."
+
+## rad1-261227004211d-018
+- Image rocov2-train-030449: Rizzo S et al. (2010), CC BY, via PubMed Central (PMC3234017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3234017>. Published caption: "Post-contrast axial CT image, showing hypodense mural thickening of the caecum (arrow), with irregular contrast enhancement of the endoluminal surface."
+
+## rad1-261227004211d-023
+- Image rocov2-train-057197: Capilli F et al. (2017), CC BY, via PubMed Central (PMC5266821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5266821>. Published caption: "Venous phase: multiple hepatic (white arrow) and splenic (black arrow) lesions."
+
+## rad1-261227004211d-031
+- Image rocov2-train-023805: Yohannes P (2016), CC BY, via PubMed Central (PMC5107656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107656>. Published caption: "Left Retroperitoneal mass invading psoas muscle."
+
+## rad1-261227004211d-036
+- Image rocov2-train-002175: Stern JR et al. (2007), CC BY, via PubMed Central (PMC1821026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1821026>. Published caption: "CT scan of the abdomen with contrast. A heterogeneously enhancing, solid mass can be identified at the junction of the head and body of the pancreas (arrow)."
+
+## rad1-261227004211d-039
+- Image rocov2-test-007127: Janardan A et al. (2022), CC BY, via PubMed Central (PMC9239527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239527>. Published caption: "Collection centered within the left iliopsoas extending laterally into the abdominal oblique musculature and inferiorly into the inguinal region, measuring 110 mm × 63.8 mm."
+
+## rad1-261227004211d-040
+- Image rocov2-train-019257: Mori T et al. (2020), CC BY, via PubMed Central (PMC7571982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571982>. Published caption: "The pancreas mass was oval with irregular edges and the boundary was unclear in a 2 mm slice scan (arrows)."
+
+## rad1-261227004211d-050
+- Image rocov2-valid-009792: Gaisinskaya P et al. (2022), CC BY, via PubMed Central (PMC9339148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339148>. Published caption: "Magnetic resonance cholangiopancreatography of the patient’s abdomen revealed a 1.28 cm thickening of the gallbladder wall (arrow), consistent with gallbladder inflammation."
+
+## rad1-261227004211d-054
+- Image rocov2-test-001530: Manolitsis I et al. (2022), CC BY, via PubMed Central (PMC8989070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8989070>. Published caption: "Contrast-enhanced CT scan of the abdomen revealing a large retroperitoneal mass"
+
+## rad1-261227004211d-058
+- Image rocov2-train-050227: Tachezy M et al. (2010), CC BY, via PubMed Central (PMC2997097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2997097>. Published caption: "Computed tomography scan of the abdomen showing a hypoperfused mass in the anterior portion of the median epigastrium with fatty density (→) and a thin layer of free fluid surrounding the liver."
+
+## rad1-261227004211d-070
+- Image rocov2-train-010471: Barakat O et al. (2008), CC BY, via PubMed Central (PMC2542372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542372>. Published caption: "A triple-phase helical CT scan shows a 14-cm hypervascular mass involving the right lobe and the medial segment of the left lobe of the liver."

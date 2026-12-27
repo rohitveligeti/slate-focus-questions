@@ -2653,3 +2653,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-076
 - Image rocov2-train-039273: Koie T et al. (2020), CC BY, via PubMed Central (PMC7509564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7509564>. Published caption: "The irregular enlarged prostate with urinary bladder invasion (arrows)."
+
+## rad1-261227004211d-013
+- Image rocov2-train-046863: Al-Abbas O et al. (2021), CC BY, via PubMed Central (PMC7906080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906080>. Published caption: "A wedge-shaped parenchymal defect at the inferior lobe of the left kidney."
+
+## rad1-261227004211d-014
+- Image rocov2-train-012798: Gupta SS et al. (2017), CC BY, via PubMed Central (PMC5635638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635638>. Published caption: "15x13 cm and 16x11.6 cm fatty masses in the region of the right and left adrenal glands, respectively, abutting the kidneys with large feeding vessels."
+
+## rad1-261227004211d-019
+- Image rocov2-train-036500: Govindarajan KK et al. (2019), CC BY, via PubMed Central (PMC6699441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699441>. Published caption: "Combined splenic injury and Grade-4 left renal injury."
+
+## rad1-261227004211d-043
+- Image rocov2-test-007156: Weckel A et al. (2022), CC BY, via PubMed Central (PMC9022006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022006>. Published caption: "Axial CT-Scan showing dense infiltration of left perinephric adipose tissue (“hairy kidney”)."
+
+## rad1-261227004211d-060
+- Image rocov2-train-033156: Kumar S et al. (2010), CC BY, via PubMed Central (PMC2941601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2941601>. Published caption: "Contrast enhanced computed tomography-left suprarenal mass showing rim-like enhancing capsule"
+
+## rad1-261227004211d-071
+- Image rocov2-train-019412: Jandou I et al. (2021), CC BY, via PubMed Central (PMC7937653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937653>. Published caption: "Ultrasound bladder revealed a heterogeneous tissue process budding endovesically."

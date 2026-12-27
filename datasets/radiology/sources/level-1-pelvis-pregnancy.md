@@ -1147,3 +1147,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-072
 - Image rocov2-test-002346: Alrawashdeh MM et al. (2022), CC BY, via PubMed Central (PMC9403603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403603>. Published caption: "Ultrasound scan showing foetus in the extra uterine space, raising an index of suspicion for an RHPRHP: rudimentary horn pregnancy"
+
+## rad1-261227004211d-037
+- Image rocov2-train-014753: Da Aw L et al. (2016), CC BY, via PubMed Central (PMC5117982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5117982>. Published caption: "MRI of the pelvis, showing the uterus (U) and the hydrocolpos (V)."
+
+## rad1-261227004211d-038
+- Image rocov2-train-050705: Alonso-Arroyo V et al. (2021), CC BY, via PubMed Central (PMC8354767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8354767>. Published caption: "Venography image showing a group of pelvic varicose veins (white star) with a maximum caliber of 8 to 9 mm, draining into the left ovarian and internal iliac veins."
+
+## rad1-261227004211d-053
+- Image rocov2-test-002143: Cesa K et al. (2022), CC BY, via PubMed Central (PMC9246070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246070>. Published caption: "An enlarging pelvic mass on abdominal and pelvic magnetic resonance imaging."
+
+## rad1-261227004211d-061
+- Image rocov2-train-041037: Conway F et al. (2012), CC BY, via PubMed Central (PMC3477538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3477538>. Published caption: "MRI abdomen, arrow indicating complex ovarian mass."
+
+## rad1-261227004211d-067
+- Image rocov2-test-000255: Wong V et al. (2022), CC BY, via PubMed Central (PMC8967071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967071>. Published caption: "CT scan showing T6 osteolytic lesion (red arrow), calcified fibroid on the uterus (yellow arrow), and intrauterine device in place (blue arrow)."
+
+## rad1-261227004211d-073
+- Image rocov2-valid-007459: Pisani D et al. (2021), CC BY, via PubMed Central (PMC8700667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700667>. Published caption: "Sagittal T2-weighted MRI showing mass centred on the lower uterine segment with associated uterine distortion."
+
+## rad1-261227004211d-079
+- Image rocov2-test-009362: Andrews TJ et al. (2022), CC BY, via PubMed Central (PMC9391661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391661>. Published caption: "Ultrasound (US) showing bilateral dilated thick-walled fallopian tubes containing debris"

@@ -8545,3 +8545,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-079
 - Image rocov2-train-015641: Shi YP et al. (2018), CC BY, via PubMed Central (PMC5841999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5841999>. Published caption: "High-resolution CT showing an abnormal vascular mass (red arrow; ∼8.0 × 2.5 mm in size) in the medial segment of the middle lobe of the right lung near the pleura."
+
+## rad1-261227004211d-002
+- Image rocov2-train-034013: Tazi E et al. (2009), CC BY, via PubMed Central (PMC2803942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803942>. Published caption: "CT scan view of pulmonary metastasis."
+
+## rad1-261227004211d-003
+- Image rocov2-train-050336: Hajsadeghi S et al. (2021), CC BY, via PubMed Central (PMC8403714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403714>. Published caption: "Sagittal view of the chest CT-lung window, the nail is shown (black arrowheads)."
+
+## rad1-261227004211d-007
+- Image rocov2-train-010083: Mizoguchi K et al. (2021), CC BY, via PubMed Central (PMC7809084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809084>. Published caption: "Contrast-enhanced magnetic resonance imaging revealing a large lobulated mass. No apparent infiltration to the pectoral major muscle can be observed"
+
+## rad1-261227004211d-008
+- Image rocov2-test-006631: Dlewati MM et al. (2022), CC BY, via PubMed Central (PMC8901110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901110>. Published caption: "Heterogeneously enhancing 2.8 x 2.5 cm solid mass in the left lower lobe with tiny surrounding satellite nodules."
+
+## rad1-261227004211d-016
+- Image rocov2-valid-006021: Khatib S et al. (2021), CC BY, via PubMed Central (PMC8523197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8523197>. Published caption: "Chest CT scan with contrast.Chest CT scan with contrast showing mild right-sided apical paraseptal blebs, red arrows."
+
+## rad1-261227004211d-017
+- Image rocov2-train-039226: Qavi AH et al. (2017), CC BY, via PubMed Central (PMC5802756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5802756>. Published caption: "CT chest showing a benign right lower lung mass. CT: computed tomography"
+
+## rad1-261227004211d-021
+- Image rocov2-train-021791: Liu R et al. (2018), CC BY, via PubMed Central (PMC6334889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6334889>. Published caption: "Right anterior mediastinal mass that extends along the pericardium from the level of the aortic arch to the right ventricle"
+
+## rad1-261227004211d-025
+- Image rocov2-valid-005216: Alhubayshi M et al. (2022), CC BY, via PubMed Central (PMC8906505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906505>. Published caption: "CT of the chest, abdomen, and pelvis (CAP-CT) showing a right lower lobe apical segment mass lesion with air bronchogram extension to the hilum"
+
+## rad1-261227004211d-029
+- Image rocov2-train-046218: Kabi A et al. (2021), CC BY, via PubMed Central (PMC8489803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489803>. Published caption: "High-resolution computed tomography of the thorax-axial section showing pneumomediastinum (red arrow)."
+
+## rad1-261227004211d-030
+- Image rocov2-train-003179: Hochlehnert A et al. (2011), CC BY, via PubMed Central (PMC5139732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139732>. Published caption: "Circular thickness of the wall in the lower part of the esophagus and several augmented lymph nodes in the mediastinum and retroperitoneal."
+
+## rad1-261227004211d-034
+- Image rocov2-train-021608: Yoneto T et al. (2018), CC BY, via PubMed Central (PMC6156038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6156038>. Published caption: "An area of greatly increased uptake was observed in the upper outer quadrant of the left breast (SUV max: 8.2→9.77). A yellow arrowhead in the radiograph indicates the lesion."
+
+## rad1-261227004211d-042
+- Image rocov2-train-004171: Singh SK et al. (2015), CC BY, via PubMed Central (PMC4562182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4562182>. Published caption: "Chest X-ray showing moderately advanced lesion with cavity less than 4 cm in diameter."
+
+## rad1-261227004211d-045
+- Image rocov2-train-054571: Rassam S et al. (2021), CC BY, via PubMed Central (PMC8159269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159269>. Published caption: "CT showing hypodense mass in the lower posterior mediastinum."
+
+## rad1-261227004211d-047
+- Image rocov2-train-014339: Kute VB et al. (2011), CC BY, via PubMed Central (PMC3097541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097541>. Published caption: "Chest radiograph showing the hemodialysis catheter passing through a persistent left superior vena cava"
+
+## rad1-261227004211d-059
+- Image rocov2-train-024267: Alnafisah F et al. (2016), CC BY, via PubMed Central (PMC4852189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852189>. Published caption: "Axial CT scan of the chest showing a 10-cm paravertebral, subpleural thoracic mass."
+
+## rad1-261227004211d-068
+- Image rocov2-train-049752: Rott G et al. (2014), CC BY, via PubMed Central (PMC4241573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241573>. Published caption: "CT image obtained during lung biopsy with the patient in left lateral position and the tip of the guiding needle in the wall of a large cavitary lesion of the right upper lobe."
+
+## rad1-261227004211d-072
+- Image rocov2-train-025086: Peall AF et al. (2007), CC BY, via PubMed Central (PMC2000883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2000883>. Published caption: "High resolution computer tomogram of the chest showing peripheral alveolar shadowing and fibrotic changes."
+
+## rad1-261227004211d-075
+- Image rocov2-train-056560: Watanobe I et al. (2015), CC BY, via PubMed Central (PMC4391505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4391505>. Published caption: "Barium esophagography. The image reveals extrinsic compression by a mass with a smooth surface (arrow) in the intra-abdominal esophageal region. Extension of the esophageal wall was good."
+
+## rad1-261227004211d-077
+- Image rocov2-test-004221: Ines M et al. (2022), CC BY, via PubMed Central (PMC9487447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9487447>. Published caption: "Medio‐lateral oblique view mammography (MLO) of the left breast shows a deep lesión, with well‐defined anterior contours (yellow arrow) and hidden posterior contours, in the inframammary fold and the lower quadrants (arrows); no calcification or architectural "
+
+## rad1-261227004211d-080
+- Image rocov2-train-036503: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Chest X-ray (posteroanterior erect view) with mass over the right lower lobe"

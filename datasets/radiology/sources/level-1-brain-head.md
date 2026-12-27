@@ -3442,3 +3442,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-080
 - Image rocov2-train-031273: Petik B et al. (2016), CC BY, via PubMed Central (PMC6100572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100572>. Published caption: "Axial MIP image from 64-slice MDCT shows the hypoplasia in the PCoA and the duplication of the posterior cerebral artery in the patient with POA (Case 3) (arrow)."
+
+## rad1-261227004211d-005
+- Image rocov2-train-000318: Felbaum D et al. (2016), CC BY, via PubMed Central (PMC4829397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4829397>. Published caption: "Preoperative MRIPreoperative axial MRI with contrast showing an enhancing pineal region lesion in the center of the picture."
+
+## rad1-261227004211d-006
+- Image rocov2-train-026869: Guerreiro R et al. (2013), CC BY, via PubMed Central (PMC3898264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3898264>. Published caption: "Computed tomography of the proband reveals symmetrical hyperdense lesions resembling calcifications in the globus pallidus."
+
+## rad1-261227004211d-033
+- Image rocov2-train-057628: Seshachalam A et al. (2010), CC BY, via PubMed Central (PMC2927794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2927794>. Published caption: "MRI Brain showing cerebellar atrophy."
+
+## rad1-261227004211d-041
+- Image rocov2-train-015075: Inomata M et al. (2012), CC BY, via PubMed Central (PMC3443650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443650>. Published caption: "T1-weighted gadolinium contrast-enhanced magnetic resonance imaging showed multiple enhanced tiny nodules (arrows)."
+
+## rad1-261227004211d-049
+- Image rocov2-test-000639: Ndondo AP et al. (2022), CC BY, via PubMed Central (PMC8959857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8959857>. Published caption: "Acute Necrotizing Encephalopathy (Local case). (Personal case of APN and JMW): Axial T-2 weighted MRI of a 9-year-old girl with who presented with classical clinical features of ANE and was admitted to the local paediatric intensive care unit. The MRI shows th"
+
+## rad1-261227004211d-051
+- Image rocov2-train-026015: O'Shea A et al. (2016), CC BY, via PubMed Central (PMC5392200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392200>. Published caption: "Noncontrast brain computed tomography (CT) demonstrating previous right parietotemporal craniotomy (long arrow) and the underlying encephalomalacia (short arrow)"
+
+## rad1-261227004211d-056
+- Image rocov2-train-040184: Qureshi AS et al. (2021), CC BY, via PubMed Central (PMC8272598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272598>. Published caption: "MRI Brain showing patchy areas of asymmetric subcortical lesion on FLAIR sequence images (black arrows)"
+
+## rad1-261227004211d-063
+- Image rocov2-test-001058: Udzik J et al. (2022), CC BY, via PubMed Central (PMC8874868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8874868>. Published caption: "Moderate cortical atrophy and supratentorial ventricular system dilatation—Flair sequence (MRI imaging)."
