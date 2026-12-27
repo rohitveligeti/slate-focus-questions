@@ -11557,3 +11557,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-094
 - Image rocov2-train-038930: Umemura A et al. (2016), CC BY, via PubMed Central (PMC4745865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745865>. Published caption: "Enhanced CT examination revealed dilatation of the intrahepatic bile duct in the left hemiliver."
+
+## rad1-2612270148d27-004
+- Image rocov2-train-028194: Wang H et al. (2018), CC BY, via PubMed Central (PMC6089479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089479>. Published caption: "Axial CT scan of patient on admission showing free air in the peritoneal cavity (solid arrow)CT: computed tomography"
+
+## rad1-2612270148d27-016
+- Image rocov2-test-008098: Sheikh AAE et al. (2022), CC BY, via PubMed Central (PMC9236677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236677>. Published caption: "CT of the abdomen and pelvis with contrast showing 1.1 cm hypodense lesion within segment IVbThis CT image is used here in the article with written consent from the patient's legal guardian."
+
+## rad1-2612270148d27-017
+- Image rocov2-test-002443: Mashayekhi K et al. (2021), CC BY, via PubMed Central (PMC8608044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608044>. Published caption: "Postoperative KUB demonstrating two bullets in the RLQ and right proximal femur. KUB, kidney, ureter, and bladder; RLQ, right lower quadrant"
+
+## rad1-2612270148d27-024
+- Image rocov2-train-016688: Atay H et al. (2014), CC BY, via PubMed Central (PMC4119459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119459>. Published caption: "Abdominal computed tomography showing a uniform-density mass lesion of 70 mm that filled retrovesical and left pelvic area also multiple lymph nodes in the retro-vesical, celiac, para-aortic and para-iliac areas"
+
+## rad1-2612270148d27-039
+- Image rocov2-train-036958: Constantinoiu S et al. (2008), CC BY, via PubMed Central (PMC5654080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654080>. Published caption: "CT – collection with air-fluid level on the little gastric curve"
+
+## rad1-2612270148d27-044
+- Image rocov2-train-059847: Langlais S et al. (2012), CC BY, via PubMed Central (PMC3411503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3411503>. Published caption: "Computed tomography (CT) scan of the abdomen. This CT scan of the abdomen performed before cytoreductive surgery (CRS) and hyperthermic intraperitoneal chemotherapy (HIPEC) shows neoplastic involvement of trocar sites (red arrow) and omentum (white arrow)."
+
+## rad1-2612270148d27-045
+- Image rocov2-train-021554: Gupta P et al. (2015), CC BY, via PubMed Central (PMC4691495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4691495>. Published caption: "A 12-year-old female with complaints of vague upper abdominal discomfort. A well-defined hyperechoic liver lesion (arrow) with peripheral hypoechoic rim (short arrow) is seen. Thick arrow head indicates abnormal communication between main portal vein and infer"
+
+## rad1-2612270148d27-050
+- Image rocov2-train-012102: Jeragh F et al. (2020), CC BY, via PubMed Central (PMC7530230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7530230>. Published caption: "This is the patient’s CT scan in an axial plane, in which you can see a right sided stomach, and you can see the liver’s edges on both the right on left side."
+
+## rad1-2612270148d27-052
+- Image rocov2-train-002202: De Macedo FPPC et al. (2019), CC BY, via PubMed Central (PMC6700468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6700468>. Published caption: "Computed tomography (CT) with visualization of metallic fragment near at biliary tract and hepatic hilum."
+
+## rad1-2612270148d27-053
+- Image rocov2-train-020954: Olsen AB et al. (2011), CC BY, via PubMed Central (PMC3045934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3045934>. Published caption: "A computed tomographic scan of a large splenic mass (coronal view). See attached arrow."
+
+## rad1-2612270148d27-058
+- Image rocov2-train-018460: Boussaidane S et al. (2021), CC BY, via PubMed Central (PMC7825375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825375>. Published caption: "the abdominal CT scan revealed a whirl sing and significant distension of the sigmoid loop, measuring 12 cm in diameter with parietal thinning"
+
+## rad1-2612270148d27-059
+- Image rocov2-train-022680: Sista F et al. (2013), CC BY, via PubMed Central (PMC3881520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3881520>. Published caption: "Computer tomography with intravenous contrast of the abdomen showing a thickening of gastric stump (white arrow)."
+
+## rad1-2612270148d27-064
+- Image rocov2-train-058101: Herce JM et al. (2009), CC BY, via PubMed Central (PMC2769287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769287>. Published caption: "CT scan of the abdomen showing a retroperitoneal mass (arrow)."
+
+## rad1-2612270148d27-084
+- Image rocov2-train-056732: Okaniwa S (2021), CC BY, via PubMed Central (PMC8145033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8145033>. Published caption: "Thickening of IHL. US showed thickened IHL and irregular layer structures of diffuse GWT (GBC case)."
+
+## rad1-2612270148d27-089
+- Image rocov2-train-024737: Al Noumani J et al. (2021), CC BY, via PubMed Central (PMC8283244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283244>. Published caption: "Selected axial image of contrast-enhanced CT mildly enlarged liver mainly the left lobe, which is extending to the lateral side of the left upper quadrant of the abdominal cavity. Left lobe of the liver (*)."
+
+## rad1-2612270148d27-091
+- Image rocov2-train-024281: Cabral Correia P et al. (2017), CC BY, via PubMed Central (PMC5690396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690396>. Published caption: "Magnetic resonance cholangiopancreatography showing intrahepatic biliary ectasia (arrow)."

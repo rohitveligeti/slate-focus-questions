@@ -1969,3 +1969,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-077
 - Image rocov2-train-031950: Green BN et al. (2006), CC BY, via PubMed Central (PMC1526441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1526441>. Published caption: "T2 weighted sagittal MRI demonstrating a loss of normal height and signal involving the L4–L5 disc and a broad-based paracentral disc bulge that contacted the thecal sac (arrow). L5-S1 disc degeneration was also present."
+
+## rad1-2612270148d27-013
+- Image rocov2-valid-009003: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "Representative image showing CT-guided biopsy of the L2 vertebral body sclerotic lesion from a right posterolateral approach."
+
+## rad1-2612270148d27-051
+- Image rocov2-valid-002664: Karim F et al. (2022), CC BY, via PubMed Central (PMC8844130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844130>. Published caption: "MRI lumbar spine T1 fat-saturated with IV contrast. Axial post-contrast image shows bright epidural enhancement surrounding a low signal intensity fluid collection that extends into the left paraspinous muscles and the posterior subcutaneous tissues."
+
+## rad1-2612270148d27-060
+- Image rocov2-train-033546: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8262579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262579>. Published caption: "MRI thoracic and lumbar spine. Sagittal STIR (Short Tau Inversion Recovery) shows high signal intensity at the T10 and T11 vertebral bodies (marked by the black arrows), with moderate-severe compression of the spinal cord at T11."
+
+## rad1-2612270148d27-068
+- Image rocov2-test-008993: Obaed NG et al. (2022), CC BY, via PubMed Central (PMC9437419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9437419>. Published caption: "CT scan of the neck and spine.CT scan showing C3 cord compression, prominent diffuse sclerotic and lytic appearing osseous structures, and multilevel degenerative cervical spine changes."
+
+## rad1-2612270148d27-078
+- Image rocov2-train-047000: Shah LM et al. (2011), CC BY, via PubMed Central (PMC3263660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263660>. Published caption: "Sagittal T2-weighted MR image depicts the “halo sign” with a hypointense metastatic lesion and a surrounding hyperintense rim in the L3 vertebral body (yellow arrow)."
+
+## rad1-2612270148d27-097
+- Image rocov2-valid-007528: Moodie T et al. (2022), CC BY, via PubMed Central (PMC8933995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933995>. Published caption: "MRI thoracic spine, axial T2: showed central intra medullary T2 hyper intense signal"

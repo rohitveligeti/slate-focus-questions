@@ -5050,3 +5050,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-100
 - Image rocov2-train-016520: Vaz A et al. (2018), CC BY, via PubMed Central (PMC6124588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124588>. Published caption: "Axillary X-ray view showing a triangular ossicle distal to the acromion (arrow), separated by a line of uniform thickness, consistent with os acromiale."
+
+## rad1-2612270148d27-005
+- Image rocov2-train-005568: Singh M et al. (2009), CC BY, via PubMed Central (PMC2740324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740324>. Published caption: "AP Radiograph of right forearm showing an expansile, multiloculated lytic lesion at the distal end of ulna with absence of periosteal reaction."
+
+## rad1-2612270148d27-011
+- Image rocov2-valid-007976: Alzarmah I et al. (2021), CC BY, via PubMed Central (PMC8794378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794378>. Published caption: "X-rays of the patient’s right hand showing an extra phalanx centrally with a bifid third metacarpal bone"
+
+## rad1-2612270148d27-028
+- Image rocov2-train-023938: Kalaitzis C et al. (2009), CC BY, via PubMed Central (PMC2737795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737795>. Published caption: "Osteolytic destruction of the patient's right os ischii."
+
+## rad1-2612270148d27-032
+- Image rocov2-train-038897: Prabhakar G et al. (2021), CC BY, via PubMed Central (PMC8437079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437079>. Published caption: "Coronal view of T1. MRI showing 6 cm x 5.6 cm x 4.5 cm mass along the right ilium extending into the ipsilateral sacroiliac joint.MRI showing 6 cm x 5.6 cm x 4.5 cm mass along the right ilium extending into the ipsilateral sacroiliac joint."
+
+## rad1-2612270148d27-040
+- Image rocov2-train-010069: Ali Kaygin M et al. (2011), CC BY, via PubMed Central (PMC3420745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420745>. Published caption: "Axial image of MRI shows a large, expansive heterogeneous soft tissue mass with contrast, closely applied to the muscular structures, and infiltration and obliteration of adjacent structures (white asteriks)."
+
+## rad1-2612270148d27-049
+- Image rocov2-train-043356: Lokadasan R et al. (2015), CC BY, via PubMed Central (PMC4462887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4462887>. Published caption: "X-ray of the pelvis showed multiple permeative lesions involving the pelvic bones and the visualised proximal femurs."
+
+## rad1-2612270148d27-056
+- Image rocov2-train-037391: Sonntag R et al. (2015), CC BY, via PubMed Central (PMC4379149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4379149>. Published caption: "Example of Ti6Al4V implant failure in cementless total hip prosthesis [4]."
+
+## rad1-2612270148d27-057
+- Image rocov2-train-020589: Christen SM et al. (2021), CC BY, via PubMed Central (PMC8491730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491730>. Published caption: "X-ray 6 h after trauma showing marked subcutaneous emphysema extending to the tip of the fingers and towards the forearm. The arrows depict the extension of the air along the epifascial planes."
+
+## rad1-2612270148d27-070
+- Image rocov2-train-053324: Babu S et al. (2020), CC BY, via PubMed Central (PMC7457368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7457368>. Published caption: "Scanogram of windswept knees"
+
+## rad1-2612270148d27-077
+- Image rocov2-test-008149: Chauhan U et al. (2022), CC BY, via PubMed Central (PMC9025236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025236>. Published caption: "A hip radiograph demonstrating periprosthetic gas in soft tissue. Two foci of gas are outlined by white arrows; the largest focus of gas is at the lateral aspect of the hip. The patient underwent a total left hip replacement eight days prior to the onset of te"
+
+## rad1-2612270148d27-079
+- Image rocov2-train-045091: Geetha N et al. (2015), CC BY, via PubMed Central (PMC4344168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4344168>. Published caption: "Xray right shoulder AP view showing irregular permeative type of lytic lesions involving proximal metadiaphysis region of the right humerus, cortical breaks, interrupted periosteal reaction and a wide zone of transition. No significant soft tissue component is"
+
+## rad1-2612270148d27-092
+- Image rocov2-train-058735: Giancane G et al. (2016), CC BY, via PubMed Central (PMC5138234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5138234>. Published caption: "X-ray showing advanced destructive changes in the hips of a systemic JIA patient."
+
+## rad1-2612270148d27-093
+- Image rocov2-train-017992: Dahlqvist J et al. (2009), CC BY, via PubMed Central (PMC2823319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823319>. Published caption: "Subject IV:2. Left knee at age 15. The femoral epiphyses are flattened, especially the medial one."
+
+## rad1-2612270148d27-095
+- Image rocov2-train-024348: Arumugam E et al. (2015), CC BY, via PubMed Central (PMC4636194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4636194>. Published caption: "Radiograph of hands showing increased radio-opacity"

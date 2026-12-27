@@ -4792,3 +4792,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-089
 - Image rocov2-train-013307: Braun T et al. (2015), CC BY, via PubMed Central (PMC4688980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4688980>. Published caption: "Cerebral MR angiography indicates the obliteration pathology in the anterior circulation; the middle cerebral arteries are bilaterally rudimentary visible (arrows)"
+
+## rad1-2612270148d27-002
+- Image rocov2-train-022891: Wang CS et al. (2009), CC BY, via PubMed Central (PMC2740023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740023>. Published caption: "Gadolinium-enhanced sagittal MRI showing an expanding lesion inside the sella with suprasellar extension."
+
+## rad1-2612270148d27-003
+- Image rocov2-train-017712: Suga T et al. (2021), CC BY, via PubMed Central (PMC7981949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981949>. Published caption: "MRI image. Axial magnetic resonance image shows a 30 mm×30 mm well-defined mass involving the right cerebellopontine angle"
+
+## rad1-2612270148d27-023
+- Image rocov2-test-008005: Shields LB et al. (2022), CC BY, via PubMed Central (PMC8853833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8853833>. Published caption: "Brain MRI three months after the PEEK cranioplasty. Limited brain MRI three months after the polyetheretherketone (PEEK) cranioplasty revealed a larger homogeneous epidural collection subjacent to the cranioplasty, with prominent columnar isointense structures"
+
+## rad1-2612270148d27-054
+- Image rocov2-valid-009103: Santoro JD et al. (2022), CC BY, via PubMed Central (PMC9164321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164321>. Published caption: "Axial GRE sequence demonstrating symmetric hypodensities in the bilateral deep gray nuclei consistent with calcification"
+
+## rad1-2612270148d27-066
+- Image rocov2-train-036539: Conde-Díaz C et al. (2017), CC BY, via PubMed Central (PMC5319094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5319094>. Published caption: "Cranial computed tomography scan shows a mass of soft tissue (arrow) surrounding the internal jugular vein and the carotid artery at the left jugular foramen with signs of bone erosion and destruction. The lesion extends medially and causes bone destruction of"

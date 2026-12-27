@@ -6787,3 +6787,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-098
 - Image rocov2-train-041643: Tugulan C et al. (2021), CC BY, via PubMed Central (PMC8238100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238100>. Published caption: "Preoperative ultrasound transesophageal echo-cardiography shows the thickened mitral valve obstructing cardiac vascular flow."
+
+## rad1-2612270148d27-012
+- Image rocov2-train-005453: Chan KH et al. (2021), CC BY, via PubMed Central (PMC8051530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051530>. Published caption: "Echocardiogram four-chamber views showing severely dilated right atrium and right ventricle, with no evidence of vegetations."
+
+## rad1-2612270148d27-019
+- Image rocov2-train-059843: Ichita C et al. (2021), CC BY, via PubMed Central (PMC7851914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851914>. Published caption: "Contrast computed tomography image after an upper endoscopy (case 5). Arrow (solid red)/arrowhead (red): extravascular leakage from the aorta to the duodenum is observed. Arrow (dotted orange): image of air seen in the aorta"
+
+## rad1-2612270148d27-021
+- Image rocov2-train-030597: Flessas D et al. (2013), CC BY, via PubMed Central (PMC3646702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3646702>. Published caption: "Oblique-axial MIP clearly marking the common origin of LM and RCA and the course of the LCA between the RVOT and the aortic root."
+
+## rad1-2612270148d27-026
+- Image rocov2-train-054004: Majid Y et al. (2009), CC BY, via PubMed Central (PMC2905536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905536>. Published caption: "Axial CT chest shows double aortic arch"
+
+## rad1-2612270148d27-027
+- Image rocov2-train-024130: Germain DP (2010), CC BY, via PubMed Central (PMC3009617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009617>. Published caption: "Echocardiography: parasternal long axis showing diffuse left ventricular hypertrophy with increased septal thickness. Courtesy: Pr Albert A. HAGEGE, University René Descartes, Paris, France."
+
+## rad1-2612270148d27-030
+- Image rocov2-valid-001377: Katragadda S et al. (2022), CC BY, via PubMed Central (PMC9336115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336115>. Published caption: "Parasternal long axis showing mitral valve vegetation (red arrow)"
+
+## rad1-2612270148d27-062
+- Image rocov2-train-016745: Kehrl T et al. (2015), CC BY, via PubMed Central (PMC4644046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644046>. Published caption: "Apical four chamber view, slightly off axis, with a large ventricular septal defect (arrow).RV, right ventricle; LV, left ventricle; RA, right atrium; LA, left atrium"
+
+## rad1-2612270148d27-080
+- Image rocov2-train-005695: Wang XX et al. (2009), CC BY, via PubMed Central (PMC2662788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2662788>. Published caption: "Apical short-axis view shows numerous, excessively prominent trabeculations associated with intertrabecular recesses by two-dimensional echocardiography."
+
+## rad1-2612270148d27-083
+- Image rocov2-valid-000536: Shah L et al. (2021), CC BY, via PubMed Central (PMC8519187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8519187>. Published caption: "Transthoracic echocardiogram in parasternal right ventricular inflow view showing the vegetation (red arrowhead), which has increased in size to 11 × 6 mm, adherent to the atrial aspect of the tricuspid septal leaflet."
+
+## rad1-2612270148d27-085
+- Image rocov2-train-034473: Zhu H et al. (2014), CC BY, via PubMed Central (PMC3861582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861582>. Published caption: "Parasternal short axis ultrasound showing a large mass abutting the left and right ventricle on the right, anterior and left epicardium surfaces. M, mass; RV, right ventricle; LV, left ventricle."
+
+## rad1-2612270148d27-088
+- Image rocov2-train-041512: Song L et al. (2021), CC BY, via PubMed Central (PMC8339196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339196>. Published caption: "Echocardiogram pre-operatively showing a 32 × 66 mm heterogeneous mass (arrow) located in the left atrioventricular groove."
+
+## rad1-2612270148d27-100
+- Image rocov2-train-004726: Mir WAY et al. (2021), CC BY, via PubMed Central (PMC8389860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389860>. Published caption: "Transverse section of CT pelvis showing compression of the left common iliac vein (black arrow) by the right common Iliac artery (red arrow) in the pelvis.CT: computed tomography"

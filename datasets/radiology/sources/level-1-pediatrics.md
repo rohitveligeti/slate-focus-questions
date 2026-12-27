@@ -1252,3 +1252,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-067
 - Image rocov2-train-029043: Verma V et al. (2020), CC BY, via PubMed Central (PMC7711642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7711642>. Published caption: "X-ray skull lateral view showing open fontanelles, obtuse mandibular angle and non-pneumatised sinuses. Also noted is acro-osteolysis of the clavicle"
+
+## rad1-2612270148d27-046
+- Image rocov2-train-003908: Yu X et al. (2020), CC BY, via PubMed Central (PMC7562827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562827>. Published caption: "Patient C was transferred from a local hospital because of acute respiratory distress. Continuous parenteral nutrition infusion via a non-central Epicutaneo cava catheter (ECC) resulted in PE, with the chest X-ray showing bilateral “white lung”."
+
+## rad1-2612270148d27-072
+- Image rocov2-train-052814: Kaissi AA et al. (2011), CC BY, via PubMed Central (PMC3279479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279479>. Published caption: "Anteroposterior skull radiograph showed brachycephaly, frontal bossing, defective ossification of the anterior fontanel (arrow), abundant wormian bones parallel to the sagittal suture and dental overcrowding of the upper jaw."
+
+## rad1-2612270148d27-096
+- Image rocov2-train-026044: Almedaifer SF et al. (2018), CC BY, via PubMed Central (PMC6338410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6338410>. Published caption: "Frog-leg lateral radiograph. The radiograph showed bilateral SCFE with valgus deformity. The right and left femoral neck-shaft angles measured 154.3 and 148.2 degrees, respectively.SCFE: slipped capital femoral epiphysis"

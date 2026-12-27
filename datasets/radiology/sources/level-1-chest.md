@@ -11776,3 +11776,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-092
 - Image rocov2-valid-000147: Ul Haq F et al. (2022), CC BY, via PubMed Central (PMC9246439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246439>. Published caption: "Multiple axillary lymph nodes in the left axillary region (arrow)."
+
+## rad1-2612270148d27-001
+- Image rocov2-train-035802: Alasiri AM et al. (2021), CC BY, via PubMed Central (PMC8268574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268574>. Published caption: "Chest X-ray showing extensive bilateral alveolar scattered and coalescent alveolar infiltrate involving both lung fields"
+
+## rad1-2612270148d27-007
+- Image rocov2-test-003049: Alsaggaf M et al. (2021), CC BY, via PubMed Central (PMC8664405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664405>. Published caption: "CT chest (mediastinal window)Bilateral mediastinal lymphadenopathy (blue arrows) + right upper lobe nodule (red arrow)"
+
+## rad1-2612270148d27-008
+- Image rocov2-train-024143: Shaikh S et al. (2021), CC BY, via PubMed Central (PMC7891676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7891676>. Published caption: "Chest X-ray of the patient showing diffuse bilateral infiltrates."
+
+## rad1-2612270148d27-010
+- Image rocov2-train-040060: Van Hemelrijck M et al. (2021), CC BY, via PubMed Central (PMC8387541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8387541>. Published caption: "Sternal uptake in a fluorodeoxyglucose positron emission tomography (FDG-PET) scan"
+
+## rad1-2612270148d27-015
+- Image rocov2-train-026410: Cook J et al. (2017), CC BY, via PubMed Central (PMC5518520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5518520>. Published caption: "CT of the chest showing a subpleural mass in the upper left lobe that measured 3.3 × 3.0 × 2.7 cm concerning for metastasis."
+
+## rad1-2612270148d27-020
+- Image rocov2-train-051286: Pilavaki M et al. (2009), CC BY, via PubMed Central (PMC2740149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740149>. Published caption: "Contrast-enhanced CT demonstrates an inhomogeneous enhancing mass at the right side of the mediastinum (arrow)."
+
+## rad1-2612270148d27-034
+- Image rocov2-train-035651: Nicosia L et al. (2020), CC BY, via PubMed Central (PMC7864689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7864689>. Published caption: "A 60-year-old patient presenting a right unilateral breast mass subsequently identified as a MS. The heterogeneous echo patterns and marked low attenuation are appreciated, with ill-defined margins (arrows)."
+
+## rad1-2612270148d27-041
+- Image rocov2-train-030451: Razok A et al. (2021), CC BY, via PubMed Central (PMC7695957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7695957>. Published caption: "CT scan of the chest with contrast, demonstrating an anterior mediastinal hypodense mass 23.2 × 15.7 mm in size."
+
+## rad1-2612270148d27-042
+- Image rocov2-valid-002816: Kim JJ et al. (2022), CC BY, via PubMed Central (PMC9440500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440500>. Published caption: "Esophagography on the 8th day postoperatively revealing about 1.5 cm length contrast leakage from distal thoracic esophagus"
+
+## rad1-2612270148d27-047
+- Image rocov2-train-019970: Puri MM et al. (2011), CC BY, via PubMed Central (PMC3081554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3081554>. Published caption: "Chest X-ray PA view multiple rounded homogenous parenchymal shadows of varying size, 2–5 cm in diameter in both lung fields. Some of these shadows coalesce with each other and surrounding mediastinal structures"
+
+## rad1-2612270148d27-048
+- Image rocov2-train-011325: Narvaneni S et al. (2021), CC BY, via PubMed Central (PMC7890750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7890750>. Published caption: "Portable AP chest X-ray demonstrating pan lobar infiltrates with more confluent opacity in the lower lungs, worse on the left than the right.AP, anteroposterior"
+
+## rad1-2612270148d27-055
+- Image rocov2-train-048837: Sharma M et al. (2020), CC BY, via PubMed Central (PMC7828748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7828748>. Published caption: "Chest X-ray showing opacities at the right lower lobe region (blue arrow)"
+
+## rad1-2612270148d27-063
+- Image rocov2-train-058095: Kazuyori T et al. (2021), CC BY, via PubMed Central (PMC8324394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8324394>. Published caption: "Bilateral homogenous ground-glass opacities (GGOs) in a patient with positive reverse transcription polymerase chain reaction (RT-PCR) findings (Case 2). Chest CT shows bilateral homogenous concentrations of GGOs (inside the circle) distributed in the subpleur"
+
+## rad1-2612270148d27-069
+- Image rocov2-train-037194: Hall C et al. (2015), CC BY, via PubMed Central (PMC4637455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4637455>. Published caption: "Chest X-ray from hospital day 3 showing worsening bibasilar opacities."
+
+## rad1-2612270148d27-075
+- Image rocov2-train-045924: Ali S et al. (2018), CC BY, via PubMed Central (PMC6101459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101459>. Published caption: "Sagittal contrast enhanced computed tomography (CT) chest (soft tissue window) demonstrating a solid heterogeneously enhancing esophageal mass (yellow circle)."
+
+## rad1-2612270148d27-076
+- Image rocov2-train-023776: Robbins NM et al. (2012), CC BY, via PubMed Central (PMC3519780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3519780>. Published caption: "Chest x-ray demonstrating a left hilar mass."
+
+## rad1-2612270148d27-081
+- Image rocov2-train-003321: Kharel Sitaula R et al. (2017), CC BY, via PubMed Central (PMC5241593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241593>. Published caption: "Coronal section of HRCT chest of Eales' showing tree bud appearance of the enlarged hilar lymph nodes"
+
+## rad1-2612270148d27-086
+- Image rocov2-train-045587: Harmon TS et al. (2018), CC BY, via PubMed Central (PMC6257493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6257493>. Published caption: "Post-Surgical Chest RadiographA post-surgical chest radiograph is shown after surgical clamping of the patient's inferior vena cava. A radiopaque bullet is shown overlying the right heart (red arrow)."

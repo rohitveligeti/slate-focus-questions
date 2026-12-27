@@ -5125,3 +5125,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-085
 - Image rocov2-train-031087: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) in the mandibular left quadrants, apical to LL6 (case 7)"
+
+## rad1-2612270148d27-006
+- Image rocov2-train-025720: Oztürk O et al. (2012), CC BY, via PubMed Central (PMC3502806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502806>. Published caption: "A CT scanning showed a mass with a diameter of 5 cm infiltrating the retromolar and posterior buccal areas with an erosion the mandibular alveolar ridge."
+
+## rad1-2612270148d27-009
+- Image rocov2-train-054646: Dekeyzer S (2017), CC BY, via PubMed Central (PMC6032512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032512>. Published caption: "Coronal reconstructions of contrast-enhanced brain CT show fusiform thickening of the left medial and lateral rectus muscles as well as slight thickening of the left superior rectus muscle."
+
+## rad1-2612270148d27-018
+- Image rocov2-train-010615: Amin M et al. (2018), CC BY, via PubMed Central (PMC6075495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075495>. Published caption: "Right-sided mass with extension into ethmoid and maxillary sinuses (red circle)."
+
+## rad1-2612270148d27-022
+- Image rocov2-train-017318: Kerns A et al. (2020), CC BY, via PubMed Central (PMC7500745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500745>. Published caption: "Contrasted CT neck image in axial view. The image shows an infiltrating heterogeneously enhancing mass of the superficial and deep lobes of the right parotid gland with cervical lymphadenopathy of level 2 (arrow)CT: computed tomography"
+
+## rad1-2612270148d27-029
+- Image rocov2-train-030682: Mochizuki Y et al. (2011), CC BY, via PubMed Central (PMC3080319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3080319>. Published caption: "Fat-saturated T2-weighted weighted MRI. Fat-saturated T2-weighted weighted MRI showing a heterogeneous hyperintense mass with indistinct margins between the sub-mandibular gland and the lymph nodes. The mass extended invasively to the outer adjacent tissue of "
+
+## rad1-2612270148d27-033
+- Image rocov2-train-030046: Kishimoto I et al. (2017), CC BY, via PubMed Central (PMC5615809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615809>. Published caption: "Axial view of contrast-enhanced computed tomography (CT). A swollen, ring-enhancing lesion of the anterior nasal septum was observed"
+
+## rad1-2612270148d27-035
+- Image rocov2-train-037051: Kämppi A et al. (2018), CC BY, via PubMed Central (PMC5930203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5930203>. Published caption: "According to MRI scanning, the length of the condylar‐angulus measure asymmetry was 4 mm. Measurements were recorded from axial T1 weighted and coronal T2 weighted images. Muscle tissue replacement with fat tissue and atrophy of masticatory muscles were also s"
+
+## rad1-2612270148d27-038
+- Image rocov2-train-016390: Satish V et al. (2017), CC BY, via PubMed Central (PMC5571397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5571397>. Published caption: "Orthopantomogram showing bilateral unerupted supplemental premolars in mandibular arch"
+
+## rad1-2612270148d27-061
+- Image rocov2-train-026660: Kuklani RM et al. (2010), CC BY, via PubMed Central (PMC3010637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010637>. Published caption: "Panoramic radiograph showing lack of/delayed eruption of teeth in the left maxilla."
+
+## rad1-2612270148d27-065
+- Image rocov2-train-033210: Poleti ML et al. (2014), CC BY, via PubMed Central (PMC3965930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965930>. Published caption: "Panoramic radiograph showing radiolucent area surrounded by radiopaque halo located in the periapical region of the upper first and second premolars."
+
+## rad1-2612270148d27-067
+- Image rocov2-train-005518: Di Piazza A et al. (2017), CC BY, via PubMed Central (PMC5494561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494561>. Published caption: "A 57-year-old female patient with scleroderma. Anteroposterior view highlights the presence of pooling contrast agent in the valleculae and pyriform sinuses due to altered motility."
+
+## rad1-2612270148d27-071
+- Image rocov2-train-009575: Reddy GS et al. (2013), CC BY, via PubMed Central (PMC3603617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603617>. Published caption: "Orthopantomograph showing ill-defined mixed radiolucency in the left maxilla with displacement of the adjacent teeth."
+
+## rad1-2612270148d27-074
+- Image rocov2-train-029316: Veena KM et al. (2011), CC BY, via PubMed Central (PMC3420520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420520>. Published caption: "Orthopantomograph shows multiple radiolucencies associated with mandibular anterior region, maxillary right and left as well as mandibular left impacted third molar teeth."
+
+## rad1-2612270148d27-082
+- Image rocov2-train-038050: Pahwa P et al. (2010), CC BY, via PubMed Central (PMC3100867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3100867>. Published caption: "Panoramic radiograph. Note severe alveolar bone loss in relation to the permanent teeth"
+
+## rad1-2612270148d27-087
+- Image rocov2-valid-001183: Malakoutikhah Z et al. (2022), CC BY, via PubMed Central (PMC9280752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280752>. Published caption: "Sagittal T2W brain MRI shows heterogeneous mass legions at IIa, IIb, and III levels on the right side, suggesting metastatic LAP"
+
+## rad1-2612270148d27-099
+- Image rocov2-train-022795: Sargar K (2013), CC BY, via PubMed Central (PMC3770022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770022>. Published caption: "Computed tomography of the neck shows heterogeneously enhancing hypodense mass in left carotid space causing splaying of carotid bifurcation."

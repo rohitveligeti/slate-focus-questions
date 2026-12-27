@@ -3481,3 +3481,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-097
 - Image rocov2-train-013986: He M et al. (2021), CC BY, via PubMed Central (PMC8217005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8217005>. Published caption: "IVP of a 11-year-old boy with bilateral ureteral polyps showing filling defects (red arrows) in bilateral proximal ureter"
+
+## rad1-2612270148d27-014
+- Image rocov2-train-003556: Matteo J et al. (2018), CC BY, via PubMed Central (PMC6217869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6217869>. Published caption: "Initial coronal CT showing an incidental renal mass measuring 3.1 cm x 2.6 cm (yellow arrow) with extension into the renal pelvis (red line). Abbreviation: CT, computed tomography."
+
+## rad1-2612270148d27-025
+- Image rocov2-train-005310: De Miguel Sánchez C et al. (2016), CC BY, via PubMed Central (PMC4854223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4854223>. Published caption: "CT-scan showing a bilateral heterogeneous mass of about 6 cm in diameter in both adrenal glands."
+
+## rad1-2612270148d27-036
+- Image rocov2-test-004758: Singh A et al. (2021), CC BY, via PubMed Central (PMC8589336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589336>. Published caption: "Computed tomography of the large heterogeneous solid renal mass on the left measuring 9.7 x 7.8 x 8.6 cm with extension through Gerota’s fascia and metastases to regional lymph nodes"
+
+## rad1-2612270148d27-043
+- Image rocov2-test-002172: Alqahtani A et al. (2022), CC BY, via PubMed Central (PMC9071462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071462>. Published caption: "Axial CT of the abdomen showing the right adrenal mass in Patient 1 (white arrow)."
+
+## rad1-2612270148d27-073
+- Image rocov2-train-000795: Lopez VM et al. (2010), CC BY, via PubMed Central (PMC2938507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938507>. Published caption: "Axial computed tomography enhanced with IV contrast exhibiting minimal enhancement of the right kidney with some spared areas of the periphery, consistent with a cortical rim sign (spared peripheral circulation via the capsular collateral arterioles)"
+
+## rad1-2612270148d27-094
+- Image rocov2-train-008762: Nakamaru R et al. (2019), CC BY, via PubMed Central (PMC6787834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6787834>. Published caption: "Abdominal computed tomography scan showed an approximate 13 mm left adrenal mass (red arrow)"

@@ -1768,3 +1768,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701487e4-099
 - Image rocov2-train-050016: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "Axial portal venous phase contrast-enhanced CT image of the upper vagina demonstrating a mixed attenuation mass with patchy avid contrast enhancement."
+
+## rad1-2612270148d27-031
+- Image rocov2-train-026524: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Small uterine cavity with irregular contour and resembling septate appearance. Diverticular outpouching around ampula in both fallopian tubes which make tuffed appearance"
+
+## rad1-2612270148d27-037
+- Image rocov2-train-019621: Silva P et al. (2015), CC BY, via PubMed Central (PMC4706883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706883>. Published caption: "Intestinal loop dilatation with 23 mm at 33rd week."
+
+## rad1-2612270148d27-090
+- Image rocov2-train-050012: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "T1 weighted axial section of the pelvis. The well-circumscribed rounded mass in the region of the upper vagina demonstrates intermediate T1 signal."
+
+## rad1-2612270148d27-098
+- Image rocov2-train-013310: Andersen LM et al. (2021), CC BY, via PubMed Central (PMC8110243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110243>. Published caption: "CT abdomen and pelvis with venous phase contrast, axial view. Polymyomatous uterus at its maximal width of 187.21 mm, 2 days postpartum. Note the larger fibroid on the right, reported to show necrotic changes. Dilated bowel loops visible anterior to the uterus"
