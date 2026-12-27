@@ -9619,3 +9619,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-100
 - Image rocov2-train-029283: Ridha A et al. (2017), CC BY, via PubMed Central (PMC5512048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5512048>. Published caption: "Axial section of abdominal CT scan with contrast demonstrating swollen appendix with 9.8 mm diameter, no appendicolith present."
+
+## rad1-2612270110fdf-002
+- Image rocov2-train-055514: Flippin JA et al. (2021), CC BY, via PubMed Central (PMC8225714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8225714>. Published caption: "Abdominal X-ray showing numerous shot pellets contained in a relatively small area near the patient’s right hip"
+
+## rad1-2612270110fdf-003
+- Image rocov2-train-048900: Al Balooshi B et al. (2018), CC BY, via PubMed Central (PMC6038974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6038974>. Published caption: "High resolution diagnostic Computed Tomography (HRCT) showed a large isodense mass in the left upper abdomen with areas of hypo-attenuation inside"
+
+## rad1-2612270110fdf-005
+- Image rocov2-train-011329: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of abdomen showing pneumoperitoneum at region of 2nd and 3rd part of the duodenum with retroperitoneal air involving the right perinephric region."
+
+## rad1-2612270110fdf-010
+- Image rocov2-valid-005965: Mohfouz A et al. (2022), CC BY, via PubMed Central (PMC8930471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8930471>. Published caption: "Diffuse heterogeneous enhancing soft tissue lesion is seen studded over omentum measures 182.71 X 63.44 mm describing "omental cake""
+
+## rad1-2612270110fdf-027
+- Image rocov2-train-059352: Narechania S et al. (2015), CC BY, via PubMed Central (PMC4508462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508462>. Published caption: "CT scan abdomen/pelvis with contrast showing large retroperitoneal mass."
+
+## rad1-2612270110fdf-030
+- Image rocov2-train-053717: Altemimi HA et al. (2009), CC BY, via PubMed Central (PMC2803902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803902>. Published caption: "CT abdomen showing contrast in inferior vena cava and hepatic venous system."
+
+## rad1-2612270110fdf-038
+- Image rocov2-valid-006842: Asemota IR et al. (2021), CC BY, via PubMed Central (PMC8572323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572323>. Published caption: "MRI abdomen with contrast showing multiple soft tissues enhancing nodules (yellow arrows) in the pancreas, duodenum, and bilateral adrenal gland"
+
+## rad1-2612270110fdf-046
+- Image rocov2-train-042454: McFarlane IM et al. (2018), CC BY, via PubMed Central (PMC6059963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6059963>. Published caption: "CT Abdomen with oral contrast in a patient with SSc demonstrates profound dilation of the distal lower third of the esophagus with 30 mm dilation and layer of intraluminal contrast."
+
+## rad1-2612270110fdf-055
+- Image rocov2-train-042788: Huang C et al. (2019), CC BY, via PubMed Central (PMC6742713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6742713>. Published caption: "Computerized axial tomographic scan showing the “whirl” of the mesenteric artery and vein (arrow)."
+
+## rad1-2612270110fdf-061
+- Image rocov2-train-056612: Uwagbale E et al. (2021), CC BY, via PubMed Central (PMC8212848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212848>. Published caption: "The arrow shows an enlarged lymph node on CT scan of the abdomen."
+
+## rad1-2612270110fdf-071
+- Image rocov2-train-058999: Pathak A et al. (2012), CC BY, via PubMed Central (PMC3441307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3441307>. Published caption: "Contrast enhanced CT scan of upper abdomen with MIP to include of whole thickness of portal vein shows aberrant opening of portal vein into inferior vena cava (marked by white solid arrow in the figure). Note dilated inferior vena cava cranial to confluence in"
+
+## rad1-2612270110fdf-075
+- Image rocov2-test-000376: Alharbi AK et al. (2021), CC BY, via PubMed Central (PMC8788889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788889>. Published caption: "Computed tomography showing mural thickening at the hepatic flexure (blue arrow) and splenic flexure (yellow arrow)."
+
+## rad1-2612270110fdf-078
+- Image rocov2-train-009235: Ashcroft J et al. (2020), CC BY, via PubMed Central (PMC7311923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7311923>. Published caption: "A gastrointestinal representation of COVID-19 demonstrated by computed tomography of the abdomen with arrow highlighting stranding of the mesentery in the abdomen."
+
+## rad1-2612270110fdf-082
+- Image rocov2-test-006490: Genualdi J et al. (2022), CC BY, via PubMed Central (PMC9562603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9562603>. Published caption: "Coronal CT abdomen showing small intestine (yellow arrow) predominantly on the right side and the colon (white arrow) predominantly on the left side"
+
+## rad1-2612270110fdf-083
+- Image rocov2-valid-007672: Palacka P et al. (2022), CC BY, via PubMed Central (PMC9295275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9295275>. Published caption: "Computed tomography scan before atezolizumab treatment initiation (January 17, 2018): aorto-caval retroperitoneal lymph node—the target lesion (25 mm × 18 mm)—green arrow"
+
+## rad1-2612270110fdf-085
+- Image rocov2-test-005542: Sevella P et al. (2021), CC BY, via PubMed Central (PMC8522848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8522848>. Published caption: "Viable jejunum (white arrow); ischemic bowel (blue arrow)"
+
+## rad1-2612270110fdf-089
+- Image rocov2-train-018255: Jayaprakash N et al. (2009), CC BY, via PubMed Central (PMC2760510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2760510>. Published caption: "Abdominal Computed Tomography showed the double duct sign."
+
+## rad1-2612270110fdf-090
+- Image rocov2-train-024150: Tomasińska A et al. (2021), CC BY, via PubMed Central (PMC8519008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8519008>. Published caption: "Ultrasound image of nodules on the peritoneum of Morison pouch. Blue arrows identify nodules, yellow—liver, white—kidney."
+
+## rad1-2612270110fdf-091
+- Image rocov2-train-035520: Moskovic DJ et al. (2010), CC BY, via PubMed Central (PMC2956716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2956716>. Published caption: "Representative computed tomographic image revealing liver metastases in a PG patient."
+
+## rad1-2612270110fdf-094
+- Image rocov2-train-042629: Takiyama A et al. (2016), CC BY, via PubMed Central (PMC5080717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080717>. Published caption: "Case 2: abdominal CT scan showed a large mass in the sigmoid colon"
+
+## rad1-2612270110fdf-097
+- Image rocov2-train-021556: Gupta P et al. (2015), CC BY, via PubMed Central (PMC4691495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4691495>. Published caption: "A 12-year-old female with complaints of vague upper abdominal discomfort. Axial image of MR angiography reveals an abnormal communication between main portal vein and inferior vena cava (arrow)."

@@ -4066,3 +4066,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-091
 - Image rocov2-train-038296: Kassam K et al. (2013), CC BY, via PubMed Central (PMC3855955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3855955>. Published caption: "Sagittal Slice showing impingement of floor into posterior globe."
+
+## rad1-2612270110fdf-004
+- Image rocov2-valid-004333: Alobaidi HA et al. (2022), CC BY, via PubMed Central (PMC8829662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829662>. Published caption: "CT angiography shows the elongated styloid processed (arrows) in close proximity to the carotid artery. CT: computed tomography"
+
+## rad1-2612270110fdf-006
+- Image rocov2-train-051680: R R et al. (2020), CC BY, via PubMed Central (PMC7489795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489795>. Published caption: "Preoperative facial CT showing facial swelling on the left side of face and obliteration of the left maxillary sinus."
+
+## rad1-2612270110fdf-021
+- Image rocov2-train-031154: Sanwal C et al. (2019), CC BY, via PubMed Central (PMC6485520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485520>. Published caption: "Coronal positron emission tomography (PET) image of the neck. Green arrow indicates the hypermetabolic, hypopharyngeal mass. This image is after the patient’s initial two cycles of chemotherapy. The metastatic cervical lymph node is no longer metabolically act"
+
+## rad1-2612270110fdf-023
+- Image rocov2-train-050138: Wu CJ et al. (2013), CC BY, via PubMed Central (PMC3788856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3788856>. Published caption: "Computed tomography scan (axial view) of a mass, indicated by the arrow, identified in the parotid gland."
+
+## rad1-2612270110fdf-031
+- Image rocov2-train-039463: Hagr A (2010), CC BY, via PubMed Central (PMC2930658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930658>. Published caption: "An axial computed tomogram (non-enhanced) reveals free air and air bubbles within the dangerous space (two horizontal arrows), ET tube (vertical arrow) and NG tube (one horizontal arrow)"
+
+## rad1-2612270110fdf-053
+- Image rocov2-valid-004967: Andriamiarintsoa H et al. (2022), CC BY, via PubMed Central (PMC9227701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9227701>. Published caption: "Oculocerebral CT scan with parenchymal window: bilateral intraorbital formation that is spontaneously hyperdense, consisting of both intra‐ and extraconal compartments, and of hematic density"
+
+## rad1-2612270110fdf-056
+- Image rocov2-train-058966: Rosati R et al. (2021), CC BY, via PubMed Central (PMC8014238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8014238>. Published caption: "Neck CT. An overinflated tracheal tube cuff and dilated trachea can be seen compressing the cervical esophagus."
+
+## rad1-2612270110fdf-057
+- Image rocov2-train-051900: Rasool A et al. (2009), CC BY, via PubMed Central (PMC2769388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769388>. Published caption: "X-ray lateral face showing hypoplastic mandible, Malaligned teeth and marked overjet."
+
+## rad1-2612270110fdf-095
+- Image rocov2-train-031088: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) in the mandibular left quadrants, apical to LL5 and LL6 (case 8)"

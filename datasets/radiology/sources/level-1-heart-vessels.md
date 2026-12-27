@@ -5812,3 +5812,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-079
 - Image rocov2-train-052664: Kim JH et al. (2016), CC BY, via PubMed Central (PMC4801838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4801838>. Published caption: "Coronary computed tomography angiogram. Large mass is located in the left atrium and appears heterogeneously low attenuating. The point of attachment appears to be the interatrial septum"
+
+## rad1-2612270110fdf-022
+- Image rocov2-train-040823: El Issa M et al. (2018), CC BY, via PubMed Central (PMC5953506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5953506>. Published caption: "Late enhancement of the left ventricle (sequence in Look-Locker)"
+
+## rad1-2612270110fdf-037
+- Image rocov2-test-001856: Gonçalves I et al. (2021), CC BY, via PubMed Central (PMC8794415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794415>. Published caption: "Cardiac MRI.Mass of 8 x 3.5 x 2 cm at the anterior wall of the right atrium (arrow)."
+
+## rad1-2612270110fdf-044
+- Image rocov2-train-013570: Kataoka G et al. (2017), CC BY, via PubMed Central (PMC5378835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5378835>. Published caption: "Preoperative transthoracic echocardiogram. Extended calcification of the posterior leaflet of the mitral annulus, part of the left ventricle, and papillary muscles (white arrows) is shown. Ao, aorta; LA, left atrium; LV, left ventricle; RV, right ventricle."
+
+## rad1-2612270110fdf-051
+- Image rocov2-train-042239: Jain A et al. (2008), CC BY, via PubMed Central (PMC2483704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2483704>. Published caption: "Axial end-diastolic bright-blood image from a patient with ARVD showing RV dilatation. Note the diameter of RV is greater than LV at the mid-ventricular level."
+
+## rad1-2612270110fdf-054
+- Image rocov2-valid-002874: Okobi OE et al. (2022), CC BY, via PubMed Central (PMC9542491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9542491>. Published caption: "CTA showing compression of the celiac trunk as indicated by the arrow.CTA: computed tomography angiogram"
+
+## rad1-2612270110fdf-058
+- Image rocov2-train-018382: Asif T et al. (2017), CC BY, via PubMed Central (PMC5453739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5453739>. Published caption: "Transthoracic echocardiogram (TTE) showing mobile echodensity (arrow) on the mitral valve leaflet measuring 1.5 x 1.3 cm"
+
+## rad1-2612270110fdf-065
+- Image rocov2-train-003155: Donovan MS et al. (2015), CC BY, via PubMed Central (PMC4326212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4326212>. Published caption: "Sagittal 3-dimensional steady state free precession (SSFP) magnetic resonance image demonstrating a large sinus venosus defect (circle). SVC: superior vena cava; RPa: right pulmonary artery; RA: right atrium; LA: left atrium."
+
+## rad1-2612270110fdf-073
+- Image rocov2-valid-006013: Khan A et al. (2022), CC BY, via PubMed Central (PMC8970320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8970320>. Published caption: "Short-axis view of TEE showing large vegetation attached to the anterior leaflet of the tricuspid valve (arrow)TEE: transesophageal echocardiogram"
+
+## rad1-2612270110fdf-074
+- Image rocov2-train-027658: Jha NK et al. (2015), CC BY, via PubMed Central (PMC4373309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4373309>. Published caption: "Computerized scan of the chest with contrast showing a well-defined large (4×4 cm) space occupying lesion with near-fluid density filling the ventricular cavities attached to the interventricular septum and displacement of surrounding structures. Mild calcific"
+
+## rad1-2612270110fdf-087
+- Image rocov2-test-003227: Grech N et al. (2022), CC BY, via PubMed Central (PMC9008108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008108>. Published caption: "Cardiac Magnetic Resonance Imaging: T1-weighted image in short axis view revealing an isointense lesion at the base of the LV (indicated by arrow)"
+
+## rad1-2612270110fdf-093
+- Image rocov2-train-010851: Bridwell RE et al. (2020), CC BY, via PubMed Central (PMC7813535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813535>. Published caption: "Transesophageal echocardiogram demonstrating a small independently mobile linear echo-density on the posterior leaflet of the mitral valve (white arrow), consistent with a vegetation."
+
+## rad1-2612270110fdf-096
+- Image rocov2-test-003182: Boavida L et al. (2021), CC BY, via PubMed Central (PMC8710065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710065>. Published caption: "Transthoracic echocardiogram color-Doppler image of moderate to severe aortic regurgitation"

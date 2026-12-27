@@ -1660,3 +1660,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-089
 - Image rocov2-train-022913: Cece J et al. (2015), CC BY, via PubMed Central (PMC4329948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4329948>. Published caption: "Sagittal plane, T2-weighted sequence with contrast showing segmentation anomalies of cervical vertebrae."
+
+## rad1-2612270110fdf-013
+- Image rocov2-train-012616: Liuhong W et al. (2013), CC BY, via PubMed Central (PMC3857984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857984>. Published caption: "Sagittal MR T1-weighted imaging shows an expansile, well defined, homogeneously low signal mass with thinning cortex."
+
+## rad1-2612270110fdf-040
+- Image rocov2-test-005727: Stepien KM et al. (2022), CC BY, via PubMed Central (PMC8935042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935042>. Published caption: "Atlanto-axial instability in adult MPS VI adult MPS VI patient demonstrating atlanto-axial instability with hypoplasia of the dens (yellow arrow), reduction in spinal canal dimensions between posterior body of C2 and posterior arch of C (red arrow), exacerbate"
+
+## rad1-2612270110fdf-060
+- Image rocov2-train-015868: Mahajan UV et al. (2021), CC BY, via PubMed Central (PMC8019583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019583>. Published caption: "CT of Cervical Spine. A mid-sagittal reformatted CT scan of the cervical spine again showing fusion of multiple vertebral bodies, with associated kyphotic deformity of the cervical spine. Characteristic narrowing of the vertebral bodies, known as the Wasp-Wais"
+
+## rad1-2612270110fdf-066
+- Image rocov2-train-023931: Medvec AR et al. (2021), CC BY, via PubMed Central (PMC8238021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238021>. Published caption: "CT of the temporal bone sagittal section showing right AO joint osteophyte with extension into the hypoglossal canal.CT: computed tomography; AO: atlantooccipital"
+
+## rad1-2612270110fdf-067
+- Image rocov2-train-035488: Mowforth O et al. (2020), CC BY, via PubMed Central (PMC7451530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7451530>. Published caption: "Typical MRI scan from patient with degenerative cervical myelopathy showing spinal cord compression and multilevel degenerative changes."
+
+## rad1-2612270110fdf-077
+- Image rocov2-train-044431: Bajaj M et al. (2010), CC BY, via PubMed Central (PMC2890915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890915>. Published caption: "Sagittal T2W MRI image shows reduced caliber of the cervical spinal cord (arrow) with a hyperintense intramedullary signal (arrowhead) at the C1-C2 level"
+
+## rad1-2612270110fdf-084
+- Image rocov2-train-018912: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "MRI of the lumbar spine without contrast showing the L5 lytic lesion."

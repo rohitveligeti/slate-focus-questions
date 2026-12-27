@@ -4261,3 +4261,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-056
 - Image rocov2-valid-003482: Cherif I et al. (2022), CC BY, via PubMed Central (PMC8755598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755598>. Published caption: "X‐ray of the left foot with well‐limited osteocondensing lesions affecting the tarsals, metatarsal bones, and the hallux’ two phalanges (arrows)"
+
+## rad1-2612270110fdf-001
+- Image rocov2-train-042635: Zhang C et al. (2011), CC BY, via PubMed Central (PMC3174129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3174129>. Published caption: "A 14-year-old boy with a multilobular, calcific mass around his left hip joint."
+
+## rad1-2612270110fdf-009
+- Image rocov2-train-002067: Espandar R et al. (2010), CC BY, via PubMed Central (PMC2908060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908060>. Published caption: "Lateral radiography of the right knee, large mass of heterotopic bone is seen bridging the knee joint posteriorly."
+
+## rad1-2612270110fdf-011
+- Image rocov2-train-047297: Manfro AG et al. (2021), CC BY, via PubMed Central (PMC8257287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257287>. Published caption: "Fluorodeoxyglucose positron emission tomography (FDG-PET) demonstrating diffuse uptake in subcutaneous and muscle tissues of the gluteal region and thighs."
+
+## rad1-2612270110fdf-018
+- Image rocov2-train-038704: Hyer SL et al. (2007), CC BY, via PubMed Central (PMC1971059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1971059>. Published caption: "MRI of the right foot in Case 2. A 7 × 5 cm mass is present involving the skin and flexor tendons."
+
+## rad1-2612270110fdf-020
+- Image rocov2-train-000753: Wani NA et al. (2011), CC BY, via PubMed Central (PMC3109784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109784>. Published caption: "T2-weighted sagittal MR image of left knee joint shows discontinuity between quadriceps tendon and upper pole of patella filled with hyperintense signal intensity"
+
+## rad1-2612270110fdf-028
+- Image rocov2-train-005663: Weber U et al. (2012), CC BY, via PubMed Central (PMC3446505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446505>. Published caption: "Extended erosion (T1SE sequence). HLA B27 positive, 28-year-old male AS patient with inflammatory back pain for five years. The right ilium shows erosion which extends across the entire joint surface (arrows). HLA-B27, human leucocyte antigen B27; T1SE, T1-wei"
+
+## rad1-2612270110fdf-035
+- Image rocov2-test-003820: Sanmiguel J et al. (2022), CC BY, via PubMed Central (PMC8927634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8927634>. Published caption: "B-Mode ultrasound image in the transverse plane which confirms the presence of an ovoid mass containing hyperechoic images within, suggestive of calcifications (yellow arrow) in close contact with the clavicular bone (green arrow)."
+
+## rad1-2612270110fdf-042
+- Image rocov2-train-010331: Qi L et al. (2016), CC BY, via PubMed Central (PMC4748923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4748923>. Published caption: "40-year-old woman with right elbow pain ∼2 years (Tendinopathy score = 3; PRTEE score = 89). Coronal T2-weighted fat-suppressed MR image shows a generalized increase in the tendon signal (white arrow). PRTEE = Patient-Rated Tennis Elbow Evaluation."
+
+## rad1-2612270110fdf-045
+- Image rocov2-train-031592: Muneer T et al. (2018), CC BY, via PubMed Central (PMC6255712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6255712>. Published caption: "Axial section of a CT scan showing a lytic lesion in the left scapula (red arrow)CT: computed tomography"
+
+## rad1-2612270110fdf-047
+- Image rocov2-train-040817: Halula SE et al. (2015), CC BY, via PubMed Central (PMC4488545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4488545>. Published caption: "Whole body FDG PET imaging reveals a FDG-avid mass in the right forearm with central photopenia corresponding to the mass within the ventral aspect of the proximal forearm."
+
+## rad1-2612270110fdf-052
+- Image rocov2-train-024133: Yee D et al. (2017), CC BY, via PubMed Central (PMC5965223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965223>. Published caption: "Lateral plain radiography demonstrating a soft tissue defect (black arrows) along the proximal anterior tibia with subtle cortical demineralization (white arrow)."
+
+## rad1-2612270110fdf-059
+- Image rocov2-train-000075: Baig SA et al. (2018), CC BY, via PubMed Central (PMC6197539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197539>. Published caption: "X-ray hip. Crescent sign. Arrows showing the hypointense crescent.(Courtesy"
+
+## rad1-2612270110fdf-068
+- Image rocov2-valid-008323: Gussago S et al. (2021), CC BY, via PubMed Central (PMC8794411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794411>. Published caption: "Preoperative contrast-enhanced CT scan of the periprosthetic fluid collection. CT, computed tomography"
+
+## rad1-2612270110fdf-076
+- Image rocov2-train-015059: Zappia M et al. (2008), CC BY, via PubMed Central (PMC3022144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022144>. Published caption: "Axial CT-Arthrography image of a 40-year-old man wit arthroscopy proved GLAD lesion. Note the presence of contrast media in the glenoid cartilage (arrow)"

@@ -9868,3 +9868,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-095
 - Image rocov2-test-009497: Verma A et al. (2021), CC BY, via PubMed Central (PMC9124334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124334>. Published caption: "CECT Chest: Right-sided pleural thickening and nodular opacities."
+
+## rad1-2612270110fdf-007
+- Image rocov2-train-019206: Korpole PR et al. (2020), CC BY, via PubMed Central (PMC7474568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474568>. Published caption: "Chest X-ray (PA view) demonstrating diffuse bilateral lung infiltrates (indicated by arrows).PA, posteroanterior"
+
+## rad1-2612270110fdf-008
+- Image rocov2-train-025968: Li S et al. (2020), CC BY, via PubMed Central (PMC7769794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769794>. Published caption: "A lung window CT image of a superior portion of the thorax showing pneumomediastinum (arrows)."
+
+## rad1-2612270110fdf-012
+- Image rocov2-test-004383: Mathew R et al. (2022), CC BY, via PubMed Central (PMC9211378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9211378>. Published caption: "CT chest, abdomen, and pelvis showing multiple subcentimeter pulmonary nodules measuring up to 5mm (arrows) with diffuse tree-in-bud nodularity throughout the lung parenchyma."
+
+## rad1-2612270110fdf-014
+- Image rocov2-train-054163: Hadda V et al. (2014), CC BY, via PubMed Central (PMC4247927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247927>. Published caption: "CT scan of the thorax showing a endoluminal polypoidal growth (arrow) arising from the posterior wall of the tracheal bifurcation."
+
+## rad1-2612270110fdf-016
+- Image rocov2-test-009526: Ikram C et al. (2022), CC BY, via PubMed Central (PMC9346307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9346307>. Published caption: "CT (coronal reconstruction): Right pulmonary mass, slightly enhanced after injection of contrast product with extension to the LA via the RIPV."
+
+## rad1-2612270110fdf-024
+- Image rocov2-train-054288: Onaiwu CO et al. (2017), CC BY, via PubMed Central (PMC5764217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5764217>. Published caption: "Chest radiograph showing diffuse opacification and emphysematous changes"
+
+## rad1-2612270110fdf-025
+- Image rocov2-train-044262: Colia V et al. (2016), CC BY, via PubMed Central (PMC5007728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007728>. Published caption: "Single bone metastasis from meningeal SFT (patient 1 in Table 1): CT scan (venous phase after contrast medium) shows a solid lesion characterized by homogeneous contrast enhancement at the level of the seventh left rib"
+
+## rad1-2612270110fdf-029
+- Image rocov2-train-052544: Stack M et al. (2020), CC BY, via PubMed Central (PMC7550003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550003>. Published caption: "CT scan of chest without contrast, sagittal view, demonstrating TEF (blue arrow).TEF: tracheoesophageal fistula."
+
+## rad1-2612270110fdf-033
+- Image rocov2-train-019355: Binmahfouz AS et al. (2016), CC BY, via PubMed Central (PMC6243302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243302>. Published caption: "Axial contrast-enhanced CT scan of the chest in soft tissue window demonstrating a right lower lobe solid nodule (arrow) with central calcified focus."
+
+## rad1-2612270110fdf-043
+- Image rocov2-train-041168: Hussein A et al. (2020), CC BY, via PubMed Central (PMC7480889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7480889>. Published caption: "Chest X-ray (PA view)Posteroanterior (PA) view: diffuse bilateral middle and lower zone heterogeneous opacity (Yellow arrows)."
+
+## rad1-2612270110fdf-048
+- Image rocov2-train-045930: Raphael C et al. (2010), CC BY, via PubMed Central (PMC3022673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022673>. Published caption: "Computed tomography scan of the thorax performed at presentation in 2002 demonstrating multiple pulmonary metastases."
+
+## rad1-2612270110fdf-062
+- Image rocov2-train-054681: Guimarães MD et al. (2011), CC BY, via PubMed Central (PMC3266655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3266655>. Published caption: "CT axial series of the lower lobes with maximum intensity projection showing diffuse centrilobular nodular opacities with ground-glass attenuation associated with tree-in-bud pattern."
+
+## rad1-2612270110fdf-063
+- Image rocov2-train-048879: Har-Even Cohn R et al. (2020), CC BY, via PubMed Central (PMC7495865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495865>. Published caption: "CXR—L hypoplasia"
+
+## rad1-2612270110fdf-064
+- Image rocov2-test-000640: Dessalegn N et al. (2022), CC BY, via PubMed Central (PMC8877732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877732>. Published caption: "3.6 cm spiculated mass in the left upper lobe shown on CT scan of the lung (white arrow)"
+
+## rad1-2612270110fdf-069
+- Image rocov2-train-036696: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "The NGT has formed a loop (red arrow) in the stomach and re-entered the mid/lower esophagus (yellow arrow). This complication may cause reflex in a supine patient and aspiration as in this patient."
+
+## rad1-2612270110fdf-072
+- Image rocov2-train-047769: Marcos PJ et al. (2015), CC BY, via PubMed Central (PMC4601909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4601909>. Published caption: "Chest x-ray at hospital admission. Chest x-ray showing bilateral pulmonary infiltrates"
+
+## rad1-2612270110fdf-086
+- Image rocov2-train-023752: Hermstad E et al. (2010), CC BY, via PubMed Central (PMC2823146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823146>. Published caption: "Normal chest X-ray"
+
+## rad1-2612270110fdf-092
+- Image rocov2-train-024935: Kyriazi MA et al. (2009), CC BY, via PubMed Central (PMC2803910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803910>. Published caption: "CT scan image of the patient's chest showing osteolytic abnormalities of the 5th left rib, consistent with secondary deposits."

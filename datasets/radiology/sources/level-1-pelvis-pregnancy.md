@@ -1414,3 +1414,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-090
 - Image rocov2-train-036909: Argaw MD et al. (2020), CC BY, via PubMed Central (PMC7720470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720470>. Published caption: "Transabdominal ultrasonic image of the intrauterine contraceptive device (copper-T 380A IUCD). Ultrasound image showed a centrally located copper-T 380A IUCD in the endometrial cavity"
+
+## rad1-2612270110fdf-034
+- Image rocov2-test-001899: Falsarella PM et al. (2022), CC BY, via PubMed Central (PMC8827355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8827355>. Published caption: "Coronal T2 magnetic resonance imaging sequence without gadolinium demonstrates small amount of free fluid in the pelvic cavity"
+
+## rad1-2612270110fdf-036
+- Image rocov2-train-047969: Jin L et al. (2020), CC BY, via PubMed Central (PMC7664105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7664105>. Published caption: "CT scanning showed a huge occupant in left side, abdominal cavity and the fetal in the right with 31 weeks"
+
+## rad1-2612270110fdf-080
+- Image rocov2-valid-001705: Carius BM et al. (2022), CC BY, via PubMed Central (PMC8885212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885212>. Published caption: "Transabdominal ultrasound demonstrating a mass in the left lateral uterus (dashed circle)."
+
+## rad1-2612270110fdf-088
+- Image rocov2-valid-000988: Moran M (2022), CC BY, via PubMed Central (PMC8938245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938245>. Published caption: "Intrauterine fetus without surrounding amniotic fluid (red arrow)."

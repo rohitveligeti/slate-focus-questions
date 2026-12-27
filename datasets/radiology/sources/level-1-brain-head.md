@@ -3994,3 +3994,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-097
 - Image rocov2-train-059829: Qu H et al. (2013), CC BY, via PubMed Central (PMC3523955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523955>. Published caption: "Computed tomography (CT) showed a high density vein of Galen and right thalamus swelling with decreased density."
+
+## rad1-2612270110fdf-015
+- Image rocov2-train-033178: Khan QA et al. (2020), CC BY, via PubMed Central (PMC7652024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652024>. Published caption: "MRI brain showing hyperattenuation in the right caudate nucleus head and right lentiform nucleus. An area of hypoattenuation can be also seen in the caudate nucleus head.MRI: magnetic resonance imaging"
+
+## rad1-2612270110fdf-026
+- Image rocov2-train-002305: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Carotid-cavernous fistula. Axial CT angiography showing dilation and early enhancement of the cavernous sinus and superior ophthalmic vein, resulting in right exophthalmia and convergent strabismus due to abducens nerve compression"
+
+## rad1-2612270110fdf-032
+- Image rocov2-train-043535: Noè A et al. (2010), CC BY, via PubMed Central (PMC2829572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829572>. Published caption: "MRI-flair axial study of the brain (patient #3) showing multiple cortical and subcortical spots involving both occipital hemispheres."
+
+## rad1-2612270110fdf-039
+- Image rocov2-train-032174: Geramizadeh B et al. (2010), CC BY, via PubMed Central (PMC2964790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964790>. Published caption: "Brain MRI scan shows a large superficial and temporal mass"
+
+## rad1-2612270110fdf-050
+- Image rocov2-train-012955: Abdul-Hussein A et al. (2007), CC BY, via PubMed Central (PMC1994955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1994955>. Published caption: "Magnetic Resonance Imaging of the Brain: a large mass in the clivus extending anteriorly to involve the nasopharynx and sphenoid sinus and posteriorly to destroy the clivus and lie anterior to the pons."
+
+## rad1-2612270110fdf-079
+- Image rocov2-valid-005221: Bhattarai S et al. (2022), CC BY, via PubMed Central (PMC9200001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200001>. Published caption: "Post decompressive craniectomy CT head showing ischemic stroke in the right MCA territory with features of raised ICP."

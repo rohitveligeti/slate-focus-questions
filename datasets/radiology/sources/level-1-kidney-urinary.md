@@ -2977,3 +2977,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-012
 - Image rocov2-train-020032: Tuncer H et al. (2021), CC BY, via PubMed Central (PMC8357018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357018>. Published caption: "The cable demonstrates a circular shape in the urinary bladder."
+
+## rad1-2612270110fdf-017
+- Image rocov2-train-025298: Zainuddin MA et al. (2010), CC BY, via PubMed Central (PMC2955228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955228>. Published caption: "CT scan of the kidneys demonstrating large lower pole heterogenous mass with perirenal fat stranding"
+
+## rad1-2612270110fdf-019
+- Image rocov2-test-003937: Ferraz de Arruda GJ et al. (2022), CC BY, via PubMed Central (PMC9282582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9282582>. Published caption: "Ultrasonography showing a bladder lesion (white arrow) in the posterior wall with signs of neoplasia."
+
+## rad1-2612270110fdf-041
+- Image rocov2-train-035643: Keller A et al. (2014), CC BY, via PubMed Central (PMC4314662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4314662>. Published caption: "Axial contrast enhanced CT demonstrating bilateral ureteric dilation (hollow arrows) and a large enhancing intravesical mass (solid arrow)."
+
+## rad1-2612270110fdf-049
+- Image rocov2-train-058841: Straus T et al. (2006), CC BY, via PubMed Central (PMC1618844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1618844>. Published caption: "CT scan showing the renal mass."
+
+## rad1-2612270110fdf-070
+- Image rocov2-test-004055: Myatt T et al. (2021), CC BY, via PubMed Central (PMC8610485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610485>. Published caption: "Computed tomography showing soft tissue density lesion measuring approximately 4 centimeters (cm) × 4.5 cm in the left suprarenal region."
+
+## rad1-2612270110fdf-081
+- Image rocov2-train-005157: Lovrec Krstić T et al. (2021), CC BY, via PubMed Central (PMC8457537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8457537>. Published caption: "Fluoroscopic retrograde pyelography showing the point of leakage (arrow)."
+
+## rad1-2612270110fdf-098
+- Image rocov2-train-039692: Odom B et al. (2018), CC BY, via PubMed Central (PMC6056257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6056257>. Published caption: "CT scan demonstrating 3 cm enhancing left renal mass."
