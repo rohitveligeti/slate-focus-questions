@@ -1,67 +1,92 @@
 {
  "run": "2612270341816ca4",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
   "rad1-26122700546c0-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-012": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-020": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick peritoneum, no cause in caption"
   },
   "rad1-26122617150d7-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free air and fluid, source not given"
   },
   "rad1-2612261616ac3-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not given in caption"
   },
-  "rad1-2612270122205-054": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-051": {
-   "status": "claimed"
+  "rad1-2612270021d9c-034": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Splenic artery; finding not visible"
   },
   "rad1-26122620151fe-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
   },
-  "rad1-261226232471b-017": {
-   "status": "claimed"
+  "rad1-26122701104e8-073": {
+   "status": "failed",
+   "note": "tester chose Cystic artery; also defensible: Jejunal arteries; finding not visible"
+  },
+  "rad1-2612262132f08-066": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-26122619297a9-064": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 32%"
+  },
+  "rad1-2612270028b94-006": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-03",
+   "fact": "large-defect-in-the-midline-abdominal-wa-491077"
+  },
+  "rad1-2612270004f09-011": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-05",
+   "fact": "ascites-c17074"
   },
   "rad1-261226201373d-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341816ca4-19",
+   "fact": "massive-splenomegaly-with-enlarged-lymph-46053d"
+  },
+  "rad1-2612262045e18-014": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-04",
+   "fact": "celiac-artery-stenosis-b95232"
+  },
+  "rad1-2612270004f09-051": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-16",
+   "fact": "peritoneal-metastases-0316e5"
+  },
+  "rad1-2612270122205-054": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-14",
+   "fact": "jejunal-diverticulum-cc5dd9"
+  },
+  "rad1-261226232471b-017": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-18",
+   "fact": "fecal-impaction-63710a"
+  },
+  "rad1-2612262156138-020": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-09",
+   "fact": "neuroendocrine-tumor-spread-to-the-liver-e1aded"
+  },
+  "rad1-2612261915812-012": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-01",
+   "fact": "pneumatosis-intestinalis-de64f6"
+  },
+  "rad1-2612262124fa1-069": {
+   "status": "used",
+   "question": "step1-2612270341816ca4-06",
+   "fact": "primary-sclerosing-cholangitis-e88966"
   }
  }
 }

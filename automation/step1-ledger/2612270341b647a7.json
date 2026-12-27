@@ -1,67 +1,77 @@
 {
  "run": "2612270341b647a7",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612270122205-034": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-099": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-087": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-027": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-043": {
-   "status": "claimed"
+  "rad1-2612262030e14-053": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the displaced canine itself is hard to see, only the gap is clear"
   },
   "rad1-26122701102e7-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-052": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: The dental lamina buds an extra tooth; The key and explanation claim resorption and shrinkage of the jaw ridge, but the caption reports only few teeth, and the source article (PMC7647739) states that this panoramic film did not show jaw bone resorption."
   },
   "rad1-2612270042188-001": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
-  "rad1-2612262030e14-053": {
-   "status": "claimed"
+  "rad1-26122701228ad-090": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
-  "rad1-26122700546c0-095": {
-   "status": "claimed"
+  "rad1-261227014814c-043": {
+   "status": "failed",
+   "note": "The image description (coin seen on its edge, in front of the neck vertebrae) describes a lateral view, but the caption says this is an AP view, where the coin cannot be seen in front of the spine and an esophageal coin usually appears face-on."
   },
-  "rad1-26122700592be-094": {
-   "status": "claimed"
+  "rad1-2612270122205-099": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: A canine strays from its eruption path; finding not visible; The arrowed tooth sits where the normal lateral incisor lies and matches the other side, so an extra tooth is not clearly shown and a displaced canine path is also defensible; text alone: right at 34% and 38%"
   },
-  "rad1-261226232956d-001": {
-   "status": "claimed"
+  "rad1-261227000374e-030": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-04",
+   "fact": "zenker-diverticulum-0ebcd3"
   },
-  "rad1-2612262333cd6-033": {
-   "status": "claimed"
+  "rad1-26122617256b0-087": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-03",
+   "fact": "fibrous-dysplasia-2c1588"
+  },
+  "rad1-2612270122205-034": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-00",
+   "fact": "alveolar-cleft-dd3c92"
   },
   "rad1-2612262030e14-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341b647a7-19",
+   "fact": "total-anodontia-dbe2a7"
+  },
+  "rad1-2612262246b51-052": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-10",
+   "fact": "elongated-styloid-process-eagle-syndrome-a87d05"
+  },
+  "rad1-26122700546c0-095": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-15",
+   "fact": "long-condylar-neck-of-the-mandible-52ccdf"
+  },
+  "rad1-261226161402e-044": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-11",
+   "fact": "subchondral-cysts-of-the-jaw-joint-c87c77"
+  },
+  "rad1-26122700546c0-027": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-06",
+   "fact": "adenoid-cystic-carcinoma-of-the-maxillar-fb4f56"
+  },
+  "rad1-26122700592be-094": {
+   "status": "used",
+   "question": "step1-2612270341b647a7-16",
+   "fact": "supernumerary-tooth-ba7df9"
   }
  }
 }

@@ -1,67 +1,69 @@
 {
  "run": "2612270341caaf70",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612270043fbd-023": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-024": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-059": {
-   "status": "claimed"
-  },
   "rad1-2612270013f13-082": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-045": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-030": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue air, no cause in the caption"
   },
   "rad1-2612270004f09-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-028": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hip shape described, no diagnosis in the caption"
   },
   "rad1-26122700552ed-068": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated wire"
   },
   "rad1-261227004211d-035": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction without a cause"
   },
   "rad1-2612262143ed4-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Repair cells fail to bridge a break"
   },
   "rad1-2612262143ed4-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
+  },
+  "rad1-26122700552ed-060": {
+   "status": "failed",
+   "note": "tester chose Abductor pollicis brevis; finding not visible; The radiograph shows more than one abnormality (trapezium region and amputated ring finger tip), so the abnormal bone is not clear"
+  },
+  "rad1-261226215676c-045": {
+   "status": "used",
+   "question": "step1-2612270341caaf70-04",
+   "fact": "fracture-of-the-fabella-b40056"
+  },
+  "rad1-26122617150d7-024": {
+   "status": "used",
+   "question": "step1-2612270341caaf70-01",
+   "fact": "clavicle-fracture-037633"
+  },
+  "rad1-2612262020e1a-013": {
+   "status": "used",
+   "question": "step1-2612270341caaf70-13",
+   "fact": "stress-fracture-43527b"
+  },
+  "rad1-26122702027e8-030": {
+   "status": "used",
+   "question": "step1-2612270341caaf70-05",
+   "fact": "unhealed-fracture-338fb1"
+  },
+  "rad1-26122616158d9-049": {
+   "status": "used",
+   "question": "step1-2612270341caaf70-12",
+   "fact": "kienb-ck-disease-1c2912"
+  },
+  "rad1-261226212503b-074": {
+   "status": "used",
+   "question": "step1-2612270341caaf70-15",
+   "fact": "pubic-symphysis-separation-1d5453"
   }
  }
 }

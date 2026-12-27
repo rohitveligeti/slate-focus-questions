@@ -1,67 +1,77 @@
 {
  "run": "26122703417257c1",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612262143ed4-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-053": {
-   "status": "claimed"
-  },
   "rad1-2612270048fb6-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "contrast in the airways, a procedure effect"
   },
   "rad1-26122701481a3-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-091": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with fluid, no cause in the caption"
   },
   "rad1-26122700592be-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse small nodules, no cause in the caption"
+  },
+  "rad1-2612262045e18-053": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612262143ed4-055": {
+   "status": "failed",
+   "note": "tester chose Tumor cells from the bronchial lining; also defensible: Tumor cells carried in by the blood; A single pleural-based opacity on a scout view cannot separate lung cancer from infarct or metastasis, so more than one answer is defensible"
+  },
+  "rad1-2612270122205-090": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Tumor cells from the bronchial lining; finding not visible; The film shows nonspecific cavitation and volume loss; it cannot separate fungal disease from bronchial cancer"
   },
   "rad1-261226182224c-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Tumor cells carried in by the blood; text alone: right at 34% and 39%"
+  },
+  "rad1-2612262024b44-058": {
+   "status": "failed",
+   "note": "tester chose Lung recoils as pleural pressure rises"
+  },
+  "rad1-2612270034f1f-064": {
+   "status": "used",
+   "question": "step1-26122703417257c1-13",
+   "fact": "hypoplasia-of-the-left-lung-1202fd"
+  },
+  "rad1-2612270042188-012": {
+   "status": "used",
+   "question": "step1-26122703417257c1-05",
+   "fact": "cannonball-metastases-of-the-lungs-72aff7"
+  },
+  "rad1-2612261616ac3-007": {
+   "status": "used",
+   "question": "step1-26122703417257c1-14",
+   "fact": "sarcoidosis-a13b30"
+  },
+  "rad1-2612270148474-091": {
+   "status": "used",
+   "question": "step1-26122703417257c1-10",
+   "fact": "left-pneumothorax-with-bilateral-hemotho-802c41"
+  },
+  "rad1-2612270049603-008": {
+   "status": "used",
+   "question": "step1-26122703417257c1-17",
+   "fact": "right-diaphragmatic-hernia-1bc117"
+  },
+  "rad1-26122621150eb-071": {
+   "status": "used",
+   "question": "step1-26122703417257c1-15",
+   "fact": "cardiomegaly-cf15d9"
+  },
+  "rad1-26122700211e5-061": {
+   "status": "used",
+   "question": "step1-26122703417257c1-11",
+   "fact": "bulla-of-the-lung-e0b026"
   }
  }
 }

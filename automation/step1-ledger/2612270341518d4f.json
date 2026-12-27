@@ -1,67 +1,82 @@
 {
  "run": "2612270341518d4f",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122701105c1-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-008": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-002": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-070": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-037": {
-   "status": "claimed"
-  },
   "rad1-261226182996d-074": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-054": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 33%"
   },
   "rad1-2612270049eeb-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Higher left atrial pressure; \"Higher left atrial pressure\" is a second right option: poor perfusion of the septum and apex (an anterior infarct in the source case, PMC5301382) stiffens and weakens the left ventricle and raises left ventricular filling and left atrial pressure, which also fits the stem's shortness of breath, and"
   },
-  "rad1-26122700355ad-019": {
-   "status": "claimed"
+  "rad1-2612270148474-021": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122700286f3-060": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122621254a9-036": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-26122701105c1-084": {
+   "status": "failed",
+   "note": "tester chose Elastic layer damage lets a wall bulge"
   },
   "rad1-261226161402e-013": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
   },
-  "rad1-2612270148148-060": {
-   "status": "claimed"
+  "rad1-2612262003b9f-051": {
+   "status": "failed",
+   "note": "The explanation calls this a superior mesenteric artery occlusion, but the caption describes only partial thrombosis of the artery."
+  },
+  "rad1-2612270035d77-037": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122700484c0-071": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-26122621582d0-008": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-03",
+   "fact": "pericardial-effusion-f5490f"
+  },
+  "rad1-2612270049eeb-002": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-07",
+   "fact": "left-pulmonary-artery-sling-80caaa"
+  },
+  "rad1-261227000374e-070": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-08",
+   "fact": "air-around-the-heart-pneumopericardium-9b5660"
+  },
+  "rad1-26122616126cf-054": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-14",
+   "fact": "hemorrhage-in-the-abdomen-a93de2"
+  },
+  "rad1-26122700355ad-019": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-17",
+   "fact": "calcified-iliac-arteries-aa0490"
+  },
+  "rad1-26122702027e8-014": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-15",
+   "fact": "coronary-artery-disease-7c4f2d"
+  },
+  "rad1-26122617295da-078": {
+   "status": "used",
+   "question": "step1-2612270341518d4f-04",
+   "fact": "giant-coronary-artery-aneurysm-6782bc"
   }
  }
 }

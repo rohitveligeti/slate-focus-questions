@@ -1,67 +1,66 @@
 {
  "run": "2612270341b51f23",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-261227014814c-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-071": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-080": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-044": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-056": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-067": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-012": {
-   "status": "claimed"
+  "rad1-2612270022437-006": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "1 cm nodule, no cause in caption"
   },
   "rad1-2612261920338-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
-  "rad1-2612270022437-006": {
-   "status": "claimed"
+  "rad1-2612261915812-003": {
+   "status": "failed",
+   "note": "also defensible: Walls between air spaces are destroyed; The caption describes only an aneurysm within a cavitary lesion, but the explanation names a Rasmussen aneurysm of a pulmonary artery branch, a term classically tied to a tuberculous cavity; neither tuberculosis nor the parent artery is in the caption."
   },
-  "rad1-2612262224c4e-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-094": {
-   "status": "claimed"
+  "rad1-26122621269c7-019": {
+   "status": "failed",
+   "note": "also defensible: Air separates the two pleural layers"
   },
   "rad1-2612262020e1a-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: The esophageal wall tears all through; text alone: right at 26% and 29%"
+  },
+  "rad1-26122617256b0-032": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227014814c-028": {
+   "status": "failed",
+   "note": "confidence 72; Air tracks around the aorta and esophagus, so the image mainly shows pneumomediastinum; the pericardial-air mechanism does not explain most of the finding"
+  },
+  "rad1-26122621262b3-017": {
+   "status": "used",
+   "question": "step1-2612270341b51f23-16",
+   "fact": "interstitial-lung-disease-with-fibrosis-bc8418"
+  },
+  "rad1-2612262340ee7-067": {
+   "status": "used",
+   "question": "step1-2612270341b51f23-10",
+   "fact": "esophageal-perforation-a65cca"
+  },
+  "rad1-261227011003d-080": {
+   "status": "used",
+   "question": "step1-2612270341b51f23-04",
+   "fact": "situs-inversus-totalis-with-bile-duct-st-8280af"
+  },
+  "rad1-2612270013fb3-065": {
+   "status": "used",
+   "question": "step1-2612270341b51f23-09",
+   "fact": "thickened-interlobular-septa-413014"
+  },
+  "rad1-2612262224c4e-044": {
+   "status": "used",
+   "question": "step1-2612270341b51f23-15",
+   "fact": "malignant-pleural-mesothelioma-1f3e8c"
+  },
+  "rad1-26122700286f3-080": {
+   "status": "used",
+   "question": "step1-2612270341b51f23-17",
+   "fact": "excess-mediastinal-fat-lipomatosis-42881a"
   }
  }
 }

@@ -1,67 +1,83 @@
 {
  "run": "2612270334d34ccb",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
   "rad1-2612261625c75-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-065": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-046": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-092": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-065": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a tumor mass in the left atrium, no type"
   },
   "rad1-26122615209e0-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Stellate cells in a mucoid matrix; also defensible: Red blood cells trapped in fibrin; Echo cannot separate myxoma, papillary fibroelastoma and thrombus here; the irregular strands also suggest vegetation, so more than one option is defensible"
   },
   "rad1-2612270048b26-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Platelets, fibrin and germs coat a valve"
   },
-  "rad1-2612262135cc8-035": {
-   "status": "claimed"
+  "rad1-2612262220634-082": {
+   "status": "failed",
+   "note": "Printed label 'PcE=28.3mm' abbreviates pericardial effusion and gives away the diagnosis"
+  },
+  "rad1-2612262034a81-046": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Red blood cells trapped in fibrin"
   },
   "rad1-2612270129bb7-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Systolic murmur by the left sternum; finding not visible; The chambers cannot be identified on this single echo view: it could be a large pericardial collection or a hugely dilated right heart, which lead to different answers"
+  },
+  "rad1-261226212503b-012": {
+   "status": "failed",
+   "note": "Printed TL and FL labels (true lumen, false lumen) give away the answer, which contains the words false lumen"
+  },
+  "rad1-2612262135cc8-035": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612262041548-092": {
+   "status": "failed",
+   "note": "confidence 74"
+  },
+  "rad1-26122700570b5-065": {
+   "status": "failed",
+   "note": "finding not visible; The printed label 'Aorta' names the structure and gives the answer away without reading the scan"
   },
   "rad1-2612270013f13-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334d34ccb-15",
+   "fact": "calcified-anterior-mitral-valve-leaflet-09fda3"
+  },
+  "rad1-26122617150d7-023": {
+   "status": "used",
+   "question": "step1-2612270334d34ccb-08",
+   "fact": "left-ventricular-thrombi-8cd72d"
+  },
+  "rad1-26122700484c0-065": {
+   "status": "used",
+   "question": "step1-2612270334d34ccb-09",
+   "fact": "mitral-valve-regurgitation-844f16"
+  },
+  "rad1-26122701104e8-038": {
+   "status": "used",
+   "question": "step1-2612270334d34ccb-10",
+   "fact": "separate-origins-of-the-lad-and-circumfl-5cd7be"
   },
   "rad1-2612270034f1f-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-099": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334d34ccb-16",
+   "fact": "mitral-valve-vegetation-c61262"
   },
   "rad1-26122700211e5-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334d34ccb-18",
+   "fact": "aortic-regurgitation-45e19f"
   },
-  "rad1-26122616190a6-091": {
-   "status": "claimed"
+  "rad1-2612270148932-050": {
+   "status": "used",
+   "question": "step1-2612270334d34ccb-01",
+   "fact": "compressed-left-renal-vein-25a294"
   }
  }
 }

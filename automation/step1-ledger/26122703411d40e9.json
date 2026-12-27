@@ -1,67 +1,74 @@
 {
  "run": "26122703411d40e9",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612261920338-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-082": {
-   "status": "claimed"
+  "rad1-2612270025f03-077": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption gives only a hyperechoic image in the bladder, not a stone"
   },
   "rad1-2612262157ca5-089": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-033": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: A ureter's end bulged into the bladder; A round cyst indenting the bladder on an unoriented view also looks like a ureterocele to a student; both are offered"
   },
   "rad1-2612261513248-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Yeast hyphae grew into a clump; Echogenic foci have no clear acoustic shadow, so a fungal ball in the dilated collecting system cannot be excluded from the image"
   },
   "rad1-2612270012386-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Umbilical arteries blocked the ascent; Two dilated spaces could be a duplex kidney or simply hydronephrosis, including in a pelvic kidney; the image alone does not settle it"
   },
-  "rad1-2612270148148-099": {
-   "status": "claimed"
+  "rad1-2612262155a7d-033": {
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612270148148-077": {
-   "status": "claimed"
+  "rad1-2612262125fd6-070": {
+   "status": "failed",
+   "note": "confidence 74; The standard explanation for a horseshoe kidney is lower-pole fusion with ascent stopped by the inferior mesenteric artery, not by the umbilical arteries, so the keyed mechanism is questionable"
+  },
+  "rad1-26122621269c7-087": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Urine pressure rises above a blockage; finding not visible; Ultrasound does not separate renal gas from staghorn or multiple stones with obstruction, so two options are defensible"
+  },
+  "rad1-26122700355ad-067": {
+   "status": "failed",
+   "note": "tester chose Crystals grew on renal papilla plaques"
+  },
+  "rad1-2612270148bae-031": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612262135cc8-025": {
+   "status": "used",
+   "question": "step1-26122703411d40e9-06",
+   "fact": "compressed-left-renal-vein-nutcracker-8a2fc9"
   },
   "rad1-2612261530834-078": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703411d40e9-18",
+   "fact": "ureterocele-4c1413"
+  },
+  "rad1-2612261630c29-023": {
+   "status": "used",
+   "question": "step1-26122703411d40e9-14",
+   "fact": "hydronephrosis-734baa"
+  },
+  "rad1-2612270148148-099": {
+   "status": "used",
+   "question": "step1-26122703411d40e9-16",
+   "fact": "patent-urachus-759503"
   },
   "rad1-2612262034a81-075": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703411d40e9-19",
+   "fact": "lung-tuberculosis-963cc2"
+  },
+  "rad1-2612262156138-086": {
+   "status": "used",
+   "question": "step1-26122703411d40e9-02",
+   "fact": "end-stage-kidney-disease-2cb4e9"
   }
  }
 }

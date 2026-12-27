@@ -1,67 +1,90 @@
 {
  "run": "261227034168f1db",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612261530834-088": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-030": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-075": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-067": {
-   "status": "claimed"
-  },
   "rad1-26122621269c7-032": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type and organ not given in caption"
   },
   "rad1-26122701049c3-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cause of the nodes not given"
   },
   "rad1-2612270055a38-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-061": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel wall thickening and ascites, no cause"
   },
   "rad1-26122702027e8-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue around vessels, caption names no diagnosis"
   },
-  "rad1-26122619297a9-072": {
-   "status": "claimed"
+  "rad1-2612261530834-088": {
+   "status": "failed",
+   "note": "Single huge mass looks as much like a primary liver cancer as a metastasis; answer is reached only by elimination"
   },
   "rad1-261227002820a-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Midgut loop; One axial slice does not show whether the thick loop is ileum (midgut) or sigmoid (hindgut); both are defensible"
+  },
+  "rad1-2612261625c75-061": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262034a81-061": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612262220634-030": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Bile and juices pool in a blocked loop; finding not visible"
+  },
+  "rad1-2612270116d5a-067": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 36%"
+  },
+  "rad1-261226182173b-016": {
+   "status": "failed",
+   "note": "The caption says only that sigmoid colon and solid tissue lie in a hernia sac and does not give the hernia type or side, so the diagnosis of a left inguinal hernia, on which the collagen explanation rests, goes beyond the caption."
+  },
+  "rad1-261227002793e-023": {
+   "status": "used",
+   "question": "step1-261227034168f1db-09",
+   "fact": "gastric-varices-7c3925"
+  },
+  "rad1-261226161402e-068": {
+   "status": "used",
+   "question": "step1-261227034168f1db-04",
+   "fact": "splenomegaly-2049e7"
+  },
+  "rad1-2612270005409-006": {
+   "status": "used",
+   "question": "step1-261227034168f1db-13",
+   "fact": "afferent-loop-obstruction-3e2541"
+  },
+  "rad1-2612270012386-082": {
+   "status": "used",
+   "question": "step1-261227034168f1db-10",
+   "fact": "left-sided-liver-86f731"
+  },
+  "rad1-26122619297a9-072": {
+   "status": "used",
+   "question": "step1-261227034168f1db-18",
+   "fact": "varices-around-the-gallbladder-b8918f"
+  },
+  "rad1-2612270110f7f-075": {
+   "status": "used",
+   "question": "step1-261227034168f1db-05",
+   "fact": "mucocele-of-the-appendix-b85755"
+  },
+  "rad1-261227002820a-007": {
+   "status": "used",
+   "question": "step1-261227034168f1db-06",
+   "fact": "gas-in-the-portal-veins-of-the-liver-712a41"
   }
  }
 }

@@ -1,67 +1,90 @@
 {
  "run": "2612270341e9a3e9",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262355530-026": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-026": {
-   "status": "claimed"
-  },
   "rad1-2612262319dac-068": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "aggressive calcaneus lesion, no diagnosis in caption"
   },
   "rad1-2612270148d27-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-017": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "gas around implant 8 days after surgery, cause not visible"
   },
   "rad1-2612262034a81-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
   },
-  "rad1-261226232471b-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-012": {
-   "status": "claimed"
+  "rad1-2612262037211-073": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Complement damage to muscle capillaries; Calcinosis cutis of dermatomyositis (option 4) also gives sheet-like soft tissue calcification; with no history (old trauma, rash, weakness), options 2 and 4 are both defensible"
   },
   "rad1-2612262319dac-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%; The caption and the explanation describe radial aplasia of both upper limbs with both thumbs reconstructed, so the stem 'trouble using one arm' does not fit the caption."
+  },
+  "rad1-261226212896b-026": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-2612261621f7b-089": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Forced muscle contraction in a seizure; Rounded internally rotated humeral head with a double medial line also raises posterior dislocation; a single view cannot settle it"
+  },
+  "rad1-26122700481b8-027": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: The foot was forced inward; finding not visible; The only visible change is mild hallux valgus, which does not explain foot and ankle pain, and imbalance of the abductor is a contributing factor rather than an established single cause"
+  },
+  "rad1-261226232471b-038": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 36%"
+  },
+  "rad1-2612262143ed4-015": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-16",
+   "fact": "calcific-tendinopathy-d2b82c"
+  },
+  "rad1-2612262355530-026": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-00",
+   "fact": "dorsal-carpometacarpal-dislocation-3f5e29"
+  },
+  "rad1-2612261616ac3-059": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-04",
+   "fact": "avascular-necrosis-of-the-talus-38ebdd"
+  },
+  "rad1-2612270022437-017": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-07",
+   "fact": "open-book-pelvic-ring-injury-b4c718"
+  },
+  "rad1-2612262215b45-008": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-13",
+   "fact": "dislocated-hip-replacement-61a62b"
   },
   "rad1-26122700545a0-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-19",
+   "fact": "heterotopic-ossification-around-a-knee-i-6771c3"
+  },
+  "rad1-2612270048b26-060": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-14",
+   "fact": "bone-fragment-at-the-upper-pole-of-the-p-b9d16f"
+  },
+  "rad1-261226182224c-018": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-08",
+   "fact": "dermatomyositis-aae3df"
+  },
+  "rad1-26122700570b5-045": {
+   "status": "used",
+   "question": "step1-2612270341e9a3e9-03",
+   "fact": "patella-alta-high-riding-kneecap-71bea4"
   }
  }
 }

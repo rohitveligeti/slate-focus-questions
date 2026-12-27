@@ -1,67 +1,63 @@
 {
  "run": "2612270334aa8a22",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612261530834-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-080": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-092": {
-   "status": "claimed"
-  },
   "rad1-26122701102e7-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several unrelated dental findings with no single cause"
   },
   "rad1-2612262132f08-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Cementum-like tissue replaces bone; also defensible: Osteoclasts resorb tooth-bearing bone; No drug history in the stem; osteonecrosis, osteomyelitis and cemento-osseous dysplasia look alike here, so several options are defensible"
   },
-  "rad1-2612270034f1f-078": {
-   "status": "claimed"
+  "rad1-261227000371d-053": {
+   "status": "failed",
+   "note": "tester chose Osteoblasts fail to mature; finding not visible"
+  },
+  "rad1-2612262021965-048": {
+   "status": "failed",
+   "note": "tester chose Osteoclasts resorb tooth-bearing bone; Multifocal periapical lucencies also fit early florid cemento-osseous dysplasia; no age, sex or histology is given to separate them"
+  },
+  "rad1-2612270128199-092": {
+   "status": "failed",
+   "note": "tester chose Some tooth germs never develop; finding not visible"
+  },
+  "rad1-26122700545a0-035": {
+   "status": "used",
+   "question": "step1-2612270334aa8a22-04",
+   "fact": "supernumerary-tooth-ba7df9"
   },
   "rad1-261226182173b-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334aa8a22-14",
+   "fact": "horizontal-root-fracture-f63148"
   },
-  "rad1-26122700211e5-044": {
-   "status": "claimed"
+  "rad1-2612261530834-040": {
+   "status": "used",
+   "question": "step1-2612270334aa8a22-00",
+   "fact": "impacted-extra-tooth-2d9b96"
   },
-  "rad1-2612270148148-054": {
-   "status": "claimed"
+  "rad1-2612261620821-080": {
+   "status": "used",
+   "question": "step1-2612270334aa8a22-01",
+   "fact": "cleidocranial-dysplasia-e3238d"
   },
   "rad1-26122700211e5-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334aa8a22-17",
+   "fact": "congenitally-missing-lateral-incisors-d1afef"
   },
-  "rad1-2612270202110-036": {
-   "status": "claimed"
+  "rad1-26122700211e5-044": {
+   "status": "used",
+   "question": "step1-2612270334aa8a22-15",
+   "fact": "total-anodontia-dbe2a7"
   },
-  "rad1-26122615209e0-076": {
-   "status": "claimed"
+  "rad1-2612270055545-056": {
+   "status": "used",
+   "question": "step1-2612270334aa8a22-05",
+   "fact": "horizontally-impacted-upper-canine-735582"
   }
  }
 }

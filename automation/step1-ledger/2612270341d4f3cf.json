@@ -1,67 +1,87 @@
 {
  "run": "2612270341d4f3cf",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-26122619297a9-088": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-008": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-069": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-002": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-023": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-020": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-081": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-002": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "absent iliac bone with no cause given in the caption"
   },
   "rad1-2612270012386-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "shows only an external fixator; the injury is not named"
+  },
+  "rad1-261226182996d-002": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 48%"
+  },
+  "rad1-2612261625c75-081": {
+   "status": "failed",
+   "note": "tester chose Unbalanced muscles pull the hip out; The most striking finding is the missing left proximal femur with surrounding new bone, which looks like chronic osteomyelitis; the stem does not mention surgery, so infection is defensible"
+  },
+  "rad1-26122615209e0-069": {
+   "status": "failed",
+   "note": "also defensible: Monosodium urate crystals"
+  },
+  "rad1-26122619297a9-002": {
+   "status": "failed",
+   "note": "also defensible: Crackling when the skin is pressed; text alone: right at 30% and 37%"
+  },
+  "rad1-261226182996d-004": {
+   "status": "failed",
+   "note": "tester chose Unbalanced muscles pull the hip out; No option names simple prosthetic dislocation cleanly; bone resorption at an implant is a true and common process around hip replacements and could be defended on this film; text alone: right at 33% and 33%"
+  },
+  "rad1-2612261614554-002": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-15",
+   "fact": "dislocated-talus-5707f3"
+  },
+  "rad1-2612262157ca5-023": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-07",
+   "fact": "hip-dislocation-in-spastic-cerebral-pals-1e919f"
+  },
+  "rad1-261226182996d-043": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-08",
+   "fact": "hypertrophic-nonunion-3d44fb"
+  },
+  "rad1-2612262132f08-019": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-09",
+   "fact": "anterior-shoulder-dislocation-2553f3"
+  },
+  "rad1-2612270116d5a-036": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-10",
+   "fact": "subcutaneous-emphysema-0dfde0"
   },
   "rad1-26122617295da-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-18",
+   "fact": "foreign-body-in-soft-tissue-d6df71"
   },
-  "rad1-2612261613755-095": {
-   "status": "claimed"
+  "rad1-2612262132f08-008": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-02",
+   "fact": "posterior-hip-dislocation-f6f6a7"
+  },
+  "rad1-26122619297a9-088": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-00",
+   "fact": "femoral-neck-stress-fracture-534b26"
+  },
+  "rad1-2612270035d77-069": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-04",
+   "fact": "subcutaneous-calcification-1fad50"
+  },
+  "rad1-261227014824b-057": {
+   "status": "used",
+   "question": "step1-2612270341d4f3cf-12",
+   "fact": "gas-forming-soft-tissue-infection-046e8f"
   }
  }
 }

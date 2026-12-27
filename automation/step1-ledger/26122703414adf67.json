@@ -1,67 +1,80 @@
 {
  "run": "26122703414adf67",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262155a7d-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-014": {
-   "status": "claimed"
-  },
   "rad1-2612270022437-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving, caption gives no cause"
   },
   "rad1-2612261620821-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified cystic mediastinal tumor, type not given in caption"
   },
   "rad1-26122701223d8-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "overexpanded right lung, caption gives no cause"
   },
-  "rad1-2612262237589-040": {
-   "status": "claimed"
+  "rad1-2612262242a77-015": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 48%"
   },
-  "rad1-2612270055545-027": {
-   "status": "claimed"
+  "rad1-2612262155a7d-062": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Collagen laid down by myofibroblasts; Thick-walled clustered cysts at the lung base can also be read as honeycombing, and Langerhans disease usually spares the bases, so fibrosis is defensible"
+  },
+  "rad1-2612261616ac3-066": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 32%"
   },
   "rad1-2612262037211-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'bilateral and intact cysts' and never mentions hydatid disease or Echinococcus, so the hydatid diagnosis and the parasite key go beyond the caption."
   },
   "rad1-2612262155a7d-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Pleural capillaries filter excess fluid; finding not visible; The left pleural and basal opacity could be taken as the main finding, which would favor the pleural fluid option"
   },
-  "rad1-2612261613755-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-022": {
-   "status": "claimed"
+  "rad1-2612270148b85-014": {
+   "status": "failed",
+   "note": "The caption also reports a fibrotic lesion in the left upper lobe, so 'Collagen laid down by myofibroblasts' is also defensible on biopsy, and its rejection wrongly implies there is no fibrosis on this scan."
   },
   "rad1-2612262120163-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 42%"
+  },
+  "rad1-2612270035d77-008": {
+   "status": "used",
+   "question": "step1-26122703414adf67-17",
+   "fact": "diaphragmatic-hernia-cabf65"
+  },
+  "rad1-2612262233d3e-022": {
+   "status": "used",
+   "question": "step1-26122703414adf67-18",
+   "fact": "pulmonary-tuberculosis-d0b189"
+  },
+  "rad1-2612262020e1a-007": {
+   "status": "used",
+   "question": "step1-26122703414adf67-06",
+   "fact": "pulmonary-arteriovenous-malformation-3bf74c"
+  },
+  "rad1-26122621274b9-025": {
+   "status": "used",
+   "question": "step1-26122703414adf67-16",
+   "fact": "tension-hydropneumothorax-ed88b5"
+  },
+  "rad1-2612262126cee-089": {
+   "status": "used",
+   "question": "step1-26122703414adf67-05",
+   "fact": "acute-respiratory-distress-syndrome-3afcbf"
+  },
+  "rad1-2612270055545-027": {
+   "status": "used",
+   "question": "step1-26122703414adf67-12",
+   "fact": "foreign-body-in-the-right-main-bronchus-cc5539"
   }
  }
 }

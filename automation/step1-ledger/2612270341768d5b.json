@@ -1,67 +1,81 @@
 {
  "run": "2612270341768d5b",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612270148148-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-042": {
-   "status": "claimed"
+  "rad1-26122700286f3-082": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only mediastinal widening, with no cause"
   },
   "rad1-2612270003e25-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-078": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-049": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only multiple nodules, with no cause"
   },
   "rad1-2612270148d27-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Regurgitation of undigested food"
   },
   "rad1-26122701223d8-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341768d5b-18",
+   "fact": "air-under-the-skin-of-the-neck-cc2c21"
+  },
+  "rad1-2612270148bae-006": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-11",
+   "fact": "dilated-esophagus-54801e"
+  },
+  "rad1-2612262125a3b-042": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-01",
+   "fact": "sarcoidosis-ec8e82"
+  },
+  "rad1-2612270042b20-049": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-15",
+   "fact": "rib-notching-0873c3"
+  },
+  "rad1-2612270049eeb-024": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-03",
+   "fact": "overinflated-breathing-tube-cuff-bd7048"
+  },
+  "rad1-26122700355ad-069": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-12",
+   "fact": "collapse-of-a-whole-lung-c2898a"
+  },
+  "rad1-26122622286c6-095": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-16",
+   "fact": "hemothorax-42efa2"
+  },
+  "rad1-26122621269c7-066": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-06",
+   "fact": "eventration-of-the-diaphragm-3dac1f"
   },
   "rad1-2612261616ac3-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341768d5b-19",
+   "fact": "hydropneumothorax-f1ff29"
+  },
+  "rad1-2612262233d3e-052": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-09",
+   "fact": "lung-cavity-ce1bd2"
+  },
+  "rad1-26122617295da-080": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-14",
+   "fact": "diaphragmatic-hernia-2986a0"
+  },
+  "rad1-2612270129fbf-078": {
+   "status": "used",
+   "question": "step1-2612270341768d5b-13",
+   "fact": "pneumopericardium-with-pneumothorax-0449f0"
   }
  }
 }

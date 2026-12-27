@@ -1,67 +1,102 @@
 {
  "run": "26122703412745fb",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-26122621565ef-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-010": {
-   "status": "claimed"
-  },
   "rad1-26122701049c3-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticulonodular pattern, no cause in caption"
   },
   "rad1-2612262355a03-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opaque left chest, no cause in caption"
   },
-  "rad1-2612270129bb7-081": {
-   "status": "claimed"
+  "rad1-2612262237589-030": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Mold grows inside an old lung cavity; The arrows mark lucent areas that could be read as cavities or as dilated airways, so the fungus-ball and traction bronchiectasis options are not cleanly separated on this film.; text alone: right at 25% and 32%"
   },
-  "rad1-2612262124a08-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-086": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-005": {
-   "status": "claimed"
+  "rad1-26122701105c1-072": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Loud bronchial breathing in one area"
   },
   "rad1-26122700136a0-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Mesothelial cell"
   },
-  "rad1-2612262126cee-066": {
-   "status": "claimed"
+  "rad1-2612261826e3b-036": {
+   "status": "failed",
+   "note": "also defensible: Trachea pulled to one side; The caption describes only right upper lobe consolidation with central cavitation, but the explanation states a diagnosis of 'cavitating pneumonia', which goes beyond the caption because the cause is not given (the key itself, bronchial breathing over consolidation, is sound)."
   },
-  "rad1-26122700484c0-027": {
-   "status": "claimed"
+  "rad1-2612261525fd4-001": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-2612270148474-065": {
-   "status": "claimed"
+  "rad1-261227000371d-005": {
+   "status": "used",
+   "question": "step1-26122703412745fb-12",
+   "fact": "pneumomediastinum-0639ca"
+  },
+  "rad1-2612262139bb0-010": {
+   "status": "used",
+   "question": "step1-26122703412745fb-01",
+   "fact": "obstructed-bronchus-with-lung-collapse-007a22"
   },
   "rad1-2612270013f13-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703412745fb-17",
+   "fact": "pneumothorax-00583e"
   },
   "rad1-261226202563a-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703412745fb-19",
+   "fact": "situs-inversus-08c275"
+  },
+  "rad1-2612262124a08-029": {
+   "status": "used",
+   "question": "step1-26122703412745fb-10",
+   "fact": "cleidocranial-dysplasia-e3238d"
+  },
+  "rad1-2612262034a81-033": {
+   "status": "used",
+   "question": "step1-26122703412745fb-03",
+   "fact": "collapsed-right-lung-33b936"
+  },
+  "rad1-26122700484c0-027": {
+   "status": "used",
+   "question": "step1-26122703412745fb-15",
+   "fact": "lung-metastases-de64ed"
+  },
+  "rad1-2612270110fdf-086": {
+   "status": "used",
+   "question": "step1-26122703412745fb-11",
+   "fact": "normal-lung-768416"
+  },
+  "rad1-2612270148474-065": {
+   "status": "used",
+   "question": "step1-26122703412745fb-16",
+   "fact": "inhaled-capsule-in-the-left-airway-905b62"
+  },
+  "rad1-2612270129bb7-081": {
+   "status": "used",
+   "question": "step1-26122703412745fb-09",
+   "fact": "emphysema-at-the-outer-edges-of-the-lung-b2b047"
+  },
+  "rad1-26122621582d0-048": {
+   "status": "used",
+   "question": "step1-26122703412745fb-18",
+   "fact": "aspergilloma-d65ae3"
+  },
+  "rad1-26122621565ef-091": {
+   "status": "used",
+   "question": "step1-26122703412745fb-00",
+   "fact": "pleural-effusion-ce892f"
+  },
+  "rad1-2612262126cee-066": {
+   "status": "used",
+   "question": "step1-26122703412745fb-14",
+   "fact": "lung-tuberculosis-963cc2"
   }
  }
 }

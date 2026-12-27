@@ -1,67 +1,81 @@
 {
  "run": "26122703411e4ebb",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612262041548-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-008": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-039": {
-   "status": "claimed"
-  },
   "rad1-26122701481a3-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "rib shape only, no cause in the caption"
   },
   "rad1-2612270033928-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "osteolysis with no cause in the caption"
   },
-  "rad1-2612270148b85-050": {
-   "status": "claimed"
+  "rad1-2612262132f08-054": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption only suspects foreign bodies"
   },
-  "rad1-26122700216cd-088": {
-   "status": "claimed"
+  "rad1-2612262041548-075": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destroyed vertebra with no cause in the caption"
   },
-  "rad1-26122620291d5-046": {
-   "status": "claimed"
+  "rad1-26122617256b0-017": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-2612261920338-087": {
+   "status": "failed",
+   "note": "also defensible: Injury to the phrenic nerve"
   },
   "rad1-261226161402e-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Trouble turning the palm up"
   },
-  "rad1-261227000371d-033": {
-   "status": "claimed"
+  "rad1-2612262125fd6-039": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 32%"
+  },
+  "rad1-26122700216cd-088": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262034a81-097": {
+   "status": "failed",
+   "note": "The caption gives only a Salter-Harris type II fracture and names no bone, so the proximal radius, on which the key depends, goes beyond the caption."
+  },
+  "rad1-2612270148b85-050": {
+   "status": "used",
+   "question": "step1-26122703411e4ebb-14",
+   "fact": "developmental-dysplasia-of-the-hip-5ce229"
+  },
+  "rad1-2612262337178-008": {
+   "status": "used",
+   "question": "step1-26122703411e4ebb-05",
+   "fact": "fibular-hemimelia-6fa2a2"
+  },
+  "rad1-2612270033928-039": {
+   "status": "used",
+   "question": "step1-26122703411e4ebb-07",
+   "fact": "osteopetrosis-6b46e4"
   },
   "rad1-2612261826e3b-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703411e4ebb-19",
+   "fact": "multiple-vertebral-and-rib-malformations-16ffdc"
+  },
+  "rad1-26122620291d5-046": {
+   "status": "used",
+   "question": "step1-26122703411e4ebb-16",
+   "fact": "right-middle-lobe-syndrome-48aa9a"
+  },
+  "rad1-26122700481b8-036": {
+   "status": "used",
+   "question": "step1-26122703411e4ebb-04",
+   "fact": "raised-right-hemidiaphragm-dbea52"
   }
  }
 }

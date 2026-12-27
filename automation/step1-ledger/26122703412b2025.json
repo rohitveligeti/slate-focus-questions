@@ -1,67 +1,85 @@
 {
  "run": "26122703412b2025",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612262034a81-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-052": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-016": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-068": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-071": {
-   "status": "claimed"
-  },
   "rad1-2612262024b44-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-062": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says left laryngocele, but the pouch lies on the left of the image, the patient's right by convention"
   },
   "rad1-2612270148474-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Fibroblasts make excess hyaluronan; also defensible: The tear drainage duct is blocked; finding not visible; The arrowed finding is tiny and could be fat through a floor defect or an opacified ethmoid cell; the stem gives no injury, so the answer is not secure"
+  },
+  "rad1-26122700136a0-074": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Infection crosses the lamina papyracea"
+  },
+  "rad1-2612262246b51-062": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 26%; The caption says the fluid stops at C7/T1, but the key says the abnormal area \"extends down to the mediastinum\"; this is true of the retropharyngeal space, not of the abnormality the stem asks about."
+  },
+  "rad1-2612262034a81-045": {
+   "status": "failed",
+   "note": "The caption never says which bone is involved, yet the stem, key and explanation all depend on the lesion lying in the lower jaw, so the site goes beyond the caption and must be confirmed from the image or source article."
   },
   "rad1-2612270129fbf-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Lingual nerve"
   },
   "rad1-2612262355796-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 34%"
+  },
+  "rad1-261227002820a-059": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Swollen lining blocks several sinuses; The odontogenic keratocyst line is wrong: this cyst typically grows along the length of the jaw with little buccolingual expansion (StatPearls NBK574529), so 'a large cyst that pushes bone walls outward' is not its typical behavior."
+  },
+  "rad1-2612262156138-053": {
+   "status": "used",
+   "question": "step1-26122703412b2025-06",
+   "fact": "thyroid-eye-disease-b0b815"
+  },
+  "rad1-26122621264f7-024": {
+   "status": "used",
+   "question": "step1-26122703412b2025-15",
+   "fact": "high-fdg-uptake-in-the-right-parotid-gla-d938ac"
+  },
+  "rad1-2612262340ee7-058": {
+   "status": "used",
+   "question": "step1-26122703412b2025-14",
+   "fact": "subcutaneous-emphysema-17e496"
+  },
+  "rad1-26122700546c0-071": {
+   "status": "used",
+   "question": "step1-26122703412b2025-08",
+   "fact": "odontogenic-keratocyst-b96d87"
+  },
+  "rad1-26122619297a9-027": {
+   "status": "used",
+   "question": "step1-26122703412b2025-11",
+   "fact": "salivary-stone-in-the-submandibular-duct-8b9b27"
+  },
+  "rad1-2612270049603-015": {
+   "status": "used",
+   "question": "step1-26122703412b2025-12",
+   "fact": "foreign-bodies-in-a-facial-wound-14d9dc"
+  },
+  "rad1-261227014824b-068": {
+   "status": "used",
+   "question": "step1-26122703412b2025-04",
+   "fact": "haller-cell-cf96b9"
+  },
+  "rad1-2612262157ca5-045": {
+   "status": "used",
+   "question": "step1-26122703412b2025-07",
+   "fact": "tooth-decay-bb663e"
+  },
+  "rad1-26122700545a0-019": {
+   "status": "used",
+   "question": "step1-26122703412b2025-13",
+   "fact": "soft-tissue-filling-the-ear-canals-and-m-bb41d2"
   }
  }
 }

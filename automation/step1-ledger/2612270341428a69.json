@@ -1,67 +1,90 @@
 {
  "run": "2612270341428a69",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
   "rad1-2612270033928-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-001": {
-   "status": "claimed"
-  },
-  "rad1-dx-030": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-021": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy lung, no cause in the caption"
   },
   "rad1-2612270148474-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity, no cause in the caption"
   },
   "rad1-26122700552ed-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white left lung, no cause in the caption"
   },
   "rad1-26122701488a3-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-054": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule, no cause in the caption"
   },
   "rad1-261227000374e-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal bar through the chest"
+  },
+  "rad1-2612262315cd8-034": {
+   "status": "failed",
+   "note": "Possible second right option: lung hypoplasia is itself classed with agenesis and aplasia as faulty development of the lung bud, a foregut outgrowth, so 'Abnormal budding of the foregut' also fits, and the explanation ties it only to bronchogenic cyst."
+  },
+  "rad1-261226161402e-095": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262246b51-017": {
+   "status": "used",
+   "question": "step1-2612270341428a69-10",
+   "fact": "subcutaneous-emphysema-17e496"
+  },
+  "rad1-2612270110f7f-001": {
+   "status": "used",
+   "question": "step1-2612270341428a69-01",
+   "fact": "situs-inversus-9310e4"
   },
   "rad1-261227002808b-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341428a69-19",
+   "fact": "esophageal-perforation-a65cca"
+  },
+  "rad1-2612262021965-058": {
+   "status": "used",
+   "question": "step1-2612270341428a69-06",
+   "fact": "bilateral-pleural-effusion-with-atelecta-128f63"
+  },
+  "rad1-261227004211d-047": {
+   "status": "used",
+   "question": "step1-2612270341428a69-03",
+   "fact": "persistent-left-superior-vena-cava-afa16f"
+  },
+  "rad1-dx-030": {
+   "status": "used",
+   "question": "step1-2612270341428a69-02",
+   "fact": "aspergilloma-db2cea"
+  },
+  "rad1-2612261826e3b-061": {
+   "status": "used",
+   "question": "step1-2612270341428a69-13",
+   "fact": "giant-bronchogenic-cyst-2bb663"
+  },
+  "rad1-2612262045e18-021": {
+   "status": "used",
+   "question": "step1-2612270341428a69-07",
+   "fact": "pneumothorax-729699"
+  },
+  "rad1-2612262024b44-054": {
+   "status": "used",
+   "question": "step1-2612270341428a69-16",
+   "fact": "pulmonary-alveolar-microlithiasis-c076a1"
+  },
+  "rad1-26122621150eb-064": {
+   "status": "used",
+   "question": "step1-2612270341428a69-14",
+   "fact": "hydatid-cyst-of-the-liver-550a39"
   }
  }
 }

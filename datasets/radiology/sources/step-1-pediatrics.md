@@ -147,3 +147,101 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270316f983be-10
 - Transmission from nitric oxide synthase neurons to the pyloric sphincter is deficient in hypertrophic pyloric stenosis. Rivera LR et al., The involvement of nitric oxide synthase neurons in enteric neuropathies. 2011 <https://pubmed.ncbi.nlm.nih.gov/21895878/>
 - Image from rad1-26122700484c0-025: Image: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 5. The classic findings of HPS demonstrated by ultrasound as abnormal muscle thickness and an elongated pyloric channel (cervix sign)."
+
+## step1-2612270341470478-11
+- The trachea and esophagus arise from the ventral and dorsal anterior foregut, and abnormal separation of the two leads to esophageal atresia with or without a tracheoesophageal fistula. Isl1 regulation of Nkx2.1 in the early foregut epithelium is required for trachea-esophageal separation <https://pubmed.ncbi.nlm.nih.gov/31813798/>
+- Image from rad1-2612270048b26-003: Image: Garg MK (2009), CC BY, via PubMed Central (PMC2766887). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766887>. Published caption: "Chest radiograph of the baby with contrast shows the blindending upper end of the esophagus (black arrow) and the gas-filled stomach (white arrow)"
+
+## step1-2612270341470478-06
+- Esophageal foreign bodies most often lodge at physiologic narrowings: the upper esophageal sphincter, the level of the aortic arch and the lower esophageal sphincter. StatPearls, Esophageal Foreign Body <https://www.statpearls.com/point-of-care/21360>
+- Image from rad1-2612261620821-002: Image: Diaconescu S et al. (2016), CC BY, via PubMed Central (PMC4753337). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4753337>. Published caption: "Foreign body at the cardia of a 6-year-old boy."
+
+## step1-2612270341470478-16
+- Sonic hedgehog from the posterior limb bud patterns the digits, and its appearance at the anterior margin of the limb bud causes extra digits in mouse mutants and, by inference, in human preaxial polydactyly. Hill et al., Sonic hedgehog: restricted expression and limb dysmorphologies <https://pubmed.ncbi.nlm.nih.gov/12587915/>
+- Image from rad1-2612270028b94-004: Image: Piette N et al. (2017), CC BY, via PubMed Central (PMC5662410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662410>. Published caption: "Foot radiographs revealed the presence of 7 complete rays (frontal plane)."
+
+## step1-2612270341470478-14
+- The leading cause of surgical pneumoperitoneum is perforation of a hollow viscus, which accounts for about 90% of cases. Pneumoperitoneum by Inguinal Laceration after Traffic Accident, J Emerg Med 2017 <https://pubmed.ncbi.nlm.nih.gov/28736096/>
+- Image from rad1-2612270110f7f-023: Image: Canbolat Ayhan A et al. (2014), CC BY, via PubMed Central (PMC3970456). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970456>. Published caption: "Plain abdominal radiograph shows subdiaphragmatic free air."
+
+## step1-2612270341470478-17
+- In hypophosphatasia, low tissue-nonspecific alkaline phosphatase activity lets inorganic pyrophosphate accumulate, which inhibits bone mineralization. Reis and Lazaretti-Castro, Hypophosphatasia: from birth to adulthood <https://pubmed.ncbi.nlm.nih.gov/37249457/>
+- Image from rad1-2612270022437-056: Image: Alanay Y et al. (2011), CC BY, via PubMed Central (PMC3245489). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245489>. Published caption: "Infantile hypophosphatasia"
+
+## step1-2612270341470478-01
+- Children's bone is more compliant than adult bone, so it can bend and break incompletely under stress that would snap an adult bone. StatPearls, Greenstick Fracture <https://www.ncbi.nlm.nih.gov/books/NBK513279/>
+- Image from rad1-2612262020e1a-072: Image: Lemire EG (2007), CC BY, via PubMed Central (PMC1948010). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1948010>. Published caption: "Greenstick type fracture of the mid-shaft of right tibia."
+
+## step1-2612270341470478-02
+- Tibia vara (Blount disease) appears to arise when varus stress and compression across the medial knee suppress growth of the proximal tibial growth plate and disrupt endochondral ossification. Thompson and Carter, Late-onset tibia vara (Blount's disease). Current concepts <https://pubmed.ncbi.nlm.nih.gov/2189629/>
+- Image from rad1-2612270002330-041: Image: Robbins CA (2021), CC BY, via PubMed Central (PMC8303124). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8303124>. Published caption: "Standing X-ray of the 20-month-old child in Figure 1 with bilateral ITV; MDA right 22°, MDA left 16°."
+
+## step1-2612270341470478-09
+- Gastric volvulus is related to abnormal attachment of at least one of the gastric ligaments, which lets the stomach rotate freely and obstruct. Acute gastric volvulus in a six-year-old: a case report and review of the literature <https://pubmed.ncbi.nlm.nih.gov/24144613/>
+- Image from rad1-26122616178d9-049: Image: Sivakumar K (2008), CC BY, via PubMed Central (PMC2810818). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810818>. Published caption: "Case 1 - Barium meal picture showing organoaxial volvulus"
+
+## step1-2612270341470478-00
+- Malpositioned central venous catheters with the tip inside the heart are a rare but recognised cause of tachyarrhythmia in newborns. Central Venous Catheter-Related Tachycardia in the Newborn: Case Report and Literature Review <https://pubmed.ncbi.nlm.nih.gov/28058050/>
+- Image from rad1-2612270148433-084: Image: Yu X et al. (2020), CC BY, via PubMed Central (PMC7562827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562827>. Published caption: "Patient E underwent uneventful Epicutaneo cava catheter (ECC) insertion, but several hours after ECC infusion, the routine postoperative chest X-ray showed that the tip was too deep."
+
+## step1-26122703411e4ebb-14
+- In developmental dysplasia of the hip, the acetabulum remains shallow and the femoral head grows in a wrong position. Developmental Dysplasia of the Hip: A Review <https://pubmed.ncbi.nlm.nih.gov/35993988/>
+- Image from rad1-2612270148b85-050: Image: Bhatti A et al. (2021), CC BY, via PubMed Central (PMC7875322). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875322>. Published caption: "X-ray of a three-year and six-month-old girl with bilateral DDH, Tonnis stage IV; both hips operated simultaneously. DDH: developmental dysplastic hips"
+
+## step1-26122703411e4ebb-05
+- Fibular hemimelia is a spectrum of postaxial longitudinal deficiency with an absent or small fibula. Song MH et al., Characteristics of terminal hemimelia. 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10984148/>
+- Image from rad1-2612262337178-008: Image: Shikhare SN et al. (2015), CC BY, via PubMed Central (PMC6180832). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180832>. Published caption: "Full-length radiograph of the lower limb shows complete absence of the right fibula with genu valgus deformity of the right knee."
+
+## step1-26122703411e4ebb-07
+- Most severe osteopetrosis is caused by defects in the proton pump or chloride channel that osteoclasts use to acidify the resorption lacuna. Osteopetrosis (review, PMC2654865) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2654865/>
+- Osteoclasts with defective proton pumps, chloride channels or carbonic anhydrase II cannot resorb bone effectively. <https://www.ncbi.nlm.nih.gov/books/NBK557529/>
+- Image from rad1-2612270033928-039: Image: Stark Z et al. (2009), CC BY, via PubMed Central (PMC2654865). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2654865>. Published caption: "ADO: Radiograph of left femur, age 4 years. Note Erlenmeyer flask deformity of distal femur (arrows) and generalised increased bone density."
+
+## step1-26122703411e4ebb-19
+- Vertebrae and ribs come from somites, and faulty somite segmentation, as in spondylocostal dysostosis, gives malformed or fused vertebrae and ribs. Nóbrega A et al., Altered Cogs of the Clock: Insights into the Embryonic Etiology of Spondylocostal Dysostosis <https://pubmed.ncbi.nlm.nih.gov/33572886/>
+- Image from rad1-2612261826e3b-066: Image: Giampietro PF (2012), CC BY, via PubMed Central (PMC3820596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3820596>. Published caption: "Radiographic features of spondylocostal dystostosis including contiguous vertebral malformations with asymmetric rib malformations. Photograph courtesy of Peter D. Turnpenny M.D., Royal Devon and Exeter Hospital."
+
+## step1-26122703411e4ebb-16
+- In middle lobe syndrome without a blocked bronchus, inefficient collateral ventilation of the lobe is thought to play a role in its repeated collapse. Gudbjartsson and Gudmundsson, Middle lobe syndrome: a review of clinicopathological features, diagnosis and treatment, Respiration 2012 <https://pubmed.ncbi.nlm.nih.gov/22377566/>
+- The relative isolation of the middle lobe keeps collateral ventilation from the upper lobe from reaching it and impairs clearing of secretions. <https://pubmed.ncbi.nlm.nih.gov/6344820/>
+- Image from rad1-26122620291d5-046: Image: Montella S et al. (2017), CC BY, via PubMed Central (PMC5343832). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343832>. Published caption: "Chest radiography of a 7-year-old girl with middle lobe syndrome."
+
+## step1-26122703411e4ebb-04
+- In young children the main cause of diaphragmatic paralysis, which appears as an elevated hemidiaphragm on chest X-ray, is phrenic nerve injury after cardiothoracic surgery or birth trauma. Diaphragmatic paralysis in young children: A literature review <https://pubmed.ncbi.nlm.nih.gov/31211516/>
+- Image from rad1-26122700481b8-036: Image: Cardenas J et al. (2021), CC BY, via PubMed Central (PMC8609979). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8609979>. Published caption: "AP view of chest showing an elevated right hemidiaphragm in this infant with respiratory distress. Bilateral lung fields are otherwise clear."
+
+## step1-2612270341fc36ad-14
+- Duodenal atresia is thought to occur when the embryonic duodenum does not change from a solid structure into a tube; X-ray shows the double bubble sign. MedlinePlus Medical Encyclopedia, Duodenal atresia <https://medlineplus.gov/ency/article/001131.htm>
+- Image from rad1-2612262124fa1-007: Image: Donahue ML et al. (2017), CC BY, via PubMed Central (PMC5457987). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457987>. Published caption: "CXR/KUB showing double‐bubble sign of duodenal atresia, elevated left hemidiaphragm. Transposed umbilical venous lines secondary to mesocardia."
+
+## step1-2612270341fc36ad-01
+- Sacral agenesis (caudal regression) is attributed to abnormal development of the caudal mesoderm. Porsch RM et al., Sacral agenesis: a pilot whole exome sequencing and copy number study. 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5178083/>
+- Image from rad1-2612262215b45-007: Image: Bouchahda H et al. (2017), CC BY, via PubMed Central (PMC5568004). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5568004>. Published caption: "Postnatal thoracoabdominal X-ray: there are 12 dorsal vertebrae of normal morphology, with total agenesis of the lumbosacral spine (arrow); the omphalic sac containing digestive clarity"
+
+## step1-2612270341fc36ad-04
+- Pulmonary interstitial emphysema occurs when air leaks into the pulmonary interstitium due to overdistension of distal airways. Refractory Pulmonary Interstitial Emphysema in Extreme Premature Newborn <https://pubmed.ncbi.nlm.nih.gov/34055462/>
+- Image from rad1-2612261925fa9-044: Image: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained on postnatal day 11. Diffuse pulmonary interstitial emphysema with growing pseudocystic changes in the right lung field can be seen on this X-ray."
+
+## step1-2612270341fc36ad-11
+- Anorectal malformations result from abnormal development of the cloacal membrane in the embryo. Miyake, Embryology and anatomy of anorectal malformations, Semin Pediatr Surg 2022 <https://pubmed.ncbi.nlm.nih.gov/36417783/>
+- Image from rad1-261226182224c-048: Image: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto–bladder neck fistula (arrow). The distal colostogram shows that the distal colon opens into the bladder neck and so this is a high type of ano-rectal malformation. (R: rectum and B: bladder)"
+
+## step1-2612270341fc36ad-10
+- Tibial hemimelia is a preaxial longitudinal deficiency of the lower limb with complete or partial absence of the tibia. Systematic radiographic evaluation of tibial hemimelia with orthopedic implications <https://pubmed.ncbi.nlm.nih.gov/28050636/>
+- Image from rad1-26122617295da-017: Image: Gucev Z et al. (2010), CC BY, via PubMed Central (PMC2817541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817541>. Published caption: "X-ray: complete agenesis of the left tibia, shortened and thickened fibula, and hypoplastic distal femoral epiphysis."
+
+## step1-2612270341fc36ad-17
+- An umbilical venous catheter is passed from the umbilical vein through the ductus venosus toward the inferior vena cava. Kishigami et al., Ultrasound-guided umbilical venous catheter insertion with alignment of the umbilical vein and ductus venosus <https://pubmed.ncbi.nlm.nih.gov/31400014/>
+- Image from rad1-2612270049603-060: Image: Huseynova RA et al. (2021), CC BY, via PubMed Central (PMC8077324). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8077324>. Published caption: "Chest radiography shows the tip of the umbilical venous catheter in the right atrium (displaced)"
+
+## step1-2612270341fc36ad-09
+- Development of the acetabular cavity is determined by the presence of a concentrically reduced femoral head. Developmental dysplasia of the hip: update of management <https://pubmed.ncbi.nlm.nih.gov/31598333/>
+- Image from rad1-2612262354373-039: Image: He X et al. (2022), CC BY, via PubMed Central (PMC9492974). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9492974>. Published caption: "Radiographs of the child's hip joint show slightly flat and shallow bilateral acetabular fossa and enlarged bilateral acetabular angle."
+
+## step1-2612270341fc36ad-16
+- Scaphocephaly is usually defined as the deformation of the skull resulting from premature fusion of the sagittal suture. Di Rocco et al., Sagittal suture craniosynostosis or craniosynostoses? <https://pubmed.ncbi.nlm.nih.gov/31563615/>
+- Image from rad1-26122702027e8-083: Image: Ciurea AV et al. (2011), CC BY, via PubMed Central (PMC3227159). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227159>. Published caption: "Skull X-ray in scaphocephaly lateral imaging"
+
+## step1-2612270341fc36ad-12
+- In a pediatric series, end-tidal carbon dioxide was below 5 mmHg with no typical respiratory pattern after inadvertent esophageal intubation, compared with 10 to 80 mmHg after correct tracheal intubation. Detection of airway CO2 partial pressure to avoid esophageal intubation <https://pubmed.ncbi.nlm.nih.gov/8372677/>
+- Image from rad1-2612270202110-041: Image: Anderson JL et al. (2015), CC BY, via PubMed Central (PMC4530918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530918>. Published caption: "Infant with endotracheal tube in the esophagus; nasogastric tube present in the stomach. White arrow indicates endotracheal tube tip. Black arrow indicates low lung volumes."

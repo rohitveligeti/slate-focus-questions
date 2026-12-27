@@ -1,67 +1,89 @@
 {
  "run": "2612270341a64511",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122616158d9-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-058": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-067": {
-   "status": "claimed"
+  "rad1-2612262340ee7-051": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only filling defect, not what it is"
   },
   "rad1-2612270148148-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "garden light, a foreign body near the heart"
   },
-  "rad1-261227002808b-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-008": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-014": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-028": {
-   "status": "claimed"
+  "rad1-2612262027b41-063": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-2612262120163-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood escaped through a torn aorta; Unenhanced CT: the fluid is nearly as dense as the blood pool, so hemopericardium from a torn aorta cannot be excluded in a woman with chest pain"
+  },
+  "rad1-2612261625c75-074": {
+   "status": "failed",
+   "note": "tester chose Blood escaped through a torn aorta"
+  },
+  "rad1-2612262120163-058": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Fluid in the sac limits heart filling; finding not visible; Non-contrast CT shows only an enlarged heart outline; effusion and dilated chambers have nearly the same density here, so the cause asked for cannot be settled from this image"
+  },
+  "rad1-261226201373d-017": {
+   "status": "failed",
+   "note": "confidence 65; finding not visible; The striking finding is metal in the heart, which the arrow marks; the pericardial fluid the question depends on is subtle on this unenhanced scan; text alone: right at 32% and 31%"
   },
   "rad1-2612262220634-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Pericardium holds in a ruptured wall; also defensible: Fluid in the sac limits heart filling; More than one defensible answer: the scan shows a contained aortic rupture within the pericardium as well as a compressed superior vena cava"
   },
-  "rad1-26122615209e0-024": {
-   "status": "claimed"
+  "rad1-261227002808b-062": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612270054d22-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612270013f13-069": {
-   "status": "claimed"
+  "rad1-26122621565ef-008": {
+   "status": "used",
+   "question": "step1-2612270341a64511-10",
+   "fact": "pulmonary-embolism-16abb6"
+  },
+  "rad1-2612270122988-030": {
+   "status": "used",
+   "question": "step1-2612270341a64511-03",
+   "fact": "coronary-artery-disease-7c4f2d"
+  },
+  "rad1-26122615209e0-024": {
+   "status": "used",
+   "question": "step1-2612270341a64511-17",
+   "fact": "gastroduodenal-artery-pseudoaneurysm-3f6ed7"
+  },
+  "rad1-2612270021e10-041": {
+   "status": "used",
+   "question": "step1-2612270341a64511-12",
+   "fact": "inflammation-of-the-celiac-artery-fa365a"
+  },
+  "rad1-26122616158d9-048": {
+   "status": "used",
+   "question": "step1-2612270341a64511-00",
+   "fact": "portal-vein-thrombosis-eb89b9"
+  },
+  "rad1-2612270055545-014": {
+   "status": "used",
+   "question": "step1-2612270341a64511-13",
+   "fact": "compressed-left-renal-vein-25a294"
+  },
+  "rad1-26122621239dc-028": {
+   "status": "used",
+   "question": "step1-2612270341a64511-14",
+   "fact": "pseudoaneurysm-of-the-thoracic-aorta-38a44e"
+  },
+  "rad1-26122616158d9-067": {
+   "status": "used",
+   "question": "step1-2612270341a64511-06",
+   "fact": "blood-clot-in-the-iliac-and-femoral-vein-e2e0dc"
   }
  }
 }

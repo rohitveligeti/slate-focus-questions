@@ -1,67 +1,72 @@
 {
  "run": "2612270334120e9f",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612270013fb3-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-070": {
-   "status": "claimed"
-  },
   "rad1-2612262354cff-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-058": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-065": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "slight uptake in para-aortic nodes with no cause in the caption"
   },
   "rad1-2612270129fbf-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periampullary soft tissue uptake with no diagnosis in the caption"
+  },
+  "rad1-26122701224d4-069": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Makes intrinsic factor"
+  },
+  "rad1-2612261614554-065": {
+   "status": "failed",
+   "note": "The midgut sentence is wrong: it says the midgut forms the small bowel beyond the first part of the duodenum, but the foregut-midgut boundary is at the ampulla of Vater in the second part, as the cited StatPearls chapter states."
   },
   "rad1-2612262242a77-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-013": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cancer cells fill the lymphoid tissue; The explanation calls the lesions 'dead-centered tumors' of the liver and builds the mechanism on tumor growth, but the caption reports only FDG-avid liver and subdiaphragmatic involvement with central necrosis and never says tumor; an abscess or other infection can give the same doughnut pattern."
   },
   "rad1-26122621582d0-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 36%"
   },
   "rad1-2612262355796-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Makes cortisol; text alone: right at 32% and 35%"
+  },
+  "rad1-2612270034f1f-070": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-01",
+   "fact": "liver-injury-with-a-pseudoaneurysm-7f2c71"
+  },
+  "rad1-2612270122af5-005": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-14",
+   "fact": "adrenal-adenoma-0117b5"
+  },
+  "rad1-26122701223de-065": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-07",
+   "fact": "dense-material-in-the-gallbladder-77146f"
+  },
+  "rad1-2612262337178-055": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-15",
+   "fact": "breast-metastasis-on-dotatate-pet-mri-d7b6f4"
+  },
+  "rad1-2612262155a7d-013": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-17",
+   "fact": "bowel-uptake-caused-by-metformin-a8b767"
+  },
+  "rad1-2612270122ba6-072": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-06",
+   "fact": "ruptured-appendicitis-a6ed60"
+  },
+  "rad1-26122620151fe-089": {
+   "status": "used",
+   "question": "step1-2612270334120e9f-08",
+   "fact": "fistula-from-the-stomach-to-the-pleural-5452ef"
   }
  }
 }

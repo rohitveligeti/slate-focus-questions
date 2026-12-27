@@ -1,67 +1,98 @@
 {
  "run": "2612270341188fc3",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-26122616158d9-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-019": {
-   "status": "claimed"
+  "rad1-261226201373d-052": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says posterior cerebral artery territory but the arrows point to the cerebellum"
   },
   "rad1-261227004912c-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only periventricular bright areas with no cause"
   },
   "rad1-2612261620373-037": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a skull base tumor with no type"
   },
   "rad1-26122619297a9-084": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Whorls of arachnoid cap cells; A skull-replacing extra-axial mass on a single T2 image could equally be a meningioma growing through bone; both are offered"
   },
   "rad1-26122616158d9-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
-  "rad1-26122619297a9-039": {
-   "status": "claimed"
+  "rad1-2612270029119-019": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 29%"
+  },
+  "rad1-26122616158d9-023": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
+  },
+  "rad1-2612262034a81-006": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-11",
+   "fact": "cerebral-microbleeds-c72e22"
+  },
+  "rad1-2612270017c2a-034": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-02",
+   "fact": "multiple-cavernous-malformations-familia-412644"
+  },
+  "rad1-2612262135cc8-012": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-04",
+   "fact": "glioblastoma-ccc5c8"
+  },
+  "rad1-26122616158d9-065": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-00",
+   "fact": "cholesterol-granuloma-of-the-petrous-ape-47d621"
+  },
+  "rad1-26122616190a6-005": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-03",
+   "fact": "subdural-hematoma-a434e7"
   },
   "rad1-2612270049eeb-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341188fc3-19",
+   "fact": "holoprosencephaly-477d0b"
+  },
+  "rad1-2612262021965-042": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-10",
+   "fact": "choroid-plexus-papilloma-4c6e96"
+  },
+  "rad1-2612262135cc8-056": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-01",
+   "fact": "middle-cerebral-artery-occlusion-312a8d"
+  },
+  "rad1-26122615209e0-055": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-13",
+   "fact": "vein-of-galen-malformation-886106"
+  },
+  "rad1-26122700570b5-029": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-14",
+   "fact": "shrunken-hippocampi-fbea3f"
+  },
+  "rad1-2612270027dcf-048": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-07",
+   "fact": "widened-optic-nerve-sheath-104651"
+  },
+  "rad1-26122619297a9-039": {
+   "status": "used",
+   "question": "step1-2612270341188fc3-18",
+   "fact": "cerebellar-abscess-56aaca"
   }
  }
 }

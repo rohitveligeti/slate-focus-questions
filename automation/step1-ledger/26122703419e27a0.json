@@ -1,67 +1,71 @@
 {
  "run": "26122703419e27a0",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612262355796-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-090": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-011": {
-   "status": "claimed"
+  "rad1-26122700484c0-011": {
+   "status": "failed",
+   "note": "also defensible: A fetal ureteral membrane persists; text alone: right at 30% and 35%; A dilated posterior urethra with grade V reflux suggests obstruction below it (such as posterior urethral valves) with secondary reflux; the explanation ignores this and wrongly uses the wide posterior urethra as evidence against urethral narrowing, although the urethra widens above a narrowing."
   },
   "rad1-2612270129bb7-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
   },
   "rad1-26122700136a0-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: One kidney filters less urine"
+  },
+  "rad1-26122621239dc-016": {
+   "status": "failed",
+   "note": "The key 'One kidney filters less urine' is physiologically wrong, because glomeruli filter plasma and urine is the product; it should read 'One kidney filters less plasma' (or 'less blood')."
+  },
+  "rad1-2612270122af5-090": {
+   "status": "failed",
+   "note": "tester chose Bulbospongiosus; also defensible: External sphincter; The leak lies at the bulbomembranous junction, so both bulbospongiosus and external sphincter can be defended"
+  },
+  "rad1-26122701102e7-068": {
+   "status": "failed",
+   "note": "also defensible: Bulbospongiosus"
+  },
+  "rad1-2612270027dcf-002": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-15",
+   "fact": "double-ureters-401b6e"
+  },
+  "rad1-2612262355796-068": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-00",
+   "fact": "urethral-stricture-195143"
+  },
+  "rad1-26122700211e5-030": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-11",
+   "fact": "anterior-urethral-diverticulum-d3fda0"
+  },
+  "rad1-2612262020e1a-050": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-17",
+   "fact": "kidney-stone-edc788"
+  },
+  "rad1-2612262027b41-011": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-08",
+   "fact": "ureterocele-eacdf1"
+  },
+  "rad1-26122700211e5-071": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-07",
+   "fact": "thimble-bladder-67a870"
+  },
+  "rad1-2612270012e3a-041": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-01",
+   "fact": "bulbar-urethral-stricture-ea7b0d"
+  },
+  "rad1-2612270110fdf-081": {
+   "status": "used",
+   "question": "step1-26122703419e27a0-14",
+   "fact": "contrast-leak-from-the-kidney-s-collecti-0ed32c"
   }
  }
 }

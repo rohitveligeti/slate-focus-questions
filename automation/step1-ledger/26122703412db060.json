@@ -1,67 +1,74 @@
 {
  "run": "26122703412db060",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-261226232956d-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-095": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-002": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-052": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-042": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-040": {
-   "status": "claimed"
-  },
   "rad1-2612270148148-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy mesentery with small nodes, no cause in the caption"
   },
   "rad1-2612262356905-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated stomach and bowel, no cause in the caption"
   },
-  "rad1-2612270049603-054": {
-   "status": "claimed"
+  "rad1-261226163458a-014": {
+   "status": "failed",
+   "note": "The caption places the myelolipoma only in the upper right retroperitoneal space, but the explanation repeatedly calls it an adrenal myelolipoma; extra-adrenal retroperitoneal myelolipomas exist, so the adrenal origin goes beyond the caption."
+  },
+  "rad1-261226232956d-049": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Loss of the normal liver dullness; An anterior gas pocket beside the liver can be read as free air, making loss of liver dullness defensible; the source of the fluid is not shown"
+  },
+  "rad1-26122700481b8-066": {
+   "status": "failed",
+   "note": "tester chose Loss of the normal liver dullness; also defensible: Pain at the tip of the left shoulder"
+  },
+  "rad1-26122700136a0-002": {
+   "status": "used",
+   "question": "step1-26122703412db060-05",
+   "fact": "pancreatic-duct-794fcc"
+  },
+  "rad1-26122701105c1-001": {
+   "status": "used",
+   "question": "step1-26122703412db060-13",
+   "fact": "gastric-outlet-obstruction-2f1a16"
+  },
+  "rad1-2612270021d9c-052": {
+   "status": "used",
+   "question": "step1-26122703412db060-08",
+   "fact": "superior-mesenteric-artery-syndrome-5b9ae8"
   },
   "rad1-2612262155a7d-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703412db060-18",
+   "fact": "spigelian-hernia-9721cb"
   },
-  "rad1-2612270122988-057": {
-   "status": "claimed"
+  "rad1-2612262139bb0-040": {
+   "status": "used",
+   "question": "step1-26122703412db060-14",
+   "fact": "liver-herniating-through-the-abdominal-w-16f226"
+  },
+  "rad1-26122622286c6-034": {
+   "status": "used",
+   "question": "step1-26122703412db060-06",
+   "fact": "gas-in-the-portal-veins-of-the-liver-712a41"
+  },
+  "rad1-2612270029119-054": {
+   "status": "used",
+   "question": "step1-26122703412db060-07",
+   "fact": "retained-surgical-gauze-7efaff"
+  },
+  "rad1-2612262009a3c-055": {
+   "status": "used",
+   "question": "step1-26122703412db060-12",
+   "fact": "ruptured-appendicitis-a6ed60"
+  },
+  "rad1-2612261920338-059": {
+   "status": "used",
+   "question": "step1-26122703412db060-01",
+   "fact": "subcapsular-biloma-of-the-liver-34439f"
   }
  }
 }

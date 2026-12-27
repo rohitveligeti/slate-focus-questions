@@ -1,67 +1,88 @@
 {
  "run": "2612270341fc36ad",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122621264f7-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-094": {
-   "status": "claimed"
-  },
   "rad1-26122701223de-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only bowel in a sac, no type or cause"
   },
   "rad1-26122700545a0-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-028": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-039": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-017": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-041": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended abdomen with no cause in the caption"
   },
   "rad1-2612262355a03-045": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowing with no cause in the caption"
   },
   "rad1-2612261620821-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "rib fractures with no cause in the caption"
+  },
+  "rad1-2612270148b85-094": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262157df4-086": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Gas enters through a damaged gut lining; also defensible: Little content reaches the fetal colon; finding not visible; A plain film with dilated loops does not separate Hirschsprung disease from meconium ileus or necrotizing enterocolitis, and the stem gives no history to do so; text alone: right at 30% and 28%"
+  },
+  "rad1-26122700592be-092": {
+   "status": "failed",
+   "note": "also defensible: Neural crest cells stop short of the end"
+  },
+  "rad1-261226215676c-074": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262124fa1-007": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-14",
+   "fact": "duodenal-atresia-7ab2b9"
+  },
+  "rad1-2612262215b45-007": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-01",
+   "fact": "sacral-agenesis-64516e"
+  },
+  "rad1-2612261925fa9-044": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-04",
+   "fact": "pulmonary-interstitial-emphysema-70f1c2"
+  },
+  "rad1-261226182224c-048": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-11",
+   "fact": "anorectal-malformation-8eeb5d"
+  },
+  "rad1-26122617295da-017": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-10",
+   "fact": "absent-tibia-tibial-hemimelia-f7da7e"
+  },
+  "rad1-2612270049603-060": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-17",
+   "fact": "umbilical-venous-catheter-tip-in-the-rig-ae9568"
+  },
+  "rad1-2612262354373-039": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-09",
+   "fact": "shallow-hip-sockets-on-both-sides-2ade08"
+  },
+  "rad1-26122702027e8-083": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-16",
+   "fact": "scaphocephaly-45df1b"
+  },
+  "rad1-2612270202110-041": {
+   "status": "used",
+   "question": "step1-2612270341fc36ad-12",
+   "fact": "breathing-tube-in-the-esophagus-f06d1b"
   }
  }
 }

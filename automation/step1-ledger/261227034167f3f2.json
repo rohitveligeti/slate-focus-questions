@@ -1,67 +1,92 @@
 {
  "run": "261227034167f3f2",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-261226232471b-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-098": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-041": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-038": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-031": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption centers on aural polyps, which the slice does not clearly show"
   },
   "rad1-2612270004f09-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 31%"
+  },
+  "rad1-26122615209e0-049": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612262003b9f-061": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Neutrophils and tissue debris; Osteonecrosis and suppurative osteomyelitis look the same here and the stem gives no radiation, drug or fever history, so neutrophils with debris is also defensible"
+  },
+  "rad1-261226161402e-046": {
+   "status": "failed",
+   "note": "The caption says only 'endosinusal foreign body' and names no sinus or side, yet the key and explanation depend on the left maxillary sinus; in another paranasal sinus the maxillary nerve would not be clearly right."
+  },
+  "rad1-261226232471b-075": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Neutrophils and tissue debris"
+  },
+  "rad1-2612270148932-031": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-15",
+   "fact": "papillary-thyroid-carcinoma-359389"
+  },
+  "rad1-261226182996d-010": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-10",
+   "fact": "diffuse-lipomatosis-of-the-neck-8a9008"
+  },
+  "rad1-26122700429ad-031": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-03",
+   "fact": "tooth-resorption-2fd207"
+  },
+  "rad1-2612262333cd6-022": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-08",
+   "fact": "subcutaneous-emphysema-17e496"
   },
   "rad1-2612262003b9f-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034167f3f2-19",
+   "fact": "bilateral-choanal-atresia-55e768"
+  },
+  "rad1-2612270035d77-038": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-17",
+   "fact": "tracheal-diverticulum-afaae7"
+  },
+  "rad1-2612262340ee7-046": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-06",
+   "fact": "mastoiditis-c3f4f4"
+  },
+  "rad1-2612261616ac3-098": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-01",
+   "fact": "carotid-artery-calcification-d6f7b1"
+  },
+  "rad1-26122700286f3-012": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-02",
+   "fact": "bezold-abscess-67c30d"
+  },
+  "rad1-2612262020e1a-041": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-04",
+   "fact": "olfactory-neuroblastoma-853b0d"
+  },
+  "rad1-2612270048fb6-038": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-12",
+   "fact": "aplasia-of-the-maxillary-sinuses-24982a"
+  },
+  "rad1-2612270033928-019": {
+   "status": "used",
+   "question": "step1-261227034167f3f2-14",
+   "fact": "enhancement-along-both-optic-nerves-8ba76e"
   }
  }
 }

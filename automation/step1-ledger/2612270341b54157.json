@@ -1,67 +1,69 @@
 {
  "run": "2612270341b54157",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612270048b26-061": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-030": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-077": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-026": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-032": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-098": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-044": {
-   "status": "claimed"
-  },
   "rad1-26122701049c3-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 33%"
   },
   "rad1-2612262041548-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Granulomas with acid-fast rods; also defensible: Spindle cells with nuclear STAT6; Indeterminate solitary nodule on lung windows with no visible fat or calcium; hamartoma cannot be told from a granuloma, metastasis or other nodule on this image"
+  },
+  "rad1-2612262157ca5-098": {
+   "status": "failed",
+   "note": "also defensible: Granulomas with acid-fast rods"
+  },
+  "rad1-26122616126cf-015": {
+   "status": "used",
+   "question": "step1-2612270341b54157-03",
+   "fact": "solitary-fibrous-tumor-of-the-pleura-da8ca4"
+  },
+  "rad1-2612262157df4-026": {
+   "status": "used",
+   "question": "step1-2612270341b54157-06",
+   "fact": "tree-in-bud-pattern-3c1754"
+  },
+  "rad1-26122621254a9-039": {
+   "status": "used",
+   "question": "step1-2612270341b54157-10",
+   "fact": "metastatic-tumor-in-the-axilla-a0f36d"
+  },
+  "rad1-2612262024b44-032": {
+   "status": "used",
+   "question": "step1-2612270341b54157-09",
+   "fact": "tracheal-stenosis-4a417c"
   },
   "rad1-26122620151fe-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341b54157-16",
+   "fact": "nontuberculous-mycobacterial-lung-diseas-6354f9"
   },
-  "rad1-2612262233d3e-026": {
-   "status": "claimed"
+  "rad1-261227004211d-030": {
+   "status": "used",
+   "question": "step1-2612270341b54157-01",
+   "fact": "thickened-wall-of-the-lower-esophagus-339a68"
   },
-  "rad1-2612262233d3e-072": {
-   "status": "claimed"
+  "rad1-2612262156138-034": {
+   "status": "used",
+   "question": "step1-2612270341b54157-11",
+   "fact": "intercostal-artery-bleeding-58c603"
   },
-  "rad1-2612261620821-051": {
-   "status": "claimed"
+  "rad1-2612270148932-044": {
+   "status": "used",
+   "question": "step1-2612270341b54157-04",
+   "fact": "bulla-of-the-lung-e0b026"
+  },
+  "rad1-2612270048b26-061": {
+   "status": "used",
+   "question": "step1-2612270341b54157-00",
+   "fact": "tracheoesophageal-fistula-b2e5f1"
+  },
+  "rad1-26122616126cf-059": {
+   "status": "used",
+   "question": "step1-2612270341b54157-07",
+   "fact": "rounded-atelectasis-d258df"
   }
  }
 }

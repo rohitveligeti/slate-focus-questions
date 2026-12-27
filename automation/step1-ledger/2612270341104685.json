@@ -1,67 +1,88 @@
 {
  "run": "2612270341104685",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-261226182173b-051": {
-   "status": "claimed"
-  },
   "rad1-261227004912c-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no cause"
   },
   "rad1-26122700552ed-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity contents not named"
   },
   "rad1-2612262355530-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitary nodule with no cause"
   },
   "rad1-26122700570b5-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified nodes with no cause"
   },
   "rad1-26122701481a3-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause"
   },
   "rad1-2612270049603-062": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy inflammation with no cause"
   },
   "rad1-2612270003e25-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodular infiltrates with no cause"
+  },
+  "rad1-261226182173b-051": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612261614554-060": {
+   "status": "failed",
+   "note": "tester chose Epithelial cells mixed with thymocytes; A nonspecific giant thoracic mass; the image does not allow thymoma to be told from a mesenchymal tumor"
+  },
+  "rad1-2612262143ed4-019": {
+   "status": "failed",
+   "note": "also defensible: Open airways cross airless alveoli; \"The finding\" is ambiguous: arrowheads mark a pneumothorax while the long arrows mark lung consolidation, which another option could describe"
+  },
+  "rad1-2612262155a7d-080": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261826e3b-043": {
+   "status": "used",
+   "question": "step1-2612270341104685-08",
+   "fact": "covid-19-pneumonia-c2b26b"
+  },
+  "rad1-261227002793e-009": {
+   "status": "used",
+   "question": "step1-2612270341104685-17",
+   "fact": "pneumomediastinum-66ce59"
+  },
+  "rad1-26122701228ad-033": {
+   "status": "used",
+   "question": "step1-2612270341104685-18",
+   "fact": "tracheal-bronchus-261421"
+  },
+  "rad1-2612261621f7b-040": {
+   "status": "used",
+   "question": "step1-2612270341104685-13",
+   "fact": "sarcoidosis-bd5a90"
+  },
+  "rad1-2612262355530-008": {
+   "status": "used",
+   "question": "step1-2612270341104685-06",
+   "fact": "honeycomb-lung-046c05"
+  },
+  "rad1-2612270011c2d-059": {
+   "status": "used",
+   "question": "step1-2612270341104685-04",
+   "fact": "lung-contusion-with-pleural-effusions-9189e0"
   }
  }
 }

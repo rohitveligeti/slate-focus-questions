@@ -1,67 +1,85 @@
 {
  "run": "261227034198d936",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612262220634-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-046": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-071": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-018": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-053": {
-   "status": "claimed"
-  },
   "rad1-26122617295da-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Fused dorsal aortae"
   },
   "rad1-2612262158f09-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: A clot in a pulmonary artery"
   },
-  "rad1-2612262143ed4-047": {
-   "status": "claimed"
+  "rad1-2612262125fd6-053": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612262224c4e-071": {
+   "status": "failed",
+   "note": "also defensible: A clot in a cerebral artery"
+  },
+  "rad1-2612270021c89-058": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122700571c6-046": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261613755-036": {
+   "status": "failed",
+   "note": "tester chose Pulmonary vascular resistance rises"
+  },
+  "rad1-2612261513248-051": {
+   "status": "used",
+   "question": "step1-261227034198d936-09",
+   "fact": "descending-thoracic-aortic-aneurysm-bc1080"
+  },
+  "rad1-26122620291d5-031": {
+   "status": "used",
+   "question": "step1-261227034198d936-02",
+   "fact": "pulmonary-embolism-932c06"
+  },
+  "rad1-26122616158d9-047": {
+   "status": "used",
+   "question": "step1-261227034198d936-04",
+   "fact": "left-ventricular-pseudoaneurysm-bed575"
+  },
+  "rad1-2612270029119-034": {
+   "status": "used",
+   "question": "step1-261227034198d936-14",
+   "fact": "left-ventricular-thrombus-327319"
+  },
+  "rad1-261227014804b-058": {
+   "status": "used",
+   "question": "step1-261227034198d936-06",
+   "fact": "persistent-left-superior-vena-cava-57842e"
   },
   "rad1-2612261925fa9-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034198d936-18",
+   "fact": "right-atrial-thrombus-bef881"
   },
-  "rad1-26122621150eb-057": {
-   "status": "claimed"
+  "rad1-2612262125a3b-044": {
+   "status": "used",
+   "question": "step1-261227034198d936-12",
+   "fact": "superior-vena-cava-thrombosis-994a9e"
+  },
+  "rad1-2612261616ac3-053": {
+   "status": "used",
+   "question": "step1-261227034198d936-07",
+   "fact": "left-atrial-thrombus-5e24c7"
+  },
+  "rad1-2612262143ed4-047": {
+   "status": "used",
+   "question": "step1-261227034198d936-17",
+   "fact": "penetrating-aortic-ulcer-11929d"
+  },
+  "rad1-2612262220634-045": {
+   "status": "used",
+   "question": "step1-261227034198d936-00",
+   "fact": "bleeding-aneurysm-of-the-common-hepatic-74c280"
   }
  }
 }

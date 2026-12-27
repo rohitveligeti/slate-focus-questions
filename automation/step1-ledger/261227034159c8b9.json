@@ -1,67 +1,77 @@
 {
  "run": "261227034159c8b9",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
   "rad1-2612270029119-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-003": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-034": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "enlarged node with no cause in the caption"
   },
   "rad1-2612270021c89-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Neutrophils in liquefied dead tissue; The unlabelled perisplenic collection has no history of trauma or fever, so blood (3) versus abscess (4) rests on density alone"
   },
-  "rad1-2612262030e14-038": {
-   "status": "claimed"
+  "rad1-2612270049603-045": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Absorbs water from stool; The arrow points to stool-filled colon, not the distended stomach, so it steers readers to option 2 (absorbs water from stool)"
+  },
+  "rad1-26122701481a3-053": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Inferior mesenteric artery; Several abnormal organs are visible (cecum, stool-filled pelvic collection or sigmoid, distended gallbladder) and the stem does not say the arrow marks the affected organ"
   },
   "rad1-261226202563a-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ileocolic artery"
+  },
+  "rad1-2612261525fd4-040": {
+   "status": "failed",
+   "note": "also defensible: Growths fed by the hepatic artery"
+  },
+  "rad1-2612270129bb7-058": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-11",
+   "fact": "surgical-gauze-left-in-the-colon-645153"
+  },
+  "rad1-2612270049603-003": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-06",
+   "fact": "free-air-under-the-diaphragm-4c0d30"
   },
   "rad1-26122701104e8-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034159c8b9-19",
+   "fact": "splenic-infarct-6426bf"
+  },
+  "rad1-2612262009a3c-015": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-12",
+   "fact": "upper-gastrointestinal-obstruction-762759"
+  },
+  "rad1-26122621264f7-017": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-04",
+   "fact": "metastases-in-the-pancreas-0c3af2"
+  },
+  "rad1-2612270012386-052": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-13",
+   "fact": "liver-abscess-2eba7d"
+  },
+  "rad1-26122700570b5-055": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-08",
+   "fact": "large-liver-metastases-b65b26"
+  },
+  "rad1-26122616178d9-051": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-07",
+   "fact": "horseshoe-kidney-0d3f9d"
+  },
+  "rad1-2612270042f42-065": {
+   "status": "used",
+   "question": "step1-261227034159c8b9-02",
+   "fact": "celiac-artery-stenosis-b95232"
   }
  }
 }

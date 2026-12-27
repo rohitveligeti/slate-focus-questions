@@ -1,67 +1,74 @@
 {
  "run": "2612270341724587",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612261616ac3-069": {
-   "status": "claimed"
+  "rad1-2612261513248-003": {
+   "status": "failed",
+   "note": "The caption says only that colon lies in a hernia sac and gives no site, so the inguinal key and 'scrotal hernia' in the explanation go beyond it."
   },
   "rad1-2612262143ed4-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fluid builds up above a blockage"
   },
   "rad1-dx-064": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
   },
   "rad1-26122620151fe-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood detours around a blocked vein"
   },
-  "rad1-2612270029119-083": {
-   "status": "claimed"
+  "rad1-26122700355ad-031": {
+   "status": "failed",
+   "note": "tester chose Filters blood through red pulp; finding not visible; Both adrenals and a left upper quadrant mass show uptake, so the abnormal organ is unclear"
   },
-  "rad1-2612262158f09-020": {
-   "status": "claimed"
+  "rad1-26122700136a0-097": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Makes digestive proenzymes; finding not visible; The marked organ is hard to identify on one sagittal slice; spleen and pancreatic tail are both defensible"
+  },
+  "rad1-2612270011c2d-061": {
+   "status": "failed",
+   "note": "also defensible: Makes albumin"
+  },
+  "rad1-2612261815c73-049": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 31%"
+  },
+  "rad1-2612270049603-011": {
+   "status": "used",
+   "question": "step1-2612270341724587-09",
+   "fact": "narrow-angle-between-the-aorta-and-sma-4e78f5"
+  },
+  "rad1-2612262124fa1-035": {
+   "status": "used",
+   "question": "step1-2612270341724587-07",
+   "fact": "liver-abscess-with-gas-8d294e"
+  },
+  "rad1-261227011001a-035": {
+   "status": "used",
+   "question": "step1-2612270341724587-14",
+   "fact": "liver-abscess-2eba7d"
   },
   "rad1-2612262246b51-050": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341724587-19",
+   "fact": "acute-pancreatitis-with-bleeding-fcc164"
+  },
+  "rad1-2612270045296-008": {
+   "status": "used",
+   "question": "step1-2612270341724587-05",
+   "fact": "gas-in-the-stomach-wall-and-portal-veins-726795"
+  },
+  "rad1-2612261616ac3-069": {
+   "status": "used",
+   "question": "step1-2612270341724587-00",
+   "fact": "mesenteric-adenitis-092232"
+  },
+  "rad1-2612262034a81-077": {
+   "status": "used",
+   "question": "step1-2612270341724587-04",
+   "fact": "cavernous-transformation-of-the-portal-v-6601ea"
   }
  }
 }

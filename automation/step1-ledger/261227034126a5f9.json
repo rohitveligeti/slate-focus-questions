@@ -1,67 +1,91 @@
 {
  "run": "261227034126a5f9",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612270110410-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-068": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-024": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small free fluid only, no cause in the caption"
   },
   "rad1-2612262233d3e-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-047": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large liver and spleen, no cause in the caption"
   },
   "rad1-26122616158d9-080": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-071": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Pus with dead tissue and neutrophils; also defensible: Fibrous wall without a cell lining; Nonspecific low-density liver lesion on one phase with no fever or history; abscess, tumor and cyst-like lesions cannot be told apart"
   },
   "rad1-2612262157ca5-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Pus with dead tissue and neutrophils"
+  },
+  "rad1-2612262139bb0-054": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%; The explanation states 'colon perforation', but the caption says only a bowel perforation with a collection adjacent to both the mid descending colon and the proximal jejunal loops, so the perforated segment goes beyond the caption."
+  },
+  "rad1-2612262155a7d-011": {
+   "status": "failed",
+   "note": "The caption gives no cause for the marked colonic distention, so 'Twisted mesentery blocks its veins' (volvulus) could also explain the dilated colon, and the reason given against it (a hugely wide colon in front of a swollen kidney) does not rule volvulus out; ureteral compression by the colon is a"
+  },
+  "rad1-2612270011c2d-065": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262021965-021": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-26122701224d4-031": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-11",
+   "fact": "superior-mesenteric-artery-dissection-2d1469"
+  },
+  "rad1-26122701049c3-024": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-05",
+   "fact": "colon-between-the-liver-and-diaphragm-b79612"
+  },
+  "rad1-2612262355772-040": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-15",
+   "fact": "gas-inside-the-stomach-wall-cd3c7f"
+  },
+  "rad1-26122701487e4-079": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-14",
+   "fact": "replaced-right-hepatic-artery-83cdab"
+  },
+  "rad1-2612270110410-032": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-00",
+   "fact": "early-contrast-filling-of-the-portal-vei-2bbfd9"
+  },
+  "rad1-261226215690a-071": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-17",
+   "fact": "traumatic-abdominal-wall-hernia-d07602"
+  },
+  "rad1-2612270017c2a-054": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-04",
+   "fact": "distended-loops-of-jejunum-abeb7d"
+  },
+  "rad1-26122616158d9-040": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-18",
+   "fact": "liver-abscesses-066c7d"
+  },
+  "rad1-2612262124fa1-068": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-02",
+   "fact": "splenic-hemangioma-4850fa"
+  },
+  "rad1-261226182173b-067": {
+   "status": "used",
+   "question": "step1-261227034126a5f9-06",
+   "fact": "splenic-pseudocyst-46f7e9"
   }
  }
 }

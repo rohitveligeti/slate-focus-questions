@@ -1,67 +1,85 @@
 {
  "run": "26122703344a63d5",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-26122621262b3-066": {
-   "status": "claimed"
-  },
   "rad1-2612270055a38-052": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacified sphenoid sinuses with no cause given"
   },
   "rad1-261227001077c-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged nodes with no cause given"
   },
   "rad1-2612262354cff-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-009": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says left-sided goiter, mass lies on the right with the trachea pushed left"
   },
   "rad1-2612270148148-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-065": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-062": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-063": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "necrotic nodes with no cause given"
   },
   "rad1-2612270021c89-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Glossopharyngeal nerve; also defensible: Inferior alveolar nerve"
+  },
+  "rad1-2612270027dcf-028": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 35%"
+  },
+  "rad1-261226232956d-012": {
+   "status": "failed",
+   "note": "The caption reports only a well-defined retropharyngeal lesion with fat density, but the explanation states as fact that it is a lipoma; a well-differentiated liposarcoma can also look fatty on CT, so the diagnosis goes beyond the caption (say 'fat-density mass, most likely a lipoma')."
+  },
+  "rad1-2612262356905-045": {
+   "status": "failed",
+   "note": "The caption says only 'bone destruction' and names no bone or site, yet the key and explanation rest entirely on the mandible; with maxillary destruction the infraorbital nerve (also an option) would be the answer, so the diagnosis goes beyond the caption."
+  },
+  "rad1-26122622286c6-033": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: IgE reacts to fungi; Diffuse bilateral sinus opacification is not specific; without age or history, allergic fungal disease is also defensible"
+  },
+  "rad1-26122621262b3-066": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: IgE reacts to fungi; Two defensible answers: the arrow marks layering dense sinus contents, which suggests allergic fungal sinusitis, while the thick dense maxilla suggests fibrous dysplasia"
+  },
+  "rad1-2612262020e1a-009": {
+   "status": "failed",
+   "note": "The key depends on the metal lying at the orbital apex, but the caption says only 'right apex' on a head CT and never names the orbit, so the stated site goes beyond the caption."
+  },
+  "rad1-261226232471b-071": {
+   "status": "used",
+   "question": "step1-26122703344a63d5-06",
+   "fact": "osteophyte-e6bcab"
   },
   "rad1-26122621582d0-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703344a63d5-19",
+   "fact": "p16-positive-tongue-base-cancer-with-a-n-41370c"
+  },
+  "rad1-2612262003b9f-020": {
+   "status": "used",
+   "question": "step1-26122703344a63d5-17",
+   "fact": "acute-calcific-tendinitis-of-the-longus-d205ad"
+  },
+  "rad1-2612262139bb0-062": {
+   "status": "used",
+   "question": "step1-26122703344a63d5-14",
+   "fact": "multinodular-goiter-e97232"
+  },
+  "rad1-2612261826e3b-028": {
+   "status": "used",
+   "question": "step1-26122703344a63d5-07",
+   "fact": "allergic-fungal-sinusitis-4aeab5"
+  },
+  "rad1-2612261620821-032": {
+   "status": "used",
+   "question": "step1-26122703344a63d5-09",
+   "fact": "salivary-duct-carcinoma-of-the-nose-and-ce2eff"
   }
  }
 }

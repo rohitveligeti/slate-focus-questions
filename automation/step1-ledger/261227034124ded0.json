@@ -1,67 +1,68 @@
 {
  "run": "261227034124ded0",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612262220634-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-030": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-022": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-063": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-098": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-013": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-017": {
-   "status": "claimed"
-  },
   "rad1-261227001077c-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active nodes, no cause in caption"
   },
   "rad1-2612270148fb2-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active nodes, no cause in caption"
   },
   "rad1-2612262319dac-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widespread active nodes, no cause in caption"
   },
   "rad1-26122700481b8-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in left lung and nodes, no cause in caption"
   },
-  "rad1-261227000374e-003": {
-   "status": "claimed"
+  "rad1-2612270042b20-060": {
+   "status": "failed",
+   "note": "tester chose Lateral thoracic artery"
+  },
+  "rad1-2612262143ed4-063": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inferior thyroid artery; The caption never gives the level of the tumour, yet the explanation says it is 'in the chest'; a tumour pressing on the membranous trachea could be cervical or cervicothoracic, where the inferior thyroid artery is the main supply, so 'Inferior thyroid artery' may be a second right option."
+  },
+  "rad1-261227011003d-022": {
+   "status": "failed",
+   "note": "also defensible: Lateral plate mesoderm; text alone: right at 22% and 38%"
+  },
+  "rad1-26122701228ad-048": {
+   "status": "failed",
+   "note": "Posterior intercostal artery is a second defensible option, because its branches also supply the breast along with the internal and lateral thoracic arteries, and the explanation rejects it without saying so."
+  },
+  "rad1-2612270003e25-022": {
+   "status": "used",
+   "question": "step1-261227034124ded0-16",
+   "fact": "high-uptake-at-the-lower-esophagus-c62d2f"
+  },
+  "rad1-261226161402e-089": {
+   "status": "used",
+   "question": "step1-261227034124ded0-07",
+   "fact": "pericardial-effusion-f830d3"
+  },
+  "rad1-2612270011c2d-011": {
+   "status": "used",
+   "question": "step1-261227034124ded0-12",
+   "fact": "active-axillary-lymph-nodes-c21cdb"
+  },
+  "rad1-2612270110f7f-030": {
+   "status": "used",
+   "question": "step1-261227034124ded0-01",
+   "fact": "pyopneumothorax-b1c96a"
+  },
+  "rad1-2612270021e10-004": {
+   "status": "used",
+   "question": "step1-261227034124ded0-13",
+   "fact": "rudimentary-right-bronchus-5b87b1"
   }
  }
 }

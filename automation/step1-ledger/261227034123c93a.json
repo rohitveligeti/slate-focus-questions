@@ -1,67 +1,72 @@
 {
  "run": "261227034123c93a",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-26122621239dc-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-065": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-066": {
-   "status": "claimed"
-  },
   "rad1-2612262034a81-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says left hip; the break is on the right side of the body in standard display, with no side marker"
   },
   "rad1-2612270035faf-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Enzymes break down type II collagen"
   },
-  "rad1-2612270148474-067": {
-   "status": "claimed"
+  "rad1-2612262158f09-068": {
+   "status": "failed",
+   "note": "also defensible: Failed separation of tarsal bones; The reason given against Staphylococcus aureus, that no eroded bone is seen, conflicts with the caption, which describes isolated destruction of the navicular."
   },
-  "rad1-2612262242a77-019": {
-   "status": "claimed"
+  "rad1-26122621239dc-039": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 44%"
   },
-  "rad1-26122621269c7-014": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-022": {
-   "status": "claimed"
+  "rad1-2612262155a7d-054": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Lost blood flow to the femoral head; finding not visible; The obvious finding is the right hip resurfacing, for which osteonecrosis is a common reason, so lost femoral head blood flow is also defensible"
   },
   "rad1-2612262158f09-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
   },
-  "rad1-26122621269c7-070": {
-   "status": "claimed"
+  "rad1-2612262157ca5-097": {
+   "status": "failed",
+   "note": "tester chose Local cytokines activate osteoclasts; 'Local cytokines activate osteoclasts' is a second defensible answer, because the patchy lucency of osteomyelitis is itself bone loss from osteoclasts activated by local inflammatory cytokines and RANKL (review: PMID 36483565, https://doi.org/10.3389/fimmu.2022.1048505), while the keyed loss of bloo"
+  },
+  "rad1-2612262242a77-019": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Staphylococcus aureus; Two defensible answers: a retained foreign body with foot pain also links to Staphylococcus aureus infection, and nothing shows the metal is lead"
+  },
+  "rad1-2612262157ca5-011": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 34%"
+  },
+  "rad1-2612262155a7d-022": {
+   "status": "failed",
+   "note": "tester chose Radial nerve; Two defensible answers: the shaft site points to the radial nerve, while a segmental prosthesis for a destroyed shaft points to osteoclast-driven metastatic bone loss"
+  },
+  "rad1-2612262220634-065": {
+   "status": "failed",
+   "note": "confidence 68"
+  },
+  "rad1-2612262125a3b-002": {
+   "status": "used",
+   "question": "step1-261227034123c93a-16",
+   "fact": "humeral-shaft-fracture-980dce"
+  },
+  "rad1-2612262003b9f-006": {
+   "status": "used",
+   "question": "step1-261227034123c93a-03",
+   "fact": "thumb-metacarpophalangeal-joint-dislocat-571b19"
+  },
+  "rad1-26122617150d7-016": {
+   "status": "used",
+   "question": "step1-261227034123c93a-15",
+   "fact": "hip-osteoarthritis-0e4a21"
+  },
+  "rad1-2612262034a81-095": {
+   "status": "used",
+   "question": "step1-261227034123c93a-10",
+   "fact": "bilateral-sacroiliitis-574ecc"
   }
  }
 }

@@ -1,67 +1,71 @@
 {
  "run": "2612270341078de9",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-26122700552ed-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-004": {
-   "status": "claimed"
-  },
   "rad1-2612270148b85-082": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-030": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-088": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says left extracranial carotids are absent too, image shows a large left carotid"
   },
   "rad1-2612270148932-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enhancing structure not named in the caption"
   },
   "rad1-261227011001a-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "displaced artery with no cause in the caption"
   },
   "rad1-261227012805a-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-261226201373d-068": {
-   "status": "claimed"
+  "rad1-2612261620821-033": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 42%"
+  },
+  "rad1-2612270054d22-012": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 31%"
+  },
+  "rad1-2612262027b41-004": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 32%"
+  },
+  "rad1-26122700552ed-080": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122701228ad-088": {
+   "status": "failed",
+   "note": "Second right option: sagittal sinus occlusion can cause venous infarction of the medial motor cortex with leg weakness (Schneider and Gautier, Brain 1994, PMID 8186960), so 'Moving the right leg' is also at risk, and dismissing it as purely anterior cerebral artery territory is misleading."
+  },
+  "rad1-2612262126cee-030": {
+   "status": "used",
+   "question": "step1-2612270341078de9-04",
+   "fact": "cerebral-venous-thrombosis-cc5060"
+  },
+  "rad1-261227014824b-048": {
+   "status": "used",
+   "question": "step1-2612270341078de9-07",
+   "fact": "superior-sagittal-sinus-thrombosis-22bad7"
   },
   "rad1-2612270148148-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341078de9-19",
+   "fact": "aplasia-of-the-internal-carotid-artery-35c430"
+  },
+  "rad1-261226215676c-036": {
+   "status": "used",
+   "question": "step1-2612270341078de9-03",
+   "fact": "aneurysm-of-the-cavernous-internal-carot-3fab8a"
+  },
+  "rad1-26122617256b0-023": {
+   "status": "used",
+   "question": "step1-2612270341078de9-05",
+   "fact": "arteriovenous-malformation-eb375f"
   }
  }
 }

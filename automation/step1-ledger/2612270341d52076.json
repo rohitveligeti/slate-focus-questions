@@ -1,67 +1,61 @@
 {
  "run": "2612270341d52076",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-26122615209e0-003": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-021": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-068": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-077": {
-   "status": "claimed"
-  },
   "rad1-261227004211d-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity, no cause in caption"
   },
   "rad1-26122622286c6-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with effusion, no cause in caption"
   },
   "rad1-26122700484c0-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal and vertebral gas, no cause in caption"
   },
-  "rad1-2612262003b9f-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-097": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-037": {
-   "status": "claimed"
+  "rad1-2612270042f42-044": {
+   "status": "failed",
+   "note": "also defensible: Anaerobic bacteria from the mouth; Second defensible option: oral anaerobes are themselves a leading cause of community-acquired empyema (Dyrhovden 2023, https://doi.org/10.1093/cid/ciad378, via PubMed), so 'Anaerobic bacteria from the mouth' is also closely linked to this scan and dismissing it as a lung-abscess clue is wrong."
   },
   "rad1-261227001077c-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second defensible option: pleural plaques are themselves dense collagen laid down by stimulated submesothelial fibroblasts (Hillerdal 1980, PMID 7002573, via PubMed), so 'Fibroblasts lay down excess collagen' also explains the finding and the explanation wrongly assigns it only to pulmonary fibrosis"
+  },
+  "rad1-2612262003b9f-016": {
+   "status": "failed",
+   "note": "The reason for rejecting 'Blood flow past unventilated alveoli' fails: it says this shunt occurs mostly in consolidated lung and implies there is none here, but the caption describes a cavitary masslike consolidation."
+  },
+  "rad1-26122621262b3-097": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pleural fluid with a low pH; also defensible: Acid-fast rods in macrophages; Two defensible answers: an arrow also marks the pleural effusion, so parapneumonic fluid with a low pH fits as well as anaerobic lung abscess"
   },
   "rad1-26122621577a8-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-26122615209e0-003": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-261226215676c-027": {
+   "status": "used",
+   "question": "step1-2612270341d52076-01",
+   "fact": "pulmonary-fibrosis-438f6a"
+  },
+  "rad1-2612262132f08-006": {
+   "status": "used",
+   "question": "step1-2612270341d52076-03",
+   "fact": "traumatic-bronchial-rupture-86d0e0"
+  },
+  "rad1-2612270122ba6-037": {
+   "status": "used",
+   "question": "step1-2612270341d52076-17",
+   "fact": "pulmonary-embolism-703027"
   }
  }
 }

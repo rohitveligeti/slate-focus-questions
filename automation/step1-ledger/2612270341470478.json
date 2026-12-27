@@ -1,67 +1,83 @@
 {
  "run": "2612270341470478",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612270148433-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-003": {
-   "status": "claimed"
-  },
   "rad1-26122700355ad-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a single air shadow, no cause"
   },
   "rad1-2612262037211-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "obstruction with no cause in the caption"
+  },
+  "rad1-2612270148d27-046": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only PE; the cause of the white lungs is unclear"
   },
   "rad1-26122616190a6-057": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-003": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Vertebral and anal defects"
   },
   "rad1-261227001218c-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; finding not visible; No heterotopic bone is visible and the hand has five digits, so the image does not clearly show the finding that the answer depends on"
   },
-  "rad1-2612270028b94-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-074": {
-   "status": "claimed"
+  "rad1-26122700274d4-003": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 34%"
   },
   "rad1-26122616126cf-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Vertebral and anal defects"
+  },
+  "rad1-2612270048b26-003": {
+   "status": "used",
+   "question": "step1-2612270341470478-11",
+   "fact": "esophageal-atresia-0c4c30"
+  },
+  "rad1-2612261620821-002": {
+   "status": "used",
+   "question": "step1-2612270341470478-06",
+   "fact": "swallowed-foreign-body-b669ca"
+  },
+  "rad1-2612270028b94-004": {
+   "status": "used",
+   "question": "step1-2612270341470478-16",
+   "fact": "polydactyly-628b75"
+  },
+  "rad1-2612270110f7f-023": {
+   "status": "used",
+   "question": "step1-2612270341470478-14",
+   "fact": "free-gas-from-a-perforated-bowel-e47da3"
+  },
+  "rad1-2612270022437-056": {
+   "status": "used",
+   "question": "step1-2612270341470478-17",
+   "fact": "infantile-hypophosphatasia-713051"
+  },
+  "rad1-2612262020e1a-072": {
+   "status": "used",
+   "question": "step1-2612270341470478-01",
+   "fact": "greenstick-fracture-56e343"
+  },
+  "rad1-2612270002330-041": {
+   "status": "used",
+   "question": "step1-2612270341470478-02",
+   "fact": "infantile-tibia-vara-9997ba"
+  },
+  "rad1-26122616178d9-049": {
+   "status": "used",
+   "question": "step1-2612270341470478-09",
+   "fact": "gastric-volvulus-7ee1d4"
+  },
+  "rad1-2612270148433-084": {
+   "status": "used",
+   "question": "step1-2612270341470478-00",
+   "fact": "central-line-tip-placed-too-deep-7dbe76"
   }
  }
 }

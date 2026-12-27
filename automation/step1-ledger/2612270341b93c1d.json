@@ -1,67 +1,86 @@
 {
  "run": "2612270341b93c1d",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612261630c29-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-037": {
-   "status": "claimed"
-  },
   "rad1-26122700286f3-094": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-049": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Fistula with no cause in the caption"
   },
   "rad1-2612270055545-003": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Air in the renal pelvises, no cause in the caption"
   },
   "rad1-2612262024b44-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Cyst with a tract, no cause in the caption"
   },
   "rad1-26122620151fe-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: The bladder enters the inguinal canal"
   },
-  "rad1-2612270148d27-073": {
-   "status": "claimed"
+  "rad1-2612262233d3e-001": {
+   "status": "failed",
+   "note": "The caption also points out an abnormally low iliac vein confluence at S1 (red arrow), a variant of vena cava formation, so 'The fetal vena cava formed abnormally' is a defensible second option, and the explanation dismisses it only as a retrocaval ureter without mentioning this finding."
+  },
+  "rad1-2612262045e18-083": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%; The caption says only 'herniated bladder'; the key and explanation add that it lies in the inguinal canal and the right groin, so the diagnosis (inguinal bladder hernia) goes beyond the caption."
+  },
+  "rad1-2612262021965-006": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
   },
   "rad1-26122619297a9-001": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 38% and 34%"
   },
-  "rad1-261227002243c-050": {
-   "status": "claimed"
+  "rad1-2612261915812-037": {
+   "status": "failed",
+   "note": "The explanation calls the findings ureteropelvic junction stones, but the caption says only 'nongravity-dependent calcifications', wording that leaves open calcification fixed to a lesion rather than free stones."
   },
   "rad1-261227014824b-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341b93c1d-19",
+   "fact": "absent-left-kidney-d503da"
+  },
+  "rad1-26122621262b3-048": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-10",
+   "fact": "kidney-injury-with-active-bleeding-36398b"
+  },
+  "rad1-2612270011c2d-007": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-11",
+   "fact": "renal-malperfusion-2c7660"
+  },
+  "rad1-2612270148d27-073": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-16",
+   "fact": "renal-malperfusion-with-a-cortical-rim-s-841e18"
+  },
+  "rad1-261227002243c-050": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-18",
+   "fact": "retrocaval-ureter-6b3ee8"
+  },
+  "rad1-261227002820a-069": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-05",
+   "fact": "bladder-diverticulum-e7dcb1"
+  },
+  "rad1-26122701104e8-089": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-13",
+   "fact": "torn-renal-collecting-system-45d0df"
+  },
+  "rad1-261226232956d-087": {
+   "status": "used",
+   "question": "step1-2612270341b93c1d-07",
+   "fact": "urethral-rupture-803573"
   }
  }
 }

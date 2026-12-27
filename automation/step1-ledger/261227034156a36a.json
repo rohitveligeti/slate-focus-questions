@@ -1,67 +1,80 @@
 {
  "run": "261227034156a36a",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262124fa1-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-067": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-023": {
-   "status": "claimed"
-  },
   "rad1-26122700571c6-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-049": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-026": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels, no cause in caption"
   },
   "rad1-2612261616ac3-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "jejunal blockage, cause not given"
   },
   "rad1-2612270122d52-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "moderate stool, normal gas pattern"
   },
   "rad1-2612270034e74-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one distended loop, no cause"
+  },
+  "rad1-2612270027dcf-059": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 40%; The caption gives only small bowel distension with air-fluid levels, which ileus can also cause, but the explanation states \"This is small bowel obstruction\" and refers to a blockage, which goes beyond the caption."
+  },
+  "rad1-2612270128199-084": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 33%"
+  },
+  "rad1-26122701223de-049": {
+   "status": "used",
+   "question": "step1-261227034156a36a-04",
+   "fact": "feeding-tube-placed-in-the-colon-636510"
+  },
+  "rad1-2612262124fa1-051": {
+   "status": "used",
+   "question": "step1-261227034156a36a-00",
+   "fact": "superior-mesenteric-artery-syndrome-95f8d2"
+  },
+  "rad1-2612261625c75-050": {
+   "status": "used",
+   "question": "step1-261227034156a36a-15",
+   "fact": "diaphragmatic-hernia-with-bowel-in-the-c-9fa2b2"
+  },
+  "rad1-2612270042188-004": {
+   "status": "used",
+   "question": "step1-261227034156a36a-10",
+   "fact": "narrowing-of-the-duodenum-8f463d"
+  },
+  "rad1-261226202563a-065": {
+   "status": "used",
+   "question": "step1-261227034156a36a-05",
+   "fact": "colon-in-the-chest-bdc14c"
+  },
+  "rad1-2612262143ed4-067": {
+   "status": "used",
+   "question": "step1-261227034156a36a-01",
+   "fact": "swallowed-batteries-in-the-stomach-241472"
+  },
+  "rad1-2612262356905-026": {
+   "status": "used",
+   "question": "step1-261227034156a36a-06",
+   "fact": "free-air-and-free-fluid-in-the-abdomen-dbbd2f"
+  },
+  "rad1-2612262246b51-021": {
+   "status": "used",
+   "question": "step1-261227034156a36a-13",
+   "fact": "enterocutaneous-fistula-f3d940"
+  },
+  "rad1-26122700484c0-069": {
+   "status": "used",
+   "question": "step1-261227034156a36a-17",
+   "fact": "port-site-hernia-with-bowel-obstruction-10a9b3"
   }
  }
 }

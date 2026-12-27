@@ -1,67 +1,85 @@
 {
  "run": "26122703417a6368",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612262143ed4-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-017": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-099": {
-   "status": "claimed"
-  },
   "rad1-261227011001a-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "more thyroid blood flow, no cause in the caption"
   },
   "rad1-26122700570b5-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "more thyroid blood flow, no cause in the caption"
   },
   "rad1-261227014824b-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule type not given in the caption"
   },
   "rad1-26122701102e7-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small thyroid, no cause in the caption"
   },
-  "rad1-26122620151fe-087": {
-   "status": "claimed"
+  "rad1-2612270148932-010": {
+   "status": "failed",
+   "note": "also defensible: Axonal transport stalls at the disc"
   },
-  "rad1-2612262037211-091": {
-   "status": "claimed"
+  "rad1-26122701102e7-042": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 38%"
+  },
+  "rad1-2612261614554-017": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Sheets of chief or oxyphil cells; A single unlabelled view of a hypoechoic lesion, with no fever or site given, cannot separate a peritonsillar abscess (0) from a parathyroid adenoma (2)"
+  },
+  "rad1-26122621274b9-098": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Sheets of chief or oxyphil cells"
+  },
+  "rad1-2612262143ed4-036": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
   },
   "rad1-26122617209fb-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Zonular fibers lose hold of the lens; Two arrows mark two different abnormalities, the displaced lens and the vitreous echoes, so lens subluxation and vitreous hemorrhage are both defensible answers"
   },
-  "rad1-26122616158d9-069": {
-   "status": "claimed"
+  "rad1-2612262037211-091": {
+   "status": "failed",
+   "note": "tester chose Large follicles full of colloid; also defensible: Overlapping pale nuclei with grooves; Grayscale ultrasound of a hypoechoic, partly cystic nodule cannot separate benign colloid nodule, papillary carcinoma or an intrathyroid parathyroid lesion; more than one histology option is defensible"
   },
   "rad1-26122701105c1-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703417a6368-19",
+   "fact": "swollen-optic-disc-69aa64"
+  },
+  "rad1-26122616158d9-069": {
+   "status": "used",
+   "question": "step1-26122703417a6368-18",
+   "fact": "dislocated-eye-lens-600472"
+  },
+  "rad1-2612262237589-037": {
+   "status": "used",
+   "question": "step1-26122703417a6368-10",
+   "fact": "goiter-a88691"
+  },
+  "rad1-2612270148fb2-086": {
+   "status": "used",
+   "question": "step1-26122703417a6368-13",
+   "fact": "persistent-hyperplastic-primary-vitreous-ff4943"
+  },
+  "rad1-26122620151fe-087": {
+   "status": "used",
+   "question": "step1-26122703417a6368-15",
+   "fact": "blood-clot-in-the-right-ventricle-a4c7d7"
+  },
+  "rad1-2612270110f8b-080": {
+   "status": "used",
+   "question": "step1-26122703417a6368-02",
+   "fact": "cataract-5f1b6b"
   }
  }
 }

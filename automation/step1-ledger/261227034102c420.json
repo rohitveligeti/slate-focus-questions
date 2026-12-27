@@ -1,67 +1,76 @@
 {
  "run": "261227034102c420",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-261226212503b-014": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-032": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-029": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-060": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-039": {
-   "status": "claimed"
-  },
   "rad1-261226232956d-094": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Pain felt in the shoulder"
   },
   "rad1-2612262126cee-022": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-035": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood leaks from a bulging artery; text alone: right at 30% and 32%"
   },
   "rad1-2612261613755-013": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-261226215690a-039": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612270017c2a-035": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Cells that match a distant cancer"
+  },
+  "rad1-26122621239dc-055": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 25%"
+  },
+  "rad1-2612262157ca5-060": {
+   "status": "used",
+   "question": "step1-261227034102c420-06",
+   "fact": "ovarian-artery-aneurysm-with-a-large-hem-f37c64"
+  },
+  "rad1-26122620291d5-032": {
+   "status": "used",
+   "question": "step1-261227034102c420-01",
+   "fact": "lipoma-of-the-colon-5046fa"
+  },
+  "rad1-26122701102e7-051": {
+   "status": "used",
+   "question": "step1-261227034102c420-05",
+   "fact": "hemoperitoneum-a0ed55"
+  },
+  "rad1-2612261630c29-019": {
+   "status": "used",
+   "question": "step1-261227034102c420-04",
+   "fact": "appendiceal-abscess-1e7dad"
+  },
+  "rad1-26122702027e8-015": {
+   "status": "used",
+   "question": "step1-261227034102c420-15",
+   "fact": "volvulus-of-the-bowel-62cfbc"
+  },
+  "rad1-261227000374e-049": {
+   "status": "used",
+   "question": "step1-261227034102c420-09",
+   "fact": "distended-loops-of-jejunum-abeb7d"
+  },
+  "rad1-261227004912c-029": {
+   "status": "used",
+   "question": "step1-261227034102c420-02",
+   "fact": "air-in-the-bowel-wall-pneumatosis-1f9cfc"
+  },
+  "rad1-2612270013fb3-080": {
+   "status": "used",
+   "question": "step1-261227034102c420-13",
+   "fact": "rectal-perforation-7a7646"
+  },
+  "rad1-26122615209e0-096": {
+   "status": "used",
+   "question": "step1-261227034102c420-03",
+   "fact": "splenomegaly-b75f8d"
   }
  }
 }

@@ -1,67 +1,79 @@
 {
  "run": "26122703411509fc",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122621269c7-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-064": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-010": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-005": {
-   "status": "claimed"
-  },
   "rad1-2612262139bb0-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-047": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-051": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says mass with necrosis, not renal cell carcinoma"
   },
   "rad1-261227014804b-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wedge-shaped area with no cause in the caption"
   },
   "rad1-26122700481b8-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bladder nodule with no diagnosis"
   },
   "rad1-26122701223d8-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect with no cause"
   },
-  "rad1-26122616126cf-082": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-053": {
-   "status": "claimed"
+  "rad1-261227001218c-020": {
+   "status": "failed",
+   "note": "tester chose Celiac trunk; finding not visible; On this unenhanced slice the mass could be a wandering spleen or a transplanted or ectopic kidney, which give different source vessels; The caption does not say where the graft artery was joined, and the internal iliac artery (also an option) is an established anastomosis site (randomised comparison: Javid 2024, https://doi.org/10.22037/uj.v20i.7738,"
   },
   "rad1-2612262124fa1-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 42% and 38%"
+  },
+  "rad1-2612261513248-064": {
+   "status": "failed",
+   "note": "The explanation states 'This is polycystic kidney and liver disease', a diagnosis the caption does not make; it reports only innumerable low-attenuation liver lesions and multiple kidney cysts (the key itself stands)."
+  },
+  "rad1-261226182173b-005": {
+   "status": "used",
+   "question": "step1-26122703411509fc-06",
+   "fact": "polycystic-kidney-disease-9c6cd9"
+  },
+  "rad1-26122700136a0-051": {
+   "status": "used",
+   "question": "step1-26122703411509fc-10",
+   "fact": "torn-left-renal-artery-f5cf92"
+  },
+  "rad1-26122616190a6-024": {
+   "status": "used",
+   "question": "step1-26122703411509fc-09",
+   "fact": "hydronephrosis-049f84"
+  },
+  "rad1-2612261618136-072": {
+   "status": "used",
+   "question": "step1-26122703411509fc-12",
+   "fact": "urine-leak-from-the-kidney-f7e9e6"
+  },
+  "rad1-2612270029119-067": {
+   "status": "used",
+   "question": "step1-26122703411509fc-15",
+   "fact": "bladder-cancer-20e522"
+  },
+  "rad1-261227011001a-053": {
+   "status": "used",
+   "question": "step1-26122703411509fc-18",
+   "fact": "ureteropelvic-junction-obstruction-f695ac"
+  },
+  "rad1-2612262355796-047": {
+   "status": "used",
+   "question": "step1-26122703411509fc-08",
+   "fact": "acute-focal-bacterial-nephritis-0bef63"
+  },
+  "rad1-26122621269c7-063": {
+   "status": "used",
+   "question": "step1-26122703411509fc-00",
+   "fact": "abscess-next-to-the-ureter-dba446"
   }
  }
 }

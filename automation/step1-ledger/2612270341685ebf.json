@@ -1,67 +1,85 @@
 {
  "run": "2612270341685ebf",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122701488a3-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-056": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-021": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-081": {
-   "status": "claimed"
+  "rad1-2612261925fa9-078": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: External iliac vein; also defensible: Pulmonary artery; The vessel is not identified as artery or vein; if read as a leg vein the answer changes to the external iliac vein"
   },
   "rad1-2612270012e3a-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Left ventricle; also defensible: Cerebral arteries"
   },
   "rad1-2612270055a38-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inner layer of ventricular muscle; finding not visible"
   },
   "rad1-2612262158f09-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; Vessel site is neither stated nor recognizable from the image; if this were a neck or other vessel the answer would change"
+  },
+  "rad1-26122701488a3-075": {
+   "status": "failed",
+   "note": "tester chose Septum primum of the atria"
+  },
+  "rad1-26122701481a3-021": {
+   "status": "failed",
+   "note": "also defensible: Slow flow lets blood clot in a chamber"
+  },
+  "rad1-26122700545a0-077": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-26122616158d9-038": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341685ebf-13",
+   "fact": "right-heart-thrombus-9f0a11"
   },
-  "rad1-261227004912c-081": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-078": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-065": {
-   "status": "claimed"
+  "rad1-26122701102e7-047": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-01",
+   "fact": "aortic-regurgitation-d4a5ad"
   },
   "rad1-2612270004f09-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341685ebf-19",
+   "fact": "restrictive-cardiomyopathy-4e6205"
+  },
+  "rad1-26122616158d9-063": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-04",
+   "fact": "left-atrial-thrombus-9688a4"
+  },
+  "rad1-2612270128199-078": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-08",
+   "fact": "pulmonary-hypertension-eed3b8"
+  },
+  "rad1-26122701223de-074": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-17",
+   "fact": "quadricuspid-aortic-valve-2248b9"
+  },
+  "rad1-261226212896b-015": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-16",
+   "fact": "femoral-artery-pseudoaneurysm-d435e2"
+  },
+  "rad1-26122617209fb-078": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-15",
+   "fact": "blood-clot-in-the-right-ventricle-a4c7d7"
+  },
+  "rad1-2612261925fa9-065": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-18",
+   "fact": "left-ventricular-thrombi-8cd72d"
+  },
+  "rad1-261227004912c-081": {
+   "status": "used",
+   "question": "step1-2612270341685ebf-14",
+   "fact": "vegetations-on-the-aortic-valve-2d050e"
   }
  }
 }

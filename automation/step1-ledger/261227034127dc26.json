@@ -1,67 +1,87 @@
 {
  "run": "261227034127dc26",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612262155a7d-027": {
-   "status": "claimed"
-  },
   "rad1-2612270012860-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with large vessels, caption gives no diagnosis"
   },
   "rad1-2612270116d5a-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick esophageal wall, no cause in caption"
   },
   "rad1-2612270003e25-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many nodules, no cause in caption"
   },
   "rad1-2612270122205-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-076": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity in consolidation, no cause in caption"
   },
   "rad1-2612270011c2d-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "single nodule, no cause in caption"
   },
-  "rad1-2612262233d3e-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-025": {
-   "status": "claimed"
+  "rad1-2612270042188-079": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 50%"
   },
   "rad1-2612270148b85-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: A virus bound sialic acid on cells"
+  },
+  "rad1-2612262157ca5-061": {
+   "status": "failed",
+   "note": "confidence 72; Looks the same as a large pneumothorax with collapsed lung, and no option or stem detail addresses that reading; text alone: right at 28% and 28%"
+  },
+  "rad1-2612270110fdf-025": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612262233d3e-096": {
+   "status": "failed",
+   "note": "confidence 68"
   },
   "rad1-2612262157df4-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034127dc26-18",
+   "fact": "hepatic-hydrothorax-393b8c"
+  },
+  "rad1-261226202563a-077": {
+   "status": "used",
+   "question": "step1-261227034127dc26-11",
+   "fact": "subscapular-abscess-17b32c"
+  },
+  "rad1-2612262155a7d-027": {
+   "status": "used",
+   "question": "step1-261227034127dc26-00",
+   "fact": "hemothorax-with-compression-atelectasis-c048dd"
+  },
+  "rad1-2612270122205-056": {
+   "status": "used",
+   "question": "step1-261227034127dc26-09",
+   "fact": "bronchiectasis-667e02"
   },
   "rad1-2612262354373-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034127dc26-19",
+   "fact": "esophageal-perforation-0f373b"
+  },
+  "rad1-2612261915812-036": {
+   "status": "used",
+   "question": "step1-261227034127dc26-08",
+   "fact": "pulmonary-infarct-0de942"
+  },
+  "rad1-2612262220634-054": {
+   "status": "used",
+   "question": "step1-261227034127dc26-03",
+   "fact": "lung-cavity-ce1bd2"
   }
  }
 }

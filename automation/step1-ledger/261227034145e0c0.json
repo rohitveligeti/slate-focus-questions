@@ -1,67 +1,54 @@
 {
  "run": "261227034145e0c0",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-261227014804b-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-089": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-058": {
-   "status": "claimed"
-  },
-  "rad1-dx-095": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-004": {
-   "status": "claimed"
+  "rad1-2612270116d5a-047": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 36%"
   },
   "rad1-2612261826e3b-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 40%"
+  },
+  "rad1-2612270148932-071": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Uneven load alters vertebral growth"
   },
   "rad1-26122701224d4-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034145e0c0-13",
+   "fact": "congenital-block-vertebra-b58ca6"
   },
-  "rad1-2612270116d5a-047": {
-   "status": "claimed"
+  "rad1-2612270042f42-038": {
+   "status": "used",
+   "question": "step1-261227034145e0c0-05",
+   "fact": "sacralization-of-l5-beace5"
+  },
+  "rad1-26122701104e8-061": {
+   "status": "used",
+   "question": "step1-261227034145e0c0-04",
+   "fact": "absent-posterior-arch-of-c1-600d78"
   },
   "rad1-261227002793e-041": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034145e0c0-15",
+   "fact": "laterocollis-ee3fdb"
   },
-  "rad1-26122621274b9-012": {
-   "status": "claimed"
+  "rad1-2612270013fb3-038": {
+   "status": "used",
+   "question": "step1-261227034145e0c0-06",
+   "fact": "lumbar-vertebral-osteophytes-467bb1"
   },
-  "rad1-26122700481b8-044": {
-   "status": "claimed"
+  "rad1-26122617256b0-085": {
+   "status": "used",
+   "question": "step1-261227034145e0c0-02",
+   "fact": "aneurysmal-bone-cyst-fc9847"
   },
-  "rad1-261227001218c-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-057": {
-   "status": "claimed"
+  "rad1-dx-095": {
+   "status": "used",
+   "question": "step1-261227034145e0c0-10",
+   "fact": "ankylosing-spondylitis-with-bamboo-spine-af6ffc"
   }
  }
 }

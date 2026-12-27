@@ -1,67 +1,65 @@
 {
  "run": "2612270341ffe5d4",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612270122ba6-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-049": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-052": {
-   "status": "claimed"
+  "rad1-261226182224c-077": {
+   "status": "failed",
+   "note": "tester chose Septic emboli in the lungs; The valve is not identified; a student cannot tell a tricuspid from a mitral or aortic vegetation on this unlabelled view, and the answer depends on it"
   },
   "rad1-2612270028b94-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Fibrin and platelets shelter microbes"
   },
   "rad1-2612261826e3b-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Fibrin and platelets shelter microbes; finding not visible; The still frame does not separate vegetation from thrombus and the stem gives no clue, so two options are defensible"
   },
-  "rad1-2612270129fbf-075": {
-   "status": "claimed"
+  "rad1-26122700216cd-049": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fibrin and platelets shelter microbes; also defensible: Slow wear hardens a fibrous ring; Color Doppler shows only the regurgitant jet, not the ruptured cords or flail leaflet, so endocarditis is not excluded by the image"
   },
   "rad1-261227014804b-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Slow flow lets blood clot"
   },
-  "rad1-261226182224c-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-033": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-029": {
-   "status": "claimed"
+  "rad1-2612262355796-081": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-261227002820a-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612270122205-049": {
+   "status": "used",
+   "question": "step1-2612270341ffe5d4-08",
+   "fact": "carotid-jugular-fistula-161075"
+  },
+  "rad1-261227002820a-029": {
+   "status": "used",
+   "question": "step1-2612270341ffe5d4-18",
+   "fact": "blood-clot-crossing-a-patent-foramen-ova-80d350"
+  },
+  "rad1-2612262337178-045": {
+   "status": "used",
+   "question": "step1-2612270341ffe5d4-16",
+   "fact": "situs-inversus-totalis-with-bile-duct-st-8280af"
+  },
+  "rad1-2612261525fd4-100": {
+   "status": "used",
+   "question": "step1-2612270341ffe5d4-13",
+   "fact": "left-ventricular-thrombus-276187"
+  },
+  "rad1-2612270122ba6-065": {
+   "status": "used",
+   "question": "step1-2612270341ffe5d4-00",
+   "fact": "abdominal-aortic-aneurysm-5224c1"
+  },
+  "rad1-2612270129fbf-075": {
+   "status": "used",
+   "question": "step1-2612270341ffe5d4-10",
+   "fact": "excess-trabeculations-of-the-left-ventri-99389f"
   }
  }
 }

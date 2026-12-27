@@ -1,67 +1,73 @@
 {
  "run": "2612270341824af5",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-261227011003d-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-014": {
-   "status": "claimed"
-  },
   "rad1-26122701223d8-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs white, no cause in the caption"
   },
   "rad1-261227004211d-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity, no cause in the caption"
   },
   "rad1-2612270035d77-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "micronodules, no cause in the caption"
   },
   "rad1-2612261815c73-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "a case number is printed on the scan"
   },
-  "rad1-2612270035faf-053": {
-   "status": "claimed"
+  "rad1-2612270202110-048": {
+   "status": "failed",
+   "note": "tester chose Third pharyngeal pouch; finding not visible; Finding is subtle and unmarked; a mediastinal mass and right lung volume loss are both plausible readings"
   },
-  "rad1-2612262157ca5-020": {
-   "status": "claimed"
+  "rad1-26122701487e4-091": {
+   "status": "failed",
+   "note": "tester chose Pleural fluid outpaces its absorption"
   },
   "rad1-2612261616ac3-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Air absorbed beyond a blocked bronchus; text alone: right at 27% and 32%"
   },
-  "rad1-261226182996d-040": {
-   "status": "claimed"
+  "rad1-2612262030e14-045": {
+   "status": "failed",
+   "note": "tester chose Third pharyngeal pouch; finding not visible; A plain film showing only a wide mediastinum cannot separate a thymic mass from an aortic arch aneurysm, thyroid or nodal mass"
+  },
+  "rad1-2612262337178-042": {
+   "status": "used",
+   "question": "step1-2612270341824af5-13",
+   "fact": "right-diaphragmatic-hernia-1bc117"
   },
   "rad1-2612262017f26-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341824af5-19",
+   "fact": "hydatid-cysts-of-the-lung-e1b077"
+  },
+  "rad1-26122621588e7-074": {
+   "status": "used",
+   "question": "step1-2612270341824af5-04",
+   "fact": "cystic-fibrosis-536001"
+  },
+  "rad1-26122700136a0-050": {
+   "status": "used",
+   "question": "step1-2612270341824af5-01",
+   "fact": "paralyzed-left-diaphragm-95cc06"
+  },
+  "rad1-2612262009a3c-048": {
+   "status": "used",
+   "question": "step1-2612270341824af5-03",
+   "fact": "diaphragmatic-hernia-with-bowel-in-the-c-9bee78"
+  },
+  "rad1-2612261530834-010": {
+   "status": "used",
+   "question": "step1-2612270341824af5-07",
+   "fact": "air-under-the-skin-and-in-the-mediastinu-a104bc"
   }
  }
 }

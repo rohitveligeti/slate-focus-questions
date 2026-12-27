@@ -1,67 +1,88 @@
 {
  "run": "2612270341573ab9",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612270042b20-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-091": {
-   "status": "claimed"
-  },
   "rad1-26122700571c6-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-075": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-059": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-086": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction with no cause in the caption"
   },
   "rad1-2612262242a77-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in the sacrum with no cause in the caption"
   },
   "rad1-2612262157ca5-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not named in the caption"
   },
   "rad1-2612262333cd6-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone defect with no cause in the caption"
   },
-  "rad1-2612270148433-023": {
-   "status": "claimed"
+  "rad1-2612261620373-091": {
+   "status": "failed",
+   "note": "also defensible: Two cartilage centers fail to fuse"
   },
-  "rad1-2612261621f7b-016": {
-   "status": "claimed"
+  "rad1-2612270054d22-086": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
   },
   "rad1-2612262041548-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Two cartilage centers fail to fuse; A single sagittal slice of a split L5 body can be read as a congenital cleft or a burst fracture"
+  },
+  "rad1-2612270042b20-061": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-26122621582d0-045": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-11",
+   "fact": "osteoblastic-spinal-metastases-of-prosta-983996"
   },
   "rad1-261227002793e-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341573ab9-18",
+   "fact": "cervical-spinal-cord-compression-4dce86"
+  },
+  "rad1-2612270148433-023": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-15",
+   "fact": "butterfly-vertebra-61d9ce"
+  },
+  "rad1-2612262246b51-042": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-04",
+   "fact": "anterior-cervical-bone-overgrowth-1d2bba"
   },
   "rad1-2612270207a5d-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341573ab9-19",
+   "fact": "calcified-ligaments-around-the-odontoid-51d0b6"
+  },
+  "rad1-2612262009a3c-002": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-07",
+   "fact": "knife-in-the-thoracic-spinal-canal-c09cbb"
+  },
+  "rad1-261227014804b-045": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-06",
+   "fact": "bullet-in-the-sacral-canal-dcd4aa"
+  },
+  "rad1-2612262124fa1-059": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-08",
+   "fact": "spondylodiscitis-22d03b"
+  },
+  "rad1-2612261621f7b-016": {
+   "status": "used",
+   "question": "step1-2612270341573ab9-16",
+   "fact": "type-ii-odontoid-fracture-701c84"
   }
  }
 }

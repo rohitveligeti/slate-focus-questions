@@ -1,67 +1,90 @@
 {
  "run": "2612270341554b33",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262024b44-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-055": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-079": {
-   "status": "claimed"
-  },
   "rad1-2612270043fbd-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-070": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-033": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-093": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "liver calcium deposits with no cause in the caption"
   },
   "rad1-2612262037211-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Raised lactate dehydrogenase is a second fitting option: it is a Ranson criterion and an independent predictor of pancreatic necrosis (PubMed 37099770, https://doi.org/10.1097/MPA.0000000000002206), so tying it only to lymphoma does not exclude it."
+  },
+  "rad1-2612270021d9c-070": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 40%"
+  },
+  "rad1-2612262356905-051": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
+  },
+  "rad1-2612270035d77-070": {
+   "status": "failed",
+   "note": "tester chose Ileocolic artery; finding not visible; No marker, and the most striking abnormality is a dilated right iliac vessel beside a bulky psoas, so the abnormal structure is ambiguous (ileocolic versus lumbar artery)"
+  },
+  "rad1-261227002793e-079": {
+   "status": "failed",
+   "note": "also defensible: Howell-Jolly bodies on a blood smear"
+  },
+  "rad1-26122700481b8-041": {
+   "status": "failed",
+   "note": "The caption reports only regions of non-enhancement in the spleen, but the key and explanation make this splenic infarction ('blocked blood flow kills organ tissue'), which goes beyond the caption because non-enhancing splenic areas can also be abscess, cyst or laceration."
+  },
+  "rad1-26122701102e7-085": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Raised lactate dehydrogenase; finding not visible; The CT shows acute left upper quadrant bleeding, which does not point to one laboratory result; raised lactate dehydrogenase from tissue injury is also defensible"
+  },
+  "rad1-2612270110f8b-033": {
+   "status": "used",
+   "question": "step1-2612270341554b33-14",
+   "fact": "upper-gastrointestinal-obstruction-762759"
+  },
+  "rad1-2612262024b44-013": {
+   "status": "used",
+   "question": "step1-2612270341554b33-00",
+   "fact": "retroperitoneal-hematoma-3c99e0"
   },
   "rad1-26122621274b9-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341554b33-18",
+   "fact": "gas-forming-liver-abscess-655ee8"
+  },
+  "rad1-2612261630c29-031": {
+   "status": "used",
+   "question": "step1-2612270341554b33-08",
+   "fact": "morgagni-hernia-441499"
+  },
+  "rad1-2612262319dac-071": {
+   "status": "used",
+   "question": "step1-2612270341554b33-06",
+   "fact": "hiatal-hernia-5fde9d"
+  },
+  "rad1-26122700286f3-093": {
+   "status": "used",
+   "question": "step1-2612270341554b33-15",
+   "fact": "colon-behind-the-left-kidney-9ac46c"
+  },
+  "rad1-2612270027dcf-019": {
+   "status": "used",
+   "question": "step1-2612270341554b33-09",
+   "fact": "hemoperitoneum-around-the-liver-and-sple-3ab953"
   },
   "rad1-26122616126cf-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341554b33-19",
+   "fact": "meckel-diverticulitis-f8bd32"
+  },
+  "rad1-2612261525fd4-055": {
+   "status": "used",
+   "question": "step1-2612270341554b33-02",
+   "fact": "mesenteroaxial-gastric-volvulus-291403"
+  },
+  "rad1-26122622286c6-018": {
+   "status": "used",
+   "question": "step1-2612270341554b33-16",
+   "fact": "midline-abdominal-wall-hernia-a11cac"
   }
  }
 }

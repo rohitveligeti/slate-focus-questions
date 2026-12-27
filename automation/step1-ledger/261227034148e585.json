@@ -1,67 +1,73 @@
 {
  "run": "261227034148e585",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-261226202563a-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-006": {
-   "status": "claimed"
-  },
   "rad1-2612270110410-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-077": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with cavities, no cause"
   },
   "rad1-261227011003d-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities with no cause"
   },
-  "rad1-2612262017f26-026": {
-   "status": "claimed"
+  "rad1-26122700136a0-077": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Interlacing bundles of smooth muscle; A single smooth nodule cannot separate metastatic cancer from a benign smooth muscle tumor (leiomyoma), so two options are defensible from this image and stem.; text alone: right at 28% and 28%"
   },
   "rad1-2612262126cee-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Malignant cells from a distant organ; The CT cannot separate actinomycosis from malignant chest wall and pleural disease, so metastatic cancer is a defensible second answer"
   },
-  "rad1-261226182996d-078": {
-   "status": "claimed"
+  "rad1-26122621565ef-039": {
+   "status": "failed",
+   "note": "confidence 68; The sentence for 'Abdominal pressure forces organs upward' reads 'Organs move up like this when the diaphragm is torn', which is left over from a diaphragmatic hernia question; no organs move up on this scan of nivolumab pneumonitis."
   },
-  "rad1-261227002793e-066": {
-   "status": "claimed"
+  "rad1-2612261625c75-060": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Gram-positive filaments in granules; also defensible: Malignant cells from a distant organ; Peripheral cavitating nodules are nonspecific: Nocardia/Actinomyces and cavitating metastases also fit, and the stem gives no clue such as neutropenia to separate them"
   },
-  "rad1-2612262125a3b-015": {
-   "status": "claimed"
+  "rad1-26122620291d5-001": {
+   "status": "used",
+   "question": "step1-261227034148e585-04",
+   "fact": "pleural-effusion-1f62a1"
   },
-  "rad1-26122616126cf-052": {
-   "status": "claimed"
+  "rad1-2612262124a08-023": {
+   "status": "used",
+   "question": "step1-261227034148e585-05",
+   "fact": "left-sided-liver-86f731"
   },
-  "rad1-261226163458a-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-015": {
-   "status": "claimed"
+  "rad1-2612261826e3b-006": {
+   "status": "used",
+   "question": "step1-261227034148e585-01",
+   "fact": "pulmonary-embolism-703027"
   },
   "rad1-26122620151fe-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034148e585-19",
+   "fact": "hydropneumothorax-9a250b"
+  },
+  "rad1-261226202563a-002": {
+   "status": "used",
+   "question": "step1-261227034148e585-00",
+   "fact": "sternal-fracture-149606"
+  },
+  "rad1-26122621582d0-015": {
+   "status": "used",
+   "question": "step1-261227034148e585-18",
+   "fact": "traumatic-diaphragmatic-rupture-2cda25"
+  },
+  "rad1-2612262125a3b-015": {
+   "status": "used",
+   "question": "step1-261227034148e585-15",
+   "fact": "tumor-in-a-main-bronchus-cf9c03"
+  },
+  "rad1-26122616126cf-052": {
+   "status": "used",
+   "question": "step1-261227034148e585-16",
+   "fact": "pneumonia-18a609"
   }
  }
 }

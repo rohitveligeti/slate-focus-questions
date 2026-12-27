@@ -1,67 +1,95 @@
 {
  "run": "2612270341fe28a6",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
   "rad1-26122700211e5-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free fluid only, no cause in the caption"
   },
   "rad1-2612262158f09-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption calls the object both a fish bone and pill packaging"
   },
   "rad1-2612270003e25-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause in the caption"
   },
   "rad1-2612261620373-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Swallowed matter resists digestion"
   },
-  "rad1-2612262319dac-014": {
-   "status": "claimed"
+  "rad1-2612270129bb7-045": {
+   "status": "failed",
+   "note": "The stem never says the portal vein is the abnormal structure; the liver or stomach could also be taken as abnormal"
   },
-  "rad1-2612262156138-090": {
-   "status": "claimed"
+  "rad1-2612261621f7b-029": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-07",
+   "fact": "polycystic-liver-0221fd"
+  },
+  "rad1-2612270004f09-060": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-01",
+   "fact": "groin-hernia-122d40"
   },
   "rad1-2612262020e1a-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341fe28a6-17",
+   "fact": "portal-venous-gas-40d3e5"
+  },
+  "rad1-2612262156138-090": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-16",
+   "fact": "chronic-pancreatitis-554ecf"
+  },
+  "rad1-2612270116d5a-085": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-09",
+   "fact": "swallowed-long-object-9168b1"
+  },
+  "rad1-2612270048b26-059": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-06",
+   "fact": "bezoar-e670ec"
+  },
+  "rad1-2612270128199-027": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-08",
+   "fact": "mucocele-of-the-appendix-b85755"
+  },
+  "rad1-2612261614554-049": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-11",
+   "fact": "metastasis-to-the-colon-988204"
+  },
+  "rad1-26122700286f3-089": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-05",
+   "fact": "hemoperitoneum-d84c28"
   },
   "rad1-2612262030e14-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341fe28a6-18",
+   "fact": "cystic-tumor-of-the-pancreas-9e06db"
   },
-  "rad1-2612262356905-025": {
-   "status": "claimed"
+  "rad1-2612262155a7d-086": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-03",
+   "fact": "iliac-artery-pseudoaneurysm-949d7f"
+  },
+  "rad1-2612270048b26-036": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-04",
+   "fact": "splenic-infarct-5cf147"
+  },
+  "rad1-2612270055a38-085": {
+   "status": "used",
+   "question": "step1-2612270341fe28a6-13",
+   "fact": "peritoneal-metastases-0d6b05"
   }
  }
 }

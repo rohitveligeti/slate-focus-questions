@@ -1,67 +1,76 @@
 {
  "run": "261227034132757a",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122621269c7-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-014": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-020": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-100": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-083": {
-   "status": "claimed"
-  },
   "rad1-2612262139bb0-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "adnexal cyst, no cause in the caption"
   },
   "rad1-2612261614554-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "presacral cyst, no cause in the caption"
+  },
+  "rad1-2612270048fb6-042": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only device, not an IUD"
   },
   "rad1-26122700429ad-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only device, not an IUD"
   },
   "rad1-2612262126cee-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Actinomyces israelii"
+  },
+  "rad1-2612262155a7d-021": {
+   "status": "failed",
+   "note": "also defensible: Bacteria from a ruptured appendix; Arrow points at the right lower quadrant soft tissue or fluid beside the cecum, not at the teratoma, which steers toward the ruptured appendix option"
+  },
+  "rad1-26122617209fb-014": {
+   "status": "failed",
+   "note": "The reason for human papillomavirus 16 (penile cancer spreading to groin nodes) appears left over from another question and does not suit this patient, whose scan shows a vaginal stone."
   },
   "rad1-2612270022437-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262125fd6-020": {
+   "status": "failed",
+   "note": "text alone: right at 48% and 40%"
+  },
+  "rad1-2612270055545-090": {
+   "status": "failed",
+   "note": "confidence 68"
+  },
+  "rad1-2612270148932-035": {
+   "status": "used",
+   "question": "step1-261227034132757a-01",
+   "fact": "complete-hydatidiform-mole-a8fdfa"
+  },
+  "rad1-2612262126cee-006": {
+   "status": "used",
+   "question": "step1-261227034132757a-08",
+   "fact": "splenic-artery-aneurysm-in-pregnancy-c5fc80"
+  },
+  "rad1-2612270012860-100": {
+   "status": "used",
+   "question": "step1-261227034132757a-10",
+   "fact": "pelvic-varicose-veins-9e7179"
+  },
+  "rad1-2612262355772-014": {
+   "status": "used",
+   "question": "step1-261227034132757a-03",
+   "fact": "abdominal-pregnancy-2b2abb"
+  },
+  "rad1-26122621269c7-098": {
+   "status": "used",
+   "question": "step1-261227034132757a-00",
+   "fact": "penile-cancer-0cecd6"
   }
  }
 }

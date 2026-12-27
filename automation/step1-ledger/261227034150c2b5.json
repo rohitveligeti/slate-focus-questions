@@ -1,67 +1,93 @@
 {
  "run": "261227034150c2b5",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122700571c6-035": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-092": {
-   "status": "claimed"
-  },
-  "rad1-dx-055": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-008": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-086": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-055": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-081": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-025": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-039": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Bullet beside the kidney"
   },
   "rad1-2612270042188-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Perfusion defects with no cause in the caption"
   },
   "rad1-26122616190a6-051": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Malignant-looking mass, tumor type not given"
   },
   "rad1-2612270055a38-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Contrast leak, site of injury not named"
   },
   "rad1-2612270148b85-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Wedge-shaped hypodensities, no cause given"
   },
   "rad1-2612270110f8b-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Fistula with no cause given"
   },
-  "rad1-2612262233d3e-100": {
-   "status": "claimed"
+  "rad1-26122700216cd-055": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 33%; The caption says only a fat-containing renal mass with renal vein and caval extension; 'This is an angiomyolipoma' goes beyond it, since a fat-containing renal cell carcinoma or liposarcoma with venous invasion is not excluded."
+  },
+  "rad1-dx-055": {
+   "status": "failed",
+   "note": "The stem gives the patient belly pain, but the caption says this is the pre-recovery CT of an organ donor, so the symptom does not fit the caption."
+  },
+  "rad1-2612261625c75-056": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Neutrophils with dead kidney tissue"
+  },
+  "rad1-261226202563a-076": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Sheets of malignant lymphoid cells; The ill-defined 7.5 cm solid-looking renal lesion is not specific: infection and lymphoma both fit, and renal cell carcinoma, the commonest cause, is not offered"
+  },
+  "rad1-261227000374e-039": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-09",
+   "fact": "distended-urinary-bladder-d1eb09"
+  },
+  "rad1-261226182224c-041": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-10",
+   "fact": "gas-in-the-perinephric-space-c49166"
+  },
+  "rad1-2612261513248-066": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-13",
+   "fact": "kidney-stone-edc788"
+  },
+  "rad1-261226215690a-040": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-15",
+   "fact": "emphysematous-pyelonephritis-ff2076"
+  },
+  "rad1-261226161402e-086": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-04",
+   "fact": "kidney-transplant-43935d"
+  },
+  "rad1-261226182996d-092": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-01",
+   "fact": "crossed-fused-renal-ectopia-e3aae4"
+  },
+  "rad1-2612262125a3b-081": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-07",
+   "fact": "simple-renal-cyst-e23720"
+  },
+  "rad1-26122616178d9-025": {
+   "status": "used",
+   "question": "step1-261227034150c2b5-08",
+   "fact": "ureteropelvic-junction-obstruction-56a0ae"
   }
  }
 }

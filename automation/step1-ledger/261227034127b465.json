@@ -1,67 +1,76 @@
 {
  "run": "261227034127b465",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122701224d4-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-078": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-089": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-081": {
-   "status": "claimed"
-  },
   "rad1-2612270034f1f-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives air pockets and stranding with no cause"
   },
   "rad1-2612270122ba6-049": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect only suspicious for a clot"
   },
   "rad1-26122700545a0-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "perinephric stranding with no definite cause"
   },
   "rad1-26122616158d9-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Immature blood-forming cells; finding not visible; The 14 cm mass is mostly soft-tissue density with no clear fat, so the scan does not establish a fatty-lineage tumour over lymphoma/leukaemia or other sarcoma"
   },
-  "rad1-2612262020e1a-023": {
-   "status": "claimed"
+  "rad1-261226232471b-016": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-2612270122ba6-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Leukemia cells are immature blood-forming cells' is true only of acute leukemia (chronic lymphocytic leukemia cells are mature), and the caption says only 'leukemic deposits', so the key and explanation assume an acute type that the caption does not give."
   },
   "rad1-2612270021d9c-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Two arteries pinch a vein; Prominent collateral veins around the left kidney are unexplained by hypoplasia and make a venous compression answer defensible"
+  },
+  "rad1-26122701224d4-075": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 33%"
+  },
+  "rad1-2612270048fb6-036": {
+   "status": "failed",
+   "note": "confidence 72; The most striking finding is a right-sided contrast leak at the renal pelvis, which no option explains; the duplicated ureter is on the other side and need not cause the flank pain"
+  },
+  "rad1-2612261925fa9-004": {
+   "status": "used",
+   "question": "step1-261227034127b465-17",
+   "fact": "tumor-thrombus-in-the-inferior-vena-cava-92bf3e"
+  },
+  "rad1-261226182996d-033": {
+   "status": "used",
+   "question": "step1-261227034127b465-02",
+   "fact": "gas-in-the-kidneys-c62789"
+  },
+  "rad1-2612261616ac3-034": {
+   "status": "used",
+   "question": "step1-261227034127b465-16",
+   "fact": "prostate-abscesses-9e372c"
+  },
+  "rad1-26122620151fe-081": {
+   "status": "used",
+   "question": "step1-261227034127b465-04",
+   "fact": "prostate-stones-57354b"
+  },
+  "rad1-2612262034a81-092": {
+   "status": "used",
+   "question": "step1-261227034127b465-06",
+   "fact": "pheochromocytoma-4d2214"
+  },
+  "rad1-26122621254a9-030": {
+   "status": "used",
+   "question": "step1-261227034127b465-12",
+   "fact": "gas-in-the-perinephric-space-c49166"
   }
  }
 }

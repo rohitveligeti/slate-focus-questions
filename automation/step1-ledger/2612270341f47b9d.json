@@ -1,67 +1,73 @@
 {
  "run": "2612270341f47b9d",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122621269c7-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-090": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-069": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-019": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-011": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-077": {
-   "status": "claimed"
+  "rad1-2612270122af5-079": {
+   "status": "failed",
+   "note": "tester chose Wasted hands with normal sensation; finding not visible"
   },
   "rad1-2612262132f08-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation diagnoses a 'burst fracture of L3', but the caption reports only L3 edema signal, retropulsion and severe canal stenosis and names no fracture or cause (tumour or infection could also do this), so the diagnosis goes beyond the caption."
   },
-  "rad1-261226202563a-066": {
-   "status": "claimed"
+  "rad1-26122621269c7-097": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Acid-fast rods rich in mycolic acid; also defensible: Antibodies to citrullinated proteins; finding not visible; The lesion at the craniocervical junction has no specific diagnosis on this single image; hematoma, tuberculous abscess and rheumatoid pannus or synovial cyst are all defensible"
   },
   "rad1-2612270004f09-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Acid-fast rods rich in mycolic acid"
   },
-  "rad1-2612261614554-033": {
-   "status": "claimed"
+  "rad1-261226212503b-035": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-07",
+   "fact": "bilateral-sacroiliitis-574ecc"
   },
-  "rad1-2612270122af5-079": {
-   "status": "claimed"
+  "rad1-26122621254a9-011": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-12",
+   "fact": "spinal-tuberculosis-4494cf"
   },
-  "rad1-2612262037211-084": {
-   "status": "claimed"
+  "rad1-2612262024b44-019": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-10",
+   "fact": "anterior-sacral-meningocele-4d58a9"
+  },
+  "rad1-2612270045296-090": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-04",
+   "fact": "schmorl-node-a26d55"
+  },
+  "rad1-26122701487e4-030": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-09",
+   "fact": "drop-metastases-to-the-spine-9d0690"
+  },
+  "rad1-26122616126cf-035": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-11",
+   "fact": "psoas-abscess-ebe2d1"
+  },
+  "rad1-26122701223d8-036": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-02",
+   "fact": "forward-shift-of-the-dorsal-dura-in-neck-5c8f22"
+  },
+  "rad1-2612270003ea2-068": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-08",
+   "fact": "syringomyelia-90ff60"
+  },
+  "rad1-26122616190a6-077": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-13",
+   "fact": "tear-of-the-supraspinous-and-interspinou-cae344"
+  },
+  "rad1-26122621150eb-078": {
+   "status": "used",
+   "question": "step1-2612270341f47b9d-01",
+   "fact": "tuberculous-bronchopneumonia-0f3799"
   }
  }
 }

@@ -1,67 +1,86 @@
 {
  "run": "261227033457e676",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
   "rad1-2612262158f09-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor with no type"
   },
   "rad1-2612270029119-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bulging eyes with no cause"
   },
   "rad1-2612262157ca5-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor with no type"
   },
   "rad1-2612262355a03-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enhancement around the nerve with no cause"
   },
   "rad1-261226215676c-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-063": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lip cyst with no type"
   },
   "rad1-2612261530834-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-057": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "neck cyst with no type"
   },
   "rad1-2612261613755-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-053": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor with no type"
   },
   "rad1-261227000374e-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "orbital inflammation, abbreviation not explained"
+  },
+  "rad1-261226182173b-078": {
+   "status": "failed",
+   "note": "tester chose Thin-walled vessels in fibrous stroma"
+  },
+  "rad1-26122700286f3-024": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
+  },
+  "rad1-26122700286f3-053": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Pus with mixed bacteria; One post-contrast image cannot tell a fungal ball from a pus-filled or mucus-filled sinus, so pus is also defensible"
+  },
+  "rad1-2612262319dac-039": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-26122622286c6-079": {
+   "status": "failed",
+   "note": "tester chose Pus with mixed bacteria; also defensible: Malignant tooth-forming epithelium; The scan does not separate an abscess from a necrotic or hemorrhagic tumor or cystic mass, and the stem gives no fever, age or history, so the histology asked for cannot be determined"
+  },
+  "rad1-2612270004f09-059": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; The arrow and FN label mark the normal facial nerve while the question asks about the absent cochlear nerve, so the affected structure is not evident; Second defensible option: the vestibulocochlear nerve has the longest central (oligodendrocyte-myelinated) segment of the cranial nerves measured, about 11.5 mm from the brainstem (PubMed, Guclu 2012, https://doi."
+  },
+  "rad1-26122621565ef-038": {
+   "status": "used",
+   "question": "step1-261227033457e676-18",
+   "fact": "dacryoadenitis-inflamed-lacrimal-gland-3f2a3e"
+  },
+  "rad1-2612270042f42-057": {
+   "status": "used",
+   "question": "step1-261227033457e676-10",
+   "fact": "displaced-disc-in-the-jaw-joint-35cf3b"
+  },
+  "rad1-2612262027b41-033": {
+   "status": "used",
+   "question": "step1-261227033457e676-13",
+   "fact": "retropharyngeal-abscess-0d6052"
   }
  }
 }

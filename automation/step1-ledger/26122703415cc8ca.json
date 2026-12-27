@@ -1,67 +1,79 @@
 {
  "run": "26122703415cc8ca",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-2612262237589-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-056": {
-   "status": "claimed"
+  "rad1-2612270116d5a-059": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "necrotic node with no cause in the caption"
   },
   "rad1-2612261513248-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-042": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-059": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-074": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign body in the cheek"
   },
   "rad1-2612262124a08-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-069": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Draining the maxillary sinus"
   },
   "rad1-2612261620373-058": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Neural crest tissue forms a tumor; finding not visible"
   },
   "rad1-2612270116d5a-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
   },
-  "rad1-2612270122988-018": {
-   "status": "claimed"
+  "rad1-2612262125fd6-046": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-11",
+   "fact": "carotid-body-tumors-afb390"
+  },
+  "rad1-261226215676c-058": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-09",
+   "fact": "air-filled-turbinate-and-a-bent-nasal-se-839810"
+  },
+  "rad1-261227014814c-011": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-17",
+   "fact": "opacified-middle-ear-and-mastoid-2f1d21"
+  },
+  "rad1-2612270034e74-056": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-01",
+   "fact": "torus-mandibularis-8d51cb"
+  },
+  "rad1-2612262237589-034": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-00",
+   "fact": "bony-ankylosis-of-the-jaw-joint-c97af2"
+  },
+  "rad1-2612262157df4-027": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-06",
+   "fact": "destroyed-nasal-septum-with-a-hole-in-th-81f590"
+  },
+  "rad1-2612261621f7b-042": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-04",
+   "fact": "allergic-fungal-sinusitis-ed84b8"
+  },
+  "rad1-261226212503b-029": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-05",
+   "fact": "goiter-growing-into-the-chest-df198b"
+  },
+  "rad1-26122700355ad-018": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-13",
+   "fact": "prevertebral-emphysema-4598d8"
+  },
+  "rad1-261227001218c-074": {
+   "status": "used",
+   "question": "step1-26122703415cc8ca-08",
+   "fact": "worn-flattened-jaw-joints-37878f"
   }
  }
 }

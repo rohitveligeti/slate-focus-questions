@@ -1,67 +1,62 @@
 {
  "run": "26122703412e2359",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-261226232471b-041": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-064": {
-   "status": "claimed"
+  "rad1-2612262224c4e-075": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "blocked tube, no cause in the caption"
   },
   "rad1-2612270148148-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 42%"
   },
   "rad1-2612262237589-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-063": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-070": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-021": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62"
   },
   "rad1-26122621274b9-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pus from a ruptured appendix"
+  },
+  "rad1-2612262124fa1-063": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%; The stem gives the age as 27, but the caption says the patient is 24."
+  },
+  "rad1-2612270012860-023": {
+   "status": "failed",
+   "note": "The stem gives the age as 34, but the caption says the patient is 31."
+  },
+  "rad1-26122700216cd-091": {
+   "status": "failed",
+   "note": "also defensible: Infection that scarred the uterine walls"
+  },
+  "rad1-2612270049603-064": {
+   "status": "failed",
+   "note": "also defensible: Fluid trapped behind a blocked tube end"
+  },
+  "rad1-2612261513248-095": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Smooth muscle cells rich in desmin; finding not visible; Cystogram shows only non-specific extrinsic bladder compression; a fibroid or other pelvic mass (smooth muscle option) would look the same, and the stem gives no history of femoral puncture"
+  },
+  "rad1-2612262027b41-070": {
+   "status": "failed",
+   "note": "tester chose Absent kidney on one side; finding not visible; A small, narrow, irregular cavity with no tubal filling on this film could equally be intrauterine adhesions after curettage; Wrong key for the captioned diagnosis: Netter syndrome is obliteration of the uterine cavity by tuberculosis (PMC3973174; PMID 14309643), so 'Mycobacteria spread through the blood' is the right option, and the exp"
+  },
+  "rad1-261226232471b-041": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 32%"
+  },
+  "rad1-2612270128199-021": {
+   "status": "used",
+   "question": "step1-26122703412e2359-17",
+   "fact": "abdominal-pregnancy-9239bb"
+  },
+  "rad1-26122622286c6-091": {
+   "status": "used",
+   "question": "step1-26122703412e2359-01",
+   "fact": "uterine-adhesions-from-tuberculosis-f2bde8"
   }
  }
 }

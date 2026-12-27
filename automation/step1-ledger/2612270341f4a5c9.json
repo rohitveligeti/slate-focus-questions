@@ -1,67 +1,97 @@
 {
  "run": "2612270341f4a5c9",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-26122616158d9-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-033": {
-   "status": "claimed"
-  },
-  "rad1-dx-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-029": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-059": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-064": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-021": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-057": {
-   "status": "claimed"
-  },
   "rad1-26122700570b5-093": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes an axial T2 image but the picture is a coronal T1"
   },
   "rad1-261226182224c-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Tumor cells carried in by the blood; Contrast status is not stated; a solitary T1-bright nodule could be an enhancing or melanoma metastasis, so two options are defensible; The key explains why blood is bright on T1, not what usually leads to a hemorrhage, and the caption gives no sequence, age of blood or site to support T1 methemoglobin or a deep intracerebral ble"
+  },
+  "rad1-2612262139bb0-018": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612270021e10-003": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-26122701105c1-061": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-2612262242a77-021": {
+   "status": "failed",
+   "note": "The explanation calls this a 'sellar tumor', but the caption describes a process extending superiorly into the sella, so it arises below the sella, and the caption does not name it as a sellar tumor."
+  },
+  "rad1-261227014814c-078": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-15",
+   "fact": "spinal-csf-leak-at-c2-c3-ebdaec"
+  },
+  "rad1-26122621254a9-059": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-05",
+   "fact": "aqueductal-stenosis-2b57b6"
+  },
+  "rad1-26122616158d9-041": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-00",
+   "fact": "binswanger-disease-3bc223"
+  },
+  "rad1-2612262125fd6-035": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-16",
+   "fact": "jugulotympanic-paraganglioma-5bb662"
+  },
+  "rad1-261226161402e-005": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-06",
+   "fact": "chiari-i-malformation-9dc710"
+  },
+  "rad1-2612270035faf-017": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-17",
+   "fact": "hydrocephalus-from-a-blocked-cerebral-aq-3ef3ca"
+  },
+  "rad1-2612262355530-029": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-04",
+   "fact": "bright-signal-in-the-basal-ganglia-on-bo-bd51b5"
+  },
+  "rad1-2612270034e74-033": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-02",
+   "fact": "cyst-of-the-cerebellar-vermis-f72d4d"
+  },
+  "rad1-dx-062": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-03",
+   "fact": "cavernous-malformation-082340"
+  },
+  "rad1-2612262354cff-064": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-07",
+   "fact": "blood-vessels-touching-the-trigeminal-ne-6f298f"
+  },
+  "rad1-261227004912c-064": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-11",
+   "fact": "brain-metastases-00a6bc"
   },
   "rad1-2612270148474-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-19",
+   "fact": "mega-cisterna-magna-3c5ef7"
+  },
+  "rad1-2612262155a7d-056": {
+   "status": "used",
+   "question": "step1-2612270341f4a5c9-09",
+   "fact": "subdural-hygroma-0eb7d2"
   }
  }
 }

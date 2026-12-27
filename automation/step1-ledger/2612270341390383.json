@@ -1,67 +1,88 @@
 {
  "run": "2612270341390383",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612261616ac3-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-020": {
-   "status": "claimed"
-  },
   "rad1-2612270005409-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "exophytic talus lesion, no diagnosis in caption"
   },
   "rad1-2612261618136-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "talus collapse, no cause in caption"
   },
   "rad1-261226232471b-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Bone loss where metal meets bone"
   },
   "rad1-2612270122988-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612262337178-020": {
+   "status": "failed",
+   "note": "The explanation says 'dislocated knee replacement', but the caption reports only posterior subluxation of the tibia with displacement of the polyethylene spacer, so the diagnosis is overstated."
+  },
+  "rad1-2612262027b41-027": {
+   "status": "failed",
+   "note": "The caption says only 'Left femur fracture', but the explanation diagnoses a distal femur fracture and the key (gastrocnemius pull) is right only for that site, so the diagnosis and key go beyond the caption; the stem's hip and thigh pain also does not suggest a fracture just above the knee."
+  },
+  "rad1-2612270148433-031": {
+   "status": "used",
+   "question": "step1-2612270341390383-18",
+   "fact": "overgrowth-of-the-first-three-toes-macro-962f82"
+  },
+  "rad1-2612270148d27-070": {
+   "status": "used",
+   "question": "step1-2612270341390383-17",
+   "fact": "genu-valgum-fdb048"
+  },
+  "rad1-2612262355772-062": {
+   "status": "used",
+   "question": "step1-2612270341390383-04",
+   "fact": "loosening-of-the-tibial-part-of-a-knee-r-2fdea5"
+  },
+  "rad1-2612261616ac3-032": {
+   "status": "used",
+   "question": "step1-2612270341390383-00",
+   "fact": "proximal-humerus-fracture-extending-into-498f7f"
+  },
+  "rad1-2612262333cd6-040": {
+   "status": "used",
+   "question": "step1-2612270341390383-12",
+   "fact": "periprosthetic-osteolysis-7ac613"
+  },
+  "rad1-2612270129bb7-041": {
+   "status": "used",
+   "question": "step1-2612270341390383-07",
+   "fact": "pubic-symphysis-diastasis-d60caa"
+  },
+  "rad1-2612262034a81-074": {
+   "status": "used",
+   "question": "step1-2612270341390383-15",
+   "fact": "extra-octave-fracture-of-the-little-fing-9f2f69"
+  },
+  "rad1-26122621274b9-021": {
+   "status": "used",
+   "question": "step1-2612270341390383-06",
+   "fact": "bony-bump-at-the-back-of-the-heel-b1ef9a"
+  },
+  "rad1-2612262045e18-085": {
+   "status": "used",
+   "question": "step1-2612270341390383-14",
+   "fact": "ewing-sarcoma-765c8c"
+  },
+  "rad1-2612261613755-079": {
+   "status": "used",
+   "question": "step1-2612270341390383-05",
+   "fact": "bone-metastasis-in-the-hip-socket-d712a0"
+  },
+  "rad1-2612262021965-013": {
+   "status": "used",
+   "question": "step1-2612270341390383-16",
+   "fact": "early-ossification-of-the-patella-a7b552"
   }
  }
 }

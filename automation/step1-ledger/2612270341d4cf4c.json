@@ -1,67 +1,78 @@
 {
  "run": "2612270341d4cf4c",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-26122701104e8-031": {
-   "status": "claimed"
-  },
   "rad1-26122701223de-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-075": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the air cells in the zygomatic root are too small and blurred to see"
   },
   "rad1-2612270003e25-088": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large dark area in the jaw with no cause in the caption"
   },
   "rad1-2612270207a5d-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 48%"
   },
-  "rad1-2612270027dcf-018": {
-   "status": "claimed"
+  "rad1-2612270012860-046": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Some tooth germs fail to develop; Image is blurred; retained submerged baby molars also go with missing premolar germs, so option 4 is arguable"
   },
-  "rad1-2612270122d52-087": {
-   "status": "claimed"
+  "rad1-26122701104e8-031": {
+   "status": "failed",
+   "note": "also defensible: Force tears the periodontal ligament; The caption reports only a 'dental structure' near the roof of a hazy antrum, not ectopic eruption; a tooth displaced into the sinus by trauma is not excluded in this emergency department patient, so the key goes beyond the caption and 'Force tears the periodontal ligament' is not ruled out."
   },
   "rad1-26122701223d8-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 30%"
+  },
+  "rad1-26122701481a3-029": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-10",
+   "fact": "elongated-styloid-processes-2bfc82"
+  },
+  "rad1-2612262355a03-027": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-12",
+   "fact": "impacted-supernumerary-premolar-0c09ae"
+  },
+  "rad1-2612270027dcf-018": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-17",
+   "fact": "subcutaneous-emphysema-of-the-neck-fc59bb"
+  },
+  "rad1-2612261925fa9-012": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-13",
+   "fact": "inverted-mesiodens-fbf06b"
+  },
+  "rad1-2612270002330-030": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-02",
+   "fact": "apical-radiolucency-9fb3e3"
+  },
+  "rad1-2612261920338-041": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-05",
+   "fact": "congenitally-missing-teeth-3962e0"
+  },
+  "rad1-2612261613755-040": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-06",
+   "fact": "pellet-injury-with-a-neck-hematoma-774d1a"
+  },
+  "rad1-26122700546c0-075": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-08",
+   "fact": "severe-gum-disease-with-jaw-bone-loss-3ba804"
+  },
+  "rad1-26122622286c6-050": {
+   "status": "used",
+   "question": "step1-2612270341d4cf4c-09",
+   "fact": "jaw-cyst-with-a-displaced-tooth-6552ab"
   }
  }
 }

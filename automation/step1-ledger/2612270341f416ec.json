@@ -1,67 +1,72 @@
 {
  "run": "2612270341f416ec",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262045e18-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-069": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-078": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-018": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-017": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-013": {
-   "status": "claimed"
-  },
   "rad1-261227011003d-083": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thickened bowel with no cause in the caption"
   },
   "rad1-26122701223d8-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick ileum and wide appendix with no cause in the caption"
   },
-  "rad1-2612270122205-025": {
-   "status": "claimed"
+  "rad1-2612262003b9f-062": {
+   "status": "failed",
+   "note": "also defensible: Eating grain with a mold toxin"
   },
-  "rad1-2612270116d5a-081": {
-   "status": "claimed"
+  "rad1-2612262003b9f-057": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%"
+  },
+  "rad1-2612261915812-064": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Eating grain with a mold toxin; One contrast phase does not separate cholangiocarcinoma from hepatocellular carcinoma, so bile duct scarring and aflatoxin are both defensible"
   },
   "rad1-2612262124a08-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
   },
-  "rad1-2612270042188-047": {
-   "status": "claimed"
+  "rad1-261226212896b-018": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 27%"
+  },
+  "rad1-261226215690a-018": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-10",
+   "fact": "pneumatosis-intestinalis-616269"
+  },
+  "rad1-2612270035d77-043": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-07",
+   "fact": "diverticular-abscess-a32334"
+  },
+  "rad1-2612270116d5a-081": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-17",
+   "fact": "thickened-appendix-8a9af9"
+  },
+  "rad1-2612270122205-025": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-16",
+   "fact": "liver-injury-with-abdominal-bleeding-4b86e2"
+  },
+  "rad1-26122621588e7-013": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-11",
+   "fact": "hepatocellular-carcinoma-7dd0a0"
+  },
+  "rad1-26122619297a9-078": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-04",
+   "fact": "portal-vein-thrombosis-1f795f"
+  },
+  "rad1-2612262045e18-023": {
+   "status": "used",
+   "question": "step1-2612270341f416ec-00",
+   "fact": "hydatid-disease-of-the-spine-eeed88"
   }
  }
 }

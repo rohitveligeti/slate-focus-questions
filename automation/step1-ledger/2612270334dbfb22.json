@@ -1,67 +1,88 @@
 {
  "run": "2612270334dbfb22",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612262030e14-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-018": {
-   "status": "claimed"
-  },
   "rad1-2612270110fdf-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only nodules on the peritoneum, no cause"
   },
   "rad1-261227004912c-084": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a polypoid lesion, no organ or type"
   },
   "rad1-2612262355530-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-090": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-094": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a thick gallbladder wall"
   },
   "rad1-2612270034181-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only free fluid and thick peritoneum, no cause"
+  },
+  "rad1-261227012805a-085": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
   "rad1-2612262009a3c-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; finding not visible; Image shows only a nonspecific large cyst; no gut-wall layers are visible, so a duplication cyst cannot be recognised"
   },
-  "rad1-2612270027dcf-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-095": {
-   "status": "claimed"
+  "rad1-2612270129bb7-076": {
+   "status": "failed",
+   "note": "confidence 38; also defensible: Lowest upper-belly space when supine; finding not visible; The site of the main finding cannot be established from this single unlabelled ultrasound view; pelvic and hepatorenal fluid both look possible, and three different unexplained markers are shown"
   },
   "rad1-26122701481a3-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; finding not visible"
   },
-  "rad1-261227012805a-075": {
-   "status": "claimed"
+  "rad1-2612262030e14-025": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-00",
+   "fact": "hepatic-artery-pseudoaneurysm-9aa5ba"
+  },
+  "rad1-2612270027dcf-023": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-16",
+   "fact": "ascites-7d5716"
+  },
+  "rad1-261226202563a-030": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-04",
+   "fact": "bile-duct-stones-bc7802"
+  },
+  "rad1-2612270043fbd-018": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-01",
+   "fact": "multiseptate-gallbladder-b28d75"
+  },
+  "rad1-2612262126cee-090": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-08",
+   "fact": "acute-hepatitis-3b6ebd"
+  },
+  "rad1-2612262045e18-093": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-10",
+   "fact": "rectus-sheath-hematoma-81bdb7"
+  },
+  "rad1-26122702027e8-081": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-12",
+   "fact": "gallbladder-adenomyomatosis-69fb9c"
+  },
+  "rad1-26122621262b3-094": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-11",
+   "fact": "ectopic-wandering-spleen-5137bf"
+  },
+  "rad1-2612270148474-095": {
+   "status": "used",
+   "question": "step1-2612270334dbfb22-17",
+   "fact": "pancreatic-neck-transection-f13e45"
   }
  }
 }

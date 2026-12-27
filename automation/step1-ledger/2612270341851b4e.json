@@ -1,67 +1,58 @@
 {
  "run": "2612270341851b4e",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
-  "rad1-261227014814c-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-064": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-054": {
-   "status": "claimed"
+  "rad1-2612262021965-069": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only that the white lung gives the impression of a massive effusion"
   },
   "rad1-2612262125fd6-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65"
   },
   "rad1-2612262156138-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Arterial baroreceptors fire less; finding not visible; The film shows pneumothorax without clear tension, so a fall in blood pressure is not established, and shunt past collapsed lung is equally defensible; text alone: right at 26% and 42%"
   },
-  "rad1-2612262037211-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-069": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-078": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-017": {
-   "status": "claimed"
+  "rad1-2612270110fdf-063": {
+   "status": "failed",
+   "note": "tester chose Intraembryonic coelom; finding not visible; Plain film alone does not separate absent pericardium from left lung underdevelopment"
   },
   "rad1-2612262220634-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Lung bud"
   },
-  "rad1-2612262233d3e-067": {
-   "status": "claimed"
+  "rad1-261227014814c-007": {
+   "status": "used",
+   "question": "step1-2612270341851b4e-00",
+   "fact": "pneumoperitoneum-510a17"
+  },
+  "rad1-2612262041548-016": {
+   "status": "used",
+   "question": "step1-2612270341851b4e-11",
+   "fact": "pleural-effusion-with-pneumothorax-5c7ca4"
+  },
+  "rad1-2612270049603-024": {
+   "status": "used",
+   "question": "step1-2612270341851b4e-01",
+   "fact": "fistula-between-the-esophagus-and-a-bron-9dd210"
+  },
+  "rad1-2612262034a81-016": {
+   "status": "used",
+   "question": "step1-2612270341851b4e-03",
+   "fact": "broken-catheter-piece-in-the-pulmonary-a-a70a34"
+  },
+  "rad1-26122621262b3-054": {
+   "status": "used",
+   "question": "step1-2612270341851b4e-09",
+   "fact": "right-diaphragmatic-hernia-1bc117"
+  },
+  "rad1-26122621262b3-078": {
+   "status": "used",
+   "question": "step1-2612270341851b4e-16",
+   "fact": "giant-bullae-f8cb00"
   }
  }
 }

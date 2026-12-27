@@ -1,67 +1,70 @@
 {
  "run": "261227034106ebfd",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:43+00:00",
  "questions": {
   "rad1-2612270035d77-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-044": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-047": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-024": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-075": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thin-walled cavity, no cause in caption"
   },
   "rad1-2612270043fbd-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal shift, no cause in caption"
   },
   "rad1-26122700136a0-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-075": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "overinflated lungs, no cause in caption"
   },
   "rad1-26122702027e8-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "normal gastric air-fluid level"
   },
-  "rad1-26122621269c7-007": {
-   "status": "claimed"
+  "rad1-2612262157ca5-044": {
+   "status": "failed",
+   "note": "also defensible: The phrenic nerve no longer signals; text alone: right at 28% and 33%"
   },
   "rad1-2612261525fd4-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; Apparent large pneumoperitoneum (air under both hemidiaphragms, bowel wall outlined on both sides) competes as the main finding and no option explains it; The caption reports only bilateral upper lobe consolidation with cavities and never names tuberculosis, so the key and the statement 'This is cavitary tuberculosis' go beyond it."
+  },
+  "rad1-2612262020e1a-080": {
+   "status": "failed",
+   "note": "also defensible: Bacteria survived inside macrophages"
+  },
+  "rad1-2612262125a3b-009": {
+   "status": "failed",
+   "note": "also defensible: Stratified squamous cells; \"Mucus-secreting columnar cells\" is a second defensible option, because the bronchial lining also contains goblet cells, which are mucus-secreting columnar cells; the explanation assigns such cells only to the stomach."
+  },
+  "rad1-261226182996d-046": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-261227000374e-055": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 36%"
+  },
+  "rad1-26122621269c7-007": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-26122621269c7-055": {
+   "status": "used",
+   "question": "step1-261227034106ebfd-11",
+   "fact": "right-lung-volume-loss-8e5b7e"
+  },
+  "rad1-2612270035d77-040": {
+   "status": "used",
+   "question": "step1-261227034106ebfd-15",
+   "fact": "raised-hemidiaphragm-from-phrenic-nerve-bca01e"
   },
   "rad1-2612270122af5-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034106ebfd-19",
+   "fact": "deep-vein-thrombosis-dc7017"
   }
  }
 }

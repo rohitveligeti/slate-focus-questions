@@ -1,67 +1,61 @@
 {
  "run": "2612270334eb5e3c",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612270042f42-022": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-089": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-045": {
-   "status": "claimed"
-  },
   "rad1-2612270045296-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-004": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reversed halo sign with no cause in the caption"
   },
   "rad1-26122621239dc-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Lateral plate mesoderm is a defensible second right option, because the pleuroperitoneal folds and much of the diaphragm's connective tissue derive from it, so the reason given (that it forms the pleura, not the diaphragm) does not exclude it (from general embryology knowledge; the PubMed abstracts "
   },
-  "rad1-2612262224c4e-054": {
-   "status": "claimed"
+  "rad1-261227002793e-046": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Lateral plate mesoderm; Arrow points at a vessel while the obvious change is the displaced heart; it is unclear which structure is meant, and heart and vessels come from lateral plate mesoderm, also an option"
+  },
+  "rad1-2612270021e10-071": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Liquefied necrosis with neutrophils; The explanation says \"This is a lung tumor\", but the caption mentions only \"the primary site\" and lung metastases and never says the primary is in the lung; the key (digesting collagen IV) is also a mechanism, not something tissue would show under a microscope."
+  },
+  "rad1-2612262156138-004": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 35%"
+  },
+  "rad1-2612262315cd8-044": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Pleuroperitoneal membrane; finding not visible; The marked abnormality is nonspecific, several structures are marked, and it is unclear which is \"the abnormal structure\"; the origin cannot be settled from the image"
   },
   "rad1-2612270013fb3-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Tumor cells that digest collagen IV; also defensible: Liquefied necrosis with neutrophils; Diffuse ring-like cavitating nodules fit metastases, Langerhans cell histiocytosis and septic emboli; with only 'cough' in the stem, more than one option is defensible"
   },
   "rad1-2612261815c73-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334eb5e3c-18",
+   "fact": "pulmonary-embolism-1441c9"
   },
-  "rad1-2612262237589-033": {
-   "status": "claimed"
+  "rad1-26122621239dc-006": {
+   "status": "used",
+   "question": "step1-2612270334eb5e3c-07",
+   "fact": "large-lung-bullae-ce2fac"
+  },
+  "rad1-2612262037211-005": {
+   "status": "used",
+   "question": "step1-2612270334eb5e3c-06",
+   "fact": "tension-pneumothorax-48019a"
+  },
+  "rad1-261227000374e-045": {
+   "status": "used",
+   "question": "step1-2612270334eb5e3c-09",
+   "fact": "thickened-wall-of-the-lower-esophagus-4efda9"
+  },
+  "rad1-2612270004f09-089": {
+   "status": "used",
+   "question": "step1-2612270334eb5e3c-08",
+   "fact": "acute-lung-injury-78783d"
   }
  }
 }

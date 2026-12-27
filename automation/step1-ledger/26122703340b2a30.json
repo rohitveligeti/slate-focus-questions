@@ -1,67 +1,77 @@
 {
  "run": "26122703340b2a30",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612261525fd4-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-062": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-057": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-045": {
-   "status": "claimed"
-  },
   "rad1-2612261915812-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only liver shape changes and a large spleen, not cirrhosis"
   },
   "rad1-2612270116d5a-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-027": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-073": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick terminal ileum and nodes with no cause in the caption"
   },
   "rad1-261226182173b-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-261227012805a-045": {
+   "status": "failed",
+   "note": "The caption gives only dilated proximal small bowel with a transition point at the superior mesenteric artery take-off; the key and explanation assert superior mesenteric artery syndrome (lost fat pad, narrowed angle), a diagnosis the caption does not state."
+  },
+  "rad1-2612270042188-027": {
+   "status": "failed",
+   "note": "The key and explanation depend on the abnormal bowel being right-sided colon, but the caption names only 'colonic wall' with no side or segment; in the distal sigmoid or upper rectum, superior rectal artery (also an option) could be correct, so the key goes beyond the caption."
+  },
+  "rad1-2612262233d3e-041": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Chief cells that release pepsinogen; The cystic lesion lies between the pancreas and the gastric antrum, so the organ of origin is not clear and the stomach is defensible"
+  },
+  "rad1-2612261525fd4-068": {
+   "status": "failed",
+   "note": "The caption says only 'subcapsular hematoma' and names no organ, so the spleen goes beyond the caption, and 'Stellate cells beside the sinusoids' would be right if the hematoma were hepatic."
+  },
+  "rad1-26122700353e0-069": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-14",
+   "fact": "splenic-hydatid-cyst-dd9e0d"
+  },
+  "rad1-2612270128a91-073": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-17",
+   "fact": "situs-inversus-08c275"
+  },
+  "rad1-261226182173b-011": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-05",
+   "fact": "polycystic-liver-cysts-fa47f8"
+  },
+  "rad1-2612270029119-062": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-04",
+   "fact": "metallic-object-in-the-appendix-5f7f85"
+  },
+  "rad1-2612262355772-092": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-01",
+   "fact": "gastric-cancer-8ad11d"
+  },
+  "rad1-2612262354cff-029": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-03",
+   "fact": "gas-around-the-kidney-e29d2a"
+  },
+  "rad1-2612270048b26-028": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-08",
+   "fact": "pneumatosis-cystoides-intestinalis-3271a7"
+  },
+  "rad1-2612262155a7d-057": {
+   "status": "used",
+   "question": "step1-26122703340b2a30-09",
+   "fact": "blood-under-the-liver-capsule-0812f4"
   }
  }
 }

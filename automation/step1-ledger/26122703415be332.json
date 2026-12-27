@@ -1,67 +1,89 @@
 {
  "run": "26122703415be332",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-2612262215b45-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-082": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-079": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-009": {
-   "status": "claimed"
+  "rad1-2612270122205-021": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect at the aortic root with no cause in the caption"
   },
   "rad1-26122616190a6-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Leaked blood is walled off by tissue"
   },
-  "rad1-261226182173b-030": {
-   "status": "claimed"
+  "rad1-2612262156138-007": {
+   "status": "failed",
+   "note": "Second defensible option: scimitar syndrome is itself often accompanied by systemic arterial supply to the right lung from the aorta (example: Noble 2012, https://doi.org/10.1002/ccd.23329, via PubMed), so 'Body arteries feed one lung' fits the diagnosis and the explanation wrongly ties it only to a"
+  },
+  "rad1-261226182224c-063": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
+  },
+  "rad1-2612270033928-037": {
+   "status": "used",
+   "question": "step1-26122703415be332-03",
+   "fact": "aortic-coarctation-with-an-aortic-aneury-87aba0"
   },
   "rad1-2612270042b20-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703415be332-15",
+   "fact": "blocked-central-veins-of-the-chest-006c41"
+  },
+  "rad1-2612261513248-018": {
+   "status": "used",
+   "question": "step1-26122703415be332-11",
+   "fact": "bilateral-vertebral-artery-occlusion-9a3c6f"
   },
   "rad1-2612262157ca5-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703415be332-16",
+   "fact": "cavernous-internal-carotid-artery-aneury-5179ee"
+  },
+  "rad1-26122702027e8-079": {
+   "status": "used",
+   "question": "step1-26122703415be332-05",
+   "fact": "torn-subclavian-artery-4facea"
+  },
+  "rad1-2612262155a7d-067": {
+   "status": "used",
+   "question": "step1-26122703415be332-02",
+   "fact": "bleeding-anterior-ethmoidal-artery-704c31"
+  },
+  "rad1-2612261915812-009": {
+   "status": "used",
+   "question": "step1-26122703415be332-12",
+   "fact": "calcified-atherosclerosis-of-the-iliac-a-221288"
   },
   "rad1-2612270003ea2-041": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703415be332-17",
+   "fact": "anomalous-right-coronary-artery-between-f909ed"
   },
-  "rad1-2612270025f03-028": {
-   "status": "claimed"
+  "rad1-261226182173b-030": {
+   "status": "used",
+   "question": "step1-26122703415be332-14",
+   "fact": "obtuse-marginal-artery-thrombosis-f2a285"
   },
-  "rad1-2612270122205-021": {
-   "status": "claimed"
+  "rad1-2612270110f7f-012": {
+   "status": "used",
+   "question": "step1-26122703415be332-09",
+   "fact": "absent-right-pulmonary-artery-84a127"
+  },
+  "rad1-26122700592be-022": {
+   "status": "used",
+   "question": "step1-26122703415be332-10",
+   "fact": "balloon-in-the-abdominal-aorta-c3b089"
+  },
+  "rad1-26122701104e8-082": {
+   "status": "used",
+   "question": "step1-26122703415be332-04",
+   "fact": "right-coronary-artery-arising-from-the-l-a522e6"
+  },
+  "rad1-2612262215b45-014": {
+   "status": "used",
+   "question": "step1-26122703415be332-00",
+   "fact": "renal-artery-pseudoaneurysm-e56745"
   }
  }
 }

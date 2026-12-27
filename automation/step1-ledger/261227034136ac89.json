@@ -1,67 +1,94 @@
 {
  "run": "261227034136ac89",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262155a7d-081": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-010": {
-   "status": "claimed"
-  },
   "rad1-26122700355ad-021": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-016": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-003": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter spots with no cause in the caption"
   },
   "rad1-261227000374e-053": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-086": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-034": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare variant band across the third ventricle"
   },
   "rad1-2612270048b26-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright signal with no cause in the caption"
   },
   "rad1-26122701487e4-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect with no cause in the caption"
+  },
+  "rad1-2612262155a7d-081": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Lenticulostriate arteries"
+  },
+  "rad1-261227014804b-072": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612261614554-062": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Sheets of mature fat cells"
   },
   "rad1-2612262242a77-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034136ac89-18",
+   "fact": "olfactory-bulb-injury-1dff33"
+  },
+  "rad1-2612270042188-007": {
+   "status": "used",
+   "question": "step1-261227034136ac89-15",
+   "fact": "molar-tooth-sign-daaea7"
   },
   "rad1-2612262354cff-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034136ac89-19",
+   "fact": "persistent-craniopharyngeal-canal-159e1b"
+  },
+  "rad1-26122617150d7-074": {
+   "status": "used",
+   "question": "step1-261227034136ac89-03",
+   "fact": "middle-cerebral-artery-infarct-253ce3"
+  },
+  "rad1-2612262021965-016": {
+   "status": "used",
+   "question": "step1-261227034136ac89-04",
+   "fact": "lipoma-of-the-corpus-callosum-f7e251"
+  },
+  "rad1-26122700353e0-034": {
+   "status": "used",
+   "question": "step1-261227034136ac89-13",
+   "fact": "small-front-part-of-the-pituitary-gland-be1e55"
+  },
+  "rad1-2612270116d5a-003": {
+   "status": "used",
+   "question": "step1-261227034136ac89-06",
+   "fact": "abnormal-mammillary-bodies-b1ff7d"
+  },
+  "rad1-26122701224d4-083": {
+   "status": "used",
+   "question": "step1-261227034136ac89-07",
+   "fact": "optic-nerve-atrophy-6a0ff2"
+  },
+  "rad1-261226182173b-070": {
+   "status": "used",
+   "question": "step1-261227034136ac89-09",
+   "fact": "septo-optic-dysplasia-870b7f"
+  },
+  "rad1-261226232956d-055": {
+   "status": "used",
+   "question": "step1-261227034136ac89-05",
+   "fact": "corona-radiata-infarct-e3c637"
+  },
+  "rad1-26122620291d5-017": {
+   "status": "used",
+   "question": "step1-261227034136ac89-14",
+   "fact": "chiari-i-malformation-9dc710"
   }
  }
 }

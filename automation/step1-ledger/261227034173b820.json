@@ -1,67 +1,84 @@
 {
  "run": "261227034173b820",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612270148bae-069": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-028": {
-   "status": "claimed"
-  },
   "rad1-2612270033928-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "unspecified dense object, caption does not name it"
   },
   "rad1-2612262355796-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse bowel distension with no cause in the caption"
   },
   "rad1-2612261621f7b-057": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "unspecified foreign body"
   },
   "rad1-26122621269c7-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-021": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-012": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-028": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68"
   },
   "rad1-2612262246b51-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Urge to eat nonfood items"
   },
-  "rad1-2612262319dac-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-050": {
-   "status": "claimed"
+  "rad1-2612270148433-021": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
   },
   "rad1-2612261618136-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227034173b820-19",
+   "fact": "narrowed-bile-duct-stricture-a1e6e6"
+  },
+  "rad1-26122700570b5-028": {
+   "status": "used",
+   "question": "step1-261227034173b820-01",
+   "fact": "cecum-lying-in-the-pelvis-911f93"
+  },
+  "rad1-2612262126cee-080": {
+   "status": "used",
+   "question": "step1-261227034173b820-17",
+   "fact": "gallbladder-adenomyomatosis-69fb9c"
+  },
+  "rad1-2612270012e3a-046": {
+   "status": "used",
+   "question": "step1-261227034173b820-04",
+   "fact": "bile-duct-narrowing-at-the-liver-hilum-01671a"
+  },
+  "rad1-2612262319dac-012": {
+   "status": "used",
+   "question": "step1-261227034173b820-15",
+   "fact": "migrated-gastric-band-6b74a0"
+  },
+  "rad1-261226182173b-028": {
+   "status": "used",
+   "question": "step1-261227034173b820-12",
+   "fact": "obstruction-of-the-third-part-of-the-duo-43d205"
+  },
+  "rad1-261227011003d-059": {
+   "status": "used",
+   "question": "step1-261227034173b820-13",
+   "fact": "killian-jamieson-diverticulum-1bfbe6"
+  },
+  "rad1-261227014804b-061": {
+   "status": "used",
+   "question": "step1-261227034173b820-07",
+   "fact": "multiple-small-bowel-strictures-3c8f0a"
+  },
+  "rad1-2612270035faf-050": {
+   "status": "used",
+   "question": "step1-261227034173b820-18",
+   "fact": "large-tumor-of-the-transverse-colon-4df8fd"
+  },
+  "rad1-2612262120163-017": {
+   "status": "used",
+   "question": "step1-261227034173b820-09",
+   "fact": "splenic-hydatid-cyst-22de9d"
   }
  }
 }

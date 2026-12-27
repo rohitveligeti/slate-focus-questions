@@ -1,67 +1,85 @@
 {
  "run": "261227034194fa3c",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:44+00:00",
  "questions": {
-  "rad1-26122616190a6-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-078": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-033": {
-   "status": "claimed"
-  },
   "rad1-2612270027dcf-081": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-039": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-002": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-043": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Tongue deviates to one side"
   },
   "rad1-261226182224c-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Seventh intersegmental artery; finding not visible; text alone: right at 25% and 28%"
+  },
+  "rad1-26122702027e8-061": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-2612270128a91-087": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-26122700286f3-095": {
+   "status": "failed",
+   "note": "tester chose Enlarged spleen; also defensible: Weak right femoral pulse; finding not visible; The image is an unlabelled cropped angiogram; the vessel and the body region cannot be identified reliably, so portal vein narrowing and arterial narrowing (murmur over the back, weak femoral pulse) cannot be told apart; text alone: right at 28% and 32%"
+  },
+  "rad1-2612262220634-020": {
+   "status": "failed",
+   "note": "also defensible: The wall bulges where the media is gone"
+  },
+  "rad1-26122616126cf-036": {
+   "status": "failed",
+   "note": "Second right option: the psoas major is also supplied by the internal iliac artery, through the lumbar branch of the iliolumbar artery (first branch of its posterior division), so the statement that only the lumbar arteries supply it and that they are not the vessel shown is wrong."
+  },
+  "rad1-2612262337178-038": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-14",
+   "fact": "carotid-artery-plaque-762207"
+  },
+  "rad1-2612262009a3c-011": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-16",
+   "fact": "cervical-internal-carotid-artery-aneurys-80905a"
+  },
+  "rad1-26122700211e5-057": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-13",
+   "fact": "absent-filling-of-the-right-pulmonary-ar-26b3a4"
+  },
+  "rad1-2612261525fd4-002": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-10",
+   "fact": "cerebral-aneurysm-3bb309"
+  },
+  "rad1-26122616190a6-079": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-00",
+   "fact": "inferior-vena-cava-thrombus-b38bb7"
+  },
+  "rad1-261226182996d-083": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-05",
+   "fact": "clot-blocking-the-lower-abdominal-aorta-e55775"
+  },
+  "rad1-26122619297a9-043": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-11",
+   "fact": "subclavian-artery-pseudoaneurysm-5d4e47"
+  },
+  "rad1-2612262233d3e-069": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-17",
+   "fact": "intercostal-artery-pseudoaneurysm-effb8a"
+  },
+  "rad1-2612262246b51-039": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-07",
+   "fact": "metastasis-in-the-right-iliopsoas-muscle-1caffb"
+  },
+  "rad1-261226161402e-078": {
+   "status": "used",
+   "question": "step1-261227034194fa3c-02",
+   "fact": "embolized-heart-closure-device-in-the-ao-1e4810"
   }
  }
 }

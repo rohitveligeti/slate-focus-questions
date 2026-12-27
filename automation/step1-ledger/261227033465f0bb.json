@@ -1,67 +1,78 @@
 {
  "run": "261227033465f0bb",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-26122621262b3-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-069": {
-   "status": "claimed"
-  },
   "rad1-2612270012386-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung nodule with no cause in the caption"
   },
   "rad1-2612262355a03-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active nodes with no cause"
   },
   "rad1-2612270003ea2-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung nodule with no cause"
   },
   "rad1-2612270045296-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-088": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two nodules with no cause"
   },
   "rad1-2612270004f09-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule only suspected to be cancer"
   },
   "rad1-26122700545a0-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake along the sternotomy with no cause given"
   },
   "rad1-2612270122d52-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Lymphoid follicles and sinuses; Uptake lies in the left hilum, where both bronchial lining and hilar lymph nodes are normal tissue"
+  },
+  "rad1-2612262125fd6-044": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Type II alveolar cells; also defensible: Airway Kulchitsky cells; finding not visible; A front projection PET cannot tell a breast mass from a lung mass, so more than one cell of origin is defensible"
+  },
+  "rad1-26122621262b3-052": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Airway Kulchitsky cells; Two lesions are seen and 'main mass' is unclear; a cavitating mass with a hot central lesion most suggests squamous cell carcinoma, which is not offered, so the cell of origin cannot be told from the image; text alone: right at 35% and 36%; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612262215b45-010": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Type II alveolar cells; A single hot hilar nodule on PET cannot separate small cell or carcinoid from adenocarcinoma, so two options are defensible"
+  },
+  "rad1-26122700216cd-020": {
+   "status": "used",
+   "question": "step1-261227033465f0bb-08",
+   "fact": "lymph-node-with-high-tracer-uptake-f91df6"
+  },
+  "rad1-2612261625c75-011": {
+   "status": "used",
+   "question": "step1-261227033465f0bb-03",
+   "fact": "pneumothorax-13a74c"
+  },
+  "rad1-2612262124a08-043": {
+   "status": "used",
+   "question": "step1-261227033465f0bb-13",
+   "fact": "uptake-in-both-pectoralis-major-muscles-c401d4"
+  },
+  "rad1-26122621274b9-088": {
+   "status": "used",
+   "question": "step1-261227033465f0bb-11",
+   "fact": "cancer-of-the-lower-esophagus-ef4c05"
+  },
+  "rad1-2612262233d3e-061": {
+   "status": "used",
+   "question": "step1-261227033465f0bb-06",
+   "fact": "ganglioneuroma-9a38fd"
   }
  }
 }

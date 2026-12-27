@@ -1,67 +1,85 @@
 {
  "run": "2612270334b5e238",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-261226212896b-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-064": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-028": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no diagnosis"
   },
   "rad1-2612261630c29-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cysts with no cause"
   },
   "rad1-2612261613755-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cysts with no cause"
   },
   "rad1-2612270148474-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "halo nodule with no cause"
   },
   "rad1-2612262220634-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type and organ not stated"
+  },
+  "rad1-261226161402e-028": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Ventral part of the foregut; The visible abnormality lies in the right lung/pleural region and the esophageal tear is not shown, so 'ventral part of the foregut' (lung) is also defensible; text alone: right at 24% and 32%"
+  },
+  "rad1-26122621582d0-077": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Rods that keep their stain in acid; text alone: right at 25% and 27%"
   },
   "rad1-2612262045e18-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334b5e238-17",
+   "fact": "covid-19-pneumonia-c2b26b"
   },
-  "rad1-2612270129fbf-061": {
-   "status": "claimed"
+  "rad1-2612261620821-006": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-14",
+   "fact": "pneumothorax-00583e"
+  },
+  "rad1-2612262156138-009": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-09",
+   "fact": "rib-fracture-with-hemothorax-a7db74"
+  },
+  "rad1-2612261815c73-088": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-11",
+   "fact": "bronchiectasis-d47f72"
+  },
+  "rad1-26122700484c0-064": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-04",
+   "fact": "diverticulum-of-the-throat-or-upper-esop-545eeb"
   },
   "rad1-2612270034e74-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270334b5e238-19",
+   "fact": "epipericardial-fat-necrosis-ab26d3"
+  },
+  "rad1-261226212896b-030": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-00",
+   "fact": "tuberculous-bronchopneumonia-0f3799"
+  },
+  "rad1-2612270129fbf-061": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-18",
+   "fact": "sternal-nonunion-b7d018"
+  },
+  "rad1-2612270027dcf-066": {
+   "status": "used",
+   "question": "step1-2612270334b5e238-03",
+   "fact": "tracheal-stenosis-bf0ff6"
   }
  }
 }

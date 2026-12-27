@@ -1,67 +1,77 @@
 {
  "run": "2612270334cd47d4",
- "state": "working",
- "started": "2026-12-27T03:34:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
   "rad1-2612270033928-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass change with no cause in the caption"
   },
   "rad1-261227014804b-092": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-096": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-014": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules and septal thickening, tumor type not stated"
   },
   "rad1-2612270011c2d-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-046": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-017": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no cause"
   },
   "rad1-2612270110fdf-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no diagnosis"
   },
   "rad1-2612270042f42-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "volume loss and thick septa with no cause"
+  },
+  "rad1-2612270043fbd-046": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
+  },
+  "rad1-26122621565ef-017": {
+   "status": "failed",
+   "note": "also defensible: Lung recoils as pleural pressure rises"
+  },
+  "rad1-26122621269c7-053": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 35%"
+  },
+  "rad1-2612270013f13-014": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-26122620151fe-088": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Intraembryonic coelom; The arrowed lesion lies against the pericardium at the right heart border and could be a pericardial cyst (intraembryonic coelom) as well as a thymic lesion (third pouch); one unlabelled slice does not separate them"
+  },
+  "rad1-2612262041548-048": {
+   "status": "used",
+   "question": "step1-2612270334cd47d4-12",
+   "fact": "hypoplasia-of-the-left-lung-1202fd"
+  },
+  "rad1-26122700545a0-089": {
+   "status": "used",
+   "question": "step1-2612270334cd47d4-03",
+   "fact": "pneumothorax-with-pneumomediastinum-on-a-2e5f10"
+  },
+  "rad1-261226182996d-017": {
+   "status": "used",
+   "question": "step1-2612270334cd47d4-16",
+   "fact": "pleural-effusion-c15fff"
+  },
+  "rad1-2612261614554-018": {
+   "status": "used",
+   "question": "step1-2612270334cd47d4-14",
+   "fact": "right-middle-lobe-syndrome-48aa9a"
+  },
+  "rad1-26122701224d4-064": {
+   "status": "used",
+   "question": "step1-2612270334cd47d4-06",
+   "fact": "covid-19-pneumonia-7970b5"
   }
  }
 }

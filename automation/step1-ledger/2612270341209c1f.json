@@ -1,67 +1,67 @@
 {
  "run": "2612270341209c1f",
- "state": "working",
- "started": "2026-12-27T03:41:36+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
   "rad1-2612262124a08-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-019": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-054": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-003": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-090": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption itself reports an abscess around the cyst, so \"Neutrophils walled off by fibrin\" describes a real finding on this scan and is a second defensible option; the explanation only calls it \"not the main finding\" and never says that an abscess is present."
   },
   "rad1-26122700571c6-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; The tendon and joint are not labeled or identifiable from this single ultrasound view, so the site must be guessed; text alone: right at 28% and 38%"
   },
-  "rad1-26122621239dc-027": {
-   "status": "claimed"
+  "rad1-26122616158d9-030": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Neutrophils walled off by fibrin; A fluid collection with floating echoes could be a bursa or an abscess, and the stem gives neither site nor signs of infection to separate them"
   },
-  "rad1-2612270048fb6-061": {
-   "status": "claimed"
+  "rad1-261226161402e-090": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Flexion of the fingers; also defensible: Inversion of the foot; finding not visible; Neither the limb nor the nerve can be identified from this unlabelled ultrasound close-up, so several movements are defensible"
+  },
+  "rad1-2612261915812-071": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270043fbd-032": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-09",
+   "fact": "fluid-around-the-posterior-tibial-tendon-98567f"
+  },
+  "rad1-2612262135cc8-003": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-13",
+   "fact": "achilles-tendon-rupture-f4c001"
+  },
+  "rad1-26122702027e8-029": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-15",
+   "fact": "muscle-hernia-of-the-leg-e154dc"
+  },
+  "rad1-2612270028b94-058": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-12",
+   "fact": "flexor-tenosynovitis-at-the-wrist-05394d"
+  },
+  "rad1-2612262037211-012": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-04",
+   "fact": "foreign-body-in-soft-tissue-d6df71"
+  },
+  "rad1-261226202563a-031": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-03",
+   "fact": "fibular-fracture-7795c9"
+  },
+  "rad1-2612270122988-053": {
+   "status": "used",
+   "question": "step1-2612270341209c1f-05",
+   "fact": "calcific-periarthritis-of-the-shoulder-f88d2f"
   },
   "rad1-2612270012e3a-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341209c1f-19",
+   "fact": "thickened-plantar-fascia-385217"
   }
  }
 }

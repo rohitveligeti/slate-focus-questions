@@ -1,67 +1,87 @@
 {
  "run": "2612270334073a00",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
-  "rad1-2612262157ca5-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-096": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-040": {
-   "status": "claimed"
-  },
   "rad1-2612270012860-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-079": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-060": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a polypoid lesion, no diagnosis"
   },
   "rad1-2612261826e3b-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-094": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a tumor, no type"
   },
   "rad1-261227002820a-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only that the right ventricle is large, no cause"
   },
   "rad1-2612270025f03-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only ballooning, no cause"
+  },
+  "rad1-2612261925fa9-096": {
+   "status": "failed",
+   "note": "tester chose Avascular fronds under endothelium; A 37 mm broad-based echogenic mass is not typical of fibroelastoma and imaging alone does not give the histology; myxoma or another tumor is as likely"
+  },
+  "rad1-261227012805a-010": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 50%"
+  },
+  "rad1-2612270055a38-094": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 28% and 37%"
+  },
+  "rad1-2612262237589-079": {
+   "status": "failed",
+   "note": "tester chose Infected clots can reach the lungs; finding not visible"
+  },
+  "rad1-26122622286c6-060": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: The weakened wall of an artery splits; finding not visible"
+  },
+  "rad1-2612262157ca5-038": {
+   "status": "used",
+   "question": "step1-2612270334073a00-00",
+   "fact": "pulmonary-artery-dissection-7d9c31"
+  },
+  "rad1-2612270025f03-041": {
+   "status": "used",
+   "question": "step1-2612270334073a00-17",
+   "fact": "ebstein-anomaly-619bf7"
+  },
+  "rad1-2612262319dac-031": {
+   "status": "used",
+   "question": "step1-2612270334073a00-16",
+   "fact": "shunt-from-the-left-ventricle-to-the-rig-86cfaa"
+  },
+  "rad1-26122700592be-063": {
+   "status": "used",
+   "question": "step1-2612270334073a00-07",
+   "fact": "severe-left-ventricular-hypertrophy-8eb53f"
+  },
+  "rad1-26122621239dc-029": {
+   "status": "used",
+   "question": "step1-2612270334073a00-04",
+   "fact": "tricuspid-valve-vegetation-2306fa"
+  },
+  "rad1-2612261920338-092": {
+   "status": "used",
+   "question": "step1-2612270334073a00-03",
+   "fact": "rheumatic-mitral-valve-stenosis-61a428"
+  },
+  "rad1-2612262034a81-040": {
+   "status": "used",
+   "question": "step1-2612270334073a00-05",
+   "fact": "papillary-fibroelastoma-of-the-aortic-va-72b22d"
+  },
+  "rad1-2612270021d9c-061": {
+   "status": "used",
+   "question": "step1-2612270334073a00-15",
+   "fact": "apical-ballooning-of-the-left-ventricle-33192a"
   }
  }
 }

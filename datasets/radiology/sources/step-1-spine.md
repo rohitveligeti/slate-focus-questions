@@ -221,3 +221,108 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270316df613d-00
 - Bone growth from the front of the cervical vertebrae can press on the pharynx and esophagus and cause dysphagia. Klaassen et al., Vertebral spinal osteophytes <https://pubmed.ncbi.nlm.nih.gov/20383671/>
 - Image from rad1-2612270129bb7-068: Image: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Transverse computed tomography demonstrating flattened anterior osteophytes which cause invasive phenomena and compress the upper airway. The arrow pointing to the osteophytes at the C3-C4 vertebral level."
+
+## step1-2612270341573ab9-11
+- Bone metastases of prostate cancer are mainly osteoblastic, and the tumor cells secrete factors such as BMP4 that act on osteoblasts. Lin SC, Yu-Lee LY, Lin SH. Osteoblastic Factors in Prostate Cancer Bone Metastasis <https://pmc.ncbi.nlm.nih.gov/articles/PMC6234057/>
+- Image from rad1-26122621582d0-045: Image: Balouch B et al. (2022), CC BY, via PubMed Central (PMC9336864). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336864>. Published caption: "Sclerotic bony densities in the spine consistent with metastatic prostate carcinoma (Yellow arrows)."
+
+## step1-2612270341573ab9-18
+- Cervical cord compression causes hyperreflexia, including at the patellar and Achilles reflexes, with clumsy hands and gait trouble. StatPearls: Cervical Myelopathy <https://statpearls.com/point-of-care/25450>
+- Image from rad1-261227002793e-022: Image: Hua Z et al. (2022), CC BY, via PubMed Central (PMC8944033). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944033>. Published caption: "Occupation rate of the spinal canal. a Canal diameter; b anteroposterior diameter of ossification. Occupation ratio (OR) = b/a × 100%"
+
+## step1-2612270341573ab9-15
+- A butterfly vertebra results when the two lateral chondrification centers of a vertebral body fail to fuse in the embryo. Katsuura Y et al. Butterfly Vertebrae: A Systematic Review of the Literature and Analysis <https://pmc.ncbi.nlm.nih.gov/articles/PMC6693069/>
+- Image from rad1-2612270148433-023: Image: Mamo G et al. (2021), CC BY, via PubMed Central (PMC7872494). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872494>. Published caption: "CT of the chest without contrast, coronal view.This view demonstrates a T10 butterfly vertebra as well as fusion of T9-T10 and T10-T11."
+
+## step1-2612270341573ab9-04
+- Bone growth from the front of the cervical vertebrae can press on the pharynx and esophagus and cause dysphagia. Klaassen et al., Vertebral spinal osteophytes <https://pubmed.ncbi.nlm.nih.gov/20383671/>
+- Image from rad1-2612262246b51-042: Image: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Preoperative sagittal cervical computed tomography demonstrating bridging of the vertebral bodies. The arrow pointing to the bridging of the anterior wall of the C3-C4 vertebral level."
+
+## step1-2612270341573ab9-19
+- Calcium pyrophosphate dihydrate crystals in the transverse ligament of the atlas give calcification around the odontoid process, the crowned dens; hydroxyapatite can also cause it. Scutellari PN et al. The crowned dens syndrome. Evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
+- Image from rad1-2612270207a5d-007: Image: Soubai RB et al. (2012), CC BY, via PubMed Central (PMC3542788). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542788>. Published caption: "Axial computed tomography (CT) of the cervical spine revealing calcifications of transverse and alar ligaments, surrounding the odontoid process"
+
+## step1-2612270341573ab9-07
+- The lateral corticospinal tract carries voluntary motor commands from the motor cortex down the cord to the limbs, and damage to it gives upper motor neuron signs. StatPearls, Neuroanatomy, Lateral Corticospinal Tract <https://www.statpearls.com/point-of-care/36654>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-2612262009a3c-002: Image: Kaliaperumal C (2022), CC BY, via PubMed Central (PMC9310421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310421>. Published caption: "Axial CT scan of the thorax demonstrating foreign body(knife) in the spinal canal in an oblique position reaching the anterior aspect of the spinal canal"
+
+## step1-2612270341573ab9-06
+- Parasympathetic fibers from S2 to S4 form the pelvic splanchnic nerves, which make the detrusor muscle contract to empty the bladder. StatPearls: Anatomy, Abdomen and Pelvis, Bladder <https://www.ncbi.nlm.nih.gov/books/NBK531465/>
+- Image from rad1-261227014804b-045: Image: Bordon G et al. (2014), CC BY, via PubMed Central (PMC4065683). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065683>. Published caption: "Sagital CT scan shows the bullet lodged at the S2 level."
+
+## step1-2612270341573ab9-08
+- Spinal infection usually spreads through arterial blood; one segmental artery supplies a disc and the adjoining parts of the vertebrae above and below it, so two neighboring vertebrae are typically involved. Review of spondylodiscitis, PMC3282872 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3282872>
+- Image from rad1-2612262124fa1-059: Image: Obeidat Y et al. (2020), CC BY, via PubMed Central (PMC7430549). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430549>. Published caption: "CT of the abdomen and pelvis with contrast showing marked irregularity of the endplates at the L3-L4 level and mild irregularity of the endplates at the L4-L5 level suggestive of osteomyelitis/discitis."
+
+## step1-2612270341573ab9-16
+- Odontoid fractures have a relatively high nonunion rate, and type II fractures are at higher risk than type III. Leister et al., A Predictive Model to Identify Treatment-related Risk Factors for Odontoid Fracture Nonunion <https://pubmed.ncbi.nlm.nih.gov/36607627/>
+- Image from rad1-2612261621f7b-016: Image: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "Parasagittal section of type II odontoid fracture.The parasagittal view of the odontoid fracture shows 2-3 mm posterior displacement and subluxation of C1 on C2."
+
+## step1-2612270341f47b9d-07
+- HLA-B27 is the most important gene linked to ankylosing spondylitis, and 80 to 95% of patients carry it; sacroiliitis on X-ray is central to the diagnosis. Diagnosis and Treatment of Ankylosing Spondylitis <https://pubmed.ncbi.nlm.nih.gov/38371049/>
+- Image from rad1-261226212503b-035: Image: Weber U et al. (2012), CC BY, via PubMed Central (PMC3446505). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446505>. Published caption: "Backfill, follow-up MRI after five years (T1SE sequence). Five years later, the same patient as in Figure 3 shows marked progression of structural lesions in both SIJ with ankylosis in previous areas of backfill (arrows). MRI, magnetic resonance imaging; SIJ, sacroiliac joint; T1SE, T1-weighted spin echo sequence."
+
+## step1-2612270341f47b9d-12
+- Epithelioid cell granulomas, often with necrosis and Langhans giant cells, are the most common histologic finding in spinal tuberculosis, seen in about 90%. Garg RK, Somvanshi DS. Spinal tuberculosis: A review <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184481/>
+- Image from rad1-26122621254a9-011: Image: Singh PK et al. (2008), CC BY, via PubMed Central (PMC2572605). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572605>. Published caption: "Sagittal MR image showing a huge prevertebral tubercular abscess extending from D6 to D12 levels with severe destruction vertebral bodies of D7 to D12 resulting in anterior angulation of spinal column leading to kinking of spinal cord at D7/8 and D10/11 with signal changes (arrowheads)."
+
+## step1-2612270341f47b9d-10
+- An anterior sacral meningocele is a herniation of the meningeal sac through a developmental bone defect at the front of the sacrum. Beyazal M. An Asymptomatic Large Anterior Sacral Meningocele in a Patient with a History of Gestation <https://pmc.ncbi.nlm.nih.gov/articles/PMC3877579/>
+- Image from rad1-2612262024b44-019: Image: Benvenuto S et al. (2021), CC BY, via PubMed Central (PMC8252287). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8252287>. Published caption: "T2W MRI sagittal image showing anterior sacral meningocele (8.1 × 8.1 × 8.2 cm) and underlying teratoma (19 mm). The latter was T1W-hyperintense, and T2W- and STIR- hypointense, showing no contrast-enhancing"
+
+## step1-2612270341f47b9d-04
+- Schmorl nodes are disc herniations into the vertebral body, and the nucleus pulposus is thought to push through the thin center of the endplate, its weakest part. Dar G et al. Schmorl's nodes distribution in the human spine and its possible etiology <https://pmc.ncbi.nlm.nih.gov/articles/PMC2899828/>
+- Image from rad1-2612270045296-090: Image: Theodorou DJ et al. (2022), CC BY, via PubMed Central (PMC9262421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262421>. Published caption: "Schmorl nodes.Sagittal MR image demonstrates large cartilaginous (Schmorl) node (arrow). Note disruption of the midportion of the vertebral end-plate (arrowhead)."
+
+## step1-2612270341f47b9d-09
+- Drop metastases can arise when tumor cells of a brain tumor seed the cerebrospinal fluid and settle along the spine. Albert G et al. Intracranial glioblastoma with drop metastases to the spine after stereotactic biopsy <https://pubmed.ncbi.nlm.nih.gov/23804229/>
+- Image from rad1-26122701487e4-030: Image: AlRefaei B et al. (2022), CC BY, via PubMed Central (PMC9219126). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9219126>. Published caption: "T1-weighted postcontrast MRI in sagittal view showing metastases called drop metastasis (blue arrows) to the medullary cone region"
+
+## step1-2612270341f47b9d-11
+- Severe pain when the hip is passively hyperextended can point to a psoas abscess. Tomich EB, Della-Giustina D. Bilateral Psoas Abscess in the Emergency Department <https://pmc.ncbi.nlm.nih.gov/articles/PMC2791736/>
+- Image from rad1-26122616126cf-035: Image: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging with Contrast of the Lumbar SpineAxial image of the lumbar spine revealing multiple abscesses (see arrows) in the psoas muscles with prevertebral inflammation"
+
+## step1-2612270341f47b9d-02
+- In Hirayama disease the posterior dura shifts forward in neck flexion and presses the cord against the vertebrae, which wastes C7 to T1 muscles of the hand and forearm, typically without sensory loss. Sarawagi R et al. Hirayama Disease: Imaging Profile of Three Cases Emphasizing the Role of Flexion MRI <https://pmc.ncbi.nlm.nih.gov/articles/PMC4190772/>
+- Image from rad1-26122701223d8-036: Image: Raval M et al. (2010), CC BY, via PubMed Central (PMC3056618). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056618>. Published caption: "T2W sagittal magnetic resonance image in flexion shows anterior displacement of the dorsal dura (arrow) compressing the thecal sac, with a prominent dorsal epidural compartment (arrowhead)"
+
+## step1-2612270341f47b9d-08
+- A syrinx first compresses spinothalamic fibers crossing in the anterior white commissure, which removes pain and temperature sense but spares touch and vibration. StatPearls: Syringomyelia <https://www.statpearls.com/articlelibrary/viewarticle/29827>
+- Image from rad1-2612270003ea2-068: Image: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Representative axial T2-weighted image of the spine at the level of T9 at five years of age shows a slit-like syrinx (gray arrow)"
+
+## step1-2612270341f47b9d-13
+- The supraspinous and interspinous ligaments limit flexion of the spine and are disrupted in flexion-distraction injuries. Gamanagatti S et al. Imaging evaluation of traumatic thoracolumbar spine injuries: Radiological review <https://pmc.ncbi.nlm.nih.gov/articles/PMC4585949/>
+- Image from rad1-26122616190a6-077: Image: Gotfryd AO et al. (2016), CC BY, via PubMed Central (PMC4872921). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4872921>. Published caption: "Magnetic resonance imaing showing complete rupture of posterior ligaments (supra and interspinous) between T11 and T12"
+
+## step1-2612270341f47b9d-01
+- Mycobacterium tuberculosis is acid-fast on Ziehl-Neelsen staining, a property linked mainly to mycolic acids and other lipids of its cell wall. Acid-Fast Positive and Acid-Fast Negative Mycobacterium tuberculosis: The Koch Paradox <https://pubmed.ncbi.nlm.nih.gov/28337966/>
+- Image from rad1-26122621150eb-078: Image: Zhang T et al. (2016), CC BY, via PubMed Central (PMC4736612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736612>. Published caption: "Preoperative magnetic resonance image of a 23 year old female patient with lumbosacral tuberculosis"
+
+## step1-261227034145e0c0-13
+- Congenital fusion of cervical vertebrae involves failure of cervical somite segmentation during embryogenesis. Litrenta et al., Klippel-Feil Syndrome: Pathogenesis, Diagnosis, and Management <https://pubmed.ncbi.nlm.nih.gov/34288888/>
+- Image from rad1-26122701224d4-028: Image: Surya M et al. (2016), CC BY, via PubMed Central (PMC6180896). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180896>. Published caption: "Lateral radiograph showing the fusion of bodies and posterior elements of the sixth and seventh cervical vertebrae (arrow)."
+
+## step1-261227034145e0c0-05
+- The border between Hox10 and Hox11 expression sets where the lumbar spine ends, and an upward shift of the Hox11 border gives L5 a sacral identity. Marchesi J et al. Lumbosacral transitional vertebrae: a review of prevalence, classification, morphology, imaging and clinical implications <https://pmc.ncbi.nlm.nih.gov/articles/PMC13739637/>
+- Image from rad1-2612270042f42-038: Image: Caetano AP et al. (2021), CC BY, via PubMed Central (PMC8100693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8100693>. Published caption: "Bilateral transitional vertebra (sacralization of L5), with neo-articulation of both hypertrophic transverse apophyses with the sacrum (arrows)."
+
+## step1-261227034145e0c0-04
+- Hypoplasia or absence of the posterior arch of the atlas is a developmental failure of chondrogenesis. Sabuncuoglu H et al. Congenital hypoplasia of the posterior arch of the atlas <https://pubmed.ncbi.nlm.nih.gov/21294100/>
+- Image from rad1-26122701104e8-061: Image: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "A lateral cephalogram exhibits cochlear implant associated with the left ear (red arrow), posterior arch aplasia of C1 (yellow arrow), prognathic chin, and increased overjet & open bite."
+
+## step1-261227034145e0c0-15
+- Cervical dystonia is a syndrome of sustained involuntary contractions of neck muscles, and laterocollis is its head-tilt form. Velickovic M, Benabou R, Brin MF. Cervical dystonia pathophysiology and treatment options <https://pubmed.ncbi.nlm.nih.gov/11708764/>
+- Image from rad1-261227002793e-041: Image: Merrill S et al. (2020), CC BY, via PubMed Central (PMC7502122). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502122>. Published caption: "Preoperative cervical X-ray demonstrating severe right laterocollis."
+
+## step1-261227034145e0c0-06
+- Lumbar disc degeneration is marked on X-ray by osteophytes, endplate sclerosis and disc space narrowing, and worse osteophytes go with worse narrowing. Pye SR et al. Lumbar disc degeneration: association between osteophytes, end-plate sclerosis and disc space narrowing <https://pubmed.ncbi.nlm.nih.gov/17028115/>
+- Image from rad1-2612270013fb3-038: Image: Kasai Y et al. (2009), CC BY, via PubMed Central (PMC2630963). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2630963>. Published caption: "Representative radiograph of anterior lumbar vertebral osteophytes; 72 years old male."
+
+## step1-261227034145e0c0-02
+- The histologic hallmark of an aneurysmal bone cyst is blood-filled cystic spaces that have no epithelial or endothelial lining. Bakarman KA. Diagnosis and Current Treatment of Aneurysmal Bone Cysts <https://pmc.ncbi.nlm.nih.gov/articles/PMC10915701/>
+- Image from rad1-26122617256b0-085: Image: Riahi H et al. (2018), CC BY, via PubMed Central (PMC6032692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032692>. Published caption: "Aneurysmal bone cyst of C2. Lateral radiograph of the cervical spine shows an expansile lesion of the spinous process of C2 (arrow)."
+
+## step1-261227034145e0c0-10
+- In ankylosing spondylitis, bone formation next to inflammation is increased, with ossifying enthesitis that can fuse the sacroiliac joints and the vertebrae. Geusens P, Lems WF. Osteoimmunology and osteoporosis <https://pubmed.ncbi.nlm.nih.gov/21996023/>
+- Image from rad1-dx-095: Image: Abilash K et al. (2017), CC BY, via PubMed Central (PMC5630057). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630057>. Published caption: "Plain radiograph showing “bamboo spine.”"

@@ -1,67 +1,83 @@
 {
  "run": "2612270341b1c177",
- "state": "working",
- "started": "2026-12-27T03:41:35+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:42+00:00",
  "questions": {
-  "rad1-2612262156138-003": {
-   "status": "claimed"
-  },
   "rad1-261226182224c-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-065": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-023": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the star called a necrotic node sits on what looks like the left kidney"
   },
   "rad1-2612270148433-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-024": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no cause of the enlarged nodes in the caption"
   },
   "rad1-261227000374e-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no cause of the wall thickening in the caption"
+  },
+  "rad1-2612262034a81-094": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Dead tissue digested into pus; With no fever or trauma history, a central low-density area with a bright rim and surrounding fluid could be read as an abscess (4) as well as a hemangioma (1) on one phase"
+  },
+  "rad1-26122621565ef-024": {
+   "status": "failed",
+   "note": "The reason for 'Peritoneal pouch behind the bladder' calls it the rectovesical pouch, which exists only in males; in this 44-year-old woman the pouch behind the bladder is the vesicouterine pouch and free fluid settles in the rectouterine pouch."
   },
   "rad1-26122700353e0-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Mixed gut bacteria leak out of the bowel"
   },
   "rad1-2612262220634-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
-  "rad1-2612262157ca5-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-058": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-046": {
-   "status": "claimed"
+  "rad1-2612262156138-003": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-00",
+   "fact": "hydatid-cyst-of-the-liver-aac4db"
   },
   "rad1-261226202563a-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270341b1c177-19",
+   "fact": "emphysematous-gastritis-3f2e80"
+  },
+  "rad1-261227014814c-071": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-04",
+   "fact": "superior-mesenteric-artery-syndrome-5b9ae8"
+  },
+  "rad1-2612262157ca5-054": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-15",
+   "fact": "cholecystoduodenal-fistula-with-gallston-731bda"
+  },
+  "rad1-2612261616ac3-058": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-17",
+   "fact": "splenic-artery-bleeding-945816"
+  },
+  "rad1-2612262045e18-094": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-07",
+   "fact": "perirectal-abscess-aac1ec"
+  },
+  "rad1-26122619297a9-023": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-03",
+   "fact": "pneumatosis-intestinalis-de64f6"
+  },
+  "rad1-2612270116d5a-074": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-16",
+   "fact": "pelvic-fluid-with-barium-85e4ff"
+  },
+  "rad1-2612262034a81-085": {
+   "status": "used",
+   "question": "step1-2612270341b1c177-05",
+   "fact": "ventral-hernia-with-an-abscess-8727aa"
   }
  }
 }

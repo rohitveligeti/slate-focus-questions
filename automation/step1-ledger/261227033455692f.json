@@ -1,67 +1,86 @@
 {
  "run": "261227033455692f",
- "state": "working",
- "started": "2026-12-27T03:34:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:01:41+00:00",
  "questions": {
   "rad1-2612270048fb6-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-027": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-064": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a filling defect, no cause"
   },
   "rad1-26122700274d4-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-057": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say where the lead lies"
   },
   "rad1-26122702027e8-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only wall thickening, no cause"
   },
-  "rad1-2612262124a08-086": {
-   "status": "claimed"
+  "rad1-2612261920338-027": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 30%"
   },
-  "rad1-26122621565ef-061": {
-   "status": "claimed"
+  "rad1-26122701049c3-057": {
+   "status": "failed",
+   "note": "confidence 68; An abdominal aortic aneurysm most often bleeds first into the retroperitoneum, which is not offered; the duodenum is an uncommon route"
   },
-  "rad1-2612270128a91-044": {
-   "status": "claimed"
+  "rad1-2612262045e18-071": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Blood enters through an intimal tear; finding not visible; A saccular outpouching with surrounding soft tissue may also be a penetrating ulcer or contained rupture, and the stem gives no sign of infection"
   },
-  "rad1-2612262017f26-047": {
-   "status": "claimed"
+  "rad1-2612261815c73-047": {
+   "status": "failed",
+   "note": "'Pericardial sac' is a second defensible option: the caption places the intramural hematoma only at the level of the aortic arch and does not say it is confined to the descending aorta, and rupture of an ascending aortic hematoma classically bleeds into the pericardium, which the explanation leaves "
+  },
+  "rad1-26122621254a9-064": {
+   "status": "failed",
+   "note": "The caption says the catheter remnant is trapped in both pulmonary arteries, but the explanation places it 'inside a right lung artery' only, which contradicts the caption."
   },
   "rad1-261227004912c-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; finding not visible; The key finding is an unmarked small calcification on a noncontrast slice, and the stem (tired, lightheaded) does not point to it; a student could not identify the intended abnormality"
+  },
+  "rad1-26122621565ef-061": {
+   "status": "used",
+   "question": "step1-261227033455692f-14",
+   "fact": "abdominal-aortic-aneurysm-with-clot-450b84"
   },
   "rad1-26122700353e0-056": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227033455692f-18",
+   "fact": "cardiac-tamponade-b56967"
   },
-  "rad1-26122700592be-021": {
-   "status": "claimed"
+  "rad1-261226201373d-031": {
+   "status": "used",
+   "question": "step1-261227033455692f-11",
+   "fact": "left-atrial-myxoma-2f460d"
+  },
+  "rad1-26122616178d9-019": {
+   "status": "used",
+   "question": "step1-261227033455692f-03",
+   "fact": "pulmonary-artery-aneurysm-in-a-lung-cavi-77b957"
+  },
+  "rad1-2612270128a91-044": {
+   "status": "used",
+   "question": "step1-261227033455692f-15",
+   "fact": "ascending-aortic-aneurysm-ce6105"
+  },
+  "rad1-2612262017f26-058": {
+   "status": "used",
+   "question": "step1-261227033455692f-04",
+   "fact": "left-ventricular-wall-rupture-19426f"
+  },
+  "rad1-2612270021e10-065": {
+   "status": "used",
+   "question": "step1-261227033455692f-01",
+   "fact": "coronary-artery-calcification-b83f3f"
+  },
+  "rad1-2612262124a08-086": {
+   "status": "used",
+   "question": "step1-261227033455692f-13",
+   "fact": "splenic-artery-aneurysm-73ca64"
   }
  }
 }
