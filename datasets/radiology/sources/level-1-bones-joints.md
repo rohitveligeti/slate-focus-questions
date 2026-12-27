@@ -3739,3 +3739,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-073
 - Image rocov2-test-000071: Kazemi SM et al. (2022), CC BY, via PubMed Central (PMC8837448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837448>. Published caption: "Preoperative anteroposterior pelvic X-ray of a 31-year-old female shows narrowing of joint space and cortical erosions and lucency in the acetabulum and femoral head of the right hip."
+
+## rad1-2612270035d77-004
+- Image rocov2-train-040882: Chen A et al. (2011), CC BY, via PubMed Central (PMC3180419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180419>. Published caption: "Lateral X-ray three months after patellar tendon repair showing marked progression of HO."
+
+## rad1-2612270035d77-047
+- Image rocov2-train-034741: Barner KL et al. (2019), CC BY, via PubMed Central (PMC6716981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6716981>. Published caption: "Anterior-posterior view radiograph of the left knee. The apex of the patella is indicated (black arrow) demonstrating a high riding patella (patella alta)."
+
+## rad1-2612270035d77-063
+- Image rocov2-train-033601: Panchwagh Y et al. (2007), CC BY, via PubMed Central (PMC2989138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989138>. Published caption: "Isolated Skeletal metastasis at the medial end of left clavicle in a treated distal radius GCT seen 4 years after the surgery"
+
+## rad1-2612270035d77-069
+- Image rocov2-test-004129: Alghaith EA et al. (2022), CC BY, via PubMed Central (PMC8887116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8887116>. Published caption: "Subcutaneous calcification of the dorsal aspect of the left hand"
+
+## rad1-2612270035d77-071
+- Image rocov2-train-000399: Herrera-Pérez M et al. (2021), CC BY, via PubMed Central (PMC8509242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8509242>. Published caption: "”Ligamentary ankle OA”, advanced asymmetrical ankle OA secondary to chronic unsolved lateral instability."
+
+## rad1-2612270035d77-075
+- Image rocov2-train-008130: Rex C et al. (2011), CC BY, via PubMed Central (PMC3259103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3259103>. Published caption: "Postoperative lateral radiograph of 28 year female showing the well formed elbow joint(marked by thin black arrows) with unexcised static HO anteriorly (shown by thick black arrow) at 8 months follow up."

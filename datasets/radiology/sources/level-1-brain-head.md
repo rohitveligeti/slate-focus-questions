@@ -3376,3 +3376,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-068
 - Image rocov2-train-042142: Yadav P et al. (2010), CC BY, via PubMed Central (PMC3087991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087991>. Published caption: "T1 sagittal magnetic resonance imaging showing reduced size of anterior pituitary gland (arrow)"
+
+## rad1-2612270035d77-002
+- Image rocov2-train-042919: Bowles C et al. (2017), CC BY, via PubMed Central (PMC5984574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5984574>. Published caption: "T1-w (left) and FLAIR (right) image of a subject with periventricular (labeled A) and deep (labeled B) white matter lesions. Note that pathology is more visible on the FLAIR image than it is on the T1-w image."
+
+## rad1-2612270035d77-003
+- Image rocov2-train-012978: Chen D et al. (2014), CC BY, via PubMed Central (PMC4081391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081391>. Published caption: "MRI showing a sellar lesion, and heterogeneous enhancement on contrast MRI. MRI, magnetic resonance imaging."
+
+## rad1-2612270035d77-010
+- Image rocov2-train-055760: Caixeta L (2007), CC BY, via PubMed Central (PMC5619560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619560>. Published caption: "Case 3 – RM (T2 axial) showing mul tiple confluent white matter lesions, mainly on the left, reaching “U” fibers."
+
+## rad1-2612270035d77-045
+- Image rocov2-train-037759: Duarte SBL et al. (2017), CC BY, via PubMed Central (PMC5746879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5746879>. Published caption: "Case 9. Contrast-enhanced axial T1-weighted image showing mild hydrocephalus. There is also focal pachymeningeal enhancement adjacent to the left parietal lobe."
+
+## rad1-2612270035d77-048
+- Image rocov2-train-045781: Safari A et al. (2014), CC BY, via PubMed Central (PMC4240937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4240937>. Published caption: "Brain magnetic resonance imaging, T2-weighted image showing hyper-signal demyelinating plaques in the periventricular and deep white matter areas"
+
+## rad1-2612270035d77-060
+- Image rocov2-train-041773: Haider AS et al. (2018), CC BY, via PubMed Central (PMC5929888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929888>. Published caption: "Noncontrast head computed tomography demonstrates markedly asymmetric density in the distal right middle cerebral artery (arrow) compatible with the dense middle cerebral artery sign"

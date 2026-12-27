@@ -8362,3 +8362,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-075
 - Image rocov2-valid-001490: Amaqdouf S et al. (2022), CC BY, via PubMed Central (PMC8626156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626156>. Published caption: "Axial image (lung windows) from the CT pulmonary angiogram demonstrating extensive multifocal patchy ground-glass opacities in lung parenchyma."
+
+## rad1-2612270035d77-006
+- Image rocov2-train-051594: Papakonstantinou E et al. (2016), CC BY, via PubMed Central (PMC4744381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4744381>. Published caption: "Computed tomography of the patient’s chest showing a speculated nodule in the upper field of her right lung"
+
+## rad1-2612270035d77-008
+- Image rocov2-train-015836: Kitzing B et al. (2008), CC BY, via PubMed Central (PMC2572045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572045>. Published caption: "Select axial image of non-contrast phase CT showing a fish bone measuring 3 cm in the oesophagus."
+
+## rad1-2612270035d77-009
+- Image rocov2-train-054359: Ekwueme C et al. (2016), CC BY, via PubMed Central (PMC4831402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4831402>. Published caption: "Chest CT scan showing a cavity with a hyperdense shadow in the dependent area."
+
+## rad1-2612270035d77-012
+- Image rocov2-train-004648: Carbonelli C et al. (2021), CC BY, via PubMed Central (PMC8158502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8158502>. Published caption: "Chest radiograph showing a diffuse, alveolar and interstitial lung involvement with coalescing micronodules, simulating a non-specific alveolar opacification of the lungs (galaxy sign) (R: right side)."
+
+## rad1-2612270035d77-015
+- Image rocov2-train-004697: Iskanderani O et al. (2017), CC BY, via PubMed Central (PMC5406174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5406174>. Published caption: "Axial contrast-enhanced computed tomography scan of thorax showing the right anterior mediastinal mass."
+
+## rad1-2612270035d77-016
+- Image rocov2-train-018832: Rogowitz E et al. (2014), CC BY, via PubMed Central (PMC4112985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4112985>. Published caption: "CT scan of the chest. Sagittal CT scan image of the chest reveals a large mediastinal mass measuring 5.2 × 4.7 cm. There is no hilar or mediastinal lymphadenopathy."
+
+## rad1-2612270035d77-019
+- Image rocov2-train-004285: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7661012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7661012>. Published caption: "CT scan of axial section showing left pleural nodule (red arrow) and left trapezius muscle mass (blue arrow)"
+
+## rad1-2612270035d77-027
+- Image rocov2-train-059333: Matli VVK et al. (2021), CC BY, via PubMed Central (PMC8454596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454596>. Published caption: "Computed tomography of the chest, with contrast, shows a heterogeneously enhanced soft tissue mass arising from the right anterolateral sixth rib (yellow arrow), which was eroded and replaced by a portion of the mass that appeared extrapleural. Multiple ill-de"
+
+## rad1-2612270035d77-029
+- Image rocov2-train-024907: Liu DY et al. (2014), CC BY, via PubMed Central (PMC3904686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3904686>. Published caption: "Extensive thoracic lymphatic leakage detected by post LAG non-contrast CT."
+
+## rad1-2612270035d77-036
+- Image rocov2-train-011387: Wiederkehr M (2020), CC BY, via PubMed Central (PMC7552353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7552353>. Published caption: "CT of the chest: Lytic bone lesions in ribs with soft tissue masses."
+
+## rad1-2612270035d77-040
+- Image rocov2-train-027025: Ibrahim H et al. (2017), CC BY, via PubMed Central (PMC5662827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662827>. Published caption: "Chest X-ray with right hemidiaphragm paralysis."
+
+## rad1-2612270035d77-041
+- Image rocov2-train-039997: Wadhwa M et al. (2021), CC BY, via PubMed Central (PMC8476187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8476187>. Published caption: "CECT chest showing chest wall infiltration by an ill-defined mass arising from left lung parenchyma.CECT: contrast-enhanced CT."
+
+## rad1-2612270035d77-044
+- Image rocov2-test-007415: Alali Y et al. (2022), CC BY, via PubMed Central (PMC9259549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259549>. Published caption: "Chest X-ray showing bilateral lung opacities."
+
+## rad1-2612270035d77-049
+- Image rocov2-train-006153: Ghobain MA (2017), CC BY, via PubMed Central (PMC5320300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5320300>. Published caption: "The Computed Tomography (CT) scan showed a lobulated round nodule in the left upper lobe adjacent to the bronchus measuring 1.8 × 1.6 cm with an absence of significant lymph nodes. It is associated with a focal area of ground glass opacity and mild dilatation "
+
+## rad1-2612270035d77-052
+- Image rocov2-train-027725: Lee HN et al. (2021), CC BY, via PubMed Central (PMC8092799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8092799>. Published caption: "A 30-year-old man with pulmonary TB with negative sputum MTB/RIF.Chest CT shows centrilobular nodules confined to the apical segment of the right upper lobe with peripheral location. Sputum Xpert MTB/RIF was negative, but he was confirmed as active pulmonary T"
+
+## rad1-2612270035d77-054
+- Image rocov2-train-019250: Malik H et al. (2021), CC BY, via PubMed Central (PMC8513780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8513780>. Published caption: "Chest X-ray on day 1 showing neck soft tissue emphysema and pneumomediastinum."
+
+## rad1-2612270035d77-064
+- Image rocov2-valid-009502: Ikram C et al. (2022), CC BY, via PubMed Central (PMC9346307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9346307>. Published caption: "CT (coronal reconstruction): huge relapse of mediastinal mass with cardiac and tracheal compression."
+
+## rad1-2612270035d77-066
+- Image rocov2-valid-005422: Chou CH et al. (2022), CC BY, via PubMed Central (PMC9011361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9011361>. Published caption: "Sagittal view of computed tomography showed extravasations of contrast medium from the right 10th intercostal artery (arrow)"
+
+## rad1-2612270035d77-067
+- Image rocov2-test-006601: Itoh N et al. (2021), CC BY, via PubMed Central (PMC8502358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502358>. Published caption: "Chest radiographs showing the cavitary lesion (red arrows) in the left middle lung field"
+
+## rad1-2612270035d77-074
+- Image rocov2-train-056728: Nardella JE et al. (2009), CC BY, via PubMed Central (PMC2788546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788546>. Published caption: "Recurrence: esophagography with posterior extravasation of contrast barium."
+
+## rad1-2612270035d77-076
+- Image rocov2-train-052622: Kannan J et al. (2009), CC BY, via PubMed Central (PMC2902217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902217>. Published caption: "CT chest (2007 ) shows recurrence of anterior mediastinal mass extenting into right side of chest"

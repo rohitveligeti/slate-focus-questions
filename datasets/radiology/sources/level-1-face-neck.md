@@ -3250,3 +3250,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-046
 - Image rocov2-train-008070: Mohamed Ali AA et al. (2016), CC BY, via PubMed Central (PMC6243298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243298>. Published caption: "MR shows a hyperintense lesion in the pre- and postauricular region (arrow)."
+
+## rad1-2612270035d77-017
+- Image rocov2-train-001709: Grover S et al. (2015), CC BY, via PubMed Central (PMC4633555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4633555>. Published caption: "OPG showing impacted maxillary canine with associated radiolucency."
+
+## rad1-2612270035d77-020
+- Image rocov2-valid-000642: Kolarkodi SH et al. (2021), CC BY, via PubMed Central (PMC8721465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8721465>. Published caption: "CBCT panoramic view showed a bilateral impacted mandibular third molars. CBCT, Cone-beam computed tomography."
+
+## rad1-2612270035d77-030
+- Image rocov2-train-053605: Shah RH et al. (2021), CC BY, via PubMed Central (PMC8421014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421014>. Published caption: "Right brachial plexus MRI T1 weighted showing the 3.3cm x 2.7cm mass."
+
+## rad1-2612270035d77-038
+- Image rocov2-test-001342: Zhang Y et al. (2022), CC BY, via PubMed Central (PMC9027829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027829>. Published caption: "Axial CT image showing a tracheal diverticulum just behind the upper trachea (arrow)"
+
+## rad1-2612270035d77-042
+- Image rocov2-train-042760: Gray SC et al. (2020), CC BY, via PubMed Central (PMC7433264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433264>. Published caption: "Axial non-contrasted computed tomography demonstrates a large, multiseptated focal collection of gas in the subcutaneous tissue overlying the left parotid gland (white arrowhead). Underlying communication with branching gas pattern in the ductal system of the "
+
+## rad1-2612270035d77-068
+- Image rocov2-train-031812: Ng JJ et al. (2021), CC BY, via PubMed Central (PMC7797429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797429>. Published caption: "Axial view of HRCT of the right temporal bone. The lesion is displacing the malleus and incus superolaterally. Note the erosion at the incudomalleolar joint (white arrow).HRCT - high-resolution computed tomography"

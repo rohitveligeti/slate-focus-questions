@@ -2623,3 +2623,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-055
 - Image rocov2-train-042204: Weissman S et al. (2018), CC BY, via PubMed Central (PMC6300388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300388>. Published caption: "CT scan clearly delineating the formation of a nephrocutaneous fistulous tract"
+
+## rad1-2612270035d77-018
+- Image rocov2-train-013501: Martin JT et al. (2009), CC BY, via PubMed Central (PMC2740135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740135>. Published caption: "Abdominal CT scan, arrow depicts right adrenal mass."
+
+## rad1-2612270035d77-025
+- Image rocov2-train-019954: Hakeem A et al. (2010), CC BY, via PubMed Central (PMC2934585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934585>. Published caption: "Axial CT scan showing fluid attenuation perinephric collections"
+
+## rad1-2612270035d77-061
+- Image rocov2-train-014087: Numan L et al. (2019), CC BY, via PubMed Central (PMC6701887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701887>. Published caption: "Computed tomography scan of the abdomen and pelvis showing the renocolic fistula"

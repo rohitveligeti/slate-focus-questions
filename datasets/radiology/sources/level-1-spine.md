@@ -1405,3 +1405,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-065
 - Image rocov2-test-004252: Fadila et al. (2021), CC BY, via PubMed Central (PMC8549577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549577>. Published caption: "Axial section MRI cervical spine showing intramedullary T2W hyperintensity. Note that on the axial image it is seen predominantly involving the central region, relatively sparing the lateral aspect. MRI: magnetic resonance imaging"
+
+## rad1-2612270035d77-013
+- Image rocov2-test-007226: Theodorou DJ et al. (2022), CC BY, via PubMed Central (PMC9262421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262421>. Published caption: "Vacuum disc.A reformatted sagittal CT image reveals a radiolucent area consistent with a vacuum phenomenon in the disc (arrow). Note the calcification of the upper disc (arrowhead)."
+
+## rad1-2612270035d77-026
+- Image rocov2-train-001692: Ayyadurai P et al. (2017), CC BY, via PubMed Central (PMC5337315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5337315>. Published caption: "MRI of cervical spine: destructive enhancing mass at level of C2-C3 with evidence of spinal cord compression."
+
+## rad1-2612270035d77-035
+- Image rocov2-train-023681: Zimmer V (2020), CC BY, via PubMed Central (PMC7562894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562894>. Published caption: "Axial CT of the cervical spine indicating linear calcifications of the transverse ligament of the atlas"

@@ -1111,3 +1111,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-056
 - Image rocov2-train-052120: Fadare O et al. (2004), CC BY, via PubMed Central (PMC519028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC519028>. Published caption: "Computed tomographic scan of the pelvis showing a large, well-circumscribed presacral mass"
+
+## rad1-2612270035d77-021
+- Image rocov2-train-042553: Afzal S et al. (2019), CC BY, via PubMed Central (PMC6663057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6663057>. Published caption: "Axial ultrasound of the fetal thorax shows bilateral enlarged echogenic lungs (a) and the centrally placed heart (solid white arrow)Echogenic normal placenta (p) is seen posteriorly; oligohydroamnios is also noted."
+
+## rad1-2612270035d77-059
+- Image rocov2-train-011431: Sultan A et al. (2021), CC BY, via PubMed Central (PMC8022761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022761>. Published caption: "MRI T2-weighted fat saturation images showing a hyperintense tubular structure in pelvis representing thickened left spermatic cord."

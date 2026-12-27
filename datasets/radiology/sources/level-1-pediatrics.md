@@ -964,3 +964,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-010
 - Image rocov2-train-044773: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained on postnatal day 6. The chest X-ray shows diffuse pulmonary interstitial emphysema over the entire right lung field."
+
+## rad1-2612270035d77-001
+- Image rocov2-test-009656: Stephenson SG et al. (2022), CC BY, via PubMed Central (PMC8859820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8859820>. Published caption: "Repeat anterior radiograph showing alignment of all six magnets just right of midline, but no obstructive bowel gas pattern."

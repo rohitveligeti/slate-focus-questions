@@ -5044,3 +5044,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-056
 - Image rocov2-train-006980: Rupprecht H et al. (2019), CC BY, via PubMed Central (PMC6545437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6545437>. Published caption: "Computer-assisted tomography: pericardial tamponade"
+
+## rad1-2612270035d77-005
+- Image rocov2-train-034657: Toru Ü et al. (2014), CC BY, via PubMed Central (PMC4279129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279129>. Published caption: "Axial view of thorax CT showing multiple, linear hyperdensities in bilateral lobar pulmonary artery branches."
+
+## rad1-2612270035d77-007
+- Image rocov2-train-052615: Dokdok M et al. (2021), CC BY, via PubMed Central (PMC8171351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171351>. Published caption: "Digital subtraction angiography displaying type 3 loop of the internal carotid artery with wall irregularities (open arrow)"
+
+## rad1-2612270035d77-014
+- Image rocov2-train-020345: Jang S et al. (2021), CC BY, via PubMed Central (PMC8215124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215124>. Published caption: "Increased trabeculation in the left ventricle, particularly in the midsections and apex with a non-compacted to compacted ratio of 2.5."
+
+## rad1-2612270035d77-022
+- Image rocov2-train-025134: Alatassi EU et al. (2020), CC BY, via PubMed Central (PMC7676447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676447>. Published caption: "Echocardiogram showing thickened ventricular walls (arrows)"
+
+## rad1-2612270035d77-023
+- Image rocov2-train-045125: Covello BR et al. (2021), CC BY, via PubMed Central (PMC7920222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920222>. Published caption: "Oblique-view digital subtraction angiography with left vertebral artery selection shows vessel wall irregularity with tapering and abrupt marked narrowing of the V3 segment of the left vertebral artery."
+
+## rad1-2612270035d77-037
+- Image rocov2-train-010439: Auer J et al. (2012), CC BY, via PubMed Central (PMC3311031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3311031>. Published caption: "Computed tomography shows a large mass in the left pleural space penetrating the left pulmonary veins and protruding to the left atrium and through the mitral valve."
+
+## rad1-2612270035d77-039
+- Image rocov2-valid-004627: Kaur P et al. (2022), CC BY, via PubMed Central (PMC9322076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322076>. Published caption: "Parasternal view of transthoracic echocardiogram. The yellow arrow points to the prosthetic mitral valve.LA: Left Atrium. The left atrium appears dilated with the mixed colors indicating regurgitant blood flow from the left ventricle to the left atrium through"
+
+## rad1-2612270035d77-057
+- Image rocov2-train-021681: Ha YR et al. (2016), CC BY, via PubMed Central (PMC4983789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983789>. Published caption: "D-shaped left ventricle. The interventricular septum is normally round and bulges into the right ventricle (RV) throughout the cardiac cycle. Increased RV pressure causes the septum to be deformed to assume a “D”-shaped left ventricle (arrow)"
+
+## rad1-2612270035d77-058
+- Image rocov2-train-036683: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "Intravenous lines can appear in unusual locations. This patient had a pacemaker wire placed via the left subclavian vein. The wire follows an unusual course via a left-sided superior vena cava. Anatomical vascular variants should be considered when ever an IV "
+
+## rad1-2612270035d77-073
+- Image rocov2-train-055691: Kossaify A (2011), CC BY, via PubMed Central (PMC3202123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3202123>. Published caption: "Cardiac echogram (apical view) showing severe dilation of 4 cavities."

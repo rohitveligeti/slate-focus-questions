@@ -8185,3 +8185,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700353e0-070
 - Image rocov2-test-008722: Ramachandra D et al. (2022), CC BY, via PubMed Central (PMC8933244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933244>. Published caption: "Axial section of contrast CT of the abdomen.The arrow shows a mass lesion in the sigmoid colon and involves the left obturator space."
+
+## rad1-2612270035d77-011
+- Image rocov2-train-001317: Rankin I et al. (2013), CC BY, via PubMed Central (PMC3816040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816040>. Published caption: "CT showing extensive hepatic portal venous gas, gas within the stomach wall and its draining veins, the gallbladder, common bile duct, and within the majority of the walls of the small bowel (Case 2)."
+
+## rad1-2612270035d77-024
+- Image rocov2-train-033048: Singla A et al. (2010), CC BY, via PubMed Central (PMC5139855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139855>. Published caption: "Abdominal CT demonstrating a retained capsule in the mid-portion of the jejunum."
+
+## rad1-2612270035d77-028
+- Image rocov2-train-023785: Chelimilla H et al. (2013), CC BY, via PubMed Central (PMC3760271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760271>. Published caption: "Computer tomography scan with contrast medium showing the liver mass with in the Segment VII of the right lobe with peripheral rim enhancement with central hypodensity."
+
+## rad1-2612270035d77-031
+- Image rocov2-train-002081: Sakharpe A et al. (2012), CC BY, via PubMed Central (PMC3385600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3385600>. Published caption: "CT scan of the abdomen with free air (star) and colonic wall thickening (arrow)."
+
+## rad1-2612270035d77-032
+- Image rocov2-test-000152: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC9302605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302605>. Published caption: "Abdominal CT.Red arrow pointing at the 9-cm retroperitoneal mass. Blue arrow pointing to the liver on the left side of the abdomen consistent with the patient's abdominal heterotaxy"
+
+## rad1-2612270035d77-033
+- Image rocov2-train-008962: Bensaad A et al. (2017), CC BY, via PubMed Central (PMC5871253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5871253>. Published caption: "Abdominal X-ray showing disconnected tube from the port, with tube slipping in the pelvis"
+
+## rad1-2612270035d77-034
+- Image rocov2-test-000115: Sequeira M et al. (2022), CC BY, via PubMed Central (PMC9123383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123383>. Published caption: "Abdominal ultrasound (orange arrow) highlighting moderate ascites in the right upper abdominal quadrant."
+
+## rad1-2612270035d77-043
+- Image rocov2-train-022623: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Hinchey stage 0. Intravenous contrast-enhanced abdominal CT, in the axial plane, showing colonic diverticula (arrow), with discrete wall thickening."
+
+## rad1-2612270035d77-046
+- Image rocov2-train-018161: Elyassi AR et al. (2009), CC BY, via PubMed Central (PMC2644681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644681>. Published caption: "Frontal view of Computed Tomography (CT), which revealed a large 13 × 12 × 16 cm right-sided ill-defined soft tissue mass involving the ascending colon."
+
+## rad1-2612270035d77-050
+- Image rocov2-test-002037: Persaud S et al. (2021), CC BY, via PubMed Central (PMC8518030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8518030>. Published caption: "Thickened portion of L rectus abdominis muscle associated with an extensive amount of intramuscular and subcutaneous gas (red circle) compatible with enterocutaneous fistula."
+
+## rad1-2612270035d77-051
+- Image rocov2-train-028411: Smith A et al. (2012), CC BY, via PubMed Central (PMC3375071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375071>. Published caption: "Contrast-enhanced axial CT image demonstrates a large homogeneously enhancing mass in the region of the pancreatic head which is causing compression of the distal common bile duct (red arrow)."
+
+## rad1-2612270035d77-053
+- Image rocov2-train-052213: Mejri A et al. (2021), CC BY, via PubMed Central (PMC8213916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213916>. Published caption: "CT axial slice showing diffuse parietal thickening of the gallbladder with invasion of segment V and antropyloric region of the stomach."
+
+## rad1-2612270035d77-055
+- Image rocov2-train-043334: Robert M et al. (2008), CC BY, via PubMed Central (PMC3097703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097703>. Published caption: "An axial contrast-enhanced CT scan of the liver demonstrating multiple liver metastases of varying sizes (the largest marked with an asterisk)."
+
+## rad1-2612270035d77-056
+- Image rocov2-train-047928: Modaghegh MH et al. (2011), CC BY, via PubMed Central (PMC3123852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123852>. Published caption: "Axial CT view illustrating the presence of an inflammatory focal fatty mass just under the anterior abdominal wall."
+
+## rad1-2612270035d77-062
+- Image rocov2-train-030994: Inui K et al. (2011), CC BY, via PubMed Central (PMC3235575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3235575>. Published caption: "EUS disclosing a small hypoechoic mass, 20 mm in diameter, in the tail of the pancreas."
+
+## rad1-2612270035d77-065
+- Image rocov2-train-028765: Kim YS et al. (2021), CC BY, via PubMed Central (PMC7981719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981719>. Published caption: "Computed tomography abdomen showing the retained fecalith"
+
+## rad1-2612270035d77-070
+- Image rocov2-train-018287: Ricciardi E et al. (2012), CC BY, via PubMed Central (PMC3468405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3468405>. Published caption: "Active bleeding in the iliopsoas compartment."
+
+## rad1-2612270035d77-072
+- Image rocov2-train-034693: Conen A et al. (2007), CC BY, via PubMed Central (PMC1876232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876232>. Published caption: "Air in the inferior mesenteric vein."
+
+## rad1-2612270035d77-077
+- Image rocov2-train-027899: Dhali A et al. (2021), CC BY, via PubMed Central (PMC8302456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302456>. Published caption: "CECT showing an ill-defined heterogeneously enhancing wall thickening in the fundus of the gallbladder extending into the segment IV a, IV b, and V of the liver (blue arrow)"
