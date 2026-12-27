@@ -2995,3 +2995,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-077
 - Image rocov2-valid-000676: Konar KD et al. (2022), CC BY, via PubMed Central (PMC9425879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9425879>. Published caption: "Left eye with tractional bands and a round intravitreal lesion.Scan of B-ultrasonography of patients orbits."
+
+## rad1-261227002808b-005
+- Image rocov2-train-056576: Guillen DE et al. (2013), CC BY, via PubMed Central (PMC3895836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895836>. Published caption: "The left maxillary sinus is smaller and opacified. The middle meatus space is wide and the medial wall of the sinus is lateralized with contact with the lateral wall of the maxillary sinus."
+
+## rad1-261227002808b-025
+- Image rocov2-train-059959: Friedrich RE et al. (2017), CC BY, via PubMed Central (PMC5390117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390117>. Published caption: "Measurement of Haller cell in coronal plane"
+
+## rad1-261227002808b-026
+- Image rocov2-valid-006264: AlShehri S et al. (2022), CC BY, via PubMed Central (PMC9138563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138563>. Published caption: "Neck CT (sagittal view) showing markedly enlarged thyroid gland with no retrosternal extension. The yellow line delineates the size of the thyroid gland.CT: computed tomography"
+
+## rad1-261227002808b-029
+- Image rocov2-test-003641: Parza K et al. (2022), CC BY, via PubMed Central (PMC9153335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9153335>. Published caption: "CT of the left neck (coronal view) demonstrates 3.2 x 1.9 x 2.5 cm fungating mass with concerns for malignancy (blue arrow)"
+
+## rad1-261227002808b-032
+- Image rocov2-train-024810: Kotwica AO et al. (2020), CC BY, via PubMed Central (PMC7733250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733250>. Published caption: "Barium swallow with rapid sequencing images showing a 4 cm. blind-ended sinus from the apex of the left piriform fossa extending inferiorly in relation to the deep aspect of the lobe of the thyroid. Additional imaging was undertaken with ultrasound"
+
+## rad1-261227002808b-037
+- Image rocov2-train-045809: Xu P et al. (2013), CC BY, via PubMed Central (PMC3835445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835445>. Published caption: "Bone window computed tomography scan demonstrating a 3 cm mass destroying the surrounding bone and penetrating into the internal skull in the upward wall of the right orbit."
+
+## rad1-261227002808b-047
+- Image rocov2-train-035581: Hiller N et al. (2021), CC BY, via PubMed Central (PMC7994368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7994368>. Published caption: "Ultrasound image of the supraclavicular area demonstrating hypoechoic rounded lymph nodes without identifiable hilum and without visible blood flow."
+
+## rad1-261227002808b-050
+- Image rocov2-train-013078: Somani R et al. (2012), CC BY, via PubMed Central (PMC4093641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4093641>. Published caption: "Preoperative panoramic radiograph showing well-defined periapical unilocular radiolucency"
+
+## rad1-261227002808b-058
+- Image rocov2-train-032448: Quintanilla-Dieck L et al. (2016), CC BY, via PubMed Central (PMC4789415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789415>. Published caption: "Case  1. MRI, coronal cut in T2 sequence, showing location of mass lateral to left parotid (arrow) and exerting mass effect towards the left EAC (arrowhead)."
+
+## rad1-261227002808b-063
+- Image rocov2-train-041644: Paul M et al. (2021), CC BY, via PubMed Central (PMC8336297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336297>. Published caption: "CT scan of neck with IV contrast showing bilateral cervical lymphadenopathy with the largest one measuring approximately 2.2 x 3.5 cm lymph node in the right submandibular region"
+
+## rad1-261227002808b-078
+- Image rocov2-train-050700: Zahir ST et al. (2015), CC BY, via PubMed Central (PMC4448097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4448097>. Published caption: "Figure 1: CT scan demonstrated opacity in the left maxillary, ethmoidal air cells, frontal sinuses and on the medial aspect of the extra-conal of the left orbit with moderate mass effect of the lesion on the left glob."

@@ -7834,3 +7834,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-096
 - Image rocov2-train-036301: Davis W et al. (2021), CC BY, via PubMed Central (PMC8312554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312554>. Published caption: "CT chest scan with IV contrast demonstrating moderate diffuse ground glass opacities (red arrows)"
+
+## rad1-261227002808b-001
+- Image rocov2-train-000040: Yuan Y et al. (2020), CC BY, via PubMed Central (PMC7594467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594467>. Published caption: "Chest CT. Chest CT shows an irregular contours mass in anterior mediastinum with mild heterogenetic enhancement (white arrow)"
+
+## rad1-261227002808b-003
+- Image rocov2-valid-005865: Ayas MF et al. (2021), CC BY, via PubMed Central (PMC8681225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681225>. Published caption: "CT chest shows a distended esophagus to about 2.5-3 cm with an air-fluid level (blue arrow)"
+
+## rad1-261227002808b-004
+- Image rocov2-train-006873: Watson GA et al. (2015), CC BY, via PubMed Central (PMC4629013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4629013>. Published caption: "CT of abdomen. The red arrow illustrates a well circumscribed, multilobulated 3.3 cm lesion in the inferior outer quadrant of the right breast."
+
+## rad1-261227002808b-015
+- Image rocov2-train-010491: Marwah N et al. (2018), CC BY, via PubMed Central (PMC6230967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230967>. Published caption: "Chest x-ray showing growth in right upper lobe."
+
+## rad1-261227002808b-021
+- Image rocov2-train-057105: Khademolhosseini S et al. (2021), CC BY, via PubMed Central (PMC8221643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221643>. Published caption: "Initial CT chest was remarkable for right middle lobe opacity with air bronchogram."
+
+## rad1-261227002808b-022
+- Image rocov2-test-005287: Rachid C et al. (2022), CC BY, via PubMed Central (PMC9109653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9109653>. Published caption: "Thoracic CT scan images showing pneumomediastinum and cervical subcutaneous emphysema."
+
+## rad1-261227002808b-023
+- Image rocov2-test-006823: Khoury R et al. (2022), CC BY, via PubMed Central (PMC9499442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499442>. Published caption: "Axial CT-scan showing the breast nodule (arrow) and the lung lesion (arrowheads)."
+
+## rad1-261227002808b-024
+- Image rocov2-train-055739: Ji Y et al. (2011), CC BY, via PubMed Central (PMC3192669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3192669>. Published caption: "At the level of sixth thoracic vertebra, CT scan shows marked sternal rotation (the sternum is rotated by almost 90 degrees) and depression, with a pectus index of 3.9."
+
+## rad1-261227002808b-028
+- Image rocov2-train-042631: Kreienbuehl L et al. (2011), CC BY, via PubMed Central (PMC3259061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3259061>. Published caption: "Chest radiograph on admission showing bilateral dense infiltrates."
+
+## rad1-261227002808b-030
+- Image rocov2-train-051277: Doan T et al. (2021), CC BY, via PubMed Central (PMC7948305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948305>. Published caption: "Axial Computed Tomography Scan of the Chest in Lung WindowBilateral irregular subpleural reticulation is present in the lower lobes (blue circles), along with scattered ground-glass opacities."
+
+## rad1-261227002808b-035
+- Image rocov2-train-039286: Al-Abdouh A et al. (2020), CC BY, via PubMed Central (PMC7748588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748588>. Published caption: "Chest CT on admission. The image shows dense airspace opacities throughout the lung bases and patchy ground-glass attenuation involving each of the pulmonary lobes. CT: computed tomography"
+
+## rad1-261227002808b-038
+- Image rocov2-train-016221: Meyer A et al. (2012), CC BY, via PubMed Central (PMC3424194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3424194>. Published caption: "Computed tomography of the chest illustrating severe bilateral opacities with ground-glass appearance."
+
+## rad1-261227002808b-040
+- Image rocov2-train-028134: Bandiera A et al. (2014), CC BY, via PubMed Central (PMC4129927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129927>. Published caption: "CT scan (CT) (axial view) showing a well-circumscribed, encapsulated ovoid mass, measuring approximately 5 cm, located in proximity to the right thoracic outlet."
+
+## rad1-261227002808b-041
+- Image rocov2-test-003812: Tan D et al. (2022), CC BY, via PubMed Central (PMC9588297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588297>. Published caption: "Pre-operative CT imaging of our patient shows tracheal bronchus.Intraoperative fiberoptic bronchoscopy confirmed the presence of an accessory right upper bronchus arising just above the carina almost like a trifurcation (shown with the arrow). This type of tra"
+
+## rad1-261227002808b-048
+- Image rocov2-train-038584: Kapoor N et al. (2014), CC BY, via PubMed Central (PMC4110079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110079>. Published caption: "Numerous, large lung metastases."
+
+## rad1-261227002808b-051
+- Image rocov2-train-031114: Alikhan M et al. (2013), CC BY, via PubMed Central (PMC3745931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745931>. Published caption: "Chest radiograph demonstrating a large mass in the right middle lobe."
+
+## rad1-261227002808b-056
+- Image rocov2-train-004288: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7661012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7661012>. Published caption: "CT scan of axial section showing loculated malignant fluid collections compressing most of left lung and right lung base (arrowheads) with scattered lobular sarcomatous masses (arrow)"
+
+## rad1-261227002808b-064
+- Image rocov2-test-009395: Mohammed Y et al. (2022), CC BY, via PubMed Central (PMC8769073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8769073>. Published caption: "Chest X-ray: Antero-posterior view. There are long-standing changes, loss of left lung volume, left apical cavitation (yellow arrow), and extensive pleural thickening together with chronic fibrotic changes within the left upper lobe."
+
+## rad1-261227002808b-066
+- Image rocov2-valid-007730: Kawamura Y et al. (2022), CC BY, via PubMed Central (PMC8918903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918903>. Published caption: "Chest CT demonstrated bilateral ground-glass infiltrates"
+
+## rad1-261227002808b-068
+- Image rocov2-train-026319: Gulamhussein MA et al. (2015), CC BY, via PubMed Central (PMC4518634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4518634>. Published caption: "Computed tomography scan demonstrating a complex pulmonary mass excavating anatomical margins and extending into the right hemidiaphragm"
+
+## rad1-261227002808b-070
+- Image rocov2-train-019297: Rana SS et al. (2014), CC BY, via PubMed Central (PMC5051138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051138>. Published caption: "Contrast study of esophagus: no contrast is seen going across the lower end of stent. Contrast is seen seeping along the sides of the SEMS (black arrow) and then leaking into pleural cavity (white arrow). A pigtail is seen inside the left pleural cavity."
+
+## rad1-261227002808b-079
+- Image rocov2-train-041700: Tun NT et al. (2014), CC BY, via PubMed Central (PMC4031976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4031976>. Published caption: "Computed tomography scan of right shoulder without intravenous contrast incidentally shows a rounded 2cm right lower lobe pulmonary mass (white arrow) with no pathologic lesion on right shoulder."
+
+## rad1-261227002808b-081
+- Image rocov2-train-014801: Baha A et al. (2015), CC BY, via PubMed Central (PMC4586909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4586909>. Published caption: "Parenchymal window showing widespread millimetric nodules and interlobular thickening in peribrochovascular and subpleural areas of bilateral upper zones."
+
+## rad1-261227002808b-082
+- Image rocov2-train-001914: Ariza-Prota MA et al. (2016), CC BY, via PubMed Central (PMC4775775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775775>. Published caption: "Chest X-ray on admission: right upper lobe alveolar infiltrate."
+
+## rad1-261227002808b-086
+- Image rocov2-test-006852: Asemota IR et al. (2021), CC BY, via PubMed Central (PMC8572323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572323>. Published caption: "CT chest with contrast showing anterior mediastinal mass (yellow mass) measuring 3.16 cm transverse diameter"

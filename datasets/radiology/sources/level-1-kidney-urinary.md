@@ -2515,3 +2515,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-094
 - Image rocov2-train-024607: Holton-Burke RC et al. (2017), CC BY, via PubMed Central (PMC5382298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5382298>. Published caption: "CT scan of the abdomen demonstrating a fistula between the upper pole of the right kidney and the duodenum."
+
+## rad1-261227002808b-014
+- Image rocov2-valid-002973: Chippa V et al. (2022), CC BY, via PubMed Central (PMC9552574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552574>. Published caption: "Non-enhanced CT image showing gas in the transplanted kidney pelvis (white arrow)."
+
+## rad1-261227002808b-039
+- Image rocov2-train-040801: Montelongo-Rodríguez FA et al. (2021), CC BY, via PubMed Central (PMC8442220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8442220>. Published caption: "Abdominal x-ray shows gas distributed in the topography of the right kidney (arrows)."
+
+## rad1-261227002808b-073
+- Image rocov2-test-009730: Abdulrahman SA et al. (2022), CC BY, via PubMed Central (PMC9142640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142640>. Published caption: "Ultrasound of the bladder showing a hyperechoic mass (14.5 mm × 21.3 mm) with multiple echogenic foci."
+
+## rad1-261227002808b-085
+- Image rocov2-test-003365: Muhamad MS et al. (2022), CC BY, via PubMed Central (PMC9021966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9021966>. Published caption: "Simultaneous IVP and right side antegrade pyelography, partial duplex collecting system in the right side is detected."

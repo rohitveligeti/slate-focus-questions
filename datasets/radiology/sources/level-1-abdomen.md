@@ -7729,3 +7729,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-093
 - Image rocov2-train-009379: Rhudd AR (2021), CC BY, via PubMed Central (PMC8297111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297111>. Published caption: "CT scan of abdomen - axial slice at lower pole showing left retro-renal colon with air in the lumen"
+
+## rad1-261227002808b-002
+- Image rocov2-train-035758: Koleilat I et al. (2010), CC BY, via PubMed Central (PMC3614728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614728>. Published caption: "Abdominal x-ray on presentation revealing air-fluid levels."
+
+## rad1-261227002808b-012
+- Image rocov2-train-018205: Chen YG et al. (2011), CC BY, via PubMed Central (PMC3094313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094313>. Published caption: "Abdominal roentography taken during the admission screen revealed dilated bowel. loops with air accumulation in the whole abdomen."
+
+## rad1-261227002808b-017
+- Image rocov2-train-037533: Romano M et al. (2020), CC BY, via PubMed Central (PMC7452584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7452584>. Published caption: "CT scan image: The arrow indicates invagination of intestinal loop in the left hypochondrium with endolume corpuscular fluid component."
+
+## rad1-261227002808b-027
+- Image rocov2-train-011738: Yagnik VD (2011), CC BY, via PubMed Central (PMC3099094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099094>. Published caption: "Interposition of colonic loop between diaphragm and liver: Chilaiditi sign"
+
+## rad1-261227002808b-031
+- Image rocov2-train-053098: Baagar K et al. (2013), CC BY, via PubMed Central (PMC3681292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3681292>. Published caption: "CT abdomen at presentation showed huge mass."
+
+## rad1-261227002808b-033
+- Image rocov2-train-057198: Capilli F et al. (2017), CC BY, via PubMed Central (PMC5266821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5266821>. Published caption: "Venous phase: extravasation of contrast agent suggesting perisplenic bleeding (white arrow)."
+
+## rad1-261227002808b-043
+- Image rocov2-train-042974: Smerieri N et al. (2017), CC BY, via PubMed Central (PMC5457976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457976>. Published caption: "X‐Ray shows centrally located bowel distension with presence of gas‐fluid levels."
+
+## rad1-261227002808b-044
+- Image rocov2-valid-004929: Nyenhuis RA et al. (2022), CC BY, via PubMed Central (PMC8956496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956496>. Published caption: "CT enterography demonstrating persistent dilation of the stomach and proximal duodenum six years post-operatively. Arrows indicate dilated loops of the proximal duodenum."
+
+## rad1-261227002808b-046
+- Image rocov2-train-033371: Pitiakoudis M et al. (2011), CC BY, via PubMed Central (PMC3052194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3052194>. Published caption: "Upright posteroanterior chest radiograph after insufflating air into the stomach. The free subdiaphragmatic air has slightly increased in size bilaterally compared with Figure 1 (white arrows)."
+
+## rad1-261227002808b-049
+- Image rocov2-test-000549: Jaffet MF et al. (2022), CC BY, via PubMed Central (PMC9472472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9472472>. Published caption: "CT abdomen axial view revealing a large portocaval lymph node (arrows) and low attenuation suggesting a large necrotic node with splenic lesion"
+
+## rad1-261227002808b-057
+- Image rocov2-train-027393: Espinosa J et al. (2017), CC BY, via PubMed Central (PMC5643097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643097>. Published caption: "CT scan (axial view) showing an extension of contrast from the right posterior colon, cranial to the appendix."
+
+## rad1-261227002808b-059
+- Image rocov2-train-014013: Aggarwal A et al. (2020), CC BY, via PubMed Central (PMC7752639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752639>. Published caption: "Ultrasound Doppler of the larger liver mass in segment VI measuring 5.9 × 5.3 × 5.5 cm in size and with peripheral blood flow"
+
+## rad1-261227002808b-060
+- Image rocov2-train-000975: Subahi EA et al. (2021), CC BY, via PubMed Central (PMC7981700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981700>. Published caption: "Diffuse circumferential wall thickening of the large colon involving the distal third of the transverse colon (blue arrow), splenic flexure (green arrow), and the entire descending colon (white arrow), associated with reduce mural enhancement and surrounding p"
+
+## rad1-261227002808b-067
+- Image rocov2-test-003902: Sharma R et al. (2022), CC BY, via PubMed Central (PMC9117821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9117821>. Published caption: "Computed tomography angiography acute gastrointestinal bleeding protocol revealing extravasation in the cecum and proximal ascending colon (red arrow)."
+
+## rad1-261227002808b-074
+- Image rocov2-train-034826: Tam PCK et al. (2021), CC BY, via PubMed Central (PMC8208764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208764>. Published caption: "Axial view of a computed tomography scan of the abdomen at presentation demonstrating one of the large intra-abdominal collections measuring 129×58 mm."
+
+## rad1-261227002808b-075
+- Image rocov2-train-053407: Forshaw MJ et al. (2005), CC BY, via PubMed Central (PMC549543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC549543>. Published caption: "Barium meal demonstrating fistulous connection between greater curvature of the stomach and the distal half of the transverse colon (arrowed)."
+
+## rad1-261227002808b-077
+- Image rocov2-test-008575: Allan F et al. (2021), CC BY, via PubMed Central (PMC8825244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8825244>. Published caption: "The pancreas is markedly hypoechoic and contains two large rounded hyperechoic shadowing structures (measured at 0.59 cm and 0.66 cm, respectively), identified as pancreatoliths"
+
+## rad1-261227002808b-083
+- Image rocov2-train-031374: Sharma C et al. (2012), CC BY, via PubMed Central (PMC3384919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384919>. Published caption: "Plain abdominal radiograph with dilated colon."
+
+## rad1-261227002808b-084
+- Image rocov2-train-022620: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Wall thickening. Intravenous and rectal contrast-enhanced coronal CT scan of the abdomen, showing colonic diverticula associated with thickening of the intestinal wall to > 1.0 cm, with an extent of 8.0 cm (arrow)."

@@ -1042,3 +1042,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-092
 - Image rocov2-train-045410: Oshodi O et al. (2021), CC BY, via PubMed Central (PMC8093125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093125>. Published caption: "An ultrasound image of the cornual pregnancy"
+
+## rad1-261227002808b-011
+- Image rocov2-train-038925: Wanis M et al. (2016), CC BY, via PubMed Central (PMC4840574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4840574>. Published caption: "CT image (axial slice) showing gas within the scrotum and penile shaft."
+
+## rad1-261227002808b-018
+- Image rocov2-train-025356: Neuhausser WM et al. (2013), CC BY, via PubMed Central (PMC4103493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4103493>. Published caption: "Doppler images showing blood flow through a vasa previa vessel over the internal os between the anterior placental cord insertion and the posterior succenturiate lobe (arrow)."
+
+## rad1-261227002808b-052
+- Image rocov2-valid-003493: Aslam HM et al. (2022), CC BY, via PubMed Central (PMC8839873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8839873>. Published caption: "MRI of the spine showing a very large, heterogeneously enhancing, mixed-signal, mass-like lesion in the left hemipelvis.MRI: magnetic resonance imaging"
+
+## rad1-261227002808b-053
+- Image rocov2-train-044319: Patel C et al. (2016), CC BY, via PubMed Central (PMC4751677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751677>. Published caption: "Ultrasound of abdomen and pelvis. 1 Gestational sac. 2 Fetus (extrauterine pregnancy – right adnexa)"
+
+## rad1-261227002808b-055
+- Image rocov2-train-029795: Ahmed AK et al. (2021), CC BY, via PubMed Central (PMC8054941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054941>. Published caption: "Sagittal portal venous phase CT of the abdomen and pelvis. Note the IUD in situ (orange arrow) and the presacral fat stranding (blue arrow). IUD: intrauterine device."

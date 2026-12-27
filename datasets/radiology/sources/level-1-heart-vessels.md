@@ -4858,3 +4858,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-095
 - Image rocov2-train-041991: Kannan BR et al. (2008), CC BY, via PubMed Central (PMC2840749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840749>. Published caption: "Pulmonary artery angiogram in antero-posterior projection showing congenital multiple distal left pulmonary artery stenoses beyond the hilum"
+
+## rad1-261227002808b-006
+- Image rocov2-test-006981: Lasfer C et al. (2022), CC BY, via PubMed Central (PMC9525920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525920>. Published caption: "Bedside ultrasound showing dilated RV in comparison to LVRV: Right ventricle; LV: Left ventricle."
+
+## rad1-261227002808b-020
+- Image rocov2-train-054479: Patted SV et al. (2010), CC BY, via PubMed Central (PMC3017924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017924>. Published caption: "CAVF draining from LAD to PA"
+
+## rad1-261227002808b-042
+- Image rocov2-test-009867: Carvalho Gouveia C et al. (2022), CC BY, via PubMed Central (PMC8860718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860718>. Published caption: "EchocardiogramPresence of mitral valve vegetation (arrow)"
+
+## rad1-261227002808b-054
+- Image rocov2-train-013359: Moody AE et al. (2019), CC BY, via PubMed Central (PMC6699348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699348>. Published caption: "Left internal jugular venogram (late phase) demonstrating PLSVC with continuation into the hemiazygos vein. Collaterals cross midline from left to right into the azygos vein at the T8 and T9 levels with subsequent drainage into the right SVC. There is visualiz"
+
+## rad1-261227002808b-062
+- Image rocov2-train-018498: Knox S et al. (2017), CC BY, via PubMed Central (PMC5615977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615977>. Published caption: "Cross section CTA of chest. S = superior vena cave, B = innominate vein, BA = innominate artery, T = trachea, and A = aorta. Arrow points to the insertion of aberrant left superior pulmonary vein into innominate vein."
+
+## rad1-261227002808b-069
+- Image rocov2-train-049023: Moraes B et al. (2021), CC BY, via PubMed Central (PMC8451714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451714>. Published caption: "Left Common Femoral and Great Saphenous Veins Non-Compressible with Clot Demonstrated in the Lumen"

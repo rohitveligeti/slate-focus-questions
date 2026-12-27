@@ -3622,3 +3622,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-078
 - Image rocov2-train-053050: Yukata K et al. (2020), CC BY, via PubMed Central (PMC7576339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576339>. Published caption: "Color Doppler sonogram showing fragmented calcification (dotted line) with hypervascularity, the anterior acromion (white arrowheads), and the deltoid (black arrowheads)."
+
+## rad1-261227002808b-009
+- Image rocov2-valid-000964: Memar SA et al. (2022), CC BY, via PubMed Central (PMC9439704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439704>. Published caption: "Anteroposterior view of the left shoulder demonstrating the humeral head inferior to the glenoid fossa.HH: humeral head, GF: glenoid fossa"
+
+## rad1-261227002808b-010
+- Image rocov2-train-041936: Khalifa R et al. (2020), CC BY, via PubMed Central (PMC7493869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7493869>. Published caption: "Patient’s MRI postoperatively of the lumbosacral region demonstrating hyperintense signaling from the right gluteal muscles (white arrows), please notice the difference between it and the normal left gluteal muscles (black arrows)"
+
+## rad1-261227002808b-019
+- Image rocov2-train-030286: Oh KJ et al. (2010), CC BY, via PubMed Central (PMC2947739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2947739>. Published caption: "MRI scan showing large osteonecrotic lesion involving more than 80% geographical area of articular surface of the head of femur with MR crescent sign"
+
+## rad1-261227002808b-036
+- Image rocov2-valid-004353: Mathew R et al. (2022), CC BY, via PubMed Central (PMC9211378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9211378>. Published caption: "MRI with and without contrast shows a large 9.5cm heterogeneous soft-tissue mass at the dorsal aspect of the fifth digit, with likely involvement of the fifth digit proximal phalanx."
+
+## rad1-261227002808b-072
+- Image rocov2-train-032957: Herrera A et al. (2015), CC BY, via PubMed Central (PMC4352755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352755>. Published caption: "X-ray image of patient with follow-up at 12 y. Excessive polyethylene wear. Osteolysis in metaphyseal of femur."

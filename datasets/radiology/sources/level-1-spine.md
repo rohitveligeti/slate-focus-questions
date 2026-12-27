@@ -1354,3 +1354,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-076
 - Image rocov2-valid-009208: Kirkland Z et al. (2022), CC BY, via PubMed Central (PMC9205276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205276>. Published caption: "MRI cervical spine, axial T2 at the level of C3-4 showing dorsal column hyperintensity in a classic ‘inverted V’ pattern typical for subacute combined degeneration/copper myeloneuropathy (arrow)."
+
+## rad1-261227002808b-007
+- Image rocov2-train-004953: Islam S et al. (2021), CC BY, via PubMed Central (PMC8405173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405173>. Published caption: "The bullet lodge in the soft tissue of the back at the level of the right first lumbar vertebra"
+
+## rad1-261227002808b-008
+- Image rocov2-valid-009002: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "Mid sagittal CT image demonstrates a sclerotic lesion in the L2 vertebral body with irregular margins and destruction of the posterior cortex. No mineralization is seen in the epidural soft tissue component. No other suspicious lesion was identified on this CT"

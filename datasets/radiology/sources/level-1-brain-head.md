@@ -3211,3 +3211,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-054
 - Image rocov2-train-020999: Nieder C et al. (2017), CC BY, via PubMed Central (PMC5574629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574629>. Published caption: "Brain metastases (computed tomography)"
+
+## rad1-261227002808b-013
+- Image rocov2-train-001008: Arima M et al. (2017), CC BY, via PubMed Central (PMC5317149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5317149>. Published caption: "Brain lesion in computed tomography (CT). Low-density areas (arrows) in the right putamen and temporal lobe are observed."
+
+## rad1-261227002808b-016
+- Image rocov2-train-036852: Saleem S et al. (2019), CC BY, via PubMed Central (PMC6758996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6758996>. Published caption: "Axial CT scan, showing the increased size of pneumocephalus"
+
+## rad1-261227002808b-034
+- Image rocov2-train-013168: Abdelmasih R et al. (2021), CC BY, via PubMed Central (PMC8059482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059482>. Published caption: "CT brain without contrast: arrow showing a mixed-density mass measuring 2.7 x 2.6 cm, which is seen in the medial aspect of the left middle cranial fossa adjacent to the left temporal lobe suggesting an intracranial neoplasm"
+
+## rad1-261227002808b-045
+- Image rocov2-train-053608: Einstein EH et al. (2021), CC BY, via PubMed Central (PMC8240764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8240764>. Published caption: "Contrast MRI of the brain demonstrating abnormal enhancement at the ventral brainstem lining the interpeduncular cistern, with temporal horns of the lateral ventricles visible, suggesting hydrocephalus. MRI, Magnetic resonance imaging."
+
+## rad1-261227002808b-061
+- Image rocov2-train-034064: Tomaschütz L et al. (2012), CC BY, via PubMed Central (PMC3502825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502825>. Published caption: "Obvious low flow in right distal ICA."
+
+## rad1-261227002808b-065
+- Image rocov2-train-001171: Pitteri M et al. (2013), CC BY, via PubMed Central (PMC3735991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3735991>. Published caption: "CAT scan of patient GR, at the level of the basal nuclei. The right-hemisphere lesion involves the insula, the anterior part of the temporal lobe, and the lenticular nucleus. The left-hemisphere lesion is limited to the lenticular nucleus, indicated by the two"
+
+## rad1-261227002808b-071
+- Image rocov2-train-051781: Xu L et al. (2015), CC BY, via PubMed Central (PMC4280946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4280946>. Published caption: "Head magnetic resonance imaging: One case had high signal intensity on the flair and T2-weighted image in the bilateral amygdala and hippocampal area."
+
+## rad1-261227002808b-076
+- Image rocov2-valid-000882: Pribadi SA et al. (2022), CC BY, via PubMed Central (PMC9340120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9340120>. Published caption: "The MSCT of the head of the axial slice without contrast was sclerotic with left and right mastoid air-cell depletion (white arrow)."
+
+## rad1-261227002808b-080
+- Image rocov2-train-008538: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 19-year-old male, following a high energy motor vehicle accident with hemorrhagic contusions in the temporal lobes bilaterally. Note pneumocephalus anterior to the right temporal lobe, small amount of subarachnoid blood along the right tentorial leaf and sub"
