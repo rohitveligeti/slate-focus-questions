@@ -3466,3 +3466,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-063
 - Image rocov2-test-001058: Udzik J et al. (2022), CC BY, via PubMed Central (PMC8874868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8874868>. Published caption: "Moderate cortical atrophy and supratentorial ventricular system dilatation—Flair sequence (MRI imaging)."
+
+## rad1-2612270042b20-002
+- Image rocov2-train-052271: Rawat A et al. (2020), CC BY, via PubMed Central (PMC7873890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873890>. Published caption: "Magnetic resonance imaging shows T2-weighted cortical and subcortical hyperintensities in bilateral occipital region."
+
+## rad1-2612270042b20-012
+- Image rocov2-valid-004723: Figeys M et al. (2021), CC BY, via PubMed Central (PMC9397953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397953>. Published caption: "CT scan taken 3 years after JB's stroke. There is evidence of a large, chronic post-stroke lesion within the left-hemisphere. Regions affected are associated with branches of the left middle cerebral artery."
+
+## rad1-2612270042b20-026
+- Image rocov2-train-042055: Basaran R et al. (2014), CC BY, via PubMed Central (PMC4341266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4341266>. Published caption: "Cranial bone CT image of 3x3 cm bone defect on right occipital bone"
+
+## rad1-2612270042b20-029
+- Image rocov2-train-040231: Ebrahimpour S et al. (2020), CC BY, via PubMed Central (PMC7780870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7780870>. Published caption: "Axial unenhanced CT image of the brain showed hypodense lesion in the superior and lateral aspects of the left cerebellar hemisphere without significant mass effect"
+
+## rad1-2612270042b20-033
+- Image rocov2-valid-008146: Ostreni I et al. (2022), CC BY, via PubMed Central (PMC9428415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428415>. Published caption: "Sagittal T1 Post-Contrast. There are large bilateral heterogeneously enhancing masses centered within the body (white arrow) and genu (yellow arrow) of the corpus callosum."

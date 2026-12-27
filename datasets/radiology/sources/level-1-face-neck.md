@@ -3364,3 +3364,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-078
 - Image rocov2-train-015500: Gil-Julio H et al. (2012), CC BY, via PubMed Central (PMC3485483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485483>. Published caption: "Head CT image showing a malignant lesion in the left buccal mucosa."
+
+## rad1-2612270042b20-001
+- Image rocov2-train-002054: Khan A et al. (2020), CC BY, via PubMed Central (PMC7574819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574819>. Published caption: "CT of the neck demonstrating subcutaneous emphysema (hypodense gas denoted by the right white arrow) and retropharyngeal emphysema (hypodense gas denoted by the left white arrow)"
+
+## rad1-2612270042b20-010
+- Image rocov2-train-040618: Kaidar-Person O et al. (2012), CC BY, via PubMed Central (PMC3295537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295537>. Published caption: "FDG-PET/CT scan performed three months after completion of chemoradiotherapy showed pathological uptakes in the left cervical lymph nodes."
+
+## rad1-2612270042b20-017
+- Image rocov2-train-048150: Saad M et al. (2016), CC BY, via PubMed Central (PMC4879234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4879234>. Published caption: "Panoramic X-ray showing teeth loss on the lower 1st molar area."
+
+## rad1-2612270042b20-027
+- Image rocov2-train-051366: Kapitán M et al. (2021), CC BY, via PubMed Central (PMC8391686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8391686>. Published caption: "The orthopantomogram of the patient 1. Tooth No. 38 is semi-impacted in a mesially inclined, almost horizontal position. There is a burnout around the crown of the tooth."
+
+## rad1-2612270042b20-037
+- Image rocov2-valid-009644: Alqurashi A et al. (2022), CC BY, via PubMed Central (PMC9454378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9454378>. Published caption: "Coronal CT scan showing a mass (red arrow) extending superiorly to the ethmoid sinus"
+
+## rad1-2612270042b20-043
+- Image rocov2-test-000345: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 26-year-old man. Axial unenhanced CT image showing right disorganized globe."
+
+## rad1-2612270042b20-048
+- Image rocov2-train-038974: Paschoal M et al. (2014), CC BY, via PubMed Central (PMC4212169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4212169>. Published caption: "Panoramic radiograph attesting the presence of the supernumerary tooth in the anterior region of maxilla"
+
+## rad1-2612270042b20-055
+- Image rocov2-valid-008161: Alshaibani AK et al. (2022), CC BY, via PubMed Central (PMC8993031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993031>. Published caption: "Computed tomography (CT) of the head with contrast showing a well-defined hyperdense subcutaneous soft tissue lesion seen at the medial aspect of the left orbit (eyelid-extra orbital)."

@@ -973,3 +973,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042f42-013
 - Image rocov2-train-013138: Montalvo N et al. (2014), CC BY, via PubMed Central (PMC4077643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4077643>. Published caption: "Plain film radiograph of left lower extremity shows an accessory lower limb bud on the posterior face."
+
+## rad1-2612270042b20-014
+- Image rocov2-train-035612: Jackson M et al. (2014), CC BY, via PubMed Central (PMC4013468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4013468>. Published caption: "Post-aspiration chest x-ray showing well-defined radio-dense opacities through all zones of the right lung and similar but less extensive changes on the right."
+
+## rad1-2612270042b20-036
+- Image rocov2-train-033441: Vester ME et al. (2016), CC BY, via PubMed Central (PMC4908155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4908155>. Published caption: "T2-weighted MRI of a boy at 6 months old (patient no. 14) with subdural collections. MRI settings: T2 SE, slice thickness 6 mm, TR: 3465, TE 150, flip angle 90°, NSA: 1. Clinical history revealed a consistent macrocephaly and mild retardation, no signs of acut"
+
+## rad1-2612270042b20-039
+- Image rocov2-train-022316: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 2-month-old patient. Axial T2-weighted MRI slice showing marked simplification of the gyral pattern, with agyria (arrows). Note also the diffuse increase in the extra-axial CSF space (asterisks)."
+
+## rad1-2612270042b20-041
+- Image rocov2-train-054364: Oda R et al. (2021), CC BY, via PubMed Central (PMC8287317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8287317>. Published caption: "Preoperative chest radiograph demonstrating cardiac enlargement with enlargement of the right second arch and the left second‐to‐third arch"
+
+## rad1-2612270042b20-062
+- Image rocov2-train-013009: Prakash P et al. (2011), CC BY, via PubMed Central (PMC3335579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335579>. Published caption: "Periapical radiograph shows missing permanent mandibular incisors."
+
+## rad1-2612270042b20-065
+- Image rocov2-train-030568: Aghili H et al. (2017), CC BY, via PubMed Central (PMC5727649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5727649>. Published caption: "Coxa valga deformity in PDO sufferers."

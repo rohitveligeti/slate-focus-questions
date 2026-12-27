@@ -5161,3 +5161,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-069
 - Image rocov2-train-036963: Mouratoglou S et al. (2014), CC BY, via PubMed Central (PMC4045051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045051>. Published caption: "Basal Short-Axis SSFP image in end-systolic phase showing leftward septal displacement."
+
+## rad1-2612270042b20-022
+- Image rocov2-test-005602: Rijal SS et al. (2022), CC BY, via PubMed Central (PMC9068270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068270>. Published caption: "CT angiography of the chest demonstrating large hyperdense pericardial collection denoted as a circle."
+
+## rad1-2612270042b20-035
+- Image rocov2-train-036519: Gopaluni S et al. (2009), CC BY, via PubMed Central (PMC2726544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726544>. Published caption: "Bilateral simultaneous arm venography (Patient 2) demonstrating multiple collateral veins, but no opacification of the central veins."
+
+## rad1-2612270042b20-042
+- Image rocov2-train-049627: Ya'qoub L et al. (2018), CC BY, via PubMed Central (PMC5931410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5931410>. Published caption: "Parasternal short axis view echocardiographic image showing a large fungating mass in the right ventricle. RV: right ventricle; PV: pulmonary valve; AoV: aortic valve; TV: tricuspid valve."
+
+## rad1-2612270042b20-050
+- Image rocov2-train-010380: Mishra K et al. (2021), CC BY, via PubMed Central (PMC8369973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369973>. Published caption: "Mid Esophageal Long Axis View at Zero Degrees of Aortic Valve Vegetation."

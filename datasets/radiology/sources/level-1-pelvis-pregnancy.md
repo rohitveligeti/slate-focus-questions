@@ -1168,3 +1168,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-079
 - Image rocov2-test-009362: Andrews TJ et al. (2022), CC BY, via PubMed Central (PMC9391661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391661>. Published caption: "Ultrasound (US) showing bilateral dilated thick-walled fallopian tubes containing debris"
+
+## rad1-2612270042b20-034
+- Image rocov2-train-003805: Stabile G et al. (2020), CC BY, via PubMed Central (PMC7555978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555978>. Published caption: "2D Transvaginal image of a scar pregnancy. No fetal parts in the uterus or cervix, the presence of a GS in the anterior isthmic portion covering the scar site, entirely embedded within the myometrium and absence of contact between the bladder and GS."

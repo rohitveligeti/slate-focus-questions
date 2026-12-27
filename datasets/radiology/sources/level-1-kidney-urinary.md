@@ -2671,3 +2671,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-071
 - Image rocov2-train-019412: Jandou I et al. (2021), CC BY, via PubMed Central (PMC7937653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937653>. Published caption: "Ultrasound bladder revealed a heterogeneous tissue process budding endovesically."
+
+## rad1-2612270042b20-004
+- Image rocov2-train-004557: Volin S et al. (2013), CC BY, via PubMed Central (PMC3819914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819914>. Published caption: "Axial dynamic MR postgadolinium LAVA sequence demonstrating RCC (arrow) in left kidney."
+
+## rad1-2612270042b20-019
+- Image rocov2-train-039778: Ashfaq S et al. (2021), CC BY, via PubMed Central (PMC7890592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7890592>. Published caption: "MRI abdomen and pelvis (red circle shows Mullerian duct remnant)."
+
+## rad1-2612270042b20-046
+- Image rocov2-train-022967: Thoufeeq MH et al. (2012), CC BY, via PubMed Central (PMC3502775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502775>. Published caption: "Computerised tomography (CT) scan of abdomen showing the renal mass (black arrow) close to the stomach (blue arrow)."
+
+## rad1-2612270042b20-054
+- Image rocov2-train-032674: Renu D et al. (2010), CC BY, via PubMed Central (PMC2844757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844757>. Published caption: "USG shows testis (T) in the left inguinal region with uniform low to intermediate internal echoes"
+
+## rad1-2612270042b20-058
+- Image rocov2-train-052025: Hungerhuber E et al. (2008), CC BY, via PubMed Central (PMC2396656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2396656>. Published caption: "A computed tomography scan showing a thickening of the entire bladder wall with no predominant location, such as the bladder dome."

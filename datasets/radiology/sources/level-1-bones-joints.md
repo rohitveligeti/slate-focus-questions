@@ -3838,3 +3838,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-074
 - Image rocov2-train-038238: Azzopardi EA et al. (2009), CC BY, via PubMed Central (PMC2649054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649054>. Published caption: "Plain x-ray appearance of the degenerative changes in the first carpometacarpal joint."
+
+## rad1-2612270042b20-063
+- Image rocov2-test-003425: Lee SJ et al. (2022), CC BY, via PubMed Central (PMC8875584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8875584>. Published caption: "Typical findings on magnetic resonance imaging (MRI) in patients with painful shoulder stiffness. High signal intensity is observed in thickened joint capsule, which is emphasized on axillary capsular pouch."

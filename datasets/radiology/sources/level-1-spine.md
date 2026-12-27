@@ -1447,3 +1447,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-022
 - Image rocov2-train-004265: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of the cervical spine revealing complete anterior sublaxation (C5 over C6 cervical vertebrae)."
+
+## rad1-2612270042b20-011
+- Image rocov2-train-041799: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6122642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6122642>. Published caption: "Magnetic resonance image of disc prolapse (sagittal view)Large L4-L5, L5-S1 disc bulges"
+
+## rad1-2612270042b20-061
+- Image rocov2-test-001266: Alkhaldi A et al. (2022), CC BY, via PubMed Central (PMC9122795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9122795>. Published caption: "Cervical spine MRI showing mild rotatory atlantoaxial subluxation"
+
+## rad1-2612270042b20-064
+- Image rocov2-test-001480: Vithoosan S et al. (2022), CC BY, via PubMed Central (PMC9580144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9580144>. Published caption: "T2W fat supressed MRI spine shows T2 high signal extending from cervico medullary junction to the thoracic spinal cord"

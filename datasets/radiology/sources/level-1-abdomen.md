@@ -8365,3 +8365,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-070
 - Image rocov2-train-010471: Barakat O et al. (2008), CC BY, via PubMed Central (PMC2542372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542372>. Published caption: "A triple-phase helical CT scan shows a 14-cm hypervascular mass involving the right lobe and the medial segment of the left lobe of the liver."
+
+## rad1-2612270042b20-003
+- Image rocov2-train-028361: Bunni J et al. (2012), CC BY, via PubMed Central (PMC3954312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954312>. Published caption: "Computed tomography with oral contrast showing pneumoperitoneum with compression of intra-abdominal viscera"
+
+## rad1-2612270042b20-005
+- Image rocov2-valid-001138: V SK et al. (2022), CC BY, via PubMed Central (PMC9464356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464356>. Published caption: "MRCP shows an abrupt cut-off of distal CBD (red arrow) due to the periampullary growth in a patient with PDMRCP: magnetic resonance cholangiopancreatography; CBD: common bile duct; PD: pancreatic divisum"
+
+## rad1-2612270042b20-013
+- Image rocov2-train-044066: Santos SC et al. (2019), CC BY, via PubMed Central (PMC6476121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6476121>. Published caption: "CT enterography—sagittal CT image with lesion compatible with GIST."
+
+## rad1-2612270042b20-015
+- Image rocov2-train-011328: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of abdomen at the level of the pancreas showing pneumoperitoneum with retroperitoneal air involving the right perinephric region."
+
+## rad1-2612270042b20-024
+- Image rocov2-test-002745: Shabbir M et al. (2022), CC BY, via PubMed Central (PMC9202792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202792>. Published caption: "Computed tomography of the abdomen with intravenous contrast showing large volume ascites."
+
+## rad1-2612270042b20-038
+- Image rocov2-train-054860: Kargwal N et al. (2021), CC BY, via PubMed Central (PMC8289685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289685>. Published caption: "Contrast enhanced computed tomography of the abdomen showing polypoidal lesion on the greater curvature of the stomach (black arrow)."
+
+## rad1-2612270042b20-040
+- Image rocov2-valid-009485: Wilhelm D et al. (2022), CC BY, via PubMed Central (PMC9420541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420541>. Published caption: "Large heterogeneous soft tissue mass identified within the right lower quadrant, which indents upon the ascending colon with significant mass-like thickening of the cecum (black arrows)"
+
+## rad1-2612270042b20-045
+- Image rocov2-test-003238: Alzahrani TS et al. (2021), CC BY, via PubMed Central (PMC8723734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723734>. Published caption: "Axial CT image demonstrates inhomogeneous lesion of adipose tissue (arrows) sparing the adjacent mesenteric vessels.CT: computed tomography"
+
+## rad1-2612270042b20-047
+- Image rocov2-test-000375: Alharbi AK et al. (2021), CC BY, via PubMed Central (PMC8788889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788889>. Published caption: "Computed tomography, sagittal view, showing decreased mural enhancement with mural thickening and luminal narrowing of the descending colon (yellow arrows)."
+
+## rad1-2612270042b20-051
+- Image rocov2-train-005139: Starr J et al. (2021), CC BY, via PubMed Central (PMC8420138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8420138>. Published caption: "68Gallium DOTATATE positron emission tomography−computed tomography imaging (axial) shows a pancreatic tail lesion (red arrow)."
+
+## rad1-2612270042b20-053
+- Image rocov2-train-024193: Tweed-Kent AM et al. (2010), CC BY, via PubMed Central (PMC2966577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966577>. Published caption: "Abdominal radiograph showing a massively enlarged stomach, which occupies the entire abdominal cavity and displaces the transverse colon into the pelvis"
+
+## rad1-2612270042b20-066
+- Image rocov2-train-054059: Akhtar A et al. (2018), CC BY, via PubMed Central (PMC5947932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947932>. Published caption: "X-ray of the patient showing the nasogastric tube coiled up in the esophagus (white arrow) with a huge distended stomach (letter X)"

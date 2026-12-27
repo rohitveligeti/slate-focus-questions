@@ -8605,3 +8605,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004211d-080
 - Image rocov2-train-036503: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Chest X-ray (posteroanterior erect view) with mass over the right lower lobe"
+
+## rad1-2612270042b20-006
+- Image rocov2-train-032652: Kafle S et al. (2021), CC BY, via PubMed Central (PMC8352746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352746>. Published caption: "Left Parasagittal slice of CT image showing finding of pneumomediastinum (shown by a green arrow)"
+
+## rad1-2612270042b20-007
+- Image rocov2-train-042596: Avanesov M et al. (2021), CC BY, via PubMed Central (PMC7809820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809820>. Published caption: "Transversal CT image of a 48-year old male non-smoker with a pulmonary nodule in the right lower lobe (white arrow)"
+
+## rad1-2612270042b20-008
+- Image rocov2-valid-009422: Rhazari M et al. (2022), CC BY, via PubMed Central (PMC9207054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207054>. Published caption: "A thoracic CT scan showing a right breast lump (white arrow)."
+
+## rad1-2612270042b20-009
+- Image rocov2-train-056889: AlKhateeb MH et al. (2020), CC BY, via PubMed Central (PMC7773300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773300>. Published caption: "Chest X-ray showing bilateral multiple small nodules scattered in the lung fields giving the military shadow with blunting left costophrenic angle."
+
+## rad1-2612270042b20-016
+- Image rocov2-test-000917: Phan AT et al. (2021), CC BY, via PubMed Central (PMC8671050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671050>. Published caption: "Chest radiograph demonstrating diffuse bilateral opacities."
+
+## rad1-2612270042b20-018
+- Image rocov2-test-009720: Kroese TE et al. (2022), CC BY, via PubMed Central (PMC9403207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403207>. Published caption: "A CT scan 12 months after RAMIE demonstrating a 7.0 mm pulmonary metastasis in the right middle lobe and a 7.0 mm pulmonary metastasis in left upper lobe (indicated by the arrows)."
+
+## rad1-2612270042b20-020
+- Image rocov2-train-007791: Thambidurai L et al. (2017), CC BY, via PubMed Central (PMC6159249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159249>. Published caption: "Case 1(b): CT scan of the chest in lung window shows multiple nodular opacities distributed along the peribronchovascular interstitium and subpleural regions (perilymphatic)."
+
+## rad1-2612270042b20-021
+- Image rocov2-train-016156: Govindaraj V et al. (2016), CC BY, via PubMed Central (PMC4789050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789050>. Published caption: "HRCT showing minimal bronchiectatic changes on the left side."
+
+## rad1-2612270042b20-023
+- Image rocov2-train-045815: Asma B et al. (2009), CC BY, via PubMed Central (PMC2803906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803906>. Published caption: "Chest computed tomography scan showing an anterior mediastinal multiseptated mass with areas of lower density (arrow)."
+
+## rad1-2612270042b20-025
+- Image rocov2-test-008294: Dluzewski S et al. (2022), CC BY, via PubMed Central (PMC9461741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461741>. Published caption: "FDG PET CT demonstrating intensely FDG avid right-sided breast lesion with further intensely metabolically active left-sided axillary, internal mammary and mediastinal lymph nodes. FDG, fludeoxyglucose; PET, positron emission tomography."
+
+## rad1-2612270042b20-028
+- Image rocov2-valid-003519: Ilyas U et al. (2022), CC BY, via PubMed Central (PMC9581525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9581525>. Published caption: "CT chest with contrast showing diffuse bilateral ground-glass opacities (blue arrows)."
+
+## rad1-2612270042b20-030
+- Image rocov2-train-018855: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7515790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515790>. Published caption: "Day 7: progressive worsening bilateral infiltrates"
+
+## rad1-2612270042b20-031
+- Image rocov2-test-004255: Rathna R et al. (2022), CC BY, via PubMed Central (PMC8844129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844129>. Published caption: "A transverse section of a contrast-enhanced CT showing oral contrast extravasation (red arrow) into the left pleural space, indicating a fistulous opening from the GI tract into the pleural space."
+
+## rad1-2612270042b20-032
+- Image rocov2-test-001550: Singh S et al. (2022), CC BY, via PubMed Central (PMC9332911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332911>. Published caption: "High-resolution CT scan lung showing ground glass opacities in a COVID-positive male patient."
+
+## rad1-2612270042b20-044
+- Image rocov2-train-028003: Søreide JA et al. (2011), CC BY, via PubMed Central (PMC3219576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219576>. Published caption: "Computer tomography (CT) with an oral contrast swallow, showing distal contrast leakage and gas bubbles in the mediastinum only few hours after pneumatic dilatation for achalasia."
+
+## rad1-2612270042b20-049
+- Image rocov2-train-009542: Koletsis E et al. (2009), CC BY, via PubMed Central (PMC2652448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2652448>. Published caption: "Chest X-ray showed rib notching on the undersurface of the posterior ribs (white arrows)."
+
+## rad1-2612270042b20-052
+- Image rocov2-train-041078: Elbalal M et al. (2014), CC BY, via PubMed Central (PMC4191700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191700>. Published caption: "Barium swallow showing the large diverticulum"
+
+## rad1-2612270042b20-056
+- Image rocov2-train-031994: Jeyaretna DS et al. (2007), CC BY, via PubMed Central (PMC1808458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1808458>. Published caption: "Cranio-caudal mammograms showing the mass lesion in the central area of the left breast."
+
+## rad1-2612270042b20-057
+- Image rocov2-train-010415: Castro GRA et al. (2021), CC BY, via PubMed Central (PMC7980490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7980490>. Published caption: "Axial CTA image showing small patchy ground-glass opacities in bilateral pulmonary bases."
+
+## rad1-2612270042b20-059
+- Image rocov2-train-000502: Lu T et al. (2021), CC BY, via PubMed Central (PMC8129511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8129511>. Published caption: "CT screening of included patient, this case had pulmonary bullae located at left upper lobe."
+
+## rad1-2612270042b20-060
+- Image rocov2-train-006059: Suzuki K et al. (2015), CC BY, via PubMed Central (PMC4356394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356394>. Published caption: "Case two: Positron emission tomography-computed tomography revealing rib metastasis (arrow)."
+
+## rad1-2612270042b20-067
+- Image rocov2-train-045723: Bolvardi E et al. (2014), CC BY, via PubMed Central (PMC4054972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4054972>. Published caption: "Neck and upper mediastinal CT scan, sagittal section; free air is present around trachea and in mediastinum (arrows)."
+
+## rad1-2612270042b20-068
+- Image rocov2-train-038960: Bar M et al. (2015), CC BY, via PubMed Central (PMC4434215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4434215>. Published caption: "USG of right breast showing hypoechoic, heterogeneous mass lesion with echogenic foci (arrowhead)."
