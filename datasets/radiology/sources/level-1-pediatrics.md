@@ -772,3 +772,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-080
 - Image rocov2-valid-002779: Boddu SK et al. (2022), CC BY, via PubMed Central (PMC9452693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9452693>. Published caption: "X-Ray chest: Both humeri were noted to be severely osteopenic with significant changes of rickets at proximal metaphyseal ends (arrows)."
+
+## rad1-2612270003e25-026
+- Image rocov2-train-021019: Zhuang H et al. (2011), CC BY, via PubMed Central (PMC3141754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141754>. Published caption: "HBL in the right lobe of the liver in a 2-year-old girl. A grey scale ultrasound image revealed the septa within the lesions (arrow)."

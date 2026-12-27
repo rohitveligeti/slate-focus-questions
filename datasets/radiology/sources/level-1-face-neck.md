@@ -2149,3 +2149,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-072
 - Image rocov2-train-052117: Payne C et al. (2014), CC BY, via PubMed Central (PMC4247931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247931>. Published caption: "Coronal T1 MRI demonstrating enlargement of all of the extraocular muscles of the right orbit."
+
+## rad1-2612270003e25-005
+- Image rocov2-train-019350: Thankappan P et al. (2014), CC BY, via PubMed Central (PMC4259130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4259130>. Published caption: "OPG showing well-defined unilocular radiolucency on the left side of the mandible."
+
+## rad1-2612270003e25-010
+- Image rocov2-train-031654: Taori K et al. (2011), CC BY, via PubMed Central (PMC3522327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522327>. Published caption: "Plain CT Scan, Axial Section Revealed a Well-Defined Soft Tissue Density Mass Lesion in the Left Parapharyngeal Region With Central Dense Amorphous Calcifications."
+
+## rad1-2612270003e25-012
+- Image rocov2-train-051621: Arcega RS et al. (2015), CC BY, via PubMed Central (PMC4669604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4669604>. Published caption: "Computed tomography of neck soft tissue demonstrates an enhancing mass (white arrow) within the left parotid gland measuring 3.3 cm (anterior-posterior) × 2.2 cm (transverse) × 3.4 cm (craniocaudal). No enlarged lymph nodes or abnormal fluid collections are se"
+
+## rad1-2612270003e25-020
+- Image rocov2-test-000723: Raubaite R et al. (2022), CC BY, via PubMed Central (PMC9126415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126415>. Published caption: "Preoperative coronal computed tomography imaging of the paranasal sinuses showing an intranasal tooth (white arrow) with a focal central radiolucency (resembling dental pulp) arising into the right nasal cavity."
+
+## rad1-2612270003e25-024
+- Image rocov2-train-009508: Sivasubramanian G (2021), CC BY, via PubMed Central (PMC8111254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111254>. Published caption: "CT scan neck showing air in the soft tissues around right side of the neck."
+
+## rad1-2612270003e25-027
+- Image rocov2-train-034785: Virbalas JM et al. (2012), CC BY, via PubMed Central (PMC3420220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420220>. Published caption: "A head CT with contrast demonstrating an LCH in the left nasal cavity."
+
+## rad1-2612270003e25-054
+- Image rocov2-train-018728: Vander Poorten V et al. (2015), CC BY, via PubMed Central (PMC4503294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4503294>. Published caption: "Patient 2. Pretreatment sagittal contrast-enhanced CT-image shows ulceration with marginal enhancement in the BOT midline (arrowheads); the soft tissue thickening extends on the lingual surface of the epiglottis (curved arrow)"
+
+## rad1-2612270003e25-065
+- Image rocov2-train-050505: Dualim DM et al. (2019), CC BY, via PubMed Central (PMC6609788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6609788>. Published caption: "Coronal view of the CECT neck showing the lobulated hypodense soft tissue mass, causing more than 80% of tracheal luminal narrowing."
+
+## rad1-2612270003e25-072
+- Image rocov2-valid-004365: Trimboli P et al. (2022), CC BY, via PubMed Central (PMC8763758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8763758>. Published caption: "Ultrasound presentation of one case of MTC. The nodule is placed in the right thyroid lobe and presents as mixed with isoechoic and anechoic parts, mildly vascularized, with largest diameter of 44 mm."
+
+## rad1-2612270003e25-083
+- Image rocov2-train-011910: Nieves Condoy JF et al. (2020), CC BY, via PubMed Central (PMC7769725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769725>. Published caption: "Coronal head and neck computed tomography.Bilateral adenopathy; in the right neck at levels IIA, IV (right arrows); left neck at level III (left arrow)."
+
+## rad1-2612270003e25-088
+- Image rocov2-train-041276: Zouloumis L et al. (2011), CC BY, via PubMed Central (PMC3125656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3125656>. Published caption: "Large radiolucent area extending until the lower margin of the mandible on the right (white arrows). Vertical bone resorption toward the proximal root of 46 (black arrow)"

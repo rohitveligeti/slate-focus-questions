@@ -3076,3 +3076,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-078
 - Image rocov2-valid-004563: Horner KJ et al. (2022), CC BY, via PubMed Central (PMC9219595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9219595>. Published caption: "Left ankle radiograph.Left ankle radiograph showing an infiltrative soft tissue mass involving the calcaneus and adjacent posterior soft tissues. Permeative osteolysis is present (red arrow), and the calcaneus has a mottled appearance (orange arrow)."
+
+## rad1-2612270003e25-046
+- Image rocov2-train-011818: Tozum H et al. (2013), CC BY, via PubMed Central (PMC3568856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3568856>. Published caption: "Axial CT section with mass on the medial side of the clavicle."
+
+## rad1-2612270003e25-050
+- Image rocov2-train-011128: Vaishya R et al. (2015), CC BY, via PubMed Central (PMC5349347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349347>. Published caption: "Pre operative radiograph of the foot showing multiple lytic lesions involving the mid foot bones and joints."
+
+## rad1-2612270003e25-052
+- Image rocov2-train-054144: Shah GS et al. (2010), CC BY, via PubMed Central (PMC2890619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890619>. Published caption: "Anteroposterior chest X-ray showing paddle and/or spatulated ribs."
+
+## rad1-2612270003e25-067
+- Image rocov2-train-006644: Savvidou OD et al. (2016), CC BY, via PubMed Central (PMC5124470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5124470>. Published caption: "Computed tomography shows erosions of the right ilium, involving the SI joint."

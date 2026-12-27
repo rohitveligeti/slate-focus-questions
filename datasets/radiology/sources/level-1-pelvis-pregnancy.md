@@ -751,3 +751,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-040
 - Image rocov2-train-023343: Khanchel-Lakhoua F et al. (2012), CC BY, via PubMed Central (PMC3468336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3468336>. Published caption: "Figure 1: Abdominal and pelvic magnetic resonance imaging of the pelvis displays a large heterogeneous pelvic mass extending into the right gluteal region with significant mass-effect on adjacent organs. It shows infiltration of lower sacral spinal canal."
+
+## rad1-2612270003e25-058
+- Image rocov2-train-059236: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "Hysterosalpingography in a 23 year-old-woman with 5 years of primary infertility. The uterus is septate with a midcorporeal communication (straight arrow). The cervix is partially septate and the cervical septum ends a few millimeters above the single external"

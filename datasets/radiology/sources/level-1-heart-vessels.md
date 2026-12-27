@@ -4081,3 +4081,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-079
 - Image rocov2-train-026376: Morgan LG et al. (2015), CC BY, via PubMed Central (PMC4302353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4302353>. Published caption: "Venous angiogram showing contrast coursing through the persistent left superior vena cava and merging with the coronary sinus before emptying into the right atrium."
+
+## rad1-2612270003e25-008
+- Image rocov2-train-029693: Sen G et al. (2021), CC BY, via PubMed Central (PMC7869128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869128>. Published caption: "CT coronary angiogram superior axial maximum intensity projection Figure showing a large and tortuous left anterior descending artery (LAD) originating from the left coronary cusp and situated in its usual anatomical location."
+
+## rad1-2612270003e25-040
+- Image rocov2-valid-001289: Bolaji T et al. (2022), CC BY, via PubMed Central (PMC9586743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9586743>. Published caption: "Computed Tomography (CT) Chest Obtained on Post-Operative Day 1 Figure 2 shows Computed tomography (CT) chest obtained on post-operative day 1, revealing missile (see arrow) lodged in the epicardial wall of the right ventricular outflow tract."
+
+## rad1-2612270003e25-044
+- Image rocov2-train-051791: Tefera E et al. (2015), CC BY, via PubMed Central (PMC4588232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4588232>. Published caption: "Pulmonary angiogram showing absent LPA and large RPA"
+
+## rad1-2612270003e25-045
+- Image rocov2-valid-009191: Zhou T et al. (2022), CC BY, via PubMed Central (PMC9598419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9598419>. Published caption: "Shows the atrial septal defect."
+
+## rad1-2612270003e25-048
+- Image rocov2-train-026657: Jassal DS et al. (2007), CC BY, via PubMed Central (PMC1885427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1885427>. Published caption: "A transthoracic parasternal long axis view with harmonic imaging illustrating a vegetation (arrow) involving the aortic valve during diastole. LA, left atrium; LV, left ventricle; RV, right ventricle; Ao, aorta."
+
+## rad1-2612270003e25-053
+- Image rocov2-train-029061: Sinha A et al. (2017), CC BY, via PubMed Central (PMC5370493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5370493>. Published caption: "High resolution CT angiogram, sagittal view showing the ductus diverticulum (white arrow) indenting the esophagus (black arrow)."
+
+## rad1-2612270003e25-055
+- Image rocov2-valid-001628: Zaworski E et al. (2022), CC BY, via PubMed Central (PMC9046632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9046632>. Published caption: "Apical four chamber view with arrows pointing to a four ovoid masses on the mitral chordae. Video clip available."
+
+## rad1-2612270003e25-076
+- Image rocov2-valid-007680: Traisrisilp K et al. (2022), CC BY, via PubMed Central (PMC8871365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871365>. Published caption: "Prenatal ultrasound, sagittal scan, or long-axis view of the aorta shows a small aorta arch (tubular hypoplasia) connecting to the descending aorta with shelf appearance. (AAo: ascending aorta; i-AoA: isthmic aortic arch; t-AoA: transverse aortic arch; DAo: de"
+
+## rad1-2612270003e25-077
+- Image rocov2-train-025173: Sood A et al. (2018), CC BY, via PubMed Central (PMC6219863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6219863>. Published caption: "Positron emission tomographic/computed tomographic scan shows increased fluorodeoxyglucose activity within the right ventricular mass."
+
+## rad1-2612270003e25-078
+- Image rocov2-train-037818: Chapra AF et al. (2021), CC BY, via PubMed Central (PMC8136297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136297>. Published caption: "Coronal contrast CT (arterial phase) images showing a large, heterogeneously enhancing pericardial mass (arrowhead)"
+
+## rad1-2612270003e25-081
+- Image rocov2-train-017201: Khan K et al. (2020), CC BY, via PubMed Central (PMC7781868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781868>. Published caption: "Mitral valve prosthesis with paravalvular regurgitant jet (red arrow) on trans-esophageal echocardiogram"
+
+## rad1-2612270003e25-085
+- Image rocov2-train-059314: Katsura D et al. (2016), CC BY, via PubMed Central (PMC5080481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080481>. Published caption: "Postnatal computed tomography scan showing myocardium in the diverticulum arising from the right ventricle. LV, left ventricle; RV, right ventricle. Arrow indicates the diverticulum."

@@ -2092,3 +2092,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-054
 - Image rocov2-train-032876: Dakwar A et al. (2016), CC BY, via PubMed Central (PMC4983321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983321>. Published caption: "Percutaneous nephrogram illustrating dilated and tortuous ureter."
+
+## rad1-2612270003e25-013
+- Image rocov2-train-050083: Bakshi S (2020), CC BY, via PubMed Central (PMC7427080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7427080>. Published caption: "Contrast-enhanced computed tomography (multi-detector computed tomography) scan of abdomen shows pancake kidney, which is placed below the aortic bifurcation in the pelvis with short ureters (yellow arrow in coronal section)"
+
+## rad1-2612270003e25-061
+- Image rocov2-valid-007179: Penukonda SK et al. (2021), CC BY, via PubMed Central (PMC8664276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664276>. Published caption: "Coronal MPR CT image with contrast demonstrating heterogeneously enhancing left adrenal mass (black arrow).MPR: multiplanar reformation; CT: computed tomography"
+
+## rad1-2612270003e25-069
+- Image rocov2-train-003954: Şatırtav G et al. (2016), CC BY, via PubMed Central (PMC5200827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5200827>. Published caption: "Abdominal computed tomography showing mass in the bladder"
+
+## rad1-2612270003e25-082
+- Image rocov2-train-051999: Sandhu A et al. (2011), CC BY, via PubMed Central (PMC3914125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914125>. Published caption: "Retrograde pyelogram demonstrating evidence of extrinsic compression and medial deviation of the right ureter."
+
+## rad1-2612270003e25-087
+- Image rocov2-valid-002210: Alqahtani A et al. (2022), CC BY, via PubMed Central (PMC9071462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071462>. Published caption: "Axial CT of the abdomen showing the right adrenal mass in Patient 2 (white arrow)."
+
+## rad1-2612270003e25-092
+- Image rocov2-train-006717: Soussi G et al. (2017), CC BY, via PubMed Central (PMC5621112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621112>. Published caption: "Control abdominal CT showing left adrenal gland metastasis"

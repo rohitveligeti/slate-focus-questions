@@ -6322,3 +6322,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-081
 - Image rocov2-valid-007081: Weber B et al. (2022), CC BY, via PubMed Central (PMC9397488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397488>. Published caption: "CT Chest with Contrast 2/9 showing bilateral axillary adenopathy (Red circles)."
+
+## rad1-2612270003e25-001
+- Image rocov2-train-049381: Rybojad B et al. (2012), CC BY, via PubMed Central (PMC3349088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349088>. Published caption: "A radiopaque FB (a wedding ring)."
+
+## rad1-2612270003e25-004
+- Image rocov2-train-017944: Shahzad H et al. (2013), CC BY, via PubMed Central (PMC3849794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3849794>. Published caption: "CT chest of Case 1: This is the CT scan of the same 32 year- old female who had presented with a 2-month history of fever, dry cough, exertional dyspnea and weight loss. She was treated with a number of antibiotics with no significant improvement. This scan fu"
+
+## rad1-2612270003e25-007
+- Image rocov2-test-009773: Aljuaid AK et al. (2022), CC BY, via PubMed Central (PMC8831318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831318>. Published caption: "Contrast-enhanced CT chest CT: computed tomography. The arrow shows right axillary lymphadenopathy, with no other enlarged lymph nodes"
+
+## rad1-2612270003e25-011
+- Image rocov2-train-055672: Yuzbasioglu MF et al. (2008), CC BY, via PubMed Central (PMC2438315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2438315>. Published caption: "Chest roentgenogram demonstration of an eggshell calcificated mass."
+
+## rad1-2612270003e25-015
+- Image rocov2-train-025826: Fletcher A et al. (2017), CC BY, via PubMed Central (PMC5418028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5418028>. Published caption: "Contrast-enhanced coronal computerized tomography of the chest. Computerized tomography demonstrates dilation of the trachea and central bronchi. The central airways exhibit a corrugated appearance related to prolapsing, redundant mucosa (arrow). Scattered tra"
+
+## rad1-2612270003e25-016
+- Image rocov2-train-052220: Igala M et al. (2014), CC BY, via PubMed Central (PMC4314143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4314143>. Published caption: "Chest computed tomography revealed right mass with lysed costal lesion"
+
+## rad1-2612270003e25-019
+- Image rocov2-test-002425: Aung PP et al. (2022), CC BY, via PubMed Central (PMC9449342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449342>. Published caption: "A supine anteroposterior view of the patient’s chest. The aortic knob appears enlarged (red arrow)."
+
+## rad1-2612270003e25-022
+- Image rocov2-valid-001822: Hojo Y et al. (2022), CC BY, via PubMed Central (PMC8828178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828178>. Published caption: "Positive emission tomography–computed tomography scan shows focal uptake from the lower esophagus to the gastroesophageal junction."
+
+## rad1-2612270003e25-028
+- Image rocov2-train-049442: Elfiky A et al. (2019), CC BY, via PubMed Central (PMC6615577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6615577>. Published caption: "Coronal view computed tomography on admission; arrow indicating stomach and intestinal contents in the thoracic cavity"
+
+## rad1-2612270003e25-029
+- Image rocov2-train-019987: Weber-Donat G et al. (2010), CC BY, via PubMed Central (PMC2829891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829891>. Published caption: "Computed tomography: macro nodules with ground-glass halo."
+
+## rad1-2612270003e25-031
+- Image rocov2-train-034082: Arif R et al. (2015), CC BY, via PubMed Central (PMC4479230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4479230>. Published caption: "Preoperative computed tomography scan of patient 11. Carcinoid infiltrating right lung and Vena cava superior"
+
+## rad1-2612270003e25-033
+- Image rocov2-train-038409: Zora V (2021), CC BY, via PubMed Central (PMC8321424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321424>. Published caption: "Chest radiograph revealing diffuse infiltrates with apical right cavitary lesion"
+
+## rad1-2612270003e25-034
+- Image rocov2-train-003348: Yatam Ganesh S et al. (2020), CC BY, via PubMed Central (PMC7779146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7779146>. Published caption: "Extensive subpleural ground-glass opacities"
+
+## rad1-2612270003e25-037
+- Image rocov2-train-051964: Pezzoli A et al. (2011), CC BY, via PubMed Central (PMC3199850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3199850>. Published caption: "Second X-ray of the chest. Two days later, another X-ray of the chest was performed showing the capsule in the right bronchus."
+
+## rad1-2612270003e25-039
+- Image rocov2-train-018295: Khalid M et al. (2018), CC BY, via PubMed Central (PMC6017159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6017159>. Published caption: "Chest X-ray showed perihilar mass (Arrow)."
+
+## rad1-2612270003e25-042
+- Image rocov2-train-028078: Hayashi F et al. (2020), CC BY, via PubMed Central (PMC7700418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700418>. Published caption: "High-resolution computed tomography of the lower lung lobes on admission, showing well-defined multiple centrilobular and perilobular nodules, and thickening of the intralobular septa in the middle and lower zones of both lungs."
+
+## rad1-2612270003e25-043
+- Image rocov2-train-038873: Darif K et al. (2021), CC BY, via PubMed Central (PMC8265249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8265249>. Published caption: "chest computed tomography scan revealing a mediastinal mass"
+
+## rad1-2612270003e25-051
+- Image rocov2-test-002294: Sawa J et al. (2022), CC BY, via PubMed Central (PMC8812924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8812924>. Published caption: "Chest X-ray at admission. The bilateral costophrenic angles were dull."
+
+## rad1-2612270003e25-057
+- Image rocov2-train-032154: Carter T et al. (2017), CC BY, via PubMed Central (PMC5965173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965173>. Published caption: "Computed tomography of the lower lung and heart with demonstration of nodular infiltrates at the lung bases, which are circled."
+
+## rad1-2612270003e25-062
+- Image rocov2-train-015913: Soares RA et al. (2020), CC BY, via PubMed Central (PMC8217994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8217994>. Published caption: "Chest CT scan showing bilateral air bronchogram in the lungs."
+
+## rad1-2612270003e25-064
+- Image rocov2-train-024161: Pasquali M et al. (2017), CC BY, via PubMed Central (PMC6159176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159176>. Published caption: "CT scan (coronal multiplanar reformatted, lung window): Copious air dissecting the entire wall of the oesophagus (partly included in scan)."
+
+## rad1-2612270003e25-073
+- Image rocov2-train-005033: Landry I et al. (2021), CC BY, via PubMed Central (PMC8493630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8493630>. Published caption: "CT angiogram of the chest showing large mediastinal lymphadenopathy"
+
+## rad1-2612270003e25-080
+- Image rocov2-train-043150: Chaweephisal P et al. (2020), CC BY, via PubMed Central (PMC7780224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7780224>. Published caption: "Chest MRI shows lobulated irregular rim-enhancing lesion epicenter with destruction of the right lateral 8th rib causing pressure effect to right hepatic lobe. Penumbra sign is positive."
+
+## rad1-2612270003e25-084
+- Image rocov2-train-050554: Assed C et al. (2009), CC BY, via PubMed Central (PMC2769276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769276>. Published caption: "Chest X-ray showing multiple variable sized nodules predominating in the inferior areas of the lungs."
+
+## rad1-2612270003e25-090
+- Image rocov2-train-006623: Brennan Z et al. (2020), CC BY, via PubMed Central (PMC7746045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746045>. Published caption: "Figure 4. COVID-19 positive patient with findings in left lung only"
+
+## rad1-2612270003e25-093
+- Image rocov2-train-038805: Varshney M et al. (2011), CC BY, via PubMed Central (PMC3420573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420573>. Published caption: "X-ray chest (PA view) showing a mediastinal mass."

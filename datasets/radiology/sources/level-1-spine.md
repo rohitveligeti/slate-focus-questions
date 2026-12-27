@@ -1078,3 +1078,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-060
 - Image rocov2-train-020313: Elyassi AR et al. (2011), CC BY, via PubMed Central (PMC3104365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3104365>. Published caption: "Sagittal T2-weighted MRI showing narrowing of spinal canal at C3-C7."
+
+## rad1-2612270003e25-060
+- Image rocov2-train-049809: Mukerji N et al. (2011), CC BY, via PubMed Central (PMC3238417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3238417>. Published caption: "Sagittal MRI scan demonstrating the subaxial “staircase” deformity and significant posterior ligamentous hypertrophy contributing to cervical myelopathy."

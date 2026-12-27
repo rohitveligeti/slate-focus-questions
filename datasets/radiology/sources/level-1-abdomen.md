@@ -6247,3 +6247,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-077
 - Image rocov2-train-042628: Takiyama A et al. (2016), CC BY, via PubMed Central (PMC5080717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080717>. Published caption: "Case 1: 3-cm mass involving the sigmoid colon, cecum, and terminal ileum (arrows)"
+
+## rad1-2612270003e25-003
+- Image rocov2-train-055382: Inayat F et al. (2018), CC BY, via PubMed Central (PMC6219860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6219860>. Published caption: "Computed tomography scan of the abdomen identifying the razor blade within the lumen of the stomach.Arrow demarcates the precise location of the razor blade."
+
+## rad1-2612270003e25-009
+- Image rocov2-train-030817: Salih AA et al. (2020), CC BY, via PubMed Central (PMC7719476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719476>. Published caption: "CT showed linear hyper-density extending from the posterior aspect of the spleen (arrows) compatible with active extravasation likely due to active bleeding."
+
+## rad1-2612270003e25-014
+- Image rocov2-train-054386: Castro-Camero P et al. (2019), CC BY, via PubMed Central (PMC7746133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746133>. Published caption: "Figure 1A. Computed tomography image of the liver with contrast showing a large, about 10 x 6 cm-sized right hepatic mass (black bold arrows)."
+
+## rad1-2612270003e25-017
+- Image rocov2-train-004302: Qiu H et al. (2015), CC BY, via PubMed Central (PMC4246630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4246630>. Published caption: "Abdominal X-ray revealing multiple liquid-gas surfaces."
+
+## rad1-2612270003e25-025
+- Image rocov2-train-033709: Recinos LM et al. (2020), CC BY, via PubMed Central (PMC7571777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571777>. Published caption: "CT scan of the abdomen. Pneumoperitoneum is shown by white arrows; irregular bowel thickening was noted in right lower quadrant (red arrow)."
+
+## rad1-2612270003e25-030
+- Image rocov2-test-007738: Yap CR et al. (2022), CC BY, via PubMed Central (PMC8956495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956495>. Published caption: "Preoperative CT pancreas protocol demonstrating a distended gallbladder with mixed hyperdensities."
+
+## rad1-2612270003e25-032
+- Image rocov2-train-050660: Di Saverio S et al. (2009), CC BY, via PubMed Central (PMC2702819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702819>. Published caption: "Initial plain abdominal X-ray done in emergency room showing a huge faecal impaction extending from the pelvis upwards to the left subphrenic space and from the left towards the right flank, measuring over 40 cm in length and 33 cm in width."
+
+## rad1-2612270003e25-036
+- Image rocov2-train-051386: Arabi NA et al. (2014), CC BY, via PubMed Central (PMC4197940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4197940>. Published caption: "A computed tomography scan of abdomen showed numerous nodules filling the peritoneal cavity and the surrounding bowel loops."
+
+## rad1-2612270003e25-038
+- Image rocov2-train-047638: Milanchi S et al. (2008), CC BY, via PubMed Central (PMC2699054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699054>. Published caption: "One day after PEG tube placement. The gastrostomy tube (double arrow) has been inserted through the transverse colon (white arrow) into the stomach (black arrow)"
+
+## rad1-2612270003e25-041
+- Image rocov2-valid-008338: Warnecke T et al. (2022), CC BY, via PubMed Central (PMC8948218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8948218>. Published caption: "Colonic transit time in a 72-year-old male PD patient.White spots in the entire colon are radiopaque markers (erect, anterior-posterior)."
+
+## rad1-2612270003e25-047
+- Image rocov2-train-036046: Arabi NA et al. (2015), CC BY, via PubMed Central (PMC4650840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4650840>. Published caption: "A computed tomography scan of the abdomen showed nodular hypodense lesions measuring 30 mm surrounding the antrum of the stomach with gastric dilatation, and multiple mesenteric lymphadenopathies measuring 40 mm"
+
+## rad1-2612270003e25-049
+- Image rocov2-train-047357: Husberg B et al. (2016), CC BY, via PubMed Central (PMC4771654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4771654>. Published caption: "Whirl pool sign where when the mesenteric of the small intestine has been twisted"
+
+## rad1-2612270003e25-056
+- Image rocov2-train-049983: Al-Halawani M et al. (2014), CC BY, via PubMed Central (PMC4157003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4157003>. Published caption: "A plain abdominal X-ray showing the colonic dilatation with a cutoff at the rectum."
+
+## rad1-2612270003e25-066
+- Image rocov2-train-048975: Maqueira AJ et al. (2020), CC BY, via PubMed Central (PMC7474346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474346>. Published caption: "Computed tomography scan showing a mass in hepatic flexure of the colon."
+
+## rad1-2612270003e25-068
+- Image rocov2-train-019523: Reis FR et al. (2015), CC BY, via PubMed Central (PMC4725400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725400>. Published caption: "Cirrhotic patient with esophageal varices and hematemesis. In spite of extensive collateral circulation, well identified at CT (arrows), it is not possible to observe a possible active bleeding due to the presence of iodinated contrast medium in the gastric ca"
+
+## rad1-2612270003e25-070
+- Image rocov2-train-002937: Thapa S et al. (2020), CC BY, via PubMed Central (PMC7725578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725578>. Published caption: "Axial computed tomography image of the abdomen showing a thickened wall of the stomach at the body and pyloric end."
+
+## rad1-2612270003e25-071
+- Image rocov2-train-029986: Yoshida T et al. (2021), CC BY, via PubMed Central (PMC7900365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900365>. Published caption: "Radiographic contrast enema findings. A 3-cm stricture can be seen in the sigmoid colon, and the apple core sign is positive (yellow arrow)"
+
+## rad1-2612270003e25-074
+- Image rocov2-train-026734: Pillay Y (2016), CC BY, via PubMed Central (PMC5215251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5215251>. Published caption: "Duodenal compression of the third part (orange arrow) on barium meal and follow through (Case Report Two)."
+
+## rad1-2612270003e25-075
+- Image rocov2-train-032376: Issa H et al. (2010), CC BY, via PubMed Central (PMC5139833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139833>. Published caption: "CT-scan of the abdomen showing the liver with iron overload in a patient with SCA and multiple blood transfusions."
+
+## rad1-2612270003e25-079
+- Image rocov2-train-024486: Böler DE et al. (2013), CC BY, via PubMed Central (PMC3657401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3657401>. Published caption: "CT image of the mass located in the cecum."
+
+## rad1-2612270003e25-089
+- Image rocov2-train-001827: Ezzat RF et al. (2010), CC BY, via PubMed Central (PMC2841078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841078>. Published caption: "Cholangiogram revealing a dilated common bile duct."
+
+## rad1-2612270003e25-091
+- Image rocov2-train-049846: Sayad P et al. (2019), CC BY, via PubMed Central (PMC6369136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6369136>. Published caption: "CT scan of the abdomen. free air (arrow)."

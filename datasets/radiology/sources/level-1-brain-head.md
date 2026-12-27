@@ -2665,3 +2665,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000371d-073
 - Image rocov2-valid-000626: Yossef K et al. (2022), CC BY, via PubMed Central (PMC9119666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119666>. Published caption: "MRI of the brain with contrast T1 weighted sagittal cross section highlighting abnormal enhancement and thickening demonstrating inflammation of the pituitary gland and stalk"
+
+## rad1-2612270003e25-002
+- Image rocov2-train-011794: Singh T et al. (2018), CC BY, via PubMed Central (PMC6150751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6150751>. Published caption: "MRI brain axial DWI showing restricted diffusion in bilateral basal ganglia.MRI: Magnetic resonance imaging; DWI: Diffusion weighted imaging."
+
+## rad1-2612270003e25-006
+- Image rocov2-train-020583: Amidou Abdul K et al. (2020), CC BY, via PubMed Central (PMC7707141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7707141>. Published caption: "MRI brain with periventricular white matter hyper-intensities.Both yellow and blue arrows showing periventricular hyper-intensity seen on MRI"
+
+## rad1-2612270003e25-018
+- Image rocov2-test-000311: Ghumman GM et al. (2021), CC BY, via PubMed Central (PMC8580112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580112>. Published caption: "Axial CT scan of the head shows complete loss of gray-white matter differentiation and complete obliteration of brain sulci and cisterns suggesting diffuse anoxic brain injury CT, computerized tomography"
+
+## rad1-2612270003e25-021
+- Image rocov2-train-059177: Evans WS et al. (2016), CC BY, via PubMed Central (PMC5110537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5110537>. Published caption: "Magnetic resonance imaging for the patient from fall 2013, showing predominantly left-hemispheric cortical atrophy, most prominent in the anterior temporal lobe. Shown as per radiological convention (left side on right)."
+
+## rad1-2612270003e25-023
+- Image rocov2-train-022910: Kakaria AK (2009), CC BY, via PubMed Central (PMC2905180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905180>. Published caption: "FLAIR MR image showing bright signal from the plaques of MS (white arrows)"
+
+## rad1-2612270003e25-035
+- Image rocov2-valid-001518: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9015058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015058>. Published caption: "Ex vacuo dilatation of the occipital horn of the lateral ventricle (arrow)."
+
+## rad1-2612270003e25-059
+- Image rocov2-train-058608: Mun-Wei L et al. (2018), CC BY, via PubMed Central (PMC6089490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089490>. Published caption: "Fluid-attenuated inversion-recovery image showing mild hyperintensity in the periaqueductal area (arrows)."
+
+## rad1-2612270003e25-063
+- Image rocov2-train-009520: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2611982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2611982>. Published caption: "T1 weighted image of the skull showed expansile lesion within the parietal bone. The lesion is larger than appreciated on the radiograph. There is mixed hyper and hypointenstities. It is significantly expanded with well-defined margins."
+
+## rad1-2612270003e25-086
+- Image rocov2-train-045751: Iroka N et al. (2015), CC BY, via PubMed Central (PMC4356099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356099>. Published caption: "Atrophy of frontal and temporal lobes of right side."
