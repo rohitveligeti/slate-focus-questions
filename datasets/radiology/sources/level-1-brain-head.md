@@ -4648,3 +4648,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-093
 - Image rocov2-train-023845: Lim JW et al. (2010), CC BY, via PubMed Central (PMC2964789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964789>. Published caption: "T1-weighted gadolinium-enhanced axial magnetic resonance (MR) images (B) showing an inhomogenous enhancing mass in the pineal gland"
+
+## rad1-26122701481a3-006
+- Image rocov2-train-032311: Chegounchi M et al. (2006), CC BY, via PubMed Central (PMC1440850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1440850>. Published caption: "MRI Brain. There are multiple areas of low signal intensity in the pons, medulla oblongata, basal ganglia and also in the cerebral hemispheres (MRI Brain T1)."
+
+## rad1-26122701481a3-009
+- Image rocov2-train-004118: Namad T et al. (2016), CC BY, via PubMed Central (PMC4856506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856506>. Published caption: "Brain MRI (axial section, injected T1-weighted sequence) showing a huge right temporal mass, taking contrast heterogeneously, with a shift of the midline"
+
+## rad1-26122701481a3-015
+- Image rocov2-valid-009126: Grounds K et al. (2022), CC BY, via PubMed Central (PMC9400036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400036>. Published caption: "Axial non‐contrast CT image of the skull in bone window showing destructive lesion of the parietal and dura component"
+
+## rad1-26122701481a3-017
+- Image rocov2-train-013754: Pimentel J et al. (2011), CC BY, via PubMed Central (PMC3663463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3663463>. Published caption: "Axial T1 weighted gadolinium enhanced MRI scan showing gadolinium-enhanced nodular lesion in the left temporal lobe."
+
+## rad1-26122701481a3-022
+- Image rocov2-train-042981: Ali SA et al. (2020), CC BY, via PubMed Central (PMC7657318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7657318>. Published caption: "MRI brain showing diffuse cortical atrophy and hydrocephalus. MRI: magnetic resonance imaging"
+
+## rad1-26122701481a3-025
+- Image rocov2-train-038881: Fechtner LC et al. (2021), CC BY, via PubMed Central (PMC8184111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184111>. Published caption: "MRI on presentation, sagittal, T1 MRI with gadolinium, demonstrating mass effect on frontal lobe.Nasal dorsum (ND) is labeled. Enhancing mass does not erode though nasal dorsum or into oral cavity."
+
+## rad1-26122701481a3-033
+- Image rocov2-test-002572: Igbokwe KK et al. (2021), CC BY, via PubMed Central (PMC8580127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580127>. Published caption: "T2-weighted brain MRI showing a suprasellar mass."
+
+## rad1-26122701481a3-036
+- Image rocov2-valid-003169: Alfaraj D et al. (2022), CC BY, via PubMed Central (PMC9187157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187157>. Published caption: "Computed tomography. Arrowhead showing hyperdensity of the right vertebral artery."
+
+## rad1-26122701481a3-052
+- Image rocov2-test-009147: Rybak K et al. (2022), CC BY, via PubMed Central (PMC9497710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9497710>. Published caption: "T2-weighted MRI axial view showing signal hyperintensity within dentate nuclei."
+
+## rad1-26122701481a3-058
+- Image rocov2-train-054649: Uduma FU et al. (2011), CC BY, via PubMed Central (PMC4777028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4777028>. Published caption: "Axial brain ct showing anterior falx calification"
+
+## rad1-26122701481a3-064
+- Image rocov2-train-027494: He J et al. (2020), CC BY, via PubMed Central (PMC7707130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7707130>. Published caption: "Brain CTOn day five, brain CT shows the right sigmoid and the transverse sinuses with high density as shown by the red arrows."
+
+## rad1-26122701481a3-070
+- Image rocov2-train-042547: Al-Sharafi BA et al. (2013), CC BY, via PubMed Central (PMC3806158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806158>. Published caption: "MRI sagittal view (T1-weighted with IV contrast) showing an enhanced sellar and suprasellar mass 2.2 × 2.2 × 2.4 cm (approximately 2.5 years before developing pituitary apoplexy in November 2005)."
+
+## rad1-26122701481a3-077
+- Image rocov2-train-049727: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Non-contrast CT brain demonstrating bilateral supratentorial hyperdense punctate haemorrhagic foci. The largest lesion was infratentorial, in the right cerebellar hemisphere (depicted on MRI images)."

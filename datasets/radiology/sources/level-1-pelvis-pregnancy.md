@@ -1735,3 +1735,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-082
 - Image rocov2-train-008558: Saka R et al. (2021), CC BY, via PubMed Central (PMC7788117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788117>. Published caption: "Prenatal ultrasonography revealing polyhydramnios and dilated stomach (arrow) (Case 1)"
+
+## rad1-26122701481a3-043
+- Image rocov2-test-003702: Rajan YRD et al. (2021), CC BY, via PubMed Central (PMC8604205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604205>. Published caption: "Axial section of MRI of the pelvis showing the fistulous tract (arrow)"

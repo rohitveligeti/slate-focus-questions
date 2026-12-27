@@ -5011,3 +5011,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-098
 - Image rocov2-test-003586: Lee JEH et al. (2021), CC BY, via PubMed Central (PMC8788891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788891>. Published caption: "Axial T1-weighted (fat suppression) post-contrasted MRI orbit image.MRI orbit image showed the dilated left and right superior ophthalmic veins (white arrows). The bilateral superior ophthalmic veins were opacified by contrast with no filling defect seen withi"
+
+## rad1-26122701481a3-029
+- Image rocov2-test-003934: Moussaoui E et al. (2022), CC BY, via PubMed Central (PMC9045480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045480>. Published caption: "Lateral view of neck demonstrating styloid chain ossification. Styloid process of the temporal bone, Ossification of stylohyoid ligament, Hyoid bone"
+
+## rad1-26122701481a3-030
+- Image rocov2-train-006787: Jain P et al. (2015), CC BY, via PubMed Central (PMC4443886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443886>. Published caption: "Contrast CT scan showing presence of a heterogeneous, well-defined lesion with peripheral calcification without bone involvement."
+
+## rad1-26122701481a3-050
+- Image rocov2-train-044255: Bougatef H et al. (2020), CC BY, via PubMed Central (PMC7707965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7707965>. Published caption: "First mandibular molar with periapical lesions appended to the two root apices."
+
+## rad1-26122701481a3-057
+- Image rocov2-train-047471: Sankar AS et al. (2010), CC BY, via PubMed Central (PMC4993831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993831>. Published caption: "Orthopantamograph showing, missing permanent mandibular right and left lateral incisors and permanent maxillary left lateral incisor crypts"
+
+## rad1-26122701481a3-063
+- Image rocov2-train-033368: Karatzanis A et al. (2020), CC BY, via PubMed Central (PMC7787848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787848>. Published caption: "MR T2 sequence showing a buccal space mass."
+
+## rad1-26122701481a3-068
+- Image rocov2-train-015326: Chawla S et al. (2011), CC BY, via PubMed Central (PMC5034080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034080>. Published caption: "OPG showing horizontally impacted right maxillary canine"
+
+## rad1-26122701481a3-074
+- Image rocov2-train-037002: Jain P et al. (2017), CC BY, via PubMed Central (PMC5347304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347304>. Published caption: "Lateral cephalogram showing increased density of mandible and base of skull, reduced frontal sinus pneumatization and class III skeletal relationship."
+
+## rad1-26122701481a3-094
+- Image rocov2-train-056898: Jana M et al. (2010), CC BY, via PubMed Central (PMC3003857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003857>. Published caption: "Coronal reformatted CECT image of the orbit shows absent eyeballs. The lacrimal glands are present bilaterally (arrows)"
+
+## rad1-26122701481a3-099
+- Image rocov2-train-056713: Choukrani H et al. (2021), CC BY, via PubMed Central (PMC8445831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8445831>. Published caption: "Ocular ultrasound showing a vitreous with an echogenic organization, attached to the detached temporal retinal layer."

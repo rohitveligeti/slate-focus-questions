@@ -4960,3 +4960,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-088
 - Image rocov2-train-021235: Teunis A et al. (2017), CC BY, via PubMed Central (PMC5610820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610820>. Published caption: "Coronal three-dimensional T1-weighted volumetric interpolated breath-hold image shows compression of the infraclavicular part of the brachial plexus (white arrow) by an inferior bone fragment (white arrowhead)."
+
+## rad1-26122701481a3-001
+- Image rocov2-train-052584: Gilg MM et al. (2013), CC BY, via PubMed Central (PMC3691094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691094>. Published caption: "Whole body bone scan showed increased uptake of the tracer in the diaphysis of the left femur (Tc-99m-3 phases bone scintigraphy)."
+
+## rad1-26122701481a3-019
+- Image rocov2-test-001298: Speer CG et al. (2021), CC BY, via PubMed Central (PMC8542153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8542153>. Published caption: "Immediate postreduction coronal CT image showing realignment of the ankle and subtalar joints with fracturing of the posterolateral fibula."
+
+## rad1-26122701481a3-026
+- Image rocov2-train-010254: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Distention of the prepatellar bursa.Sagittal FS T2-WI showing thickening and increased fluid within the prepatellar bursa (black arrowheads)."
+
+## rad1-26122701481a3-027
+- Image rocov2-valid-009736: Adachi T et al. (2022), CC BY, via PubMed Central (PMC9364573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364573>. Published caption: "A track and field athlete with a sacral stress reaction. The increased intensity was detected at the right lateral mass of the sacrum on the axial STIR image (arrow)"
+
+## rad1-26122701481a3-039
+- Image rocov2-train-033136: Yamamoto S et al. (2020), CC BY, via PubMed Central (PMC7787847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787847>. Published caption: "Bone scintigraphy findings obtained during the initial visit. Bone scintigraphy shows an accumulation of technetium medronic acid in the right skull base, cervical spine, left maxilla, and left mandible."
+
+## rad1-26122701481a3-040
+- Image rocov2-train-042489: Niemeyer P et al. (2004), CC BY, via PubMed Central (PMC538289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC538289>. Published caption: "Radiograph of the pelvis showing a well-circumscribed osteolytic lesion in the left iliac bone; it is sharply marginated with a thin sclerotic rim and without any matrix calcifications."
+
+## rad1-26122701481a3-067
+- Image rocov2-train-016110: Joshi S et al. (2021), CC BY, via PubMed Central (PMC8381674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381674>. Published caption: "Pre-operative MRI showing Hill Sachs lesion."
+
+## rad1-26122701481a3-078
+- Image rocov2-test-005257: Ventura-Ríos L et al. (2022), CC BY, via PubMed Central (PMC9170994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170994>. Published caption: "Longitudinal scan of the distal patellar tendon in a patient with gout shows increased thickness, hypoechogenicity (arrowhead), and calcification (arrow)."
+
+## rad1-26122701481a3-080
+- Image rocov2-train-043523: Tranovich MA et al. (2018), CC BY, via PubMed Central (PMC6311819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311819>. Published caption: "Coronal MRI image. H: humerus; P: retracted pectoralis major."
+
+## rad1-26122701481a3-096
+- Image rocov2-valid-009089: Vyas A et al. (2022), CC BY, via PubMed Central (PMC8860356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860356>. Published caption: "Preoperative x-ray showing Shepherd's crook deformity with neck-shaft angle of 114 degrees"

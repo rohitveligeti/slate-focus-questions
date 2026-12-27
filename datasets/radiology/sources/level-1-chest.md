@@ -11533,3 +11533,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-096
 - Image rocov2-train-052431: Kudari M et al. (2016), CC BY, via PubMed Central (PMC6195914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195914>. Published caption: "Review of a previous radiograph revealed paravertebral masses."
+
+## rad1-26122701481a3-004
+- Image rocov2-train-048899: Aydın F et al. (2011), CC BY, via PubMed Central (PMC3590943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590943>. Published caption: "Contrast-enhanced thorax CT shows soft tissue mass in theanterior mediastinum (arrow)"
+
+## rad1-26122701481a3-011
+- Image rocov2-train-057897: Al-Saffar F et al. (2015), CC BY, via PubMed Central (PMC4397419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4397419>. Published caption: "CT of the chest where left lower lobe cavitary lesion is evident."
+
+## rad1-26122701481a3-013
+- Image rocov2-train-036655: Khan AA et al. (2014), CC BY, via PubMed Central (PMC4142298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4142298>. Published caption: "CT chest: right lung lower lobe peripheral mass."
+
+## rad1-26122701481a3-014
+- Image rocov2-train-056651: Bosnjak R et al. (2007), CC BY, via PubMed Central (PMC1831774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1831774>. Published caption: "Pre-operative chest X-ray demonstrating a round shadow of approx. 5 cm in diameter in the left pulmonary apex."
+
+## rad1-26122701481a3-018
+- Image rocov2-train-000988: Ren S et al. (2021), CC BY, via PubMed Central (PMC7897460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897460>. Published caption: "There is a mass shadow in the dorsal segment of the left lower lobe, approximately 35 × 24 × 32 mm in size, with lobes, cavities, uneven wall thickness, and enhancement"
+
+## rad1-26122701481a3-031
+- Image rocov2-train-006037: Barbetakis N et al. (2006), CC BY, via PubMed Central (PMC1420313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1420313>. Published caption: "Chest x-ray revealed an abnormal shadow on the right lung."
+
+## rad1-26122701481a3-034
+- Image rocov2-valid-002315: Sanford DI et al. (2022), CC BY, via PubMed Central (PMC9419541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419541>. Published caption: "Computerized tomography scan of the thorax with contrast.Showing bilateral retro-areolar fatty lesions consistent with gynecomastia."
+
+## rad1-26122701481a3-037
+- Image rocov2-train-020444: Fagkrezos D et al. (2012), CC BY, via PubMed Central (PMC3485102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485102>. Published caption: "A computed tomography evaluation about one month after admission showed complete resolution of the air-filled cavitary lesion anteriorly. In the area of the contusion, a large thin-walled air cavity displaying an air-fluid level is evident."
+
+## rad1-26122701481a3-042
+- Image rocov2-train-025969: Li S et al. (2020), CC BY, via PubMed Central (PMC7769794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769794>. Published caption: "A lung window CT image of an inferior portion of the thorax showing pneumopericardium (arrow)."
+
+## rad1-26122701481a3-047
+- Image rocov2-train-032501: Ben Chaib R et al. (2021), CC BY, via PubMed Central (PMC8215879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215879>. Published caption: "Chest scan in axial section of the parenchymal window showing bilateral, peripheral, and subpleural opacities in ground glass, and basal condensations."
+
+## rad1-26122701481a3-049
+- Image rocov2-train-054634: El Haddi J et al. (2021), CC BY, via PubMed Central (PMC8099002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099002>. Published caption: "CT-guided biopsy of left upper lobe nodule. CT: computed tomography"
+
+## rad1-26122701481a3-056
+- Image rocov2-train-037965: Yau AA (2016), CC BY, via PubMed Central (PMC4745348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745348>. Published caption: "Chest computed tomography of left lower lobe superior segment cavitary lesion with air fluid level, largest diameter 5.59 cm."
+
+## rad1-26122701481a3-059
+- Image rocov2-train-055854: Biswas D et al. (2010), CC BY, via PubMed Central (PMC2946721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946721>. Published caption: "Homogenous opacity in right mid and lower zone"
+
+## rad1-26122701481a3-072
+- Image rocov2-test-000784: Yousef L et al. (2022), CC BY, via PubMed Central (PMC9317617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317617>. Published caption: "Large left-side cavity with a thick wall filled with thick fluid, with a clear fluid, with a clear fluid level occupying more than 80% of the left-sided lung. The arrows are pointing to the boundaries of the fluid level with mild compression of the mediastinum"
+
+## rad1-26122701481a3-073
+- Image rocov2-train-047908: Hayes GE et al. (2016), CC BY, via PubMed Central (PMC5753080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753080>. Published caption: "CCPA with involvement of the left upper lobe."
+
+## rad1-26122701481a3-079
+- Image rocov2-train-043055: Dub L et al. (2021), CC BY, via PubMed Central (PMC7883568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883568>. Published caption: "CXR with widened mediastinum"
+
+## rad1-26122701481a3-081
+- Image rocov2-train-013186: Senthilvel E et al. (2009), CC BY, via PubMed Central (PMC2740218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740218>. Published caption: "CT scan with contrast of the chest shows narrowing of the SVC."
+
+## rad1-26122701481a3-085
+- Image rocov2-train-025375: AlMutawa F et al. (2016), CC BY, via PubMed Central (PMC5120191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120191>. Published caption: "CT chest showing miliary nodules scattered throughout both lungs."
+
+## rad1-26122701481a3-090
+- Image rocov2-train-038826: Kaul P et al. (2013), CC BY, via PubMed Central (PMC3652732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3652732>. Published caption: "CT scan showing subcutaneous collection overlying manubrium, the top sternal wire with its posterior tip precariously close to the innominate graft, although there is no suggestion of the subcutaneous collection communicating with the innominate graft."
+
+## rad1-26122701481a3-095
+- Image rocov2-train-041173: Annunziata F et al. (2019), CC BY, via PubMed Central (PMC6584787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6584787>. Published caption: "Computed tomography scan documenting two aberrant vessels originating from the tripod celiac artery that lead to the left lower lobe representing intralobar pulmonary sequestration (coronal view)."

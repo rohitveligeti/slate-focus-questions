@@ -1228,3 +1228,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-021
 - Image rocov2-train-058656: Anekar AA et al. (2021), CC BY, via PubMed Central (PMC8081028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8081028>. Published caption: "The barium-filled chest x-ray shows the NG tube and the contrast present in the thoracic cavity, indicating a CDH."
+
+## rad1-26122701481a3-008
+- Image rocov2-test-003971: Michel AJ et al. (2022), CC BY, via PubMed Central (PMC9331833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9331833>. Published caption: "Preoperative radiograph of a left-sided CDH. The * indicates the intrathoracic bowel."
+
+## rad1-26122701481a3-012
+- Image rocov2-train-030410: Mandhan P et al. (2014), CC BY, via PubMed Central (PMC4021991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4021991>. Published caption: "Plain X-ray of abdomen of 4-year-old boy showing ingested 5 pieces of rare-earth magnets joined together due to strong magnetic force."
+
+## rad1-26122701481a3-028
+- Image rocov2-test-006416: Iemura-Kashiwagi M et al. (2022), CC BY, via PubMed Central (PMC8890608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890608>. Published caption: "CT results on day 7 after birth.Axial CT scan on day 7 after birth showed a narrow nasal pyriform aperture. The width of the pyriform aperture was 4 mm."
+
+## rad1-26122701481a3-084
+- Image rocov2-train-011068: Hashimoto A et al. (2018), CC BY, via PubMed Central (PMC5971261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971261>. Published caption: "Chest X-ray image revealing oar-like ribs."

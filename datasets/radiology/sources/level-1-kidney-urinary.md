@@ -3406,3 +3406,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-099
 - Image rocov2-train-018977: Ramos Pacheco VH et al. (2016), CC BY, via PubMed Central (PMC6180888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180888>. Published caption: "Panoramic image of the abdominal ultrasound showing patent urachus, with presence of gas (arrow)."
+
+## rad1-26122701481a3-010
+- Image rocov2-train-038182: Rai HK et al. (2021), CC BY, via PubMed Central (PMC8221647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221647>. Published caption: "Adrenal mass noted on CT scan"
+
+## rad1-26122701481a3-038
+- Image rocov2-train-042384: Bezinque A et al. (2021), CC BY, via PubMed Central (PMC8350046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350046>. Published caption: "Pelvic X-ray identifies metal screw in distal penile urethra, which was removed at bedside using a hemostat."
+
+## rad1-26122701481a3-041
+- Image rocov2-train-042966: Jandou I et al. (2020), CC BY, via PubMed Central (PMC7726245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7726245>. Published caption: "Ultrasound appearance of the bladder mass."
+
+## rad1-26122701481a3-055
+- Image rocov2-train-003242: Durand X et al. (2009), CC BY, via PubMed Central (PMC2796236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2796236>. Published caption: "Computed tomography scan demonstrating right, fat containing, renal mass with renal vein and vena cava involvement (arrow)."
+
+## rad1-26122701481a3-076
+- Image rocov2-train-058348: Ou YL et al. (2018), CC BY, via PubMed Central (PMC6076118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6076118>. Published caption: "CT showed asymmetrical wall thickening (thickness of up to 1.2 cm) of the anterior aspect of the urinary bladder with mural nodules and mucosal enhancement with perivesical fatty stranding."
+
+## rad1-26122701481a3-082
+- Image rocov2-train-004553: Volin S et al. (2013), CC BY, via PubMed Central (PMC3819914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819914>. Published caption: "Coronal CT image showing a vascular tangle (arrow) in the left kidney."
+
+## rad1-26122701481a3-092
+- Image rocov2-train-021698: Uttam M et al. (2016), CC BY, via PubMed Central (PMC4871382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4871382>. Published caption: "CT showing enhancing soft tissue lesion in the urinary bladder suggesting neoplastic lesion."

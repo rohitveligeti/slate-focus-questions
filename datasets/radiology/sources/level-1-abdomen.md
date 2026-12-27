@@ -11290,3 +11290,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-100
 - Image rocov2-train-032045: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4381724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381724>. Published caption: "CT abdomen/pelvis done at outside hospital at time of admission showing fluid collection around the pancreatic tail and splenic flexure 4.7 cm."
+
+## rad1-26122701481a3-002
+- Image rocov2-test-001820: Ray J et al. (2021), CC BY, via PubMed Central (PMC8610461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610461>. Published caption: "Computed tomography of the abdomen with intravenous contrast at the level of the inferior tip of the liver and kidneys showing large pneumoperitoneum, as noted by arrow, with tension physiology."
+
+## rad1-26122701481a3-003
+- Image rocov2-train-011198: Al Nozha OM et al. (2009), CC BY, via PubMed Central (PMC2813657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813657>. Published caption: "Triphasic CT scan of the abdomen showing a liver mass at segment 5 and 8; a) arterial phase, b) portal-venous phase."
+
+## rad1-26122701481a3-005
+- Image rocov2-test-009242: Ali AM et al. (2022), CC BY, via PubMed Central (PMC9112500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9112500>. Published caption: "Chest X-ray showing a large volume of free sub-diaphragmatic gas with air–fluid levels under both hemidiaphragm (arrows)"
+
+## rad1-26122701481a3-007
+- Image rocov2-valid-008153: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Chest CT of a 66-year-old female with porcelain gallbladder (arrow)."
+
+## rad1-26122701481a3-023
+- Image rocov2-train-006592: Lopes PGM et al. (2018), CC BY, via PubMed Central (PMC5935402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5935402>. Published caption: "Neoplasm in the body and tail of the pancreas (arrowhead), with involvement of the celiac trunk (arrow). The mass completely envelops the vessel, up to its origin at the abdominal aorta."
+
+## rad1-26122701481a3-024
+- Image rocov2-train-050794: Dalton BG et al. (2012), CC BY, via PubMed Central (PMC3433118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3433118>. Published caption: "Abdominal XR of JW on re-presentation with obstructive pattern."
+
+## rad1-26122701481a3-035
+- Image rocov2-train-004016: Clancy AA et al. (2012), CC BY, via PubMed Central (PMC3338082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338082>. Published caption: "Abdominal CT scan of same patient revealing active contrast extravasation at 08:13 am."
+
+## rad1-26122701481a3-045
+- Image rocov2-train-010954: Tanaka H et al. (2018), CC BY, via PubMed Central (PMC5933039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933039>. Published caption: "Coronal-section contrast-enhanced CT of the abdomen performed in the ICU. Poor contrast effects can be seen in the small intestine (arrows)."
+
+## rad1-26122701481a3-046
+- Image rocov2-valid-001915: Falsarella PM et al. (2022), CC BY, via PubMed Central (PMC8827355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8827355>. Published caption: "Coronal T2-weighted magnetic resonance imaging without gadolinium shows a mass with isosignal, discrete lobulated and well delimited, without infiltrative aspect, in close contact with the upper bladder wall and with the anterior surface of the peritoneum, dis"
+
+## rad1-26122701481a3-048
+- Image rocov2-train-018361: Fujita A et al. (2020), CC BY, via PubMed Central (PMC7400280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7400280>. Published caption: "Endoscopic ultrasound-guided fine-needle aspiration (EUS-FNA) of a gastric subepithelial lesion."
+
+## rad1-26122701481a3-051
+- Image rocov2-train-031749: Aithal Sitharama S et al. (2016), CC BY, via PubMed Central (PMC6243312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243312>. Published caption: "Non-contrast CT scan shows a well-circumscribed focal lesion (arrow) on the pancreatic head, measuring 35 x 35 x 19 mm and with a density of −106 Hounsfield units, consistent with fatty tissue."
+
+## rad1-26122701481a3-053
+- Image rocov2-train-045619: Oh J (2021), CC BY, via PubMed Central (PMC7813934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813934>. Published caption: "CT scan – coronal view – a thickened appendix (white arrow) with subcutaneous emphysema seen on both sides of the abdominal wall (white stars)"
+
+## rad1-26122701481a3-054
+- Image rocov2-train-029014: Pryczynicz A et al. (2014), CC BY, via PubMed Central (PMC4063657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063657>. Published caption: "Multi-slice computed tomography examination of the stomach demonstrating the corpus and the prepyloric part with the heterogeneous wall thickened to 34.5 mm."
+
+## rad1-26122701481a3-060
+- Image rocov2-valid-000400: Guzik P et al. (2022), CC BY, via PubMed Central (PMC9521297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521297>. Published caption: "CT of the abdomen/pelvis with contrast demonstrating 2.7-cm rectal mass (red arrow).CT: computed tomography"
+
+## rad1-26122701481a3-062
+- Image rocov2-valid-000450: Dreifuss NH et al. (2022), CC BY, via PubMed Central (PMC8683712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683712>. Published caption: "Computed tomography of the abdomen showing pneumobilia and a fistulous track between the gallbladder and duodenum."
+
+## rad1-26122701481a3-066
+- Image rocov2-train-033971: Akram W et al. (2020), CC BY, via PubMed Central (PMC7510519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7510519>. Published caption: "CT scan showing fistula connecting bowels indicated by the green arrow"
+
+## rad1-26122701481a3-069
+- Image rocov2-train-034624: McKinley SK et al. (2013), CC BY, via PubMed Central (PMC3866781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866781>. Published caption: "CT abdomen and pelvis with IV contrast, transverse image, displaying a large fatty lesion with associated soft tissue component (starred) in the right peritoneum anterior to the iliopsoas muscle. There is displacement of the bowel loops anteriorly and to the l"
+
+## rad1-26122701481a3-071
+- Image rocov2-train-042269: Zahid FE et al. (2009), CC BY, via PubMed Central (PMC2803984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803984>. Published caption: "Abdominal tomography shows a calcified mass in lower ileum."
+
+## rad1-26122701481a3-083
+- Image rocov2-train-034681: Mehta TI et al. (2019), CC BY, via PubMed Central (PMC6555499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6555499>. Published caption: "CT abdomen/pelvis with and without IV contrast. Pericecal varices (black arrows) in the right lower abdomen. Extravasation of iodinated contrast into a moderately distended cecum (white arrow) concerning for GI bleed."
+
+## rad1-26122701481a3-086
+- Image rocov2-test-003498: Kato R et al. (2022), CC BY, via PubMed Central (PMC9090550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090550>. Published caption: "Abdominal ultrasound. The white arrow indicates wall thickening (4.1 mm) of the duodenum."
+
+## rad1-26122701481a3-091
+- Image rocov2-test-002095: Aldabbab HY et al. (2022), CC BY, via PubMed Central (PMC9057639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9057639>. Published caption: "Abdominal erect X-ray showed a distended large colon by air and fecal matter with two air-fluid levels at the ascending and descending parts of the large colon"
+
+## rad1-26122701481a3-098
+- Image rocov2-train-050404: Yokokawa D et al. (2020), CC BY, via PubMed Central (PMC7689221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689221>. Published caption: "Abdominal computed tomography revealed small intestinal wall thickening (arrowheads)"
+
+## rad1-26122701481a3-100
+- Image rocov2-valid-006457: Genualdi J et al. (2022), CC BY, via PubMed Central (PMC9562603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9562603>. Published caption: "Axial CT abdomen showing the SMV (blue arrow) to the left of the SMA (red arrow), which is pathognomonic for intestinal nonrotation. SMV - superior mesenteric vein; SMA - superior mesenteric artery"

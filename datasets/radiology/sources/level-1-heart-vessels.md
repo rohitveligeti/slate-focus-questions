@@ -6670,3 +6670,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-091
 - Image rocov2-train-005902: Tagowski M et al. (2014), CC BY, via PubMed Central (PMC4180205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180205>. Published caption: "Sagittal contrast-enhanced CT scan of AEF."
+
+## rad1-26122701481a3-016
+- Image rocov2-train-039973: Ali R et al. (2018), CC BY, via PubMed Central (PMC6029746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029746>. Published caption: "Transesophageal echocardiogram. Red arrow showing left atrial mass"
+
+## rad1-26122701481a3-020
+- Image rocov2-train-058268: Alemzadeh-Ansari MJ et al. (2013), CC BY, via PubMed Central (PMC3987451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3987451>. Published caption: "The Right Atrium and Right Ventricle Leads Implantation Was Performed via the Persistent Left Superior Vena Cava."
+
+## rad1-26122701481a3-021
+- Image rocov2-train-019647: Kawamorita Y et al. (2014), CC BY, via PubMed Central (PMC4259083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4259083>. Published caption: "Transthoracic echocardiograph. Extensive bacterial vegetations are observed on the tricuspid (arrows) valves. RA: right atrium, RV: right ventricle."
+
+## rad1-26122701481a3-032
+- Image rocov2-train-017307: Chaosuwannakit N et al. (2018), CC BY, via PubMed Central (PMC5956838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5956838>. Published caption: "Cardiac CT of a 2 days old infant showing single atrium (Atrium), univentricular right ventricle (RV) and rudimentary left ventricle (arrow)"
+
+## rad1-26122701481a3-044
+- Image rocov2-train-049045: Mavrogeni S et al. (2017), CC BY, via PubMed Central (PMC5442666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5442666>. Published caption: "Diffuse subendocardial perfusion defect, detected by adenosine stress perfusion CMR, in a patient with HHD"
+
+## rad1-26122701481a3-065
+- Image rocov2-train-047185: Al-Tkrit A et al. (2020), CC BY, via PubMed Central (PMC7714725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714725>. Published caption: "Coronary angiogram showing apical ballooning."
+
+## rad1-26122701481a3-075
+- Image rocov2-train-058939: Lapp H et al. (2020), CC BY, via PubMed Central (PMC7669331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669331>. Published caption: "Laevocardiography showing evasion of contrast agent at the anterolateral ventricular wall."
+
+## rad1-26122701481a3-088
+- Image rocov2-train-036711: Dai N et al. (2015), CC BY, via PubMed Central (PMC4550013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4550013>. Published caption: "Coronary angiogram of the patient on her third admission. The angiogram was achieved on a spider view (left anterior oblique 47°, caudal 30°). The white arrow indicates that there is an intermediate lesion (50–70%) in proximal left anterior descending coronary"
+
+## rad1-26122701481a3-089
+- Image rocov2-test-003561: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8873461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873461>. Published caption: "Transoesophageal echocardiogram showing severe mitral valve regurgitation"
+
+## rad1-26122701481a3-093
+- Image rocov2-train-026039: Shi X et al. (2020), CC BY, via PubMed Central (PMC7738036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7738036>. Published caption: "Axial contrast-enhanced venous phase CT showed an enlargement of her left external iliac vein due to a heterogeneous enhanced mass measuring7.5 × 6.0 × 5.7 cm (arrows)."
+
+## rad1-26122701481a3-097
+- Image rocov2-valid-000782: Tan G et al. (2021), CC BY, via PubMed Central (PMC8567603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8567603>. Published caption: "Long axis view of emergency department ultrasonography demonstrating clot in right subclavian vein"

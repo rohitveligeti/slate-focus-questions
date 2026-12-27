@@ -1921,3 +1921,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148148-083
 - Image rocov2-test-009764: Adebolu OI et al. (2022), CC BY, via PubMed Central (PMC9022470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022470>. Published caption: "Sagittal STIR MR image of the lumbar spine showing an abnormal signal within the disc space and subtle signal abnormality along the endplates at L3–L4 as well as an epidural collection posteriorly at L2–L3 (originator: Jennifer Sommer)."
+
+## rad1-26122701481a3-061
+- Image rocov2-train-034271: Paraskevas G et al. (2009), CC BY, via PubMed Central (PMC2740102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740102>. Published caption: "Anteroposterior radiograph of the lumbar spine showing enlargement of the left transverse process of the fifth lumbar vertebra. Upper arrow: enlarged transverse process; lower arrow: anomalous articulation with the sacral ala with arthritic changes."
+
+## rad1-26122701481a3-087
+- Image rocov2-train-048394: Lampen R et al. (2005), CC BY, via PubMed Central (PMC1289282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1289282>. Published caption: "multi-planar, multi-sequence MRI imaging of the thoracic spine. Pre and post contrast sagittal and axial T1, and turbo T2 sequences acquired. An irregular masslike density predominantly T1 and T2 hyperintense with a serpiginous contour is demonstrated in epidu"
