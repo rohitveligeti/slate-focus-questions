@@ -3508,3 +3508,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-050
 - Image rocov2-valid-007476: Alfakhri AS et al. (2022), CC BY, via PubMed Central (PMC9268493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9268493>. Published caption: "Brain MRI sagittal view showing focal anterior pituitary hypoenhancing lesion at the midline and eccentric to the right"
+
+## rad1-2612270043fbd-003
+- Image rocov2-valid-002720: Kwang Sheng N et al. (2022), CC BY, via PubMed Central (PMC9375858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375858>. Published caption: "Coronal cut of the T2-weighted magnetic resonance imaging showed a well-defined hyperintense mass at the suprasellar area compressing the adjacent brain structure (red arrow)."
+
+## rad1-2612270043fbd-008
+- Image rocov2-train-011568: Gupta A et al. (2021), CC BY, via PubMed Central (PMC8043217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043217>. Published caption: "MRI brain showing evidence of hydrocephalus with leptomeningeal enhancement on the post-contrast image - view 1MRI: magnetic resonance imaging"
+
+## rad1-2612270043fbd-015
+- Image rocov2-valid-006011: Ferreira Tátá C et al. (2021), CC BY, via PubMed Central (PMC8582620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582620>. Published caption: "MRI of the brain - FLAIR T2 sequence - diffuse changes in the periventricular and deep subcortical white matter. Change in signal intensity with hyperintense areas and lesions in FLAIR T2 sequence located in periventricular white matter, semivowel centers and "
+
+## rad1-2612270043fbd-039
+- Image rocov2-train-018749: Rali P et al. (2017), CC BY, via PubMed Central (PMC5738576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5738576>. Published caption: "T1 weighted MRI of brain showing right cerebellar lesion."
+
+## rad1-2612270043fbd-052
+- Image rocov2-test-007277: Syed SB et al. (2022), CC BY, via PubMed Central (PMC8940950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8940950>. Published caption: "CT of the head without contrast: sagittal view demonstrating prominence of the pituitary gland measuring 1.0 × 1.5 cm with ill-defined hyper-attenuation along the superior aspect.CT: computed tomography"
+
+## rad1-2612270043fbd-072
+- Image rocov2-train-045718: Bordes SJ et al. (2021), CC BY, via PubMed Central (PMC7956048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7956048>. Published caption: "Axial unenhanced CT scan of the brain demonstrates an 8 mm sellar/suprasellar high-density lesion with mass effect on the optic chiasm (arrow)CT, computed tomography"

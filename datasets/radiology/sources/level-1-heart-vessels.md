@@ -5191,3 +5191,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-076
 - Image rocov2-train-018252: Furukawa N et al. (2012), CC BY, via PubMed Central (PMC3514252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514252>. Published caption: "Cardiac magnetic resonance imaging demonstrating a mass in the right atrium involving the left atrial dome and atrial septum."
+
+## rad1-2612270043fbd-021
+- Image rocov2-train-029738: Kurihara I et al. (2021), CC BY, via PubMed Central (PMC8294046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294046>. Published caption: "Transthoracic echocardiography findings 3 months before admission. There is moderate mitral valve regurgitation and no vegetation on any valves"
+
+## rad1-2612270043fbd-028
+- Image rocov2-valid-003756: Yeniguen M et al. (2021), CC BY, via PubMed Central (PMC8045173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8045173>. Published caption: "Intraoperative angiography of the aortic arch via port catheter system allows visualization of the misplaced port catheter and the supra-aortic arteries. Aortic arch (1), brachiocephalic trunk (2), left common carotid artery (3), right subclavian artery (4), r"
+
+## rad1-2612270043fbd-040
+- Image rocov2-test-003247: Wang X et al. (2021), CC BY, via PubMed Central (PMC8591098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8591098>. Published caption: "Four-chamber echocardiogram showing a dilated left ventricle."
+
+## rad1-2612270043fbd-041
+- Image rocov2-train-028974: Topyła-Putowska W et al. (2021), CC BY, via PubMed Central (PMC8348437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8348437>. Published caption: "Enlarged right ventricle. 2D-TTE, parasternal short-axis view (PSAX). RV: right ventricle, LV: left ventricle."
+
+## rad1-2612270043fbd-049
+- Image rocov2-test-004695: Allouch AH et al. (2022), CC BY, via PubMed Central (PMC9481220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481220>. Published caption: "Transthoracic echocardiography modified long-axis view, showing an elongated mass (1.6 cm x 0.6 cm x 6.3 cm) protruding into the left ventricle during diastole"
+
+## rad1-2612270043fbd-053
+- Image rocov2-valid-008750: Alsamman M et al. (2022), CC BY, via PubMed Central (PMC8933263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933263>. Published caption: "Transesophageal echocardiogram three-chamber mid-esophagus view. Blue arrow showing tricuspid valve vegetation"
+
+## rad1-2612270043fbd-054
+- Image rocov2-train-042567: Jafry AH et al. (2021), CC BY, via PubMed Central (PMC8324358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8324358>. Published caption: "Transesophageal Echocardiogram (TEE) midesophageal bicaval view: large lobulated mobile mass extending from the superior vena cava (SVC) into the right atrium."
+
+## rad1-2612270043fbd-059
+- Image rocov2-train-049626: Ya'qoub L et al. (2018), CC BY, via PubMed Central (PMC5931410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5931410>. Published caption: "Computed tomography (CT) chest showing a large, multi-lobulated, heterogenous mass in the right ventricle"

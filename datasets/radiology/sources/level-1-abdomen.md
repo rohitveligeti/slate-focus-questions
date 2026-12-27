@@ -8446,3 +8446,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-073
 - Image rocov2-train-015968: Schwitkis A et al. (2017), CC BY, via PubMed Central (PMC5965420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965420>. Published caption: "Abdominal computed tomography, cross section, demonstrating location of hemoperitoneum (asterisks)."
+
+## rad1-2612270043fbd-007
+- Image rocov2-train-030375: Spartalis E et al. (2014), CC BY, via PubMed Central (PMC4238222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4238222>. Published caption: "Preoperative abdominal computed tomography (CT) scan depicting a voluminous left pararenal mass."
+
+## rad1-2612270043fbd-009
+- Image rocov2-valid-002505: Lee JJ et al. (2022), CC BY, via PubMed Central (PMC9056083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056083>. Published caption: "MRI of abdomen with lobulated intra-abdominal mass (yellow arrow) posterior to stomach (red arrow)."
+
+## rad1-2612270043fbd-010
+- Image rocov2-train-004765: Aiyekomogbon JO et al. (2016), CC BY, via PubMed Central (PMC5321160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5321160>. Published caption: "Non-enhanced axial CT-slice of the abdomen at the level of the liver (Bone window) showing multiple hyperdense lesions of calcific density in the liver, with parenchymal distortion; calcific deposits are also noted on the splenic capsule and bowel wall"
+
+## rad1-2612270043fbd-018
+- Image rocov2-train-058781: Wanaguru D et al. (2011), CC BY, via PubMed Central (PMC3350280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350280>. Published caption: "Ultrasound image demonstrating multiple fine septations within the gallbladder."
+
+## rad1-2612270043fbd-019
+- Image rocov2-valid-008243: Thomas J et al. (2021), CC BY, via PubMed Central (PMC8681881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681881>. Published caption: "CT abdomen - transverse view showing falciform ligament sign."
+
+## rad1-2612270043fbd-020
+- Image rocov2-train-021176: Bomman S et al. (2021), CC BY, via PubMed Central (PMC8236270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236270>. Published caption: "Coronal CT image showing enlarged IGB with stretched gastric wall.IGB, intragastric balloon"
+
+## rad1-2612270043fbd-022
+- Image rocov2-train-021364: Schiavon JL et al. (2016), CC BY, via PubMed Central (PMC5238411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5238411>. Published caption: "Axial CT image with intravenous contrast showing the anterior displacement of the abdominal aorta by a mass (arrow) that measured 6.16 cm at its greatest diameter."
+
+## rad1-2612270043fbd-029
+- Image rocov2-test-006076: Nishimura T et al. (2023), CC BY, via PubMed Central (PMC9307720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307720>. Published caption: "Contrast‐enhanced computed tomography showed that the terminal ileum wall was thickened, and ascites was observed around it. However, the contrast effect was relatively well preserved"
+
+## rad1-2612270043fbd-037
+- Image rocov2-train-012529: Afreen S et al. (2017), CC BY, via PubMed Central (PMC5602429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602429>. Published caption: "Computed tomography (CT) scan of abdomen and pelvis without contrast showing a 12.6 cm × 9.3 cm × 5.6 cm large mass along the anterior lower abdominal wall representing a bleed in the rectus muscle."
+
+## rad1-2612270043fbd-043
+- Image rocov2-train-020238: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5045331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045331>. Published caption: "Ultrasonography RUQA 15.4-cm lesion in the RMCL with a smooth contour and mildly heterogeneous echogenicity was identified. A 4.7 x 2.7 x 2.6 cm mostly hypoechoic, ovoid mass in the inferior aspect of the posterior right hepatic lobe contained a 1.6 x 1.1 x 1."
+
+## rad1-2612270043fbd-047
+- Image rocov2-train-027919: Oulee A et al. (2021), CC BY, via PubMed Central (PMC8437670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437670>. Published caption: "Computed tomography of the abdomen reveals 8.7 × 6.9 × 8.5 cm mass (red arrow) in the retroperitoneal space."
+
+## rad1-2612270043fbd-050
+- Image rocov2-train-032224: Daldoul S et al. (2012), CC BY, via PubMed Central (PMC3318266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318266>. Published caption: "Contrast enema showed a long irregular stenotic lesion of the ascending colon."
+
+## rad1-2612270043fbd-051
+- Image rocov2-valid-005187: Nam IC et al. (2021), CC BY, via PubMed Central (PMC8538371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8538371>. Published caption: "Selective hepatic angiography shows some contrast media extravasation (arrow) in the distal branch of the right hepatic artery."
+
+## rad1-2612270043fbd-055
+- Image rocov2-train-024664: Liu WD et al. (2021), CC BY, via PubMed Central (PMC8284728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8284728>. Published caption: "Computed tomography of the abdomen revealed a distended gallbladder with mild wall-thickening."
+
+## rad1-2612270043fbd-058
+- Image rocov2-train-043713: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Degree Ⅳ liver laceration. White arrowhead – branch of right hepatic vein. Black arrow – inferior vena cava. Black arrowhead – middle hepatic vein"
+
+## rad1-2612270043fbd-060
+- Image rocov2-train-013607: Forero Molina MA et al. (2017), CC BY, via PubMed Central (PMC5582400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582400>. Published caption: "Abdominal CT-scan showing liver metastasis"
+
+## rad1-2612270043fbd-062
+- Image rocov2-train-036665: Arigami T et al. (2020), CC BY, via PubMed Central (PMC7572942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7572942>. Published caption: "After three courses of ramucirumab + paclitaxel, the size of the metastatic lymph node was 58 mm × 57 mm (arrow)"
+
+## rad1-2612270043fbd-065
+- Image rocov2-train-020332: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7478560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478560>. Published caption: "1.6 cm appendix with periappendiceal inflammatory changes"
+
+## rad1-2612270043fbd-068
+- Image rocov2-train-053870: Hussain T et al. (2020), CC BY, via PubMed Central (PMC7805493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805493>. Published caption: "CT abdomen showing pancreatic inflammation highlighted by red arrow, bulky pancreas with peri-pancreatic fat stranding."
+
+## rad1-2612270043fbd-070
+- Image rocov2-train-049772: Mironova M et al. (2021), CC BY, via PubMed Central (PMC8238616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238616>. Published caption: "MRI of the liver with contrast showing a sizable hemorrhagic HA measuring 9.0 × 8.5 cm and adjacent nonhemorrhagic HA 5.9 × 5.1 cm (segment 4) and several HAs smaller than 5 cm in diameter."

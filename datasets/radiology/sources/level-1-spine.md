@@ -1474,3 +1474,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-074
 - Image rocov2-valid-004084: González DCN et al. (2022), CC BY, via PubMed Central (PMC9316247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316247>. Published caption: "Subluxation C1-C2 by MRI."
+
+## rad1-2612270043fbd-002
+- Image rocov2-train-013950: Patolia S et al. (2012), CC BY, via PubMed Central (PMC5649893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649893>. Published caption: "Reconstruction images of the CT chest showing multiple osteoblastic lesions in thoraco-lumbar vertebrae."
+
+## rad1-2612270043fbd-067
+- Image rocov2-train-049808: Mukerji N et al. (2011), CC BY, via PubMed Central (PMC3238417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3238417>. Published caption: "Lateral cervical radiograph of a patient demonstrating AA subluxation in flexion."
+
+## rad1-2612270043fbd-074
+- Image rocov2-train-023288: McKean D et al. (2016), CC BY, via PubMed Central (PMC6180874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180874>. Published caption: "Pagetic expansion of the T10 vertebral body with extension across the fused costovertebral joints. Bony expansion results in marked reduction in the calibre of the vertebral canal."

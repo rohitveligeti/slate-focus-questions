@@ -1000,3 +1000,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-049
 - Image rocov2-train-007277: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "An IVU image of a child with bladder exstrophy shows pubic diastasis. Note the lack of a well-formed bladder (contrast from the ureters can be seen escaping out on to the skin surface)"
+
+## rad1-2612270043fbd-013
+- Image rocov2-train-007426: Itai T et al. (2018), CC BY, via PubMed Central (PMC6099018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099018>. Published caption: "Plain abdominal radiograph at age 12 mo showing enlarged bowel similar to findings of ileus"
+
+## rad1-2612270043fbd-078
+- Image rocov2-train-047007: Vanden Berghe S et al. (2018), CC BY, via PubMed Central (PMC6108451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108451>. Published caption: "Lateral plain radiograph of the chest. The mediastinal air can be seen as a translucency in the areas surrounding the heart with a sharp delineation."

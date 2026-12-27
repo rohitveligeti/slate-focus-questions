@@ -8722,3 +8722,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-075
 - Image rocov2-test-005850: Salame H et al. (2021), CC BY, via PubMed Central (PMC8777170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8777170>. Published caption: "Lateral pleural lesion measuring 5.8 cm (arrow)"
+
+## rad1-2612270043fbd-005
+- Image rocov2-valid-009556: Liu H et al. (2022), CC BY, via PubMed Central (PMC9352143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9352143>. Published caption: "Chest X-ray Chest X-ray showing a right upper lung zone mass (asterisk) and leftward tracheal deviation (arrow)."
+
+## rad1-2612270043fbd-011
+- Image rocov2-train-058276: Ivona JA et al. (2021), CC BY, via PubMed Central (PMC8481294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481294>. Published caption: "Non-contrast chest CT scan. Multifocal, bilateral areas of ground-glass opacification are noted. Lesions were found predominantly in the inferior lobes. The percentage of lung involvement was approximately 5% by visual assessment."
+
+## rad1-2612270043fbd-014
+- Image rocov2-train-022211: Elsayed AG et al. (2018), CC BY, via PubMed Central (PMC6065618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6065618>. Published caption: "4/2016: Slow progression of lung nodules."
+
+## rad1-2612270043fbd-016
+- Image rocov2-train-027392: Takeuchi H et al. (2016), CC BY, via PubMed Central (PMC4808535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808535>. Published caption: "Chest CT (mediastinal window) scan showed bilateral pulmonary nodules and a solid, enhancing mass with cavitation of 6.5 cm at its largest diameter."
+
+## rad1-2612270043fbd-025
+- Image rocov2-train-031885: Erden ES et al. (2013), CC BY, via PubMed Central (PMC3834984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3834984>. Published caption: "In the chest radiography, widespread nodular opacities are seen in all the zones, which are intensified in the lower zones."
+
+## rad1-2612270043fbd-027
+- Image rocov2-train-000673: Bharat A et al. (2020), CC BY, via PubMed Central (PMC7676822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676822>. Published caption: "PET/CT showing fluorodeoxyglucose (FDG) avid 4.5 x 4.2 x 3.6 cm LLL mass (red arrow) with max standardized uptake value (SUV) of 12 and FDG avid intramedullary metastasis in the lateral right 7th rib. PET/CT: positive emission tomography/computed tomography; F"
+
+## rad1-2612270043fbd-031
+- Image rocov2-train-042208: Kaya B et al. (2015), CC BY, via PubMed Central (PMC4549538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4549538>. Published caption: "Chest X-ray on admission. Chest X-ray showed alveolar opacities in both lungs, especially in the perihilar and pericardiac zones."
+
+## rad1-2612270043fbd-034
+- Image rocov2-train-019454: Imamura H et al. (2021), CC BY, via PubMed Central (PMC8353943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8353943>. Published caption: "Chest computed tomography on day 21. Marked enlargement of the subcarinal (green arrow) and hilar (blue arrow) lymph nodes observed"
+
+## rad1-2612270043fbd-036
+- Image rocov2-train-047533: Dulger AC et al. (2011), CC BY, via PubMed Central (PMC5139760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139760>. Published caption: "CT of the chest after the intravenous administration of contrast material confirmed the presence of esophageal mass (tall arrow) and varices (short arrows)."
+
+## rad1-2612270043fbd-038
+- Image rocov2-train-003359: Maaliki N et al. (2020), CC BY, via PubMed Central (PMC7752783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752783>. Published caption: "Positron emission tomography scan demonstrating esophageal mass located next to the heart"
+
+## rad1-2612270043fbd-042
+- Image rocov2-train-049328: Ferrero G et al. (2021), CC BY, via PubMed Central (PMC8328712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328712>. Published caption: "CT chest demonstrating diffuse ground glass opacities bilaterally, central predominant, no focal infiltrates."
+
+## rad1-2612270043fbd-045
+- Image rocov2-train-033739: Kam JC et al. (2013), CC BY, via PubMed Central (PMC3608317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3608317>. Published caption: "Chest radiograph showing gross mediastinal deviation toward the right lung and overexpansion of the left lung."
+
+## rad1-2612270043fbd-046
+- Image rocov2-train-019329: Salamo RM et al. (2018), CC BY, via PubMed Central (PMC6159143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159143>. Published caption: "Axial CECT also showing large pneumomediastinum within the middle and posterior mediastinum surrounding the endovascular graft, with discontinuity of the posterolateral esophageal wall. CECT, contrast-enhanced CT."
+
+## rad1-2612270043fbd-063
+- Image rocov2-train-051970: Marzouka GR et al. (2014), CC BY, via PubMed Central (PMC4265510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4265510>. Published caption: "Portable chest X-ray. Showing elevation of right dome of the diaphragm. There is atherosclerotic calcification of aortic arch. The cardiac silhouette is within normal limits."
+
+## rad1-2612270043fbd-071
+- Image rocov2-valid-005956: Seal S et al. (2021), CC BY, via PubMed Central (PMC8714056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714056>. Published caption: "Cross-sectional CT showing pericardial mass measuring 110.5 x 70.6 mm. Pleural plaques are present on the inferior aspect of the left lung."

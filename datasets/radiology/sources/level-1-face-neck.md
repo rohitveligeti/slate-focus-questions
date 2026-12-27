@@ -3424,3 +3424,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-077
 - Image rocov2-train-012589: Nakamura Y et al. (2017), CC BY, via PubMed Central (PMC5583972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5583972>. Published caption: "Computed tomographic scan showing thyroid enlargement (arrowheads)"
+
+## rad1-2612270043fbd-001
+- Image rocov2-train-015926: Wang JM et al. (2017), CC BY, via PubMed Central (PMC5707172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707172>. Published caption: "Computed tomography (CT) of head: axial view through the orbit.Blue arrow: tree branch in the left orbit extending into the nasal cavity, ethmoidal air cells, and right sphenoid sinus via the medial orbital wall."
+
+## rad1-2612270043fbd-004
+- Image rocov2-train-049785: Xie X et al. (2020), CC BY, via PubMed Central (PMC7297523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7297523>. Published caption: "Grayscale ultrasound image of the right thyroid lobe of a 35-year-old female patient. The white circle and white arrow indicate a suspicious thyroid nodule. The maximum diameter of the nodule in the transverse view was 4.8 mm."
+
+## rad1-2612270043fbd-012
+- Image rocov2-train-047678: Kondramashin A et al. (2021), CC BY, via PubMed Central (PMC8428626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428626>. Published caption: "NCCT of the soft tissues of the neck showing prominent left thyroid lobe. NCCT = non-contrast computed tomography"
+
+## rad1-2612270043fbd-017
+- Image rocov2-test-001102: Yamashita S et al. (2022), CC BY, via PubMed Central (PMC9020172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020172>. Published caption: "Findings of T1‐weighted orbital magnetic resonance imaging with contrast enhancement and fat suppression on admission. T1‐weighted orbital imaging with contrast enhancement and fat suppression using volumetric interpolated breath‐hold examination sequences sho"
+
+## rad1-2612270043fbd-024
+- Image rocov2-train-004069: Walid MS (2009), CC BY, via PubMed Central (PMC3318884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318884>. Published caption: "Neck CT with contrast showing a soft density mass in the right hypopharynx lateral wall extending around the lateral pharyngeal wall into the prevertebral soft tissues on the right."
+
+## rad1-2612270043fbd-030
+- Image rocov2-valid-009846: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule with macrocalcification. Note the intense acoustic shadowing. The features of (scores for) this nodule were as follows: solid (2 points); isoechoic (1 point); wider-than-tall (0 points); smooth margins (0 points); and macrocalcification (1 po"
+
+## rad1-2612270043fbd-033
+- Image rocov2-train-043809: Al Feghali KA et al. (2015), CC BY, via PubMed Central (PMC4726268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4726268>. Published caption: "Contrast-enhanced computed tomography scan. Sagittal cut showing the lesion involving the ethmoid sinuses, invading the nasal cavity and septum, the frontal and sphenoid sinuses, with base of skull erosion and intracranial extension."
+
+## rad1-2612270043fbd-044
+- Image rocov2-test-001558: Aziz A et al. (2022), CC BY, via PubMed Central (PMC9427330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427330>. Published caption: "Sagittal view of the soft tissue mass MRI (yellow star) occupying the nasal cavity"
+
+## rad1-2612270043fbd-076
+- Image rocov2-train-020215: Rahmani G et al. (2017), CC BY, via PubMed Central (PMC5664271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664271>. Published caption: "Axial CT angiogram showing bilateral cervical lymphadenopathy, the largest of which measures 4 × 3.4 × 2.5 cm (arrow). The posterior portion of the node demonstrates arterial phase enhancement while the anterior portion does not demonstrate it. This mixed dens"

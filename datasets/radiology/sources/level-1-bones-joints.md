@@ -3856,3 +3856,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-032
 - Image rocov2-train-001729: Garala K et al. (2013), CC BY, via PubMed Central (PMC3639708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639708>. Published caption: "An anterior-posterior plain radiograph of the patient's hips taken 3 months prior to the repeat left psoas release surgery. There are only mild dysplastic changes present in the left hip. There is significant ossification, demonstrated by the arrow, superior t"
+
+## rad1-2612270043fbd-023
+- Image rocov2-train-058203: Stillson JE et al. (2021), CC BY, via PubMed Central (PMC8237283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237283>. Published caption: "Right femur anteroposterior radiograph depicting catastrophic hardware failure of the lateral plate and screws with subsequent oligotrophic nonunion."
+
+## rad1-2612270043fbd-026
+- Image rocov2-train-035540: Hasani-Ranjbar S et al. (2012), CC BY, via PubMed Central (PMC3386779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3386779>. Published caption: "Radiograph of the right leg showing profound loss of bone withsevere bending of the bone shafts and thin cortical layer"
+
+## rad1-2612270043fbd-032
+- Image rocov2-train-019500: Bellew SD et al. (2017), CC BY, via PubMed Central (PMC5965242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965242>. Published caption: "Longitudinal view of posterior tibial tendon (PTT) with anechoic fluid in the peritendinous space (arrows)."
+
+## rad1-2612270043fbd-035
+- Image rocov2-valid-009745: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "42-year-old female with SLE. Frontal hand radiograph with Boutonnière deformity of the thumb and ulnar subluxation of the fifth finger PIP joint. Note the absence of erosions."
+
+## rad1-2612270043fbd-061
+- Image rocov2-train-017423: Lachance AD et al. (2021), CC BY, via PubMed Central (PMC7930501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930501>. Published caption: "Metal artifact reduction sequence (MARS) magnetic resonance imaging (MRI) demonstrates a distinct anterior hip mass (a), emanating from the hip joint and encroaching on the anterior vascular structures (b)."
+
+## rad1-2612270043fbd-077
+- Image rocov2-train-004880: M Seagger R et al. (2009), CC BY, via PubMed Central (PMC2904540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2904540>. Published caption: "Axial section of glenoid showing 55 degrees of retroversion and hypoplastic glenoid"

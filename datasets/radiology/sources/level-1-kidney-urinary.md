@@ -2692,3 +2692,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-072
 - Image rocov2-train-053907: Mitome T et al. (2018), CC BY, via PubMed Central (PMC6081520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6081520>. Published caption: "Retrograde pyelogram image, showing a duplex collecting system in the right kidney and calyceal diverticulum connected to the upper renal calyx. Defect sign of retrograde pyelogram, caused by filling of the diverticulum by the soft protein matrix, is observabl"
+
+## rad1-2612270043fbd-006
+- Image rocov2-train-042792: Wu J et al. (2017), CC BY, via PubMed Central (PMC5642469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642469>. Published caption: "Abdominal computed tomography scan showing the bilateral enlarged kidney as well as retroperitoneal lymphadenopathy."
+
+## rad1-2612270043fbd-056
+- Image rocov2-train-018283: Pini GM et al. (2021), CC BY, via PubMed Central (PMC8298318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298318>. Published caption: "Contrast-enhanced computerized tomography (CECT) of the bladder: Contrast-enhanced computed tomography revealed a 46-mm lesion on the dome of the bladder, with concomitant thickening of the bladder walls"
+
+## rad1-2612270043fbd-064
+- Image rocov2-train-012925: Fuller M et al. (2016), CC BY, via PubMed Central (PMC5180074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5180074>. Published caption: "Retrograde pyelography showing ureteral stricture that has formed since initial intervention. Arrow demonstrates area of ureteral narrowing and stricture formation."
+
+## rad1-2612270043fbd-073
+- Image rocov2-train-054872: Culpepper T et al. (2021), CC BY, via PubMed Central (PMC7992909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7992909>. Published caption: "Abdominal CT scan demonstrating a right perinephric fluid collection as indicated by the arrow. CT: Computed tomography"
+
+## rad1-2612270043fbd-075
+- Image rocov2-train-040850: Zhang Y et al. (2020), CC BY, via PubMed Central (PMC7437769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437769>. Published caption: "The left seminal vesicle was enlarged, and the inhomogeneous hypoechoic area was observed."

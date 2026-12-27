@@ -1180,3 +1180,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700429ad-066
 - Image rocov2-train-043130: Mandato VD et al. (2017), CC BY, via PubMed Central (PMC5728806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728806>. Published caption: "Computed tomography scan showing an intrauterine mass (yellow arrow)."
+
+## rad1-2612270043fbd-048
+- Image rocov2-train-058063: Martin JT et al. (2018), CC BY, via PubMed Central (PMC6248806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248806>. Published caption: "Selective angiography performed by steering the microcatheter (red arrows) into the right uterine artery demonstrated supply of a large fibroid (red circle)."
+
+## rad1-2612270043fbd-057
+- Image rocov2-train-044790: Swartzberg K et al. (2017), CC BY, via PubMed Central (PMC5576393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5576393>. Published caption: "Pelvic CT scan outlining the uterine lesion (white arrow). The compressed bladder lumen is also illustrated (white stars)."
+
+## rad1-2612270043fbd-066
+- Image rocov2-train-024063: Ishikawa M et al. (2021), CC BY, via PubMed Central (PMC8091778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8091778>. Published caption: "Magnetic resonance imaging of the pelvis. T2-weighted imaging reveals a thickened endometrial mass (60 × 66 × 53 mm)"
+
+## rad1-2612270043fbd-069
+- Image rocov2-train-058491: Grote CW et al. (2018), CC BY, via PubMed Central (PMC5870059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5870059>. Published caption: "Axial cut from CT scan showing large fluid collection (arrow) measuring 5.5 × 6.0 × 10.4 cm that is originating from THA and displacing external iliac vasculature. CT, computed tomography."
