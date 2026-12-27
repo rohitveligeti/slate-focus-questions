@@ -5068,3 +5068,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-053
 - Image rocov2-test-009461: Inchingolo AD et al. (2021), CC BY, via PubMed Central (PMC8709258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709258>. Published caption: "Teleradiography X-ray of sagittal plane in 2021, presence of open cranial sutures (red arrows)."
+
+## rad1-2612270207a5d-021
+- Image rocov2-train-017516: Kasperavičiūtė D et al. (2011), CC BY, via PubMed Central (PMC3157359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157359>. Published caption: "Cerebellar atrophy in Case 3.T1-weighted MRI reveals cerebellar atrophy. Note this is a T1-weighted image (not a T2-weighted image as in Figure 2A); the bright layer in the scalp is diploe, not subcutaneous fat."

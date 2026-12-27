@@ -1318,3 +1318,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-056
 - Image rocov2-train-019054: Robbins CA (2021), CC BY, via PubMed Central (PMC8303124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8303124>. Published caption: "A 7-year-old child who failed acute valgus-producing osteotomy due to medial physeal bar formation; note the medial tibial plateau depression and limb length discrepancy."
+
+## rad1-2612270207a5d-002
+- Image rocov2-train-033131: Chaemsaithong P et al. (2012), CC BY, via PubMed Central (PMC3566610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3566610>. Published caption: "Axial scan of the fetal chest: the heart was squeezed by the hyperechoic lungs."

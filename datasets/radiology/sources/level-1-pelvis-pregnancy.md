@@ -1858,3 +1858,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-063
 - Image rocov2-train-001443: Genc M et al. (2014), CC BY, via PubMed Central (PMC4221523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4221523>. Published caption: "Transvaginal color Doppler interrogation demonstrates a solid mass lesion with smooth contour and a central vascular flow at the anterior wall of the uterine isthmus."
+
+## rad1-2612270207a5d-017
+- Image rocov2-valid-009291: Ravindrakumar S et al. (2021), CC BY, via PubMed Central (PMC8674393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8674393>. Published caption: "Axial view of the contrast enhanced computed tomography of the pelvis showing an irregular heterogenous mass arising from the uterine cervix (yellow arrow)"

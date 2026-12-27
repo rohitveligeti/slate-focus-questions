@@ -3622,3 +3622,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-047
 - Image rocov2-valid-001407: Vohra M et al. (2022), CC BY, via PubMed Central (PMC9104494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9104494>. Published caption: "CECT abdomen and pelvis showing enlarged prostate (arrow)CECT: contrast-enhanced computed tomography"
+
+## rad1-2612270207a5d-012
+- Image rocov2-train-046733: Kadouri Y et al. (2020), CC BY, via PubMed Central (PMC7666685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666685>. Published caption: "ultrasound showing a parietal mass depending on the anterior surface of the bladder"
+
+## rad1-2612270207a5d-014
+- Image rocov2-train-018260: Trivedi J et al. (2021), CC BY, via PubMed Central (PMC7973355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7973355>. Published caption: "Prostate calcification Axial T2W image shows well-defined low T2 signal lesions in the right posterolateral prostate in keeping with prostate calcification (white arrow)"
+
+## rad1-2612270207a5d-023
+- Image rocov2-valid-003740: Domínguez A et al. (2022), CC BY, via PubMed Central (PMC9062270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9062270>. Published caption: "Prostate heterogeneous mass showed in US."

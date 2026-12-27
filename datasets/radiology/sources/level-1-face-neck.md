@@ -5464,3 +5464,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-049
 - Image rocov2-test-007843: Nishiori H et al. (2022), CC BY, via PubMed Central (PMC9347335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9347335>. Published caption: "Sagittal view of computed tomography imaging showing the plate‐shaped object adhered to the posterior wall of the pharynx (arrow)."
+
+## rad1-2612270207a5d-005
+- Image rocov2-train-059275: Thakur A et al. (2021), CC BY, via PubMed Central (PMC8261170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8261170>. Published caption: "Radiograph showing multiple avulsions of the teeth."
+
+## rad1-2612270207a5d-011
+- Image rocov2-train-038636: Hashem Q (2021), CC BY, via PubMed Central (PMC8154279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8154279>. Published caption: "Orthopantomogram showing multiple missing teeth and endodontic treatment of tooth #34."
+
+## rad1-2612270207a5d-016
+- Image rocov2-train-057179: Gallivan C et al. (2020), CC BY, via PubMed Central (PMC7752582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752582>. Published caption: "CT soft tissue coronal of laryngeal lesion"
+
+## rad1-2612270207a5d-019
+- Image rocov2-train-022997: Rahali L et al. (2015), CC BY, via PubMed Central (PMC4484201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4484201>. Published caption: "Axial post-contrast CT demonstrates tissue thickening of the hard palate extended to the masseter muscle and the nasopharynx"

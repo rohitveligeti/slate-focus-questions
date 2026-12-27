@@ -12142,3 +12142,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-051
 - Image rocov2-test-009183: Mizumoto R et al. (2022), CC BY, via PubMed Central (PMC9170846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170846>. Published caption: "Contrast-enhanced abdominal computed tomographic scan showing sub-circular wall thickening of the transverse colon near the splenic flexure (yellow arrows)"
+
+## rad1-2612270207a5d-003
+- Image rocov2-train-054531: Ghazizadeh F et al. (2013), CC BY, via PubMed Central (PMC3562056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3562056>. Published caption: "An abdominopelvic CT scan image shows a large oval shaped heterogeneous mass arising from the right adrenal gland with heterogeneous enhancement and pressure effect on right lobe of the liver."
+
+## rad1-2612270207a5d-010
+- Image rocov2-train-023059: A K et al. (2015), CC BY, via PubMed Central (PMC4447474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4447474>. Published caption: "Figure 1: Abdominal roentgenograms showing gross pneumoperitoneum."
+
+## rad1-2612270207a5d-015
+- Image rocov2-train-027468: Mousavi SA et al. (2013), CC BY, via PubMed Central (PMC3864400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3864400>. Published caption: "MRCP Showing Dilatation of the Hepatic Bile Ducts"
+
+## rad1-2612270207a5d-018
+- Image rocov2-train-016794: Jamplis RP et al. (2017), CC BY, via PubMed Central (PMC5815648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5815648>. Published caption: "The distended stomach with the heterogeneous internal echogenicity."
+
+## rad1-2612270207a5d-025
+- Image rocov2-train-007484: Kannan S et al. (2013), CC BY, via PubMed Central (PMC3590495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590495>. Published caption: "Adrenal CT without contrast reveals right adrenal mass (thick arrow) and thickening of the left adrenal gland (arrow head). Soft tissue stranding is indicated by the thin arrows."

@@ -2065,3 +2065,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-034
 - Image rocov2-train-055509: Talon A et al. (2020), CC BY, via PubMed Central (PMC7416983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416983>. Published caption: "MRI cervical spine. Left epidural enhancing mass measuring 1.4 x 3.5 x 4.6 cm causing severe spinal cord compression from C6-T1, with infiltrative spread into the paravertebral soft tissues."
+
+## rad1-2612270207a5d-007
+- Image rocov2-train-036858: Soubai RB et al. (2012), CC BY, via PubMed Central (PMC3542788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542788>. Published caption: "Axial computed tomography (CT) of the cervical spine revealing calcifications of transverse and alar ligaments, surrounding the odontoid process"

@@ -12424,3 +12424,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-061
 - Image rocov2-train-045021: Mizuhashi K et al. (2021), CC BY, via PubMed Central (PMC8005851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005851>. Published caption: "Chest radiographs taken on admission to Toyama Rosai Hospital (May 2010)The inside of the right thorax was mostly occupied by multiple masses, and the mediastinum is displaced to the left."
+
+## rad1-2612270207a5d-006
+- Image rocov2-train-048947: Guzman Rojas P et al. (2018), CC BY, via PubMed Central (PMC6029742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029742>. Published caption: "Computed tomography - axial view: extensive pneumomediastinum and emphysema. Circle: emphysema; Arrows: pneumomediastinum."
+
+## rad1-2612270207a5d-008
+- Image rocov2-train-007743: Testa A et al. (2012), CC BY, via PubMed Central (PMC3396276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3396276>. Published caption: "US pattern displaying confluent B-lines (“white lung”) on lateral middle chest wall scanned longitudinally, coexisting with pleural line thickening, is shown."
+
+## rad1-2612270207a5d-020
+- Image rocov2-train-010113: Ajibawo T et al. (2020), CC BY, via PubMed Central (PMC7486016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486016>. Published caption: "Chest X-ray showing infiltrates in bilateral lungs. Infiltrates are indicated by the arrows"
+
+## rad1-2612270207a5d-022
+- Image rocov2-train-020823: Sansom S et al. (2016), CC BY, via PubMed Central (PMC4737039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4737039>. Published caption: "Computed tomography (CT) of chest showing mediastinal mass and mediastinal lymphadenopathy."
+
+## rad1-2612270207a5d-024
+- Image rocov2-train-048804: Gonlugur U et al. (2020), CC BY, via PubMed Central (PMC7968947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968947>. Published caption: "Chest X-ray showing right paracardiac ill-defined opacity."

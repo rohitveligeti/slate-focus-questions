@@ -7138,3 +7138,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270202110-062
 - Image rocov2-train-015818: Bardo DM et al. (2008), CC BY, via PubMed Central (PMC2780825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2780825>. Published caption: "Normal left anterior descending (LAD) and right coronary (RCA) arteries are shown in a 2D curved planar reformatted image from a retrospectively ECG-gated MDCT data set. A punctuate focus of calcification is in the proximal left circumflex artery (arrow)."
+
+## rad1-2612270207a5d-001
+- Image rocov2-train-011686: Prousi GS et al. (2019), CC BY, via PubMed Central (PMC6472717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472717>. Published caption: "Cardiac magnetic resonance image depicting left atrial mass (red arrow)"
+
+## rad1-2612270207a5d-004
+- Image rocov2-test-006938: Voglino V et al. (2021), CC BY, via PubMed Central (PMC8635199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8635199>. Published caption: "Bleeding from left diaphragmatic artery (CT scan: circle)."
+
+## rad1-2612270207a5d-009
+- Image rocov2-train-031251: Luther V et al. (2011), CC BY, via PubMed Central (PMC3177923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177923>. Published caption: "Echocardiogram (apical view) showing vegetation in the native posterior mitral valve leaflet (white arrow). LA = left atrium; LV = left ventricle; RA = right atrium; RV = right ventricle."
+
+## rad1-2612270207a5d-013
+- Image rocov2-test-009552: Akimana G et al. (2022), CC BY, via PubMed Central (PMC9440400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440400>. Published caption: "Transesophageal image showing masses on the pulmonary artery ejection pathway."
