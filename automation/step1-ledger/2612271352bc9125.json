@@ -1,97 +1,134 @@
 {
  "run": "2612271352bc9125",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:11+00:00",
  "questions": {
-  "rad1-2612262041548-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-094": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-097": {
-   "status": "claimed"
-  },
   "rad1-2612261525fd4-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-041": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only an enlarged heart shadow, no chamber or cause in the caption"
   },
   "rad1-2612270045296-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-039": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small unlabelled coronary segment"
   },
   "rad1-26122701223d8-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thin structure across two unlabelled chambers"
   },
   "rad1-2612270129fbf-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "right atrium cannot be named from this unlabelled slice"
   },
   "rad1-26122700286f3-087": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "caval junction cannot be named from this unlabelled slice"
   },
   "rad1-2612270055a38-092": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "left cusp cannot be named from this unlabelled slice"
   },
   "rad1-2612270033928-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "posterior mitral ring cannot be named from this unlabelled slice"
+  },
+  "rad1-261227004912c-083": {
+   "status": "failed",
+   "note": "confidence 35; also defensible: Subpulmonary infundibulum; also defensible: Anterolateral papillary muscle; finding not visible; The abnormal chamber cannot be identified: the mass lies beside both LV and LA, so right atrium, right ventricle or an LV pseudoaneurysm could each be argued, giving several defensible answers."
+  },
+  "rad1-261227000374e-073": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 36%"
+  },
+  "rad1-2612261613755-002": {
+   "status": "failed",
+   "note": "The explanation diagnoses an abdominal aortic aneurysm, but the caption says only 'aortic aneurysm' with no level; if it is thoracic, 'Widened mediastinum on X-ray' is also right."
+  },
+  "rad1-2612261530834-097": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-04",
+   "fact": "pulmonary-embolism-02f00f"
+  },
+  "rad1-26122701487e4-032": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-19",
+   "fact": "mass-bulging-into-the-left-atrium-bcdd27"
+  },
+  "rad1-2612262237589-094": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-01",
+   "fact": "pericardial-effusion-af3223"
+  },
+  "rad1-2612270017c2a-062": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-21",
+   "fact": "dilated-right-and-left-ventricles-703a85"
+  },
+  "rad1-2612270045296-043": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-22",
+   "fact": "mass-involving-the-tricuspid-valve-2e4052"
+  },
+  "rad1-2612270028b94-024": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-08",
+   "fact": "masses-on-the-mitral-valve-d581f3"
+  },
+  "rad1-2612262041548-013": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-00",
+   "fact": "left-ventricular-thrombus-327319"
+  },
+  "rad1-261226161402e-009": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-02",
+   "fact": "aortic-dissection-99b86b"
+  },
+  "rad1-2612270043fbd-041": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-06",
+   "fact": "rupture-of-the-right-ventricle-3dcf56"
   },
   "rad1-26122701223de-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352bc9125-26",
+   "fact": "dilated-inferior-vena-cava-and-hepatic-v-66a60b"
   },
-  "rad1-2612270005409-057": {
-   "status": "claimed"
+  "rad1-2612262242a77-046": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-09",
+   "fact": "enlarged-right-ventricle-from-pressure-o-b56f96"
+  },
+  "rad1-2612270148b85-063": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-24",
+   "fact": "left-ventricular-mass-a3c938"
   },
   "rad1-2612270005409-054": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352bc9125-28",
+   "fact": "pulmonary-artery-mass-edba0d"
+  },
+  "rad1-261227001077c-064": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-07",
+   "fact": "dilated-aortic-root-f0bc39"
   },
   "rad1-2612270028b94-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352bc9125-29",
+   "fact": "dilated-inferior-vena-cava-b15c56"
+  },
+  "rad1-2612270122d52-037": {
+   "status": "used",
+   "question": "step1-2612271352bc9125-20",
+   "fact": "right-heart-thrombus-9f0a11"
   }
  }
 }

@@ -1,97 +1,133 @@
 {
  "run": "2612271352e5c9c7",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:00+00:00",
  "questions": {
-  "rad1-26122621150eb-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-003": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-041": {
-   "status": "claimed"
-  },
   "rad1-2612262157ca5-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-012": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-001": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-095": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-057": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the break in the socket beside the cup is hard to see on this small image"
   },
   "rad1-26122621588e7-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Repeated loading cracks the metal; Stem of leg pain years after surgery points to chronic implant failure, while the film shows an acute comminuted fracture around the nail; hardware breakage cannot be confidently excluded; The stem gives leg pain years after surgery and leaves out the 3-m fall that the caption reports and the key depends on, and the explanation say"
   },
-  "rad1-2612262126cee-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-001": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-081": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-040": {
-   "status": "claimed"
+  "rad1-2612262132f08-060": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 38%"
   },
   "rad1-2612262315cd8-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose High osmolarity of a leaked fluid"
   },
-  "rad1-2612262139bb0-008": {
-   "status": "claimed"
+  "rad1-26122621588e7-012": {
+   "status": "failed",
+   "note": "tester chose Repeated loading cracks the metal; finding not visible; text alone: right at 38% and 45%"
   },
-  "rad1-26122621264f7-028": {
-   "status": "claimed"
+  "rad1-2612262237589-081": {
+   "status": "failed",
+   "note": "confidence 40; also defensible: Flexor hallucis longus; finding not visible; The abnormal bone cannot be identified on the image and nothing marks it"
+  },
+  "rad1-26122615209e0-057": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%"
+  },
+  "rad1-26122617256b0-001": {
+   "status": "failed",
+   "note": "The key depends on the fracture being of the tibia, but the caption says only 'open fracture of the lower extremity'; if the bone is the femur, 'Deep femoral artery' is right, so the bone must be confirmed from the image or source."
+  },
+  "rad1-2612262126cee-087": {
+   "status": "failed",
+   "note": "tester chose Repeated loading cracks the metal; also defensible: Osteoclasts resorb bone at the implant; finding not visible; The hardware failure is not clearly visible; the plate looks intact and loosening from bone resorption cannot be excluded"
+  },
+  "rad1-26122617256b0-082": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-261227002808b-009": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-15",
+   "fact": "inferior-shoulder-dislocation-f0f946"
+  },
+  "rad1-2612261826e3b-003": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-01",
+   "fact": "patella-fracture-6a9b55"
+  },
+  "rad1-2612262120163-003": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-11",
+   "fact": "clavicle-fracture-aceff9"
   },
   "rad1-2612262125a3b-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-29",
+   "fact": "dislocated-hip-replacement-2ed217"
+  },
+  "rad1-26122621150eb-001": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-00",
+   "fact": "femoral-shaft-fracture-ebe263"
+  },
+  "rad1-2612262155a7d-093": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-22",
+   "fact": "scaphoid-nonunion-9e0efe"
+  },
+  "rad1-2612270129bb7-095": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-13",
+   "fact": "acromioclavicular-separation-df149f"
+  },
+  "rad1-2612262157df4-040": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-25",
+   "fact": "hip-dislocation-6fe13e"
+  },
+  "rad1-2612270021e10-040": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-07",
+   "fact": "loose-bodies-around-the-ankle-joint-4d0355"
+  },
+  "rad1-261226212503b-002": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-24",
+   "fact": "dislocated-hip-replacement-ed126c"
+  },
+  "rad1-26122701104e8-067": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-09",
+   "fact": "fracture-of-the-posterior-process-of-the-2ea2ee"
+  },
+  "rad1-261227014804b-041": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-02",
+   "fact": "contrast-leaked-into-the-soft-tissues-of-1c2a4b"
+  },
+  "rad1-2612262139bb0-008": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-27",
+   "fact": "subtrochanteric-femur-fracture-5220af"
+  },
+  "rad1-2612270148474-067": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-08",
+   "fact": "acetabular-protrusion-in-marfan-syndrome-90a997"
+  },
+  "rad1-26122700216cd-072": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-19",
+   "fact": "missing-outer-ends-of-the-clavicles-b8faea"
+  },
+  "rad1-26122621264f7-028": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-28",
+   "fact": "failed-hip-nail-with-an-unhealed-fractur-a35c24"
+  },
+  "rad1-26122700286f3-001": {
+   "status": "used",
+   "question": "step1-2612271352e5c9c7-20",
+   "fact": "hip-screw-pushed-through-into-the-pelvis-a0b26d"
   }
  }
 }

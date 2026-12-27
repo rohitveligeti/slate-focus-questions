@@ -1,97 +1,136 @@
 {
  "run": "2612271352c37f49",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:03+00:00",
  "questions": {
-  "rad1-2612262157ca5-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-046": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-059": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-033": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-021": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-005": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-020": {
-   "status": "claimed"
-  },
   "rad1-26122621239dc-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cysts in several places with no cause in the caption"
   },
   "rad1-26122701102e7-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcium in two different deep structures, no cause stated"
   },
   "rad1-261227002808b-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dark areas in two different places, no cause stated"
   },
-  "rad1-2612270028b94-037": {
-   "status": "claimed"
+  "rad1-2612262143ed4-038": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 42%"
   },
-  "rad1-2612270128199-032": {
-   "status": "claimed"
+  "rad1-2612270042f42-073": {
+   "status": "failed",
+   "note": "tester chose Leaky vessels in an outer membrane; also defensible: Low activity of protein C; finding not visible"
   },
-  "rad1-2612270021e10-058": {
-   "status": "claimed"
+  "rad1-2612262157ca5-021": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
-  "rad1-2612262030e14-035": {
-   "status": "claimed"
+  "rad1-2612262021965-051": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Flow stress on an artery wall; finding not visible"
   },
-  "rad1-2612270148474-085": {
-   "status": "claimed"
+  "rad1-2612270049eeb-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
   },
-  "rad1-26122621254a9-029": {
-   "status": "claimed"
+  "rad1-2612270048fb6-020": {
+   "status": "failed",
+   "note": "also defensible: Hand that overshoots its target"
   },
   "rad1-2612270021c89-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352c37f49-29",
+   "fact": "intraventricular-hemorrhage-c24fd9"
+  },
+  "rad1-2612262017f26-004": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-06",
+   "fact": "basilar-artery-aneurysm-e866e6"
+  },
+  "rad1-2612262157ca5-056": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-00",
+   "fact": "subarachnoid-hemorrhage-1a9346"
+  },
+  "rad1-2612270128199-032": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-24",
+   "fact": "mass-in-the-temporal-region-8c33b6"
+  },
+  "rad1-2612270116d5a-066": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-18",
+   "fact": "arachnoid-cyst-a61183"
+  },
+  "rad1-26122700429ad-021": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-12",
+   "fact": "ischemic-stroke-of-the-left-insula-and-f-058697"
+  },
+  "rad1-261227001218c-002": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-15",
+   "fact": "bright-signal-in-both-basal-ganglia-996638"
+  },
+  "rad1-2612262030e14-035": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-26",
+   "fact": "hydrocephalus-from-a-blocked-cerebral-aq-3ef3ca"
+  },
+  "rad1-2612270148433-033": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-11",
+   "fact": "lesion-of-the-right-parietal-lobe-f4fbe9"
+  },
+  "rad1-2612261815c73-059": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-08",
+   "fact": "dural-venous-sinus-thrombosis-8d0ca9"
+  },
+  "rad1-2612270028b94-037": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-23",
+   "fact": "frontal-lobe-tumor-ea0111"
+  },
+  "rad1-2612260900aaa-006": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-04",
+   "fact": "meningioma-ac8196"
+  },
+  "rad1-2612270054d22-014": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-20",
+   "fact": "mass-in-the-lateral-ventricle-759482"
+  },
+  "rad1-26122621254a9-029": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-28",
+   "fact": "parasellar-mass-82b3ba"
+  },
+  "rad1-2612270148474-085": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-27",
+   "fact": "lesion-of-the-jugular-foramen-5aaac1"
+  },
+  "rad1-2612262124fa1-041": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-05",
+   "fact": "hydrocephalus-from-fourth-ventricle-outl-c1527d"
+  },
+  "rad1-2612270148d27-066": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-19",
+   "fact": "sigmoid-sinus-and-jugular-vein-thrombosi-6ceb06"
+  },
+  "rad1-261227001218c-055": {
+   "status": "used",
+   "question": "step1-2612271352c37f49-09",
+   "fact": "ischemic-stroke-of-the-left-posterior-pa-df299e"
   }
  }
 }

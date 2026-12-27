@@ -1,97 +1,123 @@
 {
  "run": "2612271352b13410",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:01+00:00",
  "questions": {
-  "rad1-dx-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-012": {
-   "status": "claimed"
-  },
   "rad1-2612262224c4e-089": {
-   "status": "claimed"
-  },
-  "rad1-dx-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-043": {
-   "status": "claimed"
-  },
-  "rad1-dx-070": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives no side, and the hip that is out on the image is not the one named"
   },
   "rad1-2612270148d27-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense bones with no cause in the caption"
   },
   "rad1-2612270022437-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified mass with no place or cause in the caption"
   },
   "rad1-2612270122ba6-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-006": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-003": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "several bone changes at once and no named disorder"
   },
   "rad1-26122700552ed-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lucent area and periosteal reaction with no cause"
   },
   "rad1-261226232471b-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; No arrow and the image has heavy line artifact; the finding cannot be identified, and the answer only follows from the body part; text alone: right at 32% and 28%"
   },
-  "rad1-2612262027b41-035": {
-   "status": "claimed"
+  "rad1-2612270022437-073": {
+   "status": "failed",
+   "note": "also defensible: Radial nerve; finding not visible"
   },
-  "rad1-2612270003ea2-008": {
-   "status": "claimed"
+  "rad1-dx-070": {
+   "status": "failed",
+   "note": "The stem says pain 'for several weeks', but the caption describes an acute Achilles tendon tear."
   },
-  "rad1-26122701104e8-072": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-008": {
-   "status": "claimed"
+  "rad1-26122617295da-003": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
   "rad1-2612270034e74-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352b13410-28",
+   "fact": "iliac-bone-lesion-4a3bdf"
+  },
+  "rad1-261226232956d-003": {
+   "status": "used",
+   "question": "step1-2612271352b13410-14",
+   "fact": "subcutaneous-calcification-1fad50"
+  },
+  "rad1-2612270003ea2-008": {
+   "status": "used",
+   "question": "step1-2612271352b13410-20",
+   "fact": "haglund-deformity-cf1aef"
+  },
+  "rad1-dx-037": {
+   "status": "used",
+   "question": "step1-2612271352b13410-00",
+   "fact": "clavicle-fractures-95c90a"
+  },
+  "rad1-26122700136a0-036": {
+   "status": "used",
+   "question": "step1-2612271352b13410-23",
+   "fact": "scapula-fracture-70235b"
+  },
+  "rad1-2612261513248-009": {
+   "status": "used",
+   "question": "step1-2612271352b13410-01",
+   "fact": "femoral-neck-fracture-e106a0"
+  },
+  "rad1-2612270129bb7-008": {
+   "status": "used",
+   "question": "step1-2612271352b13410-27",
+   "fact": "destructive-lesion-of-the-distal-ulna-a91d7c"
+  },
+  "rad1-2612261625c75-049": {
+   "status": "used",
+   "question": "step1-2612271352b13410-11",
+   "fact": "fracture-of-the-humeral-shaft-dcb259"
+  },
+  "rad1-2612262003b9f-043": {
+   "status": "used",
+   "question": "step1-2612271352b13410-06",
+   "fact": "osteonecrosis-of-both-femoral-heads-370486"
+  },
+  "rad1-2612262009a3c-012": {
+   "status": "used",
+   "question": "step1-2612271352b13410-02",
+   "fact": "femoral-shaft-fracture-f1dc7d"
+  },
+  "rad1-261227011001a-018": {
+   "status": "used",
+   "question": "step1-2612271352b13410-22",
+   "fact": "expanding-lytic-lesion-of-the-humeral-sh-7aa999"
   },
   "rad1-2612270110f7f-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352b13410-29",
+   "fact": "cortical-lesion-of-the-tibial-shaft-ca5c83"
+  },
+  "rad1-2612270011c2d-026": {
+   "status": "used",
+   "question": "step1-2612271352b13410-24",
+   "fact": "pubic-symphysis-separation-1d5453"
+  },
+  "rad1-26122701104e8-072": {
+   "status": "used",
+   "question": "step1-2612271352b13410-21",
+   "fact": "destructive-lesion-of-the-clavicle-3901a8"
+  },
+  "rad1-261227001218c-080": {
+   "status": "used",
+   "question": "step1-2612271352b13410-15",
+   "fact": "bone-destroying-lesion-of-the-right-pubi-fe042b"
   }
  }
 }

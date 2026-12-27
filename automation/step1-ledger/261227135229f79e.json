@@ -1,97 +1,121 @@
 {
  "run": "261227135229f79e",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:57+00:00",
  "questions": {
-  "rad1-2612261513248-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-024": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-086": {
-   "status": "claimed"
-  },
   "rad1-2612270021d9c-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the air pocket is very small"
   },
   "rad1-2612261618136-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-100": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-033": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-039": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "dim scan, and the liver also has a dark area"
   },
   "rad1-2612270110410-048": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, no organ given"
   },
   "rad1-26122701487e4-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny lesion near the cursor"
   },
   "rad1-2612270110410-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, no organ given"
   },
   "rad1-261227002243c-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-029": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass touching several organs"
   },
   "rad1-26122700545a0-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses on both sides, no organ given"
   },
-  "rad1-2612270029119-018": {
-   "status": "claimed"
+  "rad1-2612261920338-086": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 45%"
+  },
+  "rad1-26122700211e5-066": {
+   "status": "failed",
+   "note": "tester chose Splenorenal ligament; The huge low-density structure can also be read as a fluid-filled distended stomach, which would make greater omentum correct; text alone: right at 28% and 52%"
+  },
+  "rad1-2612270122af5-029": {
+   "status": "failed",
+   "note": "\"Taking back bile acids\" is a second right option: hepatocytes normally take bile acids back up from portal blood through NTCP as part of the enterohepatic circulation (PMID 33932583, 23720266), so the claim that this is not a job of the liver area is wrong."
+  },
+  "rad1-2612270011c2d-033": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-2612262037211-100": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; Several abnormal structures (liver lesions, a huge right-sided cystic mass of uncertain origin, a left suprarenal cystic lesion); the stem does not say which organ is meant"
+  },
+  "rad1-2612261630c29-054": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612262017f26-016": {
+   "status": "used",
+   "question": "step1-261227135229f79e-06",
+   "fact": "splenic-infarct-d6f135"
+  },
+  "rad1-2612261513248-035": {
+   "status": "used",
+   "question": "step1-261227135229f79e-00",
+   "fact": "portal-vein-thrombosis-fc71b7"
+  },
+  "rad1-2612262337178-033": {
+   "status": "used",
+   "question": "step1-261227135229f79e-19",
+   "fact": "enlarged-spleen-with-multiple-masses-1216dd"
+  },
+  "rad1-261227001218c-041": {
+   "status": "used",
+   "question": "step1-261227135229f79e-25",
+   "fact": "diffuse-thickening-of-the-stomach-wall-da3ce7"
+  },
+  "rad1-261227004211d-039": {
+   "status": "used",
+   "question": "step1-261227135229f79e-13",
+   "fact": "fluid-collection-in-the-left-iliopsoas-m-fd7198"
+  },
+  "rad1-2612262034a81-002": {
+   "status": "used",
+   "question": "step1-261227135229f79e-03",
+   "fact": "liver-abscess-bb7dd9"
   },
   "rad1-26122700552ed-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227135229f79e-29",
+   "fact": "liver-metastases-5ec572"
+  },
+  "rad1-2612270029119-018": {
+   "status": "used",
+   "question": "step1-261227135229f79e-28",
+   "fact": "small-bowel-obstruction-0cae70"
+  },
+  "rad1-2612261920338-024": {
+   "status": "used",
+   "question": "step1-261227135229f79e-01",
+   "fact": "narrowed-terminal-ileum-e165ab"
+  },
+  "rad1-261227002808b-017": {
+   "status": "used",
+   "question": "step1-261227135229f79e-02",
+   "fact": "small-bowel-intussusception-37f382"
+  },
+  "rad1-2612262158f09-062": {
+   "status": "used",
+   "question": "step1-261227135229f79e-21",
+   "fact": "cystic-mass-in-the-gastric-antrum-cb0e73"
   }
  }
 }

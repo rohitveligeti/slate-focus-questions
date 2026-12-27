@@ -1,97 +1,96 @@
 {
  "run": "2612271352711177",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:10+00:00",
  "questions": {
-  "rad1-2612262158f09-072": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-009": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-086": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-024": {
-   "status": "claimed"
-  },
   "rad1-2612261618136-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-052": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-002": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-034": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-086": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-093": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart with two other enlarged structures, no single place"
   },
   "rad1-2612262124a08-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only an enlarged heart, no chamber named"
   },
-  "rad1-2612270042f42-037": {
-   "status": "claimed"
+  "rad1-26122701481a3-093": {
+   "status": "failed",
+   "note": "confidence 72"
   },
-  "rad1-2612270122ba6-033": {
-   "status": "claimed"
+  "rad1-2612262158f09-072": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
-  "rad1-2612270021c89-046": {
-   "status": "claimed"
+  "rad1-2612261920338-022": {
+   "status": "failed",
+   "note": "The explanation calls the lesion 'a right atrial tumor', but the caption says only a large heterogeneous right atrial mass, which could also be thrombus, so the diagnosis goes beyond the caption."
+  },
+  "rad1-261227002820a-002": {
+   "status": "failed",
+   "note": "The key depends on the aneurysm being abdominal, but the caption says only 'a densely calcified aorta measuring 5.9 cm' with no level; if the segment is thoracic, 'Bronchial arteries' is right, so the level must be confirmed from the image or source, or a caption naming the abdominal aorta used."
+  },
+  "rad1-2612262340ee7-070": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Sixth aortic arch; finding not visible; text alone: right at 25% and 36%"
+  },
+  "rad1-26122621582d0-032": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-261226215676c-003": {
+   "status": "used",
+   "question": "step1-2612271352711177-01",
+   "fact": "abdominal-aortic-aneurysm-a275dd"
+  },
+  "rad1-2612261925fa9-018": {
+   "status": "used",
+   "question": "step1-2612271352711177-08",
+   "fact": "left-ventricular-thrombus-327319"
+  },
+  "rad1-2612270148932-051": {
+   "status": "used",
+   "question": "step1-2612271352711177-20",
+   "fact": "enlarged-main-pulmonary-artery-afb475"
+  },
+  "rad1-2612270042f42-081": {
+   "status": "used",
+   "question": "step1-2612271352711177-07",
+   "fact": "mitral-valve-vegetation-3810b6"
+  },
+  "rad1-2612262215b45-009": {
+   "status": "used",
+   "question": "step1-2612271352711177-03",
+   "fact": "aortic-dissection-of-the-descending-aort-fc59bd"
   },
   "rad1-2612270013f13-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-028": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-091": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352711177-25",
+   "fact": "mass-in-the-interventricular-septum-661368"
   },
   "rad1-26122700211e5-041": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352711177-29",
+   "fact": "aortic-valve-mass-3a6981"
+  },
+  "rad1-2612270128199-028": {
+   "status": "used",
+   "question": "step1-2612271352711177-27",
+   "fact": "pulmonary-artery-aneurysm-228cec"
+  },
+  "rad1-261226182224c-086": {
+   "status": "used",
+   "question": "step1-2612271352711177-04",
+   "fact": "narrowed-internal-carotid-artery-e5f6a1"
+  },
+  "rad1-2612262355530-052": {
+   "status": "used",
+   "question": "step1-2612271352711177-09",
+   "fact": "right-atrial-thrombus-3aa0b5"
+  },
+  "rad1-2612270042f42-037": {
+   "status": "used",
+   "question": "step1-2612271352711177-22",
+   "fact": "calcified-mass-in-the-right-ventricle-629788"
   }
  }
 }

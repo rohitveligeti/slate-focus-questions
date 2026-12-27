@@ -1,97 +1,140 @@
 {
  "run": "2612271352b8433c",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:59+00:00",
  "questions": {
-  "rad1-2612270110fdf-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-076": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-058": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-024": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-035": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-096": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-058": {
-   "status": "claimed"
-  },
   "rad1-2612270128199-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in two places, liver and abdominal cavity, no cause"
   },
   "rad1-261227002820a-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two abnormal places, cecum and central nodes, no cause"
   },
   "rad1-26122620291d5-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "huge mass, the retroperitoneal origin and displaced kidney cannot be told from one slice"
   },
   "rad1-261227014814c-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peritoneal mass growing through the abdominal wall, no single place or cause"
   },
   "rad1-2612270049eeb-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-025": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass from pelvis to left upper abdomen, no organ stated"
   },
   "rad1-2612270148932-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse peritoneal thickening, no cause or single place"
   },
   "rad1-2612270148b85-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not name the organ"
   },
   "rad1-2612270148474-096": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass cannot be told from spleen or stomach on one slice"
   },
   "rad1-26122621239dc-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic mass in two spaces, no cause"
   },
   "rad1-2612270148fb2-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bleeding in a mass, no organ stated"
+  },
+  "rad1-26122621239dc-025": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-261226215676c-066": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262237589-017": {
+   "status": "failed",
+   "note": "also defensible: A blocked artery starves the tissue"
+  },
+  "rad1-2612270128199-031": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils pile up amid dead cells"
+  },
+  "rad1-2612262319dac-019": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-261227000374e-021": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
+  },
+  "rad1-2612270122205-078": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261226215690a-035": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-07",
+   "fact": "splenic-infarct-b97df8"
+  },
+  "rad1-26122701228ad-008": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-18",
+   "fact": "pancreatic-cyst-2806e1"
+  },
+  "rad1-26122700286f3-058": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-10",
+   "fact": "free-air-under-the-diaphragm-51a3c0"
+  },
+  "rad1-2612261915812-058": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-05",
+   "fact": "splenomegaly-2a4448"
+  },
+  "rad1-2612270129fbf-081": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-04",
+   "fact": "pneumoperitoneum-48785f"
+  },
+  "rad1-2612261513248-076": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-01",
+   "fact": "liver-abscess-062505"
+  },
+  "rad1-2612270110fdf-091": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-00",
+   "fact": "liver-abscess-df30b5"
+  },
+  "rad1-2612261925fa9-016": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-25",
+   "fact": "splenic-infarct-ecd0be"
+  },
+  "rad1-26122700481b8-024": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-20",
+   "fact": "gas-distended-colon-908e3f"
+  },
+  "rad1-2612262220634-096": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-09",
+   "fact": "acute-pancreatitis-42644d"
+  },
+  "rad1-2612260900aaa-024": {
+   "status": "used",
+   "question": "step1-2612271352b8433c-06",
+   "fact": "appendix-mass-with-abscess-3fec94"
   }
  }
 }

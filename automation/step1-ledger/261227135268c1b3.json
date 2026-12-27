@@ -1,97 +1,133 @@
 {
  "run": "261227135268c1b3",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:05+00:00",
  "questions": {
-  "rad1-26122617150d7-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-006": {
-   "status": "claimed"
-  },
   "rad1-2612261920338-100": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-006": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-012": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-084": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-001": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-085": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names two diseases, and the clot cannot be seen"
   },
   "rad1-2612270055a38-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small infiltrate, called no significant finding"
   },
   "rad1-2612262337178-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "hilar nodes hard to tell from vessels"
   },
   "rad1-2612270049603-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tree-in-bud pattern without cause or lobe"
   },
   "rad1-2612270028b94-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation in both lungs without cause"
   },
   "rad1-2612270055545-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities without cause"
   },
   "rad1-2612270048fb6-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "20 mm node on a very small image"
   },
   "rad1-2612261826e3b-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings without a cause"
+  },
+  "rad1-2612262220634-006": {
+   "status": "failed",
+   "note": "also defensible: Antitrypsin blocks elastase"
+  },
+  "rad1-2612270207a5d-006": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612262333cd6-057": {
+   "status": "failed",
+   "note": "The key (right phrenic palsy) depends on the mass lying on the right side of the heart, but the caption gives no side, only a round anterior mediastinal mass at the pulmonary trunk level, where the left phrenic or left recurrent laryngeal nerve could equally be nearest."
+  },
+  "rad1-2612262224c4e-059": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 35%"
+  },
+  "rad1-26122700546c0-026": {
+   "status": "failed",
+   "note": "The key depends on the mass being on the left near the aortic arch, but the caption says only 'peri-hilar mass' hidden behind the cardiac shadow, with no side or level; if it is right-sided, 'High right side of the diaphragm' becomes the better answer."
+  },
+  "rad1-2612270042f42-004": {
+   "status": "failed",
+   "note": "also defensible: Hoarse voice"
+  },
+  "rad1-2612262139bb0-014": {
+   "status": "failed",
+   "note": "The diagnosis goes beyond the caption: it reports only a bilateral parahilar alveolar filling pattern without cardiomegaly, which also fits alveolar hemorrhage, alveolar proteinosis or infection, yet the explanation calls it pulmonary edema and the key depends on that."
+  },
+  "rad1-2612262355530-062": {
+   "status": "failed",
+   "note": "confidence 35; also defensible: Cells lose E-cadherin and spread; also defensible: Macrophage enzymes digest lung collagen; finding not visible; No clear, specific finding on this slice: mild left pleural thickening/effusion and volume loss do not settle on one diagnosis, so several mechanisms fit"
+  },
+  "rad1-26122621254a9-021": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 44%"
+  },
+  "rad1-261226182224c-012": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-06",
+   "fact": "lung-metastases-58323f"
+  },
+  "rad1-26122620291d5-084": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-07",
+   "fact": "pulmonary-embolism-ffe132"
+  },
+  "rad1-2612270034e74-005": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-20",
+   "fact": "irregular-shadow-in-the-right-upper-lobe-db802f"
+  },
+  "rad1-2612270033928-075": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-28",
+   "fact": "left-lower-lobe-nodule-9e00e0"
+  },
+  "rad1-26122617150d7-001": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-00",
+   "fact": "pneumothorax-443267"
+  },
+  "rad1-261226182173b-001": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-08",
+   "fact": "pleural-effusion-c6ee04"
+  },
+  "rad1-26122621264f7-025": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-04",
+   "fact": "pulmonary-fibrosis-631d97"
+  },
+  "rad1-2612270004f09-028": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-15",
+   "fact": "ground-glass-infiltrate-in-the-right-low-5955c2"
+  },
+  "rad1-2612270202110-014": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-13",
+   "fact": "post-primary-tuberculosis-with-a-cavity-5f3494"
+  },
+  "rad1-2612262125fd6-085": {
+   "status": "used",
+   "question": "step1-261227135268c1b3-10",
+   "fact": "covid-19-pneumonia-8cae4c"
   }
  }
 }

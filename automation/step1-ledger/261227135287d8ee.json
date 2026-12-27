@@ -1,97 +1,94 @@
 {
  "run": "261227135287d8ee",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:05+00:00",
  "questions": {
-  "rad1-2612262158f09-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-049": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-002": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-033": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-003": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-037": {
-   "status": "claimed"
-  },
   "rad1-2612261616ac3-041": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "name only partly blacked out, with a number beside it"
   },
   "rad1-261227002808b-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities without cause"
   },
   "rad1-26122700136a0-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass infiltrates in two lobes without cause"
   },
   "rad1-26122621269c7-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives neither tumor type nor place"
   },
   "rad1-26122700545a0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives neither a diagnosis nor a place"
   },
   "rad1-2612270148148-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates without cause"
   },
   "rad1-26122701481a3-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "miliary nodules without cause"
   },
   "rad1-2612270110f8b-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung nodules without cause or place"
   },
   "rad1-2612270011c2d-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "13 mm node hard to see on one slice"
+  },
+  "rad1-2612262158f09-100": {
+   "status": "failed",
+   "note": "tester chose Speeds up antithrombin; also defensible: Frees T cells from the PD-1 brake; finding not visible; Single right lower lobe opacity is nonspecific on this lung-window slice: infarct, viral pneumonia and cancer all fit, giving several defensible drug answers"
+  },
+  "rad1-26122616190a6-097": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Detached tumor cells escaped anoikis; Massive effusion from capillary leak and malignant effusion from tumor cell spread are both defensible; surgical clips in the left axilla favor cancer"
+  },
+  "rad1-26122621588e7-003": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-26122621254a9-033": {
+   "status": "used",
+   "question": "step1-261227135287d8ee-04",
+   "fact": "pulmonary-fibrosis-58bd56"
+  },
+  "rad1-2612270029119-001": {
+   "status": "used",
+   "question": "step1-261227135287d8ee-15",
+   "fact": "mass-invading-the-upper-left-chest-wall-c43c80"
+  },
+  "rad1-2612262242a77-028": {
+   "status": "used",
+   "question": "step1-261227135287d8ee-20",
+   "fact": "right-upper-lobe-mass-with-enlarged-medi-272d30"
+  },
+  "rad1-261226212503b-037": {
+   "status": "used",
+   "question": "step1-261227135287d8ee-06",
+   "fact": "pneumothorax-from-mechanical-ventilation-d82c07"
   },
   "rad1-2612262354cff-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227135287d8ee-27",
+   "fact": "left-hilar-mass-57f877"
   },
-  "rad1-261227002808b-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-042": {
-   "status": "claimed"
+  "rad1-2612270116d5a-095": {
+   "status": "used",
+   "question": "step1-261227135287d8ee-01",
+   "fact": "lung-metastases-61810e"
   }
  }
 }

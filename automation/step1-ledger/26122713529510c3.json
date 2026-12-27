@@ -1,97 +1,127 @@
 {
  "run": "26122713529510c3",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:06+00:00",
  "questions": {
-  "rad1-2612262037211-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-050": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-028": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-028": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "collection with bleeding, place not tied to one structure"
   },
   "rad1-2612270129fbf-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-26122700211e5-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass and fibrosis, no cause or single place"
   },
   "rad1-26122700545a0-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass across lung, hilum and mediastinum"
   },
   "rad1-2612270110410-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass nodules in both lungs, no cause"
   },
   "rad1-2612270012860-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass in both upper lobes, no cause"
   },
   "rad1-2612270034181-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings, no cause"
   },
   "rad1-261227001077c-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-26122701228ad-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mosaic pattern, no cause in caption"
   },
   "rad1-2612262158f09-081": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation in both lungs, no cause"
   },
   "rad1-2612270021c89-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says situs inversus and right apex, side unclear on image"
   },
   "rad1-2612270012860-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodes and an airway fistula together, no cause"
   },
   "rad1-2612262356905-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass around heart and all great vessels, no single place"
   },
-  "rad1-2612270049eeb-034": {
-   "status": "claimed"
+  "rad1-2612262037211-017": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
+  },
+  "rad1-2612270005409-030": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 27%"
+  },
+  "rad1-2612262139bb0-047": {
+   "status": "failed",
+   "note": "also defensible: Myofibroblasts lay down collagen; text alone: right at 40% and 32%"
+  },
+  "rad1-26122701105c1-030": {
+   "status": "failed",
+   "note": "also defensible: Left inferior pulmonary vein"
+  },
+  "rad1-26122620151fe-028": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 37%"
+  },
+  "rad1-2612270055a38-008": {
+   "status": "used",
+   "question": "step1-26122713529510c3-20",
+   "fact": "left-lower-lung-lesion-923bfa"
+  },
+  "rad1-2612261915812-088": {
+   "status": "used",
+   "question": "step1-26122713529510c3-02",
+   "fact": "pneumothorax-with-a-cavity-in-the-lung-f3b927"
+  },
+  "rad1-2612262021965-001": {
+   "status": "used",
+   "question": "step1-26122713529510c3-03",
+   "fact": "bilateral-pleural-effusion-with-atelecta-128f63"
+  },
+  "rad1-2612270122ba6-057": {
+   "status": "used",
+   "question": "step1-26122713529510c3-26",
+   "fact": "left-chest-wall-nodule-f5ac70"
+  },
+  "rad1-2612270049603-086": {
+   "status": "used",
+   "question": "step1-26122713529510c3-12",
+   "fact": "mass-in-the-right-lower-lobe-465591"
+  },
+  "rad1-261227012805a-052": {
+   "status": "used",
+   "question": "step1-26122713529510c3-05",
+   "fact": "lung-cancer-with-lung-metastases-59763e"
+  },
+  "rad1-26122700546c0-028": {
+   "status": "used",
+   "question": "step1-26122713529510c3-06",
+   "fact": "foreign-body-in-the-retropharyngeal-spac-fb79fd"
   }
  }
 }

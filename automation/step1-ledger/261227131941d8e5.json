@@ -1,97 +1,120 @@
 {
  "run": "261227131941d8e5",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:56+00:00",
  "questions": {
-  "rad1-2612270148b85-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-033": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-002": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-034": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-026": {
-   "status": "claimed"
-  },
   "rad1-2612262041548-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-040": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cardiomegaly with congestion and wide mediastinum, no cause"
   },
   "rad1-2612262337178-058": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "the letters CPF printed on the image name the diagnosis"
   },
   "rad1-2612270043fbd-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 45; also defensible: About 25 mm Hg; finding not visible; The chamber cannot be identified with confidence from this single unlabelled echo frame, and the answer depends entirely on it"
   },
-  "rad1-2612270012860-059": {
-   "status": "claimed"
+  "rad1-2612262355530-064": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Fluid in spaces formed by the coelom"
+  },
+  "rad1-2612262124fa1-072": {
+   "status": "failed",
+   "note": "also defensible: Low, oscillating shear stress"
+  },
+  "rad1-26122701223de-079": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: About 120 mm Hg; finding not visible; The finding is unmarked and there is also a bright echo inside the left ventricle, so the intended chamber is unclear"
+  },
+  "rad1-26122701224d4-035": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: A stretched tricuspid ring leaks"
+  },
+  "rad1-2612270148433-080": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261226212896b-022": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%; The caption says only 'Aortic aneurysm', but the explanation diagnoses a thoracic aortic aneurysm, and the key (hoarseness) is right only for that unsupported location."
+  },
+  "rad1-2612270148b85-079": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: The coronary sinus opens into it; The mass sits at the junction of the right atrium and tricuspid valve, so the coronary sinus option (right atrium) and the first heart sound option (tricuspid valve) are both defensible"
+  },
+  "rad1-26122621269c7-033": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: About 25 mm Hg; text alone: right at 30% and 37%"
+  },
+  "rad1-26122700216cd-048": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Right heart overload moves the septum; Two defensible answers: the right atrium and ventricle are both dilated, so functional tricuspid leak and right heart overload moving the septum both fit, and the stem does not say which finding is meant"
+  },
+  "rad1-2612262333cd6-088": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: The moderator band crosses it; finding not visible; The view is unlabeled and poor, so left and right ventricle cannot be told apart with confidence, and the answer depends on that"
+  },
+  "rad1-2612262143ed4-053": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Its closing helps make the first sound; also defensible: It sends blood into the aorta; finding not visible; The chamber cannot be identified from this unlabeled echo frame and the mass seems to span an atrium and the ventricle, so right atrium, AV valve and left ventricle answers can each be argued"
+  },
+  "rad1-2612261915812-026": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-12",
+   "fact": "coronary-artery-stenosis-right-coronary-dd33fd"
+  },
+  "rad1-2612261525fd4-024": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-02",
+   "fact": "pericardial-effusion-c282dc"
+  },
+  "rad1-2612261630c29-083": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-08",
+   "fact": "pulmonary-artery-aneurysm-1893c7"
+  },
+  "rad1-2612262355a03-067": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-14",
+   "fact": "carotid-wall-thickening-with-plaque-17a5f9"
+  },
+  "rad1-261226182224c-030": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-11",
+   "fact": "obtuse-marginal-artery-thrombosis-f2a285"
+  },
+  "rad1-2612261920338-002": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-06",
+   "fact": "pericardial-effusion-39cc02"
+  },
+  "rad1-26122617256b0-055": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-07",
+   "fact": "abdominal-aortic-aneurysm-9fcc54"
   },
   "rad1-2612270148433-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131941d8e5-29",
+   "fact": "enlarged-right-ventricle-flattening-the-97a01a"
+  },
+  "rad1-2612262020e1a-034": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-10",
+   "fact": "internal-carotid-artery-occlusion-0cbfc8"
+  },
+  "rad1-261227000371d-056": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-18",
+   "fact": "aortic-injury-13888c"
+  },
+  "rad1-2612270012860-059": {
+   "status": "used",
+   "question": "step1-261227131941d8e5-28",
+   "fact": "enlarged-left-atrium-and-left-ventricle-d8277a"
   }
  }
 }

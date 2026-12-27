@@ -1,97 +1,130 @@
 {
  "run": "2612271352989212",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:01+00:00",
  "questions": {
-  "rad1-26122701487e4-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-063": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-041": {
-   "status": "claimed"
-  },
-  "rad1-dx-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-003": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-061": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-046": {
-   "status": "claimed"
-  },
-  "rad1-dx-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-037": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-018": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-048": {
-   "status": "claimed"
-  },
   "rad1-2612270148932-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a 4 mm bright line that a student cannot tell from normal tissue layers"
   },
   "rad1-26122701228ad-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only a break in the bone surface of the toe on ultrasound, subtle and with no cause given"
+  },
+  "rad1-26122701487e4-093": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fat pad damage is subtle and the arrows mark bright fluid that has many causes"
+  },
+  "rad1-261226202563a-075": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the tuberculous cause in the caption cannot be told from plain bursal fluid on this image"
+  },
+  "rad1-26122700552ed-037": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 28%"
+  },
+  "rad1-261226215676c-048": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Giant cells around foreign material; also defensible: Dead bone with dead marrow; finding not visible; PET projection is nonspecific: infection, particle disease of a hip replacement and Charcot or necrotic hip cannot be told apart, so more than one tissue answer is defensible"
+  },
+  "rad1-2612262030e14-063": {
+   "status": "failed",
+   "note": "The caption reports only subchondral collapse of the left femoral head; the explanation's osteonecrosis goes beyond it, since a subchondral insufficiency fracture can also collapse the head in a woman of this age (PMID 22949947)."
+  },
+  "rad1-dx-066": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 34%"
+  },
+  "rad1-2612262319dac-090": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 37%"
+  },
+  "rad1-2612262124a08-064": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 68%; The explanation twice relies on a 'displaced' fracture to justify shortening, but the caption reports only a subcapital fracture and gives no displacement; a nondisplaced or impacted fracture may not shorten or rotate the leg."
+  },
+  "rad1-26122622286c6-061": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Damaged bone loses its hold on a screw"
+  },
+  "rad1-26122617209fb-022": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 60%"
+  },
+  "rad1-2612270116d5a-041": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fluid packed with neutrophils"
   },
   "rad1-2612270048fb6-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261925fa9-026": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612261625c75-003": {
+   "status": "failed",
+   "note": "The caption reports two findings, a suspected scaphoid waist fracture and widening of the radial side of the distal radial epiphysis, but the stem asks about 'the finding' without pointing to the arrow, so 'Compression that slows bone growth' is defensible for the growth plate change of chronic load"
+  },
+  "rad1-2612270045296-037": {
+   "status": "used",
+   "question": "step1-2612271352989212-22",
+   "fact": "high-bone-tracer-uptake-in-the-right-man-54a63d"
+  },
+  "rad1-261227011003d-046": {
+   "status": "used",
+   "question": "step1-2612271352989212-13",
+   "fact": "high-riding-patella-patella-alta-8cb754"
+  },
+  "rad1-2612262139bb0-042": {
+   "status": "used",
+   "question": "step1-2612271352989212-19",
+   "fact": "clavicle-fracture-882863"
+  },
+  "rad1-dx-086": {
+   "status": "used",
+   "question": "step1-2612271352989212-06",
+   "fact": "elbow-dislocation-bf5459"
+  },
+  "rad1-26122621577a8-020": {
+   "status": "used",
+   "question": "step1-2612271352989212-21",
+   "fact": "intertrochanteric-fracture-85909d"
+  },
+  "rad1-2612262124fa1-002": {
+   "status": "used",
+   "question": "step1-2612271352989212-18",
+   "fact": "femoral-shaft-fractures-ccb649"
+  },
+  "rad1-2612262132f08-016": {
+   "status": "used",
+   "question": "step1-2612271352989212-04",
+   "fact": "pathologic-fracture-through-a-cyst-of-th-7c5145"
+  },
+  "rad1-26122700484c0-057": {
+   "status": "used",
+   "question": "step1-2612271352989212-15",
+   "fact": "hip-screw-moved-into-the-hip-socket-aa7fff"
+  },
+  "rad1-2612262237589-028": {
+   "status": "used",
+   "question": "step1-2612271352989212-07",
+   "fact": "femoral-neck-fracture-1f3b7b"
+  },
+  "rad1-2612270122af5-059": {
+   "status": "used",
+   "question": "step1-2612271352989212-10",
+   "fact": "knock-knee-genu-valgum-116a20"
+  },
+  "rad1-2612262034a81-098": {
+   "status": "used",
+   "question": "step1-2612271352989212-03",
+   "fact": "ganglion-cyst-f99883"
   }
  }
 }

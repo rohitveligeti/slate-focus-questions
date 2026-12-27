@@ -1,97 +1,142 @@
 {
  "run": "26122713521a6d63",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:09+00:00",
  "questions": {
-  "rad1-2612270042f42-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-010": {
-   "status": "claimed"
-  },
   "rad1-2612270055545-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-004": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one cropped jaw section, a student cannot name the bone or place"
   },
   "rad1-261227001218c-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "neck mass with no organ stated"
   },
   "rad1-261227001218c-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrative neck mass with no organ stated"
   },
   "rad1-2612270002330-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "growth with pressure on the trachea, no organ stated"
   },
   "rad1-2612270003ea2-078": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-034": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thyroid cannot be recognized on this sagittal slice"
   },
   "rad1-26122700571c6-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "subglottic mass is too subtle on this small image"
+  },
+  "rad1-26122700286f3-022": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Shrugging the shoulder; The mass lies between the parotid tail and the sternocleidomastoid, so both the facial and the accessory nerve are defensible as closest"
+  },
+  "rad1-2612262340ee7-022": {
+   "status": "failed",
+   "note": "The explanation calls this a 'left tonsil mass', but the caption only gives an exophytic oropharyngeal mass extending medially toward the uvula, with no tonsil or side named, and the key (crypted lymphoid tissue) depends on that unstated site."
+  },
+  "rad1-2612270045296-009": {
+   "status": "failed",
+   "note": "The caption never names the bone (only an expansile osteolytic lesion expanding both cortical plates), so 'lesion of the mandible', on which the key depends, goes beyond the caption."
+  },
+  "rad1-2612270003ea2-010": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612270042f42-075": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612270128199-049": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-2612270003ea2-009": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 28%"
+  },
+  "rad1-2612270028b94-057": {
+   "status": "failed",
+   "note": "The caption's arrows mark cervical lymphadenopathy, for which the accessory nerve (shrugging the shoulder) is a second right option; the explanation treats the thyroid as the only finding and never mentions the marked nodes."
+  },
+  "rad1-2612262354373-066": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Cribriform plate; Lesion has both an orbital roof part and an ethmoid part beside the cribriform plate, with no arrow to say which is meant; supraorbital nerve and cribriform plate are both defensible"
+  },
+  "rad1-2612270012860-028": {
+   "status": "failed",
+   "note": "also defensible: Moving the vocal cords; 'Moving the vocal cords' is a second defensible option: the caption says the mass infiltrates the left jugular vein, beside which the vagus nerve runs in the carotid sheath, and vagal damage there paralyzes the vocal cord; the explanation considers only the recurrent laryngeal nerve behind the thyro"
+  },
+  "rad1-2612270033928-004": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-07",
+   "fact": "lytic-jaw-lesion-containing-a-tooth-e841c6"
+  },
+  "rad1-26122700552ed-053": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-27",
+   "fact": "left-parotid-mass-fdfe04"
+  },
+  "rad1-2612270148932-011": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-17",
+   "fact": "bony-mass-on-the-right-mandible-9ef1ef"
+  },
+  "rad1-2612270122ba6-063": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-10",
+   "fact": "subperiosteal-hematoma-of-the-orbit-c35770"
+  },
+  "rad1-2612270122205-051": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-12",
+   "fact": "retinal-detachment-96aea8"
+  },
+  "rad1-26122621262b3-029": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-16",
+   "fact": "laryngeal-tumor-45f5a0"
+  },
+  "rad1-2612262340ee7-009": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-13",
+   "fact": "aspirated-contrast-in-the-bronchi-0d0664"
+  },
+  "rad1-261227011003d-016": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-08",
+   "fact": "mandible-fracture-f66e9f"
+  },
+  "rad1-26122700552ed-079": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-11",
+   "fact": "left-supraglottic-mass-e2b764"
+  },
+  "rad1-2612270122d52-024": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-09",
+   "fact": "optic-neuritis-e28ab5"
+  },
+  "rad1-2612262337178-075": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-06",
+   "fact": "mass-of-the-left-piriform-sinus-e079fe"
+  },
+  "rad1-26122701488a3-037": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-26",
+   "fact": "enlarged-left-supraclavicular-lymph-node-6ee7d1"
+  },
+  "rad1-26122621264f7-034": {
+   "status": "used",
+   "question": "step1-26122713521a6d63-25",
+   "fact": "swelling-of-the-epiglottis-bac42b"
   }
  }
 }

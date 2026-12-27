@@ -1,97 +1,112 @@
 {
  "run": "2612271352d5edfc",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:04+00:00",
  "questions": {
-  "rad1-2612261925fa9-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-060": {
-   "status": "claimed"
-  },
   "rad1-2612262027b41-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-040": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the blood in the cisterns is too faint on this slice"
   },
   "rad1-2612270022437-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in many places at once, no cause given"
   },
   "rad1-26122700545a0-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cerebellum, brainstem and cord all abnormal, no cause given"
   },
   "rad1-2612270033928-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the tiny perivascular spaces are too small to see on a phone"
   },
   "rad1-261226232471b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only mass lesion, no place or type"
   },
   "rad1-26122701488a3-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered periventricular lesions, no cause given"
   },
-  "rad1-26122700355ad-041": {
-   "status": "claimed"
+  "rad1-2612270034e74-022": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Rosettes of small round blue cells; also defensible: Caseating granulomas with giant cells; A single T2 image cannot separate tumefactive demyelination, embryonal tumor and tuberculoma, so several options are defensible; The reason for rejecting caseating granulomas is invalid: a left frontal lobe site does not argue against tuberculoma, which can occur in the front"
+  },
+  "rad1-2612261925fa9-056": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-2612270012386-090": {
+   "status": "failed",
+   "note": "Second right option: 'Sympathetic fibers to the eye' is also true of the pons, because the descending (first-order) oculosympathetic fibers run through the pontine tegmentum and pontine infarcts can cause Horner syndrome (PMID 42441347); the explanation mentions only the carotid/cavernous part of th"
+  },
+  "rad1-261226182996d-077": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612262132f08-001": {
+   "status": "failed",
+   "note": "Second and third right options: the caption also reports mineralization of the posterior thalami and dentate nuclei, so 'Carries body sensation to the cortex' (thalamus) and 'Carries cerebellar output' (dentate) also describe abnormal structures, and the stem never says to use the arrows or the main"
   },
   "rad1-2612270110f7f-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352d5edfc-28",
+   "fact": "bright-signal-in-the-right-putamen-and-c-8e803d"
   },
-  "rad1-26122700274d4-041": {
-   "status": "claimed"
+  "rad1-2612270148b85-016": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-15",
+   "fact": "abnormal-signal-in-both-cerebellar-hemis-fc4c31"
+  },
+  "rad1-26122700570b5-027": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-10",
+   "fact": "bright-signal-in-the-parietal-and-occipi-ee6916"
+  },
+  "rad1-2612270033928-002": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-16",
+   "fact": "parietal-lobe-lesion-2a40cf"
+  },
+  "rad1-26122701481a3-025": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-13",
+   "fact": "frontal-lobe-herniation-through-the-crib-207bf0"
+  },
+  "rad1-2612270028b94-010": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-12",
+   "fact": "aneurysm-of-the-anterior-cerebral-artery-6b2078"
+  },
+  "rad1-26122701049c3-019": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-18",
+   "fact": "bright-signal-in-both-dentate-nuclei-0d8af8"
+  },
+  "rad1-26122700216cd-028": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-05",
+   "fact": "carotid-artery-dissection-ef14f3"
+  },
+  "rad1-2612270003ea2-089": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-24",
+   "fact": "lesion-of-the-thalamus-7e0343"
+  },
+  "rad1-26122700546c0-040": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-06",
+   "fact": "mass-in-the-right-cerebellopontine-angle-5929bf"
+  },
+  "rad1-2612261630c29-034": {
+   "status": "used",
+   "question": "step1-2612271352d5edfc-23",
+   "fact": "endolymphatic-sac-tumor-a36c28"
   }
  }
 }

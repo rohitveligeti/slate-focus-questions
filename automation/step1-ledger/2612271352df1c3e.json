@@ -1,97 +1,128 @@
 {
  "run": "2612271352df1c3e",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:59+00:00",
  "questions": {
-  "rad1-261227012805a-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-095": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-047": {
-   "status": "claimed"
-  },
-  "rad1-dx-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-058": {
-   "status": "claimed"
-  },
   "rad1-2612270055545-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small fatty lesion at the liver edge, hard to tell from normal fat on one slice"
   },
   "rad1-2612270110f8b-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small low-resolution image, circled mass cannot be told from normal bowel"
   },
   "rad1-26122701104e8-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass around the pyloroduodenal junction in the subhepatic space, organ of origin unclear"
   },
   "rad1-2612270004f09-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the liver spots are too small to see"
   },
   "rad1-2612270033928-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "soft tissue around the aorta, no cause stated"
+  },
+  "rad1-2612262355a03-004": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-261227014814c-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Marginal zone B cells are a second right option: they are normally present in human Peyer's patches, which lie in the ileum (PMID 3910320, 11166833), so the statement that they lie in the spleen and not in this organ is wrong."
   },
-  "rad1-2612270012860-055": {
-   "status": "claimed"
+  "rad1-2612270148b85-051": {
+   "status": "failed",
+   "note": "also defensible: Foveolar mucous cells; text alone: right at 25% and 38%"
   },
-  "rad1-2612270054d22-027": {
-   "status": "claimed"
+  "rad1-2612261826e3b-097": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 33%; The explanation states \"These are liver abscesses\", but the caption says only multiple ill-defined cystic liver lesions with peripheral enhancement and internal septation, which could also be cystic or necrotic metastases, so the diagnosis goes beyond the caption."
   },
-  "rad1-2612262242a77-044": {
-   "status": "claimed"
+  "rad1-2612270110f8b-058": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-08",
+   "fact": "pneumoperitoneum-48785f"
+  },
+  "rad1-2612261620821-054": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-18",
+   "fact": "liver-metastasis-f5bcfd"
+  },
+  "rad1-26122700592be-042": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-14",
+   "fact": "splenomegaly-a3f348"
+  },
+  "rad1-2612270021e10-035": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-21",
+   "fact": "gas-filled-splenic-flexure-of-the-colon-db454c"
+  },
+  "rad1-2612270122ba6-053": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-10",
+   "fact": "ascending-colon-mass-e33563"
+  },
+  "rad1-2612262020e1a-095": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-05",
+   "fact": "colocolic-intussusception-cbd4b1"
+  },
+  "rad1-26122701224d4-084": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-19",
+   "fact": "bile-duct-mass-with-dilated-ducts-688563"
   },
   "rad1-2612270110410-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352df1c3e-29",
+   "fact": "splenic-cyst-bbc11b"
+  },
+  "rad1-261226212896b-047": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-06",
+   "fact": "acute-pancreatitis-f81c1a"
+  },
+  "rad1-2612270054d22-027": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-27",
+   "fact": "acute-pancreatitis-2258b0"
+  },
+  "rad1-2612270033928-055": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-20",
+   "fact": "gastric-diverticulum-216a10"
+  },
+  "rad1-2612262126cee-074": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-15",
+   "fact": "walled-off-pancreatic-necrosis-4e7e7b"
+  },
+  "rad1-2612262135cc8-019": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-04",
+   "fact": "ascites-4560d8"
+  },
+  "rad1-26122701223de-046": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-23",
+   "fact": "thickened-stomach-wall-04fc9c"
+  },
+  "rad1-dx-063": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-07",
+   "fact": "splenic-infarct-f4f043"
+  },
+  "rad1-261227012805a-092": {
+   "status": "used",
+   "question": "step1-2612271352df1c3e-00",
+   "fact": "small-bowel-obstruction-3f7c9c"
   }
  }
 }

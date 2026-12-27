@@ -1,97 +1,119 @@
 {
  "run": "261227135269d72d",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:09+00:00",
  "questions": {
-  "rad1-261227011003d-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-044": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-071": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-063": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-093": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-036": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-063": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says ramus, but the arrow points to the body of the mandible"
   },
   "rad1-26122701228ad-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption calls it only a lesion and names no clear place"
+  },
+  "rad1-26122701487e4-023": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Cavernous sinus"
+  },
+  "rad1-26122701049c3-016": {
+   "status": "failed",
+   "note": "The explanation places the mass in the temporal muscle, but the caption describes a low-density mass with enhancement of the ADJACENT temporal muscle, so the mass lies next to the muscle and its site and main supply (deep temporal artery) go beyond the caption."
+  },
+  "rad1-2612262009a3c-043": {
+   "status": "failed",
+   "note": "also defensible: Sublingual space; text alone: right at 30% and 34%"
+  },
+  "rad1-2612261513248-063": {
+   "status": "failed",
+   "note": "tester chose Orbit; The mass appears to involve the orbital region already, with a displaced globe in front, so spread to the cavernous sinus is as defensible as spread to the orbit"
+  },
+  "rad1-2612270148932-055": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 28%"
+  },
+  "rad1-2612270148433-007": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-26122700571c6-003": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-26122700429ad-071": {
+   "status": "failed",
+   "note": "also defensible: Internal carotid artery; The carotid artery is visible right beside the mass on this slice while the cricoid is not shown, so 'lies closest' can be argued two ways"
+  },
+  "rad1-26122622286c6-020": {
+   "status": "used",
+   "question": "step1-261227135269d72d-14",
+   "fact": "mandible-fracture-15bc40"
+  },
+  "rad1-26122621577a8-036": {
+   "status": "used",
+   "question": "step1-261227135269d72d-13",
+   "fact": "left-parotid-gland-tumor-8706d7"
+  },
+  "rad1-2612270021c89-042": {
+   "status": "used",
+   "question": "step1-261227135269d72d-24",
+   "fact": "displaced-lateral-rectus-muscles-d34c81"
+  },
+  "rad1-2612270012e3a-003": {
+   "status": "used",
+   "question": "step1-261227135269d72d-18",
+   "fact": "erosion-of-the-medial-orbital-wall-ea97ec"
+  },
+  "rad1-26122701223d8-093": {
+   "status": "used",
+   "question": "step1-261227135269d72d-11",
+   "fact": "right-thyroid-mass-c753cb"
+  },
+  "rad1-26122701105c1-079": {
+   "status": "used",
+   "question": "step1-261227135269d72d-17",
+   "fact": "pyriform-sinus-mass-d58a89"
+  },
+  "rad1-2612270021e10-039": {
+   "status": "used",
+   "question": "step1-261227135269d72d-16",
+   "fact": "bilateral-dacryocystocele-31f981"
+  },
+  "rad1-2612270012386-039": {
+   "status": "used",
+   "question": "step1-261227135269d72d-21",
+   "fact": "foreign-bodies-in-a-facial-wound-14d9dc"
+  },
+  "rad1-2612270013f13-054": {
+   "status": "used",
+   "question": "step1-261227135269d72d-05",
+   "fact": "left-submandibular-gland-mass-202e3d"
+  },
+  "rad1-26122701049c3-051": {
+   "status": "used",
+   "question": "step1-261227135269d72d-23",
+   "fact": "vascular-lesion-in-the-right-masseter-mu-6aaba0"
+  },
+  "rad1-26122700355ad-063": {
+   "status": "used",
+   "question": "step1-261227135269d72d-22",
+   "fact": "mass-in-the-left-pyriform-sinus-a49694"
+  },
+  "rad1-26122701049c3-072": {
+   "status": "used",
+   "question": "step1-261227135269d72d-20",
+   "fact": "phthisical-right-eye-9e75b0"
+  },
+  "rad1-2612262354cff-030": {
+   "status": "used",
+   "question": "step1-261227135269d72d-15",
+   "fact": "enlarged-lymph-nodes-in-the-left-side-of-cf3cd0"
+  },
+  "rad1-26122700571c6-039": {
+   "status": "used",
+   "question": "step1-261227135269d72d-28",
+   "fact": "infrahyoid-neck-mass-extending-to-the-su-3a49b2"
   }
  }
 }

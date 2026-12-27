@@ -1,97 +1,126 @@
 {
  "run": "2612271352e560c8",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:57+00:00",
  "questions": {
-  "rad1-2612270034181-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-087": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-100": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-054": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-055": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-029": {
-   "status": "claimed"
-  },
   "rad1-26122701104e8-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel mass, segment not stated"
   },
   "rad1-2612270012860-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot tell this pelvic loop is ileum"
   },
   "rad1-2612262224c4e-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in several places, no cause"
   },
   "rad1-26122622286c6-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic mass between several organs, no cause"
   },
   "rad1-2612270034f1f-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide small and large bowel, no cause"
   },
   "rad1-2612270022437-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no organ or cause in the caption"
   },
   "rad1-2612270021e10-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no organ or cause in the caption"
+  },
+  "rad1-2612270011c2d-015": {
+   "status": "failed",
+   "note": "The arrow marks a liver tumor, and liver tumors are fed mainly by the hepatic artery, so \"the structure at the arrow gets most blood from the portal vein\" is false for the marked lesion"
+  },
+  "rad1-26122700484c0-003": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612270005409-029": {
+   "status": "failed",
+   "note": "The key and explanation treat the arrowed structure as a lymph node, but the caption says only 'heterogeneous soft tissue mass' in the left para-aortic retroperitoneum, which need not be nodal, so 'It receives lymph from the gonads' goes beyond the caption."
+  },
+  "rad1-2612270035d77-055": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 44%"
+  },
+  "rad1-261226232471b-008": {
+   "status": "failed",
+   "note": "The explanation diagnoses 'a very large mass in the liver' and the image line describes 'a huge dark mass', but the caption reports only an enlarged liver and mentions no mass."
+  },
+  "rad1-2612270148bae-087": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
+  },
+  "rad1-2612270034181-002": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-00",
+   "fact": "free-air-in-the-abdomen-1cfb18"
+  },
+  "rad1-2612262333cd6-009": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-24",
+   "fact": "contrast-leaking-around-the-spleen-2275dd"
+  },
+  "rad1-26122622286c6-043": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-04",
+   "fact": "acute-pancreatitis-42644d"
+  },
+  "rad1-2612270011c2d-017": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-21",
+   "fact": "nodule-at-the-ampulla-of-vater-a8361d"
+  },
+  "rad1-26122621150eb-007": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-05",
+   "fact": "wandering-spleen-9c333a"
+  },
+  "rad1-26122621239dc-057": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-08",
+   "fact": "increased-fdg-uptake-in-the-spleen-f33819"
+  },
+  "rad1-2612270045296-016": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-18",
+   "fact": "obstruction-at-the-duodenojejunal-juncti-9275e7"
+  },
+  "rad1-261226202563a-058": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-02",
+   "fact": "preseptal-abscess-ce92bb"
+  },
+  "rad1-2612262215b45-040": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-10",
+   "fact": "small-bowel-obstruction-62a6a5"
+  },
+  "rad1-26122621274b9-054": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-12",
+   "fact": "mass-in-the-uncinate-process-of-the-panc-740afb"
+  },
+  "rad1-2612262135cc8-062": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-07",
+   "fact": "portal-vein-thrombosis-98cec8"
+  },
+  "rad1-26122621577a8-100": {
+   "status": "used",
+   "question": "step1-2612271352e560c8-03",
+   "fact": "markedly-widened-small-bowel-from-adhesi-6b7c5f"
   }
  }
 }

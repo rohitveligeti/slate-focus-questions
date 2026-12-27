@@ -1,97 +1,100 @@
 {
  "run": "2612271352d548f2",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:09+00:00",
  "questions": {
-  "rad1-26122615209e0-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-064": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-088": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-033": {
-   "status": "claimed"
+  "rad1-261227014824b-065": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption gives only a right cardiac mass and does not say which chamber"
   },
   "rad1-261227014824b-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: It closes with two unequal leaflets"
   },
-  "rad1-26122700355ad-007": {
-   "status": "claimed"
+  "rad1-26122615209e0-098": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
-  "rad1-2612270129bb7-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-034": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-059": {
-   "status": "claimed"
+  "rad1-2612262143ed4-099": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: A wider chamber raises wall stress; Acute pulmonary embolism also dilates the right ventricle and raises its wall stress, so two options are defensible; Second right option: pulmonary embolism directly raises right ventricular afterload, dilates the right ventricle and raises its wall tension (PMID 39532350), so 'A wider chamber raises wall stress' is at least as di"
   },
   "rad1-26122701105c1-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Third aortic arch"
+  },
+  "rad1-2612261625c75-009": {
+   "status": "failed",
+   "note": "'It divides in two at about L4' is a second right option because the stem asks about the vessel, which is the aorta, and the aorta does divide at L4; the explanation's 'ascending aorta' is also not stated in the caption, which names no segment."
+  },
+  "rad1-2612270128a91-064": {
+   "status": "failed",
+   "note": "also defensible: It receives the pulmonary veins"
+  },
+  "rad1-2612270043fbd-059": {
+   "status": "failed",
+   "note": "also defensible: Primitive ventricle; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612270011c2d-006": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-13",
+   "fact": "carotid-artery-calcification-73cf8d"
+  },
+  "rad1-2612262120163-088": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-11",
+   "fact": "left-anterior-descending-artery-stenosis-6a4544"
+  },
+  "rad1-2612262041548-088": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-10",
+   "fact": "left-main-coronary-artery-stenosis-dc658b"
+  },
+  "rad1-2612261530834-003": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-04",
+   "fact": "abdominal-aortic-aneurysm-1cb79f"
+  },
+  "rad1-2612261925fa9-027": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-08",
+   "fact": "occlusion-of-the-proximal-left-anterior-6b429e"
+  },
+  "rad1-26122621262b3-028": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-23",
+   "fact": "internal-iliac-artery-occlusion-3c7287"
+  },
+  "rad1-2612261621f7b-010": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-05",
+   "fact": "blood-clot-in-the-left-ventricle-30e039"
   },
   "rad1-2612262340ee7-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352d548f2-29",
+   "fact": "chronic-pulmonary-thromboembolism-a744c5"
+  },
+  "rad1-26122700355ad-007": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-18",
+   "fact": "pulmonary-artery-sling-4beb86"
+  },
+  "rad1-2612270122205-097": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-24",
+   "fact": "ovarian-vein-thrombosis-b2beb1"
+  },
+  "rad1-2612270028b94-061": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-20",
+   "fact": "severely-dilated-right-ventricle-432ae3"
+  },
+  "rad1-26122620151fe-098": {
+   "status": "used",
+   "question": "step1-2612271352d548f2-07",
+   "fact": "cardiomegaly-6e5375"
   }
  }
 }

@@ -1,97 +1,115 @@
 {
  "run": "261227135224583e",
- "state": "working",
- "started": "2026-12-27T13:52:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:04+00:00",
  "questions": {
-  "rad1-26122621588e7-094": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-092": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-084": {
-   "status": "claimed"
-  },
   "rad1-2612262355a03-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-016": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-068": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pattern only, no cause in the caption"
   },
   "rad1-2612261616ac3-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst type and mediastinal compartment not stated"
   },
-  "rad1-26122621588e7-015": {
-   "status": "claimed"
+  "rad1-26122621577a8-084": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint centrilobular nodules on a small image"
   },
-  "rad1-2612262156138-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-088": {
-   "status": "claimed"
+  "rad1-26122616178d9-052": {
+   "status": "failed",
+   "note": "tester chose Cells with large, uneven nuclei"
   },
   "rad1-26122621577a8-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-013": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Fluid entry outpaces lymph drainage; Septal thickening also fits fluid entry outpacing lymph drainage, and bronchi dilated by fibrosis are pulled open rather than damaged by elastase; the key is arguable; The caption shows bronchiectasis with architectural distortion and COVID-19 scarring, which points to traction bronchiectasis from fibrosis pulling the airways ope"
   },
   "rad1-2612270122988-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose TP53 (tumor suppressor p53); finding not visible; Thick-walled rings, nodules and consolidation in the lower lobes can be read as severe bronchiectasis (CFTR) or cavitating cancer (TP53); image does not settle it"
   },
-  "rad1-2612270027dcf-036": {
-   "status": "claimed"
+  "rad1-2612262156138-039": {
+   "status": "failed",
+   "note": "tester chose Hollow, blowing breath sounds; Two right answers: inspiratory crackles are as expected as bronchial breath sounds in patchy pneumonic consolidation.; Second right option: 'Hollow, blowing breath sounds' also describes bronchial breathing, a classic sign of the consolidation shown here; the explanation treats the phrase as amphoric breathing from a cavity only."
+  },
+  "rad1-26122617256b0-092": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Neutrophils with a fibrin rim; Stem gives no trauma, and a dense left pleural collection beside right basal consolidation could equally be an empyema (neutrophils with fibrin); the scan alone does not separate them"
+  },
+  "rad1-26122621588e7-015": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: The lung recoils from the chest wall; Two findings are marked: pericardial effusion fits diastolic right ventricular collapse, and pleural effusion fits the lung recoiling from the chest wall, so two answers are defensible; The stem asks about 'the finding' without pointing to the red arrow, and the caption also reports bilateral pleural effusions and ground-glass o"
+  },
+  "rad1-26122621588e7-094": {
+   "status": "failed",
+   "note": "tester chose The lung recoils from the chest wall; Two abnormalities are visible: the effusion supports lung recoil from the chest wall, and the airless middle lobe with air bronchograms supports exudate stiffening the lung; nothing marks which is meant; Second right option: the caption also reports a right pleural effusion, and fluid in the pleural space lets the lung recoil from the chest wall, "
+  },
+  "rad1-2612261826e3b-016": {
+   "status": "used",
+   "question": "step1-261227135224583e-14",
+   "fact": "pulmonary-embolism-e55bef"
+  },
+  "rad1-2612262337178-001": {
+   "status": "used",
+   "question": "step1-261227135224583e-17",
+   "fact": "pneumomediastinum-with-subcutaneous-emph-df7a29"
+  },
+  "rad1-2612262319dac-024": {
+   "status": "used",
+   "question": "step1-261227135224583e-08",
+   "fact": "pulmonary-fibrosis-0b4a5f"
+  },
+  "rad1-2612261625c75-021": {
+   "status": "used",
+   "question": "step1-261227135224583e-23",
+   "fact": "pleural-effusion-ca4e4a"
   },
   "rad1-26122621254a9-090": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227135224583e-28",
+   "fact": "hydropneumothorax-43ed98"
   },
-  "rad1-2612270148932-042": {
-   "status": "claimed"
+  "rad1-26122700592be-004": {
+   "status": "used",
+   "question": "step1-261227135224583e-03",
+   "fact": "lung-cavity-65d57f"
+  },
+  "rad1-26122617209fb-031": {
+   "status": "used",
+   "question": "step1-261227135224583e-16",
+   "fact": "hemopneumothorax-74daf1"
+  },
+  "rad1-26122701223de-077": {
+   "status": "used",
+   "question": "step1-261227135224583e-12",
+   "fact": "mediastinal-lymph-node-metastasis-d727ce"
+  },
+  "rad1-2612262045e18-088": {
+   "status": "used",
+   "question": "step1-261227135224583e-21",
+   "fact": "interstitial-lung-disease-9fe462"
+  },
+  "rad1-2612261815c73-054": {
+   "status": "used",
+   "question": "step1-261227135224583e-13",
+   "fact": "cyst-of-the-posterior-mediastinum-826c46"
+  },
+  "rad1-2612270027dcf-036": {
+   "status": "used",
+   "question": "step1-261227135224583e-27",
+   "fact": "lung-metastases-3ef4fd"
+  },
+  "rad1-2612270002330-019": {
+   "status": "used",
+   "question": "step1-261227135224583e-11",
+   "fact": "subcutaneous-emphysema-96d37a"
+  },
+  "rad1-2612270110f7f-051": {
+   "status": "used",
+   "question": "step1-261227135224583e-04",
+   "fact": "lung-metastases-61810e"
   }
  }
 }

@@ -1,97 +1,96 @@
 {
  "run": "2612271352b936d3",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:08+00:00",
  "questions": {
-  "rad1-2612270042b20-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-085": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-089": {
-   "status": "claimed"
-  },
-  "rad1-dx-073": {
-   "status": "claimed"
-  },
   "rad1-2612270042b20-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-045": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-013": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "air along fascial planes is already used up"
   },
   "rad1-261227011003d-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small lucent area is hard to see on this film"
   },
   "rad1-2612262337178-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many lesions in both jaws, no cause or single place"
   },
   "rad1-2612270122ba6-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications over the jaw angle, structure not stated"
+  },
+  "rad1-2612270035d77-020": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 44%"
+  },
+  "rad1-2612262139bb0-086": {
+   "status": "failed",
+   "note": "also defensible: Too little room behind the last molar"
+  },
+  "rad1-2612262215b45-081": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262132f08-057": {
+   "status": "failed",
+   "note": "The arrows mark cavernous sinuses that already look abnormal, so asking where it would spread \"next\" contradicts the image; text alone: right at 45% and 35%"
+  },
+  "rad1-2612262333cd6-089": {
+   "status": "failed",
+   "note": "tester chose Auriculotemporal nerve; finding not visible; No arrow; the small calcified body beside the right condyle is easily missed and competes with sinus and nasal changes"
+  },
+  "rad1-26122620291d5-073": {
+   "status": "failed",
+   "note": "also defensible: Inferior alveolar nerve; A mouse cursor on the image points at the lower lip, not the tongue-base mass, and steers the reader to the inferior alveolar nerve option"
+  },
+  "rad1-2612262333cd6-013": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-19",
+   "fact": "lesion-of-the-mandible-9c7876"
+  },
+  "rad1-2612270034181-074": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-15",
+   "fact": "retinal-detachment-34b7e1"
+  },
+  "rad1-26122621262b3-011": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-13",
+   "fact": "maxillary-sinusitis-9b283c"
+  },
+  "rad1-2612270148474-037": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-27",
+   "fact": "lesion-of-the-mandible-99f6b0"
+  },
+  "rad1-26122621264f7-065": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-16",
+   "fact": "vertebral-artery-dissection-33337a"
+  },
+  "rad1-dx-073": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-06",
+   "fact": "orbital-floor-fracture-8c8614"
+  },
+  "rad1-2612270042b20-027": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-00",
+   "fact": "impacted-teeth-7dc6ab"
+  },
+  "rad1-2612270012860-093": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-23",
+   "fact": "lesion-of-the-maxilla-dff729"
+  },
+  "rad1-26122621588e7-045": {
+   "status": "used",
+   "question": "step1-2612271352b936d3-09",
+   "fact": "internal-carotid-artery-dissection-1b8c66"
   }
  }
 }

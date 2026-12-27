@@ -499,3 +499,76 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271319d101ea-08
 - In a cesarean scar pregnancy the embryo implants within the myometrium and fibrous tissue of a previous uterine scar. Scar Ectopic Pregnancy, review (PubMed 26663994) <https://pubmed.ncbi.nlm.nih.gov/26663994/>
 - Image from rad1-26122700286f3-079: Image: Tanigaki S et al. (2017), CC BY, via PubMed Central (PMC5371214). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371214>. Published caption: "Transvaginal sonographic imaging. A midline sagittal view presenting the gestational sac at the uterine scar of a previous caesarean section and empty uterine cavity (power Doppler study). Triangle indicates the gestational sac."
+
+## step1-2612271352246db4-21
+- Branches of the inferior rectal and perineal nerves cross the ischiorectal fossa beside the anus and innervate the external anal sphincter. Anatomy of the pudendal nerve and its terminal branches: a cadaver study <https://pubmed.ncbi.nlm.nih.gov/14725700/>
+- Image from rad1-26122621264f7-043: Image: Pan J et al. (2014), CC BY, via PubMed Central (PMC4186604). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186604>. Published caption: "Computed tomography scan showing the location of the tumor beside the anus, and the appreciable affect on its normal structure."
+
+## step1-2612271352246db4-17
+- Lymph from the prostate drains primarily from the periprostatic area to the deep branches of the internal iliac lymphatics. A better understanding of lymphatic drainage of the prostate with modern imaging and surgical techniques <https://pubmed.ncbi.nlm.nih.gov/23820065/>
+- Image from rad1-26122700546c0-084: Image: Ventura FL et al. (2021), CC BY, via PubMed Central (PMC8381446). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381446>. Published caption: "CT demonstrating gas-filled structure within the posterior aspect of the prostate communicating with the adjacent rectum.CT: computed tomography"
+
+## step1-2612271352246db4-04
+- The posterior arteries of the labia minora belong to the system of the internal pudendal artery, which connects with the anterior system of the external pudendal artery. A Cadaveric Study of the Arterial Blood Supply of the Labia Minora <https://pubmed.ncbi.nlm.nih.gov/25829155/>
+- Image from rad1-2612262125fd6-090: Image: Chow L et al. (2021), CC BY, via PubMed Central (PMC8590682). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590682>. Published caption: "46-year-old woman with FIGO stage 1 vulvar adenoid cystic carcinoma of the left Bartholin gland. Axial PET-CT shows an intensely FDG-avid soft tissue mass (arrow). There was no evidence of lymphadenopathy or distant metastases (not shown). The pathologic staging was pT. 1b N0 M0. The mass was excised and the patient subsequently received radiation therapy with chemosensitization"
+
+## step1-2612271352246db4-10
+- The ovarian arteries generally arise from the abdominal aorta, below the renal arteries, at about the level of L2. Bilateral origin of ovarian arteries from accessory renal arteries <https://pubmed.ncbi.nlm.nih.gov/23047219/>
+- Image from rad1-261226202563a-061: Image: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "Abdominal pelvic scan showing enlarged multicystic ovaries (16cm rights, 12cm lefts) with ascites in a patient with ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"
+
+## step1-2612271352246db4-26
+- Most lymph from the ovary drains along the ovarian vessels to the para-aortic nodes. StatPearls: Anatomy, Abdomen and Pelvis, Ovary <https://www.ncbi.nlm.nih.gov/sites/books/NBK545187/>
+- Image from rad1-2612262135cc8-031: Image: Ghassa A et al. (2022), CC BY, via PubMed Central (PMC9459097). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9459097>. Published caption: "Axial view of the abdominal computed tomography in the venous phase with intravenous and oral contrast media showing a massive septated cystic complex of the ovaries that measures up to 40 × 15 × 23 cm. The structure fills the pelvis and extends to the epigastrium."
+
+## step1-2612271352246db4-29
+- In tubal pregnancy, trophoblast invasion may penetrate the tubal wall, which ultimately leads to rupture of the fallopian tube. von Rango et al., Apoptosis of extravillous trophoblast cells <https://pubmed.ncbi.nlm.nih.gov/14580375/>
+- Image from rad1-2612262220634-028: Image: Ahlschlager LM et al. (2021), CC BY, via PubMed Central (PMC8364120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364120>. Published caption: "CT scan of the abdomen and pelvis in the coronal plane. The scan revealed large volume hemoperitoneum (red arrows), location of interstitial ectopic pregnancy (blue arrows), an empty uterine cavity (blue arrows), and the area of suspected rupture (yellow arrows)"
+
+## step1-2612271352246db4-22
+- Pyometra is an accumulation of pus in the uterine cavity; pus is made of living and dead white blood cells, dead tissue and germs. Spontaneous uterine perforation of pyometra presenting as acute abdomen <https://pubmed.ncbi.nlm.nih.gov/25057420/>
+- Pus is a buildup of fluid, living and dead white blood cells, dead tissue, and bacteria. <https://medlineplus.gov/ency/article/001353.htm>
+- Image from rad1-261227014814c-098: Image: Browne IL (2022), CC BY, via PubMed Central (PMC9427201). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427201>. Published caption: "Pyometra with moderate ascites."
+
+## step1-2612271352246db4-08
+- Ovarian vein thrombosis is explained by the Virchow triad: a hypercoagulable state, venous stasis and endothelial trauma. Ovarian vein thrombosis mimicking acute abdomen: a case report and literature review <https://pubmed.ncbi.nlm.nih.gov/22196690/>
+- Image from rad1-261226182173b-090: Image: Arkadopoulos N et al. (2011), CC BY, via PubMed Central (PMC3257196). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3257196>. Published caption: "Abdominal CT scan-arrow showing thrombosed right ovarian vein."
+
+## step1-2612271352246db4-05
+- Femoral neuropathy causes quadriceps weakness and loss of the patellar tendon (knee jerk) reflex on that side. Femoral neuropathy in a patient with rheumatoid arthritis <https://pubmed.ncbi.nlm.nih.gov/17963353/>
+- Image from rad1-2612270055a38-040: Image: Kimoto T et al. (2021), CC BY, via PubMed Central (PMC8058129). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8058129>. Published caption: "FDG accumulation was found only in the left inguinal region by PET (dotted arrow)"
+
+## step1-2612271352bae987-03
+- Axillary drainage is the principal lymphatic path of the breast. Anatomy and physiology of lymphatic drainage of the breast from the perspective of sentinel node biopsy <https://pubmed.ncbi.nlm.nih.gov/11245383/>
+- Image from rad1-2612261525fd4-085: Image: Monib S et al. (2020), CC BY, via PubMed Central (PMC7837633). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837633>. Published caption: "Left mediolateral mammogram showing the large phyllodes tumour occupying the lateral aspect of the breast."
+
+## step1-2612271352bae987-06
+- Ovarian teratomas, mostly mature ones, are strongly associated with anti-NMDA receptor encephalitis, a paraneoplastic autoimmune syndrome. Wu et al., The Association of Ovarian Teratoma and Anti-NMDA Receptor Encephalitis <https://pubmed.ncbi.nlm.nih.gov/34681570/>
+- Image from rad1-26122617256b0-020: Image: Jurkiewicz E et al. (2015), CC BY, via PubMed Central (PMC4560768). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560768>. Published caption: "Case 2. Axial unenhanced CT scan demonstrates bilateral teratomas of the ovaries with intratumoral fat and focal calcifications (seen on the left side)"
+
+## step1-2612271352bae987-17
+- Uterine leiomyomas are composed of smooth muscle with varying amounts of fibrous connective tissue. Role of MR imaging of uterine leiomyomas before and after embolization <https://pubmed.ncbi.nlm.nih.gov/23065174/>
+- Image from rad1-26122617150d7-018: Image: Tsuji M et al. (2020), CC BY, via PubMed Central (PMC7655246). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655246>. Published caption: "Magnetic resonance imaging was performed before uterine artery embolization. MR images show clearly visible fibroids and not tumors."
+
+## step1-2612271352bae987-15
+- The most common theory holds that adenomyosis results from invagination of the basal endometrium into the myometrium. Pathogenesis of uterine adenomyosis: invagination or metaplasia? <https://pubmed.ncbi.nlm.nih.gov/29566849/>
+- Image from rad1-26122621588e7-035: Image: Celli V et al. (2022), CC BY, via PubMed Central (PMC9140978). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140978>. Published caption: "Pseudo-widening of the endometrium: sagittal T2-weighted image showing an asymmetrically thickened junctional zone (diffuse adenomyosis) with striated high-signal-intensity areas radiating from the endometrium toward the myometrium, a feature that simulates invasion by an endometrial carcinoma."
+
+## step1-2612271352bae987-16
+- Mullerian agenesis (Mayer-Rokitansky-Kuster-Hauser syndrome) is a congenital absence of the uterus and the upper two thirds of the vagina. Liszewska-Kaplon et al., MRKH syndrome as an interdisciplinary problem, Adv Clin Exp Med 2020 <https://pubmed.ncbi.nlm.nih.gov/32348039/>
+- Image from rad1-26122700286f3-040: Image: Wani MM et al. (2010), CC BY, via PubMed Central (PMC3008953). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3008953>. Published caption: "MRI showing pelvic kidney and absent uterus (Arrow)"
+
+## step1-2612271352bae987-28
+- A bicornuate uterus results from a defect in the fusion of the Müllerian ducts. Alhubaishi et al., Bicornuate Uterus With a Rudimentary Horn <https://pubmed.ncbi.nlm.nih.gov/39735105/>
+- Image from rad1-2612270116d5a-077: Image: Aziz MU et al. (2015), CC BY, via PubMed Central (PMC4641280). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641280>. Published caption: "HSG of secondary infertility patient showing bicornuate uterus."
+
+## step1-2612271352bae987-29
+- In cesarean scar pregnancy, placental villi invade the myometrium or scar tissue with little or no decidua between them, just as in early placenta accreta. Timor-Tritsch et al., Cesarean scar pregnancy and early placenta accreta share common histology, Ultrasound Obstet Gynecol 2014 <https://pubmed.ncbi.nlm.nih.gov/24357257/>
+- Image from rad1-2612262045e18-031: Image: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Cesarean scar ectopic pregnancy by transvaginal ultrasound. The arrow shows the gestational sac implanted in the region of the cesarean scar, clearly outside the endometrial canal"
+
+## step1-2612271352bae987-09
+- Lymph from the prostate drains primarily from the periprostatic area to the deep branches of the internal iliac lymphatics. A better understanding of lymphatic drainage of the prostate with modern imaging and surgical techniques <https://pubmed.ncbi.nlm.nih.gov/23820065/>
+- Image from rad1-2612270028b94-073: Image: Li Z et al. (2020), CC BY, via PubMed Central (PMC7478760). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478760>. Published caption: "Pelvic CT revealed a collection of gas and purulent exudates in the prostate gland (arrow) on day 8 of admission (before aspiration)."
+
+## step1-2612271352bae987-10
+- Ovarian vein thrombosis is explained by the Virchow triad: a hypercoagulable state, venous stasis and endothelial trauma. Ovarian vein thrombosis mimicking acute abdomen: a case report and literature review <https://pubmed.ncbi.nlm.nih.gov/22196690/>
+- Image from rad1-26122617150d7-048: Image: Kumar A et al. (2021), CC BY, via PubMed Central (PMC8257459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257459>. Published caption: "Computerized tomography of abdomen showing enlarged and thrombosed right ovarian vein"

@@ -1,97 +1,132 @@
 {
  "run": "26122713527caa7c",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:10+00:00",
  "questions": {
-  "rad1-26122621254a9-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-055": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-037": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-064": {
-   "status": "claimed"
-  },
   "rad1-26122700211e5-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no stated site"
   },
   "rad1-26122700286f3-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified mass projected over the left heart, exact site not stated"
   },
   "rad1-26122700274d4-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "overlapping vessels, hard to read on one image"
   },
   "rad1-2612270027dcf-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "feeding branch only, the atrial mass itself is not visible"
+  },
+  "rad1-2612261613755-096": {
+   "status": "failed",
+   "note": "tester chose About 5/2; also defensible: About 25/5; finding not visible; The chamber cannot be identified with confidence from this unlabeled view, and other chambers can be argued"
+  },
+  "rad1-2612262003b9f-083": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%; The caption says only 'extensive aortic dissection', but the explanation limits it to the descending aorta; an extensive dissection may involve the ascending aorta, which would make 'Truncus arteriosus' a second right option."
+  },
+  "rad1-2612270129fbf-077": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262139bb0-098": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 38%"
+  },
+  "rad1-2612262045e18-070": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 37%"
+  },
+  "rad1-2612261621f7b-002": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-07",
+   "fact": "abdominal-aortic-aneurysm-a5429c"
+  },
+  "rad1-26122621254a9-002": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-00",
+   "fact": "pulmonary-embolism-ff231e"
+  },
+  "rad1-2612270021c89-031": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-27",
+   "fact": "pulmonary-arteriovenous-malformation-22c6c9"
+  },
+  "rad1-2612270012e3a-061": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-25",
+   "fact": "abnormal-origin-of-the-right-coronary-ar-b98110"
+  },
+  "rad1-2612270148474-092": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-20",
+   "fact": "mass-on-a-stalk-in-the-ascending-aorta-970c50"
+  },
+  "rad1-2612270049603-019": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-16",
+   "fact": "enlarged-right-ventricle-c7c33b"
+  },
+  "rad1-2612262132f08-055": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-03",
+   "fact": "internal-carotid-artery-occlusion-f4d067"
+  },
+  "rad1-2612270021e10-042": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-28",
+   "fact": "dilated-ascending-aorta-99f2a1"
+  },
+  "rad1-2612262157ca5-012": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-21",
+   "fact": "dilated-ascending-aorta-58b9ea"
+  },
+  "rad1-26122617150d7-058": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-04",
+   "fact": "right-coronary-artery-dissection-5cc0a6"
+  },
+  "rad1-2612270022437-067": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-15",
+   "fact": "calcified-web-in-the-left-subclavian-art-4518fd"
+  },
+  "rad1-2612270148474-023": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-26",
+   "fact": "abnormal-vessel-shunt-in-the-pancreas-he-d1440b"
+  },
+  "rad1-261226232956d-064": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-13",
+   "fact": "azygos-continuation-of-the-inferior-vena-2ba1d2"
+  },
+  "rad1-2612270021e10-073": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-23",
+   "fact": "enlarged-collateral-veins-f8d3ad"
+  },
+  "rad1-2612262354cff-037": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-12",
+   "fact": "mass-fed-by-new-vessels-from-the-right-c-60ec4a"
+  },
+  "rad1-2612262354373-078": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-17",
+   "fact": "aortopulmonary-collateral-arteries-3464b1"
+  },
+  "rad1-2612270048b26-074": {
+   "status": "used",
+   "question": "step1-26122713527caa7c-08",
+   "fact": "mitral-valve-vegetation-2fae9f"
   }
  }
 }

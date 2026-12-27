@@ -1,97 +1,137 @@
 {
  "run": "261227135223b624",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:58+00:00",
  "questions": {
-  "rad1-2612262215b45-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-074": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-083": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-011": {
-   "status": "claimed"
-  },
   "rad1-2612262215b45-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-030": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "collection with no clear layer or cause"
   },
   "rad1-261227014814c-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, no diagnosis"
   },
   "rad1-26122700274d4-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot tell the mass is in the stomach"
   },
   "rad1-2612270122d52-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodes blend with pancreas and duodenum without contrast"
   },
   "rad1-26122700570b5-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two loose findings, no cause"
   },
   "rad1-26122700136a0-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion between several organs, origin not stated"
   },
   "rad1-2612270022437-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large masses, organ and cause not stated"
   },
   "rad1-2612270122988-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large mass, organ and cause not stated"
   },
   "rad1-26122700274d4-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "dark image, collection hard to make out"
+  },
+  "rad1-26122617150d7-077": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Cell outlines without nuclei; text alone: right at 30% and 26%"
+  },
+  "rad1-261226163458a-007": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%; More than one option is defensible: para-aortic (lumbar) nodes also receive lymph from the lower limb via the inguinal and iliac nodes and from the upper rectum via the inferior mesenteric nodes, and the stem does not ask for direct or first drainage."
+  },
+  "rad1-2612262355796-004": {
+   "status": "failed",
+   "note": "The stem asks what is true of 'the area at the arrow', which is the calcified lesion and not normal liver, and the key 'gets most blood from the portal vein' is unsupported for an unspecified lesion and false if it is a tumor, since liver metastases get about 90% of their blood from the hepatic arte"
+  },
+  "rad1-2612262125a3b-076": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Small patches of dead fat cells; finding not visible; White arrows, black arrow and asterisk mark different things (hypodense clot, enhancing vessel, mesenteric edema); the stem does not say which is the finding, and acute pancreatitis with fat necrosis can be argued"
+  },
+  "rad1-2612262020e1a-083": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270045296-055": {
+   "status": "used",
+   "question": "step1-261227135223b624-04",
+   "fact": "free-air-in-the-abdomen-1cfb18"
+  },
+  "rad1-2612270122af5-011": {
+   "status": "used",
+   "question": "step1-261227135223b624-12",
+   "fact": "gastric-staple-line-breakdown-dbf17a"
+  },
+  "rad1-2612262009a3c-075": {
+   "status": "used",
+   "question": "step1-261227135223b624-05",
+   "fact": "splenic-laceration-6909bc"
+  },
+  "rad1-26122700552ed-067": {
+   "status": "used",
+   "question": "step1-261227135223b624-20",
+   "fact": "fluid-collection-at-the-tail-of-the-panc-64e314"
+  },
+  "rad1-26122700353e0-003": {
+   "status": "used",
+   "question": "step1-261227135223b624-01",
+   "fact": "ascites-4560d8"
+  },
+  "rad1-26122700353e0-030": {
+   "status": "used",
+   "question": "step1-261227135223b624-14",
+   "fact": "tumor-of-the-pancreatic-head-7bd383"
+  },
+  "rad1-2612262215b45-063": {
+   "status": "used",
+   "question": "step1-261227135223b624-00",
+   "fact": "acute-appendicitis-0fd44e"
+  },
+  "rad1-26122621577a8-048": {
+   "status": "used",
+   "question": "step1-261227135223b624-24",
+   "fact": "gallbladder-cancer-ae504d"
+  },
+  "rad1-2612270148b85-074": {
+   "status": "used",
+   "question": "step1-261227135223b624-19",
+   "fact": "liver-metastases-a82db2"
+  },
+  "rad1-2612262003b9f-022": {
+   "status": "used",
+   "question": "step1-261227135223b624-07",
+   "fact": "splenic-infarct-f4f043"
+  },
+  "rad1-26122621588e7-052": {
+   "status": "used",
+   "question": "step1-261227135223b624-08",
+   "fact": "acute-pancreatitis-1ddc65"
+  },
+  "rad1-2612262242a77-033": {
+   "status": "used",
+   "question": "step1-261227135223b624-18",
+   "fact": "mass-beside-the-rectum-68b6d0"
+  },
+  "rad1-2612262125a3b-074": {
+   "status": "used",
+   "question": "step1-261227135223b624-02",
+   "fact": "phytobezoar-97349b"
   }
  }
 }

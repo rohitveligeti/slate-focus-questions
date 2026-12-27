@@ -1,97 +1,122 @@
 {
  "run": "26122713521998d2",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:06+00:00",
  "questions": {
-  "rad1-26122700552ed-035": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-074": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-066": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-018": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-031": {
-   "status": "claimed"
-  },
   "rad1-2612270004f09-037": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "shows a biopsy needle, no diagnosis for the mass"
   },
   "rad1-261227012805a-018": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy ground-glass opacities, no cause"
   },
   "rad1-261227002808b-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-261227000371d-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "focal shadow in the right lung, no lobe or cause"
   },
   "rad1-26122700545a0-012": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause"
   },
   "rad1-26122700592be-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "paramediastinal mass, side not stated"
   },
   "rad1-2612270021d9c-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrate, no cause"
+  },
+  "rad1-261226215676c-081": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612261620373-092": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 30%; Second right option: the caption also reports pneumonia, and egophony (spoken E heard as A) is a classic sign of pneumonic consolidation, so that option is true of a finding on this scan; the explanation wrongly ties the sign only to pleural effusion."
+  },
+  "rad1-26122700355ad-001": {
+   "status": "failed",
+   "note": "also defensible: Long thoracic nerve"
+  },
+  "rad1-2612270148932-019": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Sacs that bud from embryonic veins; also defensible: Split layers of lateral mesoderm; The arrow marks a small fissural nodule, not an organ; it could be an intrapulmonary lymph node or pleural lesion, so lymph sac and lateral mesoderm origins are also defensible"
+  },
+  "rad1-261226212503b-032": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-26122619297a9-099": {
+   "status": "failed",
+   "note": "tester chose Viral RNA polymerase"
+  },
+  "rad1-2612261920338-039": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 32%; The explanation states 'This is a pulmonary embolism', but the caption gives only thrombus occluding the left pulmonary artery in severe pulmonary hypertension, which may be in situ or chronic thromboembolic thrombosis (PubMed 41242438, https://doi.org/10.1016/j.cpcardiol.2025.103209), so the diagno"
+  },
+  "rad1-2612270005409-066": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: It fills bronchioles with exudate; No arrow, and two different findings are present (nodules and left ground-glass opacity), so metastasis and airspace/bronchiolar exudate are both defensible"
+  },
+  "rad1-26122700211e5-052": {
+   "status": "failed",
+   "note": "confidence 60; The abnormality looks like a great vessel (right-sided/aneurysmal aorta), not a tissue mass; asking which vein drains \"the area\" is unclear"
   },
   "rad1-2612270013fb3-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose An outgrowth of the foregut"
+  },
+  "rad1-2612270029119-007": {
+   "status": "used",
+   "question": "step1-26122713521998d2-09",
+   "fact": "left-lower-lobe-infiltrate-47ae83"
+  },
+  "rad1-2612270110f7f-018": {
+   "status": "used",
+   "question": "step1-26122713521998d2-10",
+   "fact": "lung-mass-with-mediastinal-invasion-ddfe84"
+  },
+  "rad1-261226182996d-031": {
+   "status": "used",
+   "question": "step1-26122713521998d2-11",
+   "fact": "mass-around-the-thoracic-spine-a64cd5"
+  },
+  "rad1-2612262021965-060": {
+   "status": "used",
+   "question": "step1-26122713521998d2-03",
+   "fact": "pleural-effusion-a49134"
+  },
+  "rad1-261226215690a-008": {
+   "status": "used",
+   "question": "step1-26122713521998d2-06",
+   "fact": "pleural-effusion-c15fff"
+  },
+  "rad1-2612270011c2d-048": {
+   "status": "used",
+   "question": "step1-26122713521998d2-21",
+   "fact": "metastatic-tumor-in-the-axilla-a0f36d"
+  },
+  "rad1-26122700552ed-035": {
+   "status": "used",
+   "question": "step1-26122713521998d2-00",
+   "fact": "covid-19-pneumonia-0d967c"
+  },
+  "rad1-2612270055a38-016": {
+   "status": "used",
+   "question": "step1-26122713521998d2-24",
+   "fact": "pyopneumothorax-b1c96a"
   }
  }
 }

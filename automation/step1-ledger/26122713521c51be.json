@@ -1,97 +1,95 @@
 {
  "run": "26122713521c51be",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:07+00:00",
  "questions": {
   "rad1-26122702027e8-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-049": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-008": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-047": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says lower wisdom teeth are missing, but they are seen"
   },
   "rad1-261226232471b-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "a screw in a baby tooth"
   },
   "rad1-2612262354cff-073": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "teeth stuck in both jaws, no single place or cause"
   },
   "rad1-26122702027e8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "wisdom teeth of both jaws, no single place"
   },
   "rad1-26122700546c0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss at several places, no cause given"
   },
   "rad1-261227004912c-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no exact place in the neck"
   },
-  "rad1-2612270148932-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-015": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-085": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-025": {
-   "status": "claimed"
+  "rad1-2612270148d27-067": {
+   "status": "failed",
+   "note": "tester chose Glossopharyngeal nerve; finding not visible; The arrows on this blurred contrast pharyngogram do not point to a recognizable finding; an elongated styloid cannot be seen, and the internal laryngeal nerve is equally close to the contrast-filled valleculae"
   },
   "rad1-2612262355530-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%"
   },
-  "rad1-2612262340ee7-016": {
-   "status": "claimed"
+  "rad1-26122701487e4-049": {
+   "status": "failed",
+   "note": "tester chose An extra tooth bud forms; \"An extra tooth bud forms\" is a second defensible option: the caption describes fused double premolars plus a separate impacted premolar on the same side, i.e. three premolars where two are normal, which implies a supernumerary tooth germ."
+  },
+  "rad1-2612262337178-047": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Maxillary prominences; finding not visible; The finding is not identifiable: no marker, and several abnormal teeth span both the premaxilla (medial nasal) and the lateral maxilla (maxillary prominence), so two answers are defensible"
+  },
+  "rad1-26122700545a0-063": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 48%"
+  },
+  "rad1-2612270122d52-089": {
+   "status": "failed",
+   "note": "tester chose Inferior alveolar nerve; also defensible: Anterior superior alveolar nerve; finding not visible; No arrow and several possible findings in both jaws (unerupted upper teeth and a treated lower premolar), so upper and lower alveolar nerves are all defensible"
   },
   "rad1-2612270110fdf-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: An extra tooth bud forms"
+  },
+  "rad1-2612262340ee7-016": {
+   "status": "used",
+   "question": "step1-26122713521c51be-28",
+   "fact": "root-canal-material-in-the-nerve-canal-adaf99"
+  },
+  "rad1-2612270122988-075": {
+   "status": "used",
+   "question": "step1-26122713521c51be-14",
+   "fact": "elongated-styloid-process-74f274"
+  },
+  "rad1-26122700355ad-008": {
+   "status": "used",
+   "question": "step1-26122713521c51be-03",
+   "fact": "unerupted-teeth-in-the-maxilla-d5e6c5"
+  },
+  "rad1-261226212503b-025": {
+   "status": "used",
+   "question": "step1-26122713521c51be-26",
+   "fact": "erosion-of-the-front-wall-of-the-maxilla-cfce55"
+  },
+  "rad1-2612270012386-015": {
+   "status": "used",
+   "question": "step1-26122713521c51be-23",
+   "fact": "bullet-in-the-neck-80c918"
+  },
+  "rad1-261227001077c-051": {
+   "status": "used",
+   "question": "step1-26122713521c51be-02",
+   "fact": "impacted-supernumerary-premolar-0c09ae"
   }
  }
 }

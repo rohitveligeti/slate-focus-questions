@@ -1,97 +1,117 @@
 {
  "run": "2612271352a19b91",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:10+00:00",
  "questions": {
-  "rad1-26122622286c6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-091": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-084": {
-   "status": "claimed"
-  },
   "rad1-2612262034a81-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-090": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-074": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only an enlarged heart, no chamber named"
   },
   "rad1-261226182224c-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only an enlarged heart, no chamber named"
   },
-  "rad1-26122700136a0-032": {
-   "status": "claimed"
+  "rad1-2612270002330-047": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which atrium"
   },
-  "rad1-261227001077c-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-011": {
-   "status": "claimed"
+  "rad1-261226182224c-084": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "two narrowings in different branches, hard to see on one frame"
   },
   "rad1-2612270202110-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the vein cannot be named from this single sagittal slice"
   },
-  "rad1-2612270148b85-019": {
-   "status": "claimed"
+  "rad1-2612270110fdf-074": {
+   "status": "failed",
+   "note": "confidence 70; Second defensible option and incomplete reason: the right coronary artery, through the posterior descending artery in most people, supplies the posterior third of the interventricular septum, and the caption gives only 'interventricular septum' and says the lesion fills the ventricular cavities, so "
+  },
+  "rad1-2612270004f09-075": {
+   "status": "failed",
+   "note": "Printed label LM with an arrow marks the left main artery beside the aneurysm and gives away the answer"
+  },
+  "rad1-2612262224c4e-099": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-26122700136a0-032": {
+   "status": "failed",
+   "note": "also defensible: Endocardial cushions; text alone: right at 30% and 30%"
+  },
+  "rad1-2612270035faf-054": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 38%"
+  },
+  "rad1-2612262020e1a-085": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-02",
+   "fact": "pericardial-effusion-904760"
+  },
+  "rad1-26122621588e7-001": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-04",
+   "fact": "abdominal-aortic-aneurysm-a275dd"
+  },
+  "rad1-26122701049c3-079": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-12",
+   "fact": "left-atrial-mass-f40aa6"
+  },
+  "rad1-261227001077c-010": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-25",
+   "fact": "wall-thickening-of-the-subclavian-and-ot-addfea"
+  },
+  "rad1-2612261530834-004": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-03",
+   "fact": "aortic-injury-13888c"
+  },
+  "rad1-2612270034181-011": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-26",
+   "fact": "coronary-sinus-defect-c9832e"
+  },
+  "rad1-261227002793e-057": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-20",
+   "fact": "enlarged-azygos-vein-9a9846"
+  },
+  "rad1-2612262355796-056": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-06",
+   "fact": "mitral-valve-vegetation-3810b6"
+  },
+  "rad1-2612261525fd4-091": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-07",
+   "fact": "narrowed-internal-carotid-artery-e5f6a1"
+  },
+  "rad1-2612270055545-083": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-16",
+   "fact": "mass-in-the-right-ventricular-wall-dfdd97"
   },
   "rad1-261227000371d-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352a19b91-29",
+   "fact": "clot-in-the-pulmonary-vein-stump-031c21"
+  },
+  "rad1-2612270148b85-019": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-28",
+   "fact": "splenorenal-shunt-ed9164"
+  },
+  "rad1-2612261925fa9-042": {
+   "status": "used",
+   "question": "step1-2612271352a19b91-22",
+   "fact": "pericardial-effusion-913606"
   }
  }
 }

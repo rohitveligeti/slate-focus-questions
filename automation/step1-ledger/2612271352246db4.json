@@ -1,97 +1,115 @@
 {
  "run": "2612271352246db4",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:13+00:00",
  "questions": {
-  "rad1-2612262126cee-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-048": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-031": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-040": {
-   "status": "claimed"
-  },
   "rad1-2612262157ca5-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Brenner tumor cannot be told from other ovarian masses on this small PET/CT"
   },
   "rad1-2612270049603-059": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-081": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake at two sites, no cause in the caption"
   },
   "rad1-2612262354cff-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-069": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-026": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic fluid with no cause in the caption"
   },
   "rad1-2612262045e18-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic cyst, organ of origin not stated"
   },
   "rad1-2612261620821-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal rod between bladder and rectum"
   },
   "rad1-2612270035faf-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-043": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas around vessels with no cause in the caption"
   },
   "rad1-2612262220634-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodule cannot be told from a fibroid on this image"
   },
-  "rad1-2612270148bae-002": {
-   "status": "claimed"
+  "rad1-2612262157ca5-069": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Para-aortic nodes; finding not visible; The image does not make clear whether the abnormal organ is the penis (superficial inguinal nodes) or the testis (para-aortic nodes), so two answers can be defended"
+  },
+  "rad1-2612270122af5-081": {
+   "status": "failed",
+   "note": "'Germs climb up from the cervix' is not validly excluded: ascending infection from the cervix is the usual route to endometritis as well as salpingitis (PMID 19230739), so it can also explain an infected, gas-containing uterus, and the claim that it would show as a thick fallopian tube is wrong as a"
+  },
+  "rad1-261227004211d-067": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 42%"
+  },
+  "rad1-2612270148bae-058": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 38%"
+  },
+  "rad1-2612262158f09-059": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 48%"
+  },
+  "rad1-26122621582d0-037": {
+   "status": "failed",
+   "note": "The reason given against 'Tight squeeze of the anus' says its nerve lies away from the finding, but the caption reports that the mass also involves the distal rectum, close to the anal sphincter and its nerve supply, so that option is not cleanly excluded."
+  },
+  "rad1-26122615209e0-090": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Mucus-filled columnar cells; finding not visible; Single ultrasound frame shows a large, mostly anechoic unilocular cyst without hair, calcification or a clear dermoid plug; a mucinous cystadenoma is also defensible; text alone: right at 40% and 55%"
+  },
+  "rad1-26122621264f7-043": {
+   "status": "used",
+   "question": "step1-2612271352246db4-21",
+   "fact": "soft-tissue-tumor-beside-the-anus-c2b955"
+  },
+  "rad1-26122700546c0-084": {
+   "status": "used",
+   "question": "step1-2612271352246db4-17",
+   "fact": "fistula-between-the-prostate-and-the-rec-aa2577"
+  },
+  "rad1-2612262125fd6-090": {
+   "status": "used",
+   "question": "step1-2612271352246db4-04",
+   "fact": "vulvar-cancer-611663"
+  },
+  "rad1-261226202563a-061": {
+   "status": "used",
+   "question": "step1-2612271352246db4-10",
+   "fact": "ovarian-hyperstimulation-syndrome-d72d6d"
+  },
+  "rad1-2612262135cc8-031": {
+   "status": "used",
+   "question": "step1-2612271352246db4-26",
+   "fact": "ovarian-artery-aneurysm-e471b7"
   },
   "rad1-2612262220634-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352246db4-29",
+   "fact": "ruptured-ectopic-pregnancy-beceb3"
+  },
+  "rad1-261227014814c-098": {
+   "status": "used",
+   "question": "step1-2612271352246db4-22",
+   "fact": "pus-filled-uterus-pyometra-1061fc"
+  },
+  "rad1-261226182173b-090": {
+   "status": "used",
+   "question": "step1-2612271352246db4-08",
+   "fact": "ovarian-vein-thrombosis-9235cd"
+  },
+  "rad1-2612270055a38-040": {
+   "status": "used",
+   "question": "step1-2612271352246db4-05",
+   "fact": "tracer-uptake-in-the-left-groin-470811"
   }
  }
 }

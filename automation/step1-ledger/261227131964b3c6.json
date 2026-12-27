@@ -1,97 +1,133 @@
 {
  "run": "261227131964b3c6",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:56+00:00",
  "questions": {
-  "rad1-2612270110fdf-093": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-047": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-012": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-019": {
-   "status": "claimed"
-  },
   "rad1-2612262021965-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-074": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-021": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only cardiomegaly, no cause or chamber"
   },
   "rad1-2612270122d52-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass spans both atria, no single place"
   },
   "rad1-2612270034181-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "place in the pericardium cannot be told from the right atrium"
   },
   "rad1-261227011003d-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass moves through the left heart, origin not stated"
   },
   "rad1-26122701224d4-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mobile echodensity near the septum, no clear place or cause"
+  },
+  "rad1-2612270128199-085": {
+   "status": "failed",
+   "note": "confidence 66; finding not visible"
+  },
+  "rad1-26122615209e0-022": {
+   "status": "failed",
+   "note": "Second right option: the esophagus runs directly behind the pericardium (it is a posterior relation of the pericardial sac), so 'The esophagus runs just behind it' is also true of the part with the effusion and the reason given for rejecting it is wrong."
+  },
+  "rad1-26122701487e4-047": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: The moderator band crosses it; The mass is next to the right ventricle as well as the valve, so the moderator band option can be argued"
+  },
+  "rad1-2612270110fdf-093": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122701488a3-083": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122700136a0-018": {
+   "status": "failed",
+   "note": "also defensible: Transformed endocardium"
+  },
+  "rad1-26122700592be-080": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612261620373-019": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-2612270128199-014": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612262124a08-002": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-07",
+   "fact": "infrarenal-aortic-narrowing-594830"
+  },
+  "rad1-2612261616ac3-009": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-03",
+   "fact": "left-ventricular-thrombus-402887"
+  },
+  "rad1-2612261915812-091": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-13",
+   "fact": "coronary-artery-stenosis-at-the-left-cor-ad55d4"
+  },
+  "rad1-2612262020e1a-015": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-14",
+   "fact": "coronary-artery-aneurysm-right-coronary-970d76"
+  },
+  "rad1-261226202563a-021": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-11",
+   "fact": "right-coronary-artery-occlusion-878d1f"
+  },
+  "rad1-2612262009a3c-074": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-10",
+   "fact": "situs-inversus-totalis-90cda2"
+  },
+  "rad1-26122617209fb-006": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-05",
+   "fact": "aortic-injury-13888c"
+  },
+  "rad1-26122616178d9-022": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-12",
+   "fact": "internal-carotid-artery-occlusion-133e82"
+  },
+  "rad1-2612261815c73-012": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-04",
+   "fact": "pericardial-effusion-dd66f2"
+  },
+  "rad1-2612262003b9f-090": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-06",
+   "fact": "aortic-dissection-6bd16b"
+  },
+  "rad1-26122700429ad-063": {
+   "status": "used",
+   "question": "step1-261227131964b3c6-21",
+   "fact": "dilated-cardiomyopathy-8dc471"
   },
   "rad1-2612270122af5-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131964b3c6-28",
+   "fact": "mass-on-the-mitral-valve-7d8531"
   },
   "rad1-261227000371d-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131964b3c6-29",
+   "fact": "large-mass-in-the-left-atrium-1acd14"
   }
  }
 }

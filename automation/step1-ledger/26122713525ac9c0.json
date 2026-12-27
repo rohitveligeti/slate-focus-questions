@@ -1,97 +1,114 @@
 {
  "run": "26122713525ac9c0",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:59+00:00",
  "questions": {
-  "rad1-2612262003b9f-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-052": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-067": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-011": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-047": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "age, sex and part of a date are printed in the corner"
   },
   "rad1-2612270028b94-055": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass touches the adrenal gland and the pancreas, organ of origin not stated"
   },
   "rad1-2612270011c2d-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-016": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-055": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fatty mass from liver to pelvis, no clear place"
   },
   "rad1-2612262337178-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in two organs, no cause stated"
+  },
+  "rad1-2612270004f09-061": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-2612270148932-095": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262027b41-052": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 45%"
+  },
+  "rad1-2612270043fbd-055": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Dorsal and ventral gut buds; finding not visible; No arrow, and the abnormal area cannot be identified: the gallbladder, stomach and pancreatic region could each be meant, giving different answers"
+  },
+  "rad1-2612262354373-070": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: It packs fat into chylomicrons; finding not visible; The abnormal area is ambiguous: the arrows sit at the mesenteric root next to thick-looking proximal small bowel, so a jejunal answer (chylomicrons) can be argued as well as para-aortic nodes."
+  },
+  "rad1-2612261613755-050": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612262355772-032": {
+   "status": "failed",
+   "note": "also defensible: Behind the peritoneum"
+  },
+  "rad1-2612262009a3c-067": {
+   "status": "failed",
+   "note": "The caption shows bulky lymphadenopathy throughout with massive splenomegaly, which filgrastim does not explain: the cited study found a mean spleen length gain of only 1.5 cm (PubMed 12702182), and the explanation leaves out the lymphadenopathy, so the key does not fit 'this scan'."
+  },
+  "rad1-2612262124a08-057": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-02",
+   "fact": "splenomegaly-abd690"
+  },
+  "rad1-2612270122af5-016": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-24",
+   "fact": "bleeding-from-the-celiac-artery-2ea7ea"
+  },
+  "rad1-2612270048b26-041": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-20",
+   "fact": "azygos-continuation-of-the-inferior-vena-2ba1d2"
+  },
+  "rad1-2612270148b85-031": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-01",
+   "fact": "ascites-faba0f"
+  },
+  "rad1-261226163458a-011": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-08",
+   "fact": "lymphatic-leak-512077"
+  },
+  "rad1-2612262003b9f-072": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-00",
+   "fact": "liver-lesion-d7238e"
+  },
+  "rad1-2612270110fdf-046": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-21",
+   "fact": "cyst-of-the-posterior-mediastinum-2127c4"
+  },
+  "rad1-2612270048fb6-019": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-22",
+   "fact": "dilated-large-bowel-c9557c"
+  },
+  "rad1-261227002808b-060": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-12",
+   "fact": "bleeding-from-the-celiac-artery-2ea7ea"
+  },
+  "rad1-2612261513248-044": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-13",
+   "fact": "nodule-in-the-head-of-the-pancreas-93a03a"
+  },
+  "rad1-2612262233d3e-039": {
+   "status": "used",
+   "question": "step1-26122713525ac9c0-26",
+   "fact": "inflamed-sigmoid-colon-b6a16c"
   }
  }
 }

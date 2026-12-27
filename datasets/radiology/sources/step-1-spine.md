@@ -992,3 +992,121 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122705290d6b02-07
 - In compressed segments of the cervical cord, atrophy and loss of neurons in the anterior horn and intermediate gray matter develop first. Ito et al., Cervical spondylotic myelopathy: clinicopathologic study, Spine 1996 <https://pubmed.ncbi.nlm.nih.gov/8779013/>
 - Image from rad1-2612270029119-071: Image: Ogata T et al. (2012), CC BY, via PubMed Central (PMC3407708). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407708>. Published caption: "Preoperative sagittal T2-weighted magnetic resonance imaging. Atrophy of the spinal cord with myelomalacia, which was observed as a high intensity lesion (arrow), was seen."
+
+## step1-2612271352912db4-25
+- In tests on human pelves, the interosseous sacroiliac ligaments were the main determinant of sacral movement. Holographic analysis of the human pelvis <https://pubmed.ncbi.nlm.nih.gov/2011779/>
+- Image from rad1-2612261920338-020: Image: Cekmez Y et al. (2015), CC BY, via PubMed Central (PMC4443913). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443913>. Published caption: "MRI images of right sacroiliac junction and sacroiliitis are shown by the arrow. Edema of right psoas muscle is shown by asterisk."
+
+## step1-2612271352912db4-03
+- The anterior branches of the thoracic spinal nerves are the intercostal nerves. Fiber arrangements of nerves belonging to ventral and dorsal divisions in the proximal region of the brachial plexus <https://pubmed.ncbi.nlm.nih.gov/14872287/>
+- Dissection of the 1st to 11th posterior intercostal spaces of cadavers found an intercostal nerve in the bundle of each space. <https://pubmed.ncbi.nlm.nih.gov/40326085/>
+- Image from rad1-2612262020e1a-076: Image: Masteller MA et al. (2012), CC BY, via PubMed Central (PMC3437616). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437616>. Published caption: "CT of case report 1 showing location of thoracic fracture."
+
+## step1-2612271352912db4-15
+- The sciatic nerve originates from the ventral rami of spinal nerves L4 through S3. Ultrasound Imaging of the Sciatic Nerve <https://pubmed.ncbi.nlm.nih.gov/37832532/>
+- Image from rad1-2612262157df4-071: Image: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 weighting: A medullar bone oedema is seen on either side of the L5-S1 disk. Small collections surround L5-S1 with the largest being 20mm in diameter located on the left psoas muscle with a wall that was intensified by the contrast. This abscess extends posteriorly to the anterior peridural space, the lumbar vertebral bodies, and the last thoracic vertebra."
+
+## step1-2612271352912db4-04
+- The femoral nerve arises from the L2, L3 and L4 roots, and its main job is knee extension and hip flexion. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- Image from rad1-26122620151fe-011: Image: Min E et al. (2019), CC BY, via PubMed Central (PMC6650191). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6650191>. Published caption: "Sagittal CT demonstrating L2-4 fractures. Note the comminution of L3 and L4 resulting in a ventral defect of L3."
+
+## step1-2612271352912db4-02
+- A compression fracture is basically a stress failure of the anterior column of the spine with an intact middle column. Denis, Spinal instability as defined by the three-column spine concept <https://pubmed.ncbi.nlm.nih.gov/6478705/>
+- Image from rad1-26122621274b9-012: Image: Alimohammadi E et al. (2020), CC BY, via PubMed Central (PMC7654172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7654172>. Published caption: "Cobb angle was measured as the angle between the superior endplate of the vertebra above the fracture and the inferior endplate of the vertebra below the fracture. Vertebral body compression rate (VBCR) and percentage of anterior height compression were calculated as follows: VBCR = AVH/PVH × 100%. PAHC = AVH/[(AVH* + AVH**)/2] × 100%. AVH: Anterior vertebral height of the fractured vertebra, AVH*: Anterior vertebral height of a vertebra above the fracture, AVH**: Anterior vertebral height of a vertebra below the fracture, PVH: posterior vertebral height of fractured vertebra"
+
+## step1-2612271352912db4-08
+- The stability of the atlantoaxial joint depends on the odontoid process and its ligaments, mainly the transverse ligament and the alar and apical ligaments. The effect of translation of the C1-C2 on the spinal canal <https://pubmed.ncbi.nlm.nih.gov/9646766/>
+- Image from rad1-26122621264f7-075: Image: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Os odontoideum: sagittal reformatted CT image of the craniocervical junction performed as part of a trauma CT assessment of a young female victim of a fall from height demonstrates a pre-existing os odontoideum (large white arrow) mimicking a type II odontoid process fracture. While the (type II) odontoid fracture is typically associated with a flattened uncorticated sharp margin to the adjacent body of the axis and a normal morphology to the anterior arch of the atlas, the os odontoideum exhibits a well-corticated convex upper margin. A commonly associated rounded hypertrophic anterior atlas arch is also present (small white arrow). This, together with an associated condylus tertius (small black arrow) which represents a remnant hypochordal bow, further confirms the non-acute traumatic aetiology of the odontoid process appearances"
+
+## step1-2612271352912db4-11
+- The femoral nerve arises from the L2, L3 and L4 roots and drives hip flexion as well as knee extension. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-261226201373d-014: Image: Siasios I et al. (2016), CC BY, via PubMed Central (PMC4933853). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4933853>. Published caption: "Sagittal CT scan of the thoracic spine showing an oblique fracture traversing the T8 inferior endplate, T8-T9 interspace, and posterior aspect of the T9 vertebral body (arrow)."
+
+## step1-2612271352912db4-24
+- The T10 dermatome lies at the umbilicus. StatPearls: Dermatomes <https://www.statpearls.com/point-of-care/29335>
+- Image from rad1-261226215676c-049: Image: Khoo HW et al. (2016), CC BY, via PubMed Central (PMC4806280). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4806280>. Published caption: "MRI of the thoracic and lumbar spine revealed spondylodiscitis in the thoracolumbar spine, worst at the T10-T11 level (white arrow) where there is associated paravertebral and epidural components with compression of the spinal cord. There is also oedema seen in the spinous processes of T9-T10 and the adjacent paravertebral muscles (Asterisk). Spondylodiscitis was also seen at T12/L1 level (white arrowhead)."
+
+## step1-2612271352912db4-19
+- In C5 radiculopathy, weakness or denervation of the deltoid was found in all patients, so C5 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
+- The deltoid is the muscle that abducts the arm. <https://pubmed.ncbi.nlm.nih.gov/11641698/>
+- Image from rad1-26122621254a9-092: Image: Malinovic M et al. (2021), CC BY, via PubMed Central (PMC8547379). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547379>. Published caption: "Preoperative MRI.Preoperative MRI indicating mild cord atrophy from C2 to C4, moderate stenosis at C2-C3 and C5-C7, and severe stenosis at C3-C5 (indicated by the arrow). In addition, disc herniation was noted at C4-C5 and C6-C7."
+
+## step1-2612271352912db4-18
+- Disc material at L5-S1 typically presses on the S1 root, and an S1 lesion reduces the Achilles reflex. StatPearls: chapter on lumbosacral radiculopathy, NBK430837 <https://www.ncbi.nlm.nih.gov/books/NBK430837/>
+- Image from rad1-26122700211e5-069: Image: Xu L et al. (2022), CC BY, via PubMed Central (PMC9003998). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9003998>. Published caption: "Sagittal T1w image after lower back pain deteriorated showed a large area of high-density signal (as is pointed by the arrow) at L5/S1 level, which reflected spinal canal infection due to Streptococcus suis"
+
+## step1-2612271352912db4-10
+- The intercostobrachial nerve, which most often carries T2 fibers, supplies the axilla and medial arm. Origin, Branching, and Communications of the Intercostobrachial Nerve: a Meta-Analysis <https://pubmed.ncbi.nlm.nih.gov/28428928/>
+- Image from rad1-2612270029119-017: Image: Kaliaperumal C (2022), CC BY, via PubMed Central (PMC9310421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310421>. Published caption: "Sagittal CT of thorax demonstrating position of the knife corresponding the T2 and T3 spinal level"
+
+## step1-2612271352912db4-01
+- In thoracic adolescent idiopathic scoliosis, the front parts of the vertebrae grow relatively faster than the back parts. Relative anterior spinal overgrowth in adolescent idiopathic scoliosis <https://pubmed.ncbi.nlm.nih.gov/16133084/>
+- Image from rad1-26122621588e7-002: Image: Tsirikos AI et al. (2022), CC BY, via PubMed Central (PMC9408534). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408534>. Published caption: "Patient aged 15 years and 9 months with a right thoracic AIS producing thoracic translocation and listing of the trunk to the right, as well as thoracic flat back producing negative global sagittal balance of the spine and compensatory cervical kyphosis (A,B). The patient underwent posterior scoliosis correction using the AS technique which restored segmental and global coronal/sagittal spinal balance at latest follow-up (age 18 years and 8 months) into adult life (C,D). Clinical photographs demonstrate excellent correction of the coronal deformity and associated rib hump after scoliosis surgery (E–H)."
+
+## step1-2612271352912db4-22
+- The neural tube is the primordium of the entire central nervous system, including the spinal cord. Greene and Copp, Development of the vertebrate central nervous system: formation of the neural tube <https://pubmed.ncbi.nlm.nih.gov/19206138/>
+- Image from rad1-26122621254a9-071: Image: Foli-Andersen PJ et al. (2022), CC BY, via PubMed Central (PMC8786451). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786451>. Published caption: "Sagittal T2-weighted magnetic resonance imaging of the spinal cord 1 week after onset of neurological symptoms demonstrated a longitudinal spinal cord lesion of the gray matter at the cervical level C3–C5. See arrows. These findings were consistent with rhombencephalomyelitis with radiculitis"
+
+## step1-2612271352d71749-14
+- A syrinx first compresses spinothalamic fibers crossing in the anterior white commissure, which removes pain and temperature sense but spares touch and vibration. StatPearls: Syringomyelia <https://www.statpearls.com/articlelibrary/viewarticle/29827>
+- Image from rad1-2612270021d9c-055: Image: McLaughlin AM et al. (2010), CC BY, via PubMed Central (PMC2841068). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841068>. Published caption: "MRI cervical spine saggital section, with saturation band, anterior beaking of the cervical vertebrae and syrinx between C3 and C7 is noted. Arrows indicate odontoid peg and syrinx."
+
+## step1-2612271352d71749-28
+- An ivory vertebra is an osteoblastic lesion of a vertebral body. Basaria et al., Case of an ivory vertebra, J Endocrinol Invest 2000 <https://pubmed.ncbi.nlm.nih.gov/11021770/>
+- Image from rad1-2612270043fbd-002: Image: Patolia S et al. (2012), CC BY, via PubMed Central (PMC5649893). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649893>. Published caption: "Reconstruction images of the CT chest showing multiple osteoblastic lesions in thoraco-lumbar vertebrae."
+
+## step1-2612271352d71749-11
+- The lumbar plexus was situated within the psoas major muscle in 61 of 63 dissected plexuses. Lumbar plexus and psoas major muscle: not always as expected <https://pubmed.ncbi.nlm.nih.gov/18299090/>
+- Image from rad1-2612262125fd6-073: Image: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging Without Contrast of the Lumbar SpineAxial image of the lumbar spine revealing decreased size of the abscesses (see arrows) in the psoas muscles bilaterally"
+
+## step1-2612271352d71749-09
+- Compression at the junction of the medulla and cervical cord can cause lower cranial nerve dysfunction and dysphagia. Kotil et al., Management of cervicomedullary compression, J Clin Neurosci 2007 <https://pubmed.ncbi.nlm.nih.gov/17336528/>
+- Image from rad1-26122701488a3-067: Image: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A T2W sagittal whole spine image shows basilar invagination (arrow), with a widened spinal canal throughout the dorsal and lumbar spine"
+
+## step1-2612271352d71749-12
+- The pudendal nerve gives the external anal sphincter its supply from the S2, S3 and S4 roots. Usefulness of external anal sphincter EMG recording for intraoperative neuromonitoring of the sacral roots <https://pubmed.ncbi.nlm.nih.gov/33064201/>
+- Image from rad1-26122621269c7-090: Image: Poh F et al. (2014), CC BY, via PubMed Central (PMC4158253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158253>. Published caption: "Axial T1-weighted fat-suppressed image postcontrast shows a well-defined rim-enhancing collection (white arrows) at the anterior perisacral space compatible with abscess, as well as abnormal marrow enhancement (thick arrow) in the sacrum consistent with osteomyelitis."
+
+## step1-2612271352d71749-26
+- The femoral nerve arises from the L2, L3 and L4 spinal nerve roots. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- Image from rad1-2612270021d9c-043: Image: Nilegaonkar S et al. (2010), CC BY, via PubMed Central (PMC3003288). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003288>. Published caption: "Sclerotic lesion in pars interarticularis of L3 vertebra"
+
+## step1-2612271352d71749-13
+- The T6 dermatome lies at the level of the xiphoid process. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-261226201373d-059: Image: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "MRI thoracic spine with findings of discitis/osteomyelitis involving T5-6 with trace enhancement of the left anterior T5-6 epidural space."
+
+## step1-2612271352d71749-05
+- The greater occipital nerve originates from the C2 spinal nerve and supplies the posterior scalp. Anatomy of the greater occipital nerve block in infants <https://pubmed.ncbi.nlm.nih.gov/31270900/>
+- Image from rad1-2612270110fdf-077: Image: Bajaj M et al. (2010), CC BY, via PubMed Central (PMC2890915). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890915>. Published caption: "Sagittal T2W MRI image shows reduced caliber of the cervical spinal cord (arrow) with a hyperintense intramedullary signal (arrowhead) at the C1-C2 level"
+
+## step1-2612271352d71749-29
+- The lumbar plexus lay within the psoas major in 61 of 63 dissections, and the femoral nerve that arises from it extends the knee. Lumbar plexus and psoas major muscle: not always as expected <https://pubmed.ncbi.nlm.nih.gov/18299090/>
+- The femoral nerve's primary function is knee extension and hip flexion. <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- Image from rad1-2612270122d52-010: Image: Dias Antunes J et al. (2022), CC BY, via PubMed Central (PMC9550215). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550215>. Published caption: "Thoraco-abdominopelvic computed tomography scan.Large mass component centered on the vertebral body of L4 and with greater left medial and anterior perivertebral expression (arrow), with signs of invasion of the psoas muscle and contacting the homolateral iliac vessels."
+
+## step1-2612271352d71749-02
+- The lumbosacral trunk and L4 root lie less than 1 cm from the lower front part of the sacroiliac joint and are the nerves there most at risk of injury. Atlihan et al., Clin Orthop Relat Res 2000 <https://pubmed.ncbi.nlm.nih.gov/10906881/>
+- Image from rad1-26122616178d9-072: Image: Park YS et al. (2013), CC BY, via PubMed Central (PMC3874360). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874360>. Published caption: "Bilateral sacroiliitis with right sacroiliac joint collection."
+
+## step1-2612271352d71749-07
+- The leptomeninges are the arachnoid and the pia; the arachnoid covers vessels in the subarachnoid space and is reflected onto the cortex as the pia. Alcolado R et al. The cranial arachnoid and pia mater in man: anatomical and ultrastructural observations. 1988 <https://pubmed.ncbi.nlm.nih.gov/3374751/>
+- Image from rad1-26122701223d8-065: Image: Daghri S et al. (2022), CC BY, via PubMed Central (PMC9013240). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9013240>. Published caption: "Post-contrast T1-weighted MRI image in sagittal plane demonstrating diffuse leptomeningeal enhancement (shown by arrows) at the time of presentation"
+
+## step1-2612271352d71749-17
+- The vertebral venous plexuses belong to a valveless network with flow in both directions, which gives tumor a direct route of spread. Tobinick and Vega, The cerebrospinal venous system: anatomy, physiology, and clinical implications <https://pubmed.ncbi.nlm.nih.gov/16915183/>
+- Image from rad1-261227000374e-054: Image: Shah LM et al. (2011), CC BY, via PubMed Central (PMC3263660). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263660>. Published caption: "Axial CT in soft tissue algorithm displays slightly hyperdense soft tissue in the ventrolateral epidural space filling the left neural foramen (yellow arrow) and causing mass effect on the thecal sac."
+
+## step1-2612271352d71749-10
+- In C5 radiculopathy, weakness or denervation of the deltoid was found in all patients, so C5 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
+- The deltoid is the muscle that abducts the arm beyond the first 15 degrees. <https://www.statpearls.com/point-of-care/18058>
+- Image from rad1-2612262237589-047: Image: Maki S et al. (2021), CC BY, via PubMed Central (PMC7879611). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7879611>. Published caption: "Magnetic resonance imaging using sagittal short T1 inversion recovery (STIR) sequence showed an intramedullary signal change at C4/5 with disc injury. Prevertebral soft-tissue edema and injury of the interspinous ligament, and narrowed canal also are evident"
+
+## step1-2612271352d71749-06
+- L5 radiculopathy can weaken the extensor hallucis longus. Spontaneous perineural hematoma of a lumbar nerve root presenting as radiculopathy <https://pubmed.ncbi.nlm.nih.gov/42475740/>
+- An L5 root problem weakened the left extensor hallucis longus and tibialis anterior. <https://pubmed.ncbi.nlm.nih.gov/21441749/>
+- Image from rad1-2612262045e18-056: Image: Hilliard CA et al. (2017), CC BY, via PubMed Central (PMC5643001). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643001>. Published caption: "Lumbar spine MRI (T1 sequence with gadolinium enhancement). Arrow indicates L4–5 discitis/osteomyelitis with epidural extension."
+
+## step1-2612271352d71749-21
+- CT can show calcium deposits around the dens, including in the transverse ligament, in the crowned dens syndrome of crystal deposition disease. Scutellari et al., The crowned dens syndrome: evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
+- Image from rad1-2612262139bb0-034: Image: Romero AB et al. (2021), CC BY, via PubMed Central (PMC7885401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885401>. Published caption: "Sagittal computed tomography of cervical spine revealing a large, retrodental calcific mass following the contour of the transverse ligament of atlas, causing severe spinal canal stenosis. The radiographic finding is highlighted by the arrow"

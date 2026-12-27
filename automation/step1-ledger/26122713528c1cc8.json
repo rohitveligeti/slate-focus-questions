@@ -1,97 +1,137 @@
 {
  "run": "26122713528c1cc8",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:01+00:00",
  "questions": {
-  "rad1-2612260900aaa-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-050": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-001": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-067": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-005": {
-   "status": "claimed"
-  },
   "rad1-2612261616ac3-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-070": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "the abduction mechanism of obturator dislocation is at its limit"
   },
   "rad1-26122700545a0-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas with no cause in the caption"
   },
   "rad1-2612262246b51-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-088": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-005": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare fistula from urethra to hip joint"
   },
   "rad1-2612270042188-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second defensible option: iliopsoas also attaches to the iliac bone, because its iliacus part arises from the iliac fossa, and the caption places the lesion in the lower iliac bone; the explanation gives only its insertion on the lesser trochanter, so it does not exclude it."
+  },
+  "rad1-2612261616ac3-088": {
+   "status": "failed",
+   "note": "The key and explanation state that arterial blood is leaking, but the caption reports only a sartorius hematoma on CTA and no arterial source or active extravasation; 'Blood leaking into muscle' would stay within it."
+  },
+  "rad1-2612261621f7b-067": {
+   "status": "failed",
+   "note": "also defensible: Medial circumflex artery"
+  },
+  "rad1-2612262034a81-001": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
+  },
+  "rad1-26122621588e7-081": {
+   "status": "failed",
+   "note": "The caption describes a healed clavicle 4 months after injury with regenerative bone on it, after a coracoclavicular tendon reconstruction, but the stem gives one month of pain and the explanation calls it simply 'a clavicle fracture' with new bone 'at the break', never saying it has healed."
+  },
+  "rad1-2612262120163-069": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Pus between muscle fibers; also defensible: Foreign-body giant cells; finding not visible"
+  },
+  "rad1-2612270054d22-005": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 28%"
+  },
+  "rad1-2612260900aaa-019": {
+   "status": "failed",
+   "note": "finding not visible; No clear abnormality is visible to a student; the only foot artery is the answer for any foot film, so the image tests nothing"
+  },
+  "rad1-26122615209e0-005": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 45%"
+  },
+  "rad1-261226215676c-001": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-26122701488a3-017": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-26",
+   "fact": "lytic-lesion-of-the-proximal-humerus-a188f5"
+  },
+  "rad1-2612260900aaa-016": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-00",
+   "fact": "femoral-neck-fracture-bd9d14"
+  },
+  "rad1-2612261915812-050": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-01",
+   "fact": "intertrochanteric-fracture-054c85"
+  },
+  "rad1-26122621274b9-036": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-16",
+   "fact": "full-thickness-supraspinatus-tear-7754b3"
+  },
+  "rad1-2612261513248-093": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-07",
+   "fact": "scaphoid-fracture-82f7fe"
+  },
+  "rad1-2612262355a03-054": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-17",
+   "fact": "thickened-patellar-tendon-450ced"
+  },
+  "rad1-2612270148d27-005": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-24",
+   "fact": "expansile-lytic-lesion-of-the-ulna-97ae0d"
+  },
+  "rad1-26122617295da-057": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-21",
+   "fact": "anterior-tibial-artery-pseudoaneurysm-5c49ae"
+  },
+  "rad1-26122700429ad-032": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-27",
+   "fact": "intertrochanteric-fracture-7f1203"
+  },
+  "rad1-2612270054d22-061": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-23",
+   "fact": "multiple-lytic-bone-lesions-984b43"
+  },
+  "rad1-2612270128a91-040": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-18",
+   "fact": "injected-filler-in-the-buttocks-60fc54"
+  },
+  "rad1-261227014824b-059": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-12",
+   "fact": "accessory-navicular-bone-e260c8"
+  },
+  "rad1-26122700136a0-006": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-25",
+   "fact": "soft-tissue-swelling-of-a-toe-b6d46e"
+  },
+  "rad1-2612262340ee7-035": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-10",
+   "fact": "loose-bodies-in-the-hip-joint-9a1060"
+  },
+  "rad1-2612270033928-064": {
+   "status": "used",
+   "question": "step1-26122713528c1cc8-09",
+   "fact": "psoas-abscess-4791a9"
   }
  }
 }

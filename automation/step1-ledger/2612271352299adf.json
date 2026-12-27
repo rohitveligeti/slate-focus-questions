@@ -1,97 +1,84 @@
 {
  "run": "2612271352299adf",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:06+00:00",
  "questions": {
-  "rad1-26122615209e0-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-016": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-054": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-094": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-017": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-048": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-066": {
-   "status": "claimed"
-  },
   "rad1-2612262340ee7-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-056": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pleural-base mass cannot be placed by a student from this slice"
   },
   "rad1-2612270042f42-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "site between chest wall muscles cannot be named from this slice"
   },
-  "rad1-2612262355796-032": {
-   "status": "claimed"
+  "rad1-2612262157df4-025": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Intercostal nerves 2 to 6; finding not visible; Finding is ambiguous: consolidation points to the vagus nerve, while the marked pleural fluid points to intercostal nerves supplying the parietal pleura"
   },
-  "rad1-261227002793e-045": {
-   "status": "claimed"
+  "rad1-2612262355a03-033": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Myoepithelial cells; Image is labelled RIGHT BREAST, so the abnormal organ can be taken as breast (myoepithelial cells) or lymph node (follicular dendritic cells)"
+  },
+  "rad1-261226212503b-094": {
+   "status": "failed",
+   "note": "confidence 74"
+  },
+  "rad1-26122700216cd-056": {
+   "status": "failed",
+   "note": "tester chose Makes milk under prolactin; finding not visible; The abnormal organ is unclear: the body marker places the lesion in the axillary tail, where it may be a lymph node, so both the breast and the lymph node options can be defended. The printed word 'Breast' also points to one option."
+  },
+  "rad1-2612270048fb6-052": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 42%"
+  },
+  "rad1-261227014824b-080": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 42%; The explanation says airway narrowing (propranolol) and dry cough (lisinopril) 'would not cause this finding', but cough and asthma are leading associations of spontaneous pneumomediastinum (PMID 37494372, 37065555), so both sentences are false."
+  },
+  "rad1-26122621565ef-016": {
+   "status": "failed",
+   "note": "confidence 65; Three unexplained arrows mark different findings, and the hydropneumothorax itself is not specifically tied to folliculin: the film shows no cysts or other sign of Birt-Hogg-Dube, so the keyed link is a guess by elimination"
+  },
+  "rad1-2612261915812-054": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-26122701102e7-027": {
+   "status": "used",
+   "question": "step1-2612271352299adf-06",
+   "fact": "spiculated-breast-lesion-e22dc0"
+  },
+  "rad1-26122700484c0-043": {
+   "status": "used",
+   "question": "step1-2612271352299adf-20",
+   "fact": "solid-breast-mass-d6b73b"
   },
   "rad1-2612262355a03-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352299adf-29",
+   "fact": "active-axillary-lymph-nodes-c21cdb"
+  },
+  "rad1-26122619297a9-006": {
+   "status": "used",
+   "question": "step1-2612271352299adf-05",
+   "fact": "pulmonary-embolism-eb172d"
+  },
+  "rad1-2612262224c4e-077": {
+   "status": "used",
+   "question": "step1-2612271352299adf-14",
+   "fact": "lung-consolidation-68bf95"
+  },
+  "rad1-26122615209e0-097": {
+   "status": "used",
+   "question": "step1-2612271352299adf-00",
+   "fact": "pleural-effusion-c6ee04"
+  },
+  "rad1-26122622286c6-031": {
+   "status": "used",
+   "question": "step1-2612271352299adf-10",
+   "fact": "lung-metastases-b2ac8c"
   }
  }
 }

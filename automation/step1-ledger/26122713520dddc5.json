@@ -1,97 +1,123 @@
 {
  "run": "26122713520dddc5",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:01+00:00",
  "questions": {
-  "rad1-2612270035faf-001": {
-   "status": "claimed"
-  },
   "rad1-26122700484c0-001": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-029": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "embedded nozzle, the caption gives no place"
   },
   "rad1-2612262139bb0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny image, and the bright collection does not look like a crescent"
   },
   "rad1-2612261920338-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Crowded cells around dead tissue; Ring-enhancing lesions without diffusion images or clinical clues: abscess and necrotic glioblastoma both fit, so two options are defensible"
   },
-  "rad1-2612262041548-001": {
-   "status": "claimed"
+  "rad1-261226212896b-024": {
+   "status": "failed",
+   "note": "confidence 35; also defensible: Crowded cells around dead tissue; also defensible: Progesterone receptors on tumor cells; finding not visible; The single T2 image shows only a vague dark area and does not establish a diagnosis; infarct, glioma and an extra-axial tumor cannot be told apart"
   },
-  "rad1-2612270148433-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-097": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-041": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-063": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-033": {
-   "status": "claimed"
+  "rad1-2612270025f03-034": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 33%"
   },
   "rad1-26122700545a0-082": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-052": {
-   "status": "claimed"
-  },
-  "rad1-dx-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Cancer outside the brain; also defensible: Use of birth control pills; finding not visible; Corner text reads 054Y while the stem says 42 years old; prominent dural and tentorial enhancement also invites a metastatic or venous reading; 'Cancer outside the brain' is a second right option: breast or gynecologic cancer in a 42-year-old woman can cause paraneoplastic ce"
   },
   "rad1-26122616158d9-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 36%"
+  },
+  "rad1-2612262041548-001": {
+   "status": "failed",
+   "note": "also defensible: Progesterone receptors on tumor cells; Second right option: progesterone receptors are also found in many pituitary adenomas (about 61% in at least one cell fraction in one series, with cytosolic receptors more frequent in tumors from women; PMID 8958777), so 'Progesterone receptors on tumor cells' could be true here and the explanation "
+  },
+  "rad1-2612270148433-012": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Mesoderm forming the occipital bone"
+  },
+  "rad1-261227004211d-033": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Growth hormone cells; finding not visible; No single clear target: the cerebellum looks shrunken but the sella also looks partly empty, so Purkinje cells and growth hormone cells can both be defended"
+  },
+  "rad1-261227004211d-063": {
+   "status": "failed",
+   "note": "confidence 52; The dominant finding is confluent periventricular white matter disease, and no option explains it; brain volume loss is only a secondary finding"
   },
   "rad1-2612262355a03-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The option 'Clot that raises pressure in the veins' is a defensible second right answer, because venous sinus thrombosis and venous hypertension are a leading proposed cause of dural arteriovenous fistulas (PubMed 41712994), and the explanation dismisses it as only a separate disease; replace this o"
   },
-  "rad1-2612270002330-037": {
-   "status": "claimed"
+  "rad1-26122621264f7-097": {
+   "status": "failed",
+   "note": "tester chose Progesterone receptors on tumor cells; The mass is heterogeneous with necrotic-looking areas and marked edema; meningioma and glioblastoma are both defensible from this one slice, and they key to different options"
   },
-  "rad1-26122700355ad-039": {
-   "status": "claimed"
+  "rad1-26122621239dc-063": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%; The caption reports only cerebellar tonsils herniated below the foramen magnum, so 'Chiari I malformation' and the developmental key go beyond it; tonsillar descent can also be acquired, for example in spontaneous intracranial hypotension (PubMed 32711143)."
   },
-  "rad1-2612262356905-038": {
-   "status": "claimed"
+  "rad1-2612270003ea2-061": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Growth of rhombic lip cells; Two abnormalities on the image (short corpus callosum and enlarged posterior fossa CSF space with small vermis); rhombic lip/cerebellar answer is also arguable"
+  },
+  "rad1-2612270122988-060": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Vessel tangle with no capillaries; also defensible: Weak elastic layer in an artery wall; Angiogram also shows large aneurysmal sacs and tangled vessels, so aneurysm or arteriovenous malformation can be argued without a history of trauma or eye signs"
+  },
+  "rad1-2612262139bb0-002": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-23",
+   "fact": "arteriovenous-malformation-109ef3"
+  },
+  "rad1-26122621588e7-018": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-22",
+   "fact": "basal-ganglia-hemorrhage-6297ee"
+  },
+  "rad1-2612270122988-009": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-12",
+   "fact": "brain-metastases-369e69"
+  },
+  "rad1-dx-011": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-21",
+   "fact": "epidural-hematoma-64c07f"
+  },
+  "rad1-2612262135cc8-029": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-04",
+   "fact": "meningioma-68b2cb"
+  },
+  "rad1-2612270043fbd-008": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-07",
+   "fact": "hydrocephalus-e1068d"
+  },
+  "rad1-26122621577a8-041": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-16",
+   "fact": "dural-venous-sinus-thrombosis-ea0c28"
+  },
+  "rad1-26122617295da-052": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-20",
+   "fact": "subarachnoid-and-intraventricular-hemorr-3a3a79"
+  },
+  "rad1-2612270035faf-001": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-00",
+   "fact": "scalp-hematoma-d86813"
+  },
+  "rad1-2612261620373-075": {
+   "status": "used",
+   "question": "step1-26122713520dddc5-13",
+   "fact": "brain-metastasis-8b629e"
   }
  }
 }

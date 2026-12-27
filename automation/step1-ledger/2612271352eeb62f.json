@@ -1,97 +1,138 @@
 {
  "run": "2612271352eeb62f",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:05+00:00",
  "questions": {
-  "rad1-26122621588e7-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-010": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-020": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-035": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-011": {
-   "status": "claimed"
-  },
   "rad1-2612270045296-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass and alveolar opacities, no cause in caption"
   },
   "rad1-2612270122d52-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacity, no lobe or cause"
   },
   "rad1-2612270003ea2-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitary nodules, no cause in caption"
   },
   "rad1-26122700274d4-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse calcification, no cause in caption"
   },
   "rad1-2612270122988-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause"
   },
   "rad1-2612270042188-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pleural space mass, no cause; image also shows a defect in the heart"
   },
   "rad1-2612270110f7f-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse ground-glass opacities, no cause"
   },
   "rad1-261227002243c-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right lung mass, no lobe or cause"
+  },
+  "rad1-2612262220634-060": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-2612270033928-060": {
+   "status": "failed",
+   "note": "also defensible: Apical, posterior, anterior"
+  },
+  "rad1-2612270129bb7-099": {
+   "status": "failed",
+   "note": "confidence 72; The mass abuts the heart and looks like a pericardial cyst, not a lung lesion, so the stem may contradict the image"
+  },
+  "rad1-26122700571c6-014": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
+  },
+  "rad1-2612262233d3e-020": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-06",
+   "fact": "bronchiectasis-f6204b"
+  },
+  "rad1-26122700592be-033": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-21",
+   "fact": "mediastinal-liposarcoma-686d54"
+  },
+  "rad1-2612270042f42-035": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-24",
+   "fact": "left-upper-lobe-lesion-73f679"
+  },
+  "rad1-261227002243c-011": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-13",
+   "fact": "large-left-breast-mass-16829b"
+  },
+  "rad1-26122621588e7-027": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-00",
+   "fact": "idiopathic-pulmonary-fibrosis-82fef7"
+  },
+  "rad1-2612270017c2a-043": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-11",
+   "fact": "enlarged-axillary-lymph-nodes-236455"
+  },
+  "rad1-2612262355a03-053": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-10",
+   "fact": "thymic-mass-738e2f"
+  },
+  "rad1-26122621150eb-040": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-20",
+   "fact": "pancoast-tumor-ca7e7b"
+  },
+  "rad1-2612262045e18-001": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-02",
+   "fact": "pulmonary-embolism-00bca2"
+  },
+  "rad1-2612270110fdf-016": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-19",
+   "fact": "right-lung-mass-growing-into-the-left-at-eabaff"
+  },
+  "rad1-2612262355796-035": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-12",
+   "fact": "contrast-leaking-through-a-dehiscent-ste-3cbe90"
+  },
+  "rad1-26122700592be-026": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-09",
+   "fact": "internal-mammary-lymph-node-mass-b3e45d"
+  },
+  "rad1-261226215690a-084": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-07",
+   "fact": "covid-19-pneumonia-bc260b"
+  },
+  "rad1-2612262027b41-010": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-04",
+   "fact": "pneumothorax-443267"
+  },
+  "rad1-261227011001a-085": {
+   "status": "used",
+   "question": "step1-2612271352eeb62f-05",
+   "fact": "lung-metastases-31102a"
   }
  }
 }

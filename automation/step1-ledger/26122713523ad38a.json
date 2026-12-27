@@ -1,97 +1,130 @@
 {
  "run": "26122713523ad38a",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:00+00:00",
  "questions": {
-  "rad1-2612262024b44-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-008": {
-   "status": "claimed"
-  },
-  "rad1-dx-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-023": {
-   "status": "claimed"
-  },
   "rad1-26122702027e8-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated proximal small bowel in a child, no cause in the caption, overlaps other bowel"
   },
   "rad1-26122700429ad-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified pelvic mass, organ not stated"
   },
   "rad1-26122621254a9-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "effusion and subphrenic collection together, cause not stated"
   },
   "rad1-2612262354373-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "upper abdominal mass, organ not stated"
   },
   "rad1-2612270005409-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "loop looks like more than one organ, part of colon not stated"
   },
   "rad1-26122701223d8-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended gut loops, small or large bowel not stated"
   },
   "rad1-2612270048b26-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-056": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified lesion, organ not stated"
   },
   "rad1-2612270148932-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many calcifications, cause not stated"
   },
   "rad1-2612270012e3a-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended bowels, small or large bowel not stated"
+  },
+  "rad1-2612270003e25-056": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Slippery cells that let organs slide"
+  },
+  "rad1-26122701102e7-010": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612262135cc8-071": {
+   "status": "failed",
+   "note": "also defensible: Pepsinogen"
+  },
+  "rad1-2612261630c29-041": {
+   "status": "failed",
+   "note": "also defensible: Overactive bowel sounds; The reason given against 'Overactive bowel sounds' fails: it says this fits a blocked small bowel, but intussusception itself commonly blocks the small bowel, so the option can also be right and should be replaced."
+  },
+  "rad1-261227004912c-052": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Ferments fiber to fatty acids"
+  },
+  "rad1-26122701049c3-030": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Ferments fiber to fatty acids; The film does not clearly show whether the gas-filled organ is stomach or colon; the key would differ"
+  },
+  "rad1-2612270042b20-053": {
+   "status": "failed",
+   "note": "also defensible: Goblet-rich crypts and no villi"
+  },
+  "rad1-2612262139bb0-023": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-07",
+   "fact": "ascites-9d772f"
+  },
+  "rad1-dx-083": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-02",
+   "fact": "small-bowel-obstruction-347e8f"
+  },
+  "rad1-2612262017f26-060": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-15",
+   "fact": "scirrhous-stomach-cancer-51bc8d"
+  },
+  "rad1-2612270027dcf-008": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-01",
+   "fact": "ascites-faba0f"
+  },
+  "rad1-2612262237589-048": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-06",
+   "fact": "disrupted-pancreatic-duct-95d2be"
+  },
+  "rad1-2612270013f13-077": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-21",
+   "fact": "terminal-ileum-perforation-by-a-foreign-2d2db3"
+  },
+  "rad1-2612270003e25-089": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-17",
+   "fact": "dilated-common-bile-duct-6dc29a"
+  },
+  "rad1-2612270033928-084": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-23",
+   "fact": "bile-leak-7cdaf5"
+  },
+  "rad1-2612261614554-031": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-20",
+   "fact": "obstruction-of-the-ileum-by-a-mass-bc2d99"
+  },
+  "rad1-2612270049eeb-049": {
+   "status": "used",
+   "question": "step1-26122713523ad38a-19",
+   "fact": "abnormally-long-and-enlarged-colon-592538"
   }
  }
 }

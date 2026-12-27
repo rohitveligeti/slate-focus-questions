@@ -1,97 +1,120 @@
 {
  "run": "2612271352d352d4",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:12+00:00",
  "questions": {
-  "rad1-2612262003b9f-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-091": {
-   "status": "claimed"
-  },
   "rad1-2612262224c4e-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-042": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "3 mm stone, no arrow, too small to see on this image"
   },
   "rad1-26122701224d4-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-070": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated renal veins with no cause stated"
   },
   "rad1-2612262030e14-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two findings, and the arrow marks only the unexplained cyst"
   },
   "rad1-261227014814c-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "kidney mass and both adrenal glands abnormal at once, no single site to test"
   },
   "rad1-2612262246b51-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the organ of origin of the mass is not clear from caption or image"
   },
-  "rad1-2612270025f03-033": {
-   "status": "claimed"
+  "rad1-261226182173b-024": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Thickening of the bladder muscle; The bladder is narrow, elongated and irregular as in a neurogenic bladder, so bladder muscle thickening is as defensible as a short intramural ureter"
   },
-  "rad1-261226163458a-028": {
-   "status": "claimed"
+  "rad1-26122701105c1-097": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Active vitamin D (calcitriol); Organ of origin cannot be told from this slice: the mass abuts the left kidney, so adrenal (cortisol) and kidney (calcitriol) are both defensible"
+  },
+  "rad1-2612261625c75-091": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-03",
+   "fact": "renal-cell-carcinoma-0456d5"
+  },
+  "rad1-2612261513248-088": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-02",
+   "fact": "prostate-abscess-d9a4fc"
+  },
+  "rad1-2612262003b9f-056": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-00",
+   "fact": "renal-artery-stenosis-62a9b4"
+  },
+  "rad1-2612270122ba6-070": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-15",
+   "fact": "bladder-cancer-20e522"
   },
   "rad1-2612270110fdf-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352d352d4-28",
+   "fact": "kidney-cancer-d3c0a4"
   },
-  "rad1-26122700570b5-016": {
-   "status": "claimed"
+  "rad1-2612270034181-006": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-19",
+   "fact": "kidney-mass-dcd822"
+  },
+  "rad1-2612270022437-008": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-14",
+   "fact": "right-kidney-mass-fc8dd6"
+  },
+  "rad1-26122700286f3-042": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-05",
+   "fact": "stricture-of-the-posterior-urethra-4e21b4"
+  },
+  "rad1-26122700353e0-050": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-23",
+   "fact": "left-kidney-mass-4a03a7"
+  },
+  "rad1-2612270025f03-033": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-26",
+   "fact": "right-hydronephrosis-32e499"
+  },
+  "rad1-261226163458a-028": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-27",
+   "fact": "thickened-bladder-wall-0dbb4b"
+  },
+  "rad1-26122617295da-029": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-16",
+   "fact": "left-kidney-tumor-ab2b28"
+  },
+  "rad1-2612262126cee-041": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-08",
+   "fact": "renal-arteriovenous-shunt-afc894"
+  },
+  "rad1-2612270110410-031": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-07",
+   "fact": "left-adrenal-mass-980e02"
+  },
+  "rad1-2612262355796-059": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-12",
+   "fact": "prostate-mass-faac07"
+  },
+  "rad1-2612270129bb7-039": {
+   "status": "used",
+   "question": "step1-2612271352d352d4-13",
+   "fact": "infected-urachal-cyst-e359e0"
   }
  }
 }

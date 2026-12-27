@@ -1,97 +1,138 @@
 {
  "run": "2612271352c71906",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:07+00:00",
  "questions": {
-  "rad1-26122621239dc-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-067": {
-   "status": "claimed"
-  },
   "rad1-26122701488a3-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-082": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-005": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-020": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-051": {
-   "status": "claimed"
-  },
-  "rad1-dx-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thin dark streaks beside the heart are hard to see on this portable film"
   },
   "rad1-2612262034a81-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation, pleural thickening, effusion and volume loss together, no cause"
   },
   "rad1-2612270148fb2-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bat-wing haze, caption names no diagnosis"
   },
   "rad1-2612270013f13-080": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "irregular opacity with no lobe or cause"
   },
   "rad1-261227011001a-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass behind the heart is too faint"
   },
   "rad1-2612270042188-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place or cause"
   },
   "rad1-26122700216cd-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large shadow of unknown origin"
   },
   "rad1-26122700353e0-014": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "alveolar opacities with no cause"
   },
   "rad1-26122700545a0-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates with no cause"
   },
   "rad1-261227002820a-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates with no cause"
   },
   "rad1-2612270021e10-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities with no cause"
   },
   "rad1-2612270148433-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy opacities with no cause"
+  },
+  "rad1-26122701481a3-031": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
+  },
+  "rad1-2612262041548-067": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Internal thoracic artery"
+  },
+  "rad1-26122621588e7-088": {
+   "status": "failed",
+   "note": "also defensible: Excess elastase activity causes it; finding not visible"
+  },
+  "rad1-2612262242a77-063": {
+   "status": "failed",
+   "note": "also defensible: Posterior intercostal arteries; Only a frontal film: the compartment has to be inferred from the hilum overlay sign, so the tissue of origin is uncertain"
+  },
+  "rad1-2612270110410-012": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Buds of the foregut; The caption says only 'giant upper mediastinal shadow', with no anterior compartment or thymus named; the upper mediastinum also holds the trachea and esophagus, which come from the foregut, so 'Buds of the foregut' is arguable and the thymus key goes beyond the caption."
+  },
+  "rad1-2612262355a03-038": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Cells that make a sliding fluid; One frontal X-ray cannot place the mass in lung, airway, pleura or pericardium, so ciliated airway cells and mesothelial cells are both defensible"
+  },
+  "rad1-26122616190a6-004": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-261227002808b-051": {
+   "status": "failed",
+   "note": "tester chose Superior and basal; A single frontal film does not settle whether the mass is in the right middle or right lower lobe, and both are options"
+  },
+  "rad1-2612262017f26-067": {
+   "status": "failed",
+   "note": "The caption says the effusion is moderate, but the reasons given for all four wrong options say 'this scan shows a large pleural effusion', which contradicts the caption."
+  },
+  "rad1-26122700216cd-035": {
+   "status": "used",
+   "question": "step1-2612271352c71906-21",
+   "fact": "dilated-esophagus-8b7377"
+  },
+  "rad1-2612262020e1a-082": {
+   "status": "used",
+   "question": "step1-2612271352c71906-04",
+   "fact": "pulmonary-embolism-25a154"
+  },
+  "rad1-dx-050": {
+   "status": "used",
+   "question": "step1-2612271352c71906-09",
+   "fact": "cardiomegaly-4722e8"
+  },
+  "rad1-261227004211d-075": {
+   "status": "used",
+   "question": "step1-2612271352c71906-06",
+   "fact": "leak-from-the-lower-esophagus-eddab2"
+  },
+  "rad1-261226201373d-005": {
+   "status": "used",
+   "question": "step1-2612271352c71906-05",
+   "fact": "lung-metastases-58323f"
+  },
+  "rad1-26122700592be-023": {
+   "status": "used",
+   "question": "step1-2612271352c71906-20",
+   "fact": "nodular-left-pleural-thickening-9f4318"
+  },
+  "rad1-2612270042f42-020": {
+   "status": "used",
+   "question": "step1-2612271352c71906-07",
+   "fact": "feeding-tube-misplaced-into-the-left-low-2ed068"
   }
  }
 }

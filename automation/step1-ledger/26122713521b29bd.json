@@ -1,97 +1,133 @@
 {
  "run": "26122713521b29bd",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:03+00:00",
  "questions": {
-  "rad1-26122617150d7-045": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-008": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-021": {
-   "status": "claimed"
-  },
   "rad1-26122621150eb-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the side of the missing sinus on the image does not clearly fit the caption"
   },
   "rad1-2612270013fb3-046": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications with no stated place or cause"
   },
   "rad1-2612270003ea2-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-016": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-017": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says dark lesion, the area at the arrow is bright"
   },
   "rad1-26122700592be-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-072": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-023": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified cortical lesions with no cause, plus hydrocephalus and atrophy"
   },
   "rad1-2612270129bb7-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "low density placed only as posterior, no cause"
   },
   "rad1-261227012805a-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one midline slice does not let a student name the left cerebellopontine angle"
+  },
+  "rad1-26122700546c0-048": {
+   "status": "failed",
+   "note": "also defensible: Judgment and self-control; A left frontal calcification is also visible, so judgment and self-control can be argued"
+  },
+  "rad1-2612262155a7d-016": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-26122617150d7-045": {
+   "status": "failed",
+   "note": "also defensible: Middle meningeal artery"
+  },
+  "rad1-261226182996d-008": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 42%; 'Bridging veins' is a defensible second right option: these veins have a subarachnoid portion before they cross the subdural space (PMID 6707651), and the explanation places them only in the subdural space."
+  },
+  "rad1-26122701105c1-031": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-18",
+   "fact": "lesions-of-the-vermis-and-right-cerebell-406be5"
+  },
+  "rad1-2612270110f7f-004": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-05",
+   "fact": "brain-metastases-7e07c4"
+  },
+  "rad1-261227001218c-017": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-13",
+   "fact": "right-cerebellar-lesion-b9f8be"
+  },
+  "rad1-2612262233d3e-040": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-08",
+   "fact": "left-frontal-venous-hemorrhage-7569b6"
+  },
+  "rad1-2612270003ea2-032": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-16",
+   "fact": "right-cerebellar-mass-031af8"
+  },
+  "rad1-26122615209e0-006": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-10",
+   "fact": "intraventricular-hemorrhage-812ac8"
+  },
+  "rad1-26122700552ed-020": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-17",
+   "fact": "occipital-lobe-infarct-9884da"
   },
   "rad1-26122700429ad-041": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713521b29bd-29",
+   "fact": "mass-in-the-right-cerebral-hemisphere-fc2f83"
+  },
+  "rad1-261226182173b-021": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-02",
+   "fact": "hemorrhage-in-the-right-frontal-lobe-9b07c3"
+  },
+  "rad1-2612270054d22-009": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-22",
+   "fact": "dense-lesion-in-the-right-posterior-pari-1b628c"
+  },
+  "rad1-2612270202110-012": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-15",
+   "fact": "pituitary-macroadenoma-with-optic-chiasm-77706a"
+  },
+  "rad1-261227002243c-027": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-25",
+   "fact": "destructive-lesion-of-the-clivus-feaa3a"
+  },
+  "rad1-261227011001a-023": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-24",
+   "fact": "left-temporal-lobe-lesion-4a98f2"
+  },
+  "rad1-2612261621f7b-046": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-04",
+   "fact": "cerebral-aneurysm-5bb2cc"
+  },
+  "rad1-261226215676c-005": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-14",
+   "fact": "hydrocephalus-26b829"
+  },
+  "rad1-2612270043fbd-072": {
+   "status": "used",
+   "question": "step1-26122713521b29bd-23",
+   "fact": "craniopharyngioma-9b6fdb"
   }
  }
 }

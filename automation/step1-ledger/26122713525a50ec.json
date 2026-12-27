@@ -1,97 +1,123 @@
 {
  "run": "26122713525a50ec",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:08+00:00",
  "questions": {
-  "rad1-26122700274d4-014": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-033": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-099": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-059": {
-   "status": "claimed"
-  },
   "rad1-2612270148932-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives neither site nor cause of the lesion"
   },
   "rad1-26122700484c0-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-047": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-082": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-035": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-031": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-007": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only a left neck mass, no clear structure or space"
   },
   "rad1-2612270045296-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Maxillary nerve; The mass spans the nasal tip, ala and anterior septum, which are supplied by both the ophthalmic and maxillary nerves; Second defensible option: the maxillary nerve also supplies the front of the nasal cavity (anterior superior alveolar branch to the anterior septum, floor and lateral wall; PubMed 38763767, https://doi.org/10.3724/zdxbyxb-2023-0502)"
   },
-  "rad1-26122701102e7-084": {
-   "status": "claimed"
+  "rad1-26122700546c0-033": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Mandibular nerve; The single periapical film does not make clear whether the jaw is upper or lower, and the answer depends on it; text alone: right at 28% and 32%"
   },
-  "rad1-26122701224d4-048": {
-   "status": "claimed"
+  "rad1-26122617295da-016": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-26122701105c1-057": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-26122700481b8-015": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-03",
+   "fact": "retinal-detachment-358784"
+  },
+  "rad1-2612270122ba6-029": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-11",
+   "fact": "unerupted-teeth-in-the-maxilla-d5e6c5"
+  },
+  "rad1-2612270034f1f-047": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-09",
+   "fact": "enlarged-submandibular-lymph-node-e1da33"
+  },
+  "rad1-261227014814c-016": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-05",
+   "fact": "lesion-in-the-ethmoid-sinus-c9efdb"
+  },
+  "rad1-26122621262b3-018": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-06",
+   "fact": "cystic-mass-in-the-posterior-neck-muscle-599a5e"
+  },
+  "rad1-2612270055a38-059": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-12",
+   "fact": "tumor-spread-along-the-facial-nerve-625ea0"
+  },
+  "rad1-2612270110f8b-047": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-16",
+   "fact": "swelling-of-the-posterior-pharyngeal-wal-2f86d9"
+  },
+  "rad1-2612261826e3b-083": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-02",
+   "fact": "erosion-of-the-medial-orbital-wall-ea97ec"
+  },
+  "rad1-261226182996d-058": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-01",
+   "fact": "retropharyngeal-or-prevertebral-abscess-9e3a5b"
+  },
+  "rad1-261227004912c-048": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-20",
+   "fact": "submandibular-mass-ce1a35"
+  },
+  "rad1-2612270025f03-031": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-22",
+   "fact": "mass-in-the-choana-e2ff9a"
+  },
+  "rad1-2612270034e74-059": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-25",
+   "fact": "pyriform-sinus-mass-d58a89"
+  },
+  "rad1-2612270122ba6-073": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-21",
+   "fact": "filling-defects-in-the-transverse-and-si-1090c1"
+  },
+  "rad1-26122701487e4-082": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-18",
+   "fact": "bilateral-dacryocystocele-31f981"
+  },
+  "rad1-26122621274b9-083": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-10",
+   "fact": "left-upper-jugular-lymph-node-with-high-45eceb"
+  },
+  "rad1-26122701102e7-043": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-17",
+   "fact": "buccal-space-mass-invading-the-masseter-421d6d"
   },
   "rad1-2612270122ba6-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713525a50ec-29",
+   "fact": "third-molar-displaced-into-the-sublingua-3dfb4b"
+  },
+  "rad1-2612270148d27-099": {
+   "status": "used",
+   "question": "step1-26122713525a50ec-07",
+   "fact": "carotid-artery-calcification-e7c68e"
   }
  }
 }

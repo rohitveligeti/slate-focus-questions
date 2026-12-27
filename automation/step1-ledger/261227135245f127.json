@@ -1,97 +1,127 @@
 {
  "run": "261227135245f127",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:09+00:00",
  "questions": {
   "rad1-261226182996d-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the slice shows mainly left pleural fluid; the pericardial fluid is not clear, and two findings compete"
   },
   "rad1-2612270042b20-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-058": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-088": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-048": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-072": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pericardial layer, nerve and lining facts are used up; filling fact is kept for a clearer image"
   },
   "rad1-2612270122205-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption does not say which valve carries the vegetations"
   },
-  "rad1-26122617295da-068": {
-   "status": "claimed"
+  "rad1-26122621269c7-038": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Weaker pulses at the feet; No option cleanly follows from a mediastinal aneurysm with hemopericardium; two options can be argued"
   },
-  "rad1-2612262242a77-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-013": {
-   "status": "claimed"
+  "rad1-2612270034181-072": {
+   "status": "failed",
+   "note": "also defensible: Its peak pressure is about 120 mm Hg"
   },
   "rad1-2612270148474-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Platelets and fibrin build up in layers"
   },
-  "rad1-261227002820a-034": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-037": {
-   "status": "claimed"
+  "rad1-2612262120163-094": {
+   "status": "failed",
+   "note": "The stem gives a 70-year-old woman, but the caption describes an 86-year-old woman."
   },
   "rad1-2612270034f1f-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports two main findings, a markedly enlarged right atrium and an almost obliterated right ventricle, so 'It contains the moderator band' (right ventricle) is a second defensible option and the stem does not say which chamber is meant."
+  },
+  "rad1-2612262003b9f-086": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Its mean pressure is about 14 mm Hg"
+  },
+  "rad1-2612261915812-034": {
+   "status": "failed",
+   "note": "also defensible: Supplies the back of the septum; Two right answers: a right coronary artery arises from the right aortic sinus and also normally supplies the back of the septum through the posterior descending branch; \"Supplies the back of the septum\" is a second right option: in the usual right-dominant heart the posterior descending artery is a branch of the right coronary artery, so the right "
+  },
+  "rad1-26122621239dc-030": {
+   "status": "failed",
+   "note": "also defensible: Platelets and fibrin build up in layers; text alone: right at 30% and 32%"
+  },
+  "rad1-26122701481a3-088": {
+   "status": "failed",
+   "note": "also defensible: Gives off obtuse marginal branches; text alone: right at 28% and 38%"
+  },
+  "rad1-2612262143ed4-070": {
+   "status": "failed",
+   "note": "tester chose Platelets and fibrin build up in layers; also defensible: Hydroxyapatite builds up in the wall; finding not visible; Color Doppler shows a narrowed lumen with acoustic shadowing; thrombus, calcified plaque and a pseudoaneurysm can each be argued from this single frame"
+  },
+  "rad1-2612262333cd6-058": {
+   "status": "used",
+   "question": "step1-261227135245f127-08",
+   "fact": "popliteal-artery-occlusion-65a09c"
+  },
+  "rad1-2612261614554-083": {
+   "status": "used",
+   "question": "step1-261227135245f127-14",
+   "fact": "coronary-artery-aneurysm-right-coronary-970d76"
+  },
+  "rad1-2612262215b45-004": {
+   "status": "used",
+   "question": "step1-261227135245f127-06",
+   "fact": "infrarenal-aortic-narrowing-594830"
+  },
+  "rad1-2612270025f03-028": {
+   "status": "used",
+   "question": "step1-261227135245f127-10",
+   "fact": "left-main-coronary-artery-stenosis-dc658b"
+  },
+  "rad1-2612261925fa9-068": {
+   "status": "used",
+   "question": "step1-261227135245f127-15",
+   "fact": "internal-carotid-artery-occlusion-133e82"
+  },
+  "rad1-261227002820a-034": {
+   "status": "used",
+   "question": "step1-261227135245f127-27",
+   "fact": "left-ventricular-thrombus-a656db"
+  },
+  "rad1-26122616126cf-055": {
+   "status": "used",
+   "question": "step1-261227135245f127-12",
+   "fact": "proximal-left-anterior-descending-artery-1877b4"
+  },
+  "rad1-26122617295da-068": {
+   "status": "used",
+   "question": "step1-261227135245f127-23",
+   "fact": "blood-clot-in-the-left-ventricle-30e039"
+  },
+  "rad1-26122621150eb-037": {
+   "status": "used",
+   "question": "step1-261227135245f127-13",
+   "fact": "left-main-coronary-artery-stenosis-050b1a"
+  },
+  "rad1-2612262126cee-048": {
+   "status": "used",
+   "question": "step1-261227135245f127-16",
+   "fact": "aneurysm-at-the-end-of-the-left-circumfl-d7a64f"
+  },
+  "rad1-26122701105c1-037": {
+   "status": "used",
+   "question": "step1-261227135245f127-28",
+   "fact": "calcified-anterior-mitral-valve-leaflet-09fda3"
+  },
+  "rad1-261226215690a-072": {
+   "status": "used",
+   "question": "step1-261227135245f127-20",
+   "fact": "left-atrial-thrombus-c790de"
+  },
+  "rad1-2612262139bb0-013": {
+   "status": "used",
+   "question": "step1-261227135245f127-25",
+   "fact": "cardiomegaly-8868df"
   }
  }
 }

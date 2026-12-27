@@ -1,97 +1,118 @@
 {
  "run": "261227135257389b",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:07+00:00",
  "questions": {
-  "rad1-2612262024b44-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-095": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-002": {
-   "status": "claimed"
-  },
   "rad1-26122701104e8-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities at both bases, no cause"
   },
   "rad1-26122700592be-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule, caption gives no side or lobe"
   },
   "rad1-2612262333cd6-100": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-2612270128a91-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities, no cause"
   },
   "rad1-2612270005409-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-2612270055545-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-26122700571c6-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral ground-glass opacities, no cause"
   },
   "rad1-2612270129fbf-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-064": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-012": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass, caption gives no side or organ"
   },
   "rad1-2612270034181-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "biconvex opacity, space not stated"
   },
   "rad1-26122701102e7-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities, no cause"
   },
   "rad1-26122701223d8-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in both lungs, no cause or single place"
+  },
+  "rad1-2612262024b44-036": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612262220634-095": {
+   "status": "failed",
+   "note": "confidence 66; finding not visible"
+  },
+  "rad1-26122700216cd-064": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-26122616126cf-002": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 38%"
+  },
+  "rad1-2612270110410-006": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
   },
   "rad1-2612270055545-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Holds only a few milliliters of fluid; also defensible: Holds the trachea and the thymus; finding not visible; The finding is unmarked and unclear: lung opacity, a subpulmonic effusion or a mediastinal abnormality could each be argued, so more than one option is defensible."
+  },
+  "rad1-2612270028b94-086": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Holds only a few milliliters of fluid; finding not visible; Arrows outline air along the heart border, so pneumopericardium (pericardial space, a few mL of fluid) cannot be excluded and a second option is defensible"
   },
   "rad1-2612270148433-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74"
   },
-  "rad1-26122700353e0-017": {
-   "status": "claimed"
+  "rad1-261227014824b-012": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Posterior intercostal artery"
+  },
+  "rad1-2612270034e74-017": {
+   "status": "used",
+   "question": "step1-261227135257389b-23",
+   "fact": "right-atrial-thrombus-5f3657"
+  },
+  "rad1-261227002243c-035": {
+   "status": "used",
+   "question": "step1-261227135257389b-21",
+   "fact": "superior-mediastinal-mass-65391e"
   },
   "rad1-261227004211d-080": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227135257389b-29",
+   "fact": "right-lower-lobe-nodule-d2f12d"
+  },
+  "rad1-2612270029119-002": {
+   "status": "used",
+   "question": "step1-261227135257389b-05",
+   "fact": "lung-metastases-9bdedf"
   }
  }
 }

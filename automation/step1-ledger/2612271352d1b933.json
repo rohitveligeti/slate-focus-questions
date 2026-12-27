@@ -1,97 +1,114 @@
 {
  "run": "2612271352d1b933",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:07+00:00",
  "questions": {
   "rad1-2612270021d9c-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "stuck teeth in both jaws, no single place"
   },
   "rad1-261227014804b-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many stuck teeth in both jaws, no cause"
   },
   "rad1-2612262337178-064": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-001": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed crowding and stuck teeth, no place given"
   },
   "rad1-2612270029119-003": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names one tooth, image shows other impacted teeth too"
   },
   "rad1-2612270122af5-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "stuck teeth in both jaws, no single place"
   },
   "rad1-261227011003d-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several thick throat structures, no cause given"
   },
   "rad1-2612270122d52-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-038": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which jaw or why"
   },
   "rad1-2612270122205-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "floating teeth, no cause or place given"
   },
   "rad1-2612270055545-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "tooth decay mechanism already used 3 times"
   },
   "rad1-2612270128199-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "stuck canines in both jaws, no single place"
   },
   "rad1-26122621577a8-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "many labeled findings in both jaws"
+  },
+  "rad1-2612270005409-064": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
+  },
+  "rad1-2612262041548-056": {
+   "status": "failed",
+   "note": "also defensible: Inferior alveolar nerve; text alone: right at 30% and 32%"
+  },
+  "rad1-2612261620373-067": {
+   "status": "failed",
+   "note": "also defensible: Inferior alveolar nerve"
+  },
+  "rad1-2612270148fb2-055": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-26",
+   "fact": "bone-destruction-in-the-lower-jaw-9b5406"
   },
   "rad1-26122621588e7-100": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352d1b933-29",
+   "fact": "carotid-artery-dissection-70899a"
+  },
+  "rad1-2612262027b41-038": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-07",
+   "fact": "root-resorption-below-a-cloudy-maxillary-4e9f8a"
+  },
+  "rad1-2612270034e74-037": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-24",
+   "fact": "deep-caries-with-a-periapical-lesion-of-3b7af5"
+  },
+  "rad1-2612270148d27-038": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-18",
+   "fact": "supernumerary-premolar-dc7d3d"
+  },
+  "rad1-261227002820a-020": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-09",
+   "fact": "mandibular-prognathism-with-maxillary-hy-43b28d"
+  },
+  "rad1-26122621239dc-001": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-08",
+   "fact": "peri-implantitis-9cda9f"
+  },
+  "rad1-2612270022437-036": {
+   "status": "used",
+   "question": "step1-2612271352d1b933-06",
+   "fact": "vagus-nerve-stimulator-56dd57"
   }
  }
 }

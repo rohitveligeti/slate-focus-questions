@@ -1,97 +1,108 @@
 {
  "run": "2612271352d71749",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:14+00:00",
  "questions": {
-  "rad1-2612262220634-052": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-022": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-056": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-065": {
-   "status": "claimed"
-  },
   "rad1-2612262354373-064": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-073": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-090": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-037": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "three neck levels at once, so no single root or level can be tested"
   },
   "rad1-26122701228ad-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mottled bone on a thin strip; single lytic holes are hard to tell from dense patches"
   },
-  "rad1-2612262139bb0-034": {
-   "status": "claimed"
+  "rad1-2612262220634-052": {
+   "status": "failed",
+   "note": "also defensible: Osteoclasts dig holes in bone"
   },
-  "rad1-26122701223d8-078": {
-   "status": "claimed"
+  "rad1-26122701223d8-088": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Squeezing the anus shut; also defensible: Straightening the knee; finding not visible"
   },
   "rad1-26122616126cf-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 25%"
   },
-  "rad1-261227012805a-033": {
-   "status": "claimed"
+  "rad1-26122701223d8-045": {
+   "status": "failed",
+   "note": "also defensible: Femoral nerve"
   },
-  "rad1-26122700545a0-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-073": {
-   "status": "claimed"
+  "rad1-2612270021d9c-055": {
+   "status": "used",
+   "question": "step1-2612271352d71749-14",
+   "fact": "syringomyelia-90ff60"
   },
   "rad1-2612270043fbd-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352d71749-28",
+   "fact": "ivory-vertebra-dc0e8d"
+  },
+  "rad1-2612262125fd6-073": {
+   "status": "used",
+   "question": "step1-2612271352d71749-11",
+   "fact": "abscesses-in-both-psoas-muscles-1de616"
+  },
+  "rad1-26122701488a3-067": {
+   "status": "used",
+   "question": "step1-2612271352d71749-09",
+   "fact": "high-odontoid-compressing-the-brainstem-f93c5d"
+  },
+  "rad1-26122621269c7-090": {
+   "status": "used",
+   "question": "step1-2612271352d71749-12",
+   "fact": "sacral-osteomyelitis-with-an-abscess-c06121"
+  },
+  "rad1-2612270021d9c-043": {
+   "status": "used",
+   "question": "step1-2612271352d71749-26",
+   "fact": "sclerotic-lesion-in-the-pars-of-l3-f7581e"
+  },
+  "rad1-261226201373d-059": {
+   "status": "used",
+   "question": "step1-2612271352d71749-13",
+   "fact": "vertebral-metastases-with-wedge-fracture-c62b2f"
+  },
+  "rad1-2612270110fdf-077": {
+   "status": "used",
+   "question": "step1-2612271352d71749-05",
+   "fact": "thinned-cervical-cord-with-bright-signal-1622e6"
   },
   "rad1-2612270122d52-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352d71749-29",
+   "fact": "mass-centered-on-l4-that-reaches-the-pso-29b4ce"
+  },
+  "rad1-26122616178d9-072": {
+   "status": "used",
+   "question": "step1-2612271352d71749-02",
+   "fact": "pubic-symphysis-and-sacroiliac-joint-dis-e75bf6"
+  },
+  "rad1-26122701223d8-065": {
+   "status": "used",
+   "question": "step1-2612271352d71749-07",
+   "fact": "leptomeningeal-enhancement-56da32"
+  },
+  "rad1-261227000374e-054": {
+   "status": "used",
+   "question": "step1-2612271352d71749-17",
+   "fact": "vertebral-metastases-758c85"
+  },
+  "rad1-2612262237589-047": {
+   "status": "used",
+   "question": "step1-2612271352d71749-10",
+   "fact": "spinal-cord-injury-at-c4-c5-161922"
+  },
+  "rad1-2612262045e18-056": {
+   "status": "used",
+   "question": "step1-2612271352d71749-06",
+   "fact": "discitis-at-l4-l5-with-epidural-spread-d08945"
+  },
+  "rad1-2612262139bb0-034": {
+   "status": "used",
+   "question": "step1-2612271352d71749-21",
+   "fact": "calcified-transverse-ligament-of-the-atl-6f5f3c"
   }
  }
 }

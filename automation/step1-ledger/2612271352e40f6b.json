@@ -1,97 +1,112 @@
 {
  "run": "2612271352e40f6b",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:03+00:00",
  "questions": {
-  "rad1-26122621588e7-095": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-100": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-033": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-014": {
-   "status": "claimed"
-  },
   "rad1-26122701223d8-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-043": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-082": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-050": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-092": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-006": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the low density in the left basal ganglia is too faint for a student"
   },
   "rad1-2612262157df4-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives neither tumor type nor its place in the brain"
   },
   "rad1-2612270148fb2-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only intracranial mass, no place given"
+  },
+  "rad1-26122621588e7-030": {
+   "status": "failed",
+   "note": "Second right option: the caption also reports subarachnoid hemorrhage, so 'It holds cerebrospinal fluid' is also true of a place where a finding on this scan lies, and the explanation never mentions that hemorrhage."
+  },
+  "rad1-2612262155a7d-010": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122621588e7-095": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 36%"
+  },
+  "rad1-26122700429ad-050": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-26122615209e0-030": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 38%"
+  },
+  "rad1-2612262355530-011": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-19",
+   "fact": "hemorrhage-in-both-occipital-lobes-ff3e68"
+  },
+  "rad1-261226182224c-033": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-03",
+   "fact": "superior-sagittal-sinus-without-flow-3c25e7"
+  },
+  "rad1-2612262354cff-062": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-13",
+   "fact": "scalp-swelling-390985"
+  },
+  "rad1-261227001218c-032": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-26",
+   "fact": "mass-in-the-right-cavernous-sinus-e1b8f2"
+  },
+  "rad1-261227002808b-065": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-16",
+   "fact": "right-insula-and-temporal-lobe-lesion-4d021d"
+  },
+  "rad1-26122700136a0-041": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-14",
+   "fact": "mass-filling-the-sella-86e0be"
+  },
+  "rad1-2612270035faf-007": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-11",
+   "fact": "calcification-of-the-globus-pallidus-38a32e"
+  },
+  "rad1-2612270034181-008": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-08",
+   "fact": "mastoid-osteoma-f9f94b"
+  },
+  "rad1-26122700216cd-044": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-18",
+   "fact": "cerebellar-atrophy-10b972"
+  },
+  "rad1-2612270013fb3-031": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-12",
+   "fact": "low-density-in-both-temporal-lobes-b4c29c"
+  },
+  "rad1-2612262126cee-092": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-22",
+   "fact": "chiari-i-malformation-32a599"
+  },
+  "rad1-26122700211e5-029": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-23",
+   "fact": "enlarged-vein-of-galen-c78b55"
+  },
+  "rad1-2612261925fa9-100": {
+   "status": "used",
+   "question": "step1-2612271352e40f6b-02",
+   "fact": "acute-ischemic-stroke-5e9047"
   },
   "rad1-261227002808b-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352e40f6b-29",
+   "fact": "abnormal-enhancement-along-the-interpedu-378018"
   }
  }
 }

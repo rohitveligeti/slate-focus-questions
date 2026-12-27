@@ -1,97 +1,131 @@
 {
  "run": "26122713529db906",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:03+00:00",
  "questions": {
-  "rad1-2612261625c75-085": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-040": {
-   "status": "claimed"
-  },
   "rad1-26122621264f7-082": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-035": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-049": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the marked spot is very small and faint"
   },
   "rad1-2612270148fb2-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives symmetric calcifications without a place or cause"
   },
   "rad1-2612270027dcf-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say where the lytic lesion is"
   },
   "rad1-26122616126cf-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives brain calcinosis without a place"
   },
   "rad1-2612270110f7f-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated vessels with no stated cause"
   },
   "rad1-2612262030e14-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint blood, and three findings on one image"
   },
   "rad1-261227012805a-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral calcification without a stated place"
   },
   "rad1-26122700570b5-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified lesions with no cause or lobe"
+  },
+  "rad1-261226163458a-020": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612261525fd4-006": {
+   "status": "failed",
+   "note": "also defensible: Arachnoid trabeculae"
   },
   "rad1-2612270148433-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Processing of sight"
+  },
+  "rad1-26122701223de-026": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 32%"
+  },
+  "rad1-26122700552ed-024": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 38%"
   },
   "rad1-26122701223d8-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
   },
   "rad1-261226182224c-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713529db906-28",
+   "fact": "calcified-cystic-mass-in-the-pineal-glan-20b8c5"
+  },
+  "rad1-2612270122d52-045": {
+   "status": "used",
+   "question": "step1-26122713529db906-24",
+   "fact": "brain-metastasis-c210ca"
+  },
+  "rad1-2612270034e74-057": {
+   "status": "used",
+   "question": "step1-26122713529db906-09",
+   "fact": "lytic-lesions-of-the-skull-60d0ce"
+  },
+  "rad1-26122621254a9-049": {
+   "status": "used",
+   "question": "step1-26122713529db906-11",
+   "fact": "left-cerebellar-mass-6029cc"
+  },
+  "rad1-2612262246b51-003": {
+   "status": "used",
+   "question": "step1-26122713529db906-22",
+   "fact": "mass-of-the-right-cerebellopontine-ciste-7a844a"
+  },
+  "rad1-2612261625c75-040": {
+   "status": "used",
+   "question": "step1-26122713529db906-03",
+   "fact": "thrombosis-of-the-superior-sagittal-sinu-ea8c72"
   },
   "rad1-2612270043fbd-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713529db906-29",
+   "fact": "enlarged-pituitary-gland-1204ae"
+  },
+  "rad1-26122701487e4-061": {
+   "status": "used",
+   "question": "step1-26122713529db906-10",
+   "fact": "left-frontoparietal-mass-3553d9"
+  },
+  "rad1-2612270035faf-014": {
+   "status": "used",
+   "question": "step1-26122713529db906-17",
+   "fact": "cholesterol-granuloma-of-the-petrous-ape-47d621"
+  },
+  "rad1-2612270110f7f-035": {
+   "status": "used",
+   "question": "step1-26122713529db906-06",
+   "fact": "destructive-mass-at-the-left-hypoglossal-b0dfdc"
+  },
+  "rad1-26122617256b0-096": {
+   "status": "used",
+   "question": "step1-26122713529db906-01",
+   "fact": "subarachnoid-hemorrhage-a0d7bc"
+  },
+  "rad1-2612270122af5-056": {
+   "status": "used",
+   "question": "step1-26122713529db906-23",
+   "fact": "calcification-in-both-temporal-lobes-703f1f"
   }
  }
 }

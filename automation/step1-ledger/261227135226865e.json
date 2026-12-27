@@ -1,97 +1,133 @@
 {
  "run": "261227135226865e",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:02+00:00",
  "questions": {
-  "rad1-2612261925fa9-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-027": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-046": {
-   "status": "claimed"
-  },
   "rad1-2612262132f08-021": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-014": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-026": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "most marked lesions are tiny or do not stand out on this slice"
   },
   "rad1-26122700545a0-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "scalp swelling with no stated cause"
+  },
+  "rad1-2612262139bb0-046": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Sheets of anterior pituitary cells; Meningioma and invasive pituitary macroadenoma are both offered and hard to separate on this single image"
+  },
+  "rad1-2612261618136-076": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Arachnoid cells joined by desmosomes; text alone: right at 45% and 55%"
+  },
+  "rad1-26122620151fe-046": {
+   "status": "failed",
+   "note": "The stem asks what best explains the finding, but the key (raised venous pressure) is a consequence of the sinus occlusion and not its cause; the explanation also names thrombosis when the caption reports only occlusion."
   },
   "rad1-2612270042b20-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-001": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 25%"
   },
   "rad1-26122617256b0-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 38%"
   },
   "rad1-2612262355772-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 52%"
+  },
+  "rad1-2612261525fd4-075": {
+   "status": "failed",
+   "note": "tester chose Arachnoid cells joined by desmosomes; The image does not separate cystic meningioma from glioblastoma: a necrotic, irregularly enhancing mass fits either, so two answers are defensible"
+  },
+  "rad1-2612270021e10-014": {
+   "status": "failed",
+   "note": "'Ignoring one side of space' is a second defensible option: right thalamic lesions, especially of the pulvinar, are an established cause of left spatial neglect (PubMed, Karnath 2002, https://doi.org/10.1093/brain/awf032), and the caption puts the lesion in the right thalamus without naming the nucl"
+  },
+  "rad1-2612261925fa9-003": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 52%"
+  },
+  "rad1-2612270128a91-002": {
+   "status": "used",
+   "question": "step1-261227135226865e-13",
+   "fact": "bright-signal-in-the-parietal-and-occipi-ee6916"
+  },
+  "rad1-2612262315cd8-011": {
+   "status": "used",
+   "question": "step1-261227135226865e-01",
+   "fact": "intracerebral-hemorrhage-96de43"
+  },
+  "rad1-26122700484c0-006": {
+   "status": "used",
+   "question": "step1-261227135226865e-26",
+   "fact": "pineal-cyst-f1090e"
+  },
+  "rad1-2612262124a08-044": {
+   "status": "used",
+   "question": "step1-261227135226865e-17",
+   "fact": "frontoparietal-infarct-7c8dec"
+  },
+  "rad1-261226202563a-026": {
+   "status": "used",
+   "question": "step1-261227135226865e-11",
+   "fact": "cerebral-aneurysm-5bb2cc"
+  },
+  "rad1-26122700274d4-007": {
+   "status": "used",
+   "question": "step1-261227135226865e-18",
+   "fact": "bright-signal-in-both-dentate-nuclei-0d8af8"
+  },
+  "rad1-26122621254a9-054": {
+   "status": "used",
+   "question": "step1-261227135226865e-27",
+   "fact": "hemorrhagic-mass-in-the-cerebellum-e08993"
+  },
+  "rad1-26122617209fb-012": {
+   "status": "used",
+   "question": "step1-261227135226865e-03",
+   "fact": "epidural-hematoma-1f726d"
+  },
+  "rad1-2612261618136-027": {
+   "status": "used",
+   "question": "step1-261227135226865e-02",
+   "fact": "subdural-hematoma-b31c1b"
+  },
+  "rad1-2612270148932-006": {
+   "status": "used",
+   "question": "step1-261227135226865e-24",
+   "fact": "radiation-change-in-both-temporal-lobes-30e381"
+  },
+  "rad1-2612270004f09-001": {
+   "status": "used",
+   "question": "step1-261227135226865e-20",
+   "fact": "lesions-of-the-putamen-and-caudate-nucle-58ff65"
+  },
+  "rad1-2612270148bae-009": {
+   "status": "used",
+   "question": "step1-261227135226865e-23",
+   "fact": "lesion-of-the-right-parietal-lobe-f4fbe9"
+  },
+  "rad1-26122701102e7-003": {
+   "status": "used",
+   "question": "step1-261227135226865e-12",
+   "fact": "calcification-of-the-globus-pallidus-6cb8f8"
+  },
+  "rad1-26122701228ad-027": {
+   "status": "used",
+   "question": "step1-261227135226865e-14",
+   "fact": "bony-lesions-of-the-skull-c6aaad"
+  },
+  "rad1-26122701223de-039": {
+   "status": "used",
+   "question": "step1-261227135226865e-25",
+   "fact": "ischemic-stroke-of-the-left-insula-and-f-058697"
+  },
+  "rad1-2612270122205-023": {
+   "status": "used",
+   "question": "step1-261227135226865e-28",
+   "fact": "age-related-brain-shrinkage-855dd9"
   }
  }
 }

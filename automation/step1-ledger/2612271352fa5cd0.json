@@ -1,97 +1,121 @@
 {
  "run": "2612271352fa5cd0",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:58+00:00",
  "questions": {
-  "rad1-2612261613755-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-052": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-087": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-063": {
-   "status": "claimed"
-  },
   "rad1-261227002793e-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "loops called small bowel cannot be told from colon on this image"
   },
   "rad1-261227002808b-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel loops, segment and cause not stated"
   },
   "rad1-2612270148433-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ossified paraspinal mass, no organ stated"
   },
   "rad1-2612270148433-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified lesion in the right upper quadrant, no organ stated"
   },
   "rad1-2612262355796-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-058": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loops, segment not stated"
   },
   "rad1-26122700545a0-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse intestinal dilatation, segment and cause not stated"
   },
   "rad1-26122701488a3-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "extensive calcification in the abdomen, no place or cause"
   },
-  "rad1-26122700484c0-082": {
-   "status": "claimed"
+  "rad1-26122616126cf-040": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Infection forms a pocket of pus"
+  },
+  "rad1-2612270021c89-052": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-26122616158d9-052": {
+   "status": "failed",
+   "note": "also defensible: Its long muscle forms three bands"
+  },
+  "rad1-2612270045296-058": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%"
+  },
+  "rad1-2612270034181-058": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Simple squamous mesothelium"
+  },
+  "rad1-2612261613755-008": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 60%"
+  },
+  "rad1-2612262155a7d-075": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-03",
+   "fact": "acute-pancreatitis-43e743"
+  },
+  "rad1-2612261513248-013": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-06",
+   "fact": "splenomegaly-faf773"
+  },
+  "rad1-2612261513248-055": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-02",
+   "fact": "lymphatic-leak-512077"
+  },
+  "rad1-2612261621f7b-015": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-27",
+   "fact": "disrupted-pancreatic-duct-95d2be"
+  },
+  "rad1-2612270003ea2-037": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-23",
+   "fact": "small-bowel-obstruction-347e8f"
+  },
+  "rad1-2612262337178-080": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-17",
+   "fact": "gas-filled-splenic-flexure-of-the-colon-db454c"
+  },
+  "rad1-2612270011c2d-076": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-25",
+   "fact": "gas-distended-colon-908e3f"
+  },
+  "rad1-2612270122205-082": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-24",
+   "fact": "papillary-stenosis-3e1937"
+  },
+  "rad1-2612261625c75-086": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-08",
+   "fact": "liver-abscess-spreading-from-the-appendi-97f46f"
+  },
+  "rad1-2612261915812-052": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-04",
+   "fact": "appendix-mass-with-abscess-3fec94"
+  },
+  "rad1-26122615209e0-063": {
+   "status": "used",
+   "question": "step1-2612271352fa5cd0-10",
+   "fact": "intussusception-c19e40"
   }
  }
 }

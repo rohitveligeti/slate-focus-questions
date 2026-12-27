@@ -1,97 +1,123 @@
 {
  "run": "2612271352a71ab3",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:06+00:00",
  "questions": {
   "rad1-26122700481b8-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-064": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint hazy change that is hard to see on this film"
   },
   "rad1-2612270028b94-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause or single place"
   },
   "rad1-261227011001a-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates plus emphysema, two findings, no cause"
   },
   "rad1-261227011003d-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause"
   },
   "rad1-2612270055a38-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause, dark film"
   },
   "rad1-26122700552ed-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates in both lungs, no cause"
   },
   "rad1-2612262124a08-019": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-042": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-080": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the right hemithorax, no exact place"
   },
   "rad1-2612270148d27-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-261227011001a-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in several lobes, no cause"
   },
   "rad1-2612270110fdf-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities plus emphysema, no cause"
   },
   "rad1-2612270055a38-054": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacity over several zones on both sides, no cause"
   },
   "rad1-2612262157df4-079": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation of both lungs, no cause"
   },
   "rad1-26122701488a3-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities at both bases, no cause"
+  },
+  "rad1-2612270003e25-019": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-261226232471b-068": {
+   "status": "failed",
+   "note": "tester chose Between the two layers of pleura; A single frontal film cannot place this opacity: loculated pleural fluid and a right lower lobe mass are both defensible"
+  },
+  "rad1-2612261815c73-040": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612262021965-064": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262215b45-021": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-05",
+   "fact": "pulmonary-fibrosis-e707ab"
+  },
+  "rad1-26122620291d5-087": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-03",
+   "fact": "left-pneumothorax-a76af9"
+  },
+  "rad1-2612270129bb7-029": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-23",
+   "fact": "large-mediastinal-mass-1cf80b"
+  },
+  "rad1-2612270003ea2-013": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-12",
+   "fact": "right-upper-lobe-nodule-8a017e"
+  },
+  "rad1-261227012805a-042": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-16",
+   "fact": "pneumonia-db0333"
+  },
+  "rad1-2612270122d52-033": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-01",
+   "fact": "pneumomediastinum-f70c8d"
+  },
+  "rad1-2612262356905-027": {
+   "status": "used",
+   "question": "step1-2612271352a71ab3-26",
+   "fact": "covid-19-pneumonia-edf352"
   }
  }
 }

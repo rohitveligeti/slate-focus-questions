@@ -1,97 +1,106 @@
 {
  "run": "2612271352ea4ef7",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:08+00:00",
  "questions": {
-  "rad1-2612270128199-024": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-087": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-078": {
-   "status": "claimed"
-  },
   "rad1-26122701228ad-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-005": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "bone loss at the root tip and upper front tooth nerve facts are at 3 uses"
   },
   "rad1-26122701049c3-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-019": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
   },
   "rad1-261227012805a-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ciliated columnar epithelium"
   },
-  "rad1-261226232956d-062": {
-   "status": "claimed"
+  "rad1-2612270049eeb-028": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Mandibular nerve; also defensible: Accessory nerve; 'The muscle beside the finding' is not defined: laryngeal muscles (vagus), mylohyoid (mandibular) and sternocleidomastoid (accessory) all lie next to this large mass, so more than one option is defensible"
+  },
+  "rad1-2612270148148-018": {
+   "status": "failed",
+   "note": "also defensible: Mandibular nerve"
+  },
+  "rad1-2612270148fb2-059": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 36%; 'Taste at the back of the tongue' is a second defensible option: the caption includes enlarged oropharyngeal lymphoid tissue, and the lingual branch of the glossopharyngeal nerve runs next to the palatine tonsil and can be injured there with loss of posterior taste (PubMed, Goins 2004, https://doi.o"
+  },
+  "rad1-2612270055a38-062": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
+  },
+  "rad1-26122700353e0-037": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-04",
+   "fact": "mass-at-the-left-thyroid-gland-cacf24"
+  },
+  "rad1-2612270021e10-029": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-16",
+   "fact": "acute-submandibular-sialadenitis-014d42"
+  },
+  "rad1-2612262356905-059": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-19",
+   "fact": "subcutaneous-emphysema-of-the-temples-34d354"
+  },
+  "rad1-2612270017c2a-020": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-20",
+   "fact": "nasal-cavity-mass-741199"
+  },
+  "rad1-2612270033928-078": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-06",
+   "fact": "papillary-thyroid-cancer-fd2462"
   },
   "rad1-2612270129fbf-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-28",
+   "fact": "parotid-abscess-d4bdd9"
   },
-  "rad1-2612270035faf-080": {
-   "status": "claimed"
+  "rad1-2612261530834-063": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-08",
+   "fact": "thyroid-tumor-c6393d"
+  },
+  "rad1-261226232956d-062": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-27",
+   "fact": "angiofibroma-of-the-sphenoid-sinus-aa84cf"
+  },
+  "rad1-2612270004f09-047": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-12",
+   "fact": "lesion-at-the-left-tonsil-5b0f79"
+  },
+  "rad1-26122701104e8-032": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-11",
+   "fact": "cyst-at-the-base-of-the-tongue-92408c"
+  },
+  "rad1-26122621588e7-087": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-03",
+   "fact": "thickening-of-the-medial-rectus-muscles-5ba26e"
+  },
+  "rad1-2612270045296-020": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-14",
+   "fact": "enlarged-parotid-glands-630ead"
+  },
+  "rad1-2612270148148-075": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-09",
+   "fact": "increased-tracer-uptake-in-the-trapezius-8ae509"
+  },
+  "rad1-26122701223de-019": {
+   "status": "used",
+   "question": "step1-2612271352ea4ef7-25",
+   "fact": "mass-in-the-outer-orbit-ae8226"
   }
  }
 }

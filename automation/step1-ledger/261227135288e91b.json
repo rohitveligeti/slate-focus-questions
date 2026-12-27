@@ -1,97 +1,120 @@
 {
  "run": "261227135288e91b",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:02+00:00",
  "questions": {
-  "rad1-2612261620373-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-038": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-001": {
-   "status": "claimed"
-  },
   "rad1-26122617209fb-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-026": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-070": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-077": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-021": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the blocked left lateral sinus cannot be made out on this small image"
   },
   "rad1-26122702027e8-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nail in the skull, the caption gives no place"
   },
   "rad1-2612262355772-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many lytic areas with no cause given"
   },
   "rad1-26122700481b8-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "dark ultrasound, the blood cannot be told from normal tissue"
+  },
+  "rad1-2612270005409-059": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122701488a3-041": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-26122700481b8-047": {
+   "status": "failed",
+   "note": "also defensible: As fibrous tissue between bones"
+  },
+  "rad1-2612262124fa1-031": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612270042188-091": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Straight from mesenchyme as bone; finding not visible; Film is labeled T-spine and the skull is cropped with no arrow; dense skull base (cartilage model) and calvaria (direct mesenchymal bone) could both be the abnormal area, so two answers are defensible"
+  },
+  "rad1-2612270202110-053": {
+   "status": "failed",
+   "note": "also defensible: Straight from mesenchyme as bone"
+  },
+  "rad1-26122617295da-086": {
+   "status": "failed",
+   "note": "also defensible: Veins that enter the sagittal sinus"
+  },
+  "rad1-2612261621f7b-012": {
+   "status": "used",
+   "question": "step1-261227135288e91b-15",
+   "fact": "meningioma-ac8196"
+  },
+  "rad1-2612262215b45-001": {
+   "status": "used",
+   "question": "step1-261227135288e91b-04",
+   "fact": "arteriovenous-malformation-5e6e3f"
+  },
+  "rad1-2612261620373-024": {
+   "status": "used",
+   "question": "step1-261227135288e91b-00",
+   "fact": "subarachnoid-hemorrhage-13086b"
+  },
+  "rad1-261227011003d-013": {
+   "status": "used",
+   "question": "step1-261227135288e91b-17",
+   "fact": "brain-metastases-7e07c4"
+  },
+  "rad1-2612261620373-018": {
+   "status": "used",
+   "question": "step1-261227135288e91b-07",
+   "fact": "middle-cerebral-artery-occlusion-312a8d"
+  },
+  "rad1-2612270110fdf-026": {
+   "status": "used",
+   "question": "step1-261227135288e91b-08",
+   "fact": "carotid-cavernous-fistula-782720"
+  },
+  "rad1-261226182173b-019": {
+   "status": "used",
+   "question": "step1-261227135288e91b-13",
+   "fact": "acute-ischemic-stroke-7380a2"
+  },
+  "rad1-2612262003b9f-021": {
+   "status": "used",
+   "question": "step1-261227135288e91b-18",
+   "fact": "chiari-i-malformation-e84be2"
+  },
+  "rad1-26122700481b8-016": {
+   "status": "used",
+   "question": "step1-261227135288e91b-14",
+   "fact": "hydrocephalus-26b829"
+  },
+  "rad1-2612262125fd6-038": {
+   "status": "used",
+   "question": "step1-261227135288e91b-02",
+   "fact": "intracerebral-hemorrhage-d3c713"
   },
   "rad1-2612270148d27-054": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227135288e91b-29",
+   "fact": "calcification-of-the-deep-gray-nuclei-ef4931"
+  },
+  "rad1-2612261513248-070": {
+   "status": "used",
+   "question": "step1-261227135288e91b-12",
+   "fact": "pituitary-adenoma-e694ae"
+  },
+  "rad1-26122621262b3-077": {
+   "status": "used",
+   "question": "step1-261227135288e91b-16",
+   "fact": "glioblastoma-18e476"
   }
  }
 }

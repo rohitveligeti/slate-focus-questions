@@ -1,97 +1,126 @@
 {
  "run": "2612271352c23125",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:05+00:00",
  "questions": {
-  "rad1-2612262020e1a-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-025": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-018": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-016": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-062": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-059": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-030": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-098": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-069": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-020": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "micronodules with no cause"
   },
   "rad1-26122701105c1-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-053": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs, no cause"
   },
   "rad1-26122700481b8-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs, no cause"
   },
   "rad1-2612270012860-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
+  },
+  "rad1-261227004912c-043": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says hilar node, arrow points behind the heart, and a second hot spot lies near the left breast"
+  },
+  "rad1-2612261815c73-022": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "both lungs also show dense disease, so the pneumothorax is not the only finding"
+  },
+  "rad1-2612262030e14-046": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "both lungs also show dense disease, so the pneumothorax is not the only finding"
+  },
+  "rad1-2612262220634-016": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612270034f1f-062": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-26122621565ef-083": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Parietal pleura vessels filter fluid"
+  },
+  "rad1-26122701488a3-039": {
+   "status": "failed",
+   "note": "The caption places the circled metastatic lesions on the left side, but the explanation says nodules are seen in both lungs, which goes beyond and conflicts with the caption."
+  },
+  "rad1-2612262020e1a-081": {
+   "status": "failed",
+   "note": "also defensible: Bleomycin; Bleomycin is a second right option: the stem asks which drug \"can cause or worsen\" a pneumothorax, and pneumothorax is a reported complication of bleomycin lung injury (PMID 32411268, 18719341, 10434917)."
+  },
+  "rad1-261227004912c-030": {
+   "status": "failed",
+   "note": "The explanation says the arrow points to the right dome of the diaphragm, but the caption says the blue arrow marks a non-homogeneous opacity rising towards the right axilla, a finding that the question and explanation leave out altogether."
+  },
+  "rad1-261226232471b-020": {
+   "status": "used",
+   "question": "step1-2612271352c23125-22",
+   "fact": "right-breast-mass-6121cc"
+  },
+  "rad1-2612270054d22-098": {
+   "status": "used",
+   "question": "step1-2612271352c23125-25",
+   "fact": "right-lower-lobe-lung-nodule-48e547"
+  },
+  "rad1-26122617256b0-013": {
+   "status": "used",
+   "question": "step1-2612271352c23125-06",
+   "fact": "bronchiectasis-a28c5c"
+  },
+  "rad1-26122621269c7-025": {
+   "status": "used",
+   "question": "step1-2612271352c23125-02",
+   "fact": "pulmonary-fibrosis-3d795d"
+  },
+  "rad1-2612262132f08-037": {
+   "status": "used",
+   "question": "step1-2612271352c23125-10",
+   "fact": "pleural-effusion-848ef8"
+  },
+  "rad1-26122700286f3-059": {
+   "status": "used",
+   "question": "step1-2612271352c23125-13",
+   "fact": "raised-left-side-of-the-diaphragm-7b2be5"
+  },
+  "rad1-26122616126cf-093": {
+   "status": "used",
+   "question": "step1-2612271352c23125-04",
+   "fact": "pleural-effusion-c6ee04"
+  },
+  "rad1-26122701049c3-069": {
+   "status": "used",
+   "question": "step1-2612271352c23125-21",
+   "fact": "lymph-node-metastases-2d6346"
+  },
+  "rad1-261227000374e-022": {
+   "status": "used",
+   "question": "step1-2612271352c23125-27",
+   "fact": "metastatic-tumor-in-the-axilla-a0f36d"
+  },
+  "rad1-2612262020e1a-093": {
+   "status": "used",
+   "question": "step1-2612271352c23125-00",
+   "fact": "pulmonary-embolism-eb172d"
+  },
+  "rad1-26122616126cf-070": {
+   "status": "used",
+   "question": "step1-2612271352c23125-15",
+   "fact": "tension-hydropneumothorax-ed88b5"
+  },
+  "rad1-2612262233d3e-098": {
+   "status": "used",
+   "question": "step1-2612271352c23125-19",
+   "fact": "middle-east-respiratory-syndrome-pneumon-100f2e"
   }
  }
 }

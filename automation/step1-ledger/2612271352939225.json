@@ -1,97 +1,126 @@
 {
  "run": "2612271352939225",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:57+00:00",
  "questions": {
-  "rad1-2612262157ca5-036": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-077": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-058": {
-   "status": "claimed"
-  },
   "rad1-2612262355772-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two masses at two places, no cause given"
   },
   "rad1-2612270148fb2-053": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-039": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the bowel segment cannot be named from this slice"
   },
   "rad1-261227004211d-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fatty mass, no cause and no clear organ"
   },
   "rad1-2612262355796-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, no organ given"
   },
   "rad1-2612270110fdf-003": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-040": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, no organ given"
   },
   "rad1-26122701223d8-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, no organ given"
+  },
+  "rad1-26122620291d5-037": {
+   "status": "failed",
+   "note": "also defensible: Vascular endothelial growth factor"
+  },
+  "rad1-261226212503b-061": {
+   "status": "failed",
+   "note": "also defensible: Transforming growth factor beta"
+  },
+  "rad1-2612270003ea2-011": {
+   "status": "failed",
+   "note": "also defensible: Iron-recycling red pulp macrophages"
+  },
+  "rad1-26122621565ef-058": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
+  },
+  "rad1-2612262003b9f-071": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Around the navel; The marked tissue lies by the psoas and bowel; it could be retroperitoneal hematoma or thickened bowel, which would refer pain to different places"
+  },
+  "rad1-26122701105c1-040": {
+   "status": "failed",
+   "note": "also defensible: Splenic vein"
+  },
+  "rad1-2612270148474-018": {
+   "status": "used",
+   "question": "step1-2612271352939225-18",
+   "fact": "low-density-liver-lesion-6ce7d5"
+  },
+  "rad1-2612262157ca5-036": {
+   "status": "used",
+   "question": "step1-2612271352939225-00",
+   "fact": "splenic-infarct-d6f135"
+  },
+  "rad1-2612261530834-068": {
+   "status": "used",
+   "question": "step1-2612271352939225-06",
+   "fact": "liver-metastases-5ec572"
+  },
+  "rad1-26122621269c7-039": {
+   "status": "used",
+   "question": "step1-2612271352939225-19",
+   "fact": "splenic-angiosarcoma-f6d8d9"
+  },
+  "rad1-2612262143ed4-002": {
+   "status": "used",
+   "question": "step1-2612271352939225-07",
+   "fact": "small-bowel-obstruction-0cae70"
+  },
+  "rad1-261227011001a-067": {
+   "status": "used",
+   "question": "step1-2612271352939225-15",
+   "fact": "low-attenuation-lesions-in-the-right-hep-dceb83"
+  },
+  "rad1-26122700592be-052": {
+   "status": "used",
+   "question": "step1-2612271352939225-16",
+   "fact": "mass-arising-from-the-posterior-gastric-4439cf"
+  },
+  "rad1-2612262132f08-018": {
+   "status": "used",
+   "question": "step1-2612271352939225-02",
+   "fact": "small-bowel-intussusception-37f382"
+  },
+  "rad1-26122700286f3-047": {
+   "status": "used",
+   "question": "step1-2612271352939225-27",
+   "fact": "mass-in-the-mesentery-d3b63e"
+  },
+  "rad1-2612262355796-077": {
+   "status": "used",
+   "question": "step1-2612271352939225-10",
+   "fact": "acute-appendicitis-86e8b4"
+  },
+  "rad1-2612261620821-048": {
+   "status": "used",
+   "question": "step1-2612271352939225-04",
+   "fact": "acute-pancreatitis-25e6b5"
+  },
+  "rad1-261227004211d-031": {
+   "status": "used",
+   "question": "step1-2612271352939225-20",
+   "fact": "left-retroperitoneal-mass-invading-the-p-8b0e2b"
   },
   "rad1-2612270042f42-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352939225-29",
+   "fact": "dilated-loop-of-small-bowel-ef7f70"
   }
  }
 }

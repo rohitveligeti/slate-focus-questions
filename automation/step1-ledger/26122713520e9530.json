@@ -1,97 +1,110 @@
 {
  "run": "26122713520e9530",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:56+00:00",
  "questions": {
-  "rad1-26122617295da-059": {
-   "status": "claimed"
-  },
   "rad1-2612261621f7b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-016": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-079": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-070": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "swallowed object in the bowel, cause not given"
   },
   "rad1-2612262156138-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "batteries in the stomach with free air, wide metal streaks hide the anatomy"
   },
-  "rad1-261227002820a-051": {
-   "status": "claimed"
+  "rad1-261226215690a-082": {
+   "status": "failed",
+   "note": "also defensible: Bile made by the liver; finding not visible"
   },
-  "rad1-26122701223d8-014": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-093": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-059": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-015": {
-   "status": "claimed"
+  "rad1-2612270034e74-013": {
+   "status": "failed",
+   "note": "also defensible: Pus with liquefied dead tissue; Gas in the bile ducts next to multiple ill-defined low-density liver lesions makes pyogenic abscesses a defensible reading, and the stem (abdominal pain only) does not exclude them; text alone: right at 35% and 36%"
   },
   "rad1-261226232956d-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation states \"This is small bowel obstruction\" and the key depends on it, but the caption reports only dilated fluid-filled small bowel loops with air-fluid levels, which also fit ileus (quiet bowel sounds), so the diagnosis goes beyond the caption."
   },
-  "rad1-2612262215b45-025": {
-   "status": "claimed"
+  "rad1-261226212503b-059": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Cells resembling another organ's tumor"
   },
-  "rad1-2612270202110-039": {
-   "status": "claimed"
+  "rad1-26122620291d5-027": {
+   "status": "failed",
+   "note": "also defensible: Flank bulge that grows with coughing"
   },
-  "rad1-26122700481b8-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-030": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-014": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-012": {
-   "status": "claimed"
+  "rad1-2612261915812-070": {
+   "status": "failed",
+   "note": "also defensible: Fat necrosis with calcium soaps"
   },
   "rad1-26122700136a0-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation states 'This is a gallbladder polyp', but the caption describes only a polypoid, echogenic, nonshadowing structure in the lumen and gives no diagnosis (sludge, clot or tumor can look the same); say 'polypoid structure in the gallbladder'."
+  },
+  "rad1-26122619297a9-014": {
+   "status": "used",
+   "question": "step1-26122713520e9530-27",
+   "fact": "common-bile-duct-stones-ae7445"
+  },
+  "rad1-26122701223d8-014": {
+   "status": "used",
+   "question": "step1-26122713520e9530-16",
+   "fact": "pneumoperitoneum-139ecb"
+  },
+  "rad1-2612262020e1a-091": {
+   "status": "used",
+   "question": "step1-26122713520e9530-07",
+   "fact": "intussusception-c19e40"
+  },
+  "rad1-2612270148148-023": {
+   "status": "used",
+   "question": "step1-26122713520e9530-08",
+   "fact": "acute-appendicitis-with-an-appendicolith-f08aeb"
+  },
+  "rad1-2612261525fd4-059": {
+   "status": "used",
+   "question": "step1-26122713520e9530-13",
+   "fact": "splenic-cyst-bbc11b"
+  },
+  "rad1-261226182224c-034": {
+   "status": "used",
+   "question": "step1-26122713520e9530-17",
+   "fact": "splenic-infarct-b97df8"
+  },
+  "rad1-26122616158d9-054": {
+   "status": "used",
+   "question": "step1-26122713520e9530-04",
+   "fact": "lumbar-hernia-1a5cdb"
+  },
+  "rad1-2612262215b45-025": {
+   "status": "used",
+   "question": "step1-26122713520e9530-23",
+   "fact": "hepatomegaly-a3dd8b"
+  },
+  "rad1-26122700481b8-057": {
+   "status": "used",
+   "question": "step1-26122713520e9530-25",
+   "fact": "free-air-under-the-diaphragm-51a3c0"
+  },
+  "rad1-2612270012e3a-079": {
+   "status": "used",
+   "question": "step1-26122713520e9530-09",
+   "fact": "cancer-spread-to-the-omentum-and-abdomin-de0161"
+  },
+  "rad1-26122701102e7-061": {
+   "status": "used",
+   "question": "step1-26122713520e9530-20",
+   "fact": "ascites-9d772f"
+  },
+  "rad1-261227002820a-051": {
+   "status": "used",
+   "question": "step1-26122713520e9530-15",
+   "fact": "stomach-perforation-cea4fb"
+  },
+  "rad1-261226202563a-012": {
+   "status": "used",
+   "question": "step1-26122713520e9530-28",
+   "fact": "hepatic-artery-pseudoaneurysm-cac4d2"
   }
  }
 }

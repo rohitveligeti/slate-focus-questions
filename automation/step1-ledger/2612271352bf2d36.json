@@ -1,97 +1,107 @@
 {
  "run": "2612271352bf2d36",
- "state": "working",
- "started": "2026-12-27T13:52:21+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:20:57+00:00",
  "questions": {
-  "rad1-2612262355796-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-053": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-034": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-002": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-043": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-044": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-069": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-096": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-029": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-098": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-057": {
-   "status": "claimed"
-  },
   "rad1-26122701105c1-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with calcifications, caption gives no place or cause"
   },
   "rad1-2612270003e25-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "part of a date and a clinic name are printed at the edges"
   },
-  "rad1-26122700136a0-093": {
-   "status": "claimed"
+  "rad1-261227002243c-025": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
   },
-  "rad1-26122701223de-057": {
-   "status": "claimed"
+  "rad1-2612262020e1a-065": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
   },
   "rad1-261227012805a-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
   "rad1-26122621264f7-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
   },
-  "rad1-2612270122ba6-066": {
-   "status": "claimed"
+  "rad1-26122701481a3-098": {
+   "status": "failed",
+   "note": "tester chose Dorsal mesogastrium mesoderm; finding not visible"
+  },
+  "rad1-26122621262b3-044": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-11",
+   "fact": "small-bowel-lipoma-with-intussusception-6e3479"
+  },
+  "rad1-2612262003b9f-009": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-08",
+   "fact": "wandering-spleen-9c333a"
+  },
+  "rad1-26122621262b3-034": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-02",
+   "fact": "liver-abscess-with-gas-8d294e"
+  },
+  "rad1-2612262220634-094": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-09",
+   "fact": "celiac-artery-aneurysm-bf880a"
+  },
+  "rad1-2612262124fa1-081": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-07",
+   "fact": "clot-in-the-main-portal-vein-c5561f"
+  },
+  "rad1-26122615209e0-043": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-04",
+   "fact": "appendicolith-with-a-dilated-appendix-437ff7"
+  },
+  "rad1-2612262355796-034": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-00",
+   "fact": "liver-metastasis-7a5f48"
+  },
+  "rad1-26122701228ad-096": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-15",
+   "fact": "filling-defect-in-the-common-bile-duct-9176d2"
+  },
+  "rad1-2612270021e10-008": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-18",
+   "fact": "psoas-abscess-ebe2d1"
+  },
+  "rad1-26122701223d8-022": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-12",
+   "fact": "free-air-under-the-diaphragm-2789c7"
+  },
+  "rad1-2612261826e3b-053": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-01",
+   "fact": "bowel-obstruction-caused-by-a-stone-c6f1da"
+  },
+  "rad1-261227000374e-032": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-21",
+   "fact": "duodenal-hematoma-d8cac0"
+  },
+  "rad1-26122701223de-057": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-26",
+   "fact": "bleeding-into-the-jejunal-wall-d848f8"
+  },
+  "rad1-2612261525fd4-094": {
+   "status": "used",
+   "question": "step1-2612271352bf2d36-06",
+   "fact": "retroperitoneal-hematoma-ad6b12"
   }
  }
 }

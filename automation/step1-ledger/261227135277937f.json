@@ -1,97 +1,135 @@
 {
  "run": "261227135277937f",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:07+00:00",
  "questions": {
-  "rad1-2612270055a38-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-055": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-018": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-032": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-017": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-064": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "cut-off header text on the scan could be part of a name or site"
   },
   "rad1-261227011003d-021": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-015": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-028": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right cervical node, neck level not stated"
   },
   "rad1-2612270027dcf-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cervical nodes on both sides, level not stated"
+  },
+  "rad1-261226212896b-023": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abscess in the left neck, space not stated"
+  },
+  "rad1-2612262354cff-059": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 44%"
+  },
+  "rad1-2612270021e10-038": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 33%"
+  },
+  "rad1-2612270025f03-047": {
+   "status": "used",
+   "question": "step1-261227135277937f-01",
+   "fact": "retinal-detachment-34b7e1"
+  },
+  "rad1-2612262155a7d-015": {
+   "status": "used",
+   "question": "step1-261227135277937f-25",
+   "fact": "nasopharyngeal-carcinoma-90eb01"
+  },
+  "rad1-2612270055a38-096": {
+   "status": "used",
+   "question": "step1-261227135277937f-00",
+   "fact": "retinal-detachment-55d5a3"
+  },
+  "rad1-2612270110fdf-004": {
+   "status": "used",
+   "question": "step1-261227135277937f-17",
+   "fact": "elongated-styloid-processes-98a63c"
   },
   "rad1-2612270148148-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227135277937f-29",
+   "fact": "uptake-in-the-tongue-and-cheek-498038"
+  },
+  "rad1-2612261513248-032": {
+   "status": "used",
+   "question": "step1-261227135277937f-12",
+   "fact": "orbital-floor-fracture-8c8614"
+  },
+  "rad1-2612261616ac3-051": {
+   "status": "used",
+   "question": "step1-261227135277937f-06",
+   "fact": "retropharyngeal-abscess-d3fb33"
+  },
+  "rad1-26122621274b9-044": {
+   "status": "used",
+   "question": "step1-261227135277937f-21",
+   "fact": "vertebral-artery-intramural-hematoma-c900e2"
+  },
+  "rad1-26122700353e0-036": {
+   "status": "used",
+   "question": "step1-261227135277937f-20",
+   "fact": "arteriovenous-malformation-109ef3"
+  },
+  "rad1-2612270042f42-011": {
+   "status": "used",
+   "question": "step1-261227135277937f-19",
+   "fact": "right-vertebral-artery-injury-e6f3f1"
+  },
+  "rad1-2612262003b9f-017": {
+   "status": "used",
+   "question": "step1-261227135277937f-14",
+   "fact": "artery-dissection-in-the-upper-neck-333108"
+  },
+  "rad1-2612261621f7b-035": {
+   "status": "used",
+   "question": "step1-261227135277937f-11",
+   "fact": "nasal-polyps-fed43c"
+  },
+  "rad1-261226182173b-064": {
+   "status": "used",
+   "question": "step1-261227135277937f-15",
+   "fact": "thrombus-in-the-internal-carotid-artery-5770cb"
+  },
+  "rad1-261226212503b-019": {
+   "status": "used",
+   "question": "step1-261227135277937f-08",
+   "fact": "internal-jugular-vein-thrombosis-98f6da"
+  },
+  "rad1-26122617150d7-009": {
+   "status": "used",
+   "question": "step1-261227135277937f-27",
+   "fact": "parathyroid-adenoma-11939e"
+  },
+  "rad1-26122621274b9-019": {
+   "status": "used",
+   "question": "step1-261227135277937f-02",
+   "fact": "thyroid-nodule-c3fb9d"
+  },
+  "rad1-26122702027e8-028": {
+   "status": "used",
+   "question": "step1-261227135277937f-26",
+   "fact": "lesion-in-the-tracheoesophageal-groove-e4e49c"
+  },
+  "rad1-2612270122988-018": {
+   "status": "used",
+   "question": "step1-261227135277937f-07",
+   "fact": "air-between-the-suboccipital-muscles-fef547"
+  },
+  "rad1-2612262045e18-087": {
+   "status": "used",
+   "question": "step1-261227135277937f-24",
+   "fact": "radioiodine-refractory-thyroid-cancer-8695bb"
+  },
+  "rad1-26122702027e8-075": {
+   "status": "used",
+   "question": "step1-261227135277937f-23",
+   "fact": "thyroid-nodule-02c931"
   }
  }
 }

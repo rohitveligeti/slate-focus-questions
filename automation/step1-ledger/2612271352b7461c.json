@@ -1,97 +1,121 @@
 {
  "run": "2612271352b7461c",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:00+00:00",
  "questions": {
-  "rad1-2612262124fa1-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-084": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-047": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-058": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-065": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-051": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-015": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-053": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with air bubbles, organ not stated"
   },
   "rad1-2612270034f1f-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large abdominal mass, organ and place not stated"
   },
   "rad1-2612270028b94-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "low-density mass, organ and place not stated"
   },
   "rad1-2612270012386-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in two organs, no single place to ask about"
   },
-  "rad1-2612270148b85-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-041": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-066": {
-   "status": "claimed"
+  "rad1-2612262143ed4-084": {
+   "status": "failed",
+   "note": "also defensible: Mesoderm in the dorsal mesogastrium; text alone: right at 27% and 32%"
   },
   "rad1-2612262354cff-035": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Shows antigens to naive T cells; The appendix is lymphoid tissue that both samples luminal germs (M cells) and presents antigen to naive T cells in its follicles, so two options are right; 'Shows antigens to naive T cells' is a second right option: the appendix is gut-associated lymphoid tissue, and such tissue is an inductive site where dendritic cells prime naive "
+  },
+  "rad1-2612262333cd6-065": {
+   "status": "failed",
+   "note": "also defensible: Red pulp and white pulp"
   },
   "rad1-2612262242a77-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The lumbar plexus is a second defensible answer: it and its branches lie in the retroperitoneum (in and on the psoas, PMID 12616150, 26082397), so the explanation's contrast between the psoas/lumbar plexus and 'the right retroperitoneal space' is false."
+  },
+  "rad1-26122617295da-019": {
+   "status": "failed",
+   "note": "tester chose Gut drags its mesentery into a new loop; finding not visible; The arrowed mass has no clear target or mesenteric fat, so a mass blocking the bowel is equally defensible from this single slice"
+  },
+  "rad1-2612262124fa1-055": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-261226215676c-006": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-14",
+   "fact": "splenules-with-no-normal-spleen-21a181"
+  },
+  "rad1-26122700429ad-013": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-24",
+   "fact": "abnormal-enlarged-lymph-node-2d16c4"
+  },
+  "rad1-2612261620821-018": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-06",
+   "fact": "free-air-in-the-abdomen-1cfb18"
+  },
+  "rad1-2612262156138-027": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-12",
+   "fact": "ascites-882e1c"
+  },
+  "rad1-261226232956d-058": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-08",
+   "fact": "mass-of-swallowed-material-in-the-stomac-9f22a6"
+  },
+  "rad1-2612262340ee7-041": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-25",
+   "fact": "bleeding-into-the-jejunal-wall-d848f8"
+  },
+  "rad1-261227002243c-053": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-16",
+   "fact": "bile-leak-1fecf5"
+  },
+  "rad1-261226182224c-060": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-05",
+   "fact": "small-bowel-intussusception-37f382"
+  },
+  "rad1-2612262356905-047": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-04",
+   "fact": "liver-metastases-4a91db"
+  },
+  "rad1-2612270148b85-060": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-23",
+   "fact": "duodenum-compressed-by-a-ladd-band-5fcbd1"
+  },
+  "rad1-2612262246b51-015": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-15",
+   "fact": "abnormally-long-and-enlarged-colon-592538"
+  },
+  "rad1-2612270122ba6-041": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-03",
+   "fact": "obstruction-of-the-ileum-by-a-mass-bc2d99"
+  },
+  "rad1-2612262126cee-051": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-13",
+   "fact": "abscesses-in-both-psoas-muscles-1de616"
+  },
+  "rad1-2612270022437-066": {
+   "status": "used",
+   "question": "step1-2612271352b7461c-27",
+   "fact": "inflamed-sigmoid-colon-b29204"
   }
  }
 }

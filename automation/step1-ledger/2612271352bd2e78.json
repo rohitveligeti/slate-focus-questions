@@ -1,97 +1,83 @@
 {
  "run": "2612271352bd2e78",
- "state": "working",
- "started": "2026-12-27T13:52:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:04+00:00",
  "questions": {
-  "rad1-2612262157df4-085": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-095": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-026": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-026": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-062": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-065": {
-   "status": "claimed"
+  "rad1-2612270148148-048": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not name the vessel that holds the line tip"
   },
   "rad1-26122617150d7-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Thymus remnant"
   },
-  "rad1-2612261525fd4-009": {
-   "status": "claimed"
+  "rad1-2612261620373-062": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 32%; The caption describes new bilateral ground-glass opacities on day 24 of an unnamed acute illness as well as fibrotic change; the explanation leaves out the cause, so 'the disease on this scan' is not defined and an antiviral (viral pneumonia with fibrosis) is not excluded by the caption."
   },
-  "rad1-2612261618136-090": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-004": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-074": {
-   "status": "claimed"
+  "rad1-2612261915812-095": {
+   "status": "failed",
+   "note": "also defensible: Airway walls short of elastic fibers; text alone: right at 45% and 48%"
   },
   "rad1-26122621274b9-013": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
   },
-  "rad1-2612270148148-048": {
-   "status": "claimed"
+  "rad1-2612270054d22-004": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-21",
+   "fact": "soft-tissue-emphysema-of-the-arm-58166a"
+  },
+  "rad1-2612262158f09-006": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-03",
+   "fact": "clot-in-the-left-pulmonary-artery-56d9aa"
+  },
+  "rad1-2612261525fd4-009": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-13",
+   "fact": "pleural-effusion-fc61f2"
   },
   "rad1-26122700216cd-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352bd2e78-27",
+   "fact": "pneumoperitoneum-030ec3"
   },
-  "rad1-26122621582d0-006": {
-   "status": "claimed"
+  "rad1-26122617150d7-013": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-01",
+   "fact": "bronchiectasis-02fa31"
   },
-  "rad1-2612270034e74-046": {
-   "status": "claimed"
+  "rad1-2612270034f1f-004": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-02",
+   "fact": "pneumopericardium-a63325"
+  },
+  "rad1-2612262125a3b-063": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-04",
+   "fact": "lobar-pneumonia-847515"
+  },
+  "rad1-261227014804b-017": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-09",
+   "fact": "anterior-mediastinal-mass-0c5e3c"
+  },
+  "rad1-26122621269c7-074": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-24",
+   "fact": "pulmonary-edema-ab02b1"
+  },
+  "rad1-261227014804b-026": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-06",
+   "fact": "lung-metastases-dbbd4b"
+  },
+  "rad1-261226182996d-065": {
+   "status": "used",
+   "question": "step1-2612271352bd2e78-11",
+   "fact": "covid-19-pneumonia-4ab5ec"
   }
  }
 }

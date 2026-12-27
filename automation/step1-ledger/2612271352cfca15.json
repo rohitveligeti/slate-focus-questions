@@ -1,97 +1,145 @@
 {
  "run": "2612271352cfca15",
- "state": "working",
- "started": "2026-12-27T13:52:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:21:12+00:00",
  "questions": {
-  "rad1-261226212896b-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-086": {
-   "status": "claimed"
-  },
   "rad1-2612261915812-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-054": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-077": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ureters overlap the spine and are hard to tell from bladder and bowel"
   },
   "rad1-2612270043fbd-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-062": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-022": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student could not name the seminal vesicle from this one slice"
   },
   "rad1-2612270122205-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small kidney with no cause, and it looks normal without the number"
   },
   "rad1-26122701223d8-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid in the scrotum with no layer or cause stated"
   },
   "rad1-2612270122988-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very faint nodules"
   },
   "rad1-2612270025f03-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion above the testicle, structure of origin not stated"
   },
   "rad1-26122701223d8-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student could not tell that this is the penis"
   },
   "rad1-2612262354373-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "extratesticular mass, structure of origin not stated"
   },
-  "rad1-2612270048fb6-064": {
-   "status": "claimed"
+  "rad1-2612270207a5d-012": {
+   "status": "failed",
+   "note": "tester chose Rectum; also defensible: Descending duodenum; Two right answers: the bladder lies next to both the rectum (behind) and the pubic symphysis (in front); the view also does not clearly separate bladder from gallbladder"
+  },
+  "rad1-261227011001a-022": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Sugar that feeds sperm"
+  },
+  "rad1-2612262132f08-012": {
+   "status": "failed",
+   "note": "also defensible: Gonadal vessels"
+  },
+  "rad1-26122617256b0-077": {
+   "status": "failed",
+   "note": "The caption gives no side, yet the explanation states 'left ureter' in all four distractor lines and rules out the descending duodenum on that basis; if the narrowing is in the right ureter the duodenum is also a neighbour, so the side must be confirmed or the duodenum option replaced."
+  },
+  "rad1-2612261616ac3-062": {
+   "status": "failed",
+   "note": "The image is printed \"LT KIDNEY\", which names the organ being asked about and gives away the answer; text alone: right at 35% and 40%"
+  },
+  "rad1-2612261616ac3-004": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-2612270148b85-038": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262233d3e-076": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-21",
+   "fact": "testicular-rupture-c25a48"
+  },
+  "rad1-2612270110fdf-019": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-14",
+   "fact": "blood-clots-in-the-bladder-3eb8de"
+  },
+  "rad1-26122621565ef-054": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-06",
+   "fact": "prostate-cancer-847142"
+  },
+  "rad1-26122701105c1-052": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-11",
+   "fact": "testicular-masses-8975ac"
+  },
+  "rad1-2612270129fbf-068": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-10",
+   "fact": "testicular-lesion-06bb0a"
+  },
+  "rad1-2612261625c75-012": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-04",
+   "fact": "renal-cell-carcinoma-0456d5"
+  },
+  "rad1-261226212896b-028": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-00",
+   "fact": "hydronephrosis-12a7c6"
+  },
+  "rad1-26122617150d7-059": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-08",
+   "fact": "aortic-dissection-narrowing-a-renal-arte-b006f6"
   },
   "rad1-26122700211e5-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271352cfca15-29",
+   "fact": "testicular-mass-29b4d2"
+  },
+  "rad1-2612270048fb6-064": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-28",
+   "fact": "kidney-cancer-d3c0a4"
+  },
+  "rad1-2612261525fd4-086": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-01",
+   "fact": "stricture-of-the-posterior-urethra-4e21b4"
+  },
+  "rad1-261227004912c-034": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-18",
+   "fact": "pelvic-kidney-94023d"
+  },
+  "rad1-26122700136a0-072": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-15",
+   "fact": "thickened-bladder-wall-3e4fc9"
+  },
+  "rad1-2612270017c2a-044": {
+   "status": "used",
+   "question": "step1-2612271352cfca15-13",
+   "fact": "duplicated-kidney-74a6d0"
   }
  }
 }
