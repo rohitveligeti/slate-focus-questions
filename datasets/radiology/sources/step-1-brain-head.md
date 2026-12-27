@@ -1664,3 +1664,260 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270449be7d88-13
 - Holoprosencephaly results from failure of the prosencephalon (forebrain) to cleave in the midline. Malta M et al., Holoprosencephaly: Review of Embryology, Clinical Phenotypes, Etiology and Management <https://pubmed.ncbi.nlm.nih.gov/37189898/>
 - Image from rad1-2612270110410-081: Image: Al Bashapshe A et al. (2010), CC BY, via PubMed Central (PMC2893433). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893433>. Published caption: "Scan head showing lobar holoproenscephaly"
+
+## step1-2612270502006d64-06
+- In a brain arteriovenous malformation, blood is shunted directly from feeding arteries into arterialized veins and bypasses the capillaries. Scherschinski et al., Genetics and Emerging Therapies for Brain Arteriovenous Malformations, World Neurosurg 2022 <https://pubmed.ncbi.nlm.nih.gov/35255632/>
+- Image from rad1-2612262233d3e-007: Image: Bakhshi SK et al. (2021), CC BY, via PubMed Central (PMC8482807). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482807>. Published caption: "Pre-operative digital subtraction angiogram (case 2)Pre-operative angiogram of the left vertebral artery, showing arteriovenous malformation in the left temporal region of a nidus measuring approximately 36 × 14 mm2 primarily fed by posterior cerebral artery."
+
+## step1-2612270502006d64-11
+- Venous occlusion in cerebral venous thrombosis commonly causes intracranial hypertension. Wei et al., Intracranial hypertension after cerebral venous thrombosis, CNS Neurosci Ther 2023 <https://pubmed.ncbi.nlm.nih.gov/36987606/>
+- Image from rad1-26122617295da-044: Image: Dias R et al. (2022), CC BY, via PubMed Central (PMC9521777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521777>. Published caption: "CT cerebral venography demonstrating thrombosis of the left transverse sinus. CT: computed tomography."
+
+## step1-2612270502006d64-03
+- Basilar artery fenestration results from failed fusion of the two longitudinal neural arteries of the embryo. Krings et al., Segmental unfused basilar artery with kissing aneurysms, Acta Neurochir 2007 <https://pubmed.ncbi.nlm.nih.gov/17514352/>
+- Image from rad1-2612270054d22-001: Image: Scranton RA et al. (2021), CC BY, via PubMed Central (PMC7880825). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880825>. Published caption: "Digital subtraction cerebral angiography of posterior circulation showing a double fenestration of the basilar artery (arrows)"
+
+## step1-2612270502006d64-15
+- Brain death is defined by coma and complete brainstem areflexia, including inability to breathe spontaneously, and blood flow imaging can serve as an ancillary test. Hyland et al., Safety of Apnea Testing in Pregnant Persons Undergoing Evaluation for Brain Death, Neurology 2025 <https://pubmed.ncbi.nlm.nih.gov/40811756/>
+- Image from rad1-2612262319dac-023: Image: Pernicone E et al. (2020), CC BY, via PubMed Central (PMC7580968). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580968>. Published caption: "Time-of-flight MRA Obtained One Month After Initial ImagingTime-of-flight MR angiogram (MRA) one month after the patient was initially noted to be unresponsive showed absence of flow-related signal in the circle of Willis and branch arteries bilaterally. Red arrowheads indicate the distal internal carotid arteries with a lack of intracranial arterial flow."
+
+## step1-2612270502006d64-10
+- The lateral lenticulostriate arteries arise from the middle cerebral artery and supply the putamen and internal capsule. Sen T et al. Arterial vascularisation of the anterior perforated substance <https://pubmed.ncbi.nlm.nih.gov/21731992/>
+- Image from rad1-2612261620373-057: Image: Wang Y et al. (2013), CC BY, via PubMed Central (PMC3827383). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827383>. Published caption: "Pre-operative stenosis of MCA indicated by DSA (arrow)."
+
+## step1-2612270502006d64-16
+- The abducens nerve passes through the cavernous sinus on its way to the lateral rectus muscle. Microsurgical anatomy of the abducens nerve <https://pubmed.ncbi.nlm.nih.gov/22334502/>
+- The abducens nerve supplies only the lateral rectus muscle. <https://pubmed.ncbi.nlm.nih.gov/26050813/>
+- Image from rad1-2612270049603-030: Image: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5665693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5665693>. Published caption: "Axial source image from an intracranial magnetic resonance angiogram reveals abnormal arterial signal elevation in the left more than right cavernous sinuses consistent with a carotid cavernous fistula, as indicated by the arrow."
+
+## step1-2612270502006d64-14
+- The three classic signs of carotid cavernous fistula are pulsating exophthalmos, bruit and conjunctival chemosis. Caiza-Zambrano et al., High-flow carotid cavernous fistula and 'white eye', 2024 <https://pubmed.ncbi.nlm.nih.gov/38634267/>
+- Image from rad1-2612270012386-076: Image: Liberatore A et al. (2016), CC BY, via PubMed Central (PMC5019923). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5019923>. Published caption: "Axial head MRA image demonstrating flow-related contrast from the internal carotid arteries entering the cavernous sinuses (arrows), suggesting bilateral carotid-cavernous fistulas."
+
+## step1-2612270502006d64-00
+- The superior sagittal sinus extends from the foramen cecum in front to the torcular Herophili behind. Terada and Ishiguro, Venous Anatomy of the Superior and Inferior Sagittal Sinuses, 2024 <https://pubmed.ncbi.nlm.nih.gov/38783501/>
+- Image from rad1-2612270048b26-047: Image: Eslamiyeh H et al. (2015), CC BY, via PubMed Central (PMC4515342). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515342>. Published caption: "Sagital MRV view without gadolinium showing defect in sagital cerebral sinus (arrow)."
+
+## step1-2612270502006d64-18
+- Blood from the confluence of sinuses commonly drains through the transverse and then the sigmoid sinuses to the jugular bulb. Bilateral absence of the transverse sinuses with fenestrated superior sagittal sinus draining through enlarged occipital and marginal sinuses <https://pubmed.ncbi.nlm.nih.gov/34308541/>
+- Image from rad1-26122701487e4-036: Image: Zis P et al. (2013), CC BY, via PubMed Central (PMC3655452). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3655452>. Published caption: "Magnetic resonance venography revealing narrowing of the right transverse sinus without the development of excessive collateral circulation."
+
+## step1-2612270502006d64-04
+- Cerebral venous sinus thrombosis causes intracranial hypertension and can present with papilledema. Pasricha et al., Supine headache and papilledema: a case and review of cerebral venous sinus thrombosis, 2023 <https://pubmed.ncbi.nlm.nih.gov/37151935/>
+- Image from rad1-26122621269c7-028: Image: Kanakia KP et al. (2021), CC BY, via PubMed Central (PMC8497043). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8497043>. Published caption: "CT venogram on admission. Red arrow: depressed skull fracture, blue arrow: non-opacification of contrast medium in posterior one-third of the superior sagittal sinus indicating an occlusive cerebral venous sinus thrombosis"
+
+## step1-2612270502006d64-02
+- Cerebral vasospasm represents sustained arterial contraction rather than structural thickening of the vessel wall. Findlay et al., Current concepts of pathophysiology and management of cerebral vasospasm, 1991 <https://pubmed.ncbi.nlm.nih.gov/1772740/>
+- Image from rad1-2612270122988-069: Image: Ju C et al. (2017), CC BY, via PubMed Central (PMC5655161). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5655161>. Published caption: "Delayed magnetic resonance angiography (MRA).MRA obtained at the time of neurologic change demonstrated severe left middle cerebral artery (MCA) vasospasm. Note the proximal and distal vessel spasm (red arrows), as compared to the contralateral vessel caliber."
+
+## step1-2612270502d10aba-14
+- Intradural pneumocephalus can result from defects in the temporal bone and dura. Shapiro et al., Bilateral Sequential Spontaneous Otogenic Pneumocephalus, Otol Neurotol 2020 <https://pubmed.ncbi.nlm.nih.gov/33044334/>
+- Image from rad1-2612262319dac-005: Image: Albert A et al. (2017), CC BY, via PubMed Central (PMC5727684). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5727684>. Published caption: "CT head with extensive pneumocephalus within the sulci and cisterns."
+
+## step1-2612270502d10aba-01
+- Colloid cysts are lined by a single layer of mucin-secreting columnar epithelium. Neuropsychiatric Manifestations of Colloid Cysts: a review of the literature <https://pubmed.ncbi.nlm.nih.gov/26417787/>
+- Image from rad1-2612261530834-017: Image: Carroll C et al. (2017), CC BY, via PubMed Central (PMC5965423). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965423>. Published caption: "Initial noncontrast computed tomography head demonstrating the presence of the colloid cyst (thick arrow) with associated hydrocephalus (thin arrow)."
+
+## step1-2612270502d10aba-04
+- The cerebellum handles feedback signals during movement and creates, stores and updates internal models of movement. Manto, Cerebellar motor syndrome from children to the elderly, Handb Clin Neurol 2018 <https://pubmed.ncbi.nlm.nih.gov/29903437/>
+- Image from rad1-26122621274b9-007: Image: Birenbaum D (2010), CC BY, via PubMed Central (PMC2823144). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823144>. Published caption: "Cerebellar/infratentorial bleed in a child. The only chance for survival is rapid decompression to avoid pressure on the brainstem. The prognosis will be related to rapid access to the operating room and an experienced neurosurgeon"
+
+## step1-2612270502d10aba-16
+- Craniopharyngiomas arise in the suprasellar region from remnants of Rathke pouch. Erfurth, Craniopharyngioma: an update on metabolic and cognitive complications and new therapy, J Intern Med 2023 <https://pubmed.ncbi.nlm.nih.gov/37424210/>
+- Image from rad1-26122617256b0-018: Image: Garnett MR et al. (2007), CC BY, via PubMed Central (PMC1855047). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1855047>. Published caption: "CT of a craniopharyngioma. This unenhanced CT shows a calcified cystic structure in the supra sellar region, together with hydrocephalus"
+
+## step1-2612270502d10aba-08
+- Nimodipine, used to prevent neurological deficits after aneurysmal subarachnoid hemorrhage, blocks L-type voltage-gated calcium channels. Carlson et al., Nimodipine Reappraised: An Old Drug With a Future, Curr Neuropharmacol 2020 <https://pubmed.ncbi.nlm.nih.gov/31560289/>
+- Image from rad1-2612270129bb7-020: Image: Cezar-Junior AB et al. (2020), CC BY, via PubMed Central (PMC7748374). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748374>. Published caption: "Cranial CT-scan (axial slice) showing SAH occupying the basal cisterns and left Sylvian fissure."
+
+## step1-2612270502d10aba-10
+- A lesion of the motor fibers in the posterior limb of the internal capsule causes weakness of the opposite side of the body. StatPearls, Neuroanatomy, Internal Capsule <https://www.statpearls.com/point-of-care/886>
+- Image from rad1-2612270029119-072: Image: Shetty SP et al. (2022), CC BY, via PubMed Central (PMC9449334). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449334>. Published caption: "Axial NECT shows an intraparenchymal contusion in right capsulo-ganglionic region and intraventricular bleed noted with minimal mass effect compressing basal cisterns - Rotterdam score 3NECT: non-contrast-enhanced computed tomography"
+
+## step1-2612270502d10aba-18
+- The hippocampus and parahippocampal region of the medial temporal lobe are essential for memory, and damage can prevent new memories from forming. StatPearls, Neuroanatomy, Hippocampus <https://www.ncbi.nlm.nih.gov/books/NBK482171/>
+- Image from rad1-261227002243c-060: Image: El Khashab M et al. (2009), CC BY, via PubMed Central (PMC2649056). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649056>. Published caption: "Brain CT scan of the patient demonstrates thick clot in the left medial temporal and clot in left middle cerebral artery accompanied by left temporal hypodensity."
+
+## step1-2612270502706838-13
+- RNF213, which encodes an E3 ubiquitin ligase, is the major susceptibility gene for moyamoya disease in people from East Asia. Ihara et al., Moyamoya disease: diagnosis and interventions, Lancet Neurol 2022 <https://pubmed.ncbi.nlm.nih.gov/35605621/>
+- Image from rad1-2612262021965-018: Image: Ashrafi MR et al. (2011), CC BY, via PubMed Central (PMC3522313). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522313>. Published caption: "Prominent thalamoperforating collaterals (puff of smoke), absence of supraclinoid portions of both ICAs and bilateral hypertrophied leptomeningeal vessels, especially middle meningeal arteries are noted in the MRA study."
+
+## step1-2612270502706838-09
+- The spot sign, contrast extravasation within an intracerebral hematoma on CT angiography, indicates active hemorrhage and predicts hematoma expansion. Peng et al., Predictive Value of CTA Spot Sign on Hematoma Expansion, Biomed Res Int 2017 <https://pubmed.ncbi.nlm.nih.gov/28852647/>
+- Image from rad1-261226201373d-068: Image: de Oliveira Manoel AL et al. (2016), CC BY, via PubMed Central (PMC5027096). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5027096>. Published caption: "Spot sign. Initially described as contrast extravasation on CTA, the term has evolved to encompass foci of enhancement within the hematoma on CTA (red arrow)"
+
+## step1-2612270502706838-03
+- The classical triad of carotid cavernous fistula is pulsating exophthalmos, bruit and conjunctival chemosis. Kurata et al., Spontaneous carotid cavernous fistula presenting only with cranial nerve palsies, AJNR 1993 <https://pubmed.ncbi.nlm.nih.gov/8237686/>
+- Image from rad1-2612262355772-009: Image: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5665693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5665693>. Published caption: "Frontal view from a left common carotid artery angiogram demonstrates multiple arterial feeders from the left internal carotid artery and external carotid artery to the high flow indirect carotid cavernous fistula (single arrow). There is arterialization of the bilateral cavernous sinuses, circular sinus, and left superior ophthalmic vein (double arrows)."Left" indicates the patient's left side."
+
+## step1-2612270502706838-18
+- Limb ataxia in the cerebellar motor syndrome includes dysmetria and dysdiadochokinesia. Manto, Cerebellar motor syndrome from children to the elderly, Handb Clin Neurol 2018 <https://pubmed.ncbi.nlm.nih.gov/29903437/>
+- Image from rad1-2612261826e3b-063: Image: Landsman A et al. (2022), CC BY, via PubMed Central (PMC9187138). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187138>. Published caption: "MRI of the brain showing right-sided cerebellar infarct."
+
+## step1-2612270502706838-17
+- Hearing loss, usually asymmetric and sensorineural, is the most common and earliest symptom of sporadic vestibular schwannoma. Brooks and Vivas, Natural History of Hearing Loss in Sporadic Vestibular Schwannoma, 2023 <https://pubmed.ncbi.nlm.nih.gov/37024333/>
+- Image from rad1-2612261530834-022: Image: Brown E et al. (2016), CC BY, via PubMed Central (PMC4775791). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775791>. Published caption: "Axial MR image (T2 diffusion-weighted image) showing the vestibular schwannoma affecting the left vestibulocochlear nerve."
+
+## step1-2612270502706838-05
+- Intracranial aneurysms are found in about 9 to 12% of people with autosomal dominant polycystic kidney disease, compared with 2 to 3% of the general population, and PKD1 mutations are linked to them. Review of vascular complications in autosomal dominant polycystic kidney disease, PMC4904833 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4904833>
+- Image from rad1-261226182224c-006: Image: Agapejev S et al. (2011), CC BY, via PubMed Central (PMC3206365). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206365>. Published caption: "Anteroposterior view of the right carotid angiography showing an aneurysm (arrow) at the bifurcation of the right middle cerebral artery."
+
+## step1-2612270502706838-10
+- Intracranial dural arteriovenous fistulas are supplied mainly by meningeal vessels and drain into dural venous sinuses or cortical veins. Gandhi et al., Intracranial dural arteriovenous fistulas: classification, imaging findings, and treatment, AJNR 2012 <https://pubmed.ncbi.nlm.nih.gov/22241393/>
+- Image from rad1-2612262135cc8-030: Image: Sorteberg W et al. (2022), CC BY, via PubMed Central (PMC8761147). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761147>. Published caption: "Oblique projection of a dAVF (white arrow) with leptomeningeal drainage of Djindjian type IV. Cerebral angiography with contrast in the occipital artery (left two red arrows) and middle meningeal artery (right two red arrows) supplying the fistula and retrograde venous drainage to the superior sagittal sinus (blue arrows) with venous ectasias/aneurysms (circles) on the draining veins"
+
+## step1-2612270502706838-15
+- Somatic activating KRAS mutations were found in tissue from most sporadic arteriovenous malformations of the brain that were tested. Nikolaev et al., Somatic Activating KRAS Mutations in Arteriovenous Malformations of the Brain <https://pubmed.ncbi.nlm.nih.gov/29298116/>
+- Image from rad1-26122621269c7-023: Image: Bakhshi SK et al. (2021), CC BY, via PubMed Central (PMC8482807). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482807>. Published caption: "Post-embolization digital subtraction angiogram (case 2)Cerebral angiography after embolization showed approximately 80-90% obliteration of malformation."
+
+## step1-2612270502706838-12
+- Prothrombin G20210A is significantly associated with cerebral venous thrombosis (pooled odds ratio about 5.8). Gonzalez et al., Prevalence and Geographical Variation of Prothrombin G20210A in Cerebral Vein Thrombosis, PLoS One 2016 <https://pubmed.ncbi.nlm.nih.gov/27031503/>
+- Image from rad1-26122619297a9-073: Image: Motamed Shariati M et al. (2012), CC BY, via PubMed Central (PMC4345430). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4345430>. Published caption: "Brain MRV, sigmoid and lateral sinus in right side is not seen due to thrombosis."
+
+## step1-2612270502706838-16
+- The posterior cerebral circulation is at special risk in PRES because it has little sympathetic tone. PRES: Pathophysiology and Neuro-Imaging, PMC7308488 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7308488/>
+- Image from rad1-26122616158d9-068: Image: Sharifian M (2012), CC BY, via PubMed Central (PMC3943026). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3943026>. Published caption: "Brain MRI in a patient with posterior reversible encephalopathy syndrome (PRES) shows multiple areas of hyperintense signal"
+
+## step1-2612270502706838-06
+- Venous occlusion in cerebral venous thrombosis commonly causes intracranial hypertension. Wei et al., Intracranial hypertension after cerebral venous thrombosis, CNS Neurosci Ther 2023 <https://pubmed.ncbi.nlm.nih.gov/36987606/>
+- Image from rad1-2612270110410-049: Image: Conners LM et al. (2018), CC BY, via PubMed Central (PMC5828416). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828416>. Published caption: "MRV demonstrates absence of flow in the superior sagittal, right transverse, and right sigmoid sinuses in our patient."
+
+## step1-26122705029d0674-02
+- An arachnoid cyst holds fluid like cerebrospinal fluid, and its wall is made of arachnoid cells. Catala M, Poirier J. Arachnoid cysts: histologic, embryologic and physiopathologic review. 1998 <https://pubmed.ncbi.nlm.nih.gov/9773082/>
+- Image from rad1-261226163458a-003: Image: Pepe F et al. (2020), CC BY, via PubMed Central (PMC7691000). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7691000>. Published caption: "Axial T2-weighted view showing the big temporobasal arachnoid cyst communicating with the basal cisterns (Galassi II)."
+
+## step1-26122705029d0674-08
+- Retinal ganglion cells are the only output neurons of the retina, and their axons run through the optic nerve. Yang Y et al. ER-targeted Bcl2 and axon regeneration of adult retinal ganglion cells <https://pmc.ncbi.nlm.nih.gov/articles/PMC13860329>
+- Image from rad1-2612270045296-056: Image: Saifudheen K et al. (2010), CC BY, via PubMed Central (PMC2859595). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859595>. Published caption: "Sagittal T2-weighted image shows vertical tortuosity of optic nerve ( black arrow)"
+
+## step1-26122705029d0674-10
+- Fiber tracking in the human brain shows lines through the rostrum of the corpus callosum that seem to enter the orbital gyrus of the frontal lobe. Abe O, et al. Topography of the human corpus callosum using diffusion tensor tractography. 2004 <https://pubmed.ncbi.nlm.nih.gov/15232387/>
+- Image from rad1-2612270202110-029: Image: Ramcharan K et al. (2014), CC BY, via PubMed Central (PMC4087279). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4087279>. Published caption: "Sagittal T1 weighted MR image of the brain shows thinning of the corpus callosum (arrows). Cerebellar atrophy also evident with enlargement of cerebellar sulci."
+
+## step1-26122705029d0674-00
+- Blockage of the cerebral veins and dural sinuses raises venular and capillary pressure and lowers uptake of cerebrospinal fluid. An Integrated Approach on the Diagnosis of Cerebral Veins and Dural Sinuses Thrombosis, Life (Basel) <https://pubmed.ncbi.nlm.nih.gov/35629384/>
+- Image from rad1-26122617209fb-034: Image: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2964787). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964787>. Published caption: "Coronal T1-weighted postcontrast MR image showing empty delta sign due to superior sagittal sinus thrombosis"
+
+## step1-26122705029d0674-14
+- Joubert syndrome is characterized by absent crossing of the superior cerebellar peduncles and the corticospinal tracts. Spampinato et al. Absence of decussation of the superior cerebellar peduncles in Joubert syndrome <https://pubmed.ncbi.nlm.nih.gov/18412277/>
+- Image from rad1-26122621262b3-009: Image: Kannauje PK et al. (2022), CC BY, via PubMed Central (PMC9388958). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388958>. Published caption: "T2-weighted brain MRI in axial view showing deep interpeduncular fossa, elongated bilateral superior cerebellar peduncles, and hypoplasia of the cerebellar vermis, giving a molar tooth sign (MTS), consistent with Joubert syndrome"
+
+## step1-26122705029d0674-11
+- Leptomeningeal metastasis results from spread of cancer cells to the pia and arachnoid and into the cerebrospinal fluid. Taillibert S, Chamberlain MC. Leptomeningeal metastasis. 2018 <https://pubmed.ncbi.nlm.nih.gov/29307353/>
+- Image from rad1-2612262020e1a-016: Image: Nicastro N et al. (2013), CC BY, via PubMed Central (PMC3606746). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606746>. Published caption: "Cerebral T1-weighted MRI showing diffuse leptomeningeal carcinomatosis."
+
+## step1-26122705029d0674-15
+- Fibers from the inferior olive project only to the deep cerebellar nuclei and the Purkinje cells of the cerebellar cortex. Kattah JC et al. Multifaceted Mesodiencephalic Triangles: Insights into Hypertrophic Olivary Degeneration <https://pmc.ncbi.nlm.nih.gov/articles/PMC12411318>
+- Image from rad1-261226232956d-060: Image: Granger A et al. (2020), CC BY, via PubMed Central (PMC7652026). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652026>. Published caption: "Hyperintensities Within the Inferior Olivary Nuclei on Axial T2-Weighted Magnetic Resonance Imaging"
+
+## step1-26122705029d0674-13
+- In progressive multifocal leukoencephalopathy, oligodendrocytes infected by JC virus have enlarged nuclei with viral inclusions. Shishido-Hara Y, et al. JC virus inclusions in progressive multifocal leukoencephalopathy. 2014 <https://pubmed.ncbi.nlm.nih.gov/24709678/>
+- Image from rad1-261227002793e-043: Image: El Jammal T et al. (2021), CC BY, via PubMed Central (PMC8304686). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8304686>. Published caption: "Brain magnetic resonance imaging from our patient with progressive multifocal leukoencephalopathy. Hyperintense left cerebellar mass on T2 FLAIR weighted sequences (arrow)."
+
+## step1-26122705029d0674-12
+- A brain abscess develops into a pus-filled lesion surrounded by a fibrotic capsule rich in blood vessels. Kielian T. Immunopathogenesis of brain abscess. J Neuroinflammation 2004 <https://pmc.ncbi.nlm.nih.gov/articles/PMC516022/>
+- Image from rad1-2612260900aaa-015: Image: Weerakkody RM et al. (2015), CC BY, via PubMed Central (PMC4655492). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4655492>. Published caption: "Brain MRI. MRI scan of the brain showing two closely related cerebral abscesses in the left occipital region and resulting peri-lesional edema and the mid-line shift"
+
+## step1-26122705029d0674-18
+- Lacunar infarcts belong to cerebral small vessel disease, which results from ischemia in the perforating arteries that supply the white matter and deep gray nuclei. Markus HS. Genes, endothelial function and cerebral small vessel disease in man. 2008 <https://pubmed.ncbi.nlm.nih.gov/17933861/>
+- Image from rad1-26122620151fe-045: Image: Ostovan VR et al. (2013), CC BY, via PubMed Central (PMC3829285). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3829285>. Published caption: "Diffusion weighted magnetic resonance imaging revealed multiple new lacunar infarcts in subcortical white matter of right cerebral hemisphere"
+
+## step1-26122705029d0674-17
+- The posterior cerebral circulation is at special risk in PRES because it has little sympathetic tone. PRES: Pathophysiology and Neuro-Imaging, PMC7308488 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7308488/>
+- Image from rad1-2612262157ca5-051: Image: Ulutaş F et al. (2020), CC BY, via PubMed Central (PMC7641029). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641029>. Published caption: "T2 weighted image of brain MRI39-year-old man with systemic lupus erythematosus, presenting with headache and seizures after cytotoxic treatment and hypertension. Hyperintense lesions, posterior subcortical right side predominant vasogenic white matter edema is seen indicating PRES."
+
+## step1-261227050273f6ea-13
+- Damage to the cerebellum typically causes errors in the metrics of voluntary movements and a lack of coordination. Cerebellar motor syndrome from children to the elderly (2018) <https://pubmed.ncbi.nlm.nih.gov/29903437/>
+- Image from rad1-2612261620821-013: Image: Betka J et al. (2014), CC BY, via PubMed Central (PMC4058457). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058457>. Published caption: "CT scan of patient with intracerebellar haematoma."
+
+## step1-261227050273f6ea-11
+- The cerebellum is supplied by the posterior inferior, anterior inferior and superior cerebellar arteries, which come from the vertebral and basilar arteries. Giotta Lucifero, Microsurgical Neurovascular Anatomy of the Brain: The Posterior Circulation <https://pubmed.ncbi.nlm.nih.gov/34437362/>
+- Image from rad1-26122621254a9-043: Image: Wiseman K et al. (2021), CC BY, via PubMed Central (PMC8501465). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501465>. Published caption: "Computed tomography scan of the head without contrast showing an evolution of the left cerebellar infarct with patchy low attenuation in the left cerebellum that appears slightly smaller compared to prior CT."
+
+## step1-261227050273f6ea-09
+- Spatial neglect is most frequent and severe after right hemisphere lesions, usually affects the left side of space, and is linked to lesions of the inferior parietal lobule. Unilateral spatial neglect after posterior parietal damage <https://pubmed.ncbi.nlm.nih.gov/29519463/>
+- Image from rad1-2612270005409-005: Image: Alves VPV et al. (2021), CC BY, via PubMed Central (PMC8475166). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475166>. Published caption: "Case 1. Brain CT of an 80-year-old woman with COVID-19 showing an extensive acute ischemic stroke, affecting the right MCA territory (arrows)."
+
+## step1-261227050273f6ea-08
+- An arachnoid cyst holds fluid like cerebrospinal fluid, and its wall is made of arachnoid cells. Catala M, Poirier J. Arachnoid cysts: histologic, embryologic and physiopathologic review. 1998 <https://pubmed.ncbi.nlm.nih.gov/9773082/>
+- Image from rad1-26122621269c7-005: Image: Mironov A et al. (2014), CC BY, via PubMed Central (PMC3970447). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970447>. Published caption: "Cranial CT without contrast in the horizontal plane, showing an arachnoid cyst in the region of the left temporal lobe."
+
+## step1-261227050273f6ea-18
+- Slow flow, hypercoagulable blood and endothelial damage (Virchow triad) underlie cerebral venous thrombosis, and venous congestion raises the risk. Revisiting Virchow's triad: exploring the cellular and molecular alterations in cerebral venous congestion <https://pubmed.ncbi.nlm.nih.gov/39444013/>
+- Image from rad1-26122621239dc-033: Image: Hashmi A et al. (2019), CC BY, via PubMed Central (PMC6713241). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6713241>. Published caption: "Axial computed tomography venography (CTV) of the thrombus demonstrating delta sign"
+
+## step1-261227050273f6ea-14
+- Hydrocephalus is classically an imbalance between the production and absorption of cerebrospinal fluid that enlarges the ventricles. Leinonen V et al., Cerebrospinal fluid circulation and hydrocephalus <https://pubmed.ncbi.nlm.nih.gov/28987185/>
+- Image from rad1-dx-051: Image: Kelesidis T et al. (2011), CC BY, via PubMed Central (PMC3170347). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170347>. Published caption: "CT of his head (transverse view) showing presence of hydrocephalus and dilation of ventricles."
+
+## step1-261227050273f6ea-17
+- Wernicke aphasia is a severe loss of language comprehension after a lesion of the left temporoparietal region. Robson, Impaired phonological analysis underpinning impaired comprehension in Wernicke's aphasia <https://pubmed.ncbi.nlm.nih.gov/22172546/>
+- Image from rad1-26122621239dc-068: Image: Sodavarapu S et al. (2020), CC BY, via PubMed Central (PMC7444892). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444892>. Published caption: "CT of the brain. The image shows an acute non-hemorrhagic infarct in the left temporal cortex (arrows)CT: computed tomography"
+
+## step1-261227050273f6ea-19
+- The middle meningeal artery runs in the epidural space, between the skull and the dura. StatPearls, Neuroanatomy, Cranial Meninges <https://www.statpearls.com/point-of-care/32159>
+- Image from rad1-26122619297a9-026: Image: Grcevich LO et al. (2021), CC BY, via PubMed Central (PMC7920395). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920395>. Published caption: "Epidural hematoma underlying a depressed skull fracture. Case courtesy of Dr. Michael P Hartung, Radiopaedia.org, rID: 74815."
+
+## step1-261227050273f6ea-05
+- The superficial territory of the middle cerebral artery includes the greater part of the lateral surface of the cerebral hemisphere. Gonzalez Delgado M, Bogousslavsky J. Superficial middle cerebral artery territory infarction. 2012 <https://pubmed.ncbi.nlm.nih.gov/22377875/>
+- Image from rad1-2612262041548-055: Image: Vegunta R et al. (2021), CC BY, via PubMed Central (PMC7919759). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919759>. Published caption: "Patient 1 imaging result. The image shows acute/subacute small to moderately sized right middle cerebral artery vascular territory infarct and small left middle cerebral artery vascular territory infarct"
+
+## step1-261227050273f6ea-00
+- In the chronic stage of an intracranial hemorrhage, macrophages take up iron, and hemosiderin collects at the edge of the hematoma. Weerink et al., Susceptibility-weighted imaging in intracranial hemorrhage <https://pmc.ncbi.nlm.nih.gov/articles/PMC10392652>
+- Image from rad1-2612261513248-037: Image: Ehret J et al. (2022), CC BY, via PubMed Central (PMC9117037). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9117037>. Published caption: "Non-contrast computed axial tomography of the head showing a hemorrhage in the left temporal lobe. Hyperdensity measuring 3.6 x 1.6 x 2.3 cm along the anterosuperior margin of the temporal lobe."
+
+## step1-261227050273f6ea-03
+- Frontal lobe hemorrhage typically begins with severe weakness of the opposite arm, with little weakness of the leg and face. Ropper AH, Davis KR. Lobar cerebral hemorrhages: acute clinical syndromes in 26 cases. 1980 <https://pubmed.ncbi.nlm.nih.gov/7425568/>
+- Image from rad1-26122621582d0-039: Image: Szypowski W et al. (2022), CC BY, via PubMed Central (PMC8877999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877999>. Published caption: "Axial CT scan without contrast enhancement. Red arrows show two spots of unilateral typical deep cortical venous hemorrhages with minor surrounding oedema in the left frontal lobe of the brain. The frontal hemorrhage spot crosses the borders of arterial brain vascular territories."
+
+## step1-261227050273f6ea-07
+- In acute ischemic stroke, neurons in the lesion undergo necrosis, with ballooning or condensation. Slujitoru 2012, Clinical and morphological correlations in acute ischemic stroke <https://pubmed.ncbi.nlm.nih.gov/23303014/>
+- Image from rad1-2612262037211-041: Image: Vegunta R et al. (2021), CC BY, via PubMed Central (PMC7919759). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919759>. Published caption: "Patient 2 imaging result. The image shows multiple likely acute infarcts within the bilateral cerebral hemispheres and left inferior cerebellum"
+
+## step1-2612270502dd407b-06
+- The best characterized function of the pineal gland is making the hormone melatonin, which rises at night. Ackermann K, et al. Melatonin synthesis in the human pineal gland. 2006 <https://pubmed.ncbi.nlm.nih.gov/16687310/>
+- Image from rad1-2612261920338-078: Image: Cattoni A et al. (2022), CC BY, via PubMed Central (PMC9445167). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9445167>. Published caption: "Gadolinium-enhanced brain magnetic resonance highlighting a 5 mm bilobed cyst of the pineal gland (arrow)."
+
+## step1-2612270502dd407b-03
+- In Joubert syndrome the superior cerebellar peduncles do not cross in the midbrain, which partly accounts for the molar tooth sign. Absence of decussation of the superior cerebellar peduncles in patients with Joubert syndrome <https://pubmed.ncbi.nlm.nih.gov/18412277/>
+- Image from rad1-26122701102e7-017: Image: Shaik L et al. (2020), CC BY, via PubMed Central (PMC7489322). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489322>. Published caption: "Classic sign of molar tooth seen in MRI of the brain"
+
+## step1-2612270502dd407b-17
+- In acute ischemic stroke, neurons in the lesion undergo necrosis, with ballooning or condensation. Slujitoru 2012, Clinical and morphological correlations in acute ischemic stroke <https://pubmed.ncbi.nlm.nih.gov/23303014/>
+- Image from rad1-261226232471b-043: Image: Wang T et al. (2022), CC BY, via PubMed Central (PMC9500521). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500521>. Published caption: "Brain MRI: Diffusion-weighted images reveal a focal ischemic stroke in the dorsal pons (arrows)."
+
+## step1-2612270502dd407b-04
+- Fiber tracking in the human brain shows lines through the rostrum of the corpus callosum that seem to enter the orbital gyrus of the frontal lobe. Abe O, et al. Topography of the human corpus callosum using diffusion tensor tractography. 2004 <https://pubmed.ncbi.nlm.nih.gov/15232387/>
+- Image from rad1-26122701105c1-064: Image: Raina S et al. (2009), CC BY, via PubMed Central (PMC2811984). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811984>. Published caption: "Mid-sagittal T2-weighted MR image showing thin corpus callosum mainly involving rostrum and genu (arrows) with frontoparietal lobe atrophy"
+
+## step1-2612270502dd407b-08
+- A subdural hygroma forms when the interface between the dura and the arachnoid separates. Lee KS, et al. Origin of chronic subdural haematoma and relation to traumatic subdural lesions. 1998 <https://pubmed.ncbi.nlm.nih.gov/9839025/>
+- Image from rad1-2612270048fb6-009: Image: Jones WD et al. (2010), CC BY, via PubMed Central (PMC3018401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018401>. Published caption: "T1-weighted magnetic resonance scan of the head. Bilateral thin subdural collections (arrowed)."
+
+## step1-2612270502dd407b-02
+- Craniopharyngioma arises from epithelial remnants of Rathke pouch, most often in the region of the sella. Alboqami MN, et al. Craniopharyngioma: a comprehensive review. 2024 <https://pubmed.ncbi.nlm.nih.gov/38961911/>
+- Image from rad1-dx-036: Image: Scholz M et al. (2010), CC BY, via PubMed Central (PMC2913918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913918>. Published caption: "Sagittal brain MRI of a 51 year old male with a recurrence of a craniopharyngioma. The MRI demonstrates the hypertensive solid part and above, it demonstrates the cystic part."
+
+## step1-2612270502dd407b-11
+- Cerebral microbleeds on susceptibility MRI correspond to clusters of hemosiderin-laden macrophages. Yakushiji 2015, Cerebral microbleeds: detection, associations and clinical implications <https://pubmed.ncbi.nlm.nih.gov/26587900/>
+- Image from rad1-261227002243c-014: Image: Ramirez J et al. (2020), CC BY, via PubMed Central (PMC7431907). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431907>. Published caption: "Axial view of iron-sensitive T2* gradient echo (GRE) with red arrow pointing to cerebral microbleeds visualized as hypointensities (dark)."
+
+## step1-2612270502dd407b-09
+- Damage to the cerebellum typically causes errors in the metrics of voluntary movements and a lack of coordination. Cerebellar motor syndrome from children to the elderly (2018) <https://pubmed.ncbi.nlm.nih.gov/29903437/>
+- Image from rad1-2612270034e74-051: Image: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5354398). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5354398>. Published caption: "Sagittal T2 brain MRI demonstrating low-lying cerebellar tonsils with a decrease in the mamillo-pontine distance and draping of the optic chiasm over the dorsum sellae"
+
+## step1-2612270502dd407b-00
+- Neuroglial cysts are believed to come from neural tube lining that becomes trapped during embryonic development. Samadian M, et al. Nerve-sheath-risen neuroglial cyst. World Neurosurg 2019 <https://pubmed.ncbi.nlm.nih.gov/30660890/>
+- Image from rad1-261226215690a-030: Image: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Neuroglial cyst. Axial FLAIR MRI sequence showing a cyst-like formation in the white matter of the right frontal lobe with signal intensity similar to that of the CSF and without surrounding edema (arrow)."
+
+## step1-2612270502dd407b-05
+- Vascular endothelial growth factor and other signals made near a brain tumor raise the permeability of its vessels, which causes vasogenic edema. StatPearls, Cerebral Edema <https://www.ncbi.nlm.nih.gov/books/NBK537272/>
+- Image from rad1-2612262132f08-032: Image: Costa IN et al. (2022), CC BY, via PubMed Central (PMC9491679). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491679>. Published caption: "Brain MRIA neoplastic lesion (arrow), extending from the lenticulocapsular region to the medial aspect of the temporal lobe on the left, presenting perilesional oedema and a mass effect on the third ventricle and the left lateral ventricle, with a deviation of the median structures to the right"
+
+## step1-2612270502dd407b-19
+- The ophthalmic artery, the main blood supply of the orbit, is the first branch of the internal carotid artery. Hayreh, Orbital vascular anatomy <https://pubmed.ncbi.nlm.nih.gov/17019411/>
+- Image from rad1-2612270045296-033: Image: Moulder Z et al. (2022), CC BY, via PubMed Central (PMC8931818). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931818>. Published caption: "T1 coronal volumetric view of the brain shows loss of the flow void in the left ICA and its thin calibre (straight arrow). In comparison, the right ICA shows normal flow void (curved arrow)."
+
+## step1-2612270502dd407b-16
+- A brain abscess develops into a pus-filled lesion surrounded by a fibrotic capsule rich in blood vessels. Kielian T. Immunopathogenesis of brain abscess. J Neuroinflammation 2004 <https://pmc.ncbi.nlm.nih.gov/articles/PMC516022/>
+- Image from rad1-2612262224c4e-048: Image: Magrinelli F et al. (2021), CC BY, via PubMed Central (PMC8549026). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549026>. Published caption: "Axial, gadolinium‐enhanced, T1‐weighted MRI image showing abscessual evolution of a brain lesion in the pons 9 days after the onset of neurological symptoms"

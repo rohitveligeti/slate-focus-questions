@@ -1,67 +1,71 @@
 {
  "run": "2612270502d381bb",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:32+00:00",
  "questions": {
-  "rad1-2612262224c4e-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-029": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-068": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-074": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-061": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-031": {
-   "status": "claimed"
-  },
   "rad1-26122701105c1-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy cord signal with no cause in the caption"
   },
   "rad1-2612270003e25-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Tumor in bone presses on the cord"
   },
-  "rad1-2612262034a81-021": {
-   "status": "claimed"
+  "rad1-26122700216cd-065": {
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-26122700545a0-094": {
-   "status": "claimed"
+  "rad1-2612260900aaa-013": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
   },
   "rad1-26122621254a9-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: A thick ligament narrows the canal"
+  },
+  "rad1-2612270148932-092": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122700355ad-079": {
+   "status": "failed",
+   "note": "tester chose Bacteria reach the disc through blood"
+  },
+  "rad1-2612262034a81-021": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-17",
+   "fact": "meningocele-5e3e1d"
+  },
+  "rad1-2612270027dcf-054": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-12",
+   "fact": "subacute-combined-degeneration-597aee"
+  },
+  "rad1-2612270148b85-029": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-03",
+   "fact": "spinal-metastases-with-cord-compression-bb687a"
+  },
+  "rad1-2612262158f09-015": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-13",
+   "fact": "nerve-sheath-tumor-752f84"
+  },
+  "rad1-261227011001a-073": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-04",
+   "fact": "thoracic-disc-protrusion-69f89c"
+  },
+  "rad1-26122700552ed-056": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-14",
+   "fact": "scoliosis-from-vertebral-segmentation-de-a63192"
+  },
+  "rad1-26122700545a0-094": {
+   "status": "used",
+   "question": "step1-2612270502d381bb-18",
+   "fact": "giant-cell-tumor-of-bone-633b47"
   }
  }
 }

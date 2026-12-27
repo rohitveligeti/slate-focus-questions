@@ -1,67 +1,78 @@
 {
  "run": "2612270502856e03",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-26122700216cd-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-100": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-051": {
-   "status": "claimed"
-  },
-  "rad1-dx-099": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-017": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-082": {
-   "status": "claimed"
-  },
   "rad1-2612261920338-066": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large liver with no cause in the caption"
   },
   "rad1-26122700552ed-095": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick, narrow duodenum with no cause in the caption"
   },
   "rad1-2612270116d5a-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick peritoneum and blocked bowel with no cause in the caption"
   },
   "rad1-261226212896b-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 27%"
+  },
+  "rad1-dx-099": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-26122621588e7-075": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pale stools and dark urine"
+  },
+  "rad1-2612270045296-060": {
+   "status": "failed",
+   "note": "One star appears to lie on fluid inside the stomach, not in the peritoneal cavity; text alone: right at 35% and 34%"
+  },
+  "rad1-26122700216cd-012": {
+   "status": "used",
+   "question": "step1-2612270502856e03-00",
+   "fact": "multiple-right-sided-spleens-0c1793"
+  },
+  "rad1-2612261920338-082": {
+   "status": "used",
+   "question": "step1-2612270502856e03-07",
+   "fact": "retroperitoneal-hemorrhage-b8768f"
+  },
+  "rad1-2612262340ee7-056": {
+   "status": "used",
+   "question": "step1-2612270502856e03-10",
+   "fact": "gas-in-the-portal-veins-76fabb"
+  },
+  "rad1-26122701487e4-069": {
+   "status": "used",
+   "question": "step1-2612270502856e03-13",
+   "fact": "portal-venous-gas-d86f57"
+  },
+  "rad1-26122617295da-005": {
+   "status": "used",
+   "question": "step1-2612270502856e03-09",
+   "fact": "gas-in-the-stomach-wall-a762cb"
+  },
+  "rad1-2612270110410-067": {
+   "status": "used",
+   "question": "step1-2612270502856e03-16",
+   "fact": "midline-liver-07b364"
+  },
+  "rad1-261227011001a-070": {
+   "status": "used",
+   "question": "step1-2612270502856e03-15",
+   "fact": "duodenum-compressed-by-the-superior-mese-d3bf5b"
+  },
+  "rad1-2612261513248-100": {
+   "status": "used",
+   "question": "step1-2612270502856e03-02",
+   "fact": "splenic-rupture-e3bc31"
   }
  }
 }

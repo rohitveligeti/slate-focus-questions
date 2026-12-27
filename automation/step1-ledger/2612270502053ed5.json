@@ -1,67 +1,65 @@
 {
  "run": "2612270502053ed5",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-261227002820a-026": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-090": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-032": {
-   "status": "claimed"
-  },
   "rad1-2612262157ca5-094": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-074": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the clot is only a tiny dark dot"
   },
   "rad1-2612270110f7f-079": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy late enhancement with no cause in the caption"
   },
   "rad1-2612270027dcf-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Part of the wall bulges out in systole; One still frame cannot show whether the inferoseptal defect opens into the right ventricle or is a bulging aneurysm, so both options are defensible."
   },
-  "rad1-2612270042188-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-096": {
-   "status": "claimed"
+  "rad1-2612261621f7b-090": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Blood crosses into the right ventricle; finding not visible; One unlabeled MRI frame does not show which chamber is bright, nor motion in systole; a septal defect with flow into the right ventricle could also be argued"
   },
   "rad1-26122621582d0-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502053ed5-18",
+   "fact": "pericardial-effusion-96faba"
+  },
+  "rad1-261227002820a-026": {
+   "status": "used",
+   "question": "step1-2612270502053ed5-00",
+   "fact": "left-ventricular-noncompaction-a0f995"
+  },
+  "rad1-26122621588e7-022": {
+   "status": "used",
+   "question": "step1-2612270502053ed5-13",
+   "fact": "myocardial-scar-from-a-heart-attack-ba7187"
   },
   "rad1-26122701487e4-088": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502053ed5-19",
+   "fact": "right-atrial-compression-by-a-pericardia-b12900"
+  },
+  "rad1-26122701481a3-044": {
+   "status": "used",
+   "question": "step1-2612270502053ed5-09",
+   "fact": "subendocardial-perfusion-defect-84ae8c"
+  },
+  "rad1-2612262224c4e-051": {
+   "status": "used",
+   "question": "step1-2612270502053ed5-16",
+   "fact": "anterior-myocardial-infarction-c25410"
+  },
+  "rad1-26122617150d7-082": {
+   "status": "used",
+   "question": "step1-2612270502053ed5-03",
+   "fact": "myocarditis-1614c0"
+  },
+  "rad1-261227000374e-082": {
+   "status": "used",
+   "question": "step1-2612270502053ed5-01",
+   "fact": "arrhythmogenic-right-ventricular-cardiom-c6879e"
   }
  }
 }

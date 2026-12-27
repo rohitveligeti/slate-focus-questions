@@ -1,67 +1,77 @@
 {
  "run": "26122705022aec2b",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-2612262224c4e-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-062": {
-   "status": "claimed"
+  "rad1-2612270122d52-050": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal fragment with vascular details, artifact hides the finding"
   },
   "rad1-26122621239dc-049": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-070": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-061": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-019": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-26122620291d5-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
   },
-  "rad1-2612261621f7b-078": {
-   "status": "claimed"
+  "rad1-2612262003b9f-049": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
+  },
+  "rad1-261226232471b-061": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Storing and concentrating bile"
+  },
+  "rad1-26122617209fb-052": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Giving the liver most of its blood; finding not visible; The abnormality merges with the pancreatic head, so the affected structure is hard to tell from the image"
+  },
+  "rad1-26122621262b3-019": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-14",
+   "fact": "umbilical-hernia-9e0bcf"
+  },
+  "rad1-2612270128a91-062": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-04",
+   "fact": "gas-in-the-portal-veins-of-the-liver-712a41"
+  },
+  "rad1-2612262155a7d-070": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-07",
+   "fact": "metastasis-in-the-right-iliopsoas-muscle-ea3c80"
+  },
+  "rad1-26122700355ad-012": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-06",
+   "fact": "emphysematous-cholecystitis-4db710"
+  },
+  "rad1-26122702027e8-076": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-09",
+   "fact": "phytobezoar-97349b"
+  },
+  "rad1-2612270110f8b-056": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-02",
+   "fact": "parasitic-liver-infection-949806"
+  },
+  "rad1-2612270034181-050": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-03",
+   "fact": "stomach-on-the-right-side-103708"
   },
   "rad1-26122617256b0-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705022aec2b-19",
+   "fact": "femoral-hernia-containing-the-appendix-842358"
+  },
+  "rad1-26122621269c7-096": {
+   "status": "used",
+   "question": "step1-26122705022aec2b-01",
+   "fact": "rectus-sheath-hematoma-21bb59"
   }
  }
 }

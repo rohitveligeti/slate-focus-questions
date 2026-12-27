@@ -335,3 +335,107 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122704348aa669-14
 - Teratomas are defined by tissues derived from all three germ layers, and most contain fat, which comes from mesoderm. Peterson 2012, Teratomas: a multimodality review <https://pubmed.ncbi.nlm.nih.gov/23009771/>
 - Image from rad1-26122621254a9-084: Image: Asaturova A et al. (2022), CC BY, via PubMed Central (PMC9222151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222151>. Published caption: "Transvaginal ultrasound examination (2020) of the left ovarian teratoma. The left ovary showed a solid tumor (3.5 × 3.0 × 3.4 cm) with increased echogenicity and clear smooth contour, without vascularization zones (1: tumor; 2: remaining ovarian tissue; previously unpublished, original photos)."
+
+## step1-261227050286d295-10
+- Ectopic pregnancy occurs when a fertilized ovum implants outside the uterine cavity. Hendriks et al., Ectopic Pregnancy: Diagnosis and Management, Am Fam Physician 2020 <https://pubmed.ncbi.nlm.nih.gov/32412215/>
+- Image from rad1-26122620151fe-024: Image: Ilea C et al. (2022), CC BY, via PubMed Central (PMC9505551). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9505551>. Published caption: "MRI examination: coronal T2-weighted (a), axial T2-weighted (b) sagittal T2-weighted (c)—show the ectopic pregnancy on the left ovarian topography."
+
+## step1-261227050286d295-07
+- In Herlyn-Werner-Wunderlich syndrome, a duct anomaly with an obstructed hemivagina occurs with renal agenesis on the same side. Zhang et al., MRI presentations of Müllerian duct anomalies in association with unilateral renal agenesis <https://pubmed.ncbi.nlm.nih.gov/36273955/>
+- Image from rad1-26122701228ad-037: Image: Surya M et al. (2016), CC BY, via PubMed Central (PMC6180896). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180896>. Published caption: "Fast spin echo T 2 weighted (TR 3840 ms, TE 62.8 ms) sagittal MRI showing obstructed right hemivagina containing hyperintense fluid (arrow), communicating with the right endometrial cavity."
+
+## step1-261227050286d295-19
+- Placenta previa increases the risk of placenta accreta spectrum. Placenta Previa, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK539818/>
+- Image from rad1-261227011003d-079: Image: Agostini TCF et al. (2020), CC BY, via PubMed Central (PMC7545732). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545732>. Published caption: "Sagittal T2-weighted MRI sequence showing complete placenta previa accompanied by disorganized placental vascularity and vessels with calibers going up to 9 mm (arrow)."
+
+## step1-261227050286d295-13
+- Over 70% of uterine leiomyomas carry MED12 mutations, mostly in exon 2. Li Y et al., Somatic MED12 Mutations in Myometrial Cells. Cells 2024 <https://pubmed.ncbi.nlm.nih.gov/39273004/>
+- Image from rad1-2612262143ed4-079: Image: Salman S et al. (2018), CC BY, via PubMed Central (PMC6022265). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022265>. Published caption: "MRI image of myoma before surgery."
+
+## step1-261227050286d295-04
+- Uterine leiomyoma tissue can produce excess erythropoietin and cause secondary erythrocytosis that resolves after hysterectomy. Blockeel et al., Myomatous erythrocytosis syndrome, Natl Med J India 2005 <https://pubmed.ncbi.nlm.nih.gov/16433138/>
+- Image from rad1-261226215676c-068: Image: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 47-year-old woman with a pelvic mass. Sagittal T2W MRI image shows an enlarged heterogeneous uterus containing multiple nodules (arrows). Hysterectomy and histology showed that this was diffuse leiomyomatosis. There was no evidence of extra-uterine spread"
+
+## step1-261227050286d295-02
+- Raised pressure inside the abdomen constantly stretches the borders of the umbilical ring, which favors an acquired umbilical hernia. Elective Umbilical Hernia Repair in Adults in the 21st Century (PMC12429212) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12429212/>
+- Image from rad1-26122620291d5-013: Image: Jabi R et al. (2021), CC BY, via PubMed Central (PMC8654626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654626>. Published caption: "sagittal cut:MRI show strangulation of a pregnant uterus through an orifice of 6 cm, resulting in a strangulated hernia of a pregnant uterus at the umbilical level, with the."
+
+## step1-261227050286d295-11
+- Uterine leiomyomas consist of bland smooth muscle cells in intersecting bundles, with rare mitoses. Educational Case: Smooth Muscle Tumors of the Uterus (PMC7307400) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7307400/>
+- Image from rad1-26122700211e5-065: Image: Disi ES (2022), CC BY, via PubMed Central (PMC9366029). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366029>. Published caption: "Axial pelvic MRI showing a large uterine fibroid measuring approximately 120 x 100 mm. Structures (sciatic nerve) in between the fibroid and piriformis muscle on the left side appear compressed compared to the right side."
+
+## step1-26122705020cb750-18
+- In a cornual pregnancy the embryo implants in the interstitial part of the fallopian tube, which runs through the uterine muscle wall. Gaetani M et al., Cornual Pregnancy <https://pmc.ncbi.nlm.nih.gov/articles/PMC10553601/>
+- Image from rad1-261227012805a-015: Image: Sorrentino F et al. (2022), CC BY, via PubMed Central (PMC9516977). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9516977>. Published caption: "Transvaginal ultrasound finding of interstitial pregnancy."
+
+## step1-26122705020cb750-19
+- Copper ions from a copper intrauterine device reach levels in genital tract fluid that are toxic to sperm. Ortiz ME, Croxatto HB, Copper-T intrauterine device and levonorgestrel intrauterine system. Contraception 2007 <https://pubmed.ncbi.nlm.nih.gov/17531610/>
+- Image from rad1-26122701049c3-090: Image: Argaw MD et al. (2020), CC BY, via PubMed Central (PMC7720470). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720470>. Published caption: "Transabdominal ultrasonic image of the intrauterine contraceptive device (copper-T 380A IUCD). Ultrasound image showed a centrally located copper-T 380A IUCD in the endometrial cavity"
+
+## step1-26122705020cb750-05
+- A fluid collection in the canal of Nuck occurs when the processus vaginalis, an extension of the parietal peritoneum, fails to close. Baral S et al., Bilateral hydrocele of the canal of Nuck <https://pmc.ncbi.nlm.nih.gov/articles/PMC7410395/>
+- Image from rad1-2612262124fa1-043: Image: Hwang B et al. (2022), CC BY, via PubMed Central (PMC8784177). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8784177>. Published caption: "US scan of left groin showing a 59 × 25 × 13 mm anechoic thin-walled cystic structure in the canal of Nuck."
+
+## step1-26122705020cb750-12
+- In gastroschisis the bowel has no covering sac and the abdominal wall defect lies to the right of the umbilicus. Abdominal Wall Defects, review (PubMed 32482700) <https://pubmed.ncbi.nlm.nih.gov/32482700/>
+- Image from rad1-2612270033928-026: Image: Page R et al. (2014), CC BY, via PubMed Central (PMC4283398). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283398>. Published caption: "Ultrasound image showing loops of bowel floating free in amniotic fluid in a fetus at 31 weeks of gestation."
+
+## step1-26122705020cb750-11
+- Endometrial polyps are localized overgrowths of endometrial glands and stroma that protrude into the uterine cavity. Genomic landscape of endometrial polyps (PubMed 41137179) <https://pubmed.ncbi.nlm.nih.gov/41137179/>
+- Image from rad1-2612262242a77-038: Image: Wong M et al. (2021), CC BY, via PubMed Central (PMC8232598). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232598>. Published caption: "Example of a benign endometrial polyp with a regular outline and homogeneous echogenicity on B-mode greyscale ultrasound. On Doppler examination, the polyp had a single feeder vessel."
+
+## step1-26122705020cb750-16
+- A subchorionic hematoma is blood that collects between the uterine wall and the chorionic membrane in early pregnancy. Shen et al., Volume ratio of subchorionic hematoma, World J Clin Cases 2024 <https://pubmed.ncbi.nlm.nih.gov/38898843/>
+- Image from rad1-2612270013f13-084: Image: Xiang L et al. (2014), CC BY, via PubMed Central (PMC4219764). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219764>. Published caption: "A 10-week fetal head adjacent to a moderate-size (one-third to one-half of the chorionic sac circumference) subchorionic hematorna (arrows) [26]."
+
+## step1-26122705020cb750-06
+- The interventricular foramen closes as the crest of the muscular septum grows toward the atrioventricular cushions and outflow ridges, and the membranous septum develops from that crest. Conte and Grieco, Closure of the interventricular foramen and morphogenesis of the membranous septum, Anat Anz 1984 <https://pubmed.ncbi.nlm.nih.gov/6721204/>
+- Image from rad1-26122701223de-092: Image: Randhawa HS et al. (2021), CC BY, via PubMed Central (PMC8664277). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664277>. Published caption: "A magnified four-chambered view of the heart with slight probe angulation shows a defect in the membranous part of the interventricular septum (arrow)."
+
+## step1-26122705020cb750-08
+- In a cesarean scar pregnancy the embryo implants within the myometrium and fibrous tissue of a previous uterine scar. Scar Ectopic Pregnancy, review (PubMed 26663994) <https://pubmed.ncbi.nlm.nih.gov/26663994/>
+- Image from rad1-26122700216cd-063: Image: Qian ZD et al. (2017), CC BY, via PubMed Central (PMC5346263). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5346263>. Published caption: "A cesarean scar pregnancy demonstrated by ultrasound showing the gestational sac implanted in the lower segment dehiscence of the anterior myometrium. The residual myometrium was thin and the amniotic sac bulged into the uterovesical fold under the cesarean scar (indicated by the arrow). CX: cervix; F: fundal endometrial cavity"
+
+## step1-26122705020cb750-00
+- Spontaneous ovarian hyperstimulation syndrome is thought to arise when hCG or TSH acts on a promiscuous FSH receptor. Ovarian hyperstimulation syndrome in a spontaneous pregnancy (PubMed 22856402) <https://pubmed.ncbi.nlm.nih.gov/22856402/>
+- Image from rad1-26122616178d9-058: Image: Rachad M et al. (2011), CC BY, via PubMed Central (PMC3215545). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215545>. Published caption: "bilateral multilocular cystic masses in a patient with Ovarian hyperstimulation syndrome in a spontaneous pregnancy with invasive mole"
+
+## step1-26122705020cb750-09
+- Over 70% of uterine leiomyomas carry MED12 mutations, mostly in exon 2. Li Y et al., Somatic MED12 Mutations in Myometrial Cells. Cells 2024 <https://pubmed.ncbi.nlm.nih.gov/39273004/>
+- Image from rad1-26122701102e7-052: Image: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 46-year-old woman with a history of abdominal pain. Transvaginal (TV) USG image shows a 1.1-cm submucous fibroid (arrow) with posterior acoustic shadowing (arrowheads)"
+
+## step1-26122705020cb750-01
+- Bright (hyperechogenic) fetal bowel can reveal cystic fibrosis, so the search for CFTR gene mutations is part of the recommended work-up. Mekki et al., Prenatal Ultrasound Suspicion of Cystic Fibrosis, Genes 2021 <https://pubmed.ncbi.nlm.nih.gov/33946859/>
+- Image from rad1-26122700570b5-057: Image: O'Sullivan C et al. (2017), CC BY, via PubMed Central (PMC5402237). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5402237>. Published caption: "Echogenic bowel."
+
+## step1-2612270502462d17-17
+- Dichorionic monozygotic twins arise when an embryo separates into two blastocysts, while monochorionic twins come from one blastocyst and share one chorion. Cellular mechanisms of monozygotic twinning, Hum Reprod Update 2024 <https://pubmed.ncbi.nlm.nih.gov/38996087/>
+- Image from rad1-26122700546c0-056: Image: Recker F et al. (2021), CC BY, via PubMed Central (PMC7985120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7985120>. Published caption: "Dichorionic–diamniotic twins showing a lambda sign in the first trimester"
+
+## step1-2612270502462d17-05
+- In a cervical pregnancy, the embryo implants and grows inside the endocervical canal. Stabile et al., Ectopic Cervical Pregnancy: Treatment Route <https://pubmed.ncbi.nlm.nih.gov/32545627/>
+- Image from rad1-2612262017f26-021: Image: Munoz JL et al. (2018), CC BY, via PubMed Central (PMC6129320). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129320>. Published caption: "Transvaginal ultrasound: ultrasound imaging of viable cervical ectopic pregnancy. The fetus and placenta appear to be inferior or distal to the internal cervical os. The external os had about 1 cm of functional length."
+
+## step1-2612270502462d17-14
+- Conjoined twins occur when the embryonic disc divides incompletely after day 13 after conception. Miceli F, Dicephalus dipus dibrachius: conjoined twins through the ages, Australas J Ultrasound Med 2014 <https://pubmed.ncbi.nlm.nih.gov/28191207/>
+- Image from rad1-2612261815c73-058: Image: Abubeker FA et al. (2021), CC BY, via PubMed Central (PMC8140421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8140421>. Published caption: "Sagittal section of the fetal chest and abdomen showing two fetal spines, a single distorted heart, and multicystic kidneys"
+
+## step1-2612270502462d17-02
+- A subchorionic hematoma is blood that collects between the uterine wall and the chorionic membrane in early pregnancy. Shen et al., Volume ratio of subchorionic hematoma, World J Clin Cases 2024 <https://pubmed.ncbi.nlm.nih.gov/38898843/>
+- Image from rad1-2612261616ac3-044: Image: Li Y et al. (2021), CC BY, via PubMed Central (PMC8183528). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183528>. Published caption: "Subchorionic haematoma in the first trimester. A hypoechoic crescent-shaped area separates the uterine wall and chorion (arrow)."
+
+## step1-2612270502462d17-13
+- In a cesarean scar pregnancy the embryo implants within the myometrium and fibrous tissue of a previous uterine scar. Scar Ectopic Pregnancy, review (PubMed 26663994) <https://pubmed.ncbi.nlm.nih.gov/26663994/>
+- Image from rad1-261226182996d-062: Image: Panelli DM et al. (2015), CC BY, via PubMed Central (PMC5424401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424401>. Published caption: "Cesarean scar ectopic pregnancy by transvaginal ultrasound. The arrow indicates the thin myometrium (3 mm) between the bladder (indicated with the number 1) and the gestational sac"
+
+## step1-2612270502462d17-03
+- A true aneurysm forms when an artery weakens and bulges, sometimes making a blood-filled sac. An Unruptured True Aneurysm of the Uterine Artery during Pregnancy (PubMed 36292147) <https://pubmed.ncbi.nlm.nih.gov/36292147/>
+- Image from rad1-2612262215b45-041: Image: Tantipalakorn C et al. (2022), CC BY, via PubMed Central (PMC9600217). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600217>. Published caption: "and Video S2: A color flow ultrasound of the same mass as Figure 1 shows swirling flow in the mass, which is consistent with the arterial flow as presented in Figure 2 and video S2. A uterine artery aneurysm was diagnosed based on the finding of active swirling blood flow in the saccular-like sac connecting the uterine artery."
+
+## step1-2612270502462d17-04
+- In vasa previa, fetal vessels run within the membranes over the cervix, unprotected by Wharton jelly or placenta. Ross N, Evidence-based Diagnosis and Treatment of Vasa Previa, Clin Obstet Gynecol 2025 <https://pubmed.ncbi.nlm.nih.gov/39846882/>
+- Image from rad1-2612270122ba6-088: Image: Wiafe YA et al. (2020), CC BY, via PubMed Central (PMC7532851). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532851>. Published caption: "showing velamentous vessel overlying internal cervical os"
+
+## step1-2612270502462d17-11
+- Parovarian cysts arise from tissues of the broad ligament: mesothelium and remnants of the paramesonephric and mesonephric ducts. Sonographic features of parovarian cysts (PubMed 3880631) <https://pubmed.ncbi.nlm.nih.gov/3880631/>
+- Image from rad1-2612261625c75-072: Image: Syed S et al. (2021), CC BY, via PubMed Central (PMC8504196). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504196>. Published caption: "Ultrasound pelvis showing left paraovarian cyst (blue arrow) and left ovary visualized separately (red arrow)."

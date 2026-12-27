@@ -1,67 +1,59 @@
 {
  "run": "2612270502ab78f5",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-2612262120163-031": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-055": {
-   "status": "claimed"
+  "rad1-2612262337178-032": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 65%"
   },
   "rad1-26122622286c6-017": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 36%"
   },
   "rad1-26122621588e7-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-26122616158d9-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502ab78f5-13",
+   "fact": "obturator-hip-dislocation-6411ba"
   },
-  "rad1-2612270042f42-013": {
-   "status": "claimed"
+  "rad1-26122621588e7-055": {
+   "status": "used",
+   "question": "step1-2612270502ab78f5-07",
+   "fact": "fetal-cardiac-rhabdomyoma-6c9173"
+  },
+  "rad1-26122621269c7-021": {
+   "status": "used",
+   "question": "step1-2612270502ab78f5-04",
+   "fact": "iron-overload-of-the-newborn-liver-48d4d9"
+  },
+  "rad1-26122621264f7-046": {
+   "status": "used",
+   "question": "step1-2612270502ab78f5-02",
+   "fact": "neonatal-hypoxic-ischemic-encephalopathy-fcaf3e"
   },
   "rad1-2612270013fb3-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502ab78f5-15",
+   "fact": "proximal-focal-femoral-deficiency-72693c"
   },
-  "rad1-2612270035d77-001": {
-   "status": "claimed"
+  "rad1-2612270048fb6-055": {
+   "status": "used",
+   "question": "step1-2612270502ab78f5-06",
+   "fact": "caudal-regression-syndrome-c79b2f"
   },
-  "rad1-26122700546c0-090": {
-   "status": "claimed"
+  "rad1-26122616190a6-068": {
+   "status": "used",
+   "question": "step1-2612270502ab78f5-01",
+   "fact": "cephalohematoma-24e73a"
   },
   "rad1-261226182224c-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502ab78f5-18",
+   "fact": "healing-intrauterine-fractures-430fb1"
   }
  }
 }

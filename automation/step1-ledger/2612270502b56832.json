@@ -1,67 +1,81 @@
 {
  "run": "2612270502b56832",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
   "rad1-2612270049603-088": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-011": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-056": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-027": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Clot may travel to the brain"
   },
   "rad1-2612262139bb0-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
   },
-  "rad1-261227011003d-004": {
-   "status": "claimed"
+  "rad1-26122617256b0-081": {
+   "status": "failed",
+   "note": "tester chose Pressure backs up into the lung veins; finding not visible; The left atrial material is not marked and could be an obstructing mass or a thrombus, so backup into the lung veins and embolism to the brain are both defensible."
   },
   "rad1-26122700216cd-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Less blood fills the left ventricle; finding not visible; Poor photograph of a screen with no labels; a careful student could not identify the valve abnormality"
   },
-  "rad1-2612270110f8b-098": {
-   "status": "claimed"
+  "rad1-2612270033928-054": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
   },
-  "rad1-26122700571c6-071": {
-   "status": "claimed"
+  "rad1-2612262242a77-056": {
+   "status": "failed",
+   "note": "Both atria are printed as 'LA', so the right atrium appears mislabeled."
+  },
+  "rad1-261227011003d-004": {
+   "status": "used",
+   "question": "step1-2612270502b56832-16",
+   "fact": "severe-tricuspid-regurgitation-20d2a0"
+  },
+  "rad1-2612270012386-040": {
+   "status": "used",
+   "question": "step1-2612270502b56832-06",
+   "fact": "mitral-valve-regurgitation-779ace"
+  },
+  "rad1-2612262124fa1-044": {
+   "status": "used",
+   "question": "step1-2612270502b56832-05",
+   "fact": "deep-vein-thrombosis-54f380"
+  },
+  "rad1-261227014804b-038": {
+   "status": "used",
+   "question": "step1-2612270502b56832-12",
+   "fact": "mitral-valve-vegetation-f936f6"
+  },
+  "rad1-2612262030e14-027": {
+   "status": "used",
+   "question": "step1-2612270502b56832-11",
+   "fact": "aortic-dissection-e61b05"
+  },
+  "rad1-26122701223de-007": {
+   "status": "used",
+   "question": "step1-2612270502b56832-08",
+   "fact": "mitral-regurgitation-e88b59"
+  },
+  "rad1-26122621264f7-022": {
+   "status": "used",
+   "question": "step1-2612270502b56832-13",
+   "fact": "aortic-valve-endocarditis-with-a-paraval-2cc6de"
+  },
+  "rad1-2612270013fb3-011": {
+   "status": "used",
+   "question": "step1-2612270502b56832-02",
+   "fact": "right-ventricular-overload-c36f4a"
+  },
+  "rad1-2612262224c4e-091": {
+   "status": "used",
+   "question": "step1-2612270502b56832-04",
+   "fact": "ruptured-sinus-of-valsalva-aneurysm-773330"
+  },
+  "rad1-2612262157ca5-084": {
+   "status": "used",
+   "question": "step1-2612270502b56832-09",
+   "fact": "hypoplastic-left-heart-syndrome-9492b7"
   }
  }
 }

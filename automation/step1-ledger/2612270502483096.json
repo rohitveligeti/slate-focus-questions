@@ -1,67 +1,65 @@
 {
  "run": "2612270502483096",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
   "rad1-261227014814c-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-064": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-010": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-002": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives ballooning with no cause"
   },
   "rad1-26122701488a3-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'proximal ectasia revealed by angiography' and names no vessel, so 'coronary artery ectasia' and its medial-destruction mechanism go beyond the caption."
+  },
+  "rad1-2612270049603-002": {
+   "status": "failed",
+   "note": "The stem gives a 49-year-old man, but the caption says the patient is a 31-year-old man."
+  },
+  "rad1-2612261525fd4-010": {
+   "status": "used",
+   "question": "step1-2612270502483096-13",
+   "fact": "internal-carotid-artery-occlusion-7c7d0f"
+  },
+  "rad1-2612262315cd8-028": {
+   "status": "used",
+   "question": "step1-2612270502483096-04",
+   "fact": "single-coronary-artery-5c516e"
+  },
+  "rad1-2612262045e18-073": {
+   "status": "used",
+   "question": "step1-2612270502483096-12",
+   "fact": "brachial-artery-aneurysm-589a52"
+  },
+  "rad1-261227000371d-022": {
+   "status": "used",
+   "question": "step1-2612270502483096-17",
+   "fact": "calcified-blocked-inferior-vena-cava-a14ea5"
+  },
+  "rad1-2612261525fd4-044": {
+   "status": "used",
+   "question": "step1-2612270502483096-01",
+   "fact": "carotid-artery-thrombus-4de8c2"
   },
   "rad1-2612262027b41-059": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502483096-19",
+   "fact": "left-anterior-descending-artery-stenosis-4264e6"
+  },
+  "rad1-261226212896b-016": {
+   "status": "used",
+   "question": "step1-2612270502483096-14",
+   "fact": "splenic-artery-pseudoaneurysm-1d3322"
+  },
+  "rad1-2612262009a3c-056": {
+   "status": "used",
+   "question": "step1-2612270502483096-10",
+   "fact": "right-heart-strain-from-pulmonary-emboli-29b947"
+  },
+  "rad1-2612270148b85-064": {
+   "status": "used",
+   "question": "step1-2612270502483096-02",
+   "fact": "coronary-artery-fistula-to-the-left-atri-ed0a7f"
   }
  }
 }

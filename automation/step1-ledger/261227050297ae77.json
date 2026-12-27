@@ -1,67 +1,73 @@
 {
  "run": "261227050297ae77",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-26122701224d4-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-030": {
-   "status": "claimed"
-  },
   "rad1-26122617295da-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the source article shows a snake, not a human patient"
   },
   "rad1-261226215676c-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mild gallbladder wall thickening with no cause in the caption"
   },
   "rad1-26122621274b9-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stomach wall tumor with no tumor type in the caption"
+  },
+  "rad1-26122701224d4-007": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Neutrophils with cell debris; Small hypoechoic splenic nodules on ultrasound do not separate lymphoma from microabscesses (option 2); the stem gives no clue beyond the lack of fever"
+  },
+  "rad1-2612262315cd8-045": {
+   "status": "failed",
+   "note": "The explanation states portal vein thrombosis with a clot, but the caption reports only a lack of color flow in the portal vein, so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612262003b9f-058": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Squeezes out bile after a meal; No landmark identifies the organ on this single view; a hugely distended gallbladder or other organ cyst looks the same to a student"
   },
   "rad1-26122620151fe-008": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
   },
-  "rad1-2612261530834-036": {
-   "status": "claimed"
+  "rad1-2612262003b9f-030": {
+   "status": "used",
+   "question": "step1-261227050297ae77-09",
+   "fact": "fatty-liver-01ac0a"
   },
   "rad1-26122621582d0-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227050297ae77-18",
+   "fact": "disrupted-pancreatic-duct-7df08d"
   },
   "rad1-2612270148fb2-038": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227050297ae77-19",
+   "fact": "fatty-replacement-of-the-pancreas-76add9"
+  },
+  "rad1-2612261525fd4-046": {
+   "status": "used",
+   "question": "step1-261227050297ae77-07",
+   "fact": "bile-duct-stones-bc7802"
+  },
+  "rad1-2612262355772-033": {
+   "status": "used",
+   "question": "step1-261227050297ae77-13",
+   "fact": "esophageal-varices-6b4130"
+  },
+  "rad1-2612262135cc8-037": {
+   "status": "used",
+   "question": "step1-261227050297ae77-04",
+   "fact": "liver-abscess-062505"
+  },
+  "rad1-26122621150eb-035": {
+   "status": "used",
+   "question": "step1-261227050297ae77-11",
+   "fact": "gallbladder-adenoma-9b11c0"
   }
  }
 }

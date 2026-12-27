@@ -1,67 +1,91 @@
 {
  "run": "2612270502e9f0bc",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-26122700216cd-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-057": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-066": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-068": {
-   "status": "claimed"
+  "rad1-2612262034a81-037": {
+   "status": "failed",
+   "note": "tester chose Abnormal fibrillin-1 protein"
   },
   "rad1-2612262233d3e-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 29%"
   },
-  "rad1-2612270128a91-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-037": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-095": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-047": {
-   "status": "claimed"
+  "rad1-261226182224c-080": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
   "rad1-2612270116d5a-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Blood filling the pericardial sac' is a second right option, because a large pulmonary artery aneurysm can dissect or rupture into the pericardium (fatal hemopericardium is reported, PMC1025695), and the reason given, that this follows an injury through the heart wall, is therefore incomplete."
+  },
+  "rad1-2612270012386-095": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270033928-046": {
+   "status": "failed",
+   "note": "The caption reports only an \"intraluminal aortic filling defect\", but the explanation states \"This is a clot\"; a filling defect can also be a tumor (e.g. aortic intimal sarcoma, reported with exactly this appearance and with emboli), so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612262041548-009": {
+   "status": "failed",
+   "note": "also defensible: Outside pressure limits heart filling"
+  },
+  "rad1-2612270128a91-065": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 26%"
+  },
+  "rad1-2612261613755-070": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Poor blood flow to the liver and spleen"
+  },
+  "rad1-26122619297a9-066": {
+   "status": "failed",
+   "note": "also defensible: Emboli to the gut, kidneys or legs"
+  },
+  "rad1-2612262126cee-057": {
+   "status": "failed",
+   "note": "also defensible: Bleeding into the lesser sac"
+  },
+  "rad1-261226163458a-013": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-14",
+   "fact": "pulmonary-embolism-d11375"
+  },
+  "rad1-2612262233d3e-018": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-03",
+   "fact": "ascending-aortic-aneurysm-0b5fc7"
   },
   "rad1-261227004912c-093": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-19",
+   "fact": "cardiac-tamponade-3a128b"
+  },
+  "rad1-261226182224c-070": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-16",
+   "fact": "fistula-from-pulmonary-artery-to-left-at-ea18bb"
+  },
+  "rad1-2612261620821-086": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-04",
+   "fact": "common-femoral-artery-occlusion-50aa55"
+  },
+  "rad1-26122700216cd-001": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-00",
+   "fact": "metal-nail-in-the-heart-bbb92b"
+  },
+  "rad1-2612261620821-047": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-17",
+   "fact": "right-ovarian-vein-thrombosis-802218"
+  },
+  "rad1-2612262340ee7-068": {
+   "status": "used",
+   "question": "step1-2612270502e9f0bc-08",
+   "fact": "aortoesophageal-fistula-0fc575"
   }
  }
 }

@@ -1,67 +1,98 @@
 {
  "run": "2612270502c15cf4",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-261226201373d-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-042": {
-   "status": "claimed"
-  },
   "rad1-26122700546c0-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption gives no cause for the bubbles"
   },
   "rad1-26122701481a3-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; finding not visible; The vein cannot be identified from this unlabeled ultrasound image, so the answer rests on guessing the site"
   },
   "rad1-2612262120163-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Axillary vein"
   },
   "rad1-261227002808b-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Left lower sternal border; The chambers are unlabelled and the view is not identifiable with confidence, so mitral and tricuspid valve endocarditis are both defensible."
+  },
+  "rad1-2612270122ba6-082": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Fifth left space, midclavicular line; Chambers are unlabeled and the valve could be read as tricuspid or mitral"
+  },
+  "rad1-2612262355772-091": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
   },
   "rad1-2612270148fb2-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Right ventricle; finding not visible; The arrowed valve cannot be identified reliably on this unlabeled view; tricuspid (option 3) and pulmonary (option 4) are both arguable"
+  },
+  "rad1-26122700571c6-049": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
   },
   "rad1-2612262157df4-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-261226201373d-054": {
+   "status": "failed",
+   "note": "also defensible: Pulmonary veins"
+  },
+  "rad1-2612270148b85-023": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-09",
+   "fact": "aortic-valve-vegetation-ff5b21"
+  },
+  "rad1-26122621565ef-092": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-10",
+   "fact": "aortic-dissection-e61b05"
+  },
+  "rad1-2612270003e25-076": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-14",
+   "fact": "hypoplastic-aortic-arch-ae4a00"
+  },
+  "rad1-2612270110f7f-037": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-13",
+   "fact": "mitral-valve-regurgitation-844f16"
+  },
+  "rad1-2612270021d9c-021": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-06",
+   "fact": "atrial-septal-defect-be1d4b"
+  },
+  "rad1-2612262355796-058": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-05",
+   "fact": "mitral-regurgitation-e88b59"
+  },
+  "rad1-26122621269c7-068": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-12",
+   "fact": "cardiac-tamponade-31ed9e"
+  },
+  "rad1-2612270049eeb-048": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-04",
+   "fact": "ventricular-septal-defect-11eb57"
+  },
+  "rad1-2612262355530-042": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-01",
+   "fact": "aortic-valve-vegetation-c0606a"
+  },
+  "rad1-26122700552ed-058": {
+   "status": "used",
+   "question": "step1-2612270502c15cf4-07",
+   "fact": "aortopulmonary-window-682140"
   }
  }
 }

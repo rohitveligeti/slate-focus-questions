@@ -1,67 +1,87 @@
 {
  "run": "2612270502462988",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-26122621577a8-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-058": {
-   "status": "claimed"
-  },
   "rad1-2612270025f03-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pancreatic nodules with tracer uptake, no diagnosis in the caption"
   },
   "rad1-2612270013fb3-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active nodules in the spleen with no cause in the caption"
   },
   "rad1-2612270110f8b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-001": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "spleen uptake with no cause in the caption"
   },
   "rad1-261227004912c-009": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-087": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-050": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-100": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free fluid with no cause in the caption"
   },
   "rad1-26122616126cf-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Removing worn-out red blood cells; also defensible: Making trypsinogen and lipase"
+  },
+  "rad1-2612262224c4e-009": {
+   "status": "failed",
+   "note": "tester chose APC loss lets beta-catenin build up; also defensible: Too much BCL2 blocks apoptosis; finding not visible; The tracer is not stated; carcinoid, colorectal cancer and lymphoma can all give these foci"
+  },
+  "rad1-26122616190a6-045": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
   "rad1-261226212503b-090": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Removing worn-out red blood cells; The spleen also looks enlarged, so option 3 can be defended; no arrow marks the cyst"
+  },
+  "rad1-26122621577a8-033": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-26122617256b0-050": {
+   "status": "used",
+   "question": "step1-2612270502462988-15",
+   "fact": "splenic-abscess-ea2248"
+  },
+  "rad1-2612261621f7b-100": {
+   "status": "used",
+   "question": "step1-2612270502462988-16",
+   "fact": "obturator-hernia-77dcdc"
+  },
+  "rad1-2612262132f08-024": {
+   "status": "used",
+   "question": "step1-2612270502462988-10",
+   "fact": "mucocele-of-the-appendix-64ab2e"
+  },
+  "rad1-2612261613755-017": {
+   "status": "used",
+   "question": "step1-2612270502462988-09",
+   "fact": "colitis-2311e7"
+  },
+  "rad1-261226202563a-052": {
+   "status": "used",
+   "question": "step1-2612270502462988-08",
+   "fact": "gas-in-the-perinephric-space-0d6848"
+  },
+  "rad1-2612262124a08-031": {
+   "status": "used",
+   "question": "step1-2612270502462988-13",
+   "fact": "duodenal-stenosis-e00d27"
+  },
+  "rad1-26122701049c3-100": {
+   "status": "used",
+   "question": "step1-2612270502462988-17",
+   "fact": "swollen-appendix-022b1b"
+  },
+  "rad1-2612270005409-011": {
+   "status": "used",
+   "question": "step1-2612270502462988-04",
+   "fact": "colorectal-cancer-75fde6"
   }
  }
 }

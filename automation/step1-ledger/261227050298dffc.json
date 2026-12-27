@@ -1,67 +1,72 @@
 {
  "run": "261227050298dffc",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-26122700592be-031": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-089": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "disc narrowing and erosion with no cause in the caption"
   },
   "rad1-2612270122988-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "vertebral beaking with no cause in the caption"
   },
   "rad1-261226232956d-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lytic foci with no cause in the caption"
   },
   "rad1-2612270042188-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "platyspondyly with no cause in the caption"
   },
   "rad1-26122620291d5-006": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-025": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
   "rad1-2612270048fb6-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
   },
-  "rad1-26122620151fe-004": {
-   "status": "claimed"
+  "rad1-26122700274d4-062": {
+   "status": "failed",
+   "note": "tester chose Bone loses its grip on the screws"
   },
-  "rad1-2612270148148-080": {
-   "status": "claimed"
+  "rad1-2612262354373-058": {
+   "status": "failed",
+   "note": "also defensible: Trouble swallowing solid food"
+  },
+  "rad1-26122700592be-031": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Repeated bending fatigues metal"
+  },
+  "rad1-2612262135cc8-038": {
+   "status": "used",
+   "question": "step1-261227050298dffc-07",
+   "fact": "congenital-scoliosis-with-hemivertebrae-25ec6c"
+  },
+  "rad1-2612270013fb3-058": {
+   "status": "used",
+   "question": "step1-261227050298dffc-12",
+   "fact": "anterior-cervical-ossification-276c67"
+  },
+  "rad1-2612262125a3b-037": {
+   "status": "used",
+   "question": "step1-261227050298dffc-03",
+   "fact": "atlantoaxial-instability-d91f0f"
+  },
+  "rad1-261226201373d-062": {
+   "status": "used",
+   "question": "step1-261227050298dffc-01",
+   "fact": "spondylolisthesis-0fdcdf"
+  },
+  "rad1-26122621150eb-087": {
+   "status": "used",
+   "question": "step1-261227050298dffc-02",
+   "fact": "osteoporotic-compression-fractures-4c166f"
   }
  }
 }

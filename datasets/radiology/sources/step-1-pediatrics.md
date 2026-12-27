@@ -415,3 +415,108 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122704340d198d-16
 - Pulmonary interstitial emphysema occurs when air leaks into the pulmonary interstitium due to overdistension of distal airways. Refractory Pulmonary Interstitial Emphysema in Extreme Premature Newborn <https://pubmed.ncbi.nlm.nih.gov/34055462/>
 - Image from rad1-2612270116d5a-069: Image: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained before lung puncture. The chest radiograph obtained just before decompression shows diffuse pulmonary interstitial emphysema in the right lung and a mediastinal shift to the left."
+
+## step1-26122705023b43bf-02
+- Osteogenesis imperfecta is characterised by abnormalities in type I collagen synthesis or processing, and its severe forms cause intrauterine fractures and bone deformity. Primary osteoporosis (review of osteogenesis imperfecta in children) <https://pubmed.ncbi.nlm.nih.gov/19494666/>
+- Image from rad1-2612262233d3e-004: Image: Manan MR et al. (2022), CC BY, via PubMed Central (PMC9404682). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9404682>. Published caption: "Osteogenesis imperfecta in a premature neonate. Endotracheal tube and umbilical arterial and venous catheters were well placed. The patient is on a ventilator. Multiple fractures incurred in utero at various stages of healing; many with malunion, angulation, and bridging callus: multiple ribs bilaterally, left humerus, radii and ulnae, femora (segmental fractures in both), and fibulae.Case courtesy of Dr. Yair Glick, Radiopaedia.org, rID: 52436"
+
+## step1-26122705023b43bf-19
+- Avascular necrosis of the femoral head is caused by disruption of the blood supply to the proximal femur. Konarski, Avascular Necrosis of Femoral Head: Overview and Current State of the Art <https://pubmed.ncbi.nlm.nih.gov/35742595/>
+- Image from rad1-2612262024b44-028: Image: Goyal C et al. (2021), CC BY, via PubMed Central (PMC8449575). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449575>. Published caption: "blue arrow shows avascular necrosis of left femoral epiphysis"
+
+## step1-26122705023b43bf-15
+- The esophagus and trachea both form from one foregut tube that must separate, and defects in foregut development can leave abnormal connections such as a tracheoesophageal fistula. One shall become two: Separation of the esophagus and trachea from the common foregut tube <https://pmc.ncbi.nlm.nih.gov/articles/PMC4778253/>
+- Abnormal connections between the esophagus and airway, such as tracheoesophageal fistula, can result from defects in foregut development. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7714922/>
+- Image from rad1-2612270122af5-007: Image: Syed MK et al. (2020), CC BY, via PubMed Central (PMC7781882). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781882>. Published caption: "A preoperative radiograph showing the presence of contrast material within the upper esophageal pouch (blue arrow). The presence of gas in the stomach is also noted (yellow arrow)."
+
+## step1-26122705023b43bf-03
+- In slipped capital femoral epiphysis, a weakened growth plate fails mechanically, mainly through its hypertrophic zone. Weiner, Pathogenesis of slipped capital femoral epiphysis <https://pubmed.ncbi.nlm.nih.gov/8811532/>
+- Image from rad1-2612262246b51-071: Image: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6279005). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279005>. Published caption: "X-ray left hip with slipped epiphysis.X-ray showing complete slippage of the epiphysis."
+
+## step1-26122705023b43bf-12
+- Wolman disease, a complete loss of lysosomal acid lipase, shows calcification of the adrenal glands on imaging. Porto, Pediatr Endocrinol Rev 2014 <https://pubmed.ncbi.nlm.nih.gov/25345094/>
+- Image from rad1-26122700286f3-071: Image: Alabbas F et al. (2021), CC BY, via PubMed Central (PMC7874635). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874635>. Published caption: "Plain abdominal X-ray showing bilateral adrenal calcification"
+
+## step1-26122705023b43bf-08
+- Mutations and duplications of the ZRS enhancer cause ectopic Sonic Hedgehog expression in the limb bud and usually result in preaxial polydactyly. Al-Qattan MM, ZRS Mutations/Duplications with Preaxial Polydactyly, 2018 <https://pubmed.ncbi.nlm.nih.gov/29651423/>
+- Image from rad1-2612262355772-065: Image: Lemire EG (2007), CC BY, via PubMed Central (PMC1948010). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1948010>. Published caption: "Medially directed duplicated hallux."
+
+## step1-26122705023b43bf-07
+- Heterotaxy is a laterality defect in which the chest and abdominal organs are arranged abnormally across the right-left axis, often with abnormal spleens. Loomba RS et al., Bacteremia in Patients with Heterotaxy (2016) <https://pubmed.ncbi.nlm.nih.gov/27425254/>
+- Image from rad1-26122616190a6-060: Image: Ben Hamida H et al. (2016), CC BY, via PubMed Central (PMC5117283). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5117283>. Published caption: "Figure 1: Contrast study showing right sided stomach and duodenal obstruction."
+
+## step1-26122705023b43bf-17
+- In ventilator-associated barotrauma, overdistended alveoli rupture and air tracks along bronchovascular sheaths into the mediastinum, and it may extend into the pleural space. Ventilator-Associated Pneumomediastinum With Secondary Pneumothorax, 2026 <https://pubmed.ncbi.nlm.nih.gov/42326257/>
+- Image from rad1-261226182173b-032: Image: Roychoudhury S et al. (2017), CC BY, via PubMed Central (PMC5752999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752999>. Published caption: "Anteroposterior chest radiograph showing pneumothorax on the right side, pneumopericardium, and subcutaneous emphysema over right axillary region."
+
+## step1-26122705023b43bf-04
+- Atelectasis is a partial or complete, reversible collapse of lung tissue, with loss of volume on the affected side. StatPearls, Atelectasis <https://statpearls.com/point-of-care/17940>
+- Image from rad1-2612261513248-028: Image: Dominguez MC et al. (2018), CC BY, via PubMed Central (PMC5846321). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846321>. Published caption: "Chest X-ray of a neonate born at 25 weeks of gestation with a birth weight of 900 g, showing atelectasis of the right upper lobe. The endotracheal tube is positioned correctly (arrow)."
+
+## step1-26122705023b43bf-09
+- Histologically, infantile cortical hyperostosis is an ossifying periostitis: an inflammatory phase is followed by woven bone formation. Stiller, Zentralbl Allg Pathol 1990 <https://pubmed.ncbi.nlm.nih.gov/2183528/>
+- Image from rad1-26122621239dc-099: Image: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "A 2-month-old infant with infantile cortical hyperostosis (Caffey disease). Radiograph shows cortical hyperostosis in the left femur and right tibia"
+
+## step1-2612270502ab78f5-13
+- The obturator type of anterior hip dislocation results from forced flexion, abduction and external rotation of the hip. A rare post-traumatic dislocation of the hip: anterior obturator type dislocation <https://pmc.ncbi.nlm.nih.gov/articles/PMC5012747/>
+- Image from rad1-26122616158d9-018: Image: Low LYH et al. (2022), CC BY, via PubMed Central (PMC9520233). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520233>. Published caption: "X-ray of the child demonstrating an anterior obturator type dislocation of the left hip."
+
+## step1-2612270502ab78f5-07
+- Tuberous sclerosis complex, caused by a pathogenic variant in TSC1 or TSC2, may cause cardiac rhabdomyomas in fetal life; it was confirmed in half of fetuses that presented with a single one. Milon et al., Eur J Hum Genet 2024 <https://pubmed.ncbi.nlm.nih.gov/38806662/>
+- Image from rad1-26122621588e7-055: Image: Lloyd DF et al. (2016), CC BY, via PubMed Central (PMC5082528). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5082528>. Published caption: "Still from a bSSFP cine (real‐time) sequence in a 33‐week fetus with a large left atrial mass (arrowed). The MRI differential diagnosis included myxoma, haemangioma or rhabdomyoma. The latter was confirmed postnatally. RA, right atrium; RA, right ventricle; LV, left ventricle"
+
+## step1-2612270502ab78f5-04
+- Neonatal hemochromatosis is a severe iron overload disorder due to gestational alloimmune liver disease, caused by maternal IgG that crosses the placenta and targets the fetal liver. Szalay, Orv Hetil 2013 <https://pubmed.ncbi.nlm.nih.gov/23853349/>
+- Image from rad1-26122621269c7-021: Image: Machtei A et al. (2014), CC BY, via PubMed Central (PMC4095653). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095653>. Published caption: "Abdominal MRI, coronal view, on day five of life showing low signal intensity of the liver parenchyma with preservation of the signal intensity of splenic parenchyma (T2WI protocol). Calculations of T2∗ showed rapid decay consistent with iron overload."
+
+## step1-2612270502ab78f5-02
+- Hypoxia-ischemia around birth leads to extracellular glutamate buildup, overstimulated glutamate receptors, calcium flooding and cell death. Johnston, Brain Pathol 2005 <https://pubmed.ncbi.nlm.nih.gov/16196390/>
+- Image from rad1-26122621264f7-046: Image: Pereira RG et al. (2021), CC BY, via PubMed Central (PMC7863714). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863714>. Published caption: "Neonatal hypoxic-ischemic encephalopathy. Axial T2-weighted MRI showing multiple cysts of varying sizes, with intensity similar to that of the CSF, distributed bilaterally in the white matter (arrows). Note the dilatation of the lateral ventricles (asterisks), secondary to involvement of the cerebral parenchyma."
+
+## step1-2612270502ab78f5-15
+- Thalidomide, a teratogen that affects the embryo's forming blood vessels, produces proximal focal femoral deficiency that looks the same as the naturally occurring form. Hootnick et al., Birth Defects Res 2025 <https://pubmed.ncbi.nlm.nih.gov/40191900/>
+- Image from rad1-2612270013fb3-021: Image: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Proximal focal femoral deficiency: Frontal radiograph of the pelvis and both hips shows that the proximal femur is absent and the acetabulum is malformed on the left side. Only a hypoplastic portion of the distal left femur is apparent"
+
+## step1-2612270502ab78f5-06
+- Maternal diabetes that is present before pregnancy is an important risk factor for caudal regression syndrome. Krishnan V et al., Clinical and radiological evaluation of caudal regression syndrome <https://pubmed.ncbi.nlm.nih.gov/38750326/>
+- Image from rad1-2612270048fb6-055: Image: Knafl E et al. (2020), CC BY, via PubMed Central (PMC7529141). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529141>. Published caption: "Fetal magnetic resonance imaging. T2-weighted HASTE (half-Fourier single-shot turbo spin-echo) oblique reconstruction in the sagittal plane of the thoracolumbar and sacral spine shows a decreased number of lumbar vertebrae and a diminutive sacrum (arrow)."
+
+## step1-2612270502ab78f5-01
+- Cephalohematomas are subperiosteal collections of blood that tend to resolve without treatment. Staudt et al., Childs Nerv Syst 2016 <https://pubmed.ncbi.nlm.nih.gov/27066799/>
+- Image from rad1-26122616190a6-068: Image: Ahmed A et al. (2021), CC BY, via PubMed Central (PMC8783570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783570>. Published caption: "Axial T1 demonstrating signal intensity at insular cortices bilaterally (yellow arrows) along with bilateral parietal cephalohematomas (purple arrows)."
+
+## step1-2612270502ab78f5-18
+- Osteogenesis imperfecta is characterised by abnormalities in type I collagen synthesis or processing, and its severe forms cause intrauterine fractures and bone deformity. Primary osteoporosis (review of osteogenesis imperfecta in children) <https://pubmed.ncbi.nlm.nih.gov/19494666/>
+- Image from rad1-261226182224c-047: Image: Alanay Y et al. (2011), CC BY, via PubMed Central (PMC3245489). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245489>. Published caption: "Fractures in Osteogenesis Imperfecta"
+
+## step1-2612270502f74761-04
+- Theories for choanal atresia include persistence of the buccopharyngeal membrane and persistence of the nasobuccal membrane. Management of Choanal Atresia: National Recommendations with a Comprehensive Literature Review, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC9856561/>
+- Image from rad1-26122615209e0-037: Image: ALaryani RA et al. (2021), CC BY, via PubMed Central (PMC8403247). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403247>. Published caption: "Axial computed tomography (bone window) of nose and paranasal sinuses showing bilateral choanal atresia (arrows)."
+
+## step1-2612270502f74761-12
+- Nutritional rickets shows high alkaline phosphatase and parathyroid hormone, with low 25-hydroxyvitamin D and low calcium, low phosphate or both. Uday, Nutritional rickets and osteomalacia, Indian J Med Res 2020 <https://pubmed.ncbi.nlm.nih.gov/33380700/>
+- Image from rad1-2612270027dcf-061: Image: Özkan B et al. (2011), CC BY, via PubMed Central (PMC3119438). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3119438>. Published caption: "The metaphyses are frayed, cupped and splayed in the distal radius and ulna in rickets"
+
+## step1-2612270502f74761-05
+- Congenital nasal pyriform aperture stenosis is caused by bony overgrowth of the nasal process of the maxilla. Brown et al., Congenital nasal pyriform aperture stenosis <https://pubmed.ncbi.nlm.nih.gov/2909825/>
+- Image from rad1-26122701228ad-036: Image: Rodrigues Santos N et al. (2022), CC BY, via PubMed Central (PMC8918092). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918092>. Published caption: "Axial CT scan shows a medial approximation of the nasal processes of the maxilla (arrows) causing a marked pyriform aperture narrowing and pyriform sinus hypoplasia (pointed out by white arrows and red ellipse)"
+
+## step1-2612270502f74761-16
+- Intestinal malrotation results from failure of the midgut to complete its normal 270-degree counterclockwise rotation, and Ladd bands can then compress the duodenum. Sandhu and Hussain, Cureus 2026 <https://pubmed.ncbi.nlm.nih.gov/41705011/>
+- Image from rad1-26122701223de-090: Image: Chuang YH et al. (2020), CC BY, via PubMed Central (PMC7770137). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770137>. Published caption: "Upper gastrointestinal series with water-soluble contrast shows right-sided duodenojejunal junction with suspicious Ladd band compression at the 2nd portion of the duodenum (white arrow)."
+
+## step1-2612270502f74761-06
+- Intestinal malrotation leaves a narrow mesenteric base, which makes the midgut prone to volvulus. Pai, Duplication cyst with midgut volvulus in a neonate <https://pubmed.ncbi.nlm.nih.gov/32847882/>
+- Image from rad1-2612262315cd8-050: Image: Lamichhane A et al. (2020), CC BY, via PubMed Central (PMC7580366). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580366>. Published caption: "CECT shows predominantly left sided large bowel loops with whirlpool sign and inverted SMA/SMV relation."
+
+## step1-2612270502f74761-08
+- Displaced supracondylar humerus fractures can injure nearby vessels; the brachial artery may be kinked, torn, trapped in the fracture or thrombosed. Sabharwal et al., The Pulseless Supracondylar Elbow Fracture, Indian J Orthop 2021 <https://pubmed.ncbi.nlm.nih.gov/33569098/>
+- Image from rad1-26122617150d7-067: Image: Hong P et al. (2021), CC BY, via PubMed Central (PMC8790532). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8790532>. Published caption: "Gartland type III supracondylar fracture of a 4-year-old girl."
+
+## step1-2612270502f74761-13
+- Raised breath hydrogen in patients with gas cysts in the bowel wall supports bacterial gas production as an important factor in pneumatosis. Gillon et al., Gut 1979 <https://pubmed.ncbi.nlm.nih.gov/527869/>
+- Image from rad1-26122621588e7-056: Image: Dos Santos IGG et al. (2018), CC BY, via PubMed Central (PMC6034718). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034718>. Published caption: "Conventional X-ray of the abdomen, in the supine position with vertical rays, showing pneumatosis in the large bowel (arrows). The newborn evolved with formation of stenotic lesions in the colon, requiring surgical correction at 38 days of life."
+
+## step1-2612270502f74761-07
+- In marked coxa vara the greater trochanter lies very high, which shortens the lever arm of the hip abductors and leaves them very little contraction. Maquet, Acta Orthop Belg 1990 <https://pubmed.ncbi.nlm.nih.gov/2382566/>
+- Image from rad1-2612270022437-074: Image: Mazzini JP et al. (2009), CC BY, via PubMed Central (PMC2769407). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769407>. Published caption: "Anteroposterior radiograph of the pelvis shows coxa vara and growth arrest with the femoral neck shortening and an elevated greater trochanter."

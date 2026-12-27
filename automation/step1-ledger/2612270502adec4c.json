@@ -1,67 +1,67 @@
 {
  "run": "2612270502adec4c",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:32+00:00",
  "questions": {
-  "rad1-26122700216cd-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-071": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-013": {
-   "status": "claimed"
-  },
   "rad1-26122621582d0-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "scan also shows lung opacities and collapse, so no single clear finding"
   },
   "rad1-261226215690a-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Loss of movement and feeling in the legs; text alone: right at 30% and 60%"
+  },
+  "rad1-26122621588e7-085": {
+   "status": "failed",
+   "note": "text alone: right at 52% and 55%"
   },
   "rad1-2612262215b45-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "\"A restrictive pattern on spirometry\" is a second right option: complete C5 cord transection paralyses the intercostal and abdominal muscles and gives a neuromuscular restrictive defect, so the explanation that restriction follows a badly curved chest and spine wrongly dismisses it."
+  },
+  "rad1-2612262027b41-026": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
   },
   "rad1-26122621262b3-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
   },
   "rad1-2612270148bae-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502adec4c-17",
+   "fact": "syringomyelia-41391a"
+  },
+  "rad1-2612270055545-060": {
+   "status": "used",
+   "question": "step1-2612270502adec4c-02",
+   "fact": "lumbosacral-transitional-vertebra-1090cc"
   },
   "rad1-2612261915812-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502adec4c-18",
+   "fact": "lumbar-facet-synovial-cyst-0de46d"
   },
-  "rad1-261227004912c-094": {
-   "status": "claimed"
+  "rad1-26122700286f3-041": {
+   "status": "used",
+   "question": "step1-2612270502adec4c-12",
+   "fact": "fused-cervical-vertebrae-b726b2"
+  },
+  "rad1-2612270055545-013": {
+   "status": "used",
+   "question": "step1-2612270502adec4c-09",
+   "fact": "scoliosis-2110f4"
+  },
+  "rad1-2612261513248-099": {
+   "status": "used",
+   "question": "step1-2612270502adec4c-05",
+   "fact": "cervical-rib-fafdd2"
+  },
+  "rad1-26122700481b8-044": {
+   "status": "used",
+   "question": "step1-2612270502adec4c-04",
+   "fact": "osteolysis-of-a-vertebral-body-db2a0b"
   }
  }
 }

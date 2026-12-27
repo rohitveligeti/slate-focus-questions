@@ -1,67 +1,54 @@
 {
  "run": "2612270502d10aba",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
   "rad1-2612262319dac-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-017": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-005": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-039": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-001": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Raises plasma osmolality; Two defensible answers: the infarct is already clearly hypodense with mass effect, so thrombolysis is doubtful and osmotic therapy for edema can be argued"
   },
   "rad1-2612262009a3c-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Blocks L-type calcium channels; If the source case is PRES, blood pressure control with a calcium channel blocker (option 2) is an equally good or better answer; the CT cannot separate PRES from other diffuse edema"
+  },
+  "rad1-26122617256b0-039": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
+  },
+  "rad1-2612262319dac-005": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-14",
+   "fact": "pneumocephalus-e8873a"
+  },
+  "rad1-2612261530834-017": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-01",
+   "fact": "colloid-cyst-of-the-third-ventricle-7fe7f6"
+  },
+  "rad1-26122621274b9-007": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-04",
+   "fact": "bleeding-in-the-cerebellum-45d5f8"
+  },
+  "rad1-26122617256b0-018": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-16",
+   "fact": "craniopharyngioma-732951"
+  },
+  "rad1-2612270129bb7-020": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-08",
+   "fact": "subarachnoid-hemorrhage-1a9346"
+  },
+  "rad1-2612270029119-072": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-10",
+   "fact": "intracerebral-hemorrhage-8204fa"
+  },
+  "rad1-261227002243c-060": {
+   "status": "used",
+   "question": "step1-2612270502d10aba-18",
+   "fact": "left-frontal-and-mesial-temporal-flair-a-369ff4"
   }
  }
 }

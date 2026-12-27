@@ -1,67 +1,90 @@
 {
  "run": "2612270502689f34",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-26122620151fe-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-051": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-074": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thickened eye wall with no cause"
   },
   "rad1-2612262355a03-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-081": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-034": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes cavernous sinus invasion, image is at the level of the upper neck"
   },
   "rad1-26122621269c7-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass behind the eye with no tumor type"
+  },
+  "rad1-26122621565ef-027": {
+   "status": "failed",
+   "note": "The reason given against 'Moving air through the throat' (the mass lies to the side and the throat stays open) conflicts with the caption, which reports nasopharyngeal extension, so airway passage is also threatened."
+  },
+  "rad1-26122700570b5-034": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-2612261613755-051": {
+   "status": "failed",
+   "note": "also defensible: Edema fluid swells inflamed eye muscles"
+  },
+  "rad1-2612262157ca5-078": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Edema fluid swells inflamed eye muscles; Extraocular muscles and lacrimal regions also enhance, so orbital inflammation could be argued"
+  },
+  "rad1-2612261616ac3-082": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Moving air through the throat; finding not visible; The diagnosis is uncertain and the masses are bilateral, centered on the carotid spaces; a vagus/laryngeal airway answer can also be argued, so the accessory nerve answer is not secure; The explanation rules out the tongue option by saying the hypoglossal nerve runs above these nodes, but the caption puts the nodes"
+  },
+  "rad1-26122701223d8-012": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 36%"
+  },
+  "rad1-2612262125a3b-031": {
+   "status": "failed",
+   "note": "also defensible: Mucus fills a leftover embryonic duct"
+  },
+  "rad1-2612270122af5-027": {
+   "status": "used",
+   "question": "step1-2612270502689f34-08",
+   "fact": "enhancement-along-both-optic-nerves-8ba76e"
+  },
+  "rad1-261227002820a-016": {
+   "status": "used",
+   "question": "step1-2612270502689f34-07",
+   "fact": "inflamed-eye-muscles-in-both-orbits-d65e89"
   },
   "rad1-261226215690a-032": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502689f34-18",
+   "fact": "retropharyngeal-hematoma-95645f"
+  },
+  "rad1-2612262355530-058": {
+   "status": "used",
+   "question": "step1-2612270502689f34-10",
+   "fact": "optic-nerve-hypoplasia-76d2ca"
+  },
+  "rad1-2612262157ca5-087": {
+   "status": "used",
+   "question": "step1-2612270502689f34-09",
+   "fact": "cavernous-sinus-hemangioma-5b3719"
   },
   "rad1-2612261616ac3-036": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502689f34-19",
+   "fact": "inverted-papilloma-da8769"
+  },
+  "rad1-26122620151fe-076": {
+   "status": "used",
+   "question": "step1-2612270502689f34-00",
+   "fact": "extranodal-invasion-of-chest-lymph-nodes-b73acd"
+  },
+  "rad1-26122621254a9-028": {
+   "status": "used",
+   "question": "step1-2612270502689f34-16",
+   "fact": "skull-base-osteomyelitis-290825"
   }
  }
 }

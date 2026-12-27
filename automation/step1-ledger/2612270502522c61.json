@@ -1,67 +1,71 @@
 {
  "run": "2612270502522c61",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-2612262126cee-083": {
-   "status": "claimed"
-  },
   "rad1-2612262041548-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the pathologic fracture"
   },
-  "rad1-261226161402e-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-086": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-014": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-076": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-066": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-084": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-077": {
-   "status": "claimed"
+  "rad1-2612262126cee-083": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612262354373-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 25%"
   },
-  "rad1-261227011001a-086": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-045": {
-   "status": "claimed"
+  "rad1-26122621274b9-086": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
   },
   "rad1-2612262135cc8-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Bacteria reach the disc by artery; also defensible: Tumor cells travel in valveless veins; finding not visible; Kyphosis, healed or active spinal infection and tumor collapse are all defensible from this image; The caption reports a ventral epidural mass behind the collapsed T10 body, which the explanation never mentions, so 'Tumor cells travel in valveless veins' ("
+  },
+  "rad1-26122619297a9-076": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Neural crest cells form a tumor; One axial slice of a vertebral mass cannot separate myeloma from other tumors"
+  },
+  "rad1-26122701487e4-077": {
+   "status": "failed",
+   "note": "tester chose Vertebral arches never fuse; The lower two discs are also clearly dried out, so disc degeneration is a second visible answer"
+  },
+  "rad1-26122616190a6-016": {
+   "status": "used",
+   "question": "step1-2612270502522c61-12",
+   "fact": "spondylolisthesis-0fdcdf"
+  },
+  "rad1-261226182224c-014": {
+   "status": "used",
+   "question": "step1-2612270502522c61-05",
+   "fact": "spina-bifida-of-l4-and-l5-c5f119"
+  },
+  "rad1-261226182224c-061": {
+   "status": "used",
+   "question": "step1-2612270502522c61-07",
+   "fact": "intramedullary-spinal-cord-metastasis-926193"
+  },
+  "rad1-2612262124fa1-066": {
+   "status": "used",
+   "question": "step1-2612270502522c61-11",
+   "fact": "spinal-epidural-hematoma-0ca387"
+  },
+  "rad1-26122621264f7-071": {
+   "status": "used",
+   "question": "step1-2612270502522c61-10",
+   "fact": "paraganglioma-f23a6d"
+  },
+  "rad1-261227011001a-086": {
+   "status": "used",
+   "question": "step1-2612270502522c61-16",
+   "fact": "charcot-spinal-arthropathy-cc1f97"
+  },
+  "rad1-2612261925fa9-094": {
+   "status": "used",
+   "question": "step1-2612270502522c61-09",
+   "fact": "deep-neck-infection-with-retropharyngeal-796fb4"
   }
  }
 }

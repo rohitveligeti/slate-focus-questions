@@ -1,67 +1,78 @@
 {
  "run": "2612270502f44b87",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-2612261616ac3-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-043": {
-   "status": "claimed"
-  },
   "rad1-26122621582d0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "broken needle inside the thigh artery"
   },
   "rad1-2612262340ee7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both atria enlarged with no cause in the caption"
   },
   "rad1-2612270148148-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity joined to the left atrium, not named in the caption"
   },
-  "rad1-2612262037211-085": {
-   "status": "claimed"
+  "rad1-2612262158f09-033": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; No chamber can be recognized on this still, so the finding cannot be reasoned out by a student"
   },
-  "rad1-2612262246b51-008": {
-   "status": "claimed"
+  "rad1-2612270054d22-063": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
-  "rad1-2612270202110-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-052": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-076": {
-   "status": "claimed"
+  "rad1-26122700571c6-088": {
+   "status": "failed",
+   "note": "also defensible: Liver edge that pulses with each beat"
   },
   "rad1-2612270035d77-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612262246b51-008": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-14",
+   "fact": "severe-tricuspid-regurgitation-20d2a0"
+  },
+  "rad1-26122620291d5-009": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-17",
+   "fact": "pericardial-effusion-d1b79c"
+  },
+  "rad1-2612270043fbd-021": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-10",
+   "fact": "mitral-regurgitation-736649"
+  },
+  "rad1-2612270202110-024": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-15",
+   "fact": "complete-atrioventricular-septal-defect-dba92a"
+  },
+  "rad1-2612270035faf-076": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-18",
+   "fact": "infective-endocarditis-of-the-tricuspid-fab13a"
+  },
+  "rad1-2612262355796-071": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-04",
+   "fact": "aortic-regurgitation-1bf211"
+  },
+  "rad1-2612270049eeb-029": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-03",
+   "fact": "cor-triatriatum-sinister-2ed542"
+  },
+  "rad1-26122700571c6-052": {
+   "status": "used",
+   "question": "step1-2612270502f44b87-16",
+   "fact": "concentric-left-ventricular-hypertrophy-b42cbf"
   }
  }
 }

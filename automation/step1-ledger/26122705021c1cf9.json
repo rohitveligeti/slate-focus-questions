@@ -1,67 +1,68 @@
 {
  "run": "26122705021c1cf9",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
   "rad1-26122701104e8-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-060": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "subtle perfusion defect, hard for a student to see"
   },
   "rad1-2612262237589-056": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-064": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption describes a filling defect whose signal rises after contrast, which points to enhancing tumor rather than bland clot, and the source report (J Med Case Rep 2009;3:64) is a pulmonary artery sarcoma first mistaken for thromboembolic disease, so 'large pulmonary embolism' goes beyond the ca"
   },
   "rad1-26122700484c0-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Systolic murmur louder on breathing in; also defensible: Early diastolic decrescendo murmur; One side of the heart is lost in shadow and nothing is labeled, so the affected valve cannot be identified reliably"
   },
   "rad1-26122701487e4-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Systolic, radiates to the carotids; finding not visible; Unlabeled echo with heavy thickening near both the mitral and aortic valves; mitral and aortic stenosis are both defensible"
   },
-  "rad1-26122617295da-076": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-070": {
-   "status": "claimed"
+  "rad1-261226212503b-058": {
+   "status": "failed",
+   "note": "The stem asks what explains the shortness of breath, but stasis of blood in the pouch does not cause dyspnea and the explanation gives only thrombus and embolism; the mechanism would be lost forward stroke volume and raised left-sided filling pressure."
   },
   "rad1-261227004211d-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705021c1cf9-18",
+   "fact": "septic-emboli-from-the-tricuspid-valve-b1a77e"
   },
   "rad1-2612270148bae-073": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705021c1cf9-19",
+   "fact": "aortic-regurgitation-45e19f"
+  },
+  "rad1-261226182996d-045": {
+   "status": "used",
+   "question": "step1-26122705021c1cf9-03",
+   "fact": "cardiac-tamponade-1d5164"
+  },
+  "rad1-2612270128a91-060": {
+   "status": "used",
+   "question": "step1-26122705021c1cf9-02",
+   "fact": "obliteration-of-the-left-ventricular-ape-893c85"
+  },
+  "rad1-2612270110410-064": {
+   "status": "used",
+   "question": "step1-26122705021c1cf9-08",
+   "fact": "atrial-septal-defect-be1d4b"
+  },
+  "rad1-26122621565ef-070": {
+   "status": "used",
+   "question": "step1-26122705021c1cf9-09",
+   "fact": "myocarditis-1d5426"
+  },
+  "rad1-2612270110f8b-094": {
+   "status": "used",
+   "question": "step1-26122705021c1cf9-11",
+   "fact": "myocardial-infarction-439611"
+  },
+  "rad1-2612270034f1f-074": {
+   "status": "used",
+   "question": "step1-26122705021c1cf9-12",
+   "fact": "ventricular-septal-defect-44e7c4"
   }
  }
 }

@@ -1,67 +1,69 @@
 {
  "run": "261227050282190b",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-2612262319dac-083": {
-   "status": "claimed"
-  },
   "rad1-2612262156138-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-007": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-019": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-042": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated stent, a device problem"
   },
   "rad1-26122622286c6-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Fusion of the lower poles; finding not visible; The stem asks what explains the finding at the arrow, but the caption says the arrow marks the abscess, which failed ascent of the kidney does not explain; the stem should ask about the kidney's position."
+  },
+  "rad1-2612261815c73-010": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 42%"
+  },
+  "rad1-26122617295da-085": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612270110410-013": {
+   "status": "used",
+   "question": "step1-261227050282190b-09",
+   "fact": "emphysematous-cystitis-a32e0a"
+  },
+  "rad1-2612262157df4-084": {
+   "status": "used",
+   "question": "step1-261227050282190b-08",
+   "fact": "urethral-stricture-195143"
+  },
+  "rad1-2612261616ac3-023": {
+   "status": "used",
+   "question": "step1-261227050282190b-17",
+   "fact": "kidney-stone-de5646"
+  },
+  "rad1-26122617150d7-042": {
+   "status": "used",
+   "question": "step1-261227050282190b-13",
+   "fact": "renal-agenesis-b3dba3"
+  },
+  "rad1-2612270122ba6-064": {
+   "status": "used",
+   "question": "step1-261227050282190b-06",
+   "fact": "ureteral-stricture-37236c"
+  },
+  "rad1-2612262045e18-075": {
+   "status": "used",
+   "question": "step1-261227050282190b-16",
+   "fact": "renal-infarct-6e0e67"
   },
   "rad1-2612261621f7b-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227050282190b-19",
+   "fact": "infected-urachal-cyst-e359e0"
+  },
+  "rad1-2612262124fa1-019": {
+   "status": "used",
+   "question": "step1-261227050282190b-12",
+   "fact": "bladder-stone-c22a09"
+  },
+  "rad1-2612262125a3b-098": {
+   "status": "used",
+   "question": "step1-261227050282190b-05",
+   "fact": "bladder-rupture-3340a4"
   }
  }
 }

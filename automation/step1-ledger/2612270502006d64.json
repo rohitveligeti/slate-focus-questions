@@ -1,67 +1,74 @@
 {
  "run": "2612270502006d64",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-2612270048b26-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-007": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-091": {
-   "status": "claimed"
+  "rad1-2612270049603-006": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Swollen optic discs; Sulci and cisterns look effaced, so swollen optic discs is also defensible; the nature of the metal object cannot be told"
   },
   "rad1-261226182996d-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
   },
-  "rad1-26122700484c0-085": {
-   "status": "claimed"
+  "rad1-2612262157df4-032": {
+   "status": "failed",
+   "note": "also defensible: No brainstem reflexes"
   },
-  "rad1-2612261620373-057": {
-   "status": "claimed"
+  "rad1-2612262233d3e-007": {
+   "status": "used",
+   "question": "step1-2612270502006d64-06",
+   "fact": "arteriovenous-malformation-109ef3"
   },
   "rad1-26122617295da-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502006d64-11",
+   "fact": "cerebral-venous-sinus-thrombosis-1ab2fd"
   },
-  "rad1-2612270035faf-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-076": {
-   "status": "claimed"
+  "rad1-2612270054d22-001": {
+   "status": "used",
+   "question": "step1-2612270502006d64-03",
+   "fact": "fenestration-of-the-basilar-artery-daa5c3"
   },
   "rad1-2612262319dac-023": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502006d64-15",
+   "fact": "absent-blood-flow-in-the-brain-arteries-f44e39"
+  },
+  "rad1-2612261620373-057": {
+   "status": "used",
+   "question": "step1-2612270502006d64-10",
+   "fact": "middle-cerebral-artery-occlusion-eab3a5"
   },
   "rad1-2612270049603-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502006d64-16",
+   "fact": "air-in-the-cavernous-sinus-b15082"
   },
-  "rad1-2612270033928-030": {
-   "status": "claimed"
+  "rad1-2612270012386-076": {
+   "status": "used",
+   "question": "step1-2612270502006d64-14",
+   "fact": "carotid-cavernous-fistula-aad04b"
+  },
+  "rad1-2612270048b26-047": {
+   "status": "used",
+   "question": "step1-2612270502006d64-00",
+   "fact": "defect-in-the-superior-sagittal-sinus-7fc01a"
   },
   "rad1-26122701487e4-036": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502006d64-18",
+   "fact": "transverse-sinus-thrombosis-371669"
   },
-  "rad1-261227002820a-054": {
-   "status": "claimed"
+  "rad1-26122621269c7-028": {
+   "status": "used",
+   "question": "step1-2612270502006d64-04",
+   "fact": "cerebral-venous-sinus-thrombosis-59c53c"
+  },
+  "rad1-2612270122988-069": {
+   "status": "used",
+   "question": "step1-2612270502006d64-02",
+   "fact": "vasospasm-of-the-left-middle-cerebral-ar-568be5"
   }
  }
 }

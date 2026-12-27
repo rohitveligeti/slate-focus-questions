@@ -1082,3 +1082,102 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122704495a4fde-10
 - Emphysematous cystitis is an infection of the urinary bladder by gas-producing pathogens. Grupper M et al., Emphysematous cystitis: illustrative case report and review of the literature <https://pubmed.ncbi.nlm.nih.gov/17220755/>
 - Image from rad1-2612262041548-019: Image: Madokoro S et al. (2020), CC BY, via PubMed Central (PMC7098417). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7098417>. Published caption: "Computed tomography (CT) on the 81st hospital day. CT revealed emphysematous cystitis (arrows)."
+
+## step1-26122705025120eb-01
+- In a series of 48 patients with emphysematous pyelonephritis, 96% had diabetes, and most of those tested had a glycated hemoglobin above 8%. Huang JJ, Tseng CC, Emphysematous pyelonephritis, Arch Intern Med 2000 <https://pubmed.ncbi.nlm.nih.gov/10737279/>
+- Image from rad1-26122621577a8-009: Image: Singh M et al. (2022), CC BY, via PubMed Central (PMC9045731). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045731>. Published caption: "CT the abdomen and pelvis without contrast The white arrow demonstrates left hydronephrosis with gas within the left renal collecting system with possible extension into renal parenchyma."
+
+## step1-26122705025120eb-14
+- Classically, a single renal artery from the abdominal aorta supplies the kidney on each side. Variant origin of superior polar artery and unusual hilar branching pattern of renal artery <https://pubmed.ncbi.nlm.nih.gov/21604249/>
+- Image from rad1-2612262120163-021: Image: Govindarajan KK et al. (2019), CC BY, via PubMed Central (PMC6699441). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699441>. Published caption: "Right renal injury (Grade 5 - shattered renal parenchyma with contained hematoma)"
+
+## step1-26122705025120eb-06
+- After intraperitoneal bladder rupture, urinary creatinine is reabsorbed across the peritoneum, which raises blood creatinine without a change in glomerular filtration rate. Simler et al., A Syndrome of Apparent Renal Failure <https://pubmed.ncbi.nlm.nih.gov/32241747/>
+- Image from rad1-2612262215b45-012: Image: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Sagittal reformatted CT image from CT cystogram after injection of contrast material through Foley catheter (F) shows rupture of bladder dome (thin white arrow) with extravasation of dense contrast material (thick white arrow) into the peritoneal space."
+
+## step1-26122705025120eb-00
+- The human bladder gets its blood mainly from the superior and inferior vesical arteries. Andersson et al., Vascular dysfunction, bladder ischemia and aging bladder dysfunction, Ther Adv Urol 2017 <https://pubmed.ncbi.nlm.nih.gov/28042309/>
+- Image from rad1-26122701104e8-070: Image: Isobe T et al. (2021), CC BY, via PubMed Central (PMC8560437). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8560437>. Published caption: "Computed tomography scan showing blood clots in the bladder, but no ascites."
+
+## step1-26122705025120eb-07
+- When only one kidney works, it undergoes compensatory growth, with larger glomeruli and tubules and a higher filtration rate in each nephron. McArdle et al., Physiology and Pathophysiology of Compensatory Adaptations of a Solitary Functioning Kidney, Front Physiol 2020 <https://pubmed.ncbi.nlm.nih.gov/32670095/>
+- Image from rad1-2612262120163-027: Image: Rahoui M et al. (2022), CC BY, via PubMed Central (PMC9289330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289330>. Published caption: "CT scan confirming right renal agenesis."
+
+## step1-26122705025120eb-08
+- Bacterial urease splits urea into ammonia, which raises urine pH and favors struvite, the main component of most staghorn stones. Staghorn stones review (PMC7527092) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7527092/>
+- Image from rad1-2612262027b41-030: Image: Eadie E et al. (2018), CC BY, via PubMed Central (PMC6300387). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300387>. Published caption: "A non-contrast axial computed tomography image showing a large staghorn calculus (yellow arrow)"
+
+## step1-26122705025120eb-18
+- Calcium phosphate (Randall) plaques form in the tissue of the renal papilla, and calcium oxalate stones can grow on them once the covering epithelium breaks. Bird and Khan, Arch Esp Urol 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5683182>
+- Image from rad1-26122701223de-013: Image: Aya A et al. (2022), CC BY, via PubMed Central (PMC9523738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9523738>. Published caption: "CT abdomen showing 4.7-mm non-obstructing calcification in the left kidney (red arrow)"
+
+## step1-26122705025120eb-15
+- A raised lactate dehydrogenase level is one of the most prominent laboratory findings in acute renal infarction. Antopolsky M et al., Renal infarction in the ED, Am J Emerg Med 2012 <https://pubmed.ncbi.nlm.nih.gov/21871764/>
+- Image from rad1-2612261618136-062: Image: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8480224). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480224>. Published caption: "Computed tomography (CT) of abdomen/pelvis with contrast showing diffuse bilateral renal and splenic infarcts (arrows)"
+
+## step1-261227050276e2f4-18
+- The segmental arteries of the kidney are end arteries with no collateral supply, so blocking one infarcts its segment. StatPearls, Anatomy, Abdomen and Pelvis, Renal Artery <https://www.ncbi.nlm.nih.gov/sites/books/NBK459158/>
+- Image from rad1-26122621582d0-022: Image: Kolachana SM et al. (2022), CC BY, via PubMed Central (PMC8865364). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865364>. Published caption: "Axial computed tomography scan of the abdomen with contrast showing reduced enhancement of the anterior and caudal portion of the left kidney (white arrow) consistent with infarction."
+
+## step1-261227050276e2f4-13
+- A Bochdalek hernia is a congenital posterolateral gap in the diaphragm that can let abdominal organs, including a kidney, pass into the chest. Kummari et al., Right-sided ectopic intrathoracic kidney with Bochdalek hernia, Cureus 2024 <https://pubmed.ncbi.nlm.nih.gov/38894760/>
+- A kidney in the chest can reflect a congenital or traumatic diaphragmatic hernia, or a congenital ectopic kidney. <https://pubmed.ncbi.nlm.nih.gov/16297847/>
+- Image from rad1-2612261920338-005: Image: Carrasco A et al. (2018), CC BY, via PubMed Central (PMC6304889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304889>. Published caption: "Sagittal section showing the occupation in a posterior situation of the kidney with the pedicle in the right hemithorax."
+
+## step1-261227050276e2f4-10
+- In crossed fused renal ectopia, one kidney and its ureter cross the midline during development and fuse with the other kidney, while the ureter still enters the bladder on its original side. Drevna et al., Rev Urol 2018, cross-fused renal ectopia <https://pmc.ncbi.nlm.nih.gov/articles/PMC6003307>
+- Image from rad1-26122621150eb-044: Image: Rosenthal AA et al. (2016), CC BY, via PubMed Central (PMC5118512). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118512>. Published caption: "A coronal contrast-enhanced CT image shows an ectopic right kidney fused to the lower pole of the left kidney."
+
+## step1-261227050276e2f4-11
+- Renal cell carcinoma is a malignancy that originates from the renal tubular epithelium. Loss of Von Hippel-Lindau (VHL) Tumor Suppressor Gene Function: VHL-HIF Pathway review, 2021 <https://pubmed.ncbi.nlm.nih.gov/34575959/>
+- Image from rad1-2612261618136-064: Image: Lakmichi MA et al. (2011), CC BY, via PubMed Central (PMC3215540). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3215540>. Published caption: "TDM showing a right kidney mass in a patient who consulted for sciatica leading to the discovery of a renal cell carcinoma"
+
+## step1-261227050276e2f4-02
+- Constriction of a ureter raises hydrostatic pressure in Bowman's space, which lowers net filtration pressure and GFR. StatPearls, Physiology, Renal Blood Flow and Filtration <https://www.ncbi.nlm.nih.gov/books/NBK482248/>
+- Image from rad1-2612262126cee-012: Image: James V et al. (2020), CC BY, via PubMed Central (PMC7714802). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714802>. Published caption: "Renal calculi: Renal calculi seen in the renal pelvis as an echogenic focus (long thin arrows). There is associated posterior acoustic shadowing seen behind the echogenic foci (thick arrows). Pelvicalyceal dilation is also seen secondary to obstructive uropathy (star)"
+
+## step1-261227050276e2f4-07
+- Lack of oxygen lowers ATP production, so the energy-dependent sodium pump in the cell membrane fails and the cell swells. StatPearls, point-of-care article 81546, cell injury and necrosis <https://www.statpearls.com/point-of-care/81546>
+- Image from rad1-2612262355796-050: Image: Alnadhari I et al. (2019), CC BY, via PubMed Central (PMC6662488). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6662488>. Published caption: "Scrotal ultrasonography showed absent testis blood flow."
+
+## step1-261227050276e2f4-15
+- Urachal remnants, including a patent urachus, result from failed or delayed obliteration of the allantois. Arlen and Smith, Clin Perinatol 2014 <https://pubmed.ncbi.nlm.nih.gov/25155736/>
+- Image from rad1-2612270148148-085: Image: Sharma P et al. (2021), CC BY, via PubMed Central (PMC8684352). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684352>. Published caption: "CT scan - transverse section (image 2)Arrow indicates the presence of urachal remnant. CT: computed tomography"
+
+## step1-261227050282190b-09
+- Diabetes mellitus is the greatest risk factor for emphysematous cystitis; about 62% of reported patients have it. Grupper M et al., Emphysematous cystitis: illustrative case report and review of the literature, Medicine 2007 <https://pubmed.ncbi.nlm.nih.gov/17220755/>
+- Image from rad1-2612270110410-013: Image: Ahsaini M et al. (2013), CC BY, via PubMed Central (PMC3909696). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909696>. Published caption: "Computed tomography scan of the pelvic shows air bubbles at the level of the vesical wall"
+
+## step1-261227050282190b-08
+- Urethral stricture is marked by fibrosis of the corpus spongiosum (spongiofibrosis), which is greater at the stricture than in nearby urethra. Tondro Anamag et al., Shear Wave Elastography in Assessing Spongiofibrosis of Urethral Stricture, Acad Radiol 2024 <https://pubmed.ncbi.nlm.nih.gov/38508938/>
+- In a rat model, strictures showed more spongiofibrosis and more collagen 1A1 and 3A1. <https://pubmed.ncbi.nlm.nih.gov/38564077/>
+- Image from rad1-2612262157df4-084: Image: Hoeh B et al. (2021), CC BY, via PubMed Central (PMC8381645). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381645>. Published caption: "Micturition-cystourography of a 74-year-old patient suffering of an infra/intersphincteric urethral stricture following robotic-assisted radical prostatectomy (2016) and adjuvant radiation (2017) therapy for prostate cancer. Urethroplasty with mucosal ventral-onlay graft was successfully performed."
+
+## step1-261227050282190b-17
+- Citrate in urine normally inhibits calcium oxalate crystallization, so low urine citrate promotes kidney stones. Worcester EM, Stones from bowel disease, Endocrinol Metab Clin North Am 2002 <https://pubmed.ncbi.nlm.nih.gov/12474641/>
+- Image from rad1-2612261616ac3-023: Image: Zaman S et al. (2022), CC BY, via PubMed Central (PMC9400833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400833>. Published caption: "Computed tomography scan visualizing a 12 mm kidney stone in the ureteropelvic junction."
+
+## step1-261227050282190b-13
+- When only one kidney works, it undergoes compensatory growth, with larger glomeruli and tubules and a higher filtration rate in each nephron. McArdle et al., Physiology and Pathophysiology of Compensatory Adaptations of a Solitary Functioning Kidney, Front Physiol 2020 <https://pubmed.ncbi.nlm.nih.gov/32670095/>
+- Image from rad1-26122617150d7-042: Image: Ghandi Y et al. (2017), CC BY, via PubMed Central (PMC5643871). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643871>. Published caption: "Abdominal computed tomography scan, axial view, showing apparent hepatomegaly and a single kidney."
+
+## step1-261227050282190b-06
+- After ureteral injury, fibroblast proliferation and collagen deposition lead to a scar stricture. Rat model of ureteral scar stricture induced by mechanical injury, 2026 <https://pubmed.ncbi.nlm.nih.gov/42154419/>
+- Ureteral stricture is characterized by fibrotic remodeling of the ureteral wall. <https://pubmed.ncbi.nlm.nih.gov/41924262/>
+- Image from rad1-2612270122ba6-064: Image: Soto Soto J et al. (2012), CC BY, via PubMed Central (PMC3529440). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3529440>. Published caption: "Retrograde pyelogram defines the exact location of the stricture (yellow arrows) and assesses for viable ureter to be used at the time of the renal auto transplantation."
+
+## step1-261227050282190b-16
+- Acute renal infarction usually appears on CT as wedge-shaped dark areas of kidney, and atrial fibrillation was the most common cause in one series. Antopolsky M et al., Renal infarction in the ED: 10-year experience and review of the literature <https://pubmed.ncbi.nlm.nih.gov/21871764/>
+- Image from rad1-2612262045e18-075: Image: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC8944936). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944936>. Published caption: "CT of the abdomen with the white arrow pointing at the left inferior pole hypodensity concerning for infarction"
+
+## step1-261227050282190b-19
+- The urachus forms from the allantois; remnants such as a urachal cyst can persist after birth, and infection is their most common complication. Yagi et al., Imaging of the umbilicus, Abdom Radiol 2025 <https://pubmed.ncbi.nlm.nih.gov/40423704/>
+- Image from rad1-2612261621f7b-048: Image: Kaya S et al. (2015), CC BY, via PubMed Central (PMC4488581). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4488581>. Published caption: "Abdominopelvic computed tomography showing urachal abscess (coronal view)."
+
+## step1-261227050282190b-12
+- Bladder stones form when urine stasis, altered urine chemistry and a nidus let salts crystallize. StatPearls, Bladder Stones <https://www.statpearls.com/point-of-care/18358>
+- Image from rad1-2612262124fa1-019: Image: Lu D et al. (2022), CC BY, via PubMed Central (PMC9204873). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9204873>. Published caption: "Nonenhanced pelvic CT scan. Notes: The red arrow shows a large stone (approximately 9.0 cm × 9.0 cm) in the neobladder"
+
+## step1-261227050282190b-05
+- A full bladder is more prone to rupture from blunt trauma, and the dome is the part most often affected. Soares-Aquino C et al., Bladder injuries in pediatric age: a 12-year experience in a tertiary center <https://pubmed.ncbi.nlm.nih.gov/41116927/>
+- Image from rad1-2612262125a3b-098: Image: Choksi A et al. (2021), CC BY, via PubMed Central (PMC8486555). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486555>. Published caption: "Intraoperative fluoroscopic cystography with images captured in the anterior-posterior view. Fluoroscopic images demonstrate the bladder perforation; however, with a single view, it is unclear whether the extravasation of contrast is intraperitoneal."

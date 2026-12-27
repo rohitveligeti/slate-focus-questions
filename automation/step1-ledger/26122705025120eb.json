@@ -1,67 +1,75 @@
 {
  "run": "26122705025120eb",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-26122701104e8-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-009": {
-   "status": "claimed"
-  },
   "rad1-2612262139bb0-097": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Urinary creatinine crossing peritoneum"
   },
   "rad1-26122621150eb-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Old blood or protein in a fluid sac; finding not visible"
   },
   "rad1-2612262319dac-011": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
   },
   "rad1-2612261620821-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fat, thick vessels and smooth muscle; The stem says the CT was done for abdominal pain, but the caption describes a chest CT in a 67-year-old man with dyspnea."
+  },
+  "rad1-2612261620373-071": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262124a08-030": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-2612262024b44-040": {
+   "status": "failed",
+   "note": "also defensible: Renal artery; 'Renal artery' is a second right option: the vessel that most directly supplies a pelvic kidney is still its renal artery, only with a low origin from the distal aorta or iliac arteries, so the statement that it supplies only a normally placed kidney is wrong."
+  },
+  "rad1-26122621577a8-009": {
+   "status": "used",
+   "question": "step1-26122705025120eb-01",
+   "fact": "gas-forming-kidney-infection-fe8c68"
+  },
+  "rad1-2612262120163-021": {
+   "status": "used",
+   "question": "step1-26122705025120eb-14",
+   "fact": "hydronephrosis-049f84"
+  },
+  "rad1-2612262215b45-012": {
+   "status": "used",
+   "question": "step1-26122705025120eb-06",
+   "fact": "bladder-rupture-b6b743"
+  },
+  "rad1-26122701104e8-070": {
+   "status": "used",
+   "question": "step1-26122705025120eb-00",
+   "fact": "blood-clots-in-the-bladder-3eb8de"
+  },
+  "rad1-2612262120163-027": {
+   "status": "used",
+   "question": "step1-26122705025120eb-07",
+   "fact": "renal-agenesis-b3dba3"
+  },
+  "rad1-2612262027b41-030": {
+   "status": "used",
+   "question": "step1-26122705025120eb-08",
+   "fact": "staghorn-calculus-90691c"
   },
   "rad1-26122701223de-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705025120eb-18",
+   "fact": "kidney-stones-daf6b9"
   },
-  "rad1-2612262158f09-060": {
-   "status": "claimed"
+  "rad1-2612261618136-062": {
+   "status": "used",
+   "question": "step1-26122705025120eb-15",
+   "fact": "renal-infarction-f2eb6f"
   }
  }
 }

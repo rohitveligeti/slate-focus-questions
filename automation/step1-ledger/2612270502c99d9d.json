@@ -1,67 +1,75 @@
 {
  "run": "2612270502c99d9d",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-26122701104e8-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-086": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-099": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-019": {
-   "status": "claimed"
-  },
   "rad1-26122702027e8-031": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only wall thickening, no cause"
   },
   "rad1-2612270034181-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only echogenic material, not its nature"
+  },
+  "rad1-2612262337178-097": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Neutrophils damage tissue and form pus; The explanation states 'This is Graves disease', but the caption reports only a thyroid inferno pattern, which is typical of Graves disease but not specific (Hashimoto thyroiditis can occasionally look similar), so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612262215b45-045": {
+   "status": "failed",
+   "note": "also defensible: Foamy histiocytes in colloid fluid"
+  },
+  "rad1-2612262354373-047": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Calcium phosphate stones block a duct; finding not visible"
+  },
+  "rad1-2612270122ba6-080": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270013f13-043": {
+   "status": "failed",
+   "note": "confidence 65; An echogenic nodule in muscle is not specific for fibrosis, and fibromatosis colli is a disease of infants, not a 21-year-old"
+  },
+  "rad1-26122621577a8-099": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-261226215676c-023": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
+  },
+  "rad1-2612261513248-036": {
+   "status": "used",
+   "question": "step1-2612270502c99d9d-10",
+   "fact": "cysticercosis-of-an-eye-muscle-ca5547"
   },
   "rad1-261226215676c-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502c99d9d-18",
+   "fact": "salivary-gland-stones-18ca44"
+  },
+  "rad1-2612262120163-078": {
+   "status": "used",
+   "question": "step1-2612270502c99d9d-12",
+   "fact": "parotid-abscess-d4bdd9"
+  },
+  "rad1-26122701481a3-099": {
+   "status": "used",
+   "question": "step1-2612270502c99d9d-13",
+   "fact": "retinal-detachment-9776b4"
+  },
+  "rad1-2612262355772-086": {
+   "status": "used",
+   "question": "step1-2612270502c99d9d-06",
+   "fact": "iris-bombe-456984"
   },
   "rad1-2612262156138-100": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502c99d9d-19",
+   "fact": "thyroid-cyst-59278c"
   }
  }
 }

@@ -1,67 +1,78 @@
 {
  "run": "261227050276e2f4",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
   "rad1-2612261920338-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-012": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small bright spot on a poor, blurred ultrasound"
   },
   "rad1-2612270148148-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "absent fetal kidney cannot be judged on one small Doppler frame"
   },
   "rad1-2612261621f7b-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-050": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-100": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the urethra cannot be recognized on this image"
   },
   "rad1-261227002820a-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a renal mass, with no tumor type"
+  },
+  "rad1-2612270110f8b-099": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Interleukin-8 draws in neutrophils; finding not visible"
+  },
+  "rad1-2612262158f09-089": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fluid richer in creatinine than plasma; On this one slice a urinoma is hard to exclude"
+  },
+  "rad1-26122701224d4-046": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612261530834-006": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
   },
   "rad1-26122621582d0-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227050276e2f4-18",
+   "fact": "kidney-injury-3683c7"
   },
-  "rad1-2612270035d77-061": {
-   "status": "claimed"
+  "rad1-2612261920338-005": {
+   "status": "used",
+   "question": "step1-261227050276e2f4-13",
+   "fact": "intrathoracic-kidney-1d5800"
+  },
+  "rad1-26122621150eb-044": {
+   "status": "used",
+   "question": "step1-261227050276e2f4-10",
+   "fact": "crossed-fused-renal-ectopia-e3aae4"
+  },
+  "rad1-2612261618136-064": {
+   "status": "used",
+   "question": "step1-261227050276e2f4-11",
+   "fact": "renal-cell-carcinoma-80d375"
+  },
+  "rad1-2612262126cee-012": {
+   "status": "used",
+   "question": "step1-261227050276e2f4-02",
+   "fact": "obstruction-of-both-ureters-a1a9c7"
+  },
+  "rad1-2612262355796-050": {
+   "status": "used",
+   "question": "step1-261227050276e2f4-07",
+   "fact": "absent-testicular-blood-flow-670f72"
+  },
+  "rad1-2612270148148-085": {
+   "status": "used",
+   "question": "step1-261227050276e2f4-15",
+   "fact": "patent-urachus-759503"
   }
  }
 }

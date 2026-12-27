@@ -1,67 +1,80 @@
 {
  "run": "2612270502a2c9df",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-2612262135cc8-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-063": {
-   "status": "claimed"
-  },
   "rad1-2612261620821-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-083": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-011": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 27%"
   },
   "rad1-261227011003d-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Distal posterior cardinal vein; finding not visible"
   },
   "rad1-2612262037211-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 31%"
   },
-  "rad1-2612262125fd6-079": {
-   "status": "claimed"
+  "rad1-26122700136a0-001": {
+   "status": "failed",
+   "note": "The explanation says the arrowed coronary calcium is 'colored orange by the software', but the caption says orange marks visceral fat tissue and only the white arrows mark coronary calcification."
   },
-  "rad1-2612262037211-063": {
-   "status": "claimed"
+  "rad1-2612270202110-062": {
+   "status": "failed",
+   "note": "confidence 35; also defensible: Infection destroys an artery wall; also defensible: Elastic fibers of the aorta break apart; finding not visible; The arrowed focus has the same brightness as the contrast-filled vessels, so calcification, aneurysm and a normal branch cannot be told apart"
   },
   "rad1-261226182224c-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Right supracardinal vein"
   },
-  "rad1-2612262135cc8-068": {
-   "status": "claimed"
+  "rad1-2612262037211-063": {
+   "status": "failed",
+   "note": "The explanation says the right supracardinal vein forms the arch of the azygos vein, but the arch comes from the proximal right posterior cardinal vein; the right supracardinal vein forms the azygos trunk and the infrarenal inferior vena cava (PMC12109007)."
   },
-  "rad1-2612262009a3c-039": {
-   "status": "claimed"
+  "rad1-26122621150eb-011": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-09",
+   "fact": "aortic-thrombus-18b31d"
   },
   "rad1-26122617150d7-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502a2c9df-18",
+   "fact": "aortic-intramural-hematoma-0a1777"
   },
   "rad1-261226182173b-009": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502a2c9df-19",
+   "fact": "widened-aortic-root-ab480c"
+  },
+  "rad1-2612262009a3c-039": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-17",
+   "fact": "left-ventricular-thrombus-4e4471"
+  },
+  "rad1-2612262125fd6-082": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-01",
+   "fact": "hematoma-in-the-wall-of-the-left-atrium-e2af7d"
+  },
+  "rad1-2612262135cc8-060": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-00",
+   "fact": "aneurysm-of-a-saphenous-vein-graft-e37eed"
+  },
+  "rad1-26122617209fb-055": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-10",
+   "fact": "left-ventricular-pseudoaneurysm-209872"
+  },
+  "rad1-2612262135cc8-068": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-16",
+   "fact": "pericardial-effusion-d1b79c"
+  },
+  "rad1-2612261616ac3-083": {
+   "status": "used",
+   "question": "step1-2612270502a2c9df-05",
+   "fact": "hematoma-in-the-wall-between-the-ventric-6d7e8f"
   }
  }
 }

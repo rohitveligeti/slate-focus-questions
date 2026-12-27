@@ -1,67 +1,62 @@
 {
  "run": "2612270502225e93",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
   "rad1-2612262233d3e-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "extraperitoneal gas with no cause in the caption"
   },
   "rad1-2612270004f09-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening of the terminal ileum with no cause in the caption"
   },
   "rad1-26122700552ed-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-061": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-072": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick gastric outlet with no cause in the caption"
   },
   "rad1-261227011001a-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended stomach with no cause in the caption"
+  },
+  "rad1-2612262125fd6-096": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: A stone plugs a narrow part of the gut; Diffusely dilated fluid-filled small bowel looks the same in ileus and in obstruction; this single slice does not exclude an obstructing stone"
+  },
+  "rad1-2612270122205-076": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262355796-086": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Normal hepatocytes around a scar; A single ill-defined left-lobe liver mass on one CT phase does not separate a metastasis from focal nodular hyperplasia.; text alone: right at 28% and 26%"
+  },
+  "rad1-26122700353e0-059": {
+   "status": "failed",
+   "note": "also defensible: Tumor cells from a different organ; finding not visible"
+  },
+  "rad1-2612262126cee-016": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-26122617256b0-016": {
+   "status": "used",
+   "question": "step1-2612270502225e93-08",
+   "fact": "psoas-abscess-4791a9"
+  },
+  "rad1-261226182996d-022": {
+   "status": "used",
+   "question": "step1-2612270502225e93-11",
+   "fact": "cavernous-transformation-of-the-portal-v-611c9f"
+  },
+  "rad1-2612262030e14-072": {
+   "status": "used",
+   "question": "step1-2612270502225e93-16",
+   "fact": "acute-pancreatitis-necrotizing-8a2f05"
   }
  }
 }

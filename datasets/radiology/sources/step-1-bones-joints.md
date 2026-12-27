@@ -1883,3 +1883,124 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270449e92ef9-09
 - Charcot foot involves repeated minor trauma in a foot with impaired sensation, together with neurovascular changes. Trieb, The Charcot foot: pathophysiology, diagnosis and classification <https://pubmed.ncbi.nlm.nih.gov/27587513/>
 - Image from rad1-26122701102e7-091: Image: Kaynak G et al. (2013), CC BY, via PubMed Central (PMC3733015). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733015>. Published caption: "A 61-year-old diabetic male patient with a Charcot foot.(Source: Archives of Istanbul University, Cerrahpaşa Medical Faculty, Department of Orthopedics and Traumatology.)"
+
+## step1-2612270502026a4b-04
+- The dorsoradial ligament is the primary stabilizer of the thumb carpometacarpal joint, and it is ruptured when the joint dislocates. Court et al., Systematic Review of Ligament Reconstruction of Traumatic Isolated Thumb Carpometacarpal Joint Dislocation <https://pubmed.ncbi.nlm.nih.gov/36732303/>
+- The ruptured dorsoradial ligament and capsule were repaired after an isolated thumb carpometacarpal dislocation. <https://pubmed.ncbi.nlm.nih.gov/20219137/>
+- Image from rad1-2612262045e18-046: Image: Fotiadis E et al. (2010), CC BY, via PubMed Central (PMC2841114). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841114>. Published caption: "Anteroposterior radiograph of the right hand. Isolated thumb CMC joint dislocation is evident."
+
+## step1-2612270502026a4b-14
+- Madelung deformity results from premature closure of the medial volar part of the distal radial growth plate, which tilts the joint surface and lets the lunate move proximally. Madelung deformity and Madelung-type deformities: a review of the clinical and radiological characteristics <https://pubmed.ncbi.nlm.nih.gov/26135644/>
+- Image from rad1-2612270128199-041: Image: Vukić V et al. (2021), CC BY, via PubMed Central (PMC7809853). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809853>. Published caption: "The anteroposterior radiograph of left hand at the age of 14. Note the increased volar angulation of distal radius, wedge shaped carpus with proximally positioned lunate and a characteristic notch on the distal radius (white arrow), which are the features of the Madelung deformity [12]"
+
+## step1-2612270502026a4b-02
+- A small bony fleck beside the lateral malleolus lies within the superior peroneal retinaculum, which is stripped off the lateral fibula as the peroneal tendons dislocate. The lateral malleolar bony fleck classified by size and pathoanatomy: The IOFAS classification <https://pubmed.ncbi.nlm.nih.gov/29409248/>
+- Image from rad1-2612270049eeb-016: Image: Riecke J et al. (2021), CC BY, via PubMed Central (PMC8667449). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8667449>. Published caption: "Mortise view x-ray showing a pathognomonic bony avulsion next to the lateral malleolus, the pathognomonic “fleck-sign”"
+
+## step1-2612270502026a4b-15
+- In an ultrasound study, all Rockwood type V acromioclavicular injuries had disrupted deltoid and trapezius insertions and a torn common fascia. Correlation of ultrasonographic findings to Tossy's and Rockwood's classification of acromioclavicular joint injuries <https://pubmed.ncbi.nlm.nih.gov/15936487/>
+- Image from rad1-26122616126cf-018: Image: Deviandri R et al. (2021), CC BY, via PubMed Central (PMC7937821). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937821>. Published caption: "Pre operative X ray. AC joint dislocation Rockwood type V."
+
+## step1-2612270502026a4b-17
+- Nails used to fix proximal femur fractures can break from fatigue of the metal, often when the bone has not healed. Cruz-Sanchez M et al. Salvage for nail breakage in femoral intramedullary nailing <https://pubmed.ncbi.nlm.nih.gov/25560089/>
+- Delayed union, nonunion and unstable fixation can lead to fatigue fractures of orthopedic implants. <https://pubmed.ncbi.nlm.nih.gov/39669035/>
+- Image from rad1-2612270129fbf-004: Image: Prabhakar G et al. (2018), CC BY, via PubMed Central (PMC5902099). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902099>. Published caption: "Anteroposterior radiograph demonstrating hardware fatigue and breaking of screws."
+
+## step1-2612270502026a4b-00
+- Phosphaturic mesenchymal tumors secrete FGF23, which causes renal phosphate wasting, impaired bone mineralization and often multiple insufficiency fractures. Grewal et al., Phosphaturic Mesenchymal Tumor and Tumor-Induced Osteomalacia <https://pubmed.ncbi.nlm.nih.gov/39511819/>
+- Image from rad1-26122621262b3-020: Image: Hussein MAM et al. (2021), CC BY, via PubMed Central (PMC8702419). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702419>. Published caption: "22-year-old man with a rhinopharyngeal vault PMT who presented with a 4-year history of generalized pain and progressive weakness confining him to a wheelchair. Plain radiograph demonstrates multiple insufficiency fractures (arrowheads) with features of osteomalacia in the feet"
+
+## step1-2612270502026a4b-09
+- Suppressed bone remodeling, as with long-term bisphosphonates, lets microdamage build up and is linked to atypical femoral fractures. Bisphosphonates and atypical subtrochanteric fractures of the femur <https://pubmed.ncbi.nlm.nih.gov/28288986/>
+- Image from rad1-2612262030e14-028: Image: Bubbear JS (2016), CC BY, via PubMed Central (PMC5101006). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101006>. Published caption: "Atypical Femoral Fracture of the Right Femur."
+
+## step1-2612270502026a4b-10
+- Osteophytes come mainly from precursor cells in the periosteum, and TGF-beta family growth factors help to induce them. van der Kraan and van den Berg, Osteophytes: relevance and biology <https://pubmed.ncbi.nlm.nih.gov/17204437/>
+- Image from rad1-2612270148fb2-032: Image: Edwards SR et al. (2020), CC BY, via PubMed Central (PMC7455381). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455381>. Published caption: "Lateral x-ray showing the dorsal osteophyte formation overlying the head of the first metatarsal."
+
+## step1-2612270502026a4b-19
+- Spina ventosa is the cystic expansion of a short tubular bone in tuberculous dactylitis, and the infection arrives mainly by lympho-hematogenous spread. Abebe et al., Tuberculous Dactylitis: An Uncommon Presentation of Skeletal Tuberculosis <https://pubmed.ncbi.nlm.nih.gov/27358553/>
+- Image from rad1-2612270004f09-006: Image: Sezgin B et al. (2008), CC BY, via PubMed Central (PMC2763739). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763739>. Published caption: "Fusiform, expansive heterogenous material filling the diaphysis of the fourth metacarpal bone describing spina ventosa"
+
+## step1-2612270502026a4b-07
+- In osteoarthritis, abnormal mechanical loading causes micro-cracks in subchondral bone that set off a repair process, and sclerosis develops as the disease progresses. Weber et al., Do immune cells lead the way in subchondral bone disturbance in osteoarthritis? <https://pubmed.ncbi.nlm.nih.gov/29277342/>
+- Image from rad1-26122616158d9-078: Image: Lee HJ et al. (2021), CC BY, via PubMed Central (PMC8615424). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8615424>. Published caption: "Initial shoulder radiograph shows joint space narrowing and subchondral sclerosis of the glenohumeral joint. Loose bodies were located in the subdeltoid bursa and subacromial bursal area."
+
+## step1-26122705021b73aa-14
+- The posterior part of the capsule is the strongest ligamentous stabilizer of the sternoclavicular joint. Emergent Management of Traumatic Posterior Sternoclavicular Joint Dislocation: A Case Report and Literature Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8608401/>
+- Image from rad1-26122622286c6-007: Image: Stahel PF et al. (2013), CC BY, via PubMed Central (PMC3898097). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3898097>. Published caption: "The axial CT scan confirms the clinical suspicion of a left posterior sternoclavicular joint dislocation (arrow)."
+
+## step1-26122705021b73aa-01
+- Osteoid osteoma tissue has increased concentrations of prostaglandin E2, which may explain its pain. Wold et al., Prostaglandin synthesis by osteoid osteoma and osteoblastoma <https://pubmed.ncbi.nlm.nih.gov/3266336/>
+- Image from rad1-261227001218c-029: Image: Malghem J et al. (2020), CC BY, via PubMed Central (PMC7497518). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497518>. Published caption: "Axial CT image of a femoral neck OO demonstrates hypertrophic vascular channel (arrow) between the periosteal surface and the nidus area"
+
+## step1-26122705021b73aa-12
+- The ligamentum teres, which joins the femoral head to the acetabulum, is likely to rupture in a traumatic dislocation of the hip. Healing of the ruptured ligamentum teres after hip dislocation: an arthroscopic finding <https://pubmed.ncbi.nlm.nih.gov/19455505/>
+- Image from rad1-2612261826e3b-012: Image: Xiao J et al. (2017), CC BY, via PubMed Central (PMC5965207). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965207>. Published caption: "Computed tomography axial image demonstrating bilateral posterior hip dislocations (arrows)."
+
+## step1-26122705021b73aa-04
+- Abscess formation, as studied in Staphylococcus aureus infection, includes recruitment of neutrophils, lysis of host cells and formation of a fibrin capsule around the abscess. Pathogenesis of Staphylococcus aureus abscesses <https://pubmed.ncbi.nlm.nih.gov/25749135/>
+- Image from rad1-26122620291d5-033: Image: Khaw YC et al. (2019), CC BY, via PubMed Central (PMC6702981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6702981>. Published caption: "Computer Tomographic scan revealing multiloculate intramuscular abscess (yellow * ) at right anterior and posterior scapula extending into axillary region in the axial view."
+
+## step1-26122705021b73aa-08
+- Scaphoid fractures, mainly the more proximal ones, heal unreliably because the blood supply of the bone is retrograde. Radiographic evaluation of vascularity in scaphoid nonunions: A review <https://pubmed.ncbi.nlm.nih.gov/33269213/>
+- Image from rad1-26122622286c6-088: Image: Rossello MI (2020), CC BY, via PubMed Central (PMC6968669). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6968669>. Published caption: "Preoperative computed tomography scan image showed scaphoid nonunion with wide necrosis areas with no evidence of radiocarpal arthritis or scaphoid nonunion advanced collapse wrist."
+
+## step1-26122705021b73aa-05
+- In a bruise, heme oxygenase starts the breakdown of hemoglobin by making biliverdin, which is then reduced to bilirubin. Langlois et al., Heme oxygenase-1 and heme oxygenase-2 expression in bruises <https://pubmed.ncbi.nlm.nih.gov/25772118/>
+- Image from rad1-2612261620821-081: Image: Aslam HM et al. (2020), CC BY, via PubMed Central (PMC7417320). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417320>. Published caption: "Arrow head indicating right thigh hematoma."
+
+## step1-26122705021b73aa-11
+- Fractures of the greater tuberosity of the proximal humerus are often displaced backward and upward by the pull of the rotator cuff. A New Trapdoor technique for Fixation of Displaced Greater Tuberosity Fractures of the Shoulder <https://pubmed.ncbi.nlm.nih.gov/26578824/>
+- Image from rad1-2612262125a3b-095: Image: Wolf O et al. (2021), CC BY, via PubMed Central (PMC7862175). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7862175>. Published caption: "Axial CT slice in the scapular plane displaying glenoid retroversion of >30°, as often seen in dysplastic Walch C type glenoids. The greater tuberosity is detached from the humeral head in this four‐part proximal humeral fracture."
+
+## step1-26122705021b73aa-15
+- EXT1 acts as a tumor suppressor gene in the cartilage cap of osteochondromas, where both copies can be deleted. The role of EXT1 in nonhereditary osteochondroma <https://pubmed.ncbi.nlm.nih.gov/17341731/>
+- Image from rad1-2612262139bb0-064: Image: Tvedten E et al. (2021), CC BY, via PubMed Central (PMC8159331). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159331>. Published caption: "CT thorax with contrast showing osteochondroma (at yellow arrowhead) arising from the right first rib and possibly the transverse process of T11.8 x 1.8 x 1.6 cm calcified/ossified mass, appearing to arise from the right first rib, suggestive of osteochondroma. The almost complete calcification of this lesion makes the diagnosis of neuroblastoma less likely.CT - Computerized Tomography"
+
+## step1-26122705021b73aa-02
+- In giant cell tumor of bone, RANKL made by the mononuclear stromal cells drives the formation of the osteoclast-like giant cells. Roessner et al., Giant cell tumor of bone, Pathologe 2020 <https://pubmed.ncbi.nlm.nih.gov/32086536/>
+- Image from rad1-2612270035d77-063: Image: Panchwagh Y et al. (2007), CC BY, via PubMed Central (PMC2989138). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989138>. Published caption: "Isolated Skeletal metastasis at the medial end of left clavicle in a treated distal radius GCT seen 4 years after the surgery"
+
+## step1-26122705021b73aa-00
+- Small bowel can become trapped within a sacral fracture and cause small bowel obstruction. Sacral fracture associated with small bowel entrapment: a case report <https://pubmed.ncbi.nlm.nih.gov/16990732/>
+- Image from rad1-26122621269c7-020: Image: Ritchie ED et al. (2011), CC BY, via PubMed Central (PMC3123199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123199>. Published caption: "CT scan with axial view. Sacral fracture with entrapment and distention of the ileum and jejunum. 1 sacral fracture. 2 distended entrapped ileum 3. distention of the small intestine."
+
+## step1-2612270502bf3841-06
+- The anterior cruciate ligament, mainly its anteromedial bundle, restrains the tibia from moving forward. Anatomy of the anterior cruciate ligament with regard to its two bundles <https://pubmed.ncbi.nlm.nih.gov/17075382/>
+- Image from rad1-2612262034a81-042: Image: Shu HT et al. (2021), CC BY, via PubMed Central (PMC7854336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854336>. Published caption: "Sagittal T2-weighted MRI of the left knee in patient 2Sagittal T2-weighted MRI of the left knee demonstrating complete rupture of the ACL (red arrow)."
+
+## step1-2612270502bf3841-09
+- Plantar fibromatosis is a proliferation of fibroblasts and myofibroblasts on the plantar aponeurosis that may form painful nodules. Palmar and plantar fibromatosis: a review <https://pubmed.ncbi.nlm.nih.gov/34225446/>
+- Image from rad1-2612261530834-050: Image: Karlock A et al. (2020), CC BY, via PubMed Central (PMC7417096). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417096>. Published caption: "Case 1 MRI showing the sagittal T1 weighted image of the left foot demonstrating a plantar fibroma starting at the first tarsometatarsal joint with no involvement of the plantar musculature or flexor tendons."
+
+## step1-2612270502bf3841-19
+- Patellar tendon rupture follows overload of the extensor mechanism, such as forced quadriceps contraction, and leaves the patient unable to actively extend the knee. Acute Patellar Tendon Ruptures: An Update on Management <https://pubmed.ncbi.nlm.nih.gov/38569093/>
+- Image from rad1-26122621582d0-074: Image: Takazawa Y et al. (2013), CC BY, via PubMed Central (PMC3844589). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844589>. Published caption: "Proton magnetic resonance image (sagittal view) of case 2 demonstrating hemorrhage and focal discontinuity, consistent with a rupture of the left patellar tendon."
+
+## step1-2612270502bf3841-03
+- Fibroblast-like and macrophage-like synoviocytes form the synovial lining and secrete hyaluronic acid and lubricin, which lubricate the joint and make up synovial fluid. Developing an Artificial Synovial Membrane Model Using Hyaluronic Acid-Binding Peptides <https://pubmed.ncbi.nlm.nih.gov/41052370/>
+- Image from rad1-26122701487e4-066: Image: De Vleeschhouwer M et al. (2016), CC BY, via PubMed Central (PMC4884798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4884798>. Published caption: "Transverse T2-weighted gradient echo (DESS 3D) image through the patellofemoral joint clearly depicts extensive synovial proliferations in the medial and lateral recess (arrowheads)."
+
+## step1-2612270502bf3841-00
+- Fibro-adipogenic progenitors that live in muscle are the main source of the fatty infiltration and fibrosis seen in degenerating rotator cuff muscles. Rotator cuff tear degeneration and the role of fibro-adipogenic progenitors <https://pubmed.ncbi.nlm.nih.gov/32725671/>
+- Image from rad1-2612270048fb6-056: Image: Wieser K et al. (2020), CC BY, via PubMed Central (PMC7474718). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474718>. Published caption: "Parasagittal T1-weighted MR imaging showing advanced fatty infiltration of the supraspinatus (with atrophy) and infraspinatus muscles. Muscles of the subscapularis and teres minor show no degeneration"
+
+## step1-2612270502bf3841-02
+- Tennis elbow shows degenerative tendinosis with angiofibroblastic hyperplasia under the microscope. Flexor carpi ulnaris tendinopathy <https://pubmed.ncbi.nlm.nih.gov/15680567/>
+- Tendon taken at surgery for lateral epicondylitis showed angiofibroblastic dysplasia or hyperplasia. <https://pubmed.ncbi.nlm.nih.gov/29939181/>
+- Image from rad1-2612270110fdf-042: Image: Qi L et al. (2016), CC BY, via PubMed Central (PMC4748923). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4748923>. Published caption: "40-year-old woman with right elbow pain ∼2 years (Tendinopathy score = 3; PRTEE score = 89). Coronal T2-weighted fat-suppressed MR image shows a generalized increase in the tendon signal (white arrow). PRTEE = Patient-Rated Tennis Elbow Evaluation."
+
+## step1-2612270502bf3841-05
+- The medial patellofemoral ligament is the primary soft tissue restraint to lateral displacement of the patella. Kalinterakis, Medial patellofemoral ligament reconstruction <https://pubmed.ncbi.nlm.nih.gov/38435439/>
+- Image from rad1-2612262124a08-079: Image: Guerrero P et al. (2009), CC BY, via PubMed Central (PMC2732599). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732599>. Published caption: "There is complete avulsion of the MPFL at the femoral attachment and a tear at the patellar attachment."
+
+## step1-2612270502bf3841-07
+- Mycobacterium tuberculosis survives in macrophages by blocking phagosome-lysosome fusion. Vergne et al., Cell biology of Mycobacterium tuberculosis phagosome <https://pubmed.ncbi.nlm.nih.gov/15473845/>
+- Spinal tuberculosis is often associated with psoas and paravertebral abscesses. <https://pubmed.ncbi.nlm.nih.gov/30053761/>
+- Image from rad1-26122621254a9-047: Image: Le Roux CE et al. (2021), CC BY, via PubMed Central (PMC8063767). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063767>. Published caption: "A 20-year-old human immunodeficiency virus-negative female presented with chronic hip pain, which progressively worsened over 3 months. Coronal T1-weighted fat sat post-contrasted magnetic resonance imaging of the pelvis demonstrates rim-enhancing masses within the greater trochanter and intertrochanteric space (images not included), which communicates with the right trochanteric bursa. Rim-enhancing abscesses (solid white arrows) extend from the bursa, inferiorly underneath the ilio-tibial band. Tuberculous osteitis with overlying bursitis and cold abscess formation was confirmed on tissue Gene expert."
+
+## step1-2612270502bf3841-14
+- Osteosarcoma is a malignant bone tumor made of mesenchymal cells that produce osteoid and immature bone. Biazzo et al., Multidisciplinary approach to osteosarcoma, 2016 <https://pubmed.ncbi.nlm.nih.gov/29182106/>
+- Osteosarcoma is defined by malignant osteoblastic cells that produce osteoid. <https://pubmed.ncbi.nlm.nih.gov/24530473/>
+- Image from rad1-26122621577a8-003: Image: Tsukamoto S et al. (2022), CC BY, via PubMed Central (PMC9139294). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139294>. Published caption: "(a) Axial T1 fat-saturated MRI shows soft tissue mass with peripheral high signal and internal low signal in the muscle anterior to the right shoulder. (b) Axial contrast-enhanced CT scan shows a peripherally enhancing soft tissue mass located in the muscle, anterior to the right shoulder. Calcification is noted in the mass (arrow). (c) Macroscopically, the tumor is composed of tan−white tissue with gritty zones corresponding to bone formation. On hematoxylin and eosin, a neoplastic proliferation of atypical polygonal to spindle cells producing the malignant osteoid is evident ((d) 100× magnification, (e) 200× magnification). A strong immunohistochemical nuclear expression of SATB2 in neoplastic cells demonstrates the osteogenic differentiation and osteoid matrix production of the neoplasm ((f) 200× magnification)."

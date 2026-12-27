@@ -1,67 +1,73 @@
 {
  "run": "261227050275bb9a",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
   "rad1-26122701049c3-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-080": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-075": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-019": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-025": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-050": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-017": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only ill-defined dark areas, no cause"
   },
   "rad1-2612270148fb2-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only bone destruction, no cause"
+  },
+  "rad1-2612270116d5a-080": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-26122700546c0-050": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-261227014824b-060": {
+   "status": "failed",
+   "note": "also defensible: Mandibular nerve; Pain when eating also fits a parotid stone projected over the ramus, whose sensation is carried by the auriculotemporal branch of the mandibular nerve (option 2)"
+  },
+  "rad1-2612270022437-063": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Bacteria persist in missed root canals; finding not visible; No arrow, and several dental changes compete: the upper right first molar has short roots and a lucency, so persistent root infection is also arguable."
+  },
+  "rad1-2612270048fb6-040": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-18",
+   "fact": "peri-implantitis-9cda9f"
+  },
+  "rad1-26122621150eb-008": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-01",
+   "fact": "mandible-fracture-15bc40"
+  },
+  "rad1-261227004912c-054": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-06",
+   "fact": "cyst-around-an-impacted-upper-canine-0f6a65"
+  },
+  "rad1-2612270049eeb-019": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-08",
+   "fact": "transmigrant-lower-canine-a9832c"
+  },
+  "rad1-26122700136a0-084": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-15",
+   "fact": "transmigrant-lower-canine-a9832c"
+  },
+  "rad1-2612262155a7d-099": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-13",
+   "fact": "ameloblastoma-15177e"
+  },
+  "rad1-2612270034f1f-075": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-03",
+   "fact": "congenitally-missing-lateral-incisors-d1afef"
+  },
+  "rad1-261226161402e-045": {
+   "status": "used",
+   "question": "step1-261227050275bb9a-12",
+   "fact": "lipoma-beside-the-larynx-a2a45d"
   }
  }
 }

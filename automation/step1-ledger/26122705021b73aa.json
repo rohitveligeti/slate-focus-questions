@@ -1,67 +1,84 @@
 {
  "run": "26122705021b73aa",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-26122621269c7-020": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-010": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-081": {
-   "status": "claimed"
-  },
   "rad1-261226182996d-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign body only"
   },
   "rad1-2612262045e18-010": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-076": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-064": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign body only"
   },
   "rad1-2612270055a38-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid-filled sac with no cause in the caption"
+  },
+  "rad1-2612270128a91-037": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: This bone gets retrograde blood flow; finding not visible; The bone is hard to identify; gas in a cleft and avascular necrosis from retrograde flow are both defensible"
+  },
+  "rad1-2612261630c29-067": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612261625c75-010": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-26122622286c6-007": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-14",
+   "fact": "posterior-sternoclavicular-dislocation-271ff6"
+  },
+  "rad1-261227001218c-029": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-01",
+   "fact": "osteoid-osteoma-6eb534"
+  },
+  "rad1-2612261826e3b-012": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-12",
+   "fact": "posterior-dislocation-of-the-right-hip-10be6e"
+  },
+  "rad1-26122620291d5-033": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-04",
+   "fact": "muscle-abscess-013320"
+  },
+  "rad1-26122622286c6-088": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-08",
+   "fact": "scaphoid-nonunion-9e0efe"
+  },
+  "rad1-2612261620821-081": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-05",
+   "fact": "thigh-hematoma-30c0a0"
+  },
+  "rad1-2612262125a3b-095": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-11",
+   "fact": "proximal-humerus-fracture-with-detached-f2a11c"
+  },
+  "rad1-2612262139bb0-064": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-15",
+   "fact": "osteochondroma-of-the-scapula-35e35e"
+  },
+  "rad1-2612270035d77-063": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-02",
+   "fact": "giant-cell-tumor-of-bone-acd529"
+  },
+  "rad1-26122621269c7-020": {
+   "status": "used",
+   "question": "step1-26122705021b73aa-00",
+   "fact": "sacral-fracture-with-bowel-entrapment-181282"
   }
  }
 }

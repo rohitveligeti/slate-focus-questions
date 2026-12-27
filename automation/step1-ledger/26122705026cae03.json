@@ -1,67 +1,76 @@
 {
  "run": "26122705026cae03",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:32+00:00",
  "questions": {
-  "rad1-2612262215b45-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-054": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-051": {
-   "status": "claimed"
-  },
   "rad1-261227002820a-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "epidural tissue with no cause in the caption"
   },
   "rad1-26122617256b0-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-039": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "vertebral collapse with no cause in the caption"
   },
   "rad1-26122701224d4-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-261226212896b-048": {
+   "status": "failed",
+   "note": "also defensible: Long-term steroid treatment; text alone: right at 30% and 37%"
+  },
+  "rad1-2612262215b45-020": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible"
   },
   "rad1-2612270048b26-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; finding not visible; Flowing anterior bridging over many thoracic levels with preserved discs in a 61-year-old looks as much like DISH, which is not tied to HLA-B27; the finding is subtle and the keyed link may be wrong."
+  },
+  "rad1-2612262237589-054": {
+   "status": "failed",
+   "note": "tester chose Thick ligament and discs pinch the canal; also defensible: Torn ligaments leave the spine unstable"
+  },
+  "rad1-261226215690a-002": {
+   "status": "failed",
+   "note": "'Earlier spinal surgery' is a second defensible option, since the question's own tested fact and source (PMC8567763) list spine surgery as a risk factor for epidural lipomatosis, while the explanation links it only to nerve root scarring."
+  },
+  "rad1-2612262034a81-017": {
+   "status": "used",
+   "question": "step1-26122705026cae03-05",
+   "fact": "neurofibroma-9580de"
+  },
+  "rad1-2612270110f8b-024": {
+   "status": "used",
+   "question": "step1-26122705026cae03-04",
+   "fact": "posterior-ligamentous-complex-injury-8949cc"
+  },
+  "rad1-2612270029119-056": {
+   "status": "used",
+   "question": "step1-26122705026cae03-12",
+   "fact": "spinal-dural-arteriovenous-fistula-8c7d76"
+  },
+  "rad1-2612270048b26-040": {
+   "status": "used",
+   "question": "step1-26122705026cae03-15",
+   "fact": "spinal-arachnoiditis-02ec70"
   },
   "rad1-26122621577a8-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705026cae03-19",
+   "fact": "myelomeningocele-d39c2b"
+  },
+  "rad1-2612261530834-061": {
+   "status": "used",
+   "question": "step1-26122705026cae03-03",
+   "fact": "severe-cervical-disc-degeneration-0659d5"
+  },
+  "rad1-2612262017f26-061": {
+   "status": "used",
+   "question": "step1-26122705026cae03-06",
+   "fact": "lumbar-spinal-stenosis-cc4a57"
   }
  }
 }

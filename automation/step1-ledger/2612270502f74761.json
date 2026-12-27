@@ -1,67 +1,67 @@
 {
  "run": "2612270502f74761",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-26122700484c0-063": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-028": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-074": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-067": {
-   "status": "claimed"
-  },
-  "rad1-dx-065": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-094": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-056": {
-   "status": "claimed"
+  "rad1-26122700286f3-028": {
+   "status": "failed",
+   "note": "tester says the image is not needed"
   },
   "rad1-2612270011c2d-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Narrow base of the mesentery"
   },
-  "rad1-2612262021965-061": {
-   "status": "claimed"
+  "rad1-2612261613755-075": {
+   "status": "failed",
+   "note": "confidence 60; The mass has no specific features (pleuropulmonary blastoma, Ewing sarcoma or lymphoma), so the link to DNA repair can only be reached by elimination"
+  },
+  "rad1-dx-065": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-26122621254a9-061": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 46%"
+  },
+  "rad1-26122615209e0-037": {
+   "status": "used",
+   "question": "step1-2612270502f74761-04",
+   "fact": "bilateral-choanal-atresia-55e768"
+  },
+  "rad1-2612270027dcf-061": {
+   "status": "used",
+   "question": "step1-2612270502f74761-12",
+   "fact": "rickets-fcdd73"
+  },
+  "rad1-26122701228ad-036": {
+   "status": "used",
+   "question": "step1-2612270502f74761-05",
+   "fact": "narrow-front-opening-of-the-nose-1bdcc2"
   },
   "rad1-26122701223de-090": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502f74761-16",
+   "fact": "duodenum-compressed-by-a-ladd-band-5fcbd1"
   },
-  "rad1-26122701488a3-058": {
-   "status": "claimed"
+  "rad1-2612262315cd8-050": {
+   "status": "used",
+   "question": "step1-2612270502f74761-06",
+   "fact": "twisted-mesentery-4b75ba"
   },
-  "rad1-26122700286f3-028": {
-   "status": "claimed"
+  "rad1-26122617150d7-067": {
+   "status": "used",
+   "question": "step1-2612270502f74761-08",
+   "fact": "supracondylar-fracture-of-the-humerus-3b0570"
   },
-  "rad1-26122620291d5-082": {
-   "status": "claimed"
+  "rad1-26122621588e7-056": {
+   "status": "used",
+   "question": "step1-2612270502f74761-13",
+   "fact": "air-in-the-bowel-wall-pneumatosis-1ab503"
+  },
+  "rad1-2612270022437-074": {
+   "status": "used",
+   "question": "step1-2612270502f74761-07",
+   "fact": "coxa-vara-with-a-high-greater-trochanter-b64b66"
   }
  }
 }

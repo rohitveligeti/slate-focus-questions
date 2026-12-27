@@ -1,67 +1,78 @@
 {
  "run": "26122705022fddd5",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-2612262355a03-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-088": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-100": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-066": {
-   "status": "claimed"
+  "rad1-26122700353e0-060": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick stomach wall with no cause in the caption"
   },
   "rad1-2612262124fa1-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation calls this a hiatal hernia, but the caption says only that the stomach is herniated into the thoracic cavity, so the type of hernia (hiatal versus another diaphragmatic defect) goes beyond the caption."
   },
   "rad1-26122621577a8-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-027": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-030": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; The stem gives a 72-year-old woman but the caption states the patient is an 84-year-old woman."
   },
   "rad1-261227012805a-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Ligaments of the spleen form poorly"
+  },
+  "rad1-2612261530834-100": {
+   "status": "failed",
+   "note": "confidence 68"
+  },
+  "rad1-2612262355a03-040": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
+  },
+  "rad1-26122700211e5-067": {
+   "status": "failed",
+   "note": "confidence 57; also defensible: Cecum is poorly fixed and too mobile; The whirl sign beside dilated right-sided bowel also fits cecal volvulus (option 0); one slice does not settle which it is"
+  },
+  "rad1-2612262034a81-088": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inferior mesenteric artery; The arrow tip lies on the descending colon, not the psoas mass, so the inferior mesenteric artery is also a defensible answer; The caption says only 'abscess' with no site, so the psoas abscess diagnosis, and with it the key 'Lumbar arteries', goes beyond the caption."
+  },
+  "rad1-2612262120163-022": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
   "rad1-2612262034a81-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%; The explanation states hepatocellular carcinoma, but the caption describes only a mosaic mass with early filling, washout and central necrosis and never names a diagnosis, so it goes beyond the caption (the key itself still holds)."
   },
-  "rad1-26122700353e0-060": {
-   "status": "claimed"
+  "rad1-2612262132f08-015": {
+   "status": "used",
+   "question": "step1-26122705022fddd5-12",
+   "fact": "colon-behind-the-left-kidney-9ac46c"
+  },
+  "rad1-26122621565ef-030": {
+   "status": "used",
+   "question": "step1-26122705022fddd5-15",
+   "fact": "ruptured-liver-tumor-with-bleeding-d6944a"
+  },
+  "rad1-2612262041548-027": {
+   "status": "used",
+   "question": "step1-26122705022fddd5-13",
+   "fact": "multiple-liver-cysts-1987b3"
+  },
+  "rad1-2612262157ca5-030": {
+   "status": "used",
+   "question": "step1-26122705022fddd5-10",
+   "fact": "mucocele-of-the-appendix-b23073"
+  },
+  "rad1-26122621150eb-072": {
+   "status": "used",
+   "question": "step1-26122705022fddd5-16",
+   "fact": "ischemic-small-bowel-bbc300"
+  },
+  "rad1-2612270148b85-075": {
+   "status": "used",
+   "question": "step1-26122705022fddd5-08",
+   "fact": "cecal-volvulus-b3fa6f"
   }
  }
 }

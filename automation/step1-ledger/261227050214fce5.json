@@ -1,67 +1,77 @@
 {
  "run": "261227050214fce5",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-26122621264f7-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-082": {
-   "status": "claimed"
-  },
   "rad1-26122700355ad-077": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-099": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-058": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only osteolysis, no cause"
   },
   "rad1-2612270012860-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only cortical expansion, no cause"
   },
   "rad1-2612262337178-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a rounded opacity and no site"
   },
   "rad1-2612270148932-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a lytic area, no cause"
   },
-  "rad1-261227002243c-028": {
-   "status": "claimed"
+  "rad1-26122700592be-058": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 26%"
+  },
+  "rad1-261226212896b-012": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%; The caption grades the molar Pell and Gregory Class I, which means there is sufficient space between the ramus and the second molar, so the key 'The jaw lacks room for the last molar' is contradicted by the caption."
+  },
+  "rad1-261226232956d-001": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 32%"
+  },
+  "rad1-2612270148d27-082": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Many tooth buds fail to develop"
+  },
+  "rad1-2612270012e3a-024": {
+   "status": "failed",
+   "note": "tester chose Pus collects behind the pharynx; A large smooth-walled air-fluid pouch behind the throat could also be a Zenker diverticulum"
+  },
+  "rad1-2612262157df4-023": {
+   "status": "used",
+   "question": "step1-261227050214fce5-17",
+   "fact": "anodontia-6b6af9"
+  },
+  "rad1-2612262157ca5-058": {
+   "status": "used",
+   "question": "step1-261227050214fce5-15",
+   "fact": "tooth-decay-bb663e"
+  },
+  "rad1-261226232471b-057": {
+   "status": "used",
+   "question": "step1-261227050214fce5-06",
+   "fact": "congenitally-missing-teeth-3962e0"
+  },
+  "rad1-26122700546c0-099": {
+   "status": "used",
+   "question": "step1-261227050214fce5-05",
+   "fact": "elongated-styloid-process-74f274"
+  },
+  "rad1-2612262319dac-030": {
+   "status": "used",
+   "question": "step1-261227050214fce5-16",
+   "fact": "misplaced-tooth-in-the-maxillary-sinus-825e83"
+  },
+  "rad1-2612270042f42-048": {
+   "status": "used",
+   "question": "step1-261227050214fce5-11",
+   "fact": "inverted-mesiodens-fbf06b"
   }
  }
 }

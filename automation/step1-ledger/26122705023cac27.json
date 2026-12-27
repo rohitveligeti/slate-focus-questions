@@ -1,67 +1,77 @@
 {
  "run": "26122705023cac27",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-2612262020e1a-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-078": {
-   "status": "claimed"
-  },
   "rad1-2612270048b26-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defects with no cause in the caption"
   },
   "rad1-2612270005409-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-100": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-072": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-074": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defects with no cause in the caption"
   },
   "rad1-2612270122d52-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect with no cause in the caption"
   },
   "rad1-26122621274b9-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pancreatic cysts with no cause in the caption"
   },
   "rad1-2612270122af5-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect with no cause in the caption"
+  },
+  "rad1-2612270045296-091": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-2612262027b41-060": {
+   "status": "failed",
+   "note": "tester chose Gallbladder stones enter the main duct"
+  },
+  "rad1-2612262125a3b-038": {
+   "status": "failed",
+   "note": "tester chose IgG4 plasma cells scar the duct wall; also defensible: Gallbladder stones enter the main duct; finding not visible; MRCP shows only a distal cutoff of both ducts, a pattern that also suggests an ampullary or pancreatic head cause or a stone; the image does not settle on one option"
   },
   "rad1-261226182224c-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; also defensible: Gene changes pile up in mucosal cells"
+  },
+  "rad1-2612262220634-051": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-261226232956d-074": {
+   "status": "used",
+   "question": "step1-26122705023cac27-13",
+   "fact": "cancer-spread-to-the-omentum-and-abdomin-9db5d4"
+  },
+  "rad1-26122616190a6-076": {
+   "status": "used",
+   "question": "step1-26122705023cac27-14",
+   "fact": "rectal-tumor-f9d57a"
+  },
+  "rad1-2612262215b45-078": {
+   "status": "used",
+   "question": "step1-26122705023cac27-06",
+   "fact": "choledochal-cyst-59e09e"
   },
   "rad1-261226212503b-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705023cac27-19",
+   "fact": "gallstones-403ac1"
+  },
+  "rad1-2612261620373-068": {
+   "status": "used",
+   "question": "step1-26122705023cac27-09",
+   "fact": "igg4-related-cholangitis-c9f8f4"
   }
  }
 }

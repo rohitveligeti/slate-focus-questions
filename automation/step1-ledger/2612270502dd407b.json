@@ -1,67 +1,99 @@
 {
  "run": "2612270502dd407b",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-261226215690a-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-045": {
-   "status": "claimed"
-  },
-  "rad1-dx-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-017": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-078": {
-   "status": "claimed"
-  },
   "rad1-26122701481a3-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-092": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-014": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-087": {
-   "status": "claimed"
-  },
-  "rad1-dx-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enhancing nodule, no cause in the caption"
   },
   "rad1-26122701105c1-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "petrous apex enhancement, no cause in the caption"
   },
-  "rad1-26122700545a0-033": {
-   "status": "claimed"
+  "rad1-2612270148474-045": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright cortical areas, no cause in the caption"
   },
-  "rad1-2612262224c4e-048": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-043": {
-   "status": "claimed"
+  "rad1-261226182996d-087": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "polycystic tumor, no type in the caption"
   },
   "rad1-2612262037211-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%; The explanation names a vestibular schwannoma, but the caption says only that a tumor extends into the internal auditory canal; the tumor type is not stated, and other tumors such as meningioma can do this."
+  },
+  "rad1-dx-034": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
+  },
+  "rad1-2612262125a3b-092": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Schwann cells; Cell of origin cannot be told from this image: a jugular foramen or skull base schwannoma (Schwann cells) is a reasonable, far commoner answer than a hair matrix tumor."
+  },
+  "rad1-2612261920338-078": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-06",
+   "fact": "pineal-cyst-f1090e"
+  },
+  "rad1-26122701102e7-017": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-03",
+   "fact": "molar-tooth-sign-with-a-small-vermis-86fd9b"
+  },
+  "rad1-261226232471b-043": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-17",
+   "fact": "multiple-ischemic-strokes-f8a477"
+  },
+  "rad1-26122701105c1-064": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-04",
+   "fact": "thin-corpus-callosum-dbd599"
+  },
+  "rad1-2612270048fb6-009": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-08",
+   "fact": "subdural-fluid-collection-3f38e6"
+  },
+  "rad1-dx-036": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-02",
+   "fact": "craniopharyngioma-56bdd2"
+  },
+  "rad1-261227002243c-014": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-11",
+   "fact": "cerebral-microbleeds-ccdbfa"
+  },
+  "rad1-2612270034e74-051": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-09",
+   "fact": "cerebellar-infarct-f9a22a"
+  },
+  "rad1-261226215690a-030": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-00",
+   "fact": "neuroglial-cyst-515a39"
+  },
+  "rad1-2612262132f08-032": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-05",
+   "fact": "brain-metastasis-8b629e"
   },
   "rad1-2612270045296-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502dd407b-19",
+   "fact": "internal-carotid-artery-occlusion-7c7d0f"
+  },
+  "rad1-2612262224c4e-048": {
+   "status": "used",
+   "question": "step1-2612270502dd407b-16",
+   "fact": "brain-abscess-d98ac7"
   }
  }
 }

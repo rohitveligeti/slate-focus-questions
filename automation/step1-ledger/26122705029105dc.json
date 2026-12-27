@@ -1,67 +1,88 @@
 {
  "run": "26122705029105dc",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-2612261613755-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-038": {
-   "status": "claimed"
+  "rad1-2612261625c75-028": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 29%"
   },
   "rad1-26122620291d5-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-069": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-071": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Low thyroid hormone is a known cause; A single coronal slice does not separate a pericardial cyst from a large or loculated pericardial effusion, for which hypothyroidism is a correct answer; text alone: right at 28% and 30%"
   },
   "rad1-2612261525fd4-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 48; also defensible: Blood stagnates in a weak ventricle; also defensible: The wall formed abnormally before birth; The image shows a contained LV wall defect; a congenital diverticulum (option 3), aneurysm with stasis (option 0) and hemopericardium (option 1) can each be argued and none is clearly best"
   },
-  "rad1-2612261625c75-028": {
-   "status": "claimed"
+  "rad1-2612261513248-069": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-2612262024b44-003": {
+   "status": "used",
+   "question": "step1-26122705029105dc-03",
+   "fact": "aortic-dissection-3e14c1"
+  },
+  "rad1-2612270122ba6-043": {
+   "status": "used",
+   "question": "step1-26122705029105dc-04",
+   "fact": "stent-that-moved-into-the-right-ventricl-674625"
+  },
+  "rad1-261227004912c-014": {
+   "status": "used",
+   "question": "step1-26122705029105dc-11",
+   "fact": "aortic-coarctation-with-an-aortic-aneury-87aba0"
+  },
+  "rad1-2612262139bb0-005": {
+   "status": "used",
+   "question": "step1-26122705029105dc-01",
+   "fact": "pulmonary-embolism-fba8da"
+  },
+  "rad1-2612262034a81-059": {
+   "status": "used",
+   "question": "step1-26122705029105dc-05",
+   "fact": "femoral-artery-pseudoaneurysm-178696"
+  },
+  "rad1-26122621582d0-017": {
+   "status": "used",
+   "question": "step1-26122705029105dc-17",
+   "fact": "blood-clot-in-the-internal-jugular-vein-845d8a"
+  },
+  "rad1-2612261920338-071": {
+   "status": "used",
+   "question": "step1-26122705029105dc-13",
+   "fact": "celiac-artery-aneurysm-f3e010"
+  },
+  "rad1-2612261613755-046": {
+   "status": "used",
+   "question": "step1-26122705029105dc-00",
+   "fact": "metastatic-lymph-node-invading-the-right-6ab2c4"
+  },
+  "rad1-26122617295da-070": {
+   "status": "used",
+   "question": "step1-26122705029105dc-06",
+   "fact": "mediastinal-mass-compressing-the-superio-05de2c"
+  },
+  "rad1-26122617209fb-087": {
+   "status": "used",
+   "question": "step1-26122705029105dc-10",
+   "fact": "pericardial-effusion-33be69"
+  },
+  "rad1-26122621254a9-046": {
+   "status": "used",
+   "question": "step1-26122705029105dc-14",
+   "fact": "left-ventricular-thrombi-8cd72d"
+  },
+  "rad1-2612270003e25-085": {
+   "status": "used",
+   "question": "step1-26122705029105dc-16",
+   "fact": "right-ventricular-diverticulum-3e01be"
+  },
+  "rad1-2612270148148-060": {
+   "status": "used",
+   "question": "step1-26122705029105dc-02",
+   "fact": "gas-in-the-inferior-vena-cava-5d40c2"
   }
  }
 }

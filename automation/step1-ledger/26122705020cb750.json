@@ -1,67 +1,89 @@
 {
  "run": "26122705020cb750",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-26122616178d9-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-063": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-052": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-026": {
-   "status": "claimed"
-  },
   "rad1-2612270042f42-072": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "rudimentary horn only suspected in caption"
   },
   "rad1-2612262037211-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no cyst type in caption"
   },
   "rad1-261227002820a-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright lungs and ascites with no cause"
+  },
+  "rad1-261227014824b-071": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612270148fb2-039": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612270122988-074": {
+   "status": "failed",
+   "note": "The explanation says that in hydro-hematocolpos blood and fluid collect in the vagina and uterus, but colpos means the vagina only; uterine distension is hematometra or hematometrocolpos, which the caption does not name."
   },
   "rad1-261227012805a-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705020cb750-18",
+   "fact": "cornual-ectopic-pregnancy-b6659a"
   },
   "rad1-26122701049c3-090": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705020cb750-19",
+   "fact": "two-intrauterine-devices-copper-t-61ecbd"
+  },
+  "rad1-2612262124fa1-043": {
+   "status": "used",
+   "question": "step1-26122705020cb750-05",
+   "fact": "cyst-of-the-canal-of-nuck-2f8fe9"
+  },
+  "rad1-2612270033928-026": {
+   "status": "used",
+   "question": "step1-26122705020cb750-12",
+   "fact": "fetal-bowel-floating-outside-the-abdomen-c910b2"
+  },
+  "rad1-2612262242a77-038": {
+   "status": "used",
+   "question": "step1-26122705020cb750-11",
+   "fact": "endometrial-polyp-53048d"
+  },
+  "rad1-2612270013f13-084": {
+   "status": "used",
+   "question": "step1-26122705020cb750-16",
+   "fact": "subchorionic-hematoma-c45d5d"
+  },
+  "rad1-26122701223de-092": {
+   "status": "used",
+   "question": "step1-26122705020cb750-06",
+   "fact": "ventricular-septal-defect-11eb57"
+  },
+  "rad1-26122700216cd-063": {
+   "status": "used",
+   "question": "step1-26122705020cb750-08",
+   "fact": "cesarean-scar-pregnancy-d6399c"
+  },
+  "rad1-26122616178d9-058": {
+   "status": "used",
+   "question": "step1-26122705020cb750-00",
+   "fact": "ovarian-hyperstimulation-syndrome-890b98"
+  },
+  "rad1-26122701102e7-052": {
+   "status": "used",
+   "question": "step1-26122705020cb750-09",
+   "fact": "uterine-fibroids-a57f87"
+  },
+  "rad1-26122700570b5-057": {
+   "status": "used",
+   "question": "step1-26122705020cb750-01",
+   "fact": "echogenic-fetal-bowel-e68d45"
   }
  }
 }

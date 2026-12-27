@@ -1,67 +1,69 @@
 {
  "run": "2612270502d43617",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:30+00:00",
  "questions": {
-  "rad1-2612262355772-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-059": {
-   "status": "claimed"
-  },
   "rad1-26122700571c6-076": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-074": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-073": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "echodense areas in the right heart walls with no cause in the caption"
   },
   "rad1-2612270116d5a-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both atria enlarged with no cause in the caption"
   },
-  "rad1-2612270110fdf-073": {
-   "status": "claimed"
+  "rad1-2612270042188-092": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
+  },
+  "rad1-2612270129bb7-077": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612261925fa9-040": {
+   "status": "failed",
+   "note": "also defensible: Bands of platelets wrapped in fibrin"
+  },
+  "rad1-261227014814c-084": {
+   "status": "failed",
+   "note": "tester chose Stellate cells in a mucoid matrix; The mass sits at the back wall of the atrium with other nodules nearby, so thrombus is equally defensible"
+  },
+  "rad1-2612270110f7f-073": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Bacteria stick to injured endocardium; finding not visible; The tightly cropped view has no landmark; the mobile nodule looks the same as a vegetation, so option 0 cannot be excluded from the image"
+  },
+  "rad1-2612270002330-046": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Bands of platelets wrapped in fibrin; The cropped, unlabeled view gives no landmark; a protruding mural thrombus (option 0) cannot be excluded"
+  },
+  "rad1-26122700211e5-074": {
+   "status": "failed",
+   "note": "tester chose Fixed split second heart sound"
+  },
+  "rad1-2612262355772-041": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Stellate cells in a mucoid matrix"
   },
   "rad1-2612261618136-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502d43617-19",
+   "fact": "left-ventricular-pseudoaneurysm-bed575"
+  },
+  "rad1-2612270012386-070": {
+   "status": "used",
+   "question": "step1-2612270502d43617-02",
+   "fact": "takotsubo-cardiomyopathy-5d7a02"
+  },
+  "rad1-26122701105c1-089": {
+   "status": "used",
+   "question": "step1-2612270502d43617-01",
+   "fact": "mitral-regurgitation-2b10c7"
+  },
+  "rad1-2612270110fdf-073": {
+   "status": "used",
+   "question": "step1-2612270502d43617-18",
+   "fact": "infective-endocarditis-of-the-tricuspid-fab13a"
   }
  }
 }

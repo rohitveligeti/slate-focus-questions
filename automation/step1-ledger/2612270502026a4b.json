@@ -1,67 +1,84 @@
 {
  "run": "2612270502026a4b",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-26122621262b3-020": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-029": {
-   "status": "claimed"
-  },
   "rad1-2612262355530-016": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-078": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-032": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-041": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign body only"
   },
   "rad1-2612262215b45-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scapular tumor with no type in the caption"
+  },
+  "rad1-2612261616ac3-029": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "broken implant part"
+  },
+  "rad1-26122621239dc-086": {
+   "status": "failed",
+   "note": "The pubic gap is very wide yet the sacroiliac joints look intact, which fits congenital or long-standing diastasis better than an acute ligament tear; confirm the source diagnosis"
+  },
+  "rad1-26122621264f7-096": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 26%"
+  },
+  "rad1-2612262158f09-013": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612262045e18-046": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-04",
+   "fact": "thumb-carpometacarpal-dislocation-c30159"
+  },
+  "rad1-2612270128199-041": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-14",
+   "fact": "madelung-deformity-de806e"
+  },
+  "rad1-2612270049eeb-016": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-02",
+   "fact": "superior-peroneal-retinaculum-avulsion-97c1e1"
+  },
+  "rad1-26122616126cf-018": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-15",
+   "fact": "rockwood-type-v-acromioclavicular-disloc-63df7f"
   },
   "rad1-2612270129fbf-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502026a4b-17",
+   "fact": "broken-femoral-nail-and-screw-7855f1"
   },
-  "rad1-2612270148474-067": {
-   "status": "claimed"
+  "rad1-26122621262b3-020": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-00",
+   "fact": "tumor-induced-osteomalacia-6e70ac"
+  },
+  "rad1-2612262030e14-028": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-09",
+   "fact": "atypical-femoral-fracture-2aac38"
+  },
+  "rad1-2612270148fb2-032": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-10",
+   "fact": "osteophyte-e6bcab"
   },
   "rad1-2612270004f09-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502026a4b-19",
+   "fact": "spina-ventosa-7cbca7"
+  },
+  "rad1-26122616158d9-078": {
+   "status": "used",
+   "question": "step1-2612270502026a4b-07",
+   "fact": "shoulder-osteoarthritis-71f715"
   }
  }
 }

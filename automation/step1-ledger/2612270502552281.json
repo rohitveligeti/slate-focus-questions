@@ -1,67 +1,56 @@
 {
  "run": "2612270502552281",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-261226232956d-070": {
-   "status": "claimed"
-  },
   "rad1-261227001218c-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-036": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-084": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-092": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-094": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-007": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-085": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dark areas around roots with no cause in the caption"
   },
   "rad1-2612270012386-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "implant just placed, not yet joined to bone"
+  },
+  "rad1-2612262027b41-067": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "caption calls the change unclear"
+  },
+  "rad1-2612270042188-074": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-261226232956d-070": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 32%"
+  },
+  "rad1-2612262355796-085": {
+   "status": "failed",
+   "note": "also defensible: An object lodges at a natural narrowing; The dense round shape at the upper esophagus could also be read as a lodged object; text alone: right at 32% and 38%"
+  },
+  "rad1-26122701104e8-092": {
+   "status": "failed",
+   "note": "The explanation says the teeth still in the bone 'are growing normally', which contradicts the caption's report of radicular and coronal changes in the teeth."
+  },
+  "rad1-261227014824b-069": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
   },
   "rad1-2612262333cd6-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only that the radiograph was taken directly after trauma, so the missing and displaced teeth and the avulsion with a torn periodontal ligament go beyond the caption."
   },
-  "rad1-261227001077c-051": {
-   "status": "claimed"
+  "rad1-2612270202110-036": {
+   "status": "used",
+   "question": "step1-2612270502552281-02",
+   "fact": "inhaled-capsule-in-the-left-airway-905b62"
+  },
+  "rad1-2612270021c89-035": {
+   "status": "used",
+   "question": "step1-2612270502552281-11",
+   "fact": "foreign-body-in-the-retropharyngeal-spac-fb79fd"
   }
  }
 }

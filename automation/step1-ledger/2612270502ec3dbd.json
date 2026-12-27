@@ -1,67 +1,92 @@
 {
  "run": "2612270502ec3dbd",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-2612262020e1a-022": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-065": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-058": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-050": {
-   "status": "claimed"
+  "rad1-26122616178d9-006": {
+   "status": "failed",
+   "note": "The stem gives a 51-year-old man but the caption describes a 68-year-old man; also, the dissection is in the distal cervical internal carotid, while the third arch forms only the proximal internal carotid (the distal part comes from the dorsal aorta), so the keyed origin does not fit the marked segm"
   },
   "rad1-26122619297a9-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-036": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; The arrowed outpouching beside the aortic root could be a coronary aneurysm, and coronary arteries do not come from the truncus arteriosus; confirm which vessel is meant"
   },
   "rad1-2612261530834-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-261227014814c-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 28%"
+  },
+  "rad1-2612270049eeb-062": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Sole of the foot; finding not visible; Two arrows (A deep femoral, B small superficial femoral artery) and the stem does not say which artery is abnormal; muscles of the thigh and sole of the foot are both defensible."
   },
   "rad1-2612262124a08-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-261227002820a-055": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Right seventh intersegmental artery; finding not visible; The view gives no landmarks or side marker, so the vessel is hard to identify"
+  },
+  "rad1-2612270004f09-082": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612262020e1a-022": {
+   "status": "failed",
+   "note": "tester chose Left seventh intersegmental artery"
+  },
+  "rad1-2612262315cd8-007": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 25%"
+  },
+  "rad1-2612270004f09-058": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-10",
+   "fact": "compression-of-the-internal-mammary-arte-4ab7c3"
+  },
+  "rad1-261227011001a-013": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-06",
+   "fact": "mid-ventricular-ballooning-055239"
+  },
+  "rad1-26122621577a8-039": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-15",
+   "fact": "arteriovenous-fistula-of-the-leg-eb83d2"
+  },
+  "rad1-2612270027dcf-065": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-05",
+   "fact": "filling-defect-in-the-posterior-tibial-a-fb9510"
+  },
+  "rad1-2612262139bb0-078": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-09",
+   "fact": "common-iliac-artery-occlusion-6b6dbf"
+  },
+  "rad1-2612270029119-045": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-07",
+   "fact": "super-dominant-right-coronary-artery-90f1b6"
+  },
+  "rad1-2612262340ee7-036": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-13",
+   "fact": "missing-part-of-the-inferior-vena-cava-3fa876"
+  },
+  "rad1-261226161402e-050": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-11",
+   "fact": "pancreaticoduodenal-artery-aneurysm-e498e9"
+  },
+  "rad1-2612261616ac3-043": {
+   "status": "used",
+   "question": "step1-2612270502ec3dbd-03",
+   "fact": "splenic-artery-aneurysms-efd765"
   }
  }
 }

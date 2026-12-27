@@ -1,67 +1,88 @@
 {
  "run": "26122705029d0674",
- "state": "working",
- "started": "2026-12-27T05:02:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:29+00:00",
  "questions": {
-  "rad1-26122617209fb-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-060": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-040": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-012": {
-   "status": "claimed"
+  "rad1-2612270045296-046": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "local dural thickening, no cause in the caption"
   },
   "rad1-261227002793e-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hemiatrophy signs only, caption gives no diagnosis"
   },
   "rad1-2612262333cd6-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-056": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-015": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-009": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%; The explanation states that the scan shows a pituitary microadenoma, but the caption describes only a hypoenhancing nodular lesion of the anterior pituitary, with no diagnosis or size."
   },
   "rad1-2612262003b9f-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Tumor cells with frequent NF2 loss"
   },
-  "rad1-2612262157ca5-051": {
-   "status": "claimed"
+  "rad1-26122701104e8-080": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122617256b0-012": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-261226163458a-003": {
+   "status": "used",
+   "question": "step1-26122705029d0674-02",
+   "fact": "arachnoid-cyst-9cd489"
+  },
+  "rad1-2612270045296-056": {
+   "status": "used",
+   "question": "step1-26122705029d0674-08",
+   "fact": "enhancement-along-both-optic-nerves-bb3982"
+  },
+  "rad1-2612270202110-029": {
+   "status": "used",
+   "question": "step1-26122705029d0674-10",
+   "fact": "thin-corpus-callosum-dbd599"
+  },
+  "rad1-26122617209fb-034": {
+   "status": "used",
+   "question": "step1-26122705029d0674-00",
+   "fact": "dural-venous-sinus-blockage-64fb97"
+  },
+  "rad1-26122621262b3-009": {
+   "status": "used",
+   "question": "step1-26122705029d0674-14",
+   "fact": "joubert-syndrome-5064bf"
+  },
+  "rad1-2612262020e1a-016": {
+   "status": "used",
+   "question": "step1-26122705029d0674-11",
+   "fact": "leptomeningeal-metastases-28a4c5"
+  },
+  "rad1-261226232956d-060": {
+   "status": "used",
+   "question": "step1-26122705029d0674-15",
+   "fact": "hypertrophic-olivary-degeneration-0ed1e4"
+  },
+  "rad1-261227002793e-043": {
+   "status": "used",
+   "question": "step1-26122705029d0674-13",
+   "fact": "progressive-multifocal-leukoencephalopat-521207"
+  },
+  "rad1-2612260900aaa-015": {
+   "status": "used",
+   "question": "step1-26122705029d0674-12",
+   "fact": "brain-abscess-d98ac7"
   },
   "rad1-26122620151fe-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705029d0674-18",
+   "fact": "lacunar-infarcts-f09426"
   },
-  "rad1-2612270045296-046": {
-   "status": "claimed"
+  "rad1-2612262157ca5-051": {
+   "status": "used",
+   "question": "step1-26122705029d0674-17",
+   "fact": "posterior-reversible-encephalopathy-synd-486ea7"
   }
  }
 }

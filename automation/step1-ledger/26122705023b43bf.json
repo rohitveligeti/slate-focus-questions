@@ -1,67 +1,73 @@
 {
  "run": "26122705023b43bf",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:31+00:00",
  "questions": {
-  "rad1-26122700570b5-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-090": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-099": {
-   "status": "claimed"
+  "rad1-26122700592be-057": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: A lobe loses its air and volume"
   },
   "rad1-dx-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
   },
-  "rad1-26122700592be-057": {
-   "status": "claimed"
+  "rad1-2612261618136-088": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 42%"
   },
-  "rad1-26122700286f3-071": {
-   "status": "claimed"
+  "rad1-26122700570b5-020": {
+   "status": "failed",
+   "note": "tester chose Excess Toll-like receptor 4 in the gut; Gas clearly fills the scrotum, which directly shows a patent processus vaginalis, so two options are supported by the image"
   },
-  "rad1-26122619297a9-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-069": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-074": {
-   "status": "claimed"
+  "rad1-2612262233d3e-004": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-02",
+   "fact": "healing-intrauterine-fractures-430fb1"
   },
   "rad1-2612262024b44-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705023b43bf-19",
+   "fact": "osteonecrosis-of-the-femoral-head-b88d75"
+  },
+  "rad1-2612270122af5-007": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-15",
+   "fact": "esophageal-atresia-with-tracheoesophagea-8c9cc2"
+  },
+  "rad1-2612262246b51-071": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-03",
+   "fact": "slipped-capital-femoral-epiphysis-0fd58e"
+  },
+  "rad1-26122700286f3-071": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-12",
+   "fact": "calcium-in-both-adrenal-glands-101adc"
+  },
+  "rad1-2612262355772-065": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-08",
+   "fact": "polydactyly-efa088"
+  },
+  "rad1-26122616190a6-060": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-07",
+   "fact": "multiple-right-sided-spleens-0c1793"
+  },
+  "rad1-261226182173b-032": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-17",
+   "fact": "pneumothorax-with-pneumomediastinum-on-a-2e5f10"
+  },
+  "rad1-2612261513248-028": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-04",
+   "fact": "right-lower-lobe-collapse-686783"
+  },
+  "rad1-26122621239dc-099": {
+   "status": "used",
+   "question": "step1-26122705023b43bf-09",
+   "fact": "infantile-cortical-hyperostosis-caffey-d-9fd60c"
   }
  }
 }

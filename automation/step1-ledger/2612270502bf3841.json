@@ -1,67 +1,73 @@
 {
  "run": "2612270502bf3841",
- "state": "working",
- "started": "2026-12-27T05:02:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:28:28+00:00",
  "questions": {
-  "rad1-2612270048fb6-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-050": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-058": {
-   "status": "claimed"
-  },
   "rad1-2612270129bb7-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid signal along a plica, no cause in the caption"
   },
   "rad1-2612270110410-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-26122621264f7-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Malignant cells lay down osteoid"
   },
   "rad1-26122616190a6-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 29%"
+  },
+  "rad1-261226182224c-058": {
+   "status": "failed",
+   "note": "tester chose Muscle-resident cells turn into fat; finding not visible; The finding is not discernible: the double arrow spans an ill-defined area that could be read as teres minor atrophy or as a retracted pectoralis major tear"
+  },
+  "rad1-2612262034a81-042": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-06",
+   "fact": "anterior-cruciate-ligament-not-seen-in-i-b87730"
+  },
+  "rad1-2612261530834-050": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-09",
+   "fact": "plantar-fibroma-a6195a"
   },
   "rad1-26122621582d0-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270502bf3841-19",
+   "fact": "patellar-tendon-rupture-5f3b6c"
+  },
+  "rad1-26122701487e4-066": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-03",
+   "fact": "synovial-proliferation-of-the-knee-bd0349"
+  },
+  "rad1-2612270048fb6-056": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-00",
+   "fact": "fatty-infiltration-of-the-rotator-cuff-35161d"
+  },
+  "rad1-2612270110fdf-042": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-02",
+   "fact": "lateral-elbow-tendinopathy-e99623"
+  },
+  "rad1-2612262124a08-079": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-05",
+   "fact": "medial-patellofemoral-ligament-tear-950dd7"
+  },
+  "rad1-26122621254a9-047": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-07",
+   "fact": "tuberculous-spondylitis-with-psoas-absce-4cc4c5"
+  },
+  "rad1-26122621577a8-003": {
+   "status": "used",
+   "question": "step1-2612270502bf3841-14",
+   "fact": "osteosarcoma-ed4e30"
   }
  }
 }
