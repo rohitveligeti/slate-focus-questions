@@ -4696,3 +4696,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-099
 - Image rocov2-train-035784: Bozkurt M et al. (2015), CC BY, via PubMed Central (PMC4306249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306249>. Published caption: "Panoramic radiograph of the patient's brother showing impacted supernumerary tooth."
+
+## rad1-26122701224d4-006
+- Image rocov2-train-047428: Yoon JH et al. (2021), CC BY, via PubMed Central (PMC7969670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7969670>. Published caption: "PET-CT image. The lesion was shown on the sinus floor of the left maxilla (arrow)"
+
+## rad1-26122701224d4-008
+- Image rocov2-train-022788: Toro C et al. (2007), CC BY, via PubMed Central (PMC1783647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1783647>. Published caption: "panoramic radiograph showing left mandibular lesion in patient n°1."
+
+## rad1-26122701224d4-048
+- Image rocov2-train-053549: Rajapakse P (2020), CC BY, via PubMed Central (PMC7781774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781774>. Published caption: "CT neck showing right cervical lymph node measuring 18.86 mm from which biopsy was obtained. CT: computed tomography"
+
+## rad1-26122701224d4-049
+- Image rocov2-train-007064: Jin CJ et al. (2016), CC BY, via PubMed Central (PMC6180858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180858>. Published caption: "Patient 2. Coronal CT scan showing a nasal mass measuring 2.6 × 3.1 × 2.9 cm predominantly to the left of the nasal septum and extending across the midline to the right. The lesion also extends into the premaxillary space. The erosion through the left hard pal"
+
+## rad1-26122701224d4-065
+- Image rocov2-test-003558: Anand R et al. (2021), CC BY, via PubMed Central (PMC8654137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654137>. Published caption: "Coronal image showing a bone-like structure (white arrow) embedded in the hard palate extending into the left nasal cavity."
+
+## rad1-26122701224d4-080
+- Image rocov2-train-013273: Jamdade A et al. (2012), CC BY, via PubMed Central (PMC3335564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335564>. Published caption: "PA Water's view shows haziness with decrease in size of the right maxillary sinus."
+
+## rad1-26122701224d4-087
+- Image rocov2-train-057684: Gil P et al. (2015), CC BY, via PubMed Central (PMC4624886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4624886>. Published caption: "Brain computerized tomography at 2 months showing bilateral thickening of the medial rectus muscles, associated with increased spontaneous density."

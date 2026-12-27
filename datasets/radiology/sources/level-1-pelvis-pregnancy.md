@@ -1618,3 +1618,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-098
 - Image rocov2-valid-002294: Kobayashi R et al. (2022), CC BY, via PubMed Central (PMC9297601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297601>. Published caption: "Nodule formation. Two nodules measuring 41 × 44 mm and 53 × 47 mm formed a continuous mass from the base of the tongue to the left buccal region"
+
+## rad1-26122701224d4-023
+- Image rocov2-train-044344: Jayi S et al. (2014), CC BY, via PubMed Central (PMC4077142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4077142>. Published caption: "Axial T1-weighted magnetic resonance image shows a homogenous, hyperintense mass with a well-defined margin in the left labium majus (arrow)."

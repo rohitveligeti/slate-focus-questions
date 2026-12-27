@@ -6373,3 +6373,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-097
 - Image rocov2-train-046393: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-coronal reformatted image shows significant dilatation of left ovarian vein (arrow). High-contrast density in the left ovarian vein is secondary to reflux of the contrast medium from the left renal vein into left ovarian vein"
+
+## rad1-26122701224d4-026
+- Image rocov2-test-004878: Cawich SO et al. (2022), CC BY, via PubMed Central (PMC9578919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9578919>. Published caption: "Fluoroscopic images during selective mesenteric angiography showing the common hepatic artery (CHA) arising from the superior mesenteric artery (SMA) and then bifurcating into the left (LHA) and right (RHA) hepatic arteries."
+
+## rad1-26122701224d4-035
+- Image rocov2-valid-002878: Ibekwe SO et al. (2022), CC BY, via PubMed Central (PMC9521511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521511>. Published caption: "Transthoracic echocardiogram with apical four-view with severely dilated right ventricle and severely reduced right ventricular global systolic function and flattening of intraventricular septum seen during systole. RV: right ventricle; RA: right atrium; LV: l"
+
+## rad1-26122701224d4-043
+- Image rocov2-train-051381: Sharma T et al. (2020), CC BY, via PubMed Central (PMC7606194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606194>. Published caption: "Cardiac MRI in four-chamber view showing the apically displaced septal tricuspid leaflet (white arrow) in relation to the mitral annulus (red arrow). Anterior tricuspid leaflet shows a normal annular insertion (blue arrow) but the coaptation point is lower in "
+
+## rad1-26122701224d4-059
+- Image rocov2-train-023850: Sah A et al. (2020), CC BY, via PubMed Central (PMC7781780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781780>. Published caption: "Transthoracic echocardiogram showing mobile hyperechoic echodensity (red arrow) near the basal septum of the left ventricle"
+
+## rad1-26122701224d4-072
+- Image rocov2-train-011707: Lee WC et al. (2015), CC BY, via PubMed Central (PMC4550069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4550069>. Published caption: "On transthoracic echocardiogram, one irregular and heterogeneous mass (5.6cm2) over the lateral wall of the right atrium (RA) (white arrow)"
+
+## rad1-26122701224d4-078
+- Image rocov2-test-000566: Keshavamurthy S et al. (2022), CC BY, via PubMed Central (PMC9547770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547770>. Published caption: "Thickened and restricted aortic valve leaflets (yellow arrow) due to leaflet infiltration by glycosaminoglycans are shown in the mid-esophageal long-axis. LA = left atrium; LVOT = left ventricular outflow tract; Ao = aorta; RA = right atrium"
+
+## rad1-26122701224d4-089
+- Image rocov2-train-043251: Lossnitzer D et al. (2010), CC BY, via PubMed Central (PMC3026994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3026994>. Published caption: "Short axis MRI shows the hemodynamically significant IVSD."

@@ -4672,3 +4672,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-100
 - Image rocov2-train-009009: Wang SI et al. (2020), CC BY, via PubMed Central (PMC7581180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7581180>. Published caption: "Musculoskeletal ultrasound of a 41-year-old female with right lower extremity pain and swelling. At the medial aspect of the thigh, there was an ill-defined hypoechoic mass-like lesion with peripheral calcification."
+
+## rad1-26122701224d4-003
+- Image rocov2-train-048577: Othman S (2010), CC BY, via PubMed Central (PMC2934602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934602>. Published caption: "Pelvic X-ray shows absent bone tissue in the right iliac bone, right sacroiliac joint, and part of the right ischial pubic rami (arrow)."
+
+## rad1-26122701224d4-009
+- Image rocov2-train-044822: Barreira M et al. (2020), CC BY, via PubMed Central (PMC7701893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7701893>. Published caption: "T1-weigthed axial MRI image showing an occupying-space lesion with hypersignal."
+
+## rad1-26122701224d4-039
+- Image rocov2-valid-008562: Jahir T et al. (2022), CC BY, via PubMed Central (PMC9576122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576122>. Published caption: "Computed tomography (CT) of the right lower extremity revealed punctate bubbles of gas in the subcutaneous tissue in the pelvis which extended to the medial right thigh consistent with NF ( arrow-marked area on the image)"
+
+## rad1-26122701224d4-057
+- Image rocov2-train-008519: Bajpai J et al. (2014), CC BY, via PubMed Central (PMC3961463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961463>. Published caption: "T1 fat-suppressed contrast-enhanced magnetic resonance imaging revealed a hyperintense central section and hypointense irregular wall, corresponding to a myxoid and fibrous pattern."
+
+## rad1-26122701224d4-062
+- Image rocov2-train-042855: Hashemi J et al. (2011), CC BY, via PubMed Central (PMC3522318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522318>. Published caption: "Thoracic CT-scan of this patient indicating soft tissue masses, 25 HU in density without bone formation and calcification in the prescapular and paravertebral regions. CT scan of the patient before calcification shows soft tissue masses in the posterior scapul"
+
+## rad1-26122701224d4-086
+- Image rocov2-train-014670: Ording Muller LS et al. (2015), CC BY, via PubMed Central (PMC4444796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4444796>. Published caption: "MRI can be used to depict bone destruction. Coronal T1 TSE of the pelvis shows joint space narrowing and erosions of the right hip; the same case as in Fig. 2 (arrows)"

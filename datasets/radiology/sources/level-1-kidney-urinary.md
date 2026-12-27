@@ -3226,3 +3226,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-093
 - Image rocov2-train-055430: Riedhammer KM et al. (2017), CC BY, via PubMed Central (PMC5705563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5705563>. Published caption: "Ultrasound of the right kidney with a length of 6.2 cm (<1st percentile)."
+
+## rad1-26122701224d4-005
+- Image rocov2-test-003125: Choi JH et al. (2021), CC BY, via PubMed Central (PMC8622892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8622892>. Published caption: "In the abdominal CT, an ill-defined low-density lesion (arrow) at the upper pole of the left kidney is noted."
+
+## rad1-26122701224d4-013
+- Image rocov2-train-010461: Hermie I et al. (2016), CC BY, via PubMed Central (PMC6100427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100427>. Published caption: "Contrast-enhanced computed tomography. Coronal imaging showing a ‘pear’-shaped bladder (white star) surrounded by hypodense fatty tissue (arrows)."
+
+## rad1-26122701224d4-025
+- Image rocov2-train-015581: Zulia YS et al. (2021), CC BY, via PubMed Central (PMC8452227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8452227>. Published caption: "MRI 2-d Fast Imaging Employing Steady-State Acquisition Non-Fat Saturated - Coronal View Image demonstrates a large right adrenal gland lesion with mass effect on right kidney."
+
+## rad1-26122701224d4-045
+- Image rocov2-train-005220: Benamran D et al. (2017), CC BY, via PubMed Central (PMC5366758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366758>. Published caption: "Digital subtracted angiography at the venous phase showing multiple dilatations of the draining renal veins, especially one huge venous dilatation (white arrow) with interposition of a normal segment before drainage into the left renal vein."
+
+## rad1-26122701224d4-046
+- Image rocov2-train-036732: Yovchevski P et al. (2009), CC BY, via PubMed Central (PMC2630993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2630993>. Published caption: "Power Doppler sonography revealing a communication (arrow) between urinary bladder and diverticulum."
+
+## rad1-26122701224d4-075
+- Image rocov2-train-046396: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-axial image (cranial to figure 2a) shows narrowing of left renal vein in aorto-mesenteric segment (arrow). The altered dimensions of the left renal vein are quantified in terms of LRV ratio, which is raised in this case"

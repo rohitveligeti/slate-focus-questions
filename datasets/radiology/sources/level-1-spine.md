@@ -1822,3 +1822,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-086
 - Image rocov2-valid-008508: Iftikhar S et al. (2022), CC BY, via PubMed Central (PMC9534341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534341>. Published caption: "The sagittal T1-weighted post contrast thoracic MRI shown above illustrated a single enhancing lesion at T7/T8.MRI: Magnetic Resonance Imaging, T: thoracic"
+
+## rad1-26122701224d4-028
+- Image rocov2-train-041714: Surya M et al. (2016), CC BY, via PubMed Central (PMC6180896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180896>. Published caption: "Lateral radiograph showing the fusion of bodies and posterior elements of the sixth and seventh cervical vertebrae (arrow)."
+
+## rad1-26122701224d4-030
+- Image rocov2-train-050914: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5349742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349742>. Published caption: "Sagittal right side of cervical spine.Sagittal T2 sequence through the right side of the cervical spine demonstrates the hyperintense and enlarged foramina consistent with pseudomeningoceles in the lower cervical spine. There are no nerve roots exiting the for"

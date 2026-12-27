@@ -10642,3 +10642,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-096
 - Image rocov2-train-002298: Goyes D et al. (2021), CC BY, via PubMed Central (PMC8106460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106460>. Published caption: "Abdominal computed tomography showing inflammatory changes with mural thickening of the duodenal wall"
+
+## rad1-26122701224d4-007
+- Image rocov2-train-019900: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "Young man with NHL. Sonogram of the spleen shows multiple hypoechoic nodules (arrows)."
+
+## rad1-26122701224d4-014
+- Image rocov2-test-003277: Alsheikh SH et al. (2021), CC BY, via PubMed Central (PMC8752407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752407>. Published caption: "A well-defined hypodense lesion with a fluid density (white arrow) is noted in the left hepatic lobe, segment 2, measuring about 1.7 x 1.8 cm."
+
+## rad1-26122701224d4-017
+- Image rocov2-train-038373: Akella J et al. (2011), CC BY, via PubMed Central (PMC5139758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139758>. Published caption: "Coronal view of abdominal CT with contrast showing air in the collecting system of both kidneys and air in the portal tract (arrow)."
+
+## rad1-26122701224d4-019
+- Image rocov2-test-006160: Cheema A et al. (2022), CC BY, via PubMed Central (PMC9278484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9278484>. Published caption: "Positron emission tomography scan showing an enlarged retroperitoneal lymph node with maximum standard uptake value of 3."
+
+## rad1-26122701224d4-021
+- Image rocov2-test-005337: Ledenko T et al. (2022), CC BY, via PubMed Central (PMC8906471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906471>. Published caption: "Distended common bile duct and intrahepatic bile ducts on magnetic resonance cholangiopancreatography (MRCP)."
+
+## rad1-26122701224d4-027
+- Image rocov2-train-009979: Karona P et al. (2021), CC BY, via PubMed Central (PMC8105234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105234>. Published caption: "CT scan.CT scan after gastrografin administration revealing distended stomach."
+
+## rad1-26122701224d4-029
+- Image rocov2-valid-003358: Zafar I et al. (2021), CC BY, via PubMed Central (PMC8735839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735839>. Published caption: "Measurement of gallbladder wall thickness in a patient with cirrhotic ascites."
+
+## rad1-26122701224d4-031
+- Image rocov2-valid-004288: Ali M et al. (2022), CC BY, via PubMed Central (PMC9364062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364062>. Published caption: "Computed tomography scan of the abdomen in sagittal view with two yellow angled lines showing the reduced aorto-mesenteric angle."
+
+## rad1-26122701224d4-032
+- Image rocov2-train-031591: Muneer T et al. (2018), CC BY, via PubMed Central (PMC6255712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6255712>. Published caption: "Axial section at the level of T12 from the CT scan of the patient showing the adrenal mass (black arrow) and a lytic lesion in the vertebra (red arrow)CT: computed tomography"
+
+## rad1-26122701224d4-034
+- Image rocov2-train-036210: Gupta V et al. (2007), CC BY, via PubMed Central (PMC1871591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1871591>. Published caption: "Stricture proximal transverse colon."
+
+## rad1-26122701224d4-036
+- Image rocov2-train-030989: Li H et al. (2012), CC BY, via PubMed Central (PMC3472194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3472194>. Published caption: "Computed tomography scan of the abdomen reveals a space-occupying lesion originating from the descending part of the duodenum (red arrow)."
+
+## rad1-26122701224d4-037
+- Image rocov2-train-018583: Kanagalingam G et al. (2021), CC BY, via PubMed Central (PMC7894967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894967>. Published caption: "Submucosal papule that appears to be originating from within muscularis propria, layer 4"
+
+## rad1-26122701224d4-040
+- Image rocov2-train-016734: Zaborowski A et al. (2016), CC BY, via PubMed Central (PMC4789407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789407>. Published caption: "Magnetic resonance imaging of the abdomen was performed which revealed a 9 × 7 × 8 cm mass infiltrating the pancreatic tail and spleen along with massive upper abdominal varix formation secondary to splenic vein invasion."
+
+## rad1-26122701224d4-055
+- Image rocov2-train-004691: Gams Massi D et al. (2017), CC BY, via PubMed Central (PMC5688373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688373>. Published caption: "Thoracoabdominal CT scan (axial view) showing large heterogeneous and partially necrotic liver mass of 181 × 140 mm located in the right hepatic lobe (white arrow). A (anterior), L (left), R (right), and P (posterior)."
+
+## rad1-26122701224d4-061
+- Image rocov2-test-005651: Gupta S et al. (2022), CC BY, via PubMed Central (PMC9246513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246513>. Published caption: "PET CT scan showing nodular lesion at umbilicus and omental nodules in sub hepatic region."
+
+## rad1-26122701224d4-069
+- Image rocov2-train-037684: Obana A et al. (2020), CC BY, via PubMed Central (PMC7502201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502201>. Published caption: "FDG-PET–CT showing abnormal FDG accumulation in the spleen (red arrow).FDG, 18F-2-deoxy-2-fluoro-glucose, PET–CT, positron emission tomography–computed tomography"
+
+## rad1-26122701224d4-070
+- Image rocov2-train-015210: Stoll ML et al. (2012), CC BY, via PubMed Central (PMC3292457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292457>. Published caption: "14 yo male with ERA (Patient 5). Axial T1 fSPGR with fat saturation post contrast showing abnormal enhancement at the distal ileum (arrow). There was no obvious bowel wall thickening."
+
+## rad1-26122701224d4-071
+- Image rocov2-train-016476: Laique SN et al. (2020), CC BY, via PubMed Central (PMC7744210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744210>. Published caption: "Sagittal computed tomography images reveal transverse duodenum compressed between the aorta and superior mesenteric artery. The red bars reveal the aortosuperior mesenteric angle and demonstrate the aortomesenteric distance"
+
+## rad1-26122701224d4-073
+- Image rocov2-train-032424: Petzinger C et al. (2017), CC BY, via PubMed Central (PMC7746099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746099>. Published caption: "Figure 2: CT Scan of Abdomen Showing the Stomach Completely Above the Diaphragm."
+
+## rad1-26122701224d4-076
+- Image rocov2-test-002416: Chou JW et al. (2021), CC BY, via PubMed Central (PMC8616713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616713>. Published caption: "Abdominal computed tomography showing a blind-ending gas-filled structure with surrounding fat stranding and in continuity with small bowel from the antimesenteric border of the ileum (arrow)."
+
+## rad1-26122701224d4-079
+- Image rocov2-test-003575: Bains L et al. (2021), CC BY, via PubMed Central (PMC7962363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962363>. Published caption: "CT scan (coronal plane) showing large GB reaching towards pelvis"
+
+## rad1-26122701224d4-082
+- Image rocov2-test-008758: Achalla LSV et al. (2022), CC BY, via PubMed Central (PMC9342902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9342902>. Published caption: "CT abdomen showing bronchobilliary fistula."
+
+## rad1-26122701224d4-084
+- Image rocov2-train-057514: Xiao M et al. (2021), CC BY, via PubMed Central (PMC7870212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870212>. Published caption: "Irregular lump shadow in the bile duct with dilation of the surrounding bile duct and mild enhancement of the lump in the arterial phase."
+
+## rad1-26122701224d4-085
+- Image rocov2-train-017294: Ali HM (2017), CC BY, via PubMed Central (PMC6159183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159183>. Published caption: "Transverse contrast-enhanced CT images acquired during the arterial phase through the mid-spleen demonstrates the medial internal lobe of the spleen (red arrows) insinuated between the compressed tail of the pancreas (white arrows) and the left kidney. The mot"
+
+## rad1-26122701224d4-088
+- Image rocov2-train-050008: Endo K et al. (2017), CC BY, via PubMed Central (PMC5583132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5583132>. Published caption: "Intraoperative cholangiogram. A common channel (arrow), common bile duct, and pancreatic duct (arrowhead) can be seen"
+
+## rad1-26122701224d4-090
+- Image rocov2-train-059164: Halabi H et al. (2016), CC BY, via PubMed Central (PMC4745912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745912>. Published caption: "CT scan of the chest with contrast demonstrating situs ambiguous: (A) a right-sided stomach, (B) multiple splenules on the right, and (C) the liver in the midline occupying both right and left portions of the abdomen."
+
+## rad1-26122701224d4-091
+- Image rocov2-train-040864: Lambe G et al. (2021), CC BY, via PubMed Central (PMC7921502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921502>. Published caption: "Abdominal x-ray showing a focally dilated bowel loop in the right upper quadrant (red arrow); the so called ‘sentinel loop’ sign."

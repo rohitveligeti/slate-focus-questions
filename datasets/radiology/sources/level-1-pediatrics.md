@@ -1195,3 +1195,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-026
 - Image rocov2-train-020461: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto-prostsatic urethral fistula. The DC shows that the distal colon is opening into the prostatic urethra. The contrast is refluxing proximally into bladder and also getting micturated. This is associated with a high type of ARM. (R: Rectum, B: bladder and a"
+
+## rad1-26122701224d4-077
+- Image rocov2-train-045647: Riazulhaq M et al. (2012), CC BY, via PubMed Central (PMC4420389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420389>. Published caption: "Figure 1: Microcolon."
+
+## rad1-26122701224d4-092
+- Image rocov2-train-007928: Spitz L (2007), CC BY, via PubMed Central (PMC1884133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1884133>. Published caption: "Plain X-ray of the chest and abdomen showing the radio-opaque tube in the blind upper oesophageal pouch. Air in the stomach indicates the presence of a distal tracheooesophageal fistula."

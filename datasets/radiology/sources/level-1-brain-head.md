@@ -4369,3 +4369,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122205-084
 - Image rocov2-train-008984: Gen S et al. (2018), CC BY, via PubMed Central (PMC6109485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109485>. Published caption: "Head MRI showing contrast-enhanced nodular lesions on the floor of the third ventricle, aqueduct of the midbrain, and fourth ventricle."
+
+## rad1-26122701224d4-041
+- Image rocov2-train-056109: Chin RI et al. (2017), CC BY, via PubMed Central (PMC5385231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385231>. Published caption: "Axial images of diffusion-weighted MRI of the brain with contrast showing hyperintensity in the temporal and occipital lobes."
+
+## rad1-26122701224d4-044
+- Image rocov2-valid-002206: Abbott A et al. (2021), CC BY, via PubMed Central (PMC8525692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525692>. Published caption: "CT scan of the brain with hypodensity in the left anterior temporal pole"
+
+## rad1-26122701224d4-066
+- Image rocov2-train-050754: Darouassi Y et al. (2014), CC BY, via PubMed Central (PMC4247863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247863>. Published caption: "MRI sagittal T1 sequence with gadolinium, highlighting a tissue process with heterogeneous enhancement, occupying the sphenoid sinus and respecting pituitary gland, which is separated by a hyposignal border (arrow)"
+
+## rad1-26122701224d4-081
+- Image rocov2-train-055694: Ahmed M et al. (2020), CC BY, via PubMed Central (PMC7465932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465932>. Published caption: "MRI brain showing multiple tuberii. MRI: magnetic resonance imaging."
+
+## rad1-26122701224d4-083
+- Image rocov2-train-013979: Melka D (2020), CC BY, via PubMed Central (PMC8047278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047278>. Published caption: "Magnetic resonance imaging studies. Axial T2-weighted Magnetic resonance imaging of the brain showed normal finding except for the presence of right side atrophied optic nerve"
