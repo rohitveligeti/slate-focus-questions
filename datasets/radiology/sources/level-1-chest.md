@@ -9292,3 +9292,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-093
 - Image rocov2-train-036365: Shrestha GS et al. (2021), CC BY, via PubMed Central (PMC8369566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369566>. Published caption: "Chest X ray showing bilateral pulmonary infiltrates, predominantly involving left lower zone."
+
+## rad1-26122700570b5-012
+- Image rocov2-train-031831: Naffaa ME et al. (2016), CC BY, via PubMed Central (PMC4887646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4887646>. Published caption: "Coronal reconstruction of thoracic CT scan in lung window irregular pulmonary nodule with surrounding ground glass opacity in the left lower lobe of the lung."
+
+## rad1-26122700570b5-014
+- Image rocov2-train-015189: Dei-Adomakoh YA et al. (2020), CC BY, via PubMed Central (PMC8042802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042802>. Published caption: "Follow-up chest radiograph – coarse bilateral patchy lung opacities with progression of reticular opacities"
+
+## rad1-26122700570b5-015
+- Image rocov2-train-002501: Habibagahi Z et al. (2015), CC BY, via PubMed Central (PMC4487465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4487465>. Published caption: "Chest X-ray AP: Bilateral diffuse alveolar infiltration."
+
+## rad1-26122700570b5-024
+- Image rocov2-train-047374: Amano Y et al. (2020), CC BY, via PubMed Central (PMC7572011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7572011>. Published caption: "MRI findings. The horizontal view showed a nodular lesion (arrow), which measured 30 × 30 mm. MRI = magnetic resonance imaging."
+
+## rad1-26122700570b5-038
+- Image rocov2-train-056000: Nso N et al. (2021), CC BY, via PubMed Central (PMC8483601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483601>. Published caption: "Computerized tomography of the chest with contrast, axial view, shows an irregular, pleural-based mass at the right lower lobe with small air foci."
+
+## rad1-26122700570b5-052
+- Image rocov2-train-053846: Khalid I et al. (2008), CC BY, via PubMed Central (PMC2628896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2628896>. Published caption: "CT scan of chest with arrows showing the contrast in the mediastinum."
+
+## rad1-26122700570b5-056
+- Image rocov2-train-049652: Shankar K et al. (2021), CC BY, via PubMed Central (PMC7920227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920227>. Published caption: "Patient’s chest X-ray after transfer to the ICU post-intubation. New diffuse bilateral infiltrates are noted (blue arrows), new consolidative changes in the left lower lobe are noted as well (orange arrow)."
+
+## rad1-26122700570b5-058
+- Image rocov2-train-034537: Elarabi AM et al. (2021), CC BY, via PubMed Central (PMC7753624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7753624>. Published caption: "Sagittal section of the CT‐scan Chest showing the significant narrowing of the tracheal at the second thoracic vertebral level"
+
+## rad1-26122700570b5-062
+- Image rocov2-train-044493: Jurado JM et al. (2013), CC BY, via PubMed Central (PMC3629020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3629020>. Published caption: "October 2006: The CT scan showed an increase in the number and size of bilateral multiple lung metastases."
+
+## rad1-26122700570b5-063
+- Image rocov2-train-038793: Nikandish R et al. (2015), CC BY, via PubMed Central (PMC4639692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4639692>. Published caption: "Axial contrast-enhanced CT image of trachea on lung windows showing nodular thickening of the tracheal wall"
+
+## rad1-26122700570b5-067
+- Image rocov2-train-039017: Mei Z et al. (2018), CC BY, via PubMed Central (PMC6393003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6393003>. Published caption: "Thoracic computed tomography (CT) scan revealed an anterior mediastinal mass (arrow). CT = computed tomography."
+
+## rad1-26122700570b5-074
+- Image rocov2-train-034294: Gholamnejad M et al. (2014), CC BY, via PubMed Central (PMC4090648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090648>. Published caption: "Coronal view shows RHS in the right upper lobe and an ill-defined opacity in the lower lobe"
+
+## rad1-26122700570b5-085
+- Image rocov2-test-003210: Ziebelman A et al. (2022), CC BY, via PubMed Central (PMC9167016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167016>. Published caption: "Chest CT: mediastinal and hilar adenopathy with coarse eggshell classification."
+
+## rad1-26122700570b5-089
+- Image rocov2-train-030422: Chetram VK et al. (2021), CC BY, via PubMed Central (PMC8337150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8337150>. Published caption: "Chest X-ray on day 14 showing worsening bilateral infiltrates."
+
+## rad1-26122700570b5-092
+- Image rocov2-valid-001751: Agarwal A et al. (2021), CC BY, via PubMed Central (PMC8172012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8172012>. Published caption: "Chest radiograph showing diffuse bilateral interstitial opacities."
+
+## rad1-26122700570b5-098
+- Image rocov2-train-030270: Gupta R et al. (2021), CC BY, via PubMed Central (PMC8312992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312992>. Published caption: "X-ray chest showing free gas under right hemidiaphragm."

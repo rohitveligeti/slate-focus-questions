@@ -2869,3 +2869,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-088
 - Image rocov2-train-026801: Efared B et al. (2017), CC BY, via PubMed Central (PMC5537993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5537993>. Published caption: "The abdominal computed tomography scan shows a left adrenal mass (red arrow) and a well-encapsulated nodule of the right adrenal gland (green arrow). The two lesions have central hypodense areas"
+
+## rad1-26122700570b5-013
+- Image rocov2-train-023794: Mazziotti S et al. (2017), CC BY, via PubMed Central (PMC5470004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5470004>. Published caption: "Postpyelonephritic scar. Coronal reformatted contrast-enhanced CT (excretory phase) shows a focal postpyelonephritic scar (arrow) in the upper-third of the right kidney with dilatation of ipsilateral renal pelvis and ureter."
+
+## rad1-26122700570b5-016
+- Image rocov2-train-052423: Thomas C et al. (2010), CC BY, via PubMed Central (PMC5649859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649859>. Published caption: "CT shows left renal enhancing lesion with para-aortic lymph node mass."
+
+## rad1-26122700570b5-035
+- Image rocov2-train-032153: Bessa F et al. (2020), CC BY, via PubMed Central (PMC7492959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7492959>. Published caption: "Computed axial tomography of the abdomen with intravenous administration of iodinated contrast: centered on the lower two-thirds of the left kidney, neoformative mass with heterogeneous enhancement, and some areas of liquefaction with greater longitudinal ante"
+
+## rad1-26122700570b5-061
+- Image rocov2-valid-002745: Tow CM et al. (2022), CC BY, via PubMed Central (PMC8935751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935751>. Published caption: "Sagittal T1-weighted post contrast MRI of penile nodules. Sagittal T1-weighted post contrast MRI of penile nodules displaying low signal intensity (arrows)"
+
+## rad1-26122700570b5-075
+- Image rocov2-train-051856: Matsushita Y et al. (2020), CC BY, via PubMed Central (PMC7469844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7469844>. Published caption: "Contrast‐enhanced CT showing irregular lumen of the right renal artery (arrow)."

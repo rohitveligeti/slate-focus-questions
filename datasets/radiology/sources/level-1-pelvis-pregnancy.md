@@ -1294,3 +1294,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-090
 - Image rocov2-valid-009326: Andrews TJ et al. (2022), CC BY, via PubMed Central (PMC9391661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391661>. Published caption: "CT abdomen showing right hydrosalpinx"
+
+## rad1-26122700570b5-033
+- Image rocov2-train-007299: Taga S et al. (2014), CC BY, via PubMed Central (PMC4135132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4135132>. Published caption: "MRI (T2-weighted) reveals a large mass infiltrating to the uterine corpus and vagina."
+
+## rad1-26122700570b5-057
+- Image rocov2-train-037926: O'Sullivan C et al. (2017), CC BY, via PubMed Central (PMC5402237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5402237>. Published caption: "Echogenic bowel."
+
+## rad1-26122700570b5-068
+- Image rocov2-train-014748: Haydardedeoğlu B et al. (2016), CC BY, via PubMed Central (PMC5558355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558355>. Published caption: "Ultrasonographic image of intrauterine device in the uterine cavity and the neocervix extending in the lower part of uterus"

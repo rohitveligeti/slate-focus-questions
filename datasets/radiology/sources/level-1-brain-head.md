@@ -3742,3 +3742,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-070
 - Image rocov2-train-051763: Ramdurg P et al. (2016), CC BY, via PubMed Central (PMC5174163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5174163>. Published caption: "Contrast sagittal MRI shows well-defined heterogeneously enhancing T1 hypo and T2 hyperintense mass in the right cerebellopontine angle causing mild mass effect on the brain stem (white arrow)."
+
+## rad1-26122700570b5-002
+- Image rocov2-train-041579: Jehangir M et al. (2017), CC BY, via PubMed Central (PMC5438236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438236>. Published caption: "Contrast-enhanced axial CT brain. Multiple solid enhancing cortical lesions with dense gyriform calcifications are seen in both cerebral hemispheres. CT- computed tomography"
+
+## rad1-26122700570b5-008
+- Image rocov2-train-026788: Kötter I et al. (2021), CC BY, via PubMed Central (PMC8063110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063110>. Published caption: "pNBS with a vasulitic lesion in the brainstem (MRI FLAIR sequence). Twenty eight years old male patient with aphasia, hemiparesis, who had definite BS according to the international study group criteria since the age of 21."
+
+## rad1-26122700570b5-027
+- Image rocov2-valid-000016: Jennane S et al. (2022), CC BY, via PubMed Central (PMC9191265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9191265>. Published caption: "Coronal plane of brain magnetic resonance imaging (MRI) showing an increased bilateral signal intensity involving the cortex and subcortical white matter of the occipital lobe (Arrows) on the T2-weighted fluid-attenuated inversion recovery (FLAIR)."
+
+## rad1-26122700570b5-029
+- Image rocov2-train-015779: Liu YC et al. (2017), CC BY, via PubMed Central (PMC5650996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5650996>. Published caption: "Medial temporal atrophy (MTA) scoring illustrated on T1-weighted MRI. The degree of MTA was rated on a 5-point scale from absent (0) to severe (4). The MTA score of this patient is 2 (right: 2, left: 2)."
+
+## rad1-26122700570b5-043
+- Image rocov2-valid-006909: Corzo K et al. (2022), CC BY, via PubMed Central (PMC9150603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9150603>. Published caption: "A non-contrast CT scan with arrows highlighting evident cerebral atrophy of the frontal and temporal regions.CT: computed tomography"
+
+## rad1-26122700570b5-077
+- Image rocov2-train-043090: Uberti M et al. (2021), CC BY, via PubMed Central (PMC8087465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087465>. Published caption: "Axial FLAIR MRI showing multiple injuries in the tegmentum, tectum, and periaqueductal parenchyma of the midbrain, with involvement of the right cerebral peduncle, the right side of the pons, and the right middle cerebellar peduncle."
+
+## rad1-26122700570b5-093
+- Image rocov2-train-041801: Douzenis A et al. (2010), CC BY, via PubMed Central (PMC2847999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847999>. Published caption: "Axial T2 Large area of porencephaly in the left frontal and parietal lobes with compensatory dilatation of the lateral ventricle."
+
+## rad1-26122700570b5-099
+- Image rocov2-train-013831: Turan A et al. (2014), CC BY, via PubMed Central (PMC4241304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241304>. Published caption: "Axial brain MRI with contrast showed filling defects in right sigmoid and transverse sinuses."

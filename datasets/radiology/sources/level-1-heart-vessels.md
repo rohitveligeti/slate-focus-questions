@@ -5485,3 +5485,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-089
 - Image rocov2-test-002365: Pavlou A et al. (2022), CC BY, via PubMed Central (PMC9076048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076048>. Published caption: "Apical four-chamber view of the heart on TTE showing inversion of the right atrium (a sign of tamponade). TTE: transthoracic echocardiography"
+
+## rad1-26122700570b5-009
+- Image rocov2-train-012215: Murugan K et al. (2008), CC BY, via PubMed Central (PMC2768645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768645>. Published caption: "Axial T2W image shows an intimal flap in the descending aorta (arrow) and central cord hyperintensity (arrowhead)"
+
+## rad1-26122700570b5-030
+- Image rocov2-train-006858: Gan HL et al. (2013), CC BY, via PubMed Central (PMC3877030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3877030>. Published caption: "Pulmonary artery computed tomography angiography, axial view.The lumen of the pulmonary trunk is obliterated by a low-density mass (white arrow) that extends into the left and right pulmonary arteries. Both walls of the left pulmonary artery are eclipsed by th"
+
+## rad1-26122700570b5-036
+- Image rocov2-train-014771: Modica RF et al. (2015), CC BY, via PubMed Central (PMC4673332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4673332>. Published caption: "Coronal view of a postcontrast MRA of the abdomen demonstrates normal caliber of the abdominal aorta above the renal arteries (thick white arrow). There is symmetric narrowing of the abdominal aorta below the level of the renal arteries extending into the ilia"
+
+## rad1-26122700570b5-040
+- Image rocov2-train-000907: Li JS et al. (2017), CC BY, via PubMed Central (PMC5293429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5293429>. Published caption: "Echocardiographic image in the apical 4-chamber view demonstrated systolic severe tricuspid regurgitation."
+
+## rad1-26122700570b5-053
+- Image rocov2-train-040302: Rottoli M et al. (2012), CC BY, via PubMed Central (PMC3277471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3277471>. Published caption: "Retrocardiac fluid collection causing compression of the left pulmonary vein and the left atrium. C: fluid collection. A: left atrium. V: left pulmonary vein."
+
+## rad1-26122700570b5-065
+- Image rocov2-train-020747: Kusel K et al. (2021), CC BY, via PubMed Central (PMC7869124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869124>. Published caption: "B-mode ultrasound image of the suprarenal abdominal aorta in longitudinal orientation demonstrates irregular narrowing of the aorta with a diameter of 11 mm (where a normal diameter is 21–25 mm)."
+
+## rad1-26122700570b5-083
+- Image rocov2-train-032391: Padhi SS et al. (2010), CC BY, via PubMed Central (PMC2921520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2921520>. Published caption: "Aortogram in lateral view showed a large aortopulmonary collateral supplying the left lower lobe"
+
+## rad1-26122700570b5-087
+- Image rocov2-train-059477: Gribaa R et al. (2014), CC BY, via PubMed Central (PMC4086689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086689>. Published caption: "Transthoracic echocardiography. Dilated left ventricle."
+
+## rad1-26122700570b5-100
+- Image rocov2-valid-009868: Thekekara J et al. (2022), CC BY, via PubMed Central (PMC8815709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815709>. Published caption: "Transesophageal mid-esophageal view at zero-degree orientation showing the annular density CMAC (arrowhead). Though the orientation has changed, chamber labeling remains the same. LA = left atrium, LV= left ventricle, CMAC = caseous mitral annular calcificatio"

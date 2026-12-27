@@ -1072,3 +1072,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-051
 - Image rocov2-train-028120: Houda el M et al. (2014), CC BY, via PubMed Central (PMC4317071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317071>. Published caption: "Coronal prenatal MR image: left-sided triangular pulmonary mass of increased signal intensity. Note systemic feeding artery arising from the abdominal aorta (arraw)"
+
+## rad1-26122700570b5-020
+- Image rocov2-train-025565: Saha M (2014), CC BY, via PubMed Central (PMC4420339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420339>. Published caption: "Figure 1: Gross pneumoperitoneum with air in the scrotum."
+
+## rad1-26122700570b5-026
+- Image rocov2-valid-003486: Randhawa HS et al. (2022), CC BY, via PubMed Central (PMC9095436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095436>. Published caption: "Axial T2W images of an eight-month-old child with severe perinatal hypoxic insult showing extensive encephalomacic changes with marked loss of white matter and ex vacuo ventricular dilatation."
+
+## rad1-26122700570b5-031
+- Image rocov2-valid-007051: Sanchez A et al. (2022), CC BY, via PubMed Central (PMC8906957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906957>. Published caption: "CXR from day 9 of life shows worsening of diffuse, bilateral granular infiltrates (arrows)CXR -  chest x-ray"

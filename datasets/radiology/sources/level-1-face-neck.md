@@ -3727,3 +3727,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-081
 - Image rocov2-train-052361: Rezaei F et al. (2016), CC BY, via PubMed Central (PMC5204110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5204110>. Published caption: "Panoramic radiograph demonstrating a large multilocular radiolucent lesion of the right mandible."
+
+## rad1-26122700570b5-006
+- Image rocov2-train-058316: Mabile CM et al. (2021), CC BY, via PubMed Central (PMC8221652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221652>. Published caption: "Thyroid Doppler with increased vascularity"
+
+## rad1-26122700570b5-034
+- Image rocov2-train-014322: Pucher B et al. (2018), CC BY, via PubMed Central (PMC6029493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029493>. Published caption: "The recurrence of thyrohyoid TGDC in 12-year-old girl in MR imaging."
+
+## rad1-26122700570b5-039
+- Image rocov2-train-044418: Dobish MA et al. (2018), CC BY, via PubMed Central (PMC6180988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180988>. Published caption: "Sagittal CT demonstrates erosion of the skull base and protrusion of the TMJ."
+
+## rad1-26122700570b5-047
+- Image rocov2-train-045259: Kamiloglu B et al. (2014), CC BY, via PubMed Central (PMC4057553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057553>. Published caption: "Panoramic image showing unilateral impacted canine in maxilla of a male patient."
+
+## rad1-26122700570b5-054
+- Image rocov2-train-035731: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Two unerupted normally oriented conical supernumerary teeth causing failure of eruption of 11 and 21."
+
+## rad1-26122700570b5-064
+- Image rocov2-train-013158: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "An OPG shows hypoplastic maxillary and mandibular bones, widened mandibular angles, and unerupted and maloccluded tooth"
+
+## rad1-26122700570b5-073
+- Image rocov2-train-042761: Gray SC et al. (2020), CC BY, via PubMed Central (PMC7433264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433264>. Published caption: "Magnified axial non-contrasted computed tomography with soft tissue window again demonstrates the gas-filled branching parotid ductal pattern (white arrow). The left parotid gland appears otherwise morphologically normal, with no features of inflammation."
+
+## rad1-26122700570b5-080
+- Image rocov2-valid-005844: Agrawal P et al. (2022), CC BY, via PubMed Central (PMC9440348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440348>. Published caption: "Orthopantomogram showing oblique radiolucent line extending from the extraction socket of the right third molar fracturing the right angle of the mandible (arrow)."
+
+## rad1-26122700570b5-084
+- Image rocov2-train-008460: Tunio MA et al. (2013), CC BY, via PubMed Central (PMC3600337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600337>. Published caption: "Computed tomography (CT) axial images of neck showing left supraclavicular solid mass of size 3.2 × 2.5 cm encasing the vessels."
+
+## rad1-26122700570b5-091
+- Image rocov2-train-002206: Dayton K et al. (2014), CC BY, via PubMed Central (PMC4273473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273473>. Published caption: "CT image demonstrating tracheal compression secondary to a large expanding ranula."

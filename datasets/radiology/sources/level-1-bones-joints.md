@@ -4075,3 +4075,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-082
 - Image rocov2-test-004065: Kraler B et al. (2022), CC BY, via PubMed Central (PMC8765581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765581>. Published caption: "Anteroposterior radiograph of the pelvis at presentation with subtle erosive changes of the symphysis (arrow)."
+
+## rad1-26122700570b5-004
+- Image rocov2-train-013895: Edison MN et al. (2016), CC BY, via PubMed Central (PMC5010379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010379>. Published caption: "Magnetic Resonance Imaging (MRI) Imaging of a Shoulder Mass in a 28-Year-Old Female. A T2 fat-saturated sequence demonstrates a 10.6 cm hyperintense fluid collection (white arrowheads) with multiple foci of internal debris, consistent with rice body formation "
+
+## rad1-26122700570b5-005
+- Image rocov2-train-028481: Parkar AP (2016), CC BY, via PubMed Central (PMC6100662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100662>. Published caption: "Coronal CT. Patient who had ACL construction five years ago, tunnel widening is seen in the tibia (slightly saccular expansion of the tunnel, arrows)."
+
+## rad1-26122700570b5-018
+- Image rocov2-train-041070: Khan RA et al. (2010), CC BY, via PubMed Central (PMC2987908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987908>. Published caption: "Enlarged 2nd and 3rd toes with well appreciated increase in size of metatarsals, phalanges and soft tissues on x-ray."
+
+## rad1-26122700570b5-045
+- Image rocov2-valid-002631: Keltz E et al. (2022), CC BY, via PubMed Central (PMC9049154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9049154>. Published caption: "Lateral View in a Patient Diagnosed with Ehler-Danlos Demonstrating Patella Alta."
+
+## rad1-26122700570b5-049
+- Image rocov2-train-030251: Minami Y et al. (2018), CC BY, via PubMed Central (PMC5828491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828491>. Published caption: "Plain radiograph showing osteolytic changes at the medial side of the left iliac bone."
+
+## rad1-26122700570b5-069
+- Image rocov2-train-038767: Kazakos CJ et al. (2006), CC BY, via PubMed Central (PMC1555585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1555585>. Published caption: "Axial CT scan revealed a soft tissue mass localized in the lower scapular region with intralesional calcifications and a secondary osseous invasion of the lower scapula."
+
+## rad1-26122700570b5-078
+- Image rocov2-train-039416: Mannepalli S et al. (2010), CC BY, via PubMed Central (PMC2845112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845112>. Published caption: "MRI of the left thigh showing a sinus tract (↔) from the proximal femur."
+
+## rad1-26122700570b5-081
+- Image rocov2-train-047790: Dutta S et al. (2009), CC BY, via PubMed Central (PMC2804729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804729>. Published caption: "MRI in sagital plane showing the collection was superficial to the muscles of the back and the gluteal region but deep to the posterior layer of the thoraco-lumbar fascia."
+
+## rad1-26122700570b5-095
+- Image rocov2-train-002390: Keikhaei B et al. (2011), CC BY, via PubMed Central (PMC3224508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224508>. Published caption: "MRI scan shows a large hyper signal mass in the right iliopsoas muscle"
