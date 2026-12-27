@@ -3355,3 +3355,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-075
 - Image rocov2-train-008994: Matlik HN et al. (2021), CC BY, via PubMed Central (PMC8315891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8315891>. Published caption: "MR venography shows filling defect attenuating the left transverse sinus and sigmoid and internal jugular veins (arrow)."
+
+## rad1-26122700353e0-001
+- Image rocov2-train-015383: Gonzalez HH et al. (2019), CC BY, via PubMed Central (PMC6516617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6516617>. Published caption: "Magnetic resonance imaging (MRI) of the brain with contrast depicting meningeal enhancement (red arrow) with ring-enhancing lesions involving multiple lobes (yellow arrows)."
+
+## rad1-26122700353e0-025
+- Image rocov2-train-059815: Yücel H et al. (2021), CC BY, via PubMed Central (PMC7947728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7947728>. Published caption: "Cerebral and cerebellar atrophy in T2-weighted cranial magnetic resonance images"
+
+## rad1-26122700353e0-027
+- Image rocov2-train-037327: João RB et al. (2017), CC BY, via PubMed Central (PMC5710689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5710689>. Published caption: "Brain Magnetic Resonance Imaging (FLAIR) in axial section showing hypersignal in the left anterior and posterior insular cortex topography, with sparing of the left angular and supramarginal gyri."
+
+## rad1-26122700353e0-034
+- Image rocov2-train-030864: Higuchi S et al. (2018), CC BY, via PubMed Central (PMC6293262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6293262>. Published caption: "Brain magnetic resonance imaging of the patient at the age of 4 years. A hypoplastic anterior pituitary gland (arrowhead), with a visible but thin stalk, and an eutopic posterior pituitary gland are shown"
+
+## rad1-26122700353e0-049
+- Image rocov2-train-033653: Raina S et al. (2009), CC BY, via PubMed Central (PMC2811984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811984>. Published caption: "Axial FLAIR image showing white matter lesions with frontoparietal lobe atrophy with thin corpus callosum (arrows) and prominent lateral ventricle with cavum septum pellucidum"
+
+## rad1-26122700353e0-064
+- Image rocov2-train-033677: Dănciulescu Miulescu R et al. (2013), CC BY, via PubMed Central (PMC3806032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806032>. Published caption: "Skull X-Ray exam showing disseminated osteolytic lesions"
+
+## rad1-26122700353e0-068
+- Image rocov2-train-042142: Yadav P et al. (2010), CC BY, via PubMed Central (PMC3087991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087991>. Published caption: "T1 sagittal magnetic resonance imaging showing reduced size of anterior pituitary gland (arrow)"

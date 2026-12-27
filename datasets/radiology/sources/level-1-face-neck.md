@@ -3235,3 +3235,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-080
 - Image rocov2-train-048493: Koulouris C et al. (2021), CC BY, via PubMed Central (PMC8063807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063807>. Published caption: "CT scan showing the enlarge thyroid gland and the compressed trachea shifted to the left."
+
+## rad1-26122700353e0-011
+- Image rocov2-train-024862: Kawa S (2019), CC BY, via PubMed Central (PMC7930805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930805>. Published caption: "MRI findings of IgG4-related salivary gland lesions exhibiting bilateral swelling (arrows)."
+
+## rad1-26122700353e0-022
+- Image rocov2-train-031653: Taori K et al. (2011), CC BY, via PubMed Central (PMC3522327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522327>. Published caption: "Plain Radiograph, AP View of the Neck Shows Soft Tissue Opacity on the Upper Left Side of the Neck With Central Amorphous Calcifications."
+
+## rad1-26122700353e0-036
+- Image rocov2-train-016414: Ferrés-Amat E et al. (2015), CC BY, via PubMed Central (PMC4381677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381677>. Published caption: "Preoperative angiography: left common carotid angiogram, lateral projection, and arterial phase showing extensive mandibular AVM with arterial supply from multiple sources and drainage into the dilated inferior alveolar vein."
+
+## rad1-26122700353e0-037
+- Image rocov2-train-028795: Zhou Y et al. (2014), CC BY, via PubMed Central (PMC3861583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861583>. Published caption: "CT scan showing that the mass extends into the left thyroid gland. CT, computed tomography."
+
+## rad1-26122700353e0-046
+- Image rocov2-train-008070: Mohamed Ali AA et al. (2016), CC BY, via PubMed Central (PMC6243298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243298>. Published caption: "MR shows a hyperintense lesion in the pre- and postauricular region (arrow)."

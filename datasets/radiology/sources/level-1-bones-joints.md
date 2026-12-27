@@ -3724,3 +3724,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-081
 - Image rocov2-train-032461: Shu HT et al. (2021), CC BY, via PubMed Central (PMC7854336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854336>. Published caption: "Sagittal T2-weighted MRI of the left knee in patient 2Sagittal T2-weighted MRI of the left knee demonstrating an increased signal in the proximal aspect of the PCL (red arrow), suggesting possible PCL avulsion injury. This was supported by a physical examinati"
+
+## rad1-26122700353e0-015
+- Image rocov2-train-039659: Awan O et al. (2015), CC BY, via PubMed Central (PMC4321666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4321666>. Published caption: "Magnified oblique radiograph of the right foot in a 17-year-old male better delineates the abnormal articulation between the cuboid (arrow) and the navicular."
+
+## rad1-26122700353e0-021
+- Image rocov2-train-031741: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Fluorodeoxyglucose–Positron Emission Tomography Showing Uptake in the Anterior Iliac Spine Compatible With Bony Metastases"
+
+## rad1-26122700353e0-042
+- Image rocov2-train-056348: Bassir RA et al. (2014), CC BY, via PubMed Central (PMC4317074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317074>. Published caption: "Lateral plain radiograph showing a solitary calcification on the left knee"
+
+## rad1-26122700353e0-072
+- Image rocov2-train-018800: van Gelein Vitringa VM et al. (2013), CC BY, via PubMed Central (PMC3637590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637590>. Published caption: "Transversal MRI projection. FISP acquisition MRI in axial plane showing affected and normal contralateral shoulder. In the affected right shoulder there is a convex glenoid form (Birch type 2) and humeral head subluxation. The contralateral left shoulder is no"
+
+## rad1-26122700353e0-073
+- Image rocov2-test-000071: Kazemi SM et al. (2022), CC BY, via PubMed Central (PMC8837448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837448>. Published caption: "Preoperative anteroposterior pelvic X-ray of a 31-year-old female shows narrowing of joint space and cortical erosions and lucency in the acetabulum and femoral head of the right hip."

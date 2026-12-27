@@ -8281,3 +8281,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-082
 - Image rocov2-train-021497: Samir A et al. (2020), CC BY, via PubMed Central (PMC7705406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7705406>. Published caption: "A 52-year-old male patient who had positive contact history with recently proved COVID-19 patient and was completely asymptomatic: Axial HRCT chest lung window showed left lower lobar patchy GGOs with secondary fibrosing changes (red arrows). Clinical decision"
+
+## rad1-26122700353e0-002
+- Image rocov2-train-010015: Karapetyan L et al. (2017), CC BY, via PubMed Central (PMC5618741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618741>. Published caption: "2.1 × 1.5 cm soft tissue infiltrating along the manubrium with underlying destruction of the bone."
+
+## rad1-26122700353e0-005
+- Image rocov2-valid-009630: Girgin S et al. (2022), CC BY, via PubMed Central (PMC9421346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9421346>. Published caption: "Multilobular bilateral pulmonary infiltration on chest X-ray"
+
+## rad1-26122700353e0-007
+- Image rocov2-train-031858: Tan S et al. (2021), CC BY, via PubMed Central (PMC8221653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221653>. Published caption: "Axial view of repeat CT chest two months after initial CT, re-demonstrating dominant mass in the right upper lobe, measuring up to 6.4 x 5.2 cm."
+
+## rad1-26122700353e0-010
+- Image rocov2-test-000923: Sivayoganathan T et al. (2022), CC BY, via PubMed Central (PMC9148616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9148616>. Published caption: "Axial CT thorax image demonstrating an aggressive anterior mediastinal mass.The mass overlaid the sternum and manubrium and was locally invasive, obstructing the superior vena cava and the left brachiocephalic vein. The mass also extended into the left pleural"
+
+## rad1-26122700353e0-012
+- Image rocov2-train-052780: Coco D et al. (2021), CC BY, via PubMed Central (PMC8444118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8444118>. Published caption: "computed tomography (CT) scan showed the displacement of the stomach above the gastro esophageal junction; the stomach appeared upside-down with the antrum showing huge gastric distension with no free fluid or air"
+
+## rad1-26122700353e0-014
+- Image rocov2-train-005379: Srinivas R et al. (2007), CC BY, via PubMed Central (PMC1950478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950478>. Published caption: "Chest radiograph shows bilateral perihilar alveolar opacities."
+
+## rad1-26122700353e0-016
+- Image rocov2-train-041679: Avula A et al. (2020), CC BY, via PubMed Central (PMC7594666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594666>. Published caption: "Non-contrast computed tomography of the chest, axial view, showing a new ground-glass opacity of the right lower lung field (red circle)."
+
+## rad1-26122700353e0-017
+- Image rocov2-valid-006747: Vennamaneni V et al. (2022), CC BY, via PubMed Central (PMC8971110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971110>. Published caption: "Chest x-ray showing diffuse bilateral opacities in the upper lungs."
+
+## rad1-26122700353e0-018
+- Image rocov2-train-021675: Ha YR et al. (2016), CC BY, via PubMed Central (PMC4983789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983789>. Published caption: "B-lines. B-line (arrow) is a bright comet-tail artifact that arises from the pleural line (arrowhead). It will move with lung sliding, if the sliding is present, and extends to the end of the screen without fading"
+
+## rad1-26122700353e0-019
+- Image rocov2-test-002767: Kim JJ et al. (2022), CC BY, via PubMed Central (PMC9440500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440500>. Published caption: "Chest CT on admission revealing abnormal fluid collection surrounding descending thoracic aorta (*)"
+
+## rad1-26122700353e0-020
+- Image rocov2-test-005782: Łyżwa E et al. (2022), CC BY, via PubMed Central (PMC9406696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406696>. Published caption: "CT scan (2017) shows diffuse nodules and bilateral conglomerate masses (arrows) associated with distortion of lung architecture."
+
+## rad1-26122700353e0-024
+- Image rocov2-test-004727: Pontiki AA et al. (2022), CC BY, via PubMed Central (PMC9450702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450702>. Published caption: "18F-fluorodeoxyglucose positron emission tomography integrated with CT showing heterogeneous radiotracer uptake within a pulmonary mass originating in the right upper lobe and infiltrating the chest wall, as well as low-grade metabolic activity in right lower "
+
+## rad1-26122700353e0-026
+- Image rocov2-test-009578: Ye L et al. (2022), CC BY, via PubMed Central (PMC9076294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076294>. Published caption: "The nodule in the right lower lobe of lung, with clear margin."
+
+## rad1-26122700353e0-028
+- Image rocov2-train-054200: Abu-Zidan FM et al. (2011), CC BY, via PubMed Central (PMC3170312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170312>. Published caption: "Erect chest X-ray showing free air under the right diaphragm."
+
+## rad1-26122700353e0-029
+- Image rocov2-train-019664: Singham S et al. (2009), CC BY, via PubMed Central (PMC3097779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097779>. Published caption: "Part of the body and antrum of the stomach are demonstrated above the diaphragm. The fundus is located below the diaphragm. The duodenum is compressed against the diaphragm."
+
+## rad1-26122700353e0-031
+- Image rocov2-train-007349: Santos I et al. (2020), CC BY, via PubMed Central (PMC7797455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797455>. Published caption: "Repeat chest radiography on day five of the hospital stay. The image shows bilateral infiltrates involving predominantly the middle and lower lung fields (arrows)"
+
+## rad1-26122700353e0-033
+- Image rocov2-test-005699: Sidhom F et al. (2022), CC BY, via PubMed Central (PMC8867714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8867714>. Published caption: "CT of the chest without contrast showing right upper lobe nodule (white arrow).CT: computed tomography"
+
+## rad1-26122700353e0-041
+- Image rocov2-valid-004410: Yuan L et al. (2022), CC BY, via PubMed Central (PMC8735712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735712>. Published caption: "Chest computed tomography scan: the nodule with a thin wall bulla was located in the dorsal segment of the right lower lobe, with a size of 2.0 × 0.8 cm."
+
+## rad1-26122700353e0-044
+- Image rocov2-train-044136: Hu X et al. (2015), CC BY, via PubMed Central (PMC4428853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4428853>. Published caption: "HRCT scan of the chest, showing diffuse micronodules and tree-in-bud opacities."
+
+## rad1-26122700353e0-047
+- Image rocov2-valid-007330: Pérez AP et al. (2021), CC BY, via PubMed Central (PMC8556123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8556123>. Published caption: "Axial contrast-enhanced chest CT in lung window showing bilateral peripheral ground-glass opacities."
+
+## rad1-26122700353e0-048
+- Image rocov2-train-016088: Gattu R et al. (2020), CC BY, via PubMed Central (PMC7773299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773299>. Published caption: "Axial image from a CT angiography of the head and neck at the level of the aortic arch. The image displays randomly distributed ground-glass opacities bilaterally (yellow arrows)CT: computed tomography"
+
+## rad1-26122700353e0-054
+- Image rocov2-train-048345: Daha SK et al. (2019), CC BY, via PubMed Central (PMC7580416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580416>. Published caption: "Chest x-ray showing eventration of diaphragm and bowel gases in the right thoracic region."
+
+## rad1-26122700353e0-066
+- Image rocov2-train-057581: Bistre J et al. (2021), CC BY, via PubMed Central (PMC8178127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8178127>. Published caption: "Chest X-ray on admission.Chest X-ray on admission showing bilateral ground-glass opacities consistent with COVID-19 infection."
+
+## rad1-26122700353e0-067
+- Image rocov2-train-017020: Katakura H et al. (2017), CC BY, via PubMed Central (PMC5222768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5222768>. Published caption: "Contrast chest CT shows a right hilar mass that has invaded and occluded the right pulmonary artery"
+
+## rad1-26122700353e0-071
+- Image rocov2-train-057564: Sadaqat M et al. (2011), CC BY, via PubMed Central (PMC3099517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099517>. Published caption: "CT of chest showing hyperexpansion of posterior segment of right upper lobe and attenuated vascular markings"
+
+## rad1-26122700353e0-074
+- Image rocov2-train-011364: Hariharan D et al. (2006), CC BY, via PubMed Central (PMC1687187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1687187>. Published caption: "An axial slice from computerised tomography confirming the spleen in the chest (X)."
+
+## rad1-26122700353e0-075
+- Image rocov2-valid-001490: Amaqdouf S et al. (2022), CC BY, via PubMed Central (PMC8626156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626156>. Published caption: "Axial image (lung windows) from the CT pulmonary angiogram demonstrating extensive multifocal patchy ground-glass opacities in lung parenchyma."

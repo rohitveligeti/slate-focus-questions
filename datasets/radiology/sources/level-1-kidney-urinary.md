@@ -2608,3 +2608,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-058
 - Image rocov2-train-040388: Trabelsi A et al. (2010), CC BY, via PubMed Central (PMC5649941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649941>. Published caption: "Computed tomography scan showing an important thickening of the bladder wall."
+
+## rad1-26122700353e0-006
+- Image rocov2-test-003911: Sulistio PA et al. (2022), CC BY, via PubMed Central (PMC9529555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9529555>. Published caption: "A plain abdominal radiograph showed soft tissue swelling in the penile region, with no diastasis pubic symphysis and opaque shadow in the urinary tract."
+
+## rad1-26122700353e0-008
+- Image rocov2-train-048560: Ratola A et al. (2015), CC BY, via PubMed Central (PMC4531181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4531181>. Published caption: "11-year-old adolescent female with left-to-right crossed renal ectopia. Sagittal RM scan, showing a clear plane of separation between the two kidneys (white arrow) and each kidney, having its own Gerota's fascia."
+
+## rad1-26122700353e0-045
+- Image rocov2-train-009770: Ou Z et al. (2013), CC BY, via PubMed Central (PMC3786811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3786811>. Published caption: "Pelvic computed tomography (CT) scan revealing a heterogenous mass occupying the majority of the prostate."
+
+## rad1-26122700353e0-050
+- Image rocov2-train-047133: Targonski C et al. (2020), CC BY, via PubMed Central (PMC7660411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7660411>. Published caption: "Computed Tomography Image of Patient BP's Renal Cell CarcinomaImaged in February of 2014, this thoracic computed tomogram with intravenous contrast shows a 5.7 × 4.8-cm mass in the left kidney."
+
+## rad1-26122700353e0-055
+- Image rocov2-train-042204: Weissman S et al. (2018), CC BY, via PubMed Central (PMC6300388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300388>. Published caption: "CT scan clearly delineating the formation of a nephrocutaneous fistulous tract"

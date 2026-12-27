@@ -1402,3 +1402,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-069
 - Image rocov2-train-014835: Manden PK et al. (2009), CC BY, via PubMed Central (PMC2714570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714570>. Published caption: "CT chest showing posterior pneumorrhachis"
+
+## rad1-26122700353e0-065
+- Image rocov2-test-004252: Fadila et al. (2021), CC BY, via PubMed Central (PMC8549577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549577>. Published caption: "Axial section MRI cervical spine showing intramedullary T2W hyperintensity. Note that on the axial image it is seen predominantly involving the central region, relatively sparing the lateral aspect. MRI: magnetic resonance imaging"

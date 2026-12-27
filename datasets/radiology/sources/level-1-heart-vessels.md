@@ -5026,3 +5026,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035faf-077
 - Image rocov2-valid-000295: Ali T et al. (2022), CC BY, via PubMed Central (PMC9018456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018456>. Published caption: "Arterial phase sagittal view of the aortomesenteric angle of 14 degrees.L1: 1st lumbar vertebra; S: superior mesenteric artery; A: abdominal aorta; Blue arrow: compressed left renal vein"
+
+## rad1-26122700353e0-004
+- Image rocov2-valid-006299: Sirajuddin A et al. (2021), CC BY, via PubMed Central (PMC8262179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262179>. Published caption: "Subendocardial enhancement in a 44-year-old man with a history of CAD, MI, and tobacco use who was referred for cardiac MRI to assess MI size. Short-axis LGE cardiac MR image of the LV shows subendocardial-based enhancement, with about 75% transmural extent wi"
+
+## rad1-26122700353e0-013
+- Image rocov2-train-034077: Martin RA et al. (2017), CC BY, via PubMed Central (PMC5965240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965240>. Published caption: "Portable anterior-posterior chest radiograph reveals pneumopericadium (stars) and dependent fluid (arrows) between myocardial and pericardial fat."
+
+## rad1-26122700353e0-023
+- Image rocov2-train-039972: Ali R et al. (2018), CC BY, via PubMed Central (PMC6029746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029746>. Published caption: "Transthoracic echocardiogram. Yellow arrow pointing towards left atrial mass"
+
+## rad1-26122700353e0-035
+- Image rocov2-train-029915: Tapia GP et al. (2015), CC BY, via PubMed Central (PMC4603058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4603058>. Published caption: "CT scan image. Axial view. RALS. (Blue arrow, aberrant left subclavian artery; red arrow, trachea; yellow arrow, right aortic arch.) CT = computed tomography, RALS = right aortic arch with aberrant left subclavian artery."
+
+## rad1-26122700353e0-040
+- Image rocov2-train-013477: Tiwari A et al. (2017), CC BY, via PubMed Central (PMC5563395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5563395>. Published caption: "2D echocardiogram of the heart in apical four chamber view showing a right ventricular mass (arrow) arising from the free wall."
+
+## rad1-26122700353e0-056
+- Image rocov2-train-006980: Rupprecht H et al. (2019), CC BY, via PubMed Central (PMC6545437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6545437>. Published caption: "Computer-assisted tomography: pericardial tamponade"
