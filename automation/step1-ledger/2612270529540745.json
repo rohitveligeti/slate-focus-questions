@@ -1,67 +1,64 @@
 {
  "run": "2612270529540745",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
   "rad1-2612270207a5d-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-089": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-067": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-068": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-008": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-001": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-012": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-087": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only missing teeth, no cause in the caption"
   },
   "rad1-2612270003ea2-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only radiolucent area"
   },
-  "rad1-261227002243c-028": {
-   "status": "claimed"
+  "rad1-2612270013f13-067": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only absent incisors, no cause in the caption"
+  },
+  "rad1-26122700545a0-100": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
+  },
+  "rad1-2612262319dac-008": {
+   "status": "failed",
+   "note": "also defensible: Maxillary prominences"
+  },
+  "rad1-26122700355ad-011": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 58%; The caption says only 'impacted canine tooth' and does not name the jaw, while the key (mandibular prominences) and 'impacted canine in the lower jaw' depend on it being mandibular; an upper canine, the more common impaction, would make 'maxillary prominences' right."
+  },
+  "rad1-2612270148d27-061": {
+   "status": "used",
+   "question": "step1-2612270529540745-12",
+   "fact": "unerupted-teeth-in-the-maxilla-d5e6c5"
+  },
+  "rad1-26122701481a3-068": {
+   "status": "used",
+   "question": "step1-2612270529540745-08",
+   "fact": "partly-opacified-maxillary-sinuses-baafaf"
+  },
+  "rad1-2612270110f7f-060": {
+   "status": "used",
+   "question": "step1-2612270529540745-01",
+   "fact": "inverted-upper-third-molar-1cf7d5"
+  },
+  "rad1-26122621239dc-075": {
+   "status": "used",
+   "question": "step1-2612270529540745-11",
+   "fact": "supernumerary-premolar-dc7d3d"
+  },
+  "rad1-26122621264f7-080": {
+   "status": "used",
+   "question": "step1-2612270529540745-06",
+   "fact": "foreign-body-in-the-maxillary-sinus-fcb7ff"
+  },
+  "rad1-26122702027e8-066": {
+   "status": "used",
+   "question": "step1-2612270529540745-04",
+   "fact": "bone-loss-around-tooth-roots-9b6478"
   }
  }
 }

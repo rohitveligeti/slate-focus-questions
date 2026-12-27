@@ -1,67 +1,68 @@
 {
  "run": "261227052920d934",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
-  "rad1-261227004912c-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-028": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-080": {
-   "status": "claimed"
-  },
   "rad1-26122616158d9-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal object over the heart, site and cause not given"
   },
   "rad1-2612270122af5-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide mediastinum with no cause in the caption"
   },
   "rad1-2612262355772-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-006": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny nodules with no cause in the caption"
   },
   "rad1-26122701104e8-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide mediastinum with no cause in the caption"
   },
-  "rad1-2612262120163-057": {
-   "status": "claimed"
+  "rad1-2612261613755-083": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Neutrophils pack infected alveoli; Cardiomegaly and an ICD make cardiogenic edema or pneumonia with effusions as likely as ARDS; a low-quality film cannot separate injured-capillary leak from neutrophil-filled alveoli."
   },
-  "rad1-26122617150d7-069": {
-   "status": "claimed"
+  "rad1-261226182173b-033": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
   },
-  "rad1-26122621588e7-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-004": {
-   "status": "claimed"
+  "rad1-2612262139bb0-076": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Hyperresonance, faint breath sounds; Two arrows mark differently dense areas and the right lung is very lucent, so the abnormal area is ambiguous between consolidation and hyperresonance"
   },
   "rad1-26122621254a9-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Infected exudate fills the alveoli"
+  },
+  "rad1-26122621582d0-075": {
+   "status": "used",
+   "question": "step1-261227052920d934-06",
+   "fact": "pneumothorax-28f34e"
+  },
+  "rad1-2612262156138-028": {
+   "status": "used",
+   "question": "step1-261227052920d934-02",
+   "fact": "pleural-effusion-98f3dc"
+  },
+  "rad1-2612261620821-090": {
+   "status": "used",
+   "question": "step1-261227052920d934-17",
+   "fact": "lobar-pneumonia-f70e01"
+  },
+  "rad1-2612262120163-057": {
+   "status": "used",
+   "question": "step1-261227052920d934-14",
+   "fact": "pneumonia-96f1f1"
+  },
+  "rad1-26122617150d7-069": {
+   "status": "used",
+   "question": "step1-261227052920d934-15",
+   "fact": "sarcoidosis-2036cd"
   }
  }
 }

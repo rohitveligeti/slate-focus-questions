@@ -1,67 +1,89 @@
 {
  "run": "26122705290d6b02",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:04+00:00",
  "questions": {
-  "rad1-261227002820a-062": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-092": {
-   "status": "claimed"
-  },
   "rad1-2612270110f7f-058": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Bony outgrowths with no cause in the caption"
   },
   "rad1-26122700216cd-019": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-071": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-040": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Bullet beside the spine with no injury described"
   },
   "rad1-26122702027e8-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-069": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-031": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Tracer type cannot be told from the fused picture"
   },
   "rad1-26122701488a3-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Expansile sacral lesion without a diagnosis"
+  },
+  "rad1-2612262024b44-069": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 39%"
+  },
+  "rad1-26122621254a9-040": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
+  },
+  "rad1-26122620151fe-040": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-26122621264f7-001": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-11",
+   "fact": "chiari-i-malformation-with-syringomyelia-a9e989"
+  },
+  "rad1-261226232471b-067": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-18",
+   "fact": "spinal-dural-arteriovenous-fistula-8c7d76"
+  },
+  "rad1-2612262319dac-088": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-13",
+   "fact": "breast-metastasis-on-dotatate-pet-mri-d7b6f4"
+  },
+  "rad1-261226182996d-034": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-03",
+   "fact": "fracture-of-the-c2-body-with-prevertebra-4d9ae4"
+  },
+  "rad1-26122616190a6-092": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-01",
+   "fact": "scoliosis-from-vertebral-segmentation-de-a63192"
+  },
+  "rad1-26122620151fe-031": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-17",
+   "fact": "annular-tear-of-a-lumbar-disc-bc72b7"
+  },
+  "rad1-26122617256b0-091": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-09",
+   "fact": "spondylodiscitis-22d03b"
+  },
+  "rad1-2612270042188-056": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-14",
+   "fact": "increased-uptake-in-a-lumbar-facet-joint-180d8c"
+  },
+  "rad1-261227002820a-062": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-00",
+   "fact": "spondylolisthesis-of-c7-on-t1-f74ef5"
+  },
+  "rad1-2612270029119-071": {
+   "status": "used",
+   "question": "step1-26122705290d6b02-07",
+   "fact": "spinal-cord-atrophy-with-myelomalacia-8afc58"
   }
  }
 }

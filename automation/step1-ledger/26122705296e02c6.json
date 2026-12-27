@@ -1,67 +1,82 @@
 {
  "run": "26122705296e02c6",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-2612270129fbf-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-047": {
-   "status": "claimed"
+  "rad1-2612262125a3b-067": {
+   "status": "failed",
+   "note": "also defensible: Fluid splits the choroid from the sclera"
   },
   "rad1-2612262155a7d-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-017": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 29%"
   },
   "rad1-2612270055a38-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose GNAQ or GNA11 is often mutated"
   },
-  "rad1-2612270049eeb-036": {
-   "status": "claimed"
+  "rad1-261226182224c-087": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: The cells often carry a BRAF mutation"
   },
-  "rad1-2612262125a3b-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-055": {
-   "status": "claimed"
+  "rad1-2612270122988-076": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 28% and 36%"
   },
   "rad1-2612262158f09-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e02c6-12",
+   "fact": "dislocated-eye-lens-600472"
+  },
+  "rad1-2612270129fbf-064": {
+   "status": "used",
+   "question": "step1-26122705296e02c6-00",
+   "fact": "optic-disc-drusen-194204"
+  },
+  "rad1-26122701104e8-017": {
+   "status": "used",
+   "question": "step1-26122705296e02c6-05",
+   "fact": "hyperthyroidism-f4292e"
   },
   "rad1-26122616158d9-053": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e02c6-13",
+   "fact": "femoral-artery-pseudoaneurysm-d435e2"
+  },
+  "rad1-2612270048fb6-041": {
+   "status": "used",
+   "question": "step1-26122705296e02c6-07",
+   "fact": "retinal-detachment-96aea8"
+  },
+  "rad1-2612270148bae-028": {
+   "status": "used",
+   "question": "step1-26122705296e02c6-03",
+   "fact": "distended-lens-capsule-84d215"
   },
   "rad1-2612262125fd6-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e02c6-14",
+   "fact": "choroidal-melanoma-6533cd"
   },
   "rad1-2612270002330-060": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e02c6-15",
+   "fact": "choroidal-detachment-af1f09"
   },
-  "rad1-26122621274b9-019": {
-   "status": "claimed"
+  "rad1-2612270049eeb-036": {
+   "status": "used",
+   "question": "step1-26122705296e02c6-09",
+   "fact": "papillary-thyroid-carcinoma-d78de4"
   },
   "rad1-2612270055545-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e02c6-17",
+   "fact": "fish-bone-in-the-sternocleidomastoid-mus-613994"
   },
   "rad1-2612262354cff-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-047": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e02c6-18",
+   "fact": "axillary-lymph-node-metastasis-52e8db"
   }
  }
 }

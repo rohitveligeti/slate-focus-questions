@@ -1,67 +1,73 @@
 {
  "run": "2612270529ec6048",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
-  "rad1-2612262124fa1-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-061": {
-   "status": "claimed"
-  },
-  "rad1-dx-032": {
-   "status": "claimed"
-  },
   "rad1-26122622286c6-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung cavity with no cause in the caption"
   },
   "rad1-26122700546c0-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy-paving pattern with no cause in the caption"
   },
   "rad1-26122621582d0-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-051": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-070": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-087": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-011": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
   "rad1-2612261925fa9-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Inside the alveoli of a single lobe"
+  },
+  "rad1-2612261815c73-077": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Fibrin walls off the pleural fluid; finding not visible; A single slice does not separate intrathoracic stomach from a loculated empyema with an air-fluid level, so two options are defensible; text alone: right at 33% and 44%"
+  },
+  "rad1-26122700274d4-051": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Granulomas undergo caseous necrosis; A solitary nodule does not separate metastasis from granuloma, and no history is given; text alone: right at 30% and 36%"
+  },
+  "rad1-dx-032": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-03",
+   "fact": "pericardial-effusion-f0032a"
+  },
+  "rad1-261227000371d-011": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-16",
+   "fact": "bronchiectasis-1c7511"
+  },
+  "rad1-2612262124fa1-028": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-00",
+   "fact": "pulmonary-tuberculosis-7bdbee"
+  },
+  "rad1-2612261618136-011": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-14",
+   "fact": "hydropneumothorax-55af79"
+  },
+  "rad1-2612261621f7b-020": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-12",
+   "fact": "diaphragmatic-hernia-2986a0"
+  },
+  "rad1-261227014804b-028": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-17",
+   "fact": "loculated-pleural-effusion-7e73d0"
   },
   "rad1-26122621150eb-059": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529ec6048-19",
+   "fact": "lymphangioleiomyomatosis-d73a2c"
+  },
+  "rad1-261226161402e-072": {
+   "status": "used",
+   "question": "step1-2612270529ec6048-11",
+   "fact": "cyst-of-the-posterior-mediastinum-2127c4"
   }
  }
 }

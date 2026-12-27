@@ -1,67 +1,80 @@
 {
  "run": "2612270529db07af",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612261826e3b-044": {
-   "status": "claimed"
+  "rad1-26122617150d7-028": {
+   "status": "failed",
+   "note": "also defensible: Bruising over the flank; text alone: right at 28% and 34%"
   },
   "rad1-2612270128199-087": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-090": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Mesentery is trapped in a bowel loop; also defensible: Stasis or hypercoagulability in a vein; also defensible: Gas crosses a damaged gut lining; finding not visible; The image does not show one clear diagnosis: arrows point at bowel lumen rather than at the lesion, and mesenteric vein thrombosis or bowel wall gas cannot be excluded on this slice"
   },
   "rad1-2612262124fa1-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529db07af-09",
+   "fact": "diaphragmatic-hernia-ac3005"
   },
-  "rad1-261226182173b-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-066": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-050": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-094": {
-   "status": "claimed"
+  "rad1-2612261826e3b-044": {
+   "status": "used",
+   "question": "step1-2612270529db07af-00",
+   "fact": "portal-vein-thrombosis-df990f"
   },
   "rad1-2612262126cee-063": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529db07af-19",
+   "fact": "tumor-in-the-head-of-the-pancreas-303178"
+  },
+  "rad1-2612262355772-054": {
+   "status": "used",
+   "question": "step1-2612270529db07af-16",
+   "fact": "overfilled-gastric-balloon-027da3"
+  },
+  "rad1-26122615209e0-050": {
+   "status": "used",
+   "question": "step1-2612270529db07af-12",
+   "fact": "gas-in-the-stomach-wall-a762cb"
+  },
+  "rad1-261226182173b-042": {
+   "status": "used",
+   "question": "step1-2612270529db07af-10",
+   "fact": "acute-pancreatitis-1c34b4"
+  },
+  "rad1-2612270055a38-028": {
+   "status": "used",
+   "question": "step1-2612270529db07af-17",
+   "fact": "portal-venous-gas-bfc939"
+  },
+  "rad1-2612262027b41-039": {
+   "status": "used",
+   "question": "step1-2612270529db07af-07",
+   "fact": "retroperitoneal-hematoma-f7bdde"
+  },
+  "rad1-26122621239dc-084": {
+   "status": "used",
+   "question": "step1-2612270529db07af-03",
+   "fact": "deep-vein-thrombosis-58224b"
+  },
+  "rad1-2612261815c73-024": {
+   "status": "used",
+   "question": "step1-2612270529db07af-14",
+   "fact": "splenic-laceration-6909bc"
+  },
+  "rad1-2612261915812-066": {
+   "status": "used",
+   "question": "step1-2612270529db07af-13",
+   "fact": "hepatomegaly-a6c6f8"
+  },
+  "rad1-2612262125a3b-090": {
+   "status": "used",
+   "question": "step1-2612270529db07af-04",
+   "fact": "intussusception-b3ce23"
+  },
+  "rad1-26122621582d0-055": {
+   "status": "used",
+   "question": "step1-2612270529db07af-08",
+   "fact": "abscess-beside-the-hip-8fb84e"
   }
  }
 }

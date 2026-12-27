@@ -1,67 +1,49 @@
 {
  "run": "26122705292973ff",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-26122701488a3-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-043": {
-   "status": "claimed"
+  "rad1-2612262120163-068": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-26122700571c6-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-071": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-088": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-089": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-055": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 32%"
   },
   "rad1-261227011003d-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: First heart field"
+  },
+  "rad1-2612262126cee-034": {
+   "status": "failed",
+   "note": "also defensible: Platelets, fibrin and inflammatory cells; The explanation blames slow venous flow, but the caption's 'outflow vein' is the term for the draining vein of an arteriovenous access, which carries fast arterialized flow, so the slow-flow reasoning does not fit and 'Platelets, fibrin and inflammatory cells' is not safely excluded as a second righ"
+  },
+  "rad1-261227002793e-061": {
+   "status": "failed",
+   "note": "also defensible: Extra blood flow through the lungs"
+  },
+  "rad1-26122700216cd-086": {
+   "status": "failed",
+   "note": "confidence 58; finding not visible"
+  },
+  "rad1-261227012805a-036": {
+   "status": "failed",
+   "note": "also defensible: Stellate cells in a mucoid matrix"
+  },
+  "rad1-26122617295da-076": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-261227011001a-060": {
+   "status": "used",
+   "question": "step1-26122705292973ff-16",
+   "fact": "atrial-septal-defect-8ce133"
+  },
+  "rad1-2612270055545-089": {
+   "status": "used",
+   "question": "step1-26122705292973ff-11",
+   "fact": "cardiac-tamponade-0f36ed"
   }
  }
 }

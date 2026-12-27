@@ -1,67 +1,63 @@
 {
  "run": "2612270529dfd4ce",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-2612262333cd6-089": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-078": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-002": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-019": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-009": {
-   "status": "claimed"
-  },
   "rad1-26122700355ad-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small blurred image, the gap in the bone is hard to see"
   },
   "rad1-261226212896b-019": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Neutrophils and dead tissue form pus"
   },
   "rad1-26122701102e7-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Medial rectus muscle; text alone: right at 34% and 40%"
+  },
+  "rad1-261226232471b-028": {
+   "status": "failed",
+   "note": "tester chose Medial rectus muscle; finding not visible; Both maxillary sinuses are fully opacified, so the infraorbital nerve is as defensible as the medial rectus; the main abnormality is unclear; The caption also reports opacified ethmoid air cells and sphenoid sinuses, so the medial rectus (beside the ethmoid) and the pituitary gland (above and behind the sphenoid, as the explanation itself say"
+  },
+  "rad1-26122621269c7-088": {
+   "status": "failed",
+   "note": "confidence 72; text alone: right at 28% and 36%"
+  },
+  "rad1-2612270021e10-049": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-12",
+   "fact": "air-in-the-cochlea-dbef03"
+  },
+  "rad1-261227004211d-020": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-02",
+   "fact": "lingual-thyroid-24aa86"
+  },
+  "rad1-2612262157df4-080": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-17",
+   "fact": "deep-vein-thrombosis-4e99e2"
+  },
+  "rad1-26122621254a9-019": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-07",
+   "fact": "internal-jugular-vein-thrombosis-3d2d88"
+  },
+  "rad1-2612270110f7f-086": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-04",
+   "fact": "erosion-of-the-medial-orbital-wall-ea97ec"
+  },
+  "rad1-26122621262b3-042": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-09",
+   "fact": "hyoid-bone-fracture-18d5d3"
+  },
+  "rad1-2612262158f09-049": {
+   "status": "used",
+   "question": "step1-2612270529dfd4ce-03",
+   "fact": "epiglottitis-5a4884"
   }
  }
 }

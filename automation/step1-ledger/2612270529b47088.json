@@ -1,67 +1,89 @@
 {
  "run": "2612270529b47088",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612262158f09-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-009": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-035": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-005": {
-   "status": "claimed"
-  },
-  "rad1-dx-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-045": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names only a bony growth"
   },
   "rad1-2612270148d27-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives flattened epiphyses with no diagnosis"
   },
   "rad1-26122700552ed-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "loose subtalar implant"
   },
-  "rad1-2612262340ee7-042": {
-   "status": "claimed"
+  "rad1-26122616190a6-047": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
+  },
+  "rad1-2612261925fa9-045": {
+   "status": "failed",
+   "note": "tester chose Radial nerve; Lateral condyle fracture is classically tied to tardy ulnar palsy from nonunion and cubitus valgus, while the radial nerve is nearest acutely; two defensible answers"
+  },
+  "rad1-26122622286c6-030": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 68%"
+  },
+  "rad1-2612262158f09-011": {
+   "status": "used",
+   "question": "step1-2612270529b47088-00",
+   "fact": "rheumatoid-arthritis-f08b8b"
   },
   "rad1-2612262126cee-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529b47088-16",
+   "fact": "lateral-malleolus-fracture-659b1c"
   },
-  "rad1-2612270034e74-062": {
-   "status": "claimed"
+  "rad1-26122621254a9-065": {
+   "status": "used",
+   "question": "step1-2612270529b47088-12",
+   "fact": "pubic-ramus-fracture-293d0c"
   },
-  "rad1-26122620291d5-054": {
-   "status": "claimed"
+  "rad1-2612262021965-035": {
+   "status": "used",
+   "question": "step1-2612270529b47088-04",
+   "fact": "posterior-shoulder-fracture-dislocation-1dc55f"
+  },
+  "rad1-dx-079": {
+   "status": "used",
+   "question": "step1-2612270529b47088-06",
+   "fact": "distal-radius-fracture-d90f90"
+  },
+  "rad1-2612261915812-056": {
+   "status": "used",
+   "question": "step1-2612270529b47088-03",
+   "fact": "humeral-shaft-fracture-5dc3bd"
+  },
+  "rad1-2612261625c75-035": {
+   "status": "used",
+   "question": "step1-2612270529b47088-11",
+   "fact": "posterior-hip-dislocation-f6f6a7"
   },
   "rad1-2612261613755-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529b47088-19",
+   "fact": "atypical-femoral-fracture-d1ced5"
+  },
+  "rad1-2612262340ee7-042": {
+   "status": "used",
+   "question": "step1-2612270529b47088-15",
+   "fact": "genu-varum-9d454e"
+  },
+  "rad1-26122620291d5-054": {
+   "status": "used",
+   "question": "step1-2612270529b47088-18",
+   "fact": "metacarpal-fracture-dislocations-46471f"
+  },
+  "rad1-2612262030e14-021": {
+   "status": "used",
+   "question": "step1-2612270529b47088-08",
+   "fact": "lateral-clavicle-fracture-419326"
   }
  }
 }

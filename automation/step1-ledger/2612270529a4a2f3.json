@@ -1,67 +1,65 @@
 {
  "run": "2612270529a4a2f3",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612270034181-062": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-010": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-051": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-066": {
-   "status": "claimed"
+  "rad1-2612262037211-034": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only enhanced tumor, not hepatocellular carcinoma"
   },
   "rad1-2612261920338-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-030": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-088": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
   },
   "rad1-26122620291d5-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
-  "rad1-2612262037211-034": {
-   "status": "claimed"
+  "rad1-26122621239dc-020": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-12",
+   "fact": "intussusception-191bc8"
   },
-  "rad1-26122621239dc-081": {
-   "status": "claimed"
+  "rad1-2612261826e3b-046": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-09",
+   "fact": "rectus-sheath-hematoma-4cfc3e"
+  },
+  "rad1-2612261530834-019": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-04",
+   "fact": "groin-hernia-122d40"
+  },
+  "rad1-2612262124a08-060": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-16",
+   "fact": "diverticulitis-of-the-right-colon-cfdcee"
+  },
+  "rad1-261226182996d-088": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-03",
+   "fact": "tumor-of-the-pancreatic-head-7bd383"
+  },
+  "rad1-2612262024b44-046": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-11",
+   "fact": "walled-off-pancreatic-necrosis-fb2c69"
+  },
+  "rad1-2612270034181-062": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-00",
+   "fact": "liver-metastases-68b914"
+  },
+  "rad1-261226182996d-038": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-15",
+   "fact": "hydatid-cyst-of-the-pelvic-and-thigh-mus-4d9518"
+  },
+  "rad1-26122621150eb-088": {
+   "status": "used",
+   "question": "step1-2612270529a4a2f3-14",
+   "fact": "mucocele-of-the-appendix-8cbc02"
   }
  }
 }

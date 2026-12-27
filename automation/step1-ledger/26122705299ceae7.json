@@ -1,67 +1,82 @@
 {
  "run": "26122705299ceae7",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:46:59+00:00",
  "questions": {
-  "rad1-2612262132f08-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-054": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-088": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-076": {
-   "status": "claimed"
-  },
   "rad1-2612270012e3a-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cause of the gas is not in the caption"
   },
   "rad1-26122621264f7-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the arrow meets a gas-filled loop and the abscess is hard to see"
   },
-  "rad1-2612262355796-082": {
-   "status": "claimed"
+  "rad1-2612270013fb3-055": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: High portal pressure widens side veins"
   },
-  "rad1-2612261618136-031": {
-   "status": "claimed"
+  "rad1-2612262132f08-077": {
+   "status": "failed",
+   "note": "tester chose Neutrophils and liquefied tissue; Abscess and pseudocyst cannot be separated on this single image and the stem gives no fever or pancreatitis history, so two options are defensible"
+  },
+  "rad1-2612262003b9f-088": {
+   "status": "failed",
+   "note": "tester chose Fat with ischemic necrosis; finding not visible; Abnormality is subtle and unmarked; the image does not clearly show any of the listed lesions"
   },
   "rad1-2612262215b45-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Firm wall mass fixed on tensing abs; finding not visible; The wall lesion could be read as a hematoma or abscess within the muscle, which would make the fixed wall mass option correct"
   },
-  "rad1-26122700355ad-066": {
-   "status": "claimed"
+  "rad1-26122701481a3-083": {
+   "status": "failed",
+   "note": "confidence 58; finding not visible"
+  },
+  "rad1-2612261618136-031": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-15",
+   "fact": "massive-splenomegaly-with-enlarged-lymph-46053d"
   },
   "rad1-261227011001a-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705299ceae7-18",
+   "fact": "free-fluid-in-the-abdomen-31d382"
+  },
+  "rad1-261226182996d-057": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-08",
+   "fact": "rectus-sheath-hematoma-c2c9fd"
+  },
+  "rad1-2612262355796-082": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-14",
+   "fact": "liver-metastasis-290c8f"
+  },
+  "rad1-2612262027b41-018": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-12",
+   "fact": "simple-liver-cyst-b7e9c3"
+  },
+  "rad1-26122616178d9-048": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-05",
+   "fact": "necrotizing-pancreatitis-5abff6"
   },
   "rad1-2612262021965-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705299ceae7-19",
+   "fact": "epiploic-appendagitis-960555"
+  },
+  "rad1-2612262124fa1-054": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-04",
+   "fact": "splenic-laceration-6909bc"
+  },
+  "rad1-26122700570b5-076": {
+   "status": "used",
+   "question": "step1-26122705299ceae7-10",
+   "fact": "mesenteric-fat-inside-the-jejunum-d1095f"
   }
  }
 }

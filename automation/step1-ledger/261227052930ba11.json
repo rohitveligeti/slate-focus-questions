@@ -1,67 +1,65 @@
 {
  "run": "261227052930ba11",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:46:59+00:00",
  "questions": {
-  "rad1-2612261618136-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-077": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-015": {
-   "status": "claimed"
-  },
   "rad1-2612262024b44-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-063": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-054": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-26122701224d4-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 48%"
+  },
+  "rad1-2612270017c2a-079": {
+   "status": "used",
+   "question": "step1-261227052930ba11-04",
+   "fact": "situs-inversus-totalis-90cda2"
+  },
+  "rad1-2612261630c29-046": {
+   "status": "used",
+   "question": "step1-261227052930ba11-12",
+   "fact": "inguinal-hernia-with-the-appendix-inside-1efca2"
+  },
+  "rad1-2612261616ac3-063": {
+   "status": "used",
+   "question": "step1-261227052930ba11-08",
+   "fact": "simple-liver-cyst-3fac6c"
+  },
+  "rad1-2612262354cff-022": {
+   "status": "used",
+   "question": "step1-261227052930ba11-07",
+   "fact": "free-air-under-the-diaphragm-8a850d"
+  },
+  "rad1-261227001218c-015": {
+   "status": "used",
+   "question": "step1-261227052930ba11-02",
+   "fact": "gas-inside-the-stomach-wall-cd3c7f"
+  },
+  "rad1-2612261620373-066": {
+   "status": "used",
+   "question": "step1-261227052930ba11-11",
+   "fact": "large-midline-abdominal-wall-hernia-1c02eb"
   },
   "rad1-2612262143ed4-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-032": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052930ba11-14",
+   "fact": "amebic-liver-abscess-070355"
   },
   "rad1-26122619297a9-091": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052930ba11-18",
+   "fact": "pancreatic-pseudocyst-252c7a"
   },
-  "rad1-2612262355772-037": {
-   "status": "claimed"
+  "rad1-2612270148bae-088": {
+   "status": "used",
+   "question": "step1-261227052930ba11-06",
+   "fact": "acute-appendicitis-c2700b"
+  },
+  "rad1-2612261613755-073": {
+   "status": "used",
+   "question": "step1-261227052930ba11-15",
+   "fact": "liver-laceration-263e3e"
   }
  }
 }

@@ -1,67 +1,72 @@
 {
  "run": "261227052994fc13",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612262246b51-055": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-049": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-001": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-054": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-056": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-082": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-037": {
-   "status": "claimed"
-  },
   "rad1-2612270122ba6-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-087": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-044": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowing with no cause in the caption"
   },
   "rad1-26122701228ad-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "varus legs with no cause in the caption"
+  },
+  "rad1-26122701223d8-031": {
+   "status": "failed",
+   "note": "tester chose Toxin that digests cell membranes; finding not visible; The gas is hard to tell from air trapped in skin folds, and a round metallic density distracts from it"
+  },
+  "rad1-261226182224c-037": {
+   "status": "failed",
+   "note": "The caption says only a 'dislocated proximal humeral fracture' (displaced fragments, as the image line itself describes), so calling it a 'fracture-dislocation' adds a glenohumeral joint dislocation that the caption does not establish."
+  },
+  "rad1-2612262139bb0-087": {
+   "status": "failed",
+   "note": "tester chose Blood flow to the bone is cut off; finding not visible; Finding is very subtle on this film and has no marker; a careful student could not identify it with confidence"
+  },
+  "rad1-26122621269c7-054": {
+   "status": "failed",
+   "note": "tester chose Spastic adductors pull on the femur"
+  },
+  "rad1-26122621239dc-044": {
+   "status": "failed",
+   "note": "The caption describes only sclerosis at the iliac border of both sacroiliac joints, so osteitis condensans ilii, on which the keyed mechanism depends, is a diagnosis that goes beyond the caption."
+  },
+  "rad1-261227004211d-001": {
+   "status": "used",
+   "question": "step1-261227052994fc13-05",
+   "fact": "gas-in-the-soft-tissue-of-the-thigh-d69494"
+  },
+  "rad1-26122702027e8-044": {
+   "status": "used",
+   "question": "step1-261227052994fc13-06",
+   "fact": "tibial-tubercle-avulsion-fracture-9bbf1a"
   },
   "rad1-261227011003d-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052994fc13-18",
+   "fact": "hip-dislocation-in-spastic-cerebral-pals-1e919f"
   },
-  "rad1-261227002243c-047": {
-   "status": "claimed"
+  "rad1-2612261530834-056": {
+   "status": "used",
+   "question": "step1-261227052994fc13-09",
+   "fact": "pubic-ramus-fracture-035d1f"
+  },
+  "rad1-2612260900aaa-003": {
+   "status": "used",
+   "question": "step1-261227052994fc13-01",
+   "fact": "fracture-of-the-radius-and-ulna-e29b0a"
+  },
+  "rad1-2612270048b26-022": {
+   "status": "used",
+   "question": "step1-261227052994fc13-03",
+   "fact": "heterotopic-ossification-of-the-neck-47053a"
+  },
+  "rad1-2612270129fbf-049": {
+   "status": "used",
+   "question": "step1-261227052994fc13-04",
+   "fact": "femur-fracture-that-has-not-healed-c9028c"
   }
  }
 }

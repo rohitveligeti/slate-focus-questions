@@ -1,67 +1,88 @@
 {
  "run": "26122705295f9af8",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612262337178-050": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-099": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-095": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-052": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-040": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-081": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-090": {
-   "status": "claimed"
-  },
   "rad1-26122700546c0-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Most arrows mark the posterior tibial artery, which does not pass through the interosseous membrane gap; only the anterior tibial artery does, so 'that vessel' is ambiguous."
   },
   "rad1-2612270110f7f-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612270110f8b-069": {
-   "status": "claimed"
+  "rad1-26122701481a3-075": {
+   "status": "failed",
+   "note": "also defensible: Stunned heart muscle that can recover; text alone: right at 31% and 31%"
+  },
+  "rad1-2612270011c2d-099": {
+   "status": "failed",
+   "note": "also defensible: Fixed split of the second heart sound"
+  },
+  "rad1-2612262021965-010": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-02",
+   "fact": "left-atrial-myxoma-6d5ed5"
+  },
+  "rad1-26122700353e0-013": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-14",
+   "fact": "pneumopericardium-60c7f6"
+  },
+  "rad1-2612270129bb7-015": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-15",
+   "fact": "inferior-vena-cava-thrombus-46e446"
+  },
+  "rad1-26122621239dc-040": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-07",
+   "fact": "pericardial-effusion-c0defb"
+  },
+  "rad1-261226215690a-052": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-05",
+   "fact": "pericardial-effusion-0d4e33"
+  },
+  "rad1-26122621565ef-043": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-11",
+   "fact": "migrated-stent-in-the-right-ventricular-ef501a"
+  },
+  "rad1-26122619297a9-059": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-06",
+   "fact": "left-ventricular-thrombus-4e4471"
+  },
+  "rad1-2612262337178-050": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-00",
+   "fact": "mitral-valve-regurgitation-779ace"
+  },
+  "rad1-261227000374e-081": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-09",
+   "fact": "blood-clot-crossing-a-patent-foramen-ova-80d350"
+  },
+  "rad1-261226232471b-073": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-01",
+   "fact": "mitral-valve-vegetation-6d2a5d"
+  },
+  "rad1-2612270003ea2-090": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-12",
+   "fact": "ballooning-of-the-tip-of-the-left-ventri-0c9ab2"
+  },
+  "rad1-261227014804b-081": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-08",
+   "fact": "atrial-septal-defect-be1d4b"
+  },
+  "rad1-2612270148d27-062": {
+   "status": "used",
+   "question": "step1-26122705295f9af8-10",
+   "fact": "ventricular-septal-defect-30a28f"
   }
  }
 }

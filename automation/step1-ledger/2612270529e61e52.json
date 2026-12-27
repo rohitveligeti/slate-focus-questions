@@ -1,67 +1,65 @@
 {
  "run": "2612270529e61e52",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-2612261920338-065": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-021": {
-   "status": "claimed"
-  },
   "rad1-261226232956d-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-051": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-089": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes an echo density on the tricuspid valve and never calls it a vegetation"
   },
   "rad1-26122700570b5-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-098": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Oxygen step-up in the right atrium"
   },
   "rad1-26122616178d9-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Weakness of the left face and arm; also defensible: Blood clot in a lung artery; finding not visible; Nothing in the image or stem shows whether the vessel is a carotid artery or a deep vein, or which side it is; if it is a vein, pulmonary embolism is right"
+  },
+  "rad1-2612261525fd4-049": {
+   "status": "failed",
+   "note": "also defensible: Star-shaped cells in a mucoid matrix"
+  },
+  "rad1-26122616158d9-021": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612270028b94-042": {
+   "status": "failed",
+   "note": "also defensible: Layers of platelets and fibrin; The caption says only 'vegetation', not infective endocarditis, and the stem gives no fever or bacteremia, so 'Layers of platelets and fibrin' (sterile vegetation of nonbacterial thrombotic endocarditis) is a second defensible answer and the infective cause goes beyond the caption."
+  },
+  "rad1-2612270148b85-091": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262037211-085": {
+   "status": "failed",
+   "note": "also defensible: Weakness of the left face and arm; finding not visible"
+  },
+  "rad1-261227001077c-003": {
+   "status": "used",
+   "question": "step1-2612270529e61e52-05",
+   "fact": "atrial-septal-defect-352fae"
+  },
+  "rad1-2612261920338-065": {
+   "status": "used",
+   "question": "step1-2612270529e61e52-00",
+   "fact": "cardiac-tamponade-45ff2b"
+  },
+  "rad1-26122621582d0-095": {
+   "status": "used",
+   "question": "step1-2612270529e61e52-11",
+   "fact": "hypoplastic-left-heart-syndrome-0d9356"
+  },
+  "rad1-2612270148932-046": {
+   "status": "used",
+   "question": "step1-2612270529e61e52-10",
+   "fact": "patent-foramen-ovale-1c205e"
   },
   "rad1-2612262354373-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529e61e52-19",
+   "fact": "narrowed-internal-carotid-artery-737414"
   }
  }
 }

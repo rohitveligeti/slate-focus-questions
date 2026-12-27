@@ -1,67 +1,62 @@
 {
  "run": "2612270529d80f02",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612262124fa1-016": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-080": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-096": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-069": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-100": {
-   "status": "claimed"
-  },
   "rad1-26122617256b0-088": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Peak flow falls in a coronary artery; Single short-axis LGE slice shows a near-transmural inferolateral focus; infarct from coronary disease and myocarditis are both defensible with this stem."
   },
   "rad1-2612261915812-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: One aortic opening feeds the whole heart; finding not visible; The arrow marks a branch origin; ostial stenosis and an anomalous artery from a single coronary cannot be told apart on one projection by a student."
+  },
+  "rad1-2612262124fa1-086": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 31%"
+  },
+  "rad1-26122621577a8-096": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 36%"
+  },
+  "rad1-2612262124fa1-016": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-26122701102e7-029": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-18",
+   "fact": "thickened-heart-septum-dae793"
+  },
+  "rad1-2612262003b9f-042": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-02",
+   "fact": "calcified-blocked-inferior-vena-cava-a14ea5"
+  },
+  "rad1-2612270042188-072": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-12",
+   "fact": "single-right-coronary-artery-5a317e"
+  },
+  "rad1-2612262233d3e-074": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-13",
+   "fact": "arterial-aneurysm-fecb7f"
+  },
+  "rad1-2612261620373-001": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-06",
+   "fact": "abdominal-aortic-aneurysm-2fc81a"
+  },
+  "rad1-261226182173b-069": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-09",
+   "fact": "right-atrial-thrombus-d30bf9"
+  },
+  "rad1-2612262017f26-032": {
+   "status": "used",
+   "question": "step1-2612270529d80f02-11",
+   "fact": "left-ventricular-thrombus-402887"
   }
  }
 }

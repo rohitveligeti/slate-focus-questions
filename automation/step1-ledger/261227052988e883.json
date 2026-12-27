@@ -1,67 +1,66 @@
 {
  "run": "261227052988e883",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612270028b94-084": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-043": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-019": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-016": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gallbladder filled with dark material, no cause"
   },
   "rad1-2612270148932-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick gallbladder wall, no cause"
+  },
+  "rad1-2612261815c73-085": {
+   "status": "failed",
+   "note": "The caption says only 'rectal tumor', but the explanation states 'This is rectal cancer' and the key (APC loss) depends on that; the diagnosis goes beyond the caption, since a rectal tumor may also be a neuroendocrine tumor, GIST or other lesion."
+  },
+  "rad1-26122621582d0-027": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-26122621588e7-073": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 31%; The explanation says a mucinous cystic neoplasm 'lies in the pancreas and not under the right lung', but this tumor also arises in the liver, where ovarian-type stroma is part of its definition."
+  },
+  "rad1-2612262157ca5-055": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 35%"
   },
   "rad1-2612262124a08-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'mucinous cystic neoplasm on MRI abdomen' and names no organ, yet the explanation states it is in the pancreas and rejects the abscess and hydatid options on that basis, which goes beyond the caption (mucinous cystic neoplasms with ovarian-type stroma also occur in the liver)."
+  },
+  "rad1-2612262155a7d-059": {
+   "status": "failed",
+   "note": "The reason given against ovarian-type stroma is false: mucinous cystic neoplasms do occur in the liver (formerly hepatobiliary cystadenoma) and have ovarian-type stroma there, so 'lies in the pancreas and not in the liver' is wrong."
+  },
+  "rad1-261227000371d-019": {
+   "status": "used",
+   "question": "step1-261227052988e883-08",
+   "fact": "bile-duct-stricture-cc222d"
+  },
+  "rad1-2612270028b94-084": {
+   "status": "used",
+   "question": "step1-261227052988e883-00",
+   "fact": "retroperitoneal-fibrosis-7a3141"
+  },
+  "rad1-26122621269c7-061": {
+   "status": "used",
+   "question": "step1-261227052988e883-06",
+   "fact": "gallstones-ae48f9"
+  },
+  "rad1-26122621269c7-043": {
+   "status": "used",
+   "question": "step1-261227052988e883-07",
+   "fact": "acute-pancreatitis-f81c1a"
+  },
+  "rad1-2612270012e3a-074": {
+   "status": "used",
+   "question": "step1-261227052988e883-05",
+   "fact": "intraductal-papillary-mucinous-neoplasm-526856"
   }
  }
 }

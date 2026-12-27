@@ -1,67 +1,90 @@
 {
  "run": "261227052953294d",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-26122615209e0-047": {
-   "status": "claimed"
-  },
   "rad1-261227014824b-078": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-043": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-092": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-042": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-048": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening with no cause in the caption"
   },
   "rad1-261227014804b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "normal variant of dental interest"
   },
   "rad1-26122619297a9-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says left, defect is on the side shown as right"
+  },
+  "rad1-26122621274b9-045": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 32%"
   },
   "rad1-2612270055545-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
   },
-  "rad1-2612270035faf-034": {
-   "status": "claimed"
+  "rad1-261227002243c-042": {
+   "status": "failed",
+   "note": "confidence 65; text alone: right at 25% and 32%"
+  },
+  "rad1-2612270110f8b-092": {
+   "status": "failed",
+   "note": "The distractor sentence says a branchial cyst arose from a fetal throat pouch, but the classic lateral neck cyst is a branchial cleft cyst, a remnant of an ectodermal cleft and not of a pharyngeal pouch."
+  },
+  "rad1-2612270129bb7-002": {
+   "status": "failed",
+   "note": "The branchial cyst distractor is wrong: a branchial cyst is attributed to a remnant of a branchial (pharyngeal) cleft in the embryo, not to a 'fetal throat pouch'."
+  },
+  "rad1-2612270004f09-044": {
+   "status": "failed",
+   "note": "also defensible: Odontoblasts made the misplaced part"
   },
   "rad1-26122701487e4-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; text alone: right at 25% and 30%"
+  },
+  "rad1-26122615209e0-047": {
+   "status": "used",
+   "question": "step1-261227052953294d-00",
+   "fact": "ectopic-nasal-tooth-bc4a83"
+  },
+  "rad1-261226212896b-009": {
+   "status": "used",
+   "question": "step1-261227052953294d-05",
+   "fact": "cerebrospinal-fluid-leak-71bcf2"
+  },
+  "rad1-26122616190a6-034": {
+   "status": "used",
+   "question": "step1-261227052953294d-02",
+   "fact": "muscle-abscess-013320"
+  },
+  "rad1-2612270042b20-043": {
+   "status": "used",
+   "question": "step1-261227052953294d-04",
+   "fact": "ruptured-globe-bbe5fc"
+  },
+  "rad1-26122622286c6-025": {
+   "status": "used",
+   "question": "step1-261227052953294d-08",
+   "fact": "pituitary-macroadenoma-d8ec28"
+  },
+  "rad1-2612270035faf-034": {
+   "status": "used",
+   "question": "step1-261227052953294d-18",
+   "fact": "missing-tooth-enamel-d2bfa8"
+  },
+  "rad1-26122616158d9-060": {
+   "status": "used",
+   "question": "step1-261227052953294d-13",
+   "fact": "open-globe-injury-29a30f"
+  },
+  "rad1-2612261613755-048": {
+   "status": "used",
+   "question": "step1-261227052953294d-12",
+   "fact": "thyroid-cartilage-fracture-7d1fe9"
   }
  }
 }

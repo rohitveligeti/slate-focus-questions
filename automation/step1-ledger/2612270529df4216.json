@@ -1,67 +1,68 @@
 {
  "run": "2612270529df4216",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
-  "rad1-2612270002330-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-084": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-020": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-041": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "volume loss and scarring with no cause in the caption"
   },
   "rad1-2612270042188-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities with no cause in the caption"
   },
-  "rad1-2612261616ac3-094": {
-   "status": "claimed"
+  "rad1-2612262132f08-069": {
+   "status": "failed",
+   "note": "also defensible: Coughing fits when drinking; text alone: right at 28% and 28%"
   },
-  "rad1-26122621565ef-045": {
-   "status": "claimed"
+  "rad1-2612270002330-050": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Trouble swallowing solid food"
   },
-  "rad1-26122622286c6-045": {
-   "status": "claimed"
+  "rad1-2612262003b9f-055": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-2612262126cee-084": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612262139bb0-020": {
+   "status": "used",
+   "question": "step1-2612270529df4216-05",
+   "fact": "air-under-the-skin-and-in-the-mediastinu-a104bc"
   },
   "rad1-dx-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529df4216-19",
+   "fact": "gastric-staple-line-breakdown-dbf17a"
+  },
+  "rad1-26122621565ef-045": {
+   "status": "used",
+   "question": "step1-2612270529df4216-17",
+   "fact": "thymoma-with-myasthenia-gravis-fc5b33"
+  },
+  "rad1-2612262157ca5-031": {
+   "status": "used",
+   "question": "step1-2612270529df4216-12",
+   "fact": "pneumonia-96f1f1"
+  },
+  "rad1-2612262156138-043": {
+   "status": "used",
+   "question": "step1-2612270529df4216-08",
+   "fact": "lung-fibrosis-074ef9"
+  },
+  "rad1-2612262125a3b-045": {
+   "status": "used",
+   "question": "step1-2612270529df4216-13",
+   "fact": "large-lung-bullae-ce2fac"
+  },
+  "rad1-26122622286c6-045": {
+   "status": "used",
+   "question": "step1-2612270529df4216-18",
+   "fact": "lung-metastases-1d3fbf"
   }
  }
 }

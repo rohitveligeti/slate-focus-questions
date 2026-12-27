@@ -1,67 +1,67 @@
 {
  "run": "26122705298893f7",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612261620373-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-010": {
-   "status": "claimed"
+  "rad1-2612262037211-081": {
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "film label with a number is visible in the corner"
   },
   "rad1-2612261925fa9-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
   },
-  "rad1-2612270013f13-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-027": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-017": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-083": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-081": {
-   "status": "claimed"
+  "rad1-2612270048b26-010": {
+   "status": "failed",
+   "note": "also defensible: Iliac nodes in the pelvis"
   },
   "rad1-26122616158d9-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
   },
-  "rad1-2612262354cff-081": {
-   "status": "claimed"
+  "rad1-26122621269c7-017": {
+   "status": "failed",
+   "note": "The caption shows bladder extravasation with bilateral internal iliac coils and a suprapubic tube but mentions no trauma or pelvic fracture, so the keyed cause 'Force on the pelvis tears the bladder' goes beyond the caption."
+  },
+  "rad1-2612262126cee-047": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262233d3e-027": {
+   "status": "used",
+   "question": "step1-26122705298893f7-08",
+   "fact": "double-ureters-401b6e"
+  },
+  "rad1-2612261613755-011": {
+   "status": "used",
+   "question": "step1-26122705298893f7-10",
+   "fact": "bladder-stones-76d10b"
+  },
+  "rad1-2612261620821-034": {
+   "status": "used",
+   "question": "step1-26122705298893f7-15",
+   "fact": "fistula-between-the-bladder-and-rectum-e2c1cb"
+  },
+  "rad1-2612261815c73-041": {
+   "status": "used",
+   "question": "step1-26122705298893f7-04",
+   "fact": "ureteral-stricture-37236c"
+  },
+  "rad1-2612270013f13-046": {
+   "status": "used",
+   "question": "step1-26122705298893f7-03",
+   "fact": "filling-defect-in-a-kidney-calyx-e6fb8a"
+  },
+  "rad1-261226163458a-026": {
+   "status": "used",
+   "question": "step1-26122705298893f7-09",
+   "fact": "infundibular-stenosis-of-the-kidney-39df7d"
+  },
+  "rad1-26122701104e8-083": {
+   "status": "used",
+   "question": "step1-26122705298893f7-13",
+   "fact": "bulbar-urethral-stricture-a64305"
   }
  }
 }

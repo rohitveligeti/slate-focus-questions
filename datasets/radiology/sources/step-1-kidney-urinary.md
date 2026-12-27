@@ -1181,3 +1181,169 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227050282190b-05
 - A full bladder is more prone to rupture from blunt trauma, and the dome is the part most often affected. Soares-Aquino C et al., Bladder injuries in pediatric age: a 12-year experience in a tertiary center <https://pubmed.ncbi.nlm.nih.gov/41116927/>
 - Image from rad1-2612262125a3b-098: Image: Choksi A et al. (2021), CC BY, via PubMed Central (PMC8486555). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486555>. Published caption: "Intraoperative fluoroscopic cystography with images captured in the anterior-posterior view. Fluoroscopic images demonstrate the bladder perforation; however, with a single view, it is unclear whether the extravasation of contrast is intraperitoneal."
+
+## step1-26122705291294b8-01
+- Foreign bodies in the urethra are often self-inserted and can cause frequent or painful urination, blood in the urine and obstruction. Untan and Ersekerci, A sewing needle as a urethral foreign body, 2023 <https://pubmed.ncbi.nlm.nih.gov/37929541/>
+- Image from rad1-26122620291d5-052: Image: Ceran C et al. (2012), CC BY, via PubMed Central (PMC3423797). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423797>. Published caption: "Posteroanterior pelvic radiogram of case  2 showed that there is a linear radio-opaque shadow in the region of bulbar urethra. In this graph the foreign body seems about 3 to 4 cm because of its direction."
+
+## step1-26122705291294b8-19
+- Two ureteric buds arising from the Wolffian duct give a duplex kidney with complete ureteral duplication, while a single bud that branches gives a bifid ureter. Total bilateral urine collecting system duplication, Pan Afr Med J 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6080972/>
+- Image from rad1-26122701049c3-011: Image: Kawamura Y et al. (2021), CC BY, via PubMed Central (PMC8088898). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8088898>. Published caption: "Retrograde pyelogram showing narrow ureter of the lower pole. Black arrow shows the UPJ. White arrow shows the junction of the lower and upper poles of the ureter."
+
+## step1-26122705291294b8-15
+- Bladder stones are a risk factor for primary squamous cell carcinoma of the bladder, through chronic mucosal injury and inflammation. StatPearls, Bladder Stones <https://www.statpearls.com/point-of-care/18358>
+- Image from rad1-26122617209fb-008: Image: Fernando MH et al. (2017), CC BY, via PubMed Central (PMC5628229). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628229>. Published caption: "X‐ray KUB (3 years prior to presentation) showing a large bladder stone 5.5 × 5.6 cm."
+
+## step1-26122705291294b8-03
+- Urine that leaks from a ruptured collecting system causes breakdown of fat and an intense fibrous reaction that forms a thick wall, called a urinoma. Rohner S et al., Perirenal urinoma, Ann Urol (Paris) 1994 <https://pubmed.ncbi.nlm.nih.gov/7825983/>
+- Image from rad1-2612262354cff-044: Image: McCorgray CA et al. (2021), CC BY, via PubMed Central (PMC8487666). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487666>. Published caption: "Retrograde ureteropyelography of right collecting system in theatre. The blue arrows show severed ends of the right inferior collecting system. The red arrow shows the contrast extravasation."
+
+## step1-26122705291294b8-08
+- A ureteral fibroepithelial polyp is a benign growth of fibrovascular connective tissue covered by normal urothelium. Nguyen et al., Giant fibroepithelial polyp of the ureter, AME Case Rep 2026 <https://pubmed.ncbi.nlm.nih.gov/42871774/>
+- Image from rad1-2612270034181-043: Image: Uçar M et al. (2018), CC BY, via PubMed Central (PMC6225073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6225073>. Published caption: "İntravenous pyelogram showing filling defects (arrow) in right proximal ureter corresponding to fibroepithelial polyps. Distal ureter is not still observed at fifth hour after administration of contrast material."
+
+## step1-26122705291294b8-14
+- Urethral stricture is marked by fibrosis of the corpus spongiosum (spongiofibrosis), which is greater at the stricture than in nearby urethra. Tondro Anamag et al., Shear Wave Elastography in Assessing Spongiofibrosis of Urethral Stricture, Acad Radiol 2024 <https://pubmed.ncbi.nlm.nih.gov/38508938/>
+- In a rat model, strictures showed more spongiofibrosis and more collagen 1A1 and 3A1. <https://pubmed.ncbi.nlm.nih.gov/38564077/>
+- Image from rad1-2612270128a91-095: Image: Okeke LI (2008), CC BY, via PubMed Central (PMC2491652). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2491652>. Published caption: "A retrograde urethrogram showing a tight ring urethral stricture in the middle third of the penile urethra."
+
+## step1-26122705298cb1bb-05
+- Injuries of the posterior urethra generally come from shearing forces and are mostly due to pelvic fractures or medical procedures, while anterior injuries come from crushing. StatPearls: Urethral Injury <https://statpearls.com/point-of-care/489>
+- Image from rad1-261227004912c-017: Image: Goel A et al. (2009), CC BY, via PubMed Central (PMC2779975). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779975>. Published caption: "Combined antegrade and retrograde urethrogram in a patient with posterior urethral distraction injury. On pushing contrast, the contrast immediately enters the bladder without filling the proximal urethral segment"
+
+## step1-26122705298cb1bb-11
+- Citrate in urine inhibits calcium stone formation, so low urinary citrate is a common abnormality in stone formers. Zomorodian and Moe, Citrate and calcium kidney stones, Clin Kidney J 2025 <https://pubmed.ncbi.nlm.nih.gov/40978115/>
+- Image from rad1-26122621577a8-029: Image: Singh M et al. (2021), CC BY, via PubMed Central (PMC8101683). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8101683>. Published caption: "Abdominal plain radiograph shows a large radio-opaque shadow in the left renal fossa and multiple small radio-opaque shadows in the left pelvic region. These findings are consistent with multiple calculi."
+
+## step1-26122705298cb1bb-18
+- A rectovesical fistula is an abnormal communication between the rectum and bladder that can present with fecaluria, pneumaturia or leakage of urine through the anus. Incarbone GP et al., Repair of a rectovesical fistula, Turk J Urol 2021 <https://pubmed.ncbi.nlm.nih.gov/33112733/>
+- Image from rad1-2612270021d9c-045: Image: Noyes JD et al. (2021), CC BY, via PubMed Central (PMC7981709). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981709>. Published caption: "Barium enema highlighting the fistula between the rectum and bladder"
+
+## step1-26122705298cb1bb-09
+- Duplication of the ureter and collecting system results from abnormal division of the ureteric bud. StatPearls: chapter on the ureter <https://www.statpearls.com/point-of-care/30808>
+- Image from rad1-26122700429ad-072: Image: Mitome T et al. (2018), CC BY, via PubMed Central (PMC6081520). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6081520>. Published caption: "Retrograde pyelogram image, showing a duplex collecting system in the right kidney and calyceal diverticulum connected to the upper renal calyx. Defect sign of retrograde pyelogram, caused by filling of the diverticulum by the soft protein matrix, is observable. A percutaneous nephrostomy tube in the diverticulum was placed prior to ECIRS to remove the contents completely."
+
+## step1-26122705298cb1bb-02
+- The anterior urethra, made of the bulbar and penile parts, runs within the corpus spongiosum. A Comprehensive Review of Male Urethral Stricture Disease (PMC6500724) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6500724/>
+- Image from rad1-2612270021e10-047: Image: Alnadhari I et al. (2018), CC BY, via PubMed Central (PMC6176287). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6176287>. Published caption: "Retrograde urethrogram showed significant extravasation of contrast from anterior penile urethra to surrounding soft tissue."
+
+## step1-261227052993a64e-17
+- When only one kidney works, it undergoes compensatory growth, with larger glomeruli and tubules and a higher filtration rate in each nephron. McArdle et al., Physiology and Pathophysiology of Compensatory Adaptations of a Solitary Functioning Kidney, Front Physiol 2020 <https://pubmed.ncbi.nlm.nih.gov/32670095/>
+- Image from rad1-2612262315cd8-003: Image: Ostrowska M et al. (2021), CC BY, via PubMed Central (PMC8700548). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700548>. Published caption: "CT scan with contrast showing left kidney and absence of right kidney."
+
+## step1-261227052993a64e-16
+- Lasting obstruction of urine flow causes tubulointerstitial fibrosis, cortical thinning and renal atrophy. StatPearls, Obstructive Uropathy <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-2612262124a08-093: Image: Kato T et al. (2022), CC BY, via PubMed Central (PMC9436682). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436682>. Published caption: "Abdominal CT performed during the first visit. The axial view reveals right hydronephrosis at the center of the body."
+
+## step1-261227052993a64e-15
+- Failure of ascent of the kidney during development makes it remain in the pelvis. Eid S et al., Pelvic Kidney: A Review of the Literature, Cureus 2018 <https://pubmed.ncbi.nlm.nih.gov/30109168/>
+- Image from rad1-2612262034a81-065: Image: Kerr PS et al. (2022), CC BY, via PubMed Central (PMC8951711). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951711>. Published caption: "Axial slice of a computed tomography abdomen/pelvis showing a large stone burden in a solitary pelvic kidney"
+
+## step1-261227052993a64e-12
+- The left testicular vein drains into the left renal vein, while the right one drains directly into the inferior vena cava. StatPearls, Varicocele <https://www.ncbi.nlm.nih.gov/books/NBK448113/>
+- Image from rad1-2612262237589-065: Image: Kousoulas L et al. (2013), CC BY, via PubMed Central (PMC3600271). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600271>. Published caption: "Postoperative CT imaging (day 47) showing in axial form the thrombosis of the left renal vein (arrow)."
+
+## step1-261227052993a64e-10
+- Inflatable penile prostheses have two cylinders inside the corpora cavernosa that fill with saline to produce rigidity, and three-piece types keep the fluid in a reservoir that may be placed in the pelvis. Uski ACVR et al., MRI of Penile Prostheses, Radiographics 2022 <https://pubmed.ncbi.nlm.nih.gov/34919468/>
+- Image from rad1-26122701223d8-060: Image: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7431308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431308>. Published caption: "Dilated cecum with arrow showing reservoir for penile prosthesis"
+
+## step1-261227052993a64e-11
+- A raised lactate dehydrogenase level is one of the most prominent laboratory findings in acute renal infarction. Antopolsky M et al., Renal infarction in the ED, Am J Emerg Med 2012 <https://pubmed.ncbi.nlm.nih.gov/21871764/>
+- Image from rad1-26122621582d0-100: Image: Oueida Z et al. (2011), CC BY, via PubMed Central (PMC5649692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649692>. Published caption: "CT scan of the abdomen showing wedge-shaped hypodensities in both kidneys bilaterally consistent with renal infarcts."
+
+## step1-261227052993a64e-19
+- Hematogenous spread carries tumor cells to organs such as the lung, liver and adrenal glands. Hematogenous dissemination in corpus cancer <https://pubmed.ncbi.nlm.nih.gov/11161865/>
+- Image from rad1-2612262246b51-078: Image: Öztürk H (2015), CC BY, via PubMed Central (PMC4356352). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356352>. Published caption: "Computed tomography imaging of the coronal reconstruction indicating the left adrenal metastatic mass (arrow)."
+
+## step1-261227052993a64e-00
+- Bladder injuries typically result from blunt trauma, and most are linked to pelvic fractures. Aufricht G et al., Delayed diagnosis of pediatric bladder rupture with atypical presentation after a minor fall <https://pubmed.ncbi.nlm.nih.gov/39617663/>
+- Image from rad1-2612270148932-082: Image: Washington S et al. (2016), CC BY, via PubMed Central (PMC5021480). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021480>. Published caption: "CT A/P demonstrating extent of injuries noted on presentation. A: bladder with contrast. B: balloon of suprapubic tube. C: contrast extravasation outside of the bladder."
+
+## step1-2612270529d571b1-12
+- In the human adrenal cortex, the zona glomerulosa makes aldosterone, the zona fasciculata makes cortisol and the zona reticularis makes DHEA. A role for the NGFI-B family in adrenal zonation and adrenocortical disease (PubMed 15666793) <https://pubmed.ncbi.nlm.nih.gov/15666793/>
+- Image from rad1-2612270129bb7-085: Image: Stanculeanu DL et al. (2016), CC BY, via PubMed Central (PMC4863514). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863514>. Published caption: "Adrenal metastasis"
+
+## step1-2612270529d571b1-18
+- In adults, peritubular cells of the renal cortex make most of the erythropoietin. StatPearls, Erythropoietin Stimulating Agents <https://www.ncbi.nlm.nih.gov/books/NBK536997/>
+- Image from rad1-2612262224c4e-004: Image: O' Connor CJ et al. (2022), CC BY, via PubMed Central (PMC9251550). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251550>. Published caption: "Non contrast computed tomography of the abdomen and pelvis, coronal plane.There are bilateral dilated renal calcyes, each filled with calculi. A semilunar shape of the calyces along with their high number compared to a normal kidney can be seen. Renal parenchyma appears to be conserved in contrast to classical staghorn calculi."
+
+## step1-2612270529d571b1-01
+- An ectopic pelvic kidney can function normally and has been transplanted from a living donor with normal renal function in both people a year later. Use of an ectopic pelvic donor kidney for transplantation <https://pubmed.ncbi.nlm.nih.gov/6390881/>
+- Image from rad1-2612270045296-002: Image: Pan J et al. (2019), CC BY, via PubMed Central (PMC6615315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6615315>. Published caption: "Contrast-enhanced CT presenting bilateral kidneys located in the pelvic cavity (white arrow)."
+
+## step1-2612270529d571b1-02
+- Emphysematous pyelonephritis is a severe necrotizing infection of the renal parenchyma with gas in the kidney or the tissue around it. Emphysematous pyelonephritis (review), BJU International <https://pubmed.ncbi.nlm.nih.gov/20840327/>
+- Image from rad1-26122616190a6-033: Image: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 3: Axial non-contrast view showing interval worsening in right renal emphysematous pyelonephritis with increased air throughout the kidney. Day three of hospital admission.EPN: emphysematous pyelonephritis"
+
+## step1-2612270529d571b1-17
+- After intraperitoneal bladder rupture, urinary creatinine is reabsorbed across the peritoneum, which raises blood creatinine without a change in glomerular filtration rate. Simler et al., A Syndrome of Apparent Renal Failure <https://pubmed.ncbi.nlm.nih.gov/32241747/>
+- Image from rad1-2612270110f8b-049: Image: Sahnoun W et al. (2020), CC BY, via PubMed Central (PMC7700774). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700774>. Published caption: "Emergency CT-scan showing intraperitoneal swallowing (blue arrows) due to a fistulization of the bladder (green arrow)."
+
+## step1-2612270529d571b1-08
+- Ureteral peristalsis is myogenic and is started by pacemaker cells in the renal pelvis; nerves only modulate it. Osman F et al., Ureteral motility, Acta Physiol Hung 2009 <https://pubmed.ncbi.nlm.nih.gov/19942548/>
+- Image from rad1-2612262041548-022: Image: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Ureteric calculus. Plain CT scan shows a ‘soft tissue rim’ sign caused by edema of the ureteric wall surrounding a calculus at the site of impaction (arrow)"
+
+## step1-2612270529d571b1-00
+- Microdissection of adult kidneys suggests that simple renal cysts start as diverticula of the distal tubule. Baert and Steg, On the pathogenesis of simple renal cysts in the adult <https://pubmed.ncbi.nlm.nih.gov/411204/>
+- Image from rad1-2612261613755-077: Image: Desai D et al. (2016), CC BY, via PubMed Central (PMC4996571). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996571>. Published caption: "Large left central region renal cyst with adjacent 8 mm calculus in upper pole calix."
+
+## step1-2612270529d571b1-05
+- Sympathetic stimulation relaxes the detrusor muscle and contracts the urethral sphincter, so the bladder can fill. StatPearls, bladder anatomy and histology chapter <https://www.statpearls.com/point-of-care/18355>
+- Image from rad1-2612262003b9f-066: Image: Aziz el M et al. (2015), CC BY, via PubMed Central (PMC4634018). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634018>. Published caption: "Pelvic computed tomography shows bladder stone (2 cm)"
+
+## step1-2612270529d571b1-15
+- Adrenal myelolipomas are benign tumors made of mature adipose tissue and hematopoietic elements. Olivar Roldan J, Giant adrenal myelolipoma: case report and literature review <https://pubmed.ncbi.nlm.nih.gov/22967880/>
+- Image from rad1-26122617209fb-029: Image: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Adrenal myelolipoma in a 60-year-old woman. Unenhanced axial CT image showing a mass containing macroscopic fat (arrow) in the left adrenal gland."
+
+## step1-26122705298893f7-08
+- Two ureteric buds arising from the Wolffian duct give a duplex kidney with complete ureteral duplication, while a single bud that branches gives a bifid ureter. Total bilateral urine collecting system duplication, Pan Afr Med J 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6080972/>
+- Image from rad1-2612262233d3e-027: Image: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Ureteral duplication: Frontal radiograph from an intravenous urogram study shows bilateral complete ureteral duplication. The opening of the right upper moiety ureter is medial to the lower moiety ureter; there is ureterocele formation"
+
+## step1-26122705298893f7-10
+- In a mapping study, 92% of the lymph nodes first reached from the bladder lay below the point where the ureter crosses the common iliac arteries, along the pelvic vessels. A new multimodality technique accurately maps the primary lymphatic landing sites of the bladder <https://pubmed.ncbi.nlm.nih.gov/19879039/>
+- Image from rad1-2612261613755-011: Image: Vaidyanathan S et al. (2013), CC BY, via PubMed Central (PMC3600272). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600272>. Published caption: "X-ray of abdomen, performed on 05 December 2008, revealed multiple calculi in urinary bladder."
+
+## step1-26122705298893f7-15
+- Over two thirds of patients with an enterovesical fistula have pneumaturia, fecaluria and recurrent urinary tract infections. Enterovesical fistulae: aetiology, imaging, and management <https://pubmed.ncbi.nlm.nih.gov/24348538/>
+- Image from rad1-2612261620821-034: Image: Topaktaş R et al. (2011), CC BY, via PubMed Central (PMC3182766). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182766>. Published caption: "Preoperative oblique cystography shows extravasation of contrast material through the fistula from bladder to the rectum."
+
+## step1-26122705298893f7-04
+- After ureteral injury, fibroblast proliferation and collagen deposition lead to a scar stricture. Rat model of ureteral scar stricture induced by mechanical injury, 2026 <https://pubmed.ncbi.nlm.nih.gov/42154419/>
+- Ureteral stricture is characterized by fibrotic remodeling of the ureteral wall. <https://pubmed.ncbi.nlm.nih.gov/41924262/>
+- Image from rad1-2612261815c73-041: Image: Sionov BV et al. (2021), CC BY, via PubMed Central (PMC7993970). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993970>. Published caption: "A "rendez-vous" antegrade pyelogram and cystogram via the nephrostomy and urethral catheter demonstrating the ureteral stricture above the primary Boari Flap."
+
+## step1-26122705298893f7-03
+- Left renal pelvis tumors spread first to the renal hilar and para-aortic lymph nodes. Matin et al., Patterns of lymphatic metastases in upper tract urothelial carcinoma <https://pubmed.ncbi.nlm.nih.gov/26094807/>
+- Image from rad1-2612270013f13-046: Image: Heißler O et al. (2018), CC BY, via PubMed Central (PMC6151332). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151332>. Published caption: "Filling defect in the left lower pole calix in retrograde pyelography."
+
+## step1-26122705298893f7-09
+- Infundibular stenosis, a narrowing of the calyx outlets, can cause progressive dilatation of the calyces. Unilateral multicystic dysplastic kidney with progressive infundibular stenosis in the contralateral kidney <https://pubmed.ncbi.nlm.nih.gov/21784480/>
+- Image from rad1-261226163458a-026: Image: Krishnamoorthy S et al. (2008), CC BY, via PubMed Central (PMC2684360). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684360>. Published caption: "IVU showing multiple infundibular stenosis of the left kidney"
+
+## step1-26122705298893f7-13
+- Squamous metaplasia, an early change on the way from normal urethra to stricture, was found next to 52% of excised bulbar urethral strictures. Hirano et al., High frequency of concomitant squamous metaplasia in bulbar urethral stricture <https://pubmed.ncbi.nlm.nih.gov/38789804/>
+- Image from rad1-26122701104e8-083: Image: Lopez O et al. (2022), CC BY, via PubMed Central (PMC9037850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9037850>. Published caption: "Retrograde urethrogram shows proximal short and narrow bulbar urethral stricture (arrowhead)."
+
+## step1-2612270529bd8216-11
+- Urinary stones consist of an inorganic mineral phase and an organic matrix phase; osteopontin is one of the matrix components. Kohri et al., Biomolecular mechanism of urinary stone formation involving osteopontin, Urol Res 2012 <https://pubmed.ncbi.nlm.nih.gov/23124115/>
+- Image from rad1-2612262020e1a-001: Image: Sromicki J et al. (2022), CC BY, via PubMed Central (PMC9300500). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9300500>. Published caption: "CT scan demonstrating a loose intracalyceal stone in the right kidney (arrow) and papillary calcifications in both kidneys"
+
+## step1-2612270529bd8216-18
+- White adipose tissue stores fatty acids as triglyceride in the lipid droplets of adipocytes. Adipose tissue lipid metabolism: lipolysis <https://pubmed.ncbi.nlm.nih.gov/37738733/>
+- Image from rad1-26122701224d4-013: Image: Hermie I et al. (2016), CC BY, via PubMed Central (PMC6100427). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100427>. Published caption: "Contrast-enhanced computed tomography. Coronal imaging showing a ‘pear’-shaped bladder (white star) surrounded by hypodense fatty tissue (arrows)."
+
+## step1-2612270529bd8216-14
+- Bacterial urease splits urea into ammonia, which raises urine pH and favors struvite, the main component of most staghorn stones. Staghorn stones review (PMC7527092) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7527092/>
+- Image from rad1-2612262237589-002: Image: Di Grazia E et al. (2017), CC BY, via PubMed Central (PMC5399741). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5399741>. Published caption: "Coronal CT scan showing pretreatment staghorn left kidney stone."
+
+## step1-2612270529bd8216-03
+- Frequent loss of the VHL gene product in conventional renal cell carcinoma leads to constant expression of VEGF and PDGF, which drive tumor angiogenesis. George, Phase 2 studies of sunitinib and AG013736 in renal cell carcinoma <https://pubmed.ncbi.nlm.nih.gov/17255305/>
+- Image from rad1-2612261616ac3-026: Image: Lee JH et al. (2015), CC BY, via PubMed Central (PMC4522957). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4522957>. Published caption: "CT scan of renal cell carcinoma (Arrow)"
+
+## step1-2612270529bd8216-15
+- Failure of ascent of the kidney during development makes it remain in the pelvis. Eid S et al., Pelvic Kidney: A Review of the Literature, Cureus 2018 <https://pubmed.ncbi.nlm.nih.gov/30109168/>
+- Image from rad1-26122621262b3-091: Image: Khougali HS et al. (2021), CC BY, via PubMed Central (PMC8020546). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020546>. Published caption: "Computed tomography urography. The right kidney is ectopically placed in the pelvis, measures 9.6 cm bipolar length, and is medially and inferiorly faced. The left kidney is also ectopically placed in the pelvis, measures 9.3 cm in bipolar length, is mal-rotated as the pelvis faces upward and laterally, both kidneys are partially fused at their upper poles"
+
+## step1-2612270529bd8216-07
+- In renal vein thrombosis, an early sign on ultrasound is globular enlargement of the kidney. Kayemba-Kay's, Spontaneous neonatal renal vein thrombosis: an overview, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7193072/>
+- Image from rad1-261226182996d-051: Image: Ongun S et al. (2014), CC BY, via PubMed Central (PMC4129924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129924>. Published caption: "Swelled and nonfunctional left kidney and a thrombus including left renal vein and inferior vena cava."

@@ -1,67 +1,49 @@
 {
  "run": "26122705298ec051",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:46:59+00:00",
  "questions": {
-  "rad1-2612261530834-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-046": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-074": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-031": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-069": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-010": {
-   "status": "claimed"
+  "rad1-2612270122d52-035": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
   "rad1-2612262041548-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'a large multilobular cystic mass of the right liver lobe' and never mentions hydatid disease or Echinococcus, so the diagnosis 'hydatid cyst' and the key that rests on it go beyond the caption."
   },
-  "rad1-26122617256b0-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-017": {
-   "status": "claimed"
+  "rad1-26122701488a3-051": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Cells resembling a tumor elsewhere; No spleen is on the slice for comparison and there is no history of splenectomy or cancer, so a peritoneal metastasis is also defensible."
   },
   "rad1-26122621150eb-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705298ec051-18",
+   "fact": "mucocele-of-the-appendix-84ff0c"
   },
-  "rad1-2612270122d52-035": {
-   "status": "claimed"
+  "rad1-26122621274b9-010": {
+   "status": "used",
+   "question": "step1-26122705298ec051-13",
+   "fact": "pneumatosis-intestinalis-0ff7e9"
+  },
+  "rad1-2612261815c73-069": {
+   "status": "used",
+   "question": "step1-26122705298ec051-11",
+   "fact": "psoas-abscess-94e3bc"
+  },
+  "rad1-2612261530834-024": {
+   "status": "used",
+   "question": "step1-26122705298ec051-07",
+   "fact": "emphysematous-cholecystitis-e3d88b"
+  },
+  "rad1-26122617256b0-047": {
+   "status": "used",
+   "question": "step1-26122705298ec051-15",
+   "fact": "mesenteric-panniculitis-c03440"
+  },
+  "rad1-2612261530834-036": {
+   "status": "used",
+   "question": "step1-26122705298ec051-00",
+   "fact": "gastric-outlet-obstruction-dc1088"
   }
  }
 }

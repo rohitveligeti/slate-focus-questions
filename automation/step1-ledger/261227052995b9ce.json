@@ -1,67 +1,71 @@
 {
  "run": "261227052995b9ce",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:46:59+00:00",
  "questions": {
-  "rad1-2612262158f09-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-032": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-053": {
-   "status": "claimed"
-  },
   "rad1-2612270148148-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "on one image the bright varix cannot be told from an arterial leak or pseudoaneurysm"
   },
   "rad1-2612262158f09-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor of unnamed type"
   },
   "rad1-2612270055a38-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-073": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "on one image the bright varix cannot be told from an arterial leak or pseudoaneurysm"
   },
   "rad1-2612270021e10-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign body"
   },
-  "rad1-2612262237589-061": {
-   "status": "claimed"
+  "rad1-26122616158d9-076": {
+   "status": "failed",
+   "note": "confidence 70; text alone: right at 25% and 28%"
   },
-  "rad1-2612261925fa9-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-068": {
-   "status": "claimed"
+  "rad1-2612262030e14-030": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-01",
+   "fact": "common-bile-duct-stones-2deb4c"
   },
   "rad1-261227001218c-089": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052995b9ce-19",
+   "fact": "pneumoperitoneum-510a17"
+  },
+  "rad1-26122621264f7-057": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-06",
+   "fact": "splenic-hydatid-cyst-f36e4a"
+  },
+  "rad1-2612270021d9c-068": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-18",
+   "fact": "free-fluid-in-the-abdomen-31d382"
+  },
+  "rad1-2612261925fa9-070": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-16",
+   "fact": "pancreatic-cancer-b2818d"
+  },
+  "rad1-2612262158f09-073": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-12",
+   "fact": "common-bile-duct-stone-ba9652"
+  },
+  "rad1-2612262003b9f-032": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-02",
+   "fact": "hepatic-artery-pseudoaneurysm-16ca44"
+  },
+  "rad1-26122700355ad-053": {
+   "status": "used",
+   "question": "step1-261227052995b9ce-04",
+   "fact": "thickened-wall-of-the-terminal-ileum-462906"
   }
  }
 }

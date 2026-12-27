@@ -1,67 +1,86 @@
 {
  "run": "2612270529c0774e",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
   "rad1-2612262132f08-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-086": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-063": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-060": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-090": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 29%"
   },
   "rad1-26122700552ed-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Peak flow falls past a tight narrowing; finding not visible; Arrow marks a narrowed venous segment after cardiac surgery; the shunt itself is not evident from this single frame"
+  },
+  "rad1-2612270202110-060": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122621577a8-090": {
+   "status": "failed",
+   "note": "also defensible: Weak pulse at the left wrist; The arrow marks the aortic dissection, for which a weak left wrist pulse is a classic exam finding; dullness from the left effusion also fits, so two answers are defensible."
   },
   "rad1-2612261616ac3-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-26122621588e7-063": {
+   "status": "failed",
+   "note": "finding not visible; Stem gives no hint of dialysis access and the printed 'post thrombolysis/thrombectomy' label points to clot, so the picture does not clearly show arterialized flow"
+  },
+  "rad1-26122621565ef-006": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-04",
+   "fact": "aortic-dissection-2124fd"
+  },
+  "rad1-26122621150eb-018": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-11",
+   "fact": "right-coronary-artery-stenosis-1a28c4"
+  },
+  "rad1-261226202563a-082": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-03",
+   "fact": "right-coronary-artery-occlusion-519b15"
+  },
+  "rad1-2612261915812-023": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-05",
+   "fact": "splenic-artery-bleeding-945816"
+  },
+  "rad1-26122616126cf-096": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-15",
+   "fact": "left-anterior-descending-artery-stenosis-4264e6"
+  },
+  "rad1-26122700545a0-073": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-08",
+   "fact": "coronary-artery-fistula-to-the-left-atri-ed0a7f"
+  },
+  "rad1-2612262220634-086": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-01",
+   "fact": "internal-carotid-artery-stenosis-3cb357"
+  },
+  "rad1-2612270122205-040": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-09",
+   "fact": "internal-carotid-artery-occlusion-6cef96"
+  },
+  "rad1-2612261613755-044": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-13",
+   "fact": "arteriovenous-fistula-of-the-thigh-909025"
   },
   "rad1-26122701102e7-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529c0774e-18",
+   "fact": "calcified-web-in-the-left-subclavian-art-4518fd"
   },
-  "rad1-2612270110f8b-067": {
-   "status": "claimed"
+  "rad1-2612261613755-055": {
+   "status": "used",
+   "question": "step1-2612270529c0774e-10",
+   "fact": "left-anterior-descending-artery-stenosis-2b5663"
   }
  }
 }

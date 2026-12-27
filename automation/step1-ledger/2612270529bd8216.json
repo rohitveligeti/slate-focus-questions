@@ -1,67 +1,80 @@
 {
  "run": "2612270529bd8216",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-26122700353e0-055": {
-   "status": "claimed"
-  },
   "rad1-26122701223d8-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-050": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "contrast leak at both outlets is hard to see on this film"
   },
   "rad1-261227004211d-013": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a wedge-shaped defect with no cause"
   },
   "rad1-26122700546c0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-080": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-002": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only an air-fluid level with no cause"
   },
   "rad1-2612262024b44-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Mineral crystals in a protein matrix"
+  },
+  "rad1-2612262233d3e-045": {
+   "status": "failed",
+   "note": "The caption says only 'left renal tumor' with nodal, venous and lung spread and never names the histology, so 'This is renal cell carcinoma' goes beyond the caption."
+  },
+  "rad1-261226161402e-094": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Fibrosis and loss of kidney tubules; finding not visible; Finding at the arrow is subtle and nonspecific; infection and obstruction are both defensible"
+  },
+  "rad1-2612261513248-080": {
+   "status": "failed",
+   "note": "also defensible: Fibrosis and loss of kidney tubules"
+  },
+  "rad1-2612262037211-050": {
+   "status": "failed",
+   "note": "The caption says only 'right renal mass' with tumor necrosis, so 'This is kidney cancer' and the key 'Cancer cells' go beyond the caption, which gives no malignant or histologic diagnosis."
+  },
+  "rad1-2612262027b41-037": {
+   "status": "failed",
+   "note": "tester chose Tumor cells signal for new vessels; finding not visible; Image is ambiguous: the right kidney shows several rounded low-density areas that read as cysts or dilated calyces as easily as tumor, so both the tumor and the cyst options can be defended.; text alone: right at 26% and 31%"
   },
   "rad1-2612261620821-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612262020e1a-001": {
+   "status": "used",
+   "question": "step1-2612270529bd8216-11",
+   "fact": "ureteropelvic-junction-stone-106004"
   },
   "rad1-26122701224d4-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529bd8216-18",
+   "fact": "pelvic-lipomatosis-710728"
   },
-  "rad1-26122620151fe-053": {
-   "status": "claimed"
+  "rad1-2612262237589-002": {
+   "status": "used",
+   "question": "step1-2612270529bd8216-14",
+   "fact": "staghorn-calculus-90691c"
+  },
+  "rad1-2612261616ac3-026": {
+   "status": "used",
+   "question": "step1-2612270529bd8216-03",
+   "fact": "renal-cell-carcinoma-d2815b"
+  },
+  "rad1-26122621262b3-091": {
+   "status": "used",
+   "question": "step1-2612270529bd8216-15",
+   "fact": "pelvic-kidney-9c3b29"
+  },
+  "rad1-261226182996d-051": {
+   "status": "used",
+   "question": "step1-2612270529bd8216-07",
+   "fact": "renal-vein-thrombosis-edeefd"
   }
  }
 }

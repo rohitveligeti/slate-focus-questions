@@ -1,67 +1,96 @@
 {
  "run": "2612270529501e25",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-26122621262b3-032": {
-   "status": "claimed"
-  },
   "rad1-2612270003e25-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-018": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "razor blade in the stomach"
   },
   "rad1-2612262354cff-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "liver spot too small to see on a phone"
   },
   "rad1-261227011003d-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "displaced feeding tube"
   },
   "rad1-26122619297a9-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Thick plates of atypical hepatocytes; text alone: right at 25% and 28%"
+  },
+  "rad1-2612262355796-003": {
+   "status": "used",
+   "question": "step1-2612270529501e25-13",
+   "fact": "intussusception-191bc8"
+  },
+  "rad1-2612262246b51-018": {
+   "status": "used",
+   "question": "step1-2612270529501e25-03",
+   "fact": "situs-inversus-27ea01"
   },
   "rad1-261226215676c-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529501e25-16",
+   "fact": "gallbladder-divided-by-many-walls-fc6b94"
   },
-  "rad1-26122616190a6-062": {
-   "status": "claimed"
+  "rad1-2612262157ca5-085": {
+   "status": "used",
+   "question": "step1-2612270529501e25-02",
+   "fact": "colorectal-cancer-9864e5"
+  },
+  "rad1-26122621262b3-032": {
+   "status": "used",
+   "question": "step1-2612270529501e25-00",
+   "fact": "walled-off-pancreatic-necrosis-fb2c69"
+  },
+  "rad1-26122621150eb-065": {
+   "status": "used",
+   "question": "step1-2612270529501e25-12",
+   "fact": "rectus-sheath-hematoma-4cfc3e"
+  },
+  "rad1-2612270034e74-065": {
+   "status": "used",
+   "question": "step1-2612270529501e25-09",
+   "fact": "splenorenal-shunt-ed9164"
   },
   "rad1-26122617256b0-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529501e25-18",
+   "fact": "lumbar-hernia-01553d"
   },
-  "rad1-26122700546c0-009": {
-   "status": "claimed"
+  "rad1-26122616190a6-062": {
+   "status": "used",
+   "question": "step1-2612270529501e25-17",
+   "fact": "hepatocellular-carcinoma-a75aec"
+  },
+  "rad1-26122621565ef-028": {
+   "status": "used",
+   "question": "step1-2612270529501e25-08",
+   "fact": "indirect-inguinal-hernia-a927c0"
+  },
+  "rad1-26122621264f7-038": {
+   "status": "used",
+   "question": "step1-2612270529501e25-11",
+   "fact": "pancreatic-pseudocyst-8d36f6"
+  },
+  "rad1-26122617150d7-062": {
+   "status": "used",
+   "question": "step1-2612270529501e25-04",
+   "fact": "splenic-infarct-6426bf"
+  },
+  "rad1-2612262143ed4-065": {
+   "status": "used",
+   "question": "step1-2612270529501e25-05",
+   "fact": "splenic-infarct-5cf147"
+  },
+  "rad1-2612261920338-072": {
+   "status": "used",
+   "question": "step1-2612270529501e25-14",
+   "fact": "gallstone-ileus-935888"
   }
  }
 }

@@ -1,67 +1,66 @@
 {
  "run": "26122705291294b8",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612270017c2a-041": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-043": {
-   "status": "claimed"
-  },
   "rad1-2612270055545-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only stretched calyces, no cause"
   },
-  "rad1-26122700481b8-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-079": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-070": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-095": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-008": {
-   "status": "claimed"
+  "rad1-2612270017c2a-041": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 30%"
   },
   "rad1-26122621582d0-035": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227002820a-070": {
+   "status": "failed",
+   "note": "tester chose Bacterial urease raises urine pH; finding not visible; Image is poor and ambiguous: the dense oval could be a giant stone or a contrast-filled bladder with adjacent extravasation"
+  },
+  "rad1-2612261630c29-050": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612270122d52-052": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-26122619297a9-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: An object was pushed in from outside; A long curved tubular density lies in the pelvis beside the stones and could be read as an inserted foreign body, so option 0 is defensible; text alone: right at 30% and 40%"
   },
-  "rad1-2612270054d22-036": {
-   "status": "claimed"
+  "rad1-26122620291d5-052": {
+   "status": "used",
+   "question": "step1-26122705291294b8-01",
+   "fact": "foreign-body-in-the-urethra-249165"
   },
   "rad1-26122701049c3-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705291294b8-19",
+   "fact": "double-ureters-401b6e"
+  },
+  "rad1-26122617209fb-008": {
+   "status": "used",
+   "question": "step1-26122705291294b8-15",
+   "fact": "bladder-stone-9cf63b"
+  },
+  "rad1-2612262354cff-044": {
+   "status": "used",
+   "question": "step1-26122705291294b8-03",
+   "fact": "contrast-leaking-from-the-kidney-collect-bb19a8"
+  },
+  "rad1-2612270034181-043": {
+   "status": "used",
+   "question": "step1-26122705291294b8-08",
+   "fact": "fibroepithelial-polyps-of-the-ureter-e846c4"
+  },
+  "rad1-2612270128a91-095": {
+   "status": "used",
+   "question": "step1-26122705291294b8-14",
+   "fact": "urethral-stricture-195143"
   }
  }
 }

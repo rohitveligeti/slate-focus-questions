@@ -907,3 +907,88 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122705158a6d1b-12
 - A syrinx first compresses spinothalamic fibers crossing in the anterior white commissure, which removes pain and temperature sense but spares touch and vibration. StatPearls: Syringomyelia <https://www.statpearls.com/articlelibrary/viewarticle/29827>
 - Image from rad1-2612270049603-076: Image: Demetrious J (2007), CC BY, via PubMed Central (PMC2253541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253541>. Published caption: "T2 Weighted Image: Syrinx extending from C2-C7 (Large White Arrow)."
+
+## step1-2612270529c40031-13
+- C5 palsy is most often defined as loss of deltoid muscle strength, sometimes with biceps weakness. Deshpande et al., Defining postoperative C5 palsy and recovery, J Neurosurg Spine 2023 <https://pubmed.ncbi.nlm.nih.gov/36585862/>
+- Image from rad1-2612262355796-069: Image: Qin BG et al. (2016), CC BY, via PubMed Central (PMC5080541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080541>. Published caption: "A 25-year-old man with a history of motor cycle accident nine months back.Coronal image shows C5 root is continuous but thickening in T2-weighted images."
+
+## step1-2612270529c40031-14
+- Compression where the medulla meets the cervical cord often causes hyperreflexia, a Hoffmann sign, clonus and weakness of all four limbs. Kotil et al., Management of cervicomedullary compression, J Clin Neurosci 2007 <https://pubmed.ncbi.nlm.nih.gov/17336528/>
+- Image from rad1-2612261621f7b-022: Image: Koruga N et al. (2022), CC BY, via PubMed Central (PMC9031859). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031859>. Published caption: "Preoperative MRI scanning of cranio-cervical junction revealed critical stenosis and myelopathy, 14 years of age."
+
+## step1-2612270529c40031-11
+- Spinal pseudomeningoceles are extradural collections of cerebrospinal fluid that follow a breach in the dural-arachnoid layer, most often after surgery. Couture D and Branch CL, Spinal pseudomeningoceles and cerebrospinal fluid fistulas <https://pubmed.ncbi.nlm.nih.gov/15305842/>
+- Image from rad1-2612262224c4e-030: Image: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5349742). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349742>. Published caption: "Right-sided pseudomeningocele.Axial T2 sequence reveals the right-sided pseudomeningocele manifested as a T2 hyperintense signal, similar to CSF, between the spinal cord and right neural foramen. Note the long-standing enlargement of the right neural foramen."
+
+## step1-2612270529c40031-02
+- Extensive gliosis, edema and thickened vessel walls regularly occur in the spinal cord with syringomyelia. Levine, The pathogenesis of syringomyelia associated with lesions at the foramen magnum, J Neurol Sci 2004 <https://pubmed.ncbi.nlm.nih.gov/15140600/>
+- Image from rad1-26122700592be-091: Image: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Stitched sagittal T2-weighted images of the cervical, thoracic, and lumbar spine numbered by level at five years of age show a slit-like syrinx from the conus medullaris and tapering cranially to C6-7, which is most prominent in the lower cord (gray arrow)."
+
+## step1-2612270529c40031-10
+- The number of anterior wedge fractures in the thoracic spine correlates with the degree of kyphosis. De Smet et al., Spinal compression fractures in osteoporotic women <https://pubmed.ncbi.nlm.nih.gov/3336728/>
+- Image from rad1-2612262124a08-045: Image: Dean A et al. (2019), CC BY, via PubMed Central (PMC6411342). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6411342>. Published caption: "Lumbar MRI with new deformity. Sagittal T2-weighted MRI showing increased compression and anterior wedging of L4 vertebral body with subsequent kyphosis."
+
+## step1-26122705295094ac-02
+- Beta-2 transferrin is a sensitive marker of cerebrospinal fluid, and finding it in pleural fluid supports a subarachnoid-pleural fistula. Dwivedi et al., Dyspnoea due to spinal subarachnoid-pleural fistula, J R Coll Physicians Edinb 2021 <https://pubmed.ncbi.nlm.nih.gov/34882133/>
+- Image from rad1-2612270148fb2-026: Image: Shamji MF et al. (2011), CC BY, via PubMed Central (PMC3196872). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3196872>. Published caption: "Coronal reformatted CT after contrast myelogram shows the subarachnoid pleural fistula (arrows) connecting the radio-opaque subarachnoid space with the large area of dilute contrast in the right pleural space."
+
+## step1-26122705295094ac-00
+- A Jefferson fracture is a burst fracture of the weak C1 ring caused by a sudden axial load to the top of the skull. Lekic et al., Burst fracture of the atlas due to in-flight turbulence, J Orthop 2020 <https://pubmed.ncbi.nlm.nih.gov/31879479/>
+- Image from rad1-2612262030e14-060: Image: Johnson A et al. (2022), CC BY, via PubMed Central (PMC9076044). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076044>. Published caption: "C1 burst fracture (posterior) - axial image"
+
+## step1-26122705295094ac-12
+- The pedicle is a strong bridge between the vertebral body and the posterior arch. Theodorakis et al., Atypical lumbar pedicle fractures, Brain Spine 2024 <https://pubmed.ncbi.nlm.nih.gov/39776674/>
+- Image from rad1-26122615209e0-029: Image: Tahir I et al. (2021), CC BY, via PubMed Central (PMC7779833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7779833>. Published caption: "Axial CT showing bilateral transverse fracture of L4 pedicle."
+
+## step1-26122705295094ac-18
+- The fracture gap and movement play a definite role in the development of pseudarthrosis of the odontoid process. Schatzker et al., Non-union of the odontoid process, Clin Orthop Relat Res 1975 <https://pubmed.ncbi.nlm.nih.gov/1139815/>
+- Image from rad1-26122621264f7-013: Image: Scheyerer MJ et al. (2013), CC BY, via PubMed Central (PMC3833842). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3833842>. Published caption: "Lateral radiographs obtained 6 years after anterior screw fixation in a 77-year old man who suffered a type II odontoid fracture after fall of 3 meter. The image demonstrates a pseudarthrosis at the base of C2 with a breakage of the screw."
+
+## step1-26122705295094ac-09
+- Compression at the junction of the medulla and cervical cord can cause lower cranial nerve dysfunction and dysphagia. Kotil et al., Management of cervicomedullary compression, J Clin Neurosci 2007 <https://pubmed.ncbi.nlm.nih.gov/17336528/>
+- Image from rad1-26122700546c0-059: Image: El-Sayed IH et al. (2010), CC BY, via PubMed Central (PMC2944854). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2944854>. Published caption: "This patient had ventral brainstem compression at the tip of the odontoid. Note the extremely high location of odontoid, significantly above the palate in this patient with congenital platybasia. We used an endonasal approach alone to decompress this lesion"
+
+## step1-26122705295094ac-11
+- A fracture-dislocation of the spine is defined as failure of all three columns with gross displacement. Rahimizadeh et al., Complete thoracolumbar fracture-dislocation with intact neurologic function, J Spinal Cord Med 2018 <https://pubmed.ncbi.nlm.nih.gov/28648115/>
+- Image from rad1-2612261925fa9-084: Image: Pakula AM et al. (2011), CC BY, via PubMed Central (PMC3072950). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3072950>. Published caption: "Lateral CT scan of thoracic spine demonstrates T3/4 fracture dislocation (white arrow)."
+
+## step1-26122705290d6b02-11
+- In Chiari I with syringomyelia, the cerebellar tonsils partly block the subarachnoid space at the foramen magnum and act like a piston on the fluid around the cord, which drives the syrinx. Heiss et al., Elucidating the pathophysiology of syringomyelia, J Neurosurg 1999 <https://pubmed.ncbi.nlm.nih.gov/10507374/>
+- Image from rad1-26122621264f7-001: Image: Marrazzo A et al. (2021), CC BY, via PubMed Central (PMC8469574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8469574>. Published caption: "Cystic-like appearance of a tumor on the spinal cord in a three-year-old child. MRI was performed for headache. Sagittal T2-weighted image shows diffuse cervical–dorsal syringomyelia (arrowheads) not related to a neoplasm but to Chiari 1 syndrome. Migration of the cerebellar tonsils is evident (arrow)."
+
+## step1-26122705290d6b02-18
+- Spinal dural arteriovenous fistulas cause myelopathy through arterialization of the veins around the cord and venous congestion of the cord. Spinal dural arteriovenous fistulas and intrathecal venous drainage (2012) <https://pubmed.ncbi.nlm.nih.gov/22324803/>
+- Image from rad1-261226232471b-067: Image: Ozpeynirci Y et al. (2017), CC BY, via PubMed Central (PMC5807022). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5807022>. Published caption: "Case 1The AP view showing a spinal dural AVF supplied by the left L1 radicular artery and opacification of the great radicular artery of Adamkiewicz (white arrow) and the draining veins (black arrow).AP: anteroposterior; AVF: arteriovenous fistula"
+
+## step1-26122705290d6b02-13
+- Gallium-68 dotatate binds with high affinity to somatostatin receptor subtype 2, which is found on many human cancers. Walker, Measured human dosimetry of 68Ga-DOTATATE <https://pubmed.ncbi.nlm.nih.gov/23516312/>
+- Image from rad1-2612262319dac-088: Image: Jehangir W et al. (2021), CC BY, via PubMed Central (PMC8205574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8205574>. Published caption: "PET/CT GA-68 dotatate scan showing multiple scattered metastatic lesions to the spine with subtle increase in size and conspicuity of a few sacral and lumbar lesions."
+
+## step1-26122705290d6b02-03
+- A fracture at the junction of the dens and the body of C2 with a prevertebral hematoma can cause trouble swallowing and airway compromise. Wronka et al., Dysphagia and airway compromise following odontoid peg fracture, Ann R Coll Surg Engl 2011 <https://pubmed.ncbi.nlm.nih.gov/21929905/>
+- Image from rad1-261226182996d-034: Image: Gupta S et al. (2012), CC BY, via PubMed Central (PMC3419093). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3419093>. Published caption: "Lateral radiograph of the cervical spine shows a fracture in the body of the C2 vertebra (small arrow) with increased soft tissue shadow in the prevertebral region (long arrow)."
+
+## step1-26122705290d6b02-01
+- Congenital scoliosis can result from failed segmentation of the spine, and disrupted somitogenesis produces such vertebral defects. Congenital scoliosis (review, PMC2856388) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2856388/>
+- Image from rad1-26122616190a6-092: Image: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "PA Cong. Scoliosis Patient #5 with Removed Intervertebral Discs Marked."
+
+## step1-26122705290d6b02-17
+- Type I collagen is the main structural component of the annulus fibrosus, which is built of circular layers. Shamsah et al., Tissue Engineering the Annulus Fibrosus, Front Bioeng Biotechnol 2019 <https://pubmed.ncbi.nlm.nih.gov/31993415/>
+- Image from rad1-26122620151fe-031: Image: Sugiura K et al. (2014), CC BY, via PubMed Central (PMC4055382). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4055382>. Published caption: "Discography findings showing leakage of contrast media into the annular tear. At this time, the patient reported concordant low back pain, which was completely relieved by intradiscal injection."
+
+## step1-26122705290d6b02-09
+- Spinal infection usually spreads through arterial blood; one segmental artery supplies a disc and the adjoining parts of the vertebrae above and below it, so two neighboring vertebrae are typically involved. Review of spondylodiscitis, PMC3282872 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3282872>
+- Image from rad1-26122617256b0-091: Image: Schiedo RM et al. (2017), CC BY, via PubMed Central (PMC5519309). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519309>. Published caption: "Non-contrast T2 MRI of the spine. There is evidence of osteomyelitis at the L2-L3 and L3-L4 intervertebral levels with abscess in the disc space at the L3-L4 and anterior aspect of the disc at L2-L3."
+
+## step1-26122705290d6b02-14
+- Technetium-labeled diphosphonates used for bone scans are taken up where osteoblasts are active or bone is healing. Brenner et al., The bone scan, Semin Nucl Med 2012 <https://pubmed.ncbi.nlm.nih.gov/22117809/>
+- Image from rad1-2612270042188-056: Image: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "Delayed Whole Body images, anterior (L) and posterior showing focal tracer uptake in right L3/L4 facet joint region (continuous black arrow)."
+
+## step1-26122705290d6b02-00
+- Disease of the C8 and T1 roots weakens hand grip. Anto et al., Horner's syndrome secondary to T1-T2 disc prolapse, Surg Neurol Int 2022 <https://pubmed.ncbi.nlm.nih.gov/36324982/>
+- A disc herniation at C7-T1 compresses the C8 nerve root. <https://pubmed.ncbi.nlm.nih.gov/39765261/>
+- Image from rad1-261227002820a-062: Image: Zwingenberger S et al. (2012), CC BY, via PubMed Central (PMC3404937). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404937>. Published caption: "Lateral radiograph of the cervical spine shows a spondylolisthesis at C7-T1 (preoperative); the sagittal diameter of T1 (A) was 22.6 mm and the horizontal displacement (B) between C7 and T1 was 13 mm."
+
+## step1-26122705290d6b02-07
+- In compressed segments of the cervical cord, atrophy and loss of neurons in the anterior horn and intermediate gray matter develop first. Ito et al., Cervical spondylotic myelopathy: clinicopathologic study, Spine 1996 <https://pubmed.ncbi.nlm.nih.gov/8779013/>
+- Image from rad1-2612270029119-071: Image: Ogata T et al. (2012), CC BY, via PubMed Central (PMC3407708). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407708>. Published caption: "Preoperative sagittal T2-weighted magnetic resonance imaging. Atrophy of the spinal cord with myelomalacia, which was observed as a high intensity lesion (arrow), was seen."

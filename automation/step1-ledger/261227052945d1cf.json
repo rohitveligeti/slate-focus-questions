@@ -1,67 +1,81 @@
 {
  "run": "261227052945d1cf",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612261815c73-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-003": {
-   "status": "claimed"
-  },
   "rad1-2612262124fa1-037": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
   },
   "rad1-2612262120163-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052945d1cf-05",
+   "fact": "thoracic-aortic-aneurysm-8babea"
   },
   "rad1-26122617209fb-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-024": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-012": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052945d1cf-06",
+   "fact": "aortic-dissection-2124fd"
   },
   "rad1-2612262021965-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052945d1cf-17",
+   "fact": "right-coronary-artery-occlusion-519b15"
   },
-  "rad1-26122700211e5-079": {
-   "status": "claimed"
+  "rad1-2612262224c4e-012": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-12",
+   "fact": "external-iliac-artery-occlusion-683c9e"
+  },
+  "rad1-2612261815c73-014": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-16",
+   "fact": "hepatic-artery-pseudoaneurysm-3dec56"
+  },
+  "rad1-2612262143ed4-095": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-15",
+   "fact": "bilateral-vertebral-artery-occlusion-9a3c6f"
+  },
+  "rad1-2612262224c4e-024": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-08",
+   "fact": "splenic-artery-pseudoaneurysm-da2de3"
+  },
+  "rad1-261226201373d-038": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-04",
+   "fact": "inferior-vena-cava-thrombosis-bb0322"
+  },
+  "rad1-2612261630c29-003": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-02",
+   "fact": "chronic-pulmonary-thromboembolism-7b83e9"
+  },
+  "rad1-2612262009a3c-027": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-11",
+   "fact": "left-anterior-descending-artery-thrombus-4ce7ad"
+  },
+  "rad1-2612262220634-008": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-07",
+   "fact": "leaking-abdominal-aortic-pseudoaneurysm-f8096b"
+  },
+  "rad1-26122616158d9-064": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-09",
+   "fact": "axillary-artery-aneurysm-031cd0"
   },
   "rad1-26122620291d5-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052945d1cf-19",
+   "fact": "giant-coronary-artery-aneurysm-6e07fb"
+  },
+  "rad1-26122701487e4-071": {
+   "status": "used",
+   "question": "step1-261227052945d1cf-13",
+   "fact": "interrupted-aortic-arch-04f104"
   }
  }
 }

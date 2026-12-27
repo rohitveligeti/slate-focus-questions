@@ -1,67 +1,69 @@
 {
  "run": "26122705299918b8",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-2612262224c4e-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-026": {
-   "status": "claimed"
-  },
   "rad1-261226182173b-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Cabergoline is a second right option: the EMA product information lists pleural effusion and pericardial effusion (the latter as very common) among its effects, matching both findings in the caption, so the explanation is wrong to dismiss it as causing only a thick, fibrous pericardium."
   },
   "rad1-2612262125fd6-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Right ventricle; The arrowhead sits between the ascending aorta and the pulmonary trunk, so the marked site is ambiguous for a student; The stem asks where blood reaches the marked site 'directly' from, but per the caption the extravasation comes directly from the eroded ascending aorta, which is not an option; the keyed left ventricle is only upstream of the aorta,"
+  },
+  "rad1-2612261815c73-009": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%; The caption says only 'saccular aneurysm with thrombosed component' and names no vessel or level, so the abdominal aortic aneurysm in the explanation, on which the key 'pulsating mass above the navel' depends, goes beyond the caption (a thoracic arch aneurysm would make 'hoarse voice' right)."
+  },
+  "rad1-26122621239dc-035": {
+   "status": "failed",
+   "note": "The stem asks about 'the lesion on this scan', but the caption uses 'lesion' for the separate low-attenuation liver lesion (black arrow) and marks the thrombi with a white arrow, so the target is ambiguous and 'cancer cells in dense fibrous tissue' could be defended for the liver lesion; the stem mu"
+  },
+  "rad1-2612261525fd4-004": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%; The reason for 'Muscle fibers replaced by fat cells' is wrong: fatty change (steatosis) is lipid droplets inside the muscle cells, whereas replacement by fat cells is fatty infiltration or replacement, as in arrhythmogenic cardiomyopathy."
+  },
+  "rad1-26122701487e4-034": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Minoxidil; Pericardial thickening and a thin pericardial effusion look alike on this unenhanced CT, and pleural effusions are present; minoxidil (pericardial effusion) is as defensible as cabergoline (pericardial fibrosis)."
+  },
+  "rad1-2612270122d52-084": {
+   "status": "failed",
+   "note": "finding not visible; Arrow stops at the skin of the neck and does not mark a vessel, so 'the marked site' is unclear"
   },
   "rad1-2612262003b9f-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption mentions only 'the aneurysm' and no vessel or site, so 'This is a thoracic aortic aneurysm' goes beyond the caption, and the key (ciprofloxacin) depends on the aneurysm being aortic."
   },
-  "rad1-2612261530834-085": {
-   "status": "claimed"
+  "rad1-2612262125fd6-010": {
+   "status": "used",
+   "question": "step1-26122705299918b8-14",
+   "fact": "pulmonary-embolism-25a154"
+  },
+  "rad1-2612261525fd4-026": {
+   "status": "used",
+   "question": "step1-26122705299918b8-06",
+   "fact": "aortic-intramural-hematoma-0a1777"
+  },
+  "rad1-2612261915812-039": {
+   "status": "used",
+   "question": "step1-26122705299918b8-09",
+   "fact": "inferior-vena-cava-thrombosis-71bc22"
+  },
+  "rad1-2612270035faf-028": {
+   "status": "used",
+   "question": "step1-26122705299918b8-05",
+   "fact": "large-filling-defect-in-the-left-atrium-b5db2f"
   },
   "rad1-2612270048b26-067": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705299918b8-19",
+   "fact": "interrupted-aorta-c2c204"
+  },
+  "rad1-26122701488a3-059": {
+   "status": "used",
+   "question": "step1-26122705299918b8-04",
+   "fact": "bullet-in-the-heart-feaa22"
   }
  }
 }

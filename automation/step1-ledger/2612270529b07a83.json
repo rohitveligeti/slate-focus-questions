@@ -1,67 +1,59 @@
 {
  "run": "2612270529b07a83",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
-  "rad1-26122619297a9-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-049": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-100": {
-   "status": "claimed"
-  },
-  "rad1-dx-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-070": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-009": {
-   "status": "claimed"
-  },
   "rad1-2612262246b51-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "a film label with a blurred patient line is in the top left corner"
   },
   "rad1-2612270148bae-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widened mediastinum with no cause in the caption"
   },
-  "rad1-26122620151fe-071": {
-   "status": "claimed"
+  "rad1-2612270122205-009": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widened upper mediastinum with no cause in the caption"
   },
-  "rad1-26122621150eb-048": {
-   "status": "claimed"
+  "rad1-261226161402e-100": {
+   "status": "failed",
+   "note": "also defensible: Perforation of a hollow organ; 'Perforation of a hollow organ' is a second defensible option: esophageal rupture is a main cause of pneumomediastinum and classically comes with a left pleural effusion, as in this caption, and the explanation rejects it by considering only stomach or bowel perforation with air under the diaphragm."
   },
   "rad1-261226202563a-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
-  "rad1-261226163458a-010": {
-   "status": "claimed"
+  "rad1-2612262143ed4-049": {
+   "status": "failed",
+   "note": "also defensible: Alveolar air tracking along bronchi"
+  },
+  "rad1-dx-013": {
+   "status": "used",
+   "question": "step1-2612270529b07a83-05",
+   "fact": "free-air-under-the-diaphragm-c73b5f"
+  },
+  "rad1-26122621150eb-048": {
+   "status": "used",
+   "question": "step1-2612270529b07a83-17",
+   "fact": "cardiomegaly-with-pulmonary-edema-b956c3"
+  },
+  "rad1-2612262157ca5-020": {
+   "status": "used",
+   "question": "step1-2612270529b07a83-02",
+   "fact": "pneumonectomy-a91f30"
+  },
+  "rad1-26122620151fe-071": {
+   "status": "used",
+   "question": "step1-2612270529b07a83-16",
+   "fact": "covid-19-pneumonia-9fc131"
+  },
+  "rad1-26122619297a9-082": {
+   "status": "used",
+   "question": "step1-2612270529b07a83-00",
+   "fact": "lung-metastases-431d10"
   }
  }
 }

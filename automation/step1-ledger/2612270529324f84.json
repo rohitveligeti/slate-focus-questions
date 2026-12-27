@@ -1,67 +1,88 @@
 {
  "run": "2612270529324f84",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-26122701104e8-086": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-073": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-036": {
-   "status": "claimed"
+  "rad1-2612270116d5a-040": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption lists a deformed head and narrow joint, with no diagnosis or cause"
   },
   "rad1-261227002243c-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-027": {
-   "status": "claimed"
-  },
-  "rad1-dx-058": {
-   "status": "claimed"
-  },
-  "rad1-dx-100": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-040": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-002": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption gives only retained needles"
   },
   "rad1-2612270021e10-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "hardware complication only"
+  },
+  "rad1-26122701104e8-086": {
+   "status": "failed",
+   "note": "tester chose Extensor carpi radialis brevis"
+  },
+  "rad1-261226202563a-034": {
+   "status": "failed",
+   "note": "tester chose Deep femoral artery; The fracture involves the distal femur, which genicular branches of the popliteal artery supply, so both the deep femoral and popliteal arteries can be defended."
+  },
+  "rad1-2612270045296-053": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
+  },
+  "rad1-2612261618136-025": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 40%"
+  },
+  "rad1-dx-100": {
+   "status": "used",
+   "question": "step1-2612270529324f84-10",
+   "fact": "anterior-shoulder-dislocation-e9eb07"
+  },
+  "rad1-2612270021e10-063": {
+   "status": "used",
+   "question": "step1-2612270529324f84-06",
+   "fact": "avulsion-fracture-of-the-anterior-inferi-7997ab"
+  },
+  "rad1-261226182996d-069": {
+   "status": "used",
+   "question": "step1-2612270529324f84-14",
+   "fact": "charcot-arthropathy-of-the-hip-5a4c66"
+  },
+  "rad1-2612270042188-073": {
+   "status": "used",
+   "question": "step1-2612270529324f84-03",
+   "fact": "haglund-deformity-cf1aef"
+  },
+  "rad1-261226182224c-049": {
+   "status": "used",
+   "question": "step1-2612270529324f84-01",
+   "fact": "developmental-dysplasia-of-the-hip-fa42e9"
   },
   "rad1-261227000371d-059": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529324f84-19",
+   "fact": "paget-disease-of-bone-caa162"
+  },
+  "rad1-26122701223d8-027": {
+   "status": "used",
+   "question": "step1-2612270529324f84-08",
+   "fact": "hallux-valgus-24527c"
+  },
+  "rad1-2612262024b44-001": {
+   "status": "used",
+   "question": "step1-2612270529324f84-02",
+   "fact": "femoral-shaft-fracture-25f182"
+  },
+  "rad1-2612270055545-002": {
+   "status": "used",
+   "question": "step1-2612270529324f84-15",
+   "fact": "brachydactyly-type-e-a5c1e3"
+  },
+  "rad1-dx-058": {
+   "status": "used",
+   "question": "step1-2612270529324f84-09",
+   "fact": "ankle-dislocation-5ad371"
   }
  }
 }

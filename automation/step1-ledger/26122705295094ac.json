@@ -1,67 +1,82 @@
 {
  "run": "26122705295094ac",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612262030e14-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-026": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-075": {
-   "status": "claimed"
-  },
   "rad1-26122700481b8-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-084": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives destroyed vertebrae without a cause"
   },
   "rad1-2612270042188-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Blockage of contrast with no cause in the caption"
   },
   "rad1-2612270122205-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Bone defect with no cause in the caption"
   },
   "rad1-26122621577a8-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pedicle erosion with no cause in the caption"
   },
   "rad1-261227014804b-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Blockage of contrast with no cause in the caption"
   },
-  "rad1-26122621264f7-013": {
-   "status": "claimed"
+  "rad1-26122621239dc-022": {
+   "status": "failed",
+   "note": "tester chose Beta-2 transferrin in the chest fluid; finding not visible; Two defensible answers: a bullet across the upper thoracic canal very likely causes complete cord injury with loss of perianal sensation, and a CSF-pleural fistula is not directly visible"
+  },
+  "rad1-2612270148148-080": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612261620373-010": {
+   "status": "failed",
+   "note": "The caption mentions only the inversion angle of a 'processus aboralis fracture block' and names no burst fracture, vertebral body, canal or impact mechanism, so the diagnosis and key go beyond the caption."
+  },
+  "rad1-2612262009a3c-038": {
+   "status": "failed",
+   "note": "also defensible: A fast downward impact bursts one body"
   },
   "rad1-2612262034a81-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 40%"
+  },
+  "rad1-2612270148fb2-026": {
+   "status": "used",
+   "question": "step1-26122705295094ac-02",
+   "fact": "subarachnoid-pleural-fistula-ddd95d"
+  },
+  "rad1-2612262030e14-060": {
+   "status": "used",
+   "question": "step1-26122705295094ac-00",
+   "fact": "c1-burst-fracture-91263f"
+  },
+  "rad1-26122615209e0-029": {
+   "status": "used",
+   "question": "step1-26122705295094ac-12",
+   "fact": "bilateral-l4-pedicle-fractures-c8feb9"
+  },
+  "rad1-26122621264f7-013": {
+   "status": "used",
+   "question": "step1-26122705295094ac-18",
+   "fact": "pseudarthrosis-of-an-odontoid-fracture-9a0a7c"
+  },
+  "rad1-26122700546c0-059": {
+   "status": "used",
+   "question": "step1-26122705295094ac-09",
+   "fact": "high-odontoid-compressing-the-brainstem-f93c5d"
+  },
+  "rad1-2612261925fa9-084": {
+   "status": "used",
+   "question": "step1-26122705295094ac-11",
+   "fact": "fracture-dislocation-of-t3-t4-8f6b35"
   }
  }
 }

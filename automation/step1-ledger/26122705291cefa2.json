@@ -1,67 +1,68 @@
 {
  "run": "26122705291cefa2",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-047": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-076": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-097": {
-   "status": "claimed"
-  },
   "rad1-2612270029119-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick gallbladder wall with no cause"
   },
   "rad1-2612262355a03-006": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels with no cause"
   },
   "rad1-26122700355ad-029": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-040": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels with no cause"
   },
   "rad1-2612270004f09-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose A stricture from Crohn disease; also defensible: Alkali that burns the gut lining; Object cannot be identified with confidence: capsule, bullet and cylindrical battery all fit, so more than one option is defensible"
   },
   "rad1-26122700570b5-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Sharp ends that can pierce the gut"
   },
-  "rad1-2612270012860-084": {
-   "status": "claimed"
+  "rad1-261226201373d-009": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 37%"
+  },
+  "rad1-261226212503b-040": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-26122616126cf-097": {
+   "status": "used",
+   "question": "step1-26122705291cefa2-06",
+   "fact": "intussusception-b3ce23"
+  },
+  "rad1-261226215676c-060": {
+   "status": "used",
+   "question": "step1-26122705291cefa2-11",
+   "fact": "pneumoperitoneum-bef67c"
+  },
+  "rad1-2612270034f1f-021": {
+   "status": "used",
+   "question": "step1-26122705291cefa2-12",
+   "fact": "severe-constipation-with-a-stool-filled-acd4c3"
+  },
+  "rad1-2612270129fbf-012": {
+   "status": "used",
+   "question": "step1-26122705291cefa2-08",
+   "fact": "ascites-cf8239"
+  },
+  "rad1-2612262155a7d-040": {
+   "status": "used",
+   "question": "step1-26122705291cefa2-09",
+   "fact": "fatty-liver-22c74f"
+  },
+  "rad1-2612261915812-085": {
+   "status": "used",
+   "question": "step1-26122705291cefa2-01",
+   "fact": "gallstones-c71435"
   }
  }
 }

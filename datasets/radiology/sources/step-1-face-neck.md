@@ -1638,3 +1638,217 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227051524c21d-01
 - Ludwig angina is a rapidly spreading soft tissue infection that commonly follows a dental infection. Meena 2022, Ludwig's angina report <https://pubmed.ncbi.nlm.nih.gov/36726650/>
 - Image from rad1-2612262157ca5-083: Image: Rautaporras N et al. (2022), CC BY, via PubMed Central (PMC8916597). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916597>. Published caption: "Two days later the patient reappeared to the dentist due to difficulties in swallowing and mouth opening. Typical findings of Ludwig’s angina were observed: mouth floor swelling, difficulties in speaking and swallowing and limited mouth opening. The dentist referred the patient to hospital. Features of severe infection were detected also in infection parameters: Body temperature was 38.5, C-reactive protein level (CRP) was 342 mg/l and white blood cell count was 19.2 E9/l. Computer tomography images (see also Fig 3.) confirmed the clinical diagnose of bilateral abscess which had spread from the mandibular third molar area (arrows). The airway was also restricted."
+
+## step1-26122705298dae12-08
+- A break in the orbital floor can let orbital contents herniate through the bone defect into the maxillary sinus. Resolution of Vertical Gaze Following a Delayed Presentation of Orbital Floor Fracture With Inferior Rectus Entrapment (PubMed) <https://pubmed.ncbi.nlm.nih.gov/33456696/>
+- Image from rad1-261226182173b-034: Image: Mohebbi MR et al. (2017), CC BY, via PubMed Central (PMC5965452). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965452>. Published caption: "Computed tomography shows left orbital floor blowout fracture with herniation of the orbital fat, inferior rectus muscle and inferior oblique muscle into the left maxillary sinus (arrow)."
+
+## step1-26122705298dae12-07
+- The nasal septal cartilage depends on vessels in the mucoperichondrium on each side, so loss of that blood supply can destroy the cartilage. StatPearls: Septal Perforation <https://www.ncbi.nlm.nih.gov/books/NBK537208/>
+- Image from rad1-26122617150d7-006: Image: Rojas-Jaimes J et al. (2021), CC BY, via PubMed Central (PMC8222648). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8222648>. Published caption: "Head computed tomography of the patient, showing perforation of the cartilaginous part of the nasal septum (red arrow)"
+
+## step1-26122705298dae12-19
+- In vascular calcification, vascular smooth muscle cells change into bone-forming type cells and promote mineral deposition in the arterial wall. Disthabanchong and Srisuwarn, Mechanisms of vascular calcification in kidney disease, 2019 <https://pubmed.ncbi.nlm.nih.gov/31831120/>
+- Image from rad1-261227000371d-016: Image: Nakayama M et al. (2011), CC BY, via PubMed Central (PMC3206830). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206830>. Published caption: "Carotid artery calcification detected by multi-detector computed tomography at the initiation of hemodialysis was seen at the origin of the bilateral internal carotid arteries and left external carotid artery (arrows)."
+
+## step1-26122705298dae12-06
+- The vitreous is a hyaluronan gel supported by a fine collagen meshwork, mainly of types II and IX. Deguine et al., Aging of the vitreous body, Pathol Biol 1997 <https://pubmed.ncbi.nlm.nih.gov/9296081/>
+- Image from rad1-2612262045e18-051: Image: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Axial CT acquisition. Left vitreous hemorrhage visible as a diffuse inhomogeneous hyperdensity of the left eyeball (arrow)"
+
+## step1-26122705298dae12-04
+- MRI is contraindicated when a metallic foreign body may be present in the orbit. Kubal WS et al., Imaging of orbital trauma, 2008 <https://pubmed.ncbi.nlm.nih.gov/18936032/>
+- Image from rad1-2612270017c2a-029: Image: Rajbanshi L et al. (2020), CC BY, via PubMed Central (PMC7580350). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580350>. Published caption: "CT scan of the orbit showed multiple metallic densities in and around both orbits and bilateral maxillofacial soft tissue."
+
+## step1-26122705298dae12-03
+- Fibrous dysplasia comes from a postzygotic activating GNAS mutation that keeps the stimulatory G protein alpha subunit switched on and raises cAMP. GeneReviews, Fibrous Dysplasia / McCune-Albright Syndrome <https://www.ncbi.nlm.nih.gov/books/NBK274564/>
+- Image from rad1-26122621264f7-088: Image: Gassner HG et al. (2015), CC BY, via PubMed Central (PMC4940979). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4940979>. Published caption: "15-year-old female patient with symptomatic recurrence of a monostotic fibrous dysplasia status post transcranial removal 3 years previously. The patient presented with increasing diplopia and cephalgia."
+
+## step1-26122705298dae12-01
+- In the foreign body reaction, macrophages adhere to the material and fuse to form foreign body giant cells. Anderson et al., Foreign body reaction to biomaterials, Semin Immunol 2008 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2327202/>
+- Image from rad1-2612262037211-082: Image: Sahin YF et al. (2012), CC BY, via PubMed Central (PMC3420515). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420515>. Published caption: "CT scan showing the foreign body in the left maxillary sinus."
+
+## step1-26122705298dae12-02
+- The masseter originates from the zygomatic bone and zygomatic arch and inserts on the angle and ramus of the mandible. StatPearls, Anatomy, Head and Neck, Masseter Muscle <https://www.ncbi.nlm.nih.gov/books/NBK539869/>
+- Image from rad1-26122621274b9-077: Image: Holtmann H et al. (2016), CC BY, via PubMed Central (PMC4700729). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4700729>. Published caption: "Coronal slice of a native CT-scan of the midfacial area for the measurement of orbital floor defect sizes. Shown is a zygomatic bone fracture on the right side involving the lateroorbital column, the orbital floor and the anterior maxillary sinus wall"
+
+## step1-26122705298dae12-15
+- Piriform sinus fistulae arise from disturbed development of the fetal third and fourth branchial pouches and are mostly on the left. Right-sided pyriform sinus fistula: a case report and review of the literature <https://pubmed.ncbi.nlm.nih.gov/22953130/>
+- Image from rad1-2612262124fa1-071: Image: Erwin DZ et al. (2022), CC BY, via PubMed Central (PMC8923046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923046>. Published caption: "CT neck with contrast White arrow demonstrates the left fourth branchial cleft cyst tracking towards the left pyriform sinus."
+
+## step1-26122705298dae12-14
+- A Zenker diverticulum forms when hypopharyngeal mucosa herniates through Killian's dehiscence, in association with cricopharyngeus dysfunction. Swallowing Characteristics in Zenker's-like Diverticulum After Anterior Cervical Spine Surgery (PubMed) <https://pubmed.ncbi.nlm.nih.gov/31461167/>
+- Image from rad1-2612262315cd8-047: Image: Saraniti C et al. (2022), CC BY, via PubMed Central (PMC9119336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119336>. Published caption: "Neck CT (sagittal scan) showing DISH at C5-C6 level and Zenker's diverticulum at C7 level (red arrow)"
+
+## step1-26122705296e02c6-12
+- Zonular fibers center the lens in the eye, and fibrillin is the most abundant component of their microfibrils. Zinn's zonule (PubMed) <https://pubmed.ncbi.nlm.nih.gov/32980533/>
+- Image from rad1-2612262158f09-074: Image: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "Complete lens dislocation in a man with a history of ocular trauma. Axial US image shows the dislocated lens (arrow), which lies entirely within the vitreous. Membranes from associated vitreous haemorrhage can also be seen"
+
+## step1-26122705296e02c6-00
+- Optic disc drusen are a form of calcific degeneration in some of the axons of the optic nerve. Davis and Jay, Optic nerve head drusen, Semin Ophthalmol 2003 <https://pubmed.ncbi.nlm.nih.gov/15513010/>
+- Image from rad1-2612270129fbf-064: Image: Sarojini K et al. (2020), CC BY, via PubMed Central (PMC7540202). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7540202>. Published caption: "Ultrasound (B scan) shows highly reflective oval lesions at the right optic disc (yellow arrow), which represent the calcification in optic disc drusen."
+
+## step1-26122705296e02c6-05
+- In almost all cases of hyperthyroidism, thyroid hormone levels are raised and TSH is suppressed. Cooper, Hyperthyroidism, Lancet 2003 <https://pubmed.ncbi.nlm.nih.gov/12927435/>
+- Image from rad1-26122701104e8-017: Image: Zhang L et al. (2022), CC BY, via PubMed Central (PMC9356896). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356896>. Published caption: "Color Doppler ultrasound grading of hyperthyroidism level 2."
+
+## step1-26122705296e02c6-13
+- A femoral pseudoaneurysm is a pulsatile hematoma held in by a layer of fibrin and surrounding tissue, not by the full arterial wall. Chen, Femoral artery pseudoaneurysm secondary to percutaneous femoral artery intervention, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13005664/>
+- Image from rad1-26122616158d9-053: Image: Kuang R et al. (2022), CC BY, via PubMed Central (PMC9095982). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095982>. Published caption: "A color Doppler ultrasound of the right cheek. The pseudoaneurysm is connected to a branch of the facial artery."
+
+## step1-26122705296e02c6-07
+- Photoreceptors in the retina convert light rays into nerve impulses. StatPearls, Anatomy, Head and Neck, Eye <https://www.statpearls.com/point-of-care/21498>
+- Image from rad1-2612270048fb6-041: Image: Westafer L et al. (2012), CC BY, via PubMed Central (PMC3542943). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542943>. Published caption: "Left eye ultrasound shows retinal detachment."
+
+## step1-26122705296e02c6-03
+- The lens capsule is a basement membrane that contains a network of type IV collagen. Cummings and Hudson, Lens capsule as a model to study type IV collagen, Connect Tissue Res 2014 <https://pubmed.ncbi.nlm.nih.gov/24437599/>
+- Image from rad1-2612270148bae-028: Image: Al-Mulla AH et al. (2021), CC BY, via PubMed Central (PMC8683699). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683699>. Published caption: "Ultrasound biomicroscopy (UBM) of the left eye showing a distended capsular bag with a hyperechoic collection of turbid fluid pushing the intraocular lens (IOL) forward."
+
+## step1-26122705296e02c6-14
+- Uveal melanomas are usually initiated by a mutation in GNAQ or GNA11, unlike skin melanomas, which usually have a BRAF or NRAS mutation. Jager et al., Uveal melanoma, Nat Rev Dis Primers 2020 <https://pubmed.ncbi.nlm.nih.gov/32273508/>
+- Image from rad1-2612262125fd6-049: Image: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Choroidal melanoma. USG reveals a lenticular-shaped mass (arrow) deeply embedded in, and arising from, the choroid in an adult woman with a history of gradual loss of vision in her right eye (R). The mass is moderately reflective a sign suggestive of choroidal melanoma"
+
+## step1-26122705296e02c6-15
+- In a choroidal detachment, fluid or blood builds up in the suprachoroidal space, between the choroid and the sclera. Diep and Madigan, Choroidal detachments, Clin Exp Optom 2019 <https://pubmed.ncbi.nlm.nih.gov/29971817/>
+- Image from rad1-2612270002330-060: Image: Saluja K et al. (2017), CC BY, via PubMed Central (PMC5506459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5506459>. Published caption: "USG B-scan showing choroidal detachment with moderate intensity echoes in suprachoroidal space."
+
+## step1-26122705296e02c6-09
+- The thyroid begins as a midline outgrowth of the primitive pharynx at the foramen cecum and then descends to the lower neck. StatPearls, Anatomy, Head and Neck, Thyroid Thyroglossal Duct <https://www.ncbi.nlm.nih.gov/books/NBK554494/>
+- Image from rad1-2612270049eeb-036: Image: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule with peripheral calcifications and acoustic shadowing that obscures its central content. According to the ACR TI-RADS, when the internal characteristics of a nodule cannot be determined because of acoustic shadowing, it is prudent to assume that it is solid and to assign it 2 points for composition, as well as 1 point for echogenicity. In this case, the nodule was assigned 2 points for being of indeterminate composition, 1 point for being of indeterminate echogenicity, 0 points for being wider-than-tall, 2 points for having lobulated margins, and 2 points for having peripheral calcifications. Therefore, the total score was 7 points and the risk level was classified as TR5."
+
+## step1-26122705296e02c6-17
+- The spinal accessory nerve gives motor supply to the sternocleidomastoid and trapezius muscles. StatPearls, accessory nerve anatomy <https://www.statpearls.com/point-of-care/17059>
+- Image from rad1-2612270055545-077: Image: Wang L et al. (2012), CC BY, via PubMed Central (PMC3487867). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3487867>. Published caption: "Cross-section of the sternocleidomastoid muscle (SCM) in a patient with late-stage muscular torticollis. Hyperechoic signals are apparent inside the affected SCM, and no significant blood flow signal is seen."
+
+## step1-26122705296e02c6-18
+- Afferent lymph enters a lymph node at the subcapsular sinus, and breast cancer cells that arrive in this lymph can colonize the node. Jana S et al., The Multifaceted Effects of Breast Cancer on Tumor-Draining Lymph Nodes <https://pmc.ncbi.nlm.nih.gov/articles/PMC8351123>
+- Image from rad1-2612262354cff-083: Image: Kijima Y et al. (2010), CC BY, via PubMed Central (PMC3827588). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827588>. Published caption: "Ultrasonographic appearance of type 3 lymph node metastases. This lymph node (arrow) shows clearly defined boundaries but scattered large internal echoes accompanied by notching."
+
+## step1-261227052953294d-00
+- Odontoblasts are the cells that form dentin (dentinogenesis). Zhang et al., Chromatin accessibility predetermines odontoblast terminal differentiation, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8655119/>
+- Image from rad1-26122615209e0-047: Image: Fındık Y et al. (2015), CC BY, via PubMed Central (PMC4368001). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4368001>. Published caption: "CBCT view of the ectopic third molar."
+
+## step1-261227052953294d-05
+- Beta-2 transferrin is found only in cerebrospinal fluid and perilymph, so finding it in nasal fluid points to a cerebrospinal fluid leak. Beta-2-transferrin and cerebrospinal fluid rhinorrhoea (1996) <https://pubmed.ncbi.nlm.nih.gov/8818499/>
+- Image from rad1-261226212896b-009: Image: Ünver Tuhan H et al. (2015), CC BY, via PubMed Central (PMC4439898). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4439898>. Published caption: "Axial unenhanced computed tomography image at the level of the orbits shows displaced fractures through the nasal bridge, ethmoid sinus walls, nondisplaced fracture through the right lateral orbital wall and depicts a fracture extension through the skull base and sella (arrow). Also, mix type fracture of the right temporal bone, loss of aeration of the right mastoid air cells and foci of pneumocephalus (dashed arrow) are observed"
+
+## step1-261227052953294d-02
+- Abscess formation, as studied in Staphylococcus aureus infection, includes recruitment of neutrophils, lysis of host cells and formation of a fibrin capsule around the abscess. Pathogenesis of Staphylococcus aureus abscesses <https://pubmed.ncbi.nlm.nih.gov/25749135/>
+- Image from rad1-26122616190a6-034: Image: Cariati P et al. (2016), CC BY, via PubMed Central (PMC5045698). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045698>. Published caption: "Floor of the mouth and pterygomandibular space abscess."
+
+## step1-261227052953294d-04
+- Type I collagen is one of the major structural proteins of the eye, and its defects in osteogenesis imperfecta thin the cornea and sclera and are linked to ruptures after minor trauma. Treurniet et al., Ocular characteristics and complications in osteogenesis imperfecta, Acta Ophthalmol 2022 <https://pubmed.ncbi.nlm.nih.gov/34009739/>
+- Image from rad1-2612270042b20-043: Image: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 26-year-old man. Axial unenhanced CT image showing right disorganized globe."
+
+## step1-261227052953294d-08
+- The pituitary gland sits in the sella turcica, a depression in the sphenoid bone. Canington SL et al. Evolutionary Signal and Development of the Foramen Dorsum Sellae <https://pmc.ncbi.nlm.nih.gov/articles/PMC13508715>
+- Image from rad1-26122622286c6-025: Image: Ishikawa Y et al. (2022), CC BY, via PubMed Central (PMC8787017). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8787017>. Published caption: "Contrast-enhanced computed tomography scan images revealed a tumor that had spread bilaterally from the sphenoid sinus to the ethmoid sinus and showed multiple honeycomb-like low-density areas and suggested skull base infiltration"
+
+## step1-261227052953294d-18
+- Enamel crystals form in an extracellular space whose contents are supplied and regulated by ameloblasts. Enamel formation and amelogenesis imperfecta (PubMed) <https://pubmed.ncbi.nlm.nih.gov/17627121/>
+- Image from rad1-2612270035faf-034: Image: Alfayez N et al. (2021), CC BY, via PubMed Central (PMC8577476). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8577476>. Published caption: "CT scan axial cut bone window showing the nasal tooth."
+
+## step1-261227052953294d-13
+- Sympathetic ophthalmia is a granulomatous uveitis of both eyes after trauma to one eye, and evidence suggests a T-cell autoimmune response against choroidal melanocytes. Damico et al., Sympathetic ophthalmia, Semin Ophthalmol 2005 <https://pubmed.ncbi.nlm.nih.gov/16282154/>
+- Image from rad1-26122616158d9-060: Image: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 53-year-old woman. Axial unenhanced CT image showing hemorrhage in posterior chamber of the right eye."
+
+## step1-261227052953294d-12
+- The vocal cords attach in front to the inner surface of the thyroid cartilage, just below the thyroid notch. StatPearls, Anatomy, Head and Neck: Larynx Cartilage <https://www.ncbi.nlm.nih.gov/sites/books/NBK553185/>
+- Image from rad1-2612261613755-048: Image: Mody MD et al. (2016), CC BY, via PubMed Central (PMC4834160). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4834160>. Published caption: "Neck CT showing patient's left glottis tumor."
+
+## step1-26122705298e2d41-18
+- Air can move along fascial planes and pass through the neural foramina into the epidural space, which gives pneumorrhachis. PubMed: Pneumorrhachis associated with bronchial asthma, subcutaneous emphysema and pneumomediastinum <https://pubmed.ncbi.nlm.nih.gov/22194136/>
+- Image from rad1-2612262319dac-004: Image: Natsui S et al. (2017), CC BY, via PubMed Central (PMC5965188). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965188>. Published caption: "Coronal view of computed tomography of the patient’s neck demonstrates subcutaneous emphysema (arrow) and pneumomediastinum (arrowhead)."
+
+## step1-26122705298e2d41-15
+- The posterior superior alveolar nerve, a branch of the maxillary nerve that runs in the wall of the maxillary sinus, supplies sensation to the upper molars. StatPearls, Infraorbital Nerve Block <https://www.statpearls.com/point-of-care/25724>
+- The posterior superior alveolar nerve runs in small canals in the lateral wall of the maxillary sinus or under its lining. <https://pubmed.ncbi.nlm.nih.gov/8041567/>
+- Image from rad1-26122616178d9-016: Image: Miller RP et al. (2021), CC BY, via PubMed Central (PMC8010354). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010354>. Published caption: "Evidence of right maxillary sinusitis with extension through the orbital floor (CT Sinus; coronal view)."
+
+## step1-26122705298e2d41-05
+- Bleeding behind the eye raises the pressure in the orbit, which cuts blood flow to the optic nerve and retina and can blind the eye. Orbital compartment syndrome: a time-critical emergency <https://pubmed.ncbi.nlm.nih.gov/43110161/>
+- Image from rad1-2612262124a08-085: Image: Jain AG et al. (2019), CC BY, via PubMed Central (PMC6592461). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6592461>. Published caption: "Retro-orbital hematoma and severe orbital proptosis (red arrow)"
+
+## step1-26122705298e2d41-13
+- A hypopharyngeal perforation can cause deep neck infection followed by mediastinitis. Eichhorn KW et al., HNO 2003 <https://pubmed.ncbi.nlm.nih.gov/14605709/>
+- The retropharyngeal pathway carries about 70% of descending neck infections to the mediastinum. <https://pmc.ncbi.nlm.nih.gov/articles/PMC11068289/>
+- Image from rad1-2612262041548-031: Image: Chen SL et al. (2022), CC BY, via PubMed Central (PMC9137079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9137079>. Published caption: "The axial CT view of a patient with a deep neck infection and esophageal perforation. R retropharyngeal space; P parapharyngeal space; S submandibular space; air dissection (arrowhead)"
+
+## step1-26122705298e2d41-16
+- In cholesteatoma, erosion of each ossicle adds to the air-bone gap, which is the measure of conductive hearing loss. Martins O et al., The relationship between individual ossicular status and conductive hearing loss in cholesteatoma <https://pubmed.ncbi.nlm.nih.gov/22410730/>
+- Image from rad1-261226215676c-055: Image: Khan MZ et al. (2021), CC BY, via PubMed Central (PMC7898552). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7898552>. Published caption: "CTA of the patient. The presence of cholesteatoma (black arrow) can be noted in the left middle ear cavity, visible as an opacification. Compare with normal-appearing malleus (yellow arrow) and the middle ear on the right side. CTA: computed tomography angiography"
+
+## step1-26122705298e2d41-07
+- The inferior alveolar nerve runs through the mandible and carries sensation from the teeth, gums, lower lip and chin. StatPearls: Anatomy, Head and Neck: Alveolar Nerve <https://www.ncbi.nlm.nih.gov/books/NBK546712/>
+- Image from rad1-2612270129bb7-037: Image: Adouani A et al. (2008), CC BY, via PubMed Central (PMC3161690). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3161690>. Published caption: "Computed tomography showing a wide osteolytic area in the left part of the mandible."
+
+## step1-26122705298e2d41-01
+- The glossopharyngeal nerve carries taste and general sensation from the posterior third of the tongue. StatPearls, Anatomy, Head and Neck, Tongue <https://www.statpearls.com/point-of-care/30245>
+- Image from rad1-2612261530834-055: Image: Trinh JM et al. (2021), CC BY, via PubMed Central (PMC7870833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870833>. Published caption: "Axial CT slice showing a necrotic ulcerated (arrow) p16− tumour of the base of the tongue in a 59-year-old male former smoker."
+
+## step1-26122705298e2d41-09
+- Fibrosarcoma is made of spindle cells arranged in a herringbone pattern that stain for vimentin. Kang P et al., Clinical Characteristics and Surgical Features of Intracranial Fibrosarcoma, J Craniofac Surg 2020 <https://pubmed.ncbi.nlm.nih.gov/32049915/>
+- Image from rad1-2612262157ca5-007: Image: Yang Q et al. (2017), CC BY, via PubMed Central (PMC5219029). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219029>. Published caption: "Radiation-induced fibrosarcoma 10 years after radiotherapy of a 50-year-old man. Axial contrast-enhanced CT image showed a large heterogeneously marked enhanced tumor with wide invasion into the muscles in the right lower neck (arrows)"
+
+## step1-26122705298e2d41-11
+- Neutrophils are a major component of abscesses, and they can also damage the host tissue around them. Kobayashi 2015, Staphylococcus aureus abscesses <https://pubmed.ncbi.nlm.nih.gov/25749135/>
+- Image from rad1-26122621565ef-064: Image: Chen SL et al. (2021), CC BY, via PubMed Central (PMC8468266). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8468266>. Published caption: "The axial view of CT from a patient with multiple deep neck spaces involved. There were abscess formations in retropharyngeal space, parapharyngneal space, submandibular space, and parotid space. (R: retropharyngeal space; P: parapharyngeal space; S: submandibular space; Pa: parotid space)."
+
+## step1-26122705298e2d41-04
+- Acute calcific tendinitis in front of the upper cervical spine is an inflammatory reaction attributed to calcium hydroxyapatite deposited in the longus colli tendon. Abdelbaki A et al., Acute Calcific Tendinitis of the Longus Colli Muscle: Report of Two Cases and Review of the Literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC5652888>
+- Image from rad1-26122622286c6-094: Image: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5652888). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5652888>. Published caption: "A 38-year-old male with acute calcific tendinitis.Sagittal contrast enhanced computed tomography (CT) scan of the neck (soft tissue window) demonstrating retropharyngeal effusion spanning from cervical spine C1 to C5 levels (yellow arrows)."
+
+## step1-26122705298e2d41-19
+- The left supraclavicular (Virchow) node is a common site of metastasis in cancers of the stomach and pancreas. Selvasekaran et al., Metastasis of hepatocellular carcinoma to Virchow's node, 2007 <https://pubmed.ncbi.nlm.nih.gov/18086635/>
+- Image from rad1-2612270148b85-044: Image: Al Attar L et al. (2018), CC BY, via PubMed Central (PMC6263492). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6263492>. Published caption: "Left supraclavicular adenopathy."
+
+## step1-2612270529540745-12
+- The maxillary prominence of the first pharyngeal arch forms the maxilla and the zygomatic bone. Takahashi K, Ontogeny of the jaw, Clin Calcium 2005 <https://pubmed.ncbi.nlm.nih.gov/15632480/>
+- Image from rad1-2612270148d27-061: Image: Kuklani RM et al. (2010), CC BY, via PubMed Central (PMC3010637). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010637>. Published caption: "Panoramic radiograph showing lack of/delayed eruption of teeth in the left maxilla."
+
+## step1-2612270529540745-08
+- The sinuous canal runs within the walls of the maxillary sinus and carries the anterior superior alveolar nerve and artery to the front teeth. Transantral intraseptal sinuous canal (PubMed) <https://pubmed.ncbi.nlm.nih.gov/33511628/>
+- Image from rad1-26122701481a3-068: Image: Chawla S et al. (2011), CC BY, via PubMed Central (PMC5034080). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034080>. Published caption: "OPG showing horizontally impacted right maxillary canine"
+
+## step1-2612270529540745-01
+- The posterior superior alveolar nerve is a major sensory branch of the maxillary nerve, and blocking it numbs the maxillary molars. Shaner JW et al. Transitory paresis of the lateral pterygoid muscle during a posterior superior alveolar nerve block. Gen Dent <https://pubmed.ncbi.nlm.nih.gov/18050579/>
+- Image from rad1-2612270110f7f-060: Image: Abu-Mostafa N et al. (2015), CC BY, via PubMed Central (PMC4554248). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554248>. Published caption: "Bilateral inverted maxillary third molars."
+
+## step1-2612270529540745-11
+- Localized hyperactivity of the dental lamina is the most widely accepted explanation for supernumerary premolars. Supernumerary premolars: a literature review <https://pubmed.ncbi.nlm.nih.gov/15460302/>
+- Image from rad1-26122621239dc-075: Image: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Maxillary occlusal radiograph showing two impacted supernumerary teeth. One on the right side is associated with a radiolucency having sclerotic border suggestive of dentigerous cyst."
+
+## step1-2612270529540745-06
+- In the foreign body reaction, macrophages adhere to the material and fuse to form foreign body giant cells. Anderson et al., Foreign body reaction to biomaterials, Semin Immunol 2008 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2327202/>
+- Image from rad1-26122621264f7-080: Image: Kafas P et al. (2009), CC BY, via PubMed Central (PMC2783125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783125>. Published caption: "Unilateral panoramic tomography showing a teardrop-like radio-opaque foreign body in the mandible. Chronic inflammation and bone remodelling can be seen in the area over the mental nerve and around the foreign body (dashed arrows). Recent dental extraction in the area is apparent on the radiograph as well (non-dashed arrow)."
+
+## step1-2612270529540745-04
+- Inflammation near bone, as in marginal and apical periodontitis, usually makes osteoclast resorption exceed new bone formation, so bone is lost. Lerner UH, Inflammation-induced bone remodeling in periodontal disease, J Dent Res 2006 <https://pubmed.ncbi.nlm.nih.gov/16798858/>
+- Image from rad1-26122702027e8-066: Image: Gund MP et al. (2022), CC BY, via PubMed Central (PMC8951715). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951715>. Published caption: "X-Ray taken in January 2020 by the primary dentist. Apical and interradiuclar osteolysis on tooth 36 and 46. No signs of caries and no fillings are visible"
+
+## step1-2612270529dfd4ce-12
+- Hair cells of the cochlea convert sound vibrations into electrical signals. Echoes of renewal: rebuilding the mammalian inner ear <https://pubmed.ncbi.nlm.nih.gov/42868226/>
+- Image from rad1-2612270021e10-049: Image: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 66-year-old male patient, with tip fold-over. CBCT paraaxial maximum intensity projection image shows fold-over of the tip of the electrode in the cochlea (arrow)"
+
+## step1-2612270529dfd4ce-02
+- A lingual thyroid results when the thyroid gland, or remnants of it, does not descend from the foramen cecum to its normal place in front of the trachea. Massine et al., Lingual thyroid carcinoma: case report and review, 2001 <https://pubmed.ncbi.nlm.nih.gov/12186508/>
+- Image from rad1-261227004211d-020: Image: Yoo T et al. (2016), CC BY, via PubMed Central (PMC4826937). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826937>. Published caption: "Axial CT neck showing a lingual thyroid."
+
+## step1-2612270529dfd4ce-17
+- Venous thrombi are classically described as mostly red blood cells trapped in fibrin. Bacigaluppi M et al. J Cereb Blood Flow Metab 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6681524/>
+- Image from rad1-2612262157df4-080: Image: Meher-Homji Z et al. (2017), CC BY, via PubMed Central (PMC5361631). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5361631>. Published caption: "Post-contrast CT scan of the neck showing the left common carotid artery (A) and left internal jugular vein (B). Arrows indicate the extent of the thrombosis and the filling defect of the left internal jugular vein at the level of the thyroid cartilage, extending superiorly to the base of skull. There was also fusiform thickening of the left sternocleidomastoid muscle (C) without a discrete collection."
+
+## step1-2612270529dfd4ce-07
+- The internal jugular veins are the main path for blood leaving the brain in most people lying flat. Doepp F et al., How does the blood leave the brain?, Neuroradiology 2004 <https://pubmed.ncbi.nlm.nih.gov/15258709/>
+- Image from rad1-26122621254a9-019: Image: Yamada L et al. (2022), CC BY, via PubMed Central (PMC8908570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8908570>. Published caption: "Upper extremity deep vein thrombosis in the left internal jugular vein after esophagectomy with retrosternal reconstruction. Contrast-enhanced CT on the fourth postoperative day and the open arrows indicate an intraluminal filling defect in the left internal jugular vein"
+
+## step1-2612270529dfd4ce-04
+- The medial rectus lies only about 1 to 3 mm from the lamina papyracea, the thin medial wall of the orbit. Suh JD et al., Using fixed anatomical landmarks to avoid medial rectus injury, Am J Otolaryngol 2016 <https://pubmed.ncbi.nlm.nih.gov/27040416/>
+- Image from rad1-2612270110f7f-086: Image: Ng YS et al. (2021), CC BY, via PubMed Central (PMC7931651). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931651>. Published caption: "Computed tomography image showing bony erosion of the lamina papyracea of the right orbit caused by Chrysomya bezziana larvae"
+
+## step1-2612270529dfd4ce-09
+- The hyoglossus and the middle pharyngeal constrictor both originate from the hyoid bone. StatPearls, Anatomy, Head and Neck: Hyoid Bone <https://www.statpearls.com/point-of-care/32553>
+- Image from rad1-26122621262b3-042: Image: Caglar O et al. (2019), CC BY, via PubMed Central (PMC6421763). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6421763>. Published caption: "Contrast-enhanced axial (CT) image: expansile mass originating from the left side of the hyoid bone with cystic-necrotic components and calcific foci (arrows). The mass produces compressive effect on the left submandibular gland (S) and vallecula."
+
+## step1-2612270529dfd4ce-03
+- The epiglottis folds down over the closed larynx during swallowing. Fink BR et al., Biomechanics of the human epiglottis, Acta Otolaryngol 1979 <https://pubmed.ncbi.nlm.nih.gov/463526/>
+- Image from rad1-2612262158f09-049: Image: Ho CY et al. (2021), CC BY, via PubMed Central (PMC8774763). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774763>. Published caption: "Axial CT view of an intubated patient with concurrent acute epiglottitis and multiple deep neck infections. Abscesses were detected in the parapharyngeal space and submandibular space. Arrow: endotracheal tube insertion; arrowhead: swollen and inflammatory epiglottis; P: parapharyngeal space; S: submandibular space. 300 × 300 DPI."

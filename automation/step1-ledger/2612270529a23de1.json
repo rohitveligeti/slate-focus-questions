@@ -1,67 +1,50 @@
 {
  "run": "2612270529a23de1",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612262126cee-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-053": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-094": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-027": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-068": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-077": {
-   "status": "claimed"
-  },
   "rad1-2612262158f09-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-011": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "printed date and part of a name-like label at the film edge"
   },
   "rad1-261227000371d-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "joint destruction with no cause in the caption"
   },
-  "rad1-2612261925fa9-029": {
-   "status": "claimed"
+  "rad1-261227004211d-066": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
   },
-  "rad1-26122617256b0-082": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-035": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-041": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-051": {
-   "status": "claimed"
+  "rad1-261226201373d-029": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 31%"
   },
   "rad1-2612262155a7d-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529a23de1-19",
+   "fact": "humeral-shaft-fracture-980dce"
+  },
+  "rad1-261226161402e-008": {
+   "status": "used",
+   "question": "step1-2612270529a23de1-06",
+   "fact": "central-acetabular-fracture-dislocation-854e4e"
+  },
+  "rad1-2612262135cc8-053": {
+   "status": "used",
+   "question": "step1-2612270529a23de1-01",
+   "fact": "patella-dislocation-with-a-broken-off-bo-1d6445"
+  },
+  "rad1-2612262220634-027": {
+   "status": "used",
+   "question": "step1-2612270529a23de1-07",
+   "fact": "patellofemoral-osteoarthritis-865ce5"
+  },
+  "rad1-2612261925fa9-029": {
+   "status": "used",
+   "question": "step1-2612270529a23de1-14",
+   "fact": "posterior-elbow-dislocation-6f7ccd"
   }
  }
 }

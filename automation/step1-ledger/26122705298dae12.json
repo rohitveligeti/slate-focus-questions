@@ -1,67 +1,73 @@
 {
  "run": "26122705298dae12",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
+  "rad1-26122701481a3-094": {
+   "status": "failed",
+   "note": "tester chose TSH receptor antibodies drive swelling; Arrows mark bilateral lacrimal-region masses without convincing rectus muscle enlargement; sarcoid, lymphoma or IgG4 disease fits as well as Graves, so the keyed mechanism is not established by the image."
+  },
   "rad1-2612261616ac3-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-051": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-006": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
   },
   "rad1-2612270122205-035": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-037": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-071": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The branchial cyst distractor is wrong: a branchial cyst is attributed to a remnant of a branchial (pharyngeal) cleft in the embryo, not to a 'fetal throat pouch'."
   },
   "rad1-2612270202110-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Faint printed text at the lower left appears to read 25 YRS, which would contradict the stated age of 37; crop it or correct the age"
   },
-  "rad1-2612270017c2a-072": {
-   "status": "claimed"
+  "rad1-261226182173b-034": {
+   "status": "used",
+   "question": "step1-26122705298dae12-08",
+   "fact": "orbital-fat-and-muscle-in-the-maxillary-716cf2"
+  },
+  "rad1-26122617150d7-006": {
+   "status": "used",
+   "question": "step1-26122705298dae12-07",
+   "fact": "nasal-septal-perforation-ab9d88"
   },
   "rad1-261227000371d-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705298dae12-19",
+   "fact": "calcified-iliac-arteries-aa0490"
+  },
+  "rad1-2612262045e18-051": {
+   "status": "used",
+   "question": "step1-26122705298dae12-06",
+   "fact": "vitreous-hemorrhage-516b8f"
+  },
+  "rad1-2612270017c2a-029": {
+   "status": "used",
+   "question": "step1-26122705298dae12-04",
+   "fact": "metallic-foreign-body-in-the-orbit-821d18"
+  },
+  "rad1-26122621264f7-088": {
+   "status": "used",
+   "question": "step1-26122705298dae12-03",
+   "fact": "fibrous-dysplasia-2c1588"
+  },
+  "rad1-2612262037211-082": {
+   "status": "used",
+   "question": "step1-26122705298dae12-01",
+   "fact": "foreign-body-in-the-maxillary-sinus-fcb7ff"
+  },
+  "rad1-26122621274b9-077": {
+   "status": "used",
+   "question": "step1-26122705298dae12-02",
+   "fact": "zygoma-fracture-c83d07"
+  },
+  "rad1-2612262124fa1-071": {
+   "status": "used",
+   "question": "step1-26122705298dae12-15",
+   "fact": "piriform-sinus-tract-03d8dd"
+  },
+  "rad1-2612262315cd8-047": {
+   "status": "used",
+   "question": "step1-26122705298dae12-14",
+   "fact": "zenker-diverticulum-0ebcd3"
   }
  }
 }

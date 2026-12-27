@@ -1,67 +1,66 @@
 {
  "run": "2612270529ba8e0b",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
-  "rad1-2612270022437-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-062": {
-   "status": "claimed"
-  },
   "rad1-2612261925fa9-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-100": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-084": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-037": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "handwritten date and script on the film label"
   },
   "rad1-2612270002330-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Trachea shifted to the affected side; text alone: right at 25% and 36%"
+  },
+  "rad1-2612261815c73-032": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-01",
+   "fact": "pneumothorax-28f34e"
+  },
+  "rad1-2612270148474-084": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-13",
+   "fact": "free-air-under-the-diaphragm-c73b5f"
+  },
+  "rad1-2612262021965-041": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-11",
+   "fact": "pulmonary-edema-64ebe9"
   },
   "rad1-26122617209fb-069": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-18",
+   "fact": "collapsed-right-lung-33b936"
   },
-  "rad1-26122701488a3-074": {
-   "status": "claimed"
+  "rad1-26122616158d9-045": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-05",
+   "fact": "pleural-metastasis-f3e477"
+  },
+  "rad1-2612270148433-062": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-02",
+   "fact": "diaphragmatic-hernia-containing-stomach-eb5437"
+  },
+  "rad1-261226182996d-040": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-16",
+   "fact": "pneumothorax-on-both-sides-c97a33"
+  },
+  "rad1-2612262009a3c-037": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-15",
+   "fact": "hiatal-hernia-5fde9d"
+  },
+  "rad1-26122621254a9-025": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-07",
+   "fact": "aspergilloma-of-the-lung-51a2cf"
+  },
+  "rad1-2612262124a08-100": {
+   "status": "used",
+   "question": "step1-2612270529ba8e0b-04",
+   "fact": "foreign-body-in-the-esophagus-b38607"
   }
  }
 }

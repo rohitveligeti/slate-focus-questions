@@ -1,67 +1,73 @@
 {
  "run": "26122705296e4d24",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-2612270129bb7-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-013": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-039": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-096": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-052": {
-   "status": "claimed"
-  },
   "rad1-2612262045e18-028": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cystic lesion of the lunate"
   },
   "rad1-2612261613755-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cystic structure in the talus"
   },
-  "rad1-2612261613755-043": {
-   "status": "claimed"
+  "rad1-2612262009a3c-042": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 29%"
+  },
+  "rad1-2612270148fb2-058": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262158f09-096": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122616158d9-012": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
   },
   "rad1-2612270122ba6-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e4d24-18",
+   "fact": "osteonecrosis-of-the-femoral-head-e74f03"
+  },
+  "rad1-2612270129bb7-087": {
+   "status": "used",
+   "question": "step1-26122705296e4d24-00",
+   "fact": "flexor-hallucis-longus-tendon-sheath-nod-6c641d"
+  },
+  "rad1-26122621274b9-062": {
+   "status": "used",
+   "question": "step1-26122705296e4d24-08",
+   "fact": "muscle-infarction-d71d03"
+  },
+  "rad1-2612270013f13-095": {
+   "status": "used",
+   "question": "step1-26122705296e4d24-15",
+   "fact": "ganglion-cyst-of-the-hand-797691"
+  },
+  "rad1-2612261613755-043": {
+   "status": "used",
+   "question": "step1-26122705296e4d24-17",
+   "fact": "lateral-collateral-ligament-tear-618ae9"
   },
   "rad1-2612262220634-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705296e4d24-19",
+   "fact": "infected-sacroiliac-joint-750ca8"
+  },
+  "rad1-2612270035faf-081": {
+   "status": "used",
+   "question": "step1-26122705296e4d24-01",
+   "fact": "cyst-of-the-posterior-cruciate-ligament-0bafdc"
+  },
+  "rad1-2612270002330-039": {
+   "status": "used",
+   "question": "step1-26122705296e4d24-04",
+   "fact": "meniscal-extrusion-9cf074"
   }
  }
 }

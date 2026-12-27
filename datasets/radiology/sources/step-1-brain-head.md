@@ -2168,3 +2168,119 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270515220752-07
 - Loss of flow in surface branches of the middle cerebral artery causes weakness and sensory loss of the opposite face and hand. Lo BWY, Fukuda H. Advances in Ischemic Stroke Treatment <https://pmc.ncbi.nlm.nih.gov/articles/PMC12450147>
 - Image from rad1-261226212503b-086: Image: Edwards AM et al. (2021), CC BY, via PubMed Central (PMC8776524). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776524>. Published caption: "MRI brain with subacute infarct and associated edema (arrow) around left MCA. No evidence of hemorrhage or new acute infarct is demonstrated. MRI: magnetic resonance imaging; MCA: middle cerebral artery"
+
+## step1-2612270529edee8c-08
+- Microscopy of a cerebral cysticercus shows a scolex with hooklets and suckers. Miyake 1993, A surgical case of solitary cerebral cysticercosis <https://pubmed.ncbi.nlm.nih.gov/8336815/>
+- Image from rad1-2612261620373-032: Image: Marcin Sierra M et al. (2017), CC BY, via PubMed Central (PMC5479594). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5479594>. Published caption: "Single parenchymal cysticerci in right parietal lobe (MRI Fast Imaging Employing Steady-state Acquisition, FIESTA)."
+
+## step1-2612270529edee8c-13
+- Syringomyelia, a fluid cavity in the spinal cord, was found in 40 to 60% of a series of 600 patients with Chiari I malformation. Ciaramitaro et al., Clinical diagnosis-part I: what is really caused by Chiari I <https://pubmed.ncbi.nlm.nih.gov/31161267/>
+- Image from rad1-2612261613755-059: Image: Choi CK et al. (2013), CC BY, via PubMed Central (PMC3623113). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623113>. Published caption: "Sagittal magnetic resonance image of Arnold-Chiari type I malformation. White arrow denotes the 7 mm tonsillar herniation from the cerebellum. No syringomyelia is seen."
+
+## step1-2612270529edee8c-14
+- Pituitary adenomas are clonal, which means that each one arises from a single altered cell. Jacoby LB et al. Clonal origin of pituitary adenomas <https://pubmed.ncbi.nlm.nih.gov/2213163/>
+- Image from rad1-261226202563a-005: Image: Destek S et al. (2017), CC BY, via PubMed Central (PMC5340950). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5340950>. Published caption: "MRI of the pituitary microadenoma."
+
+## step1-2612270529edee8c-06
+- In a series of lobar brain hemorrhages, bleeding in the occipital lobe caused dense hemianopia. Ropper and Davis, Lobar cerebral hemorrhages: acute clinical syndromes in 26 cases <https://pubmed.ncbi.nlm.nih.gov/7425568/>
+- Image from rad1-2612261620373-055: Image: Thompson RJ et al. (2015), CC BY, via PubMed Central (PMC4307725). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307725>. Published caption: "T2 weighted magnetic resonance imaging of Patient 3 on hospital day 4 with massive right-sided temporo-occipital intraparenchymal hemorrhage."
+
+## step1-2612270529edee8c-00
+- A small share of pituitary adenomas is part of an inherited syndrome such as multiple endocrine neoplasia type 1, in which the menin gene is mutated. Vandeva et al., Familial pituitary adenomas <https://pubmed.ncbi.nlm.nih.gov/20961530/>
+- Image from rad1-2612261621f7b-028: Image: Sirilert S et al. (2019), CC BY, via PubMed Central (PMC6637432). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6637432>. Published caption: "T1‐MRI Pituitary sagittal scan at 2 wk postpartum: macroadenoma (M) with significant compression of optic chiasm (O)"
+
+## step1-2612270529edee8c-10
+- In adults an empty sella is most common in older, obese, hypertensive women who have had several pregnancies. Lenz and Root, Empty sella syndrome <https://pubmed.ncbi.nlm.nih.gov/23304808/>
+- Image from rad1-261227014824b-090: Image: Saifudheen K et al. (2010), CC BY, via PubMed Central (PMC2859595). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859595>. Published caption: "Sagittal T2-weighted image shows complete empty sella (white arrow)"
+
+## step1-2612270529edee8c-16
+- Eight patients with isolated hand palsy from a cortical infarct all had the lesion in the precentral gyrus on the opposite side. Celebisoy et al., Isolated hand palsy due to cortical infarction <https://pubmed.ncbi.nlm.nih.gov/18090716/>
+- Image from rad1-26122621269c7-072: Image: Sattler R et al. (2020), CC BY, via PubMed Central (PMC7834551). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834551>. Published caption: "MRI of brain without contrast. Magnetic Resonance Imaging revealing an early acute ischemic infarct in the left frontal lobe."
+
+## step1-2612270529edee8c-02
+- The rhombic lips form the cerebellar hemispheres and fuse in the midline to form the vermis. Dandy-Walker syndrome: an updated literature review, PMC12125060 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125060/>
+- Image from rad1-261227014804b-055: Image: Saado S et al. (2021), CC BY, via PubMed Central (PMC8181190). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8181190>. Published caption: "transverse T2-weighted image showing hypogenesis of the inferior vermis."
+
+## step1-2612270529edee8c-03
+- Loss of the VHL gene leaves hypoxia-inducible factor 2-alpha constantly active, and blocking this factor shrinks central nervous system hemangioblastomas in von Hippel-Lindau disease. Jonasch et al., Belzutifan for renal cell carcinoma in von Hippel-Lindau disease <https://pubmed.ncbi.nlm.nih.gov/34818478/>
+- Image from rad1-26122621269c7-082: Image: Nangunoori R et al. (2016), CC BY, via PubMed Central (PMC4846391). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4846391>. Published caption: "Recurrent Hemangioblastoma After Initial ResectionMRI of the brain with contrast revealing a hemangioblastoma at the cervicomedullary junction."
+
+## step1-2612270529edee8c-18
+- Brain tissue examined after acute ischemic stroke contains red neurons in the ischemic penumbra. Slujitoru et al., Clinical and morphological correlations in acute ischemic stroke <https://pubmed.ncbi.nlm.nih.gov/23303014/>
+- Image from rad1-26122621150eb-009: Image: Chandra MS et al. (2022), CC BY, via PubMed Central (PMC9531848). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9531848>. Published caption: "Axial view of MRI DWI sequence showing diffusion restriction signifying infarction. MRI, magnetic resonance imaging; DWI, diffusion weighted imaging"
+
+## step1-2612270529edee8c-17
+- Intracranial aneurysms are found in about 9 to 12% of people with autosomal dominant polycystic kidney disease, compared with 2 to 3% of the general population, and PKD1 mutations are linked to them. Review of vascular complications in autosomal dominant polycystic kidney disease, PMC4904833 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4904833>
+- Image from rad1-2612262157df4-090: Image: Younes S et al. (2013), CC BY, via PubMed Central (PMC3747382). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747382>. Published caption: "Cerebral MRI showed persistent multiple aneurysms 6 months after treatment."
+
+## step1-2612270529edee8c-07
+- Most meningiomas express progesterone receptors. Miyagishima et al., Hormone therapies in meningioma <https://pubmed.ncbi.nlm.nih.gov/36418843/>
+- Image from rad1-26122615209e0-081: Image: Hunt CM et al. (2022), CC BY, via PubMed Central (PMC9585819). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9585819>. Published caption: "A T2 weighted axial MRI showing a 2.5cm meningioma (arrow) causing mass effect, with edema present."
+
+## step1-26122705294146fa-01
+- The classical course of an epidural hematoma includes a lucid interval, although only a minority of patients show it. Heiskanen, Epidural hematoma <https://pubmed.ncbi.nlm.nih.gov/1166398/>
+- Image from rad1-261226215690a-057: Image: Shaabi A et al. (2021), CC BY, via PubMed Central (PMC8627705). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627705>. Published caption: "The plain CT brain showed acute left parietal epidural hematoma at the convexity of the left parietal bone (pointed in the image), measuring 9.7 x 5.2 x 8.4 cm in maximum AP, CC, and transverse dimensions with significant mass effect and a midline shift of 4 mm. AP: anterior-posterior, CC: craniocaudal"
+
+## step1-26122705294146fa-03
+- Testing the cerebrospinal fluid for xanthochromia by spectrophotometry is sensitive and specific for subarachnoid bleeding. Wulff et al., Spectrophotometry of cerebrospinal fluid for xanthochromia <https://pubmed.ncbi.nlm.nih.gov/33186071/>
+- Image from rad1-26122617256b0-008: Image: Nagasaki H et al. (2017), CC BY, via PubMed Central (PMC5331233). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5331233>. Published caption: "Axial computed tomography showing a diffuse subarachnoid hemorrhage in the basal cistern that is relatively prominent on the right side."
+
+## step1-26122705294146fa-19
+- Battle's sign had a positive predictive value of 100% for a skull base fracture in a series of 142 patients with clinical signs. Pretto Flores et al., Positive predictive values of selected clinical signs associated with skull base fractures <https://pubmed.ncbi.nlm.nih.gov/11105835/>
+- Image from rad1-2612262034a81-076: Image: Donato UM et al. (2022), CC BY, via PubMed Central (PMC9400923). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400923>. Published caption: "Head CTPrimary CT Impression: Left basilar skull fracture communicating with the ipsilateral mastoid air cells."
+
+## step1-26122705294146fa-14
+- A breach of the skull base and dura lets cerebrospinal fluid escape into the nose or ear, and pneumocephalus is one of its serious complications. Erickson et al., Clinical presentation and epidemiology of traumatic and iatrogenic cerebrospinal fluid leaks <https://pubmed.ncbi.nlm.nih.gov/41667313/>
+- Image from rad1-2612262315cd8-059: Image: Khan MZ et al. (2021), CC BY, via PubMed Central (PMC7898552). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7898552>. Published caption: "CT scan of the patient. Note the presence of air bubbles (blue arrows) in the sulci diffusely (also known as the “air bubble” sign)CT: computed tomography"
+
+## step1-26122705294146fa-17
+- More than half of cerebrospinal fluid shunt infections are caused by Staphylococcus aureus and coagulase-negative staphylococci, and biofilm plays a central role. Dawod et al., Prevention and management of internal cerebrospinal fluid shunt infections <https://pubmed.ncbi.nlm.nih.gov/27107616/>
+- Image from rad1-26122701104e8-001: Image: Igbokwe KK et al. (2021), CC BY, via PubMed Central (PMC8580127). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580127>. Published caption: "Ventriculoperitoneal catheter (yellow arrow) in situ traversing the right cerebral hemisphere into the lateral ventricles."
+
+## step1-26122705294146fa-00
+- Adults with damage to the right hemisphere have trouble judging emotions and attitudes from the melody (prosody) of speech. Pell, Reduced sensitivity to prosodic attitudes in adults with focal right hemisphere brain damage <https://pubmed.ncbi.nlm.nih.gov/17123594/>
+- Image from rad1-2612261621f7b-083: Image: Hajika Y et al. (2022), CC BY, via PubMed Central (PMC8760753). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760753>. Published caption: "Computed tomography of the head. The arrow indicates an old cerebral infarction in the right middle cerebral artery region"
+
+## step1-26122705294146fa-04
+- Dorsal midbrain syndrome includes reduced upgaze and results mostly from tumors at the junction of midbrain and thalamus, strokes and obstructive hydrocephalus. Yousif et al. Dorsal midbrain syndrome: clinical and imaging features in 75 cases <https://pubmed.ncbi.nlm.nih.gov/32868578/>
+- Image from rad1-26122701104e8-020: Image: Abdalla AA et al. (2021), CC BY, via PubMed Central (PMC7954663). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7954663>. Published caption: "Computed tomography showing hydrocephalus that involves the lateral and third ventricles"
+
+## step1-2612270529f6b45b-01
+- An acute subdural hematoma forms and grows by bleeding into the border cell layer of the dura mater. Miller and Nader, Acute subdural hematoma from bridging vein rupture <https://pubmed.ncbi.nlm.nih.gov/24313607/>
+- Image from rad1-2612262157df4-011: Image: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 31 years-old male with an acute subdural hematoma (arrows) following a road traffic accident. Note the midline shift (A) and compression of the frontal (B) and occipital (C) horns of the lateral ventricle suggesting mass effect"
+
+## step1-2612270529f6b45b-12
+- In people with epilepsy, cerebellar atrophy was associated with the duration of phenytoin treatment. De Marcos et al., Cerebellar volume and long-term use of phenytoin <https://pubmed.ncbi.nlm.nih.gov/12810345/>
+- Image from rad1-2612270116d5a-057: Image: Hadjivassiliou M et al. (2020), CC BY, via PubMed Central (PMC7551372). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7551372>. Published caption: "Brain MRI scan conducted on the same patient, as in Figure 3. The scan was conducted in 2018 and at that point showed evidence of cerebellar atrophy that apparently developed over an interval of 21 years. The patient now displays clinical evidence of cerebellar ataxia."
+
+## step1-2612270529f6b45b-15
+- Abrupt hemorrhage or infarction of a pituitary adenoma can cause corticotropic deficiency with life-threatening adrenal insufficiency. Briet et al., Pituitary apoplexy <https://pubmed.ncbi.nlm.nih.gov/26414232/>
+- Image from rad1-26122621577a8-028: Image: Beatty N et al. (2016), CC BY, via PubMed Central (PMC4781952). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781952>. Published caption: "T2 COR SELLA (brain MRI with and without contrast). Red arrow indicating pituitary mass with evidence of internal hemorrhage."
+
+## step1-2612270529f6b45b-16
+- Spinocerebellar ataxia type 1 is caused by a CAG repeat expansion that lengthens the polyglutamine stretch of ataxin-1, and degeneration mainly affects Purkinje cells and the dentate nuclei. Donato et al., Spinocerebellar ataxia type 1 <https://pubmed.ncbi.nlm.nih.gov/21827903/>
+- Image from rad1-2612270027dcf-005: Image: Wedding IM et al. (2014), CC BY, via PubMed Central (PMC3899233). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3899233>. Published caption: "Brain MRI of patient AIV-5 showing cerebellar atrophy."
+
+## step1-2612270529f6b45b-02
+- Cerebral vasospasm is a prolonged but reversible narrowing of cerebral arteries that begins days after subarachnoid hemorrhage. Findlay et al., Cerebral vasospasm: a review <https://pubmed.ncbi.nlm.nih.gov/26332908/>
+- Image from rad1-2612261614554-013: Image: Tahir R et al. (2018), CC BY, via PubMed Central (PMC6122669). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6122669>. Published caption: "Computed tomography of the head. Computed tomography (CT) of the head demonstrating asymmetric subarachnoid hemorrhage in the left ambient and quadrigeminal cisterns (blue arrow) with early hydrocephalus."
+
+## step1-2612270529f6b45b-04
+- Communicating hydrocephalus is understood as a deficit of cerebrospinal fluid absorption at the arachnoid villi and granulations. Mirkhaef et al., Hydrocephalus: a review of etiology-driven treatment strategies <https://pubmed.ncbi.nlm.nih.gov/39364470/>
+- Image from rad1-2612260900aaa-008: Image: Reddy S et al. (2022), CC BY, via PubMed Central (PMC9305373). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9305373>. Published caption: "CT of the brain showing communicating hydrocephalus with periventricular ooze"
+
+## step1-2612270529f6b45b-05
+- The middle cerebral artery is the larger terminal branch of the internal carotid artery. Gunnal et al., Study of middle cerebral artery in human cadaveric brain <https://pubmed.ncbi.nlm.nih.gov/31007431/>
+- Image from rad1-2612262157ca5-014: Image: Ordookhanian C et al. (2022), CC BY, via PubMed Central (PMC9132325). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132325>. Published caption: "CT of the head revealed a significant right-sided MCA stroke (arrows) as well as a left-sided arachnoid cyst, further evaluated with MRI.CT: computed tomography; MCA: middle cerebral artery; MRI: magnetic resonance imaging"
+
+## step1-2612270529f6b45b-14
+- EGFR amplification is a characteristic genetic change of glioblastoma, present in about 40 to 60% of IDH-wildtype tumors. EGFR gene amplification in IDH-wildtype glioblastomas, PMC12540234 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12540234/>
+- Image from rad1-2612261815c73-044: Image: Kostelich EJ et al. (2011), CC BY, via PubMed Central (PMC3340325). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3340325>. Published caption: "A representative magnetic resonance image of a GBM patient at initial diagnosis."
+
+## step1-2612270529f6b45b-11
+- TDP-43 is a key protein in the ubiquitin-positive inclusions of frontotemporal lobar degeneration. Kumar-Singh and Van Broeckhoven, Frontotemporal lobar degeneration: current concepts <https://pubmed.ncbi.nlm.nih.gov/17493044/>
+- Image from rad1-2612270128199-066: Image: Iroka N et al. (2015), CC BY, via PubMed Central (PMC4356099). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356099>. Published caption: "Atrophy of frontal and temporal lobes bilaterally left more prominent than right."
+
+## step1-2612270529f6b45b-08
+- A right-to-left shunt from a heart defect or a lung vessel malformation may let microorganisms evade the defenses of the lungs and cause a brain abscess. Memon et al., Brain abscesses associated with right-to-left shunts in adults <https://pubmed.ncbi.nlm.nih.gov/22173048/>
+- Image from rad1-2612261613755-086: Image: Gohal SO et al. (2021), CC BY, via PubMed Central (PMC8785805). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785805>. Published caption: "T1-weighted MR image with a contrast-enhancement shows cerebral abscess (arrow).MR: magnetic resonance"

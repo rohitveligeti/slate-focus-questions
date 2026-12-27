@@ -1,67 +1,63 @@
 {
  "run": "261227052912eeed",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:01+00:00",
  "questions": {
-  "rad1-261226202563a-027": {
-   "status": "claimed"
-  },
   "rad1-2612270049eeb-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-066": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-039": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-078": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules of varying size with no cause in the caption"
   },
   "rad1-2612270042f42-022": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-042": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-044": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-095": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal air bubbles with no cause in the caption"
   },
   "rad1-26122700546c0-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause in the caption"
+  },
+  "rad1-2612261525fd4-066": {
+   "status": "failed",
+   "note": "also defensible: Pus and liquefied lung tissue"
+  },
+  "rad1-26122617256b0-095": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: A tumor suppressor gene is mutated; Collections cannot be told from solid pleural tumor on this image, so impaired fibrin breakdown and tumor suppressor mutation are both defensible"
+  },
+  "rad1-26122622286c6-024": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 45%; The caption covers scans both before and during a pneumothorax, so 'A small subpleural bleb has ruptured' can be a second right option (a ruptured subpleural cyst explains the pneumothorax and the breathlessness), and 'the lungs here are fully expanded' is not supported by the caption."
+  },
+  "rad1-26122700570b5-062": {
+   "status": "failed",
+   "note": "also defensible: Pus and liquefied lung tissue"
+  },
+  "rad1-26122615209e0-044": {
+   "status": "used",
+   "question": "step1-261227052912eeed-15",
+   "fact": "lung-abscess-b177f1"
+  },
+  "rad1-2612262237589-021": {
+   "status": "used",
+   "question": "step1-261227052912eeed-12",
+   "fact": "pulmonary-fibrosis-2f2c12"
+  },
+  "rad1-26122616158d9-095": {
+   "status": "used",
+   "question": "step1-261227052912eeed-16",
+   "fact": "apical-blebs-adf0a2"
+  },
+  "rad1-2612270042b20-021": {
+   "status": "used",
+   "question": "step1-261227052912eeed-05",
+   "fact": "bronchiectasis-d47f72"
+  },
+  "rad1-2612262017f26-038": {
+   "status": "used",
+   "question": "step1-261227052912eeed-02",
+   "fact": "tree-in-bud-pattern-3c1754"
   }
  }
 }

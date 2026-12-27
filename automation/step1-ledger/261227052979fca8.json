@@ -1,67 +1,80 @@
 {
  "run": "261227052979fca8",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:00+00:00",
  "questions": {
-  "rad1-26122701223de-078": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-025": {
-   "status": "claimed"
-  },
   "rad1-26122616158d9-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-011": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-067": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-035": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 58%"
   },
   "rad1-26122700216cd-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 40; also defensible: High alkaline phosphatase; also defensible: Positive rheumatoid factor; finding not visible; Finding is subtle and unmarked; low calcium with high PTH, high alkaline phosphatase and rheumatoid factor can all be defended"
   },
-  "rad1-2612262045e18-055": {
-   "status": "claimed"
+  "rad1-2612270148433-020": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-261226182173b-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Socket grew without a centered ball; finding not visible; Poor quality film; collapse from osteonecrosis cannot be told apart from dysplasia with confidence"
   },
-  "rad1-26122617256b0-100": {
-   "status": "claimed"
+  "rad1-2612261915812-084": {
+   "status": "failed",
+   "note": "also defensible: Sternocleidomastoid; finding not visible; The caption gives a glenohumeral dislocation and a 'fracture line' without naming the bone, so the stated fracture of the humerus, on which the insertion reasoning rests, goes beyond the caption."
+  },
+  "rad1-2612270042f42-039": {
+   "status": "failed",
+   "note": "confidence 60; The right hip looks dislocated with a small bone fragment at the socket rim, which suggests trauma; the film does not clearly show a shallow dysplastic socket"
+  },
+  "rad1-2612262045e18-055": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
+  },
+  "rad1-2612262124fa1-011": {
+   "status": "used",
+   "question": "step1-261227052979fca8-05",
+   "fact": "subtrochanteric-femur-fracture-d813c2"
+  },
+  "rad1-2612270045296-012": {
+   "status": "used",
+   "question": "step1-261227052979fca8-12",
+   "fact": "hip-prosthesis-pushed-into-the-pelvis-90949f"
+  },
+  "rad1-26122617209fb-035": {
+   "status": "used",
+   "question": "step1-261227052979fca8-07",
+   "fact": "haglund-deformity-cf1aef"
+  },
+  "rad1-26122617256b0-056": {
+   "status": "used",
+   "question": "step1-261227052979fca8-08",
+   "fact": "intertrochanteric-fracture-c38d7f"
   },
   "rad1-2612262024b44-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052979fca8-17",
+   "fact": "parosteal-osteosarcoma-9c31a7"
   },
-  "rad1-26122621264f7-028": {
-   "status": "claimed"
+  "rad1-26122617256b0-100": {
+   "status": "used",
+   "question": "step1-261227052979fca8-16",
+   "fact": "ankylosing-spondylitis-b539a2"
   },
-  "rad1-26122621588e7-012": {
-   "status": "claimed"
+  "rad1-26122617150d7-020": {
+   "status": "used",
+   "question": "step1-261227052979fca8-01",
+   "fact": "chondrocalcinosis-34de9e"
+  },
+  "rad1-26122701223de-078": {
+   "status": "used",
+   "question": "step1-261227052979fca8-00",
+   "fact": "gout-01ab22"
+  },
+  "rad1-261227011003d-067": {
+   "status": "used",
+   "question": "step1-261227052979fca8-06",
+   "fact": "cam-deformity-of-both-hips-1be0c9"
   }
  }
 }

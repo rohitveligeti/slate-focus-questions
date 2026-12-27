@@ -1,67 +1,75 @@
 {
  "run": "261227052993a64e",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612270148932-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-089": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-061": {
-   "status": "claimed"
-  },
   "rad1-26122700546c0-089": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick bladder wall with growths, no cause in the caption"
   },
   "rad1-26122621274b9-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-092": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type and origin not in the caption"
   },
   "rad1-26122621150eb-004": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "sex, age and part of a header are printed on the scan"
   },
   "rad1-2612261616ac3-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not in the caption"
+  },
+  "rad1-2612261620821-092": {
+   "status": "failed",
+   "note": "confidence 65"
+  },
+  "rad1-26122621582d0-053": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-2612262315cd8-003": {
+   "status": "used",
+   "question": "step1-261227052993a64e-17",
+   "fact": "renal-agenesis-b3dba3"
+  },
+  "rad1-2612262124a08-093": {
+   "status": "used",
+   "question": "step1-261227052993a64e-16",
+   "fact": "hydronephrosis-be8a83"
+  },
+  "rad1-2612262034a81-065": {
+   "status": "used",
+   "question": "step1-261227052993a64e-15",
+   "fact": "pelvic-kidney-9c3b29"
+  },
+  "rad1-2612262237589-065": {
+   "status": "used",
+   "question": "step1-261227052993a64e-12",
+   "fact": "kidney-tumor-invading-the-renal-vein-35be76"
+  },
+  "rad1-26122701223d8-060": {
+   "status": "used",
+   "question": "step1-261227052993a64e-10",
+   "fact": "reservoir-of-a-penile-prosthesis-9538e8"
+  },
+  "rad1-26122621582d0-100": {
+   "status": "used",
+   "question": "step1-261227052993a64e-11",
+   "fact": "renal-infarction-f2eb6f"
   },
   "rad1-2612262246b51-078": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227052993a64e-19",
+   "fact": "liver-and-adrenal-metastases-33dee8"
+  },
+  "rad1-2612270148932-082": {
+   "status": "used",
+   "question": "step1-261227052993a64e-00",
+   "fact": "bladder-rupture-99d37f"
   }
  }
 }

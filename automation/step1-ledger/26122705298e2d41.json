@@ -1,67 +1,89 @@
 {
  "run": "26122705298e2d41",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:02+00:00",
  "questions": {
-  "rad1-2612270004f09-036": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-034": {
-   "status": "claimed"
+  "rad1-261227004211d-024": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only bone destruction, no cause"
   },
   "rad1-2612262027b41-036": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-085": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a neck cyst, no type"
   },
   "rad1-26122701049c3-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the bone fragment is hard to see on this slice"
   },
-  "rad1-2612262157ca5-007": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-064": {
-   "status": "claimed"
+  "rad1-261226182224c-052": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
   },
   "rad1-26122621274b9-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-069": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-016": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 35%"
   },
   "rad1-2612262024b44-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Neutrophils in liquefied dead tissue"
   },
   "rad1-2612262319dac-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705298e2d41-18",
+   "fact": "pneumorrhachis-11ad95"
+  },
+  "rad1-26122616178d9-016": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-15",
+   "fact": "lymphoma-of-the-maxillary-sinus-312a60"
+  },
+  "rad1-2612262124a08-085": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-05",
+   "fact": "retro-orbital-hematoma-cc0af5"
+  },
+  "rad1-2612262041548-031": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-13",
+   "fact": "perforation-of-the-hypopharynx-6123df"
+  },
+  "rad1-261226215676c-055": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-16",
+   "fact": "cholesteatoma-of-the-middle-ear-262320"
+  },
+  "rad1-2612270129bb7-037": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-07",
+   "fact": "pathologic-fracture-of-the-mandible-80daec"
+  },
+  "rad1-2612261530834-055": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-01",
+   "fact": "cyst-at-the-base-of-the-tongue-92408c"
+  },
+  "rad1-2612262157ca5-007": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-09",
+   "fact": "fibrosarcoma-9c5fa3"
+  },
+  "rad1-26122621565ef-064": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-11",
+   "fact": "cheek-abscess-beside-sinus-disease-406f04"
+  },
+  "rad1-26122622286c6-094": {
+   "status": "used",
+   "question": "step1-26122705298e2d41-04",
+   "fact": "acute-calcific-tendinitis-of-the-longus-d205ad"
   },
   "rad1-2612270148b85-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705298e2d41-19",
+   "fact": "metastatic-left-supraclavicular-lymph-no-d215c8"
   }
  }
 }

@@ -1,67 +1,66 @@
 {
  "run": "26122705298cb1bb",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
-  "rad1-2612270012e3a-040": {
-   "status": "claimed"
-  },
   "rad1-2612262027b41-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-061": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-096": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-029": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "left ureter and calyces are too hazy on one small image"
   },
   "rad1-26122700484c0-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "block at an unnamed level with no cause"
   },
-  "rad1-2612262355a03-070": {
-   "status": "claimed"
+  "rad1-261226161402e-098": {
+   "status": "failed",
+   "note": "confidence 62; Bladder stones or a contrast-filled bladder look much the same on this film, so the prostatic origin cannot be proved from the image"
   },
-  "rad1-2612270021d9c-045": {
-   "status": "claimed"
+  "rad1-2612270049603-061": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612270021c89-018": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Urine left in a pouch dribbles out later"
+  },
+  "rad1-2612261616ac3-093": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Bowel gas can escape into the bladder"
   },
   "rad1-2612270004f09-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; finding not visible; Finding is hard to interpret: a small dense focus beside a ring shadow, with no filled urethra shown, so a pouch cannot be confirmed"
+  },
+  "rad1-2612270012860-077": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-261227004912c-017": {
+   "status": "used",
+   "question": "step1-26122705298cb1bb-05",
+   "fact": "urethral-rupture-803573"
+  },
+  "rad1-26122621577a8-029": {
+   "status": "used",
+   "question": "step1-26122705298cb1bb-11",
+   "fact": "kidney-stones-05fc21"
+  },
+  "rad1-2612270021d9c-045": {
+   "status": "used",
+   "question": "step1-26122705298cb1bb-18",
+   "fact": "fistula-between-the-rectum-and-bladder-8f7bdc"
+  },
+  "rad1-26122700429ad-072": {
+   "status": "used",
+   "question": "step1-26122705298cb1bb-09",
+   "fact": "duplicated-kidney-74a6d0"
+  },
+  "rad1-2612270021e10-047": {
+   "status": "used",
+   "question": "step1-26122705298cb1bb-02",
+   "fact": "outpouching-of-the-anterior-urethra-1fff53"
   }
  }
 }

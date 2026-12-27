@@ -1,67 +1,85 @@
 {
  "run": "2612270529c40031",
- "state": "working",
- "started": "2026-12-27T05:29:02+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:47:03+00:00",
  "questions": {
   "rad1-26122619297a9-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption names only a cystic lesion, not the type of cyst"
   },
   "rad1-2612262037211-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Cord edema with no cause in the caption"
   },
   "rad1-2612270148bae-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-074": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-048": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Inflammation with no cause in the caption"
   },
   "rad1-261227004912c-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Muscle inflammation with no cause in the caption"
   },
   "rad1-26122701488a3-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Looks like enhancement or infection; fat replacement cannot be recognised"
+  },
+  "rad1-2612262215b45-050": {
+   "status": "failed",
+   "note": "also defensible: Cancer cells from another organ"
+  },
+  "rad1-2612262021965-045": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Cancer cells from another organ; One post-contrast slice of an enhancing vertebral lesion with epidural extension fits both metastasis and aggressive hemangioma; two options are defensible."
+  },
+  "rad1-2612262125a3b-039": {
+   "status": "failed",
+   "note": "The caption reports only a persistent hypersignal of the right sacroiliac joint after an unnamed diagnosis, but the explanation states 'This is right sacroiliitis', which goes beyond the caption."
   },
   "rad1-2612270148d27-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
+  },
+  "rad1-2612262132f08-061": {
+   "status": "failed",
+   "note": "confidence 68; Largest lesion looks extramedullary (schwannoma, meningioma or metastasis), so glial proliferation within the cord does not explain the main finding"
+  },
+  "rad1-26122622286c6-100": {
+   "status": "failed",
+   "note": "tester chose Many neutrophils in the sample; also defensible: Thin-walled vessels mixed with fat; finding not visible; Single T2 slice cannot separate epidural abscess from hematoma or a fatty vascular tumor, and the stem gives no fever or other clue, so more than one answer is defensible."
+  },
+  "rad1-2612270029119-074": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612262355796-069": {
+   "status": "used",
+   "question": "step1-2612270529c40031-13",
+   "fact": "thickened-c5-nerve-root-7bd31c"
+  },
+  "rad1-2612261621f7b-022": {
+   "status": "used",
+   "question": "step1-2612270529c40031-14",
+   "fact": "spinal-canal-stenosis-at-the-craniocervi-5abc1c"
+  },
+  "rad1-2612262224c4e-030": {
+   "status": "used",
+   "question": "step1-2612270529c40031-11",
+   "fact": "pseudomeningocele-after-cervical-surgery-a18628"
+  },
+  "rad1-26122700592be-091": {
+   "status": "used",
+   "question": "step1-2612270529c40031-02",
+   "fact": "syringomyelia-f655c7"
+  },
+  "rad1-2612262124a08-045": {
+   "status": "used",
+   "question": "step1-2612270529c40031-10",
+   "fact": "multiple-vertebral-compression-fractures-f1d1dc"
   }
  }
 }
