@@ -4540,3 +4540,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-090
 - Image rocov2-train-027858: Rai B et al. (2017), CC BY, via PubMed Central (PMC5582363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582363>. Published caption: "Sagittal T1 flair MRI image showing missing anterior part of the corpus callosum"
+
+## rad1-2612270129fbf-007
+- Image rocov2-train-033511: Parlak E et al. (2021), CC BY, via PubMed Central (PMC8008909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008909>. Published caption: "Multiple brain lesions."
+
+## rad1-2612270129fbf-008
+- Image rocov2-valid-006173: Frankel LR et al. (2021), CC BY, via PubMed Central (PMC8673682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8673682>. Published caption: "Brain MRI demonstrating a 1 cm right frontal subcortical bright T2/FLAIR hyperintensity without evidence of abnormal enhancement (black arrow)."
+
+## rad1-2612270129fbf-016
+- Image rocov2-train-024708: Grossman JT et al. (2020), CC BY, via PubMed Central (PMC7449612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449612>. Published caption: "Multiple T2 hyperintense foci can be seen in the white matter on axial FLAIR consistent with chronic microvascular ischemic changes. FLAIR, fluid-attenuated inversion recovery"
+
+## rad1-2612270129fbf-024
+- Image rocov2-test-005530: Lee MS et al. (2021), CC BY, via PubMed Central (PMC8657278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8657278>. Published caption: "Enhancing intra-axial mass measuring 5.5 cm x 3.6 cm x 3.2 cm is predominantly located in the deep white matter of the right frontal lobe and also crosses midline (via the genu of the corpus callosum). Mass demonstrates DWI hyperintense signal, consistent with"
+
+## rad1-2612270129fbf-035
+- Image rocov2-train-046038: Lakhkar B et al. (2010), CC BY, via PubMed Central (PMC2823148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823148>. Published caption: "MRI T1W image showing iso- to hyperintense area in the region of right sigmoid sinus (arrow)"
+
+## rad1-2612270129fbf-041
+- Image rocov2-train-040147: Nishiyori Y et al. (2014), CC BY, via PubMed Central (PMC4088294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4088294>. Published caption: "(Coronal) Diffusion-weighted images (DWIs). DWI magnetic resonance imaging scans showing a high-intensity lesion in the dorsal part of the left hippocampal body (arrow)."
+
+## rad1-2612270129fbf-043
+- Image rocov2-train-025987: Haziot MEJ et al. (2015), CC BY, via PubMed Central (PMC5619320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619320>. Published caption: "MRI T2W image of patient with widespread leukoencephalopathy involving the centrum semiovale."
+
+## rad1-2612270129fbf-047
+- Image rocov2-train-059819: LeBlanc M et al. (2021), CC BY, via PubMed Central (PMC8466074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466074>. Published caption: "CT Venogram With Sagittal Sinus Filling Defects"
+
+## rad1-2612270129fbf-054
+- Image rocov2-train-027531: Younes S et al. (2013), CC BY, via PubMed Central (PMC3747382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747382>. Published caption: "Cerebral MRI axial section diffusion sequence showed bilateral capsule lenticular ischemic lesions (ancient at the right and recent at the left)."

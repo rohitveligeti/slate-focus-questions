@@ -1684,3 +1684,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-091
 - Image rocov2-train-013763: Černiauskaitė M et al. (2020), CC BY, via PubMed Central (PMC7466362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7466362>. Published caption: "Transvaginal ultrasonography image showing free intraperitoneal fluid in pelvis."
+
+## rad1-2612270129fbf-044
+- Image rocov2-train-029714: Brahmbhatt JV et al. (2008), CC BY, via PubMed Central (PMC2254427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2254427>. Published caption: "CT scan demonstrating a 12 × 13 × 10 cm (1560 cm3) mass in the pelvis. There is significant bilateral compression of the external iliac vessels and rectum."
+
+## rad1-2612270129fbf-051
+- Image rocov2-test-007392: Panesar H et al. (2022), CC BY, via PubMed Central (PMC9166603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166603>. Published caption: "Heterogenous mass in the left adnexa"
+
+## rad1-2612270129fbf-062
+- Image rocov2-train-055143: Rauff S et al. (2013), CC BY, via PubMed Central (PMC3580938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3580938>. Published caption: "CT scan of patient showing dilated small bowel loops and part of the fetus."

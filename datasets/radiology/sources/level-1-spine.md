@@ -1876,3 +1876,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-084
 - Image rocov2-test-009041: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "PET/CT demonstrates increased FDG uptake in the posterior aspect of the L2 vertebral body and associated soft tissue mass with SUV max of 4.2. Physiologic radiotracer uptake is seen in the bilateral kidneys and left ureter. No other hypermetabolic lesion was i"
+
+## rad1-2612270129fbf-015
+- Image rocov2-train-022152: Shanthi V et al. (2010), CC BY, via PubMed Central (PMC3021939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021939>. Published caption: "Hyperintense well-defined mass at the C2-C3 level of cervical spinal cord with wide dural attachment on T1W images of the MRI scan"
+
+## rad1-2612270129fbf-040
+- Image rocov2-train-041357: Nie Y et al. (2021), CC BY, via PubMed Central (PMC8017883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017883>. Published caption: "Computed Tomography demonstrates that the odontoid of the axis protrudes into the skull (black arrow). Multiple cervical vertebrae deformity and fusion are also seen (white arrows)"
+
+## rad1-2612270129fbf-048
+- Image rocov2-train-008680: Toshkezi G et al. (2015), CC BY, via PubMed Central (PMC4641720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641720>. Published caption: "T1 axial images with contrast. MRI of the thoracic spine at T1 with contrast axial images revealed an approximately 2.9 x 3.8 x 3.7 cm extradural midline mass centered in the posterior elements of T5. The mass was extending into the spinal canal with severe th"

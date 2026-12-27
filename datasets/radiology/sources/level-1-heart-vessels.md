@@ -6547,3 +6547,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-089
 - Image rocov2-train-045076: Wang HD et al. (2017), CC BY, via PubMed Central (PMC5413856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5413856>. Published caption: "The fetus has complete atrioventricular septal defect. The four‐chamber view of the fetus shows the disappearance of cross section with a 6.75‐mm defect"
+
+## rad1-2612270129fbf-059
+- Image rocov2-train-052053: Sharma H et al. (2021), CC BY, via PubMed Central (PMC7925067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925067>. Published caption: "Transthoracic echocardiogram demonstrating significant dilatation of the main pulmonary artery (diameter: 5 cm)."
+
+## rad1-2612270129fbf-060
+- Image rocov2-train-046951: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Anteroposterior digital subtraction angiogram demonstrating a type IB endoleak in the distal left common iliac artery (white arrow)"
+
+## rad1-2612270129fbf-069
+- Image rocov2-train-059787: Burghouwt DE et al. (2015), CC BY, via PubMed Central (PMC4330024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4330024>. Published caption: "MRI in axial view shows the heart in diastole with a dilated right ventricle and trabeculation (arrow)."
+
+## rad1-2612270129fbf-072
+- Image rocov2-train-045386: Abubakar H et al. (2017), CC BY, via PubMed Central (PMC5697122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5697122>. Published caption: "Preprocedural transthoracic echocardiogram (TTE). Apical 4-chamber view revealing a 3 × 1.5 cm tricuspid valve vegetation (red arrow)."
+
+## rad1-2612270129fbf-075
+- Image rocov2-train-014428: Capin I et al. (2020), CC BY, via PubMed Central (PMC7605943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7605943>. Published caption: "Parasternal short-axis view of the left ventricle revealing hypertrabeculations and deep intertrabecular recesses."
+
+## rad1-2612270129fbf-077
+- Image rocov2-train-003073: Fujii H et al. (2016), CC BY, via PubMed Central (PMC4914724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914724>. Published caption: "Angiogram of the brachiocephalic artery shows the hypertrophic aberrant bronchial artery (white arrow) arising from the proximal portion of the right internal mammary artery (black arrow), findings that corresponded with the CTA image."
+
+## rad1-2612270129fbf-079
+- Image rocov2-test-009551: Akimana G et al. (2022), CC BY, via PubMed Central (PMC9440400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440400>. Published caption: "Transesophageal image showing a pedicled mass of the sidewall of the right atrium measuring 17 mm × 7 mm."

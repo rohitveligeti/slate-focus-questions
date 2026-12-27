@@ -1222,3 +1222,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-032
 - Image rocov2-train-002588: Ottonello G et al. (2013), CC BY, via PubMed Central (PMC3857982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857982>. Published caption: "X-ray of the lower limbs 15 days after admission (1 month of age) shows osteolysis of the upper metaphysis of the right tibia."
+
+## rad1-2612270129fbf-050
+- Image rocov2-train-024448: Palau MA et al. (2017), CC BY, via PubMed Central (PMC5322422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5322422>. Published caption: "Anterior-posterior (AP) chest x-ray demonstrating marked enlargement of the cardiothymic silhouette."

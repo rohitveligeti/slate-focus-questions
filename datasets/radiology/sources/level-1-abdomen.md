@@ -11050,3 +11050,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-092
 - Image rocov2-train-024110: Harsch IA et al. (2019), CC BY, via PubMed Central (PMC6334349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6334349>. Published caption: "CT of the abdomen: picture of a mechanical small bowel ileus. The colon is not involved. Thus, the caliber jump is most likely in the preterminal ileum, but this cannot be demonstrated on the CT pictures."
+
+## rad1-2612270129fbf-003
+- Image rocov2-train-006607: Steffin D et al. (2021), CC BY, via PubMed Central (PMC8257369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257369>. Published caption: "MRI of the abdomen and pelvis with and without contrast of patient demonstrating evidence, a 0.6 × 1 cm focal polypoid-like mass lesion was observed near the junction of the distal body/antrum of the stomach."
+
+## rad1-2612270129fbf-012
+- Image rocov2-train-024151: Tomasińska A et al. (2021), CC BY, via PubMed Central (PMC8519008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8519008>. Published caption: "Ultrasound image of ascites."
+
+## rad1-2612270129fbf-013
+- Image rocov2-train-034043: Sampson CS et al. (2016), CC BY, via PubMed Central (PMC5225336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5225336>. Published caption: "CT cut showing dilated colon and large stool burden."
+
+## rad1-2612270129fbf-022
+- Image rocov2-train-058307: McNally M et al. (2017), CC BY, via PubMed Central (PMC5385904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385904>. Published caption: "Plain film of abdomen showing dilated small bowel loops. March 2011."
+
+## rad1-2612270129fbf-025
+- Image rocov2-train-032250: Mowafy A et al. (2021), CC BY, via PubMed Central (PMC8004472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8004472>. Published caption: "CT abdomen shows peripancreatic inflammation with focal fluid collection"
+
+## rad1-2612270129fbf-027
+- Image rocov2-valid-000007: Kumarasamy S et al. (2022), CC BY, via PubMed Central (PMC8920813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920813>. Published caption: "18F-FDG PET-CT showing FDG avid soft tissue periampullary thickening measuring ~2.7 × 1.2 cm with a maximum standard unit value (SUVmax) of 6.9 extending into the D2–D3 junction with ill-defined fat planes with pancreas medially (arrow)."
+
+## rad1-2612270129fbf-029
+- Image rocov2-train-049245: Shahnazarian V et al. (2018), CC BY, via PubMed Central (PMC5866114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866114>. Published caption: "Abdominal x-ray. Hyperdense discs at arrow tip."
+
+## rad1-2612270129fbf-037
+- Image rocov2-train-013574: Ozkan Z et al. (2011), CC BY, via PubMed Central (PMC3123183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123183>. Published caption: "The needle had passed to the terminal ileum and transverse colon."
+
+## rad1-2612270129fbf-045
+- Image rocov2-train-043108: Prakash M et al. (2008), CC BY, via PubMed Central (PMC2747442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747442>. Published caption: "Axial contrast-enhanced CT scan shows a large, lobulated, heterogeneous mass in the left half of the retroperitoneum (arrow) with a fatty component posteriorly (arrowhead)"
+
+## rad1-2612270129fbf-046
+- Image rocov2-train-001047: Almas T et al. (2020), CC BY, via PubMed Central (PMC7455375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455375>. Published caption: "An axial CT scan (abdomen and pelvis) delineating an exorbitant mass (arrow) occupying the entire abdomen and pelvis."
+
+## rad1-2612270129fbf-052
+- Image rocov2-train-002033: Kumata H et al. (2017), CC BY, via PubMed Central (PMC5311010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5311010>. Published caption: "Computed tomography findings. There was a 30-mm contrast-enhanced space-occupying lesion in hepatic segment 4 at the early phase (arrow). The lesion presented with washout at the delay phase"
+
+## rad1-2612270129fbf-055
+- Image rocov2-train-002849: Jerraya H et al. (2011), CC BY, via PubMed Central (PMC3085331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3085331>. Published caption: "Hypoechoic and heterogeneous mass, localized in the hepatic dome."
+
+## rad1-2612270129fbf-063
+- Image rocov2-train-055418: Yin H et al. (2020), CC BY, via PubMed Central (PMC7265160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7265160>. Published caption: "Intraoperative cholangiography shows the connection between the biliary tract and the right main bronchus. The distal bile duct is patent. The white arrow indicates the biliary tract"
+
+## rad1-2612270129fbf-070
+- Image rocov2-train-055945: Delis SG et al. (2009), CC BY, via PubMed Central (PMC2740275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740275>. Published caption: "Image of endoscopic cholangiography showing the route of the pleurobiliary fistula as well as the distension of the intrahepatic biliary tree."
+
+## rad1-2612270129fbf-074
+- Image rocov2-train-038617: Figueira-Coelho J et al. (2009), CC BY, via PubMed Central (PMC2769274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769274>. Published caption: "Diagnostic CT scan view showing diffuse upper jejunal thickening."
+
+## rad1-2612270129fbf-076
+- Image rocov2-train-048586: Zafar M et al. (2021), CC BY, via PubMed Central (PMC8281174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281174>. Published caption: "Computerised Tomogram. Transverse CT view, grossly enlarged stomach, pancreatic atrophy."
+
+## rad1-2612270129fbf-081
+- Image rocov2-train-026902: Berritto D et al. (2014), CC BY, via PubMed Central (PMC4248370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4248370>. Published caption: "Abdominal CT scan showing free intraperitoneal air near the liver."

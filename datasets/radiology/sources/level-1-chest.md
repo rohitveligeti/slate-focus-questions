@@ -11284,3 +11284,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-093
 - Image rocov2-train-010319: Chen HY (2012), CC BY, via PubMed Central (PMC3279508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279508>. Published caption: "Chest radiography on emergency room shows a soft tissue density mass at left upper lobe with prominent soft tissue density at left apex and left lower neck."
+
+## rad1-2612270129fbf-001
+- Image rocov2-train-036561: Alawad M et al. (2020), CC BY, via PubMed Central (PMC7533630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533630>. Published caption: "Chest x-ray showed significant bilateral pneumoperitoneum with notice of the gastric band."
+
+## rad1-2612270129fbf-006
+- Image rocov2-train-036695: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "A CXR shows an NGT tube doubled up in a “hair pin” (arrow) fashion with reentry of its tip into the oropharynx."
+
+## rad1-2612270129fbf-009
+- Image rocov2-train-039678: Salehi-Pourmehr H et al. (2020), CC BY, via PubMed Central (PMC7780861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7780861>. Published caption: "A 56-year-old female with complaint of fever and dyspnea and ground-glass opacities in both lungs"
+
+## rad1-2612270129fbf-010
+- Image rocov2-train-045852: Matsuura H et al. (2021), CC BY, via PubMed Central (PMC8437202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437202>. Published caption: "Chest radiograph shows free gas in the bilateral subdiaphragmatic region."
+
+## rad1-2612270129fbf-017
+- Image rocov2-test-006097: Cheung YC et al. (2022), CC BY, via PubMed Central (PMC9354718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9354718>. Published caption: "CE-MRI (sagittal view) of right breast showed a 3.1-cm irregular enhanced mass (straight arrow) and a 1.1-cm circumscribe enhanced mass (curved arrow) in the upper region of right breast. CE-MRI, contrast-enhanced magnetic resonance imaging."
+
+## rad1-2612270129fbf-018
+- Image rocov2-train-001096: Ceberut K et al. (2011), CC BY, via PubMed Central (PMC3179900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3179900>. Published caption: "A well-circumscribed mass at the middle lung field."
+
+## rad1-2612270129fbf-023
+- Image rocov2-train-027396: Hashmi R (2018), CC BY, via PubMed Central (PMC5765337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765337>. Published caption: "Contrast-enhanced CT scan of the chest obtained at the level of aortic arch shows a large metastatic lymph node (arrow) anterior and slightly right to the trachea (right lower paratracheal node) and a mass with irregular margins (asterisk) in the peripheral po"
+
+## rad1-2612270129fbf-026
+- Image rocov2-train-031856: Tan S et al. (2021), CC BY, via PubMed Central (PMC8221653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221653>. Published caption: "Axial view of CT chest also demonstrating a dominant mass in the right upper lobe, measuring up to 6.5 x 5.0 cm."
+
+## rad1-2612270129fbf-028
+- Image rocov2-train-018133: Lau CT et al. (2016), CC BY, via PubMed Central (PMC5056272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5056272>. Published caption: "Magnetic resonance imaging showing a T1 hypertense lesion in left breast."
+
+## rad1-2612270129fbf-030
+- Image rocov2-train-052219: Igala M et al. (2014), CC BY, via PubMed Central (PMC4314143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4314143>. Published caption: "Chest x ray revealed a right opacity homogenous well limited"
+
+## rad1-2612270129fbf-031
+- Image rocov2-test-007536: Shimada A et al. (2022), CC BY, via PubMed Central (PMC9064704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9064704>. Published caption: "Chest CT findings on day 26Cavity in the upper lobe enlarged (arrow)."
+
+## rad1-2612270129fbf-034
+- Image rocov2-train-010335: Kim DI et al. (2019), CC BY, via PubMed Central (PMC6519496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519496>. Published caption: "A large right middle lobe mass is identified on screening chest radiograph. On revisitation of history, 22 kg of unintentional weight loss over 3 months and a 40 pack-year smoking history were revealed."
+
+## rad1-2612270129fbf-053
+- Image rocov2-train-007982: Quadri SP et al. (2020), CC BY, via PubMed Central (PMC7473604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7473604>. Published caption: "CT scan of the chest revealing bilateral lung infiltrates"
+
+## rad1-2612270129fbf-056
+- Image rocov2-train-050386: Kaleel M et al. (2015), CC BY, via PubMed Central (PMC4330021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4330021>. Published caption: "MRI scan obtained on June 2012 demonstrated diffuse airspace opacities in the right lower lobe and left lower lobe. Clinically, the patient was experiencing hemoptysis and found to be in an exacerbation of her condition."
+
+## rad1-2612270129fbf-058
+- Image rocov2-test-001309: Morrall A et al. (2022), CC BY, via PubMed Central (PMC9288854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288854>. Published caption: "Computed tomography without contrast of the chest in transverse view. Black arrow indicates left pulmonary nodule."
+
+## rad1-2612270129fbf-061
+- Image rocov2-train-042933: Klement A et al. (2010), CC BY, via PubMed Central (PMC2928784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2928784>. Published caption: "A computed tomography (CT) scan prior to supportive therapy showing sternal non-union (two months after operative refixation)."
+
+## rad1-2612270129fbf-071
+- Image rocov2-valid-002754: Nair S (2021), CC BY, via PubMed Central (PMC8599117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599117>. Published caption: "Anterior-posterior chest radiograph of the patient with ground glass opacity in both middle and lower zones (white arrows) with preservation of lung markings."
+
+## rad1-2612270129fbf-073
+- Image rocov2-train-054716: Norooz MT et al. (2009), CC BY, via PubMed Central (PMC2740305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740305>. Published caption: "Barium swallow reveals the presence of a stenotic trait in the middle thoracic esophagus."
+
+## rad1-2612270129fbf-078
+- Image rocov2-train-005794: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "Left pneumopericardium (solid white arrow). Note that the JVP line is also falling short of the SVC (hollow white arrow). The tip of Swan-Ganz catheter lies within the right main pulmonary artery"

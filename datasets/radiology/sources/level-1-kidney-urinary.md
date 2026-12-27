@@ -3328,3 +3328,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-078
 - Image rocov2-train-022575: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Renal trauma with laceration of the lower pole and subcapsular fluid collection below the kidney."
+
+## rad1-2612270129fbf-002
+- Image rocov2-test-006016: O' Connor CJ et al. (2022), CC BY, via PubMed Central (PMC9251550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251550>. Published caption: "X-ray KUB of the abdomen.Significant bilateral calcifications are shown to be projected over each kidney."
+
+## rad1-2612270129fbf-005
+- Image rocov2-train-016595: Gedaly R et al. (2008), CC BY, via PubMed Central (PMC2386474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2386474>. Published caption: "CT image showing the primary lesion in the right kidney."
+
+## rad1-2612270129fbf-021
+- Image rocov2-valid-008156: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "A 39-year-old female with dyspnea. Chest CT showing a very low-density lesion (arrow) in the right kidney."
+
+## rad1-2612270129fbf-068
+- Image rocov2-train-008885: Parker WP et al. (2014), CC BY, via PubMed Central (PMC4118757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4118757>. Published caption: "Scrotal ultrasound of the right testicle in transverse revealing a hypoechogenic lesion within the central testicle with an anechoic central core."

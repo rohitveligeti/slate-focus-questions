@@ -4879,3 +4879,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-079
 - Image rocov2-test-008344: Rehman O et al. (2021), CC BY, via PubMed Central (PMC8697787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8697787>. Published caption: "T1W MRI scan showing mass filling the entire left eye"
+
+## rad1-2612270129fbf-020
+- Image rocov2-valid-002408: AlMadan NM et al. (2022), CC BY, via PubMed Central (PMC9447937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447937>. Published caption: "Head MRI shows well-defined lobulated soft tissue mass noted at the anterior left cheek subcutaneous area, with low to iso signal intensity"
+
+## rad1-2612270129fbf-032
+- Image rocov2-train-017075: Kaya B et al. (2014), CC BY, via PubMed Central (PMC4194598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4194598>. Published caption: "Axial MRI image of the infraorbital lesion."
+
+## rad1-2612270129fbf-042
+- Image rocov2-train-003543: Trabelsi A et al. (2008), CC BY, via PubMed Central (PMC2648632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2648632>. Published caption: "Computed tomographic scan revealed a 6 cm heterogeneous mass of the parotid with areas of adipose density."
+
+## rad1-2612270129fbf-057
+- Image rocov2-train-033315: Gogia S et al. (2014), CC BY, via PubMed Central (PMC4227357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4227357>. Published caption: "Contrast enhanced computed tomographic scan showing nonenhancing fluid filled lesion located at base of tongue of 12.2 × 13.4 mm."
+
+## rad1-2612270129fbf-064
+- Image rocov2-train-040064: Sarojini K et al. (2020), CC BY, via PubMed Central (PMC7540202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7540202>. Published caption: "Ultrasound (B scan) shows highly reflective oval lesions at the right optic disc (yellow arrow), which represent the calcification in optic disc drusen."
+
+## rad1-2612270129fbf-067
+- Image rocov2-train-031083: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Periapical radiographs of cases 3 showing DBIs (see arrows) in the mandibular left quadrant, in close proximity with the roots of the adjacent teeth"
+
+## rad1-2612270129fbf-080
+- Image rocov2-train-044188: Bhuyan L et al. (2017), CC BY, via PubMed Central (PMC5458042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5458042>. Published caption: "Orthopantomogram showing mixed radiolucent and radiopaque mass with diffuse border in the left maxilla."

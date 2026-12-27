@@ -4849,3 +4849,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227012805a-080
 - Image rocov2-train-024340: Electricwala AJ et al. (2017), CC BY, via PubMed Central (PMC5356992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5356992>. Published caption: "Fluoro-deoxy-glucose (FDG) bone scan showing a metabolically active lesion arising from the posterior aspect of the greater trochanter"
+
+## rad1-2612270129fbf-004
+- Image rocov2-train-023347: Prabhakar G et al. (2018), CC BY, via PubMed Central (PMC5902099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902099>. Published caption: "Anteroposterior radiograph demonstrating hardware fatigue and breaking of screws."
+
+## rad1-2612270129fbf-011
+- Image rocov2-train-024359: Chiappini E et al. (2016), CC BY, via PubMed Central (PMC4923996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4923996>. Published caption: "X-rays of the pelvis. Osteolytic lesion of the proximal metaphysis of the left femur (arrow)."
+
+## rad1-2612270129fbf-014
+- Image rocov2-train-018550: Tzaveas A et al. (2008), CC BY, via PubMed Central (PMC2586011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2586011>. Published caption: "AP radiograph of the hand showing the presence of short 4th and 5th metacarpals (short arrows) and the presence of two sesamoids anterior to the triquetrum and hamate (long arrows)."
+
+## rad1-2612270129fbf-019
+- Image rocov2-train-049304: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Coronal STIR.MRI image shows an increased signal at the left iliac bone (arrows) and at the left sacral wing (curved arrow)."
+
+## rad1-2612270129fbf-033
+- Image rocov2-train-014767: Ling W et al. (2013), CC BY, via PubMed Central (PMC3585508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3585508>. Published caption: "Sagittal fat-suppressed T2-weighted MR image showed hyper-intensity lesion with distinct border localized in posterior cruciate ligament."
+
+## rad1-2612270129fbf-036
+- Image rocov2-train-008790: Singh N et al. (2015), CC BY, via PubMed Central (PMC4469786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4469786>. Published caption: "Postoperative radiograph shows intrapelvic migration of K-wire with remaining broken part of K-wire."
+
+## rad1-2612270129fbf-038
+- Image rocov2-train-025082: McGrath J et al. (2020), CC BY, via PubMed Central (PMC7781548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781548>. Published caption: "Radiograph of the right shoulder demonstrating superior migration of the humeral head and erosion of the acromion process with destruction of the acromioclavicular joint"
+
+## rad1-2612270129fbf-039
+- Image rocov2-valid-002630: Jeyaraman M et al. (2022), CC BY, via PubMed Central (PMC9392291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392291>. Published caption: "Axial T1W and PDFS MRI images, showing reduction of the right ischiofemoral space compared to the left"
+
+## rad1-2612270129fbf-049
+- Image rocov2-train-036741: Starčević N et al. (2021), CC BY, via PubMed Central (PMC8464431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8464431>. Published caption: "The visible nonunion with the classic plate in AP view."
+
+## rad1-2612270129fbf-065
+- Image rocov2-test-008629: Han IH et al. (2022), CC BY, via PubMed Central (PMC9608705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9608705>. Published caption: "In the US, calcified peripheral rim and posterior shadowing were noted. A US-guided biopsy was performed."
+
+## rad1-2612270129fbf-066
+- Image rocov2-train-032965: Batra S et al. (2008), CC BY, via PubMed Central (PMC2248167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2248167>. Published caption: "4 months later, severe destruction of femoral heads on both sides."
