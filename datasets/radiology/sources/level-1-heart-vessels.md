@@ -4117,3 +4117,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-085
 - Image rocov2-train-059314: Katsura D et al. (2016), CC BY, via PubMed Central (PMC5080481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080481>. Published caption: "Postnatal computed tomography scan showing myocardium in the diverticulum arising from the right ventricle. LV, left ventricle; RV, right ventricle. Arrow indicates the diverticulum."
+
+## rad1-2612270003ea2-017
+- Image rocov2-train-016325: Farhat SB et al. (2020), CC BY, via PubMed Central (PMC7666705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666705>. Published caption: "computed tomography scan of the chest showing the fluid collection within the pericardial sleeves"
+
+## rad1-2612270003ea2-026
+- Image rocov2-train-002745: Koeth O et al. (2008), CC BY, via PubMed Central (PMC2599899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2599899>. Published caption: "Typical apical ballooning (akinesia of midventricular and apical left ventricular segments and hyperkinesis of basal segments)."
+
+## rad1-2612270003ea2-029
+- Image rocov2-train-019032: Oladiran O et al. (2018), CC BY, via PubMed Central (PMC6109521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109521>. Published caption: "Parasternal long axis view of transthoracic echocardiogram showing fluid within the pericardial space."
+
+## rad1-2612270003ea2-033
+- Image rocov2-valid-005743: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9210755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210755>. Published caption: "First-pass perfusion imaging. First-pass perfusion image showing a decrease intake of contrast-medium in the perfusion segments of the circumflex coronary artery in a 9-year-old boy after the arterial switch operation. The finding were confirmed at invasive co"
+
+## rad1-2612270003ea2-041
+- Image rocov2-test-007744: Khan AB et al. (2022), CC BY, via PubMed Central (PMC9236675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236675>. Published caption: "CT cardiac angiography showing anomalous origin of right coronary artery from left cusp (arrowhead 🢐). The RCA then exhibits an inter-arterial course between the aorta (A) and the pulmonary artery (PA)."
+
+## rad1-2612270003ea2-057
+- Image rocov2-train-031442: Codazzi AC et al. (2021), CC BY, via PubMed Central (PMC8485532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8485532>. Published caption: "Echocardiogram performed after birth showed severe Left Ventricular (LV) hypertrophy and interventricular septal hypertrophy (IVSd of 15.9 mm, z-score 6.81) with a significant reduction in the ventricular cavity"
+
+## rad1-2612270003ea2-059
+- Image rocov2-train-025783: Maleki M et al. (2013), CC BY, via PubMed Central (PMC4253778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4253778>. Published caption: "Aortography in left anterior oblique view shows abnormal origin of LCA (left coronary artery) and RCA (right coronary artery) from a single ostium of right sinus of valsalva"
+
+## rad1-2612270003ea2-065
+- Image rocov2-train-000783: Liu B et al. (2016), CC BY, via PubMed Central (PMC4803535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803535>. Published caption: "Anomalous LCX artery from RPAAxial coronary CT angiogram image demonstrating the anomalous origin of the left circumflex artery (arrowhead) from the right pulmonary artery. Note the retrograde opacification of the right pulmonary artery."
+
+## rad1-2612270003ea2-082
+- Image rocov2-train-044523: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295526>. Published caption: "Color Doppler showed severe MR with an eccentric jet with severe tricuspid regurgitation."
+
+## rad1-2612270003ea2-090
+- Image rocov2-train-024525: Dhulipala V et al. (2018), CC BY, via PubMed Central (PMC6305019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6305019>. Published caption: "Cardiac catheterization with apical ballooning."

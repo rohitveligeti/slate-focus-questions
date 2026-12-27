@@ -6313,3 +6313,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-091
 - Image rocov2-train-049846: Sayad P et al. (2019), CC BY, via PubMed Central (PMC6369136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6369136>. Published caption: "CT scan of the abdomen. free air (arrow)."
+
+## rad1-2612270003ea2-001
+- Image rocov2-train-044631: Narjis Y et al. (2010), CC BY, via PubMed Central (PMC2938522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938522>. Published caption: "X-ray pelvis showing the glass in lower abdomen and pelvis"
+
+## rad1-2612270003ea2-002
+- Image rocov2-train-002728: Latif E et al. (2021), CC BY, via PubMed Central (PMC7955958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7955958>. Published caption: "Contrast-enhanced CT scan of the Abdomen, axial view, L shows liver with yellow arrows pointing to the branching pattern of portal venous gas. S shows a dilated stomach with food contents"
+
+## rad1-2612270003ea2-011
+- Image rocov2-test-009278: Lieu A et al. (2021), CC BY, via PubMed Central (PMC8641327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641327>. Published caption: "Computed tomographic (CT) scan of the abdomen, transverse view, showing bilateral adrenal masses (arrows) measuring 5.0 × 2.1 × 6.0 cm (anteroposterior [AP)], transverse [TV], craniocaudal [CC]) on the right and 6.1 × 2.6 × 5.7 cm (AP, TV, CC) on the left with"
+
+## rad1-2612270003ea2-024
+- Image rocov2-train-059004: Madabhavi I et al. (2017), CC BY, via PubMed Central (PMC5767290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5767290>. Published caption: "Ill- defined soft tissue density lesion of size 12x10 cm in right lobe of liver, which shows marked heterogeneous enhancement."
+
+## rad1-2612270003ea2-036
+- Image rocov2-valid-002886: Qafisheh Q et al. (2022), CC BY, via PubMed Central (PMC8888984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8888984>. Published caption: "Abdominal CT scan without contrast showing wall thickening involving the pyloric canal and first part of duodenum (arrow)."
+
+## rad1-2612270003ea2-037
+- Image rocov2-train-019734: Lin WC et al. (2012), CC BY, via PubMed Central (PMC3441355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3441355>. Published caption: "Plain film findings. A solitary dilated loop of small bowel was in the left upper quadrant (arrow)."
+
+## rad1-2612270003ea2-054
+- Image rocov2-train-035759: Koleilat I et al. (2010), CC BY, via PubMed Central (PMC3614728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614728>. Published caption: "Follow-up abdominal roentgenogram after barium enema revealed retained contrast with increasingly dilated proximal colon to 10 cm."
+
+## rad1-2612270003ea2-055
+- Image rocov2-train-015981: Singh M et al. (2021), CC BY, via PubMed Central (PMC7932046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7932046>. Published caption: "Diffuse retroperitoneal lymphadenopathy"
+
+## rad1-2612270003ea2-058
+- Image rocov2-train-024049: Khan Amin Z et al. (2021), CC BY, via PubMed Central (PMC8312993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312993>. Published caption: "Cholangiogram showing biliary dilatation."
+
+## rad1-2612270003ea2-071
+- Image rocov2-train-009983: Asemota J et al. (2021), CC BY, via PubMed Central (PMC8202784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202784>. Published caption: "Axial non-contrast enhanced computerized tomography scan of the abdomen showing widespread infestation of the liver with Armillifer armillatus (red arrows)."
+
+## rad1-2612270003ea2-073
+- Image rocov2-train-039474: Mewa Kinoo S et al. (2013), CC BY, via PubMed Central (PMC3638531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638531>. Published caption: "Contrast within left inguinal sac noted on decubitus positioning of the patient (indicated by black arrow)."
+
+## rad1-2612270003ea2-074
+- Image rocov2-train-010577: Al Sbihi AF et al. (2020), CC BY, via PubMed Central (PMC7478934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478934>. Published caption: "CT scan of the abdomen Contrast-enhanced CT abdomen demonstrating a mildly enhancing soft tissue mass in the lesser sac invading the splenic artery."
+
+## rad1-2612270003ea2-083
+- Image rocov2-train-012240: Nagaraj S et al. (2018), CC BY, via PubMed Central (PMC6153090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6153090>. Published caption: "Computed tomography (CT) scan of the abdomen and pelvis showing a small amount of free fluid in the peritoneal cavity"

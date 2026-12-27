@@ -754,3 +754,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-058
 - Image rocov2-train-059236: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "Hysterosalpingography in a 23 year-old-woman with 5 years of primary infertility. The uterus is septate with a midcorporeal communication (straight arrow). The cervix is partially septate and the cervical septum ends a few millimeters above the single external"
+
+## rad1-2612270003ea2-060
+- Image rocov2-train-022368: Adasonla K et al. (2021), CC BY, via PubMed Central (PMC8257259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257259>. Published caption: "Axial CT urinary tract image demonstrating the device lying between uterus and bladder."
+
+## rad1-2612270003ea2-063
+- Image rocov2-train-035161: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "A. Dwarfed uterus. HSG shows a very small, shrived and deformed uterine cavity. Disproportion between uterine cavity and cervical canal is obvious. Both tubes are occluded"
+
+## rad1-2612270003ea2-066
+- Image rocov2-train-003450: Doroftei B et al. (2021), CC BY, via PubMed Central (PMC8002182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8002182>. Published caption: "Ultrasound image showing a DIE nodule (+) with prominent spikes towards the bowel lumen (white arrow, “Indian headdress sign”)."
+
+## rad1-2612270003ea2-075
+- Image rocov2-valid-000288: Concatto NH et al. (2022), CC BY, via PubMed Central (PMC9254701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254701>. Published caption: "A 36-year-old patient with placenta percreta. Axial T2-weighted HASTE sequence showing abnormal uterine bulging, with a lumpy external uterine contour anteriorly (full arrow), together with myometrial thinning (dashed arrow)."
+
+## rad1-2612270003ea2-087
+- Image rocov2-train-035314: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 14. A 34-year-old with multiple cesarean scar defects"

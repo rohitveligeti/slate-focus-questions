@@ -775,3 +775,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-026
 - Image rocov2-train-021019: Zhuang H et al. (2011), CC BY, via PubMed Central (PMC3141754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141754>. Published caption: "HBL in the right lobe of the liver in a 2-year-old girl. A grey scale ultrasound image revealed the septa within the lesions (arrow)."
+
+## rad1-2612270003ea2-006
+- Image rocov2-train-058089: Khanduri S et al. (2017), CC BY, via PubMed Central (PMC5435127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435127>. Published caption: "Anteroposterior (AP) view of bilateral lower limbs. Radiograph of a 5-month-old male showing complete encasement of left femur by thick lamellated periosteal new bone (blue arrow) confined to diaphysis with epiphyseal and metaphyseal sparing. Similar lamellate"
+
+## rad1-2612270003ea2-015
+- Image rocov2-train-031436: De Wilde C et al. (2018), CC BY, via PubMed Central (PMC6208288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6208288>. Published caption: "Chest x-ray of a 10-year-old patient presenting with respiratory distress, productive cough, and pleuritic chest pain shows complete opacification of the left lung and multiple round opacities in the right middle and lower lung fields."
+
+## rad1-2612270003ea2-048
+- Image rocov2-train-030126: Kshirsagar AY et al. (2008), CC BY, via PubMed Central (PMC2810825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810825>. Published caption: "Plane X-ray chest showing the presence of abnormal gas shadow in the right paravertebral region in the lower chest"
+
+## rad1-2612270003ea2-076
+- Image rocov2-test-002167: Pandit T et al. (2022), CC BY, via PubMed Central (PMC9392985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392985>. Published caption: "Chest X-ray on day of life 3: right lung base infiltrates increased (white arrow)"

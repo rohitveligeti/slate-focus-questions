@@ -2692,3 +2692,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-086
 - Image rocov2-train-045751: Iroka N et al. (2015), CC BY, via PubMed Central (PMC4356099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356099>. Published caption: "Atrophy of frontal and temporal lobes of right side."
+
+## rad1-2612270003ea2-004
+- Image rocov2-train-059824: Kanaparthi S et al. (2018), CC BY, via PubMed Central (PMC6141432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6141432>. Published caption: "MRI brain, Axial DWI showing trident shaped diffusion restriction in the central portion of pons corresponding with fig-3"
+
+## rad1-2612270003ea2-012
+- Image rocov2-train-052323: Kim SW et al. (2014), CC BY, via PubMed Central (PMC3892021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3892021>. Published caption: "Brain computed tomography scan showing marked ventricular dilatation without calcification."
+
+## rad1-2612270003ea2-019
+- Image rocov2-train-011394: Wang J et al. (2013), CC BY, via PubMed Central (PMC3677012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3677012>. Published caption: "Diffusion-weighted imaging performed six days after the admission showed a larger area of high signal intensity bilaterally in paramedian thalami than before."
+
+## rad1-2612270003ea2-023
+- Image rocov2-train-056956: Jaafar AS et al. (2020), CC BY, via PubMed Central (PMC7425821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7425821>. Published caption: "T1-weighted sagittal MRI showing a pituitary mass with thickened stalk"
+
+## rad1-2612270003ea2-027
+- Image rocov2-valid-006700: Dhungana B et al. (2021), CC BY, via PubMed Central (PMC8525672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525672>. Published caption: "T2-weighted MRI of the brain-axial section showing subtle focal patchy hyperintensities in bilateral cerebellar hemispheres (arrows)"
+
+## rad1-2612270003ea2-032
+- Image rocov2-train-053979: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8405177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405177>. Published caption: "CT scan of the head without intravenous contrast showing a large right cerebellar mass with midline shift in the posterior fossa (shown by arrow)."
+
+## rad1-2612270003ea2-042
+- Image rocov2-test-009746: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "CT brain sagittal showing hypodense lesion in the right lateral and posterior wall of the fourth ventricle measuring 2.1 cm x 3.3 cm x 2.2 cm (yellow arrow)"
+
+## rad1-2612270003ea2-061
+- Image rocov2-train-010533: Saado S et al. (2021), CC BY, via PubMed Central (PMC8181190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8181190>. Published caption: "Magnetic resonance imaging (MRI) for our patient at the age of 7 months. A: sagittal T1-weighted image showing hypogenesis of corpus callosum."
+
+## rad1-2612270003ea2-077
+- Image rocov2-test-001704: Sadik JC et al. (2022), CC BY, via PubMed Central (PMC9410175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410175>. Published caption: "Left frontopolar venous hemorrhagic softening on CT."
+
+## rad1-2612270003ea2-086
+- Image rocov2-train-042889: Sai Chandar D et al. (2021), CC BY, via PubMed Central (PMC8163346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163346>. Published caption: "Magnetic resonance image of the brain. T. 2 axial sequence showing features of cerebral atrophy."
+
+## rad1-2612270003ea2-089
+- Image rocov2-train-047277: Mazek H et al. (2016), CC BY, via PubMed Central (PMC4861776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4861776>. Published caption: "MRI with fast fluid-attenuated inversion showing hyperintensity at bilateral thalamic areas."

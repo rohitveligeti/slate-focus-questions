@@ -2182,3 +2182,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-088
 - Image rocov2-train-041276: Zouloumis L et al. (2011), CC BY, via PubMed Central (PMC3125656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3125656>. Published caption: "Large radiolucent area extending until the lower margin of the mandible on the right (white arrows). Vertical bone resorption toward the proximal root of 46 (black arrow)"
+
+## rad1-2612270003ea2-009
+- Image rocov2-train-013872: Chinnakkulam Kandhasamy S et al. (2016), CC BY, via PubMed Central (PMC5215530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5215530>. Published caption: "Computed tomography revealing enlarged left thyroid lobe with heterogeneous enhancement and calcifications. There was a hypodense component with focal air loculi within the lesion."
+
+## rad1-2612270003ea2-010
+- Image rocov2-valid-000932: Donati G et al. (2022), CC BY, via PubMed Central (PMC9149988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9149988>. Published caption: "Axial CT scan. Pedicled bony mass (asterisk) arising from mastoid cortex of the right side. The pedicle is indicated by the arrow."
+
+## rad1-2612270003ea2-018
+- Image rocov2-valid-006745: Maniam A et al. (2021), CC BY, via PubMed Central (PMC8664615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664615>. Published caption: "Magnetic resonance imaging of brain and orbit showing an elliptical lesion at the posterior aspect of the left globe with diffuse thickening of the left optic nerve in the second case."
+
+## rad1-2612270003ea2-020
+- Image rocov2-train-017139: Münevveroğlu AP et al. (2012), CC BY, via PubMed Central (PMC3461625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3461625>. Published caption: "Panoramic radiography showing the radiolucent area."
+
+## rad1-2612270003ea2-025
+- Image rocov2-train-043563: Rubero J et al. (2021), CC BY, via PubMed Central (PMC7872484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872484>. Published caption: "CT demonstrating left-sided neck solid mass (red circle)CT, Computed tomography."
+
+## rad1-2612270003ea2-028
+- Image rocov2-test-005940: Hoshi I et al. (2022), CC BY, via PubMed Central (PMC8947915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947915>. Published caption: "Cone-beam computed tomography showing the mass connected to the cortical bone of the mandible. The mass spread to the left mandibular body (arrowhead)."
+
+## rad1-2612270003ea2-034
+- Image rocov2-train-044012: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4427763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427763>. Published caption: "CT scan passing through the atlantooccipital joint, showing the handle of the toothbrush (tb) coming out to the surface from the retropharyngeal space of the nasopharynx."
+
+## rad1-2612270003ea2-039
+- Image rocov2-train-017801: Challita R et al. (2020), CC BY, via PubMed Central (PMC7704187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704187>. Published caption: "Multiple tonsilloliths in an 82-year-old female. An 82-year-old female patient presenting for dental extraction. She had a history of recurrent tonsillar inflammation. A frontal cut of a CBCT, FOV: 8 cm (maxilla and mandible) shows multiple and bilateral tonsi"
+
+## rad1-2612270003ea2-049
+- Image rocov2-train-025411: Tandon S et al. (2016), CC BY, via PubMed Central (PMC5086016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086016>. Published caption: "Preoperative OPG showing bilateral OKCs in posterior mandible"
+
+## rad1-2612270003ea2-050
+- Image rocov2-valid-008715: Park JH et al. (2022), CC BY, via PubMed Central (PMC9056062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056062>. Published caption: "Computed tomography chest showing dilation of the right internal jugular vein (arrow) in comparison to the left internal jugular vein."
+
+## rad1-2612270003ea2-051
+- Image rocov2-test-002880: Maiorano S et al. (2022), CC BY, via PubMed Central (PMC8935767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935767>. Published caption: "FDG-PET scan showing left supraclavicular lymph nodes with moderate metabolic activity [standardized uptake value (SUV) 4.0]"
+
+## rad1-2612270003ea2-052
+- Image rocov2-train-026266: Lamba G et al. (2015), CC BY, via PubMed Central (PMC4472876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4472876>. Published caption: "Panoramic radiograph at first examination showing unilocular radiolucent lesion, below the left second primary molar, displacing the successive permanent second premolar apically"
+
+## rad1-2612270003ea2-072
+- Image rocov2-train-004567: Tiwari V et al. (2018), CC BY, via PubMed Central (PMC6132596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132596>. Published caption: "Plain radiograph of cervical spine – anteroposterior view.Heterotopic ossification was noted along the left side of neck (white arrows)."
+
+## rad1-2612270003ea2-078
+- Image rocov2-train-052089: Sadowski A et al. (2017), CC BY, via PubMed Central (PMC5965193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965193>. Published caption: "Saggital computed tomography of the neck demonstrating multiloculated heterogeneous fluid (arrow) in the left thyroid lobe."
+
+## rad1-2612270003ea2-084
+- Image rocov2-test-009701: Ghosh S et al. (2022), CC BY, via PubMed Central (PMC8888113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8888113>. Published caption: "Intraoral periapical radiograph showing talon's cusp with dens invaginatus in maxillary left lateral incisor."

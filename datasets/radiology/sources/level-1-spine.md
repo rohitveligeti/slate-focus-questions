@@ -1081,3 +1081,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-060
 - Image rocov2-train-049809: Mukerji N et al. (2011), CC BY, via PubMed Central (PMC3238417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3238417>. Published caption: "Sagittal MRI scan demonstrating the subaxial “staircase” deformity and significant posterior ligamentous hypertrophy contributing to cervical myelopathy."
+
+## rad1-2612270003ea2-005
+- Image rocov2-train-018585: Lindley EM et al. (2011), CC BY, via PubMed Central (PMC3259034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3259034>. Published caption: "Cervical ribs at C7. Plain antero-posterior radiographs demonstrate C7 vertebra bearing a pair of ribs, left larger than right, which cannot be considered thoracic because they do not articulate with the manubrium."
+
+## rad1-2612270003ea2-007
+- Image rocov2-train-025904: Trivedi RJ (2021), CC BY, via PubMed Central (PMC7930977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930977>. Published caption: "CT scan of the spine and pelvis highlighting multiple areas of bony destruction in the thoracic and lumbar vertebrae. (blue arrows) There is a large mass in the left iliac bone. (green arrow)."
+
+## rad1-2612270003ea2-022
+- Image rocov2-valid-009005: Ugwuegbulem E et al. (2022), CC BY, via PubMed Central (PMC9270191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270191>. Published caption: "CT of chest, abdomen, and pelvis (sagittal view) revealing infiltrating sacral mass (red arrow)"
+
+## rad1-2612270003ea2-031
+- Image rocov2-train-020784: Rotter J et al. (2021), CC BY, via PubMed Central (PMC7924968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924968>. Published caption: "CT myelogram. Axial CT thoracic myelogram showing hyperdense paraspinal vein consistent with CSF-venous fistula arising from left T10-T11 nerve root. CSF: cerebrospinal fluid."
+
+## rad1-2612270003ea2-043
+- Image rocov2-train-038079: Al-Hashel JY et al. (2013), CC BY, via PubMed Central (PMC3755436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3755436>. Published caption: "MRI cervicodorsal spine showing multiple plaques of abnormal signal on T2W image (arrows)."
+
+## rad1-2612270003ea2-068
+- Image rocov2-train-004121: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Representative axial T2-weighted image of the spine at the level of T9 at five years of age shows a slit-like syrinx (gray arrow)"

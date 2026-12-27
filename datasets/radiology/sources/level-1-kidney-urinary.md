@@ -2110,3 +2110,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-092
 - Image rocov2-train-006717: Soussi G et al. (2017), CC BY, via PubMed Central (PMC5621112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621112>. Published caption: "Control abdominal CT showing left adrenal gland metastasis"
+
+## rad1-2612270003ea2-021
+- Image rocov2-train-015437: Fernando MH et al. (2018), CC BY, via PubMed Central (PMC6099010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099010>. Published caption: "Intravenous urogram showing the pathognomonic “fish‐hook” or the “S shaped” contrast illumination of the proximal ureter"
+
+## rad1-2612270003ea2-053
+- Image rocov2-test-009318: Taninokuchi Tomassoni M et al. (2022), CC BY, via PubMed Central (PMC9588919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588919>. Published caption: "CT scan acquired in arterial phase, after intravenous administration of iodinated contrast media. This image shows a highly vascular lesion within the right wall of the bladder dome (yellow arrow). Some small feeding arteries are appreciable too. The bladder i"
+
+## rad1-2612270003ea2-064
+- Image rocov2-train-020936: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2803993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803993>. Published caption: "Drip infusion pyelography (18 April 1986) shows clubbing of calyces and thinning of left renal cortex. There is dilatation of the pelvicalyceal system in the malrotated right kidney."

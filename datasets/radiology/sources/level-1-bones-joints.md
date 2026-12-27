@@ -3088,3 +3088,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-067
 - Image rocov2-train-006644: Savvidou OD et al. (2016), CC BY, via PubMed Central (PMC5124470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5124470>. Published caption: "Computed tomography shows erosions of the right ilium, involving the SI joint."
+
+## rad1-2612270003ea2-008
+- Image rocov2-train-050540: Dhillon MS et al. (2007), CC BY, via PubMed Central (PMC2989141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989141>. Published caption: "X-ray (lateral view) of the foot showing osteolytic lesion in the calcaneum, with intact articular surfaces"
+
+## rad1-2612270003ea2-040
+- Image rocov2-train-036984: Martin B et al. (2016), CC BY, via PubMed Central (PMC6243343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243343>. Published caption: "Axial proton density fat saturation MRI [repetition time(TR) = 3480/echo time (TE) = 31.87] of the left knee showing high signal around the tibiofibular ligament complex (thin arrow) and anterolateral translation of the fibular head (thick arrow)."
+
+## rad1-2612270003ea2-047
+- Image rocov2-train-028745: Li Q et al. (2016), CC BY, via PubMed Central (PMC5089102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5089102>. Published caption: "MRI 5 months after the initial operation revealing osteochondral lesions on the tibial and femoral sides and the head of the interference screw lying in the back of the joint capsule compartment (red arrows)."
+
+## rad1-2612270003ea2-062
+- Image rocov2-train-049899: Golz A et al. (2018), CC BY, via PubMed Central (PMC6304854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304854>. Published caption: "Plain radiographs of the left foot showing an expansile, radiolucent lesion of the first metatarsal base surrounding the known cement implantation of the first metatarsal."
+
+## rad1-2612270003ea2-081
+- Image rocov2-train-020107: Abass K et al. (2008), CC BY, via PubMed Central (PMC2577109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577109>. Published caption: "MRI of the left thigh revealed extension of inflammation along the fascial plains."

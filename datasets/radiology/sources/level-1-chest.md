@@ -6400,3 +6400,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003e25-093
 - Image rocov2-train-038805: Varshney M et al. (2011), CC BY, via PubMed Central (PMC3420573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420573>. Published caption: "X-ray chest (PA view) showing a mediastinal mass."
+
+## rad1-2612270003ea2-003
+- Image rocov2-train-050152: Hamieh A et al. (2018), CC BY, via PubMed Central (PMC5884548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5884548>. Published caption: "CT chest showing cavitary nodules."
+
+## rad1-2612270003ea2-013
+- Image rocov2-valid-008671: Lyonga Ngonge A et al. (2022), CC BY, via PubMed Central (PMC8815802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815802>. Published caption: "CXR showing increased RUL nodule size to 3.1 cm"
+
+## rad1-2612270003ea2-014
+- Image rocov2-valid-005866: Ayas MF et al. (2021), CC BY, via PubMed Central (PMC8681225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681225>. Published caption: "CT chest shows a subcarinal mass-like encirclement of the esophagus with splaying of the carina and mass-effect measuring 7.36 cm x 5.38 cm in its greatest dimensions (blue arrow)"
+
+## rad1-2612270003ea2-016
+- Image rocov2-valid-004860: Huang R et al. (2022), CC BY, via PubMed Central (PMC9518660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9518660>. Published caption: "18F-FDG PET/CT image revealed a nodule (1.8 cm × 0.8 cm) in the lingula segment of the left upper lobe (arrowhead)."
+
+## rad1-2612270003ea2-030
+- Image rocov2-train-052301: Pirayesh E et al. (2015), CC BY, via PubMed Central (PMC4745405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745405>. Published caption: "Computed tomography scan showing a large mass in the left lung field"
+
+## rad1-2612270003ea2-035
+- Image rocov2-train-052159: Amore D et al. (2019), CC BY, via PubMed Central (PMC6389542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6389542>. Published caption: "Chest CT image showing malignant lesion in the apical segment of the right upper lobe."
+
+## rad1-2612270003ea2-038
+- Image rocov2-train-004470: Bitar Z et al. (2015), CC BY, via PubMed Central (PMC4695489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4695489>. Published caption: "B-profile. Pleural line (large arrows) and here three B-lines (small arrows). Lung sliding, fully part of the definition of the B-profile, is not featuring here. R is acoustic rib shadow"
+
+## rad1-2612270003ea2-044
+- Image rocov2-train-000015: Moen CM et al. (2021), CC BY, via PubMed Central (PMC8253495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253495>. Published caption: "CT demonstrating partially obstructed airway.CT: computed tomography."
+
+## rad1-2612270003ea2-045
+- Image rocov2-train-050359: Mărginean CO et al. (2020), CC BY, via PubMed Central (PMC7479091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479091>. Published caption: "CT aspect of lung micronodules."
+
+## rad1-2612270003ea2-046
+- Image rocov2-train-025105: Mansour W et al. (2016), CC BY, via PubMed Central (PMC4886097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4886097>. Published caption: "Portable chest radiograph obtained on postop day-2 showing left lung opacification with bronchial cutoff (black asterisk)."
+
+## rad1-2612270003ea2-056
+- Image rocov2-train-043944: Okubo M et al. (2013), CC BY, via PubMed Central (PMC3844328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844328>. Published caption: "The arrow in this positron emission tomographic image indicates enhanced areas including the axillary mass and the lesion in the upper outer quadrant of the breast."
+
+## rad1-2612270003ea2-067
+- Image rocov2-train-011330: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of thorax illustrating presence of pneumomediastinum at the level of the diaphragm."
+
+## rad1-2612270003ea2-069
+- Image rocov2-train-017664: Ibrahim U et al. (2016), CC BY, via PubMed Central (PMC5106207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106207>. Published caption: "CT scan of the chest in March 2013A solid right upper lobe 2.0 x 1.0 cm nodule is seen."
+
+## rad1-2612270003ea2-070
+- Image rocov2-valid-004299: Mazi A (2022), CC BY, via PubMed Central (PMC9482814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482814>. Published caption: "Chest X-ray. The chest X-ray evaluation showed airspace opacity over the left lower lobe."
+
+## rad1-2612270003ea2-079
+- Image rocov2-train-042217: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Influenza A viral infection: thin section CT shows subpleural GGO in left lower lobe"
+
+## rad1-2612270003ea2-080
+- Image rocov2-train-019993: Yap KH et al. (2013), CC BY, via PubMed Central (PMC3557185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3557185>. Published caption: "This is the Computed Tomography of the chest and upper abdomen performed after the CXR in Figure1. It shows distended bowel loops in the thorax."
+
+## rad1-2612270003ea2-085
+- Image rocov2-train-018894: Bakhshayeshkaram M et al. (2011), CC BY, via PubMed Central (PMC3522360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522360>. Published caption: "A 23-year-old female with respiratory symptoms and proved H1N1 infection, with crack addiction. Lymphadenopathy is shown on the chest x-ray."
+
+## rad1-2612270003ea2-088
+- Image rocov2-train-027889: Andolfi M et al. (2016), CC BY, via PubMed Central (PMC4939552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4939552>. Published caption: "CT image demonstrating the tracheal lesion at presentation"
