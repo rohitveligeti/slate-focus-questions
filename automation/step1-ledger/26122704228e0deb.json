@@ -1,67 +1,81 @@
 {
  "run": "26122704228e0deb",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262030e14-043": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-010": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-071": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-066": {
-   "status": "claimed"
-  },
   "rad1-26122702027e8-064": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter signal with no cause in the caption"
   },
   "rad1-2612262246b51-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter lesions with no cause in the caption"
   },
   "rad1-2612270148fb2-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "leukoencephalopathy with no cause in the caption"
   },
-  "rad1-2612270148433-066": {
-   "status": "claimed"
+  "rad1-2612262157df4-094": {
+   "status": "failed",
+   "note": "The key states as fact that CSF cannot leave the lateral ventricles, but the caption reports only a 1.3 cm colloid cyst at the foramen of Monro and no hydrocephalus, and the explanation itself says only that it 'can' block flow."
   },
-  "rad1-2612262156138-011": {
-   "status": "claimed"
+  "rad1-26122701049c3-086": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%; The key (sight to one side) depends on an occipital or posterior left hemisphere site, but the caption says only 'brain metastasis' and gives no side or lobe; the site rests on the image alone, which this review could not check."
   },
-  "rad1-2612270122af5-028": {
-   "status": "claimed"
+  "rad1-2612262003b9f-013": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: A protein refolds into beta-sheets; Cortical ribbon restricted diffusion with other bright foci on both sides in an atrophic brain, in a confused patient, also fits prion disease; two options are defensible.; text alone: right at 24% and 26%"
   },
-  "rad1-26122621269c7-012": {
-   "status": "claimed"
+  "rad1-2612262030e14-043": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
+  },
+  "rad1-261227002808b-071": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
   },
   "rad1-261227014824b-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible; The abnormality is unmarked and very subtle; the obvious finding is maxillary sinus mucosal disease, which no option addresses"
+  },
+  "rad1-26122621269c7-012": {
+   "status": "used",
+   "question": "step1-26122704228e0deb-17",
+   "fact": "neurofibromatosis-type-2-8b7812"
+  },
+  "rad1-2612262156138-011": {
+   "status": "used",
+   "question": "step1-26122704228e0deb-15",
+   "fact": "variant-creutzfeldt-jakob-disease-3d3557"
+  },
+  "rad1-261227014814c-009": {
+   "status": "used",
+   "question": "step1-26122704228e0deb-05",
+   "fact": "lissencephaly-6ef4ec"
   },
   "rad1-2612262020e1a-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704228e0deb-19",
+   "fact": "anti-nmda-receptor-encephalitis-afffba"
+  },
+  "rad1-261226212503b-010": {
+   "status": "used",
+   "question": "step1-26122704228e0deb-01",
+   "fact": "cerebral-fat-embolism-5d271c"
+  },
+  "rad1-2612270148474-056": {
+   "status": "used",
+   "question": "step1-26122704228e0deb-12",
+   "fact": "wallerian-degeneration-3c35c6"
+  },
+  "rad1-2612262125a3b-069": {
+   "status": "used",
+   "question": "step1-26122704228e0deb-11",
+   "fact": "brain-tuberculoma-cd36f2"
   }
  }
 }

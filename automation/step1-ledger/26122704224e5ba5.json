@@ -1,67 +1,92 @@
 {
  "run": "26122704224e5ba5",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612270049603-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-071": {
-   "status": "claimed"
-  },
   "rad1-2612262356905-023": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say where the leaked contrast came from"
   },
   "rad1-2612270042f42-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause in the caption"
   },
   "rad1-2612270022437-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small nodule with no cause"
   },
   "rad1-261226202563a-022": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-084": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal cyst of unstated type"
   },
   "rad1-2612261620821-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal cyst of unstated type"
+  },
+  "rad1-2612262157ca5-027": {
+   "status": "failed",
+   "note": "also defensible: Iron-coated mineral fibers; Asbestosis gives the same subpleural basal pattern and no exposure history is given to exclude it; text alone: right at 35% and 35%"
   },
   "rad1-26122621264f7-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Poor vocal fold closure in a swallow"
+  },
+  "rad1-261226182173b-084": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Gram-negative coccobacilli in the lung; The bronchial narrowing or blockage does not point clearly to any one option; the cause cannot be settled from this scan.; The reason given for the Gram-negative coccobacilli option is wrong and reads like a leftover from another question: a thick-walled cavity is not the usual picture of Acinetobacter pneumonia (cavitation is"
+  },
+  "rad1-2612262027b41-056": {
+   "status": "failed",
+   "note": "also defensible: Skin that crackles when pressed; 'Skin that crackles when pressed' is a second defensible option, because esophageal rupture with pneumomediastinum can cause subcutaneous emphysema with crepitus (StatPearls NBK532298 lists crepitus as an exam finding), and the explanation wrongly treats it as unrelated."
+  },
+  "rad1-261226161402e-084": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Fibroblast foci in dense collagen; finding not visible; The arrows mark small pleural-based lesions; pleural plaque tissue is hyaline collagen without asbestos bodies, and the subpleural reticulation would also fit fibroblast foci"
+  },
+  "rad1-2612262135cc8-016": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-16",
+   "fact": "pulmonary-tuberculosis-d0b189"
+  },
+  "rad1-2612270049603-079": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-00",
+   "fact": "pectus-excavatum-ea74ca"
+  },
+  "rad1-2612262233d3e-043": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-08",
+   "fact": "allergic-bronchopulmonary-aspergillosis-5a6eae"
   },
   "rad1-2612261915812-067": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704224e5ba5-19",
+   "fact": "acute-respiratory-distress-syndrome-acb0e3"
+  },
+  "rad1-2612262355772-071": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-01",
+   "fact": "cervicofacial-subcutaneous-emphysema-c433da"
+  },
+  "rad1-2612270148148-092": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-10",
+   "fact": "raised-hemidiaphragm-from-phrenic-nerve-bca01e"
+  },
+  "rad1-2612262126cee-024": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-07",
+   "fact": "combined-pulmonary-fibrosis-and-emphysem-59ce95"
+  },
+  "rad1-2612262041548-028": {
+   "status": "used",
+   "question": "step1-26122704224e5ba5-09",
+   "fact": "pancreatic-pseudocyst-23626f"
   }
  }
 }

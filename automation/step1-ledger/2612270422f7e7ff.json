@@ -1,67 +1,74 @@
 {
  "run": "2612270422f7e7ff",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-261226212503b-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-002": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-029": {
-   "status": "claimed"
+  "rad1-2612262355530-038": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "misplaced metal screw, no basic science point"
   },
   "rad1-26122701488a3-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-076": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 29%"
   },
   "rad1-2612262030e14-070": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption shows diffuse osteolytic lesions along with the odontoid fracture, which points to a pathologic fracture, but the key and explanation blame the normal thin build of the dens base, never mention the lytic lesions, and place the break at the base, which the caption does not say."
   },
   "rad1-261227014824b-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
+  },
+  "rad1-2612270027dcf-078": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-09",
+   "fact": "atlantoaxial-rotatory-fixation-274ce2"
   },
   "rad1-2612262124fa1-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-19",
+   "fact": "c6-c7-fracture-dislocation-337cbe"
+  },
+  "rad1-2612270042188-002": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-01",
+   "fact": "pneumorrhachis-388f4c"
+  },
+  "rad1-2612270055a38-039": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-07",
+   "fact": "osteophyte-e6bcab"
+  },
+  "rad1-2612261525fd4-034": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-12",
+   "fact": "congenital-scoliosis-with-hemivertebrae-25ec6c"
+  },
+  "rad1-261226182996d-050": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-05",
+   "fact": "calcified-ligaments-around-the-odontoid-51d0b6"
+  },
+  "rad1-2612262355530-050": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-16",
+   "fact": "c2-slipped-backward-on-c3-a0304d"
+  },
+  "rad1-261226212503b-084": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-00",
+   "fact": "vertebral-metastases-with-wedge-fracture-c62b2f"
+  },
+  "rad1-2612262157df4-035": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-15",
+   "fact": "pseudarthrosis-after-cervical-fusion-1f9027"
+  },
+  "rad1-2612270011c2d-044": {
+   "status": "used",
+   "question": "step1-2612270422f7e7ff-17",
+   "fact": "spinal-csf-leak-169c63"
   }
  }
 }

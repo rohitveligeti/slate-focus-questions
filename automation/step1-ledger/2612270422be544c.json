@@ -1,67 +1,79 @@
 {
  "run": "2612270422be544c",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-26122616158d9-034": {
-   "status": "claimed"
-  },
   "rad1-26122701228ad-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "normal scan"
   },
   "rad1-26122700592be-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-017": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcification with no cause in the caption"
   },
   "rad1-2612270003ea2-012": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large ventricles with no cause in the caption"
   },
   "rad1-2612262333cd6-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption only says intracranial injuries"
   },
-  "rad1-2612262157df4-039": {
-   "status": "claimed"
+  "rad1-26122621577a8-042": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
-  "rad1-26122701049c3-097": {
-   "status": "claimed"
+  "rad1-2612270148bae-039": {
+   "status": "failed",
+   "note": "confidence 65; finding not visible"
+  },
+  "rad1-2612262041548-002": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
   "rad1-2612262125fd6-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422be544c-18",
+   "fact": "middle-cerebral-artery-infarct-253ce3"
   },
-  "rad1-26122617150d7-037": {
-   "status": "claimed"
+  "rad1-2612270122988-002": {
+   "status": "used",
+   "question": "step1-2612270422be544c-02",
+   "fact": "air-inside-the-skull-ed569c"
+  },
+  "rad1-2612262003b9f-025": {
+   "status": "used",
+   "question": "step1-2612270422be544c-07",
+   "fact": "colloid-cyst-of-the-third-ventricle-7fe7f6"
+  },
+  "rad1-26122617256b0-035": {
+   "status": "used",
+   "question": "step1-2612270422be544c-05",
+   "fact": "neurocysticercosis-d659fa"
+  },
+  "rad1-26122616158d9-034": {
+   "status": "used",
+   "question": "step1-2612270422be544c-00",
+   "fact": "skull-fracture-405719"
+  },
+  "rad1-26122700592be-045": {
+   "status": "used",
+   "question": "step1-2612270422be544c-03",
+   "fact": "fluid-in-the-right-mastoid-and-middle-ea-cb3bd0"
+  },
+  "rad1-2612261525fd4-017": {
+   "status": "used",
+   "question": "step1-2612270422be544c-08",
+   "fact": "absent-septum-pellucidum-9de981"
+  },
+  "rad1-261226232956d-069": {
+   "status": "used",
+   "question": "step1-2612270422be544c-12",
+   "fact": "right-parietal-infarct-e60752"
   }
  }
 }

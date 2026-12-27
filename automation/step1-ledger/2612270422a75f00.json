@@ -1,67 +1,86 @@
 {
  "run": "2612270422a75f00",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-2612262034a81-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-086": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-067": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-005": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-033": {
-   "status": "claimed"
-  },
   "rad1-2612270034181-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only gas near the gallbladder, no diagnosis"
   },
   "rad1-2612270148fb2-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "blood cannot be told from ascites on this image"
   },
   "rad1-2612262319dac-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-016": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-032": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a water-density mass"
   },
   "rad1-2612270021c89-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type is not in the caption"
+  },
+  "rad1-261227011001a-033": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-26122621254a9-015": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-2612262143ed4-032": {
+   "status": "failed",
+   "note": "also defensible: Loose ligaments let an organ twist"
+  },
+  "rad1-261227014804b-057": {
+   "status": "failed",
+   "note": "confidence 62; The gas is large and central, not at the liver edges as the keyed explanation says; the pattern resembles pneumobilia, so the image contradicts the teaching point."
+  },
+  "rad1-2612262158f09-020": {
+   "status": "failed",
+   "note": "The explanation says the stent 'lies in the trapped bowel', but the caption says that it perforated through the jejunum and says nothing of trapped (incarcerated) bowel; the perforation is left out and the trapping goes beyond the caption."
+  },
+  "rad1-2612262009a3c-052": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Its fluid leaves via the diaphragm; The arrowed ring lies in the left lower quadrant next to the sigmoid and is hard to tell from epiploic appendagitis or diverticulitis on one slice"
+  },
+  "rad1-2612270034f1f-016": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-10",
+   "fact": "liver-metastasis-7a5f48"
+  },
+  "rad1-2612262034a81-011": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-14",
+   "fact": "emphysematous-pancreatitis-a73060"
+  },
+  "rad1-261226232471b-002": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-11",
+   "fact": "ascites-882e1c"
+  },
+  "rad1-2612262045e18-067": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-03",
+   "fact": "liver-metastasis-398e96"
+  },
+  "rad1-26122701487e4-038": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-12",
+   "fact": "nodule-at-the-ampulla-of-vater-a8361d"
+  },
+  "rad1-2612262034a81-015": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-00",
+   "fact": "pancreatic-neck-transection-f13e45"
+  },
+  "rad1-26122621254a9-086": {
+   "status": "used",
+   "question": "step1-2612270422a75f00-01",
+   "fact": "wandering-spleen-23c8c2"
   }
  }
 }

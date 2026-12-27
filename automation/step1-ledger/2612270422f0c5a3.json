@@ -1,67 +1,74 @@
 {
  "run": "2612270422f0c5a3",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-2612262237589-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-032": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-016": {
-   "status": "claimed"
-  },
   "rad1-2612261920338-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-021": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption calls it inguinal and femoral at once"
   },
   "rad1-2612262333cd6-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "misplaced catheter"
   },
   "rad1-26122622286c6-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass type not given in the caption"
   },
   "rad1-26122700552ed-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-080": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-010": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-048": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon wall thickening with no cause"
   },
   "rad1-26122621269c7-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst type not given in the caption"
+  },
+  "rad1-2612270035faf-021": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-261227000374e-025": {
+   "status": "failed",
+   "note": "The caption reports only a thin membrane encasing small bowel and mentions neither encapsulating peritoneal sclerosis nor dialysis; this can be idiopathic (abdominal cocoon) or follow surgery, tuberculosis or other causes (PMC6557312), so the key goes beyond the caption."
+  },
+  "rad1-2612262224c4e-052": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-2612262041548-080": {
+   "status": "used",
+   "question": "step1-2612270422f0c5a3-14",
+   "fact": "splenic-infarct-25ccc2"
+  },
+  "rad1-26122617209fb-016": {
+   "status": "used",
+   "question": "step1-2612270422f0c5a3-04",
+   "fact": "small-bowel-lipoma-with-intussusception-6e3479"
+  },
+  "rad1-261226202563a-047": {
+   "status": "used",
+   "question": "step1-2612270422f0c5a3-03",
+   "fact": "caroli-disease-531e2e"
+  },
+  "rad1-261227012805a-023": {
+   "status": "used",
+   "question": "step1-2612270422f0c5a3-09",
+   "fact": "shunt-from-the-portal-vein-to-the-chest-7de96b"
+  },
+  "rad1-261226161402e-010": {
+   "status": "used",
+   "question": "step1-2612270422f0c5a3-15",
+   "fact": "pneumatosis-intestinalis-616269"
+  },
+  "rad1-261226182173b-048": {
+   "status": "used",
+   "question": "step1-2612270422f0c5a3-16",
+   "fact": "tumor-of-the-pancreatic-head-4f372f"
   }
  }
 }

@@ -1,67 +1,59 @@
 {
  "run": "2612270422ab0873",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-261227001218c-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-037": {
-   "status": "claimed"
+  "rad1-2612270042188-018": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says right ankle, marker on the film says L"
   },
   "rad1-2612262333cd6-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key (testicular artery) depends on the calcified vessel being the abdominal aorta, but the caption says only 'vascular calcification in an abdominal radiograph' and does not name the artery."
   },
   "rad1-261226215690a-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Right supracardinal vein"
   },
-  "rad1-2612270042188-018": {
-   "status": "claimed"
+  "rad1-2612270054d22-013": {
+   "status": "failed",
+   "note": "The explanation says the left innominate vein (from the bridge joining the cardinal veins) is not abnormal here, but the caption says there is no bridging vein, so that vein is absent; the sentence is false and the option is partly defensible."
   },
-  "rad1-2612270021e10-034": {
-   "status": "claimed"
+  "rad1-2612261620821-028": {
+   "status": "used",
+   "question": "step1-2612270422ab0873-07",
+   "fact": "dextrocardia-with-situs-inversus-ff0fa5"
   },
   "rad1-2612270021c89-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422ab0873-12",
+   "fact": "calcified-pericardium-924568"
+  },
+  "rad1-2612270148474-004": {
+   "status": "used",
+   "question": "step1-2612270422ab0873-01",
+   "fact": "calcified-leg-arteries-e384e8"
+  },
+  "rad1-2612270035d77-058": {
+   "status": "used",
+   "question": "step1-2612270422ab0873-05",
+   "fact": "persistent-left-superior-vena-cava-afa16f"
   },
   "rad1-2612270004f09-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422ab0873-13",
+   "fact": "interosseous-artery-pseudoaneurysm-c91a00"
   },
   "rad1-2612270148b85-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422ab0873-14",
+   "fact": "narrowed-left-innominate-vein-b29458"
   },
   "rad1-261227004912c-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422ab0873-17",
+   "fact": "retrocaval-ureter-6b3ee8"
   }
  }
 }

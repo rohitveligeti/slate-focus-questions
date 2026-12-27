@@ -1,67 +1,88 @@
 {
  "run": "2612270422bd3a11",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612261513248-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-063": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-009": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-059": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-044": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-025": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-013": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-070": {
-   "status": "claimed"
-  },
   "rad1-2612262355772-023": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities with no cause in the caption"
   },
   "rad1-2612262037211-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "axillary tumor with no tissue type"
+  },
+  "rad1-2612261815c73-081": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "image shows dense lung at the arrows; pneumothorax hard to confirm"
+  },
+  "rad1-261227002793e-066": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "defect in the diaphragm is not clear on this reformat"
+  },
+  "rad1-2612270122988-084": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122621254a9-013": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Spindle cells with nuclear STAT6; Histology cannot be determined from an enhancing sternal mass alone; solitary fibrous tumor is also defensible"
+  },
+  "rad1-26122621269c7-094": {
+   "status": "failed",
+   "note": "The reason for the clear cell option (a kidney cancer deposit 'that destroys bone') is left over from a bone or chest wall question and does not fit this lung scan; a lung deposit of this cancer would be a solid nodule or mass."
+  },
+  "rad1-26122620151fe-056": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pleural inflow outpaces lymph drainage; also defensible: Fluid or cells replace air in alveoli; Lung window only: collapse, effusion and consolidation are all plain white here, and the choice rests on subtle mediastinal shift"
+  },
+  "rad1-26122619297a9-009": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-03",
+   "fact": "subpleural-lipoma-0f2261"
+  },
+  "rad1-261226182996d-016": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-07",
+   "fact": "bilateral-pleural-effusion-with-atelecta-128f63"
+  },
+  "rad1-2612261513248-012": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-00",
+   "fact": "air-under-the-skin-and-in-the-mediastinu-a104bc"
+  },
+  "rad1-26122621150eb-022": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-05",
+   "fact": "airspace-consolidation-e5c5c6"
+  },
+  "rad1-26122616158d9-031": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-16",
+   "fact": "giant-bulla-f6415a"
+  },
+  "rad1-2612261613755-063": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-02",
+   "fact": "tricuspid-valve-vegetation-2306fa"
+  },
+  "rad1-2612262139bb0-059": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-06",
+   "fact": "loculated-pleural-effusion-1a4aaa"
+  },
+  "rad1-2612262355a03-025": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-11",
+   "fact": "leak-from-the-esophagus-8262f3"
+  },
+  "rad1-26122616158d9-035": {
+   "status": "used",
+   "question": "step1-2612270422bd3a11-04",
+   "fact": "septic-emboli-19db35"
   }
  }
 }

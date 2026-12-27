@@ -1,67 +1,88 @@
 {
  "run": "2612270422148fb3",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262124fa1-026": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-044": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-001": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-015": {
-   "status": "claimed"
+  "rad1-2612270035d77-071": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
   },
   "rad1-26122616126cf-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-075": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-029": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-069": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-050": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Forced abduction levers the hip out"
   },
   "rad1-2612270042f42-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Clots calcify in slow-flowing veins"
+  },
+  "rad1-2612261621f7b-004": {
+   "status": "failed",
+   "note": "confidence 68; The most obviously displaced bone is the middle phalanx of the little finger, but abductor digiti minimi inserts on the proximal phalanx; the stem also says arm pain while the film shows a hand.; The abductor digiti minimi inserts on the base of the proximal phalanx, but in a double dislocation of the two interphalangeal joints the displaced bones are the middle and distal phalanges"
+  },
+  "rad1-26122616178d9-069": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Defective intramembranous ossification; finding not visible; The film appears to show a displaced surgical neck fracture, not a clear example of any option; the stem gives only unusual arm movement and no marker, so the intended finding cannot be confirmed."
+  },
+  "rad1-261226212503b-044": {
+   "status": "failed",
+   "note": "The key (overactive Wnt) goes beyond the caption, which describes endosteal hyperostosis of the femora without a named disease or gene; other diaphyseal hyperostoses, such as Camurati-Engelmann disease (TGF-beta1), can look like this and are not Wnt-driven."
+  },
+  "rad1-261226182173b-029": {
+   "status": "failed",
+   "note": "text alone: right at 75%"
+  },
+  "rad1-26122622286c6-037": {
+   "status": "failed",
+   "note": "tester chose Abductor digiti minimi; also defensible: Pronator quadratus; finding not visible; The displaced bone is unclear: the pisiform and the distal radius could each be read as the injured bone, giving two different answers."
+  },
+  "rad1-2612270129bb7-043": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 72%"
+  },
+  "rad1-2612261925fa9-001": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-04",
+   "fact": "sternoclavicular-joint-dislocation-784604"
   },
   "rad1-26122701105c1-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422148fb3-19",
+   "fact": "aseptic-loosening-of-an-implant-1ec578"
+  },
+  "rad1-261227002793e-030": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-02",
+   "fact": "phleboliths-43481f"
+  },
+  "rad1-2612270035d77-075": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-08",
+   "fact": "heterotopic-ossification-of-the-elbow-f1feb6"
+  },
+  "rad1-261226201373d-050": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-11",
+   "fact": "chronic-osteomyelitis-of-the-clavicle-a919e0"
+  },
+  "rad1-2612262124fa1-026": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-00",
+   "fact": "obturator-hip-dislocation-6411ba"
+  },
+  "rad1-2612262009a3c-021": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-03",
+   "fact": "fracture-of-the-radius-and-ulna-e29b0a"
+  },
+  "rad1-2612262333cd6-011": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-17",
+   "fact": "small-bowel-obstruction-in-scleroderma-e7cd5d"
+  },
+  "rad1-2612262027b41-058": {
+   "status": "used",
+   "question": "step1-2612270422148fb3-15",
+   "fact": "arthritis-mutilans-6e0470"
   }
  }
 }

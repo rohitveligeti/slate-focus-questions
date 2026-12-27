@@ -1,67 +1,82 @@
 {
  "run": "26122704226f81f1",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-2612261620821-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-080": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "jejunal stricture with no cause, hidden by spinal rods"
   },
   "rad1-2612270029119-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-061": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-001": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-084": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-088": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect in the duodenum with no cause"
   },
   "rad1-2612270035faf-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only distended loops"
+  },
+  "rad1-2612270128a91-038": {
+   "status": "failed",
+   "note": "confidence 68; Dilated loops do not separate ileus from mechanical obstruction on one film; text alone: right at 30% and 32%"
+  },
+  "rad1-2612261620821-088": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: The midgut fails to rotate normally; finding not visible; The marked findings are not clear: no convincing biliary gas or stone is visible and the ringed spot looks like bowel gas, so the film does not support one answer"
+  },
+  "rad1-2612270029119-061": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%"
+  },
+  "rad1-26122621264f7-092": {
+   "status": "failed",
+   "note": "The diagnosis goes beyond the caption, which reports only a 'protruding tumor' of the hilar bile duct proved by biopsy and never says it is cancer, adenocarcinoma or scarring; a protruding (intraductal) tumor also fits poorly with the key 'Malignant glands scar and narrow a duct'."
+  },
+  "rad1-2612270110f7f-080": {
+   "status": "failed",
+   "note": "tester chose High conjugated bilirubin; finding not visible; Minimal contrast; a biliary stricture/stone and a leak cannot be told apart by a student from this frame"
+  },
+  "rad1-26122701487e4-011": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-15",
+   "fact": "organoaxial-twist-of-the-stomach-2e567e"
+  },
+  "rad1-26122617295da-004": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-05",
+   "fact": "hydatid-cyst-of-the-liver-5a56b5"
+  },
+  "rad1-2612270012386-080": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-01",
+   "fact": "intestinal-malrotation-1e30db"
+  },
+  "rad1-26122620151fe-060": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-14",
+   "fact": "ulcerative-colitis-afb66e"
+  },
+  "rad1-2612262120163-084": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-13",
+   "fact": "diaphragmatic-hernia-7f31b8"
+  },
+  "rad1-261227001218c-042": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-17",
+   "fact": "blocked-bile-duct-at-the-head-of-the-pan-842d3c"
+  },
+  "rad1-26122700546c0-042": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-10",
+   "fact": "partial-blockage-of-the-duodenum-38447e"
+  },
+  "rad1-2612270122af5-061": {
+   "status": "used",
+   "question": "step1-26122704226f81f1-12",
+   "fact": "narrowing-of-the-duodenum-8f463d"
   }
  }
 }

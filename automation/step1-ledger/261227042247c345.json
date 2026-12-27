@@ -1,67 +1,87 @@
 {
  "run": "261227042247c345",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-2612261614554-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-058": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-006": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only wall thickening of the duodenum, no cause"
   },
   "rad1-2612270148d27-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a layer finding, not a clear diagnosis"
   },
-  "rad1-26122621588e7-099": {
-   "status": "claimed"
+  "rad1-26122621588e7-093": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the small image does not show the appendix clearly"
+  },
+  "rad1-2612262215b45-096": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Malignant glands in dense scar tissue; finding not visible; A solid-looking heterogeneous liver mass on one ultrasound image cannot be told apart from metastatic adenocarcinoma, so two options fit."
   },
   "rad1-261227002808b-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Hepatic diverticulum; finding not visible; No landmark shows whether the stones lie in the pancreatic duct or the bile duct, and each duct gives a different answer.; text alone: right at 30% and 35%"
   },
   "rad1-2612262158f09-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Midgut loop; finding not visible; Unlabelled image: thick-walled ring beside a large cyst could equally be an inflamed appendix beside a full bladder or cyst (midgut), so the key cannot be confirmed"
+  },
+  "rad1-2612262041548-098": {
+   "status": "failed",
+   "note": "The diagnosis goes beyond the caption: it reports only a 4.5 mm gallbladder wall and pericholecystic edema, which also occur with hepatitis, dengue, heart failure or cirrhosis, yet the explanation states 'This is acute cholecystitis' and the key (neutrophils in the wall) depends on that."
+  },
+  "rad1-2612262233d3e-085": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Dorsal and ventral buds; also defensible: Hepatic diverticulum; finding not visible; Single Doppler frame does not show which vessel or organ holds the lesion; a pancreatic or hepatic pseudoaneurysm would change the answer"
+  },
+  "rad1-2612261625c75-006": {
+   "status": "used",
+   "question": "step1-261227042247c345-11",
+   "fact": "gallstone-4185cc"
+  },
+  "rad1-2612262333cd6-002": {
+   "status": "used",
+   "question": "step1-261227042247c345-17",
+   "fact": "ascites-cf8239"
+  },
+  "rad1-261226182173b-058": {
+   "status": "used",
+   "question": "step1-261227042247c345-01",
+   "fact": "hydatid-cyst-of-the-liver-4c518b"
+  },
+  "rad1-26122621588e7-099": {
+   "status": "used",
+   "question": "step1-261227042247c345-15",
+   "fact": "intussusception-1abcce"
+  },
+  "rad1-26122621150eb-073": {
+   "status": "used",
+   "question": "step1-261227042247c345-07",
+   "fact": "ascariasis-of-the-gallbladder-f45f54"
+  },
+  "rad1-2612270122ba6-083": {
+   "status": "used",
+   "question": "step1-261227042247c345-10",
+   "fact": "fatty-liver-01ac0a"
+  },
+  "rad1-2612270128a91-096": {
+   "status": "used",
+   "question": "step1-261227042247c345-08",
+   "fact": "mucocele-of-the-appendix-b85755"
+  },
+  "rad1-26122621582d0-049": {
+   "status": "used",
+   "question": "step1-261227042247c345-05",
+   "fact": "biliary-sludge-d27eb2"
+  },
+  "rad1-2612261614554-061": {
+   "status": "used",
+   "question": "step1-261227042247c345-00",
+   "fact": "mucocele-of-the-appendix-64ab2e"
   }
  }
 }

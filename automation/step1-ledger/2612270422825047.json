@@ -1,67 +1,73 @@
 {
  "run": "2612270422825047",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262132f08-049": {
-   "status": "claimed"
+  "rad1-261227002243c-069": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible; No marker; internal iliac truncation is subtle and hard for a student to see; text alone: right at 25% and 30%"
   },
   "rad1-2612262340ee7-049": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-083": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-029": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Loss of flow to the inferior wall' is a second right option, because compression of an intramural right coronary artery can cause inferior ischemia (reported with inferior ST elevation, PMID 28980409, doi 10.1111/echo.13700), and the explanation itself says the squeeze cuts heart muscle flow."
   },
   "rad1-2612261920338-067": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
   "rad1-2612262143ed4-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; Vessel and body region cannot be identified with confidence from this cropped subtraction image, so its embryonic origin is a guess by elimination"
+  },
+  "rad1-2612262220634-043": {
+   "status": "used",
+   "question": "step1-2612270422825047-12",
+   "fact": "brachial-artery-occlusion-d1075c"
   },
   "rad1-261226215690a-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422825047-16",
+   "fact": "superior-mesenteric-artery-stenosis-e9fa2d"
   },
   "rad1-261227014824b-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422825047-17",
+   "fact": "right-coronary-artery-stenosis-2c6baa"
   },
-  "rad1-2612262157ca5-002": {
-   "status": "claimed"
+  "rad1-2612261620373-083": {
+   "status": "used",
+   "question": "step1-2612270422825047-07",
+   "fact": "superior-mesenteric-artery-dissection-9cc9f6"
   },
   "rad1-2612262009a3c-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422825047-19",
+   "fact": "pericardial-effusion-42c0a6"
+  },
+  "rad1-2612262024b44-020": {
+   "status": "used",
+   "question": "step1-2612270422825047-14",
+   "fact": "super-dominant-right-coronary-artery-90f1b6"
+  },
+  "rad1-2612262157ca5-002": {
+   "status": "used",
+   "question": "step1-2612270422825047-18",
+   "fact": "giant-coronary-artery-aneurysm-6e07fb"
+  },
+  "rad1-2612262143ed4-072": {
+   "status": "used",
+   "question": "step1-2612270422825047-05",
+   "fact": "very-small-vertebral-arteries-6cf613"
+  },
+  "rad1-26122700136a0-037": {
+   "status": "used",
+   "question": "step1-2612270422825047-04",
+   "fact": "coronary-arteriovenous-fistula-81e212"
+  },
+  "rad1-261227002793e-029": {
+   "status": "used",
+   "question": "step1-2612270422825047-08",
+   "fact": "vertebral-artery-injury-df91cf"
   }
  }
 }

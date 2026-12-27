@@ -1,67 +1,86 @@
 {
  "run": "2612270422ed86a2",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
   "rad1-2612270027dcf-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-060": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-042": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-041": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free fluid with no cause in the caption"
   },
   "rad1-261227014814c-006": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-062": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended stomach with no cause in the caption"
   },
   "rad1-2612262319dac-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stricture with no cause in the caption"
   },
   "rad1-26122700592be-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "bullets on a scout image"
+  },
+  "rad1-2612262017f26-055": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Dead cells that keep their outlines; finding not visible; Two arrows with no explanation; the obstructing lesion is hard to separate from adjacent organs; text alone: right at 30% and 30%; The caption says only 'colonic mass' with obstruction and gives no histology, so invasive adenocarcinoma goes beyond the caption, and the lymphoma option cannot be excluded from i"
+  },
+  "rad1-2612270110fdf-082": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Mucin-making cells seed the peritoneum; finding not visible; The finding is not clear on this single image: the lobulated right-sided tissue could be small bowel or mucinous peritoneal disease"
+  },
+  "rad1-26122619297a9-007": {
+   "status": "failed",
+   "note": "The reason given against a perforated organ says no gas outside the bowel is seen, but the caption reports gas bubbles in the herniated mesentery, which can mean perforation or necrosis; 'ventral hernia' is also a type the caption does not state."
+  },
+  "rad1-2612270034181-034": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612262021965-062": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-26122617209fb-050": {
+   "status": "failed",
+   "note": "also defensible: Dead cells that keep their outlines"
+  },
+  "rad1-2612262337178-010": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-01",
+   "fact": "gas-in-the-portal-veins-1ee0fe"
+  },
+  "rad1-261227000371d-018": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-13",
+   "fact": "duodenum-compressed-by-the-superior-mese-d3bf5b"
+  },
+  "rad1-2612270013fb3-017": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-02",
+   "fact": "free-air-and-free-fluid-in-the-abdomen-dbbd2f"
+  },
+  "rad1-2612270049eeb-060": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-03",
+   "fact": "shunt-from-the-portal-vein-to-the-chest-7de96b"
+  },
+  "rad1-2612270202110-042": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-05",
+   "fact": "superior-mesenteric-vein-thrombosis-ad2fba"
+  },
+  "rad1-261226215676c-064": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-11",
+   "fact": "splenic-hydatid-cyst-22de9d"
+  },
+  "rad1-2612262132f08-020": {
+   "status": "used",
+   "question": "step1-2612270422ed86a2-17",
+   "fact": "renal-and-splenic-infarcts-d8f8a4"
   }
  }
 }

@@ -1,67 +1,74 @@
 {
  "run": "2612270422a7eb53",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612261530834-026": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-017": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-092": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "atrophy with no cause in the caption"
   },
   "rad1-26122701223d8-056": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-056": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "brain volume loss with no cause in the caption"
   },
   "rad1-2612270122af5-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "leukoencephalopathy with no cause in the caption"
   },
-  "rad1-2612261620373-055": {
-   "status": "claimed"
+  "rad1-261227011003d-096": {
+   "status": "failed",
+   "note": "confidence 50; finding not visible; No marker and no clear focal abnormality; finding too subtle to identify, and headache does not fit osmotic demyelination"
   },
-  "rad1-2612262024b44-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-094": {
-   "status": "claimed"
+  "rad1-26122701228ad-017": {
+   "status": "failed",
+   "note": "Printed label SPG7 names the genetic diagnosis"
   },
   "rad1-2612262157ca5-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612270048fb6-014": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-08",
+   "fact": "molar-tooth-sign-with-a-small-vermis-86fd9b"
+  },
+  "rad1-2612270045296-029": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-07",
+   "fact": "bright-left-hippocampus-0df12d"
+  },
+  "rad1-2612261530834-026": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-00",
+   "fact": "lesion-of-the-thalamus-7e0343"
+  },
+  "rad1-261226232956d-066": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-10",
+   "fact": "bilateral-thalamic-infarcts-4183a0"
+  },
+  "rad1-2612261525fd4-058": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-04",
+   "fact": "brain-abscess-beade0"
+  },
+  "rad1-2612270148b85-061": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-13",
+   "fact": "partially-empty-sella-b2a459"
   },
   "rad1-26122620291d5-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422a7eb53-19",
+   "fact": "occipital-infarct-af4c4e"
+  },
+  "rad1-26122702027e8-091": {
+   "status": "used",
+   "question": "step1-2612270422a7eb53-02",
+   "fact": "posterior-reversible-encephalopathy-synd-da8d29"
   }
  }
 }

@@ -1,67 +1,66 @@
 {
  "run": "261227042229e0af",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612270048fb6-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-042": {
-   "status": "claimed"
-  },
   "rad1-261227001218c-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause in the caption"
   },
   "rad1-261226182224c-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "blood cannot be told from a raised diaphragm on this film"
   },
-  "rad1-2612262224c4e-055": {
-   "status": "claimed"
+  "rad1-26122621577a8-082": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "poor film; heart, lungs and tubes overlap"
   },
-  "rad1-2612262003b9f-068": {
-   "status": "claimed"
+  "rad1-2612270110410-002": {
+   "status": "failed",
+   "note": "Second defensible option: 'A tube lined by squamous cells' is the esophagus, and esophageal perforation is a classic cause of pneumomediastinum with subcutaneous emphysema and can also give pneumoperitoneum (e.g. PMID 41574441); the caption names no cause, so the alveolar rupture (Macklin) key goes "
   },
-  "rad1-2612262156138-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-078": {
-   "status": "claimed"
+  "rad1-2612270129fbf-001": {
+   "status": "used",
+   "question": "step1-261227042229e0af-05",
+   "fact": "pneumoperitoneum-844f67"
   },
   "rad1-2612270011c2d-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227042229e0af-13",
+   "fact": "right-pleural-effusion-1490a1"
   },
-  "rad1-26122621565ef-066": {
-   "status": "claimed"
+  "rad1-2612270042188-042": {
+   "status": "used",
+   "question": "step1-261227042229e0af-03",
+   "fact": "acute-respiratory-distress-syndrome-acb0e3"
   },
-  "rad1-2612262124a08-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-076": {
-   "status": "claimed"
+  "rad1-26122700136a0-030": {
+   "status": "used",
+   "question": "step1-261227042229e0af-02",
+   "fact": "diaphragmatic-hernia-822eb1"
   },
   "rad1-2612261618136-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227042229e0af-18",
+   "fact": "esophageal-perforation-a09173"
+  },
+  "rad1-2612262158f09-076": {
+   "status": "used",
+   "question": "step1-261227042229e0af-17",
+   "fact": "pulmonary-edema-983b70"
+  },
+  "rad1-2612262003b9f-068": {
+   "status": "used",
+   "question": "step1-261227042229e0af-10",
+   "fact": "sarcoidosis-a13b30"
   },
   "rad1-261227014814c-050": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227042229e0af-19",
+   "fact": "pneumatocele-509559"
   }
  }
 }

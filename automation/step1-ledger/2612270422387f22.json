@@ -1,67 +1,91 @@
 {
  "run": "2612270422387f22",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-26122621588e7-014": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-036": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-071": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-080": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-008": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-011": {
-   "status": "claimed"
-  },
   "rad1-26122621239dc-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type is not in the caption"
   },
   "rad1-2612270043fbd-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening only, no cause"
   },
   "rad1-2612270025f03-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening only, no cause"
   },
-  "rad1-26122700286f3-027": {
-   "status": "claimed"
+  "rad1-2612262157df4-036": {
+   "status": "failed",
+   "note": "Wording 'pushes out through its wall' is ambiguous: it reads as a bowel diverticulum rather than an abdominal wall hernia"
   },
-  "rad1-2612262220634-057": {
-   "status": "claimed"
+  "rad1-26122620151fe-075": {
+   "status": "failed",
+   "note": "also defensible: Malignant lymphocytes multiply"
+  },
+  "rad1-2612261826e3b-098": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Bowel pushes out through its wall"
   },
   "rad1-2612262024b44-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%; The explanation states 'acute cholecystitis', but the caption gives only wall thickening, mucosal hyperenhancement and a calcified gallstone, without calling it cholecystitis or acute."
+  },
+  "rad1-261226182224c-071": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-26122620291d5-008": {
+   "status": "failed",
+   "note": "The diagnosis goes beyond the caption: it says only that a hernia seems to contain greater omentum and names neither the type nor the side, yet the explanation states a hernia through the left diaphragm, on which the key depends."
+  },
+  "rad1-261226202563a-006": {
+   "status": "used",
+   "question": "step1-2612270422387f22-01",
+   "fact": "foreign-body-in-the-iliopsoas-a4348a"
+  },
+  "rad1-2612261616ac3-018": {
+   "status": "used",
+   "question": "step1-2612270422387f22-02",
+   "fact": "bleeding-into-the-gluteal-muscles-f8c1c4"
+  },
+  "rad1-261226201373d-011": {
+   "status": "used",
+   "question": "step1-2612270422387f22-10",
+   "fact": "pneumatosis-of-the-right-colon-bdfb0a"
+  },
+  "rad1-26122621588e7-014": {
+   "status": "used",
+   "question": "step1-2612270422387f22-00",
+   "fact": "lumbar-hernia-01553d"
+  },
+  "rad1-2612262132f08-051": {
+   "status": "used",
+   "question": "step1-2612270422387f22-15",
+   "fact": "acute-pancreatitis-e3bd2c"
+  },
+  "rad1-26122700286f3-027": {
+   "status": "used",
+   "question": "step1-2612270422387f22-17",
+   "fact": "gas-in-the-stomach-wall-and-portal-veins-726795"
+  },
+  "rad1-26122700552ed-026": {
+   "status": "used",
+   "question": "step1-2612270422387f22-13",
+   "fact": "non-hodgkin-lymphoma-ffbbdc"
+  },
+  "rad1-2612262034a81-038": {
+   "status": "used",
+   "question": "step1-2612270422387f22-06",
+   "fact": "subcapsular-liver-hematoma-d0edf9"
+  },
+  "rad1-2612270042f42-040": {
+   "status": "used",
+   "question": "step1-2612270422387f22-07",
+   "fact": "gastric-volvulus-7ee1d4"
   }
  }
 }

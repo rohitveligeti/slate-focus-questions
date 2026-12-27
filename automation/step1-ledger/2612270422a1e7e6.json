@@ -1,67 +1,67 @@
 {
  "run": "2612270422a1e7e6",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
+  "rad1-261226182224c-044": {
+   "status": "failed",
+   "note": "The caption says only 'intraventricular cardiac thrombus' and names no ventricle, but the explanation states left ventricle and the key (leg embolus) is right only if it is the left; the side goes beyond the caption and must be confirmed on the image or in the source article."
+  },
   "rad1-261226182996d-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-093": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: A clot carried to the lungs; Second right option: iliac artery aneurysms can also cause hematuria, by encasing the ureter or by an ilio-ureteral fistula (PMC3635008), so 'Blood in the urine' is also a correct answer to 'What can the finding cause?'."
   },
   "rad1-2612270110f8b-025": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-067": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Seventh intersegmental artery"
   },
   "rad1-26122700216cd-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; also defensible: Poor filling of a squeezed heart; text alone: right at 26% and 28%"
   },
-  "rad1-261226182224c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-044": {
-   "status": "claimed"
+  "rad1-2612261614554-054": {
+   "status": "failed",
+   "note": "'Urine backing up into one kidney' is also a documented, though uncommon, result of ovarian vein thrombosis, which can obstruct the ureter (PubMed 20093877, https://doi.org/10.1097/AOG.0b013e3181cbbeb3; PubMed 8501807, https://doi.org/10.1016/s0022-5347(17)36440-6), so with the stem 'What can the fi"
   },
   "rad1-2612262037211-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-16",
+   "fact": "aortoiliac-occlusion-fc8904"
   },
-  "rad1-2612262337178-019": {
-   "status": "claimed"
+  "rad1-2612270034181-067": {
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-10",
+   "fact": "cardiac-tamponade-31ed9e"
   },
-  "rad1-2612270110f7f-077": {
-   "status": "claimed"
+  "rad1-2612270012e3a-062": {
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-08",
+   "fact": "missing-part-of-the-inferior-vena-cava-3fa876"
+  },
+  "rad1-26122700429ad-054": {
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-02",
+   "fact": "nutcracker-syndrome-c74337"
+  },
+  "rad1-261227014804b-039": {
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-06",
+   "fact": "celiac-artery-stenosis-5f554e"
+  },
+  "rad1-26122701487e4-072": {
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-03",
+   "fact": "vegetation-in-the-right-ventricle-ee2d5d"
   },
   "rad1-26122701488a3-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-19",
+   "fact": "fistula-between-the-subclavian-artery-an-12043c"
+  },
+  "rad1-2612270110f7f-077": {
+   "status": "used",
+   "question": "step1-2612270422a1e7e6-18",
+   "fact": "shunt-between-the-superior-mesenteric-ve-486d49"
   }
  }
 }

@@ -1,67 +1,63 @@
 {
  "run": "2612270422e193af",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-26122619297a9-074": {
-   "status": "claimed"
-  },
   "rad1-2612270034181-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-095": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-040": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-085": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-012": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption only says possible organizing pneumonia"
   },
   "rad1-2612262120163-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Tumor grew along lung lymph vessels; The black arrow points at lucent lung that looks like emphysema, so alveolar wall destruction is also defensible"
+  },
+  "rad1-26122617295da-053": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 40%"
+  },
+  "rad1-26122619297a9-074": {
+   "status": "failed",
+   "note": "also defensible: Respiratory diverticulum"
+  },
+  "rad1-2612262224c4e-095": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Dead lung emptied into a bronchus; Asymmetric consolidation on a mediastinal window is nonspecific (pneumonia, hemorrhage, infarct, necrotizing infection); nothing in the stem points to alveolar bleeding, and air pockets in the right lung make necrosis defensible"
   },
   "rad1-2612262124a08-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422e193af-16",
+   "fact": "pulmonary-embolism-a315f0"
   },
-  "rad1-2612270033928-036": {
-   "status": "claimed"
+  "rad1-2612261525fd4-022": {
+   "status": "used",
+   "question": "step1-2612270422e193af-08",
+   "fact": "narrowed-lower-trachea-and-main-bronchi-6da7d6"
   },
-  "rad1-26122620151fe-048": {
-   "status": "claimed"
+  "rad1-261226163458a-005": {
+   "status": "used",
+   "question": "step1-2612270422e193af-04",
+   "fact": "lung-cavity-d58dbf"
   },
-  "rad1-2612270013f13-079": {
-   "status": "claimed"
+  "rad1-2612270012e3a-077": {
+   "status": "used",
+   "question": "step1-2612270422e193af-14",
+   "fact": "bronchomalacia-a60cbd"
+  },
+  "rad1-2612270022437-040": {
+   "status": "used",
+   "question": "step1-2612270422e193af-06",
+   "fact": "chronic-fibrosing-pulmonary-aspergillosi-03da80"
+  },
+  "rad1-26122701104e8-023": {
+   "status": "used",
+   "question": "step1-2612270422e193af-13",
+   "fact": "subcutaneous-emphysema-e2eb6f"
+  },
+  "rad1-2612262156138-044": {
+   "status": "used",
+   "question": "step1-2612270422e193af-02",
+   "fact": "metastatic-cancer-with-lymphangitic-spre-d7fac6"
   }
  }
 }

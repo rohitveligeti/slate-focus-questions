@@ -1,67 +1,59 @@
 {
  "run": "261227042260fc23",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612270128199-051": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-060": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-051": {
-   "status": "claimed"
-  },
   "rad1-2612270148474-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense nodules with no cause in the caption"
   },
   "rad1-2612270005409-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-019": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-092": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid level with no cause"
   },
   "rad1-2612270148fb2-062": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "line course described but not the vessel it lies in"
   },
   "rad1-2612270129bb7-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse haze with no cause"
+  },
+  "rad1-2612270035faf-053": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Dorsal part of the foregut; finding not visible; Affected structure cannot be identified reliably from this radiograph; the arrow points at a catheter in the mediastinum and the stem of chest discomfort does not help"
+  },
+  "rad1-261227011001a-051": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Midgut loop; also defensible: Dorsal part of the foregut; No marker; chest discomfort with a gas-filled viscus under a high left diaphragm leaves unclear whether the affected structure is the diaphragm or the gut"
   },
   "rad1-2612270122ba6-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 47%"
+  },
+  "rad1-2612270128199-051": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Extra activation of vitamin D; A plain film with hilar and paratracheal enlargement does not separate lung cancer from sarcoidosis or lymphoma, so extra vitamin D activation is also defensible"
+  },
+  "rad1-26122617295da-066": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 28%"
+  },
+  "rad1-261226212503b-060": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Blood shunts past flooded alveoli; Bilateral airspace-type opacities without clear hilar nodes also fit pulmonary edema, hemorrhage or pneumonia, so shunting past flooded alveoli is defensible from this film and stem."
+  },
+  "rad1-261226182173b-079": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Finger clubbing with new bone growth; finding not visible"
   },
   "rad1-261226161402e-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-086": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood shunts past flooded alveoli"
   }
  }
 }

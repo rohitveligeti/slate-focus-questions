@@ -1,67 +1,90 @@
 {
  "run": "2612270422c631a5",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-2612262027b41-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-072": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-079": {
-   "status": "claimed"
-  },
   "rad1-261227002243c-007": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-055": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-022": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction, no cause in caption"
   },
   "rad1-2612270034f1f-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction, no cause in caption"
   },
   "rad1-2612270012386-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction, no cause in caption"
   },
-  "rad1-2612262003b9f-073": {
-   "status": "claimed"
+  "rad1-2612262155a7d-035": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Posterior sacroiliac ligament; The scan looks like ankylosing spondylitis with a transverse fracture; the sacroiliac ligament is then as defensible as the anterior longitudinal ligament, so there may be two right answers.; text alone: right at 28% and 38%"
+  },
+  "rad1-261227001077c-037": {
+   "status": "failed",
+   "note": "The explanation places the metastasis in the sacrum, which the caption does not say and which conflicts with the caption's spinal cord compression, because the adult cord ends near L1-L2 and a sacral mass would compress the cauda equina or sacral roots."
   },
   "rad1-26122700429ad-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422c631a5-16",
+   "fact": "basilar-invagination-56e00f"
   },
-  "rad1-2612262030e14-007": {
-   "status": "claimed"
+  "rad1-2612261618136-055": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-08",
+   "fact": "adolescent-idiopathic-scoliosis-5efe2d"
+  },
+  "rad1-2612262027b41-032": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-00",
+   "fact": "ossification-of-the-posterior-longitudin-0aca75"
   },
   "rad1-26122700484c0-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422c631a5-18",
+   "fact": "kissing-spine-0b330c"
+  },
+  "rad1-2612262030e14-007": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-17",
+   "fact": "calcified-transverse-ligament-of-the-atl-6f5f3c"
+  },
+  "rad1-261227004211d-022": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-09",
+   "fact": "c5-c6-subluxation-bced53"
   },
   "rad1-2612261620821-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422c631a5-19",
+   "fact": "vertebral-metastases-with-wedge-fracture-c62b2f"
+  },
+  "rad1-26122621274b9-072": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-02",
+   "fact": "atlanto-occipital-dislocation-67b5e1"
+  },
+  "rad1-261227004912c-079": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-03",
+   "fact": "lumbar-spondylolisthesis-54b302"
+  },
+  "rad1-2612262030e14-051": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-01",
+   "fact": "burst-fracture-284c25"
+  },
+  "rad1-261227002820a-068": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-05",
+   "fact": "spondylolysis-38aeee"
+  },
+  "rad1-26122700546c0-067": {
+   "status": "used",
+   "question": "step1-2612270422c631a5-13",
+   "fact": "c4-c5-fusion-3a9e93"
   }
  }
 }

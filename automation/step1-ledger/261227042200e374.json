@@ -1,67 +1,64 @@
 {
  "run": "261227042200e374",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-2612261618136-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-094": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-093": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-052": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-021": {
-   "status": "claimed"
+  "rad1-2612262355772-057": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "leak is a tiny faint blush among many small vessels"
   },
   "rad1-26122621565ef-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Printed labels GDA and CHA name the bleeding vessel and its parent artery, giving away the answer"
   },
-  "rad1-2612261616ac3-070": {
-   "status": "claimed"
+  "rad1-2612262041548-038": {
+   "status": "failed",
+   "note": "also defensible: Blood leaks back past the aortic valve; text alone: right at 30% and 29%; The explanation says the narrowed true lumen is in the abdominal aorta, but the caption says only type B dissection with severe true lumen narrowing and gives no level."
   },
-  "rad1-2612270021c89-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-046": {
-   "status": "claimed"
+  "rad1-261226182996d-020": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
   },
   "rad1-2612270055545-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227042200e374-15",
+   "fact": "collateral-arteries-feeding-the-right-lu-8b30ce"
   },
   "rad1-26122701102e7-064": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227042200e374-18",
+   "fact": "left-anterior-descending-artery-thrombus-4ce7ad"
   },
-  "rad1-2612262355772-057": {
-   "status": "claimed"
+  "rad1-2612261620373-046": {
+   "status": "used",
+   "question": "step1-261227042200e374-14",
+   "fact": "left-subclavian-artery-occlusion-ddcb3f"
+  },
+  "rad1-2612270022437-010": {
+   "status": "used",
+   "question": "step1-261227042200e374-10",
+   "fact": "ascending-aortic-aneurysm-ce6105"
+  },
+  "rad1-2612262143ed4-024": {
+   "status": "used",
+   "question": "step1-261227042200e374-12",
+   "fact": "internal-carotid-artery-that-ends-in-the-fe5c4b"
+  },
+  "rad1-2612270148fb2-019": {
+   "status": "used",
+   "question": "step1-261227042200e374-13",
+   "fact": "median-arcuate-ligament-compression-619d8b"
+  },
+  "rad1-2612261618136-033": {
+   "status": "used",
+   "question": "step1-261227042200e374-00",
+   "fact": "common-iliac-artery-occlusion-1eff8f"
+  },
+  "rad1-26122621150eb-014": {
+   "status": "used",
+   "question": "step1-261227042200e374-11",
+   "fact": "super-dominant-right-coronary-artery-f784d2"
   }
  }
 }

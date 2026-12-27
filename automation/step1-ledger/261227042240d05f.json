@@ -1,67 +1,84 @@
 {
  "run": "261227042240d05f",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262333cd6-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-074": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-052": {
-   "status": "claimed"
+  "rad1-2612262355530-032": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction with no cause in the caption"
   },
   "rad1-2612270025f03-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-065": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-054": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny air foci in venous sinuses"
   },
   "rad1-2612262021965-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Speaking in fluent sentences"
   },
   "rad1-2612261618136-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-2612261630c29-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Lost neurons leave fluid-filled space; finding not visible"
+  },
+  "rad1-2612262224c4e-027": {
+   "status": "used",
+   "question": "step1-261227042240d05f-15",
+   "fact": "subdural-hematoma-a434e7"
   },
   "rad1-2612262355a03-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227042240d05f-17",
+   "fact": "brain-atrophy-3c5b81"
   },
-  "rad1-26122616178d9-012": {
-   "status": "claimed"
+  "rad1-2612270048b26-066": {
+   "status": "used",
+   "question": "step1-261227042240d05f-12",
+   "fact": "middle-cerebral-artery-infarct-253ce3"
   },
-  "rad1-2612262355530-032": {
-   "status": "claimed"
+  "rad1-261226182173b-076": {
+   "status": "used",
+   "question": "step1-261227042240d05f-01",
+   "fact": "cerebellar-infarct-c9afc3"
+  },
+  "rad1-261226182173b-072": {
+   "status": "used",
+   "question": "step1-261227042240d05f-10",
+   "fact": "cerebral-edema-0200ec"
+  },
+  "rad1-26122615209e0-052": {
+   "status": "used",
+   "question": "step1-261227042240d05f-03",
+   "fact": "ischemic-stroke-of-the-left-insula-and-f-058697"
+  },
+  "rad1-2612262333cd6-061": {
+   "status": "used",
+   "question": "step1-261227042240d05f-00",
+   "fact": "intracerebral-hemorrhage-d3c713"
+  },
+  "rad1-26122621274b9-055": {
+   "status": "used",
+   "question": "step1-261227042240d05f-05",
+   "fact": "brain-tissue-loss-with-scarring-encephal-481bc3"
+  },
+  "rad1-26122621565ef-065": {
+   "status": "used",
+   "question": "step1-261227042240d05f-07",
+   "fact": "bright-signal-in-both-dentate-nuclei-010786"
+  },
+  "rad1-26122620151fe-086": {
+   "status": "used",
+   "question": "step1-261227042240d05f-08",
+   "fact": "epidural-hematoma-ec5278"
+  },
+  "rad1-2612262009a3c-054": {
+   "status": "used",
+   "question": "step1-261227042240d05f-09",
+   "fact": "brain-abscess-beade0"
   }
  }
 }

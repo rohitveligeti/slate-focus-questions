@@ -1,67 +1,84 @@
 {
  "run": "2612270422537fd4",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
   "rad1-26122700216cd-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-064": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-093": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-077": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-063": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "marrow edema with no cause"
   },
   "rad1-26122700552ed-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "muscle inflammation with no cause"
   },
   "rad1-26122621577a8-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "marrow edema with no cause"
   },
   "rad1-2612261616ac3-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-261226215676c-051": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-261227001218c-084": {
+   "status": "failed",
+   "note": "tester chose Axillary nerve; Single axial slice does not clearly separate teres minor (axillary) from infraspinatus (suprascapular) atrophy; both nerves are offered"
+  },
+  "rad1-26122621264f7-008": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-16",
+   "fact": "lipoma-dff102"
+  },
+  "rad1-2612270054d22-079": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-05",
+   "fact": "injury-of-the-rectus-femoris-muscle-3a0a12"
+  },
+  "rad1-2612270122ba6-093": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-03",
+   "fact": "glenoid-labral-tear-with-a-paralabral-cy-942360"
+  },
+  "rad1-2612262158f09-093": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-06",
+   "fact": "patellar-tendinopathy-7b1bc0"
+  },
+  "rad1-26122617150d7-078": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-14",
+   "fact": "avulsion-fracture-of-the-lower-pole-of-t-ebce18"
+  },
+  "rad1-2612262037211-064": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-01",
+   "fact": "extraskeletal-myxoid-chondrosarcoma-67c0bf"
+  },
+  "rad1-2612262135cc8-009": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-11",
+   "fact": "extensor-tendon-sheath-inflammation-dc85fd"
+  },
+  "rad1-2612262125a3b-088": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-12",
+   "fact": "full-thickness-supraspinatus-tear-7754b3"
+  },
+  "rad1-2612262246b51-077": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-07",
+   "fact": "medial-subluxation-of-the-biceps-tendon-1c163d"
+  },
+  "rad1-2612270042b20-063": {
+   "status": "used",
+   "question": "step1-2612270422537fd4-13",
+   "fact": "adhesive-capsulitis-83dd3a"
   }
  }
 }

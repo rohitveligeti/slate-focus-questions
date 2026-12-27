@@ -1,67 +1,72 @@
 {
  "run": "2612270422645007",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-2612270002330-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-067": {
-   "status": "claimed"
-  },
   "rad1-2612261618136-048": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-056": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-066": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-083": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-041": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-033": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-035": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
   "rad1-2612261826e3b-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Weak and numb hand; Two right answers: carotid occlusion can cause both amaurosis fugax and contralateral hand weakness and numbness"
+  },
+  "rad1-261226182996d-042": {
+   "status": "failed",
+   "note": "The explanation describes 'two small pouches' and a 'sac', but the caption says the larger (8 mm M3) aneurysm is fusiform, a dilated segment rather than a pouch, and fusiform aneurysms may have a stretched or fragmented elastic lamina rather than none (PMID 10449069)."
+  },
+  "rad1-2612262034a81-087": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-261226212896b-035": {
+   "status": "failed",
+   "note": "The explanation says the arrows mark 'long narrowings' of both subclavian arteries, but the caption describes a focal high-grade narrowing on the right and a less severe stenosis on the left."
+  },
+  "rad1-2612270002330-024": {
+   "status": "used",
+   "question": "step1-2612270422645007-00",
+   "fact": "median-arcuate-ligament-syndrome-0fc40b"
   },
   "rad1-2612270021e10-080": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422645007-19",
+   "fact": "acute-limb-ischemia-10efc3"
+  },
+  "rad1-2612270048b26-071": {
+   "status": "used",
+   "question": "step1-2612270422645007-01",
+   "fact": "fistula-from-pulmonary-artery-to-left-at-ea18bb"
+  },
+  "rad1-261226163458a-025": {
+   "status": "used",
+   "question": "step1-2612270422645007-10",
+   "fact": "left-anterior-descending-artery-blocked-e45354"
+  },
+  "rad1-2612262157df4-033": {
+   "status": "used",
+   "question": "step1-2612270422645007-16",
+   "fact": "fibromuscular-dysplasia-of-the-carotid-a-a0a55a"
+  },
+  "rad1-2612270128a91-067": {
+   "status": "used",
+   "question": "step1-2612270422645007-02",
+   "fact": "myocardial-bridge-a9e3d0"
+  },
+  "rad1-2612270122205-041": {
+   "status": "used",
+   "question": "step1-2612270422645007-11",
+   "fact": "coronary-arteriovenous-fistula-19f40b"
+  },
+  "rad1-2612262020e1a-058": {
+   "status": "used",
+   "question": "step1-2612270422645007-14",
+   "fact": "vertebral-artery-stenosis-d9baff"
+  },
+  "rad1-261226215690a-050": {
+   "status": "used",
+   "question": "step1-2612270422645007-12",
+   "fact": "axillary-artery-pseudoaneurysm-2ea3ae"
   }
  }
 }

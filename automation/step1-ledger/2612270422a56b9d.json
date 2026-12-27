@@ -1,67 +1,66 @@
 {
  "run": "2612270422a56b9d",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-26122701228ad-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-042": {
-   "status": "claimed"
-  },
   "rad1-2612261614554-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-066": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Sterile clot blocking a leg artery; No clinical clue to infection; sterile vegetation embolizing to a leg artery is also defensible; text alone: right at 35% and 36%"
   },
   "rad1-261227002243c-054": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-076": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Platelets and fibrin with white cells; The bright focal lesion could equally be a calcified valve; the text gives no fever or other clue to separate them"
   },
   "rad1-2612270148d27-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 43%"
   },
-  "rad1-26122620151fe-035": {
-   "status": "claimed"
+  "rad1-261227004211d-032": {
+   "status": "failed",
+   "note": "also defensible: Tall V waves in the neck veins"
+  },
+  "rad1-2612270003e25-081": {
+   "status": "failed",
+   "note": "also defensible: Infected clot blocking a brain artery"
+  },
+  "rad1-26122701488a3-036": {
+   "status": "failed",
+   "note": "Second right option: 'Heave along the left sternal border' is also a recognized sign of severe tricuspid regurgitation (StatPearls lists right ventricular heave; the MSD Manual lists a right ventricular impulse at the left lower sternal border in severe TR), so the explanation is wrong to treat it a"
+  },
+  "rad1-2612270045296-045": {
+   "status": "used",
+   "question": "step1-2612270422a56b9d-10",
+   "fact": "left-ventricular-noncompaction-9715dc"
   },
   "rad1-2612270128a91-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422a56b9d-17",
+   "fact": "transposition-of-the-great-arteries-465a9d"
+  },
+  "rad1-26122621239dc-036": {
+   "status": "used",
+   "question": "step1-2612270422a56b9d-03",
+   "fact": "blood-clot-in-the-heart-7937c6"
+  },
+  "rad1-26122620151fe-061": {
+   "status": "used",
+   "question": "step1-2612270422a56b9d-14",
+   "fact": "right-atrial-thrombus-620aa9"
+  },
+  "rad1-26122701228ad-072": {
+   "status": "used",
+   "question": "step1-2612270422a56b9d-00",
+   "fact": "supravalvular-aortic-stenosis-851630"
+  },
+  "rad1-261227011003d-024": {
+   "status": "used",
+   "question": "step1-2612270422a56b9d-08",
+   "fact": "mitral-regurgitation-2b10c7"
   },
   "rad1-2612270148b85-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422a56b9d-18",
+   "fact": "subaortic-membrane-d828e2"
   }
  }
 }

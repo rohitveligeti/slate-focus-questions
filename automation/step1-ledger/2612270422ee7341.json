@@ -1,67 +1,85 @@
 {
  "run": "2612270422ee7341",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-2612270122988-097": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-079": {
-   "status": "claimed"
-  },
   "rad1-261226163458a-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-047": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-051": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-083": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-053": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-084": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "paintbrush in the pelvis, small image"
   },
   "rad1-26122701228ad-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged nodes with no cause in the caption"
+  },
+  "rad1-2612270042188-062": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Bowel slips through a surgical opening; also defensible: An infected colon pouch leaks bacteria; finding not visible; Boxed finding is ambiguous on a single slice: volvulus, hernia and inflamed diverticulum can each be defended"
+  },
+  "rad1-2612261826e3b-031": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and dead tissue; Gas in the bowel wall with mesenteric gas suggests ischemic bowel, so neutrophils and dead tissue is also defensible"
+  },
+  "rad1-261227014824b-029": {
+   "status": "failed",
+   "note": "also defensible: Long-standing gallstone disease"
+  },
+  "rad1-2612261915812-083": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
+  },
+  "rad1-261226212503b-051": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Malignant smooth muscle cells; A rim-enhancing necrotic mass near the jejunum could be a necrotic smooth muscle tumor or an abscess; both are options; text alone: right at 40% and 38%"
+  },
+  "rad1-2612270122988-097": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Malignant smooth muscle cells; also defensible: Neutrophils and dead tissue; A homogeneous band-like soft tissue mass on unenhanced CT is nonspecific; tuberculosis, tumor and an inflammatory mass cannot be separated without clinical clues"
+  },
+  "rad1-261227000371d-021": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-2612262224c4e-017": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-18",
+   "fact": "migrated-biliary-stent-that-perforated-t-25eba3"
+  },
+  "rad1-2612262003b9f-047": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-06",
+   "fact": "psoas-abscess-ebe2d1"
+  },
+  "rad1-2612261614554-028": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-16",
+   "fact": "leiomyosarcoma-c493e8"
+  },
+  "rad1-2612262224c4e-084": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-13",
+   "fact": "fistula-between-the-stomach-and-gallblad-346283"
+  },
+  "rad1-2612270003ea2-071": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-04",
+   "fact": "calcified-parasites-in-the-pelvis-22490a"
+  },
+  "rad1-2612270048b26-073": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-12",
+   "fact": "intestinal-malrotation-f978fa"
+  },
+  "rad1-2612262155a7d-055": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-15",
+   "fact": "perisigmoid-abscess-from-diverticular-di-35c393"
+  },
+  "rad1-2612261621f7b-079": {
+   "status": "used",
+   "question": "step1-2612270422ee7341-02",
+   "fact": "parastomal-hernia-7a4f46"
   }
  }
 }

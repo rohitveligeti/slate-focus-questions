@@ -1,67 +1,90 @@
 {
  "run": "2612270422a26f6a",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
   "rad1-26122700484c0-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-037": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "atrophy with no cause in the caption"
   },
   "rad1-2612270148148-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright bands with no cause in the caption"
   },
   "rad1-2612270110fdf-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright spots with no cause in the caption"
   },
   "rad1-261227012805a-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the missing front part is hard to see on this dark slice"
   },
   "rad1-26122700353e0-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "atrophy with no cause in the caption"
   },
   "rad1-2612262237589-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-023": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes enhancing lesions that this image does not show"
   },
   "rad1-26122619297a9-070": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the temporal lobe change is subtle on this image"
   },
   "rad1-2612270122988-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright thalami with no cause in the caption"
+  },
+  "rad1-26122616190a6-031": {
+   "status": "failed",
+   "note": "also defensible: Fluid fills space left by lost tissue"
+  },
+  "rad1-2612270003e25-023": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612270005409-022": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-07",
+   "fact": "partially-empty-sella-b2a459"
+  },
+  "rad1-26122621274b9-018": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-12",
+   "fact": "creutzfeldt-jakob-disease-367d49"
+  },
+  "rad1-2612262157ca5-029": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-08",
+   "fact": "superficial-siderosis-29f37e"
+  },
+  "rad1-2612270012e3a-075": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-01",
+   "fact": "sinus-pericranii-d7b1f1"
+  },
+  "rad1-2612262340ee7-040": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-06",
+   "fact": "atrophy-of-the-right-cerebral-hemisphere-da54b1"
+  },
+  "rad1-26122621577a8-052": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-13",
+   "fact": "pilocytic-astrocytoma-e5caa9"
+  },
+  "rad1-2612261621f7b-075": {
+   "status": "used",
+   "question": "step1-2612270422a26f6a-16",
+   "fact": "dural-venous-sinus-blockage-64fb97"
   }
  }
 }

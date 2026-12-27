@@ -1,67 +1,87 @@
 {
  "run": "2612270422e0b1d4",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262337178-079": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-068": {
-   "status": "claimed"
+  "rad1-2612261630c29-032": {
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "age, sex, date and hospital printed on the image"
   },
   "rad1-2612270055545-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only foreign bodies"
   },
-  "rad1-261226182224c-017": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-002": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-004": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-061": {
-   "status": "claimed"
+  "rad1-26122700286f3-068": {
+   "status": "failed",
+   "note": "also defensible: Tibialis anterior muscle; Stem says pain below the knee while the image shows the dorsal talar head at the foot/ankle; misleading location; Second defensible option: the stem asks what 'attaches to or crosses' the spot, and the tibialis anterior tendon also crosses the dorsomedial talar head/talonavicular region on its way to the medial cuneiform; the explanation gives only the mu"
   },
   "rad1-2612270148148-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-2612262041548-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Ankle dorsiflexion is a defensible second answer, because the sciatic nerve (whose fibular division controls it) runs just behind the hip and is a well-known nerve injury in hip and pelvic trauma; the explanation rejects it by placing the deep fibular nerve only 'in the leg'."
+  },
+  "rad1-2612261826e3b-090": {
+   "status": "failed",
+   "note": "The deltoid ligament is a second right option, because its deep posterior tibiotalar part attaches to the medial tubercle of the posterior talar process and can avulse it (PMID 31926849, doi 10.1016/j.fas.2019.12.003); the explanation gives only its origin on the medial malleolus."
+  },
+  "rad1-261226215690a-066": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
+  },
+  "rad1-2612262354cff-002": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-07",
+   "fact": "calcific-tendinitis-of-the-rotator-cuff-3b7ab6"
+  },
+  "rad1-26122615209e0-017": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-05",
+   "fact": "inferior-shoulder-dislocation-9f9556"
+  },
+  "rad1-261226215676c-061": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-08",
+   "fact": "open-book-pelvic-fracture-272ebf"
+  },
+  "rad1-261226182224c-017": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-04",
+   "fact": "medial-malleolus-avulsion-fracture-5fa42a"
+  },
+  "rad1-261226182173b-061": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-12",
+   "fact": "broken-stem-of-a-hip-replacement-7e0612"
   },
   "rad1-2612262017f26-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-15",
+   "fact": "humerus-fracture-dfbaf8"
   },
-  "rad1-261227002243c-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-089": {
-   "status": "claimed"
+  "rad1-2612262337178-079": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-00",
+   "fact": "periprosthetic-osteolysis-47c662"
   },
   "rad1-26122701223d8-053": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-18",
+   "fact": "os-trigonum-998382"
   },
-  "rad1-2612261630c29-032": {
-   "status": "claimed"
+  "rad1-2612262246b51-004": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-11",
+   "fact": "postaxial-polydactyly-d79d77"
+  },
+  "rad1-2612261616ac3-002": {
+   "status": "used",
+   "question": "step1-2612270422e0b1d4-10",
+   "fact": "tibia-and-fibula-fractures-9962c1"
   }
  }
 }

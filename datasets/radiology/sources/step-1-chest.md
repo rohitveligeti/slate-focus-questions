@@ -2000,3 +2000,143 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122704017d23ba-01
 - Pulmonary infarction results from occlusion of distal pulmonary arteries, which leads to ischemia, hemorrhage and necrosis of the lung. Kaptein FHJ et al. Pulmonary infarction in acute pulmonary embolism. Thromb Res 2021 <https://pubmed.ncbi.nlm.nih.gov/33862471/>
 - Image from rad1-261226202563a-071: Image: Fukui S et al. (2015), CC BY, via PubMed Central (PMC4697995). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697995>. Published caption: "CT showed subpleural wedge-shaped consolidation in the area that was perfused by the obstructed pulmonary artery (arrow)."
+
+## step1-2612270422bf3213-15
+- A pneumothorax gives hyperresonance, reduced fremitus and reduced or absent breath sounds on the affected side. StatPearls, Vocal Fremitus <https://www.statpearls.com/point-of-care/31243>
+- Image from rad1-2612261815c73-090: Image: Jain P et al. (2009), CC BY, via PubMed Central (PMC2783080). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783080>. Published caption: "Chest X-ray showing large left pneumothorax with collapsed lung."
+
+## step1-2612270422bf3213-19
+- When part of a lung loses volume, as in atelectasis, the trachea may shift toward the affected side. StatPearls, Atelectasis <https://statpearls.com/point-of-care/17940>
+- Image from rad1-2612262355772-050: Image: Aypak C et al. (2012), CC BY, via PubMed Central (PMC3368213). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3368213>. Published caption: "Chest radiograph showing loss of volume of her left lung with displacement of the mediastinum to the left."
+
+## step1-2612270422bf3213-07
+- Lung tissue in acute respiratory distress syndrome shows diffuse alveolar damage with alveolar edema and hyaline membrane formation. StatPearls: Acute Respiratory Distress Syndrome <https://www.ncbi.nlm.nih.gov/books/NBK436002/>
+- Image from rad1-26122621254a9-042: Image: Naz S et al. (2020), CC BY, via PubMed Central (PMC7536294). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7536294>. Published caption: "Chest X-ray shows diffuse multi-lobar infiltrates consistent with acute respiratory distress syndrome."
+
+## step1-2612270422e193af-16
+- Most pulmonary emboli come from deep vein thrombosis in the lower limbs. StatPearls, Acute Pulmonary Embolism <https://www.ncbi.nlm.nih.gov/books/NBK560551/>
+- Image from rad1-2612262124a08-051: Image: Ismail Z et al. (2021), CC BY, via PubMed Central (PMC8351253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351253>. Published caption: "Computed tomography angiography of the chest. Representative cross-sectional view. Saddle pulmonary embolus indicated by yellow arrow."
+
+## step1-2612270422e193af-08
+- The respiratory diverticulum forms on the ventral foregut around day 22 and gives rise to the laryngotracheal tube, the precursor of the trachea and bronchial tree. Esophageal Lobe in a Neonate: case report and narrative review <https://pmc.ncbi.nlm.nih.gov/articles/PMC13802318/>
+- Image from rad1-2612261525fd4-022: Image: Salem MN et al. (2020), CC BY, via PubMed Central (PMC7430657). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430657>. Published caption: "CT chest with 1 cm hyper-density (red arrow) at the bifurcation of the left main bronchus extending into the left upper lobe concerning for an aspirated FB,FB, foreign body"
+
+## step1-2612270422e193af-04
+- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Gadkowski and Stout, Cavitary pulmonary disease, Clin Microbiol Rev 2008, doi 10.1128/CMR.00060-07 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2292573/>
+- Image from rad1-261226163458a-005: Image: Israr Ul Haq M et al. (2018), CC BY, via PubMed Central (PMC6175253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6175253>. Published caption: "Computed tomography of the patient with tuberculosis.Large cavitation with surrounding area of consolidation."
+
+## step1-2612270422e193af-14
+- Bronchomalacia is weakness of the cartilage that supports the bronchi, which narrow on expiration. Aslam et al., Tracheobronchomalacia and excessive dynamic airway collapse (Radiographics) <https://pubmed.ncbi.nlm.nih.gov/35522576/>
+- Image from rad1-2612270012e3a-077: Image: Stepien KM et al. (2022), CC BY, via PubMed Central (PMC8935042). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935042>. Published caption: "Cross sectional thoracic CT scan shows bronchomalacia in adult MPS IV."
+
+## step1-2612270422e193af-06
+- Aspergillus from chronic necrotizing pulmonary aspergillosis appears in tissue as septate hyphae with acute-angle branching. Aspergillus Osteomyelitis Secondary to Chronic Necrotizing Pulmonary Aspergillosis in a Patient With Rheumatoid Arthritis <https://pubmed.ncbi.nlm.nih.gov/34659985/>
+- Image from rad1-2612270022437-040: Image: Arıkan Akdağlı S et al. (2014), CC BY, via PubMed Central (PMC4454048). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454048>. Published caption: "Invasive Aspergillus infection showing a nodule with a halo sign at the periphery (arrows)."
+
+## step1-2612270422e193af-13
+- High-concentration oxygen speeds clearing of subcutaneous emphysema by washing out nitrogen so that the gas diffuses away. StatPearls, Subcutaneous Emphysema <https://statpearls.com/kb/viewarticle/29619>
+- Image from rad1-26122701104e8-023: Image: Manden PK et al. (2009), CC BY, via PubMed Central (PMC2714570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714570>. Published caption: "CT chest showing extensive surgical emphysema and pneumomediastinum"
+
+## step1-2612270422e193af-02
+- Pulmonary lymphangitic carcinomatosis is metastatic spread of a malignant tumor through the pulmonary lymphatic vessels. Pulmonary lymphangitic carcinomatosis secondary to ureteral cancer <https://pubmed.ncbi.nlm.nih.gov/33532237/>
+- Image from rad1-2612262156138-044: Image: Reddy R (2021), CC BY, via PubMed Central (PMC8730798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8730798>. Published caption: "CECT of chest demonstrating metastatic lesions (arrows) in bilateral lungs with nodular and irregular interlobular septal thickening consistent with features of lymphangitis carcinomatosa.CECT: contrast-enhanced computed tomography."
+
+## step1-2612270422bd3a11-03
+- A pleural lipoma on microscopy is an encapsulated tumor of abundant mature adipose tissue with a few strands of fibrous tissue. Intrathoracic giant pleural lipoma: case report and review of the literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC3973812/>
+- Image from rad1-26122619297a9-009: Image: Karlo CA et al. (2010), CC BY, via PubMed Central (PMC3000416). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3000416>. Published caption: "Axial computed tomography (CT) image showing the characteristic hypodense condition of the lesion compatible with a fat-containing tumor, in this case a subpleural lipoma."
+
+## step1-2612270422bd3a11-07
+- Pleural effusion occurs when filtration exceeds the maximum pleural lymphatic flow. Miserocchi, Physiology and pathophysiology of pleural fluid turnover <https://pubmed.ncbi.nlm.nih.gov/9032518/>
+- Image from rad1-261226182996d-016: Image: Basja AT et al. (2022), CC BY, via PubMed Central (PMC8844645). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844645>. Published caption: "(A) Axial view with mediastinal window showed left-sided pleural effusion (asterisk)."
+
+## step1-2612270422bd3a11-00
+- When alveoli rupture, air tracks along the sheaths around the bronchi and vessels into the mediastinum (Macklin effect). The Macklin effect: a frequent etiology for pneumomediastinum in severe blunt chest trauma <https://pubmed.ncbi.nlm.nih.gov/11502656/>
+- Image from rad1-2612261513248-012: Image: Honda J et al. (2022), CC BY, via PubMed Central (PMC8741912). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8741912>. Published caption: "Computed tomographic images. Thoracic computed tomography showing a left-sided pneumothorax (red arrow) and mediastinal emphysema (blue arrow)"
+
+## step1-2612270422bd3a11-05
+- Consolidation occurs when alveolar air is replaced by fluid, pus, blood, cells or other material. Ahuja et al., Chronic Airspace Diseases, Semin Ultrasound CT MR 2019 <https://pubmed.ncbi.nlm.nih.gov/31200867/>
+- Image from rad1-26122621150eb-022: Image: Kyere K et al. (2022), CC BY, via PubMed Central (PMC9273171). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273171>. Published caption: "CT angiogram of the chest. The red arrow indicates an area of airspace consolidation on the lower lobe of the left lung"
+
+## step1-2612270422bd3a11-16
+- Airspace enlargement in emphysema requires mechanical failure of alveolar walls, and failure of one wall raises the stress on its neighbors. Suki B et al., Mechanical failure, stress redistribution, elastase activity during the progression of emphysema <https://pubmed.ncbi.nlm.nih.gov/21514397/>
+- Image from rad1-26122616158d9-031: Image: Gelabert C et al. (2015), CC BY, via PubMed Central (PMC4427224). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427224>. Published caption: "Coronal chest computed tomography demonstrating extensive bullous lung disease and no pneumothorax (arrow)."
+
+## step1-2612270422bd3a11-02
+- Large vegetations and septic pulmonary embolism are main reasons for surgery in tricuspid valve endocarditis. Hussain ST et al. Tricuspid valve endocarditis <https://pubmed.ncbi.nlm.nih.gov/28706868/>
+- Image from rad1-2612261613755-063: Image: Bui JT et al. (2021), CC BY, via PubMed Central (PMC8415585). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8415585>. Published caption: "Diffuse septic pulmonary emboli.Coronal computed tomography scan depicting diffuse septic pulmonary emboli in a patient with tricuspid valve endocarditis and history of injection drug use."
+
+## step1-2612270422bd3a11-06
+- Fibrin and loculations characterize complicated pleural effusions, and fibrinolytic drugs can break them up. Israel, Tissue plasminogen activator for the treatment of parapneumonic effusions in pediatric patients <https://pubmed.ncbi.nlm.nih.gov/24390857/>
+- Image from rad1-2612262139bb0-059: Image: Al-Obaidi A et al. (2021), CC BY, via PubMed Central (PMC8189267). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189267>. Published caption: "CT scan of the chest showing left-sided, large, and loculated effusion (red arrow) with chest tube in place (blue arrow).CT: computed tomography"
+
+## step1-2612270422bd3a11-11
+- The esophagus lacks a serosa and is surrounded by loose areolar tissue, which does not stop the spread of infection. Factors affecting the outcome of surgically treated non-iatrogenic traumatic cervical esophageal perforation <https://pmc.ncbi.nlm.nih.gov/articles/PMC2907573/>
+- Image from rad1-2612262355a03-025: Image: Ceriz T et al. (2022), CC BY, via PubMed Central (PMC9072258). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9072258>. Published caption: "Second CT scan after the thoracic drainage technique. On the right side, contrast extravasation from the esophagus in the pleural cavity (lozenge) is shown, indicating a probable lesion of the middle third of the esophagus."
+
+## step1-2612270422bd3a11-04
+- At autopsy, septic pulmonary embolism shows acute necrotizing pulmonary arteritis with many bacterial colonies. Kolhe and Vaideeswar, Septic pulmonary embolism: Is it an underestimated diagnosis? <https://pubmed.ncbi.nlm.nih.gov/38084525/>
+- Image from rad1-26122616158d9-035: Image: Said UN et al. (2021), CC BY, via PubMed Central (PMC8525690). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525690>. Published caption: "Chest CT with contrast.Chest CT scan demonstrating septic emboli (arrow)."
+
+## step1-26122704224e5ba5-16
+- Lung granulomas are the hallmark of human Mycobacterium tuberculosis infection, and caseous necrosis is present in them during active disease. Reece ST et al. Serine protease activity in hypoxic lung granulomas. J Clin Invest 2010 <https://pubmed.ncbi.nlm.nih.gov/20679732/>
+- Image from rad1-2612262135cc8-016: Image: Shin HS et al. (2020), CC BY, via PubMed Central (PMC7535045). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535045>. Published caption: "Primary multidrug-resistant tuberculosis with 37-year-old woman.The thin section CT (1mm slice thickness) with high-spatial-frequency algorithm and lung window setting shows thick wall cavity and subsegmental or lobular consolidation in right upper lobe. Tree-in-bud lesion is seen in left upper lobe."
+
+## step1-26122704224e5ba5-00
+- In pectus excavatum the depressed sternum may compress the heart, which impairs diastolic filling and reduces stroke volume during exercise. Malek L, Pectus Excavatum: A Frequent but Often Neglected Entity in Sports Cardiology <https://pubmed.ncbi.nlm.nih.gov/41374337/>
+- Image from rad1-2612270049603-079: Image: Jilani MH et al. (2021), CC BY, via PubMed Central (PMC7946487). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946487>. Published caption: "Computed tomogram showing pectus excavatum with severe compression and elongation of right atrium (RA) and right ventricle (RV)."
+
+## step1-26122704224e5ba5-08
+- In allergic bronchopulmonary aspergillosis, the mucus that plugs the bronchi holds many eosinophils and Charcot-Leyden crystals. Bosken et al., Pathologic features of allergic bronchopulmonary aspergillosis, Am J Surg Pathol 1988 <https://pubmed.ncbi.nlm.nih.gov/3344888/>
+- Image from rad1-2612262233d3e-043: Image: Torres PPTES et al. (2018), CC BY, via PubMed Central (PMC6198837). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198837>. Published caption: "Patient with asthma and allergic bronchopulmonary aspergillosis. Axial tomography of the chest, with a lung window setting, showing predominantly central varicose bronchiectasis accompanied by bronchial parietal thickening (arrows)."
+
+## step1-26122704224e5ba5-19
+- Lung specimens from patients with acute respiratory distress syndrome frequently show diffuse alveolar damage. Matthay et al. 2019, Acute respiratory distress syndrome, Nature Reviews Disease Primers <https://pubmed.ncbi.nlm.nih.gov/30872586/>
+- Image from rad1-2612261915812-067: Image: Sharma S et al. (2022), CC BY, via PubMed Central (PMC9330926). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9330926>. Published caption: "Axial CT image indicating severe disease severity with ARDS pattern (CTSS 25). Axial CT image shows diffuse extensive bilateral GGOs with crazy paving and multifocal consolidation bilaterally"
+
+## step1-26122704224e5ba5-01
+- Cervicofacial subcutaneous emphysema arises when air is forced beneath the tissues, with swelling and crepitus on palpation. Vargo et al., Cervicofacial subcutaneous emphysema (2016) <https://pubmed.ncbi.nlm.nih.gov/27148661/>
+- Image from rad1-2612262355772-071: Image: Koufagued K et al. (2015), CC BY, via PubMed Central (PMC4539713). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4539713>. Published caption: "Thoracic computed tomography image showing a diffuse subcutaneous emphysema (arrow showing emphysema)"
+
+## step1-26122704224e5ba5-10
+- The phrenic nerve innervates the diaphragm through cervical nerve roots C3, C4 and C5. Alrosan S, Bilateral diaphragmatic paralysis: case report and review <https://pubmed.ncbi.nlm.nih.gov/37025719/>
+- Image from rad1-2612270148148-092: Image: Tahiri LL et al. (2013), CC BY, via PubMed Central (PMC3623763). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623763>. Published caption: "Computed tomography (CT) scan showing intrathoracal displacement of two-thirds of the liver."
+
+## step1-26122704224e5ba5-07
+- Combined pulmonary fibrosis and emphysema typically gives preserved lung volumes with a markedly reduced diffusing capacity. Hirano et al., Severe pulmonary hypertension due to combined pulmonary fibrosis and emphysema, Autops Case Rep 2017 <https://pubmed.ncbi.nlm.nih.gov/28740835/>
+- Image from rad1-2612262126cee-024: Image: Hobbs S et al. (2021), CC BY, via PubMed Central (PMC7977697). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977697>. Published caption: "Combined pulmonary fibrosis and emphysema. Coronal CT image demonstrates upper lung–predominant centrilobular and paraseptal emphysema with additional lower lung, peripheral-predominant reticular abnormality, traction bronchiectasis, and honeycomb cyst formation."
+
+## step1-26122704224e5ba5-09
+- The wall of a pancreatic pseudocyst is made of inflammatory tissue and has no epithelial lining. StatPearls, Pancreatic Pseudocyst <https://www.statpearls.com/point-of-care/27930>
+- Image from rad1-2612262041548-028: Image: Panyko A et al. (2020), CC BY, via PubMed Central (PMC7746014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746014>. Published caption: "Chest CT scan (axial plane) at the level of the lower mediastinum reveals a mass (P- pseudocyst) and right sided pleural effusion (PE).Heart (H), aorta (A)."
+
+## step1-261227042229e0af-05
+- Pneumoperitoneum pushes the diaphragm up, which collapses basal lung and lowers functional residual capacity. Secrets of safe laparoscopic surgery: Anaesthetic and surgical considerations (PMC2992667) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2992667/>
+- Image from rad1-2612270129fbf-001: Image: Alawad M et al. (2020), CC BY, via PubMed Central (PMC7533630). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533630>. Published caption: "Chest x-ray showed significant bilateral pneumoperitoneum with notice of the gastric band."
+
+## step1-261227042229e0af-13
+- Pleural fluid is filtered from vessels of the parietal pleura and reabsorbed through lymphatic vessels. StatPearls, Pleural Effusion <https://www.statpearls.com/point-of-care/20929>
+- Image from rad1-2612270011c2d-018: Image: Chekhlabi N et al. (2021), CC BY, via PubMed Central (PMC7861058). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7861058>. Published caption: "Standard chest x-ray showing massive right pleurisy"
+
+## step1-261227042229e0af-03
+- Lung specimens from patients with acute respiratory distress syndrome frequently show diffuse alveolar damage. Matthay et al. 2019, Acute respiratory distress syndrome, Nature Reviews Disease Primers <https://pubmed.ncbi.nlm.nih.gov/30872586/>
+- Image from rad1-2612270042188-042: Image: Stroehle M et al. (2017), CC BY, via PubMed Central (PMC5628234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628234>. Published caption: "Chest X‐ray showing ARDS, bilateral chest drains, central venous lines as well as ECMO cannulas and the final position of the aortic stent graft (Valiant Thoracic, Proximal FreeFlo Straight, 24 × 127; Medtronic)."
+
+## step1-261227042229e0af-02
+- The muscle of the diaphragm comes from progenitors that migrate from the cervical somites into the pleuroperitoneal folds. Developmental origin and morphogenesis of the diaphragm, an essential mammalian muscle (PMC6089379) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6089379/>
+- Image from rad1-26122700136a0-030: Image: Papaspyros S et al. (2008), CC BY, via PubMed Central (PMC2409332). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2409332>. Published caption: "Chest radiograph showing a raised left hemi-diaphragm and volume loss in the left lower lobe."
+
+## step1-261227042229e0af-18
+- The esophagus is lined by nonkeratinized stratified squamous epithelium. The Integrity of the Esophageal Mucosa (PMC2995989) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2995989/>
+- Image from rad1-2612261618136-049: Image: Pink K (2022), CC BY, via PubMed Central (PMC9376031). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9376031>. Published caption: "A chest radiograph demonstrating a radiopaque metallic dental bridge which is swallowed and trapped in the proximal third of the thoracic esophagus. Arrow pointed at the foreign body."
+
+## step1-261227042229e0af-17
+- Comet-tail artifacts on lung ultrasound are associated with thickened subpleural interlobular septa and ground-glass areas, both present in acute pulmonary edema. Lichtenstein et al., Am J Respir Crit Care Med 1997 <https://pubmed.ncbi.nlm.nih.gov/9372688/>
+- Image from rad1-2612262158f09-076: Image: Bandyopadhyay D et al. (2014), CC BY, via PubMed Central (PMC5649746). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649746>. Published caption: "Chest X-ray on admission showed bilateral perihilar haziness and fluid in right transverse fissure consistent with pulmonary edema."
+
+## step1-261227042229e0af-10
+- Sarcoidosis shows non-caseating granulomas with enhanced local expression of T helper 1 cytokines. Etiologies of Sarcoidosis, review <https://pubmed.ncbi.nlm.nih.gov/25771769/>
+- Image from rad1-2612262003b9f-068: Image: Ostrowska M et al. (2022), CC BY, via PubMed Central (PMC9118738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9118738>. Published caption: "X-ray showing stage I sarcoidosis"
+
+## step1-261227042229e0af-19
+- After pneumonia, a pneumatocele can form when necrosis ruptures bronchiolar walls and air collects; a check-valve effect at the rupture can make it expand. Tension Pneumatocele due to Enterobacter gergoviae Pneumonia: A Case Report <https://pmc.ncbi.nlm.nih.gov/articles/PMC3466021>
+- Image from rad1-261227014814c-050: Image: Alshengeti A et al. (2021), CC BY, via PubMed Central (PMC8520542). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520542>. Published caption: "Chest radiograph (posteroanterior view).This radiograph, obtained after six weeks, shows marked improvement with remaining large pneumatoceles."

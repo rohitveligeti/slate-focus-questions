@@ -1,67 +1,98 @@
 {
  "run": "2612270422cb73a8",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262143ed4-054": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction with no cause in the caption"
   },
   "rad1-261227002243c-068": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "arthritis with no type or cause in the caption"
   },
   "rad1-261227000371d-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-039": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-018": {
-   "status": "claimed"
-  },
-  "rad1-dx-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cortical thickening with no cause in the caption"
   },
   "rad1-26122700136a0-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone lysis with no cause in the caption"
+  },
+  "rad1-2612270022437-031": {
+   "status": "failed",
+   "note": "also defensible: Atypical chondrocytes in cartilage"
+  },
+  "rad1-2612270021e10-100": {
+   "status": "failed",
+   "note": "The explanation attributes the bone to joint replacement and every distractor line cites a hip implant, but the caption mentions only severe heterotopic ossification around the left hip at the initial visit, with no implant or surgery."
+  },
+  "rad1-2612270021c89-055": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 35%"
+  },
+  "rad1-261226232956d-018": {
+   "status": "failed",
+   "note": "Wrong diagnosis: this caption is from a published case of melorheostosis (PMID 29234550, a 51-year-old man, not a 48-year-old woman), and the 'classic hyperostotic lesions in the scapular blade' are cortical bone overgrowth, but the key and explanation describe tumoral calcinosis-like hydroxyapatite"
+  },
+  "rad1-2612261618136-001": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-15",
+   "fact": "heel-spur-8022ee"
+  },
+  "rad1-dx-098": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-14",
+   "fact": "osteochondroma-of-the-scapula-ab382c"
+  },
+  "rad1-2612262124a08-021": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-07",
+   "fact": "pubic-symphysis-separation-1d5453"
+  },
+  "rad1-2612262030e14-047": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-02",
+   "fact": "scapular-spine-fracture-a86385"
+  },
+  "rad1-2612261513248-005": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-11",
+   "fact": "ulnar-shaft-fracture-f9bc99"
+  },
+  "rad1-261226212503b-031": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-06",
+   "fact": "dislocated-fifth-metatarsophalangeal-joi-326bc3"
+  },
+  "rad1-2612262034a81-039": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-12",
+   "fact": "chondrosarcoma-efe007"
+  },
+  "rad1-2612262143ed4-054": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-00",
+   "fact": "healing-fracture-of-the-fibula-5724f1"
+  },
+  "rad1-2612261618136-038": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-08",
+   "fact": "calcium-pyrophosphate-deposition-disease-6c7114"
+  },
+  "rad1-26122700286f3-061": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-09",
+   "fact": "paget-disease-of-bone-b8988a"
+  },
+  "rad1-2612262333cd6-059": {
+   "status": "used",
+   "question": "step1-2612270422cb73a8-16",
+   "fact": "genu-valgum-fdb048"
   }
  }
 }

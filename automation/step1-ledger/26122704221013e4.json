@@ -1,67 +1,84 @@
 {
  "run": "26122704221013e4",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612262139bb0-060": {
-   "status": "claimed"
-  },
   "rad1-2612270045296-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-013": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-021": {
-   "status": "claimed"
-  },
-  "rad1-dx-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes equinus only and never names clubfoot"
   },
   "rad1-2612262340ee7-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names no diagnosis"
   },
   "rad1-2612262319dac-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-017": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-043": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption does not name the bone"
   },
   "rad1-2612270129bb7-013": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "erosions with no cause in the caption"
   },
   "rad1-261226202563a-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The diagnosis 'fifth metatarsal fracture', on which the key (fibularis brevis) depends, goes beyond the caption, which says only 'metatarsal' and does not say which one."
   },
-  "rad1-2612270045296-039": {
-   "status": "claimed"
+  "rad1-2612262355530-017": {
+   "status": "failed",
+   "note": "The explanation goes beyond the caption by placing the tumor in the upper fibula, which the caption never names, and it calls the lesion only a 'cartilage tumor' although the biopsy showed LGC (apparently low-grade chondrosarcoma), so malignant chondrocytes are not mentioned."
+  },
+  "rad1-26122616178d9-007": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-dx-074": {
+   "status": "used",
+   "question": "step1-26122704221013e4-05",
+   "fact": "supracondylar-fracture-of-the-humerus-3b0570"
+  },
+  "rad1-26122617295da-042": {
+   "status": "used",
+   "question": "step1-26122704221013e4-12",
+   "fact": "cleidocranial-dysplasia-e3238d"
+  },
+  "rad1-2612262157df4-046": {
+   "status": "used",
+   "question": "step1-26122704221013e4-06",
+   "fact": "pathologic-fracture-through-a-cyst-of-th-7c5145"
   },
   "rad1-261226215690a-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704221013e4-17",
+   "fact": "pes-anserine-bursitis-7ccbd4"
   },
   "rad1-2612261915812-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704221013e4-19",
+   "fact": "pelvic-ring-fractures-8d2a5a"
+  },
+  "rad1-2612261621f7b-013": {
+   "status": "used",
+   "question": "step1-26122704221013e4-03",
+   "fact": "proximal-femur-fracture-dislocation-8277d7"
+  },
+  "rad1-2612270045296-018": {
+   "status": "used",
+   "question": "step1-26122704221013e4-09",
+   "fact": "periprosthetic-osteolysis-47c662"
+  },
+  "rad1-26122617295da-043": {
+   "status": "used",
+   "question": "step1-26122704221013e4-11",
+   "fact": "fibrous-dysplasia-2c1588"
+  },
+  "rad1-2612262139bb0-060": {
+   "status": "used",
+   "question": "step1-26122704221013e4-00",
+   "fact": "brown-tumors-from-hyperparathyroidism-f1a17d"
   }
  }
 }

@@ -1,67 +1,79 @@
 {
  "run": "26122704221e08b6",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:02+00:00",
  "questions": {
-  "rad1-2612270013fb3-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-028": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-064": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-096": {
-   "status": "claimed"
+  "rad1-2612270122205-042": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare disc to vagina fistula"
   },
   "rad1-26122701105c1-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destroyed disc, no cause in caption"
   },
-  "rad1-2612262126cee-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-063": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-048": {
-   "status": "claimed"
+  "rad1-2612270013fb3-041": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dural enhancement, no cause in caption"
   },
   "rad1-2612270004f09-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "leptomeningeal enhancement, no cause in caption"
   },
   "rad1-2612262215b45-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262157df4-096": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Lysosomes fail to break down sugars; finding not visible; Dens looks short with dark surrounding soft tissue; synovial pannus and mucopolysaccharidosis both fit this single image"
+  },
+  "rad1-2612270045296-044": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612270148b85-028": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-01",
+   "fact": "anterior-cervical-ossification-276c67"
+  },
+  "rad1-26122622286c6-038": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-03",
+   "fact": "lemon-sign-of-open-spina-bifida-e33cbc"
   },
   "rad1-2612270027dcf-075": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704221e08b6-18",
+   "fact": "spinal-cord-compression-from-vertebral-m-486074"
   },
-  "rad1-2612262037211-084": {
-   "status": "claimed"
+  "rad1-26122620151fe-064": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-02",
+   "fact": "vertebral-metastases-758c85"
+  },
+  "rad1-2612270034e74-063": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-08",
+   "fact": "l5-s1-spondylodiscitis-073115"
+  },
+  "rad1-2612270055a38-077": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-12",
+   "fact": "scoliosis-c397b5"
+  },
+  "rad1-261226202563a-048": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-09",
+   "fact": "paraspinal-muscle-abscess-3b5950"
+  },
+  "rad1-26122621582d0-038": {
+   "status": "used",
+   "question": "step1-26122704221e08b6-14",
+   "fact": "spinal-cord-plaques-9b0d3f"
   }
  }
 }

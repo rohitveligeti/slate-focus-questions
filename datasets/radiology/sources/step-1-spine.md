@@ -406,3 +406,125 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122704011e47db-11
 - Childhood acute lymphoblastic leukemia can present with diffuse bone marrow infiltration and extensive vertebral compression fractures. Extensive vertebral compression fractures as the initial manifestation of childhood B-cell acute lymphoblastic leukemia <https://pmc.ncbi.nlm.nih.gov/articles/PMC13696464/>
 - Image from rad1-261226182173b-094: Image: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with back pain and pancytopenia. Lateral thoracolumbar X-ray reveals multiple collapsed vertebrae."
+
+## step1-2612270422f7e7ff-09
+- In atlantoaxial rotatory fixation, the atlantoaxial joint loses its rotation and becomes fixed in a rotated, subluxed position. Mifsud M et al., The delayed presentation of atlantoaxial rotatory fixation in children <https://pubmed.ncbi.nlm.nih.gov/27143747/>
+- Image from rad1-2612270027dcf-078: Image: Al Kaissi A et al. (2006), CC BY, via PubMed Central (PMC1624850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1624850>. Published caption: "Axial CT image demonstrated AARF; the right lateral mass of the atlas C1 lies anterior to the articular surface of C2."
+
+## step1-2612270422f7e7ff-19
+- Nerves C1 to C7 leave the spine above their matching vertebrae, and C7 supplies the skin of the middle finger. StatPearls: Dermatomes <https://www.statpearls.com/point-of-care/29335>
+- Image from rad1-2612262124fa1-010: Image: Abilash K et al. (2017), CC BY, via PubMed Central (PMC5630057). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630057>. Published caption: "CT cervical spine: sagittal view showing fracture-dislocation of C6 vertebra with facet joint subluxation at C6/C7."
+
+## step1-2612270422f7e7ff-01
+- In pneumorrhachis, air can move along fascial planes and pass through the neural foramina into the epidural space. Emiralioglu N et al., Pneumomediastinum, pneumorrhachis and subcutaneous emphysema associated with viral infections <https://pubmed.ncbi.nlm.nih.gov/26508192/>
+- Image from rad1-2612270042188-002: Image: Natsui S et al. (2017), CC BY, via PubMed Central (PMC5965188). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965188>. Published caption: "Sagittal view of the patient’s neck computed tomography demonstrates pneumorrhachis (arrow)."
+
+## step1-2612270422f7e7ff-07
+- Osteophytes come mainly from precursor cells in the periosteum, and TGF-beta family growth factors help to induce them. van der Kraan and van den Berg, Osteophytes: relevance and biology <https://pubmed.ncbi.nlm.nih.gov/17204437/>
+- Image from rad1-2612270055a38-039: Image: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Transverse computed tomography demonstrating a bony bridge between adjacent osteophytes, causing a left impression on the airway. The arrow pointing to the osteophytes at the C2-C3 vertebral level."
+
+## step1-2612270422f7e7ff-12
+- A hemivertebra forms when a single chondrification center of the vertebral body fails to migrate medially. Butterfly Vertebrae: A Systematic Review of the Literature and Analysis <https://pmc.ncbi.nlm.nih.gov/articles/PMC6693069/>
+- Image from rad1-2612261525fd4-034: Image: Abdullahi Mohamud M et al. (2022), CC BY, via PubMed Central (PMC9142627). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142627>. Published caption: "Coronal CT scan shows hemivertebra and scoliosis."
+
+## step1-2612270422f7e7ff-05
+- Calcium pyrophosphate dihydrate crystals in the transverse ligament of the atlas give calcification around the odontoid process, the crowned dens; hydroxyapatite can also cause it. Scutellari PN et al. The crowned dens syndrome. Evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
+- Image from rad1-261226182996d-050: Image: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Coronal CT section of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis shaped like a crown or halo around the dens."
+
+## step1-2612270422f7e7ff-16
+- The C3 dermatome is tested in the supraclavicular fossa, behind the clavicle. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-2612262355530-050: Image: Ibebuike K et al. (2018), CC BY, via PubMed Central (PMC6306986). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306986>. Published caption: "Sagittal CT scan of patient on day of accident/admission showing posterior subluxation of C2 on C3 with narrowing of the spinal canal at C2/C3 level."
+
+## step1-2612270422f7e7ff-00
+- The T6 dermatome lies at the level of the xiphoid process. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-261226212503b-084: Image: Davy SW et al. (2021), CC BY, via PubMed Central (PMC9185849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9185849>. Published caption: "Sclerotic pathological wedge compression fractures of T6 and T7 secondary to metastatic disease on sagittal reconstruction of staging CT thorax in patient with primary non-small cell lung cancer correlating with uptake in bone scan in Figure 5."
+
+## step1-2612270422f7e7ff-15
+- Pseudarthrosis is the leading cause of failed spinal fusion. Raiszadeh R et al., Thoracolumbar pseudarthrosis <https://pubmed.ncbi.nlm.nih.gov/10926401/>
+- Image from rad1-2612262157df4-035: Image: Nathani A et al. (2015), CC BY, via PubMed Central (PMC4325201). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4325201>. Published caption: "Sagittal CT view shows evidence of pseudarthrosis, lucency around screws at C3 and C7, and anterolisthesis of C2 in relation to C3, with the C2 vertebra overriding the superior aspect of the metallic plate."
+
+## step1-2612270422f7e7ff-17
+- A tear in the dura lets cerebrospinal fluid escape from the thecal sac into the epidural space. Spontaneous Intracranial Hypotension: A Review of Neuroimaging and Current Concepts <https://pmc.ncbi.nlm.nih.gov/articles/PMC10723964/>
+- Image from rad1-2612270011c2d-044: Image: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Parasagittal cervical myelo-CT showing contrast outside the subarachnoid space (red arrow), as evidence of a right-sided C1-C2 CSF fistula."
+
+## step1-26122704221e08b6-01
+- Anterior cervical osteophytes can cause dysphagia, and removing them improves swallowing symptoms. Surgical treatment of anterior cervical osteophytes causing dysphagia <https://pubmed.ncbi.nlm.nih.gov/30909798/>
+- Image from rad1-2612270148b85-028: Image: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "Sagittal T2-w MRI demonstrating excessive anterior osteophyte formations and ossificated anterior longitudinal ligament compressing on the esophagus at multiple levels."
+
+## step1-26122704221e08b6-03
+- Open spina bifida results from failure of primary neurulation, the process that closes the neural tube. Copp AJ, Neural tube defects: recent advances, unsolved questions, and controversies, Lancet Neurol 2013 <https://pubmed.ncbi.nlm.nih.gov/23790957/>
+- Scalloping of the frontal bones (lemon sign) was seen in fetuses with open spina bifida. <https://pubmed.ncbi.nlm.nih.gov/2425202/>
+- Image from rad1-26122622286c6-038: Image: Yadav JK et al. (2019), CC BY, via PubMed Central (PMC6836406). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6836406>. Published caption: "MRI Thoracolumbar spine showing CSF containing sac with neural tissue herniating through a defect in posterior elements of D11 to L1 vertebrae suggestive of thoracolumbar meningomyelocele with syrinx formation in proximal thoracic cord"
+
+## step1-26122704221e08b6-18
+- Compression of the spinal cord above the lumbar level causes hyperreflexia, clonus and a Babinski sign. Degenerative Cervical Myelopathy: Recognition and Management <https://pubmed.ncbi.nlm.nih.gov/33320508/>
+- Image from rad1-2612270027dcf-075: Image: Sakakima H et al. (2013), CC BY, via PubMed Central (PMC3863510). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3863510>. Published caption: "T1-weighted magnetic resonance imaging showed areas of OPLL extending from T2 to T8 and T9/T10 OYL."
+
+## step1-26122704221e08b6-02
+- The vertebral venous plexuses belong to a valveless network with flow in both directions, which gives tumor a direct route of spread. Tobinick and Vega, The cerebrospinal venous system: anatomy, physiology, and clinical implications <https://pubmed.ncbi.nlm.nih.gov/16915183/>
+- Image from rad1-26122620151fe-064: Image: Demetrious J et al. (2008), CC BY, via PubMed Central (PMC2533337). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533337>. Published caption: "MRI sagittal T1WI reveals scattered foci of decreased signal intensity reflective of metastatic disease affecting the cervical and thoracic spine regions."
+
+## step1-26122704221e08b6-08
+- Disc material at L5-S1 typically presses on the S1 root, and an S1 lesion reduces the Achilles reflex. StatPearls: chapter on lumbosacral radiculopathy, NBK430837 <https://www.ncbi.nlm.nih.gov/books/NBK430837/>
+- Image from rad1-2612270034e74-063: Image: Fatima M et al. (2022), CC BY, via PubMed Central (PMC9270092). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270092>. Published caption: "T1-weighted MRI lumbar spine without contrast demonstrated L5-S1 disc space narrowing with posterior disc bulge."
+
+## step1-26122704221e08b6-12
+- Sclerotomes give rise to the vertebrae and intervertebral discs. Temporal sequence in the formation of midline dermis and dorsal vertebral elements in avian embryos, J Anat <https://pubmed.ncbi.nlm.nih.gov/22606994/>
+- Image from rad1-2612270055a38-077: Image: Lin TY et al. (2022), CC BY, via PubMed Central (PMC8938231). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938231>. Published caption: "Magnetic resonance imaging for the spine in the axial plane. Magnetic resonance imaging (T2-weighted axial view) at the level of L5 shows short thickened pedicles (arrows), extremely decreased transverse diameter of the spinal canal (asterisk) and thickened laminae (arrowheads)."
+
+## step1-26122704221e08b6-09
+- Dermomyotomes of the somites contribute to skeletal muscle and to the dermis of the back. Temporal sequence in the formation of midline dermis and dorsal vertebral elements in avian embryos, J Anat <https://pubmed.ncbi.nlm.nih.gov/22606994/>
+- Image from rad1-261226202563a-048: Image: Alawadhi A et al. (2016), CC BY, via PubMed Central (PMC4738733). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4738733>. Published caption: "Axial section of MRI at the level of L5 showing left paraspinal intramuscular hematoma."
+
+## step1-26122704221e08b6-14
+- The neural tube is the primordium of the entire central nervous system, including the spinal cord. Greene and Copp, Development of the vertebrate central nervous system: formation of the neural tube <https://pubmed.ncbi.nlm.nih.gov/19206138/>
+- Image from rad1-26122621582d0-038: Image: Douedi S et al. (2022), CC BY, via PubMed Central (PMC9057318). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9057318>. Published caption: "Magnetic resonance imaging of the cervical spine showing signal abnormalities of the cord involving the central aspect with inflammatory etiologies consistent with neuromyelitis optica (red arrows)."
+
+## step1-2612270422c631a5-16
+- In basilar invagination, the odontoid process protrudes upward into the intracranial space and can compress the junction of the medulla and spinal cord. Chaudhry NS et al., Basilar Invagination: Case Report and Literature Review <https://pubmed.ncbi.nlm.nih.gov/25701769/>
+- Image from rad1-26122700429ad-015: Image: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A sagittal CT scan sagittal images shows basilar invagination (arrow), enlarged pituitary fossa (arrowhead), and a deformed clivus (black arrow)"
+
+## step1-2612270422c631a5-08
+- Scoliosis reduces thoracic volume, and correcting the curve increases thoracic volume and total lung capacity in adolescents with severe restriction. Ledonio et al., J Orthop Res 2017 <https://pubmed.ncbi.nlm.nih.gov/27208463/>
+- Image from rad1-2612261618136-055: Image: Rogoveanu O et al. (2013), CC BY, via PubMed Central (PMC4034297). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034297>. Published caption: "CT aspect. Dextro-converse scoliosis; bone thorax deformation. Pulmonary fibrosis."
+
+## step1-2612270422c631a5-00
+- In ossification of the posterior longitudinal ligament, ectopic bone and cartilage replace the ligament. Hasegawa M et al., Cervical Ossification of the Posterior Longitudinal Ligament in Native Hawaiians and/or Polynesians <https://pubmed.ncbi.nlm.nih.gov/35340937/>
+- Image from rad1-2612262027b41-032: Image: Li Y et al. (2021), CC BY, via PubMed Central (PMC7797147). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797147>. Published caption: "The occupying ratio of the OPLL was calculated as: ossified thickness of the most stenotic area (b)/anteroposterior diameter of the spinal canal (a) × 100%"
+
+## step1-2612270422c631a5-18
+- In kissing spine (Baastrup disease), repeated strain of the interspinous ligament is followed by its degeneration and collapse, and adjacent spinous processes touch. Filippiadis DK et al., Baastrup's disease (kissing spines syndrome): a pictorial review <https://pubmed.ncbi.nlm.nih.gov/25582088/>
+- Image from rad1-26122700484c0-013: Image: Kasai Y et al. (2021), CC BY, via PubMed Central (PMC8183755). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183755>. Published caption: "Kissing spine, spinous processes that were clearly in contact with each other."
+
+## step1-2612270422c631a5-17
+- CT can show calcium deposits around the dens, including in the transverse ligament, in the crowned dens syndrome of crystal deposition disease. Scutellari et al., The crowned dens syndrome: evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
+- Image from rad1-2612262030e14-007: Image: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Axial section CT of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis of the transverse ligament posterior to the dens."
+
+## step1-2612270422c631a5-09
+- The C6 dermatome is tested on the back of the thumb. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Nerves C1 to C7 leave the spine above their matching vertebrae, so the C6 root leaves between C5 and C6. <https://www.statpearls.com/point-of-care/29335>
+- Image from rad1-261227004211d-022: Image: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of the cervical spine revealing complete anterior sublaxation (C5 over C6 cervical vertebrae)."
+
+## step1-2612270422c631a5-19
+- The T6 dermatome lies at the level of the xiphoid process. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-2612261620821-010: Image: Jiang B et al. (2014), CC BY, via PubMed Central (PMC4202694). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4202694>. Published caption: "Three-dimensional reconstruction of computed tomography showed spinal fracture-dislocation of T6 to T7."
+
+## step1-2612270422c631a5-02
+- The alar ligaments and the tectorial membrane determine the stability of atlanto-occipital dislocation. Liao S et al., Injuries of the upper cervical spine: how can instability be identified? <https://pubmed.ncbi.nlm.nih.gov/32451654/>
+- Image from rad1-26122621274b9-072: Image: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Anterior atlanto-occipital dislocation (type I dislocation): sagittal (right) reformatted CT image of craniocervical junction of a post-mortem CT study of a victim of young male patient who sustained high--force impact to the cranium as a result of an industrial accident with resultant bilateral atlanto-occipital dislocation (right joint dislocation indicated by arrow). The victim died at the scene: such craniocervical trauma carries a very high mortality and, as a result, ante-mortem imaging of such injuries is uncommon"
+
+## step1-2612270422c631a5-03
+- Degenerative spondylolisthesis is slippage of one vertebral body over the one below that results in spinal stenosis and produces neurogenic claudication. Degenerative Spondylolisthesis: A Narrative Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8823594/>
+- Image from rad1-261227004912c-079: Image: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative axial CT scan at the segment L4-L5 showing double contour (white arrow), indication of olisthesis."
+
+## step1-2612270422c631a5-01
+- In a burst fracture, a fast axial impact breaks the vertebral body and pushes a wedge-shaped fragment into the spinal canal. Wilcox et al., A dynamic investigation of the burst fracture process <https://pmc.ncbi.nlm.nih.gov/articles/PMC3476605/>
+- Image from rad1-2612262030e14-051: Image: Kumar Rokaya P et al. (2021), CC BY, via PubMed Central (PMC8369586). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369586>. Published caption: "Computed tomography sagittal section showing burst fracture of C5 with spondylolisthesis of C4 and spondyloptosis of C6."
+
+## step1-2612270422c631a5-05
+- Spondylolysis likely represents a stress fracture of the pars interarticularis from the cumulative effect of repetitive stress. Standaert CJ et al., Spondylolysis <https://pubmed.ncbi.nlm.nih.gov/11092019/>
+- Image from rad1-261227002820a-068: Image: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "CT image from SPECT/CT demonstrating discontinuity of the left pars interarticularis (continuous arrow) and an incidental spina bifida occulta (dashed arrow)."
+
+## step1-2612270422c631a5-13
+- The C5 dermatome is tested on the lateral side of the antecubital fossa. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-26122700546c0-067: Image: Dang T et al. (2020), CC BY, via PubMed Central (PMC7220002). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220002>. Published caption: "Computed tomography scan of sagittal plane of cervical spine showing fourth and fifth cervical fusion (arrow) two years after initial presentation."

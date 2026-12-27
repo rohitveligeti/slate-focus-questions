@@ -1,67 +1,85 @@
 {
  "run": "261227042294d4b2",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:00+00:00",
  "questions": {
-  "rad1-26122701481a3-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-089": {
-   "status": "claimed"
-  },
   "rad1-261227004912c-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-045": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-023": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-091": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-087": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-097": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-067": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a nodule at the ampulla"
   },
   "rad1-2612262355796-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a fluid-filled structure below the navel, with no name"
+  },
+  "rad1-261226215690a-077": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 37%"
+  },
+  "rad1-2612261616ac3-024": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 36%"
+  },
+  "rad1-2612270002330-045": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-2612262034a81-067": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 45%"
+  },
+  "rad1-2612262319dac-097": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612262220634-042": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-26122616126cf-041": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: CD20 on B lymphocytes; Large hypoattenuating mass with vessels running through it undistorted also fits hepatic lymphoma (CD20); image alone does not decide"
+  },
+  "rad1-2612262125fd6-045": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-06",
+   "fact": "budd-chiari-syndrome-06be50"
+  },
+  "rad1-261227001077c-059": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-13",
+   "fact": "colovesical-fistula-3ac880"
+  },
+  "rad1-2612270017c2a-070": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-05",
+   "fact": "pancreatic-laceration-4aeb52"
+  },
+  "rad1-2612262120163-065": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-07",
+   "fact": "retained-appendicoliths-1c6bc6"
+  },
+  "rad1-26122701104e8-065": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-03",
+   "fact": "dense-material-in-the-gallbladder-77146f"
+  },
+  "rad1-26122701223d8-089": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-01",
+   "fact": "thickened-wall-of-the-terminal-ileum-462906"
+  },
+  "rad1-26122620151fe-023": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-09",
+   "fact": "gas-forming-soft-tissue-infection-046e8f"
+  },
+  "rad1-261227011001a-064": {
+   "status": "used",
+   "question": "step1-261227042294d4b2-10",
+   "fact": "liver-injury-with-a-pseudoaneurysm-7f2c71"
   }
  }
 }

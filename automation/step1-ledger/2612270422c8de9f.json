@@ -1,67 +1,75 @@
 {
  "run": "2612270422c8de9f",
- "state": "working",
- "started": "2026-12-27T04:22:58+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:49:01+00:00",
  "questions": {
-  "rad1-2612270122205-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-066": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-081": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-039": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-042": {
-   "status": "claimed"
-  },
   "rad1-2612262158f09-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-091": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not named in the caption"
   },
   "rad1-261227011003d-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periosteal and bone edema with no cause"
   },
   "rad1-2612270110fdf-020": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "an exam number and part of the hospital name are printed on the scan"
   },
   "rad1-26122617209fb-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
+  },
+  "rad1-26122617150d7-066": {
+   "status": "failed",
+   "note": "tester chose Common fibular nerve; finding not visible"
+  },
+  "rad1-26122621588e7-010": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-10",
+   "fact": "osteonecrosis-of-both-femoral-heads-ca70f0"
+  },
+  "rad1-261227011001a-074": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-14",
+   "fact": "right-iliopsoas-myositis-ee6950"
+  },
+  "rad1-2612270122205-061": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-00",
+   "fact": "partial-tear-of-the-anterior-cruciate-li-5e552c"
+  },
+  "rad1-2612270035faf-039": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-08",
+   "fact": "patellar-tendinopathy-7b1bc0"
+  },
+  "rad1-26122617295da-026": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-05",
+   "fact": "radial-head-fracture-c27035"
+  },
+  "rad1-2612261614554-066": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-01",
+   "fact": "enthesitis-of-the-gluteus-maximus-insert-52ab18"
+  },
+  "rad1-2612262125fd6-034": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-16",
+   "fact": "ganglion-cyst-f99883"
+  },
+  "rad1-2612270042188-081": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-04",
+   "fact": "meniscocapsular-separation-9a840c"
+  },
+  "rad1-261227012805a-068": {
+   "status": "used",
+   "question": "step1-2612270422c8de9f-09",
+   "fact": "psoas-muscle-af5037"
   }
  }
 }
