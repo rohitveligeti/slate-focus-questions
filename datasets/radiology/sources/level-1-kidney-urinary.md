@@ -3145,3 +3145,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-089
 - Image rocov2-test-009420: Balawender K et al. (2022), CC BY, via PubMed Central (PMC9005161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9005161>. Published caption: "Doppler ultrasound of penis: longitudinal section. Yellow Arrow—Dorsal Superficial penile vein without flow"
+
+## rad1-2612270122d52-001
+- Image rocov2-train-050638: Hysell M et al. (2019), CC BY, via PubMed Central (PMC6682245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6682245>. Published caption: "An anterior posterior plain film radiograph of the pelvis showing magnetic ball bearings in bladder and urethra."
+
+## rad1-2612270122d52-025
+- Image rocov2-train-047323: Kumar V et al. (2018), CC BY, via PubMed Central (PMC6092668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092668>. Published caption: "Nephrostomogram showing complete cut off at the level of lower ureter on both sides (done after being operated elsewhere)."
+
+## rad1-2612270122d52-031
+- Image rocov2-train-004260: Azam F et al. (2014), CC BY, via PubMed Central (PMC4127171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4127171>. Published caption: "CT image right adrenal gland CFT."
+
+## rad1-2612270122d52-040
+- Image rocov2-train-039700: Shimamura Y et al. (2020), CC BY, via PubMed Central (PMC7521785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7521785>. Published caption: "Contrast‐enhanced computed tomography showed a 13 × 10‐centimeter, multiloculated mass with septations on the left kidney (arrowheads)"
+
+## rad1-2612270122d52-052
+- Image rocov2-valid-000002: Altaha MA et al. (2022), CC BY, via PubMed Central (PMC8802439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802439>. Published caption: "Digital subtraction ureterogram with contrast injected as the sheath was retracted demonstrating a fistula between the distal ureter and an IMA branch (black arrow). Also seen, multiple filling defects within the left renal pelvis and left dilated proximal ure"
+
+## rad1-2612270122d52-083
+- Image rocov2-train-049650: Chan MMY et al. (2017), CC BY, via PubMed Central (PMC5530463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5530463>. Published caption: "Abdominal MRI showing a 2 × 2 × 1.8 cm exophytic lesion in the lower pole of the left kidney demonstrating septation and enhancement"
+
+## rad1-2612270122d52-095
+- Image rocov2-train-004175: Weyant GW et al. (2015), CC BY, via PubMed Central (PMC4398929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4398929>. Published caption: "MRI of pelvis at the level of the bladder and rectum. Arrow: colovesicular fistula."

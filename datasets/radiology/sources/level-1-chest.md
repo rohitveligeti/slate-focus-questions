@@ -10567,3 +10567,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-098
 - Image rocov2-train-024346: Oualim S et al. (2016), CC BY, via PubMed Central (PMC5267874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267874>. Published caption: "Computed tomography with enhancement showing patchy areas of ground-glass opacity in both lung fileds"
+
+## rad1-2612270122d52-002
+- Image rocov2-test-007849: Ohta K et al. (2021), CC BY, via PubMed Central (PMC8663811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8663811>. Published caption: "Chest radiograph showing a rounded mass shadow in the left lower lobe."
+
+## rad1-2612270122d52-004
+- Image rocov2-train-020006: Rushton K (2016), CC BY, via PubMed Central (PMC5146685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5146685>. Published caption: "Tomograph of 12-year-old female showing large cavity in the left lung.Source: Northumberland Archives: HOSP/STAN/7/1/2/1444_19."
+
+## rad1-2612270122d52-005
+- Image rocov2-train-027192: Farah Khoury M et al. (2021), CC BY, via PubMed Central (PMC8321915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321915>. Published caption: "Thoracic CT scan bullous lesion suspicious for a cavitation in the right lower lobe with multiple acinar opacities."
+
+## rad1-2612270122d52-006
+- Image rocov2-train-058002: Hirono M et al. (2014), CC BY, via PubMed Central (PMC4022537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022537>. Published caption: "Another computed tomography (CT) scan shows a 2.5 cm well-defined nodule in the right lower lobe at seven years."
+
+## rad1-2612270122d52-007
+- Image rocov2-train-042998: Gong J et al. (2013), CC BY, via PubMed Central (PMC3859204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3859204>. Published caption: "Staging CT scan showed a pulmonary nodule identified in the left lower lobe which is 1.8 × 1.8 cm in diameter."
+
+## rad1-2612270122d52-008
+- Image rocov2-train-001928: Llewellyn DC et al. (2021), CC BY, via PubMed Central (PMC8111313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111313>. Published caption: "18FDG-PET coronal CT displaying two avid lesions, in the right upper lobe and left gluteal region."
+
+## rad1-2612270122d52-009
+- Image rocov2-train-024345: Oualim S et al. (2016), CC BY, via PubMed Central (PMC5267874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267874>. Published caption: "Chest X-ray revealing infiltrates in both lung fields"
+
+## rad1-2612270122d52-012
+- Image rocov2-train-045425: Adhikari P et al. (2020), CC BY, via PubMed Central (PMC7797414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797414>. Published caption: "Contrast CT scan chest.Arrows showing patchy areas of ground glass opacity"
+
+## rad1-2612270122d52-014
+- Image rocov2-valid-009084: Eldaabossi SAM et al. (2021), CC BY, via PubMed Central (PMC8512623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512623>. Published caption: "Chest x-ray PA, April 2020: showing left upper lobe mass-like opacity."
+
+## rad1-2612270122d52-015
+- Image rocov2-valid-006236: Alshanqeeti S et al. (2022), CC BY, via PubMed Central (PMC9308388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308388>. Published caption: "CT angiography of the chest showing acute pulmonary infiltrates in lower lobes"
+
+## rad1-2612270122d52-017
+- Image rocov2-train-011215: Grewal S et al. (2020), CC BY, via PubMed Central (PMC7781776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781776>. Published caption: "Axial cut of CT Chest showing luminal narrowing due to tracheal mass."
+
+## rad1-2612270122d52-018
+- Image rocov2-train-032163: Abo-Zed A et al. (2021), CC BY, via PubMed Central (PMC8348907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8348907>. Published caption: "A computed tomography (CT) scan of the chest showing multiple nodules, including in the azygous lobe, right upper lobe, and right lower lobe, with associated micronodular patterns."
+
+## rad1-2612270122d52-027
+- Image rocov2-train-039100: Casal RF et al. (2009), CC BY, via PubMed Central (PMC2783092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783092>. Published caption: "PET-CT (positron emission tomography - computer tomography) scan showing FDG-avid circumferential thickening of distal LMS bronchus and left upper lobe (SUV of 7.4)."
+
+## rad1-2612270122d52-028
+- Image rocov2-train-018048: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7536111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7536111>. Published caption: "Chest X-Ray Diffuse bilateral airspace infiltrates postsurgery (red arrows)."
+
+## rad1-2612270122d52-032
+- Image rocov2-train-030593: Ibn Majdoub Hassani K et al. (2012), CC BY, via PubMed Central (PMC3546444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3546444>. Published caption: "Thoracic X-ray revealed bilateral nonhomogenous infiltrations and cavitary lesions in the right lung."
+
+## rad1-2612270122d52-033
+- Image rocov2-train-015566: Kandiah S et al. (2013), CC BY, via PubMed Central (PMC3596900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3596900>. Published caption: "Left pneumomediastinum and subcutaneous emphysema in patient 2."
+
+## rad1-2612270122d52-034
+- Image rocov2-train-038298: Ladna M et al. (2021), CC BY, via PubMed Central (PMC7724995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7724995>. Published caption: "Chest radiograph of Case 1 on day of admission which shows bilateral multifocal airspace opacities."
+
+## rad1-2612270122d52-039
+- Image rocov2-valid-004642: Allouch AH et al. (2022), CC BY, via PubMed Central (PMC9481220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481220>. Published caption: "CT scan showing the left lower lobe lung mass"
+
+## rad1-2612270122d52-043
+- Image rocov2-train-015907: Chen X et al. (2021), CC BY, via PubMed Central (PMC8402943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8402943>. Published caption: "The mass is shown in mammary gland molybdenum target as a mass-shape high-density shadow."
+
+## rad1-2612270122d52-047
+- Image rocov2-train-004650: Deol D et al. (2021), CC BY, via PubMed Central (PMC8357518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357518>. Published caption: "Computed tomography scan (CT) of the chest showing infiltrates in both lower lung lobes."
+
+## rad1-2612270122d52-048
+- Image rocov2-train-054997: Lorenzo-Villalba N et al. (2020), CC BY, via PubMed Central (PMC7780860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7780860>. Published caption: "Chest CT scan showing right lower pulmonary opacity"
+
+## rad1-2612270122d52-053
+- Image rocov2-valid-008234: Wassel E et al. (2021), CC BY, via PubMed Central (PMC8684410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684410>. Published caption: "CT of the chest (coronal view) showing a mediastinal mass"
+
+## rad1-2612270122d52-069
+- Image rocov2-test-003479: Al-Mashdali AF et al. (2022), CC BY, via PubMed Central (PMC8718838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718838>. Published caption: "CXR showing scattered areas of air space opacities in left lower zone with minimal accentuated perihilar broncho-vascular markings."
+
+## rad1-2612270122d52-074
+- Image rocov2-train-045849: Patel KB et al. (2016), CC BY, via PubMed Central (PMC5018315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5018315>. Published caption: "Axial image of CT of chest performed on April 15, 2015; pulmonary windows demonstrate an enlarging 3.6 cm nodular opacity in the right lower lobe with minimal subsegmental atelectatic changes and ground-glass opacity."
+
+## rad1-2612270122d52-088
+- Image rocov2-valid-000156: Sun Q et al. (2022), CC BY, via PubMed Central (PMC9179082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179082>. Published caption: "Chest CT for the first time in our hospital showed a space-occupying mass in the lower lobe of the right lung."

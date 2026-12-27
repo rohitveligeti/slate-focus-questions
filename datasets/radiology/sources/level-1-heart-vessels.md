@@ -6199,3 +6199,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-095
 - Image rocov2-test-000477: Mustafa A et al. (2022), CC BY, via PubMed Central (PMC8882343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8882343>. Published caption: "Four-chamber view demonstrating clot burden within the right atrium (arrow)"
+
+## rad1-2612270122d52-037
+- Image rocov2-valid-003050: El Marraki Z et al. (2022), CC BY, via PubMed Central (PMC9577392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577392>. Published caption: "Short axis parasternal section showing dilatation of the right ventricle associated with flattening of the interventricular septum."
+
+## rad1-2612270122d52-049
+- Image rocov2-train-001062: Dalili M et al. (2011), CC BY, via PubMed Central (PMC3034458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3034458>. Published caption: "Chest X-ray shows endocardial pacemaker implantation via the persistent left superior vena cava and coronary sinus. Note that the active ventricular lead is fixed into the high interventricular septum"
+
+## rad1-2612270122d52-051
+- Image rocov2-test-006020: Aknouk M et al. (2022), CC BY, via PubMed Central (PMC8860702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860702>. Published caption: "Tricuspid Regurgitation (four-chamber view on echocardiogram)"
+
+## rad1-2612270122d52-059
+- Image rocov2-train-019633: Pastorini G et al. (2021), CC BY, via PubMed Central (PMC8482206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482206>. Published caption: "Maximum intensity projection visualization depicts the origin of a coronary artery with an acute angle (<50°), and then its passage between the aorta and the pulmonary artery, both dilated."
+
+## rad1-2612270122d52-060
+- Image rocov2-test-009753: Robu M et al. (2022), CC BY, via PubMed Central (PMC9609154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9609154>. Published caption: "CT showing intimal flap at the level of the ascending aorta, aortic arch, thoracic and abdominal aortas and superior mesenteric artery. Celiac trunk with origin in a small true aortic lumen."
+
+## rad1-2612270122d52-064
+- Image rocov2-train-023067: Ratican S et al. (2021), CC BY, via PubMed Central (PMC8364011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364011>. Published caption: "Echocardiogram with apical four-chamber view showing large atrial mass occupying both left atrium and right atrium, obliterating the interatrial septum"
+
+## rad1-2612270122d52-073
+- Image rocov2-train-002228: Colbert C et al. (2018), CC BY, via PubMed Central (PMC5965148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965148>. Published caption: "Point-of-care ultrasound of the right internal jugular vein (A) showing echogenic material in the lumen adjacent to the common carotid artery (B)."
+
+## rad1-2612270122d52-076
+- Image rocov2-test-001364: Katragadda S et al. (2022), CC BY, via PubMed Central (PMC9336115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336115>. Published caption: "Parasternal short axis view showing mitral valve vegetation (yellow arrow)"
+
+## rad1-2612270122d52-080
+- Image rocov2-train-056321: Gadre A et al. (2021), CC BY, via PubMed Central (PMC8238022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238022>. Published caption: "Ventricular septal defect"
+
+## rad1-2612270122d52-084
+- Image rocov2-train-059879: Kwan C et al. (2013), CC BY, via PubMed Central (PMC3618925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3618925>. Published caption: "CT head shows a nonenhancing structure consistent wtih DVT at the right IJ vein (arrow)."
+
+## rad1-2612270122d52-086
+- Image rocov2-train-000969: Bianchi E et al. (2013), CC BY, via PubMed Central (PMC3668166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668166>. Published caption: "Computed tomography scan. Part of the right kidney and an enlarged inferior vena cava are shown, flowing into the also enlarged right atrium."
+
+## rad1-2612270122d52-090
+- Image rocov2-train-053363: Sanders DJ et al. (2020), CC BY, via PubMed Central (PMC7525298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7525298>. Published caption: "TTE from parasternal long axis view showing large echodensity on the right coronary cusp. Color Doppler demonstrates AI."
+
+## rad1-2612270122d52-092
+- Image rocov2-train-042241: Jain A et al. (2008), CC BY, via PubMed Central (PMC2483704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2483704>. Published caption: "Axial bright-blood image from a patient with ARVD showing enlargement of RV outflow tract (large arrow). Note diameter of RV outflow tract is greater than that of the adjacent aorta (small arrow)."
+
+## rad1-2612270122d52-093
+- Image rocov2-valid-006391: Kapoor A et al. (2022), CC BY, via PubMed Central (PMC9308949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308949>. Published caption: "Transesophageal echocardiogram transgastric short-axis view shows severe right ventricular dilation immediately following surgical pericardial drainage."
+
+## rad1-2612270122d52-094
+- Image rocov2-valid-000661: Albricker ACL et al. (2022), CC BY, via PubMed Central (PMC9007000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9007000>. Published caption: "– Positive CT angiography for acute PE. Signs of RV dysfunction; note increased RV dimensions (RV/LV ratio >1) and ventricular septum bowing leftward."
+
+## rad1-2612270122d52-098
+- Image rocov2-test-000906: Wallis J et al. (2022), CC BY, via PubMed Central (PMC9564693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9564693>. Published caption: "Transesophageal echocardiogram in color Doppler mode demonstrating mitral valve regurgitation."

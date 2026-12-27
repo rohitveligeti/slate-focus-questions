@@ -4255,3 +4255,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-071
 - Image rocov2-test-009747: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "MRI brain (T1) axial showing an ill-defined lesion in the fourth ventricle, appearing isointense (yellow arrow)"
+
+## rad1-2612270122d52-029
+- Image rocov2-valid-001829: Maryala S et al. (2021), CC BY, via PubMed Central (PMC8608668) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608668>. Published caption: "CT angiogram (axial sequence) showing "empty delta" sign."
+
+## rad1-2612270122d52-045
+- Image rocov2-train-050531: Baig H et al. (2020), CC BY, via PubMed Central (PMC7524021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7524021>. Published caption: "CT of the head reveals low attenuation changes in occipital lobes"
+
+## rad1-2612270122d52-054
+- Image rocov2-train-013829: Turan A et al. (2014), CC BY, via PubMed Central (PMC4241304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241304>. Published caption: "Air bubbles as seen in the brain CT of the right sigmoid sinus."
+
+## rad1-2612270122d52-061
+- Image rocov2-train-019344: Pantazidou G et al. (2021), CC BY, via PubMed Central (PMC8086890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086890>. Published caption: "A CT scan showing an osteolytic damage to the skull occipitally (blue arrow)."
+
+## rad1-2612270122d52-063
+- Image rocov2-train-006566: Fahal A et al. (2015), CC BY, via PubMed Central (PMC4359145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4359145>. Published caption: "Cranial MRI showing generalised skin, subcutaneous tissue and bone involvement with massive intracranial spread."
+
+## rad1-2612270122d52-067
+- Image rocov2-train-049470: Gunawan PI et al. (2017), CC BY, via PubMed Central (PMC5429419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429419>. Published caption: "Giant subdural empyema"

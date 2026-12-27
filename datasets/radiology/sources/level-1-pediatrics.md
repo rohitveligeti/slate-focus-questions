@@ -1177,3 +1177,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-090
 - Image rocov2-train-000898: Chuang YH et al. (2020), CC BY, via PubMed Central (PMC7770137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770137>. Published caption: "Upper gastrointestinal series with water-soluble contrast shows right-sided duodenojejunal junction with suspicious Ladd band compression at the 2nd portion of the duodenum (white arrow)."
+
+## rad1-2612270122d52-011
+- Image rocov2-train-014863: Ramphul K et al. (2018), CC BY, via PubMed Central (PMC5910014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910014>. Published caption: "X-ray of newborn with sirenomelia. Two different sets of femur and tibia were present (pink arrows); however, a fused fibula (green arrow) and fused talus (blue arrow) were also noted."

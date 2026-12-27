@@ -4528,3 +4528,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-078
 - Image rocov2-train-046356: Girish G et al. (2013), CC BY, via PubMed Central (PMC3621383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3621383>. Published caption: "Tophaceous gout involving the 1st MTP joint. Anteroposterior radiograph shows a calcified soft tissue tophus (asterisk) with adjacent erosions (arrow). MT: first metatarsal head; PP: proximal phalanx. Possible associated calcium pyrophosphate or hydroxyapatite"
+
+## rad1-2612270122d52-058
+- Image rocov2-train-034737: Bousbaa H et al. (2017), CC BY, via PubMed Central (PMC5622821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622821>. Published caption: "The third case with a pubic disjunction and disjunction sacroiliac"
+
+## rad1-2612270122d52-077
+- Image rocov2-train-026346: Ibekwe E et al. (2018), CC BY, via PubMed Central (PMC6162841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6162841>. Published caption: "Bone survey demonstrated lytic lesions in the left proximal fibular diaphysis."
+
+## rad1-2612270122d52-079
+- Image rocov2-train-037659: Yeoh J et al. (2008), CC BY, via PubMed Central (PMC2584082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584082>. Published caption: "Lateral weight-bearing film of the right foot. This radiograph shows the characteristic "step-off" point (arrow) caused by dorsal displacement of the 2nd metatarsal relative to the medial cuneiform."
+
+## rad1-2612270122d52-081
+- Image rocov2-train-019379: Inoue D et al. (2018), CC BY, via PubMed Central (PMC5831877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831877>. Published caption: "Case 1 preoperative hip X-ray. Right Charcot arthropathy of the hip shows typical radiographic changes."
+
+## rad1-2612270122d52-085
+- Image rocov2-train-053853: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2651856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651856>. Published caption: "Anteroposterior radiograph of the radius showed cortical new bone formation associated with subperiosteal thickening. Note marked bloating along the diaphysis with sparing of the epi-metaphyseal components associated with expansion of the bone marrow cavity an"
+
+## rad1-2612270122d52-097
+- Image rocov2-train-029861: Fukunaga S et al. (2007), CC BY, via PubMed Central (PMC1839090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839090>. Published caption: "A trans-scapular roentgenogram shows the pedunculated shape of an osteochondorma at the inferior aspect of the anterior scapula."

@@ -10327,3 +10327,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-097
 - Image rocov2-train-038415: Laydi M et al. (2017), CC BY, via PubMed Central (PMC5429931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429931>. Published caption: "Abdominal contrast enhanced CT scan, portal phase: “Whirl sign” of the gallbladder pedicle."
+
+## rad1-2612270122d52-003
+- Image rocov2-train-036331: Ergenç M et al. (2021), CC BY, via PubMed Central (PMC8105654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105654>. Published caption: "Coronal reformat image of the abdomen CT scan showing a mass in the head of the pancreas (thin arrow) and massive gastric dilatation (thick arrow)"
+
+## rad1-2612270122d52-019
+- Image rocov2-train-026075: Kharbach Y et al. (2020), CC BY, via PubMed Central (PMC7908337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908337>. Published caption: "computed tomography showing a well-defined hypodense lesion in the right psoas muscle, measuring 4 x 3.6 x 3 cm"
+
+## rad1-2612270122d52-022
+- Image rocov2-train-035592: Burroughs MA et al. (2020), CC BY, via PubMed Central (PMC7845755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7845755>. Published caption: "CT abdomen/pelvis axial view.The yellow arrow demonstrates a large mass causing displacement of adjacent structures."
+
+## rad1-2612270122d52-035
+- Image rocov2-train-020998: Nieder C et al. (2017), CC BY, via PubMed Central (PMC5574629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574629>. Published caption: "Liver metastases (computed tomography)"
+
+## rad1-2612270122d52-036
+- Image rocov2-train-015023: Rafay Khan Niazi M et al. (2021), CC BY, via PubMed Central (PMC8213380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213380>. Published caption: "Image from endoscopic ultrasonography. A linear echoendoscope (or endoscopic ultrasonographic) image demonstrating a 3.3 x 2.9-cm well-circumscribed isodense lesion in the uncinate process of the pancreas"
+
+## rad1-2612270122d52-038
+- Image rocov2-train-022365: Amin M et al. (2018), CC BY, via PubMed Central (PMC6230341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230341>. Published caption: "Abdominal radiograph demonstrating high-density material in the right hemi-colonic region (red arrow), which was confirmed to be in the appendix on computed tomography."
+
+## rad1-2612270122d52-042
+- Image rocov2-test-008912: Stimec BV et al. (2022), CC BY, via PubMed Central (PMC9336061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336061>. Published caption: "A post-mortem pancreatogram with pathological findings: dilatations and strictures of the MPD, mostly in the body and tail of pancreas; side branches dilatated or obstructed"
+
+## rad1-2612270122d52-044
+- Image rocov2-train-002146: Hashmi MA et al. (2009), CC BY, via PubMed Central (PMC2840951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840951>. Published caption: "T2 weighted axial image is showing hypointense signal in CBD. Adjacent bile appears hyperintense in CBD"
+
+## rad1-2612270122d52-050
+- Image rocov2-train-043720: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Black arrow –metallic fragment. A – replacing right hepatic artery branch (branching off the superior mesenteric artery). Ⅴ – portal branch. Arteriovenous fistula compatible aspect."
+
+## rad1-2612270122d52-055
+- Image rocov2-train-027751: Haseeb S et al. (2021), CC BY, via PubMed Central (PMC8402958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8402958>. Published caption: "CT abdomen.Peri pancreatic lymph nodes (arrow) on initial CT scan performed during pre-transplant workup."
+
+## rad1-2612270122d52-056
+- Image rocov2-test-001578: Anandan M et al. (2022), CC BY, via PubMed Central (PMC8791659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8791659>. Published caption: "Axial CT image displaying diffuse thickening of the small and large bowel with dilatation of the small bowel."
+
+## rad1-2612270122d52-057
+- Image rocov2-valid-008157: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "An 83-year-old female. Chest CT showing a duodenal diverticulum (arrow) discovered as an incidental finding after blunt chest trauma."
+
+## rad1-2612270122d52-065
+- Image rocov2-test-006891: Radonjić T et al. (2022), CC BY, via PubMed Central (PMC9497677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9497677>. Published caption: "Peri-splenic intraperitoneal free fluid (IPF) (red arrow)."
+
+## rad1-2612270122d52-072
+- Image rocov2-train-027809: Lim JH (2010), CC BY, via PubMed Central (PMC2844545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844545>. Published caption: "Contrast-enhanced CT shows a small, oval, low-attenuating nodule in the right lobe of the liver adjacent to the anterior branch of the right portal vein (arrow)."
+
+## rad1-2612270122d52-078
+- Image rocov2-train-001694: Franchello A et al. (2015), CC BY, via PubMed Central (PMC4689907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689907>. Published caption: "Pelvic MRI. Mass (red arrow) compressing intestinal lumen."
+
+## rad1-2612270122d52-082
+- Image rocov2-train-042420: Sahli N et al. (2016), CC BY, via PubMed Central (PMC5025574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025574>. Published caption: "Image showing axial view of a T2-weighted magnetic resonance image of the pelvis, which showed a mass in the rectum"
+
+## rad1-2612270122d52-096
+- Image rocov2-train-051413: Lyons A et al. (2021), CC BY, via PubMed Central (PMC8510825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8510825>. Published caption: "Abdominal X-ray, supine view. There is a nonobstructive gas pattern with moderate stool burden, primarily in the rectosigmoid colon and to a lesser extent in the ascending colon."

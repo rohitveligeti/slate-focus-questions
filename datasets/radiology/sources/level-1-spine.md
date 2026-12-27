@@ -1780,3 +1780,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-009
 - Image rocov2-train-033861: Southam BR et al. (2018), CC BY, via PubMed Central (PMC5885401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5885401>. Published caption: "Coronal computed tomography (CT) scan of the chest and abdomen taken at 28 years of age illustrating the vertebral segmentation defects and a stable scoliotic curve. What appeared to be disc spacing has mostly undergone segmental fusions."
+
+## rad1-2612270122d52-010
+- Image rocov2-valid-004572: Dias Antunes J et al. (2022), CC BY, via PubMed Central (PMC9550215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550215>. Published caption: "Thoraco-abdominopelvic computed tomography scan.Large mass component centered on the vertebral body of L4 and with greater left medial and anterior perivertebral expression (arrow), with signs of invasion of the psoas muscle and contacting the homolateral ilia"

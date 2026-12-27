@@ -4480,3 +4480,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-088
 - Image rocov2-train-031956: Hs S et al. (2010), CC BY, via PubMed Central (PMC2890916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890916>. Published caption: "Panoramic radiograph shows a unilateral (R) multilocular ZACD (arrow)"
+
+## rad1-2612270122d52-016
+- Image rocov2-train-057492: Nabeel M et al. (2017), CC BY, via PubMed Central (PMC5650261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5650261>. Published caption: "MRI of the head. An infiltrative process is noted on MRI of the head in the right orbit (arrow) involving the adjacent muscles and sparing the optic nerve, hypervascular in nature. MRI: magnetic resonance imaging"
+
+## rad1-2612270122d52-021
+- Image rocov2-train-013876: Yabaş Kızıloğlu Ö et al. (2019), CC BY, via PubMed Central (PMC6624466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6624466>. Published caption: "Magnetic resonance imaging of the orbit. Axial postcontrast T1- weighted image showing thickening of the right medial rectus muscle with sparing of the tendon"
+
+## rad1-2612270122d52-023
+- Image rocov2-train-055376: Moussa SA et al. (2018), CC BY, via PubMed Central (PMC6260389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6260389>. Published caption: "Preoperative Computed Tomography (Axial cut) showing a poorly-defined radiopaque lesion of the left maxilla."
+
+## rad1-2612270122d52-024
+- Image rocov2-test-005009: Azizimanesh S et al. (2022), CC BY, via PubMed Central (PMC8797814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797814>. Published caption: "CT of PNS and orbits, showed evidence of bilateral retro-orbital enhancing masses notably in the right orbit with intraconal and extraconal extension encasement of optic nerve, and extension into the orbital apex and superior and inferior orbital"
+
+## rad1-2612270122d52-026
+- Image rocov2-train-017031: Ioannidis DG et al. (2009), CC BY, via PubMed Central (PMC2637255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2637255>. Published caption: "Axial, soft tissue window CT scan demonstrating a polypoid soft tissue mass located at the posterior canal wall extending from the entrance to the bone-cartilage limit of the auditory canal, 7.9 mm in diameter."
+
+## rad1-2612270122d52-030
+- Image rocov2-valid-002357: Silver E et al. (2022), CC BY, via PubMed Central (PMC9162483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162483>. Published caption: "Sagittal view of the CT scan on hospital day 5White arrows represent fluid collection from descending infection."
+
+## rad1-2612270122d52-041
+- Image rocov2-train-048639: Soares DS et al. (2015), CC BY, via PubMed Central (PMC4568067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568067>. Published caption: "Axial computed tomography showing subcutaneous emphysema in the neck"
+
+## rad1-2612270122d52-046
+- Image rocov2-valid-004317: Stadlhofer R et al. (2021), CC BY, via PubMed Central (PMC8698238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698238>. Published caption: "CT scan showing right-sided subglottic mass (2.2 cm x 1.5 cm) (white arrow)."
+
+## rad1-2612270122d52-062
+- Image rocov2-train-024657: Hegde V et al. (2010), CC BY, via PubMed Central (PMC2886259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2886259>. Published caption: "MRI sagital T1 showing soft tissue swelling in right periorbital region"
+
+## rad1-2612270122d52-068
+- Image rocov2-train-056307: Wagner C et al. (2012), CC BY, via PubMed Central (PMC3514192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514192>. Published caption: "Magnetic resonance imaging of the neck. Magnetic resonance imaging of the neck on day 20 showed diffuse, predominantly left-sided inflammatory infiltration of epi- and mesopharyngeal tissues (arrows)."
+
+## rad1-2612270122d52-070
+- Image rocov2-test-001162: Hitt N et al. (2022), CC BY, via PubMed Central (PMC9187141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187141>. Published caption: "Brain MRI T1/FLAIRComplete opacification of the frontal sinus with disruption of the anterior cortex of the frontal sinus and protuberance of the opacification within the frontal sinus into the subgaleal soft tissues (arrow). No evidence of secondary intracran"
+
+## rad1-2612270122d52-071
+- Image rocov2-train-034838: Altemir-Vidal A et al. (2021), CC BY, via PubMed Central (PMC8007539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8007539>. Published caption: "Panoramic radiograph showing radiolucency around the root of the mandibular left lateral incisor (arrow)."
+
+## rad1-2612270122d52-087
+- Image rocov2-train-054326: Danza M et al. (2014), CC BY, via PubMed Central (PMC4265518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4265518>. Published caption: "Extensive exposure of molar furcation."
+
+## rad1-2612270122d52-089
+- Image rocov2-train-037343: Palikaraki G et al. (2019), CC BY, via PubMed Central (PMC6630765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630765>. Published caption: "As seen in the panoramic radiograph of the father, the paramolars are located bilaterally in the maxilla. The right one is impacted, while the left one is partially erupted after the extraction of the first left molar."

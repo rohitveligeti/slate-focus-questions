@@ -1546,3 +1546,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223de-092
 - Image rocov2-valid-008476: Randhawa HS et al. (2021), CC BY, via PubMed Central (PMC8664277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664277>. Published caption: "A magnified four-chambered view of the heart with slight probe angulation shows a defect in the membranous part of the interventricular septum (arrow)."
+
+## rad1-2612270122d52-013
+- Image rocov2-train-046066: Kamatam N et al. (2016), CC BY, via PubMed Central (PMC6243303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243303>. Published caption: "Axial T1 weighted images showing a hypointense mass lesion with linear hypointense areas."
+
+## rad1-2612270122d52-020
+- Image rocov2-train-014557: Aranovich D et al. (2015), CC BY, via PubMed Central (PMC4449921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4449921>. Published caption: "Preoperative abdominal X-ray film. Dilated loops of small abdomen in the upper abdomen. Dilated cecum or massively dilated small bowel loop in right lower abdomen (hollow arrow). Fetal bony silhouette is outlined with solid arrows."
+
+## rad1-2612270122d52-066
+- Image rocov2-train-053890: Said A et al. (2016), CC BY, via PubMed Central (PMC4893827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893827>. Published caption: "Non-contrast abdominal computed tomography of the patient revealing the 18-cm large ovarian lesion with moderate volume peritoneal ascites"
+
+## rad1-2612270122d52-075
+- Image rocov2-test-002344: Shi S et al. (2022), CC BY, via PubMed Central (PMC8847010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847010>. Published caption: "Intrauterine pregnancy with crown rump length 0.98 cm consistent with 7 weeks and 0 days of gestation."
+
+## rad1-2612270122d52-091
+- Image rocov2-train-049699: Kaushik C et al. (2008), CC BY, via PubMed Central (PMC2766898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766898>. Published caption: "Transvaginal USG in the sagittal plane shows an intrauterine anechoic mass (white arrow) and the uterine myometrium (black arrow)"
