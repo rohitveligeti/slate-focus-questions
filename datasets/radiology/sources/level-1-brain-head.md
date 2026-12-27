@@ -4687,3 +4687,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-077
 - Image rocov2-train-049727: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Non-contrast CT brain demonstrating bilateral supratentorial hyperdense punctate haemorrhagic foci. The largest lesion was infratentorial, in the right cerebellar hemisphere (depicted on MRI images)."
+
+## rad1-26122701488a3-003
+- Image rocov2-valid-005604: Saeed H et al. (2021), CC BY, via PubMed Central (PMC8545555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8545555>. Published caption: "Periventricular hyperintensities more prominent near left frontal region"
+
+## rad1-26122701488a3-005
+- Image rocov2-valid-005761: Mimouni Y et al. (2022), CC BY, via PubMed Central (PMC9248999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9248999>. Published caption: "Brain magnetic resonance imaging performed before the antibiotic therapy (axial section, diffusion-weighted imaging (DWI)).DWI shows a focal, isolated, ovoid, hyperintense signal on the splenium of the corpus callosum (arrow)."
+
+## rad1-26122701488a3-007
+- Image rocov2-train-015564: Christopher R et al. (2008), CC BY, via PubMed Central (PMC2771954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771954>. Published caption: "MRI (T2W) in a 12- year old boy with methylmalonic acidemia. Note the bilateral symmetrical hyperintensities involving the medial globus pallidi"
+
+## rad1-26122701488a3-008
+- Image rocov2-test-002192: Bin Waqar SH et al. (2022), CC BY, via PubMed Central (PMC8926082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8926082>. Published caption: "Coronal T1-weighted MRI sequence showing a mass in close proximity to the inferomedial aspect of the left optic canal (green arrow).MRI: magnetic resonance imaging"
+
+## rad1-26122701488a3-013
+- Image rocov2-train-049222: Singh P et al. (2008), CC BY, via PubMed Central (PMC2771966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771966>. Published caption: "Diffusion-weighted MRI of the brain of the second patient showing hyperintensities in the bilateral occipital lobe"
+
+## rad1-26122701488a3-015
+- Image rocov2-train-041869: Whitehead MT et al. (2015), CC BY, via PubMed Central (PMC4575718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575718>. Published caption: "Coronal T2WI (repetition time msec/echo time msec, 2767/102) depicting a horizontally oriented band of tissue connecting the hypothalami to one another, an interhypothalamic adhesion (small arrows). The basilar artery is tortuous and ectatic (large arrow)."
+
+## rad1-26122701488a3-033
+- Image rocov2-train-015547: Murthy A et al. (2013), CC BY, via PubMed Central (PMC5358249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358249>. Published caption: "Necrotic left thalamic rim enhancing mass measuring about 2.5 × 2.3 cm."
+
+## rad1-26122701488a3-041
+- Image rocov2-train-037540: Boro H et al. (2020), CC BY, via PubMed Central (PMC7652373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652373>. Published caption: "Skull radiograph. The image shows cortical thickening at parieto-occipital calvaria (red arrow) and edentulous mandible, resorption of lamina dura with cortical thinning (yellow arrow)"
+
+## rad1-26122701488a3-047
+- Image rocov2-train-014455: Lasek-Bal A et al. (2015), CC BY, via PubMed Central (PMC4417224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4417224>. Published caption: "Ischaemic focus in left brain hemisphere."
+
+## rad1-26122701488a3-049
+- Image rocov2-train-009246: Qasim SS et al. (2021), CC BY, via PubMed Central (PMC7863056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863056>. Published caption: "Axial post-contrast T1-weighted brain MRI showing diffuse leptomeningeal enhancement (yellow arrows)MRI: Magnetic resonance imaging."

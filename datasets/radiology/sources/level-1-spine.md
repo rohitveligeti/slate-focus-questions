@@ -1927,3 +1927,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-087
 - Image rocov2-train-048394: Lampen R et al. (2005), CC BY, via PubMed Central (PMC1289282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1289282>. Published caption: "multi-planar, multi-sequence MRI imaging of the thoracic spine. Pre and post contrast sagittal and axial T1, and turbo T2 sequences acquired. An irregular masslike density predominantly T1 and T2 hyperintense with a serpiginous contour is demonstrated in epidu"
+
+## rad1-26122701488a3-024
+- Image rocov2-train-024413: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Sagittal T1 weighted MRI of thoracic spine with contrast. Sagittal T1 weighted magnetic resonance imaging (MRI) of the thoracic spine with contrast demonstrating a homogeneously enhancing mass lesion in the T7 vertebral body invading superiorly and inferiorly "
+
+## rad1-26122701488a3-056
+- Image rocov2-train-012614: Liuhong W et al. (2013), CC BY, via PubMed Central (PMC3857984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857984>. Published caption: "Radiograph shows markedly expansile, well-marginated, mixed lytic and sclerotic lesion of the sacrum."
+
+## rad1-26122701488a3-062
+- Image rocov2-train-034070: Lei T et al. (2016), CC BY, via PubMed Central (PMC5096318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5096318>. Published caption: "Indication for enlarged ACDF: the retrovertebral OPLL should be within half of the adjacent vertebral bodies (as dotted line illustrates)"
+
+## rad1-26122701488a3-067
+- Image rocov2-train-013162: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A T2W sagittal whole spine image shows basilar invagination (arrow), with a widened spinal canal throughout the dorsal and lumbar spine"
+
+## rad1-26122701488a3-084
+- Image rocov2-train-054953: Panagos A (2021), CC BY, via PubMed Central (PMC8000706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8000706>. Published caption: "Sagittal T1-weighted fluid-attenuated inversion recovery (FLAIR) MRI with contrast of the lumbosacral junction. Sagittal T1-weighted fluid-attenuated inversion recovery (FLAIR) MRI with contrast of the lumbar spine demonstrating fatty replacement at the L5 ver"

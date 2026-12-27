@@ -5038,3 +5038,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-099
 - Image rocov2-train-056713: Choukrani H et al. (2021), CC BY, via PubMed Central (PMC8445831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8445831>. Published caption: "Ocular ultrasound showing a vitreous with an echogenic organization, attached to the detached temporal retinal layer."
+
+## rad1-26122701488a3-021
+- Image rocov2-valid-000569: Rajaram Mohan K et al. (2022), CC BY, via PubMed Central (PMC8820500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8820500>. Published caption: "CBCT Panoramic mode revealed a well-defined radiolucency measuring 43.4 mm x 30.4 mm around impacted 23."
+
+## rad1-26122701488a3-035
+- Image rocov2-train-039322: Sukegawa S et al. (2015), CC BY, via PubMed Central (PMC4246683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4246683>. Published caption: "A panoramic radiograph revealed a dome-shaped radiopaque mass with well-defined margins extending from the left maxilla to the maxillary sinus."
+
+## rad1-26122701488a3-037
+- Image rocov2-train-033345: Sethi A et al. (2021), CC BY, via PubMed Central (PMC8026086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026086>. Published caption: "CT neck. Red downward arrow: enlarged left supraclavicular lymph node. CT: computed tomography"
+
+## rad1-26122701488a3-040
+- Image rocov2-train-038467: Zhang MH et al. (2021), CC BY, via PubMed Central (PMC8064478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8064478>. Published caption: "An enlarged lymph node and region of interest outlined on a pretreatment axial CT image."
+
+## rad1-26122701488a3-069
+- Image rocov2-valid-004598: Ogawa M et al. (2021), CC BY, via PubMed Central (PMC7907098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7907098>. Published caption: "Representative example of a patient with ONB. The manually drawn ROI (in yellow) is delineated on an axial CECT image."
+
+## rad1-26122701488a3-080
+- Image rocov2-test-004763: Nelke K et al. (2022), CC BY, via PubMed Central (PMC9408266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408266>. Published caption: "Severe form of condylar hyperplasia."

@@ -11359,3 +11359,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-100
 - Image rocov2-valid-006457: Genualdi J et al. (2022), CC BY, via PubMed Central (PMC9562603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9562603>. Published caption: "Axial CT abdomen showing the SMV (blue arrow) to the left of the SMA (red arrow), which is pathognomonic for intestinal nonrotation. SMV - superior mesenteric vein; SMA - superior mesenteric artery"
+
+## rad1-26122701488a3-001
+- Image rocov2-train-014378: Vijayakumar C et al. (2018), CC BY, via PubMed Central (PMC6044477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6044477>. Published caption: "Preoperative x-ray with air under diaphragm (black arrow)"
+
+## rad1-26122701488a3-002
+- Image rocov2-train-037506: Hu HJ et al. (2014), CC BY, via PubMed Central (PMC4049765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4049765>. Published caption: "Plain radiography showing extensive calcifications in the abdomen."
+
+## rad1-26122701488a3-009
+- Image rocov2-train-004912: Kucera S et al. (2017), CC BY, via PubMed Central (PMC5773269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773269>. Published caption: "GastroptosisArrow = greater curvature of stomach in pelvis; white star = gastric antrum; black star = gastric fundus"
+
+## rad1-26122701488a3-016
+- Image rocov2-test-001804: Beji H et al. (2022), CC BY, via PubMed Central (PMC9190001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9190001>. Published caption: "CT scan in the axial plane showing a well-circumcised, heterogeneous soft tissue mass of the abdominal wall (arrow)."
+
+## rad1-26122701488a3-019
+- Image rocov2-train-040181: Cocco G et al. (2021), CC BY, via PubMed Central (PMC8137797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8137797>. Published caption: "The sonographic image shows an inflammatory polyp (white arrow) that appears with a higher echogenicity than the liver parenchyma, homogeneous, pedunculated, and less than 10 mm in diameter"
+
+## rad1-26122701488a3-027
+- Image rocov2-train-005615: Belhassen S et al. (2017), CC BY, via PubMed Central (PMC5483360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5483360>. Published caption: "CT scan of the abdomen: voluminous compressing fluid-filled mass with a thin wall and a dense content"
+
+## rad1-26122701488a3-028
+- Image rocov2-train-058597: Guo L et al. (2014), CC BY, via PubMed Central (PMC4186601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186601>. Published caption: "Abdominal computed tomography scan revealing a giant thick-walled tubular mass (arrow), mainly located in the right abdominal area."
+
+## rad1-26122701488a3-042
+- Image rocov2-train-042052: Subramanian S et al. (2009), CC BY, via PubMed Central (PMC2769342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769342>. Published caption: "Well-defined lesion arising from the tail of pancreas predominantly hypodense with heterogenous contrast enhancement."
+
+## rad1-26122701488a3-044
+- Image rocov2-train-040359: Dakwar A et al. (2013), CC BY, via PubMed Central (PMC3639675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639675>. Published caption: "Gastrografin fluoroscopy performed through the drainage tube imitating a “gastrografin fistulography” (tubogram) image, successfully illustrating the gastric leak (arrow)."
+
+## rad1-26122701488a3-045
+- Image rocov2-train-035905: Koh HC et al. (2009), CC BY, via PubMed Central (PMC2709896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2709896>. Published caption: "CT enterography. Green arrow shows a mass lesion arising from either the appendix or a Meckel's diverticulum."
+
+## rad1-26122701488a3-048
+- Image rocov2-valid-000235: Basendowah MH et al. (2022), CC BY, via PubMed Central (PMC8938233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938233>. Published caption: "Coronal oral contrast CT scan of the abdomen and pelvis showing pericecal collection of fluids and gases, which is suggestive of leakage. The red arrow points to the pericecal fluid collection, while the blue indicated the gas collection."
+
+## rad1-26122701488a3-051
+- Image rocov2-train-046122: Vander Maren N et al. (2015), CC BY, via PubMed Central (PMC6095188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6095188>. Published caption: "Three years ago, a more caudal slice of the same patient as in Fig. 1: the WAS between the stomach and the left colon."
+
+## rad1-26122701488a3-057
+- Image rocov2-valid-007141: Zafar M et al. (2022), CC BY, via PubMed Central (PMC9199563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199563>. Published caption: "Computed tomography pulmonary angiogram (CTPA) with gastric varices (blue arrows)."
+
+## rad1-26122701488a3-060
+- Image rocov2-train-034416: Hanandeh A et al. (2019), CC BY, via PubMed Central (PMC6687419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6687419>. Published caption: "Computed tomography scan obtained one year after initial presentation showing extensive duodenal inflammation (white arrow)."
+
+## rad1-26122701488a3-071
+- Image rocov2-train-059557: Chong HC et al. (2016), CC BY, via PubMed Central (PMC5014981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5014981>. Published caption: "Transverse image of the contrasted CT scan showing the subhepatic appendix (white solid arrow)."
+
+## rad1-26122701488a3-076
+- Image rocov2-train-008038: Al-Sindy R et al. (2018), CC BY, via PubMed Central (PMC5831703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831703>. Published caption: "Longitudinal image of the left upper quadrant. Fluid can be seen not only surrounding the spleen, but also superior to the diaphragm on the far left of the image."
+
+## rad1-26122701488a3-078
+- Image rocov2-train-022758: Sohni D (2021), CC BY, via PubMed Central (PMC8253493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253493>. Published caption: "Plain CT image showing a homogeneous lesion in the pancreatic head."

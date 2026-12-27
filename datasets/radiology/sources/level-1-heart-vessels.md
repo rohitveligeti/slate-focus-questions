@@ -6703,3 +6703,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-097
 - Image rocov2-valid-000782: Tan G et al. (2021), CC BY, via PubMed Central (PMC8567603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8567603>. Published caption: "Long axis view of emergency department ultrasonography demonstrating clot in right subclavian vein"
+
+## rad1-26122701488a3-020
+- Image rocov2-train-046728: Ponsford MJ et al. (2020), CC BY, via PubMed Central (PMC7511721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7511721>. Published caption: "Proximal ectasia (*) revealed by angiography."
+
+## rad1-26122701488a3-036
+- Image rocov2-train-003319: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295550>. Published caption: "Transthoracic echocardiogram of apical four-chamber view showing severe tricuspid regurgitation and trivial mitral regurgitation."
+
+## rad1-26122701488a3-059
+- Image rocov2-train-010511: Lu K et al. (2015), CC BY, via PubMed Central (PMC4530905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530905>. Published caption: "Chest computed tomograph showing bullet (arrow) in the right ventricle, both transverse (Figure 2a) and sagittal (Figure 2b) views showing significant glare."
+
+## rad1-26122701488a3-065
+- Image rocov2-train-055757: Seyedmajidi M et al. (2016), CC BY, via PubMed Central (PMC5153524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5153524>. Published caption: "Computed tomography demonstrating an arterioesophageal fistula (red arrow) on the left subclavian artery where the esophageal stent touched"
+
+## rad1-26122701488a3-075
+- Image rocov2-train-031675: Al-Musawi M et al. (2020), CC BY, via PubMed Central (PMC7449645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449645>. Published caption: "Echocardiographic image showing the transverse band in the left ventricular chamber"
+
+## rad1-26122701488a3-083
+- Image rocov2-train-017641: Hoster CH et al. (2020), CC BY, via PubMed Central (PMC7500746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500746>. Published caption: "Initial transthoracic echocardiography of the patient described above. The right ventricle is severely dilated showing McConnell’s sign (red arrow)."
+
+## rad1-26122701488a3-085
+- Image rocov2-test-005024: Koito S et al. (2022), CC BY, via PubMed Central (PMC8900428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900428>. Published caption: "Transthoracic echocardiography performed on the day after admission. A hyperechoic mobile vegetation (measuring 13 × 5 mm in diameter) is detected on the P3 segment of the mitral valve, which shows annular calcification"

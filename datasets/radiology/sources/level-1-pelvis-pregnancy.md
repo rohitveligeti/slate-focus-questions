@@ -1738,3 +1738,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-043
 - Image rocov2-test-003702: Rajan YRD et al. (2021), CC BY, via PubMed Central (PMC8604205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604205>. Published caption: "Axial section of MRI of the pelvis showing the fistulous tract (arrow)"
+
+## rad1-26122701488a3-010
+- Image rocov2-train-007145: Opyrchal M et al. (2010), CC BY, via PubMed Central (PMC2836528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2836528>. Published caption: "CT of the pelvis with large pelvic mass."
+
+## rad1-26122701488a3-050
+- Image rocov2-train-017360: Kohi MP et al. (2015), CC BY, via PubMed Central (PMC4606209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4606209>. Published caption: "Gray-scale US demonstrates an echogenic mass in the endometrial cavity (black arrow)."
+
+## rad1-26122701488a3-077
+- Image rocov2-train-030056: Lima LL et al. (2016), CC BY, via PubMed Central (PMC5073391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073391>. Published caption: "Transvaginal ultrasound, acquired during post-molar pregnancy followup, when hCG levels were elevated. Note the presence of hypoechoic areas in the myometrium, resembling the hypervascular “Swiss cheese” aspect, suggestive of an invasive mole, on the Doppler f"
+
+## rad1-26122701488a3-081
+- Image rocov2-train-048369: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Vertically fixed tubes secondary to dense peritubal adhesions. Dense connective tissue causes the lack of tubal mobility. The hyperconvulated is seen in right tube and manifests a " cork screw" like appearance [arrows (32)]."

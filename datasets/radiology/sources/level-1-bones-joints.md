@@ -4990,3 +4990,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-096
 - Image rocov2-valid-009089: Vyas A et al. (2022), CC BY, via PubMed Central (PMC8860356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860356>. Published caption: "Preoperative x-ray showing Shepherd's crook deformity with neck-shaft angle of 114 degrees"
+
+## rad1-26122701488a3-006
+- Image rocov2-train-034073: Futani H et al. (2021), CC BY, via PubMed Central (PMC8389876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389876>. Published caption: "A lateral radiograph demonstrates radiolucency with an extraosseous mineralized mass in the calcaneal body."
+
+## rad1-26122701488a3-017
+- Image rocov2-train-046705: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "X-ray shows a sharply demarcated lytic lesion with cortical erosion in the right proximal humerus."
+
+## rad1-26122701488a3-061
+- Image rocov2-train-006792: Ghorashi Z et al. (2011), CC BY, via PubMed Central (PMC3141700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141700>. Published caption: "Chest X-ray obtained on the seventh day of oral anti-biotic therapy. The lytic lesions in the proximal and distal metaphysis in the right humerus are shown."
+
+## rad1-26122701488a3-064
+- Image rocov2-train-049531: Sachan S et al. (2021), CC BY, via PubMed Central (PMC8009643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009643>. Published caption: "MRI images of the right wrist- (STIR sagittal) showing an ill-defined soft tissue lesion involving the flexor aspect of the distal third of the forearm and wrist (thin black arrow). Lesion involving the pisiform bone (thick black arrow)."
+
+## rad1-26122701488a3-079
+- Image rocov2-test-009783: Xiao H et al. (2022), CC BY, via PubMed Central (PMC9392366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392366>. Published caption: "Plain radiograph on the eighth day after the surgery.Ceramic liner dissociation can be observed on a plain hip radiograph (arrow), which is almost identical with the presentation on the radiograph of the first postoperative day (Fig. 2a)"

@@ -3427,3 +3427,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-092
 - Image rocov2-train-021698: Uttam M et al. (2016), CC BY, via PubMed Central (PMC4871382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4871382>. Published caption: "CT showing enhancing soft tissue lesion in the urinary bladder suggesting neoplastic lesion."
+
+## rad1-26122701488a3-018
+- Image rocov2-train-052646: Bobba RK et al. (2004), CC BY, via PubMed Central (PMC524183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC524183>. Published caption: "X-ray of pelvis showing gas in the urinary bladder wall (Arrow)"
+
+## rad1-26122701488a3-030
+- Image rocov2-train-005910: Gokalp G et al. (2010), CC BY, via PubMed Central (PMC2806859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806859>. Published caption: "T2-weighted half Fourier single-shot turbo spin echo (HASTE) sequence showing bilateral renal ectopy (arrows)."
+
+## rad1-26122701488a3-043
+- Image rocov2-train-005323: Ogawa S et al. (2013), CC BY, via PubMed Central (PMC3776553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776553>. Published caption: "Computed tomography image showing thickening of the urinary bladder wall."
+
+## rad1-26122701488a3-055
+- Image rocov2-train-012200: Amiroune D et al. (2014), CC BY, via PubMed Central (PMC4106200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4106200>. Published caption: "Plain film of the urinary tract showing a hollow tubular object corresponding to a cable in the urethra."
+
+## rad1-26122701488a3-082
+- Image rocov2-test-005886: Okamoto A et al. (2022), CC BY, via PubMed Central (PMC8683716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683716>. Published caption: "The white arrow shows the fistula between the sigmoid colon and bladder."

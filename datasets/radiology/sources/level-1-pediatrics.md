@@ -1240,3 +1240,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-084
 - Image rocov2-train-011068: Hashimoto A et al. (2018), CC BY, via PubMed Central (PMC5971261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971261>. Published caption: "Chest X-ray image revealing oar-like ribs."
+
+## rad1-26122701488a3-032
+- Image rocov2-test-006180: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Pneumoperitoneum (note the air above the liver)."
+
+## rad1-26122701488a3-058
+- Image rocov2-train-031293: Ghali A et al. (2021), CC BY, via PubMed Central (PMC8219463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219463>. Published caption: "X-ray showing severe deformity of bilateral feet with severe hindfoot varus bilaterally. There are 6 phalanges in the right foot, 2 of them articulating with the first toe metatarsal. There are 6 metatarsals and 6 phalanges in the left foot."

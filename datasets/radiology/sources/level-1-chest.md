@@ -11593,3 +11593,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701481a3-095
 - Image rocov2-train-041173: Annunziata F et al. (2019), CC BY, via PubMed Central (PMC6584787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6584787>. Published caption: "Computed tomography scan documenting two aberrant vessels originating from the tripod celiac artery that lead to the left lower lobe representing intralobar pulmonary sequestration (coronal view)."
+
+## rad1-26122701488a3-004
+- Image rocov2-train-003012: Matos F et al. (2019), CC BY, via PubMed Central (PMC6481151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6481151>. Published caption: "Chest CT, axial image. There is a soft tissue density mass measuring 44 mm and an 8 mm nodule, both in the left lung."
+
+## rad1-26122701488a3-011
+- Image rocov2-train-038534: Char A et al. (2014), CC BY, via PubMed Central (PMC4125594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4125594>. Published caption: "Chest CT scan showing emphysema and nodule (arrow)."
+
+## rad1-26122701488a3-012
+- Image rocov2-train-058770: Liu Y et al. (2013), CC BY, via PubMed Central (PMC3610113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3610113>. Published caption: "Preoperative chest CT showing a 4 cm mass in the right lower lobe. There is favorable hyperinflation of the right lung and normal postpneumonectomy status."
+
+## rad1-26122701488a3-014
+- Image rocov2-train-056800: Matthiesen C et al. (2012), CC BY, via PubMed Central (PMC3472945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3472945>. Published caption: "CT of patient at initial presentation with a mass noted in the posterior right mediastinum."
+
+## rad1-26122701488a3-022
+- Image rocov2-train-001932: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "B, CECT of the upper thorax showing subcutaneous nodule in the posterior chest wall (blue arrow)."
+
+## rad1-26122701488a3-023
+- Image rocov2-valid-003298: Damázio LOA et al. (2022), CC BY, via PubMed Central (PMC8993179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993179>. Published caption: "A 40-year-old woman with fever, dyspnea and hypoxemia in the second month post-transplant. CT scan showing an interstitial pattern with diffuse ground-glass opacities. Antigenemia for cytomegalovirus was positive."
+
+## rad1-26122701488a3-025
+- Image rocov2-train-041574: Roses SM et al. (2019), CC BY, via PubMed Central (PMC6419477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6419477>. Published caption: "High resolution coronal view of lungs through the lung window showing bilateral intralobular septal thickening with ground glass opacities, bronchial wall thickening and consolidative opacities."
+
+## rad1-26122701488a3-026
+- Image rocov2-train-006621: Brennan Z et al. (2020), CC BY, via PubMed Central (PMC7746045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746045>. Published caption: "Figure 2. Ground Glass Opacities with Crazy Paving"
+
+## rad1-26122701488a3-029
+- Image rocov2-test-007987: Basnet A et al. (2021), CC BY, via PubMed Central (PMC9200044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200044>. Published caption: "X-ray showing opacity of the right lung."
+
+## rad1-26122701488a3-031
+- Image rocov2-train-038615: Goodin P et al. (2020), CC BY, via PubMed Central (PMC7430698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430698>. Published caption: "CT chest sagittal view of IJV CVC (red arrow) coursing along the anterior mediastinum, consistent with placement in the left ITV.IJV, internal jugular vein; CVC, central venous catheter; ITV, internal thoracic vein"
+
+## rad1-26122701488a3-034
+- Image rocov2-train-053754: Yıldırım F et al. (2015), CC BY, via PubMed Central (PMC4354960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4354960>. Published caption: "Posteroanterior chest X-ray showing parenchymal infiltrations and cavitary lesions."
+
+## rad1-26122701488a3-038
+- Image rocov2-train-035698: Reddy R et al. (2021), CC BY, via PubMed Central (PMC8169091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169091>. Published caption: "Chest radiograph demonstrating right middle and lower lobe infiltrates."
+
+## rad1-26122701488a3-039
+- Image rocov2-train-055585: Chowdhury W et al. (2018), CC BY, via PubMed Central (PMC5953511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5953511>. Published caption: "Chest computed tomography (CT) scan showing multiple metastatic pulmonary lesions (circles) on the left side"
+
+## rad1-26122701488a3-046
+- Image rocov2-train-010077: Exposito J et al. (2019), CC BY, via PubMed Central (PMC6793595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6793595>. Published caption: "Computed tomography (CT) of the abdomen and pelvis2.4 cm x 2.0 cm soft tissue mass in the right paraesophageal location abutting the esophagus as well as the left atrium in the lower chest region."
+
+## rad1-26122701488a3-052
+- Image rocov2-test-002728: Sarkardeh M et al. (2022), CC BY, via PubMed Central (PMC8794570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794570>. Published caption: "lung involvement with COVID-19"
+
+## rad1-26122701488a3-053
+- Image rocov2-train-038156: Ota H et al. (2013), CC BY, via PubMed Central (PMC3691905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691905>. Published caption: "Chest radiograph shows a mass lesion located in the right infrahilar region."
+
+## rad1-26122701488a3-054
+- Image rocov2-train-016087: Gattu R et al. (2020), CC BY, via PubMed Central (PMC7773299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773299>. Published caption: "Axial image from a CT of the abdomen and pelvis without contrast through the lung bases. The image shows peripherally predominant ground-glass opacities bilaterally (yellow arrows)CT: computed tomography"
+
+## rad1-26122701488a3-063
+- Image rocov2-test-008303: Jaber JF et al. (2022), CC BY, via PubMed Central (PMC9048082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9048082>. Published caption: "Chest x-ray demonstrating bilateral calcifications and interstitial changes on initial workup."
+
+## rad1-26122701488a3-066
+- Image rocov2-train-046031: Kitada M et al. (2010), CC BY, via PubMed Central (PMC2936894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936894>. Published caption: "Chest radiography showing a nodular shadow in the upper lung field."
+
+## rad1-26122701488a3-068
+- Image rocov2-train-056006: Skoura E et al. (2013), CC BY, via PubMed Central (PMC3678597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3678597>. Published caption: "[18F]FDG-PET/CT image of a 74-year-old male patient, 4 months after the initial surgery. The [18F]FDG-PET/CT performed to assess for suspected recurrence showed increased uptake of [18F]FDG in the left axillary lymph nodes (SUVmax = 4.2), right hilar lymph nod"
+
+## rad1-26122701488a3-070
+- Image rocov2-train-035048: Drekolias D et al. (2020), CC BY, via PubMed Central (PMC7478690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478690>. Published caption: "Chest X-ray revealing patchy bibasilar opacities with air bronchograms."
+
+## rad1-26122701488a3-072
+- Image rocov2-test-004651: Runkel M et al. (2021), CC BY, via PubMed Central (PMC8578099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578099>. Published caption: "Computer tomography of a patient with a large HH with bowel contents after HMIE"
+
+## rad1-26122701488a3-073
+- Image rocov2-train-018853: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7515790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515790>. Published caption: "Day 1: portable chest X-ray showing bilateral interstitial infiltrates"
+
+## rad1-26122701488a3-074
+- Image rocov2-train-033803: Guelfguat M et al. (2016), CC BY, via PubMed Central (PMC6180876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180876>. Published caption: "Portable anteroposterior chest radiograph shows pneumomediastinum (arrows) and soft tissue emphysema at the base of the neck (arrowhead). A denture lodged in the oesophagus is obscured by the overlying soft tissues and technique."
