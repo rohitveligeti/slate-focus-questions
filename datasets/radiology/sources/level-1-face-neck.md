@@ -2758,3 +2758,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-092
 - Image rocov2-train-037346: Palikaraki G et al. (2019), CC BY, via PubMed Central (PMC6630765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630765>. Published caption: "An incidental finding was the parapremolar on the left side of the mandible, located diagonally with its crown mesial to the second left premolar and its apex distal to the left second incisor."
+
+## rad1-2612270021c89-005
+- Image rocov2-train-019024: Althoff A et al. (2017), CC BY, via PubMed Central (PMC5476476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5476476>. Published caption: "Opacification of the left maxillary sinus and nasal cavity with double density sign (arrow)"
+
+## rad1-2612270021c89-011
+- Image rocov2-valid-005034: Petersen M et al. (2022), CC BY, via PubMed Central (PMC9104008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9104008>. Published caption: "Huge TTW nodule extending into a prominent posterior horn (arrowheads). Note the thyroid parenchyma extending along the cranial portion of the nodule (arrowheads) but not along the caudal portion (arrow) arguing for a pre-existing posterior horn. A pre-existin"
+
+## rad1-2612270021c89-012
+- Image rocov2-test-000317: Singh G et al. (2022), CC BY, via PubMed Central (PMC9038595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038595>. Published caption: "Thyroid ultrasound in Case 2: long axis showing small benign-appearing nodules in the right lobe"
+
+## rad1-2612270021c89-014
+- Image rocov2-valid-009847: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule with peripheral echogenic foci corresponding to calcifications. The nodule pictured was solid (2 points), hypoechoic (2 points), and wider-than-tall (0 points), with well-defined margins (0 points) and peripheral calcifications (2 points). Th"
+
+## rad1-2612270021c89-015
+- Image rocov2-test-002944: Goyack LE et al. (2021), CC BY, via PubMed Central (PMC8610452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610452>. Published caption: "Axial computed tomography soft tissue neck showing diffuse nodular thickening of mucosal surfaces (white arrows) and extensive cervical lymphadenopathy (black arrows)."
+
+## rad1-2612270021c89-035
+- Image rocov2-train-045722: Bolvardi E et al. (2014), CC BY, via PubMed Central (PMC4054972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4054972>. Published caption: "Neck X-ray, lateral view; free air is indicated by arrows."
+
+## rad1-2612270021c89-037
+- Image rocov2-train-048307: Walls G et al. (2014), CC BY, via PubMed Central (PMC4046101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4046101>. Published caption: "Magnetic resonance imaging showing the left parotid gland mass in the coronal plane."
+
+## rad1-2612270021c89-042
+- Image rocov2-train-032614: Masoud MT et al. (2008), CC BY, via PubMed Central (PMC2429912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2429912>. Published caption: "Axial computed tomography scan of the patient showing a mass in the right lateral rectus."
+
+## rad1-2612270021c89-045
+- Image rocov2-test-000920: Chalard F et al. (2022), CC BY, via PubMed Central (PMC8873326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873326>. Published caption: "Right pneumoparotid complicated with deep cervical emphysema, of unknown etiology, on axial CT image. Courtesy Dr. M. Mabille (CHI Créteil, France)"
+
+## rad1-2612270021c89-050
+- Image rocov2-valid-002069: Gill S et al. (2022), CC BY, via PubMed Central (PMC9250833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250833>. Published caption: "Effacement of the airway originating at the level of the hyoid bone with near-complete effacement at the level of the thyroid cartilage and reconstitution of the airway at the level of the inferior portion of the cricoid cartilage. The top arrow shows effaceme"
+
+## rad1-2612270021c89-057
+- Image rocov2-train-019336: Peters P et al. (2010), CC BY, via PubMed Central (PMC2830934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2830934>. Published caption: "Axial intermediate T1 Fat saturated MRI, post gadolinium on lesion on right base of tongue. Lesion has irregular enhancement following gadolinium"
+
+## rad1-2612270021c89-061
+- Image rocov2-train-019726: Farhangi H et al. (2017), CC BY, via PubMed Central (PMC5610378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610378>. Published caption: "T1 MRI showing a large high-signal soft tissue mass in the nasopharyngeal area and left parapharyngeal space with ill-defined margin and significant airway narrowing"

@@ -7441,3 +7441,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-094
 - Image rocov2-train-052830: Mack R et al. (2014), CC BY, via PubMed Central (PMC4279256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279256>. Published caption: "Chest X-ray AP view showing enlarged pericardial silhouette and right hilar mass."
+
+## rad1-2612270021c89-001
+- Image rocov2-train-035022: Alnofal WY et al. (2021), CC BY, via PubMed Central (PMC7931777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931777>. Published caption: "Non-contrast coronal CT chest. The CT displayed bilateral extensive subcutaneous emphysema extending into the anterior and posterior upper part of the chest, and supraclavicular and left axillary regions in addition to pneumomediastinum. CT: computed tomograph"
+
+## rad1-2612270021c89-006
+- Image rocov2-train-048354: Chongaway A (2021), CC BY, via PubMed Central (PMC8272600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272600>. Published caption: "Preoperative chest CT following neoadjuvant chemotherapy demonstrating 9 mm nodule in the right lung. CT: computed tomography."
+
+## rad1-2612270021c89-007
+- Image rocov2-valid-003880: Rybolt LE et al. (2022), CC BY, via PubMed Central (PMC9126301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126301>. Published caption: "Initial chest X-ray upon hospital transfer demonstrating complete opacification of the left thorax (yellow arrow) with slight right-sided mediastinal shift (blue arrow)"
+
+## rad1-2612270021c89-009
+- Image rocov2-train-016483: Porpora MG et al. (2021), CC BY, via PubMed Central (PMC7967479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7967479>. Published caption: "Lung US images obtained with linear transducers, frequency 7.5 MHz, focus on the pleural line. Trapezoidal view. The pleural line is not continuous. Below the point of discontinuity (indicated by green arrows), vertical areas of white (or B lines) are visible "
+
+## rad1-2612270021c89-013
+- Image rocov2-train-011746: Matsumoto RAEK et al. (2018), CC BY, via PubMed Central (PMC6198842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198842>. Published caption: "A 41-year-old female p atient, diagnosed w ith s ystemic lupus e rythematosus and under rheumatology follow-up, who presented with coarse, dystrophic calcifications in the retroareolar region of the right breast."
+
+## rad1-2612270021c89-016
+- Image rocov2-valid-003100: Alsaggaf M et al. (2021), CC BY, via PubMed Central (PMC8664405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664405>. Published caption: "CT chest (lung window)Right upper lobe nodule (blue arrow)"
+
+## rad1-2612270021c89-017
+- Image rocov2-test-003750: Kanchustambham V et al. (2021), CC BY, via PubMed Central (PMC8016645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8016645>. Published caption: "Axial CT scan chest. The single arrow shows enlarged anterior mediastinal lymph nodes, and the double arrows indicate enlarged right paratracheal lymph nodes, respectively.CT: computed tomography"
+
+## rad1-2612270021c89-021
+- Image rocov2-test-008720: Wang X et al. (2022), CC BY, via PubMed Central (PMC8876373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8876373>. Published caption: "Esophagus barium meal examination shows esophago-respiratory fistula"
+
+## rad1-2612270021c89-024
+- Image rocov2-train-044929: Larsen TR et al. (2013), CC BY, via PubMed Central (PMC3722985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3722985>. Published caption: "Upright posterior-anterior projection chest X-ray demonstrating diffuse reticular-nodular opacities in both lungs."
+
+## rad1-2612270021c89-025
+- Image rocov2-train-039243: Malur PR et al. (2009), CC BY, via PubMed Central (PMC2876701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876701>. Published caption: "Computed tomography scan of the chest showing heterogeneously enhancing soft tissue density in the left upper lobe"
+
+## rad1-2612270021c89-038
+- Image rocov2-train-054018: Diri H et al. (2015), CC BY, via PubMed Central (PMC4460207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460207>. Published caption: "Thorax CT image showing situs inversus and an 11 cm mass opacity at the apex of right lung."

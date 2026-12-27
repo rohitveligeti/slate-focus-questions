@@ -3469,3 +3469,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-100
 - Image rocov2-train-027366: Kinoshita Y et al. (2021), CC BY, via PubMed Central (PMC8164530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164530>. Published caption: "Plain radiograph obtained at the initial visit of a 78-year-old man, showing severe heterotopic ossification around the left hip joint."
+
+## rad1-2612270021c89-019
+- Image rocov2-train-031818: Jerome TJ et al. (2020), CC BY, via PubMed Central (PMC7826292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826292>. Published caption: "Radiographs show new variant type I congenital ulna deficiency right forearm and wrist Radiographs show a new variant type I congenital ulna deficiency right forearm and wrist of an 18-year old girl at the time of skeletal maturity. The posteroanterior and lat"
+
+## rad1-2612270021c89-032
+- Image rocov2-train-057716: Bilge O et al. (2015), CC BY, via PubMed Central (PMC4423414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423414>. Published caption: "Preoperative MRI scan. T1-weighted coronal MRI scan demonstrating bilateral ON of the femoral head."
+
+## rad1-2612270021c89-055
+- Image rocov2-train-020234: Pieske O et al. (2009), CC BY, via PubMed Central (PMC2801473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2801473>. Published caption: "X-ray of the right forearm 12 months after ORIF of a 57 year old man showing a persistent non-union of the radius."
+
+## rad1-2612270021c89-071
+- Image rocov2-train-039833: Mackiewicz-Milewska M et al. (2021), CC BY, via PubMed Central (PMC8073802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073802>. Published caption: "Case 3, heterotopic ossification of left hip."

@@ -7357,3 +7357,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-099
 - Image rocov2-train-019592: Thambidorai CR et al. (2008), CC BY, via PubMed Central (PMC2788461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788461>. Published caption: "The first contrast-enhanced computed tomography (CECT) scan of the abdomen shows the heterogeneously enhancing mass (M) anterior to the aorta and inferior vena cava. The superior mesenteric vessels (V) are displaced anteriorly"
+
+## rad1-2612270021c89-023
+- Image rocov2-train-021110: Maccallum C et al. (2015), CC BY, via PubMed Central (PMC4667055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4667055>. Published caption: "CT abdomen and pelvis-sagittal view. Torsion of lipomatous appendage of falciform ligament circled."
+
+## rad1-2612270021c89-029
+- Image rocov2-train-058627: Hu J et al. (2013), CC BY, via PubMed Central (PMC3660197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3660197>. Published caption: "The enhancement scanning of transsected T1-weighted images showed a 6 cm heterogeneous right retroperitoneal mass, with great signal intensity on the edge and weaker in the center, compressing the inferior caval vein and the portal vein."
+
+## rad1-2612270021c89-030
+- Image rocov2-train-056810: Das S et al. (2021), CC BY, via PubMed Central (PMC8439412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439412>. Published caption: "Contrast-enhanced computed tomography (axial view) showing growth extending to the lesser curvature (arrow)."
+
+## rad1-2612270021c89-041
+- Image rocov2-train-017389: Kobe Y et al. (2011), CC BY, via PubMed Central (PMC3068105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3068105>. Published caption: "Fistulogram showing a fistula communicating between the rectum and the postsacral region."
+
+## rad1-2612270021c89-043
+- Image rocov2-train-021703: Tasleem A et al. (2020), CC BY, via PubMed Central (PMC7535871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535871>. Published caption: "CT abdomen transverse section showing enlarged spleen measuring 13.49 cm in largest dimension (marked in white)."
+
+## rad1-2612270021c89-048
+- Image rocov2-train-027276: Daimon A et al. (2016), CC BY, via PubMed Central (PMC5143715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143715>. Published caption: "MRI showing the narrowing of the distal extent of the ileum and the dilated proximal intestine (arrows)."
+
+## rad1-2612270021c89-049
+- Image rocov2-train-013143: Cubas V et al. (2016), CC BY, via PubMed Central (PMC4856254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856254>. Published caption: "CT showing a 20.3 cm sigmoid mass in keeping with giant diverticulum."
+
+## rad1-2612270021c89-052
+- Image rocov2-test-000528: Bagheripour MH et al. (2021), CC BY, via PubMed Central (PMC8589525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589525>. Published caption: "Male patient's abdominal CT (arrows: ascites)."
+
+## rad1-2612270021c89-053
+- Image rocov2-train-040030: Azar F et al. (2013), CC BY, via PubMed Central (PMC3765831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765831>. Published caption: "Axial, contrast-enhanced CT image demonstrates moderate hemoperitoneum in left upper quadrant centered around the spleen."
+
+## rad1-2612270021c89-054
+- Image rocov2-test-000965: Hamzoian H et al. (2022), CC BY, via PubMed Central (PMC9056755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056755>. Published caption: "Pancreatic Tail Injury on CT Imaging"
+
+## rad1-2612270021c89-056
+- Image rocov2-train-019179: Sarkar A et al. (2016), CC BY, via PubMed Central (PMC5022238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5022238>. Published caption: "WOPN imaging (coronal CT image)"
+
+## rad1-2612270021c89-060
+- Image rocov2-valid-000956: Shinde PH et al. (2022), CC BY, via PubMed Central (PMC9288225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288225>. Published caption: "CT scan depicting divarication of recti"
+
+## rad1-2612270021c89-062
+- Image rocov2-test-004183: Abuhelwa Z et al. (2021), CC BY, via PubMed Central (PMC8580209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580209>. Published caption: "CT of the abdomen showing hepatic metastatic lesions at the time of presentation and prior to chemotherapy initiation"
+
+## rad1-2612270021c89-064
+- Image rocov2-train-010493: Federico A et al. (2013), CC BY, via PubMed Central (PMC5051120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051120>. Published caption: "Abdominal computed tomography (CT) findings. Scan revealed several metastatic lesion in the liver parenchyma."
+
+## rad1-2612270021c89-065
+- Image rocov2-valid-002859: Yamamoto Y et al. (2022), CC BY, via PubMed Central (PMC9473671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9473671>. Published caption: "Contrast-enhanced computed tomography image of the abdominopelvic region showing an enlarged pancreatic head (white arrow)"
+
+## rad1-2612270021c89-066
+- Image rocov2-train-018903: Wang W et al. (2014), CC BY, via PubMed Central (PMC4156264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156264>. Published caption: "Following injection of iodinated contrast material, the mass exhibited inhomogeneous enhancement. The lumen of the transverse colon was stretched towards the mass and the wall of the transverse colon was embedded in the mass (shown by the arrow), which indicat"
+
+## rad1-2612270021c89-068
+- Image rocov2-train-058526: Zou YP et al. (2010), CC BY, via PubMed Central (PMC2834672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2834672>. Published caption: "Abdominal ultrasound examination showing a mass (arrow) in the gallbladder."

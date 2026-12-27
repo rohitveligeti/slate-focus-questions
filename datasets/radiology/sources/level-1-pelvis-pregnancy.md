@@ -937,3 +937,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-078
 - Image rocov2-train-039595: Çift T et al. (2016), CC BY, via PubMed Central (PMC5558310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558310>. Published caption: "Ultrasound image of the uterine mass"
+
+## rad1-2612270021c89-028
+- Image rocov2-train-027076: Samuel JM et al. (2021), CC BY, via PubMed Central (PMC8046566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046566>. Published caption: "Transvaginal ultrasound image at 16 weeks showing vasa previa."
+
+## rad1-2612270021c89-040
+- Image rocov2-train-044297: Martínez-Payo C et al. (2014), CC BY, via PubMed Central (PMC4101964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4101964>. Published caption: "Image at the level of the fetal pelvis. We can see a single umbilical artery surrounding the fetal bladder."
+
+## rad1-2612270021c89-072
+- Image rocov2-train-031224: Inal HA et al. (2015), CC BY, via PubMed Central (PMC4377430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4377430>. Published caption: "CT scan shows the intrauterine device in the right upper front part of the abdomen."

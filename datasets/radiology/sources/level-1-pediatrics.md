@@ -862,3 +862,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-095
 - Image rocov2-valid-004960: Neazy SA et al. (2021), CC BY, via PubMed Central (PMC8529410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529410>. Published caption: "Plain abdominal x-ray showing hugely dilated bowel loops (more likely colon) and air-fluid levels with no gas distally at the rectum.Arrow: dilated left-sided bowel loops, R: right."
+
+## rad1-2612270021c89-051
+- Image rocov2-train-025614: Kamaraj SG et al. (2020), CC BY, via PubMed Central (PMC7455810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455810>. Published caption: "Ultrasound showing severe left PUJO at presentation."

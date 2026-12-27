@@ -3067,3 +3067,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-091
 - Image rocov2-train-032058: Xie Y et al. (2014), CC BY, via PubMed Central (PMC4186608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186608>. Published caption: "Brain magnetic resonance imaging of a nodule (black arrow) measuring 0.3 cm in the right side of the pons in November 2012."
+
+## rad1-2612270021c89-002
+- Image rocov2-test-006000: Bhardwaj A et al. (2022), CC BY, via PubMed Central (PMC9465125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465125>. Published caption: "T1-weighted axial non-contrast MRI brain showing bilateral patchy hyperintense signals in bilateral basal ganglia (yellow star) regions suggestive of calcification"
+
+## rad1-2612270021c89-003
+- Image rocov2-test-004816: Alshuaylan RN et al. (2021), CC BY, via PubMed Central (PMC8557790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557790>. Published caption: "CT head.Cranial CT scan demonstrating a midline round hyperdense lesion located near the foramen of Monro (arrow) with prominent lateral ventricles."
+
+## rad1-2612270021c89-004
+- Image rocov2-test-006522: Sankhyan M et al. (2022), CC BY, via PubMed Central (PMC9433789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9433789>. Published caption: "Pre-operative, T1-weighted, axial MRI image with contrast demonstrating right cerebellar lesion.Arrow: right cerebellar lesion"

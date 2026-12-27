@@ -4597,3 +4597,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-093
 - Image rocov2-train-035620: Maaliki N et al. (2021), CC BY, via PubMed Central (PMC8141458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8141458>. Published caption: "TEE revealing vegetation at the anterior leaflet of the mitral valve."
+
+## rad1-2612270021c89-008
+- Image rocov2-train-044801: Vanerio G (2009), CC BY, via PubMed Central (PMC2735163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2735163>. Published caption: "X-ray chest AP view showing 'granny knot' of left ventricular lead in coronary sinus"
+
+## rad1-2612270021c89-010
+- Image rocov2-train-047963: Levene R et al. (2018), CC BY, via PubMed Central (PMC5840949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5840949>. Published caption: "Color Doppler showing narrowing (arrow) with marked flow acceleration in descending aorta. AAo: ascending aorta; DAo: descending aorta."
+
+## rad1-2612270021c89-020
+- Image rocov2-train-025913: Song BG et al. (2011), CC BY, via PubMed Central (PMC5358263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358263>. Published caption: "Chest roentgenogram showed normal cardiac size with calcification of the pericardium (arrows)."
+
+## rad1-2612270021c89-022
+- Image rocov2-train-050940: Paik P et al. (2018), CC BY, via PubMed Central (PMC5844666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844666>. Published caption: "Chest computed tomography (CT) scan (coronal view) with contrast performed on a prior admission confirming the presence of a duplicated superior vena cava (SVC) (marked by yellow arrow) draining into the coronary sinus."
+
+## rad1-2612270021c89-026
+- Image rocov2-test-005068: Shimada A et al. (2022), CC BY, via PubMed Central (PMC9044762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9044762>. Published caption: "Preoperative chest X-rays. A cardiothoracic ratio of 60% is noted"
+
+## rad1-2612270021c89-027
+- Image rocov2-train-055414: Shree S et al. (2021), CC BY, via PubMed Central (PMC8278257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278257>. Published caption: "Chest roentgenogram Arrow pointing left ventricular enlargement."
+
+## rad1-2612270021c89-031
+- Image rocov2-test-005366: Muhammad A et al. (2022), CC BY, via PubMed Central (PMC9113524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113524>. Published caption: "Digital subtraction angiogram of right upper lobe pulmonary artery shows an area of markedly dilated and tortuous vessels with nidi in the right middle lung zones (black arrow) which are supplied by feeders from right upper artery and draining via right superi"
+
+## rad1-2612270021c89-036
+- Image rocov2-train-007459: Bendahmash A et al. (2020), CC BY, via PubMed Central (PMC7495816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495816>. Published caption: "Echocardiography of Case 5 showing large echogenic mass attached to the anterior left ventricular wall"
+
+## rad1-2612270021c89-039
+- Image rocov2-train-028288: Pun B et al. (2021), CC BY, via PubMed Central (PMC7813112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813112>. Published caption: "Axial image shows absent LCX in atrioventricular groove (red arrows), slightly prominent RCA (white arrow), LAD (black arrow) in interventricular groove"
+
+## rad1-2612270021c89-046
+- Image rocov2-train-010030: Lennon Collins K et al. (2018), CC BY, via PubMed Central (PMC6262575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262575>. Published caption: "Axial computerised tomography (CT) showing an 8 cm × 5 cm low attenuation right sided soft tissue mass arising from pericardium and abutting the anterior mediastinum and anterior chest wall (arrows)."
+
+## rad1-2612270021c89-058
+- Image rocov2-train-004742: Salaskar A et al. (2018), CC BY, via PubMed Central (PMC6319533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319533>. Published caption: "Initial CT scan showing calcified chronic occluded IVC and abdominal wall collaterals"
+
+## rad1-2612270021c89-067
+- Image rocov2-valid-005540: Ojemolon PE et al. (2021), CC BY, via PubMed Central (PMC8659991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8659991>. Published caption: "Cardiac MRI revealed a severely dilated left ventricle with increased trabeculations within the mid to apical inferior, mid to apical lateral and true apex (highlighted by the red arrow)"
+
+## rad1-2612270021c89-070
+- Image rocov2-train-039442: Gulati V et al. (2018), CC BY, via PubMed Central (PMC5965145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965145>. Published caption: "Point-of-care cardiac ultrasound, short-axis view demonstrating right ventricular dilation (asterisk) and paradoxical septal position (arrow)."

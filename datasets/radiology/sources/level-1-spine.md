@@ -1273,3 +1273,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-068
 - Image rocov2-train-043180: Goneppanavar U et al. (2010), CC BY, via PubMed Central (PMC3021830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021830>. Published caption: "MRI neck lateral view showing thick and short neck with restricted neck extension due to fused cervical vertebrae and the depth of the trachea from skin level to be 3.4 cm"
+
+## rad1-2612270021c89-047
+- Image rocov2-train-014482: Yin Z et al. (2015), CC BY, via PubMed Central (PMC4619028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4619028>. Published caption: "Computed tomography scan of the thoracic vertebra. A destructive focus (single-headed arrow) in the bilateral vertebral plates and transverse processes was detected"

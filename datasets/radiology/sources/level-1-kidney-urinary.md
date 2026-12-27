@@ -2404,3 +2404,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021e10-096
 - Image rocov2-train-006137: Salehipour M et al. (2010), CC BY, via PubMed Central (PMC4089220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4089220>. Published caption: "Non-contrast CT scan of the abdomen showing extensive extraperitoneal perinephric gas extending to paranephric space accompanied by renal parenchymal destruction"
+
+## rad1-2612270021c89-018
+- Image rocov2-train-013945: Beiko D et al. (2013), CC BY, via PubMed Central (PMC3776540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776540>. Published caption: "Antegrade nephrostogram showing complete obliteration of the lower end of the right mid ureter (patient in prone position)."
+
+## rad1-2612270021c89-033
+- Image rocov2-train-002345: Zhao J et al. (2014), CC BY, via PubMed Central (PMC3997663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997663>. Published caption: "Radiological features of the case. Arterial-phase computed tomography scan revealing (A) a 2.5 cm-diameter solid pedunculated mass at the right side of the bladder wall, and (B) thickened anterior and right bladder walls with significant mucous membrane enhanc"
+
+## rad1-2612270021c89-034
+- Image rocov2-train-025962: Lee KH et al. (2015), CC BY, via PubMed Central (PMC4996556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996556>. Published caption: "A 3 cm nodular lesion over left lower pole kidney (arrow)."
+
+## rad1-2612270021c89-044
+- Image rocov2-train-007001: Vos N et al. (2018), CC BY, via PubMed Central (PMC6032655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032655>. Published caption: "Opposed-phase T1-weighted MR image with a hyperintense renal mass. The India ink artefact (arrow) is present at the interface of the lesion with the kidney [16]."
+
+## rad1-2612270021c89-059
+- Image rocov2-train-036531: Tariq T et al. (2018), CC BY, via PubMed Central (PMC6118292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6118292>. Published caption: "A computed tomographic (CT) scan of the pelvis shows diffuse collection of gas within the bladder wall (arrow head), and air in the peritoneum (arrow)"
+
+## rad1-2612270021c89-063
+- Image rocov2-train-055697: Acar O et al. (2013), CC BY, via PubMed Central (PMC3760117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760117>. Published caption: "Coronal MR image demonstrating a solid mass located in the left distal ureter."
+
+## rad1-2612270021c89-069
+- Image rocov2-train-035056: Ramaema DP et al. (2012), CC BY, via PubMed Central (PMC3474232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474232>. Published caption: "16-year-old adolescent male with left-to-right crossed renal ectopia. Axial CT scan with intravenous contrast-delayed phase demonstrates two normal enhancing kidneys on the right."
