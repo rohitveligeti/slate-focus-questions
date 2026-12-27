@@ -3895,3 +3895,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-057
 - Image rocov2-train-056056: van Hoef S et al. (2016), CC BY, via PubMed Central (PMC4893580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893580>. Published caption: "Anterior-posterior X-ray showing medial migration of the lag screw into the acetabulum after 12 weeks."
+
+## rad1-26122700481b8-003
+- Image rocov2-valid-007794: Shah RK et al. (2022), CC BY, via PubMed Central (PMC9238300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238300>. Published caption: "Axial MRI view demonstrating volar and dorsal extension of the fatty lesion from the middle of the palm."
+
+## rad1-26122700481b8-006
+- Image rocov2-train-027251: Ali HM (2018), CC BY, via PubMed Central (PMC6159151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Sagittal T2 fast spin echo MR image showed heterogeneous hyperintense lesion (black arrows) involving the right iliac wing and extending to the false pelvis, approaching the right paraspinal region and right gluteal region."
+
+## rad1-26122700481b8-011
+- Image rocov2-train-049532: Sachan S et al. (2021), CC BY, via PubMed Central (PMC8009643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009643>. Published caption: "MRI images of the right wrist (T1WI sagittal) showing an ill-defined soft tissue lesion involving the flexor aspect of the distal third of the forearm and wrist (thin black arrow). Lesion involving the pisiform bone (thick black arrow)."
+
+## rad1-26122700481b8-014
+- Image rocov2-train-019345: Pantazidou G et al. (2021), CC BY, via PubMed Central (PMC8086890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086890>. Published caption: "A CT scan showing an osteolytic damage to the clavicle (blue arrow)."
+
+## rad1-26122700481b8-021
+- Image rocov2-train-010397: Quinn JR et al. (2014), CC BY, via PubMed Central (PMC4137747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137747>. Published caption: "CT scan showing the mass originating from the right hip joint and extending predominantly anteriorly and medially."
+
+## rad1-26122700481b8-027
+- Image rocov2-train-045217: Long J et al. (2021), CC BY, via PubMed Central (PMC8254418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8254418>. Published caption: "Anteroposterior radiograph demonstrating a preoperative foot with hallux valgus deformity."
+
+## rad1-26122700481b8-034
+- Image rocov2-train-040130: Ghani UHM et al. (2021), CC BY, via PubMed Central (PMC8338125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8338125>. Published caption: "White arrows indicate extensive metastasis foci over bilateral femur."
+
+## rad1-26122700481b8-055
+- Image rocov2-train-044725: Smeets R et al. (2008), CC BY, via PubMed Central (PMC2358884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2358884>. Published caption: "Contrast enhanced CT, soft tissue window: Soft tissue metastasis (1 cm) in the iliocostal lumborum muscle on the right side."

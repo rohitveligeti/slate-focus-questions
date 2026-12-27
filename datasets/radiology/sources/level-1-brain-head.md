@@ -3595,3 +3595,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-087
 - Image rocov2-train-024053: Shoukat S et al. (2009), CC BY, via PubMed Central (PMC2678270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2678270>. Published caption: "Cerebral Angiogram showing the "puff of smoke" that comprises the abnormal collaterals."
+
+## rad1-26122700481b8-002
+- Image rocov2-test-000942: Khair AM et al. (2022), CC BY, via PubMed Central (PMC9023167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023167>. Published caption: "Case 4: Axial T2 MRI showing multiple, T2/FLAIR hyperintense, enhancing and non-enhancing focal lesions in the subcortical, periventricular, and deep white matter. FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-26122700481b8-012
+- Image rocov2-train-057568: Daugherty S et al. (2021), CC BY, via PubMed Central (PMC7872609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872609>. Published caption: "Computed tomography of the head without contrast in a 50-year-old male with dizziness. Black arrows identify an indeterminate 13-millimeter low density lesion in the left frontal lobe, further delineated by magnetic resonance imaging (Image 2)."
+
+## rad1-26122700481b8-016
+- Image rocov2-train-002241: Bteich F et al. (2019), CC BY, via PubMed Central (PMC6581413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6581413>. Published caption: "Obstructive hydrocephalus, magnetic resonance imaging (T2 FLAIR sequence).Note enlarged lateral and third ventricles (arrow), with associated transependymal flow of cerebrospinal fluid (asterisk) suggesting acuity of process."
+
+## rad1-26122700481b8-017
+- Image rocov2-valid-007910: Ahamed M A A et al. (2022), CC BY, via PubMed Central (PMC9547615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547615>. Published caption: "T1 weighted image - sagittal section - shows empty sella filled with CSF, with thin rim of pituitary gland along the wall of the cavity.CSF, cerebrospinal fluid"
+
+## rad1-26122700481b8-028
+- Image rocov2-train-001088: Barboura I et al. (2012), CC BY, via PubMed Central (PMC3298776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298776>. Published caption: "Brain MRI of the patient with adult form of MLD 'arrows' indicate the lesions of the white matter."
+
+## rad1-26122700481b8-030
+- Image rocov2-train-043335: Shazadeh Safavi P et al. (2017), CC BY, via PubMed Central (PMC5429150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429150>. Published caption: "Preoperative Anteroposterior AngiographyAnteroposterior Towne's view of early arterial phase angiography demonstrating nidus filling from right middle cerebral artery."
+
+## rad1-26122700481b8-047
+- Image rocov2-train-040342: Acharya S et al. (2013), CC BY, via PubMed Central (PMC4086603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086603>. Published caption: "AP view of skull showing minor degree of falx cerebri calcification"
+
+## rad1-26122700481b8-049
+- Image rocov2-valid-007669: Patel A et al. (2022), CC BY, via PubMed Central (PMC9386311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386311>. Published caption: "MRI brain with contrast, T1-weighted image showing 1.5 cm left frontal lobe lesion"
+
+## rad1-26122700481b8-056
+- Image rocov2-train-027488: Jani S et al. (2020), CC BY, via PubMed Central (PMC7519979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519979>. Published caption: "Hyperdense blood in both ventricles (left greater than right). Arrow shows left intraventricular bleeding extending into the surrounding brain parenchyma including the thalamus."

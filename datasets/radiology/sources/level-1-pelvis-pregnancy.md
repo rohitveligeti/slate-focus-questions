@@ -1216,3 +1216,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-083
 - Image rocov2-train-010559: Abesamis MG et al. (2017), CC BY, via PubMed Central (PMC5965216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965216>. Published caption: "Coronal computed tomography of the abdomen/pelvis with arrows revealing a tablet-like, radiopaque mass within the cervix extending into the uterus."
+
+## rad1-26122700481b8-032
+- Image rocov2-train-030819: Ahmadi F et al. (2012), CC BY, via PubMed Central (PMC4165959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4165959>. Published caption: "Later HSG demonstrates apparently unicornuate uterus with normal left fallopian tube"
+
+## rad1-26122700481b8-039
+- Image rocov2-test-001876: Almusalam MM et al. (2022), CC BY, via PubMed Central (PMC9167637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167637>. Published caption: "An abdominal ultrasound showing: A. The fetus’s head. B. The obstructing fibroid."
+
+## rad1-26122700481b8-043
+- Image rocov2-train-025821: Patel KH et al. (2020), CC BY, via PubMed Central (PMC7575203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7575203>. Published caption: "Pelvic MRI demonstrating intrauterine gestation and a left ovarian complex mass with layering debris approximately 33mm × 32mm in size"

@@ -8854,3 +8854,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-088
 - Image rocov2-train-025997: Verma SK et al. (2011), CC BY, via PubMed Central (PMC3109842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109842>. Published caption: "Chest radiograph showing bilateral hilar prominence"
+
+## rad1-26122700481b8-009
+- Image rocov2-train-026515: Tiwary T et al. (2020), CC BY, via PubMed Central (PMC7681942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7681942>. Published caption: "Computed tomography of the chest. Lung window showing typical B/L consolidative changes superimposed on ground glass changes (Day 3)"
+
+## rad1-26122700481b8-018
+- Image rocov2-train-018267: Mizutani E et al. (2021), CC BY, via PubMed Central (PMC8247216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8247216>. Published caption: "Chest computed tomographic scan showing a 2.0-cm soft-tissue nodule in the right upper lobe of the lung"
+
+## rad1-26122700481b8-019
+- Image rocov2-test-007835: Yang F et al. (2022), CC BY, via PubMed Central (PMC9238084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238084>. Published caption: "Plain chest CT image shows a ground glass opacity nodule (red arrow) in the right lower lobe of the lung"
+
+## rad1-26122700481b8-026
+- Image rocov2-train-056140: Arslan A et al. (2016), CC BY, via PubMed Central (PMC4955152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955152>. Published caption: "Coronal PET (positron emission tomography) image showed higher FDG (fluorodeoxyglucose) uptake in the left lung and the lymph nodes on the left side"
+
+## rad1-26122700481b8-029
+- Image rocov2-train-005432: Hu J et al. (2016), CC BY, via PubMed Central (PMC4828768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4828768>. Published caption: "Axial contrast-enhanced CT image of the chest shows a well-defined lobulated homogeneous soft tissue mass in the superior middle mediastinum with peripheral speckle calcification and mild enhancement"
+
+## rad1-26122700481b8-038
+- Image rocov2-train-036173: Unlüer EE et al. (2013), CC BY, via PubMed Central (PMC3872379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3872379>. Published caption: "Computed tomography scan shows bilateral pneumothoraces."
+
+## rad1-26122700481b8-045
+- Image rocov2-test-002331: Kaiafa G et al. (2021), CC BY, via PubMed Central (PMC8540257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8540257>. Published caption: "Chest CT scan in lung window: Bilateral ground-glass opacifications with peripheral distribution affecting the right lower lobe predominantly."
+
+## rad1-26122700481b8-046
+- Image rocov2-train-010194: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest X-ray of a 69-year-old male patient with a 2-day history of cough, adynamia, and fever who tested positive for SARS-CoV-2 on RT-PCR, showing low-attenuation pulmonary opacities (arrows) in the lung bases, more pronounced on the left."
+
+## rad1-26122700481b8-052
+- Image rocov2-train-054979: Tokui K et al. (2012), CC BY, via PubMed Central (PMC3470993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3470993>. Published caption: "Positron emission tomography (PET) imaging showing the uptake of FDG at the lower and upper lesions in the left lung."
+
+## rad1-26122700481b8-054
+- Image rocov2-test-004449: Sismeiro R et al. (2022), CC BY, via PubMed Central (PMC9119567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119567>. Published caption: "Chest CT angiography showing right retroareolar glandular tissue enlargement (arrow) and bilateral pulmonary nodules (arrowheads)"
+
+## rad1-26122700481b8-058
+- Image rocov2-train-043007: Lee K et al. (2018), CC BY, via PubMed Central (PMC5946022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5946022>. Published caption: "Radiologic findings in EoE. Focal esophageal stricture in the upper esophagus (white arrow)."
+
+## rad1-26122700481b8-061
+- Image rocov2-valid-007279: Adeniyi A et al. (2022), CC BY, via PubMed Central (PMC8900971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900971>. Published caption: "Posteroanterior chest X-ray on admission showing right lower lobe mass (arrow)"
+
+## rad1-26122700481b8-074
+- Image rocov2-train-004286: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7661012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7661012>. Published caption: "CT scan of axial section showing left lower lobe nodule (blue arrow)"
+
+## rad1-26122700481b8-075
+- Image rocov2-train-030538: Bhalme MD et al. (2009), CC BY, via PubMed Central (PMC2740017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740017>. Published caption: "Chest radiograph showing a ‘coin shaped lesion’ in the lower lobe of left lung."

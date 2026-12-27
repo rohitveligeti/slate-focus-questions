@@ -1501,3 +1501,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-029
 - Image rocov2-train-028672: Keese M et al. (2011), CC BY, via PubMed Central (PMC3179456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3179456>. Published caption: "Arterial phase computed tomography (CT) image of the erosion of the fourth lumbar vertebra."
+
+## rad1-26122700481b8-031
+- Image rocov2-train-011240: Stojanovic J et al. (2016), CC BY, via PubMed Central (PMC4908747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4908747>. Published caption: "Computed tomography of the neck shows elongated ossification of the frontal planes of the vertebral body especially at right side."
+
+## rad1-26122700481b8-035
+- Image rocov2-train-005360: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative anteroposterior roentgenogram of the lumbar spine showing narrowing of the intervertebral space (black arrows)."
+
+## rad1-26122700481b8-044
+- Image rocov2-train-052600: Teka M et al. (2020), CC BY, via PubMed Central (PMC7501750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7501750>. Published caption: "standard radiography showed osteolysis with compression of the vertebral body of C4"
+
+## rad1-26122700481b8-059
+- Image rocov2-valid-002547: Porruvecchio E et al. (2022), CC BY, via PubMed Central (PMC8776518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776518>. Published caption: "Axial MRI T2-weighted image showing abnormal bilateral high T2 cord signal in the dorsal columns over a relatively long length. The location of the signal abnormality and the length of the cord involvement are consistent with subacute combined degeneration of "
+
+## rad1-26122700481b8-063
+- Image rocov2-test-002856: Farahzadi A et al. (2022), CC BY, via PubMed Central (PMC8943113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943113>. Published caption: "Thoracic CT scan, sagittal view, shows destruction of the body of T6, T7 vertebrae"
+
+## rad1-26122700481b8-065
+- Image rocov2-train-009855: Awang SM et al. (2009), CC BY, via PubMed Central (PMC2737773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737773>. Published caption: "Sagittal T2-weighted image of the cervical spine showing an intramedullary lesion at the C5-C7 spinal vertebrae level."
+
+## rad1-26122700481b8-072
+- Image rocov2-train-050949: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2621127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2621127>. Published caption: "Lateral spine radiograph showed significant platyspondyly. A central tongue/anterior beaking associated with narrow discs was evident."

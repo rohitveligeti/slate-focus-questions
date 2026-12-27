@@ -1033,3 +1033,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-063
 - Image rocov2-train-055833: Wijerathne BT et al. (2012), CC BY, via PubMed Central (PMC3945765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945765>. Published caption: "CT image of 2 days old newborns brain.Dilated third ventricle (V) with absent thalami and basal ganglia and cerebral cortex."
+
+## rad1-26122700481b8-022
+- Image rocov2-train-005833: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2584075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584075>. Published caption: "Anteroposterior radiograph of the hand showed the absent thumb."
+
+## rad1-26122700481b8-036
+- Image rocov2-valid-009611: Cardenas J et al. (2021), CC BY, via PubMed Central (PMC8609979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8609979>. Published caption: "AP view of chest showing an elevated right hemidiaphragm in this infant with respiratory distress. Bilateral lung fields are otherwise clear."

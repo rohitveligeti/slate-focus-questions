@@ -2752,3 +2752,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-092
 - Image rocov2-train-007233: Ni H et al. (2012), CC BY, via PubMed Central (PMC3493057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3493057>. Published caption: "CT abdomen. Right adrenal mass with break down areas and calcifications."
+
+## rad1-26122700481b8-033
+- Image rocov2-train-023545: Rashid S et al. (2018), CC BY, via PubMed Central (PMC5822868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5822868>. Published caption: "Computed tomography with contrast (CT) coronal image demonstrates a heterogeneously enhancing hypodense right renal mid pole mass (red arrow) occupying the renal cortex and renal pelvis with mild surrounding fat stranding."
+
+## rad1-26122700481b8-042
+- Image rocov2-test-004913: Huang R et al. (2022), CC BY, via PubMed Central (PMC9518660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9518660>. Published caption: "CT image revealed a nodule in the left wall of the bladder (0.8 cm × 0.8 cm)."
+
+## rad1-26122700481b8-051
+- Image rocov2-valid-001076: Haider A et al. (2021), CC BY, via PubMed Central (PMC8598366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598366>. Published caption: "Absent right kidney with compensatory hypertrophy noted in the left kidney."
+
+## rad1-26122700481b8-053
+- Image rocov2-train-010833: Bouassida M et al. (2013), CC BY, via PubMed Central (PMC3708324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3708324>. Published caption: "Excretory urogram control film: homogenous dilatation of the urinary right upper tract"
+
+## rad1-26122700481b8-064
+- Image rocov2-train-039252: Yang Z et al. (2017), CC BY, via PubMed Central (PMC5556206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5556206>. Published caption: "Abdominal CT shows a solid mass with relatively low density in comparison to the adjacent muscles in the bladder."

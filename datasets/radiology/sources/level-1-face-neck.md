@@ -3514,3 +3514,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-068
 - Image rocov2-test-000064: Krishnan S et al. (2022), CC BY, via PubMed Central (PMC9270951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270951>. Published caption: "Cone-beam computed tomography scan showing radiopaque nonhomogeneous mass with calcification flecks on the lingual aspect of the right bicuspid region (arrow)."
+
+## rad1-26122700481b8-005
+- Image rocov2-train-025410: Shetty SS et al. (2018), CC BY, via PubMed Central (PMC6109540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109540>. Published caption: "Cone beam computed tomography axial view showing an elongated pterygoid hamulus."
+
+## rad1-26122700481b8-007
+- Image rocov2-train-019889: Chiofalo MG et al. (2005), CC BY, via PubMed Central (PMC1187928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1187928>. Published caption: "CT Scan showing a large solid left neck mass, with extension to the mediastinum and displacement of the trachea, oesophagus and great vessels."
+
+## rad1-26122700481b8-015
+- Image rocov2-train-016356: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Retinal detachment. B-scan reveals a classic total RD (arrow) in a 60-year-old man who came with loss of vision in his right eye. The retina has a funnel-shaped appearance due to firm attachment at the ora serrata anteriorly and the optic nerve head posteriorl"
+
+## rad1-26122700481b8-037
+- Image rocov2-train-001445: Tran D et al. (2020), CC BY, via PubMed Central (PMC7478453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478453>. Published caption: "Coronal non-contrast CT on admission. The red arrow shows marked enlargement and indistinctness of the right inferior rectus muscle indicating inflammatory changes."
+
+## rad1-26122700481b8-050
+- Image rocov2-train-020873: Velez I et al. (2011), CC BY, via PubMed Central (PMC3350266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350266>. Published caption: "Case 3. Lytic area with displaced floating tooth, right mandible."
+
+## rad1-26122700481b8-068
+- Image rocov2-train-003891: Shapiro S et al. (2018), CC BY, via PubMed Central (PMC6051265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6051265>. Published caption: "CT scan of the sinuses without contrast, frontal view. 5 mm defect in the posterior medial orbital floor with inferior displacement of the inferior rectus muscle into the defect. Soft tissue band was present from the defect to the remnant of the uncinate proce"

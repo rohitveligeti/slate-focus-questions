@@ -5269,3 +5269,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-090
 - Image rocov2-train-026971: Ahamed Riyaaz AA et al. (2016), CC BY, via PubMed Central (PMC4736389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736389>. Published caption: "2D echocardiogram showing large sessile vegetation attached to anterior mitral valve leaflet."
+
+## rad1-26122700481b8-008
+- Image rocov2-train-040091: Hong D et al. (2013), CC BY, via PubMed Central (PMC3691830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691830>. Published caption: "Vascular calcification evident on pelvic radiograph."
+
+## rad1-26122700481b8-025
+- Image rocov2-train-056159: Khajali Z et al. (2021), CC BY, via PubMed Central (PMC8179864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8179864>. Published caption: "Mild to moderate PE in the second patient was detected by TTE"
+
+## rad1-26122700481b8-048
+- Image rocov2-train-044571: Piro E et al. (2013), CC BY, via PubMed Central (PMC3666998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3666998>. Published caption: "Two-month-old patient. Contrast enhanced-MRI-angiography. Three-dimensional multiplanar reconstruction image shows normal patency of the carotid arteries and hypoplasia of the left middle cerebral artery (white arrow)."
+
+## rad1-26122700481b8-062
+- Image rocov2-train-008821: Nigro Stimato V et al. (2015), CC BY, via PubMed Central (PMC4367175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4367175>. Published caption: "Chest X-ray with prominent right cardiac border secondary to dilatation of the ascending aorta (double arrow) and absent aortic knob (arrow)."
+
+## rad1-26122700481b8-071
+- Image rocov2-train-055799: Altıntaş O et al. (2014), CC BY, via PubMed Central (PMC4158254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158254>. Published caption: "Left side: postcontrast MR T1W sagittal images clearly show a low-signal-intensity clot (white arrowheads) at the end of the left and right sigmoid sinuses extending along the jugular vein (black arrowhead)."
+
+## rad1-26122700481b8-073
+- Image rocov2-train-009668: Efthimiadis GK et al. (2007), CC BY, via PubMed Central (PMC1829155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829155>. Published caption: "Short-axis view at end diastole showing an asymmetric type hypertrophic cardiomyopathy with extreme hypertrophy of the anterior septum."

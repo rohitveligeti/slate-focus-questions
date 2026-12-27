@@ -8620,3 +8620,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700484c0-091
 - Image rocov2-train-044760: Desolneux G et al. (2009), CC BY, via PubMed Central (PMC2786995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2786995>. Published caption: "US findings showing a “bilobar” gallbladder."
+
+## rad1-26122700481b8-001
+- Image rocov2-train-020705: Farah Jde L et al. (2015), CC BY, via PubMed Central (PMC4410748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410748>. Published caption: "Abdominal tomography revealed bilateral calcifications of both adrenal glands."
+
+## rad1-26122700481b8-004
+- Image rocov2-train-025307: Platon A et al. (2016), CC BY, via PubMed Central (PMC4712503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712503>. Published caption: "Thirty-years-old man, positive for conveying dug packets. Dual-energy CT scan shows measurement of the Z(eff) within the same drug container (arrow)"
+
+## rad1-26122700481b8-010
+- Image rocov2-test-004219: Al-Najada E et al. (2022), CC BY, via PubMed Central (PMC9138704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138704>. Published caption: "Abdominal CT demonstrating diffuse pancreatic enlargement with peripancreatic fluid and fat stranding (white arrow)."
+
+## rad1-26122700481b8-013
+- Image rocov2-test-001328: Kinoshita O et al. (2022), CC BY, via PubMed Central (PMC9175309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9175309>. Published caption: "Plain computed tomography of the abdomen shows low density space-occupying lesion with largest measuring 50×37 mm (arrow head)"
+
+## rad1-26122700481b8-020
+- Image rocov2-train-051886: Toukouki A et al. (2016), CC BY, via PubMed Central (PMC6100622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100622>. Published caption: "Axial contrast-enhanced CT image: the pancreatic neoplasm (black star) and the almost entirely clotted gastric lumen (white star)."
+
+## rad1-26122700481b8-023
+- Image rocov2-train-030411: D'Onofrio M et al. (2021), CC BY, via PubMed Central (PMC8069159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8069159>. Published caption: "Pancreatic lesion with well-defined margins (arrow) on CT examination in pancreatic contrast phase."
+
+## rad1-26122700481b8-024
+- Image rocov2-train-055502: Muhammad B et al. (2021), CC BY, via PubMed Central (PMC7850036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7850036>. Published caption: "Case one: coronal slice of a CT scan of the abdomen and pelvis with intravenous contrast showing dilated large bowel."
+
+## rad1-26122700481b8-040
+- Image rocov2-train-015543: Alzaraa A et al. (2009), CC BY, via PubMed Central (PMC2769347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769347>. Published caption: "Abdominal CT showing a polyp in the ascending colon (arrow) in an 86 years-old male patient."
+
+## rad1-26122700481b8-041
+- Image rocov2-test-001711: Shih JM (2021), CC BY, via PubMed Central (PMC8747989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747989>. Published caption: "Contrast-enhanced CT, coronal section of the spleen. Contrast-enhanced computed tomography (CT) showed regions of non-enhancement in the spleen (white arrows)."
+
+## rad1-26122700481b8-057
+- Image rocov2-train-001480: Michalopoulos N et al. (2013), CC BY, via PubMed Central (PMC3568738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3568738>. Published caption: "Chest X-ray revealing pneumoperitoneum."
+
+## rad1-26122700481b8-060
+- Image rocov2-train-050109: Nobori C et al. (2016), CC BY, via PubMed Central (PMC5114765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5114765>. Published caption: "Abdominal CT. The CT scan reveals massive fluid accumulation and an irregular duodenal wall"
+
+## rad1-26122700481b8-066
+- Image rocov2-train-016902: McCreery R et al. (2019), CC BY, via PubMed Central (PMC6682232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6682232>. Published caption: "Computed tomography angiography (coronal view) demonstrating a wide, soft tissue tract between the gallbladder and proximal duodenum, containing a small amount of air (white arrow)."
+
+## rad1-26122700481b8-067
+- Image rocov2-train-045955: Chen W et al. (2017), CC BY, via PubMed Central (PMC5307766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5307766>. Published caption: "A CT scan showing a loop of intestine lumen was entrapped in the anterior abdominal wall"
+
+## rad1-26122700481b8-069
+- Image rocov2-train-048788: Acharya S et al. (2020), CC BY, via PubMed Central (PMC7455374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455374>. Published caption: "CT of the abdomen. Arrowhead shows the porcelain gallbladder. CT: computed tomography"
+
+## rad1-26122700481b8-070
+- Image rocov2-train-012361: Derouich H et al. (2015), CC BY, via PubMed Central (PMC4484323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4484323>. Published caption: "CT scan image of a PHNEC patient; CT scan showing a liver mass (segment VI and VII)"
