@@ -3673,3 +3673,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-086
 - Image rocov2-train-018766: Abdellaoui T et al. (2020), CC BY, via PubMed Central (PMC7700045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700045>. Published caption: "B-scan ultrasonography: large choroidal dome-shaped mass, with neither acoustic hollowing nor calcification, associated with a retinal detachment (subretinal fluid around the mass, without RD extending to the periphery)."
+
+## rad1-2612270055545-004
+- Image rocov2-valid-005703: Konate M et al. (2021), CC BY, via PubMed Central (PMC8692004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8692004>. Published caption: "Frontal CT section showing the filling of the left maxillary sinus."
+
+## rad1-2612270055545-007
+- Image rocov2-train-044097: Shakya H et al. (2013), CC BY, via PubMed Central (PMC3638548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638548>. Published caption: "OPG of the female patient showing multilocular radiolucent lesion & root resorption of 46."
+
+## rad1-2612270055545-008
+- Image rocov2-train-018753: Angouridakis N et al. (2011), CC BY, via PubMed Central (PMC3038985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038985>. Published caption: "Magnetic resonance image showing a soft tissue mass associated with the parotid gland."
+
+## rad1-2612270055545-011
+- Image rocov2-train-011741: Dalirsani Z et al. (2015), CC BY, via PubMed Central (PMC4409961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4409961>. Published caption: "Panoramic radiography: a well-defined radiolucency with sclerotic borders between the left first molar and the right first premolar."
+
+## rad1-2612270055545-015
+- Image rocov2-valid-008237: Mahfuri A et al. (2022), CC BY, via PubMed Central (PMC9415736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9415736>. Published caption: "Coronal section of the affected mandible shows the huge extension and thinning of the mandible. Significant expansion and absorption in the buccal and lingual plates of the mandible are clearly noted."
+
+## rad1-2612270055545-018
+- Image rocov2-train-033301: Peairs N et al. (2020), CC BY, via PubMed Central (PMC7434290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434290>. Published caption: "Computed tomography demonstrating soft tissue injury with subcutaneous air extending from the external acoustic meatus to the carotid space (arrows)."
+
+## rad1-2612270055545-026
+- Image rocov2-train-041480: Mancini L et al. (2021), CC BY, via PubMed Central (PMC8214488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214488>. Published caption: "X-ray of the premolar with the presence of residual roots and the cavity on the crown."
+
+## rad1-2612270055545-041
+- Image rocov2-train-007775: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Superior semicircular canal dehiscence. CT with a bone window and oblique reconstruction in the Pöschl plane, showing a bone defect in the superior semicircular canal."
+
+## rad1-2612270055545-044
+- Image rocov2-train-027947: Lenkeit C et al. (2020), CC BY, via PubMed Central (PMC7781885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781885>. Published caption: "Surveillance head CT showing a suspicious lesion on the left base of tongue."
+
+## rad1-2612270055545-046
+- Image rocov2-train-000016: Moen CM et al. (2021), CC BY, via PubMed Central (PMC8253495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253495>. Published caption: "CT demonstrating the minimum diameter of the patient's airway.CT: computed tomography.This CT image demonstrates the minimum luminal airway dimension found which was 8 mm x 3 mm."
+
+## rad1-2612270055545-053
+- Image rocov2-train-003165: Gupta D et al. (2021), CC BY, via PubMed Central (PMC8449572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449572>. Published caption: "bone destruction and haziness in maxillary sinus shown in axial cone beam computed tomography (CBCT) imaging"
+
+## rad1-2612270055545-056
+- Image rocov2-train-044337: Iwase M et al. (2015), CC BY, via PubMed Central (PMC4426822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426822>. Published caption: "Panoramic radiograph showing horizontally embedded canine of the left maxilla."
+
+## rad1-2612270055545-065
+- Image rocov2-train-049450: Mahto RK et al. (2018), CC BY, via PubMed Central (PMC5925185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5925185>. Published caption: "Panoramic radiograph showing maxillary the right distomolar and left paramolar (encircled)."
+
+## rad1-2612270055545-069
+- Image rocov2-train-044542: Tong F et al. (2016), CC BY, via PubMed Central (PMC5024451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5024451>. Published caption: "A CT image. Air pocket within the swelling tissues of the left neck"
+
+## rad1-2612270055545-073
+- Image rocov2-train-033583: Pasley J et al. (2012), CC BY, via PubMed Central (PMC3678816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3678816>. Published caption: "Axial image of the neck with extravasation (arrow) from the right common carotid."
+
+## rad1-2612270055545-077
+- Image rocov2-train-010507: Wang L et al. (2012), CC BY, via PubMed Central (PMC3487867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3487867>. Published caption: "Cross-section of the sternocleidomastoid muscle (SCM) in a patient with late-stage muscular torticollis. Hyperechoic signals are apparent inside the affected SCM, and no significant blood flow signal is seen."
+
+## rad1-2612270055545-079
+- Image rocov2-valid-000812: Rodrigues Santos N et al. (2022), CC BY, via PubMed Central (PMC8918092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918092>. Published caption: "Solitary median incisor tooth (pointed out by white arrow) visible in axial CT scan"
+
+## rad1-2612270055545-081
+- Image rocov2-train-052361: Rezaei F et al. (2016), CC BY, via PubMed Central (PMC5204110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5204110>. Published caption: "Panoramic radiograph demonstrating a large multilocular radiolucent lesion of the right mandible."

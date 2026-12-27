@@ -1561,3 +1561,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-090
 - Image rocov2-valid-007200: Theodorou DJ et al. (2022), CC BY, via PubMed Central (PMC9262421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262421>. Published caption: "Schmorl nodes.Sagittal MR image demonstrates large cartilaginous (Schmorl) node (arrow). Note disruption of the midportion of the vertebral end-plate (arrowhead)."
+
+## rad1-2612270055545-013
+- Image rocov2-train-012891: Negrini A et al. (2008), CC BY, via PubMed Central (PMC2639536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639536>. Published caption: "Before adult specific SEAS exercises treatment. After one year the progression was definite: right thoracic 35.5° and left lumbar 47° and SEAS specific exercises were started."
+
+## rad1-2612270055545-034
+- Image rocov2-train-026494: Odéhouri-Koudou TH et al. (2013), CC BY, via PubMed Central (PMC3784160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3784160>. Published caption: "Abdominothoracic AP view showing multiple vertebral bodies defects involving the thoracic spine with related rib abnormalities."
+
+## rad1-2612270055545-052
+- Image rocov2-train-031417: Vaishya R et al. (2015), CC BY, via PubMed Central (PMC4727955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4727955>. Published caption: "Plain radiograph, lateral view of the lumbosacral spine showing an osteolytic lesion in the L-3 vertebral body."
+
+## rad1-2612270055545-060
+- Image rocov2-valid-009544: Shi A et al. (2022), CC BY, via PubMed Central (PMC9040209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040209>. Published caption: "Castellvi grade 3b. Appreciable bilateral fusion of transverse processes with sacrum"

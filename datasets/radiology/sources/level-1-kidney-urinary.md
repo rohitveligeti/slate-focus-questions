@@ -2848,3 +2848,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-100
 - Image rocov2-train-011848: Abbas SM et al. (2007), CC BY, via PubMed Central (PMC1950882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950882>. Published caption: "CT Scan of the Pelvis showing prostatic mass."
+
+## rad1-2612270055545-003
+- Image rocov2-train-052750: Wiesel S et al. (2017), CC BY, via PubMed Central (PMC5657853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5657853>. Published caption: "Coronal CT abdomen and pelvis. A coronal view illustrating air in the bilateral renal pelvises with extension into the ureters (arrows) without parenchymal renal involvement. The fat-stranding of the bilateral kidneys is illustrated (asterisks). There is also "
+
+## rad1-2612270055545-038
+- Image rocov2-train-012923: Fuller M et al. (2016), CC BY, via PubMed Central (PMC5180074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5180074>. Published caption: "CT scan with contrast illustrating vertebral osteophytes extending from L4 and L5 vertebrae encircling ureter. Contrast is seen extravasating into the L4 and L5 disks space and the infrarenal space. Arrow demonstrates contrast extravasating into the L4 and L5 "
+
+## rad1-2612270055545-054
+- Image rocov2-train-027491: Tsiakalos A et al. (2011), CC BY, via PubMed Central (PMC3114000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114000>. Published caption: "Intravenous pyelogram showing bilateral dilation of the ureters and renal calyces, particularly on the right side, as well as a significant displacement of the urinary bladder. The test was performed one week after the initiation of intravenous antibiotic ther"
+
+## rad1-2612270055545-059
+- Image rocov2-train-024824: R J K et al. (2021), CC BY, via PubMed Central (PMC7804349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7804349>. Published caption: "CT scan showing intraluminal calcified polypoid lesion."
+
+## rad1-2612270055545-078
+- Image rocov2-train-040623: Ghaouti M et al. (2013), CC BY, via PubMed Central (PMC3546909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3546909>. Published caption: "Axial computed tomography image after intravenous contrast enhancement shows a cortical fleshy nodule of the right kidney with no involvement of the perinephric adipose."
+
+## rad1-2612270055545-087
+- Image rocov2-train-027828: Tarzamni MK et al. (2008), CC BY, via PubMed Central (PMC2577646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577646>. Published caption: "Stretching of calyces seen at IVU."
+
+## rad1-2612270055545-088
+- Image rocov2-train-026801: Efared B et al. (2017), CC BY, via PubMed Central (PMC5537993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5537993>. Published caption: "The abdominal computed tomography scan shows a left adrenal mass (red arrow) and a well-encapsulated nodule of the right adrenal gland (green arrow). The two lesions have central hypodense areas"

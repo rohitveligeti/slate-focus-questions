@@ -4042,3 +4042,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-099
 - Image rocov2-train-019366: Pezzillo F et al. (2008), CC BY, via PubMed Central (PMC2570438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570438>. Published caption: "Preoperative MRI showed a relatively dense and well-demarcated ossified mass at a juxtacortical lesion of the distal femur without medullar involvement."
+
+## rad1-2612270055545-002
+- Image rocov2-train-009129: Harlianto NI et al. (2021), CC BY, via PubMed Central (PMC8339251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339251>. Published caption: "Radiography of the left hand with evident brachydactyly of metacarpals III-V."
+
+## rad1-2612270055545-019
+- Image rocov2-train-033257: Karcich JS et al. (2015), CC BY, via PubMed Central (PMC4294178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4294178>. Published caption: "Magnetic resonance image of thumb mass."
+
+## rad1-2612270055545-022
+- Image rocov2-train-025605: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4780687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780687>. Published caption: "Lateral radiographs of the knees showing circumferential presence of diffuse heterotopic ossification"
+
+## rad1-2612270055545-028
+- Image rocov2-train-046706: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "MRI of the proximal humerus showing high signal of the bone and adjacent soft tissues."
+
+## rad1-2612270055545-030
+- Image rocov2-test-003379: AlYami AH (2021), CC BY, via PubMed Central (PMC8664369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664369>. Published caption: "Plain radiograph (oblique view) showing a heterogeneous soft-tissue swelling with calcification in the anterior aspect of the second MCPJ. MCPJ: metacarpophalangeal joint."
+
+## rad1-2612270055545-040
+- Image rocov2-train-022825: Maerz PW et al. (2014), CC BY, via PubMed Central (PMC4006575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006575>. Published caption: "Anterior-posterior pelvic film demonstrating foreign bodies throughout the right buttock."
+
+## rad1-2612270055545-050
+- Image rocov2-valid-001735: Greiner F et al. (2021), CC BY, via PubMed Central (PMC8446883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8446883>. Published caption: "Sixty-two-year-old male 54 months postsurgery with full remission of symptoms but excessive new calcification to the Achilles tendon insertion at follow-up."
+
+## rad1-2612270055545-055
+- Image rocov2-train-016112: Joshi S et al. (2021), CC BY, via PubMed Central (PMC8381674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381674>. Published caption: "Screw breakage in AP view but with graft in place and showing union."
+
+## rad1-2612270055545-066
+- Image rocov2-train-049893: Singh S et al. (2021), CC BY, via PubMed Central (PMC8345911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345911>. Published caption: "Prehospital admission anterior-posterior radiograph of pelvis indicating preexisting hip subluxation with a Reimers migration index of 40%."
+
+## rad1-2612270055545-074
+- Image rocov2-train-057906: Poletto E et al. (2021), CC BY, via PubMed Central (PMC8232729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232729>. Published caption: "X-rays of hand show radiologic features of interphalangeal involvement in PsA (asterisk)."
+
+## rad1-2612270055545-082
+- Image rocov2-test-004065: Kraler B et al. (2022), CC BY, via PubMed Central (PMC8765581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765581>. Published caption: "Anteroposterior radiograph of the pelvis at presentation with subtle erosive changes of the symphysis (arrow)."

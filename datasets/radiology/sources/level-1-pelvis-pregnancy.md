@@ -1285,3 +1285,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-088
 - Image rocov2-train-026520: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Case1: Uterine cavity with normal shape and size. Also there is rigid pipe stem appearance of the fallopian tubes"
+
+## rad1-2612270055545-010
+- Image rocov2-valid-000320: Ishikawa Y et al. (2021), CC BY, via PubMed Central (PMC8549302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549302>. Published caption: "Post-gadolinium axial magnetic resonance imaging of the pelvis showing strong and homogeneous enhancement of lesion by intravenous administration of gadolinium (yellow arrow)"
+
+## rad1-2612270055545-086
+- Image rocov2-valid-004655: Hartman NC et al. (2022), CC BY, via PubMed Central (PMC9033341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033341>. Published caption: "MRI with T2 imaging demonstrating hypointense nodule on the left testis."
+
+## rad1-2612270055545-090
+- Image rocov2-valid-009326: Andrews TJ et al. (2022), CC BY, via PubMed Central (PMC9391661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391661>. Published caption: "CT abdomen showing right hydrosalpinx"

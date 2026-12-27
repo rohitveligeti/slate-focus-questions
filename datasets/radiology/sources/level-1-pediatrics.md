@@ -1069,3 +1069,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-071
 - Image rocov2-valid-004429: Khvorostov I et al. (2022), CC BY, via PubMed Central (PMC8913180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8913180>. Published caption: "Esophagram via gastrografin swallow showing tubular esophageal duplication extending from the neck to the diaphragm."
+
+## rad1-2612270055545-051
+- Image rocov2-train-028120: Houda el M et al. (2014), CC BY, via PubMed Central (PMC4317071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317071>. Published caption: "Coronal prenatal MR image: left-sided triangular pulmonary mass of increased signal intensity. Note systemic feeding artery arising from the abdominal aorta (arraw)"

@@ -8965,3 +8965,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-096
 - Image rocov2-train-028245: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2804010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804010>. Published caption: "X-ray of abdomen, taken on 26 October 2009, showed marked faecal loading through the colon. Electrodes of Brindley stimulator, originally placed in sacral region, were no longer visible, as they had been removed. Please compare with Figure 1."
+
+## rad1-2612270055545-005
+- Image rocov2-test-006872: Belmoufid N et al. (2022), CC BY, via PubMed Central (PMC9135047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135047>. Published caption: "Contrast-enhanced CT for Case 3 (sagittal plane) demonstrating thickening of colonic wall and infiltration of the pericolic fat forming the "accordion sign" (arrows)"
+
+## rad1-2612270055545-025
+- Image rocov2-train-038370: Akella J et al. (2011), CC BY, via PubMed Central (PMC5139758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139758>. Published caption: "Chest roentgenogram showing innumerable bubbles outlining the stomach in a mottled distribution (arrow)."
+
+## rad1-2612270055545-035
+- Image rocov2-train-015625: Lv YX et al. (2014), CC BY, via PubMed Central (PMC4061322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4061322>. Published caption: "The plain film radiograph. Plain abdominal X-ray shows a retained surgical gauze (black arrow) in the abdominal cavity."
+
+## rad1-2612270055545-045
+- Image rocov2-train-040255: Jamil LH et al. (2014), CC BY, via PubMed Central (PMC3915862) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3915862>. Published caption: "Transverse CT showing severe stomach distension."
+
+## rad1-2612270055545-058
+- Image rocov2-train-023867: Barghash M et al. (2021), CC BY, via PubMed Central (PMC8405412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405412>. Published caption: "An axial abdominal CT scan image showing lobulated, fluid-attenuating mass. Mass closely abuts on small bowel loops."
+
+## rad1-2612270055545-064
+- Image rocov2-train-015309: Shimazaki J et al. (2014), CC BY, via PubMed Central (PMC4014137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4014137>. Published caption: "Barium enema reveals compression of the rectal wall and a partially uneven mucosal surface (arrow)."
+
+## rad1-2612270055545-068
+- Image rocov2-valid-008160: AlMohamedi RS et al. (2022), CC BY, via PubMed Central (PMC8853743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8853743>. Published caption: "CT scan of the abdomen showed a large upper and mid-rectal mass."
+
+## rad1-2612270055545-071
+- Image rocov2-train-037954: Ramia JM et al. (2011), CC BY, via PubMed Central (PMC3226358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3226358>. Published caption: "Abdominal CT showing a peripheral lipomatous lesion in left lateral sector."
+
+## rad1-2612270055545-076
+- Image rocov2-train-024392: Rajendiran G et al. (2011), CC BY, via PubMed Central (PMC3113364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113364>. Published caption: "CT image of the liver shows air delineating the hepatic venous system (arrow)."
+
+## rad1-2612270055545-080
+- Image rocov2-train-043576: Zhang JL et al. (2018), CC BY, via PubMed Central (PMC5901933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5901933>. Published caption: "CT image obtained in a 64-year-old man. A big lymph node with a short-axis diameter > 8 mm can be seen along the lesser curvature of the stomach."

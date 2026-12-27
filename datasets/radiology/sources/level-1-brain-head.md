@@ -3727,3 +3727,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-095
 - Image rocov2-train-028121: Menezes R et al. (2015), CC BY, via PubMed Central (PMC4616569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616569>. Published caption: "MRI findings in a patient with Multiple System Atrophy—Parkinsonian type. Sagittal view of the brain on MRI FLAIR sequence demonstrates that there is diffuse atrophy of the pons, cerebellum, and midbrain."
+
+## rad1-2612270055545-006
+- Image rocov2-train-017091: Mubarak F et al. (2018), CC BY, via PubMed Central (PMC6166905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6166905>. Published caption: "MRI T1 axial brain non-contrast. T. 1 hyperintense lobulated extra-axial mass based on middle and posterior cranial fossae"
+
+## rad1-2612270055545-017
+- Image rocov2-train-016000: Şenol Ö et al. (2016), CC BY, via PubMed Central (PMC5075467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075467>. Published caption: "T1-weighted axial MR image with contrast showing a thalamic ring-enhancing lesion in the left side of the brain"
+
+## rad1-2612270055545-020
+- Image rocov2-train-023130: Kenzaka T et al. (2021), CC BY, via PubMed Central (PMC8461943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8461943>. Published caption: "Head contrast-enhanced MRI showing meningeal thickening and contrast enhancement (red circle)"
+
+## rad1-2612270055545-043
+- Image rocov2-train-011481: Al-Dhahri SF et al. (2009), CC BY, via PubMed Central (PMC2712461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712461>. Published caption: "Brain MRI showed hemorrhagic mass involving the medial aspect of the left cerebellum and crossing the midline to the right hemisphere."
+
+## rad1-2612270055545-070
+- Image rocov2-train-051763: Ramdurg P et al. (2016), CC BY, via PubMed Central (PMC5174163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5174163>. Published caption: "Contrast sagittal MRI shows well-defined heterogeneously enhancing T1 hypo and T2 hyperintense mass in the right cerebellopontine angle causing mild mass effect on the brain stem (white arrow)."

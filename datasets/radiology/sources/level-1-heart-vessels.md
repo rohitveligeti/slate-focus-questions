@@ -5458,3 +5458,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270045296-098
 - Image rocov2-train-049058: Montcriol A et al. (2009), CC BY, via PubMed Central (PMC2737767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737767>. Published caption: "Transthoracic echocardiography showing large vegetations attached to the prosthetic mitral valve."
+
+## rad1-2612270055545-001
+- Image rocov2-train-036361: Mok Q (2017), CC BY, via PubMed Central (PMC5371593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371593>. Published caption: "CT angiogram showing left pulmonary artery sling."
+
+## rad1-2612270055545-014
+- Image rocov2-train-042167: Hangge PT et al. (2018), CC BY, via PubMed Central (PMC5977146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977146>. Published caption: "Nutcracker anatomy on computed tomography. White arrow points to compression of the left renal vein (LRV) between the superior mesenteric artery (SMA) and aorta. The black arrow points to LRV dilation."
+
+## rad1-2612270055545-032
+- Image rocov2-train-028973: Topyła-Putowska W et al. (2021), CC BY, via PubMed Central (PMC8348437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8348437>. Published caption: "Enlarged right ventricle. Two-dimensional transthoracic echocardiography (2D-TTE), parasternal long-axis view (PLAX). RV: right ventricle, LV: left ventricle, LA: left atrium."
+
+## rad1-2612270055545-039
+- Image rocov2-train-032390: Padhi SS et al. (2010), CC BY, via PubMed Central (PMC2921520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2921520>. Published caption: "Aortogram in AP view showed a large aortopulmonary collateral supplying the left lower lobe"
+
+## rad1-2612270055545-047
+- Image rocov2-train-054345: Salami MA et al. (2012), CC BY, via PubMed Central (PMC3721937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3721937>. Published caption: "Radiograph showing massive globular heart shadow."
+
+## rad1-2612270055545-057
+- Image rocov2-train-045574: Tian L et al. (2017), CC BY, via PubMed Central (PMC5460434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460434>. Published caption: "The echocardiographic study disclosed left ventricular thickening, “snowstorm” appearance of the myocardium and a small amount of excessive pericardial fluid"
+
+## rad1-2612270055545-083
+- Image rocov2-train-022508: John T et al. (2005), CC BY, via PubMed Central (PMC1156959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1156959>. Published caption: "Contrast CT thorax demonstrating filling defect and lesion in right anterior ventricular wall."
+
+## rad1-2612270055545-085
+- Image rocov2-valid-006624: Beeman A et al. (2021), CC BY, via PubMed Central (PMC8818705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8818705>. Published caption: "Axial computerized tomographic image demonstrating the double aortic arch and a very small tracheal lumen due to acute angulation between two anterior arches. Arrow 1: Right aortic arch; Arrow 2: Left aortic arch; Arrow 3: Origin of left subclavian artery; Arr"
+
+## rad1-2612270055545-089
+- Image rocov2-test-002365: Pavlou A et al. (2022), CC BY, via PubMed Central (PMC9076048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076048>. Published caption: "Apical four-chamber view of the heart on TTE showing inversion of the right atrium (a sign of tamponade). TTE: transthoracic echocardiography"
