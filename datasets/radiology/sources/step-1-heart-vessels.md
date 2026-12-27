@@ -5096,3 +5096,44 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122716015b48d3-03
 - Blood flows from the right atrium through the tricuspid valve into the right ventricle. Anatomy, Thorax, Heart, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
 - Image from rad1-261227014824b-031: Image: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "T1-Weighted Cardiac Magnetic Resonance Image Showing the Right Atrial Mass"
+
+## step1-261227162249f3e7-07
+- The coronary sinus returns most of the venous blood of the heart to the right atrium, and the Thebesian valve guards its opening. Anderson et al, Developmental, normal, and abnormal anatomy of the coronary sinus <https://pubmed.ncbi.nlm.nih.gov/41344945/>
+- Image from rad1-2612270042f42-009: Image: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Early Gadolinium Enhanced Cardiac Magnetic Resonance Image of the Right Atrial Mass"
+
+## step1-261227162249f3e7-00
+- In 215 patients with acute pulmonary embolism, an accentuated pulmonary component of the second heart sound was found in 57%. Stein et al. History and physical examination in acute pulmonary embolism. Am J Cardiol 1981 <https://pubmed.ncbi.nlm.nih.gov/7468469/>
+- In patients with subacute massive pulmonary embolism and the highest pulmonary artery pressures, the pulmonary component of the second sound was accentuated. <https://pubmed.ncbi.nlm.nih.gov/7259918/>
+- Image from rad1-2612262220634-019: Image: Andrusaitis J et al. (2018), CC BY, via PubMed Central (PMC5965129). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965129>. Published caption: "Additional view of the computed tomography pulmonary angiogram demonstrating occlusive and nonocclusive lower lobe pulmonary artery emboli bilaterally (yellow arrows). Straightening and leftward bowing (yellow line) of the interventricular septum indicating right-sided heart strain is also visible."
+
+## step1-261227162249f3e7-03
+- Percussion dullness more than 10.5 cm from the midsternal line in the left fifth intercostal space was 94% sensitive for an enlarged heart on chest X-ray. Heckerling et al., Accuracy of precordial percussion in detecting cardiomegaly <https://pubmed.ncbi.nlm.nih.gov/1835287/>
+- Image from rad1-2612270012e3a-015: Image: Wärja M et al. (2020), CC BY, via PubMed Central (PMC7754582). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7754582>. Published caption: "X-ray of the chest after HD visualizing a dilated heart"
+
+## step1-261227162249f3e7-08
+- A patient with a left atrial mass had a diastolic murmur at the apex on auscultation. Hammami et al., A neovascularized left atrial mass <https://pmc.ncbi.nlm.nih.gov/articles/PMC3337590/>
+- Image from rad1-2612270128a91-071: Image: Chaudhuri AA et al. (2016), CC BY, via PubMed Central (PMC4786083). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4786083>. Published caption: "2D transesophageal echocardiogram shows a large left atrial mass that protrudes through the mitral valve during diastole."
+
+## step1-26122716222ca83a-00
+- Right ventricular strain patterns on the ECG, such as S1Q3T3, are well known in acute pulmonary embolism. Extrinsic pulmonary artery compression mimicking acute pulmonary embolism <https://pubmed.ncbi.nlm.nih.gov/29026551/>
+- Image from rad1-2612261525fd4-096: Image: Rendo M et al. (2022), CC BY, via PubMed Central (PMC9012324). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012324>. Published caption: "Axial CT imaging revealing pulmonary embolism in the right lower lobe segmental pulmonary arteries (arrow)"
+
+## step1-26122716222ca83a-04
+- In a series of heart myxomas, 14% of patients had a diastolic murmur in the tricuspid area. Obrenovic-Kircanski et al., Myxoma of the heart: clinical features and follow-up <https://pubmed.ncbi.nlm.nih.gov/17972799/>
+- Image from rad1-26122700546c0-023: Image: Benson Z et al. (2017), CC BY, via PubMed Central (PMC5763099). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5763099>. Published caption: "Cardiac MRI demonstrating 5.3 × 5.4 right atrial mass."
+
+## step1-26122716222ca83a-01
+- In cardiac tamponade, a pulmonary artery catheter shows equalization of diastolic pressures across all heart chambers. Kearns and Walley, Tamponade: Hemodynamic and Echocardiographic Diagnosis, Chest 2018 <https://pubmed.ncbi.nlm.nih.gov/29137910/>
+- Image from rad1-2612262157df4-048: Image: Foster B et al. (2021), CC BY, via PubMed Central (PMC7978392). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7978392>. Published caption: "Cardiac MRI. Short axis steady-state free precession image demonstrating large pericardial effusion (short arrows) with blooming along the visceral and parietal pericardium (long arrows) due to hemosiderin deposition in the setting of a hemorrhagic effusion."
+
+## step1-2612271622aa1060-03
+- The height of the jugular venous pressure predicts a raised right atrial pressure measured by catheter. Wang et al., Accuracy of Ultrasound Jugular Venous Pressure Height, Ann Intern Med 2022 <https://pubmed.ncbi.nlm.nih.gov/34958600/>
+- Image from rad1-26122700484c0-038: Image: Tzachanis D et al. (2014), CC BY, via PubMed Central (PMC4241305). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241305>. Published caption: "Steady-state free precession magnetic resonance image demonstrating a broad based, isointense structure (black arrow) measuring 3 cm × 1 cm arising from the lateral wall of the right atrium adjacent to the atrioventricular junction of the right atrium. Connected to this broad based mass is an isodense, circular, well-circumscribed mass (red arrow) measuring 1 cm in diameter protruding from the broad based mass into the right atrium. RA: right atrium, RV: right ventricle, LA: left atrium, LV: left ventricle."
+
+## step1-2612271622aa1060-00
+- On CT of healthy people, segmental and subsegmental bronchi are seen next to an accompanying branch of the pulmonary artery. Kim et al., Bronchoarterial ratio on thin section CT, J Comput Assist Tomogr 1997 <https://pubmed.ncbi.nlm.nih.gov/9071307/>
+- Image from rad1-2612262220634-098: Image: Tran M et al. (2020), CC BY, via PubMed Central (PMC7467753). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467753>. Published caption: "Computed tomography (CT) of chest showing a filling defect in the right upper labor pulmonary artery extending into the segmental and subsegmental pulmonary branches consistent with an acute pulmonary embolism (yellow arrowhead). Patchy infiltrates are indicated by the red arrowhead"
+
+## step1-2612271622aa1060-02
+- In atrial fibrillation the left atrial appendage is the most common site of thrombus formation. Yu et al., Device related thrombus after left atrial appendage closure, PACE 2021 <https://pubmed.ncbi.nlm.nih.gov/33165978/>
+- Image from rad1-2612270110410-071: Image: Ciss AG et al. (2012), CC BY, via PubMed Central (PMC4008395). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008395>. Published caption: "Transesophageal image of the left atrial mass."

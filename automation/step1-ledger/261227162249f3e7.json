@@ -1,37 +1,53 @@
 {
  "run": "261227162249f3e7",
- "state": "working",
- "started": "2026-12-27T16:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:53+00:00",
  "questions": {
-  "rad1-2612262220634-019": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-015": {
-   "status": "claimed"
-  },
   "rad1-2612262125fd6-024": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives two findings, a large heart and large pulmonary arteries, and no clear cause"
   },
   "rad1-2612270128a91-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "On this single slice a student cannot tell that the small mass sits on the tricuspid valve"
   },
-  "rad1-2612270042f42-009": {
-   "status": "claimed"
+  "rad1-261226202563a-094": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
-  "rad1-2612270128a91-071": {
-   "status": "claimed"
+  "rad1-2612262126cee-045": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; Arrows mark the celiac, superior mesenteric and iliac vessels rather than the chest finding; the dissection is hard to identify on this image; text alone: right at 23% and 33%"
   },
   "rad1-26122701104e8-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 42; also defensible: It receives the pulmonary veins; also defensible: It receives the coronary sinus; finding not visible; The abnormal area cannot be identified: poor-quality fetal echo with every chamber labelled, no arrow and no clinical context; left ventricle, right atrium and left atrium could each be argued"
+  },
+  "rad1-261227002793e-082": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: It pumps blood into the aorta"
+  },
+  "rad1-2612270042f42-009": {
+   "status": "used",
+   "question": "step1-261227162249f3e7-07",
+   "fact": "right-atrial-mass-f0dbf9"
+  },
+  "rad1-2612262220634-019": {
+   "status": "used",
+   "question": "step1-261227162249f3e7-00",
+   "fact": "pulmonary-embolism-eff742"
+  },
+  "rad1-2612270012e3a-015": {
+   "status": "used",
+   "question": "step1-261227162249f3e7-03",
+   "fact": "enlarged-heart-55599a"
+  },
+  "rad1-2612270128a91-071": {
+   "status": "used",
+   "question": "step1-261227162249f3e7-08",
+   "fact": "left-atrial-mass-9e42fc"
   }
  }
 }

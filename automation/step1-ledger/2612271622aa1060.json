@@ -1,22 +1,26 @@
 {
  "run": "2612271622aa1060",
- "state": "working",
- "started": "2026-12-27T16:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:53+00:00",
  "questions": {
-  "rad1-2612262220634-098": {
-   "status": "claimed"
-  },
   "rad1-2612262139bb0-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The stem asks 'What is true of the site' without 'normally', and in this patient with a large circumferential effusion the pericardial sac holds far more than 50 mL, so the key as worded is false; add 'normally' as in q033."
   },
   "rad1-26122700484c0-038": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271622aa1060-03",
+   "fact": "mass-in-the-right-atrium-172b3d"
   },
-  "rad1-26122621239dc-015": {
-   "status": "claimed"
+  "rad1-2612262220634-098": {
+   "status": "used",
+   "question": "step1-2612271622aa1060-00",
+   "fact": "pulmonary-embolism-0491ed"
+  },
+  "rad1-2612270110410-071": {
+   "status": "used",
+   "question": "step1-2612271622aa1060-02",
+   "fact": "renal-artery-embolism-99509b"
   }
  }
 }

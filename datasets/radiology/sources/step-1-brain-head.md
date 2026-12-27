@@ -3862,3 +3862,19 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271601215dc3-21
 - The parietal bone arises from paraxial mesoderm, while the frontal bone is of neural crest origin. Li, Activation of FGF signaling mediates proliferative and osteogenic differences between neural crest derived frontal and mesoderm parietal derived bone (2010) <https://pubmed.ncbi.nlm.nih.gov/21124973/>
 - Image from rad1-2612262124a08-087: Image: Fadoukhair Z et al. (2011), CC BY, via PubMed Central (PMC3201612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3201612>. Published caption: "Sagittal T1 flair showing an expansive tumor that affects the right parietal bone in a 42-years old patient with primary non Hodgkin's lymphoma of the cranial vault"
+
+## step1-2612271622d6495c-00
+- Unilateral spatial neglect was found in 26 of 32 right-handed patients with a hemorrhage deep in the right cerebral hemisphere. Maeshima et al., Unilateral spatial neglect in patients with cerebral hemorrhage, J Clin Neurosci 2002 <https://pubmed.ncbi.nlm.nih.gov/12383412/>
+- Image from rad1-2612261513248-008: Image: Hiratsuka Y et al. (2022), CC BY, via PubMed Central (PMC8958458). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958458>. Published caption: "Computed tomography showing the right intracerebral hemorrhage (arrow)."
+
+## step1-2612271622d6495c-04
+- Lesions in the lower side part of the dominant frontal lobe have long been linked to aphasia, and frontal language regions there are essential for speech production. Bizzi et al., Aphasia induced by gliomas growing in the ventrolateral frontal region, Cortex 2012 <https://pubmed.ncbi.nlm.nih.gov/22236887/>
+- Image from rad1-261227014814c-030: Image: Arsad A et al. (2021), CC BY, via PubMed Central (PMC7987489). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7987489>. Published caption: "Axial T1-weighted post contrast-enhanced image showing an incomplete ring-enhancing lesion (short arrow) in the left frontal lobe. An eccentric focus of mural enhancement is seen (dashed arrow)."
+
+## step1-2612271622d6495c-01
+- In a review of 255 cases of tumor spread to the temporal bone, most often to its petrous part, hearing loss was the most common symptom. Jones et al., Metastatic Disease of the Temporal Bone: A Contemporary Review, Laryngoscope 2021 <https://pubmed.ncbi.nlm.nih.gov/32940937/>
+- Image from rad1-2612270004f09-016: Image: Watanabe T et al. (2010), CC BY, via PubMed Central (PMC2997228). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2997228>. Published caption: "Gadolinium-enhaced T1-weighted MR image of the brain demonstrating an enhancing mass with diffuse infiltration into the clivus and petrous bone"
+
+## step1-2612271622d6495c-02
+- The trigeminal nerve passes from the cistern in front of the pons through Meckel's cave, a dural recess in the posteromedial middle cranial fossa, and disease there causes numbness of the face. Iwasaki et al., Successful osimertinib treatment for Meckel's cave metastasis, Int Cancer Conf J 2025 <https://pubmed.ncbi.nlm.nih.gov/39758795/>
+- Image from rad1-2612270055545-006: Image: Mubarak F et al. (2018), CC BY, via PubMed Central (PMC6166905). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6166905>. Published caption: "MRI T1 axial brain non-contrast. T. 1 hyperintense lobulated extra-axial mass based on middle and posterior cranial fossae"

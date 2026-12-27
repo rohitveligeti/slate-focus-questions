@@ -6588,3 +6588,60 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122716019a050a-02
 - The thymus and the parathyroid glands are derived from the endoderm of the third pharyngeal pouch. Gardiner et al., Development 2012 <https://pubmed.ncbi.nlm.nih.gov/22912418/>
 - Image from rad1-2612270122988-003: Image: Khalid S et al. (2018), CC BY, via PubMed Central (PMC5910010). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910010>. Published caption: "CT chest showing an anterior mediastinal mass measuring 6.47 cm"
+
+## step1-26122716226caddc-03
+- In a patient with air in the retropharyngeal space and mediastinum, crepitus on both sides of the neck was the exception to an otherwise normal examination. Cho et al. 2017, Spontaneous Retropharyngeal and Mediastinal Emphysema <https://pubmed.ncbi.nlm.nih.gov/27090269/>
+- Image from rad1-26122621254a9-003: Image: Woussen S et al. (2016), CC BY, via PubMed Central (PMC5854456). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854456>. Published caption: "CT of the chest confirming a pneumomediastinum (hollow black arrowhead, hollow black arrow and hollow white arrow) associated with diffuse subcutaneous emphysema (solid white arrow), pneumo(retro)peritoneum (solid black arrow) and pneumothorax (solid black arrowhead)."
+
+## step1-26122716226caddc-27
+- The lobes of the breast drain into the lactiferous ducts, then into the lactiferous sinus and then to the nipple-areolar complex. Alex, Anatomy and Physiology of the Breast during Pregnancy and Lactation <https://pubmed.ncbi.nlm.nih.gov/32816256/>
+- Image from rad1-2612270033928-012: Image: Musaddaq B et al. (2022), CC BY, via PubMed Central (PMC8906153). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906153>. Published caption: "MRI post-contrast subtracted axial image of the breast. There is a 12 × 7 mm lesion within the lower central aspect of the breast. This demonstrated Type 3 enhancement. This was given an MRI grading of MRI 4 (BI-RADS 4B). No abnormal axillary lymph nodes were detected at the time."
+
+## step1-26122716226caddc-28
+- In pregnancy, progesterone and prolactin act together to form breast alveoli, which secrete milk during lactation. Macias H, Hinck L. Mammary gland development. 2012 <https://pubmed.ncbi.nlm.nih.gov/22844349/>
+- Image from rad1-2612270148148-067: Image: Madeira M et al. (2011), CC BY, via PubMed Central (PMC3039618). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039618>. Published caption: "Mammographic findings. Noncalcified high density mass of right breast."
+
+## step1-26122716226caddc-14
+- Pulmonary surfactant is made in alveolar type II cells, and its key components include phospholipids and surfactant proteins B and C. McCray, Therapies for neonatal diseases of the surfactant system <https://pubmed.ncbi.nlm.nih.gov/40771632/>
+- Image from rad1-26122701223de-008: Image: Sethi A et al. (2021), CC BY, via PubMed Central (PMC8026086). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026086>. Published caption: "PET scan. Hypermetabolic right lung mass abutting the mediastinum, with SUV measuring 14.4SUV: standardized uptake value; PET: positron emission tomography"
+
+## step1-26122716226caddc-23
+- The milk-producing lobes of the breast drain into the lactiferous ducts, then into the lactiferous sinus, and then to the nipple-areolar complex. Anatomy and Physiology of the Breast during Pregnancy and Lactation, Adv Exp Med Biol 2020 <https://pubmed.ncbi.nlm.nih.gov/32816256/>
+- Image from rad1-261227014814c-047: Image: Arnott W et al. (2022), CC BY, via PubMed Central (PMC9556265). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9556265>. Published caption: "MRI of breasts showing left retro-areolar lesion."
+
+## step1-26122716226caddc-26
+- In the human breast, oxytocin receptors were found in the myoepithelial cells along the ducts of normal lobules. Bussolati et al., Oxytocin receptors in carcinomas and non-neoplastic tissues of the breast, Am J Pathol 1996 <https://pubmed.ncbi.nlm.nih.gov/8669475/>
+- Image from rad1-2612270129fbf-017: Image: Cheung YC et al. (2022), CC BY, via PubMed Central (PMC9354718). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9354718>. Published caption: "CE-MRI (sagittal view) of right breast showed a 3.1-cm irregular enhanced mass (straight arrow) and a 1.1-cm circumscribe enhanced mass (curved arrow) in the upper region of right breast. CE-MRI, contrast-enhanced magnetic resonance imaging."
+
+## step1-26122716226caddc-22
+- In Pemberton sign, raising both arms turns the face red because veins are compressed at a thoracic inlet already narrowed by a mass such as a goiter. De Filippis et al., Pemberton's sign: explained nearly 70 years later, J Clin Endocrinol Metab 2014 <https://pubmed.ncbi.nlm.nih.gov/24646105/>
+- Image from rad1-2612270034181-025: Image: Mahmoud AA et al. (2022), CC BY, via PubMed Central (PMC9379981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9379981>. Published caption: "MRI Spine demonstrates heterogenous T2 lesion with enhancement in the upper mediastinum (red arrow) that abuts the ventral surface of the cervical spine without signal abnormalities of the vertebral body. (Color version of figure is available online.)"
+
+## step1-26122716226caddc-16
+- In germinal centers within the follicles of secondary lymphoid tissue, activation-induced cytidine deaminase drives hypermutation of the antibody genes of dividing B cells. Huang, Germinal Center Reaction, Adv Exp Med Biol 2020 <https://pubmed.ncbi.nlm.nih.gov/32323268/>
+- Image from rad1-2612262319dac-059: Image: Kawabata A et al. (2022), CC BY, via PubMed Central (PMC9017090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9017090>. Published caption: "FDG-PET showing the novel lymphadenopathy with an FDG uptake in the left axilla and left supraclavicular region (arrows)."
+
+## step1-26122716226caddc-18
+- After it recurs at the aortic arch, the left recurrent nerve ascends along the left side of the trachea, where surgeons look for it when they clear left paratracheal lymph nodes. Surgical anatomy of the supracarinal esophagus based on a minimally invasive approach <https://pmc.ncbi.nlm.nih.gov/articles/PMC5346129/>
+- Image from rad1-2612261616ac3-027: Image: Bach Okholm-Hansen A et al. (2014), CC BY, via PubMed Central (PMC4244116). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244116>. Published caption: "Positron emission tomography computed tomography scan of mediastinum. Increased activity equaling the mediastinal tumor mass."
+
+## step1-26122716226caddc-05
+- The compartments of a lymph node range from the subcapsular sinus to the medullary sinus in its depth. Elieh-Ali-Komi, The Impact of Mast Cells on the Anatomy, Cellular Communication, and Molecular Immune Network of Lymph Nodes <https://pubmed.ncbi.nlm.nih.gov/40175843/>
+- Fluid and cells that arrive at a node flow first through the subcapsular sinuses, as shown in rat nodes. <https://pubmed.ncbi.nlm.nih.gov/18974599/>
+- Image from rad1-2612270003e25-073: Image: Landry I et al. (2021), CC BY, via PubMed Central (PMC8493630). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8493630>. Published caption: "CT angiogram of the chest showing large mediastinal lymphadenopathy"
+
+## step1-2612271622a1b120-00
+- Dipalmitoylphosphatidylcholine makes up about half of the surfactant lipids and is mainly responsible for lowering surface tension in the alveoli. Batenburg, Surfactant phospholipids: synthesis and storage, Am J Physiol 1992 <https://pubmed.ncbi.nlm.nih.gov/1566854/>
+- Image from rad1-261227011003d-092: Image: Advani R et al. (2021), CC BY, via PubMed Central (PMC8371419). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371419>. Published caption: "Chest CT showing bilateral COVID-19 changes"
+
+## step1-2612271622a1b120-02
+- The thymus exports naive T cells to the periphery, and this output falls as the gland shrinks with age. Thapa and Farber, The Role of the Thymus in the Immune Response, Thorac Surg Clin 2019 <https://pubmed.ncbi.nlm.nih.gov/30927993/>
+- Image from rad1-2612270129bb7-056: Image: Qureshi JM et al. (2016), CC BY, via PubMed Central (PMC5143738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143738>. Published caption: "Axial CTA through the level of the aortic arch shows a homogenous anterior mediastinal mass (red arrow)."
+
+## step1-261227162286bd6c-01
+- Each lung starts as an outpouching of the foregut, and the lung bud then grows and branches repeatedly to form the airways. Schittny, Development of the lung, Cell Tissue Res 2017 <https://pubmed.ncbi.nlm.nih.gov/28144783/>
+- Image from rad1-2612262124fa1-020: Image: Klasnja S et al. (2022), CC BY, via PubMed Central (PMC9600333). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600333>. Published caption: "Ground-glass opacities on chest CT in a patient with COVID-19-related pneumonia."
+
+## step1-261227162286bd6c-02
+- The thymus normally forms in the neck from the third pharyngeal pouch and then descends to its place in the mediastinum. Krishnan et al., Ectopic cervical thymus, Ultrasound 2024 <https://pubmed.ncbi.nlm.nih.gov/39100796/>
+- Image from rad1-2612270148433-028: Image: Qureshi JM et al. (2016), CC BY, via PubMed Central (PMC5143738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143738>. Published caption: "(MR T1 postcontrast) heterogeneous anterior mediastinal mass (yellow arrow) without obvious enhancement."

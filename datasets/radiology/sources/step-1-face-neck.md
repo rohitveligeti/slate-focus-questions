@@ -3820,3 +3820,39 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271601c4c94e-01
 - The poststyloid part of the parapharyngeal space contains the carotid artery, the jugular vein and cranial nerves IX, X, XI and XII. Pandolfo et al., CT of the parapharyngeal space, Radiol Med 1987 <https://pubmed.ncbi.nlm.nih.gov/3615977/>
 - Image from rad1-2612270013f13-040: Image: Mazur-Melewska K et al. (2015), CC BY, via PubMed Central (PMC4568588). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568588>. Published caption: "MRI scan of the head and neck of 5-years old child presented the solid mass in the peripharyngeal area.  Sized 20 × 14 × 30 mm lesion modulatesd the left neck vessels and left tonsil"
+
+## step1-2612271622dee70d-02
+- The parathyroid glands lie with their hilum against the thyroid surface, and their arteries mostly run behind the thyroid lobe. Melo et al., Preservation of parathyroid vascularization in thyroid surgery, Surg Radiol Anat 2025 <https://pubmed.ncbi.nlm.nih.gov/40970952/>
+- Image from rad1-2612270027dcf-042: Image: Santiago M et al. (2013), CC BY, via PubMed Central (PMC3722978). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3722978>. Published caption: "Thyroid sonogram showing a 3.7 × 2.5 × 2.9 cm oval heterogeneous structure, in the left lobe."
+
+## step1-2612271622dee70d-07
+- Root canal sealer that enters the mandibular canal can cause numbness of the lower lip and gums by affecting the inferior alveolar nerve. Gonzalez-Martin M et al., Inferior alveolar nerve paresthesia after overfilling of endodontic sealer, J Endod 2010 <https://pubmed.ncbi.nlm.nih.gov/20647109/>
+- Image from rad1-2612270004f09-046: Image: Cousin T et al. (2017), CC BY, via PubMed Central (PMC5474343). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5474343>. Published caption: "Panoramic radiograph at first presentation. This panoramic radiograph was taken at first presentation and displays a well-demarcated, multilocular radiolucency with scalloped border between teeth #19-23. The teeth are pushed apart, especially area between #21 and 22."
+
+## step1-2612271622dee70d-04
+- Osteocytes are the most abundant cells of bone and the only cells embedded in its mineral matrix. Schneider et al., Towards quantitative 3D imaging of the osteocyte lacuno-canalicular network, Bone 2010 <https://pubmed.ncbi.nlm.nih.gov/20691297/>
+- Image from rad1-26122700484c0-023: Image: Giugliano FM et al. (2013), CC BY, via PubMed Central (PMC3637413). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637413>. Published caption: "A positron emission tomography/computed tomography scan identified increased fluorodeoxyglucose uptake in the mandible bone."
+
+## step1-2612271622dee70d-01
+- The recurrent laryngeal nerve is expected in the tracheoesophageal groove, where it is looked for in thyroid surgery. Yussuf and Iftikhar, Non-recurrent laryngeal nerve with dual branch pattern and merging <https://pubmed.ncbi.nlm.nih.gov/42931958/>
+- Image from rad1-2612270148b85-025: Image: Yoon JH et al. (2013), CC BY, via PubMed Central (PMC3591357). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591357>. Published caption: "38-year-old man with multiple thyroid nodules.A 8-mm sized hypoechoic nodule (empty arrows) with suspicious calcifications (arrows), and spiculated margins was seen in right lower isthmus on US. US assessment was suspicious malignant. Initial US-FNA was diagnosed as atypia of undetermined significance, and negative for BRAFV600E mutation. Follow-up US-FNA and BRAFV600E mutation analysis was performed 6 months later, and follow-up cytology was diagnosed as benign, but positive results on BRAFV600E mutation analysis. Surgery was performed, and this nodule was confirmed as PTC."
+
+## step1-2612271622dee70d-08
+- The masseter inserts on the angle and ramus of the mandible. StatPearls, Anatomy, Head and Neck, Masseter Muscle <https://www.ncbi.nlm.nih.gov/books/NBK539869/>
+- Image from rad1-261227000371d-050: Image: Pereira OH et al. (2013), CC BY, via PubMed Central (PMC3860146). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860146>. Published caption: "A panoramic radiograph showing a unilocular, radiolucent lesion, diffuse, associated with dental element 37."
+
+## step1-2612271622dee70d-00
+- Calcitonin-containing C cells of the human thyroid lie singly and in small groups within and beside the follicles, mostly in the upper two thirds of the lateral lobes. Wolfe HJ et al. Distribution of calcitonin-containing cells in the normal neonatal human thyroid gland. J Clin Endocrinol Metab 1975 <https://pubmed.ncbi.nlm.nih.gov/1206094/>
+- Image from rad1-26122700355ad-015: Image: Xia Y et al. (2014), CC BY, via PubMed Central (PMC4256385). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256385>. Published caption: "A 78-year-old female patient with non-diffuse PTL.The transverse sonogram shows the extremely hypoechoic lesions (arrows) with posterior acoustic enhancement (arrow heads)."
+
+## step1-2612271622dee70d-05
+- The adenoids (nasopharyngeal tonsils) are lymphoid tissue at the junction of the roof and back wall of the nasopharynx, and are part of Waldeyer's ring. Adenoid hypertrophy in children: a narrative review of pathogenesis and clinical relevance <https://pubmed.ncbi.nlm.nih.gov/37045541/>
+- Image from rad1-2612270002330-025: Image: Ao R et al. (2014), CC BY, via PubMed Central (PMC3997691). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997691>. Published caption: "18F-FDG uptake in the lesions detected by positron emission tomography/computed tomography. The (A) left nasal alar lesion, (B) nasopharyngeal neoplasm and (C) parapharyngeal lymph nodes demonstrate 18F-FDG uptake. 18F-FDG, 8-fluorine-2-fluoro-2-deoxy-d-glucose."
+
+## step1-2612271622dee70d-03
+- The spinal accessory nerve crosses the internal jugular vein in the upper neck, usually in front of it. Saman et al., Anatomic relationship between the spinal accessory nerve and the jugular vein <https://pubmed.ncbi.nlm.nih.gov/20959982/>
+- Image from rad1-2612270033928-071: Image: Tariq H et al. (2014), CC BY, via PubMed Central (PMC3932818). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932818>. Published caption: "CT scan showing anterior and posterior cervical lymphadenopathy."
+
+## step1-2612271622dee70d-06
+- The ciliary ganglion lies near the apex of the orbit, between the optic nerve and the lateral rectus muscle. Izci and Gonul, The microsurgical anatomy of the ciliary ganglion, Minim Invasive Neurosurg 2006 <https://pubmed.ncbi.nlm.nih.gov/16921456/>
+- Image from rad1-2612262126cee-082: Image: Zhu J et al. (2014), CC BY, via PubMed Central (PMC4063592). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063592>. Published caption: "Case 8, a 13-year-old female with embryonal rhabdomyosarcoma in the orbit. Axial contrast-enhanced T1-weighted imaging shows a left orbital mass with homogeneous enhancement (long arrow) extending to the left ethmoid sinus (arrowhead) and left middle cranial fossa (short arrow). The ill-defined tumor had displaced the globe laterally and superiorly."

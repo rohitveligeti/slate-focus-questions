@@ -1,34 +1,52 @@
 {
  "run": "2612271622dee70d",
- "state": "working",
- "started": "2026-12-27T16:22:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:53+00:00",
  "questions": {
-  "rad1-26122700355ad-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-025": {
-   "status": "claimed"
-  },
   "rad1-2612270027dcf-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271622dee70d-02",
+   "fact": "necrotic-left-thyroid-mass-32d97a"
   },
   "rad1-2612270004f09-046": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271622dee70d-07",
+   "fact": "root-canal-material-in-the-nerve-canal-adaf99"
+  },
+  "rad1-26122700484c0-023": {
+   "status": "used",
+   "question": "step1-2612271622dee70d-04",
+   "fact": "skull-mass-growing-into-the-head-e54afd"
+  },
+  "rad1-2612270148b85-025": {
+   "status": "used",
+   "question": "step1-2612271622dee70d-01",
+   "fact": "papillary-thyroid-cancer-322d0a"
   },
   "rad1-261227000371d-050": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271622dee70d-08",
+   "fact": "lytic-jaw-lesion-containing-a-tooth-e841c6"
+  },
+  "rad1-26122700355ad-015": {
+   "status": "used",
+   "question": "step1-2612271622dee70d-00",
+   "fact": "right-thyroid-lobe-mass-bcd73c"
+  },
+  "rad1-2612270002330-025": {
+   "status": "used",
+   "question": "step1-2612271622dee70d-05",
+   "fact": "nasopharyngeal-mass-7b510d"
+  },
+  "rad1-2612270033928-071": {
+   "status": "used",
+   "question": "step1-2612271622dee70d-03",
+   "fact": "blood-clot-in-the-internal-jugular-vein-845d8a"
+  },
+  "rad1-2612262126cee-082": {
+   "status": "used",
+   "question": "step1-2612271622dee70d-06",
+   "fact": "orbital-tumor-a51c02"
   }
  }
 }

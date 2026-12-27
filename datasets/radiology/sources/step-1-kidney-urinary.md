@@ -2434,3 +2434,23 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227160108f2ad-04
 - The human adrenal cortex has three distinct zones: the glomerulosa, the fasciculata and the reticularis. A role for the NGFI-B family in adrenal zonation and adrenocortical disease (PubMed 15666793) <https://pubmed.ncbi.nlm.nih.gov/15666793/>
 - Image from rad1-2612270042188-033: Image: Fernandes GH et al. (2010), CC BY, via PubMed Central (PMC2966986). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966986>. Published caption: "Nuclear magnetic resonance showing a mass in the left adrenal topography"
+
+## step1-2612271622050d8a-01
+- Nephrin forms the outer part of the slit diaphragm of the glomerular podocyte, the barrier that keeps protein out of urine. Kawachi H et al., Therapeutic targets in the podocyte, J Nephrol 2009 <https://pubmed.ncbi.nlm.nih.gov/19662599/>
+- Image from rad1-261226232471b-042: Image: Singh M et al. (2021), CC BY, via PubMed Central (PMC7932046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7932046>. Published caption: "Left superior renal mass"
+
+## step1-2612271622050d8a-02
+- The zona reticularis is the inner zone of the human adrenal cortex. Hornsby PJ, Aging of the human adrenal cortex, 2004 <https://pubmed.ncbi.nlm.nih.gov/15342924/>
+- Image from rad1-261227004912c-024: Image: Motta JC et al. (2020), CC BY, via PubMed Central (PMC7452247). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7452247>. Published caption: "(Case 2) Day +6Abdominal MRI: 33 mm diameter right adrenal focal lesion, which shows intermediate signal intensity at T2 and T1. The lesion is not associated with intra- or extra-cellular "fat" and presents restricted diffusion. (Red Arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## step1-2612271622050d8a-06
+- Prostate-specific antigen is a serine protease made by the epithelial cells of prostatic tissue and present at high concentration in seminal fluid. Oesterling, Prostate specific antigen: a critical assessment, J Urol 1991 <https://pubmed.ncbi.nlm.nih.gov/1707989/>
+- Image from rad1-2612270004f09-054: Image: Taleb A et al. (2009), CC BY, via PubMed Central (PMC2827129). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827129>. Published caption: "T1 weighted coronal section after injection of gadolinium shows abnormal enhancement of the prostate and the bladder base."
+
+## step1-2612271622050d8a-04
+- The genitofemoral nerve can supply the scrotal skin and gives motor fibers to the cremaster muscle. Rab M et al., Anatomic variability of the ilioinguinal and genitofemoral nerve, Plast Reconstr Surg 2001 <https://pubmed.ncbi.nlm.nih.gov/11711938/>
+- Image from rad1-26122621269c7-085: Image: Tsili AC et al. (2011), CC BY, via PubMed Central (PMC3113326). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113326>. Published caption: "Transverse T1-weighted image depicts a multilobular left scrotal mass (arrow), located in the paratesticular space. The lesion had similar signal intensity, when compared to the normal testicular parenchyma (asterisk). Left hydrocele (long arrow)."
+
+## step1-26122716222cf777-02
+- Chromaffin cells of the adrenal medulla contain phenylethanolamine N-methyltransferase (PNMT), which makes epinephrine from norepinephrine. Wong DL, Why is the adrenal adrenergic?, Endocr Pathol 2003 <https://pubmed.ncbi.nlm.nih.gov/12746560/>
+- Image from rad1-26122700484c0-078: Image: Shenouda M et al. (2016), CC BY, via PubMed Central (PMC4945327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945327>. Published caption: "Preoperative CT of the abdomen and pelvis (coronal view) showing multilobulated mass involving the right adrenal gland."

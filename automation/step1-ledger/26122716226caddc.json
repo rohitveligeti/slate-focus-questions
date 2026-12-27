@@ -1,94 +1,107 @@
 {
  "run": "26122716226caddc",
- "state": "working",
- "started": "2026-12-27T16:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:53+00:00",
  "questions": {
   "rad1-26122616126cf-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-078": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Pneumothorax facts are largely used up, and dense opacity in the other lung makes a set answer uncertain"
   },
   "rad1-26122701223de-069": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Encapsulated collections cannot be made out on this lung-window slice"
   },
   "rad1-26122700552ed-031": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-051": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Patchy ground glass with no cause; patches also show outside the site the caption names"
   },
   "rad1-26122700481b8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-059": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-027": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "The lobe or even the organ of the spots cannot be told on this flat PET view"
   },
   "rad1-261227014824b-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Nothing on this ultrasound shows a student that the tissue is breast"
   },
   "rad1-261227004912c-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Small lesion, and nothing on the image shows that the tissue is breast"
   },
-  "rad1-2612270034181-025": {
-   "status": "claimed"
+  "rad1-2612270011c2d-093": {
+   "status": "failed",
+   "note": "confidence 72; Mass is inseparable from the right atrium/pericardium at heart level, so a thymic site cannot be established from this slice; answer reached only because no cardiac or pericardial option is offered"
   },
-  "rad1-261227014814c-047": {
-   "status": "claimed"
+  "rad1-26122621588e7-097": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
   },
-  "rad1-26122700274d4-074": {
-   "status": "claimed"
+  "rad1-2612262355796-017": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 32%"
   },
-  "rad1-2612270129fbf-028": {
-   "status": "claimed"
+  "rad1-26122701224d4-002": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 32%"
   },
-  "rad1-2612270129fbf-017": {
-   "status": "claimed"
+  "rad1-2612270033928-051": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 32%"
+  },
+  "rad1-26122621254a9-003": {
+   "status": "used",
+   "question": "step1-26122716226caddc-03",
+   "fact": "retropharyngeal-and-mediastinal-emphysem-0bd939"
   },
   "rad1-2612270033928-012": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716226caddc-27",
+   "fact": "breast-mass-e93d64"
   },
   "rad1-2612270148148-067": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716226caddc-28",
+   "fact": "right-breast-mass-94c5f7"
+  },
+  "rad1-26122701223de-008": {
+   "status": "used",
+   "question": "step1-26122716226caddc-14",
+   "fact": "lung-tumor-217088"
+  },
+  "rad1-261227014814c-047": {
+   "status": "used",
+   "question": "step1-26122716226caddc-23",
+   "fact": "retroareolar-breast-mass-cb896c"
+  },
+  "rad1-2612270129fbf-017": {
+   "status": "used",
+   "question": "step1-26122716226caddc-26",
+   "fact": "right-breast-mass-dea312"
+  },
+  "rad1-2612270034181-025": {
+   "status": "used",
+   "question": "step1-26122716226caddc-22",
+   "fact": "mass-in-the-upper-mediastinum-83e648"
+  },
+  "rad1-2612262319dac-059": {
+   "status": "used",
+   "question": "step1-26122716226caddc-16",
+   "fact": "enlarged-axillary-lymph-nodes-4b0399"
+  },
+  "rad1-2612261616ac3-027": {
+   "status": "used",
+   "question": "step1-26122716226caddc-18",
+   "fact": "lesion-extending-into-the-superior-media-bf5add"
+  },
+  "rad1-2612270003e25-073": {
+   "status": "used",
+   "question": "step1-26122716226caddc-05",
+   "fact": "enlarged-mediastinal-lymph-nodes-4fe33c"
   }
  }
 }

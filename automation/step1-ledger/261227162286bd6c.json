@@ -1,16 +1,21 @@
 {
  "run": "261227162286bd6c",
- "state": "working",
- "started": "2026-12-27T16:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:53+00:00",
  "questions": {
   "rad1-2612261620373-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
   "rad1-2612262124fa1-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227162286bd6c-01",
+   "fact": "tumor-in-the-left-lung-2f5906"
   },
   "rad1-2612270148433-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227162286bd6c-02",
+   "fact": "anterior-mediastinal-mass-b6804d"
   }
  }
 }

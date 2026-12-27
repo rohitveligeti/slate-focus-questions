@@ -8390,3 +8390,39 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271601fc7b80-00
 - The alpha-1 antitrypsin that circulates in the blood is synthesized only in the liver. Callea et al., Hepatic and extrahepatic sources and manifestations in endoplasmic reticulum storage diseases, Int J Mol Sci 2021 <https://pubmed.ncbi.nlm.nih.gov/34071368/>
 - Image from rad1-261226232956d-014: Image: Costa R et al. (2014), CC BY, via PubMed Central (PMC4269308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4269308>. Published caption: "Computerized tomography showing a liver mass."
+
+## step1-26122716226a81d7-19
+- When iron load rises, hepatocytes secrete the hormone hepcidin, which makes cells take in and break down the iron exporter ferroportin. Vogt et al., On Iron Metabolism and Its Regulation, Int J Mol Sci 2021 <https://pubmed.ncbi.nlm.nih.gov/33925597/>
+- Image from rad1-2612270148fb2-007: Image: Daya R et al. (2021), CC BY, via PubMed Central (PMC8249138). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249138>. Published caption: "CT of the abdomen showing multiple irregular lesions in the liver, with the largest measuring 6.0 × 6.0 cm (white arrow)."
+
+## step1-26122716226a81d7-03
+- The coronary ligament, the falciform ligament and the triangular ligaments are peritoneal attachments of the liver to the diaphragm. Mirilas and Skandalakis, Benign anatomical mistakes: right and left coronary ligaments, Am Surg 2002 <https://pubmed.ncbi.nlm.nih.gov/12356161/>
+- Image from rad1-2612270004f09-018: Image: Mulholland P et al. (2021), CC BY, via PubMed Central (PMC8010386). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010386>. Published caption: "Axial T2 Fat-suppressed MRI image of liver. White arrow showing posterior segment VII lesion."
+
+## step1-26122716226a81d7-09
+- Lacteals are lymph vessels in the villi of the small intestine, and they drain into mesenteric lymph nodes. Bodmer, The immune anatomy of the small intestine facilitates regulatory responses <https://pubmed.ncbi.nlm.nih.gov/41808819/>
+- Image from rad1-2612270013f13-033: Image: Ajmal HB et al. (2021), CC BY, via PubMed Central (PMC8723727). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723727>. Published caption: "Abdominal computed tomography scan with contrast showing free fluid (purple arrows) around the liver, in the right iliac fossa, and pelvis, with dilated small bowel loops (red arrows)."
+
+## step1-26122716226a81d7-17
+- Vitamin B12 bound to intrinsic factor is taken up by the cubam receptor in the terminal ileum. Bell, Metformin-induced vitamin B12 deficiency, Diabetes Obes Metab 2022 <https://pubmed.ncbi.nlm.nih.gov/35491956/>
+- Image from rad1-2612270034f1f-088: Image: Zepeda MR et al. (2021), CC BY, via PubMed Central (PMC8128537). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128537>. Published caption: "Abdominal computed tomographic scan showing dilated small bowel loops with air fluid levels."
+
+## step1-26122716226a81d7-21
+- The ventral pancreatic bud gives rise to the lower head and uncinate process of the pancreas. Sakpal et al., Agenesis of the dorsal pancreas and its association with pancreatic tumors, 2009 <https://pubmed.ncbi.nlm.nih.gov/19390403/>
+- Image from rad1-2612261620373-078: Image: Kutty SA et al. (2022), CC BY, via PubMed Central (PMC9481208). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481208>. Published caption: "Contrast-enhanced CT scan showing a heterogeneously enhancing mass lesion involving the head of the pancreas (arrow) and the second part of the duodenum (D2) with cystic spaces (triangle)"
+
+## step1-26122716226a81d7-01
+- Adult hepatocytes can transform into hepatocellular carcinoma cells through a sequence of genetic alterations. Sia et al., Liver Cancer Cell of Origin, Molecular Class, and Effects on Patient Prognosis, Gastroenterology 2017 <https://pubmed.ncbi.nlm.nih.gov/28043904/>
+- Image from rad1-26122621262b3-073: Image: Geyer T et al. (2020), CC BY, via PubMed Central (PMC7824701). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7824701>. Published caption: "Sonomorphological features and histopathological assessment of poorly differentiated hepatocellular carcinoma (HCC). (a) Homogeneous, hyperechoic liver lesion in native B-mode (yellow arrow). (b) The lesion shows peripheral hypervascularization in Doppler mode (yellow arrow). (c) In CEUS, peripheral rim contrast enhancement was detected in the arterial phase (yellow arrow). (d) In the late venous phase, the lesion showed typical rapid wash-out (yellow arrow), thus indicating HCC. (e) Hematoxylin and Eosin staining of the suspicious lesion, 20× magnification. Poorly differentiated hepatocellular carcinoma with concomitant necrosis (black star) and fibrous septa (black arrow) is shown."
+
+## step1-26122716226a81d7-14
+- Hepatic stellate cells lie in the space of Disse, between the liver sinusoid and the adjacent hepatocytes. Brunt et al., Pathology of the liver sinusoids, Histopathology 2014 <https://pubmed.ncbi.nlm.nih.gov/24393125/>
+- Image from rad1-26122700211e5-024: Image: Neofytou K et al. (2013), CC BY, via PubMed Central (PMC3600255). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600255>. Published caption: "Abdominal CT scan, with intravenous contrast showing several hypodense lesions on both liver lobes. Arrow shows lesion with calcifications."
+
+## step1-26122716226a81d7-13
+- The midgut normally herniates at the umbilicus early in the first trimester, and the intestine has returned to the peritoneal cavity by about 10 to 12 weeks. Schmidt et al., Sonographic visualization of physiologic anterior abdominal wall hernia in the first trimester, Obstet Gynecol 1987 <https://pubmed.ncbi.nlm.nih.gov/2952912/>
+- Image from rad1-26122702027e8-035: Image: Larentzakis A et al. (2008), CC BY, via PubMed Central (PMC2561010). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2561010>. Published caption: "CT-scan of the abdomen: This image shows an oval umbilical mass measured 2 cm."
+
+## step1-26122716226a81d7-00
+- Intussusception is the telescoping of a proximal segment of the gastrointestinal tract into the lumen of the adjacent segment. Intussusception of the bowel in adults: a review (PubMed 19152443) <https://pubmed.ncbi.nlm.nih.gov/19152443/>
+- Image from rad1-2612261620821-097: Image: Eze VN (2016), CC BY, via PubMed Central (PMC6180850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Longitudinal view of intussuscepted bowel on ultrasound measuring 8.2 cm."

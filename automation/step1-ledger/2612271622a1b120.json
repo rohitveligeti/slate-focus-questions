@@ -1,22 +1,21 @@
 {
  "run": "2612271622a1b120",
- "state": "working",
- "started": "2026-12-27T16:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:53+00:00",
  "questions": {
-  "rad1-261227011003d-092": {
-   "status": "claimed"
-  },
   "rad1-26122621264f7-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%; The caption reports lung metastasis as well as the pleural effusion, so 'A phospholipid lowers surface tension' (alveoli) is a second right option, and the explanation omits the metastasis and wrongly rules out the lung."
+  },
+  "rad1-261227011003d-092": {
+   "status": "used",
+   "question": "step1-2612271622a1b120-00",
+   "fact": "right-upper-lobe-mass-with-high-tracer-u-d465a7"
   },
   "rad1-2612270129bb7-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-042": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271622a1b120-02",
+   "fact": "anterior-mediastinal-mass-13d900"
   }
  }
 }

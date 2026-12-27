@@ -1,76 +1,101 @@
 {
  "run": "26122716226a81d7",
- "state": "working",
- "started": "2026-12-27T16:22:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:38:52+00:00",
  "questions": {
-  "rad1-2612261620821-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-018": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-052": {
-   "status": "claimed"
-  },
   "rad1-261227002820a-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mesenteric mass and dilated bowel together, two abnormal places"
   },
   "rad1-26122700552ed-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in both liver and pancreas, no cause and no single place"
   },
   "rad1-2612270110410-058": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-056": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-067": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "caliber change is too subtle on one pelvic slice"
   },
   "rad1-26122701102e7-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid in several spaces plus a dilated bile duct, no cause given"
   },
   "rad1-2612270110f7f-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass in the ascending colon is not clear on this slice, and the ileum is abnormal too"
   },
-  "rad1-2612261620373-078": {
-   "status": "claimed"
+  "rad1-261227014804b-056": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Villi with a central lacteal; finding not visible; The arrowed mass could be a mesenteric node (lymph sinus) or a jejunal tumor (villi); one CT slice does not settle it, so two answers are defensible."
+  },
+  "rad1-261226182996d-029": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262215b45-003": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-26122701105c1-024": {
+   "status": "failed",
+   "note": "tester chose Anterior pararenal space; finding not visible; The confluent mass involves the retroperitoneum, pancreas region and mesenteric root, so both the anterior pararenal space and the root of the mesentery are defensible."
+  },
+  "rad1-26122700545a0-067": {
+   "status": "failed",
+   "note": "tester chose Enzymes leak and digest nearby fat; Arrow points at a wide, enhancing portal/mesenteric vein, not at the pancreas or fat stranding; with a large spleen this also supports the portal hypertension option, so the main finding is ambiguous"
   },
   "rad1-2612270055a38-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 23% and 28%"
+  },
+  "rad1-2612270148fb2-007": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-19",
+   "fact": "large-collection-in-the-liver-85e6c1"
+  },
+  "rad1-2612270004f09-018": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-03",
+   "fact": "liver-abscess-df30b5"
+  },
+  "rad1-2612270013f13-033": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-09",
+   "fact": "mass-of-the-small-bowel-0d4ecf"
+  },
+  "rad1-2612270034f1f-088": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-17",
+   "fact": "swallowed-foreign-body-in-the-small-bowe-ba2bd2"
+  },
+  "rad1-2612261620373-078": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-21",
+   "fact": "mass-of-the-uncinate-process-of-the-panc-0865c9"
+  },
+  "rad1-26122621262b3-073": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-01",
+   "fact": "hepatocellular-carcinoma-6573b8"
+  },
+  "rad1-26122700211e5-024": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-14",
+   "fact": "blood-under-the-liver-capsule-0812f4"
+  },
+  "rad1-26122702027e8-035": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-13",
+   "fact": "umbilical-mass-778369"
+  },
+  "rad1-2612261620821-097": {
+   "status": "used",
+   "question": "step1-26122716226a81d7-00",
+   "fact": "intussusception-94ef2e"
   }
  }
 }
