@@ -3340,3 +3340,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-083
 - Image rocov2-train-032289: Cherix S et al. (2014), CC BY, via PubMed Central (PMC4088300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4088300>. Published caption: "Coronal-reformatted CT image demonstrating multiple bilateral NOFs of both the distal femurs and proximal tibias."
+
+## rad1-2612270025f03-010
+- Image rocov2-train-018343: Bastien N et al. (2021), CC BY, via PubMed Central (PMC8059998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059998>. Published caption: "Radiograph of 27-year-old man demonstrating poorly defined lytic lesion in diaphysis of tibia with endosteal scalloping (case 1: AP and lateral radiographs of diaphyseal tibia lesion)."
+
+## rad1-2612270025f03-017
+- Image rocov2-train-053424: Cooney DR et al. (2011), CC BY, via PubMed Central (PMC3084168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3084168>. Published caption: "X-ray reveals soft-tissue gas consistent with gangrene."
+
+## rad1-2612270025f03-025
+- Image rocov2-test-003040: Lungu CN et al. (2022), CC BY, via PubMed Central (PMC9498625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498625>. Published caption: "The CT angiographic scan of the lower limb shows the nodular formation with a vascular pedicle connected to the profound femoral artery. Blood vessels are also noticed inside (Supplemental Figure S1)."
+
+## rad1-2612270025f03-050
+- Image rocov2-train-006356: Shenoy KS et al. (2013), CC BY, via PubMed Central (PMC3753745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3753745>. Published caption: "X-ray of the pelvis with both hips showing a well-defined eccentric osteolytic lesion involving the left greater trochanter with an enlarged soft tissue shadow adjacent to it."
+
+## rad1-2612270025f03-056
+- Image rocov2-train-045974: Fukui S et al. (2015), CC BY, via PubMed Central (PMC4616402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616402>. Published caption: "X-ray of the patient's right elbow joint. Osteolysis is seen (arrow)."

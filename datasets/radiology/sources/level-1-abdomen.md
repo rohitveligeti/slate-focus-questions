@@ -7003,3 +7003,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-100
 - Image rocov2-train-006381: Urita Y et al. (2009), CC BY, via PubMed Central (PMC2716679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2716679>. Published caption: "Abdominal plain radiograph of case 2 on admission showed multiple dilated gas-filled small-bowel loops, with no dilatation of the colon one day after undergoing surgical treatment."
+
+## rad1-2612270025f03-002
+- Image rocov2-train-048388: BaniHani MN et al. (2009), CC BY, via PubMed Central (PMC2703639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2703639>. Published caption: "Large abdominal mass."
+
+## rad1-2612270025f03-004
+- Image rocov2-train-019132: Balmforth D et al. (2011), CC BY, via PubMed Central (PMC3132497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3132497>. Published caption: "CT scan showing a 4.7 cm solitary splenic lesion."
+
+## rad1-2612270025f03-005
+- Image rocov2-valid-006512: Grosshauser M et al. (2022), CC BY, via PubMed Central (PMC9497707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9497707>. Published caption: "Conventional radiography showing the ingested magnets."
+
+## rad1-2612270025f03-011
+- Image rocov2-test-004066: Herrera Ortiz AF et al. (2021), CC BY, via PubMed Central (PMC8765673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765673>. Published caption: "Non-contrast abdominal CT in axial view.Intraperitoneal emphysema (white arrows) with retroperitoneal extension (orange arrows). These findings are consistent with the intraperitoneal and retroperitoneal extension of FG.CT: computed tomography; FG: Fournier’s "
+
+## rad1-2612270025f03-012
+- Image rocov2-train-059416: Van Dorpe J et al. (2017), CC BY, via PubMed Central (PMC5854327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854327>. Published caption: "Enhanced axial CT image of the abdomen showing multiple small non-enhancing hypodense liver lesions (arrows)."
+
+## rad1-2612270025f03-013
+- Image rocov2-train-020390: Ray Choudhury S et al. (2020), CC BY, via PubMed Central (PMC7502424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502424>. Published caption: "CECT scan of the abdomen, axial view, showing well-capsulated solid lesion in head and uncinate process of pancreas, with capsular enhancement (marked with blank arrow) and central scattered calcification (marked with solid arrow)CECT: contrast-enhanced comput"
+
+## rad1-2612270025f03-015
+- Image rocov2-train-050350: Nannaka VB et al. (2016), CC BY, via PubMed Central (PMC4793099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4793099>. Published caption: "CT of the abdomen without contrast showed markedly enlarged abnormal heterogeneous liver."
+
+## rad1-2612270025f03-016
+- Image rocov2-train-005083: Masood U et al. (2016), CC BY, via PubMed Central (PMC5093235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093235>. Published caption: "Sagittal view of CT scan of the abdomen showing ascending colon thickening (arrow)."
+
+## rad1-2612270025f03-018
+- Image rocov2-test-007146: Kandhi S et al. (2022), CC BY, via PubMed Central (PMC9203249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203249>. Published caption: "Computerized tomographic image of abdomen (sagittal view) showing the large stool burden in sigmoid colon and rectum (red arrow)"
+
+## rad1-2612270025f03-030
+- Image rocov2-train-019898: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced abdominal CT shows retroperitoneal lymph nodes (arrows)."
+
+## rad1-2612270025f03-043
+- Image rocov2-train-047309: Mousa H et al. (2021), CC BY, via PubMed Central (PMC8153524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8153524>. Published caption: "A 29-year-old woman presented with epigastric and lower abdominal pain, fresh vaginal bleeding, and weight loss. Coronal CT scan of the abdomen with intravenous contrast revealed a non-enhanced complex mass lesion measures 4 × 2.5 cm anterior and to the right "
+
+## rad1-2612270025f03-045
+- Image rocov2-train-034629: Logue JA et al. (2015), CC BY, via PubMed Central (PMC4637484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4637484>. Published caption: "Acute walled-off pancreatic necrotic collection (W. O. P. N) at 6 weeks."
+
+## rad1-2612270025f03-048
+- Image rocov2-train-025966: Itoh T et al. (2008), CC BY, via PubMed Central (PMC2276505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2276505>. Published caption: "Computed tomography (CT) shows the enlarged duodenum and a mass lesion protruding into the muscular layer of the abdominal wall (arrowhead)."
+
+## rad1-2612270025f03-049
+- Image rocov2-train-019040: Pinotti E et al. (2017), CC BY, via PubMed Central (PMC5461669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5461669>. Published caption: "Contrast-enhanced CT-scan with detection of multiple hypodense pancreatic lesions"
+
+## rad1-2612270025f03-051
+- Image rocov2-train-058308: McNally M et al. (2017), CC BY, via PubMed Central (PMC5385904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385904>. Published caption: "CT abdomen axial view showing thickening of the small bowel wall as indicated by the arrows. March 2011."
+
+## rad1-2612270025f03-058
+- Image rocov2-train-013442: Chiloiro S et al. (2019), CC BY, via PubMed Central (PMC6582702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6582702>. Published caption: "Gallium-68 labeled somatostatin receptor PET-CT showed uptake in 3 Gallium-68 labeled somatostatin receptor PET-CT showed an uptake in 3 nodules in the pancreas."
+
+## rad1-2612270025f03-061
+- Image rocov2-train-022176: Sankar S et al. (2008), CC BY, via PubMed Central (PMC2570680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570680>. Published caption: "Massive bilobar liver metastasis."
+
+## rad1-2612270025f03-072
+- Image rocov2-train-045219: Rekik NM et al. (2010), CC BY, via PubMed Central (PMC3014836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3014836>. Published caption: "CT scan of the abdomen demonstrating a 2.5 × 4.0 cm mass in the right adrenal gland."
+
+## rad1-2612270025f03-075
+- Image rocov2-valid-005366: Wang Y et al. (2022), CC BY, via PubMed Central (PMC9276294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276294>. Published caption: "CT scan images of the omental torsion with concentric lines of fat and fibrous tissue surrounding the high density of central vessel at the right lower quadrant and iliac fossa (red arrow)."
+
+## rad1-2612270025f03-076
+- Image rocov2-train-056063: Patel TH et al. (2010), CC BY, via PubMed Central (PMC2831458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831458>. Published caption: "Standard axial image from the contrast enhance MDCT does show the antral lesion in retrospect (arrow). However, the radiologist did not note this on the initial interpretation."
+
+## rad1-2612270025f03-078
+- Image rocov2-train-043542: Zvizdic Z et al. (2019), CC BY, via PubMed Central (PMC6363666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6363666>. Published caption: "A plain abdominal radiograph showing a massive pneumoperitoneum within the abdominal cavity."
+
+## rad1-2612270025f03-079
+- Image rocov2-valid-009637: Stephenson SG et al. (2022), CC BY, via PubMed Central (PMC8859820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8859820>. Published caption: "Initial anterior radiograph showing two clusters of three 5 mm spherical magnets in the right abdomen."
+
+## rad1-2612270025f03-080
+- Image rocov2-train-052020: Saito A et al. (2021), CC BY, via PubMed Central (PMC8099007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099007>. Published caption: "Non-contrasted CT scan of the abdomen and pelvis (coronal view).The white arrow points at a large, abnormal heterogeneous structure that was found at the level of the head of the pancreas. Due to the mass effect of this structure, there is common bile duct com"

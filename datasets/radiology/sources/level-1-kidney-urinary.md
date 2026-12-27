@@ -2293,3 +2293,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-098
 - Image rocov2-train-006676: Inagaki Y et al. (2021), CC BY, via PubMed Central (PMC8040231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040231>. Published caption: "X-ray examination results 20 h after admission revealed residual radiopaque dye used for computed tomography (CT) in the dilated bladder"
+
+## rad1-2612270025f03-014
+- Image rocov2-valid-002974: Chippa V et al. (2022), CC BY, via PubMed Central (PMC9552574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552574>. Published caption: "Non-enhanced CT image showing gas in the bladder (white arrow), transplanted distal ureter (red arrow), and native distal ureters (yellow arrow)."
+
+## rad1-2612270025f03-023
+- Image rocov2-train-049725: Hirano D et al. (2018), CC BY, via PubMed Central (PMC5820658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820658>. Published caption: "Pelvic MRI. Pelvic MRI T2 showed a 2.5 cm relatively homogenous mass (allow) in the right lateral bladder wall without extending base of the bladder wall."
+
+## rad1-2612270025f03-029
+- Image rocov2-train-011426: Mustafa S et al. (2011), CC BY, via PubMed Central (PMC3714050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3714050>. Published caption: "Abdominal Computed Tomography scan image of the patient with HPRC: The abdomen CT scan with contrast of the patient showing a well defined homogeneous hypodense mass of 1.3×1.9 cm in the right kidney."
+
+## rad1-2612270025f03-033
+- Image rocov2-train-053612: Sappal S et al. (2016), CC BY, via PubMed Central (PMC4996628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996628>. Published caption: "CT image. Transverse cut in cortical phase. An enhancing renal mass (black arrow) is seen at the upper pole of the right kidney and is abutting the lateral limb of the right adrenal gland."
+
+## rad1-2612270025f03-036
+- Image rocov2-train-016584: Ragoori D et al. (2018), CC BY, via PubMed Central (PMC6220595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6220595>. Published caption: "A simultaneous antegrade and retrograde pyelogram showing a long-segment (4 cm) upper ureteral defect. Abrupt contrast cut-off in renal pelvis and upper ureter highlighting the ureteric defect (arrow)."
+
+## rad1-2612270025f03-040
+- Image rocov2-valid-006389: Lim W et al. (2022), CC BY, via PubMed Central (PMC8947949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947949>. Published caption: "CT scan of the abdomen and pelvis showing bilateral perinephric fat stranding.CT: computed tomography"
+
+## rad1-2612270025f03-057
+- Image rocov2-test-004947: Tekbaş A et al. (2022), CC BY, via PubMed Central (PMC9114013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9114013>. Published caption: "Patient c3; first CT of the pelvis, 1 day prior to first histology of malignancy: Space occupying lesion in the small pelvis with right shift of the bladder and affection of the sigmoid"
+
+## rad1-2612270025f03-070
+- Image rocov2-train-044913: Harel M et al. (2014), CC BY, via PubMed Central (PMC4036602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4036602>. Published caption: "Scrotal sonogram demonstrating a 0.7 × 0.8 × 0.6 cm hypoechoic, vascular, heterogeneous lesion superior to the normal right testicle."
+
+## rad1-2612270025f03-077
+- Image rocov2-train-029496: Kholis K et al. (2021), CC BY, via PubMed Central (PMC8486933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486933>. Published caption: "urologic ultrasonography showed a hyperechoic image in the bladder with sizes of 175 mm x 125 mm (red arrow)"

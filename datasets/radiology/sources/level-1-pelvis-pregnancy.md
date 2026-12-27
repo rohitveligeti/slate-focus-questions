@@ -880,3 +880,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-090
 - Image rocov2-valid-001464: Ghorpade R et al. (2022), CC BY, via PubMed Central (PMC9403212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403212>. Published caption: "CT scan of the abdomen and pelvis showing complex air bubbles in the uterine cavity (white arrow) suggesting a fistulous tract between the uterine cavity and the small intestine."
+
+## rad1-2612270025f03-068
+- Image rocov2-train-009430: Sahdev A (2016), CC BY, via PubMed Central (PMC4971689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4971689>. Published caption: "Seventy-six year old woman with a right sided malignant ovarian mass (arrow head). The mass extends to the right pelvic side wall and abuts the right external iliac vein (arrows). A distance of less than 3 mm from the pelvic side wall structures is highly sugg"

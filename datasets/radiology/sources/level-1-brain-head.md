@@ -2953,3 +2953,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-087
 - Image rocov2-train-015313: Kalia V et al. (2010), CC BY, via PubMed Central (PMC2963744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963744>. Published caption: "Axial T2W MRI of the brain shows symmetric areas of hyperintensity involving the splenium of the corpus callosum (arrow)"
+
+## rad1-2612270025f03-001
+- Image rocov2-test-000321: Sehgal V et al. (2022), CC BY, via PubMed Central (PMC9386328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386328>. Published caption: "Hyperintense areas are seen in the pons and both middle cerebellar peduncles (RT >LT) on FLAIR images FLAIR - fluid attenuated inversion recovery, RT - right, LT - left"
+
+## rad1-2612270025f03-003
+- Image rocov2-valid-003027: Chandra MS et al. (2022), CC BY, via PubMed Central (PMC9531848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9531848>. Published caption: "Axial view of T2 weighted MRI depicting hyperintensity in left parietal lobe MRI, magnetic resonance imaging"
+
+## rad1-2612270025f03-006
+- Image rocov2-valid-002917: Chhetri S et al. (2022), CC BY, via PubMed Central (PMC9422295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422295>. Published caption: "18F-FDG PET-CECT brain shows two discrete FDG avid enhancing masses."
+
+## rad1-2612270025f03-021
+- Image rocov2-train-047919: Bechri H et al. (2020), CC BY, via PubMed Central (PMC7532844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532844>. Published caption: "T2 axial MRI showing the lesion posterior to the clivus, with a brainsterm compression"
+
+## rad1-2612270025f03-034
+- Image rocov2-test-007961: Ahamed M A A et al. (2022), CC BY, via PubMed Central (PMC9547615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547615>. Published caption: "T2 weighted image - coronal view - CSF filling the empty sella.CSF, cerebrospinal fluid"
+
+## rad1-2612270025f03-059
+- Image rocov2-train-027996: Kabi A et al. (2021), CC BY, via PubMed Central (PMC8371563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371563>. Published caption: "Non-contrast CT scan of the patient showing contusion in the left frontal lobe."
+
+## rad1-2612270025f03-063
+- Image rocov2-train-022013: Ibrahim U et al. (2017), CC BY, via PubMed Central (PMC5378472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5378472>. Published caption: "MRI brain Extensive smooth dural involvement over the cerebral hemispheres more prominent on the right.MRI: Magnetic resonance imaging"
+
+## rad1-2612270025f03-066
+- Image rocov2-train-010578: Gillespie M et al. (2020), CC BY, via PubMed Central (PMC7676777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676777>. Published caption: "Intracranial air noted on patient’s computed tomography of the head. Arrow 1 indicates multiple foci of air within the right temporalis muscle. Arrow 2 indicates a focus of gas within the cavernous sinus, part of the intracranial venous drainage system. Arrow "
+
+## rad1-2612270025f03-073
+- Image rocov2-train-054884: Waseem M et al. (2013), CC BY, via PubMed Central (PMC4028804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028804>. Published caption: "Axial view of brain material within the right side of the sphenoid sinus."

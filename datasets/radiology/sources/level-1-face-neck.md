@@ -2575,3 +2575,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-088
 - Image rocov2-train-049016: Peddada K et al. (2018), CC BY, via PubMed Central (PMC6304639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304639>. Published caption: "Axial T2 weighted image through the left orbit demonstrating irregular thickening of the posterior and medial wall of the left globe."
+
+## rad1-2612270025f03-009
+- Image rocov2-train-054398: Zinzuwadia S et al. (2021), CC BY, via PubMed Central (PMC8111450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111450>. Published caption: "T1-weighted fat-saturated post-contrast MRI sequence demonstrating a 1.6 cm enhancing lesion in the right temporal subcutaneous tissues (arrow). There is normal enhancement of the right sigmoid sinus. No intracranial lesion was identified."
+
+## rad1-2612270025f03-019
+- Image rocov2-train-056575: Guillen DE et al. (2013), CC BY, via PubMed Central (PMC3895836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895836>. Published caption: "Examination reveals an asymmetrically smaller and completely opacified left maxillary sinus with left-sided periosteal thickening, as well as lateral bowing/bone remodeling of the uncinate process."
+
+## rad1-2612270025f03-027
+- Image rocov2-test-006826: Amin T et al. (2022), CC BY, via PubMed Central (PMC9481223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481223>. Published caption: "An enlarged heterogeneous hypervascular thyroid gland (right & left thyroid lobes) without discrete nodules"
+
+## rad1-2612270025f03-031
+- Image rocov2-train-058680: Bakheet M et al. (2021), CC BY, via PubMed Central (PMC8182967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8182967>. Published caption: "CT scan—coronal cut showing a homogenous mass occupying the inferior aspect of the left choana."
+
+## rad1-2612270025f03-032
+- Image rocov2-train-053377: Soror NN et al. (2021), CC BY, via PubMed Central (PMC8378301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378301>. Published caption: "Head MRI coronal section showing the infiltrative mass extending from the inferior right periorbital region to the medial canthus.MRI: magnetic resonance imaging"
+
+## rad1-2612270025f03-035
+- Image rocov2-test-001608: Komagamine J et al. (2022), CC BY, via PubMed Central (PMC8860495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860495>. Published caption: "Contrast-enhanced computed tomography (CT) of the neck showing asymmetrical swelling and enhancement of the left parotid gland (arrows)."
+
+## rad1-2612270025f03-037
+- Image rocov2-train-041370: Paramba F et al. (2021), CC BY, via PubMed Central (PMC8019330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019330>. Published caption: "CT image showing soft tissue lesion located at the lateral wall of the left nasal cavity (red arrow)"
+
+## rad1-2612270025f03-044
+- Image rocov2-train-013005: Sahli M et al. (2017), CC BY, via PubMed Central (PMC5483368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5483368>. Published caption: "A cervical tomodensitometry showing a right hypopharyngeal process measuring 30 × 27mm coming into contact with the right primitive carotid artery"
+
+## rad1-2612270025f03-047
+- Image rocov2-train-016357: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Retinal and choroidal detachment. B-scan reveals an RD (small arrow in B) in association with a choroidal detachment (big arrows in A)"
+
+## rad1-2612270025f03-074
+- Image rocov2-valid-005295: Moen CM et al. (2021), CC BY, via PubMed Central (PMC8586824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8586824>. Published caption: "USS showing a 3.65cm U4 left thyroid nodule lesion (i.e., a suspicious thyroid nodule). USS - ultrasound"

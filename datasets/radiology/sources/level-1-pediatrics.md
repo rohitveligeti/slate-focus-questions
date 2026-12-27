@@ -829,3 +829,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013f13-045
 - Image rocov2-train-000899: Chuang YH et al. (2020), CC BY, via PubMed Central (PMC7770137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770137>. Published caption: "The coronal section of abdominal computed tomography (CT) discloses a prominent dilated bowel loop with air bubble-interspersed feces (lactobezoar) at the left lower quadrant (white arrow)."
+
+## rad1-2612270025f03-052
+- Image rocov2-valid-007135: Al-Ameer AH et al. (2022), CC BY, via PubMed Central (PMC9249047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249047>. Published caption: "Right-sided diaphragmatic eventration"
+
+## rad1-2612270025f03-060
+- Image rocov2-test-006948: Koruga N et al. (2022), CC BY, via PubMed Central (PMC9031859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031859>. Published caption: "Radiographs of hands (10 years of age) revealed brachydactyly; wide and shortened phalanges of the fingers, cone-shaped epiphyses of phalanges, short metacarpals."

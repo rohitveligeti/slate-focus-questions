@@ -4438,3 +4438,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-099
 - Image rocov2-train-016711: Vachiat A et al. (2016), CC BY, via PubMed Central (PMC5370358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5370358>. Published caption: "Parasternal long-axis view showing apical and midcavity ballooning (green arrow) and basal hypercontractility (yellow arrows)."
+
+## rad1-2612270025f03-028
+- Image rocov2-train-033619: Nakasu A et al. (2018), CC BY, via PubMed Central (PMC5888647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5888647>. Published caption: "Coronary angiography showed obstructed distal left anterior descending artery (dotted arrow) and distal left circumflex artery (solid arrow)."
+
+## rad1-2612270025f03-038
+- Image rocov2-train-049970: Chandrasekharan R et al. (2017), CC BY, via PubMed Central (PMC6159243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159243>. Published caption: "Angiographic images show replaced right hepatic artery originating from the SMA (white arrow). The segmental branches arising from the right hepatic artery communicate with the fistulous tracks (black arrows) draining into the hepatic vein."
+
+## rad1-2612270025f03-041
+- Image rocov2-train-048422: Moazez C et al. (2017), CC BY, via PubMed Central (PMC5676361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5676361>. Published caption: "Apical 4 view showing apical displacement of the tricuspid valve leaflet causing atrialization of the right ventricle. This is diagnostic of Ebstein's anomaly."
+
+## rad1-2612270025f03-046
+- Image rocov2-valid-008714: Park JH et al. (2022), CC BY, via PubMed Central (PMC9056062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056062>. Published caption: "Computed tomography chest showing attenuation of the right pulmonary artery (arrow) and superior vena cava (dotted arrow)."
+
+## rad1-2612270025f03-053
+- Image rocov2-train-053312: Mandaliya R et al. (2014), CC BY, via PubMed Central (PMC5358278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358278>. Published caption: "Cardiac MRI shows prominent trabecular processes in the left ventricular cavity."
+
+## rad1-2612270025f03-054
+- Image rocov2-train-028689: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295559>. Published caption: "Cardiac MRI demonstrates the coarctation of the aorta. Aortogram shows severe juxtaductal coarctation of the aorta (arrow), 20 mm from the take off of the left subclavian artery (LSc). There is antegrade flow from the LV with significant compromise after the c"
+
+## rad1-2612270025f03-062
+- Image rocov2-valid-003870: Ozsarac M et al. (2022), CC BY, via PubMed Central (PMC9078062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9078062>. Published caption: "Axial view of intravenus contrast-enhanced abdominopelvic computed tomography scan demonstrates dilatation in the left gonadal vein and dilated vascular structures (white arrow)."
+
+## rad1-2612270025f03-067
+- Image rocov2-train-041655: Kolla KR et al. (2018), CC BY, via PubMed Central (PMC5908390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908390>. Published caption: "Transthoracic echocardiogram during systole, showing ballooning of the mid-left ventricular cavity"

@@ -7072,3 +7072,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-091
 - Image rocov2-valid-004716: Bhandari S et al. (2021), CC BY, via PubMed Central (PMC8794725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794725>. Published caption: "Chest x-ray of the patient shows hyperinflation without any other abnormalities"
+
+## rad1-2612270025f03-007
+- Image rocov2-train-023660: Zhang Z et al. (2021), CC BY, via PubMed Central (PMC7870234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870234>. Published caption: "Mammography scan showing a 40 × 40 mm nodule with unclear margins and no calcification observed within the mass."
+
+## rad1-2612270025f03-008
+- Image rocov2-test-008287: Hiraoka E et al. (2022), CC BY, via PubMed Central (PMC9470794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9470794>. Published caption: "Contrast-enhanced MRI findings of breast. Spiculated, contrast-enhanced, 12-mm mass in right upper lateral zone. Lymphadenopathy is not obvious in right axilla. MRI, magnetic resonance imaging"
+
+## rad1-2612270025f03-020
+- Image rocov2-train-041259: Yarchoan M et al. (2015), CC BY, via PubMed Central (PMC4725613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725613>. Published caption: "CT scan of the chest demonstrated two spiculated masses in the right upper lobe of the lung."
+
+## rad1-2612270025f03-022
+- Image rocov2-valid-007700: Kallel S et al. (2022), CC BY, via PubMed Central (PMC9392997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392997>. Published caption: "Cervical CT (computed tomography) scan in axial section shows a 11 mm air image located in the right posterolateral tracheal wall, at the thoracic inlet. It communicates with the tracheal lumen"
+
+## rad1-2612270025f03-024
+- Image rocov2-train-013982: Chakrabarti R et al. (2021), CC BY, via PubMed Central (PMC8285263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285263>. Published caption: "CT/PET of the chest in the axial view demonstrating a 2.5 x 1.7-cm lobulated non-calcified mass (arrow) in the right posterior sulcus with faint FDG-avidity of SUVmax of 2.127CT: computed tomography; PET: positron emission tomography; FDG: fluorodeoxyglucose; "
+
+## rad1-2612270025f03-026
+- Image rocov2-train-036436: Toquica Gahona CC et al. (2020), CC BY, via PubMed Central (PMC7577305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7577305>. Published caption: "Chest X-ray shows bilateral lung infiltrates and diffuse subcutaneous emphysema in the subcutaneous tissues of the chest."
+
+## rad1-2612270025f03-039
+- Image rocov2-train-004176: Adair D et al. (2021), CC BY, via PubMed Central (PMC8100182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8100182>. Published caption: "High resolution chest CT showing diffuse thickening of the interlobular septae (white arrows) in the right lung."
+
+## rad1-2612270025f03-042
+- Image rocov2-train-029958: Toujani S et al. (2017), CC BY, via PubMed Central (PMC5473386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5473386>. Published caption: "Multiple pulmonary infiltrates associated to bilateral alveolar opacities"
+
+## rad1-2612270025f03-055
+- Image rocov2-train-050340: Arora Z et al. (2014), CC BY, via PubMed Central (PMC5649881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649881>. Published caption: "Chest X-ray showing bilateral rounded airspace opacities."
+
+## rad1-2612270025f03-064
+- Image rocov2-train-044689: Ahmad K et al. (2013), CC BY, via PubMed Central (PMC3808952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3808952>. Published caption: "This high-resolution computed tomogram chest demonstrates diffuse intra-alveolar opacities of calcific density in bilateral lung parenchyma, septal thickening, and black pleural lines along with calcification along the interlobar septa and subpleural regions"
+
+## rad1-2612270025f03-065
+- Image rocov2-train-017986: Tamura M et al. (2014), CC BY, via PubMed Central (PMC3922796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922796>. Published caption: "Preoperative chest computed tomography (CT) scan demonstrated a homogenous, sharply-circumscribed mass in the left lower lobe ( arrow ), and an aberrant feeder artery originating from the descending aorta ( arrowhead )."
+
+## rad1-2612270025f03-069
+- Image rocov2-train-020618: Gupta S et al. (2006), CC BY, via PubMed Central (PMC1479356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1479356>. Published caption: "Antero-posterior view of the chest x-ray, showing bilateral diffuse alveolar opacities."
+
+## rad1-2612270025f03-071
+- Image rocov2-train-047785: Krusiński A et al. (2021), CC BY, via PubMed Central (PMC7803420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803420>. Published caption: "Axial contrast-enhanced CT scan with the presence of enlarged, necrotic mediastinal lymph nodes at the level of carina."
