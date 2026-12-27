@@ -4381,3 +4381,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-072
 - Image rocov2-train-003404: El-Battrawy I et al. (2016), CC BY, via PubMed Central (PMC4826910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826910>. Published caption: "Echocardiogram shows a huge swelling of the intraventricular septal wall with compression of the right ventricle."
+
+## rad1-2612270013f13-031
+- Image rocov2-train-005119: Alis D et al. (2018), CC BY, via PubMed Central (PMC6266963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266963>. Published caption: "The contrast-enhanced CT image of the patient shows hypodense mass lesion with a size of 5.5 × 6 × 5.5 cm in the interventricular septum (arrow). The lesion has thick and slightly irregular capsule with internal septations."
+
+## rad1-2612270013f13-047
+- Image rocov2-train-012152: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295551>. Published caption: "The pulmonary veins drain into the morphologic left atrium located on the right side (atrial situs inversus)."
+
+## rad1-2612270013f13-052
+- Image rocov2-train-025383: Shah S et al. (2016), CC BY, via PubMed Central (PMC5028338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5028338>. Published caption: "Atrioventricular (AV) canal defect. Four-chamber steady-state free precession (SSFP) image in a patient with AV canal defect shows a common AV valve (straight arrow)"
+
+## rad1-2612270013f13-057
+- Image rocov2-train-021395: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295539>. Published caption: "Antero-posterior (AP) caudal view showing broken wire in proximal left anterior descending (LAD) artery and other end in proximal LCX."
+
+## rad1-2612270013f13-064
+- Image rocov2-train-040733: Kyabonaki JJ et al. (2013), CC BY, via PubMed Central (PMC4008278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008278>. Published caption: "Cardiac MRI shows dilatation of the right atrium and severe tricuspid regurgitation. Small right ventricular cavity and slightly displaced offset of the tricuspid valve are seen, characteristics for Ebstein's anomaly (arrow). RA: right atrium; RV: right ventri"
+
+## rad1-2612270013f13-066
+- Image rocov2-train-034472: Zhu H et al. (2014), CC BY, via PubMed Central (PMC3861582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861582>. Published caption: "Chest X-ray reveals an enlargement of the cardiac silhouette. The cardiothoracic ratio is 64%."
+
+## rad1-2612270013f13-068
+- Image rocov2-train-060140: Gerecke BJ et al. (2021), CC BY, via PubMed Central (PMC8199228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8199228>. Published caption: "Magnetic resonance imaging: short axis of the left ventricle with excessive trabeculations. Notable, the septum shows no trabeculation."
+
+## rad1-2612270013f13-069
+- Image rocov2-valid-004053: Eftekharzadeh P et al. (2021), CC BY, via PubMed Central (PMC8614161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614161>. Published caption: "CT scan of chest, abdomen, and pelvis with IV contrast demonstrating a 4.5 to 5.0cm (gold arrow) area of calcification located in the right atrium"
+
+## rad1-2612270013f13-074
+- Image rocov2-train-058636: Malyshev Y et al. (2020), CC BY, via PubMed Central (PMC7594667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594667>. Published caption: "Transthoracic echocardiogram (long axis view) showing calcified anterior mitral leaflet. The red arrow showing calcified anterior mitral valve leaflet"
+
+## rad1-2612270013f13-097
+- Image rocov2-test-001792: Yamamoto Y et al. (2022), CC BY, via PubMed Central (PMC8993950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993950>. Published caption: "Chest X-ray showed a high cardiothoracic ratio of 63%"

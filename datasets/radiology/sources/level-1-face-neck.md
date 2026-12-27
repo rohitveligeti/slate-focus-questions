@@ -2500,3 +2500,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-082
 - Image rocov2-train-038309: Bala S et al. (2012), CC BY, via PubMed Central (PMC4148747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4148747>. Published caption: "Radiograph showing complete anodontia"
+
+## rad1-2612270013f13-001
+- Image rocov2-valid-009800: Almarri FK et al. (2022), CC BY, via PubMed Central (PMC9142678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142678>. Published caption: "Computed tomography scan (coronal view) of the paranasal sinuses showing a well-defined soft tissue density lesion in the left nasal cavity, measuring 1.95 × 1.51 cm."
+
+## rad1-2612270013f13-006
+- Image rocov2-train-031487: Khan M et al. (2014), CC BY, via PubMed Central (PMC4095648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095648>. Published caption: "Axial FLAIR T2-weighted brain MRI showing a sinonasal mass involving the ethmoid/sphenoid sinuses (white arrows) with extension into the right orbit (black arrowhead)."
+
+## rad1-2612270013f13-013
+- Image rocov2-train-025044: Sato M et al. (2016), CC BY, via PubMed Central (PMC5015322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5015322>. Published caption: "Computed tomography image obtained at the first examination. A well-circumscribed oval lesion, approximately 19 × 14 × 12 mm in size, was found inferior to the left nasal alar base. A small high-density area was observed adjacent to the right piriform aperture"
+
+## rad1-2612270013f13-016
+- Image rocov2-train-048912: Vihapure G et al. (2018), CC BY, via PubMed Central (PMC5878094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5878094>. Published caption: "High-resolution computed tomography (HRCT) of temporal bone in axial view showing lesion occupying left external auditory canal and middle ear cleft, and eroding adjacent areas."
+
+## rad1-2612270013f13-017
+- Image rocov2-train-026049: Coêlho GR et al. (2016), CC BY, via PubMed Central (PMC4851157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4851157>. Published caption: "Coronal computed tomography of the neck clearly showing the fish impacted in cervical esophagus"
+
+## rad1-2612270013f13-028
+- Image rocov2-train-060043: Biswas R et al. (2010), CC BY, via PubMed Central (PMC3823522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3823522>. Published caption: "CT orbit showing swollen extra-ocular muscles in both eyes."
+
+## rad1-2612270013f13-039
+- Image rocov2-train-033899: Prasad B et al. (2008), CC BY, via PubMed Central (PMC2766911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766911>. Published caption: "Plain CT scan image shows a soft tissue mass lesion in the roof of the nasopharynx (arrow)"
+
+## rad1-2612270013f13-040
+- Image rocov2-train-021387: Mazur-Melewska K et al. (2015), CC BY, via PubMed Central (PMC4568588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568588>. Published caption: "MRI scan of the head and neck of 5-years old child presented the solid mass in the peripharyngeal area.  Sized 20 × 14 × 30 mm lesion modulatesd the left neck vessels and left tonsil"
+
+## rad1-2612270013f13-043
+- Image rocov2-train-053420: Fietzek UM et al. (2021), CC BY, via PubMed Central (PMC8161276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161276>. Published caption: "US image of a fibrotic cord in the SCM in a young female patient with torticollis. The SCM is shaded red, fibrotic cord is outlined with a yellow dotted line."
+
+## rad1-2612270013f13-048
+- Image rocov2-train-038146: Li S et al. (2020), CC BY, via PubMed Central (PMC7583240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7583240>. Published caption: "Transverse T1-weighted strengthened scanning images showed that the posterior segment of the right eye is characterized by “stratification” and irregular thickening of the posterior wall with reinforcement"
+
+## rad1-2612270013f13-050
+- Image rocov2-train-018300: Buttanri IB et al. (2015), CC BY, via PubMed Central (PMC4389293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4389293>. Published caption: "Magnetic Resonance Imaging of the Orbit Demonstrated Infiltration of Orbital Fat and the Extra-Ocular Muscles"
+
+## rad1-2612270013f13-054
+- Image rocov2-train-037054: Manteghi A et al. (2016), CC BY, via PubMed Central (PMC7746074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746074>. Published caption: "Figure 1. Axial computed tomography without contrast demonstrating a non-homogenous 4.5 x 3.0 x 3.0 cm mass in the left submandibular gland."
+
+## rad1-2612270013f13-061
+- Image rocov2-train-047604: Yalçın H et al. (2011), CC BY, via PubMed Central (PMC3590952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590952>. Published caption: "T1 weighted fat saturated contrast enhanced axial MR imageshows marked enhancement (arrows) of extraocular muscles of bilateral orbits"
+
+## rad1-2612270013f13-067
+- Image rocov2-train-018719: Singh S et al. (2012), CC BY, via PubMed Central (PMC4093642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4093642>. Published caption: "Radiograph showing absence of incisors"
+
+## rad1-2612270013f13-081
+- Image rocov2-train-056058: Luan CW et al. (2021), CC BY, via PubMed Central (PMC7922535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7922535>. Published caption: "An axial view of a computed tomography scan reveals a mass, indicated by a white arrow, in the entire nasopharynx with ill-defined margins and heterogenous enhancement but that did not extend to the lateral pharyngeal space."

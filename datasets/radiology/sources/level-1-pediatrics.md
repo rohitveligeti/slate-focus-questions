@@ -820,3 +820,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-081
 - Image rocov2-train-007279: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Hypospadiac type of complete urethral duplication (Effmann type IIA1) in a child presenting with passage of urine through a preanal opening and absence of micturition through the normal urethral meatus. An oblique RGU image performed from both the meati reveal"
+
+## rad1-2612270013f13-020
+- Image rocov2-train-031964: Bhatnagar S (2013), CC BY, via PubMed Central (PMC4422273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4422273>. Published caption: "Figure 2: Dilated body and antrum of the stomach with no gas in the distal bowel loops."
+
+## rad1-2612270013f13-044
+- Image rocov2-test-005000: Neazy SA et al. (2021), CC BY, via PubMed Central (PMC8529410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529410>. Published caption: "Contrast (gastrografin) enema showing that the caliber of the rectum and sigmoid portions of the colon was narrow and hypoplastic with a blind end appearance on the splenic flexure.Arrow: the blind end at the splenic flexure."
+
+## rad1-2612270013f13-045
+- Image rocov2-train-000899: Chuang YH et al. (2020), CC BY, via PubMed Central (PMC7770137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770137>. Published caption: "The coronal section of abdominal computed tomography (CT) discloses a prominent dilated bowel loop with air bubble-interspersed feces (lactobezoar) at the left lower quadrant (white arrow)."

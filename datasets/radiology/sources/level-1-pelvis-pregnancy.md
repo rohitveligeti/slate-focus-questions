@@ -838,3 +838,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-069
 - Image rocov2-train-002794: Rajabally F et al. (2021), CC BY, via PubMed Central (PMC8507428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507428>. Published caption: "Axial CT scan of pelvis demonstrating an enlarged uterus of 113 mm/ 105 mm/ 135 mm.CT: computed tomography"
+
+## rad1-2612270013f13-026
+- Image rocov2-test-006559: Keller D et al. (2022), CC BY, via PubMed Central (PMC8989622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8989622>. Published caption: "CTA showing fetal structures (F) within a gestational sac (GS) anterior to the uterus (U)."
+
+## rad1-2612270013f13-042
+- Image rocov2-train-005247: Gajendran I et al. (2019), CC BY, via PubMed Central (PMC6741396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741396>. Published caption: "Single arrow: the right-sided horn is contiguous with a markedly distended vagina. Double arrows: the urinary bladder is compressed by the enlarged uterus however is otherwise unremarkable."
+
+## rad1-2612270013f13-071
+- Image rocov2-train-040272: McLaren R et al. (2018), CC BY, via PubMed Central (PMC5833876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5833876>. Published caption: "A pelvic ultrasound showing a large intrauterine heterogeneous mass that includes multiple discrete anechoic spaces consistent with complete mole."
+
+## rad1-2612270013f13-078
+- Image rocov2-train-010460: Hermie I et al. (2016), CC BY, via PubMed Central (PMC6100427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100427>. Published caption: "Contrast enhanced computed tomography. Axial image showing the presence of uncapsuled hypodense fat in the pelvis (arrows), causing extrinsic pressure of the bladder (white star) and the rectum."
+
+## rad1-2612270013f13-084
+- Image rocov2-train-005038: Xiang L et al. (2014), CC BY, via PubMed Central (PMC4219764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219764>. Published caption: "A 10-week fetal head adjacent to a moderate-size (one-third to one-half of the chorionic sac circumference) subchorionic hematorna (arrows) [26]."
+
+## rad1-2612270013f13-088
+- Image rocov2-train-002870: Malak M et al. (2015), CC BY, via PubMed Central (PMC4452342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4452342>. Published caption: "Ultrasonography at 30 weeks showing a complex adnexal mass."

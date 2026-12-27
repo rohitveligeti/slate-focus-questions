@@ -3286,3 +3286,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-084
 - Image rocov2-train-043282: Chung YH et al. (2020), CC BY, via PubMed Central (PMC7523776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523776>. Published caption: "Axial T2-weighted magnetic resonance images of the right shoulder demonstrating fatty atrophy of the infraspinatus muscle (arrows)."
+
+## rad1-2612270013f13-008
+- Image rocov2-train-027249: Ali HM (2018), CC BY, via PubMed Central (PMC6159151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Axial T1 fast spin echo MR image showed huge homogenous hypointense lesion (black arrows) involving the right iliac wing and extending to the false pelvis and right gluteal region. The lesion displaced and attenuated the right iliopsoas and gluteal muscles. No"
+
+## rad1-2612270013f13-012
+- Image rocov2-valid-000362: Khal AA et al. (2021), CC BY, via PubMed Central (PMC8699836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699836>. Published caption: "Plain radiography, lateral projection. Lytic calcaneus lesion (arrow). Small central sclerotic focus (arrowhead)-“Cockade sign” [14]."
+
+## rad1-2612270013f13-021
+- Image rocov2-train-054035: Idowu BM (2018), CC BY, via PubMed Central (PMC5799632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799632>. Published caption: "Anteroposterior plain radiograph of the pelvis and proximal portions of the femurs showing diffuse osteolytic lesions over all the demonstrated bones. The radio‐opaque material in the distal bowel loops is residual rectal contrast medium from the previous abdo"
+
+## rad1-2612270013f13-023
+- Image rocov2-test-001896: Sivakumar A et al. (2022), CC BY, via PubMed Central (PMC9064712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9064712>. Published caption: "Plain radiograph (anteroposterior view) showimg a lytic lesion in the proximal portion of the right humerus."
+
+## rad1-2612270013f13-036
+- Image rocov2-train-051475: Balani A et al. (2014), CC BY, via PubMed Central (PMC4190274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190274>. Published caption: "T2 fast spin echo axial image showing well-defined hyperintense lesion (black asterisk) with the multilobulated hypointense bony excrescence (white asterisk) arising from inferior border of left scapula."
+
+## rad1-2612270013f13-058
+- Image rocov2-train-058997: Poon SW et al. (2020), CC BY, via PubMed Central (PMC7673925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7673925>. Published caption: "Patient's mother's X-ray hand demonstrating brachydactyly."
+
+## rad1-2612270013f13-082
+- Image rocov2-train-012475: Vetter MH et al. (2015), CC BY, via PubMed Central (PMC4695643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4695643>. Published caption: "Radiograph of right ankle. There is diffuse subcutaneous air noted posteriorly to the tibia."
+
+## rad1-2612270013f13-095
+- Image rocov2-train-038239: Azzopardi EA et al. (2009), CC BY, via PubMed Central (PMC2649054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649054>. Published caption: "MRI appearance of thenar eminence ganglion."

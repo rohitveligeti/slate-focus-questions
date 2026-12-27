@@ -6889,3 +6889,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-090
 - Image rocov2-train-042035: Grewal JS et al. (2021), CC BY, via PubMed Central (PMC8216704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216704>. Published caption: "Sagittal CT scan. Significant pneumoperitoneum demonstrated by free air in the peritoneal cavity (blue arrow)."
+
+## rad1-2612270013f13-002
+- Image rocov2-train-019901: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced CT image demonstrates multiple low-attenuation nodules in the spleen."
+
+## rad1-2612270013f13-004
+- Image rocov2-valid-001110: Umar Z et al. (2022), CC BY, via PubMed Central (PMC9060759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9060759>. Published caption: "CT scan of the abdomen and pelvis revealing enlarged liver with innumerable low-density lesions occupying half of the liver parenchyma (white arrows)."
+
+## rad1-2612270013f13-011
+- Image rocov2-train-029508: Medani M et al. (2009), CC BY, via PubMed Central (PMC2803952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803952>. Published caption: "Intra-gastric cast."
+
+## rad1-2612270013f13-015
+- Image rocov2-train-028269: Crespi M et al. (2016), CC BY, via PubMed Central (PMC4706943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706943>. Published caption: "Aerobilia (personal observation)."
+
+## rad1-2612270013f13-024
+- Image rocov2-test-003658: Park TY et al. (2021), CC BY, via PubMed Central (PMC8718208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718208>. Published caption: "On abdominal radiography, the migrated endobiliary stent (arrow) is noted in the right lower quadrant area."
+
+## rad1-2612270013f13-033
+- Image rocov2-valid-000110: Ajmal HB et al. (2021), CC BY, via PubMed Central (PMC8723727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723727>. Published caption: "Abdominal computed tomography scan with contrast showing free fluid (purple arrows) around the liver, in the right iliac fossa, and pelvis, with dilated small bowel loops (red arrows)."
+
+## rad1-2612270013f13-034
+- Image rocov2-train-021002: Iacobellis F et al. (2014), CC BY, via PubMed Central (PMC4163450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4163450>. Published caption: "Continuous mild and irregular circumferential thickening of the colon with gaping lumen (arrow) in the chronic phase of IC. At endoscopy, the colon appeared with gaping lumen and disappearance of the haustral folds; the mucosa was pale and irregularly thickene"
+
+## rad1-2612270013f13-035
+- Image rocov2-train-029109: Desai S et al. (2021), CC BY, via PubMed Central (PMC8236304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236304>. Published caption: "Coronal reformatted image from CT of the abdomen and pelvis with oral and IV contrast demonstrates a cluster of enlarged mesenteric lymph nodes in the right lower quadrant (red arrows)."
+
+## rad1-2612270013f13-037
+- Image rocov2-valid-005378: Phan D et al. (2022), CC BY, via PubMed Central (PMC8826184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8826184>. Published caption: "Axial CT image. Arrow indicates appendicolith present within the appendix, with minor fat stranding surrounding the appendix."
+
+## rad1-2612270013f13-055
+- Image rocov2-train-021702: Tasleem A et al. (2020), CC BY, via PubMed Central (PMC7535871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535871>. Published caption: "CT abdomen showing a transverse view of enlarged periportal lymph nodes measuring 2.4 cm × 5.3 cm in largest dimension (marked in white)."
+
+## rad1-2612270013f13-060
+- Image rocov2-test-004050: Craig MA et al. (2021), CC BY, via PubMed Central (PMC8782639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782639>. Published caption: "Two foreign bodies seen in the stomach on CT, measured via radiology software. CT, computed tomography"
+
+## rad1-2612270013f13-062
+- Image rocov2-train-054185: Asif S et al. (2019), CC BY, via PubMed Central (PMC6758960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6758960>. Published caption: "Computed Tomography scan of the abdomen revealing metastasis to the liver."
+
+## rad1-2612270013f13-072
+- Image rocov2-train-006521: Okimasa S et al. (2016), CC BY, via PubMed Central (PMC4890508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4890508>. Published caption: "An abdominal computed tomographic scan revealing a mass lesion in the rectum (orange arrowheads)"
+
+## rad1-2612270013f13-075
+- Image rocov2-valid-005148: Walkowska J et al. (2022), CC BY, via PubMed Central (PMC9406704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406704>. Published caption: "Inflammation of the head of the pancreas, with surrounding fluid and several enlarged lymph nodes. The arterial phase of CT. PH—head of the pancreas, DT—duodenal tube."
+
+## rad1-2612270013f13-076
+- Image rocov2-train-038814: Ribeiro MC et al. (2012), CC BY, via PubMed Central (PMC3337595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3337595>. Published caption: "CT scan showing the lesion in the posterior wall of stomach (arrow)."
+
+## rad1-2612270013f13-077
+- Image rocov2-valid-002272: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8782632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782632>. Published caption: "Abdominal X-ray of our patient.Red arrow: Dilated transverse colon, 7.7 cm in diameter."
+
+## rad1-2612270013f13-083
+- Image rocov2-train-051850: Kamiya M et al. (2020), CC BY, via PubMed Central (PMC7399003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399003>. Published caption: "Enhanced wall thickening from the middle to the distal portion of the common bile duct (arrow) without any enlarged regional lymph nodes was detected by enhanced CT (coronal section image)"
+
+## rad1-2612270013f13-085
+- Image rocov2-train-035576: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5580974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5580974>. Published caption: "CT scan showing intensely enhancing mass in segment 8 of the liver (yellow arrow)"
+
+## rad1-2612270013f13-090
+- Image rocov2-valid-008767: Khsiba A et al. (2022), CC BY, via PubMed Central (PMC9167478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167478>. Published caption: "CT-scan (axial view) showing two large jejunal diverticula with wall thickening of the affected segment and the infiltration of the surrounding mesenteric fat"
+
+## rad1-2612270013f13-094
+- Image rocov2-train-050443: Ahmed Shaheen A et al. (2021), CC BY, via PubMed Central (PMC8492294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8492294>. Published caption: "Coronal CT image with IV contrast demonstrating inflammatory changes of the terminal ileum which has a thickened wall."

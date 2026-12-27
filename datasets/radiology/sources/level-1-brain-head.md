@@ -2920,3 +2920,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-075
 - Image rocov2-valid-009721: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "Enhanced MRI brain (T1) axial post-contrast showing an ill-defined lesion in the fourth ventricle (yellow arrow)"
+
+## rad1-2612270013f13-003
+- Image rocov2-train-024197: Chang CL et al. (2011), CC BY, via PubMed Central (PMC3217674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3217674>. Published caption: "T2-weighted brain MRI of the 39-year-old patient showed bilateral symmetrical hypointensity in the globus pallidus with central hyperintensity, giving an eye-of-the-tiger sign (arrow)."
+
+## rad1-2612270013f13-063
+- Image rocov2-test-000196: Malik HZ et al. (2022), CC BY, via PubMed Central (PMC8837520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837520>. Published caption: "T2-FLAIR hyperintensities in the periaqueductal gray, medial thalamus, and mamillary bodies that were consistent with non-alcoholic Wernicke encephalopathy.FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-2612270013f13-092
+- Image rocov2-valid-002075: Matera E et al. (2022), CC BY, via PubMed Central (PMC9139940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139940>. Published caption: "MRI brain imaging showing hypoplasia of the brainstem."

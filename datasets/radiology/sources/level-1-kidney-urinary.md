@@ -2260,3 +2260,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-078
 - Image rocov2-train-026079: Ozgür BC et al. (2012), CC BY, via PubMed Central (PMC3503276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3503276>. Published caption: "Excretory urography showed dilatation of left ureter."
+
+## rad1-2612270013f13-005
+- Image rocov2-test-003695: Stolpa W et al. (2022), CC BY, via PubMed Central (PMC9611557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9611557>. Published caption: "The CT of the abdomen and pelvis with 2 deposits: one within the left ureterovesical junction (lower arrow) and another one within the lower pole of the only preserved renal pelvis (upper arrow)."
+
+## rad1-2612270013f13-046
+- Image rocov2-train-026775: Heißler O et al. (2018), CC BY, via PubMed Central (PMC6151332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151332>. Published caption: "Filling defect in the left lower pole calix in retrograde pyelography."

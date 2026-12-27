@@ -1183,3 +1183,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001218c-085
 - Image rocov2-train-030456: Ishizuka K et al. (2021), CC BY, via PubMed Central (PMC8090847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8090847>. Published caption: "Thoracic spine MRI revealed posterior intervertebral disk protrusion in the right paramedian region at the 9th/10th thoracic vertebrae"
+
+## rad1-2612270013f13-038
+- Image rocov2-valid-003160: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Axial C4-C5 level myelo-CT showing contrast outside the subarachnoid space (red arrow), as evidence of a right-sided C4-C5 CSF fistula."
