@@ -10642,3 +10642,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-088
 - Image rocov2-valid-000156: Sun Q et al. (2022), CC BY, via PubMed Central (PMC9179082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179082>. Published caption: "Chest CT for the first time in our hospital showed a space-occupying mass in the lower lobe of the right lung."
+
+## rad1-2612270122af5-002
+- Image rocov2-train-025428: Sahadudheen K et al. (2016), CC BY, via PubMed Central (PMC4775779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775779>. Published caption: "CT showing lung lesion before Vemurafenib."
+
+## rad1-2612270122af5-008
+- Image rocov2-train-035697: Im CJ et al. (2021), CC BY, via PubMed Central (PMC8061223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8061223>. Published caption: "Contrast enhanced breast MRI shows innumerable bilateral breast masses ranging from 0.5 to 5 cm in size"
+
+## rad1-2612270122af5-013
+- Image rocov2-train-018892: Bakhshayeshkaram M et al. (2011), CC BY, via PubMed Central (PMC3522360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522360>. Published caption: "A 29-year-old female with respiratory symptoms and confirmed H1N1 infection.Chest x-ray shows extensive bilateral air-space opacities mainly in the lower zones."
+
+## rad1-2612270122af5-030
+- Image rocov2-train-007855: Hsu AA et al. (2016), CC BY, via PubMed Central (PMC4904547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904547>. Published caption: "Computed tomography showed a homogeneously contrast enhanced polyp (white arrow) on the left lateral wall of the mid-trachea."
+
+## rad1-2612270122af5-034
+- Image rocov2-train-053752: De Paoli L et al. (2015), CC BY, via PubMed Central (PMC4656241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656241>. Published caption: "Stage III of MM; contrast-enhanced CT scan: axial view showing a circumferential pleural thickening, involving the mediastinal pleura and the pericardium (white arrow), classified as T3, N0, M0"
+
+## rad1-2612270122af5-040
+- Image rocov2-test-006428: Diraviam S et al. (2022), CC BY, via PubMed Central (PMC9123354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123354>. Published caption: "CXR showing left chest wall mass (arrow), with erosions of the third and fourth ribs. The mass measures at least 7 × 8.5 cm in size as it projects into the left lung. The right lung remains clear. The cardiac and mediastinal contours appear normal."
+
+## rad1-2612270122af5-044
+- Image rocov2-train-049965: Yousuf T et al. (2016), CC BY, via PubMed Central (PMC5295533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295533>. Published caption: "X-ray esophagus with gastrografin showing sinus tracts extending from anterior aspect of esophagus."
+
+## rad1-2612270122af5-048
+- Image rocov2-train-026297: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 4. Axial T2 image. Large mediastinal metastatic mass (yellow arrows) infiltrating the left atrium (LA) and encasing the main pulmonary artery (MPA). The mass appears separable from the ascending aorta (AO). The right lower pulmonary vein (PV) appears infi"
+
+## rad1-2612270122af5-049
+- Image rocov2-train-025104: Mansour W et al. (2016), CC BY, via PubMed Central (PMC4886097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4886097>. Published caption: "CT of the chest parenchymal view demonstrating a 1.2 cm spiculated left upper lobe nodule."
+
+## rad1-2612270122af5-050
+- Image rocov2-train-018709: Dotson J et al. (2018), CC BY, via PubMed Central (PMC6284869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6284869>. Published caption: "Positron emission tomography-computed tomography (PET/CT) image showing hypermetabolic pleural parenchymal activity along the periphery of the right lung."
+
+## rad1-2612270122af5-052
+- Image rocov2-train-005793: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "A misplaced large-bore intravenous line crossing from the left subclavian vein into the right subclavian vein"
+
+## rad1-2612270122af5-058
+- Image rocov2-test-001070: Kalkanis A et al. (2022), CC BY, via PubMed Central (PMC9144288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9144288>. Published caption: "Coalescent B-lines (B2)—score 2."
+
+## rad1-2612270122af5-060
+- Image rocov2-train-019928: Atakla HG et al. (2020), CC BY, via PubMed Central (PMC7875781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875781>. Published caption: "Bilateral diffused frosted glass diffused infiltrates"
+
+## rad1-2612270122af5-062
+- Image rocov2-train-023747: Parita S et al. (2017), CC BY, via PubMed Central (PMC5507378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5507378>. Published caption: "Computed tomography scan of the chest showing a 7.0 × 3.2 cm2 pleural-based left upper lobe soft-tissue mass."
+
+## rad1-2612270122af5-063
+- Image rocov2-train-038794: Agergaard CN et al. (2021), CC BY, via PubMed Central (PMC8190689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190689>. Published caption: "Chest X‐ray showing bilateral infiltrates"
+
+## rad1-2612270122af5-064
+- Image rocov2-test-009804: Nakamura M et al. (2022), CC BY, via PubMed Central (PMC9588097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588097>. Published caption: "Postoperative CT revealed mediastinal and subcutaneous emphysema without any evident tracheal injury"
+
+## rad1-2612270122af5-068
+- Image rocov2-train-056233: Schiaffino S et al. (2021), CC BY, via PubMed Central (PMC8378785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378785>. Published caption: "Ultrasonography of the left axilla showing an enlarged 17 mm reactive lymph node in a 45-year-old woman about a week after receiving the first dose of the Vaxzevria COVID-19 vaccine. Note the asymmetrical cortical thickening (white arrow) associated with a wel"
+
+## rad1-2612270122af5-069
+- Image rocov2-valid-002317: Umar Z et al. (2022), CC BY, via PubMed Central (PMC9117848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9117848>. Published caption: "Chest X-ray at the presentation showing hyperinflated lung, patchy reticular multifocal opacities in the right apex, right hilum, and left base (white arrows)."
+
+## rad1-2612270122af5-085
+- Image rocov2-train-016617: Symeonidis D et al. (2012), CC BY, via PubMed Central (PMC3423012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423012>. Published caption: "Plain chest x-ray with the stomach in the left hemi-diaphragm."
+
+## rad1-2612270122af5-089
+- Image rocov2-test-004200: Dragomir L et al. (2022), CC BY, via PubMed Central (PMC9025003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025003>. Published caption: "Patient’s computer tomography: pulmonary condensation areas in the middle and posterior-basal segments of both lower lobes, especially on the left side."
+
+## rad1-2612270122af5-092
+- Image rocov2-train-011521: Basani SR et al. (2011), CC BY, via PubMed Central (PMC3063409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3063409>. Published caption: "Chest X-ray on day 1 showing bilateral basal infiltration."
+
+## rad1-2612270122af5-094
+- Image rocov2-train-034276: Boran M et al. (2012), CC BY, via PubMed Central (PMC3295407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295407>. Published caption: "Chest X-ray revealed enlargement of mediastinum."
+
+## rad1-2612270122af5-098
+- Image rocov2-train-060123: Tsarna E et al. (2020), CC BY, via PubMed Central (PMC7749808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749808>. Published caption: "PET scan showing hypermetabolic secondary lesions at the lungs bilaterally.PET, positron emission tomography"

@@ -4522,3 +4522,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-089
 - Image rocov2-train-037343: Palikaraki G et al. (2019), CC BY, via PubMed Central (PMC6630765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630765>. Published caption: "As seen in the panoramic radiograph of the father, the paramolars are located bilaterally in the maxilla. The right one is impacted, while the left one is partially erupted after the extraction of the first left molar."
+
+## rad1-2612270122af5-014
+- Image rocov2-test-007439: Stephenson SG et al. (2022), CC BY, via PubMed Central (PMC9420040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420040>. Published caption: "Axial T1-weighted MRI demonstrating intermediate signal of the orbital masses"
+
+## rad1-2612270122af5-015
+- Image rocov2-train-054325: Rochdi Y et al. (2020), CC BY, via PubMed Central (PMC7908318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908318>. Published caption: "an axial computed tomography scan shows a collection in the anterior nasal septum"
+
+## rad1-2612270122af5-027
+- Image rocov2-train-049161: Saifudheen K et al. (2010), CC BY, via PubMed Central (PMC2859595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859595>. Published caption: "Transverse T2-weighted image shows vertical tortuosity and elongation of the optic nerve (black arrow)"
+
+## rad1-2612270122af5-036
+- Image rocov2-train-055914: Guo Q et al. (2010), CC BY, via PubMed Central (PMC2972288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2972288>. Published caption: "Magnetic resonance imaging revealed a block with irregular and unclear edges and a short T2 signal area in the lateral ciliary body. The signal was equal to that from the brain cortex."
+
+## rad1-2612270122af5-038
+- Image rocov2-train-009449: Altieri F et al. (2020), CC BY, via PubMed Central (PMC7712131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7712131>. Published caption: "Pretreatment panoramic radiograph showing bilaterally impacted MM2 and upper canines."
+
+## rad1-2612270122af5-046
+- Image rocov2-train-011085: Castellani A et al. (2015), CC BY, via PubMed Central (PMC4402163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4402163>. Published caption: "OPT show radiolucency in the right mandibular ramus."
+
+## rad1-2612270122af5-051
+- Image rocov2-train-016339: Oh J et al. (2021), CC BY, via PubMed Central (PMC8500250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8500250>. Published caption: "Video Fluoroscopy Swallow Study, Anterior View.Collection of contrast laterally, suggestive of Killian-Jamieson diverticulum."
+
+## rad1-2612270122af5-055
+- Image rocov2-train-016358: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Retinal detachment with PHPV. B-scan reveals a funnelshaped RD (arrowhead) along with a persistent central hyaloid artery (arrow) in a 1-year-old child"
+
+## rad1-2612270122af5-066
+- Image rocov2-valid-007877: Yousaf MIK et al. (2022), CC BY, via PubMed Central (PMC8912171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912171>. Published caption: "T2-weighted magnetic resonance (MR) image (axial view) showing bilateral expanded optic sheaths (normal range 5.17±1.34 mm to 3.55±0.82 mm) with optic nerve tortuosity (cyan arrow) and posterior globe flattening (magenta arrow), more prominent in the left eye"
+
+## rad1-2612270122af5-074
+- Image rocov2-train-007852: Vashista K et al. (2015), CC BY, via PubMed Central (PMC4647036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4647036>. Published caption: "Underfilled root canal with void"
+
+## rad1-2612270122af5-093
+- Image rocov2-valid-004413: Loroch A et al. (2022), CC BY, via PubMed Central (PMC8881992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881992>. Published caption: "Follow-up CT of the neck and thorax with contrast (coronal plane), showing complete ossification of the stylohyoid ligament and significant bony overgrowth (red arrow)."
+
+## rad1-2612270122af5-097
+- Image rocov2-train-031093: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) on the mandibular right quadrants, apical to LR4 (case 14)"
+
+## rad1-2612270122af5-100
+- Image rocov2-train-040813: Zhu T et al. (2021), CC BY, via PubMed Central (PMC8011404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8011404>. Published caption: "Ultrasonography showed the left thyroid lobe was swelling with multiple funicular hypoechoic lesions"

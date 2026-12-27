@@ -6247,3 +6247,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-098
 - Image rocov2-test-000906: Wallis J et al. (2022), CC BY, via PubMed Central (PMC9564693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9564693>. Published caption: "Transesophageal echocardiogram in color Doppler mode demonstrating mitral valve regurgitation."
+
+## rad1-2612270122af5-024
+- Image rocov2-train-004906: Desai N et al. (2013), CC BY, via PubMed Central (PMC3886212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3886212>. Published caption: "Hand injection of the superior mesenteric artery with reflux into the aorta demonstrates contrast extravasation (arrow) from the right external iliac artery stump, in the region of the patient's pancreatic transplant. Additionally, there is significant mesente"
+
+## rad1-2612270122af5-045
+- Image rocov2-train-004149: Tanya Chun P et al. (2013), CC BY, via PubMed Central (PMC3792513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3792513>. Published caption: "Coronal postcontrast twist sequence (time resolved gadolinium enhanced MRI) with multiphase following intravenous injection of gadopentetate dimeglumine. Arterial phase evaluation of the abdomen demonstrated a definite change in caliber of the abdominal aorta "
+
+## rad1-2612270122af5-057
+- Image rocov2-train-019213: Balsa AM et al. (2017), CC BY, via PubMed Central (PMC5813443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5813443>. Published caption: "Cardiac catheterisation of the first patient, with a ventriculogram (A) showing the typical apical ballooning of Takotsubo cardiomyophathy"
+
+## rad1-2612270122af5-065
+- Image rocov2-train-041330: Fulton N et al. (2017), CC BY, via PubMed Central (PMC5359150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359150>. Published caption: "3-chamber cine SSFP image shows concentric LV thickening. There is flow acceleration in the LVOT below the level of the aortic valve (straight arrow). There is a linear discrete membrane at the LVOT (curved arrow), which is responsible for the flow acceleratio"
+
+## rad1-2612270122af5-070
+- Image rocov2-valid-002741: Sullivan RT et al. (2021), CC BY, via PubMed Central (PMC8530805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8530805>. Published caption: "Invasive coronary angiography demonstrates a normally arising RCA with retrograde filling of the left coronary artery system through copious collaterals. The LMCA ends blindly in close proximity to the aortic root."
+
+## rad1-2612270122af5-071
+- Image rocov2-train-019705: Chaubal NG et al. (2009), CC BY, via PubMed Central (PMC2747399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747399>. Published caption: "Atrioventricular septal defect. Four-chamber view shows the absent crux (arrow). RA – right atrium, LA – left arium, RV – right ventricle, LV – left ventricle"
+
+## rad1-2612270122af5-078
+- Image rocov2-train-041992: Kannan BR et al. (2008), CC BY, via PubMed Central (PMC2840749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840749>. Published caption: "Pulmonary artery angiogram showing muliple right pulmonary artery stenoses in a patient with tetralogy of Fallot"
+
+## rad1-2612270122af5-082
+- Image rocov2-train-006876: Masuda S et al. (2015), CC BY, via PubMed Central (PMC4747926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4747926>. Published caption: "Two-dimensional transthoracic echocardiogram. Parasternal long-axis view demonstrating the high echoic mass (arrow heads) attached to the posterior mitral valve leaflet. LV, left ventricle; LA, left atrium; Ao, aorta."

@@ -4546,3 +4546,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-097
 - Image rocov2-train-029861: Fukunaga S et al. (2007), CC BY, via PubMed Central (PMC1839090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839090>. Published caption: "A trans-scapular roentgenogram shows the pedunculated shape of an osteochondorma at the inferior aspect of the anterior scapula."
+
+## rad1-2612270122af5-004
+- Image rocov2-train-041136: Gousheh J et al. (2013), CC BY, via PubMed Central (PMC4238344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4238344>. Published caption: "X-ray views of both thumbs. Delta extra-phalanxes and deviation before the operation are displayed"
+
+## rad1-2612270122af5-009
+- Image rocov2-train-020449: Suresh S et al. (2010), CC BY, via PubMed Central (PMC2844747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844747>. Published caption: "Posteroanterior radiograph of the wrist shows zebra lines (white arrow heads)"
+
+## rad1-2612270122af5-012
+- Image rocov2-train-060038: Chaabane S et al. (2011), CC BY, via PubMed Central (PMC3522321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522321>. Published caption: "A 38-year-old woman with swelling and discomfort of the right forefoot. Antero posterior radiograph of the right foot shows an ossified mass originated from the proximal phalanx of the third toe."
+
+## rad1-2612270122af5-018
+- Image rocov2-train-033599: Panchwagh Y et al. (2007), CC BY, via PubMed Central (PMC2989138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989138>. Published caption: "X-ray (antero-posterior) of wrist showing Campanacci grade 3 lesion: Deformed contour, cortical breach with soft tissue extension"
+
+## rad1-2612270122af5-023
+- Image rocov2-train-039743: Ali GA et al. (2021), CC BY, via PubMed Central (PMC8406155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8406155>. Published caption: "MRI of the left hip demonstrating synovial thickening (Blue) and inflammatory changes involving the surrounding muscles including the iliopsoas (Red). For interpretation of the references to color in this figure legend, the reader is referred to the web versio"
+
+## rad1-2612270122af5-059
+- Image rocov2-train-026833: Marcelis S et al. (2018), CC BY, via PubMed Central (PMC6032670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032670>. Published caption: "Anteroposterior radiograph of the left knee shows genu valgum (13°) and hypoplasia of the lateral proximal epiphysis of the tibia (arrow)."
+
+## rad1-2612270122af5-080
+- Image rocov2-train-014750: Das D et al. (2010), CC BY, via PubMed Central (PMC2886224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2886224>. Published caption: "Radiograph showing shortening of distal and middle phalanges as compared to proximal ones"
+
+## rad1-2612270122af5-091
+- Image rocov2-test-003835: Stine S et al. (2022), CC BY, via PubMed Central (PMC9415997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9415997>. Published caption: "Axial CT image of a pelvic malunion with internal rotation deformity of the right hemipelvis."

@@ -1561,3 +1561,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-091
 - Image rocov2-train-049699: Kaushik C et al. (2008), CC BY, via PubMed Central (PMC2766898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766898>. Published caption: "Transvaginal USG in the sagittal plane shows an intrauterine anechoic mass (white arrow) and the uterine myometrium (black arrow)"
+
+## rad1-2612270122af5-017
+- Image rocov2-train-032093: Sauer J et al. (2017), CC BY, via PubMed Central (PMC5965236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965236>. Published caption: "Axial computed tomography of the abdomen and pelvis demonstrating air and fluid in the pelvis (short arrow), exiting the sciatic notch (arrowhead) into the left buttock, with a large air and fluid collection centered in the left middle gluteal muscle (long arr"
+
+## rad1-2612270122af5-076
+- Image rocov2-train-003431: Kim JH et al. (2021), CC BY, via PubMed Central (PMC8274046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274046>. Published caption: "Magnetic Resonance Imaging of the pelvis finding of a rectovaginal mass which invades vaginal and rectal wall"
+
+## rad1-2612270122af5-081
+- Image rocov2-train-000456: Hagiya H (2013), CC BY, via PubMed Central (PMC3670553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3670553>. Published caption: "Emphysematous changes inside the wall of the distended uterus."
+
+## rad1-2612270122af5-083
+- Image rocov2-train-009285: Matteo J et al. (2018), CC BY, via PubMed Central (PMC6318114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318114>. Published caption: "Initial venogram demonstrating reflux and extravasation into the pelvis. A venogram performed through a transjugular venous catheter demonstrates partial reflux into the left common iliac vein and large amount of extravasation into the pelvis (yellow arrows)."
+
+## rad1-2612270122af5-099
+- Image rocov2-test-009897: Évora F et al. (2021), CC BY, via PubMed Central (PMC8614163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614163>. Published caption: "Transvaginal ultrasound (axial plane) – gestational sac in the cervical canal containing an 8 mm embryo"

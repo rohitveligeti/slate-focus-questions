@@ -4273,3 +4273,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-067
 - Image rocov2-train-049470: Gunawan PI et al. (2017), CC BY, via PubMed Central (PMC5429419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429419>. Published caption: "Giant subdural empyema"
+
+## rad1-2612270122af5-001
+- Image rocov2-valid-000948: Devireddy B et al. (2022), CC BY, via PubMed Central (PMC9252604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9252604>. Published caption: "T2 FLAIR post-contrast MRI brain imaging showing high T2 signal in left thalamus."
+
+## rad1-2612270122af5-021
+- Image rocov2-test-009113: Villafuerte DB et al. (2022), CC BY, via PubMed Central (PMC8885289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885289>. Published caption: "MRI brain axial FLAIR. Multifocal supratentorial ovoid and nonspecific T2 hyperintensities. Red arrow points to an ovoid T2 hyperintensity."
+
+## rad1-2612270122af5-028
+- Image rocov2-train-005115: Colon AJ et al. (2016), CC BY, via PubMed Central (PMC4989014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4989014>. Published caption: "7 T FLAIR image, showing highlighted FCD"
+
+## rad1-2612270122af5-031
+- Image rocov2-valid-003353: Roman-Pognuz E et al. (2022), CC BY, via PubMed Central (PMC9585841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9585841>. Published caption: "Computed tomography scan performed 4 days after the first scan shows diffuse cortical hypodensity of both cerebral hemispheres, with a more evident loss of grey-white matter differentiation with gyral effacement and compression of lateral ventricles"
+
+## rad1-2612270122af5-033
+- Image rocov2-train-021799: Seedat F et al. (2018), CC BY, via PubMed Central (PMC5902126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902126>. Published caption: "Calcification of the caudate nucleus."
+
+## rad1-2612270122af5-035
+- Image rocov2-train-032005: Yassin A et al. (2020), CC BY, via PubMed Central (PMC7585839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585839>. Published caption: "MRI-DWI of patient 5; showing restricted diffusion in right > left mesial temporal lobes. DWI: Diffusion-Weighted Imaging."
+
+## rad1-2612270122af5-037
+- Image rocov2-test-002242: Du Y et al. (2022), CC BY, via PubMed Central (PMC8713520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713520>. Published caption: "Coronal T1‐weighted contrast MRI showed a homogeneous enhancement of sellar and suprasellar mass"
+
+## rad1-2612270122af5-039
+- Image rocov2-valid-003344: Athavale A et al. (2022), CC BY, via PubMed Central (PMC8888092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8888092>. Published caption: "Magnetic resonance imaging findings demonstrating symmetrical bilateral supratentorial restriction in keeping with leukoencephalopathy."
+
+## rad1-2612270122af5-043
+- Image rocov2-valid-000089: Silveira L et al. (2021), CC BY, via PubMed Central (PMC8671068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671068>. Published caption: "T2-weighted magnetic resonance image. The image demonstrates heterogeneously T2 hyperintense lesions in the right greater than left thalami with associated elevated T2 signal in the right internal capsule and adjacent white matter."
+
+## rad1-2612270122af5-054
+- Image rocov2-test-005718: Agarwal S A et al. (2022), CC BY, via PubMed Central (PMC9491627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491627>. Published caption: "MRV image at follow-up. Partial recanalization of the lateral aspect of the left transverse sinus noted (black arrow) when compared to the previous image (Figure 1); MRV: magnetic resonance venography"
+
+## rad1-2612270122af5-056
+- Image rocov2-train-018868: Bu Y et al. (2020), CC BY, via PubMed Central (PMC7583296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7583296>. Published caption: "Plain computed tomography of the brain at presentation to the hospital showing patchy calcification in bilateral temporal cortico-subcortical areas (left > right)"

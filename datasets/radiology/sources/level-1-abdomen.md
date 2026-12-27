@@ -10378,3 +10378,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-096
 - Image rocov2-train-051413: Lyons A et al. (2021), CC BY, via PubMed Central (PMC8510825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8510825>. Published caption: "Abdominal X-ray, supine view. There is a nonobstructive gas pattern with moderate stool burden, primarily in the rectosigmoid colon and to a lesser extent in the ascending colon."
+
+## rad1-2612270122af5-003
+- Image rocov2-test-002245: Murali S et al. (2022), CC BY, via PubMed Central (PMC9249055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249055>. Published caption: "MRCP axial T2 haste showing an 11-mm filling defect in the gallbladder neck.The arrow indicates the defect in the gallbladder neck."
+
+## rad1-2612270122af5-005
+- Image rocov2-train-023809: Beer L et al. (2020), CC BY, via PubMed Central (PMC7594898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594898>. Published caption: "Coronal FDG PET/CT scan showing metabolically active, bilateral adrenal gland metastasis (arrow). FDG, fludeoxyglucose;PET, positron emission tomography."
+
+## rad1-2612270122af5-010
+- Image rocov2-train-024126: Javed Z et al. (2018), CC BY, via PubMed Central (PMC6209516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6209516>. Published caption: "Computed tomography (CT) scan of abdomen with contrast showed gross ascites (arrows)."
+
+## rad1-2612270122af5-011
+- Image rocov2-valid-004644: Thomas J et al. (2022), CC BY, via PubMed Central (PMC9100483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9100483>. Published caption: "CT scan showing grossly distended stomach. The duodenum is not visible. Hazy intra-gastric opacification (red arrow) is likely to be food residue."
+
+## rad1-2612270122af5-016
+- Image rocov2-valid-006048: Bokhari SFH et al. (2022), CC BY, via PubMed Central (PMC9547125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547125>. Published caption: "Axial CT scan of abdomen showing an intraluminal lesion in the ileocecal junction (red arrow) and dilated proximal small bowel loops."
+
+## rad1-2612270122af5-019
+- Image rocov2-train-028608: Motta JC et al. (2020), CC BY, via PubMed Central (PMC7452247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7452247>. Published caption: "(Case 1) Day +3Abdominal CT. Bilateral enlargement of adrenal glands bilaterally with some central hypodense areas (red arrows). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-2612270122af5-022
+- Image rocov2-train-059768: Kobayashi S et al. (2014), CC BY, via PubMed Central (PMC4156164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156164>. Published caption: "Enhanced abdominal computed tomography conducted four years following the initial surgery revealed a mass (diameter, 2 cm) in the remnant pancreas (arrow)."
+
+## rad1-2612270122af5-025
+- Image rocov2-train-026750: Taguchi Y et al. (2020), CC BY, via PubMed Central (PMC7666235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666235>. Published caption: "FDG-PET images. FDG-PET scan shows non-uniform increased uptake of fluorodeoxyglucose only in the pancreatic head (SUV max = 7.65)"
+
+## rad1-2612270122af5-026
+- Image rocov2-train-028181: Conway AZ et al. (2012), CC BY, via PubMed Central (PMC3954269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954269>. Published caption: "Coronal computed tomography illustrating the inflammatory mass in the pelvis and right iliac fossa"
+
+## rad1-2612270122af5-029
+- Image rocov2-train-008010: Brandt AH et al. (2014), CC BY, via PubMed Central (PMC4665561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4665561>. Published caption: "Patient with a liver lesion in segment 4a, 7 and 8. THAD is seen in the periphery of the lesion. PS/AF was not suspected and DSA was not performed. The liver lesion is marked with a black star and the areas with THAD are marked with white arrows."
+
+## rad1-2612270122af5-032
+- Image rocov2-train-022436: Nanavati AJ et al. (2015), CC BY, via PubMed Central (PMC4359809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4359809>. Published caption: "Contrast enhanced CT showing contrast leak (thin black arrow) from the base of the appendix and air specs in soft tissue of the thigh (bold white arrow)."
+
+## rad1-2612270122af5-041
+- Image rocov2-train-053639: Bassam A (2012), CC BY, via PubMed Central (PMC3549440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3549440>. Published caption: "Abdomen CT scan showed fluid collection around the access-port (arrow)"
+
+## rad1-2612270122af5-047
+- Image rocov2-train-031391: Ventura DG et al. (2011), CC BY, via PubMed Central (PMC3350186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350186>. Published caption: "Large retroperitoneal mass near right colon and SMA."
+
+## rad1-2612270122af5-061
+- Image rocov2-train-016474: Laique SN et al. (2020), CC BY, via PubMed Central (PMC7744210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744210>. Published caption: "Upper gastrointestinal barium study with dilated second portion of duodenum with abrupt cutoff (arrow)"
+
+## rad1-2612270122af5-067
+- Image rocov2-train-017038: C G RR et al. (2018), CC BY, via PubMed Central (PMC6216084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6216084>. Published caption: "Retroperitoneal mass over right iliacus muscle.Contrast enhanced CT scan of abdomen showing homogeneous, vascular, well defined retroperitoneal solid mass overlying right iliacus muscle (arrow)."
+
+## rad1-2612270122af5-073
+- Image rocov2-train-023870: Barghash M et al. (2021), CC BY, via PubMed Central (PMC8405412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405412>. Published caption: "A coronal CT image showing a lobulated well-defined low-density mass with a number of prominent vessels that extend into the matrix of the lesion (white arrow). Congestion of the superior mesenteric vein (SMV) due to compression can also be observed (black arr"
+
+## rad1-2612270122af5-077
+- Image rocov2-train-019035: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8412003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412003>. Published caption: "CT Abdomen (axial view) showing a large heterogeneous mass which appears continuous with the gallbladder and liver. The mass likely extends from the gallbladder fundus into the liver parenchyma. The mass is peripherally enhancing with central hypoenhancement h"
+
+## rad1-2612270122af5-084
+- Image rocov2-train-025128: Anand U et al. (2020), CC BY, via PubMed Central (PMC7837637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837637>. Published caption: "Axial view of abdominal computed tomography with contrast showing the site of leak from the intraabdominal esophageal staple line (black arrow) and the intrabdominal part of the gastric pull-up with intact staple line (white arrow)."
+
+## rad1-2612270122af5-086
+- Image rocov2-train-037717: Zhang X et al. (2012), CC BY, via PubMed Central (PMC3445578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3445578>. Published caption: "MRCP showing dilation of pancreatic duct string-of-beads dilation of body and tail of pancreas."
+
+## rad1-2612270122af5-087
+- Image rocov2-train-032477: Mehta RM et al. (2005), CC BY, via PubMed Central (PMC549541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC549541>. Published caption: "CT-Scan showed large heterogeneous mass of 13 × 10 cm size extending from the tail of pancreas to anterior prararenal space, lesser sac to gastrosplenic ligament enveloping the posterior aspect of fundus, body and greater curvature."
+
+## rad1-2612270122af5-096
+- Image rocov2-train-033947: Mohamed AA et al. (2021), CC BY, via PubMed Central (PMC8127644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8127644>. Published caption: "CT scan image (sagittal view) showing fluid collection next to the upper lateral aspect of the gastric tube with contrast leak (the white arrow). The yellow arrow illustrates the oral contrast within the gastric tube."

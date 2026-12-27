@@ -1783,3 +1783,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-010
 - Image rocov2-valid-004572: Dias Antunes J et al. (2022), CC BY, via PubMed Central (PMC9550215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550215>. Published caption: "Thoraco-abdominopelvic computed tomography scan.Large mass component centered on the vertebral body of L4 and with greater left medial and anterior perivertebral expression (arrow), with signs of invasion of the psoas muscle and contacting the homolateral ilia"
+
+## rad1-2612270122af5-006
+- Image rocov2-train-003900: Al Kaissi A et al. (2013), CC BY, via PubMed Central (PMC3844191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844191>. Published caption: "Conventional radiograph showed large cauliflower mass projecting along the anterolateral aspect of the spine."
+
+## rad1-2612270122af5-072
+- Image rocov2-test-003270: Kotecki M et al. (2021), CC BY, via PubMed Central (PMC8704570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8704570>. Published caption: "Lateral radiograph in neutral position in a 12-year-old boy (the same patient as in Figure 2) showing anterior atlantoaxial subluxation 6 mm (white line)."
+
+## rad1-2612270122af5-075
+- Image rocov2-valid-000481: Liu YM et al. (2022), CC BY, via PubMed Central (PMC9178478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9178478>. Published caption: "False-negative. Note: The widened right transverse ADI was not detected (white double-headed arrow). This was considered a ‘subtle, clinically significant’ error since it indicates atlanto-axial instability and warrants further cross-sectional imaging."
+
+## rad1-2612270122af5-079
+- Image rocov2-train-051973: Rabhi S et al. (2011), CC BY, via PubMed Central (PMC3094295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094295>. Published caption: "Transverse T2-weighted MRI scan of the cervical spinal cord at the C7 level demonstrating symmetric signal intensity within the lateral and dorsal columns before treatment."
+
+## rad1-2612270122af5-095
+- Image rocov2-train-048836: Ghanchi H et al. (2020), CC BY, via PubMed Central (PMC7455467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455467>. Published caption: "Preoperative T2 sequence MRI, midsagittal cut, of the thoracic spine demonstrating dorsal lesion centered at Thoracic 5 causing spinal cord compression"

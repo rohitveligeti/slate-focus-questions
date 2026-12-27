@@ -1180,3 +1180,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-011
 - Image rocov2-train-014863: Ramphul K et al. (2018), CC BY, via PubMed Central (PMC5910014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910014>. Published caption: "X-ray of newborn with sirenomelia. Two different sets of femur and tibia were present (pink arrows); however, a fused fibula (green arrow) and fused talus (blue arrow) were also noted."
+
+## rad1-2612270122af5-007
+- Image rocov2-train-050222: Syed MK et al. (2020), CC BY, via PubMed Central (PMC7781882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781882>. Published caption: "A preoperative radiograph showing the presence of contrast material within the upper esophageal pouch (blue arrow). The presence of gas in the stomach is also noted (yellow arrow)."

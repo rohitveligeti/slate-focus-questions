@@ -3166,3 +3166,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122d52-095
 - Image rocov2-train-004175: Weyant GW et al. (2015), CC BY, via PubMed Central (PMC4398929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4398929>. Published caption: "MRI of pelvis at the level of the bladder and rectum. Arrow: colovesicular fistula."
+
+## rad1-2612270122af5-020
+- Image rocov2-train-019841: Dell'Atti L (2017), CC BY, via PubMed Central (PMC5734078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734078>. Published caption: "Transrectal ultrasound in axial section of prostate shows marked calcifications with multiple hyperechoic foci and with significant area (≥3mm) with coarse shadow."
+
+## rad1-2612270122af5-042
+- Image rocov2-test-002920: Chippa V et al. (2022), CC BY, via PubMed Central (PMC9552574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552574>. Published caption: "Non-enhanced CT image showing gas in both the right and left kidneys (white arrows)."
+
+## rad1-2612270122af5-053
+- Image rocov2-train-035364: Xu DF et al. (2010), CC BY, via PubMed Central (PMC2913981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913981>. Published caption: "CT scan showing a nodular mass with intensive enhancement on the dome of bladder."
+
+## rad1-2612270122af5-088
+- Image rocov2-train-047447: Hayashi Y et al. (2017), CC BY, via PubMed Central (PMC5624154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624154>. Published caption: "CT image: left renal mass with contrasted surface (arrow)."
+
+## rad1-2612270122af5-090
+- Image rocov2-test-007661: Kakimoto K et al. (2021), CC BY, via PubMed Central (PMC8572418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572418>. Published caption: "Retrograde urography reveals deviation of the left ureter into the sciatic foramen"
