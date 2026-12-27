@@ -1435,3 +1435,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-088
 - Image rocov2-train-056739: Al Kaissi A et al. (2007), CC BY, via PubMed Central (PMC2045086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045086>. Published caption: "Spinal column: Platyspondyly. Narrowing of the intervertebral disc spaces in the upper lumbar and lower thoracic spine and clefting of the posterior end plates at L2-4 (arrow)."
+
+## rad1-2612270042f42-001
+- Image rocov2-train-002205: Al-Shamy G et al. (2011), CC BY, via PubMed Central (PMC3141711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141711>. Published caption: "Pre-operative axial computed tomography (CT) windowed for bone at the level of T6 shows an osteolytic and expansile lesion predominantly involving the left vertebral body, posterior elements, and proximal rib with a large intra-thoracic soft tissue component."
+
+## rad1-2612270042f42-038
+- Image rocov2-train-018013: Caetano AP et al. (2021), CC BY, via PubMed Central (PMC8100693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8100693>. Published caption: "Bilateral transitional vertebra (sacralization of L5), with neo-articulation of both hypertrophic transverse apophyses with the sacrum (arrows)."
+
+## rad1-2612270042f42-078
+- Image rocov2-train-018330: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2769382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769382>. Published caption: "A-P spine lateral radiograph showed square shaped vertebrae."

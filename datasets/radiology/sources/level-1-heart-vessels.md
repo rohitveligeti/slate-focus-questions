@@ -5101,3 +5101,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-092
 - Image rocov2-valid-004451: Masarone D et al. (2021), CC BY, via PubMed Central (PMC8699946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699946>. Published caption: "Short-axis view at trans thoracic echocardiography two months after heart transplantation. Note the concentric and symmetric hypertrophy of the left ventricle (red arrows)."
+
+## rad1-2612270042f42-009
+- Image rocov2-train-031738: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Early Gadolinium Enhanced Cardiac Magnetic Resonance Image of the Right Atrial Mass"
+
+## rad1-2612270042f42-021
+- Image rocov2-valid-001463: Zanatta E et al. (2022), CC BY, via PubMed Central (PMC9504220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9504220>. Published caption: "Dilated pulmonary artery trunk at repeated HRCT."
+
+## rad1-2612270042f42-037
+- Image rocov2-train-058135: Vasilakis GM et al. (2021), CC BY, via PubMed Central (PMC8350016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350016>. Published caption: "CT heart morphology, coronal reconstruction revealed a heterogeneous irregular calcified mass extending into the right ventricle and pulmonary outflow tract."
+
+## rad1-2612270042f42-047
+- Image rocov2-train-003384: Ayaz R et al. (2021), CC BY, via PubMed Central (PMC7962158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962158>. Published caption: "Axial contrast-enhanced computed tomography confirmed the aberrant LPALPA: Left pulmonary artery"
+
+## rad1-2612270042f42-050
+- Image rocov2-train-010666: Koester S et al. (2016), CC BY, via PubMed Central (PMC4781933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781933>. Published caption: "CT-scan showing right ventricular enlargement (red arrow)."
+
+## rad1-2612270042f42-051
+- Image rocov2-train-058249: Mohapatra S et al. (2017), CC BY, via PubMed Central (PMC5602074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602074>. Published caption: "Echo ardiogram of the 10 month old infant showing vegetation attached to the mitral valve"
+
+## rad1-2612270042f42-063
+- Image rocov2-train-030771: Dixit R et al. (2009), CC BY, via PubMed Central (PMC2747418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747418>. Published caption: "Postcontrast axial T1W MRI image also shows conglomerate nodular and ring enhancement (arrow) of the markedly thickened RA myocardium"
+
+## rad1-2612270042f42-081
+- Image rocov2-valid-003571: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8873461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873461>. Published caption: "Transoesophageal echocardiogram showing mitral valve thickening and vegetation"
+
+## rad1-2612270042f42-082
+- Image rocov2-train-042857: Siddiqui MU et al. (2013), CC BY, via PubMed Central (PMC5358202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358202>. Published caption: "Short axis view at aortic valve showing right atrial mass."

@@ -2647,3 +2647,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-093
 - Image rocov2-test-006391: Robinson DA et al. (2022), CC BY, via PubMed Central (PMC8786527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786527>. Published caption: "A contrast-enhanced computed tomography (CT) image demonstrating two nodules in the right adrenal gland (small arrows) and a large, left adrenal mass with calcifications (large arrow) and suspected invasion of the left adrenal mass into the tail of the pancrea"
+
+## rad1-2612270042f42-042
+- Image rocov2-train-001266: Lim JH et al. (2009), CC BY, via PubMed Central (PMC2783116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783116>. Published caption: "RGP demonstrated a urethral stricture at the level of the bulbous urethra."
+
+## rad1-2612270042f42-076
+- Image rocov2-train-039273: Koie T et al. (2020), CC BY, via PubMed Central (PMC7509564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7509564>. Published caption: "The irregular enlarged prostate with urinary bladder invasion (arrows)."

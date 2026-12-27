@@ -3304,3 +3304,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-090
 - Image rocov2-train-005479: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "Videoflouroscophic examination of the esophagus showing compression by osteophytes at C4–5 and C5–6 levels."
+
+## rad1-2612270042f42-011
+- Image rocov2-train-013657: Maki S et al. (2021), CC BY, via PubMed Central (PMC7879611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7879611>. Published caption: "Coronal image of computed tomography angiography revealed a right blunt vertebral artery injury (arrows)"
+
+## rad1-2612270042f42-012
+- Image rocov2-train-022799: Sargar K (2013), CC BY, via PubMed Central (PMC3770022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770022>. Published caption: "Digital subtraction angiography reveals hypovascular mass causing splaying of internal and external carotid arteries."
+
+## rad1-2612270042f42-025
+- Image rocov2-train-055846: MirNaghi M et al. (2015), CC BY, via PubMed Central (PMC4684841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4684841>. Published caption: "Orbital computerized tomography (CT) scans show hyperdense plaques, with bone-like homogeneity in the posterior pole. Two plaques are seen in the left eye."
+
+## rad1-2612270042f42-034
+- Image rocov2-train-011167: Manor E et al. (2012), CC BY, via PubMed Central (PMC3423771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423771>. Published caption: "Axial CT of the mandible demonstrates a radiolucent-radiopaque lesion with well-defined borders affecting the left body of the mandible."
+
+## rad1-2612270042f42-046
+- Image rocov2-valid-004511: Cha HG et al. (2022), CC BY, via PubMed Central (PMC9230702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230702>. Published caption: "Ultrasonography scan of COVID-19 vaccination-induced lymphadenopathy patient revealed multiple enlarged LNs, with conglomeration in the left supraclavicular area."
+
+## rad1-2612270042f42-048
+- Image rocov2-train-010272: Sulabha AN et al. (2012), CC BY, via PubMed Central (PMC3502804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502804>. Published caption: "Panoramic view showing the two mesiodens in the anterior region of maxilla with unerupted left central incisor."
+
+## rad1-2612270042f42-053
+- Image rocov2-train-006134: Pacini P et al. (2021), CC BY, via PubMed Central (PMC8363686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8363686>. Published caption: "Rounded mass with mixed echogenicity and defined margins, localized in the carotid bifurcation"
+
+## rad1-2612270042f42-056
+- Image rocov2-train-058794: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2766907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766907>. Published caption: "Axial CT of the mandible with bone window settings, shows an expansile, solid, mixed radiodense-radioopaque lesion with poorly defined margins on the right anteriorly, with destruction of the cortices and extension into the soft tissues and across the symphysi"
+
+## rad1-2612270042f42-057
+- Image rocov2-train-038984: Moon SY et al. (2015), CC BY, via PubMed Central (PMC4500843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4500843>. Published caption: "MRI shows the posterior band of the disc was anterior to the superior part of the condylar head. (Arrow indicates displaced disc anteriorly)"
+
+## rad1-2612270042f42-059
+- Image rocov2-test-003468: Yadava S et al. (2021), CC BY, via PubMed Central (PMC8653919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653919>. Published caption: "MRI soft tissue neck.Optical axial diffusion-weighted magnetic resonance image reveals hyperintensity and postcontrast enhancement surrounding the distal left common carotid, at the left carotid bifurcation, and proximal left internal carotid artery. Image obt"
+
+## rad1-2612270042f42-064
+- Image rocov2-train-030249: Aghili H et al. (2013), CC BY, via PubMed Central (PMC3600129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600129>. Published caption: "Lateral cephalogram showing mandibular deficiency and vertical growth pattern."
+
+## rad1-2612270042f42-075
+- Image rocov2-train-051641: Jahandideh H et al. (2020), CC BY, via PubMed Central (PMC7803282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803282>. Published caption: "Severe nasal septal deviation to the right side causing narrowing of right middle meatus associated with bilateral concha bullosa."

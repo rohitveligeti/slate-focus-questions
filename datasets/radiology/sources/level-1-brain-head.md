@@ -3418,3 +3418,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-091
 - Image rocov2-train-039366: Essabar L et al. (2014), CC BY, via PubMed Central (PMC4085888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085888>. Published caption: "Lateral skull radiograph. Note increased thickness of skull base"
+
+## rad1-2612270042f42-002
+- Image rocov2-valid-001465: Kiamos A et al. (2022), CC BY, via PubMed Central (PMC9132597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132597>. Published caption: "MRI of the brain demonstrating moderate ventricular dilation concerning for communicating hydrocephalus"
+
+## rad1-2612270042f42-006
+- Image rocov2-train-018098: Al-Hameed M et al. (2020), CC BY, via PubMed Central (PMC7746315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746315>. Published caption: "Sagittal CT of the head. Sagittal CT of the head demonstrates a tubular area of hypodense fat attenuation (red arrows) along the superior callosal margin that curves around the splenium of the corpus callosum."
+
+## rad1-2612270042f42-007
+- Image rocov2-valid-003011: Hussaini SA et al. (2021), CC BY, via PubMed Central (PMC8575253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575253>. Published caption: "Non-contrast CT head on day 3. Red arrow depicts the ischemic area extending through fronto-parietal and temporal areas. White arrow shows mass effect in the form of effacement of the adjacent cortical sulci and ipsilateral lateral ventricle with midline shift"
+
+## rad1-2612270042f42-014
+- Image rocov2-train-032539: Sieg EP et al. (2016), CC BY, via PubMed Central (PMC5156626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5156626>. Published caption: "Initial MRI (pre-contrast)T1 axial pre-contrast MRI showing a hypodense lesion in the left lateral ventricle."
+
+## rad1-2612270042f42-019
+- Image rocov2-train-046091: Hashmi MA et al. (2010), CC BY, via PubMed Central (PMC2840973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840973>. Published caption: "T1-weighted post-contrast images showing thickened and enhancing trigeminal nerves bilaterally as shown by arrows"
+
+## rad1-2612270042f42-026
+- Image rocov2-train-007192: Menany M et al. (2017), CC BY, via PubMed Central (PMC5622810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622810>. Published caption: "Axial unenhanced CT scan of the brain shows numerous calcified sub ependymal nodules"
+
+## rad1-2612270042f42-073
+- Image rocov2-train-028487: Ciurea AV et al. (2011), CC BY, via PubMed Central (PMC3168813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168813>. Published caption: "Diffuse brain swelling. CT–scan shows extensive diffuse ischemia (‘black brain’)."
+
+## rad1-2612270042f42-080
+- Image rocov2-train-031273: Petik B et al. (2016), CC BY, via PubMed Central (PMC6100572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100572>. Published caption: "Axial MIP image from 64-slice MDCT shows the hypoplasia in the PCoA and the duplication of the posterior cerebral artery in the patient with POA (Case 3) (arrow)."

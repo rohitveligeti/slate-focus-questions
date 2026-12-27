@@ -3793,3 +3793,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-087
 - Image rocov2-train-043184: Sharma S et al. (2009), CC BY, via PubMed Central (PMC2651116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651116>. Published caption: "CT scan of ankle showing an expansile lytic lesion in the talus causing cortical destruction and extending into soft tissues."
+
+## rad1-2612270042f42-003
+- Image rocov2-test-008514: Lv H et al. (2022), CC BY, via PubMed Central (PMC8943936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943936>. Published caption: "MRI fat-suppressed gadolinium-enhanced T1-weighted image (sagittal and Coronal view) show a sharply demarcated mass with avidly homogeneous enhancement"
+
+## rad1-2612270042f42-018
+- Image rocov2-valid-005463: Hechter S et al. (2022), CC BY, via PubMed Central (PMC8933863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933863>. Published caption: "Computerized tomography (CT) pelvis transverse view showing free air in the left gluteal area (red arrow)"
+
+## rad1-2612270042f42-024
+- Image rocov2-train-041875: Salik M et al. (2021), CC BY, via PubMed Central (PMC8369975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369975>. Published caption: "X-ray right distal tibia and fibula AP radiograph showing lesion in the distal tibia involving the physis and metaphysis"
+
+## rad1-2612270042f42-039
+- Image rocov2-train-051257: Mrowczynski OD et al. (2021), CC BY, via PubMed Central (PMC8355215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355215>. Published caption: "AP X-ray of the pelvis.This image shows superior subluxation of the right femoral head in the acetabulofemoral joint. Noted is the shallow nature of the right acetabulum compared to the contralateral side."
+
+## rad1-2612270042f42-045
+- Image rocov2-train-043590: Gopalakrishna A et al. (2008), CC BY, via PubMed Central (PMC2740532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740532>. Published caption: "Patient - 1 Radiograph showing mercury deposit"
+
+## rad1-2612270042f42-054
+- Image rocov2-train-051102: Bottagisio M et al. (2021), CC BY, via PubMed Central (PMC8094554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8094554>. Published caption: "Radiological signs of bone loosening before revision surgery of the left hip prosthesis"
+
+## rad1-2612270042f42-055
+- Image rocov2-train-056987: Ramos CG et al. (2009), CC BY, via PubMed Central (PMC2827096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827096>. Published caption: "Hip x-ray showing severe desctruction of periarticular bony destruction and deformity of the right hip."

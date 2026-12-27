@@ -970,3 +970,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-035
 - Image rocov2-valid-009714: Alkhudari A et al. (2022), CC BY, via PubMed Central (PMC9340143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9340143>. Published caption: "Follow-up abdomen radiograph showing distal tip of VP shunt projects over right scrotal sac."
+
+## rad1-2612270042f42-013
+- Image rocov2-train-013138: Montalvo N et al. (2014), CC BY, via PubMed Central (PMC4077643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4077643>. Published caption: "Plain film radiograph of left lower extremity shows an accessory lower limb bud on the posterior face."

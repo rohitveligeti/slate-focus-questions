@@ -8296,3 +8296,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-084
 - Image rocov2-train-059152: De Bonis A et al. (2021), CC BY, via PubMed Central (PMC8469705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8469705>. Published caption: "The US examination taken as a guide for the liver biopsy showed mineralizations within the liver parenchyma, most likely quadrate lobe (white arrows)."
+
+## rad1-2612270042f42-005
+- Image rocov2-valid-004287: Ali M et al. (2022), CC BY, via PubMed Central (PMC9364062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364062>. Published caption: "Computed tomography scan of the abdomen with oral contrast in the axial view showing gross dilatation of the stomach and retention of the oral contrast (yellow arrow)."
+
+## rad1-2612270042f42-008
+- Image rocov2-valid-004209: Oi A et al. (2022), CC BY, via PubMed Central (PMC8958778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958778>. Published caption: "Preoperative computed tomography. All organs, including the cardiovascular system, are mirrored compared to their normal localization"
+
+## rad1-2612270042f42-016
+- Image rocov2-valid-007063: Abidoye O et al. (2022), CC BY, via PubMed Central (PMC9002020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9002020>. Published caption: "Computed tomography scan showing a large necrotic mass (arrows) along the central mesentery."
+
+## rad1-2612270042f42-023
+- Image rocov2-train-027797: Cinar Ozcan N et al. (2021), CC BY, via PubMed Central (PMC7946470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946470>. Published caption: "Sagittal view of magnetic resonance imaging shows that the lesion caused the intestines to move towards the posterior."
+
+## rad1-2612270042f42-029
+- Image rocov2-train-054874: Gupta R et al. (2014), CC BY, via PubMed Central (PMC4005096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005096>. Published caption: "Figure 2:Liver was diffusely enlarged with numerous hypodense lesions in both lobes suggestive of metastasis."
+
+## rad1-2612270042f42-033
+- Image rocov2-train-001367: Mugo GW et al. (2021), CC BY, via PubMed Central (PMC8486939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486939>. Published caption: "barium swallow study showing an abrupt tapering of the distal oesophagus at the gastro-oesophageal junction, with distal oesophageal dilatation; there was stagnation of the barium agent, indicating severe oesophageal dysmotility"
+
+## rad1-2612270042f42-040
+- Image rocov2-train-036482: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7445095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445095>. Published caption: "CT of the abdomen (axial view) showing organo-axial malrotation of the stomach."
+
+## rad1-2612270042f42-065
+- Image rocov2-train-006929: Bouassida M et al. (2012), CC BY, via PubMed Central (PMC3325069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3325069>. Published caption: "CT scan of the patient with a wandering spleen presenting as a hypogastric mass: Infracted wandering spleen (red arrow), and dilatated spleen vessels (white arrow)"
+
+## rad1-2612270042f42-068
+- Image rocov2-valid-000170: Salem R et al. (2022), CC BY, via PubMed Central (PMC9272985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9272985>. Published caption: "CT axial cross-section showing dilated small bowel loop."
+
+## rad1-2612270042f42-070
+- Image rocov2-train-058944: Ndong A et al. (2020), CC BY, via PubMed Central (PMC7519238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519238>. Published caption: "Plain abdominal radiography showing diffuse gas distension of the colon (yellow arrows) with hydro-aeric levels (green arrow) and without gas in the pelvis (yellow star)."
+
+## rad1-2612270042f42-071
+- Image rocov2-test-008377: Malik A et al. (2021), CC BY, via PubMed Central (PMC8606037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606037>. Published caption: "CT abdomen: the encircled area highlights the gallbladder, which has an asymmetrically thickened wall with scattered radiolucencies"
+
+## rad1-2612270042f42-077
+- Image rocov2-valid-003004: Kurtz B et al. (2022), CC BY, via PubMed Central (PMC8988091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988091>. Published caption: "Noncontrast computed tomography with evidence of portal venous gas."

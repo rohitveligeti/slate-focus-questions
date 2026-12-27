@@ -1129,3 +1129,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042188-085
 - Image rocov2-train-008970: Rampersad FS et al. (2021), CC BY, via PubMed Central (PMC8189540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189540>. Published caption: "Axial CT image through the pelvis, with rectal contrast, revealing a circumscribed pelvic mass containing fat and soft tissue density arising from the uterus (white arrow)."
+
+## rad1-2612270042f42-017
+- Image rocov2-valid-004403: Cho A et al. (2022), CC BY, via PubMed Central (PMC9207001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207001>. Published caption: "A computed tomography scan showing a well-defined multi-septated fatty mass with dense internal calcification and mild septal enhancement in the left ovarian fossa (white arrow)."
+
+## rad1-2612270042f42-030
+- Image rocov2-train-007871: Keese M et al. (2005), CC BY, via PubMed Central (PMC1190221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1190221>. Published caption: "T1- weighted fat saturated MR image after i.v. application of contrast medium sagittal view. Presacrally, the mass characterized by an inhomogeneous contrast medium uptake in the thickened, nodular wall spreads in the subperiosteal space, as indicated."
+
+## rad1-2612270042f42-031
+- Image rocov2-train-043756: Ahmadi F et al. (2019), CC BY, via PubMed Central (PMC6943796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6943796>. Published caption: "Interstitial pregnancy. Transverse transvaginal ultrasound image shows an eccentric gestational sac with an echogenic wall (arrows) partially surrounded by myometrium."
+
+## rad1-2612270042f42-043
+- Image rocov2-train-054736: Arisoy R et al. (2012), CC BY, via PubMed Central (PMC3317216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3317216>. Published caption: "Transvaginal ultrasound image of the cervical funneling."
+
+## rad1-2612270042f42-060
+- Image rocov2-train-036307: Dhanda S et al. (2014), CC BY, via PubMed Central (PMC4122023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122023>. Published caption: "GTN with vaginal metastases. Sagittal T2-weighted MR image shows a lobulated heterogeneously hyperintense myometrial mass with ill-defined margins (arrowheads) and effacement of normal zonal anatomy of uterus. Two morphologically similar lesions (arrows) are s"
+
+## rad1-2612270042f42-072
+- Image rocov2-test-002346: Alrawashdeh MM et al. (2022), CC BY, via PubMed Central (PMC9403603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403603>. Published caption: "Ultrasound scan showing foetus in the extra uterine space, raising an index of suspicion for an RHPRHP: rudimentary horn pregnancy"
