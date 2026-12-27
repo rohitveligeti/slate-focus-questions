@@ -3388,3 +3388,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-079
 - Image rocov2-train-015552: Kelly JP et al. (2021), CC BY, via PubMed Central (PMC8110198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110198>. Published caption: "Lateral plain radiograph of the left hand demonstrating amputation through the ring finger middle phalanx."
+
+## rad1-2612270027dcf-009
+- Image rocov2-train-020590: Christen SM et al. (2021), CC BY, via PubMed Central (PMC8491730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491730>. Published caption: "X-ray after the contusion of the left hand 7 years ago with visible subcutaneous air collections emphysema of the left arm."
+
+## rad1-2612270027dcf-011
+- Image rocov2-train-047602: Kim HT et al. (2018), CC BY, via PubMed Central (PMC6145562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6145562>. Published caption: "Anteroposterior radiograph of the foot, showing brachymetatarsia in the first, fourth, and fifth rays. The numerical values represent the lengths (in millimeters) of the metatarsals (black numbers) and the phalanges (white numbers)."
+
+## rad1-2612270027dcf-049
+- Image rocov2-train-047857: Purohit S et al. (2007), CC BY, via PubMed Central (PMC2989147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989147>. Published caption: "A case of recurrent GCT of proximal femur at 18 months follow up. The x-rays shows extensive cortical expansion with impending implant breakage"
+
+## rad1-2612270027dcf-050
+- Image rocov2-train-028256: Chang MJ et al. (2014), CC BY, via PubMed Central (PMC4081463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081463>. Published caption: "In this T2-weighted fat-suppressed sagittal image, discontinuity of anterior cruciate ligament (ALC) fibers is shown (arrow). Discontinuity is defined as a focal gap or interruption of the ACL fibers."
+
+## rad1-2612270027dcf-051
+- Image rocov2-train-053692: Malik SS et al. (2009), CC BY, via PubMed Central (PMC2711919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2711919>. Published caption: "Plain radiograph of the left shoulder taken 4 months later. The radiograph demonstrates a large lytic lesion (arrow) over the medial aspect of the clavicle."
+
+## rad1-2612270027dcf-069
+- Image rocov2-train-044512: McDonald LS et al. (2013), CC BY, via PubMed Central (PMC3666926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3666926>. Published caption: "Failure of fixation of the cephalomedullary nail by “cut out” of the lag screw through the femoral head (arrow)."
+
+## rad1-2612270027dcf-087
+- Image rocov2-train-015111: Wang S et al. (2014), CC BY, via PubMed Central (PMC4616300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616300>. Published caption: "Posterior–anterior plain radiograph shows an ill-defined osteolytic lesion (arrow) without sclerotic margin in the medial part of left clavicle with soft-tissue swelling above the lesion."

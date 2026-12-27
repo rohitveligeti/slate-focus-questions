@@ -7171,3 +7171,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-082
 - Image rocov2-train-021797: Zhang XH et al. (2013), CC BY, via PubMed Central (PMC3699360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3699360>. Published caption: "Posteroanterior radiograph showing the mass of interest (indicated with a long arrow) protruding from the pulmonary segment."
+
+## rad1-2612270027dcf-004
+- Image rocov2-valid-006366: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8519188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8519188>. Published caption: "CT scan of the chest showing interval increase in the size of the right lung mass.CT: computed tomography"
+
+## rad1-2612270027dcf-010
+- Image rocov2-train-011030: Shen MF et al. (2018), CC BY, via PubMed Central (PMC6010806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6010806>. Published caption: "On chest computed tomography (CT), extensive patchy ground‐glass opacities superimposed with thickened interlobular septa and intralobular lines were noted in bilateral lungs, indicating a “crazy paving” pattern."
+
+## rad1-2612270027dcf-014
+- Image rocov2-valid-004374: Hirano N et al. (2022), CC BY, via PubMed Central (PMC9247133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9247133>. Published caption: "Computed tomography of the lung revealed a 6-mm-size nodule (white arrowhead) in the right middle lobe"
+
+## rad1-2612270027dcf-015
+- Image rocov2-train-011216: Grewal S et al. (2020), CC BY, via PubMed Central (PMC7781776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781776>. Published caption: "Coronal view of CT Chest showing a 4 cm mass near the trachea."
+
+## rad1-2612270027dcf-020
+- Image rocov2-train-051918: Buda N et al. (2020), CC BY, via PubMed Central (PMC7460159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7460159>. Published caption: "So called “white lung”, a significant number of B-lines which cannot be visualized separately (area between white arrows)."
+
+## rad1-2612270027dcf-022
+- Image rocov2-valid-008585: Haji Datoo A et al. (2022), CC BY, via PubMed Central (PMC9403383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403383>. Published caption: "Right side (red arrow) demonstrating elevated diaphragm compared to the left side (blue arrow)"
+
+## rad1-2612270027dcf-024
+- Image rocov2-train-051637: Mohajeri G et al. (2014), CC BY, via PubMed Central (PMC3955859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955859>. Published caption: "Axial CT scan at the level of the carina shows a lobulated enhancing soft tissue lesion in the right posterior mediastinum"
+
+## rad1-2612270027dcf-026
+- Image rocov2-train-055060: Long CJ et al. (2020), CC BY, via PubMed Central (PMC7294760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7294760>. Published caption: "This CT image refers to the same patient (F, 39Y) as Figure 3. Patchy GGO is seen in the posterior basal segment of the left lower lobe and the posterior basal segment of the right lower lobe. The right lung lesions are localized in the peripheral lung field a"
+
+## rad1-2612270027dcf-031
+- Image rocov2-train-024711: Mahajan PS et al. (2013), CC BY, via PubMed Central (PMC3876714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3876714>. Published caption: "43-year-old gentleman complaining of high grade fever, cough, and chest pain was investigated with chest radiographs and helical chest CT scan and subsequently diagnosed with intrathoracic ribs. Chest radiograph shows left upper and mid-zone opacity (black arr"
+
+## rad1-2612270027dcf-032
+- Image rocov2-valid-001707: Mahajan PS et al. (2021), CC BY, via PubMed Central (PMC8713733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713733>. Published caption: "Chest X-ray showing parenchymal lung opacities in left mid and lower zones."
+
+## rad1-2612270027dcf-033
+- Image rocov2-train-006123: Hitawala A et al. (2020), CC BY, via PubMed Central (PMC7426663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7426663>. Published caption: "Chest X-ray shows bilateral, predominantly peripheral, pneumonic infiltrates most pronounced at the lung bases"
+
+## rad1-2612270027dcf-036
+- Image rocov2-train-009584: Nieder C et al. (2015), CC BY, via PubMed Central (PMC4546739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546739>. Published caption: "Computed tomography scan of the thorax showing progression of the right-sided pulmonary metastases approximately 3 months after radiotherapy to other targets. Temporary nontargeted effect."
+
+## rad1-2612270027dcf-041
+- Image rocov2-train-044646: Ologun GO et al. (2017), CC BY, via PubMed Central (PMC5677349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5677349>. Published caption: "Chest radiography demonstrating bilateral hilar opacities (arrows)"
+
+## rad1-2612270027dcf-043
+- Image rocov2-train-025170: Das DS et al. (2020), CC BY, via PubMed Central (PMC7523739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523739>. Published caption: "Chest x-ray posteroanterior (PA) view showing bilateral patchy infiltrates"
+
+## rad1-2612270027dcf-057
+- Image rocov2-train-047973: Kansal AP et al. (2009), CC BY, via PubMed Central (PMC2860415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2860415>. Published caption: "Chest X-ray posteroanterior view showing eventration of right dome of diaphragm"
+
+## rad1-2612270027dcf-058
+- Image rocov2-train-037456: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7496036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496036>. Published caption: "CT-thorax showing a right upper lobe malignant lung nodule (blue arrow), after radiation therapy"
+
+## rad1-2612270027dcf-062
+- Image rocov2-train-014140: Malik MN et al. (2019), CC BY, via PubMed Central (PMC6592459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6592459>. Published caption: "Contrast-enhanced computed tomography (CECT) lung window showing multiple nodular densities of variable sizes scattered bilaterally in the lung parenchyma, the largest measuring 11 x 8.7 mm."
+
+## rad1-2612270027dcf-063
+- Image rocov2-train-022225: Bahramnezhad F et al. (2021), CC BY, via PubMed Central (PMC8318629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318629>. Published caption: "CT image of the lungs, axillary view, showing bilateral opacity"
+
+## rad1-2612270027dcf-066
+- Image rocov2-valid-009761: Lin HY et al. (2022), CC BY, via PubMed Central (PMC8749174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749174>. Published caption: "The tracheal ulceration"
+
+## rad1-2612270027dcf-067
+- Image rocov2-train-018707: Dotson J et al. (2018), CC BY, via PubMed Central (PMC6284869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6284869>. Published caption: "Computed tomography (CT) scan showing enlarged mediastinal and sub-carinal lymph node (see arrows).White arrow: sub-carinal lymphadenopathy. Red arrow: mediastinal lymphadenopathy"
+
+## rad1-2612270027dcf-070
+- Image rocov2-train-023584: Tai P et al. (2017), CC BY, via PubMed Central (PMC5429147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429147>. Published caption: "Computerized tomography scan of the chest in December 2011 showing that the left mediastinal soft tissue recurrence around the aortic arch regrew to a size of 3.5 x 3.7 cm."
+
+## rad1-2612270027dcf-076
+- Image rocov2-train-007348: Santos I et al. (2020), CC BY, via PubMed Central (PMC7797455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797455>. Published caption: "Chest radiography on admission. The image shows pulmonary infiltrate in the left lower lung lobe (arrow)"
+
+## rad1-2612270027dcf-082
+- Image rocov2-train-054680: Guimarães MD et al. (2011), CC BY, via PubMed Central (PMC3266655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3266655>. Published caption: "High resolution CT scan shows diffuse pulmonary involvement with ill-defined centrilobular nodules and branching lines (arrows), which correspond to tree-in-bud appearance."
+
+## rad1-2612270027dcf-085
+- Image rocov2-train-047580: Niccoli L et al. (2015), CC BY, via PubMed Central (PMC4465479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4465479>. Published caption: "Thoracic HRCT. Presence of pleural plaques"

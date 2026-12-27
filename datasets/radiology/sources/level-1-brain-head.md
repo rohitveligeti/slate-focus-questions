@@ -2995,3 +2995,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-084
 - Image rocov2-train-059818: LeBlanc M et al. (2021), CC BY, via PubMed Central (PMC8466074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466074>. Published caption: "MRI of Brain With a Sagittal Sinus Filling Defect"
+
+## rad1-2612270027dcf-001
+- Image rocov2-test-004802: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 78 years-old female with an intracerebral bleed showing intraventricular extension of bleed in the lateral ventricles (A-C). Note difference in the density of an acute bleed with that of calcification (arrows) of the choroid pl"
+
+## rad1-2612270027dcf-005
+- Image rocov2-train-005163: Wedding IM et al. (2014), CC BY, via PubMed Central (PMC3899233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3899233>. Published caption: "Brain MRI of patient AIV-5 showing cerebellar atrophy."
+
+## rad1-2612270027dcf-025
+- Image rocov2-valid-000574: Dukmak ON et al. (2022), CC BY, via PubMed Central (PMC9284054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284054>. Published caption: "CT scan shows a lytic lesion after treating the infection (Blue Arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of this article.)"
+
+## rad1-2612270027dcf-048
+- Image rocov2-train-030049: Kacem HH et al. (2014), CC BY, via PubMed Central (PMC4218639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4218639>. Published caption: "Orbital MRI; Axial view of T2-weighted MRI Hyperintense cerebrospinal fluid-intensity dilated sheath surrounding normal optic nerves (bull's eye)"

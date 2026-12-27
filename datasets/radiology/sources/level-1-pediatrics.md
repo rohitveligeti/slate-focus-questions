@@ -835,3 +835,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-060
 - Image rocov2-test-006948: Koruga N et al. (2022), CC BY, via PubMed Central (PMC9031859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031859>. Published caption: "Radiographs of hands (10 years of age) revealed brachydactyly; wide and shortened phalanges of the fingers, cone-shaped epiphyses of phalanges, short metacarpals."
+
+## rad1-2612270027dcf-029
+- Image rocov2-train-016632: Bailey JR et al. (2012), CC BY, via PubMed Central (PMC3468355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3468355>. Published caption: "Left lateral decubitus radiograph obtained in a 5 year-old boy with the new complaint of abdominal pain the morning after an MRI of neck was performed for complaint of neck pain. Radiograph demonstrates 11 round metallic objects 4 mm in diameter and pneumoperi"
+
+## rad1-2612270027dcf-053
+- Image rocov2-train-046442: Al-Shahwani N et al. (2015), CC BY, via PubMed Central (PMC4420406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420406>. Published caption: "Figure 1: Plain X-ray of abdomen performed at 8 hrs. of age showing mass effect on the right side pushing bowel loops towards the left side with no free air in the peritoneal cavity."
+
+## rad1-2612270027dcf-061
+- Image rocov2-train-034269: Özkan B et al. (2011), CC BY, via PubMed Central (PMC3119438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3119438>. Published caption: "The metaphyses are frayed, cupped and splayed in the distal radius and ulna in rickets"

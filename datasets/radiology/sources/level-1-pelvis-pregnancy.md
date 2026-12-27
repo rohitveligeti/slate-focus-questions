@@ -892,3 +892,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-060
 - Image rocov2-train-030681: Tal R et al. (2012), CC BY, via PubMed Central (PMC3540689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3540689>. Published caption: "The monozygotic (monochorionic triamniotic) triplets in the 7th week."
+
+## rad1-2612270027dcf-006
+- Image rocov2-train-060067: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 43-year-old woman with menorrhagia. Sagittal T2W MRI image shows multiple intramural fibroids (arrows); the largest (arrowhead) lying anteriorly measures 8.5 cm. These show typical low-signal intensity"
+
+## rad1-2612270027dcf-040
+- Image rocov2-valid-003709: Rajan YRD et al. (2021), CC BY, via PubMed Central (PMC8604205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604205>. Published caption: "Saggital section of MRI of the pelvis showing the fistulous tract (arrow)"
+
+## rad1-2612270027dcf-060
+- Image rocov2-train-017374: Moon KS et al. (2011), CC BY, via PubMed Central (PMC3033851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033851>. Published caption: "Enhanced pelvic CT scan demonstrates a heterogeneously enhanced mass on female urethra."

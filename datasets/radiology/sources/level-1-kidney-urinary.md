@@ -2335,3 +2335,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-077
 - Image rocov2-train-044361: Lanary KA et al. (2008), CC BY, via PubMed Central (PMC2576183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576183>. Published caption: "Retrograde ureterography showing the passage of contrast from the right ureter to the uterus."
+
+## rad1-2612270027dcf-002
+- Image rocov2-train-030880: Morhason-Bello IO et al. (2014), CC BY, via PubMed Central (PMC4284928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284928>. Published caption: "Intravenous urography showing the bilateral double ureters draining into the bladder."
+
+## rad1-2612270027dcf-074
+- Image rocov2-train-052955: Tazi MF et al. (2009), CC BY, via PubMed Central (PMC2740239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740239>. Published caption: "Ultrasonography showing a heterogeneous mass located in the bladder dome."

@@ -7132,3 +7132,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-083
 - Image rocov2-train-005419: Abe I et al. (2012), CC BY, via PubMed Central (PMC3407736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407736>. Published caption: "Abdominal computed tomography on the third postoperative day. A CT scan demonstrated that subcutaneous fluid had collected adjacent to the surgical wound and that the colon had become slightly distended and showed no wall thickening."
+
+## rad1-2612270027dcf-007
+- Image rocov2-valid-009009: Renzulli M et al. (2021), CC BY, via PubMed Central (PMC8628976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8628976>. Published caption: "Abdominal contrast-enhanced computed tomography, in portal phase, showed multiple nodules ranging from 1.0 or 2.0 mm to 0.75 cm in diameter diffusely distributed in the liver, and ranging from 1.0 mm to 2.0 cm in the spleen."
+
+## rad1-2612270027dcf-008
+- Image rocov2-train-029587: Soeselo DA et al. (2021), CC BY, via PubMed Central (PMC7897896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897896>. Published caption: "Abdomen X-ray in left lateral decubitus showing free air in the abdominal cavity"
+
+## rad1-2612270027dcf-012
+- Image rocov2-train-045235: Chaouch MA et al. (2018), CC BY, via PubMed Central (PMC6057557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6057557>. Published caption: "Barium meal study demonstrating deformed duodenal bulb and reflux of contrast into the biliary tract"
+
+## rad1-2612270027dcf-019
+- Image rocov2-train-052666: Rosat A et al. (2016), CC BY, via PubMed Central (PMC5267917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267917>. Published caption: "Perihepatic and perisplenic hemoperitoneum"
+
+## rad1-2612270027dcf-021
+- Image rocov2-train-010090: Mangal M et al. (2018), CC BY, via PubMed Central (PMC5984260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5984260>. Published caption: "CECT showing enhancing wall thickening of the antropyloric region of the stomach (arrow)CECT: contrast-enhanced computed tomography"
+
+## rad1-2612270027dcf-023
+- Image rocov2-train-052771: Gillman LM et al. (2009), CC BY, via PubMed Central (PMC2734531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734531>. Published caption: "Resuscitative ultrasound image of hepatorenal fossae demonstrating free intra-peritoneal fluid seen as a hypoechoic stripe (arrow) between the liver (L) and kidney (K)."
+
+## rad1-2612270027dcf-030
+- Image rocov2-train-007927: Alves Ribeiro M et al. (2019), CC BY, via PubMed Central (PMC6406048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6406048>. Published caption: "T1-weighted hypointense nodular formation in the body portion of the pancreas with 1.5 × 1.2 cm (circle)."
+
+## rad1-2612270027dcf-038
+- Image rocov2-train-012098: Tsukamoto R et al. (2018), CC BY, via PubMed Central (PMC6099467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099467>. Published caption: "Transverse colon wall thickening and invagination on the oral side of the intestine were confirmed (arrowheads)."
+
+## rad1-2612270027dcf-044
+- Image rocov2-train-036839: Falidas E et al. (2011), CC BY, via PubMed Central (PMC3061903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3061903>. Published caption: "Enteroclysis showing multiple and dilated jejunal diverticula."
+
+## rad1-2612270027dcf-046
+- Image rocov2-train-021787: Pesce C et al. (2011), CC BY, via PubMed Central (PMC3108944) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108944>. Published caption: "Post-operative computed tomography (CT) scan demonstrating a large volume pneumoperitoneum due to bronchoperitoneal fistula."
+
+## rad1-2612270027dcf-047
+- Image rocov2-train-011579: Wang Y et al. (2014), CC BY, via PubMed Central (PMC4081367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081367>. Published caption: "Enhanced abdominal CT on the day of admission revealing marked progression of the subcutaneous metastases."
+
+## rad1-2612270027dcf-052
+- Image rocov2-train-057843: Kim JY et al. (2021), CC BY, via PubMed Central (PMC8424886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8424886>. Published caption: "Upper gastrointestinal series shows abrupt vertical or oblique cutoff of contrast at the midline of the third lumbar level. The upper edge of the cutoff is sharp (white arrow), and lower edge is blunt and smooth (black arrow). These reflect the external compre"
+
+## rad1-2612270027dcf-055
+- Image rocov2-train-057056: Dhaliwal A et al. (2021), CC BY, via PubMed Central (PMC7872500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872500>. Published caption: "MRI of the liver prior to transplant. Arrows are depicting multiple enhancing liver masses."
+
+## rad1-2612270027dcf-059
+- Image rocov2-train-034160: Friziero A et al. (2021), CC BY, via PubMed Central (PMC7801865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7801865>. Published caption: "Abdominal X-rays showing small bowel distension with air-fluid levels"
+
+## rad1-2612270027dcf-068
+- Image rocov2-train-041101: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7497767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497767>. Published caption: "Left upper quadrant position of the bullet"
+
+## rad1-2612270027dcf-071
+- Image rocov2-train-021403: Pandey BB et al. (2005), CC BY, via PubMed Central (PMC1174869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1174869>. Published caption: "X-ray of abdomen 2 years prior showing outline of plastic soda bottle in sigmoid colon (arrows)."
+
+## rad1-2612270027dcf-080
+- Image rocov2-train-010287: Makar M et al. (2021), CC BY, via PubMed Central (PMC7999426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7999426>. Published caption: "Endoscopic ultrasound-fine needle aspiration (EUS-FNA): Endosonographic image of an EUS-FNA of a pancreatic mass."
+
+## rad1-2612270027dcf-084
+- Image rocov2-train-042199: Rabie ME et al. (2010), CC BY, via PubMed Central (PMC3033147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033147>. Published caption: "CT scan of the abdomen showing free fluid surrounding the liver."

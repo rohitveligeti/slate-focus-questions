@@ -2632,3 +2632,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-076
 - Image rocov2-test-003251: Ullah A et al. (2022), CC BY, via PubMed Central (PMC8947699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947699>. Published caption: "Panoramic X-ray film revealing poorly demarcated radiolucency in the right posterior maxilla."
+
+## rad1-2612270027dcf-003
+- Image rocov2-test-005256: Ahmed MA et al. (2021), CC BY, via PubMed Central (PMC8565031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8565031>. Published caption: "Preoperative periapical radiograph showing 4 to 5 mm of radiolucency around the previously root-treated tooth 21 and 11 with an open apex"
+
+## rad1-2612270027dcf-017
+- Image rocov2-train-012373: Olaleye O et al. (2010), CC BY, via PubMed Central (PMC2876251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876251>. Published caption: "Coronal CT scan of the neck showing a left supraclavicular mass with internal septations."
+
+## rad1-2612270027dcf-018
+- Image rocov2-train-052903: Zakaria R et al. (2010), CC BY, via PubMed Central (PMC2920271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2920271>. Published caption: "Lateral X-ray of neck showing subcutaneous emphysema."
+
+## rad1-2612270027dcf-028
+- Image rocov2-train-015229: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8259893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259893>. Published caption: "CT image of patient 2 (axial view)Axial view demonstrates CB of the left inferior turbinate (white arrow)CB: Concha Bullosa"
+
+## rad1-2612270027dcf-034
+- Image rocov2-train-031054: Ao R et al. (2014), CC BY, via PubMed Central (PMC3997691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997691>. Published caption: "18F-fluorodeoxyglucose uptake in cervical lymph nodes as revealed by positron emission tomography/computed tomography."
+
+## rad1-2612270027dcf-042
+- Image rocov2-train-048593: Santiago M et al. (2013), CC BY, via PubMed Central (PMC3722978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3722978>. Published caption: "Thyroid sonogram showing a 3.7 × 2.5 × 2.9 cm oval heterogeneous structure, in the left lobe."
+
+## rad1-2612270027dcf-045
+- Image rocov2-train-045802: Chiang KH et al. (2013), CC BY, via PubMed Central (PMC5649679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649679>. Published caption: "Enhanced chest CT showing an enlarged lymph node at left lower neck."
+
+## rad1-2612270027dcf-056
+- Image rocov2-valid-006981: Terauchi M et al. (2022), CC BY, via PubMed Central (PMC8947689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947689>. Published caption: "Panoramic radiograph from the first visit. The ill-defined calcification around the mandibular condyle is shown (yellow arrows)."
+
+## rad1-2612270027dcf-073
+- Image rocov2-train-058252: Gebert TJ et al. (2014), CC BY, via PubMed Central (PMC4299428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299428>. Published caption: "Panoramic radiograph revealing impaction of tooth #21, #22 and #23 with incomplete transposition."
+
+## rad1-2612270027dcf-077
+- Image rocov2-train-052733: Foppiani L et al. (2015), CC BY, via PubMed Central (PMC4299556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299556>. Published caption: "Thyroid ultrasonography showing a left 5 cm solid and isohypoechoic nodule with peripheral and intranodular vascularization."

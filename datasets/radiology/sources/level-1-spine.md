@@ -1210,3 +1210,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-074
 - Image rocov2-train-045947: Ibebuike K et al. (2018), CC BY, via PubMed Central (PMC6306986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306986>. Published caption: "Sagittal cervical proton density weighted (PDW) MRI on day 3 post trauma/admission showing an intact but displaced C2-C3 disc protruding into the intraspinal canal and causing cord compression."
+
+## rad1-2612270027dcf-013
+- Image rocov2-train-017223: Grönroos M et al. (2021), CC BY, via PubMed Central (PMC8369709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369709>. Published caption: "Destruction of the fixation materials on chest x-ray"
+
+## rad1-2612270027dcf-016
+- Image rocov2-train-027178: Gely L et al. (2017), CC BY, via PubMed Central (PMC5237461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5237461>. Published caption: "MRI image showing mass extending to sacral vertebras."
+
+## rad1-2612270027dcf-037
+- Image rocov2-train-053073: Middela S et al. (2009), CC BY, via PubMed Central (PMC2762556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2762556>. Published caption: "CT scan showing soft tissue infiltration into the left sacrum"
+
+## rad1-2612270027dcf-054
+- Image rocov2-test-001334: Omotosho YB et al. (2022), CC BY, via PubMed Central (PMC9023326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023326>. Published caption: "MRI axial cervical spine showing the “inverted V sign” (red arrow), consistent with SCD of the cord.MRI: Magnetic Resonance Imaging; SCD: Subacute Combined Degeneration."
+
+## rad1-2612270027dcf-075
+- Image rocov2-train-057817: Sakakima H et al. (2013), CC BY, via PubMed Central (PMC3863510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3863510>. Published caption: "T1-weighted magnetic resonance imaging showed areas of OPLL extending from T2 to T8 and T9/T10 OYL."
+
+## rad1-2612270027dcf-078
+- Image rocov2-train-014407: Al Kaissi A et al. (2006), CC BY, via PubMed Central (PMC1624850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1624850>. Published caption: "Axial CT image demonstrated AARF; the right lateral mass of the atlas C1 lies anterior to the articular surface of C2."

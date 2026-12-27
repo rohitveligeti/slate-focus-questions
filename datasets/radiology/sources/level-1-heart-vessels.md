@@ -4480,3 +4480,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270029119-085
 - Image rocov2-valid-007257: Bilotta C et al. (2021), CC BY, via PubMed Central (PMC8631727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8631727>. Published caption: "Echocardiographic image: solid neoplasm floating in the left ventricle outflow chamber, connected to the anterolateral papillary muscle of the left ventricle and characterized by homogeneous density, large base implant, and regular margins."
+
+## rad1-2612270027dcf-027
+- Image rocov2-train-034078: Martin RA et al. (2017), CC BY, via PubMed Central (PMC5965240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965240>. Published caption: "Computed tomography arteriography demonstrates pneumopericardium (*), the gastrojejunal anastomotic ring (box), and air adjacent to the inferior portion of the diaphragm, with notable disruption and thinning of the diaphragmatic contour (arrows).Ao, aorta; G, "
+
+## rad1-2612270027dcf-035
+- Image rocov2-train-017608: Smith BM et al. (2021), CC BY, via PubMed Central (PMC8128402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128402>. Published caption: "Coronal CT scan of the chest identifying bullet fragment in the interventricular septum."
+
+## rad1-2612270027dcf-039
+- Image rocov2-train-050993: Gunawardena T et al. (2021), CC BY, via PubMed Central (PMC7906801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906801>. Published caption: "Perigraft gas loculi on CECT."
+
+## rad1-2612270027dcf-064
+- Image rocov2-train-049969: Chandrasekharan R et al. (2017), CC BY, via PubMed Central (PMC6159243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159243>. Published caption: "MDCT arterial phase image shows the segmental branch (white arrow) of right hepatic artery communicating with the linear hyperdense fistulous track (thin black arrow) draining towards the right hepatic vein (thick black arrow)."
+
+## rad1-2612270027dcf-065
+- Image rocov2-train-020241: Jud P et al. (2017), CC BY, via PubMed Central (PMC5409923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409923>. Published caption: "Digital subtraction angiography of the right posterior tibial artery at ankle’s level with a filling defect of approximately 8 × 3 mm"
+
+## rad1-2612270027dcf-072
+- Image rocov2-train-021429: Dubey L et al. (2012), CC BY, via PubMed Central (PMC3987416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3987416>. Published caption: "Selective Coronary Angiography of the Left Coronary System Showing a Feeding Artery (Arrow) Originating From the Left Circumflex Artery Supplying the Left Atrial Mass Visualized in the Early Phase"
+
+## rad1-2612270027dcf-079
+- Image rocov2-test-003314: Drożdż G et al. (2022), CC BY, via PubMed Central (PMC9141955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9141955>. Published caption: "Chest X-ray in posteroanterior view with temporary pacing electrode introduced from right groin and remains of the ventricular electrode after incomplete transvenous lead extraction."
+
+## rad1-2612270027dcf-081
+- Image rocov2-train-025064: Thakore N et al. (2008), CC BY, via PubMed Central (PMC2277436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2277436>. Published caption: "CT angiogram, coronal section showing active leak of contrast from the right common carotid artery. Note the marked displacement of airway to the left."
+
+## rad1-2612270027dcf-083
+- Image rocov2-test-006337: Sirajuddin A et al. (2021), CC BY, via PubMed Central (PMC8262179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262179>. Published caption: "Inferior MI in a 61-year-old woman who developed shortness of breath. Echocardiogram (not shown) depicted an ischemic ventricular septal defect in the location of a prior MI, and the patient was referred for cardiac MRI for further evaluation. Short-axis image"
+
+## rad1-2612270027dcf-086
+- Image rocov2-train-011440: Solt SA et al. (2020), CC BY, via PubMed Central (PMC7844390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7844390>. Published caption: "Echocardiogram of patient with dilated cardiomyopathy."
