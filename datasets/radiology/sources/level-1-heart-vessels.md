@@ -5848,3 +5848,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-096
 - Image rocov2-test-003182: Boavida L et al. (2021), CC BY, via PubMed Central (PMC8710065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710065>. Published caption: "Transthoracic echocardiogram color-Doppler image of moderate to severe aortic regurgitation"
+
+## rad1-26122701102e7-013
+- Image rocov2-train-010915: Alabi FO et al. (2013), CC BY, via PubMed Central (PMC3880723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880723>. Published caption: "Coronal plane CTA showing anomalous vein drainage into suprahepatic IVC."
+
+## rad1-26122701102e7-015
+- Image rocov2-train-041129: Cai SF et al. (2015), CC BY, via PubMed Central (PMC4280983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4280983>. Published caption: "Superficial epigastric vein collaterals. Computed tomography angiography shows the expanded superficial epigastric vein collaterals (arrows)."
+
+## rad1-26122701102e7-029
+- Image rocov2-valid-004667: Rugbeer Y et al. (2022), CC BY, via PubMed Central (PMC8956493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956493>. Published caption: "Cardiac MRI of the patient. Cine image of the short oblique-axis of the left ventricle. The thickness of the basal anterior lateral wall (purple arrow span) is measured at 23mm (normal values of 6.5mm - 8.5mm), demonstrating significant myocardial thickening."
+
+## rad1-26122701102e7-041
+- Image rocov2-test-009968: Mamatov JM et al. (2021), CC BY, via PubMed Central (PMC8752401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752401>. Published caption: "The intra-atrial septum is absent near the SVC compatible with an SVASD. The blue arrow is pointing to the SVASD.SVC: superior vena cava, SVASD: sinus venosus atrial septal defect."
+
+## rad1-26122701102e7-044
+- Image rocov2-train-039270: Barbetakis N et al. (2005), CC BY, via PubMed Central (PMC1325261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1325261>. Published caption: "Severe mitral regurgitation."
+
+## rad1-26122701102e7-045
+- Image rocov2-train-038985: Bayat F et al. (2017), CC BY, via PubMed Central (PMC5643874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643874>. Published caption: "Two-dimensional parasternal long-axis view in transthoracic echocardiography shows a large mass in the right ventricular outflow tract (arrow)."
+
+## rad1-26122701102e7-046
+- Image rocov2-train-044809: Jaffer F et al. (2015), CC BY, via PubMed Central (PMC4309029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4309029>. Published caption: "Persistence of left superior vena cava during X-ray fluoroscopic placement of tunnel dialysis catheter."
+
+## rad1-26122701102e7-047
+- Image rocov2-valid-006826: Tanaka C et al. (2022), CC BY, via PubMed Central (PMC9467496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467496>. Published caption: "Echocardiography on admission showing severe aortic regurgitation (arrow).Ao, aorta; AV, aortic valve; LA, left atrium; LV, left ventricle."
+
+## rad1-26122701102e7-064
+- Image rocov2-test-009083: Ganta N et al. (2022), CC BY, via PubMed Central (PMC9541478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541478>. Published caption: "Angiography Images, showing LAD blockage (blue arrow)LAD: left anterior descending artery"
+
+## rad1-26122701102e7-069
+- Image rocov2-train-023370: Mehta A et al. (2020), CC BY, via PubMed Central (PMC7417128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417128>. Published caption: "Sagittal CT angiogram of the abdomen.The image shows that median arcuate ligament (star) is located anterior to the celiac trunk and the classic compression can be seen proximal to the celiac trunk with post stenotic dilatation (black arrow)."
+
+## rad1-26122701102e7-070
+- Image rocov2-train-038475: Kemal HS et al. (2016), CC BY, via PubMed Central (PMC5183746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5183746>. Published caption: "A web-like calcification (asterisk) at the proximal segment of the left subclavian artery seen at angiography."
+
+## rad1-26122701102e7-074
+- Image rocov2-train-001716: Dhabalia JV et al. (2010), CC BY, via PubMed Central (PMC2844745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844745>. Published caption: "Selective angiography of the bulbourethral artery shows extravasation (arrow) from the bulbourethral artey"
+
+## rad1-26122701102e7-088
+- Image rocov2-test-001855: Gonçalves I et al. (2021), CC BY, via PubMed Central (PMC8794415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794415>. Published caption: "Transesophageal echocardiogram.Sessile heterogeneous irregular mass of 32 x 18 mm occupying the right atrium."
+
+## rad1-26122701102e7-090
+- Image rocov2-train-047716: Mutluer FO et al. (2018), CC BY, via PubMed Central (PMC5820444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820444>. Published caption: "Magnetic resonance imaging of the right ventricle and pulmonary regurgitation in a patient with tetralogy repair. The right ventricle is enlarged and regurgitant jet (black arrow) is seen."
+
+## rad1-26122701102e7-095
+- Image rocov2-train-013771: Mansour B et al. (2016), CC BY, via PubMed Central (PMC5059553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059553>. Published caption: "Tricuspid septal leaflet vegetation."

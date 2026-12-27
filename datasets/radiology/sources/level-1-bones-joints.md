@@ -4303,3 +4303,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-076
 - Image rocov2-train-015059: Zappia M et al. (2008), CC BY, via PubMed Central (PMC3022144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022144>. Published caption: "Axial CT-Arthrography image of a 40-year-old man wit arthroscopy proved GLAD lesion. Note the presence of contrast media in the glenoid cartilage (arrow)"
+
+## rad1-26122701102e7-012
+- Image rocov2-train-056178: Sato M et al. (2020), CC BY, via PubMed Central (PMC7549991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7549991>. Published caption: "T2 fat suppression MRI scan (Axial view) showed hyperintensity area in the prepatellar bursa of right knee."
+
+## rad1-26122701102e7-083
+- Image rocov2-train-045363: Nishio J et al. (2010), CC BY, via PubMed Central (PMC2928249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2928249>. Published caption: "CT of the thigh shows a lesion with peripheral ossification."
+
+## rad1-26122701102e7-091
+- Image rocov2-train-023604: Kaynak G et al. (2013), CC BY, via PubMed Central (PMC3733015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733015>. Published caption: "A 61-year-old diabetic male patient with a Charcot foot.(Source: Archives of Istanbul University, Cerrahpaşa Medical Faculty, Department of Orthopedics and Traumatology.)"

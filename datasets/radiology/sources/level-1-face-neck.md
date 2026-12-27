@@ -4093,3 +4093,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-095
 - Image rocov2-train-031088: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) in the mandibular left quadrants, apical to LL5 and LL6 (case 8)"
+
+## rad1-26122701102e7-005
+- Image rocov2-test-000352: Asiimwe DD et al. (2022), CC BY, via PubMed Central (PMC9579060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579060>. Published caption: "CT maxillofacial with blue arrow pointing to opacified left sphenoid sinus"
+
+## rad1-26122701102e7-020
+- Image rocov2-train-006550: Jayarajah U et al. (2018), CC BY, via PubMed Central (PMC6247657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247657>. Published caption: "Neck X-ray radiography (anteroposterior view) showing the calcified left lobe (arrow A) with significant tracheal deviation to the opposite side (arrow B)."
+
+## rad1-26122701102e7-037
+- Image rocov2-train-020923: Sakamoto Y et al. (2020), CC BY, via PubMed Central (PMC7647739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7647739>. Published caption: "Panoramic X-ray photo. There are few teeth in his mouth, and he has difficulty eating."
+
+## rad1-26122701102e7-039
+- Image rocov2-train-004202: Avninder S et al. (2006), CC BY, via PubMed Central (PMC1705808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1705808>. Published caption: "OPG showing a radiolucent lesion with irregular bony margins, partly destroying the left mandibular body (arrow)."
+
+## rad1-26122701102e7-042
+- Image rocov2-train-055722: Dohvoma VA et al. (2017), CC BY, via PubMed Central (PMC5674737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5674737>. Published caption: "ocular ultrasound - a V-shaped membrane attached to the optic nerve head, indicative of a total retinal detachment"
+
+## rad1-26122701102e7-043
+- Image rocov2-train-033367: Karatzanis A et al. (2020), CC BY, via PubMed Central (PMC7787848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787848>. Published caption: "Computed tomography showing a buccal space mass with irregular margins and invasion of the neighboring masseter muscle."
+
+## rad1-26122701102e7-050
+- Image rocov2-train-037567: Smitha M et al. (2008), CC BY, via PubMed Central (PMC2766890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766890>. Published caption: "Plain axial CT image of the orbit showing a well-defined, heterogeneous lesion in the right orbit, extraconal in location (arrow)"
+
+## rad1-26122701102e7-053
+- Image rocov2-valid-007686: Kim D et al. (2021), CC BY, via PubMed Central (PMC8765329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765329>. Published caption: "CT neck with contrast of an irregular, peripherally enhancing mass within the left sublingual (blue arrow) and submandibular space (red arrow) measuring up to 4.7 cm. CT: computed tomography"
+
+## rad1-26122701102e7-059
+- Image rocov2-train-050484: Maharaj B et al. (2012), CC BY, via PubMed Central (PMC3734880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3734880>. Published caption: "Panoramic radiograph showing more abnormalities than Fig. 2. This radiograph shows edentulous areas (i.e. loss of teeth) involving the right mandibular molar region and the left maxillary incisor and canine regions (b). A retained root of the right maxillary c"
+
+## rad1-26122701102e7-060
+- Image rocov2-valid-005333: Siotou K et al. (2022), CC BY, via PubMed Central (PMC9406841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406841>. Published caption: "Impacted first mandibular molars."
+
+## rad1-26122701102e7-072
+- Image rocov2-train-050111: Kitavi W et al. (2014), CC BY, via PubMed Central (PMC4261793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4261793>. Published caption: "MRI of the neck, axial section (T1-weighted), showing a mass in the deep lobe of the right parotid gland (arrow)."
+
+## rad1-26122701102e7-076
+- Image rocov2-train-043991: da Silva Salomão GV et al. (2021), CC BY, via PubMed Central (PMC7899756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899756>. Published caption: "CT scan of tooth 11 area, where it is possible to note external root resorption and extensive resorption of the buccal wall."
+
+## rad1-26122701102e7-084
+- Image rocov2-train-010087: Fumarola A et al. (2006), CC BY, via PubMed Central (PMC1468401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1468401>. Published caption: "Computed tomography showing a low density lesion with irregular and thick margins in lateral neck region."
+
+## rad1-26122701102e7-094
+- Image rocov2-train-015121: Sedassari Ade A et al. (2015), CC BY, via PubMed Central (PMC4567360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4567360>. Published caption: "Ultrasonography of cervical region. In this case, the thyroid gland (arrows indicating the right and left lobes) presents with much reduced dimensions and increased echogenicity."

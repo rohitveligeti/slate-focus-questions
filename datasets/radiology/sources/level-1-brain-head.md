@@ -4012,3 +4012,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-079
 - Image rocov2-valid-005221: Bhattarai S et al. (2022), CC BY, via PubMed Central (PMC9200001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200001>. Published caption: "Post decompressive craniectomy CT head showing ischemic stroke in the right MCA territory with features of raised ICP."
+
+## rad1-26122701102e7-001
+- Image rocov2-train-038084: Karim T et al. (2010), CC BY, via PubMed Central (PMC2884457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884457>. Published caption: "X-ray skull showing iron rod penetrating inside"
+
+## rad1-26122701102e7-003
+- Image rocov2-train-057446: Saad P et al. (2020), CC BY, via PubMed Central (PMC7781572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781572>. Published caption: "A coronal plane CT scan of the patient's brain showing calcification limited to the anterior region of the globus pallidus externus."
+
+## rad1-26122701102e7-014
+- Image rocov2-train-007519: Pedersen AT et al. (2018), CC BY, via PubMed Central (PMC6095067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6095067>. Published caption: "CT scan of the brain: Sagittal plane shows calcifications of the thalamus and corpus striatum."
+
+## rad1-26122701102e7-017
+- Image rocov2-train-048659: Shaik L et al. (2020), CC BY, via PubMed Central (PMC7489322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489322>. Published caption: "Classic sign of molar tooth seen in MRI of the brain"
+
+## rad1-26122701102e7-023
+- Image rocov2-train-024508: Gabel BC et al. (2015), CC BY, via PubMed Central (PMC4627831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627831>. Published caption: "Post-Treatment MRICoronal T1 weighted, contrast enhanced image illustrating an enhancing mass involving the left cavernous and sphenoid sinus."
+
+## rad1-26122701102e7-032
+- Image rocov2-train-045813: Takahashi S et al. (2015), CC BY, via PubMed Central (PMC4628255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4628255>. Published caption: "Brain MRI scan of a patient with an intragenic tandem duplication in the PAFAH1B1 gene. Axial T2-weighted brain image indicating the occurrence of predominant agyria in the posterior regions, and pachygyria in the anterior regions. The patient was diagnosed wi"
+
+## rad1-26122701102e7-071
+- Image rocov2-valid-009640: Oliveira IM et al. (2022), CC BY, via PubMed Central (PMC8864687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864687>. Published caption: "Coronal reconstruction of an unenhanced CT image showing hyperattenuation in the occluded cortical vein—the so-called “cord sign” (arrow)."
+
+## rad1-26122701102e7-079
+- Image rocov2-train-049127: Forde K et al. (2021), CC BY, via PubMed Central (PMC7913425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913425>. Published caption: "MRI at 2 weeks of age showing right hemimegalencephaly and polymicrogyria of the parietal lobe (patient two)"

@@ -1681,3 +1681,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-084
 - Image rocov2-train-018912: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "MRI of the lumbar spine without contrast showing the L5 lytic lesion."
+
+## rad1-26122701102e7-004
+- Image rocov2-test-007583: Monawary SH et al. (2022), CC BY, via PubMed Central (PMC8692994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8692994>. Published caption: "Red arrow shows a lesion on the posterior side of L5 and S1 vertebrae in the left lateral recess with impingement of the left S1 traversing nerve root. (For interpretation of the references to colour in this figure legend, the reader is referred to the Web ver"
+
+## rad1-26122701102e7-049
+- Image rocov2-valid-000443: Cohen PR et al. (2022), CC BY, via PubMed Central (PMC9217665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217665>. Published caption: "Axial view of magnetic resonance imaging showing the cerebrospinal fluid leak. Twelve days after surgery, a magnetic resonance imaging of the lumber back of a 58-year-old man was performed on a 1.5 Tesla scanner, with axial T1-weighted and T2-weighted imaging."
+
+## rad1-26122701102e7-073
+- Image rocov2-train-044435: Kamio S et al. (2021), CC BY, via PubMed Central (PMC8364545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364545>. Published caption: "Antero–posterior view of the thoracic spine radiograph. Soft tissue density mass is visualized on the left of Th9–10 (white arrow). The mass makes the left transverse process and posterior rib indistinct. This suggests paravertebral lesion"

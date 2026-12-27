@@ -2998,3 +2998,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-098
 - Image rocov2-train-039692: Odom B et al. (2018), CC BY, via PubMed Central (PMC6056257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6056257>. Published caption: "CT scan demonstrating 3 cm enhancing left renal mass."
+
+## rad1-26122701102e7-034
+- Image rocov2-train-048958: Casali M et al. (2013), CC BY, via PubMed Central (PMC3600207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600207>. Published caption: "Accidental radiological finding of left renal mass (arrow)."
+
+## rad1-26122701102e7-067
+- Image rocov2-test-003699: Mustafa A et al. (2022), CC BY, via PubMed Central (PMC9249389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249389>. Published caption: "Ultrasound showing almost empty bladder despite the baby being anuric"
+
+## rad1-26122701102e7-068
+- Image rocov2-valid-000970: Truong MH et al. (2022), CC BY, via PubMed Central (PMC9550429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550429>. Published caption: "Retrograde urethrogram. The arrow indicates the contrast defect suggesting the posterior urethral stricture with a length of 4 centimeters."

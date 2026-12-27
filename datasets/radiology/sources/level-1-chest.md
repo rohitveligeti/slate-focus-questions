@@ -9922,3 +9922,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-092
 - Image rocov2-train-024935: Kyriazi MA et al. (2009), CC BY, via PubMed Central (PMC2803910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803910>. Published caption: "CT scan image of the patient's chest showing osteolytic abnormalities of the 5th left rib, consistent with secondary deposits."
+
+## rad1-26122701102e7-006
+- Image rocov2-train-003714: Naeimi M et al. (2012), CC BY, via PubMed Central (PMC3846192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846192>. Published caption: "Chest-X-ray showing the metallic cannula within the trachea"
+
+## rad1-26122701102e7-008
+- Image rocov2-train-036369: Okonogi N et al. (2012), CC BY, via PubMed Central (PMC3541074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3541074>. Published caption: "Computed tomography images before treatment. A chest computed tomography scan before treatment shows right pleural diffuse thickening (arrows)."
+
+## rad1-26122701102e7-011
+- Image rocov2-train-038411: Zora V (2021), CC BY, via PubMed Central (PMC8321424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321424>. Published caption: "Computed tomography angiography (CTA): Extensive pulmonary opacities"
+
+## rad1-26122701102e7-019
+- Image rocov2-test-005350: Morelli C et al. (2021), CC BY, via PubMed Central (PMC8541408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541408>. Published caption: "Computed tomography (CT) axial image of ground glass opacity. A hospitalized COVID-19 patient with fever and dyspnea. The axial CT image shows bilateral ground glass opacities with peripheral subpleural disposition in the right lung and tending to confluence i"
+
+## rad1-26122701102e7-021
+- Image rocov2-train-018690: Zhou KZ et al. (2017), CC BY, via PubMed Central (PMC6159178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159178>. Published caption: "Plain chest radiograph displayed a metallic object (arrow) at the thoracic inlet to the left of midline at T2 level."
+
+## rad1-26122701102e7-024
+- Image rocov2-valid-005774: Sharma A et al. (2022), CC BY, via PubMed Central (PMC8881991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881991>. Published caption: "Chest X-ray showing confluent opacities in the lungs bilaterally (right greater than left)"
+
+## rad1-26122701102e7-025
+- Image rocov2-valid-003316: Vishnu Sharma M et al. (2022), CC BY, via PubMed Central (PMC8886349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8886349>. Published caption: "CT scan chest showing mediastinal and surgical emphysema"
+
+## rad1-26122701102e7-026
+- Image rocov2-train-002558: Foà R et al. (2014), CC BY, via PubMed Central (PMC4170978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4170978>. Published caption: "Coronal post-Gd MR T1 weighted image with fat suppression, showing the presence of an irregular enhancing solid tissue along the right chest wall (arrows), infiltrating the adjacent pleura and lung."
+
+## rad1-26122701102e7-027
+- Image rocov2-valid-008262: Dluzewski S et al. (2022), CC BY, via PubMed Central (PMC9461741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461741>. Published caption: "Right breast ultrasound of the spiculated lesion identified on the mammogram."
+
+## rad1-26122701102e7-028
+- Image rocov2-train-023110: Prekker ME et al. (2017), CC BY, via PubMed Central (PMC5965415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965415>. Published caption: "Axial image at the level of the mainstem bronchi taken from a computed tomography of the chest obtained in the emergency department, showing diffuse, nodular opacities in both lungs."
+
+## rad1-26122701102e7-030
+- Image rocov2-train-011048: Chauhan A et al. (2013), CC BY, via PubMed Central (PMC3641980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3641980>. Published caption: "Frontal view of chest demonstrates an abnormal double density along the right heart border (arrowheads)."
+
+## rad1-26122701102e7-038
+- Image rocov2-test-003201: Kim HY et al. (2021), CC BY, via PubMed Central (PMC9191369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9191369>. Published caption: "Tubography through a pigtail catheter reveals contrast media leakage via a defect in the diaphragm between the liver and lung (arrow)."
+
+## rad1-26122701102e7-040
+- Image rocov2-train-044238: Matsubara T et al. (2020), CC BY, via PubMed Central (PMC7550825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550825>. Published caption: "Contrast-enhanced computed tomography (CT) scans.The scan shows a 6-cm-long mass lesion with contrast enhancement in the lower thoracic esophagus (arrow)."
+
+## rad1-26122701102e7-054
+- Image rocov2-train-004611: Hu D et al. (2016), CC BY, via PubMed Central (PMC5106057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106057>. Published caption: "Chest x-ray showed the enlarged and irregular ball-like cardiac silhouette."
+
+## rad1-26122701102e7-055
+- Image rocov2-train-035911: Jung IY et al. (2015), CC BY, via PubMed Central (PMC4512086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512086>. Published caption: "High resolution computed tomography (CT) scan showing tiny centrilobular nodules with a tree-in-bud pattern in both lungs"
+
+## rad1-26122701102e7-056
+- Image rocov2-train-005932: Islam S et al. (2020), CC BY, via PubMed Central (PMC7834549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834549>. Published caption: "Mammogram of right breast showing an 8.2 cm x 5.3 cm well-defined lesion seen to the inner quadrant of the right breast"
+
+## rad1-26122701102e7-065
+- Image rocov2-train-035755: Filho WMNE et al. (2017), CC BY, via PubMed Central (PMC5718028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5718028>. Published caption: "Computed axial tomography scan view showing secondary haematogenous implant in the pericardial fat."
+
+## rad1-26122701102e7-066
+- Image rocov2-train-036668: Aslam HM et al. (2019), CC BY, via PubMed Central (PMC6559437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559437>. Published caption: "Diffuse, bilateral reticulonodular opacification with Kerley B lines is noted."
+
+## rad1-26122701102e7-075
+- Image rocov2-train-018835: Bux S et al. (2010), CC BY, via PubMed Central (PMC3097804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097804>. Published caption: "35-year-old Malay female with typical bi-basal air-space opacities."
+
+## rad1-26122701102e7-081
+- Image rocov2-valid-006641: Harper W (2022), CC BY, via PubMed Central (PMC9259077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259077>. Published caption: "Axial view of CTPA revealing filling defects in the left lower lobe.CTPA: computed tomography pulmonary angiogram"
+
+## rad1-26122701102e7-082
+- Image rocov2-test-008173: Ren M et al. (2021), CC BY, via PubMed Central (PMC8565014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8565014>. Published caption: "CT scan showing an anterior mediastinum soft tissue shadow"
+
+## rad1-26122701102e7-086
+- Image rocov2-train-001203: Fu B et al. (2021), CC BY, via PubMed Central (PMC7781816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781816>. Published caption: "CT imaging of case 1 infected with SARS-CoV-2 on January 5, 2020, Illness day 7"
+
+## rad1-26122701102e7-096
+- Image rocov2-valid-005241: Rachid C et al. (2022), CC BY, via PubMed Central (PMC9109653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9109653>. Published caption: "Thoracic CT scan demonstrates a massive pneumomediastinum.The CT scan image confirms air collection along the perivascular connective tissue, the Macklin effect in the peripheric area and the perihilar area, and massive pneumomediastinum."
+
+## rad1-26122701102e7-097
+- Image rocov2-train-027486: Barroso FVC et al. (2020), CC BY, via PubMed Central (PMC7732558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732558>. Published caption: "Chest computed tomography angiography demonstrating filling failure in the segmental artery of the right lower lobe (red circle)."

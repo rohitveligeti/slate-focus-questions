@@ -1426,3 +1426,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-088
 - Image rocov2-valid-000988: Moran M (2022), CC BY, via PubMed Central (PMC8938245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938245>. Published caption: "Intrauterine fetus without surrounding amniotic fluid (red arrow)."
+
+## rad1-26122701102e7-035
+- Image rocov2-train-017003: Erol SA et al. (2018), CC BY, via PubMed Central (PMC6085520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6085520>. Published caption: "Preoperative ultrasonographic examination showed a 370 mm fetal abdominal circumference and an enlarged intestinal ring of 30 mm in diameter with intraabdominal calcifications at 38th gestational weeks"
+
+## rad1-26122701102e7-052
+- Image rocov2-train-060069: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 46-year-old woman with a history of abdominal pain. Transvaginal (TV) USG image shows a 1.1-cm submucous fibroid (arrow) with posterior acoustic shadowing (arrowheads)"
+
+## rad1-26122701102e7-063
+- Image rocov2-train-056857: He L et al. (2013), CC BY, via PubMed Central (PMC3789079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789079>. Published caption: "CT scan of the scrotum demonstrating a large hyperdense mass measuring ∼5.5×5 cm in the right testicular region. CT, computed tomography."

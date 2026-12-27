@@ -9682,3 +9682,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110fdf-097
 - Image rocov2-train-021556: Gupta P et al. (2015), CC BY, via PubMed Central (PMC4691495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4691495>. Published caption: "A 12-year-old female with complaints of vague upper abdominal discomfort. Axial image of MR angiography reveals an abnormal communication between main portal vein and inferior vena cava (arrow)."
+
+## rad1-26122701102e7-002
+- Image rocov2-train-038816: Riker AI et al. (2021), CC BY, via PubMed Central (PMC8238104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238104>. Published caption: "Computed tomography scan with contrast at the level of the upper abdomen shows a large (12 × 20 × 16 cm) heterogeneously enhancing mass centered in the left hepatic lobe and extending into the right lobe."
+
+## rad1-26122701102e7-007
+- Image rocov2-train-037749: Nogami Y et al. (2016), CC BY, via PubMed Central (PMC4845301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4845301>. Published caption: "Axial slice on enhanced CT in the equilibrium phase. A low density area was detected in segment 4 of the liver (arrow)"
+
+## rad1-26122701102e7-009
+- Image rocov2-train-009149: Long DA et al. (2020), CC BY, via PubMed Central (PMC7676807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676807>. Published caption: "Transverse view of computed tomography of abdomen/pelvis with intravenous contrast demonstrating a 7.3 × 5.7 × 7.7 centimeter rim-enhancing fluid collection with air-fluid level in the gallbladder fossa, denoted by black arrow."
+
+## rad1-26122701102e7-010
+- Image rocov2-valid-005190: Vest M et al. (2022), CC BY, via PubMed Central (PMC9536476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536476>. Published caption: "CT Abdomen/Pelvis with contrast showing multiple liver metastases (red arrows)"
+
+## rad1-26122701102e7-016
+- Image rocov2-train-047144: Rajesh S et al. (2015), CC BY, via PubMed Central (PMC4620257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620257>. Published caption: "Axial MIP image showing a severely attenuated and partially calcified retropancreatic splenic vein (interrupted arrows) resulting in formation of a prominent gastroepiploic collateral channel (arrowheads) between the SMV and the remnant splenic vein at splenic"
+
+## rad1-26122701102e7-018
+- Image rocov2-train-017665: Ibrahim U et al. (2016), CC BY, via PubMed Central (PMC5106207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106207>. Published caption: "A CT scan of the abdomen in October 2015A hypodense mass measuring 8.5 x 8.1 x 8.8 cm is seen within the spleen."
+
+## rad1-26122701102e7-022
+- Image rocov2-train-006943: Shahnazi M et al. (2011), CC BY, via PubMed Central (PMC3522363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522363>. Published caption: "Abdominal x-ray (the same patient as Figure 1) reveals multiple, oval radiopaque packets throughout the abdomen."
+
+## rad1-26122701102e7-031
+- Image rocov2-train-053392: Williams NL et al. (2015), CC BY, via PubMed Central (PMC6319671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319671>. Published caption: "T2-weighted axial MRI demonstrates a well-defined mass (arrow) with high T2 signal components that has borders approximating the second portion of the duodenum and the uncinate process."
+
+## rad1-26122701102e7-033
+- Image rocov2-train-042914: Amaranathan A et al. (2017), CC BY, via PubMed Central (PMC5318148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5318148>. Published caption: "Coronal section of abdomen shows the extent of large retrocaecal air collection and also multiple air specks in the preperitoneal plane (arrow)."
+
+## rad1-26122701102e7-036
+- Image rocov2-test-000040: Brennan ZJ et al. (2022), CC BY, via PubMed Central (PMC9098261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098261>. Published caption: "Computed tomography scan showing metallic object in appendix"
+
+## rad1-26122701102e7-048
+- Image rocov2-train-054553: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2747443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747443>. Published caption: "Transaxial contrast-enhanced CT scan shows a dilated intrapancreatic CBD, and a fluid collection in front of the great vessels and in the anterior left pararenal spaces (black arrows) with a pseudowall on the left"
+
+## rad1-26122701102e7-051
+- Image rocov2-test-007249: Hussein MM et al. (2022), CC BY, via PubMed Central (PMC9568878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9568878>. Published caption: "Shows a coronal reconstruction CT scan in the venous phase showing extensive hemoperitoneum."
+
+## rad1-26122701102e7-057
+- Image rocov2-train-048929: Ahmad SW et al. (2019), CC BY, via PubMed Central (PMC6728787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6728787>. Published caption: "3-cm asymmetrical rectal mass, highly concerning for malignancy"
+
+## rad1-26122701102e7-058
+- Image rocov2-train-051109: Arcovito G et al. (2020), CC BY, via PubMed Central (PMC7766336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7766336>. Published caption: "Frontal CT shows an expansive lesion of the pancreas head with irregular margins and indissociable from the superior mesenteric vein crushed for 38 cm."
+
+## rad1-26122701102e7-061
+- Image rocov2-train-017741: Grottesi A et al. (2021), CC BY, via PubMed Central (PMC8046013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046013>. Published caption: "Abdominal CT scan showing diffuse fluid collection (arrows)."
+
+## rad1-26122701102e7-062
+- Image rocov2-train-041884: Clark SM et al. (2020), CC BY, via PubMed Central (PMC7819457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7819457>. Published caption: "CT abdomen and pelvis with IV contrast demonstrating a 1.4 x 2.5 cm left para-aortic lymph node."
+
+## rad1-26122701102e7-077
+- Image rocov2-train-039505: Syrios J et al. (2010), CC BY, via PubMed Central (PMC3004934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3004934>. Published caption: "Computed tomography scan of metastatic lesion in the liver taken in 2002."
+
+## rad1-26122701102e7-078
+- Image rocov2-train-055492: Khan R et al. (2015), CC BY, via PubMed Central (PMC4625821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4625821>. Published caption: "CT scan demonstrating moderate degree of diffuse small bowel dilation with air-fluid levels and in the distal small bowel a suspected intraluminal fatty mass visualized in the small bowel loop in the midpelvis."
+
+## rad1-26122701102e7-080
+- Image rocov2-train-044781: Maeda T et al. (2017), CC BY, via PubMed Central (PMC5225379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5225379>. Published caption: "Computed tomography. The liver was remarkably swollen and the parenchyma was diffusely rough"
+
+## rad1-26122701102e7-085
+- Image rocov2-valid-002183: Naidu PK et al. (2022), CC BY, via PubMed Central (PMC9518698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9518698>. Published caption: "Abdomen/pelvis CT revealing hyperdense fluid in the stomach and OG tube in place, consistent with upper GI bleed (arrows)."
+
+## rad1-26122701102e7-087
+- Image rocov2-test-006851: Hu SW et al. (2021), CC BY, via PubMed Central (PMC8541001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541001>. Published caption: "Abdominal sonography showed increasing homogeneous echogenicity of the liver, which is compatible with fatty liver."
+
+## rad1-26122701102e7-089
+- Image rocov2-train-005430: Takano Y et al. (2016), CC BY, via PubMed Central (PMC4880708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4880708>. Published caption: "An upper gastrointestinal contrast study revealing an esophageal motility dysfunction. Contrast agent does not flow into the stomach and is seen to pool in the middle to lower esophagus."
+
+## rad1-26122701102e7-092
+- Image rocov2-train-026781: Vyas J et al. (2021), CC BY, via PubMed Central (PMC8039546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8039546>. Published caption: "Contrast enhanced CT showing tubular mass in appendiceal area."
+
+## rad1-26122701102e7-093
+- Image rocov2-train-023863: Hees A et al. (2020), CC BY, via PubMed Central (PMC7599407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7599407>. Published caption: "CT abdomen with evidence of ileus most localized in the area of the ileocecal valve with questionable characteristics. No evidence of intra-abdominal free air or peri/subhepatic ascites."
