@@ -1,67 +1,106 @@
 {
  "run": "2612270306a4530f",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
   "rad1-261227014814c-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodes and fluid with no cause"
   },
   "rad1-2612270027dcf-021": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-090": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-063": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening with no cause"
   },
   "rad1-26122621239dc-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening with no cause"
   },
   "rad1-261227000371d-013": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distension with no cause"
   },
   "rad1-261227001218c-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "surface deposits with no cause"
   },
   "rad1-261227014824b-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended gallbladder with no cause"
   },
   "rad1-2612262355530-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon thickening with no cause"
   },
   "rad1-2612262340ee7-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon thickening with no cause"
   },
   "rad1-26122701223d8-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 48; also defensible: Blood supply from the hepatic artery; Nonspecific large mass by the pancreatic head; nodal metastasis cannot be told from a pancreatic, duodenal or exophytic liver mass on this one slice, so the answer is not provable from the image."
+  },
+  "rad1-2612261815c73-008": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-16",
+   "fact": "splenic-and-renal-infarcts-5fab67"
+  },
+  "rad1-261227000374e-063": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-05",
+   "fact": "ruptured-hepatocellular-carcinoma-d46e79"
   },
   "rad1-26122616126cf-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270306a4530f-18",
+   "fact": "rectal-varices-92c32e"
+  },
+  "rad1-261226215676c-041": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-11",
+   "fact": "retroperitoneal-hematoma-359d35"
+  },
+  "rad1-26122621582d0-082": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-09",
+   "fact": "gastric-outlet-obstruction-2f1a16"
+  },
+  "rad1-26122621262b3-096": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-06",
+   "fact": "pneumoperitoneum-11c885"
+  },
+  "rad1-2612262224c4e-028": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-01",
+   "fact": "colon-between-the-liver-and-diaphragm-b79612"
+  },
+  "rad1-2612270148932-093": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-02",
+   "fact": "gastric-ulcer-4cfc00"
+  },
+  "rad1-2612262157ca5-100": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-07",
+   "fact": "lipoma-of-the-colon-5046fa"
   },
   "rad1-26122620291d5-072": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270306a4530f-19",
+   "fact": "peritoneal-metastases-0316e5"
+  },
+  "rad1-26122622286c6-090": {
+   "status": "used",
+   "question": "step1-2612270306a4530f-04",
+   "fact": "bowel-perforation-8c82d1"
   }
  }
 }

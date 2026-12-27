@@ -1,67 +1,88 @@
 {
  "run": "26122703065777ec",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-2612262156138-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-056": {
-   "status": "claimed"
-  },
   "rad1-2612270033928-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon wall thickening with no cause in the caption"
   },
   "rad1-2612262157df4-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-085": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-057": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hematoma with no source or cause in the caption"
   },
   "rad1-2612262340ee7-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "stick through the liver"
+  },
+  "rad1-2612261620373-085": {
+   "status": "failed",
+   "note": "confidence 60; The mass looks separate from the visible liver and invades or abuts the stomach, so its organ of origin is unclear; a gastric tumor or GIST fits as well as liver cancer, and the keyed answer is reached only by elimination."
+  },
+  "rad1-2612262017f26-028": {
+   "status": "failed",
+   "note": "also defensible: Mucin-making cells around thick mucus"
+  },
+  "rad1-2612262120163-023": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Mucin-making cells around thick mucus; Two defensible answers: a unilocular thick-walled cyst with a possible wall calcification in a 52-year-old woman, with no pancreatitis history, also fits a mucinous cystic neoplasm"
+  },
+  "rad1-26122701488a3-060": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
   },
   "rad1-261226232956d-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703065777ec-19",
+   "fact": "gallbladder-cancer-ae504d"
+  },
+  "rad1-261226212503b-026": {
+   "status": "used",
+   "question": "step1-26122703065777ec-13",
+   "fact": "acute-appendicitis-with-an-abscess-0df059"
+  },
+  "rad1-2612261616ac3-067": {
+   "status": "used",
+   "question": "step1-26122703065777ec-09",
+   "fact": "diverticulitis-of-the-right-colon-cfdcee"
+  },
+  "rad1-261227014804b-050": {
+   "status": "used",
+   "question": "step1-26122703065777ec-17",
+   "fact": "cystic-tumor-of-the-pancreas-9e06db"
+  },
+  "rad1-26122621264f7-055": {
+   "status": "used",
+   "question": "step1-26122703065777ec-06",
+   "fact": "mucocele-of-the-appendix-64ab2e"
+  },
+  "rad1-2612270003e25-049": {
+   "status": "used",
+   "question": "step1-26122703065777ec-04",
+   "fact": "small-bowel-volvulus-e7659a"
+  },
+  "rad1-2612262027b41-057": {
+   "status": "used",
+   "question": "step1-26122703065777ec-16",
+   "fact": "bleeding-into-a-pancreatic-pseudocyst-55562b"
+  },
+  "rad1-26122700211e5-056": {
+   "status": "used",
+   "question": "step1-26122703065777ec-01",
+   "fact": "nodule-in-the-stomach-wall-0e3c82"
+  },
+  "rad1-26122621577a8-078": {
+   "status": "used",
+   "question": "step1-26122703065777ec-07",
+   "fact": "bleeding-into-the-jejunal-wall-d848f8"
+  },
+  "rad1-2612270012e3a-073": {
+   "status": "used",
+   "question": "step1-26122703065777ec-15",
+   "fact": "umbilical-hernia-9e0bcf"
   }
  }
 }

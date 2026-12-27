@@ -1,67 +1,77 @@
 {
  "run": "2612270306c6d5b9",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
   "rad1-2612261614554-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-088": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a large cystic mass"
   },
   "rad1-2612262233d3e-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-085": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-085": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes masses but never says cancer"
   },
   "rad1-2612270148433-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "matted nodes with no cause given"
   },
   "rad1-2612270122ba6-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
   },
-  "rad1-2612262356905-057": {
-   "status": "claimed"
+  "rad1-26122621577a8-085": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: High venous pressure slows lymph flow; MRI shows only a large pleural effusion; nothing in the image or stem shows it is chylous, so high venous pressure slowing lymph flow is also defensible."
   },
-  "rad1-26122700545a0-066": {
-   "status": "claimed"
+  "rad1-26122701228ad-089": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: The body absorbs the leaked fluid; finding not visible; The most obvious finding is folded implant shells suggesting rupture, which makes the leaked-fluid option defensible as well as the one about the pectoral muscle."
   },
-  "rad1-2612270027dcf-031": {
-   "status": "claimed"
+  "rad1-2612262132f08-004": {
+   "status": "failed",
+   "note": "The caption says only \"encapsulated fatty mass\" with no pathology, but the explanation and key give a definite lipoma of only mature fat; a well-differentiated liposarcoma can look alike, so the diagnosis goes beyond the caption."
+  },
+  "rad1-26122621264f7-095": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 26%"
   },
   "rad1-2612270110fdf-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: High venous pressure slows lymph flow; text alone: right at 25% and 30%"
   },
-  "rad1-26122622286c6-095": {
-   "status": "claimed"
+  "rad1-2612270049eeb-015": {
+   "status": "failed",
+   "note": "tester chose Pleural fluid is rich in chylomicrons"
+  },
+  "rad1-2612270148bae-040": {
+   "status": "failed",
+   "note": "tester chose Only mature fat cells in lobules"
+  },
+  "rad1-26122616190a6-085": {
+   "status": "failed",
+   "note": "'Pectoral nerves supply the layer over it' is a possible second right option: implants are often placed behind the pectoral muscle, neither the caption nor the explanation says this one is not, and so the reason given does not rule the option out."
+  },
+  "rad1-2612270128a91-088": {
+   "status": "failed",
+   "note": "tester chose Tumor cells travel in lymph to a node; finding not visible; Unmarked, faint focus; tracer is not stated, so the somatostatin analog option cannot be excluded."
+  },
+  "rad1-26122700545a0-066": {
+   "status": "used",
+   "question": "step1-2612270306c6d5b9-16",
+   "fact": "azygos-lobe-1c894d"
+  },
+  "rad1-26122621582d0-096": {
+   "status": "used",
+   "question": "step1-2612270306c6d5b9-08",
+   "fact": "invasive-ductal-carcinoma-of-the-breast-efb2d6"
+  },
+  "rad1-26122616178d9-043": {
+   "status": "used",
+   "question": "step1-2612270306c6d5b9-04",
+   "fact": "elastofibroma-1b5486"
   }
  }
 }

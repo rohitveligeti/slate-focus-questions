@@ -1,67 +1,92 @@
 {
  "run": "26122703067e598a",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
-  "rad1-26122701223d8-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-073": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-005": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a filling defect"
   },
   "rad1-2612270035d77-005": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-005": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-060": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say what the dense material is"
   },
   "rad1-2612270034f1f-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a filling defect"
   },
   "rad1-26122616158d9-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes a 3D view but the image is an axial slice"
+  },
+  "rad1-26122617295da-028": {
+   "status": "failed",
+   "note": "tester chose A clot can break off toward the gut; finding not visible; Two defensible answers: the scan shows a contained inferior wall rupture or pseudoaneurysm with low-density material around it, so blood compressing the heart is as arguable as clot embolizing to the gut."
+  },
+  "rad1-26122701223d8-099": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: The thoracic duct drains into it; finding not visible"
+  },
+  "rad1-2612270148148-091": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
+  },
+  "rad1-2612270110f8b-044": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612270033928-047": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: The phrenic nerve supplies it; The abnormal site is ambiguous: metal streaks hide its exact position in the heart, and left lung/chest wall injury is also visible, with no marker."
+  },
+  "rad1-26122617209fb-009": {
+   "status": "used",
+   "question": "step1-26122703067e598a-07",
+   "fact": "calcified-pericardium-2fb7eb"
+  },
+  "rad1-26122620151fe-005": {
+   "status": "used",
+   "question": "step1-26122703067e598a-06",
+   "fact": "thoracic-aortic-thrombus-717564"
+  },
+  "rad1-2612270122ba6-046": {
+   "status": "used",
+   "question": "step1-26122703067e598a-15",
+   "fact": "narrow-superior-mesenteric-artery-angle-9b7bc8"
+  },
+  "rad1-26122701481a3-032": {
+   "status": "used",
+   "question": "step1-26122703067e598a-14",
+   "fact": "single-atrium-741888"
+  },
+  "rad1-26122700211e5-060": {
+   "status": "used",
+   "question": "step1-26122703067e598a-09",
+   "fact": "left-coronary-artery-from-the-pulmonary-07b1af"
+  },
+  "rad1-2612261620821-073": {
+   "status": "used",
+   "question": "step1-26122703067e598a-02",
+   "fact": "left-main-coronary-artery-thrombus-a132de"
   },
   "rad1-2612262020e1a-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703067e598a-19",
+   "fact": "pericardial-effusion-cbe6a3"
+  },
+  "rad1-26122700484c0-077": {
+   "status": "used",
+   "question": "step1-26122703067e598a-12",
+   "fact": "right-sided-aortic-arch-31aa89"
+  },
+  "rad1-26122620291d5-020": {
+   "status": "used",
+   "question": "step1-26122703067e598a-10",
+   "fact": "aortic-dissection-narrowing-a-renal-arte-b006f6"
   }
  }
 }

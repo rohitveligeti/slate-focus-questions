@@ -96,7 +96,7 @@
     {
       "id": "step-1-abdomen",
       "name": "Step 1: Abdomen",
-      "version": 4,
+      "version": 5,
       "recommended": true,
       "level": 2
     },
@@ -110,28 +110,28 @@
     {
       "id": "step-1-brain-head",
       "name": "Step 1: Brain and Head",
-      "version": 4,
+      "version": 5,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-chest",
       "name": "Step 1: Chest",
-      "version": 4,
+      "version": 5,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-face-neck",
       "name": "Step 1: Face and Neck",
-      "version": 3,
+      "version": 4,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-heart-vessels",
       "name": "Step 1: Heart and Vessels",
-      "version": 4,
+      "version": 5,
       "recommended": true,
       "level": 2
     },

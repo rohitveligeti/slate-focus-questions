@@ -1,67 +1,83 @@
 {
  "run": "26122703068f08a5",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-26122616126cf-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-039": {
-   "status": "claimed"
-  },
   "rad1-2612261618136-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-036": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-095": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a ruptured cyst but not its cause"
   },
   "rad1-261227014824b-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening with no cause given"
   },
   "rad1-2612270110f8b-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-091": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-077": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause given"
   },
   "rad1-2612270122ba6-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "halo nodules with no cause given"
   },
-  "rad1-26122620291d5-071": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-053": {
-   "status": "claimed"
+  "rad1-26122620151fe-015": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal foreign body"
   },
   "rad1-2612262124a08-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Clotted vessels in infected lung"
   },
-  "rad1-26122617256b0-032": {
-   "status": "claimed"
+  "rad1-26122620291d5-071": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Sudden spontaneous pneumothorax; Several findings compete for main finding: right pneumothorax with possible bullae and left effusion; spontaneous pneumothorax can be defended"
+  },
+  "rad1-26122616126cf-074": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; Image is a grainy, low-contrast coronal reformat; infection with necrosis cannot be told confidently from other cavitary lung destruction"
+  },
+  "rad1-2612262237589-053": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-261227004211d-016": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-07",
+   "fact": "apical-blebs-adf0a2"
+  },
+  "rad1-2612270128a91-039": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-01",
+   "fact": "tumor-obstructing-a-pulmonary-artery-b07069"
+  },
+  "rad1-2612270122205-037": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-13",
+   "fact": "achalasia-faf26f"
+  },
+  "rad1-2612270034f1f-036": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-03",
+   "fact": "collapsed-right-lung-33b936"
+  },
+  "rad1-26122621239dc-091": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-10",
+   "fact": "right-middle-lobe-collapse-140240"
+  },
+  "rad1-261227014814c-058": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-04",
+   "fact": "raised-hemidiaphragm-from-phrenic-nerve-bca01e"
+  },
+  "rad1-2612270017c2a-060": {
+   "status": "used",
+   "question": "step1-26122703068f08a5-05",
+   "fact": "lung-cavity-65d57f"
   }
  }
 }

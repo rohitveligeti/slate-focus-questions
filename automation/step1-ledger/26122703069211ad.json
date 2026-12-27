@@ -1,67 +1,73 @@
 {
  "run": "26122703069211ad",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-2612261621f7b-049": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-028": {
-   "status": "claimed"
-  },
   "rad1-2612262355772-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-033": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-046": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no cause in the caption"
   },
   "rad1-2612270042188-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause in the caption"
   },
   "rad1-2612270028b94-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "single nodule with no cause in the caption"
+  },
+  "rad1-2612262220634-059": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-26122620151fe-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose A bronchus opens into the pleural space; No bronchial communication is shown; the arrow marks a chest wall air tract, so the keyed mechanism cannot be confirmed from this image"
   },
-  "rad1-26122621262b3-070": {
-   "status": "claimed"
+  "rad1-2612262017f26-057": {
+   "status": "failed",
+   "note": "also defensible: A bronchus opens into the pleural space; text alone: right at 25% and 32%"
+  },
+  "rad1-261226212503b-081": {
+   "status": "failed",
+   "note": "confidence 68; Image is at least as typical of cavitating lung cancer as of Aspergillus infection; the keyed organism cannot be told from the scan, only by eliminating options.; The reason given for 'Macrophages loaded with hemosiderin' is wrong: old bleeding leaves hemosiderin, not 'a pool of blood', and the CT halo sign named in the caption classically represents hemorrhage around the nodule, so"
+  },
+  "rad1-2612270034e74-028": {
+   "status": "used",
+   "question": "step1-26122703069211ad-04",
+   "fact": "air-trapping-in-the-lungs-6da742"
   },
   "rad1-2612262355796-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703069211ad-16",
+   "fact": "bronchopleural-fistula-1e1384"
   },
   "rad1-2612262126cee-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703069211ad-19",
+   "fact": "traumatic-bronchial-rupture-86d0e0"
+  },
+  "rad1-2612262125fd6-077": {
+   "status": "used",
+   "question": "step1-26122703069211ad-11",
+   "fact": "sarcoidosis-bd5a90"
+  },
+  "rad1-26122700136a0-035": {
+   "status": "used",
+   "question": "step1-26122703069211ad-17",
+   "fact": "pulmonary-nocardiosis-849ae9"
+  },
+  "rad1-26122621577a8-046": {
+   "status": "used",
+   "question": "step1-26122703069211ad-07",
+   "fact": "diaphragmatic-hernia-containing-stomach-eb5437"
+  },
+  "rad1-2612261614554-059": {
+   "status": "used",
+   "question": "step1-26122703069211ad-12",
+   "fact": "granulomatosis-with-polyangiitis-1a5b3e"
   }
  }
 }

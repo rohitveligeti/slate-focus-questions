@@ -1,67 +1,100 @@
 {
  "run": "261227030636646b",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-2612262126cee-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-027": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-093": {
-   "status": "claimed"
-  },
   "rad1-2612270025f03-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon thickening with no cause"
   },
   "rad1-2612270055a38-029": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon thickening with no cause"
   },
   "rad1-2612270148474-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "duodenal thickening with no cause"
   },
   "rad1-2612270148932-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "swollen pancreas with no cause"
   },
   "rad1-261227001218c-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stomach distension with no cause"
   },
   "rad1-26122701049c3-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "shows only a stent"
+  },
+  "rad1-2612270110f8b-081": {
+   "status": "failed",
+   "note": "tester chose Early fullness when eating; finding not visible; Tilted, tightly cropped photo of a screen: the organ cannot be identified with confidence, so gastric bezoar (option 2) and rectal fecal impaction (option 0) are both defensible."
+  },
+  "rad1-2612262126cee-042": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-2612262009a3c-035": {
+   "status": "failed",
+   "note": "The explanation states 'This is chronic pancreatitis', but the caption reports only diffuse swelling, multiple cysts and calcification; cystic tumors can look the same (PMC6806458: diffuse mucinous cystic neoplasm with calcifications), so the diagnosis goes beyond the caption."
+  },
+  "rad1-26122621582d0-072": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-26122700136a0-067": {
+   "status": "failed",
+   "note": "The caption says only that a 'malignant process' extensively infiltrates the stomach wall, but the explanation states 'This is stomach cancer'; lymphoma or metastasis would fit the caption equally well, so the diagnosis on which the H. pylori gastric cancer key rests goes beyond it."
+  },
+  "rad1-2612262124a08-099": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Eggs swallowed from dog feces; The large cystic lesion crosses the gallbladder fossa and liver; without a visible gallbladder label or daughter cysts, a hydatid cyst (eggs from dog feces) is also defensible."
+  },
+  "rad1-261226212503b-093": {
+   "status": "failed",
+   "note": "tester chose Infection with Helicobacter pylori; also defensible: Fat lost in the stool; Main finding is ambiguous on one slice: a large low-density upper left mass could be gastric tumor, pancreatic pseudocyst or hydatid cyst, each matching a different option, and there is also a dense right-sided focus."
+  },
+  "rad1-261226161402e-034": {
+   "status": "used",
+   "question": "step1-261227030636646b-07",
+   "fact": "intussusception-1abcce"
   },
   "rad1-2612262215b45-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227030636646b-19",
+   "fact": "inguinoscrotal-hernia-047961"
+  },
+  "rad1-2612262333cd6-027": {
+   "status": "used",
+   "question": "step1-261227030636646b-03",
+   "fact": "active-abdominal-bleeding-bedffc"
+  },
+  "rad1-2612270012386-067": {
+   "status": "used",
+   "question": "step1-261227030636646b-02",
+   "fact": "appendicitis-with-an-appendicolith-d919ca"
+  },
+  "rad1-2612270025f03-075": {
+   "status": "used",
+   "question": "step1-261227030636646b-01",
+   "fact": "omental-torsion-df5796"
+  },
+  "rad1-2612262333cd6-099": {
+   "status": "used",
+   "question": "step1-261227030636646b-09",
+   "fact": "wandering-spleen-23c8c2"
+  },
+  "rad1-2612262120163-077": {
+   "status": "used",
+   "question": "step1-261227030636646b-17",
+   "fact": "hiatal-hernia-a82dc6"
   }
  }
 }

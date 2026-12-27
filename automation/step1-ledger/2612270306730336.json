@@ -1,67 +1,96 @@
 {
  "run": "2612270306730336",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-26122620291d5-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-035": {
-   "status": "claimed"
-  },
   "rad1-2612262045e18-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-097": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst of unstated type"
   },
   "rad1-2612262157df4-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall edema with no cause in the caption"
   },
   "rad1-2612270148d27-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal fragment near the liver hilum"
   },
   "rad1-261226232956d-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "omental thickening with no cause in the caption"
   },
   "rad1-2612262242a77-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free gas with no cause in the caption"
   },
-  "rad1-2612270049eeb-060": {
-   "status": "claimed"
+  "rad1-2612262009a3c-050": {
+   "status": "failed",
+   "note": "The hernia neck is shown on a sagittal slice through the kidney and femoral head, well off the midline, so it looks like a Spigelian or lateral incisional hernia and not a defect in the linea alba; The explanation says scleroderma leaves a 'stiff, narrowed bowel', but the small bowel in scleroderma is typically dilated with crowded folds (hide-bound sign; PMID 2281170, Radiopaedia), so the reason "
+  },
+  "rad1-2612261826e3b-089": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Cysts lined by bile duct type cells; Multiple clustered liver cysts without a specific hydatid sign; bile duct type cysts (polycystic/Caroli) can also be defended"
+  },
+  "rad1-26122620291d5-012": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612270003e25-068": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%; The explanation says scleroderma leaves a 'stiff, narrowed bowel', but the small bowel in scleroderma is typically dilated with crowded folds (hide-bound sign; PMID 2281170, Radiopaedia), so the reason given for that wrong option is false."
+  },
+  "rad1-2612262315cd8-018": {
+   "status": "failed",
+   "note": "The explanation says scleroderma leaves a 'stiff, narrowed bowel', but the small bowel in scleroderma is typically dilated with crowded folds (hide-bound sign; PMID 2281170, Radiopaedia), so the reason given for that wrong option is false."
   },
   "rad1-2612262354373-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612262143ed4-022": {
-   "status": "claimed"
+  "rad1-2612270003e25-009": {
+   "status": "used",
+   "question": "step1-2612270306730336-12",
+   "fact": "splenic-laceration-199061"
+  },
+  "rad1-2612270148148-011": {
+   "status": "used",
+   "question": "step1-2612270306730336-01",
+   "fact": "stomach-greatly-stretched-by-food-1f8511"
+  },
+  "rad1-2612262315cd8-035": {
+   "status": "used",
+   "question": "step1-2612270306730336-03",
+   "fact": "hydropic-gallbladder-d68537"
+  },
+  "rad1-26122701228ad-097": {
+   "status": "used",
+   "question": "step1-2612270306730336-05",
+   "fact": "severe-fatty-liver-db1161"
   },
   "rad1-2612270003e25-075": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270306730336-19",
+   "fact": "iron-overload-of-the-liver-9f27e6"
+  },
+  "rad1-2612262143ed4-022": {
+   "status": "used",
+   "question": "step1-2612270306730336-18",
+   "fact": "pylephlebitis-gas-and-clot-in-the-portal-e73f32"
+  },
+  "rad1-26122621274b9-030": {
+   "status": "used",
+   "question": "step1-2612270306730336-13",
+   "fact": "small-bowel-obstruction-in-scleroderma-e7cd5d"
+  },
+  "rad1-26122622286c6-083": {
+   "status": "used",
+   "question": "step1-2612270306730336-06",
+   "fact": "lymphoma-of-the-liver-b2282b"
   }
  }
 }

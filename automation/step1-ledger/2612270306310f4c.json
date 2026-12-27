@@ -1,67 +1,79 @@
 {
  "run": "2612270306310f4c",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
-  "rad1-2612270013fb3-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-083": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-069": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-034": {
-   "status": "claimed"
-  },
   "rad1-2612270122988-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-035": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-009": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a thickened azygos vein, no cause"
   },
   "rad1-26122701223d8-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "air around the heart cannot be told from fat at the arrow"
+  },
+  "rad1-2612261915812-035": {
+   "status": "failed",
+   "note": "also defensible: Clot leaves aerated alveoli unperfused"
   },
   "rad1-2612262020e1a-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-2612262030e14-071": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
+  },
+  "rad1-2612270148474-009": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-16",
+   "fact": "coronary-artery-calcification-b83f3f"
+  },
+  "rad1-2612270049eeb-023": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-07",
+   "fact": "double-inferior-vena-cava-e172d3"
+  },
+  "rad1-261226212503b-034": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-04",
+   "fact": "left-ventricular-thrombus-276187"
+  },
+  "rad1-2612262124fa1-060": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-08",
+   "fact": "superior-mesenteric-artery-thrombosis-9c3abb"
+  },
+  "rad1-26122616158d9-019": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-12",
+   "fact": "aortic-pseudoaneurysm-ace002"
+  },
+  "rad1-2612270116d5a-051": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-01",
+   "fact": "superior-mesenteric-artery-dissection-9cc9f6"
+  },
+  "rad1-2612261513248-077": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-10",
+   "fact": "cervical-internal-carotid-artery-aneurys-ca645d"
+  },
+  "rad1-261227014804b-051": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-17",
+   "fact": "partial-anomalous-pulmonary-venous-retur-682b6f"
+  },
+  "rad1-2612270013fb3-032": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-00",
+   "fact": "severe-atrioventricular-valve-regurgitat-d81c82"
+  },
+  "rad1-2612261513248-046": {
+   "status": "used",
+   "question": "step1-2612270306310f4c-06",
+   "fact": "coronary-artery-aneurysm-d4f2ad"
   }
  }
 }

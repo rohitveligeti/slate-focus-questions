@@ -1,67 +1,95 @@
 {
  "run": "2612270306a0ada4",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-26122701102e7-079": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-034": {
-   "status": "claimed"
-  },
   "rad1-2612270122ba6-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "recurrence, but the tumor type is not given"
   },
   "rad1-2612262139bb0-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes cystic lesions but never names the infection"
   },
   "rad1-26122702027e8-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright cerebellar white matter with no cause"
   },
-  "rad1-2612262355530-060": {
-   "status": "claimed"
+  "rad1-26122701105c1-013": {
+   "status": "failed",
+   "note": "also defensible: Blood-filled spaces lined by endothelium"
   },
-  "rad1-261227014804b-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-028": {
-   "status": "claimed"
+  "rad1-26122701223d8-034": {
+   "status": "failed",
+   "note": "The explanation says the striatum 'looks normal here', but the caption describes a midline sagittal image, and the striatum lies off the midline, so this cannot be judged on this scan and goes beyond the caption."
   },
   "rad1-26122620291d5-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 29%"
+  },
+  "rad1-2612262355530-060": {
+   "status": "failed",
+   "note": "also defensible: The hindbrain vesicle grew poorly; text alone: right at 25% and 35%"
+  },
+  "rad1-2612262156138-060": {
+   "status": "failed",
+   "note": "The reason given for 'Blood-filled spaces lined by endothelium' is false: this describes a cavernous malformation (cavernoma), which usually lies inside the brain, including the parieto-occipital lobe, not 'a smooth mass outside the brain'."
+  },
+  "rad1-2612262024b44-047": {
+   "status": "failed",
+   "note": "The reason given for 'Blood-filled spaces lined by endothelium' is false: this describes a cavernous malformation, which usually lies inside the brain, can be multiple and typically has a dark hemosiderin rim, not 'one smooth, evenly bright mass outside the brain'."
+  },
+  "rad1-26122700592be-028": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612270012860-005": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-08",
+   "fact": "ischemic-stroke-of-the-left-basal-gangli-c00233"
+  },
+  "rad1-26122621577a8-001": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-03",
+   "fact": "multiple-embolic-infarcts-77b63e"
+  },
+  "rad1-261226182173b-044": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-01",
+   "fact": "encephalomalacia-with-gliosis-37c409"
+  },
+  "rad1-26122621577a8-060": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-12",
+   "fact": "posterior-reversible-encephalopathy-synd-da8d29"
+  },
+  "rad1-26122701102e7-079": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-00",
+   "fact": "hemimegalencephaly-e41114"
+  },
+  "rad1-2612270042188-060": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-04",
+   "fact": "lung-cancer-with-lung-metastases-59763e"
+  },
+  "rad1-26122621274b9-040": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-02",
+   "fact": "aneurysm-of-the-cavernous-internal-carot-2ce688"
+  },
+  "rad1-2612270013f13-092": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-07",
+   "fact": "cyst-in-the-cerebellum-17ebba"
+  },
+  "rad1-26122700481b8-028": {
+   "status": "used",
+   "question": "step1-2612270306a0ada4-18",
+   "fact": "metachromatic-leukodystrophy-dbd2c7"
   }
  }
 }

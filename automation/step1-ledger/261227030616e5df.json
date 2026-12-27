@@ -1,67 +1,102 @@
 {
  "run": "261227030616e5df",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-26122621254a9-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-009": {
-   "status": "claimed"
-  },
   "rad1-26122621239dc-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only cystic lesions with no cause"
   },
   "rad1-261227001077c-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption stops at a lesion with detached membranes and names no cause"
+  },
+  "rad1-2612262158f09-032": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Appendix pain felt on the left side"
+  },
+  "rad1-2612261915812-040": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-26122616190a6-095": {
+   "status": "failed",
+   "note": "tester chose Malignant glands in dense stroma; Two defensible answers: a single T1 image without contrast cannot separate cholangiocarcinoma from hepatocellular carcinoma"
+  },
+  "rad1-2612261616ac3-099": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-26122621254a9-085": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
+  },
+  "rad1-2612261826e3b-009": {
+   "status": "used",
+   "question": "step1-261227030616e5df-11",
+   "fact": "gallstones-with-a-bile-duct-stone-35fd01"
+  },
+  "rad1-2612270045296-010": {
+   "status": "used",
+   "question": "step1-261227030616e5df-16",
+   "fact": "situs-inversus-aa9705"
+  },
+  "rad1-2612270148fb2-002": {
+   "status": "used",
+   "question": "step1-261227030616e5df-09",
+   "fact": "polycystic-liver-cysts-fa47f8"
+  },
+  "rad1-26122700429ad-061": {
+   "status": "used",
+   "question": "step1-261227030616e5df-10",
+   "fact": "bile-duct-obstruction-ced35f"
+  },
+  "rad1-26122701223de-023": {
+   "status": "used",
+   "question": "step1-261227030616e5df-17",
+   "fact": "gallbladder-adenomyomatosis-69fb9c"
+  },
+  "rad1-2612261621f7b-052": {
+   "status": "used",
+   "question": "step1-261227030616e5df-14",
+   "fact": "portal-vein-thrombosis-1f795f"
+  },
+  "rad1-2612262224c4e-034": {
+   "status": "used",
+   "question": "step1-261227030616e5df-04",
+   "fact": "gangrenous-cholecystitis-588062"
+  },
+  "rad1-2612262157df4-037": {
+   "status": "used",
+   "question": "step1-261227030616e5df-01",
+   "fact": "pelvic-floor-hernia-after-abdominoperine-459982"
+  },
+  "rad1-2612262233d3e-053": {
+   "status": "used",
+   "question": "step1-261227030616e5df-13",
+   "fact": "abdominal-wall-hernia-with-stomach-and-b-2a94de"
+  },
+  "rad1-26122621254a9-067": {
+   "status": "used",
+   "question": "step1-261227030616e5df-08",
+   "fact": "gallstones-b57461"
+  },
+  "rad1-2612262125fd6-075": {
+   "status": "used",
+   "question": "step1-261227030616e5df-02",
+   "fact": "acute-appendicitis-70b567"
+  },
+  "rad1-26122621264f7-047": {
+   "status": "used",
+   "question": "step1-261227030616e5df-15",
+   "fact": "tailgut-cyst-d6a57b"
+  },
+  "rad1-26122621254a9-053": {
+   "status": "used",
+   "question": "step1-261227030616e5df-03",
+   "fact": "left-para-aortic-mass-from-metastatic-se-4c6f1f"
   }
  }
 }

@@ -1,67 +1,102 @@
 {
  "run": "2612270306dc505b",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
-  "rad1-26122621239dc-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-080": {
-   "status": "claimed"
+  "rad1-261227012805a-071": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "recurrence of a tumor that the caption does not name"
   },
   "rad1-2612270011c2d-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Tumor cells caught in lung capillaries"
   },
-  "rad1-2612270012860-040": {
-   "status": "claimed"
+  "rad1-2612261616ac3-005": {
+   "status": "failed",
+   "note": "also defensible: Apex beat moved toward the left armpit; text alone: right at 25% and 31%"
   },
-  "rad1-26122617295da-006": {
-   "status": "claimed"
+  "rad1-26122621239dc-050": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Abdominal pressure above chest pressure; finding not visible; Arrowed area is nonspecific beside a large hydropneumothorax; the cause cannot be settled from this image"
   },
-  "rad1-2612270148bae-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-028": {
-   "status": "claimed"
+  "rad1-26122700592be-032": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Virus bound to the ACE2 receptor; text alone: right at 25% and 32%"
   },
   "rad1-261226215690a-076": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-028": {
-   "status": "claimed"
-  },
-  "rad1-dx-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
   "rad1-2612270004f09-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270306dc505b-18",
+   "fact": "pneumomediastinum-b69494"
   },
-  "rad1-261227012805a-071": {
-   "status": "claimed"
+  "rad1-2612261620821-015": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-03",
+   "fact": "panlobular-emphysema-655cd2"
+  },
+  "rad1-2612270012860-040": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-08",
+   "fact": "pneumomediastinum-0639ca"
+  },
+  "rad1-26122617295da-006": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-09",
+   "fact": "rib-fracture-with-hemothorax-a7db74"
+  },
+  "rad1-2612270055545-016": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-04",
+   "fact": "lung-cavity-65d57f"
+  },
+  "rad1-2612270148bae-024": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-10",
+   "fact": "mediastinal-shift-0536e7"
+  },
+  "rad1-2612270003e25-028": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-11",
+   "fact": "diaphragmatic-hernia-d53013"
+  },
+  "rad1-2612261621f7b-080": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-06",
+   "fact": "rib-tumor-invading-the-spine-0e2297"
+  },
+  "rad1-2612270116d5a-005": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-02",
+   "fact": "rudimentary-right-bronchus-5b87b1"
+  },
+  "rad1-2612262157ca5-028": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-14",
+   "fact": "thymoma-b2ba7c"
+  },
+  "rad1-dx-085": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-15",
+   "fact": "thymus-reaching-up-into-the-neck-50c12e"
+  },
+  "rad1-2612270017c2a-032": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-16",
+   "fact": "right-diaphragmatic-hernia-c9a168"
+  },
+  "rad1-2612262041548-059": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-17",
+   "fact": "pleural-effusion-9ec4ac"
+  },
+  "rad1-26122616190a6-089": {
+   "status": "used",
+   "question": "step1-2612270306dc505b-13",
+   "fact": "hydatid-cyst-of-the-liver-550a39"
   }
  }
 }

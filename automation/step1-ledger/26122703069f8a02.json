@@ -1,67 +1,93 @@
 {
  "run": "26122703069f8a02",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-2612270002330-023": {
-   "status": "claimed"
-  },
   "rad1-2612270042f42-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption stops at severe dysmotility with no named cause"
   },
   "rad1-2612270129fbf-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives two sites for one needle"
   },
   "rad1-2612270122205-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended colon loop with no cause"
   },
   "rad1-26122700592be-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "loss of haustra and wide presacral space with no diagnosis named"
   },
   "rad1-2612270148148-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "utensils spanning esophagus and stomach"
   },
   "rad1-2612262246b51-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "colon folds too faint, looks like free gas"
   },
   "rad1-2612270048fb6-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption never names the vessel that causes the dent"
   },
-  "rad1-2612262355796-001": {
-   "status": "claimed"
+  "rad1-2612270148b85-087": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Pressure pushes lining through muscle; finding not visible; Hard fluoroscopy view with tubes overlying: the contrast pouch right of the spine could be read as a hiatal hernia or an epiphrenic diverticulum, so two options are defensible"
   },
   "rad1-2612270148433-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
   "rad1-2612262024b44-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-26122700546c0-052": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270022437-043": {
+   "status": "used",
+   "question": "step1-26122703069f8a02-04",
+   "fact": "bile-duct-leak-b1cf5d"
+  },
+  "rad1-2612270202110-035": {
+   "status": "used",
+   "question": "step1-26122703069f8a02-08",
+   "fact": "esophageal-diverticulum-40f575"
+  },
+  "rad1-2612261613755-045": {
+   "status": "used",
+   "question": "step1-26122703069f8a02-14",
+   "fact": "duodenal-diverticulum-112790"
+  },
+  "rad1-2612270017c2a-064": {
+   "status": "used",
+   "question": "step1-26122703069f8a02-09",
+   "fact": "duodenal-obstruction-06a8af"
+  },
+  "rad1-2612262355796-001": {
+   "status": "used",
+   "question": "step1-26122703069f8a02-12",
+   "fact": "swallowed-metal-objects-in-the-stomach-e0c803"
   },
   "rad1-2612262155a7d-098": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703069f8a02-19",
+   "fact": "narrowed-bile-duct-stricture-a1e6e6"
+  },
+  "rad1-2612261815c73-073": {
+   "status": "used",
+   "question": "step1-26122703069f8a02-15",
+   "fact": "cecal-volvulus-b3fa6f"
   }
  }
 }

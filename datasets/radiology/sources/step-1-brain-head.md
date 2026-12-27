@@ -352,3 +352,114 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702493b9a14-06
 - Lesions of the cerebellar hemisphere typically cause ataxia of the limbs on the same side. Dietrichs E. Clinical manifestation of focal cerebellar disease as related to the organization of neural pathways. 2008 <https://pubmed.ncbi.nlm.nih.gov/18439215/>
 - Image from rad1-2612262224c4e-064: Image: Amin OS et al. (2011), CC BY, via PubMed Central (PMC3177913). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177913>. Published caption: "Non-contrast brain CT scan of the patient, which was done approximately four hours after developing her symptoms. Note that the hematoma lies at the deep right cerebellar hemisphere and is surrounded by mild cytotoxic edema. The fourth ventricle was not compressed and brainstem signs were absent."
+
+## step1-26122703066666a1-16
+- The cuboidal epithelium of the choroid plexus makes most of the cerebrospinal fluid. Cerebrospinal fluid secretion by the choroid plexus (PubMed) <https://pubmed.ncbi.nlm.nih.gov/24137023/>
+- Hydrocephalus is a buildup of cerebrospinal fluid in the ventricles, which enlarge. <https://pubmed.ncbi.nlm.nih.gov/38337135/>
+- Image from rad1-2612270027dcf-001: Image: Murphy GT et al. (2022), CC BY, via PubMed Central (PMC9205844). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205844>. Published caption: "Non-contrast axial CT brain of a 78 years-old female with an intracerebral bleed showing intraventricular extension of bleed in the lateral ventricles (A-C). Note difference in the density of an acute bleed with that of calcification (arrows) of the choroid plexus. It is important to appreciate that, unlike acute bleed, density of calcification parallels that of the calvarium"
+
+## step1-26122703066666a1-18
+- Frontal lobe damage causes poor judgment, impaired impulse control and apathy. StatPearls, Frontal Lobe Syndrome <https://www.statpearls.com/point-of-care/21973>
+- Image from rad1-2612270003ea2-077: Image: Sadik JC et al. (2022), CC BY, via PubMed Central (PMC9410175). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410175>. Published caption: "Left frontopolar venous hemorrhagic softening on CT."
+
+## step1-26122703066666a1-00
+- Hydrocephalus is classically an imbalance between the production and absorption of cerebrospinal fluid that enlarges the ventricles. Leinonen V et al., Cerebrospinal fluid circulation and hydrocephalus <https://pubmed.ncbi.nlm.nih.gov/28987185/>
+- Image from rad1-2612270129bb7-003: Image: Makhchoune M et al. (2022), CC BY, via PubMed Central (PMC9486626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486626>. Published caption: "CT SCAN: hydrocephalus with pneumocephalus and pneumoventricle."
+
+## step1-26122703066666a1-03
+- A blow that bends the skull compresses the outer table and puts tensile stress on the inner table, which can break. Inner table skull fracture with intact outer cortex: case report and literature review <https://pmc.ncbi.nlm.nih.gov/articles/PMC13166740/>
+- Image from rad1-2612262157ca5-004: Image: Grelat M et al. (2016), CC BY, via PubMed Central (PMC4766658). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4766658>. Published caption: "Cerebral computed tomography scan without contrast, axial section, bone window. Presence of multiple fractures in the vault of the skull, on the right and on the left"
+
+## step1-26122703066666a1-09
+- In ischemic stroke, overactive glutamate receptors allow calcium influx that damages neurons. Majumder D, Ischemic Stroke: Pathophysiology and Evolving Treatment Approaches <https://pubmed.ncbi.nlm.nih.gov/39444789/>
+- Image from rad1-2612262157ca5-009: Image: Reddy GB et al. (2020), CC BY, via PubMed Central (PMC7430135). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430135>. Published caption: "Acute thromboembolic infarction in a 57-year-old: Axial non-contrast CT scan demonstrates left hyperdense middle cerebral artery (MCA) sign (blue arrow), with increased density in the M1 segment of the left MCA, consistent with acute thromboembolic occlusion. There is subtle loss of gray-white matter differentiation, hypodensity, and engorgement along the left insular ribbon and temporal operculum (loss of insular ribbon sign), reflecting acute infarction (green arrow)."
+
+## step1-26122703066666a1-12
+- Metastatic cells travel through the blood, stick to brain microvessels and cross the blood-brain barrier. Kuang G et al. Bacteria-related signals in brain metastases <https://pmc.ncbi.nlm.nih.gov/articles/PMC13437796>
+- Image from rad1-26122700286f3-054: Image: Nieder C et al. (2017), CC BY, via PubMed Central (PMC5574629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574629>. Published caption: "Brain metastases (computed tomography)"
+
+## step1-26122703066666a1-02
+- Bacterial infection with abscess formation causes liquefactive necrosis, as enzymes from neutrophils and bacteria digest the tissue. StatPearls, Cell Liquefactive Necrosis <https://www.ncbi.nlm.nih.gov/books/NBK430935/>
+- Image from rad1-26122616178d9-030: Image: Hussain FS et al. (2016), CC BY, via PubMed Central (PMC5031924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031924>. Published caption: "CT head with contrast showing right frontal intraparenchymal brain abscess formation"
+
+## step1-26122703066666a1-05
+- Arachnoid granulations project through the dura into the sagittal venous sinus. StatPearls, Neuroanatomy, Cerebrospinal Fluid <https://www.statpearls.com/point-of-care/820>
+- Image from rad1-2612270122d52-029: Image: Maryala S et al. (2021), CC BY, via PubMed Central (PMC8608668). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608668>. Published caption: "CT angiogram (axial sequence) showing "empty delta" sign."
+
+## step1-26122703066666a1-04
+- In a closed head injury the brain moves inside the skull and is bruised where it strikes it, often on the side opposite the blow. The contrecoup-coup phenomenon, Neurocrit Care <https://pubmed.ncbi.nlm.nih.gov/16174940/>
+- Most contusions without a skull fracture lie in the frontal and temporal lobes. <https://pubmed.ncbi.nlm.nih.gov/8132687/>
+- Image from rad1-261226182224c-062: Image: Munakomi S et al. (2016), CC BY, via PubMed Central (PMC5017293). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5017293>. Published caption: "CT head image showing evidence of right sided uncal herniation with obliteration of the ipsilateral crural and the ambient cisterns following temporo-parietal huge contusion."
+
+## step1-26122703061916f3-07
+- An occipital infarct on one side causes loss of the opposite visual field in both eyes (contralateral homonymous hemianopia), typically with macular sparing. StatPearls, Posterior Cerebral Artery Stroke <https://www.ncbi.nlm.nih.gov/books/NBK532296/>
+- Image from rad1-2612262158f09-053: Image: El-Sheikh S et al. (2018), CC BY, via PubMed Central (PMC6318117). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318117>. Published caption: "Follow-up magnetic resonance imaging (MRI) three months after discharge, showing loss of volume and encephalomalacia in the right and left occipital region representing sequelae of previous infarction"
+
+## step1-26122703061916f3-11
+- Holoprosencephaly results from failure of the prosencephalon (forebrain) to cleave in the midline. Malta M et al., Holoprosencephaly: Review of Embryology, Clinical Phenotypes, Etiology and Management <https://pubmed.ncbi.nlm.nih.gov/37189898/>
+- Image from rad1-261227014804b-036: Image: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Holoprosencephaly: Axial T2W MRI of the brain at the level of the thalami shows a monoventricle and fusion of the thalami (T), basal ganglia (asterisk), and the frontal lobes, with an absent falx cerebri (open arrow)"
+
+## step1-26122703061916f3-19
+- The hallmarks of Alzheimer disease are tau neurofibrillary tangles and amyloid-beta senile plaques. Llorens-Martin M, Exercising New Neurons to Vanquish Alzheimer Disease <https://pubmed.ncbi.nlm.nih.gov/30564550/>
+- Image from rad1-2612261920338-074: Image: Kuruvilla T et al. (2014), CC BY, via PubMed Central (PMC4067844). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4067844>. Published caption: "Magnetic resonance imaging: T1-weighted coronal image showing bilateral hippocampal atrophy in Alzheimer's disease."
+
+## step1-26122703061916f3-08
+- Arachnoid cysts are congenital and arise during development by splitting of the arachnoid membrane. Rangel-Castilla L et al., Coexistent intraventricular abnormalities in periventricular giant arachnoid cysts <https://pubmed.ncbi.nlm.nih.gov/19338470/>
+- Image from rad1-26122620151fe-007: Image: He X et al. (2021), CC BY, via PubMed Central (PMC8010253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010253>. Published caption: "Cranial magnetic resonance imaging. Arachnoid cysts of occipital (the arrow underlying) and left middle cranial fossa (the arrow above) had been detected."
+
+## step1-26122703061916f3-12
+- The most common form of cerebral small vessel disease is arteriolosclerosis, a fibrotic thickening of small penetrating arteries, which leads to white matter lesions. Hainsworth AH et al., Cerebral Small Vessel Disease, Hypertension, and Vascular Contributions to Cognitive Impairment <https://pubmed.ncbi.nlm.nih.gov/38044814/>
+- Image from rad1-2612270129fbf-016: Image: Grossman JT et al. (2020), CC BY, via PubMed Central (PMC7449612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449612>. Published caption: "Multiple T2 hyperintense foci can be seen in the white matter on axial FLAIR consistent with chronic microvascular ischemic changes. FLAIR, fluid-attenuated inversion recovery"
+
+## step1-26122703061916f3-04
+- The trigeminal nerve carries sensation from most of the face and motor signals to the muscles of mastication. Goellner E, Rocha CE, Anatomy of Trigeminal Neuromodulation Targets <https://pubmed.ncbi.nlm.nih.gov/33022684/>
+- Image from rad1-261227014814c-049: Image: Bayas A et al. (2022), CC BY, via PubMed Central (PMC9428390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428390>. Published caption: "Bilateral thickened cranial nerve V (red arrows).MRI of the patient courtesy of Dr. Marc Swerdloff, August 2021."
+
+## step1-26122703061916f3-13
+- The anterior pituitary develops from Rathke pouch, an outgrowth of the oral ectoderm. StatPearls, Anatomy, Adenohypophysis <https://www.statpearls.com/point-of-care/17193>
+- Image from rad1-2612262157ca5-008: Image: Cerbone M et al. (2022), CC BY, via PubMed Central (PMC9202712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202712>. Published caption: "Brain magnetic resonance imaging—case 3. The image shows very small anterior pituitary, ectopic posterior pituitary, absent pituitary stalk, small optic nerves and chiasm. EPP, ectopic posterior pituitary; ONH, optic nerve hypoplasia; PSA, pituitary stalk absence; SAP, small anterior pituitary."
+
+## step1-26122703061916f3-14
+- In the late capsule stage of a brain abscess, a collagen capsule surrounds the necrotic center, with a zone of gliosis around it. Jenks and Benson, Early cerebritis resulting in a first-time seizure <https://pmc.ncbi.nlm.nih.gov/articles/PMC5102392>
+- A mature brain abscess has a capsule with inner granulation tissue, a collagenous middle layer and an outer glial layer. <https://www.statpearls.com/point-of-care/26805>
+- Image from rad1-dx-084: Image: Honnorat E et al. (2016), CC BY, via PubMed Central (PMC4995769). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4995769>. Published caption: "A brain magnetic resonance imaging (MRI) showing a unique brain abscess (27 × 36 × 43 mm)"
+
+## step1-26122703061916f3-03
+- Racemose neurocysticercosis consists of proliferating tapeworm larvae that form grape-like clusters of cyst membranes and lack a scolex. Saini AG et al., Racemose neurocysticercosis <https://pubmed.ncbi.nlm.nih.gov/28233725/>
+- Image from rad1-26122616126cf-048: Image: Spallone A et al. (2020), CC BY, via PubMed Central (PMC7403940). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7403940>. Published caption: "Multiple racemose cysts within the third and fourth ventricles (white arrows)."
+
+## step1-2612270306a0ada4-08
+- More than 95% of the neurons in the striatum are GABAergic medium spiny neurons. Matamales et al., Striatal medium-sized spiny neurons, PLoS One 2009 <https://pubmed.ncbi.nlm.nih.gov/19274089/>
+- Image from rad1-2612270012860-005: Image: Almajali M et al. (2020), CC BY, via PubMed Central (PMC7781492). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781492>. Published caption: "Brain MRI on initial presentation. Grossly symmetric high T2 fluid-attenuated inversion recovery (FLAIR) signal abnormality involving bilateral basal ganglia (with greater involvement of caudate nuclei and putamen than globus pallidus internus), thalami, portion of corpus callosum, portion of medial temporal lobes, and perisylvian/insular cortex regions."
+
+## step1-2612270306a0ada4-03
+- Several acute infarcts in both hemispheres on diffusion imaging usually suggest emboli, particularly from the heart or aorta. Saito K et al., Mechanisms of bihemispheric brain infarctions in the anterior circulation on diffusion-weighted images <https://pubmed.ncbi.nlm.nih.gov/15814925/>
+- Image from rad1-26122621577a8-001: Image: Dahiya A et al. (2021), CC BY, via PubMed Central (PMC8015162). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8015162>. Published caption: "Case 3. Diffusion weighted brain MRI showing multifocal infarctions consistent with embolism"
+
+## step1-2612270306a0ada4-01
+- After brain injury, astrocytes become reactive and form a glial scar around the damaged area. Cieri MB, Ramos AJ, Astrocytes, reactive astrogliosis, and glial scar formation in traumatic brain injury <https://pubmed.ncbi.nlm.nih.gov/38989932/>
+- Image from rad1-261226182173b-044: Image: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9015058). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015058>. Published caption: "Mild gliosis associated with encephalomalacia (arrow)."
+
+## step1-2612270306a0ada4-12
+- In PRES, endothelial injury makes brain vessels leaky and causes vasogenic edema. PRES: Pathophysiology and Neuro-Imaging, PMC7308488 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7308488/>
+- Image from rad1-26122621577a8-060: Image: Mendez Elizondo EF et al. (2021), CC BY, via PubMed Central (PMC8523342). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8523342>. Published caption: "Posterior reversible encephalopathy syndrome in a 73-year-old woman with a history of rheumatoid arthritis and hypertension who was SARS-CoV-2 RT-PCR (+) with COVID-19 pneumonia and delirium.The figure shows cortico-subcortical occipital hyperintensities on the T2-FLAIR axial image.COVID-19: coronavirus disease 2019; SARS-CoV-2 RT-PCR (+): positive severe acute respiratory syndrome coronavirus 2 reverse transcriptase-polymerase chain reaction"
+
+## step1-2612270306a0ada4-00
+- Hemimegalencephaly is linked to somatic gain-of-function mutations in the PI3K-AKT3-mTOR pathway, which overactivate mTOR signaling. Lee JH et al., De novo somatic mutations in components of the PI3K-AKT3-mTOR pathway cause hemimegalencephaly <https://pubmed.ncbi.nlm.nih.gov/22729223/>
+- Image from rad1-26122701102e7-079: Image: Forde K et al. (2021), CC BY, via PubMed Central (PMC7913425). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913425>. Published caption: "MRI at 2 weeks of age showing right hemimegalencephaly and polymicrogyria of the parietal lobe (patient two)"
+
+## step1-2612270306a0ada4-04
+- Tumor invasion and metastasis depend on metalloproteinases such as gelatinase A that degrade type IV collagen of the basement membrane. Sato et al., Nature 1994 <https://pubmed.ncbi.nlm.nih.gov/8015608/>
+- Image from rad1-2612270042188-060: Image: Wu SG et al. (2015), CC BY, via PubMed Central (PMC4791284). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4791284>. Published caption: "Magnetic resonance image of a patient who has a hippocampal metastasis. The red contour represents the hippocampal metastasis."
+
+## step1-2612270306a0ada4-02
+- Within the cavernous sinus the abducens nerve runs beside the internal carotid artery and medial to the ophthalmic nerve, while the oculomotor, trochlear and trigeminal nerves run in the lateral wall. Anatomical Relationships of Intracavernous Internal Carotid Artery, PMC3023332 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3023332/>
+- Image from rad1-26122621274b9-040: Image: Dewan K et al. (2019), CC BY, via PubMed Central (PMC6390259). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390259>. Published caption: "T1-weighted magnetic resonance imaging (MRI) of the head demonstrating abnormal signal along the dural surface of the right medial petrous region (smaller arrow) and paraclinoid region as well as sphenoid bone and cavernous sinus with upper sphenoid tumor extension (larger arrow), also extending to the foramen ovale and into the upper margins of the right infratemporal fossa."
+
+## step1-2612270306a0ada4-07
+- The cerebellum and pons develop from the metencephalon. StatPearls, Embryology, Weeks 6-8 <https://www.ncbi.nlm.nih.gov/sites/books/NBK563181/>
+- Image from rad1-2612270013f13-092: Image: Matera E et al. (2022), CC BY, via PubMed Central (PMC9139940). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139940>. Published caption: "MRI brain imaging showing hypoplasia of the brainstem."
+
+## step1-2612270306a0ada4-18
+- Metachromatic leukodystrophy is caused by arylsulfatase A deficiency, which leads to toxic accumulation of sulfatide. Laugwitz L et al., Newborn screening in metachromatic leukodystrophy <https://pubmed.ncbi.nlm.nih.gov/38554683/>
+- Image from rad1-26122700481b8-028: Image: Barboura I et al. (2012), CC BY, via PubMed Central (PMC3298776). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298776>. Published caption: "Brain MRI of the patient with adult form of MLD 'arrows' indicate the lesions of the white matter."

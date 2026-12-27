@@ -1,67 +1,82 @@
 {
  "run": "26122703062522ba",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
-  "rad1-2612261618136-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-023": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-061": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-052": {
-   "status": "claimed"
-  },
   "rad1-2612270116d5a-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-025": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-009": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-074": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption calls the cribriform plate defect only \"probable\", but the explanation states it as a definite defect and gap; it should say \"probable defect\" (the key itself stays right)."
   },
   "rad1-2612262037211-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Cholesterol clefts and giant cells; Lytic jaw mass is nonspecific; the image alone does not separate plasmacytoma from other destructive or cystic lesions"
   },
-  "rad1-2612262125fd6-072": {
-   "status": "claimed"
+  "rad1-2612270003ea2-050": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612270034f1f-049": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612270148bae-023": {
+   "status": "failed",
+   "note": "'First pharyngeal arch' can be defended as a second right option: it forms the malleus and incus, the caption reports that the normal ossicles could not be seen, and the explanation says only that this arch forms the lower jaw."
+  },
+  "rad1-2612261618136-026": {
+   "status": "used",
+   "question": "step1-26122703062522ba-00",
+   "fact": "lipoma-of-the-hand-9d5a06"
   },
   "rad1-261226182173b-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703062522ba-19",
+   "fact": "mandibular-angle-fracture-ffeb0f"
+  },
+  "rad1-26122616190a6-023": {
+   "status": "used",
+   "question": "step1-26122703062522ba-06",
+   "fact": "zygomatic-fracture-443737"
+  },
+  "rad1-26122616178d9-067": {
+   "status": "used",
+   "question": "step1-26122703062522ba-13",
+   "fact": "tracheal-stenosis-bf0ff6"
+  },
+  "rad1-26122621274b9-074": {
+   "status": "used",
+   "question": "step1-26122703062522ba-12",
+   "fact": "inner-ears-that-did-not-form-normally-ef970b"
+  },
+  "rad1-26122617295da-055": {
+   "status": "used",
+   "question": "step1-26122703062522ba-09",
+   "fact": "sinusitis-from-a-tooth-infection-2fdeae"
+  },
+  "rad1-2612262125fd6-072": {
+   "status": "used",
+   "question": "step1-26122703062522ba-18",
+   "fact": "lipoma-beside-the-larynx-a2a45d"
+  },
+  "rad1-26122616178d9-061": {
+   "status": "used",
+   "question": "step1-26122703062522ba-02",
+   "fact": "parathyroid-adenoma-2804be"
+  },
+  "rad1-2612262124fa1-029": {
+   "status": "used",
+   "question": "step1-26122703062522ba-14",
+   "fact": "fibrous-dysplasia-9376b9"
+  },
+  "rad1-26122701223d8-025": {
+   "status": "used",
+   "question": "step1-26122703062522ba-05",
+   "fact": "narrow-front-opening-of-the-nose-1bdcc2"
+  },
+  "rad1-2612261625c75-042": {
+   "status": "used",
+   "question": "step1-26122703062522ba-15",
+   "fact": "cholesterol-granuloma-a92a90"
   }
  }
 }

@@ -1,67 +1,95 @@
 {
  "run": "26122703061916f3",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:50+00:00",
  "questions": {
-  "rad1-2612262135cc8-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-076": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-048": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-049": {
-   "status": "claimed"
-  },
   "rad1-261227011001a-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright putamen with no cause in the caption"
   },
   "rad1-2612261630c29-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-053": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-032": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-008": {
-   "status": "claimed"
-  },
-  "rad1-dx-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type is not given in the caption"
   },
   "rad1-2612262340ee7-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives only high signal, not an infarct"
   },
   "rad1-26122621588e7-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Larvae hatched from swallowed eggs; text alone: right at 35% and 36%"
   },
-  "rad1-2612261616ac3-040": {
-   "status": "claimed"
+  "rad1-2612262233d3e-032": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%; The caption reports only a posterior fossa cyst communicating with the fourth ventricle with massive hydrocephalus; it does not name Dandy-Walker malformation or say the vermis is abnormal, and a Blake pouch cyst (normally formed vermis) gives the same description, so the diagnosis and key go beyond"
+  },
+  "rad1-2612262135cc8-044": {
+   "status": "failed",
+   "note": "The caption says the signal is only \"concerning for\" autoimmune or infectious encephalitis, but the explanation states \"This is encephalitis\" as fact; it should be hedged (the key itself stays right)."
+  },
+  "rad1-2612262125fd6-076": {
+   "status": "failed",
+   "note": "The key depends entirely on a frontal lobe tumor, but the caption gives no lobe or side, so the location (and the statement that the cerebellum looks normal) goes beyond the caption."
+  },
+  "rad1-2612262020e1a-029": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Cancer cells spread through the blood"
+  },
+  "rad1-26122701049c3-080": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Formation of the arachnoid membrane"
+  },
+  "rad1-2612262009a3c-020": {
+   "status": "failed",
+   "note": "also defensible: Cyst walls of a larval tapeworm; Neurocysticercosis (option 1) is a defensible reading: small multiple ring lesions with a central dark dot can look like cysts with a scolex on this single T2 image."
+  },
+  "rad1-2612262158f09-053": {
+   "status": "used",
+   "question": "step1-26122703061916f3-07",
+   "fact": "bilateral-posterior-cerebral-artery-infa-aacb7e"
+  },
+  "rad1-261227014804b-036": {
+   "status": "used",
+   "question": "step1-26122703061916f3-11",
+   "fact": "holoprosencephaly-41d6b6"
   },
   "rad1-2612261920338-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703061916f3-19",
+   "fact": "alzheimer-disease-2132bc"
+  },
+  "rad1-26122620151fe-007": {
+   "status": "used",
+   "question": "step1-26122703061916f3-08",
+   "fact": "arachnoid-cyst-80a503"
+  },
+  "rad1-2612270129fbf-016": {
+   "status": "used",
+   "question": "step1-26122703061916f3-12",
+   "fact": "chronic-small-vessel-ischemic-disease-df45c7"
+  },
+  "rad1-261227014814c-049": {
+   "status": "used",
+   "question": "step1-26122703061916f3-04",
+   "fact": "thickened-trigeminal-nerves-fb256b"
+  },
+  "rad1-2612262157ca5-008": {
+   "status": "used",
+   "question": "step1-26122703061916f3-13",
+   "fact": "pituitary-macroadenoma-f8d72d"
+  },
+  "rad1-dx-084": {
+   "status": "used",
+   "question": "step1-26122703061916f3-14",
+   "fact": "cerebellar-abscess-56aaca"
+  },
+  "rad1-26122616126cf-048": {
+   "status": "used",
+   "question": "step1-26122703061916f3-03",
+   "fact": "racemose-neurocysticercosis-e0d44a"
   }
  }
 }

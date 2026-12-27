@@ -1,67 +1,86 @@
 {
  "run": "26122703063dd6fc",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
-  "rad1-261227011003d-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-003": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-073": {
-   "status": "claimed"
-  },
   "rad1-26122701223de-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-099": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified growth with no diagnosis in the caption"
   },
   "rad1-2612261525fd4-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not stated in the caption"
+  },
+  "rad1-261227002793e-073": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612270021e10-086": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612262242a77-003": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-2612262319dac-074": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: The larynx did not seal in time; finding not visible; Two defensible answers: the arrow marks a bulky epiglottis/tongue base narrowing the airway, but choking spells also fit failed laryngeal closure (aspiration). The finding is subtle."
+  },
+  "rad1-2612262355772-081": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-26122621582d0-090": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Osteoclasts dissolved bone at a root tip; Several findings and no marker: upper first molar also shows lucency around its roots, so periapical bone loss is defensible."
+  },
+  "rad1-2612262034a81-010": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-09",
+   "fact": "tooth-fracture-a45d96"
+  },
+  "rad1-26122621588e7-043": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-13",
+   "fact": "swallowed-object-stuck-in-the-upper-esop-012ab5"
+  },
+  "rad1-2612270122205-046": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-08",
+   "fact": "missing-upper-left-front-teeth-bd308d"
+  },
+  "rad1-261227011003d-039": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-00",
+   "fact": "displaced-disc-of-the-jaw-joint-8d76f2"
+  },
+  "rad1-261226161402e-047": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-17",
+   "fact": "tooth-in-the-wrong-place-ectopic-tooth-ae29b5"
+  },
+  "rad1-26122700552ed-082": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-04",
+   "fact": "front-tooth-fused-to-an-extra-tooth-0143ab"
+  },
+  "rad1-2612270122af5-097": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-14",
+   "fact": "dense-bone-island-8b7768"
+  },
+  "rad1-2612270021e10-092": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-05",
+   "fact": "supernumerary-tooth-d9cc8f"
+  },
+  "rad1-26122700211e5-054": {
+   "status": "used",
+   "question": "step1-26122703063dd6fc-01",
+   "fact": "multiple-left-tonsil-stones-44a0f0"
   }
  }
 }

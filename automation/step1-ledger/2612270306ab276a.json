@@ -1,67 +1,72 @@
 {
  "run": "2612270306ab276a",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
-  "rad1-2612262340ee7-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-053": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-013": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-097": {
-   "status": "claimed"
-  },
   "rad1-26122700429ad-033": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-064": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-056": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-031": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-029": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "inflammatory bone erosion with no cause in the caption"
   },
   "rad1-261226232471b-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Glossopharyngeal nerve; The caption reports only \"radiopacities\" near the submandibular hilum, but the explanation states \"These are stones\"; it should say they are likely stones (the key itself stays right)."
+  },
+  "rad1-2612270054d22-066": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Capsule of the parotid; finding not visible; Arrows lie at the external canal level; the abnormal space is unclear, and the parotid capsule (next to the canal floor/front wall) can be defended as well as the tegmen tympani; 'Capsule of the parotid' is a defensible second right option: the caption places the soft tissue in the external auditory canal as well as the m"
+  },
+  "rad1-2612270017c2a-056": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 32%"
+  },
+  "rad1-261227004211d-064": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270122988-029": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612262125fd6-040": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-01",
+   "fact": "opening-between-the-mouth-and-the-maxill-91ea3f"
+  },
+  "rad1-26122615209e0-013": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-03",
+   "fact": "ethmoid-sinus-disease-af0e73"
+  },
+  "rad1-2612270110fdf-053": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-02",
+   "fact": "bleeding-behind-both-eyes-e7f82c"
+  },
+  "rad1-26122621565ef-031": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-11",
+   "fact": "underdeveloped-lower-jaw-817d81"
+  },
+  "rad1-26122617295da-089": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-12",
+   "fact": "parotid-cyst-65d5a7"
+  },
+  "rad1-2612262125a3b-097": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-05",
+   "fact": "preseptal-cellulitis-a02069"
   },
   "rad1-2612261530834-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270306ab276a-19",
+   "fact": "fluid-behind-the-throat-26d893"
+  },
+  "rad1-261226212896b-044": {
+   "status": "used",
+   "question": "step1-2612270306ab276a-10",
+   "fact": "elongated-styloid-process-eagle-syndrome-a87d05"
   }
  }
 }

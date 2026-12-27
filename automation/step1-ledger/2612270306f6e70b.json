@@ -1,67 +1,91 @@
 {
  "run": "2612270306f6e70b",
- "state": "working",
- "started": "2026-12-27T03:06:23+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:33:51+00:00",
  "questions": {
   "rad1-2612262009a3c-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-041": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-025": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-088": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives a small left chest and shift, not lung hypoplasia"
   },
   "rad1-26122617150d7-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal fragment"
   },
   "rad1-26122701223de-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal nail"
   },
   "rad1-2612270148fb2-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tracheal deviation with no cause"
   },
   "rad1-2612270012386-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged nodes with no cause"
   },
   "rad1-26122700286f3-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no cause"
   },
   "rad1-2612270148932-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Space between two layers of pleura; finding not visible; Poor photo of a film: right basal opacity could be a raised diaphragm or pleural disease, so two options are defensible."
+  },
+  "rad1-2612270035d77-074": {
+   "status": "failed",
+   "note": "tester chose Space between two layers of pleura; finding not visible; Tiny low-resolution fluoroscopy frame with no orientation: a pleural cavity with a bronchial fistula and an esophageal leak with stent markers cannot be told apart, so options 2 and 4 are both defensible.; text alone: right at 28% and 30%"
+  },
+  "rad1-2612262156138-041": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-26122701105c1-034": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-26122701223d8-091": {
+   "status": "failed",
+   "note": "tester chose Sac that surrounds the heart"
+  },
+  "rad1-2612262246b51-076": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122621588e7-025": {
+   "status": "used",
+   "question": "step1-2612270306f6e70b-02",
+   "fact": "pneumomediastinum-b69494"
+  },
+  "rad1-2612270129fbf-010": {
+   "status": "used",
+   "question": "step1-2612270306f6e70b-16",
+   "fact": "pneumoperitoneum-11c885"
+  },
+  "rad1-2612270110410-066": {
+   "status": "used",
+   "question": "step1-2612270306f6e70b-13",
+   "fact": "lung-hernia-through-the-chest-wall-581531"
+  },
+  "rad1-261227004912c-088": {
+   "status": "used",
+   "question": "step1-2612270306f6e70b-03",
+   "fact": "interstitial-lung-disease-2d8fd5"
+  },
+  "rad1-2612270028b94-083": {
+   "status": "used",
+   "question": "step1-2612270306f6e70b-17",
+   "fact": "pleural-effusion-1f62a1"
+  },
+  "rad1-2612270027dcf-057": {
+   "status": "used",
+   "question": "step1-2612270306f6e70b-11",
+   "fact": "eventration-of-the-diaphragm-3dac1f"
   }
  }
 }
