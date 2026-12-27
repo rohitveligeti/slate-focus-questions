@@ -3067,3 +3067,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-097
 - Image rocov2-train-009108: Kakoki K et al. (2015), CC BY, via PubMed Central (PMC4673852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4673852>. Published caption: "Abdominal computed tomography revealed a large left adrenal mass with heterogeneous enhancement and extended intensity compatible with ileus"
+
+## rad1-261227011003d-025
+- Image rocov2-test-000961: Alshehri RA et al. (2022), CC BY, via PubMed Central (PMC9500468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500468>. Published caption: "Axial non-enhanced CT scan showing multiloculated well defined soft tissue lesion arising from the right kidney measuring 11x8x7.5 cm (arrow)"
+
+## rad1-261227011003d-063
+- Image rocov2-train-053205: Locke N et al. (2016), CC BY, via PubMed Central (PMC4996617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996617>. Published caption: "Coronal cut CT with additional demonstration of filter limb penetrating right ureter."
+
+## rad1-261227011003d-093
+- Image rocov2-train-042181: Zhao XR et al. (2016), CC BY, via PubMed Central (PMC5008561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5008561>. Published caption: "Coronal series showing space-occupying lesions in the dome of bladder combining with increased 18F-fluorodeoxyglucose metabolic activity unevenly: standard uptake value max 3.4."

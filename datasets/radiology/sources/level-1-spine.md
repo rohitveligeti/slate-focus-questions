@@ -1729,3 +1729,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-087
 - Image rocov2-train-030201: Wang H et al. (2020), CC BY, via PubMed Central (PMC7727233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727233>. Published caption: "Sagittal T2 sequence MRI showing patchy hyperintensities throughout the cervical spinal cord"
+
+## rad1-261227011003d-012
+- Image rocov2-train-043351: Mackel CE et al. (2016), CC BY, via PubMed Central (PMC4846392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4846392>. Published caption: "Preoperative sagittal CTPreoperative sagittal CT demonstrating erosive, lytic changes of the T11 and T12 vertebrae with compression deformity of the T11 vertebra."
+
+## rad1-261227011003d-038
+- Image rocov2-train-023719: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "T2-weighted MRI of the cervical spine with a parasagittal view.The parasagittal view demonstrates high-grade partial spinal cord transection at the level of C1-C2. There is also an associated spinal cord contusion and a small amount of intrathecal blood."

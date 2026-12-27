@@ -6025,3 +6025,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-096
 - Image rocov2-train-003020: Bhambi NS et al. (2019), CC BY, via PubMed Central (PMC6510006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6510006>. Published caption: "Transesophageal echocardiogram showing the right ventricle with a proximal chamber (PC) and distal chamber (DC) separated by a muscular band"
+
+## rad1-261227011003d-004
+- Image rocov2-valid-008226: Xiong F et al. (2022), CC BY, via PubMed Central (PMC8933977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933977>. Published caption: "Transthoracic echocardiography shows severe tricuspid regurgitation. LA: Left atrium, LV: left ventricle, RA: right atrium, RV: right ventricle"
+
+## rad1-261227011003d-014
+- Image rocov2-train-020389: Hoşoğlu Y et al. (2013), CC BY, via PubMed Central (PMC4008514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008514>. Published caption: "Computerized tomography of the chest showing large PA dilatation involving the main PA and its branches. PA: pulmonary artery."
+
+## rad1-261227011003d-017
+- Image rocov2-train-038284: Deva D et al. (2012), CC BY, via PubMed Central (PMC3304940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3304940>. Published caption: "Basal 4 chamber orientation image from an SSFP cine stack demonstrating multiple deep basal inferoseptal crypts (DBISC) in a 20 year old female with a pathogenic p.Glu163del TNNT2 mutation."
+
+## rad1-261227011003d-024
+- Image rocov2-train-027949: Chandrasegaram MD et al. (2007), CC BY, via PubMed Central (PMC1804269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1804269>. Published caption: "Mitral regurgitation."
+
+## rad1-261227011003d-026
+- Image rocov2-train-008432: Salih M et al. (2020), CC BY, via PubMed Central (PMC7494410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7494410>. Published caption: "Anterior-posterior (AP) cranial projection: Anomalous origin of the RCA from the mid LAD. The anomalous RCA courses anteriorly across the right ventricular outflow tract in an epicardial fashion into the atrioventricular groove.RCA, right coronary artery; LAD,"
+
+## rad1-261227011003d-035
+- Image rocov2-valid-004641: Allouch AH et al. (2022), CC BY, via PubMed Central (PMC9481220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481220>. Published caption: "Transthoracic echocardiography modified apical five-chamber view showing an elongated mass (1.6 cm x 0.6 cm x 6.3 cm) protruding into the left ventricle during diastole"
+
+## rad1-261227011003d-041
+- Image rocov2-test-004775: Aguilar-Gallardo JS et al. (2022), CC BY, via PubMed Central (PMC9410670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410670>. Published caption: "Cardiac magnetic resonance. Late gadolinium enhancement at the basal and midventricular septum, posterior right ventricular insertion, and papillary muscle (arrows). The subendocardium is spared."
+
+## rad1-261227011003d-060
+- Image rocov2-train-007028: Ursaru AM et al. (2021), CC BY, via PubMed Central (PMC7827933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7827933>. Published caption: "Transthoracic two-dimensional echocardiography apical four-chamber view: large hypoechogenic hyper-pedunculated mobile mass (19.5/10 mm) at the level of tricuspid valve."
+
+## rad1-261227011003d-068
+- Image rocov2-train-046078: DeMaio K et al. (2021), CC BY, via PubMed Central (PMC8184975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184975>. Published caption: "Axial CT slice through the azygous venous arch showing active extravasation of contrast (arrow) from the inferior aspect of the arch"
+
+## rad1-261227011003d-069
+- Image rocov2-train-025382: Shah S et al. (2016), CC BY, via PubMed Central (PMC5028338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5028338>. Published caption: "Gerbode defect. Four-chamber steady-state free precession (SSFP) image shows a defect and a shunt extending from the left ventricle (LV) to the right atrium (RA) through a Gerbode defect"
+
+## rad1-261227011003d-070
+- Image rocov2-train-051684: Ali O et al. (2014), CC BY, via PubMed Central (PMC5358121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358121>. Published caption: "Coronary angiogram showing origin of the left coronary artery (LCA) and right coronary artery (RCA) from the right coronary cusp."
+
+## rad1-261227011003d-072
+- Image rocov2-train-051194: Paiva M et al. (2012), CC BY, via PubMed Central (PMC4008351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008351>. Published caption: "ETT showing dilatation of left ventricle."
+
+## rad1-261227011003d-078
+- Image rocov2-train-003592: Vijaya Kumar J et al. (2015), CC BY, via PubMed Central (PMC4406529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4406529>. Published caption: "Chest x-ray PA digital view did not reveal any major abnormalities except for marginal increase of cardiac size in transverse diameter."
+
+## rad1-261227011003d-094
+- Image rocov2-train-012149: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295551>. Published caption: "Four-chamber view on 2D echocardiography during diastole showing a complete atrioventricular (AV) septal defect Rastelli type A. There is a common AV valve, which makes it difficult to use the valves to identify the ventricles. Note that the moderator band is "

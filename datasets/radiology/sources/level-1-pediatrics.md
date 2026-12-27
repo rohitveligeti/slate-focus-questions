@@ -1153,3 +1153,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-100
 - Image rocov2-train-043489: Shetty SR et al. (2011), CC BY, via PubMed Central (PMC3335498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335498>. Published caption: "Chest radiograph showing long and narrow thorax (barrel-shaped chest) with anterior compression."
+
+## rad1-261227011003d-031
+- Image rocov2-train-054875: Alshaikh MA et al. (2021), CC BY, via PubMed Central (PMC8494151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494151>. Published caption: "Plain X-ray of chest and abdomen revealing right-sided cardiac shadow, NGT in the stomach with double bubble sign on the right side, and hepatic shadow on the left side. A temperature probe on the right side of the abdomen was used as a site marker.NGT, freque"
+
+## rad1-261227011003d-056
+- Image rocov2-train-046545: Martinez-Mas J et al. (2016), CC BY, via PubMed Central (PMC4866869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4866869>. Published caption: "HASTE T2 Fat SuppressedThis feature shows CCAM (white arrow) separated from the gastric chamber (x) by the diaphragm."

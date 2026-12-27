@@ -1489,3 +1489,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-095
 - Image rocov2-test-008612: Mandal S et al. (2022), CC BY, via PubMed Central (PMC8890600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890600>. Published caption: "CT abdomen pelvis (sagittal view) showing soft tissue mass involving the cervix with nonhomogeneous density suggesting an underlying cervical mass (black arrow)"
+
+## rad1-261227011003d-079
+- Image rocov2-train-045150: Agostini TCF et al. (2020), CC BY, via PubMed Central (PMC7545732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545732>. Published caption: "Sagittal T2-weighted MRI sequence showing complete placenta previa accompanied by disorganized placental vascularity and vessels with calibers going up to 9 mm (arrow)."
+
+## rad1-261227011003d-085
+- Image rocov2-train-055896: Eisenberg VH et al. (2017), CC BY, via PubMed Central (PMC5624198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624198>. Published caption: "Asymmetrical myometrial thickening. 2D longitudinal view of a uterus with asymmetrical distances from the endometrium to the anterior and posterior serosal surfaces (arrows)."
+
+## rad1-261227011003d-088
+- Image rocov2-train-009945: Sen J et al. (2009), CC BY, via PubMed Central (PMC2800938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2800938>. Published caption: "Sagittal T2-weighted scan of the right hemiscrotum with supernumerary testis at the lower pole"

@@ -4297,3 +4297,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-098
 - Image rocov2-train-026983: Cukurova I et al. (2012), CC BY, via PubMed Central (PMC3338398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338398>. Published caption: "Coronal paranasal computed tomographic scan showing a concha bullosa inside the bilateral middle concha. Arrows indicate the inferior aspect of the middle conchae, from which the bilateral conchae bullosa originated."
+
+## rad1-261227011003d-006
+- Image rocov2-test-007293: Almomen A et al. (2022), CC BY, via PubMed Central (PMC8853819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8853819>. Published caption: "Computed tomography of paranasal sinuses in the coronal plane, showing a left ethmoid calcified soft tissue mass with inferior extension into the superior aspect of the left maxillary antrum."
+
+## rad1-261227011003d-016
+- Image rocov2-train-016276: Koç AK et al. (2016), CC BY, via PubMed Central (PMC5045707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045707>. Published caption: "Axial view of CT images: a lytic lesion in the left mandibular corpus"
+
+## rad1-261227011003d-019
+- Image rocov2-train-006501: Pereira DL et al. (2016), CC BY, via PubMed Central (PMC4778692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4778692>. Published caption: "Panoramic examination of patient 1. The examination shows radiopaque lesions just inferior to the right mandibular condyle and the mandible angle."
+
+## rad1-261227011003d-020
+- Image rocov2-valid-009168: Yamaguchi K et al. (2022), CC BY, via PubMed Central (PMC9012776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012776>. Published caption: "Method for measuring NSD. NSD nasal septal deviation"
+
+## rad1-261227011003d-021
+- Image rocov2-train-003581: Halawa ARR et al. (2020), CC BY, via PubMed Central (PMC7752579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752579>. Published caption: "Hypermetabolic right cervical lymph node, 0.9 cm in size, SUV of 8.5. (White arrow)"
+
+## rad1-261227011003d-032
+- Image rocov2-train-018653: Jhamb AV et al. (2012), CC BY, via PubMed Central (PMC3369421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3369421>. Published caption: "Orthopantomograph reveals a well-localized unilocular radiolucency in the mandibular first molar area on the right side involving the second premolar and second molar roots. Resorption of alveolar bone and loss of lamina dura around the first molar roots is al"
+
+## rad1-261227011003d-034
+- Image rocov2-train-051731: Eweiss AZ et al. (2013), CC BY, via PubMed Central (PMC3741994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741994>. Published caption: "Type III frontal cells. A coronal CT scan showing bilateral type III frontal cells (arrows) pneumatizing from the frontal recesses into the frontal sinuses."
+
+## rad1-261227011003d-039
+- Image rocov2-train-028419: Ruparelia PB et al. (2014), CC BY, via PubMed Central (PMC3996894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3996894>. Published caption: "Panoramic view showing irregular erosion on right and left side of condyle with flattening of articular eminence."
+
+## rad1-261227011003d-049
+- Image rocov2-train-014870: Liu CS et al. (2020), CC BY, via PubMed Central (PMC7906006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906006>. Published caption: "T1-weighted head and neck magnetic resonance image (MRI) with fat saturation revealed a 2.6 centimeter enhancing soft tissue lesion occupying the right carotid space and the right parapharyngeal space at the level of carotid bifurcation with right internal and"
+
+## rad1-261227011003d-077
+- Image rocov2-train-010625: Khairul-Anwar I et al. (2021), CC BY, via PubMed Central (PMC8272652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272652>. Published caption: "Axial computed tomography of the brain and orbit showing thickened extraocular muscles (red arrow) and streakiness of intraconal fat (green arrow), with normal concavity of the superior ophthalmic vein and cavernous sinus."
+
+## rad1-261227011003d-081
+- Image rocov2-train-043772: Yazdanpanah O et al. (2021), CC BY, via PubMed Central (PMC7920518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920518>. Published caption: "MRI-orbit Right eye retinal detachment (red arrow)"
+
+## rad1-261227011003d-082
+- Image rocov2-train-011153: Desai B (2013), CC BY, via PubMed Central (PMC3606749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606749>. Published caption: "Medial orbital wall blowout injury with relief of tension orbit. It also shows more than half the gas has been resorbed and no definite evidence of optic sheath injury."
+
+## rad1-261227011003d-087
+- Image rocov2-valid-009251: Balozian P et al. (2022), CC BY, via PubMed Central (PMC9467483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467483>. Published caption: "Lateral neck X-ray. A: Thickening of the palatine tonsils. B: Thickening of the epiglottis. C: Thickening of the aryepiglottic folds. D: Patent airway."
+
+## rad1-261227011003d-090
+- Image rocov2-valid-005030: Rajae EG et al. (2021), CC BY, via PubMed Central (PMC8654877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654877>. Published caption: "preoperative orthopantomography showing an oval radiolucent lesion in mandible"

@@ -10267,3 +10267,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-094
 - Image rocov2-train-005124: Ibrahim MI et al. (2018), CC BY, via PubMed Central (PMC5787658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5787658>. Published caption: "Multiple nodules seen on both lung fields suggestive of bilateral lung metastasis"
+
+## rad1-261227011003d-005
+- Image rocov2-test-001131: Nakatudde I et al. (2021), CC BY, via PubMed Central (PMC8843282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8843282>. Published caption: "Chest radiograph showing a homogeneous opacity in the right lung"
+
+## rad1-261227011003d-008
+- Image rocov2-train-050065: Pham J et al. (2018), CC BY, via PubMed Central (PMC5837304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837304>. Published caption: "Computed tomography (CT) chest (axial view) showing worsening and multiple cavitary lesions in the right lung (arrow)."
+
+## rad1-261227011003d-022
+- Image rocov2-train-056059: Shigematsu H et al. (2011), CC BY, via PubMed Central (PMC3220638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3220638>. Published caption: "FDG-PET showed swelling of the left axilla and infraclavicular lymph nodes with FDG accumulation (SUV max 4.5). No accumulation was observed in other organs, including the left breast."
+
+## rad1-261227011003d-027
+- Image rocov2-train-001194: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7500727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500727>. Published caption: "CT Chest (Coronal View)Progression of bilateral alveolar opacities, interlobular septal thickening, and ground-glass attenuation throughout the lungs without intraluminal defects."
+
+## rad1-261227011003d-033
+- Image rocov2-train-010323: Kobayashi T et al. (2014), CC BY, via PubMed Central (PMC4055460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4055460>. Published caption: "Routine chest X-ray examination shows a large coin lesion in the right upper lung field."
+
+## rad1-261227011003d-040
+- Image rocov2-test-005276: Choudhury H et al. (2022), CC BY, via PubMed Central (PMC9371941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9371941>. Published caption: "Low dose CT scan posteroanterior view. Low dose CT scan PA view showing the 1.9 cm × 1.8 cm × 1.4 cm mass with smooth margins abutting the right hemidiaphragm"
+
+## rad1-261227011003d-042
+- Image rocov2-train-038890: Ayoub F et al. (2017), CC BY, via PubMed Central (PMC5394402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5394402>. Published caption: "Posteroanterior chest X-ray demonstrating extensive ill-defined bilateral parenchymal opacities in the perihilar, mid, and lower lung zones."
+
+## rad1-261227011003d-048
+- Image rocov2-train-033587: Zhou Y et al. (2014), CC BY, via PubMed Central (PMC3924702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3924702>. Published caption: "Contrast-enhanced CT scans showed the mediastinum shifted to the right thoracic cavity."
+
+## rad1-261227011003d-053
+- Image rocov2-train-020456: Tucker L et al. (2020), CC BY, via PubMed Central (PMC7686844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686844>. Published caption: "Chest X-ray AP portable shows bilateral progressive infiltrates, basal predominant, pneumomediastinum (red arrow), subcutaneous emphysema, and endotracheal tube in good position."
+
+## rad1-261227011003d-058
+- Image rocov2-train-052044: Igi M et al. (2021), CC BY, via PubMed Central (PMC8238095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238095>. Published caption: "Portable upright anteroposterior radiograph of a 72-year-old female shows characteristic bilateral confluent, bandlike (arrows) consolidative opacity in periphery of the right mid- and left-lower lung zones."
+
+## rad1-261227011003d-061
+- Image rocov2-train-058693: Ho HJ et al. (2013), CC BY, via PubMed Central (PMC3829103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3829103>. Published caption: "At 10 months postoperatively chest plain film sowed no progression in left lower lobe opacity."
+
+## rad1-261227011003d-065
+- Image rocov2-valid-001285: Davies AA et al. (2022), CC BY, via PubMed Central (PMC9294259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9294259>. Published caption: "Axial CT of the chest (mediastinal window) showing bilateral pulmonary cavities in the upper lobes surrounded by circumferential pleural thickening."
+
+## rad1-261227011003d-076
+- Image rocov2-train-017105: Aleemuddin NM et al. (2010), CC BY, via PubMed Central (PMC2936739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2936739>. Published caption: "Thin lucency of air seen along borders of heart indicated by arrows"
+
+## rad1-261227011003d-080
+- Image rocov2-train-022162: Mahfoudhi M et al. (2015), CC BY, via PubMed Central (PMC4662518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4662518>. Published caption: "TDM thoracique: dextrocardie (situs inversus)"
+
+## rad1-261227011003d-086
+- Image rocov2-train-002460: Ratnayake A et al. (2021), CC BY, via PubMed Central (PMC8440072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8440072>. Published caption: "Chest radiograph of case 1 on the day of presentation with silent hypoxaemia showing extensive air space opacification involving both lungs with more changes on the left side."
+
+## rad1-261227011003d-092
+- Image rocov2-train-052139: Advani R et al. (2021), CC BY, via PubMed Central (PMC8371419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371419>. Published caption: "Chest CT showing bilateral COVID-19 changes"

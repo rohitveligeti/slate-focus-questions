@@ -4141,3 +4141,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-091
 - Image rocov2-train-044170: Labarca G et al. (2016), CC BY, via PubMed Central (PMC5256957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5256957>. Published caption: "Magnetic resonance imaging revealing quadriventricular hydrocephalus, non‐specific periventricular change, and diffuse meningeal enhancement."
+
+## rad1-261227011003d-002
+- Image rocov2-valid-000829: Makhchoune M et al. (2022), CC BY, via PubMed Central (PMC9486626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486626>. Published caption: "CT scan revealed the persistence of hydrocephalus and pnemocephalus"
+
+## rad1-261227011003d-009
+- Image rocov2-train-057759: Reichert R et al. (2021), CC BY, via PubMed Central (PMC8260483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8260483>. Published caption: "MPS IIA in a 7‐year‐old boy. Axial T2‐weighted image demonstrates enlargement of CSF spaces in posterior fossa (asterisks), inferomedially to the cerebellar hemispheres. CSF, cerebrospinal fluid; MPS, mucopolysaccharidoses"
+
+## rad1-261227011003d-013
+- Image rocov2-valid-000269: Wong V et al. (2022), CC BY, via PubMed Central (PMC8967071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967071>. Published caption: "MRI showing metastatic lesions in the cerebrum (red arrow) and cerebellum (yellow arrow)."
+
+## rad1-261227011003d-023
+- Image rocov2-test-006476: Alhazmi AA et al. (2021), CC BY, via PubMed Central (PMC8720137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720137>. Published caption: "Axial, non-enhanced T1-weighted MRI image demonstrating bilateral multiple juxtacortical white matter high signal intensity lesions. MRI: magnetic resonance imaging"
+
+## rad1-261227011003d-066
+- Image rocov2-train-007969: Cavalheiro S et al. (2016), CC BY, via PubMed Central (PMC4882355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4882355>. Published caption: "Skull MRI with craniofacial disproportion, increased subarachnoid space, and corpus callosum hypoplasia. The brainstem, cerebellum, and spinal cord are preserved"
+
+## rad1-261227011003d-074
+- Image rocov2-train-036409: Manam R et al. (2018), CC BY, via PubMed Central (PMC6257738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6257738>. Published caption: "MRI brain with and without contrast demonstrating an enhancing mass in the right parieto-occipital medial cortex approximately 1.2 cm in diameter. MRI: magnetic resonance imaging"
+
+## rad1-261227011003d-091
+- Image rocov2-train-023225: Wrede KH et al. (2014), CC BY, via PubMed Central (PMC4169393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4169393>. Published caption: "This figure shows the scan of a 58-year-old male patient (subject 11) with a complex occipital dural AVF (Cognard type IIb) fed by branches of both external carotid and vertebral arteries.It highlights the advantages of venous saturation pulses in 7 Tesla TOF "
+
+## rad1-261227011003d-096
+- Image rocov2-train-015303: Mohammed AS et al. (2016), CC BY, via PubMed Central (PMC5004014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5004014>. Published caption: "T2 magnetic resonance imaging demonstrating central pontine myelinolysis."

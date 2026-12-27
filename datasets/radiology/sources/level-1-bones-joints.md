@@ -4405,3 +4405,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701105c1-088
 - Image rocov2-train-043355: Lokadasan R et al. (2015), CC BY, via PubMed Central (PMC4462887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4462887>. Published caption: "Computed tomography (CT) of the pelvis showed multiple lytic lesions."
+
+## rad1-261227011003d-007
+- Image rocov2-valid-009274: Sharifudin MA et al. (2021), CC BY, via PubMed Central (PMC8614162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614162>. Published caption: "The plain radiograph one year before the patient succumbed to death. There was an extensive involvement of the proximal right femur with no evidence of a similar lesion within the visualized contralateral femur. The left femoral nail remained in situ. R: right"
+
+## rad1-261227011003d-015
+- Image rocov2-train-015354: Casal D et al. (2012), CC BY, via PubMed Central (PMC3514372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514372>. Published caption: "Magnetic resonance image of a coronal section of the hand showing a large mass around the palmar structures of the hand, but with no bone involvement."
+
+## rad1-261227011003d-028
+- Image rocov2-train-024928: Chandrakumaran A et al. (2018), CC BY, via PubMed Central (PMC6151222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151222>. Published caption: "CT chest with contrast showing lesions in the ribs and sternum."
+
+## rad1-261227011003d-046
+- Image rocov2-train-003343: Vyas P et al. (2020), CC BY, via PubMed Central (PMC7430545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430545>. Published caption: "Preoperative lateral x-ray showing a patella alta"
+
+## rad1-261227011003d-054
+- Image rocov2-train-058806: Postacchini R et al. (2016), CC BY, via PubMed Central (PMC4736802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736802>. Published caption: "T2-weighted cross-sectional MR fat saturation sequence. The periosteum of the lateral margin of the tibia shows a hyperintense signal (black arrow) and hyperintense zones are visible in the lateral portion of the tibial diaphysis (white arrow)."
+
+## rad1-261227011003d-057
+- Image rocov2-train-045896: Larsen SM et al. (2021), CC BY, via PubMed Central (PMC8048986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8048986>. Published caption: "Radiograph of a 14‐year‐old female with bilateral spastic cerebral palsy in Gross Motor Function Classification System level IV, showing severe subluxation and femoral head deformity of the left hip and marked pelvic obliquity. She had unilateral severe pain i"
+
+## rad1-261227011003d-067
+- Image rocov2-train-020617: Packer JD et al. (2015), CC BY, via PubMed Central (PMC4765309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765309>. Published caption: "An AP Pelvis of an athlete with bilateral cam deformities. There is an increased epiphyseal extension of the lateral proximal femoral physis in both hips."
