@@ -8203,3 +8203,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-080
 - Image rocov2-valid-000566: Axelerad AD et al. (2022), CC BY, via PubMed Central (PMC8871037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871037>. Published caption: "In evolution, CT images of the Case 10 patient show important numerical and dimensional progression of pulmonary lesions randomly distributed on more than 70% of the entire surface of both pulmonary fields. In conclusion, bilateral pulmonary condensations of S"
+
+## rad1-2612270035faf-002
+- Image rocov2-train-035023: Alnofal WY et al. (2021), CC BY, via PubMed Central (PMC7931777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931777>. Published caption: "Non-contrast axial CT chest. The CT displayed bilateral extensive subcutaneous emphysema extending into the anterior and posterior upper part of the chest, and supraclavicular and left axillary regions in addition to pneumomediastinum. CT: computed tomography"
+
+## rad1-2612270035faf-020
+- Image rocov2-train-055294: Karlo CA et al. (2010), CC BY, via PubMed Central (PMC3000416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3000416>. Published caption: "Posterior-anterior chest radiograph demonstrating a well delineated, solid mass in projection to the left upper lobe in our 77-year-old patient. Note the angle between the lesion's border and the pleura, which suggests the lesion to be of pleural origin."
+
+## rad1-2612270035faf-022
+- Image rocov2-train-025973: Pohl C et al. (2013), CC BY, via PubMed Central (PMC3812098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3812098>. Published caption: "Chest radiography in supine position showing a change of position of the fungus ball."
+
+## rad1-2612270035faf-026
+- Image rocov2-valid-007914: Raja A et al. (2022), CC BY, via PubMed Central (PMC9239285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239285>. Published caption: "CT chest showing bilateral multiple pulmonary opacities (arrows)."
+
+## rad1-2612270035faf-027
+- Image rocov2-train-032315: Oberkampf H et al. (2016), CC BY, via PubMed Central (PMC4722630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4722630>. Published caption: "Example of an abnormal mediastinal lymph node. An axial image of a contrast-enhanced computed tomography examination of the thorax. The size of a lymph node is specified by measuring the longest in-plane diameter and the corresponding short axis in the orthogo"
+
+## rad1-2612270035faf-032
+- Image rocov2-train-005887: Zhang F et al. (2014), CC BY, via PubMed Central (PMC4081412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081412>. Published caption: "Computed tomography of the chest showed a large mass in the posterior mediastinum."
+
+## rad1-2612270035faf-035
+- Image rocov2-train-033333: Morar R et al. (2012), CC BY, via PubMed Central (PMC3523579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523579>. Published caption: "CT scan of the chest demonstrating the lesion in the posterior segment of the right upper lobe with central lucency."
+
+## rad1-2612270035faf-040
+- Image rocov2-train-019001: Mitra I et al. (2016), CC BY, via PubMed Central (PMC6243301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243301>. Published caption: "CT scan of the chest. Lung windows demonstrate thickened interstitial septal lines."
+
+## rad1-2612270035faf-041
+- Image rocov2-train-002961: Wagner N et al. (2013), CC BY, via PubMed Central (PMC3601982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601982>. Published caption: "CT scan shows enlarged lymph node (arrow) in the left axilla."
+
+## rad1-2612270035faf-042
+- Image rocov2-train-048640: Soares DS et al. (2015), CC BY, via PubMed Central (PMC4568067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568067>. Published caption: "Axial chest computed tomography demonstrating multiple locules of gas within the mediastinum (both arrows)"
+
+## rad1-2612270035faf-045
+- Image rocov2-train-050952: Thind GS (2009), CC BY, via PubMed Central (PMC2876706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876706>. Published caption: "Postero-anterior view of chest radiograph showing nonspecific extensive bilateral patches of lung opacities, more marked in the lower zones"
+
+## rad1-2612270035faf-046
+- Image rocov2-train-058037: Durgam S et al. (2021), CC BY, via PubMed Central (PMC8005271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005271>. Published caption: "Pre-intubation chest X-ray showing bilateral infiltrates mainly in the perihilar regions (blue arrows)."
+
+## rad1-2612270035faf-048
+- Image rocov2-train-027466: Yang K et al. (2021), CC BY, via PubMed Central (PMC8335867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8335867>. Published caption: "Multiple cavitary lesions and nodules in the lower left lobe were identified on chest computed tomography"
+
+## rad1-2612270035faf-049
+- Image rocov2-test-006877: Karacan A et al. (2021), CC BY, via PubMed Central (PMC8771018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771018>. Published caption: "A 35-year-old male COVID-19 patient presenting fever and headache for four days. CT scan shows pure ground-glass opacities in bilateral multilobe (arrows)."
+
+## rad1-2612270035faf-053
+- Image rocov2-train-003651: Dederer J et al. (2021), CC BY, via PubMed Central (PMC8238694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238694>. Published caption: "Anterior–posterior chest X-ray demonstrates an atypical course of the inserted central venous catheter (arrow) with projection on the left common carotid artery and its tip on the aortic arch"
+
+## rad1-2612270035faf-057
+- Image rocov2-valid-002507: Amisha F et al. (2021), CC BY, via PubMed Central (PMC8645533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645533>. Published caption: "A chest radiograph antero-posterior view - worsening bilateral infiltrates indication acute infectious process."
+
+## rad1-2612270035faf-060
+- Image rocov2-train-003125: Poudel J et al. (2020), CC BY, via PubMed Central (PMC7450474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7450474>. Published caption: "Chest X-ray showing bilateral reticulo-nodular infiltrates involving the middle and lower zones and some parts of the upper zones."
+
+## rad1-2612270035faf-061
+- Image rocov2-train-021423: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5519313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519313>. Published caption: "Chest X-ray showing right middle lobe opacity (arrow)."
+
+## rad1-2612270035faf-064
+- Image rocov2-train-020721: Xu F et al. (2011), CC BY, via PubMed Central (PMC3118146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118146>. Published caption: "Chest x-ray showing diffuse infiltrates."
+
+## rad1-2612270035faf-065
+- Image rocov2-train-031177: Ali S et al. (2021), CC BY, via PubMed Central (PMC7894380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894380>. Published caption: "Chest X-ray film showing extensive volume loss in both upper lobes, more marked on the right side and tracheal deviation to the right, secondary to previous mediastinal radiotherapy (arrow)"
+
+## rad1-2612270035faf-067
+- Image rocov2-test-004475: Berrichi S et al. (2021), CC BY, via PubMed Central (PMC8524807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8524807>. Published caption: "CXR showing ground glass opacities in the mid and lower zones of the right lung."
+
+## rad1-2612270035faf-068
+- Image rocov2-train-012717: Maddineni M et al. (2008), CC BY, via PubMed Central (PMC2276602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2276602>. Published caption: "Computer tomography of the chest. Extensive mediastinal soft tissue mass in the right paratracheal region extending into the hilar and subcarinal region."
+
+## rad1-2612270035faf-071
+- Image rocov2-train-039313: Thomas B et al. (2017), CC BY, via PubMed Central (PMC5965168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965168>. Published caption: "Anterior posterior chest radiograph demonstrates unilateral (left sided) opacities."
+
+## rad1-2612270035faf-078
+- Image rocov2-train-013521: Khanna M et al. (2013), CC BY, via PubMed Central (PMC3879513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3879513>. Published caption: "Barium esophagogram showing the compression of the esophagus (dotted red lines)."
+
+## rad1-2612270035faf-079
+- Image rocov2-train-045321: Kis A et al. (2013), CC BY, via PubMed Central (PMC3850938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850938>. Published caption: "Chest X-ray of the patient. After 14 asymptomatic years, new symptoms occurred. The chest X-ray showed progression of the known left upper lobe lesion."
+
+## rad1-2612270035faf-082
+- Image rocov2-train-021497: Samir A et al. (2020), CC BY, via PubMed Central (PMC7705406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7705406>. Published caption: "A 52-year-old male patient who had positive contact history with recently proved COVID-19 patient and was completely asymptomatic: Axial HRCT chest lung window showed left lower lobar patchy GGOs with secondary fibrosing changes (red arrows). Clinical decision"

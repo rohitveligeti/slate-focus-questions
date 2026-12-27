@@ -2602,3 +2602,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-081
 - Image rocov2-train-045904: Murányi M et al. (2011), CC BY, via PubMed Central (PMC3182765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182765>. Published caption: "Coronal magnetic resonance imaging scan demonstrating 30 mm left renal mass (arrow)."
+
+## rad1-2612270035faf-029
+- Image rocov2-valid-005055: Al-Hashimi KA et al. (2021), CC BY, via PubMed Central (PMC8525670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525670>. Published caption: "Ultrasound scan of left testicle revealing 2 cm extra-testicular lesion with multiple fluid-filled loculations"
+
+## rad1-2612270035faf-058
+- Image rocov2-train-040388: Trabelsi A et al. (2010), CC BY, via PubMed Central (PMC5649941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649941>. Published caption: "Computed tomography scan showing an important thickening of the bladder wall."

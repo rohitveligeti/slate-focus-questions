@@ -5005,3 +5005,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-055
 - Image rocov2-train-042559: Dimitrova IN et al. (2018), CC BY, via PubMed Central (PMC6039215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6039215>. Published caption: "Arteriography of the right arm presenting brachial artery coiling (arrowhead)"
+
+## rad1-2612270035faf-024
+- Image rocov2-train-058217: Sabzwari SRA et al. (2018), CC BY, via PubMed Central (PMC6075635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075635>. Published caption: "Left ventriculogram showing apical ballooning (red line)."
+
+## rad1-2612270035faf-028
+- Image rocov2-train-047038: Devbhandari MP et al. (2007), CC BY, via PubMed Central (PMC1976316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1976316>. Published caption: "CT scan shows a large filling defect (black arrow) in the left atrium."
+
+## rad1-2612270035faf-036
+- Image rocov2-train-028742: McConkey HZR et al. (2017), CC BY, via PubMed Central (PMC5536124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5536124>. Published caption: "Transthoracic echocardiogram demonstrating right heart dilatation and bi-atrial masses"
+
+## rad1-2612270035faf-054
+- Image rocov2-train-014393: Azhar H et al. (2019), CC BY, via PubMed Central (PMC6453620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6453620>. Published caption: "Computed tomography (CT) scan with contrast of chest showing dilation of aorta."
+
+## rad1-2612270035faf-066
+- Image rocov2-valid-003751: Yakut K et al. (2021), CC BY, via PubMed Central (PMC8163273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163273>. Published caption: "In a patient with a permanent dialysis catheter, vegetation is observed on the tricuspid valve."
+
+## rad1-2612270035faf-076
+- Image rocov2-test-004273: He S et al. (2021), CC BY, via PubMed Central (PMC8730475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8730475>. Published caption: "Transesophageal image at the mid-esophageal aortic valve long-axis view demonstrating diffuse bulky vegetations."
+
+## rad1-2612270035faf-077
+- Image rocov2-valid-000295: Ali T et al. (2022), CC BY, via PubMed Central (PMC9018456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018456>. Published caption: "Arterial phase sagittal view of the aortomesenteric angle of 14 degrees.L1: 1st lumbar vertebra; S: superior mesenteric artery; A: abdominal aorta; Blue arrow: compressed left renal vein"

@@ -3709,3 +3709,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-054
 - Image rocov2-train-045490: Carrafiello G et al. (2009), CC BY, via PubMed Central (PMC2769455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769455>. Published caption: "CT scan before the radiofrequency session. CT scan acquired with the patient in a prone position shows an osteolytic metastasis of 2.5 cm in the right back-upper ileum spine (black arrows)."
+
+## rad1-2612270035faf-003
+- Image rocov2-train-023224: Bonilla-Abadía F et al. (2012), CC BY, via PubMed Central (PMC3509375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509375>. Published caption: "X-ray of right foot showing erosive and lytic lesion with cortical disruption in the proximal phalanx of the right hallux associated with soft tissue swelling."
+
+## rad1-2612270035faf-015
+- Image rocov2-train-055319: Yamamoto Y et al. (2014), CC BY, via PubMed Central (PMC4937715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4937715>. Published caption: "Whole-body anterior image shows a focus of intensely increased uptake in the proximal and mid-portion of the left clavicle"
+
+## rad1-2612270035faf-039
+- Image rocov2-train-014956: Looney AM et al. (2021), CC BY, via PubMed Central (PMC8272520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272520>. Published caption: "Sagittal T2-weighted MRI of the right knee of the first patient. The nidus of tendinopathy is plainly visible just distal to the inferior patellar pole (arrow)MRI: magnetic resonance imaging"
+
+## rad1-2612270035faf-059
+- Image rocov2-train-048069: Mukthinuthalapati VVPK et al. (2019), CC BY, via PubMed Central (PMC6485526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485526>. Published caption: "X-ray of the hand showing juxta-articular osteopenia (marked by arrows)"
+
+## rad1-2612270035faf-081
+- Image rocov2-train-032461: Shu HT et al. (2021), CC BY, via PubMed Central (PMC7854336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854336>. Published caption: "Sagittal T2-weighted MRI of the left knee in patient 2Sagittal T2-weighted MRI of the left knee demonstrating an increased signal in the proximal aspect of the PCL (red arrow), suggesting possible PCL avulsion injury. This was supported by a physical examinati"

@@ -961,3 +961,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-072
 - Image rocov2-train-059635: Al Kaissi A et al. (2011), CC BY, via PubMed Central (PMC3203843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203843>. Published caption: "(Patient II). Anteroposterior pelvis radiograph showed massive osteolysis crosses the epiphyseal growth centers of the proximal femora bilaterally, resulting in growth disturbance with radiological appearance resembles the sucked end of a candy-sugar stick, se"
+
+## rad1-2612270035faf-010
+- Image rocov2-train-044773: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained on postnatal day 6. The chest X-ray shows diffuse pulmonary interstitial emphysema over the entire right lung field."

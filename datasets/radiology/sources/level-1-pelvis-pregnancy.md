@@ -1096,3 +1096,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-075
 - Image rocov2-train-050014: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "T2 weighted sagittal section of the pelvis. Discrete zones of low and high signal are demonstrated within the lesion. The mass appears to be arising within the posterior vaginal wall with displacement of the vaginal lumen anteriorly."
+
+## rad1-2612270035faf-009
+- Image rocov2-train-057162: Ioannidis O et al. (2017), CC BY, via PubMed Central (PMC5502266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5502266>. Published caption: "Pelvic X-ray showing the presence of air in the soft tissue."
+
+## rad1-2612270035faf-016
+- Image rocov2-train-010862: Odak M et al. (2021), CC BY, via PubMed Central (PMC7968125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968125>. Published caption: "CT abdomen/pelvis showing fluid collections in the left anterior hip and perirectal area (blue circles)."
+
+## rad1-2612270035faf-038
+- Image rocov2-test-002930: Van Asbroeck E et al. (2022), CC BY, via PubMed Central (PMC9533516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9533516>. Published caption: "Gas surrounding the iliac vessels on the right side"
+
+## rad1-2612270035faf-052
+- Image rocov2-train-033275: Kinare A (2008), CC BY, via PubMed Central (PMC2747450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747450>. Published caption: "Twin gestation. Molar changes are seen in the first placenta. Sagittal image shows both placentae to be anterior. A typical bunch-ofgrapes appearance (arrow) is present in the first placenta. The second placenta (arrowhead) is normal"
+
+## rad1-2612270035faf-056
+- Image rocov2-train-052120: Fadare O et al. (2004), CC BY, via PubMed Central (PMC519028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC519028>. Published caption: "Computed tomographic scan of the pelvis showing a large, well-circumscribed presacral mass"

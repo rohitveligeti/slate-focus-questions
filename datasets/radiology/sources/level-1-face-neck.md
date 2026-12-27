@@ -3196,3 +3196,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-077
 - Image rocov2-train-057269: Schneider M et al. (2009), CC BY, via PubMed Central (PMC2787487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2787487>. Published caption: "Panoramic radiography (patient, 23 years): 13 mm osteolysis in left mandible (red arrow). Noted translucency within the right ramus (blue arrow)."
+
+## rad1-2612270035faf-006
+- Image rocov2-train-009116: Mardaleishvili K et al. (2014), CC BY, via PubMed Central (PMC4214441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4214441>. Published caption: "Radiograph indicating the 3.5 cm lesion (arrow) in the body of the right mandible."
+
+## rad1-2612270035faf-011
+- Image rocov2-test-002978: Johnson BJ et al. (2021), CC BY, via PubMed Central (PMC8724886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8724886>. Published caption: "18F-FDG PET/CT showing left axillary and left supraclavicular avidity. Maximum-intensity-projection image with SUV scale at right."
+
+## rad1-2612270035faf-012
+- Image rocov2-train-017242: Bubshait RF et al. (2021), CC BY, via PubMed Central (PMC7984942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984942>. Published caption: "CT cisternography showing a frontal cerebrospinal fluid leak.CT: computed tomography."
+
+## rad1-2612270035faf-019
+- Image rocov2-train-039464: Hagr A (2010), CC BY, via PubMed Central (PMC2930658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930658>. Published caption: "A sagittal T1 cervical MRI reveals air and air-bubble accumulation in the dangerous space (two arrows)"
+
+## rad1-2612270035faf-023
+- Image rocov2-train-047182: Baek JH et al. (2020), CC BY, via PubMed Central (PMC7402911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7402911>. Published caption: "Initial lateral neck X-ray shows marked widening of prevertebral space (arrows)."
+
+## rad1-2612270035faf-030
+- Image rocov2-valid-002583: Maksoud C et al. (2022), CC BY, via PubMed Central (PMC9054030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054030>. Published caption: "Panoramic radiograph showing radiolucency located in the anterior region of the mandible below the teeth apices"
+
+## rad1-2612270035faf-034
+- Image rocov2-test-000596: Alfayez N et al. (2021), CC BY, via PubMed Central (PMC8577476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8577476>. Published caption: "CT scan axial cut bone window showing the nasal tooth."
+
+## rad1-2612270035faf-037
+- Image rocov2-train-058554: Ayoade F et al. (2018), CC BY, via PubMed Central (PMC6164221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6164221>. Published caption: "Maxillofacial computerized tomography imaging showing a lytic lesion in left ramus of the mandible with loss of bone matrix (see arrow)."
+
+## rad1-2612270035faf-062
+- Image rocov2-train-032709: Shahidi Sh et al. (2012), CC BY, via PubMed Central (PMC3372040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3372040>. Published caption: "Water`s view shows loss of borders of maxillary sinus and lateral wall of nasal fossa in left side."
+
+## rad1-2612270035faf-072
+- Image rocov2-valid-009843: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a markedly hypoechoic nodule. Compare the echogenicity of the nodules with that of the cervical musculature. Attention should be paid to the ultrasound parameters. The nodule pictured was solid (2 points), markedly hypoechoic (3 points), and wider-tha"
+
+## rad1-2612270035faf-073
+- Image rocov2-train-052729: Hu YY et al. (2014), CC BY, via PubMed Central (PMC4186476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186476>. Published caption: "Panoramic radiograph showing an extensive, ill-defined, multilocular radiolucent lesion prior to the second surgery."
+
+## rad1-2612270035faf-074
+- Image rocov2-train-042212: Crosetti E et al. (2013), CC BY, via PubMed Central (PMC3892013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3892013>. Published caption: "Maxillofacial and neck magnetic resonance imaging (sagittal view): voluminous mass at the base of the tongue."
+
+## rad1-2612270035faf-080
+- Image rocov2-train-048493: Koulouris C et al. (2021), CC BY, via PubMed Central (PMC8063807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063807>. Published caption: "CT scan showing the enlarge thyroid gland and the compressed trachea shifted to the left."

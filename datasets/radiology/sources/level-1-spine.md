@@ -1396,3 +1396,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-079
 - Image rocov2-train-023679: Turshudzhyan A et al. (2020), CC BY, via PubMed Central (PMC7816189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816189>. Published caption: "Magnetic Resonance Imaging (MRI) lumbar spine: L3 vertebral body metastasis (red arrow) without compression deformity or canal compromise. Not visualized, severe facet arthropathy with grade 1 anterolisthesis of L4 on L5."
+
+## rad1-2612270035faf-055
+- Image rocov2-train-024343: Kumar A et al. (2010), CC BY, via PubMed Central (PMC2907035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907035>. Published caption: "X-ray lateral view of cervical spine showing fused cervical vertebrae"
+
+## rad1-2612270035faf-069
+- Image rocov2-train-014835: Manden PK et al. (2009), CC BY, via PubMed Central (PMC2714570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714570>. Published caption: "CT chest showing posterior pneumorrhachis"

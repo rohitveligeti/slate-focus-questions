@@ -3322,3 +3322,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-057
 - Image rocov2-train-000564: Singh P et al. (2010), CC BY, via PubMed Central (PMC3087988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087988>. Published caption: "Axial T2-weighted image: Left cerebral hemiatrophy, ipsilateral occipital horn dilatation, ipsilateral midline shift, hypoplasia of thalamus, caudate nucleus, and lentiform nucleus are demonstrated. In addition, ipsilateral pneumosinus dilatans (frontal) is se"
+
+## rad1-2612270035faf-001
+- Image rocov2-train-006249: Maqsood H et al. (2021), CC BY, via PubMed Central (PMC8049738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049738>. Published caption: "Axial post-contrast computed tomography scan of the head showing multiple growths (red arrows) on the scalp."
+
+## rad1-2612270035faf-004
+- Image rocov2-test-006039: Ferreira Tátá C et al. (2021), CC BY, via PubMed Central (PMC8582620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582620>. Published caption: "MRI of the brain - FLAIR T2 sequence - diffuse changes in the periventricular and deep subcortical white matter. Change in signal intensity with hyperintense areas and lesions in FLAIR T2 sequence located in periventricular white matter, radiated crowns and su"
+
+## rad1-2612270035faf-007
+- Image rocov2-train-057447: Saad P et al. (2020), CC BY, via PubMed Central (PMC7781572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781572>. Published caption: "A transverse plane CT scan of the patient’s brain showing calcification limited to the anterior portion of the globus pallidus externus."
+
+## rad1-2612270035faf-014
+- Image rocov2-train-034255: Hodges J et al. (2020), CC BY, via PubMed Central (PMC7593741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7593741>. Published caption: "CT scan: left petrous apex smooth expansile lesion with internal soft tissue density and bone erosion."
+
+## rad1-2612270035faf-017
+- Image rocov2-train-040107: Kelesidis T et al. (2011), CC BY, via PubMed Central (PMC3170347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170347>. Published caption: "Midsagittal T2-weighted MRI of his head showing hydrocephalus with lack of cerebral aqueduct patency (arrow)."
+
+## rad1-2612270035faf-018
+- Image rocov2-test-007278: Syed SB et al. (2022), CC BY, via PubMed Central (PMC8940950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8940950>. Published caption: "MRI of the brain: axial view demonstrating an area of T1 hyperintensity along the anterior right and lateral aspects of the mass representing blood products consistent with ischemic pituitary apoplexy.MRI: magnetic resonance imaging"
+
+## rad1-2612270035faf-025
+- Image rocov2-train-043534: Noè A et al. (2010), CC BY, via PubMed Central (PMC2829572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829572>. Published caption: "MRI-flair axial study of the brain (patient #1) showing cortical and subcortical spots with a mild mass effect, with major spreading in the cerebellum (right hemisphere > left hemisphere)."
+
+## rad1-2612270035faf-031
+- Image rocov2-test-003206: Mduma E et al. (2022), CC BY, via PubMed Central (PMC9404560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9404560>. Published caption: "T1W image showing hypointense left lateral posterior cranial fossa lesion as indicated by the arrow"
+
+## rad1-2612270035faf-047
+- Image rocov2-train-058690: Kola S et al. (2021), CC BY, via PubMed Central (PMC8432442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432442>. Published caption: "Non-contrast CT scan with hyperdense basilar artery sign (arrows). No hypodensities were identified in the brainstem, cerebellum, or cerebral hemispheres"
+
+## rad1-2612270035faf-051
+- Image rocov2-train-030250: Volek E et al. (2017), CC BY, via PubMed Central (PMC5654095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654095>. Published caption: "Magnetic resonance imaging (MRI) scan. Dilated atypical Virchow-Robin space (VRS) under the basal ganglia on the right side is visible (white arrow)"
+
+## rad1-2612270035faf-075
+- Image rocov2-train-008994: Matlik HN et al. (2021), CC BY, via PubMed Central (PMC8315891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8315891>. Published caption: "MR venography shows filling defect attenuating the left transverse sinus and sigmoid and internal jugular veins (arrow)."

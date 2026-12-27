@@ -8098,3 +8098,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700355ad-078
 - Image rocov2-train-047345: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 7. Upper GI series shows diverticulum in the distal third of the esophagus as the epiphrenic type (short arrow). Radiologic signs of HPS also noted as elongation of the pylorus and an umbrella sign upon the duodenal cap (long arrow)."
+
+## rad1-2612270035faf-005
+- Image rocov2-train-014619: Hwang JY et al. (2012), CC BY, via PubMed Central (PMC4208446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4208446>. Published caption: "Ultrasonographic findings of the liver mass. Ultrasonogram demonstrates a 2.5 cm sized round, well-marginating hyperechoic mass."
+
+## rad1-2612270035faf-008
+- Image rocov2-valid-006065: Patel J et al. (2022), CC BY, via PubMed Central (PMC8839446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8839446>. Published caption: "Contrast-enhanced CT scan of the abdomen demonstrating a soft tissue density at the duodenojejunal junction (red arrows) and a dilated stomach (white arrow)."
+
+## rad1-2612270035faf-013
+- Image rocov2-train-052395: Jabbour Y et al. (2018), CC BY, via PubMed Central (PMC6132142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132142>. Published caption: "Abdominal X‐ray showing multiple calcifications in suprapubic area"
+
+## rad1-2612270035faf-021
+- Image rocov2-train-046155: Watanabe T et al. (2014), CC BY, via PubMed Central (PMC4258357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4258357>. Published caption: "Computed tomography: abdominal computed tomography revealed an extensively dilated small bowel and a closed loop of small bowel in the mesosigmoid. The arrows indicate vessels of the mesosigmoid."
+
+## rad1-2612270035faf-033
+- Image rocov2-train-056134: Teng H et al. (2005), CC BY, via PubMed Central (PMC3097591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097591>. Published caption: "CT scan of the abdomen showing the intraluminal hypodense filling defect with mottled appearance (arrow)."
+
+## rad1-2612270035faf-043
+- Image rocov2-test-003407: Wong KM et al. (2022), CC BY, via PubMed Central (PMC8950696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8950696>. Published caption: "Contrast-enhanced computed tomography of the abdomen and pelvis. Coronal section demonstrating omental caking concentrated in the right lower quadrant (white arrow)."
+
+## rad1-2612270035faf-044
+- Image rocov2-train-024390: Gastroenterology CA et al. (2016), CC BY, via PubMed Central (PMC4980872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980872>. Published caption: "Coronal image of a contrast-enhanced abdominal CT in venous phase showing the rim-enhancing fluid density in the pancreatic bed compressing the stomach against the inferior surface of the liver; and communicating to the stomach via a 1.5 cm defect in the great"
+
+## rad1-2612270035faf-050
+- Image rocov2-train-009515: Mehmood F et al. (2021), CC BY, via PubMed Central (PMC8260199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8260199>. Published caption: "Barium enema showing a stricture demonstrating 4.4-cm-long segment of narrowing at the proximal transverse colon."
+
+## rad1-2612270035faf-063
+- Image rocov2-valid-000162: Parul et al. (2022), CC BY, via PubMed Central (PMC9123401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123401>. Published caption: "Contrast-enhanced CT of abdomen showing enlarged head of pancreas (indicated by the arrow) with dilated main pancreatic duct."
+
+## rad1-2612270035faf-070
+- Image rocov2-train-049438: Mousavi SA et al. (2012), CC BY, via PubMed Central (PMC3401564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3401564>. Published caption: "Abdominal X-Ray indicated loop distention."
