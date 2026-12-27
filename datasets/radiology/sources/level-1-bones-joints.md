@@ -4156,3 +4156,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-097
 - Image rocov2-test-008950: Sakhuja A et al. (2022), CC BY, via PubMed Central (PMC9188846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9188846>. Published caption: "X-ray of the right shoulder. The blue arrow shows a 4.9 cm x 8.6-cm lobulated osteolytic lesion in the superior medial right scapula"
+
+## rad1-26122700546c0-005
+- Image rocov2-train-053831: Son Y et al. (2020), CC BY, via PubMed Central (PMC7834587) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834587>. Published caption: "Posterior view bone scan. Posterior view of bone scan showing increased uptake in thoracic and lumbar vertebral bodies, sacrum, left humerus, right femur, and bilateral ribs."
+
+## rad1-26122700546c0-011
+- Image rocov2-train-026571: Mathur R et al. (2009), CC BY, via PubMed Central (PMC4086567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086567>. Published caption: "Aplasia of clavicles and funnel shaped chest"
+
+## rad1-26122700546c0-053
+- Image rocov2-train-016777: Barbaryan A et al. (2018), CC BY, via PubMed Central (PMC6020502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020502>. Published caption: "MRI (axial view) of left knee showing synovial thickening (arrow)."
+
+## rad1-26122700546c0-079
+- Image rocov2-train-053560: Curd ED et al. (2021), CC BY, via PubMed Central (PMC8121693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121693>. Published caption: "Sagittal T3 MRI image (gradient echo) again revealing a mass within the notch of the knee. Minimal blooming of the lesion is appreciated."
+
+## rad1-26122700546c0-098
+- Image rocov2-test-004072: Kougioumtzis IE et al. (2021), CC BY, via PubMed Central (PMC8742247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742247>. Published caption: "Axial view of the left wrist (MRI; T1W image). The mass shows an increased and heterogenous signal density.MRI: magnetic resonance imaging; T1W: T1-weighted"

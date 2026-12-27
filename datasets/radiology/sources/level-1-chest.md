@@ -9577,3 +9577,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-098
 - Image rocov2-train-017662: Ibrahim U et al. (2016), CC BY, via PubMed Central (PMC5106207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106207>. Published caption: "CT scan of the chest in May 2016A paramediastinal mass, 6.3 x 2.5 cm, is seen."
+
+## rad1-26122700546c0-003
+- Image rocov2-valid-008582: Umlauf J et al. (2022), CC BY, via PubMed Central (PMC9366269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366269>. Published caption: "Initial chest CT-scan at the level of tracheal bifurcation directly after transfer to our ICU. The white arrows indicate bilateral ground glass opacities. Yellow arrows display the pneumomediastinum. The red arrow points at the thoracic drainage which was plac"
+
+## rad1-26122700546c0-008
+- Image rocov2-train-036901: Awofisoye OI et al. (2021), CC BY, via PubMed Central (PMC8033192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8033192>. Published caption: "chest CT scan: axial view showing pneumomediastinum and subcutaneous emphysema"
+
+## rad1-26122700546c0-012
+- Image rocov2-train-060091: Bhattarai B et al. (2015), CC BY, via PubMed Central (PMC4378697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4378697>. Published caption: "Chest X-ray: Rt upper lobe mass."
+
+## rad1-26122700546c0-014
+- Image rocov2-valid-000258: Kataria S et al. (2022), CC BY, via PubMed Central (PMC9298682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9298682>. Published caption: "CT chest showing septal thickenings and patchy acinar opacities in the perihilar and central areas of both lungs"
+
+## rad1-26122700546c0-019
+- Image rocov2-valid-008261: Dluzewski S et al. (2022), CC BY, via PubMed Central (PMC9461741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461741>. Published caption: "Mediolateral oblique view mammogram demonstrating axillary lymphadenopathy."
+
+## rad1-26122700546c0-021
+- Image rocov2-train-005299: Takahashi T et al. (2014), CC BY, via PubMed Central (PMC3977687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3977687>. Published caption: "Chest magnetic resonance image (T2-weighted) revealing an inhomogeneous-intensity mass with no direct invasion of the left common carotid and subclavian arteries."
+
+## rad1-26122700546c0-026
+- Image rocov2-valid-008400: Ferrão D et al. (2022), CC BY, via PubMed Central (PMC8860715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860715>. Published caption: "Lung peri-hilar mass hiding behind the cardiac shadow. In the coronal view, we can see that the lung mass, albeit its important size, is largely hidden behind the cardiac silhouette, which justified why it was not apparent in the posteroanterior view of the X-"
+
+## rad1-26122700546c0-028
+- Image rocov2-train-011542: Bocchialini G et al. (2017), CC BY, via PubMed Central (PMC5406744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5406744>. Published caption: "Computed tomographic axial view of the emphysema descending to the mediastinum, where it is evident mainly in the anterior region of perivascular adiposity and surrounding the trachea and oesophagus posteriorly."
+
+## rad1-26122700546c0-037
+- Image rocov2-train-051916: Buda N et al. (2020), CC BY, via PubMed Central (PMC7460159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7460159>. Published caption: "Normal pleural line (red arrow) and A-line artefacts (white arrows)."
+
+## rad1-26122700546c0-038
+- Image rocov2-train-047938: Richardson A et al. (2018), CC BY, via PubMed Central (PMC6230364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230364>. Published caption: "Transverse computed tomography image of the chest, taken at the level of the manubrium, showing widespread destruction of the bony tissue (*)."
+
+## rad1-26122700546c0-044
+- Image rocov2-test-004922: Schekochikhina N et al. (2022), CC BY, via PubMed Central (PMC9198287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198287>. Published caption: "Coronal view of CT angiogram of the chest showing bilateral extensive nodular opacities (examples shown by arrows)"
+
+## rad1-26122700546c0-057
+- Image rocov2-train-006129: Ozkaya S et al. (2012), CC BY, via PubMed Central (PMC3488328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3488328>. Published caption: "CT showing cavitation and infiltration."
+
+## rad1-26122700546c0-058
+- Image rocov2-train-056382: Malaty S et al. (2020), CC BY, via PubMed Central (PMC7451088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7451088>. Published caption: "PET/CT scan in September 2017The image shows uptake of mediastinal lymphadenopathy (blue circle)PET: positron emission tomography; CT: computed tomography"
+
+## rad1-26122700546c0-069
+- Image rocov2-valid-009074: Nagata K et al. (2022), CC BY, via PubMed Central (PMC9425714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9425714>. Published caption: "A chest X-ray finding six months after the initial surgery. A chest X-ray, six months after initial surgery, showed an abnormal shadow protruding from the hepatic dome (arrows)."
+
+## rad1-26122700546c0-070
+- Image rocov2-valid-009397: Almarhabi H et al. (2022), CC BY, via PubMed Central (PMC8898048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898048>. Published caption: "Selected coronal CT image showing a large right upper lobe cavity with an irregular nodular wall"
+
+## rad1-26122700546c0-072
+- Image rocov2-train-009565: Ramos-Andrade D et al. (2016), CC BY, via PubMed Central (PMC6100677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100677>. Published caption: "High resolution chest CT reveals interlobular septal thickening and ground-glass opacity in the upper perihilar areas, the so-called “crazy-paving” pattern."
+
+## rad1-26122700546c0-073
+- Image rocov2-train-040693: Saha S et al. (2011), CC BY, via PubMed Central (PMC3195860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195860>. Published caption: "Leakage of oral contrast (arrow) from oesophagotomy repair site on CT scan."
+
+## rad1-26122700546c0-082
+- Image rocov2-train-042107: Novotny AG et al. (2017), CC BY, via PubMed Central (PMC5568611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5568611>. Published caption: "Axial CT of thorax (study performed for other reasons) demonstrating vascular calcifications intrinsic to the parenchyma of the patient's right breast and additionally supporting the clinical and histologic impressions of calciphylaxis."
+
+## rad1-26122700546c0-083
+- Image rocov2-train-057096: Santhosh-Kumar CR et al. (2014), CC BY, via PubMed Central (PMC5649775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649775>. Published caption: "Computed tomography-positron emission tomography performed prior to treatment. Maximum intensity projection image shows mass within right lung base. Adenopathy with abnormal uptake is present throughout the mediastinum and neck. Largest bone metastasis involve"
+
+## rad1-26122700546c0-091
+- Image rocov2-train-049242: Rammos KS et al. (2009), CC BY, via PubMed Central (PMC2788545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788545>. Published caption: "CT contrast enhanced scan of the chest showing the smooth and clear margins of the mass and its location inthe aortopulmonary window."
+
+## rad1-26122700546c0-100
+- Image rocov2-train-056412: Alirezaei T et al. (2018), CC BY, via PubMed Central (PMC6230637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230637>. Published caption: "Chest radiograph demonstrating a widened mediastinum"

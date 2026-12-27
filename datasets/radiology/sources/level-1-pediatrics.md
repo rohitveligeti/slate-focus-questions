@@ -1096,3 +1096,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-095
 - Image rocov2-train-045112: N S et al. (2015), CC BY, via PubMed Central (PMC4524208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4524208>. Published caption: "Figure 1: Bilateral eventration of diaphragm."
+
+## rad1-26122700546c0-090
+- Image rocov2-test-001049: AlNassar H et al. (2022), CC BY, via PubMed Central (PMC9509682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9509682>. Published caption: "Chest x-ray showing a bell-shaped chest"
+
+## rad1-26122700546c0-093
+- Image rocov2-train-049993: Prasad GR et al. (2017), CC BY, via PubMed Central (PMC5224763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224763>. Published caption: "Figure13: Big gas shadow of congenital pouch colon pushing gut loops to left abdomen."

@@ -3838,3 +3838,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-089
 - Image rocov2-valid-001146: Miller SC et al. (2022), CC BY, via PubMed Central (PMC9375571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375571>. Published caption: "Brain MRI scan. Demonstration of increased intracranial pressure on T1-weighted brain MRI scan, showing optic nerve sheath distension (arrow) and flattening of the posterior globes (arrowhead)"
+
+## rad1-26122700546c0-013
+- Image rocov2-valid-000083: Evers Smith CM et al. (2022), CC BY, via PubMed Central (PMC9203255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203255>. Published caption: "Sagittal view of non-enhancing T1 hyperintensity within right putamen"
+
+## rad1-26122700546c0-025
+- Image rocov2-train-003537: Pietrantonio A et al. (2013), CC BY, via PubMed Central (PMC3819795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819795>. Published caption: "Axial T1-weighted image shows a hyperintense lesion in the right petrous apex."
+
+## rad1-26122700546c0-029
+- Image rocov2-train-028678: Kara O et al. (2017), CC BY, via PubMed Central (PMC5774366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774366>. Published caption: "The mass occupied the left frontoparietal region, displacing the left lateral ventricle and causing a shift of the mid-verge of the brain."
+
+## rad1-26122700546c0-040
+- Image rocov2-train-050277: Niwant P et al. (2015), CC BY, via PubMed Central (PMC4668295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4668295>. Published caption: "Flair axial image showing hyperintense, well-defined lesion seen in right cerebellopontine angle causing rotation of brain stem and compression of contralateral CP angle."
+
+## rad1-26122700546c0-048
+- Image rocov2-train-018870: Bu Y et al. (2020), CC BY, via PubMed Central (PMC7583296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7583296>. Published caption: "Plain computed tomography of the brain at third admission showing calcifications in bilateral temporal corticosubcortical areas were increased"

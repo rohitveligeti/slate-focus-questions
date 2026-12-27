@@ -3871,3 +3871,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-099
 - Image rocov2-train-046157: Al-Almaie S (2013), CC BY, via PubMed Central (PMC3819821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819821>. Published caption: "Baseline orthopantomogram showing that the subantral bone height was limited at the maxillary posterior left quadrant, with severely resorbed alveolar bone height at the site of the first maxillary molar."
+
+## rad1-26122700546c0-007
+- Image rocov2-train-053161: Kalapala L et al. (2016), CC BY, via PubMed Central (PMC5126398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126398>. Published caption: "Radiolucent lesion extending from 34 to 37."
+
+## rad1-26122700546c0-016
+- Image rocov2-train-059552: Phulambrikar T et al. (2015), CC BY, via PubMed Central (PMC4664037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4664037>. Published caption: "Occlusal radiograph showing radiopacities in left maxillary quadrant"
+
+## rad1-26122700546c0-027
+- Image rocov2-train-002632: Görgülü FF et al. (2018), CC BY, via PubMed Central (PMC5937591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937591>. Published caption: "Preoperative X-ray of the skull lateral view, showing the Allen key in the left maxillary sinus to nasopharynx."
+
+## rad1-26122700546c0-033
+- Image rocov2-train-015324: Chawla S et al. (2011), CC BY, via PubMed Central (PMC5034080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034080>. Published caption: "IOPA showing impacted maxillary canine"
+
+## rad1-26122700546c0-034
+- Image rocov2-train-014289: Katano A et al. (2021), CC BY, via PubMed Central (PMC7943180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7943180>. Published caption: "Positron emission tomography combined with computed tomography. Positron emission tomography combined with computed tomography showing slightly higher fluorodeoxyglucose uptake in the sub/supra-clavicular lymph nodes"
+
+## rad1-26122700546c0-046
+- Image rocov2-train-053034: Kawase-Koga Y et al. (2014), CC BY, via PubMed Central (PMC4028019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028019>. Published caption: "An axial computed tomography scan indicating a lesion on the right side of the mandible with thin residual bony trabeculae, and expansile invasion (arrows)."
+
+## rad1-26122700546c0-050
+- Image rocov2-train-035735: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "A well-developed mesiodens with talon cusp: a typical superimposed inverted V-shaped radiopaque structure."
+
+## rad1-26122700546c0-062
+- Image rocov2-train-028032: Touati MM et al. (2015), CC BY, via PubMed Central (PMC4501291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4501291>. Published caption: "Axial T2-weighted magnetic resonance image of the facial area showing the ethmoidonasal, and intraorbital extension, with infiltration of the jugal and temporozygomatic soft parts"
+
+## rad1-26122700546c0-071
+- Image rocov2-train-051540: Koçak-Berberoğlu H et al. (2012), CC BY, via PubMed Central (PMC3505693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505693>. Published caption: "CBCT shows a large KCOT in the right maxillary sinus causing expansion of the medial and lateral sinus wall. The border of the lesion is apparent and well-circumscribed."
+
+## rad1-26122700546c0-075
+- Image rocov2-train-030423: Roshna T et al. (2012), CC BY, via PubMed Central (PMC3265097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3265097>. Published caption: "Orthopantomogram of the patient demonstrating generalized distribution of bone loss."
+
+## rad1-26122700546c0-078
+- Image rocov2-train-025949: Xia Y et al. (2014), CC BY, via PubMed Central (PMC4256385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256385>. Published caption: "A 50-year-old female patient with diffuse PTL.Transverse sonogram shows the enlarged thyroid with decreased heterogeneous internal echoes (arrows)."
+
+## rad1-26122700546c0-087
+- Image rocov2-train-019173: de Castro JF et al. (2014), CC BY, via PubMed Central (PMC4312690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4312690>. Published caption: "A well-defined multilocular mixed image, with sclerotic borders, located between the roots of the left mandibular second premolar and first molar."
+
+## rad1-26122700546c0-088
+- Image rocov2-train-015874: Win GM et al. (2021), CC BY, via PubMed Central (PMC8481103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481103>. Published caption: "Thyroid Lobe (R) UltrasoundNeck sonogram highlighting anechoic lesion with septa in the right thyroid lobe"
+
+## rad1-26122700546c0-092
+- Image rocov2-train-051853: Rahpeyma A et al. (2013), CC BY, via PubMed Central (PMC3872024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3872024>. Published caption: "Dental panoramic tomogram relieved extensive bone resorption of bilateral mandibular angles and total left condylolysis."
+
+## rad1-26122700546c0-095
+- Image rocov2-train-040240: Shetty S et al. (2021), CC BY, via PubMed Central (PMC7856681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856681>. Published caption: "Posteroanterior view radiograph showing increase in length of condylar neck on the right side."
+
+## rad1-26122700546c0-099
+- Image rocov2-train-005480: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "The styloid process was in the upper limits at the right side (25 mm) and elongated at the left side (35 mm)."

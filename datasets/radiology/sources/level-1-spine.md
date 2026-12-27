@@ -1612,3 +1612,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-091
 - Image rocov2-train-004119: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Stitched sagittal T2-weighted images of the cervical, thoracic, and lumbar spine numbered by level at five years of age show a slit-like syrinx from the conus medullaris and tapering cranially to C6-7, which is most prominent in the lower cord (gray arrow)."
+
+## rad1-26122700546c0-030
+- Image rocov2-test-007298: Alshamrani AM et al. (2021), CC BY, via PubMed Central (PMC8643015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8643015>. Published caption: "Axial computed tomography image demonstrating both the first (long arrow) and the second (short arrow) lumbar vertebrae at the same axial plane"
+
+## rad1-26122700546c0-039
+- Image rocov2-train-035696: Mehdipour-Dastjerdi R et al. (2018), CC BY, via PubMed Central (PMC6131336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6131336>. Published caption: "Cervical segmental lesions"
+
+## rad1-26122700546c0-051
+- Image rocov2-train-034062: Wang CY et al. (2013), CC BY, via PubMed Central (PMC3835315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835315>. Published caption: "Magnetic resonance imaging showing the 12th thoracic vertebra with bony destruction."
+
+## rad1-26122700546c0-055
+- Image rocov2-train-050486: Safari A et al. (2013), CC BY, via PubMed Central (PMC3829298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3829298>. Published caption: "Sagittal T2 weighted MRI showing long (C2- C7) hypersignal lesion in posterior part of spinal cord (black arrows)"
+
+## rad1-26122700546c0-059
+- Image rocov2-train-052779: El-Sayed IH et al. (2010), CC BY, via PubMed Central (PMC2944854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2944854>. Published caption: "This patient had ventral brainstem compression at the tip of the odontoid. Note the extremely high location of odontoid, significantly above the palate in this patient with congenital platybasia. We used an endonasal approach alone to decompress this lesion"
+
+## rad1-26122700546c0-066
+- Image rocov2-train-038959: Bar M et al. (2015), CC BY, via PubMed Central (PMC4434215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4434215>. Published caption: "Arrowhead showing altered marrow signal intensity with abnormal soft tissue lesion at L2 vertebra."
+
+## rad1-26122700546c0-067
+- Image rocov2-train-037041: Dang T et al. (2020), CC BY, via PubMed Central (PMC7220002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220002>. Published caption: "Computed tomography scan of sagittal plane of cervical spine showing fourth and fifth cervical fusion (arrow) two years after initial presentation."

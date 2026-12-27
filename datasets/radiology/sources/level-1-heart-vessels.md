@@ -5614,3 +5614,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-093
 - Image rocov2-train-000712: Hsu P et al. (2020), CC BY, via PubMed Central (PMC7444964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444964>. Published caption: "Bedside transthoracic echocardiogram (apical window) demonstrating a flail posterior mitral leaflet (arrow). LA, left atrium; LV, left ventricle."
+
+## rad1-26122700546c0-010
+- Image rocov2-train-026735: Pillay Y (2016), CC BY, via PubMed Central (PMC5215251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5215251>. Published caption: "CT sagittal view showing an angle of 14.7 degrees between the SMA and aorta (Case Report Two)."
+
+## rad1-26122700546c0-017
+- Image rocov2-train-018680: Simmons DB et al. (2013), CC BY, via PubMed Central (PMC3741925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741925>. Published caption: "Chest radiograph shows decreased space associated with the hypoplastic lung and displacement of the cardiac silhouette to the right (scimitar sign) (arrows)."
+
+## rad1-26122700546c0-023
+- Image rocov2-train-050106: Benson Z et al. (2017), CC BY, via PubMed Central (PMC5763099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5763099>. Published caption: "Cardiac MRI demonstrating 5.3 × 5.4 right atrial mass."
+
+## rad1-26122700546c0-043
+- Image rocov2-train-012532: Voiculeț C et al. (2016), CC BY, via PubMed Central (PMC5141405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141405>. Published caption: "Vascular calcification with a “train track” aspect on the right anterior and posterior tibial artery walls"
+
+## rad1-26122700546c0-060
+- Image rocov2-train-059678: Dattilo PB (2009), CC BY, via PubMed Central (PMC2803959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803959>. Published caption: "An Echocardiogram shows dramatic left ventricular hypertrophy (arrows) and a small ventricular cavity. LA - Left Atrium; LVC - Left Ventricular Cavity."
+
+## rad1-26122700546c0-061
+- Image rocov2-valid-002339: Sawa J et al. (2022), CC BY, via PubMed Central (PMC8812924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8812924>. Published caption: "Echocardiography on the 17th day. The echocardiography revealed microbubbles in bilateral cardiac cavities."
+
+## rad1-26122700546c0-063
+- Image rocov2-train-001702: Karima T et al. (2020), CC BY, via PubMed Central (PMC7934194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934194>. Published caption: "left atrial mass on transthoracic echocardiography (apical view)"
+
+## rad1-26122700546c0-064
+- Image rocov2-train-025474: Nabi S et al. (2015), CC BY, via PubMed Central (PMC4546747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546747>. Published caption: "Ultrasound of groin showing complex vascular mass."
+
+## rad1-26122700546c0-074
+- Image rocov2-train-053440: Toutai C et al. (2020), CC BY, via PubMed Central (PMC7846958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846958>. Published caption: "Transthoracic echocardiography showing left ventricular dilatation"
+
+## rad1-26122700546c0-080
+- Image rocov2-train-013695: Luo W et al. (2020), CC BY, via PubMed Central (PMC7607745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607745>. Published caption: "Angiogram demonstrating aortic coarctation (the proximal ascending aorta was slightly narrowed and the proximal descending aorta was severed)"
+
+## rad1-26122700546c0-094
+- Image rocov2-train-000767: Ilonzo N et al. (2017), CC BY, via PubMed Central (PMC5541807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5541807>. Published caption: "Right lower extremity angiogram showing a patent and enlarged right superficial femoral artery with a distal AV fistula connecting the superficial femoral artery to the femoral vein with venous flow upwards."
+
+## rad1-26122700546c0-096
+- Image rocov2-train-021647: Peng S et al. (2016), CC BY, via PubMed Central (PMC4766185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4766185>. Published caption: "A 15 mm long high density band dividing the left atrium into true chamber and accessory chamber, with a 4-mm orifice connecting two chambers"

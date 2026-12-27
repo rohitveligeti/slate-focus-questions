@@ -9310,3 +9310,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-100
 - Image rocov2-train-015330: Ahmad H et al. (2020), CC BY, via PubMed Central (PMC7796826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7796826>. Published caption: "Contrast enema with absence of haustrations in the distal segment denoted by “}.” The arrow denotes widening of the presacral space."
+
+## rad1-26122700546c0-001
+- Image rocov2-train-012812: Shahryar M et al. (2017), CC BY, via PubMed Central (PMC5346828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5346828>. Published caption: "Lay down antroposterior radiograph that shows rocks in all parts of colon"
+
+## rad1-26122700546c0-002
+- Image rocov2-train-015244: Zhang G et al. (2014), CC BY, via PubMed Central (PMC4060500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4060500>. Published caption: "Contrast-enhanced CT revealed the heterogeneous mass with obvious enhancement areas and scattered low attenuation."
+
+## rad1-26122700546c0-006
+- Image rocov2-train-003963: Toutouzas KG et al. (2008), CC BY, via PubMed Central (PMC2491597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2491597>. Published caption: "X-ray of the abdomen: This figure shows an X-ray of the abdomen, where the intra-abdominal pellets scatter is compatible with the intraoperative findings."
+
+## rad1-26122700546c0-009
+- Image rocov2-test-003986: Giambusso M et al. (2022), CC BY, via PubMed Central (PMC8803594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803594>. Published caption: "Axial TC-scan displaying free air in the abdomen with an important diffuse gaseous distension of the entire colon."
+
+## rad1-26122700546c0-015
+- Image rocov2-test-005875: Desai GS et al. (2021), CC BY, via PubMed Central (PMC8674093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8674093>. Published caption: "Axial contrast enhanced computed tomography scan image showing mass in the head of pancreas (yellow arrow) and its relation with superior mesenteric artery (blue arrow) and superior mesenteric vein (red arrow)."
+
+## rad1-26122700546c0-018
+- Image rocov2-test-003220: Navab R et al. (2021), CC BY, via PubMed Central (PMC8716131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716131>. Published caption: "Chest and abdomen (erect) radiograph reveals air under diaphragms, diffuse opacity in the abdomen, and a few gas-filled bowel loops in the abdomen (red arrows)"
+
+## rad1-26122700546c0-020
+- Image rocov2-train-034161: Friziero A et al. (2021), CC BY, via PubMed Central (PMC7801865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7801865>. Published caption: "CT scan with intravenous contrast showing small bowel distension with air-fluid levels, and a reduced distal ileum diameter in the right iliac fossa"
+
+## rad1-26122700546c0-022
+- Image rocov2-valid-008819: Basja AT et al. (2022), CC BY, via PubMed Central (PMC8844645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844645>. Published caption: "Axial view showed diffuse, irregular thickening of the parietal peritoneum up to 1.8 cm in thickness."
+
+## rad1-26122700546c0-031
+- Image rocov2-train-031772: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Axial MIP image showing multiple omental collaterals (arrows)"
+
+## rad1-26122700546c0-032
+- Image rocov2-valid-002969: Khan QA et al. (2022), CC BY, via PubMed Central (PMC9486706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486706>. Published caption: "Computed tomography showed a homogenous 7 × 8cm hypodense splenic lesion with smooth borders and internal necrotic area—no evidence of enlarged abdominal lymph nodes."
+
+## rad1-26122700546c0-035
+- Image rocov2-valid-005577: Das Majumdar SK et al. (2021), CC BY, via PubMed Central (PMC8693547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8693547>. Published caption: "Baseline PET-CT scan showing lesions in liver (size 2.8 x 2.9 cm, SUVmax = 23.07) and stomach (size 1.9 x 2.1 cm, SUVmax = 13.05).PET-CT, positron emission tomography-computed tomography; FDG, fluorodeoxyglucose; SUVmax, maximum standardized uptake value."
+
+## rad1-26122700546c0-036
+- Image rocov2-train-038801: Lăpădat AM et al. (2017), CC BY, via PubMed Central (PMC5304366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5304366>. Published caption: "16 slices-unenhanced CT, which depicts lower attenuation values of liver tissue comparing with spleen"
+
+## rad1-26122700546c0-041
+- Image rocov2-train-058935: Botros Y et al. (2015), CC BY, via PubMed Central (PMC4691603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4691603>. Published caption: "Arterial phase showing 2.2 × 1.6 × 2.1 lesion in segment V."
+
+## rad1-26122700546c0-042
+- Image rocov2-train-008354: Haider A et al. (2020), CC BY, via PubMed Central (PMC7595650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7595650>. Published caption: "X-ray upper gastrointestinal series with water-soluble contrast showing the transition point; distended duodenum (red arrow) followed by partially obstructed mid-third duodenum (white arrow)"
+
+## rad1-26122700546c0-052
+- Image rocov2-train-014120: Butt UI et al. (2019), CC BY, via PubMed Central (PMC6329201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329201>. Published caption: "X-ray at 5 hour showing gauze in transverse colon."
+
+## rad1-26122700546c0-054
+- Image rocov2-test-006621: Campos P et al. (2022), CC BY, via PubMed Central (PMC8860496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860496>. Published caption: "Abdominopelvic computed tomography with angiography scan of the abdomen and pelvis showing an endoluminal nodular image in the distal ileum compatible with a bezoar (arrow)."
+
+## rad1-26122700546c0-065
+- Image rocov2-train-054554: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2747443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747443>. Published caption: "Transaxial contrast-enhanced CT scan shows a dilated intrapancreatic CBD (black arrow) and a large retroperitoneal collection on the left side of the abdomen, crossing to the right side and surrounding the superior mesenteric vein (white arrows)"
+
+## rad1-26122700546c0-068
+- Image rocov2-test-007585: Risfandi M et al. (2022), CC BY, via PubMed Central (PMC8895582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8895582>. Published caption: "axial CT showing abdominal fluid collection adjacent to ventriculoperitoneal shunt catheter tip located on right abdomen"
+
+## rad1-26122700546c0-081
+- Image rocov2-test-009090: Zhou H et al. (2022), CC BY, via PubMed Central (PMC8881163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881163>. Published caption: "Regional lymph node metastases under EUS. (Several fused and enlarged lymph nodes about 1 cm in diameter were found, and N was the metastatic lymph node.)"
+
+## rad1-26122700546c0-085
+- Image rocov2-valid-008696: Ramachandra D et al. (2022), CC BY, via PubMed Central (PMC8933244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933244>. Published caption: "Axial section of triphasic CT of the abdomen.The arrow depicts a hypoenhancing, space-occupying lesion in the segment IV of the liver with peripheral enhancement on the portal phase."
+
+## rad1-26122700546c0-086
+- Image rocov2-test-004679: Bourusly M et al. (2021), CC BY, via PubMed Central (PMC8832051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8832051>. Published caption: "Frontal view of magnetic resonance imaging (MRI) of the abdomen. Wandering spleen (arrow) presented as a well-defined semilunar-shaped structure in the left lumbar region with the descending colon lateral and the left kidney posterior in the lower abdomen. It "
+
+## rad1-26122700546c0-097
+- Image rocov2-test-005420: Avva K et al. (2022), CC BY, via PubMed Central (PMC9199964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199964>. Published caption: "A computed tomography scan of the abdomen and pelvis. The peri-aortic and retroperitoneal lymph nodes are circled."

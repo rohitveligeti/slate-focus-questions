@@ -1333,3 +1333,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-067
 - Image rocov2-train-035639: Salihi R et al. (2014), CC BY, via PubMed Central (PMC3988897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3988897>. Published caption: "On axial fat-suppressed T1-weighted images after gadolinium administration the masses are strongly hypovascular with a peripheral rim-like enhancement."
+
+## rad1-26122700546c0-004
+- Image rocov2-valid-006708: Gordillo C et al. (2022), CC BY, via PubMed Central (PMC9055977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9055977>. Published caption: "Axial contrast-enhanced images of the pelvis demonstrating a large heterogeneous mass (red arrow) with calcifications (blue arrow)"
+
+## rad1-26122700546c0-024
+- Image rocov2-valid-008952: Alajjuri OA et al. (2022), CC BY, via PubMed Central (PMC9276994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276994>. Published caption: "An ultrasound scan showing severe polyhydramnios with a single DVP of 13.9 cm at 30 weeks and 2 days."
+
+## rad1-26122700546c0-045
+- Image rocov2-test-009335: Chan A et al. (2022), CC BY, via PubMed Central (PMC8958868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958868>. Published caption: "Axial, arterial phase post-contrast CT, through the pelvis, showing engorged, tortuous, right uterine artery (vertical arrow) and early filling of the right ovarian vein (horizontal arrow)."
+
+## rad1-26122700546c0-047
+- Image rocov2-train-031583: Hochstenbach R et al. (2018), CC BY, via PubMed Central (PMC5930198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5930198>. Published caption: "Ultrasound image at 11 + 6 weeks of gestation, immediately prior to sampling of chorionic villi from the viable fetus (long arrow). The chorionic villi of the demised fetus (short arrow) are clearly separated from those of the live fetus."
+
+## rad1-26122700546c0-056
+- Image rocov2-train-022102: Recker F et al. (2021), CC BY, via PubMed Central (PMC7985120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7985120>. Published caption: "Dichorionic–diamniotic twins showing a lambda sign in the first trimester"
+
+## rad1-26122700546c0-077
+- Image rocov2-train-001533: Ibilibor C et al. (2018), CC BY, via PubMed Central (PMC6008951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6008951>. Published caption: "Coronal view of pelvic CT image demonstrating emphysematous changes in the bulb of the corpus spongiosum."
+
+## rad1-26122700546c0-084
+- Image rocov2-train-035644: Ventura FL et al. (2021), CC BY, via PubMed Central (PMC8381446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381446>. Published caption: "CT demonstrating gas-filled structure within the posterior aspect of the prostate communicating with the adjacent rectum.CT: computed tomography"

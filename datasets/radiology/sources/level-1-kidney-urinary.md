@@ -2917,3 +2917,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700592be-069
 - Image rocov2-train-044851: Zachariou A et al. (2020), CC BY, via PubMed Central (PMC7542762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7542762>. Published caption: "CT confirmed the presence of a solid, well-delineated mass measuring 41 × 24 mm that appeared to arise from the bladder trigone wall"
+
+## rad1-26122700546c0-049
+- Image rocov2-train-024260: Yang Z et al. (2017), CC BY, via PubMed Central (PMC5734085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734085>. Published caption: "A prominent air-fluid level within the bladder on computed tomography."
+
+## rad1-26122700546c0-076
+- Image rocov2-train-026016: Del Vecchio S et al. (2017), CC BY, via PubMed Central (PMC5515896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5515896>. Published caption: "Coronal PET-MRI scan demonstrating a solitary enhancing lesion in the right renal hilum (arrow)."
+
+## rad1-26122700546c0-089
+- Image rocov2-train-047395: Al Sbihi AF et al. (2020), CC BY, via PubMed Central (PMC7847224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847224>. Published caption: "CT of abdomen-pelvis showed thickened bladder wall and polypoid projections into the bladder’s lumen"
