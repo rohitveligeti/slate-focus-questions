@@ -1,97 +1,140 @@
 {
  "run": "26122715575b12a7",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:29+00:00",
  "questions": {
-  "rad1-261226202563a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-068": {
-   "status": "claimed"
-  },
   "rad1-26122621150eb-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "consolidation only: exam signs and mechanism facts are used up"
   },
   "rad1-2612270148d27-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612270110fdf-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-2612270128a91-085": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-008": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass \"behind the airway\" with no clear organ or space"
   },
   "rad1-2612270148932-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in many organs, no cause"
   },
   "rad1-2612270049eeb-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass, compartment not stated"
   },
   "rad1-26122700484c0-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in many organs, no cause"
   },
   "rad1-2612270202110-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass and nodes, compartment not stated"
   },
   "rad1-261227001218c-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause"
   },
   "rad1-2612262337178-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause"
   },
   "rad1-2612270054d22-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Two mesoderm bars joined in the midline; The sternum itself looks destroyed next to the mass, so a sternal tumor (two mesoderm bars joining) is as defensible as a thymic or thyroid mass that moved down from the neck."
   },
-  "rad1-26122700552ed-031": {
-   "status": "claimed"
+  "rad1-2612270148474-053": {
+   "status": "failed",
+   "note": "The explanation says the arrow points to the left chest lesion, but the caption says the arrow marks the injection site in the right antecubital fossa."
   },
-  "rad1-2612270034181-088": {
-   "status": "claimed"
+  "rad1-2612270148474-043": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%; The reason for 'Pain referred to the shoulder tip' is false: the right phrenic nerve runs beside the superior vena cava, next to a right paramediastinal mass and not 'away from this finding', so this option is also defensible."
   },
-  "rad1-2612270029119-006": {
-   "status": "claimed"
+  "rad1-2612261621f7b-005": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612262340ee7-012": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 40%"
+  },
+  "rad1-2612270148b85-068": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612270012860-006": {
+   "status": "failed",
+   "note": "also defensible: Pain referred to the shoulder tip"
   },
   "rad1-2612270013f13-059": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715575b12a7-28",
+   "fact": "spiculated-breast-mass-8ea6a3"
+  },
+  "rad1-2612270128199-015": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-13",
+   "fact": "abnormal-tracer-uptake-in-the-sternum-d3a494"
+  },
+  "rad1-2612270004f09-002": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-12",
+   "fact": "right-upper-lobe-mass-with-high-tracer-u-d465a7"
+  },
+  "rad1-2612270034181-088": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-26",
+   "fact": "lung-nodule-8ed6d7"
+  },
+  "rad1-26122619297a9-011": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-07",
+   "fact": "hypermetabolic-mediastinal-lymph-nodes-a11f50"
+  },
+  "rad1-26122700484c0-042": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-10",
+   "fact": "destructive-lesion-of-the-right-second-r-98438f"
+  },
+  "rad1-261226202563a-085": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-00",
+   "fact": "pleural-effusion-b0ea69"
   },
   "rad1-26122700546c0-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715575b12a7-29",
+   "fact": "enlarged-axillary-lymph-nodes-4b0399"
+  },
+  "rad1-2612262355530-028": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-23",
+   "fact": "enlarged-mediastinal-lymph-nodes-fa01f1"
+  },
+  "rad1-2612270122205-071": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-18",
+   "fact": "right-diaphragmatic-pleural-masses-573d0b"
+  },
+  "rad1-2612270029119-006": {
+   "status": "used",
+   "question": "step1-26122715575b12a7-27",
+   "fact": "dense-mass-in-the-left-armpit-b74525"
   }
  }
 }

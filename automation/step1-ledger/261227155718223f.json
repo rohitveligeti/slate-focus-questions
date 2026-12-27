@@ -1,97 +1,149 @@
 {
  "run": "261227155718223f",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:28+00:00",
  "questions": {
-  "rad1-dx-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-074": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-035": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-042": {
-   "status": "claimed"
-  },
   "rad1-26122700481b8-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts used up"
   },
   "rad1-26122701488a3-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right hilum facts used up"
   },
   "rad1-2612270034e74-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts used up"
   },
   "rad1-2612270110f8b-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patches in both lungs, no cause"
   },
   "rad1-261226182173b-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "posterior mediastinal origin cannot be seen on this one view"
   },
   "rad1-2612262337178-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause"
   },
   "rad1-2612270148433-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts used up"
   },
   "rad1-26122700552ed-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy infiltrates, no cause"
   },
   "rad1-26122701228ad-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacity spans two zones, no lobe or cause"
   },
   "rad1-2612270122d52-009": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-2612270034f1f-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left lung opacity, no lobe or cause"
   },
   "rad1-2612262215b45-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion facts used up, and consolidation is present too"
+  },
+  "rad1-261227002793e-035": {
+   "status": "failed",
+   "note": "also defensible: It holds only a thin film of fluid; also defensible: Its capillaries inactivate bradykinin; The caption says only pneumomediastinum at mid-thoracic level, not that the air is anterior; the esophagus also lies in the mediastinum, so 'Its peristalsis clears refluxed acid' is a second right option and the key rests on a detail beyond the caption."
+  },
+  "rad1-2612270055a38-098": {
+   "status": "failed",
+   "note": "tester chose Its lymphoid gland shrinks with age; The frontal film alone does not separate an anterior mediastinal mass from a left hilar or left lung mass, so both the thymus option and the left main bronchus option can be defended."
+  },
+  "rad1-261226163458a-008": {
+   "status": "failed",
+   "note": "The caption says only a large mass in the right hemithorax, so placing it at the lung apex goes beyond the caption, and for a mass filling the right chest \"Right phrenic nerve, at the diaphragm\" is a second defensible option."
+  },
+  "rad1-2612262124fa1-022": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%; The explanation says the white area \"ends at a sharp lower edge\", which contradicts the caption's \"indistinct borders\"."
+  },
+  "rad1-dx-001": {
+   "status": "failed",
+   "note": "also defensible: Its capillaries inactivate bradykinin"
+  },
+  "rad1-26122621150eb-094": {
+   "status": "failed",
+   "note": "The caption says the effusion is from a pleuroperitoneal leak on CAPD, so dialysate crosses a defect in the diaphragm; the key and explanation give the wrong mechanism (excess pleural filtration over lymph flow) and leave the leak out."
+  },
+  "rad1-26122700136a0-023": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 31%"
+  },
+  "rad1-26122701223de-042": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Left phrenic nerve, on the pericardium; Left hilar opacity on a single frontal film lies between the recurrent nerve (arch/AP window) and the phrenic nerve (anterior to hilum); two defensible answers"
+  },
+  "rad1-2612262355530-061": {
+   "status": "used",
+   "question": "step1-261227155718223f-09",
+   "fact": "esophageal-mass-3076b7"
+  },
+  "rad1-2612270148148-043": {
+   "status": "used",
+   "question": "step1-261227155718223f-16",
+   "fact": "large-opacity-in-the-right-lower-chest-feb786"
   },
   "rad1-2612261525fd4-081": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227155718223f-29",
+   "fact": "cavitating-lung-mass-f33252"
+  },
+  "rad1-26122701224d4-033": {
+   "status": "used",
+   "question": "step1-261227155718223f-12",
+   "fact": "left-superior-mediastinal-mass-088674"
+  },
+  "rad1-2612262340ee7-075": {
+   "status": "used",
+   "question": "step1-261227155718223f-11",
+   "fact": "solitary-lung-nodule-0b426c"
+  },
+  "rad1-26122621264f7-074": {
+   "status": "used",
+   "question": "step1-261227155718223f-02",
+   "fact": "covid-19-pneumonia-a18c19"
+  },
+  "rad1-2612262242a77-067": {
+   "status": "used",
+   "question": "step1-261227155718223f-19",
+   "fact": "mass-next-to-the-left-pericardium-497fd1"
+  },
+  "rad1-2612270122d52-032": {
+   "status": "used",
+   "question": "step1-261227155718223f-22",
+   "fact": "cavitating-lung-opacities-3f1504"
+  },
+  "rad1-261227011003d-061": {
+   "status": "used",
+   "question": "step1-261227155718223f-04",
+   "fact": "left-basal-consolidation-ce5ec8"
+  },
+  "rad1-261226182224c-099": {
+   "status": "used",
+   "question": "step1-261227155718223f-10",
+   "fact": "bilateral-basal-lung-consolidation-f5463f"
   }
  }
 }

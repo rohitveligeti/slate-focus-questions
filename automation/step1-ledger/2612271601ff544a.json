@@ -1,97 +1,135 @@
 {
  "run": "2612271601ff544a",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:31+00:00",
  "questions": {
-  "rad1-2612261620821-097": {
-   "status": "claimed"
-  },
   "rad1-261226212503b-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "common liver and hepatocellular carcinoma facts are used up, and the lesion is faint"
   },
   "rad1-2612262355796-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver lesion with air, no cause given, and the liver facts are used up"
   },
   "rad1-2612262224c4e-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "many liver lesions, no cause given, and the liver facts are used up"
   },
   "rad1-26122700136a0-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver lesion with fluid, no cause given, and the liver facts are used up"
   },
   "rad1-2612262158f09-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left lobe liver mass, and the liver facts are used up"
   },
   "rad1-2612270043fbd-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lobe liver mass, and the liver facts are used up"
   },
   "rad1-2612261826e3b-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver and spleen are both abnormal, and the platelet fact is used up"
   },
   "rad1-261227002793e-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-083": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodes and a necrotic mass around many vessels, no single place"
   },
   "rad1-2612262233d3e-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-082": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "many small liver lesions, and the liver facts are used up"
   },
   "rad1-26122700592be-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel, peritoneal and node nodules together, no single place"
   },
-  "rad1-2612262354cff-045": {
-   "status": "claimed"
+  "rad1-26122701049c3-076": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270049603-075": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Old red cells are broken down; finding not visible; Organ is not identifiable with confidence (liver vs spleen); old red cells are also broken down in the liver by Kupffer cells; Second right option: old red cells are also broken down in healthy liver, by Kupffer cells, so 'Old red cells are broken down' is true at the arrow, and the reason given (that this happens "
+  },
+  "rad1-2612270003ea2-055": {
+   "status": "failed",
+   "note": "also defensible: Vitamin D gains a hydroxyl group"
+  },
+  "rad1-2612270110f8b-083": {
+   "status": "failed",
+   "note": "also defensible: Inferior vena cava"
   },
   "rad1-2612270128a91-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Mesenteric nerve plexus; also defensible: Left ureter; The huge mass surrounds the vena cava, mesenteric root and left ureter together; no single structure is clearly the one most directly pressed on.; The caption reports only a large retroperitoneal mass, with no side and no compression of the inferior vena cava, so the key goes beyond it, and pressure on the left "
   },
   "rad1-2612270122ba6-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
   },
-  "rad1-2612270011c2d-042": {
-   "status": "claimed"
+  "rad1-2612262355a03-050": {
+   "status": "failed",
+   "note": "also defensible: Littoral cells lining blood sinuses"
+  },
+  "rad1-2612270012860-075": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-25",
+   "fact": "lesion-in-segment-vii-of-the-liver-e4addb"
   },
   "rad1-2612270207a5d-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601ff544a-29",
+   "fact": "mass-compressing-the-common-bile-duct-0cd484"
+  },
+  "rad1-2612270011c2d-042": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-28",
+   "fact": "mass-in-the-neck-of-the-pancreas-88fc15"
+  },
+  "rad1-26122701102e7-078": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-11",
+   "fact": "dilated-loops-of-ileum-c90809"
+  },
+  "rad1-26122700211e5-017": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-24",
+   "fact": "nodular-liver-with-ascites-ab7e00"
+  },
+  "rad1-2612262354cff-045": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-22",
+   "fact": "partial-blockage-of-the-duodenum-38447e"
+  },
+  "rad1-26122701223d8-047": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-26",
+   "fact": "retroperitoneal-mass-beside-the-aorta-7eebb1"
+  },
+  "rad1-2612270012386-078": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-08",
+   "fact": "fatty-mass-in-the-root-of-the-mesentery-11c0c1"
+  },
+  "rad1-2612270033928-043": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-13",
+   "fact": "enlarged-pancreatic-head-11b514"
+  },
+  "rad1-261227011003d-055": {
+   "status": "used",
+   "question": "step1-2612271601ff544a-20",
+   "fact": "large-retroperitoneal-mass-around-the-le-6ab1c4"
   }
  }
 }

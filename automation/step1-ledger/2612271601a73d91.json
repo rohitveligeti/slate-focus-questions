@@ -1,73 +1,90 @@
 {
  "run": "2612271601a73d91",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:31+00:00",
  "questions": {
-  "rad1-26122701224d4-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-035": {
-   "status": "claimed"
-  },
   "rad1-261226215690a-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-060": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-073": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two enlarged organs, and the caption names no disease"
   },
   "rad1-2612270029119-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal masses with no exact place or cause"
   },
   "rad1-26122700570b5-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two different bowel segments are dilated and no cause is given"
+  },
+  "rad1-2612270005409-060": {
+   "status": "failed",
+   "note": "confidence 65; finding not visible; Arrowed structure looks like a vessel (duplicated left cava) or a node; identity not certain on this slice"
   },
   "rad1-26122701228ad-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: It is dense with islets of Langerhans; The skeleton is immature (open growth plates at the hips), which contradicts a 31-year-old woman. The arrows also mark both colon and small bowel, and a sentinel loop with colon cutoff could be read as pancreatitis, so the abnormal structure is unclear."
+  },
+  "rad1-2612270054d22-073": {
+   "status": "failed",
+   "note": "tester chose Venules that let in naive T cells"
   },
   "rad1-2612262319dac-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Acini filled with zymogen"
   },
-  "rad1-261226232956d-091": {
-   "status": "claimed"
+  "rad1-26122700355ad-023": {
+   "status": "failed",
+   "note": "confidence 72; Three different unexplained marks (liver, pancreatic tail, rounded structure by the aorta); the stem does not say which structure is meant"
   },
   "rad1-26122701224d4-019": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Villi on circular folds; The avid focus sits against the horizontal/fourth part of the duodenum in front of the aorta, so bowel with villi is a defensible reading; text alone: right at 24% and 32%"
+  },
+  "rad1-26122700353e0-063": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Dries stool by absorbing water"
+  },
+  "rad1-26122702027e8-023": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-09",
+   "fact": "liver-mass-d9c002"
+  },
+  "rad1-26122701224d4-021": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-00",
+   "fact": "common-bile-duct-dilatation-a7ec94"
+  },
+  "rad1-2612262155a7d-036": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-05",
+   "fact": "small-dark-lesion-in-the-left-lobe-of-th-9d25c0"
+  },
+  "rad1-261226232956d-091": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-20",
+   "fact": "common-bile-duct-stones-5d2357"
+  },
+  "rad1-2612270028b94-009": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-12",
+   "fact": "large-subcapsular-fluid-collection-of-th-3d5e4d"
+  },
+  "rad1-26122701487e4-045": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-11",
+   "fact": "pancreatic-mass-c41d4f"
+  },
+  "rad1-26122700274d4-032": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-16",
+   "fact": "small-bowel-obstruction-347e8f"
+  },
+  "rad1-2612270128199-046": {
+   "status": "used",
+   "question": "step1-2612271601a73d91-14",
+   "fact": "dilated-colon-583b47"
   }
  }
 }

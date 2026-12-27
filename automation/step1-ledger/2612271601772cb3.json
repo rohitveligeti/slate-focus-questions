@@ -1,97 +1,138 @@
 {
  "run": "2612271601772cb3",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:33+00:00",
  "questions": {
-  "rad1-2612270128a91-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-075": {
-   "status": "claimed"
-  },
   "rad1-2612270148474-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-005": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the caption places it by the course of a removed vein, which cannot be named on this slice"
   },
   "rad1-2612270011c2d-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy marrow signal in two bones, no cause given"
   },
   "rad1-261227004912c-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-048": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-051": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-064": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-026": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "collections with no cause given, and a second large pelvic abnormality on the same slice"
   },
   "rad1-2612270148fb2-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "septated mass all around the fat of the thigh; no cause and no one structure to ask about"
   },
   "rad1-2612270055545-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption says only thumb mass; the side of the thumb cannot be told"
+  },
+  "rad1-26122621262b3-071": {
+   "status": "failed",
+   "note": "also defensible: Toe flexion"
+  },
+  "rad1-2612270128a91-022": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270028b94-048": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 30%"
+  },
+  "rad1-26122701105c1-041": {
+   "status": "failed",
+   "note": "also defensible: Joint fluid gets trapped in a bursa; The stem gives a sore, stiff knee, but the caption places the lesion in the soft tissues of the anteromedial right thigh, so the symptom site does not fit."
+  },
+  "rad1-26122701481a3-078": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122701488a3-064": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Dorsalis pedis artery; finding not visible; The body region cannot be made out reliably on this cropped photo of a screen, so the nearest artery is a guess between wrist and ankle"
+  },
+  "rad1-2612270012860-087": {
+   "status": "failed",
+   "note": "also defensible: Quadratus plantae"
+  },
+  "rad1-2612262355772-042": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 35%"
+  },
+  "rad1-2612270122988-038": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Wrist extension"
+  },
+  "rad1-26122702027e8-016": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-08",
+   "fact": "femoral-shaft-fracture-509e47"
+  },
+  "rad1-2612270128199-075": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-03",
+   "fact": "lesion-arising-from-the-front-of-the-dis-5c3c80"
+  },
+  "rad1-26122700484c0-004": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-12",
+   "fact": "mass-on-the-medial-side-of-the-left-arm-a658fe"
+  },
+  "rad1-2612262354373-005": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-13",
+   "fact": "mass-of-the-calcaneus-with-extension-out-b32dc0"
+  },
+  "rad1-261227001218c-070": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-18",
+   "fact": "radial-neck-fracture-448808"
+  },
+  "rad1-2612270129bb7-005": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-07",
+   "fact": "distal-phalanx-fracture-5e292a"
+  },
+  "rad1-2612270110fdf-018": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-14",
+   "fact": "flexor-hallucis-longus-tendon-sheath-nod-6c641d"
   },
   "rad1-26122700216cd-054": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601772cb3-27",
+   "fact": "mass-along-the-right-ilium-at-the-sacroi-b648d5"
+  },
+  "rad1-261227000374e-026": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-21",
+   "fact": "cyclops-lesion-396d99"
+  },
+  "rad1-26122700211e5-007": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-05",
+   "fact": "radial-head-fracture-c27035"
+  },
+  "rad1-26122616190a6-064": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-20",
+   "fact": "fracture-of-the-posterior-process-of-the-2ea2ee"
+  },
+  "rad1-2612270017c2a-051": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-02",
+   "fact": "mass-between-the-iliopsoas-and-the-front-35393a"
+  },
+  "rad1-2612270012860-051": {
+   "status": "used",
+   "question": "step1-2612271601772cb3-19",
+   "fact": "soft-tissue-mass-on-the-top-of-the-big-t-39ad44"
   },
   "rad1-26122700481b8-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601772cb3-28",
+   "fact": "lytic-lesion-of-the-left-iliac-wing-681985"
   }
  }
 }

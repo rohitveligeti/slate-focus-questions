@@ -1,40 +1,58 @@
 {
  "run": "261227155798aeac",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:29+00:00",
  "questions": {
-  "rad1-26122621565ef-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-061": {
-   "status": "claimed"
-  },
   "rad1-26122700274d4-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-2612270129fbf-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause or place"
   },
   "rad1-2612270148474-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "subpleural ground-glass opacity, no cause"
   },
   "rad1-261227000374e-061": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no stated place, and a printed measurement covers it"
   },
   "rad1-2612270122988-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse ground-glass opacities, no cause"
+  },
+  "rad1-261226215676c-011": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
+  },
+  "rad1-2612270005409-065": {
+   "status": "failed",
+   "note": "also defensible: Colloid-filled follicles"
+  },
+  "rad1-26122621565ef-095": {
+   "status": "failed",
+   "note": "tester chose Surfactant protein C; finding not visible; Film does not separate lung consolidation from pleural or pericardial effusion, so calretinin (mesothelium) is equally defensible"
+  },
+  "rad1-2612270034e74-009": {
+   "status": "failed",
+   "note": "also defensible: Calretinin"
   },
   "rad1-2612270025f03-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227155798aeac-10",
+   "fact": "breast-mass-e93d64"
+  },
+  "rad1-2612261920338-061": {
+   "status": "used",
+   "question": "step1-261227155798aeac-01",
+   "fact": "covid-19-pneumonia-7b17d1"
   }
  }
 }

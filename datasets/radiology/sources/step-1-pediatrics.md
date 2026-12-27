@@ -839,3 +839,52 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271521950fb9-12
 - Sucrase-isomaltase is a brush border enzyme of the small intestine that digests disaccharides. Gudmand-Hoyer and Skovbjerg, Disaccharide digestion and maldigestion, Scand J Gastroenterol Suppl 1996 <https://pubmed.ncbi.nlm.nih.gov/8726284/>
 - Image from rad1-2612270202110-054: Image: Oukhouya MA et al. (2018), CC BY, via PubMed Central (PMC6691295). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6691295>. Published caption: "plain abdominal radiograph reveals air fluid levels and dilated loops of small bowel"
+
+## step1-2612271601c8cbc8-01
+- In congenital diaphragmatic hernia, disturbed development of the pleuroperitoneal folds often leaves the diaphragm incomplete, so organs herniate. Ameis D, Abnormal lung development in congenital diaphragmatic hernia, Semin Pediatr Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/28641748/>
+- Image from rad1-2612261621f7b-001: Image: Kostyk P et al. (2022), CC BY, via PubMed Central (PMC9001027). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001027>. Published caption: "Preoperative anteroposterior radiograph of infant demonstrating a left-sided congenital diaphragmatic hernia with resultant dextrocardia"
+
+## step1-2612271601c8cbc8-13
+- A lingual thyroid results when the thyroid gland, or remnants of it, does not descend from the foramen cecum to its normal place in front of the trachea. Massine et al., Lingual thyroid carcinoma: case report and review, 2001 <https://pubmed.ncbi.nlm.nih.gov/12186508/>
+- Image from rad1-26122700429ad-019: Image: Calcaterra V et al. (2021), CC BY, via PubMed Central (PMC8163152). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163152>. Published caption: "Thyroid ultrasound at birth in which the enlargement of the gland was detected (cursor 1 isthmus, 0.8 cm; cursor 2 antero–posterior diameter of the right lobe, 2.5 cm; cursor 3 antero–posterior diameter of the left lobe, 2.2 cm)."
+
+## step1-2612271601c8cbc8-10
+- The cavities within the telencephalon develop into the lateral ventricles. Comprehensive review of the cerebral aqueduct: anatomy, embryology, imaging, genetics, molecular, and pathology (PMC13291700) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13291700>
+- Image from rad1-2612261614554-068: Image: Kielaite D et al. (2022), CC BY, via PubMed Central (PMC9144227). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9144227>. Published caption: "Ventriculomegaly of the left lateral ventricle."
+
+## step1-2612271601c8cbc8-00
+- The deep branch of this artery passes behind the obturator externus tendon and then in front of the gemelli and obturator internus on its way to the hip capsule. Anatomy of the medial femoral circumflex artery and its surgical implications (PubMed 10963165) <https://pubmed.ncbi.nlm.nih.gov/10963165/>
+- Image from rad1-2612262132f08-022: Image: Tirta M et al. (2022), CC BY, via PubMed Central (PMC9441153). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441153>. Published caption: "Subluxation of the left femoral head in a nine-month girl with persistent septic arthritis of the hip.The yellow arrow shows the subluxation of the left femoral head. Fluoroscopy-assisted closed reduction was performed and maintained with a hip spica cast."
+
+## step1-2612271601c8cbc8-04
+- The distal colon and the rectum are hindgut structures; in the embryo the rectum is the posterior compartment left when the urorectal septum divides the cloaca. Struller et al., Peritoneal innervation: embryology and functional anatomy, Pleura Peritoneum 2017 <https://pubmed.ncbi.nlm.nih.gov/30911646/>
+- The urorectal septum divides the cloaca into the primary urogenital sinus in front and the rectum behind. <https://pubmed.ncbi.nlm.nih.gov/10504783/>
+- Image from rad1-261227002793e-068: Image: Laamrani FZ et al. (2014), CC BY, via PubMed Central (PMC4369303). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4369303>. Published caption: "A twenty-day-old female child with a failure to pass to meconium. Technique and findings: Image from a barium enema study shows an atretic inferior rectal segment (arrow) with a superior rectal pouch with no fistula"
+
+## step1-2612271601c8cbc8-17
+- Thyroglobulin, the protein that carries thyroid pre-hormones, is stored in the colloid of thyroid follicles before it is reabsorbed. Follicular thyroglobulin induces cathepsin H expression (PubMed 27998776) <https://pubmed.ncbi.nlm.nih.gov/27998776/>
+- Image from rad1-2612262355796-063: Image: Mansour C et al. (2020), CC BY, via PubMed Central (PMC7594903). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594903>. Published caption: "Enlarged thyroid in an infant with dyshormonogenesis due to a thyroid peroxidase gene defect (patient P6 in Table 1). The thyroid lobe is too large to be shown on one image so that its length had to be estimated by extrapolation."
+
+## step1-2612271601c8cbc8-14
+- The right hepatic artery is an end artery that gives the sole arterial supply to the right lobe of the liver. Dandekar et al., Right Hepatic Artery: A Cadaver Investigation, Anat Res Int 2015 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4695647/>
+- Image from rad1-2612270003e25-026: Image: Zhuang H et al. (2011), CC BY, via PubMed Central (PMC3141754). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141754>. Published caption: "HBL in the right lobe of the liver in a 2-year-old girl. A grey scale ultrasound image revealed the septa within the lesions (arrow)."
+
+## step1-2612271601c8cbc8-05
+- The left anterior descending artery is the principal arterial supply of the anterior wall of the left ventricle. StatPearls, Anatomy, Thorax, Heart Left Anterior Descending (LAD) Artery <https://www.statpearls.com/point-of-care/24148>
+- Image from rad1-2612261630c29-030: Image: Martins AC et al. (2014), CC BY, via PubMed Central (PMC3945074). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945074>. Published caption: "Chest radiography showing cardiomegaly. There is marked dilation of the left ventricle and increased pulmonary blood flow."
+
+## step1-2612271601c8cbc8-11
+- Hematopoietic stem cells make definitive red blood cells in the fetal liver, then move to the bone marrow toward the end of gestation. Barminko et al, Development and differentiation of the erythroid lineage in mammals, Dev Comp Immunol 2016 <https://pubmed.ncbi.nlm.nih.gov/26709231/>
+- Image from rad1-2612262319dac-050: Image: Uehara Y et al. (2021), CC BY, via PubMed Central (PMC8022363). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022363>. Published caption: "US at 10 days of life. It revealed multiple hypoechoic liver nodules (arrow)"
+
+## step1-2612271601c8cbc8-07
+- The superficial temporal artery divides above the ear into frontal and parietal branches that run over the side of the cranium. Tubbs et al., Superficial temporal artery as an external landmark for deeper-lying brain structures <https://pubmed.ncbi.nlm.nih.gov/16795025/>
+- Image from rad1-2612262126cee-010: Image: Petraglia AL et al. (2010), CC BY, via PubMed Central (PMC2940094). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2940094>. Published caption: "Non-contrast head CT of infant demonstrating soft tissue fluid collection. The Hounsfield units were consistent with water/ CSF. No fractures were identified"
+
+## step1-2612271601c8cbc8-06
+- The natriuretic peptides, including atrial natriuretic peptide, are produced mainly in the cardiac atria under normal conditions. Panagopoulou, NTproBNP in cardiac diseases (PubMed 23470072) <https://pubmed.ncbi.nlm.nih.gov/23470072/>
+- Image from rad1-2612261613755-098: Image: Upadhyay S et al. (2010), CC BY, via PubMed Central (PMC2938499). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938499>. Published caption: "Chest X-ray demonstrating massive cardiomegaly with oligemic appearing lung fields"
+
+## step1-2612271601c8cbc8-03
+- The left colic artery helped supply the splenic flexure in all four arterial patterns seen on three-dimensional CT, usually together with a branch of the middle colic artery. Tanaka et al., Arterial anatomy of the splenic flexure using preoperative three-dimensional CT, Int J Colorectal Dis 2019 <https://pubmed.ncbi.nlm.nih.gov/30955075/>
+- Image from rad1-2612262156138-078: Image: Chen HD et al. (2014), CC BY, via PubMed Central (PMC4064280). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4064280>. Published caption: "Case 3. A 2-month-old female exhibited delayed meconium passage and abdominal distension and vomiting at 10 days after birth. Barium enema revealed an atresia at the splenic side of the colon (yellow arrow), and an air shadow at the ileum (red arrow) indicating expansion."

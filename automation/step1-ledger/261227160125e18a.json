@@ -1,97 +1,133 @@
 {
  "run": "261227160125e18a",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:38+00:00",
  "questions": {
-  "rad1-2612261614554-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-089": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-089": {
-   "status": "claimed"
-  },
   "rad1-26122701105c1-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one slice of a pelvis-filling mass, the organ of origin cannot be told"
   },
   "rad1-2612270055a38-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "midline mass over the bladder looks uterine, ovary cannot be told"
   },
   "rad1-2612270054d22-047": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "masses blend with bowel and muscle, adnexal site not clear to a student"
   },
   "rad1-261227001077c-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "several fluid-filled structures, fundus mass is hard to tell"
   },
   "rad1-26122700136a0-062": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fat-containing mass looks like an ovarian dermoid, uterine origin not clear"
   },
   "rad1-2612270042188-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fat-containing mass looks like an ovarian dermoid, uterine origin not clear"
   },
-  "rad1-2612270028b94-063": {
-   "status": "claimed"
+  "rad1-2612262355796-076": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cropped biopsy view, adnexal origin cannot be told"
   },
-  "rad1-2612270021d9c-036": {
-   "status": "claimed"
+  "rad1-2612270129fbf-062": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bowel dilation is subtle and the pregnant uterus dominates"
+  },
+  "rad1-2612270122d52-066": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ovarian origin cannot be told on this low-contrast slice"
+  },
+  "rad1-2612270110f7f-091": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "uterus, ovary and bladder cannot be told apart on this slice"
   },
   "rad1-2612270012860-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass involves uterus, bowel and omentum, no single place"
+  },
+  "rad1-2612270021d9c-036": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "small septated left adnexal lesion, organ not stated"
+  },
+  "rad1-2612270129bb7-074": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed fat and calcium mass, nature not stated and looks like a dermoid"
+  },
+  "rad1-2612270128a91-086": {
+   "status": "failed",
+   "note": "Printed words on the image read LEFT OVARY, which names the organ the question asks the student to identify.; text alone: right at 26% and 32%"
+  },
+  "rad1-2612270028b94-063": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Granulosa cell; finding not visible; The measured structure cannot be told apart from an ovary or bowel loop on this single slice, so the organ is a guess"
+  },
+  "rad1-26122700546c0-045": {
+   "status": "failed",
+   "note": "also defensible: Blood is trapped behind a tight outlet; text alone: right at 32% and 27%"
+  },
+  "rad1-261227000374e-088": {
+   "status": "failed",
+   "note": "tester chose Hangs from the suspensory ligament"
+  },
+  "rad1-2612270048b26-076": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270043fbd-057": {
+   "status": "failed",
+   "note": "also defensible: Granulosa cell"
+  },
+  "rad1-261226232471b-032": {
+   "status": "failed",
+   "note": "tester chose Reached through the posterior fornix; finding not visible"
+  },
+  "rad1-2612270034181-031": {
+   "status": "failed",
+   "note": "also defensible: Moves eggs by cilia and muscle; text alone: right at 25% and 35%"
+  },
+  "rad1-26122700355ad-034": {
+   "status": "failed",
+   "note": "tester chose Turns androgens into estrogens; finding not visible; Three sets of arrows and an unclear origin: the mass could be ovarian or a uterine fibroid, so ovary and uterus are both defensible"
+  },
+  "rad1-26122701102e7-063": {
+   "status": "used",
+   "question": "step1-261227160125e18a-17",
+   "fact": "testicular-mass-e4efe5"
+  },
+  "rad1-26122621254a9-087": {
+   "status": "used",
+   "question": "step1-261227160125e18a-02",
+   "fact": "rigid-pipe-like-fallopian-tubes-546ac3"
+  },
+  "rad1-2612261614554-057": {
+   "status": "used",
+   "question": "step1-261227160125e18a-00",
+   "fact": "cornual-ectopic-pregnancy-b6659a"
+  },
+  "rad1-2612270055a38-089": {
+   "status": "used",
+   "question": "step1-261227160125e18a-01",
+   "fact": "hematocervix-cervix-distended-with-blood-434120"
+  },
+  "rad1-2612270148fb2-073": {
+   "status": "used",
+   "question": "step1-261227160125e18a-16",
+   "fact": "ovarian-vein-thrombosis-b2beb1"
   }
  }
 }

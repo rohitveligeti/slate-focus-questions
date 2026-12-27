@@ -1,97 +1,140 @@
 {
  "run": "26122715570cc28a",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:28+00:00",
  "questions": {
-  "rad1-2612261925fa9-017": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-078": {
-   "status": "claimed"
-  },
   "rad1-2612262003b9f-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumothorax facts used up"
   },
   "rad1-2612270110410-030": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-070": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multiple lung lesions, no place"
   },
   "rad1-2612270148932-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612262333cd6-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass, no cause or place in caption"
   },
   "rad1-2612262030e14-004": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation and pneumothorax together, no cause"
   },
   "rad1-2612270022437-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodes too subtle on this slice"
   },
   "rad1-2612270049603-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122700546c0-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumomediastinum facts used up"
   },
-  "rad1-2612261620821-059": {
-   "status": "claimed"
+  "rad1-261227001077c-070": {
+   "status": "failed",
+   "note": "also defensible: Spleen"
   },
   "rad1-26122701487e4-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Pulling the coracoid process down"
   },
-  "rad1-2612262157ca5-010": {
-   "status": "claimed"
+  "rad1-2612270202110-055": {
+   "status": "failed",
+   "note": "tester chose Fenfluramine"
+  },
+  "rad1-26122619297a9-034": {
+   "status": "failed",
+   "note": "confidence 66; Second right option: interferon alfa can also cause pleural effusion (case report, Takeda 2000, PMID 11100369), and the stem asks only which drug 'can cause' it."
+  },
+  "rad1-26122701049c3-095": {
+   "status": "failed",
+   "note": "tester chose Cells with lamellar bodies; Lung cavity and large pleural collection are both prominent, so mesothelium with microvilli is as defensible as lamellar body cells"
+  },
+  "rad1-2612270055a38-015": {
+   "status": "failed",
+   "note": "also defensible: Aortic arch"
+  },
+  "rad1-2612261620821-059": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
+  },
+  "rad1-2612270049603-089": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-09",
+   "fact": "covid-19-pneumonia-7b17d1"
   },
   "rad1-2612270034181-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715570cc28a-27",
+   "fact": "cavitating-lung-mass-f33252"
   },
-  "rad1-2612270028b94-041": {
-   "status": "claimed"
+  "rad1-2612262157ca5-010": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-26",
+   "fact": "bony-mass-on-the-right-mandible-9ef1ef"
+  },
+  "rad1-2612262126cee-043": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-19",
+   "fact": "enlarged-subcarinal-lymph-nodes-0e8589"
+  },
+  "rad1-26122700592be-012": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-13",
+   "fact": "enlarged-hilar-lymph-nodes-d3d6bf"
   },
   "rad1-2612270035faf-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715570cc28a-29",
+   "fact": "right-paratracheal-mass-44f085"
+  },
+  "rad1-26122700571c6-015": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-04",
+   "fact": "right-lower-lobe-lung-nodule-aa2a00"
+  },
+  "rad1-2612262237589-022": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-15",
+   "fact": "mass-in-the-left-lower-lung-field-489898"
+  },
+  "rad1-26122701102e7-082": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-12",
+   "fact": "thymoma-23281b"
+  },
+  "rad1-2612270033928-023": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-22",
+   "fact": "coracoid-process-fracture-40eeed"
+  },
+  "rad1-2612270028b94-041": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-28",
+   "fact": "right-upper-lobe-nodule-683ef9"
+  },
+  "rad1-2612261925fa9-017": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-00",
+   "fact": "pneumomediastinum-96e437"
+  },
+  "rad1-26122700211e5-051": {
+   "status": "used",
+   "question": "step1-26122715570cc28a-07",
+   "fact": "right-upper-lobe-mass-7ce862"
   }
  }
 }

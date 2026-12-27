@@ -1,28 +1,40 @@
 {
  "run": "26122715576c16f2",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:30+00:00",
  "questions": {
-  "rad1-2612270110f8b-057": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-018": {
-   "status": "claimed"
-  },
   "rad1-2612270043fbd-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse ground-glass opacities in both lungs, no cause in caption"
   },
   "rad1-2612270207a5d-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause in caption"
+  },
+  "rad1-2612270110f8b-057": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122622286c6-074": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Bronchial arteries often feed it; A one-sided white-out with shift away can be effusion or tumor on this film, and low oncotic pressure typically gives bilateral effusions without shift, so the key teaches a poor fit"
   },
   "rad1-2612270049eeb-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715576c16f2-06",
+   "fact": "right-breast-mass-a6f299"
+  },
+  "rad1-2612261920338-018": {
+   "status": "used",
+   "question": "step1-26122715576c16f2-02",
+   "fact": "lung-tumor-add392"
+  },
+  "rad1-26122701104e8-050": {
+   "status": "used",
+   "question": "step1-26122715576c16f2-04",
+   "fact": "anterior-mediastinal-mass-b0d557"
   }
  }
 }

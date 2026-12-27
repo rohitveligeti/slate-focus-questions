@@ -1,73 +1,80 @@
 {
  "run": "2612271601ca6006",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:37+00:00",
  "questions": {
-  "rad1-2612261530834-099": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-053": {
-   "status": "claimed"
-  },
   "rad1-2612270148433-046": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-005": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid near the kidney with no cause and no exact space"
   },
   "rad1-2612270122d52-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny lesion on a small dark image"
   },
   "rad1-26122700546c0-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "kidney hilum cannot be told from the adrenal area on this fused scan"
   },
-  "rad1-2612270004f09-054": {
-   "status": "claimed"
+  "rad1-2612261613755-052": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pancreatic polypeptide"
   },
-  "rad1-2612270116d5a-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-087": {
-   "status": "claimed"
+  "rad1-2612262337178-023": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
   "rad1-2612270129fbf-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601ca6006-17",
+   "fact": "right-kidney-mass-29507a"
   },
-  "rad1-2612270055545-054": {
-   "status": "claimed"
+  "rad1-2612261616ac3-079": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-05",
+   "fact": "bladder-tumor-abfaeb"
+  },
+  "rad1-261227002243c-057": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-03",
+   "fact": "left-adrenal-mass-980e02"
+  },
+  "rad1-26122700211e5-005": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-06",
+   "fact": "bladder-lesion-304d45"
+  },
+  "rad1-2612262125fd6-087": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-16",
+   "fact": "hydrocele-14dec1"
   },
   "rad1-261226202563a-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601ca6006-19",
+   "fact": "contrast-leaking-from-the-ureter-into-a-204c7c"
+  },
+  "rad1-2612270116d5a-037": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-15",
+   "fact": "left-adrenal-mass-1d1c13"
   },
   "rad1-261227011001a-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601ca6006-20",
+   "fact": "dilated-posterior-urethra-0321d6"
   },
-  "rad1-2612270048fb6-070": {
-   "status": "claimed"
+  "rad1-26122700592be-053": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-01",
+   "fact": "right-exophytic-renal-lesion-2087b3"
+  },
+  "rad1-2612270128a91-094": {
+   "status": "used",
+   "question": "step1-2612271601ca6006-09",
+   "fact": "prostate-mass-099c62"
   }
  }
 }

@@ -1,25 +1,26 @@
 {
  "run": "261227160184aafc",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:37+00:00",
  "questions": {
-  "rad1-2612262220634-019": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-073": {
-   "status": "claimed"
-  },
   "rad1-26122701105c1-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart with no chamber and no cause"
   },
   "rad1-2612270148148-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Muffled heart sounds"
+  },
+  "rad1-2612262030e14-073": {
+   "status": "used",
+   "question": "step1-261227160184aafc-02",
+   "fact": "aortic-dissection-d68c07"
+  },
+  "rad1-2612270055a38-061": {
+   "status": "used",
+   "question": "step1-261227160184aafc-04",
+   "fact": "left-atrial-mass-9e42fc"
   }
  }
 }

@@ -1,49 +1,49 @@
 {
  "run": "26122716014054e4",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:35+00:00",
  "questions": {
   "rad1-2612261630c29-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-048": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 42%"
   },
   "rad1-26122700570b5-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only \"a nodular lesion\" on MRI and never names the breast, so the diagnosis of a breast nodule, on which the key wholly depends, goes beyond the caption."
   },
-  "rad1-2612270033928-012": {
-   "status": "claimed"
+  "rad1-2612270122af5-048": {
+   "status": "failed",
+   "note": "also defensible: Lung glides against the chest wall"
+  },
+  "rad1-26122701224d4-024": {
+   "status": "used",
+   "question": "step1-26122716014054e4-07",
+   "fact": "right-breast-mass-94c5f7"
+  },
+  "rad1-26122700592be-090": {
+   "status": "used",
+   "question": "step1-26122716014054e4-01",
+   "fact": "lung-tumor-217088"
+  },
+  "rad1-2612270122af5-008": {
+   "status": "used",
+   "question": "step1-26122716014054e4-05",
+   "fact": "spiculated-breast-mass-8ea6a3"
+  },
+  "rad1-26122621565ef-003": {
+   "status": "used",
+   "question": "step1-26122716014054e4-08",
+   "fact": "mass-beside-the-spine-in-the-left-chest-47cb98"
+  },
+  "rad1-2612262355530-018": {
+   "status": "used",
+   "question": "step1-26122716014054e4-10",
+   "fact": "mass-bulging-into-the-left-atrium-bcdd27"
+  },
+  "rad1-26122700571c6-025": {
+   "status": "used",
+   "question": "step1-26122716014054e4-02",
+   "fact": "absent-thymic-shadow-e388b9"
   }
  }
 }

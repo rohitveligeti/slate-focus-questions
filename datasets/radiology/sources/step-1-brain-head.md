@@ -3824,3 +3824,41 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271521f7bfde-02
 - The striatum and its connections control procedural or habit memory, while the hippocampus and nearby temporal structures control declarative memory. Izquierdo et al., The connection between the hippocampal and the striatal memory systems, Neurotox Res 2006 <https://pubmed.ncbi.nlm.nih.gov/17062373/>
 - Image from rad1-2612270148433-045: Image: Thapa L et al. (2022), CC BY, via PubMed Central (PMC9297353). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297353>. Published caption: "MRI (T2WI) of the brain showing abnormal hyperintensity in bilateral basal ganglia."
+
+## step1-2612271601215dc3-24
+- The anterior pituitary makes growth hormone, prolactin, FSH, LH, TSH and ACTH. StatPearls, Physiology, Pituitary Gland <https://www.statpearls.com/point-of-care/767>
+- Image from rad1-2612262024b44-016: Image: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8923258). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923258>. Published caption: "MRI showing pituitary tumor"
+
+## step1-2612271601215dc3-17
+- Ischemic stroke is the main cause of homonymous hemianopia from occipital lobe lesions, which usually cause no other neurologic signs. Zhang X et al., Homonymous hemianopia in stroke <https://pubmed.ncbi.nlm.nih.gov/16966935/>
+- Image from rad1-2612270002330-005: Image: Helsen G et al. (2011), CC BY, via PubMed Central (PMC3099216). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099216>. Published caption: "Axial T2-weighted brain MRI shows a large left-sided hyperintense occipital lesion."
+
+## step1-2612271601215dc3-10
+- The rhombencephalon later becomes the metencephalon and the myelencephalon, and the metencephalon forms the cerebellum and pons. Comprehensive review of the cerebral aqueduct: anatomy, embryology, imaging, genetics, molecular, and pathology (PMC13291700) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13291700/>
+- The cerebellum and pons develop from the metencephalon. <https://www.ncbi.nlm.nih.gov/sites/books/NBK563181/>
+- Image from rad1-2612270021e10-017: Image: Kurihara I et al. (2021), CC BY, via PubMed Central (PMC8294046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294046>. Published caption: "Magnetic resonance imaging of the brain. On diffusion‐weighted images, there is a high‐signal area on the left cerebellum (arrow head)"
+
+## step1-2612271601215dc3-01
+- Bridging veins run between the brain surface and the superior sagittal sinus in the subdural compartment, and their rupture causes subdural bleeding. Bridging veins and autopsy findings in abusive head trauma <https://pubmed.ncbi.nlm.nih.gov/25698365/>
+- Bridging veins drain blood from the cerebral cortex into the dural sinuses, and their rupture can produce an acute subdural hematoma. <https://pubmed.ncbi.nlm.nih.gov/32535740/>
+- Image from rad1-2612262125fd6-054: Image: Copley PC et al. (2021), CC BY, via PubMed Central (PMC8116277). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116277>. Published caption: "T2-weighted axial MRI. Large right-sided subdural haematoma with severe midline shift. In addition to effacement of the right lateral ventricle, there is enlargement of the trigone of the left lateral ventricle consistent with left-sided hydrocephalus"
+
+## step1-2612271601215dc3-07
+- Myelinating oligodendrocytes release lactate through the transporter MCT1, and axons use it to make ATP in their mitochondria. Saab et al., The role of myelin and oligodendrocytes in axonal energy metabolism, Curr Opin Neurobiol 2013 <https://pubmed.ncbi.nlm.nih.gov/24094633/>
+- Image from rad1-2612270011c2d-003: Image: Yang TH et al. (2022), CC BY, via PubMed Central (PMC9009014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009014>. Published caption: "Multiple patches of high signal intensities involving bilateral periventricular white matter on T2-weighted and FLAIR image (Red arrow)"
+
+## step1-2612271601215dc3-12
+- The coronal suture lies between the frontal bone, which is derived from neural crest, and the parietal bone, which is derived from paraxial mesoderm. Siismets and Hatch, Cranial Neural Crest Cells and Their Role in the Pathogenesis of Craniofacial Anomalies, J Dev Biol 2020 <https://pubmed.ncbi.nlm.nih.gov/32916911/>
+- Image from rad1-2612270012860-026: Image: Kuykendall LV et al. (2013), CC BY, via PubMed Central (PMC3922231). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922231>. Published caption: "Left image: Magnetic resonance imaging coronal image of the head demonstrating enhancing mass of the right frontal bone with epidural extension into the extra-axial space overlying the right frontal lobe with mild associated mass effect."
+
+## step1-2612271601215dc3-26
+- Osteoclasts are multinucleated bone-resorbing cells that come from the monocyte and macrophage lineage and form by repeated fusion of precursor cells. Takito and Nonaka, Osteoclasts at bone remodeling: order from order, Results Probl Cell Differ 2024 <https://pubmed.ncbi.nlm.nih.gov/37996681/>
+- Image from rad1-26122700286f3-013: Image: Desai VD et al. (2013), CC BY, via PubMed Central (PMC4034643). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034643>. Published caption: "AP skull shows multiple lytic lesions in the frontal and parietal bones"
+
+## step1-2612271601215dc3-19
+- The choroid plexus is made of epithelial cells on a basal lamina that produce the cerebrospinal fluid, and tight junctions between them form the blood-CSF barrier. Kaur et al., The Choroid Plexus in Healthy and Diseased Brain, J Neuropathol Exp Neurol 2016 <https://pubmed.ncbi.nlm.nih.gov/26888305/>
+- Image from rad1-2612270110410-035: Image: Bin Saqyan TM et al. (2021), CC BY, via PubMed Central (PMC8606019). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606019>. Published caption: "Magnetic Resonance ImagingMagnetic resonance T2-weighted image demonstrated enlarged ventricles, widening of the Sylvian fissure, and narrow sulci at the vertex."
+
+## step1-2612271601215dc3-21
+- The parietal bone arises from paraxial mesoderm, while the frontal bone is of neural crest origin. Li, Activation of FGF signaling mediates proliferative and osteogenic differences between neural crest derived frontal and mesoderm parietal derived bone (2010) <https://pubmed.ncbi.nlm.nih.gov/21124973/>
+- Image from rad1-2612262124a08-087: Image: Fadoukhair Z et al. (2011), CC BY, via PubMed Central (PMC3201612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3201612>. Published caption: "Sagittal T1 flair showing an expansive tumor that affects the right parietal bone in a 42-years old patient with primary non Hodgkin's lymphoma of the cranial vault"

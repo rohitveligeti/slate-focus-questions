@@ -774,3 +774,35 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271521406676-09
 - Fetal bowel perforation typically results in sterile meconium ascites, pseudocysts or calcification in the fetus. Fetal extraperitoneal rectal perforation: a rare neonatal emergency <https://pubmed.ncbi.nlm.nih.gov/19573670/>
 - Image from rad1-26122701102e7-035: Image: Erol SA et al. (2018), CC BY, via PubMed Central (PMC6085520). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6085520>. Published caption: "Preoperative ultrasonographic examination showed a 370 mm fetal abdominal circumference and an enlarged intestinal ring of 30 mm in diameter with intraabdominal calcifications at 38th gestational weeks"
+
+## step1-261227160125e18a-17
+- Tight junctions between neighboring Sertoli cells form part of the blood-testis barrier, which keeps developing germ cells away from the immune system. Stanton PG, Regulation of the blood-testis barrier (2016) <https://pubmed.ncbi.nlm.nih.gov/27353840/>
+- Image from rad1-26122701102e7-063: Image: He L et al. (2013), CC BY, via PubMed Central (PMC3789079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789079>. Published caption: "CT scan of the scrotum demonstrating a large hyperdense mass measuring ∼5.5×5 cm in the right testicular region. CT, computed tomography."
+
+## step1-261227160125e18a-02
+- The fallopian tube moves eggs, sperm and embryos by muscle contractions, ciliary beating and flow of secretions. Lyons RA et al., The reproductive significance of human Fallopian tube cilia. Hum Reprod Update 2006 <https://pubmed.ncbi.nlm.nih.gov/16565155/>
+- Image from rad1-26122621254a9-087: Image: Phillips CH et al. (2015), CC BY, via PubMed Central (PMC5424419). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424419>. Published caption: "36 year-old G2P1A1 female with a history of infertility × 3 years, presenting for baseline assessment of tubal patency prior to initiation of ART. HSG demonstrates normal contour of the endometrial cavity. The left fallopian tube opacifies normally and demonstrates free intraperitoneal spill. The right fallopian tube fills with contrast, but terminates abruptly near its terminus (arrowhead). No right sided contrast spill is identified, diagnostic of distal tubal obstruction. This tubal obstruction was not appreciated on TVS or HSC"
+
+## step1-261227160125e18a-00
+- In a cornual pregnancy the embryo implants in the interstitial part of the fallopian tube, which runs through the uterine muscle wall. Gaetani M et al., Cornual Pregnancy <https://pmc.ncbi.nlm.nih.gov/articles/PMC10553601/>
+- Image from rad1-2612261614554-057: Image: Listijono DR et al. (2021), CC BY, via PubMed Central (PMC7960069). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7960069>. Published caption: "Ultrasound image of a right-sided cornual ectopic pregnancy."
+
+## step1-261227160125e18a-01
+- Hematocervix, a cervix distended by retained menstrual blood, results from an obstruction of the way out for the blood. Hernandez-Valencia M, Hematocervix, a new variety of hematometra (2014) <https://pubmed.ncbi.nlm.nih.gov/25826960/>
+- Image from rad1-2612270055a38-089: Image: Tannus S et al. (2009), CC BY, via PubMed Central (PMC2804733). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804733>. Published caption: "Ct scan of the abdomen reveals a distended urinary bladder (B) and adjacent distended Hematocervix (C)."
+
+## step1-261227160125e18a-16
+- The ovarian vessels run in the infundibulopelvic ligament, also called the suspensory ligament of the ovary. Jadoul et al., Laparoscopic ovariectomy for whole ovary cryopreservation, Fertil Steril 2007 <https://pubmed.ncbi.nlm.nih.gov/17173904/>
+- Image from rad1-2612270148fb2-073: Image: Tian Y et al. (2021), CC BY, via PubMed Central (PMC8702359). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702359>. Published caption: "CT A/P. The asterisks mark the enlarging right ovarian lesion and a new left ovarian lesion."
+
+## step1-2612271601f299d2-21
+- A migrated intrauterine contraceptive device can act as the nidus on which a bladder stone forms. De Silva WSL, Large bladder stone caused by a migrated intrauterine device (2017) <https://pubmed.ncbi.nlm.nih.gov/29058619/>
+- Image from rad1-2612262355530-024: Image: Ago BU et al. (2022), CC BY, via PubMed Central (PMC9463750). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9463750>. Published caption: "plain X-ray of the pelvis; a calcified bladder mass is noted with the intrauterine contraceptive device embedded in it"
+
+## step1-2612271601f299d2-28
+- The functional layer of the endometrium separates after progesterone withdrawal, which is menstruation, and the basal layer then regrows it. Maruyama and Yoshimura, Mechanisms for differentiation and regeneration of the uterine endometrium, Endocr J 2008 <https://pubmed.ncbi.nlm.nih.gov/18580040/>
+- Image from rad1-26122701049c3-083: Image: Zhao X et al. (2022), CC BY, via PubMed Central (PMC8928164). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8928164>. Published caption: "The mass (horizontal arrow) showed hyperintense signal on T-2 weighted Magnetic resonance imaging (MRI) image. It was protruding outward compressing the endometrium but not communicating with the uterine cavity."
+
+## step1-2612271601f299d2-29
+- A large mass between the vagina and rectum can compress the rectum and cause severe constipation. Nasu K et al., Gastrointestinal stromal tumor arising in the rectovaginal septum, Int J Gynecol Cancer 2004 <https://pubmed.ncbi.nlm.nih.gov/15086741/>
+- Image from rad1-2612270122af5-076: Image: Kim JH et al. (2021), CC BY, via PubMed Central (PMC8274046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274046>. Published caption: "Magnetic Resonance Imaging of the pelvis finding of a rectovaginal mass which invades vaginal and rectal wall"

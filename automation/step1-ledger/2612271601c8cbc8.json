@@ -1,61 +1,84 @@
 {
  "run": "2612271601c8cbc8",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:38+00:00",
  "questions": {
-  "rad1-2612262132f08-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-078": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-010": {
-   "status": "claimed"
-  },
   "rad1-261227002820a-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption describes bone in a mass but names no diagnosis or exact place"
   },
   "rad1-2612270017c2a-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-26122621269c7-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Stem calls this a scan from a baby boy, but the image is a prenatal ultrasound of a fetal head; text alone: right at 28% and 42%; The stem calls the patient 'a baby boy', but the caption describes a fetus scanned by transabdominal ultrasound at 20 weeks 6 days and gives no sex."
+  },
+  "rad1-2612262034a81-060": {
+   "status": "failed",
+   "note": "The caption says only 'a large, solid, expansive tumor' of the left kidney, but the explanation states it is a Wilms tumor; at 6 months a mesoblastic nephroma or rhabdoid tumor is also possible, so the diagnosis goes beyond the caption (the key itself, metanephric blastema for the kidney, is right)."
+  },
+  "rad1-2612261621f7b-001": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-01",
+   "fact": "congenital-diaphragmatic-hernia-7eccf1"
+  },
+  "rad1-26122700429ad-019": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-13",
+   "fact": "lingual-thyroid-24aa86"
+  },
+  "rad1-2612261614554-068": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-10",
+   "fact": "dilated-lateral-ventricle-1cdd84"
+  },
+  "rad1-2612262132f08-022": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-00",
+   "fact": "femoral-neck-fracture-bd9d14"
+  },
+  "rad1-261227002793e-068": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-04",
+   "fact": "rectal-mass-326266"
   },
   "rad1-2612262355796-063": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-17",
+   "fact": "enlarged-thyroid-gland-41a546"
+  },
+  "rad1-2612270003e25-026": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-14",
+   "fact": "lesion-in-the-right-lobe-of-the-liver-73f785"
+  },
+  "rad1-2612261630c29-030": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-05",
+   "fact": "left-anterior-descending-artery-arising-46f9e6"
+  },
+  "rad1-2612262319dac-050": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-11",
+   "fact": "liver-tumors-022c24"
+  },
+  "rad1-2612262126cee-010": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-07",
+   "fact": "multiple-lytic-skull-lesions-c6d6b5"
+  },
+  "rad1-2612261613755-098": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-06",
+   "fact": "cardiomegaly-8832fa"
+  },
+  "rad1-2612262156138-078": {
+   "status": "used",
+   "question": "step1-2612271601c8cbc8-03",
+   "fact": "colonic-obstruction-at-the-splenic-flexu-2617ca"
   }
  }
 }

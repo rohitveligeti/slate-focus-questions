@@ -1,37 +1,40 @@
 {
  "run": "2612271601d334af",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:38+00:00",
  "questions": {
-  "rad1-2612261621f7b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-020": {
-   "status": "claimed"
-  },
   "rad1-2612270148bae-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-020": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Prostate-specific antigen; finding not visible; The mass at the bladder base cannot be told from an enlarged prostate growing into the bladder on this poor image, so prostate-specific antigen is also defensible."
   },
   "rad1-2612270012e3a-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-26122700355ad-036": {
+   "status": "used",
+   "question": "step1-2612271601d334af-03",
+   "fact": "left-kidney-mass-b519ab"
+  },
+  "rad1-261226232471b-087": {
+   "status": "used",
+   "question": "step1-2612271601d334af-05",
+   "fact": "bladder-mass-45138b"
+  },
+  "rad1-26122700571c6-020": {
+   "status": "used",
+   "question": "step1-2612271601d334af-04",
+   "fact": "right-adrenal-mass-a68185"
+  },
+  "rad1-2612270122af5-020": {
+   "status": "used",
+   "question": "step1-2612271601d334af-01",
+   "fact": "prostate-mass-099c62"
   },
   "rad1-2612262315cd8-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601d334af-07",
+   "fact": "mass-in-the-left-suprarenal-region-0ca73c"
   }
  }
 }

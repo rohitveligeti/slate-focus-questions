@@ -1,97 +1,138 @@
 {
  "run": "261227160198910b",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:31+00:00",
  "questions": {
-  "rad1-261226182173b-093": {
-   "status": "claimed"
-  },
   "rad1-261227002793e-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-074": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-055": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "lost liver dullness, phrenic shoulder pain and other free air facts are used up"
   },
   "rad1-26122700546c0-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "bowel sounds, fluid shift and small bowel function facts are used up"
   },
   "rad1-2612270122205-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the mesentery with no organ and no clear nearest structure"
   },
   "rad1-2612261618136-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-014": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "three abnormal places on one image (pancreas, gallbladder, left adrenal)"
   },
   "rad1-261226182224c-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "spleen size, platelet and percussion facts are used up"
   },
   "rad1-261227004912c-072": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "bleeding and ascites facts are used up, and the bleeding spot is tiny"
   },
   "rad1-2612270110f8b-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver and spleen are both abnormal, and the platelet fact is used up"
   },
   "rad1-26122621269c7-081": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-007": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "small liver spot, and the common liver facts are used up"
   },
   "rad1-2612270148433-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the small left adrenal mass is lost in a dark, noisy image"
+  },
+  "rad1-2612262354373-014": {
+   "status": "failed",
+   "note": "also defensible: Weak knee extension"
+  },
+  "rad1-2612270148d27-064": {
+   "status": "failed",
+   "note": "The key goes beyond the caption, which says only 'a retroperitoneal mass': the site beside the left lumbar spine at the psoas is not stated there, and for a retroperitoneal mass of unstated site 'Swelling of both legs' from vena cava compression is equally right."
+  },
+  "rad1-26122700545a0-024": {
+   "status": "failed",
+   "note": "The caption says only an enhancing soft-tissue mass on abdominal CT, so placing it in the lower abdominal wall, on which the key wholly depends, goes beyond the caption."
+  },
+  "rad1-26122701224d4-032": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Glycogen is split to raise blood sugar; Two arrows mark two sites, and the mass abuts the liver so closely that a liver origin (option 3) cannot be excluded on this slice"
+  },
+  "rad1-2612270148d27-016": {
+   "status": "failed",
+   "note": "Second right option: 'Old red cells are broken down' also happens in normal liver, where Kupffer cells clear senescent red cells (Kmiec 2001, PMID 11729749, doi 10.1007/978-3-642-56553-3), so assigning it only to the spleen is wrong."
+  },
+  "rad1-26122700592be-066": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 26%"
+  },
+  "rad1-2612270013f13-055": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Constipation from a blocked rectum; also defensible: Bleeding veins in the stomach; Mass lies between portal vein and IVC: bile duct, portal vein (gastric varices, spleen is already large) and IVC compression are all defensible; Second right option: nodes beside the portal vein can compress it and cause portal hypertension with bleeding gastric varices, so the state"
+  },
+  "rad1-26122621577a8-057": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
+  },
+  "rad1-2612262340ee7-043": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Apolipoprotein B-48"
+  },
+  "rad1-261227011003d-003": {
+   "status": "used",
+   "question": "step1-261227160198910b-07",
+   "fact": "enlarged-spleen-with-varices-bb354d"
+  },
+  "rad1-26122701102e7-007": {
+   "status": "used",
+   "question": "step1-261227160198910b-24",
+   "fact": "low-density-liver-lesion-5049ae"
+  },
+  "rad1-2612270048b26-032": {
+   "status": "used",
+   "question": "step1-261227160198910b-18",
+   "fact": "multiple-liver-masses-c6b18e"
+  },
+  "rad1-26122700545a0-062": {
+   "status": "used",
+   "question": "step1-261227160198910b-20",
+   "fact": "superior-mesenteric-vein-thrombosis-7e651a"
+  },
+  "rad1-2612270049eeb-037": {
+   "status": "used",
+   "question": "step1-261227160198910b-10",
+   "fact": "mass-in-the-head-of-the-pancreas-fd0066"
+  },
+  "rad1-261226182173b-093": {
+   "status": "used",
+   "question": "step1-261227160198910b-00",
+   "fact": "surgical-gauze-left-in-the-colon-645153"
+  },
+  "rad1-2612270021e10-085": {
+   "status": "used",
+   "question": "step1-261227160198910b-26",
+   "fact": "enlarged-hilar-lymph-nodes-d3d6bf"
+  },
+  "rad1-2612270148433-055": {
+   "status": "used",
+   "question": "step1-261227160198910b-09",
+   "fact": "apple-core-lesion-of-the-small-bowel-4cd685"
+  },
+  "rad1-2612262220634-074": {
+   "status": "used",
+   "question": "step1-261227160198910b-04",
+   "fact": "fluid-collection-in-the-gallbladder-foss-7141ac"
+  },
+  "rad1-2612270122af5-087": {
+   "status": "used",
+   "question": "step1-261227160198910b-03",
+   "fact": "mass-invading-the-pancreatic-tail-and-sp-ad9f2e"
   }
  }
 }

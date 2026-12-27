@@ -1,97 +1,139 @@
 {
  "run": "2612271601366ab6",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:36+00:00",
  "questions": {
   "rad1-2612270054d22-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-027": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "tonsil embryology facts are used up and its nerve fits no set here"
   },
   "rad1-2612270013fb3-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two labelled findings on one image, so no single place can be asked"
   },
   "rad1-2612270128199-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "thyroid and tracheal nerve facts used up"
   },
   "rad1-2612270002330-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two findings marked on one image, so no single place can be asked"
   },
   "rad1-2612270002330-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "left parotid mass is faint without contrast and hard to tell from the right side"
   },
   "rad1-2612270035faf-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-017": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "thyroid artery, nerve and embryology facts used up"
   },
   "rad1-26122700546c0-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "thyroid location facts used up; no cause for the cystic lesion"
   },
   "rad1-2612262155a7d-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "thyroid location facts used up; caption says only tumor"
   },
   "rad1-26122701049c3-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "thyroid location facts used up; no cause in the caption"
   },
   "rad1-2612270021c89-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "thyroid location facts used up; no cause in the caption"
   },
-  "rad1-26122700355ad-015": {
-   "status": "claimed"
+  "rad1-26122700429ad-006": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "retropharyngeal and danger space facts used up"
+  },
+  "rad1-2612270055a38-070": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-2612270049eeb-018": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-261226232471b-022": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Saddle-shaped nose; The mass also replaces the upper nasal septum, so saddle nose deformity is a defensible second answer"
+  },
+  "rad1-26122701223de-002": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-14",
+   "fact": "mass-of-the-left-malar-bone-e8d9e5"
   },
   "rad1-261227011001a-036": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601366ab6-24",
+   "fact": "left-orbital-mass-f560f1"
   },
-  "rad1-261227000371d-068": {
-   "status": "claimed"
+  "rad1-2612270122ba6-036": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-10",
+   "fact": "trachea-compressed-by-a-dilated-esophagu-e2837a"
   },
   "rad1-26122701049c3-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601366ab6-26",
+   "fact": "mass-expanding-the-nasal-septum-765f03"
+  },
+  "rad1-2612270048b26-012": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-15",
+   "fact": "laryngeal-mass-with-popcorn-calcificatio-d04c20"
+  },
+  "rad1-26122700216cd-043": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-11",
+   "fact": "lesion-in-the-ethmoid-sinus-c9efdb"
+  },
+  "rad1-2612261620821-017": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-13",
+   "fact": "enlarged-right-cervical-lymph-node-84b613"
+  },
+  "rad1-26122700545a0-078": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-02",
+   "fact": "mass-pressing-on-the-pyriform-sinus-and-b1e5d3"
   },
   "rad1-2612270048b26-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601366ab6-27",
+   "fact": "right-parotid-gland-tumor-5c504d"
   },
   "rad1-2612270021c89-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601366ab6-29",
+   "fact": "swelling-of-the-posterior-pharyngeal-wal-2f86d9"
+  },
+  "rad1-261227000371d-068": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-25",
+   "fact": "left-parotid-mass-b472f5"
+  },
+  "rad1-2612270012e3a-027": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-03",
+   "fact": "mass-of-the-nasal-septum-21dcfe"
+  },
+  "rad1-26122700545a0-056": {
+   "status": "used",
+   "question": "step1-2612271601366ab6-01",
+   "fact": "narrowing-of-the-proximal-internal-carot-1330b0"
   }
  }
 }

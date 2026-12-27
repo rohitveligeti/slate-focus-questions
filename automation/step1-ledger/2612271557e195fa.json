@@ -1,97 +1,133 @@
 {
  "run": "2612271557e195fa",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:29+00:00",
  "questions": {
-  "rad1-2612262157ca5-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-053": {
-   "status": "claimed"
-  },
   "rad1-2612261815c73-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the 2-mm esophageal tear cannot be seen, and pneumomediastinum facts are used up"
   },
   "rad1-2612262355530-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-261227014814c-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right upper lobe and cavity facts used up"
   },
   "rad1-2612270122ba6-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "cavity facts used up"
   },
   "rad1-2612270042f42-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "subtle infiltrates, COVID-19 cannot be told from other causes"
   },
   "rad1-2612262354373-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patches in both lungs, no cause"
   },
   "rad1-2612270013f13-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-2612270034f1f-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-039": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-261227002243c-002": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass patches, no cause in the caption"
   },
   "rad1-26122701223de-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass patches, no cause"
   },
   "rad1-2612262333cd6-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause"
   },
   "rad1-2612261925fa9-009": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "superior vena cava facts used up, and a second mass is visible"
   },
   "rad1-2612262333cd6-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right upper lobe facts used up, and the nodule is tiny"
   },
   "rad1-2612270022437-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "chest wall cannot be told from breast on this image"
+  },
+  "rad1-261226161402e-038": {
+   "status": "failed",
+   "note": "The oxytocin receptor sentence ('Its receptor here sits on the myoepithelial cells of the breast') is left over from a breast question, since no breast finding is shown here, and it gives no reason why the option is wrong for lymph nodes."
+  },
+  "rad1-2612262157ca5-050": {
+   "status": "failed",
+   "note": "also defensible: Paired buds of foregut endoderm"
   },
   "rad1-2612262355796-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-029": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; The image does not show which body part this is, so the origin of the tissue cannot be worked out from it"
   },
   "rad1-2612270148474-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Activation-induced deaminase"
   },
-  "rad1-261227014824b-063": {
-   "status": "claimed"
+  "rad1-261227000371d-026": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-21",
+   "fact": "lung-tumor-217088"
+  },
+  "rad1-2612261621f7b-039": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-12",
+   "fact": "covid-19-pneumonia-edf352"
+  },
+  "rad1-2612270110410-015": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-06",
+   "fact": "right-apical-nodule-c43c3f"
+  },
+  "rad1-2612262030e14-020": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-01",
+   "fact": "bilateral-pleural-effusions-bbe243"
+  },
+  "rad1-2612270148148-036": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-16",
+   "fact": "absent-thymic-shadow-e388b9"
   },
   "rad1-2612270054d22-038": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271557e195fa-29",
+   "fact": "spiculated-breast-mass-8ea6a3"
+  },
+  "rad1-261227000371d-023": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-13",
+   "fact": "covid-19-pneumonia-43668a"
+  },
+  "rad1-2612270128a91-029": {
+   "status": "used",
+   "question": "step1-2612271557e195fa-25",
+   "fact": "breast-mass-e93d64"
   }
  }
 }

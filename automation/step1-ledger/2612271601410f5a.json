@@ -1,97 +1,108 @@
 {
  "run": "2612271601410f5a",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:37+00:00",
  "questions": {
-  "rad1-26122617295da-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-091": {
-   "status": "claimed"
-  },
   "rad1-261227002820a-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the slice does not show clearly that the huge mass belongs to the kidney"
   },
   "rad1-2612270043fbd-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "perirenal space and renal fascia fact already used 3 times"
   },
   "rad1-26122621588e7-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small adrenal nodule beside a second round structure"
   },
   "rad1-2612270017c2a-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cropped prone biopsy slice, organ cannot be named"
   },
   "rad1-2612270129bb7-098": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "adrenal origin cannot be told from one slice; caption gives no side"
   },
   "rad1-2612270013fb3-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Turns glutamine into ammonium"
   },
-  "rad1-2612270022437-034": {
-   "status": "claimed"
+  "rad1-2612270148d27-014": {
+   "status": "failed",
+   "note": "The key and explanation depend on a left-sided mass, but the caption gives no side; in a right kidney the key would be wrong and 'Its artery runs behind the vena cava' would be right."
   },
   "rad1-26122621269c7-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Beta-3 adrenergic receptor"
+  },
+  "rad1-2612270055545-088": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Tolvaptan; The organ of origin of the mass cannot be determined on this slice (adrenal, kidney, bowel or nodes), and two arrows mark different sites, so options 2 and 4 are both guesses"
+  },
+  "rad1-2612270021e10-024": {
+   "status": "failed",
+   "note": "also defensible: Turns glutamine into ammonium"
+  },
+  "rad1-26122700484c0-092": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Kupffer cells; The mass cannot be assigned to the adrenal gland or the liver on this single slice, so options 0 and 3 are both defensible"
+  },
+  "rad1-2612270013fb3-054": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Finasteride"
+  },
+  "rad1-2612270129fbf-005": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612262333cd6-078": {
+   "status": "failed",
+   "note": "also defensible: Nephrin"
+  },
+  "rad1-2612270129bb7-054": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-06",
+   "fact": "solid-left-renal-lesion-024899"
+  },
+  "rad1-26122700355ad-060": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-23",
+   "fact": "right-renal-mass-fb8673"
+  },
+  "rad1-261226215676c-082": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-25",
+   "fact": "obstruction-of-the-lower-ureter-196540"
+  },
+  "rad1-2612270022437-034": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-28",
+   "fact": "masses-in-both-kidneys-ac8888"
+  },
+  "rad1-2612270148932-091": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-09",
+   "fact": "right-kidney-mass-fc8dd6"
+  },
+  "rad1-2612262157df4-031": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-02",
+   "fact": "left-adrenal-mass-980e02"
+  },
+  "rad1-2612262020e1a-047": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-18",
+   "fact": "bladder-lesion-304d45"
+  },
+  "rad1-2612270003ea2-053": {
+   "status": "used",
+   "question": "step1-2612271601410f5a-03",
+   "fact": "enhancing-bladder-mass-137cf2"
   }
  }
 }

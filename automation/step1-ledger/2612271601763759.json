@@ -1,34 +1,45 @@
 {
  "run": "2612271601763759",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:36+00:00",
  "questions": {
-  "rad1-2612262237589-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-092": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-069": {
-   "status": "claimed"
+  "rad1-2612270110410-021": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart with no chamber and no cause"
   },
   "rad1-2612270017c2a-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 55% and 45%"
   },
   "rad1-2612262242a77-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: It is the heart chamber furthest back; finding not visible; The chamber is not labelled; an expert could read the septal mass as left atrial, which makes the furthest-back option correct."
   },
-  "rad1-2612270110410-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-059": {
-   "status": "claimed"
+  "rad1-26122700546c0-063": {
+   "status": "used",
+   "question": "step1-2612271601763759-04",
+   "fact": "left-atrial-mass-387268"
   },
   "rad1-2612261613755-069": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601763759-08",
+   "fact": "pericardial-mass-88e9ac"
+  },
+  "rad1-26122622286c6-069": {
+   "status": "used",
+   "question": "step1-2612271601763759-02",
+   "fact": "pulmonary-embolism-3d313e"
+  },
+  "rad1-2612261614554-092": {
+   "status": "used",
+   "question": "step1-2612271601763759-01",
+   "fact": "aortic-dissection-e125a7"
+  },
+  "rad1-2612262237589-086": {
+   "status": "used",
+   "question": "step1-2612271601763759-00",
+   "fact": "pericardial-effusion-78f6dd"
   }
  }
 }

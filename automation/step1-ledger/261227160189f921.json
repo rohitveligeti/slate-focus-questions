@@ -1,25 +1,26 @@
 {
  "run": "261227160189f921",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:37+00:00",
  "questions": {
-  "rad1-2612261530834-049": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-087": {
-   "status": "claimed"
+  "rad1-26122700552ed-019": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart with no chamber and no cause"
   },
   "rad1-2612262233d3e-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption describes a post-mortem CT of a woman admitted with severe chest pain, but the stem presents it as the scan of a living patient who is short of breath."
   },
   "rad1-2612270122ba6-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227160189f921-04",
+   "fact": "right-atrial-mass-f0dbf9"
   },
-  "rad1-26122700552ed-019": {
-   "status": "claimed"
+  "rad1-2612261530834-049": {
+   "status": "used",
+   "question": "step1-261227160189f921-00",
+   "fact": "pulmonary-embolism-eb44bf"
   }
  }
 }

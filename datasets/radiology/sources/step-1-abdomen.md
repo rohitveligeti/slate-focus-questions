@@ -8137,3 +8137,256 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271521ffb956-05
 - Human IgM memory B cells correspond to circulating splenic marginal zone B cells, which are in charge of responses against encapsulated bacteria. Weller et al, Human blood IgM memory B cells are circulating splenic marginal zone B cells, Blood 2004 <https://pubmed.ncbi.nlm.nih.gov/15191950/>
 - Image from rad1-2612262220634-081: Image: Hafner A et al. (2020), CC BY, via PubMed Central (PMC7523539). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523539>. Published caption: "CT with IV contrast reveals normal appearing liver and moderate splenomegaly"
+
+## step1-261227160104997d-12
+- Courvoisier sign is painless jaundice with a palpable, non-tender gallbladder, caused by a blocked bile duct, for example from cancer. Gorelik et al., Visible Courvoisier sign: a rare presentation of bile duct obstruction, Harefuah 2013 <https://pubmed.ncbi.nlm.nih.gov/24364089/>
+- Image from rad1-26122619297a9-040: Image: Rowe K et al. (2016), CC BY, via PubMed Central (PMC5130353). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5130353>. Published caption: "CT Abdomen with ContrastCT scan with contrast demonstrating large pancreatic head mass causing biliary obstruction with extensive intrahepatic and extrahepatic ductal dilatation and a distended gall bladder."
+
+## step1-261227160104997d-14
+- Inside hepatocytes, UDP-glucuronosyltransferase 1A1 conjugates bilirubin before it is excreted into bile. Recent advances in bilirubin metabolism research, J Gastroenterol 2000 <https://pubmed.ncbi.nlm.nih.gov/11023036/>
+- Image from rad1-26122700355ad-062: Image: Džupová O et al. (2020), CC BY, via PubMed Central (PMC7694143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694143>. Published caption: "Abdominal CT scan shows multiple lesions in the liver (arrows)."
+
+## step1-261227160104997d-00
+- Rigler's sign of pneumoperitoneum on an abdominal X-ray is gas on both sides of the bowel wall. Levine MS et al. AJR Am J Roentgenol 1991 <https://pubmed.ncbi.nlm.nih.gov/2003436/>
+- Image from rad1-261226215690a-016: Image: Matsuura H et al. (2021), CC BY, via PubMed Central (PMC8437202). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437202>. Published caption: "Enhanced computed tomography (CT) reveals a large amount of free air in the abdomen without any signs of gastrointestinal perforation."
+
+## step1-261227160104997d-15
+- Gut bacteria carry the enzyme BilR, which reduces bilirubin to urobilinogen. Hall et al., BilR is a gut microbial enzyme that reduces bilirubin to urobilinogen, Nat Microbiol 2024 <https://pubmed.ncbi.nlm.nih.gov/38172624/>
+- Image from rad1-2612270148bae-015: Image: Benson BC et al. (2013), CC BY, via PubMed Central (PMC3728495). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728495>. Published caption: "Long segment of circumferential wall thickening of transverse colon."
+
+## step1-261227160104997d-06
+- In 20 dissected cadavers the fifth lumbar root and the lumbosacral trunk were held to the ala of the sacrum by fibrous tissue as they crossed the sacroiliac region. Ebraheim et al., The relationship of lumbosacral plexus to the sacrum and the sacroiliac joint, Am J Orthop 1997 <https://pubmed.ncbi.nlm.nih.gov/9040884/>
+- Image from rad1-2612270045296-089: Image: Mao A et al. (2021), CC BY, via PubMed Central (PMC7920225). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920225>. Published caption: "Contrasted axial CT demonstrates bilateral hypoattenuating masses in the parapsoas and presacral regions with homogenous appearance (yellow arrows)."
+
+## step1-261227160104997d-25
+- In dissections of 80 fresh cadaveric adrenals, the right adrenal gland was closely related to the inferior vena cava and often lay partly behind it. Saadi et al., A cadaveric anatomical study of the adrenals: vascular relationship, Endocrine 2024 <https://pubmed.ncbi.nlm.nih.gov/37932646/>
+- Image from rad1-2612262354373-025: Image: Jalikis FG et al. (2017), CC BY, via PubMed Central (PMC5451760). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451760>. Published caption: "CT scan findings. 6.4 cm × 5.9 cm × 6.6 cm right retroperitoneal mass posterior to the retrohepatic inferior vena cava (arrow)."
+
+## step1-261227160104997d-05
+- The H+/K+-ATPase of gastric parietal cells exchanges cytoplasmic hydrogen ions for potassium and so produces stomach acid. Engevik et al, The Physiology of the Gastric Parietal Cell, Physiol Rev 2020 <https://pubmed.ncbi.nlm.nih.gov/31670611/>
+- Image from rad1-261227004912c-053: Image: Khan A et al. (2020), CC BY, via PubMed Central (PMC7746008). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746008>. Published caption: "Coronal section showing mass-like thickening of the gastric wall."
+
+## step1-261227160104997d-28
+- The spleen lies behind the lower left ribs: in blunt trauma with rib fractures, 79% of patients with a spleen injury had left rib fractures. Rostas et al., Rib fractures and their association with solid organ injury, Am J Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/27663650/>
+- Image from rad1-2612270045296-092: Image: Nasrullah A et al. (2017), CC BY, via PubMed Central (PMC5522014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5522014>. Published caption: "Computed tomography scan of the abdomen showing a large left-sided sub-phrenic collection involving the left lobe of the liver"
+
+## step1-261227160104997d-21
+- The kidneys, ureters, adrenal glands and aorta are retroperitoneal, while the jejunum and ileum are intraperitoneal. StatPearls: Anatomy, Abdomen and Pelvis, Peritoneum <https://www.ncbi.nlm.nih.gov/books/NBK534788/>
+- Image from rad1-2612270129fbf-045: Image: Prakash M et al. (2008), CC BY, via PubMed Central (PMC2747442). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747442>. Published caption: "Axial contrast-enhanced CT scan shows a large, lobulated, heterogeneous mass in the left half of the retroperitoneum (arrow) with a fatty component posteriorly (arrowhead)"
+
+## step1-261227160104997d-08
+- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Li et al., The role of the mesentery in Crohn's disease, Inflamm Bowel Dis 2016 <https://pubmed.ncbi.nlm.nih.gov/27167572/>
+- The superior mesenteric artery supplies the jejunum and ileum. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4263800/>
+- Image from rad1-2612270002330-031: Image: Puri T et al. (2006), CC BY, via PubMed Central (PMC1654154). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1654154>. Published caption: "Contrast enhanced CT (CECT) scan of the abdomen done in November 2004 after 6 cycles of ifosfamide and epirubicin combination chemotherapy showing a 10 × 8 cm sized heterogeneously enhancing mesenteric mass."
+
+## step1-261227160104997d-01
+- Currant jelly stool is part of the classic triad of intussusception, with intermittent abdominal pain and a sausage-shaped mass. Long et al., Pediatric intussusception, Am J Emerg Med 2025 <https://pubmed.ncbi.nlm.nih.gov/39987626/>
+- Image from rad1-2612262246b51-036: Image: Karadeli E et al. (2017), CC BY, via PubMed Central (PMC5663788). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5663788>. Published caption: "Coronal CT image; long segment invaginated intestinal segment was observed starting in the ascending colon level in the lower right quadrant, fitting the transverse colon level and partially extending to the descending colon level"
+
+## step1-261227160104997d-26
+- In 693 cadavers the most common position of the appendix was retrocecal, in 71.7% of cases. Mohammadi et al., Morphological variations of the vermiform appendix in Iranian cadavers, Folia Morphol 2017 <https://pubmed.ncbi.nlm.nih.gov/28353300/>
+- Image from rad1-26122621262b3-087: Image: Au C et al. (2022), CC BY, via PubMed Central (PMC9184851). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9184851>. Published caption: "Repeat CT abdomen/pelvis on hospital day 9. Red arrow indicates a large 8.4 cm complex collection with surrounding mesenteric edema in the right lower quadrant is contiguous with the cecum, ascending colon, and terminal ileum."
+
+## step1-261227160104997d-02
+- Bulging flanks and flank dullness are sensitive signs of ascites, although less specific than a fluid wave. Schipper HG, Godfried MH, Physical diagnosis: ascites, Ned Tijdschr Geneeskd 2001 <https://pubmed.ncbi.nlm.nih.gov/11236372/>
+- Image from rad1-2612262125a3b-093: Image: Huang D et al. (2022), CC BY, via PubMed Central (PMC9535202). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535202>. Published caption: "Sonographic image of the right upper quadrant Bedside POCUS image utilizing a low-frequency curvilinear probe at the right upper quadrant showing intraperitoneal free fluid in Morrison’s pouch in the setting of a newly diagnosed rectal mass lesion (red arrow). There is evidence of hydronephrosis in the right kidney (blue arrow)."
+
+## step1-261227160104997d-03
+- Enterocytes take up dietary lipids and package them as chylomicrons for export into the lymphatic system. Iqbal and Hussain, Intestinal lipid absorption, Am J Physiol Endocrinol Metab 2009 <https://pubmed.ncbi.nlm.nih.gov/19158321/>
+- Chylomicron assembly is essential for the absorption of triglycerides. <https://pubmed.ncbi.nlm.nih.gov/24751933/>
+- Image from rad1-2612270148433-057: Image: Khan YA et al. (2014), CC BY, via PubMed Central (PMC4090815). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090815>. Published caption: "Figure 1: CT scan abdomen showing dilated fluid filled bowel loops with a heterogeneous mass in the small bowel lumen with spongiform appearance."
+
+## step1-2612271601b31672-05
+- Portal tracts of the liver contain a bile duct, a hepatic artery branch and a portal vein branch. Krishna, Microscopic anatomy of the liver, Clin Liver Dis 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6448667/>
+- Image from rad1-2612262037211-025: Image: Weatherall TJ et al. (2015), CC BY, via PubMed Central (PMC4506901). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4506901>. Published caption: "An 8.6 cm right-sided liver mass with associated abscess."
+
+## step1-2612271601b31672-24
+- Camper's and Scarpa's fasciae together form the superficial fat layer of the abdominal wall. Chen et al, Analysis of Superficial Subcutaneous Fat Camper's and Scarpa's Fascia, J Cardiovasc Dev Dis 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10455117/>
+- Image from rad1-26122701104e8-044: Image: Biswas S et al. (2014), CC BY, via PubMed Central (PMC4010002). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010002>. Published caption: "CT image of the abdomen. The arrow indicates extensive subcutaneous collection of fluid and air in the abdominal wall."
+
+## step1-2612271601b31672-12
+- When iron load rises, hepatocytes secrete the hormone hepcidin, which makes cells take in and break down the iron exporter ferroportin. Vogt et al., On Iron Metabolism and Its Regulation, Int J Mol Sci 2021 <https://pubmed.ncbi.nlm.nih.gov/33925597/>
+- Image from rad1-26122621588e7-024: Image: Abdelbaki A et al. (2017), CC BY, via PubMed Central (PMC5664268). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664268>. Published caption: "Coronal plane CT of the abdomen after embolization with administration of intravenous contrast in portal phase done 1 week after the embolization, demonstrating the collection with no active extravasation. There is a peripheral rim of low attenuation likely related to infracted hepatic parenchyma (yellow arrows)."
+
+## step1-2612271601b31672-09
+- The ureter is surrounded by the renal fasciae within the retroperitoneal space, which follows it down to the pelvis. Coffin et al, Radioanatomy of the retroperitoneal space, Diagn Interv Imaging 2015 <https://pubmed.ncbi.nlm.nih.gov/25547251/>
+- Image from rad1-2612262246b51-059: Image: Strahan A et al. (2013), CC BY, via PubMed Central (PMC3835471). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835471>. Published caption: "Right retroperitoneal mass displacing right kidney."
+
+## step1-2612271601b31672-17
+- Obstruction of the inferior vena cava can cause a syndrome with ascites and leg edema. Shapero K et al. Vasc Endovascular Surg 2019 <https://pubmed.ncbi.nlm.nih.gov/31216954/>
+- Image from rad1-26122700211e5-014: Image: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC7939540). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7939540>. Published caption: "Axial-CT scan of abdomen with contrast showing a large, left-sided retroperitoneal mass arising from left renal vein (yellow arrow) with invasion of left kidney (red arrow) and inferior vena cava (blue arrow)CT: Computed Tomography"
+
+## step1-2612271601b31672-15
+- Fecal elastase 1 is a widely used noninvasive stool test of pancreatic enzyme output. Khan et al., Staging exocrine pancreatic dysfunction, Pancreatology 2022 <https://pubmed.ncbi.nlm.nih.gov/34916141/>
+- Image from rad1-26122701104e8-030: Image: Yeung V et al. (2015), CC BY, via PubMed Central (PMC6319674). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319674>. Published caption: "Axial contrast-enhanced computed tomography (CT) image demonstrates a defined hypo-attenuating mass in the head of the pancreas (arrow), which abuts the second portion of the duodenum."
+
+## step1-2612271601b31672-22
+- Rectal varices are portosystemic collaterals caused by portal hypertension, and their bleeding, though rare, can be life threatening. Management of rectal varices in portal hypertension, 2015 <https://pubmed.ncbi.nlm.nih.gov/26730278/>
+- Image from rad1-2612270004f09-026: Image: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Sagittal MIP image showing multiple rectal collaterals (arrows) deriving their afferent supply from the IMV (interrupted arrow)"
+
+## step1-2612271601b31672-03
+- The posterior pancreaticoduodenal lymph nodes are the main regional drainage site for tumors in the head of the pancreas. Ohta et al., Sentinel lymph node navigation surgery for pancreatic head cancers, Oncol Rep 2003 <https://pubmed.ncbi.nlm.nih.gov/12579265/>
+- Image from rad1-2612262041548-046: Image: Wu J et al. (2020), CC BY, via PubMed Central (PMC7493377). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7493377>. Published caption: "Tumor was demonstrated a lobulated, partly ill-defined lesion (star) with predominantly homogeneous hyperattenuation (mean CT value = 60HU) located on the posterior of head of pancreas on non contrast CT"
+
+## step1-2612271601b31672-19
+- In dissections of four cadavers, the thick twelfth (subcostal) nerve lay just medial to and under the tip of the twelfth rib and ran toward the suprapubic area. Ozel et al., Avoiding abdominal flank bulge after lumbotomy incision, Transplant Proc 2012 <https://pubmed.ncbi.nlm.nih.gov/22841228/>
+- Image from rad1-2612261525fd4-045: Image: Malaviarachchi S et al. (2021), CC BY, via PubMed Central (PMC7880827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880827>. Published caption: "Contrast-enhanced CT image of tumor displacing right kidney."
+
+## step1-2612271601b31672-14
+- C-peptide is cut from proinsulin in beta cells, stored with insulin and released with it in equal molar amounts. Steiner, The proinsulin C-peptide: a multirole model, Exp Diabesity Res 2004 <https://pubmed.ncbi.nlm.nih.gov/15198367/>
+- Image from rad1-2612270122af5-022: Image: Kobayashi S et al. (2014), CC BY, via PubMed Central (PMC4156164). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156164>. Published caption: "Enhanced abdominal computed tomography conducted four years following the initial surgery revealed a mass (diameter, 2 cm) in the remnant pancreas (arrow)."
+
+## step1-2612271601b31672-11
+- Motilin is a hormone of the proximal small intestine with roles in gut motility, gallbladder emptying and hunger. Miedzybrodzka et al., Stimulation of motilin secretion in human duodenal organoids, Mol Metab 2021 <https://pubmed.ncbi.nlm.nih.gov/34662713/>
+- Image from rad1-2612262319dac-035: Image: Yuan Y et al. (2020), CC BY, via PubMed Central (PMC7594467). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594467>. Published caption: "Abdominal CT. Abdominal CT shows a mass communicated with the small intestinal lumen (white arrow), and the outer and inner margins of the mass are irregular. A lymph node involvement is observed in the adjacent mesentery (red arrow)"
+
+## step1-2612271601b31672-10
+- The obturator canal, which carries the obturator nerve, opens just behind the lower edge of the superior pubic ramus. Ultrasound-guided obturator nerve block at the distal end of the obturator canal (PubMed 39617780) <https://pubmed.ncbi.nlm.nih.gov/39617780/>
+- Image from rad1-26122700211e5-028: Image: Alamer MF et al. (2021), CC BY, via PubMed Central (PMC8712218). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712218>. Published caption: "Coronal CT image demonstrating a large lipomatous lesion (arrow) extending into the pelvis.CT: computed tomography"
+
+## step1-2612271601b31672-25
+- The cisterna chyli receives the lumbar and intestinal lymph trunks and is the abdominal origin of the thoracic duct. Thoracic duct and cisterna chyli: evaluation with multidetector row CT <https://pmc.ncbi.nlm.nih.gov/articles/PMC3587101/>
+- Image from rad1-26122700546c0-097: Image: Avva K et al. (2022), CC BY, via PubMed Central (PMC9199964). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199964>. Published caption: "A computed tomography scan of the abdomen and pelvis. The peri-aortic and retroperitoneal lymph nodes are circled."
+
+## step1-2612271601b31672-01
+- Gas kept in the abdomen after laparoscopy irritates the phrenic nerve and diaphragm, which causes referred pain in the shoulder. POLAR BEAR trial protocol, BMC Womens Health 2017 <https://pubmed.ncbi.nlm.nih.gov/28610572/>
+- Image from rad1-2612262125a3b-091: Image: Alnabwani D et al. (2022), CC BY, via PubMed Central (PMC8895439). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8895439>. Published caption: "Chest CT without contrast sagittal view showing moderate patchy bilateral airspace disease most pronounced at the lung bases with areas of bronchiectasis (red arrow), cystic changes, and pneumoperitoneum (blue arrow)"
+
+## step1-2612271601b31672-16
+- In the ileal mesentery, distal arcade vessels link the ileocolic artery to the vasa recta, the last vessels before the bowel wall. Thirlby, Techniques of mesenteric lengthening in ileal pouch-anal anastomosis, Am J Surg 1995 <https://pubmed.ncbi.nlm.nih.gov/7747828/>
+- Image from rad1-26122701223de-030: Image: Fu X et al. (2013), CC BY, via PubMed Central (PMC3662156). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3662156>. Published caption: "Preoperative computed tomography (CT) scan of the mesenteric mass. Contrast-enhanced CT demonstrating a poorly circumscribed solid mass with mild heterogeneous enhancement located at mesentery and showed adhesions of wall of jejunum. The multiple irregular hypointensity areas were observed in the mass and considered to be necrotic areas (white arrow)."
+
+## step1-2612271601b31672-28
+- Aldosterone controls the epithelial sodium channel on the apical membrane of cells in the distal colon and the kidney collecting duct. Barbry and Hofman, Molecular biology of Na+ absorption <https://pubmed.ncbi.nlm.nih.gov/9316461/>
+- Image from rad1-2612262354373-052: Image: Rotramel HE et al. (2021), CC BY, via PubMed Central (PMC8687798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8687798>. Published caption: "CT abdomen and pelvis with contrast, coronal plane showing diffuse colonic wall thickening"
+
+## step1-261227160198910b-07
+- Red cells that contain vacuoles (pocked red cells) are a sensitive and specific marker of a poorly working spleen, which normally removes such inclusions. Dumas et al., Intra-erythrocytic vacuoles in asplenic patients, Front Physiol 2023 <https://pubmed.ncbi.nlm.nih.gov/38192744/>
+- Image from rad1-261227011003d-003: Image: Ghani AA et al. (2010), CC BY, via PubMed Central (PMC2831908). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831908>. Published caption: "Computed tomography scan showing splenic masses."
+
+## step1-261227160198910b-24
+- Liver cell failure lowers the synthesis of coagulation factors, and patients with liver failure have a prolonged prothrombin time. Prentice, Acquired coagulation disorders, Clin Haematol 1985 <https://pubmed.ncbi.nlm.nih.gov/3899441/>
+- Patients with liver failure have a raised prothrombin time and INR. <https://pubmed.ncbi.nlm.nih.gov/22009992/>
+- Image from rad1-26122701102e7-007: Image: Nogami Y et al. (2016), CC BY, via PubMed Central (PMC4845301). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4845301>. Published caption: "Axial slice on enhanced CT in the equilibrium phase. A low density area was detected in segment 4 of the liver (arrow)"
+
+## step1-261227160198910b-18
+- C-reactive protein is synthesized primarily in liver hepatocytes and rises sharply with inflammation or infection. Sproston and Ashworth, Role of C-Reactive Protein at Sites of Inflammation and Infection, Front Immunol 2018 <https://pubmed.ncbi.nlm.nih.gov/29706967/>
+- Image from rad1-2612270048b26-032: Image: Baagar K et al. (2013), CC BY, via PubMed Central (PMC3681292). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3681292>. Published caption: "CT abdomen after development of hemorrhagic shock showed multiple heterogeneously enhancing masses in the liver with peripheral enhancement. Also, there is intraperitoneal fluid."
+
+## step1-261227160198910b-20
+- The superior mesenteric vein drains the jejunum, ileum, appendix and the colon up to the splenic flexure. StatPearls: Anatomy, Abdomen and Pelvis: Superior Mesenteric Vein <https://www.ncbi.nlm.nih.gov/sites/books/NBK545162/>
+- Image from rad1-26122700545a0-062: Image: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal MIP image demonstrating multiple pericolonic collaterals (arrowheads) deriving their afferent supply from the superior mesenteric vein (arrow)"
+
+## step1-261227160198910b-10
+- The human pancreas secretes digestive proenzymes, which include chymotrypsinogens, proelastases and procarboxypeptidases. Szabo et al, Complex Formation of Human Proelastases with Procarboxypeptidases A1 and A2, J Biol Chem 2016 <https://pubmed.ncbi.nlm.nih.gov/27358403/>
+- Image from rad1-2612270049eeb-037: Image: Gündüz E et al. (2015), CC BY, via PubMed Central (PMC4352736). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352736>. Published caption: "Arrows point to the diffuse enlargement in the size of the pancreas (40.09 mm) (AP) (normal size of pancreas 10 mm up to 30 mm)."
+
+## step1-261227160198910b-00
+- Perfusion studies show that the human colon absorbs water, sodium and chloride, more on the right side than on the left. Regional differences in water and electrolyte absorption across the human colon, Jpn J Med 1986 <https://pubmed.ncbi.nlm.nih.gov/3747261/>
+- Image from rad1-261226182173b-093: Image: Elm'hadi C et al. (2015), CC BY, via PubMed Central (PMC4545985). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4545985>. Published caption: "Axial CT showing intussusception at the ascending colon with wall thickening"
+
+## step1-261227160198910b-26
+- Lymphocytes leave the blood and enter lymph nodes through high endothelial venules, where L-selectin on the lymphocyte binds ligands on the endothelial cells. van Zante and Rosen, Sulphated endothelial ligands for L-selectin, Biochem Soc Trans 2003 <https://pubmed.ncbi.nlm.nih.gov/12653627/>
+- Image from rad1-2612270021e10-085: Image: Nagao Y et al. (2012), CC BY, via PubMed Central (PMC3292962). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292962>. Published caption: "Enlarged lymph nodes near the abdominal aorta at the onset of illness. The enlarged lymph nodes are indicated."
+
+## step1-261227160198910b-09
+- In humans, apolipoprotein B mRNA is edited in the intestine, which yields apo B-48, but not in the liver, which secretes only apo B-100. Greeve et al., Distinct promoters induce APOBEC-1 expression in rat liver and intestine, Arterioscler Thromb Vasc Biol 1998 <https://pubmed.ncbi.nlm.nih.gov/9672068/>
+- Image from rad1-2612270148433-055: Image: Siderits R et al. (2012), CC BY, via PubMed Central (PMC3502795). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502795>. Published caption: "Apple core lesion in small bowel, see circle (computed tomography)."
+
+## step1-261227160198910b-04
+- A plane that runs from beside the inferior vena cava through the gallbladder bed separates the right liver lobe (segments V to VIII) from the left lobe (segments II to IV). Chaib, Absence of bifurcation of the portal vein, Surg Radiol Anat 2009 <https://pubmed.ncbi.nlm.nih.gov/18795219/>
+- Image from rad1-2612262220634-074: Image: Memon W et al. (2020), CC BY, via PubMed Central (PMC7755679). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755679>. Published caption: "Fluid collection present in the gallbladder fossa indicating a post-operative seroma."
+
+## step1-261227160198910b-03
+- In four patients with large pancreatic tail tumors that invaded the splenic vein, left-sided portal hypertension developed, and three of the four had bleeding gastric varices. Moyana et al., Pancreatic neuroendocrine tumors complicated by sinistral portal hypertension, J Pancreat Cancer 2017 <https://pubmed.ncbi.nlm.nih.gov/30631846/>
+- Image from rad1-2612270122af5-087: Image: Mehta RM et al. (2005), CC BY, via PubMed Central (PMC549541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC549541>. Published caption: "CT-Scan showed large heterogeneous mass of 13 × 10 cm size extending from the tail of pancreas to anterior prararenal space, lesser sac to gastrosplenic ligament enveloping the posterior aspect of fundus, body and greater curvature."
+
+## step1-2612271601ff544a-25
+- Drugs with a high liver extraction rate are largely removed during the first pass through the liver after oral intake, which gives them low systemic bioavailability. Gugler and Eichelbaum, Drug dosing in chronic hepatic disease, Leber Magen Darm 1981 <https://pubmed.ncbi.nlm.nih.gov/7015045/>
+- In healthy people naloxone undergoes extensive hepatic first-pass metabolism, which gives low systemic bioavailability. <https://pubmed.ncbi.nlm.nih.gov/33660420/>
+- Image from rad1-2612270012860-075: Image: Mulholland P et al. (2021), CC BY, via PubMed Central (PMC8010386). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010386>. Published caption: "Axial LAVA Sequence (Three-dimensional spoiled gradient echo pulse sequence) of liver. White arrow showing posterior segment VII lesion."
+
+## step1-2612271601ff544a-29
+- In obstructive jaundice, too little bile salt reaches the upper intestine, so vitamin K is malabsorbed and vitamin K-dependent clotting factors fall. Prentice, Acquired coagulation disorders, Clin Haematol 1985 <https://pubmed.ncbi.nlm.nih.gov/3899441/>
+- Image from rad1-2612270207a5d-015: Image: Mousavi SA et al. (2013), CC BY, via PubMed Central (PMC3864400). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3864400>. Published caption: "MRCP Showing Dilatation of the Hepatic Bile Ducts"
+
+## step1-2612271601ff544a-28
+- Pancreatic duct cells secrete most of the bicarbonate and water of pancreatic juice in response to secretin, and this alkaline juice balances gastric acid in the duodenum. Talamini, Duodenal acidity may increase the risk of pancreatic cancer in the course of chronic pancreatitis, JOP 2005 <https://pubmed.ncbi.nlm.nih.gov/15767727/>
+- Image from rad1-2612270011c2d-042: Image: Hong D et al. (2012), CC BY, via PubMed Central (PMC3500719). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3500719>. Published caption: "MRI disclosed a mass in the pancreatic neck."
+
+## step1-2612271601ff544a-11
+- M cells lie in the epithelium over Peyer patches of the small intestine and carry antigen from the lumen to the lymphoid tissue below. Corr et al., M-cells: origin, morphology and role in mucosal immunity, FEMS Immunol Med Microbiol 2008 <https://pubmed.ncbi.nlm.nih.gov/18081850/>
+- Image from rad1-26122701102e7-078: Image: Khan R et al. (2015), CC BY, via PubMed Central (PMC4625821). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4625821>. Published caption: "CT scan demonstrating moderate degree of diffuse small bowel dilation with air-fluid levels and in the distal small bowel a suspected intraluminal fatty mass visualized in the small bowel loop in the midpelvis."
+
+## step1-2612271601ff544a-24
+- The right subphrenic space lies between the right liver and the diaphragm, and peritoneal fluid from the right paracolic gutter flows into it. MR Imaging of the Perihepatic Space (PMC8005346) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8005346/>
+- Image from rad1-26122700211e5-017: Image: Pierre K et al. (2021), CC BY, via PubMed Central (PMC8269996). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269996>. Published caption: "Abdominal CT (November 2018).CT of the abdomen showing a 13.5 cm right lower quadrant (RLQ) paracolic gutter fluid collection."
+
+## step1-2612271601ff544a-22
+- Repeated vomiting from duodenal stenosis can cause hypochloremia and metabolic alkalosis. Duodenal Stenosis: A Diagnostic Challenge in a Neonate With Poor Weight Gain, 2020 (PMC7358904) <https://pubmed.ncbi.nlm.nih.gov/32670696/>
+- Image from rad1-2612262354cff-045: Image: Zee K et al. (2021), CC BY, via PubMed Central (PMC8208173). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208173>. Published caption: "CT scan of the patient. The SMA (right, green arrow) can be visualized anterior to the aorta (middle, blue arrow) with dilated proximal duodenum (left, yellow arrow)CT: computed tomography; SMA: superior mesenteric artery"
+
+## step1-2612271601ff544a-26
+- Damage to the retroperitoneal sympathetic nerves that form the superior hypogastric plexus can cause loss of ejaculation. Jewett et al., Retroperitoneal lymphadenectomy for testis tumor with nerve sparing for ejaculation, J Urol 1988 <https://pubmed.ncbi.nlm.nih.gov/2836633/>
+- Image from rad1-26122701223d8-047: Image: Mabrouk MY et al. (2021), CC BY, via PubMed Central (PMC8640192). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8640192>. Published caption: "Abdominal MRIThe image shows a left-lateralized abdominal juxta-aortic formation, well-limited, with heterogeneous T2 hyperintensity, and measuring 36 x 33 mm (red arrow)MRI: magnetic resonance imaging"
+
+## step1-2612271601ff544a-08
+- The superior mesenteric nerve plexus lies in the soft tissue around the superior mesenteric vessels, and cutting it takes nerve supply from the small bowel. Thorsen et al., Bowel function and quality of life after superior mesenteric nerve plexus transection in right colectomy with D3 extended mesenterectomy, Tech Coloproctol 2016 <https://pubmed.ncbi.nlm.nih.gov/27137207/>
+- Image from rad1-2612270012386-078: Image: Vlachos K et al. (2011), CC BY, via PubMed Central (PMC3128041). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3128041>. Published caption: "Axial contrast enhanced CT image of the mid abdomen shows a heterogeneous fibrofatty mass within the root of the mesentery containing a focus of calcification."
+
+## step1-2612271601ff544a-13
+- The pancreas is composed of hormone-containing islet cells, exocrine acini that contain zymogen, and centroacinar cells, ductules and ducts. Transdifferentiation versus stem cell hypothesis for the regeneration of islet beta-cells in the pancreas (PubMed 9849974) <https://pubmed.ncbi.nlm.nih.gov/9849974/>
+- Image from rad1-2612270033928-043: Image: Di Carlo P et al. (2011), CC BY, via PubMed Central (PMC3204291). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3204291>. Published caption: "Computed Tomography scan after four months in case 1. Lesion found in the head of the pancreas (arrowhead)."
+
+## step1-2612271601ff544a-20
+- The left testicular vein can be blocked when a tumor involves the left renal vein, so a large left retroperitoneal mass can present with a left varicocele. Cheungpasitporn et al., Adrenocortical carcinoma presenting as varicocele and renal vein thrombosis, J Med Case Rep 2011 <https://pubmed.ncbi.nlm.nih.gov/21806824/>
+- The left testicular vein drains into the left renal vein. <https://www.ncbi.nlm.nih.gov/books/NBK448113/>
+- Image from rad1-261227011003d-055: Image: Geetha N et al. (2014), CC BY, via PubMed Central (PMC4176444). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4176444>. Published caption: "A coronal view showing the mass encasing the left ureter, left renal artery, and vein. The right kidney appears normal."
+
+## step1-2612271601a73d91-09
+- During fasting, fatty acids released from fat tissue are converted into ketone bodies in liver mitochondria. Rui L. Energy metabolism in the liver. Compr Physiol 2014 <https://pubmed.ncbi.nlm.nih.gov/24692138/>
+- Image from rad1-26122702027e8-023: Image: Tang K et al. (2020), CC BY, via PubMed Central (PMC7220512). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220512>. Published caption: "Magnetic resonance imaging scan shows a right huge hepatic mass with portal vein invasion."
+
+## step1-2612271601a73d91-00
+- The sphincter of Oddi sits at the junction of the bile and pancreatic ducts where they enter the duodenum, and it regulates the flow of bile and pancreatic juice. Toouli and Craig, Sphincter of Oddi function and dysfunction, Can J Gastroenterol 2000 <https://pubmed.ncbi.nlm.nih.gov/10851282/>
+- Image from rad1-26122701224d4-021: Image: Ledenko T et al. (2022), CC BY, via PubMed Central (PMC8906471). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906471>. Published caption: "Distended common bile duct and intrahepatic bile ducts on magnetic resonance cholangiopancreatography (MRCP)."
+
+## step1-2612271601a73d91-05
+- Bile acids are synthesized in the liver from cholesterol and help digest and absorb dietary fat. Portincasa P et al. Nutrients 2020 <https://pubmed.ncbi.nlm.nih.gov/33266235/>
+- Image from rad1-2612262155a7d-036: Image: Luz JH et al. (2017), CC BY, via PubMed Central (PMC5295188). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295188>. Published caption: "Magnetic Resonance before DEB TACE. A 62 year-old male with alcoholic liver cirrhosis and a large HCC in the right hepatic lobe. At magenetic resonance the lesion is hypervascular with its central portion showing some areas of no contrast enhancement suggestive of necrosis"
+
+## step1-2612271601a73d91-20
+- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Biliary Anatomy <https://pmc.ncbi.nlm.nih.gov/articles/PMC8354732/>
+- Image from rad1-261226232956d-091: Image: Bauer K et al. (2017), CC BY, via PubMed Central (PMC5554818). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554818>. Published caption: "ERCP with gallbladder and widened bile duct"
+
+## step1-2612271601a73d91-12
+- In the spleen, red blood cells must cross very narrow slits between endothelial cells, where altered cells are held back and removed. Li et al., Red blood cell passage through interendothelial slits in the spleen, Comput Biol Med 2024 <https://pubmed.ncbi.nlm.nih.gov/39341110/>
+- Image from rad1-2612270028b94-009: Image: Hoshina Y et al. (2021), CC BY, via PubMed Central (PMC8710312). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710312>. Published caption: "Enlarged spleen measuring 19.2 cm."
+
+## step1-2612271601a73d91-11
+- The pancreas secretes digestive proenzymes, and those of the human pancreas include procarboxypeptidases A1, A2 and B1. Szabo et al., Complex Formation of Human Proelastases with Procarboxypeptidases A1 and A2, J Biol Chem 2016 <https://pubmed.ncbi.nlm.nih.gov/27358403/>
+- Image from rad1-26122701487e4-045: Image: Borazan E et al. (2015), CC BY, via PubMed Central (PMC4532937). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532937>. Published caption: "A hypodense mass lesion in the head of the pancreas."
+
+## step1-2612271601a73d91-16
+- The jejunum and ileum have circular folds (plicae circulares) that increase the surface area for absorption. StatPearls: Anatomy, Abdomen and Pelvis, Small Intestine <https://www.ncbi.nlm.nih.gov/sites/books/NBK459366/>
+- Image from rad1-26122700274d4-032: Image: Uwagbale E et al. (2022), CC BY, via PubMed Central (PMC9288860). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288860>. Published caption: "Small bowel study with red arrow showing persistent focal dilation of small bowel loops"
+
+## step1-2612271601a73d91-14
+- Aldosterone controls the epithelial sodium channel on the apical membrane of cells in the distal colon and the kidney collecting duct. Barbry and Hofman, Molecular biology of Na+ absorption <https://pubmed.ncbi.nlm.nih.gov/9316461/>
+- Image from rad1-2612270128199-046: Image: Kam JC et al. (2013), CC BY, via PubMed Central (PMC3830831). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3830831>. Published caption: "Abdominal X-ray showing air fluid level with a dilated loop of sigmoid colon."
+
+## step1-26122716013b724b-01
+- The bare area of the liver lies between the two layers of the coronary ligament, directly next to the diaphragm, with no peritoneum over it. Ye et al., MDCT features of the right thoracic-abdominal junctional region, 2011 <https://pubmed.ncbi.nlm.nih.gov/21604479/>
+- Image from rad1-2612270028b94-076: Image: Hu HJ et al. (2014), CC BY, via PubMed Central (PMC4063635). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063635>. Published caption: "CT images of the lesion. (A) On the plain CT scan, an oval homogeneous hypodense mass with a distinct border is located in the quadrate lobe of the liver. (B) Arterial, (C) portal venous and (D) delayed phase CT scan showing slight and continued enhancement in the peripheral of the mass. CT, computed tomography."
+
+## step1-26122716013b724b-02
+- The anterior superior pancreaticoduodenal artery leaves the gastroduodenal artery, runs down toward the papilla and then turns to the back of the pancreas to join the inferior artery. Kimura W, Nagai H, surgical anatomy for duodenum-preserving resection of the pancreatic head <https://pubmed.ncbi.nlm.nih.gov/7726671/>
+- Image from rad1-2612270035d77-051: Image: Smith A et al. (2012), CC BY, via PubMed Central (PMC3375071). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375071>. Published caption: "Contrast-enhanced axial CT image demonstrates a large homogeneously enhancing mass in the region of the pancreatic head which is causing compression of the distal common bile duct (red arrow)."
+
+## step1-2612271601fc7b80-01
+- Red cells that contain vacuoles (pocked red cells) are a sensitive and specific marker of a poorly working spleen, which normally removes such inclusions. Dumas et al., Intra-erythrocytic vacuoles in asplenic patients, Front Physiol 2023 <https://pubmed.ncbi.nlm.nih.gov/38192744/>
+- Image from rad1-26122700216cd-013: Image: Al Noumani J et al. (2021), CC BY, via PubMed Central (PMC8283244). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283244>. Published caption: "Selected coronal reconstructed image of contrast-enhanced CT abdomen showing mildly enlarged spleen measuring about 14 cm with no focal lesion."
+
+## step1-2612271601fc7b80-00
+- The alpha-1 antitrypsin that circulates in the blood is synthesized only in the liver. Callea et al., Hepatic and extrahepatic sources and manifestations in endoplasmic reticulum storage diseases, Int J Mol Sci 2021 <https://pubmed.ncbi.nlm.nih.gov/34071368/>
+- Image from rad1-261226232956d-014: Image: Costa R et al. (2014), CC BY, via PubMed Central (PMC4269308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4269308>. Published caption: "Computerized tomography showing a liver mass."

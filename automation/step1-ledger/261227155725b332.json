@@ -1,97 +1,129 @@
 {
  "run": "261227155725b332",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:28+00:00",
  "questions": {
-  "rad1-2612270045296-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-057": {
-   "status": "claimed"
-  },
   "rad1-2612262027b41-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pleural effusion facts used up"
   },
   "rad1-2612262139bb0-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumothorax facts used up"
   },
   "rad1-2612270129bb7-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270028b94-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities, no cause or place in caption"
   },
   "rad1-26122701224d4-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270027dcf-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodes hard to see on lung window"
   },
   "rad1-26122621264f7-051": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor with no place or type in caption"
   },
   "rad1-2612262315cd8-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-005": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "image is upside down and shows nodules on both sides"
   },
   "rad1-261226215676c-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270122d52-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy ground glass, no cause"
   },
   "rad1-2612270129fbf-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny nodule at the lung base"
   },
   "rad1-26122700286f3-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse ground glass, no cause"
   },
   "rad1-261227014804b-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-074": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass, no cause"
   },
   "rad1-2612262157ca5-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the organism cannot be told from the image"
+  },
+  "rad1-2612270045296-021": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612270013fb3-053": {
+   "status": "failed",
+   "note": "The caption gives no side for the enlarged hilar nodes, so \"on the left\" goes beyond it, and the key depends on that side because \"Right pulmonary artery\" would be right for right hilar nodes."
+  },
+  "rad1-2612262220634-048": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Right pulmonary artery"
+  },
+  "rad1-2612262315cd8-005": {
+   "status": "used",
+   "question": "step1-261227155725b332-12",
+   "fact": "left-upper-lobe-lung-nodule-2277be"
+  },
+  "rad1-26122621239dc-014": {
+   "status": "used",
+   "question": "step1-261227155725b332-20",
+   "fact": "foreign-body-in-the-right-main-bronchus-af348f"
+  },
+  "rad1-2612270034181-078": {
+   "status": "used",
+   "question": "step1-261227155725b332-06",
+   "fact": "right-parahilar-cavitary-lesion-26844b"
+  },
+  "rad1-2612270122d52-074": {
+   "status": "used",
+   "question": "step1-261227155725b332-26",
+   "fact": "consolidation-in-the-right-lower-lobe-73b996"
+  },
+  "rad1-2612270049603-057": {
+   "status": "used",
+   "question": "step1-261227155725b332-22",
+   "fact": "left-lower-lobe-consolidation-50e8e3"
   },
   "rad1-2612270025f03-024": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227155725b332-29",
+   "fact": "pleural-effusion-a49134"
+  },
+  "rad1-261227012805a-011": {
+   "status": "used",
+   "question": "step1-261227155725b332-27",
+   "fact": "neck-mass-extending-into-the-anterior-me-45fae9"
+  },
+  "rad1-2612270055545-012": {
+   "status": "used",
+   "question": "step1-261227155725b332-16",
+   "fact": "right-middle-lobe-collapse-140240"
   }
  }
 }

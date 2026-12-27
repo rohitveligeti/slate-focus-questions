@@ -1406,3 +1406,49 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122715212bc976-29
 - The rhomboid major muscles run from the upper thoracic vertebrae to the lower two thirds of the medial border of the scapula. Ulkir et al., Folia Morphol 2021 <https://pubmed.ncbi.nlm.nih.gov/32159847/>
 - Image from rad1-26122701104e8-016: Image: Toshkezi G et al. (2015), CC BY, via PubMed Central (PMC4641720). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641720>. Published caption: "Preoperative Short TI Inversion Recovery (STIR) sagittal images. MRI of the thoracic spine STIR sagittal images revealed an extradural midline mass centered in the posterior elements of T5. The mass was extending into the spinal canal, with severe thoracic cord compression."
+
+## step1-2612271601ed8efb-22
+- Technetium-labeled diphosphonates bind to hydroxyapatite by chemisorption and mark sites of osteoblastic activity. Haug LP et al., Practical Interpretation of Bone Scintigraphy, Radiographics 2026, doi:10.1148/rg.250055 <https://pubmed.ncbi.nlm.nih.gov/41538361/>
+- Image from rad1-2612270029119-014: Image: Sapkas G et al. (2009), CC BY, via PubMed Central (PMC2680392). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680392>. Published caption: "Posterior view 99m-Tc MDP bone scan. The only area of increased tracer uptake is the left portion of the T12 vertebra."
+
+## step1-2612271601ed8efb-17
+- Oligodendrocytes myelinate axons in the central nervous system, while Schwann cells myelinate peripheral axons. Verkhratsky A et al. Evolution of oligodendroglia and myelin. 2025 <https://pubmed.ncbi.nlm.nih.gov/40500493/>
+- Image from rad1-2612262125fd6-008: Image: Jenko N et al. (2022), CC BY, via PubMed Central (PMC9271114). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271114>. Published caption: "A sagittal T2 magnetic resonance image of the craniocervical junction in a 7-year-old girl with achondroplasia. T2 signal change is present in the cervical cord (arrow) without evidence of foramen magnum stenosis"
+
+## step1-2612271601ed8efb-06
+- On T2-weighted MRI, enlarged winding veins behind the spinal cord show up as dark flow voids. Spinal dural arteriovenous fistulas: a congestive myelopathy. 2006 <https://pubmed.ncbi.nlm.nih.gov/16921175/>
+- Image from rad1-26122700355ad-005: Image: Tomycz L et al. (2017), CC BY, via PubMed Central (PMC5783329). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5783329>. Published caption: "Sagittal magnetic resonance imaging showing serpiginous veins (white arrows) throughout the cervicothoracic spine"
+
+## step1-2612271601ed8efb-00
+- The Adams forward bend test for scoliosis looks for asymmetry of the rib cage as the patient bends forward. Review of adolescent idiopathic scoliosis, PMC11297403 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11297403>
+- Image from rad1-2612262120163-004: Image: Dada RS et al. (2021), CC BY, via PubMed Central (PMC8397513). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397513>. Published caption: "40° thoracolumbar dextroscoliosis"
+
+## step1-2612271601ed8efb-14
+- The lateral corticospinal tract carries voluntary motor commands from the motor cortex down the cord to the limbs, and damage to it gives upper motor neuron signs. StatPearls, Neuroanatomy, Lateral Corticospinal Tract <https://www.statpearls.com/point-of-care/36654>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-2612262354cff-021: Image: Tripathi R et al. (2018), CC BY, via PubMed Central (PMC5845505). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5845505>. Published caption: "Sagittal T2-weighted images of the cervical spine showing abnormal signal cord at C2 and C4-5 level (arrows)."
+
+## step1-2612271601ed8efb-23
+- The great auricular nerve, the largest sensory branch of the cervical plexus, arises from C2 and C3 and can be injured in parotid surgery, with loss of feeling around the lower ear. Becelli R et al. Great auricular nerve preservation during parotidectomy for benign tumors. J Craniofac Surg 2014 <https://pubmed.ncbi.nlm.nih.gov/24448539/>
+- The great auricular nerve arises from C2 and C3 and climbs from the back edge of the sternocleidomastoid toward the ear. <https://pubmed.ncbi.nlm.nih.gov/30703599/>
+- Image from rad1-26122700429ad-008: Image: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Axial fused PET-CT scan of the cervical spine showing a small focus of intense tracer uptake in the spinal canal at C2-C3 level in the neck."
+
+## step1-2612271601ed8efb-19
+- A bony mass from the posterior arch of an upper thoracic vertebra that narrowed the canal caused spasticity and weakness of both legs. Kenzhegulov YN et al. Posterior vertebral arch exostosis causing thoracic compressive myelopathy <https://pubmed.ncbi.nlm.nih.gov/43157744/>
+- Image from rad1-26122700552ed-042: Image: Mehrian P et al. (2013), CC BY, via PubMed Central (PMC3767014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767014>. Published caption: "Bone window axial computed tomography scan at the level of T9 showing an abnormal bony mass arising from the posterior arch of T9 with extension to the spinal canal and compression of the spinal cord."
+
+## step1-2612271601ed8efb-03
+- In cadaver dissections the rectus abdominis was supplied by segments T6 to L1, and the umbilicus always by a branch of T10. Refining the course of the thoracolumbar nerves: innervation of the anterior abdominal wall. 2008 <https://pubmed.ncbi.nlm.nih.gov/18428988/>
+- Image from rad1-26122700211e5-032: Image: Mehrian P et al. (2013), CC BY, via PubMed Central (PMC3767014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767014>. Published caption: "AP plain X-ray of the thoracic spine. A heterogeneous bony mass is seen in the lower thoracic spine."
+
+## step1-2612271601ed8efb-12
+- The spinal epidural (extradural) compartment contains fat, valveless veins, arteries and nerves. Bond JD, Zhang M. Clinical anatomy of the extradural neural axis compartment. 2020 <https://pubmed.ncbi.nlm.nih.gov/32711147/>
+- Image from rad1-2612270028b94-032: Image: Kawamura R et al. (2021), CC BY, via PubMed Central (PMC8139034). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139034>. Published caption: "Magnetic resonance imaging of the lumbar spine showing an epidural mass at the level of thoracic vertebra 11 (Th11; red arrow) and multiple high-intensity vertebral lesions on short-time inversion recovery imaging"
+
+## step1-2612271601ed8efb-05
+- Compression of the cauda equina in the lumbosacral canal classically causes saddle anesthesia, urinary retention, and pain, numbness and weakness in both legs. Spector LR et al. Cauda equina syndrome <https://pubmed.ncbi.nlm.nih.gov/18664636/>
+- Image from rad1-2612270148d27-051: Image: Karim F et al. (2022), CC BY, via PubMed Central (PMC8844130). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844130>. Published caption: "MRI lumbar spine T1 fat-saturated with IV contrast. Axial post-contrast image shows bright epidural enhancement surrounding a low signal intensity fluid collection that extends into the left paraspinous muscles and the posterior subcutaneous tissues."
+
+## step1-2612271601ed8efb-07
+- Gadolinium contrast can be used to judge how far the blood-brain barrier has broken down in tumors of the central nervous system. Graif M, Steiner RE. Contrast-enhanced MRI of tumours of the central nervous system. 1986 <https://pubmed.ncbi.nlm.nih.gov/3756381/>
+- Image from rad1-2612270021e10-023: Image: Lekovic G et al. (2016), CC BY, via PubMed Central (PMC4744073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4744073>. Published caption: "Cervical Spine MRI showing rapid enlargement. Sagittal MRI of the cervical spine demonstrated substantial and rapid enlargement of the contrast enhancing lesion at the cervicomedullary junction."

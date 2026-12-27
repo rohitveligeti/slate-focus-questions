@@ -1,16 +1,19 @@
 {
  "run": "2612271601d4d02e",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:35+00:00",
  "questions": {
-  "rad1-26122620291d5-088": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 42%"
   },
   "rad1-2612270110f7f-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Its cells release surfactant; also defensible: Its cells stain for calretinin; finding not visible; Compartment of origin (lung, anterior mediastinum or pleura) cannot be settled on this slice, so more than one option is defensible"
+  },
+  "rad1-26122620291d5-088": {
+   "status": "failed",
+   "note": "also defensible: Its cells release surfactant; A complete white-out with no clear mediastinal shift cannot be assigned to pleural fluid rather than collapsed or consolidated lung, so the surfactant option is also defensible."
   }
  }
 }

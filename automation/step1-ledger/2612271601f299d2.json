@@ -1,97 +1,139 @@
 {
  "run": "2612271601f299d2",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:38+00:00",
  "questions": {
   "rad1-261227014814c-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass, no organ or side stated"
   },
   "rad1-2612270012386-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass, organ not stated"
   },
   "rad1-2612270021e10-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-058": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-063": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass, organ not stated"
   },
   "rad1-261226232471b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge adnexal mass, no side or organ stated"
   },
   "rad1-261227001077c-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass likely from the pelvis, organ not stated"
   },
   "rad1-2612270048fb6-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left pelvic mass, organ not stated"
+  },
+  "rad1-26122701228ad-022": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue mass, place in the pelvis not stated"
   },
   "rad1-2612270011c2d-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "possible uterine or cervical mass, origin not settled"
+  },
+  "rad1-2612270128a91-080": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-containing lesion between uterus and colon, nature not stated"
+  },
+  "rad1-2612270122205-088": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "organ of origin cannot be told, two masses"
+  },
+  "rad1-2612262233d3e-092": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the cervicovaginal site and the separate fibroid compete on the image"
+  },
+  "rad1-26122701228ad-058": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mixed mass, adnexal origin and implants hard to tell"
+  },
+  "rad1-2612262319dac-076": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "photo of a screen, mass blends with the uterus"
+  },
+  "rad1-2612270028b94-039": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "stalk is subtle, mass looks like a bowel or kidney lesion"
   },
   "rad1-2612270128a91-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass lies far from the pelvis, adnexal origin cannot be told"
   },
   "rad1-2612262333cd6-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass cannot be told from a uterine one"
+  },
+  "rad1-2612270042f42-017": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "fatty calcified mass, nature not stated and looks like a dermoid"
+  },
+  "rad1-2612270043fbd-069": {
+   "status": "failed",
+   "note": "also defensible: Backed-up urine in one kidney"
+  },
+  "rad1-2612270110f7f-063": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612262126cee-065": {
+   "status": "failed",
+   "note": "also defensible: It sheds when progesterone falls"
+  },
+  "rad1-2612270122d52-020": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: It sheds when progesterone falls"
+  },
+  "rad1-26122700545a0-099": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible; text alone: right at 25% and 37%"
+  },
+  "rad1-2612270148fb2-087": {
+   "status": "failed",
+   "note": "tester chose It sheds when progesterone falls; also defensible: It makes progesterone after ovulation; finding not visible; The organ of origin of this large pelvic mass cannot be told from one slice; uterus, vagina and ovary can each be defended."
+  },
+  "rad1-261227012805a-063": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Fluid collects behind closed fimbriae; Asterisk marks ascites, arrow marks an adnexal cystic/tubular structure and the uterus holds a mass; main finding is unclear and hydrosalpinx is also defensible"
+  },
+  "rad1-2612270021e10-020": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Cells shed into the peritoneal cavity; Main finding is ambiguous: the huge pelvic mass dominates the image while the best-fitting option describes the secondary hydronephrosis; peritoneal cell shedding is defensible if the mass is ovarian cancer"
+  },
+  "rad1-2612262355530-024": {
+   "status": "used",
+   "question": "step1-2612271601f299d2-21",
+   "fact": "bladder-stone-around-an-intrauterine-dev-065d33"
   },
   "rad1-26122701049c3-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601f299d2-28",
+   "fact": "obliterated-uterine-cavity-d50535"
   },
   "rad1-2612270122af5-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601f299d2-29",
+   "fact": "mass-in-the-back-wall-of-the-vagina-61f5ff"
   }
  }
 }

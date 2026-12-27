@@ -1,61 +1,84 @@
 {
  "run": "26122715579ecf41",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:29+00:00",
  "questions": {
-  "rad1-2612262020e1a-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-091": {
-   "status": "claimed"
-  },
   "rad1-2612270025f03-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-26122701223d8-049": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-055": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612262356905-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause"
   },
   "rad1-2612270148932-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause"
   },
   "rad1-26122701223de-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause"
   },
   "rad1-2612270129fbf-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "airspace opacities, the underlying condition is not named"
   },
-  "rad1-261227014814c-047": {
-   "status": "claimed"
+  "rad1-2612262020e1a-092": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 32%"
   },
-  "rad1-2612270021c89-013": {
-   "status": "claimed"
+  "rad1-26122700353e0-010": {
+   "status": "failed",
+   "note": "The caption says the mass overlaid the sternum and manubrium and invaded the chest wall, so the reason 'the breastbone is not where the abnormal area lies' is contradicted and 'Two mesoderm bars joined in the midline' is defensible for the stem's 'organ or bone at the abnormal area'."
   },
-  "rad1-2612270129bb7-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-067": {
-   "status": "claimed"
+  "rad1-2612270122205-091": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fluid entering faster than lymph drains; Patchy ground glass with no history is not specific: pulmonary edema (fluid entering faster than lymph drains) is also defensible"
   },
   "rad1-26122702027e8-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715579ecf41-17",
+   "fact": "mass-in-the-right-breast-d331d6"
+  },
+  "rad1-2612270021c89-013": {
+   "status": "used",
+   "question": "step1-26122715579ecf41-14",
+   "fact": "dystrophic-calcifications-of-the-breast-39d4fe"
+  },
+  "rad1-2612270129bb7-023": {
+   "status": "used",
+   "question": "step1-26122715579ecf41-15",
+   "fact": "mass-in-the-left-breast-45d243"
+  },
+  "rad1-2612262355a03-022": {
+   "status": "used",
+   "question": "step1-26122715579ecf41-06",
+   "fact": "right-upper-lobe-lung-nodule-efafe9"
+  },
+  "rad1-2612262333cd6-076": {
+   "status": "used",
+   "question": "step1-26122715579ecf41-11",
+   "fact": "invasive-lobular-carcinoma-of-the-breast-bad7d7"
+  },
+  "rad1-261227002243c-020": {
+   "status": "used",
+   "question": "step1-26122715579ecf41-05",
+   "fact": "enlarged-neck-lymph-nodes-621d26"
+  },
+  "rad1-261226182224c-055": {
+   "status": "used",
+   "question": "step1-26122715579ecf41-04",
+   "fact": "tumor-in-the-left-lung-2f5906"
   }
  }
 }

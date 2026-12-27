@@ -1,34 +1,40 @@
 {
  "run": "2612271557ed793d",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:29+00:00",
  "questions": {
-  "rad1-2612262237589-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-030": {
-   "status": "claimed"
-  },
   "rad1-26122701488a3-073": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause"
   },
   "rad1-2612262354373-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities, no cause or place"
   },
   "rad1-2612262355796-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no stated place or cause"
+  },
+  "rad1-2612262237589-096": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: NKX2-1; finding not visible; The caption reports homogenous opacities as well as bilateral pleural effusion, but the explanation ignores the opacities; if they are in the lung, NKX2-1 is also right, so WT1 is not the only right option."
+  },
+  "rad1-2612270021d9c-035": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: NKX2-1"
   },
   "rad1-26122622286c6-032": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271557ed793d-08",
+   "fact": "mass-in-the-left-lower-lobe-of-the-lung-ac929c"
+  },
+  "rad1-261227004211d-077": {
+   "status": "used",
+   "question": "step1-2612271557ed793d-03",
+   "fact": "mass-in-the-right-breast-d331d6"
   }
  }
 }

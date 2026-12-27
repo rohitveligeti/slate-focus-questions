@@ -1,19 +1,21 @@
 {
  "run": "26122716013b724b",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:31+00:00",
  "questions": {
-  "rad1-26122615209e0-040": {
-   "status": "claimed"
+  "rad1-2612261613755-028": {
+   "status": "failed",
+   "note": "also defensible: A bare area touches the diaphragm; The liver also looks enlarged, so the bare-area option can be defended without an arrow."
   },
   "rad1-2612270028b94-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716013b724b-01",
+   "fact": "lesion-in-the-right-lobe-of-the-liver-338be3"
   },
   "rad1-2612270035d77-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716013b724b-02",
+   "fact": "abnormal-vessel-shunt-in-the-pancreas-he-d1440b"
   }
  }
 }

@@ -3764,3 +3764,131 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122715211f05b1-08
 - The iliolumbar artery is the largest nutrient pedicle of the ilium and most often arises from the internal iliac artery. Rusu et al., The iliolumbar artery, Clin Anat 2010 <https://pubmed.ncbi.nlm.nih.gov/19918866/>
 - Image from rad1-2612270129fbf-019: Image: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Coronal STIR.MRI image shows an increased signal at the left iliac bone (arrows) and at the left sacral wing (curved arrow)."
+
+## step1-2612271601995bbd-10
+- The anterior band of the inferior glenohumeral ligament arises from the anteroinferior labrum and glenoid. Variation in the glenoid origin of the anteroinferior glenohumeral capsulolabrum <https://pubmed.ncbi.nlm.nih.gov/12072742/>
+- Image from rad1-26122701223d8-033: Image: Omoumi P (2016), CC BY, via PubMed Central (PMC6100670). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100670>. Published caption: "Sagittal MPR of CT arthrogram showing a quantification method for the antero-inferior glenoid bone loss in typical bony Bankart lesion (arrows). A best fit circle (red) is projected on the inferior rim of the glenoid. The width of the bone missing anteriorly (full yellow line) is divided by the diameter of the circle (dashed yellow line). A typical threshold of 20–30 percent typically indicates a glenoid augmentation procedure."
+
+## step1-2612271601995bbd-27
+- The infraspinatus inserts on the greater tuberosity of the humerus. StatPearls, Anatomy, Shoulder and Upper Limb, Infraspinatus Muscle <https://www.ncbi.nlm.nih.gov/sites/books/NBK513255/>
+- Image from rad1-26122701481a3-067: Image: Joshi S et al. (2021), CC BY, via PubMed Central (PMC8381674). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381674>. Published caption: "Pre-operative MRI showing Hill Sachs lesion."
+
+## step1-2612271601995bbd-19
+- On ultrasound of the inguinal crease in 41 volunteers, the femoral nerve was found close to the femoral artery, whose pulse is the landmark for a femoral nerve block. Lateral rotation of the lower extremity increases the distance between the femoral nerve and femoral artery (PubMed 18192097) <https://pubmed.ncbi.nlm.nih.gov/18192097/>
+- Image from rad1-2612262340ee7-033: Image: Xu J et al. (2010), CC BY, via PubMed Central (PMC2995789). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995789>. Published caption: "Pre-operative CT scan showing a pelvis mass (M) adjacent to the femoral artery (arrow) and femoral vein (arrowhead)."
+
+## step1-2612271601995bbd-23
+- This muscle connects the manubrium of the sternum and the clavicle to the mastoid process and occipital bone. The sternocleidomastoid muscle variations: a mini literature review (PubMed 35607877) <https://pubmed.ncbi.nlm.nih.gov/35607877/>
+- Image from rad1-26122700481b8-014: Image: Pantazidou G et al. (2021), CC BY, via PubMed Central (PMC8086890). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086890>. Published caption: "A CT scan showing an osteolytic damage to the clavicle (blue arrow)."
+
+## step1-2612271601995bbd-08
+- The iliacus arises from the upper two-thirds of the iliac fossa of the hip bone. StatPearls: Iliopsoas Muscle <https://www.ncbi.nlm.nih.gov/sites/books/NBK531508/>
+- Image from rad1-2612262356905-007: Image: El Ochi MR et al. (2016), CC BY, via PubMed Central (PMC4772458). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4772458>. Published caption: "Axial computed tomography showing a solid aggressive osteolytic mass of the left iliac bone with extensive soft tissue invasion"
+
+## step1-2612271601995bbd-29
+- The brachial plexus is typically formed by the ventral rami of spinal nerves C5 to C8 and T1. Neuroanatomy of the brachial plexus: normal and variant anatomy of its formation (2010) <https://pubmed.ncbi.nlm.nih.gov/20237781/>
+- Image from rad1-26122701105c1-019: Image: Shah RH et al. (2021), CC BY, via PubMed Central (PMC8421014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421014>. Published caption: "Right brachial plexus proton density-weighted MRI showing a 3.3cm by 2.6cm mass."
+
+## step1-2612271601995bbd-02
+- The sartorius originates from the anterior superior iliac spine, where it can pull off a piece of bone in adolescents. White KK, Williams SK, Mubarak SJ. J Pediatr Orthop 2002 <https://pubmed.ncbi.nlm.nih.gov/12198457/>
+- Image from rad1-26122701481a3-040: Image: Niemeyer P et al. (2004), CC BY, via PubMed Central (PMC538289). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC538289>. Published caption: "Radiograph of the pelvis showing a well-circumscribed osteolytic lesion in the left iliac bone; it is sharply marginated with a thin sclerotic rim and without any matrix calcifications."
+
+## step1-2612271601995bbd-03
+- Brachydactyly types A1 and E result from mutations in IHH and PTHLH, genes that control the growth and maturation of chondrocytes in endochondral bone formation. Klopocki et al., Deletion and point mutations of PTHLH cause brachydactyly type E, Am J Hum Genet 2010 <https://pubmed.ncbi.nlm.nih.gov/20170896/>
+- Mutations in IHH cause brachydactyly type A1; Indian hedgehog signaling regulates the proliferation and differentiation of chondrocytes. <https://pubmed.ncbi.nlm.nih.gov/20024692/>
+- Image from rad1-2612270013f13-058: Image: Poon SW et al. (2020), CC BY, via PubMed Central (PMC7673925). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7673925>. Published caption: "Patient's mother's X-ray hand demonstrating brachydactyly."
+
+## step1-2612271601995bbd-09
+- The gracilis aponeurosis merges with that of the adductor brevis and attaches to the proximal part of the inferior pubic ramus. Musculoaponeurotic attachment of the abdominal and thigh adductor muscles to the pubis (PubMed 37985575) <https://pubmed.ncbi.nlm.nih.gov/37985575/>
+- Image from rad1-261227004912c-051: Image: Schneider KN et al. (2021), CC BY, via PubMed Central (PMC8231411). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8231411>. Published caption: "CT scan showing enlargement of the left IPS in a 16-year-old female patient with VND."
+
+## step1-2612271601995bbd-05
+- The conoid ligament, part of the coracoclavicular ligament, is the primary stabilizer against superior displacement of the clavicle at the acromioclavicular joint. Lee J, restraints to laxity of the acromioclavicular joint, J Shoulder Elbow Surg 2021 <https://pubmed.ncbi.nlm.nih.gov/33010434/>
+- Image from rad1-2612270029119-065: Image: Ali IK et al. (2018), CC BY, via PubMed Central (PMC5933576). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933576>. Published caption: "A postero-anterior shoulder view revealing a radiolucent osteolytic ill-defined lesion involving the acromioclavicular joint, suggestive of a metastatic lesion secondary to the primary lesion in the mandible."
+
+## step1-2612271601995bbd-15
+- The axillary nerve curves around the humerus within the deltoid, about 5 cm below the edge of the acromion. Surgical anatomy of the axillary nerve <https://pubmed.ncbi.nlm.nih.gov/22958968/>
+- Image from rad1-2612270110f7f-008: Image: Loya R et al. (2017), CC BY, via PubMed Central (PMC5403326). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5403326>. Published caption: "Left shoulder CTAxial CT image at the level of the left shoulder demonstrates dense multilobulated periarticular masses (arrow). Note lack of osseus destruction in the adjacent left scapula."
+
+## step1-2612271601995bbd-21
+- In 38 cadaver clavicles, the pectoralis major was attached to the front of the clavicle. Insertion sites of the muscles attached to the clavicle: a cadaveric study (PubMed 36864447) <https://pubmed.ncbi.nlm.nih.gov/36864447/>
+- Image from rad1-2612270003e25-046: Image: Tozum H et al. (2013), CC BY, via PubMed Central (PMC3568856). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3568856>. Published caption: "Axial CT section with mass on the medial side of the clavicle."
+
+## step1-2612271601995bbd-13
+- In cadaver dissections, the anterior tibial artery ran beside the fibula together with the deep peroneal (fibular) nerve. Rupp et al., Danger zones associated with fibular osteotomy <https://pubmed.ncbi.nlm.nih.gov/8169696/>
+- Image from rad1-2612270042188-050: Image: Okada A et al. (2009), CC BY, via PubMed Central (PMC2852764). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2852764>. Published caption: "Postcontrast CT showed a 4×6 cm sized mass with central low signal density (asterisk) and peripheral high density, suggesting fluid and peripheral calcification. The space between the tibia and fibula was also enhanced (arrow)."
+
+## step1-2612271601995bbd-11
+- The subcostal nerve, from T12, is often found within 5 cm below the 12th rib in its first part. Chou et al., Vulnerability of the subcostal nerve to injury during bone graft harvesting from the iliac crest, J Neurosurg Spine 2004 <https://pubmed.ncbi.nlm.nih.gov/15291026/>
+- In 20 dissected sides, the subcostal nerve was often within 5 cm below the 12th rib in its first part, and it was the main nerve to the abdominal oblique muscles. <https://pubmed.ncbi.nlm.nih.gov/28532913/>
+- Image from rad1-261227001077c-054: Image: Basak B et al. (2021), CC BY, via PubMed Central (PMC8636186). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636186>. Published caption: "CT scan axial view.CT showing osteolytic lesion in the left 12th rib with the remodeling of the adjacent bone and a lobulated periosteal pattern with mild compression of the adjacent muscles."
+
+## step1-2612271601995bbd-07
+- The femoral nerve, which arises from the L2, L3 and L4 roots, passed as close as 16.6 mm to the front rim of the acetabulum in 84 cadaver hips. Femoral and obturator neuropathies (PubMed 38697739) <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- In 84 cadaver hips, the femoral nerve was closest to the acetabular rim at its front, at a mean of 16.6 mm. <https://pubmed.ncbi.nlm.nih.gov/31725124/>
+- Image from rad1-26122700481b8-021: Image: Quinn JR et al. (2014), CC BY, via PubMed Central (PMC4137747). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137747>. Published caption: "CT scan showing the mass originating from the right hip joint and extending predominantly anteriorly and medially."
+
+## step1-2612271601995bbd-24
+- Blocking the axillary nerve, which paralyzes the deltoid, lowers shoulder abduction strength to 76% at 0 degrees and 25% at 120 degrees of abduction. Hecker et al., Deltoid muscle contribution to shoulder flexion and abduction strength, J Shoulder Elbow Surg 2021 <https://pubmed.ncbi.nlm.nih.gov/32540315/>
+- Image from rad1-261227002243c-006: Image: Amin S et al. (2022), CC BY, via PubMed Central (PMC9338774). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9338774>. Published caption: "Magnetic resonance imaging (T2-weighted image) of shoulder joints showing high signals in shoulder girdle muscles."
+
+## step1-2612271601995bbd-12
+- Osteolytic lesions are the end result of osteoclast activity. Breast cancer metastasis to the bone: mechanisms of bone loss, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/21176175/>
+- The primary cellular mechanism of osteolytic bone metastases is osteoclast activation. <https://pubmed.ncbi.nlm.nih.gov/22929916/>
+- Image from rad1-26122701105c1-088: Image: Lokadasan R et al. (2015), CC BY, via PubMed Central (PMC4462887). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4462887>. Published caption: "Computed tomography (CT) of the pelvis showed multiple lytic lesions."
+
+## step1-2612271601772cb3-08
+- The adductor longus runs from the pubic bone to the linea aspera on the back of the femur. Koziol et al., Bilateral accessory head of the adductor longus muscle <https://pubmed.ncbi.nlm.nih.gov/35187634/>
+- Image from rad1-26122702027e8-016: Image: Gilg MM et al. (2013), CC BY, via PubMed Central (PMC3691094). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691094>. Published caption: "T1 weighed MR imaging detects a hyperintense, contrast medium enhanced, lesion in the mid of the left femur. Cortical destruction can be seen. The biopsy tract can be seen on the lateral side."
+
+## step1-2612271601772cb3-03
+- On sagittal MR images, the quadriceps tendon measures about 5 cm from the upper pole of the patella to the top of the suprapatellar recess, in front of the distal femur. Staeubli et al., Quantification of intact quadriceps tendon, AJR 1999 <https://pubmed.ncbi.nlm.nih.gov/10470905/>
+- Image from rad1-2612270128199-075: Image: Chouliaras V et al. (2021), CC BY, via PubMed Central (PMC8435209). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435209>. Published caption: "Enhanced image of the MRI sagittal plane where the bone lesion can be seen arising from the femoral bone (yellow circle and arrow)."
+
+## step1-2612271601772cb3-12
+- In 20 cadaver arms plated from the front inner side, the brachial artery and median nerve were at risk along about 20% to 63% of the length of the humerus. Anteromedial minimally invasive plate osteosynthesis for distal third humeral shaft fractures: a cadaveric study (PubMed 31072594) <https://pubmed.ncbi.nlm.nih.gov/31072594/>
+- Image from rad1-26122700484c0-004: Image: Khim OG et al. (2021), CC BY, via PubMed Central (PMC8423318). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423318>. Published caption: "MRI of the arm showed heterogenous mass on the medial aspect of the left arm (blue arrow) and matted axillary lymph nodes (red arrow)."
+
+## step1-2612271601772cb3-13
+- The quadratus plantae typically originates from the calcaneus and inserts into the tendons of the flexor digitorum longus. Why does man have a quadratus plantae? A review of its comparative anatomy (PubMed 15726673) <https://pubmed.ncbi.nlm.nih.gov/15726673/>
+- Image from rad1-2612262354373-005: Image: Futani H et al. (2021), CC BY, via PubMed Central (PMC8389876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389876>. Published caption: "A sagittal T1-weighted MRI shows the area of decreased signal intensity area in the calcaneal body and the extraosseous mass. MRI = magnetic resonance imaging."
+
+## step1-2612271601772cb3-18
+- The distal biceps tendon inserts on the radial tuberosity. Anatomy of the distal biceps tendon: an in vivo 3-T MRI study (PubMed 34973425) <https://pubmed.ncbi.nlm.nih.gov/34973425/>
+- Image from rad1-261227001218c-070: Image: Aldhilan AS (2014), CC BY, via PubMed Central (PMC4086045). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086045>. Published caption: "Axial STIR of the elbow shows lobulated mass (arrow) noted between biceps tendon (star) and radial head (R)"
+
+## step1-2612271601772cb3-07
+- The flexor digitorum profundus tendons insert on the bases of the distal phalanges of the four fingers. StatPearls, Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle <https://www.statpearls.com/point-of-care/21818>
+- Image from rad1-2612270129bb7-005: Image: AlYami AH (2021), CC BY, via PubMed Central (PMC8664369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664369>. Published caption: "T1-weighted MR images demonstrating an intermediate signal, with a few areas of a low signal, and a large, well-defined, lobulated, oval-shaped mass measuring 3.0 cm in proximal–distal, 2.6 cm in anteroposterior, and 3.1 cm in medial–lateral dimensions. The mass is present in the deep subcutaneous soft tissues of the palmar aspect of the hand, at the level of the second proximal phalanx, in a close proximity to the second flexor digitorum tendon. MR: magnetic resonance."
+
+## step1-2612271601772cb3-14
+- The flexor hallucis longus flexes the great toe and, through slips to the flexor digitorum longus tendons, also helps flex the second and third toes. Anatomical study of toe flexion by flexor hallucis longus <https://pubmed.ncbi.nlm.nih.gov/26704354/>
+- Image from rad1-2612270110fdf-018: Image: Hyer SL et al. (2007), CC BY, via PubMed Central (PMC1971059). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1971059>. Published caption: "MRI of the right foot in Case 2. A 7 × 5 cm mass is present involving the skin and flexor tendons."
+
+## step1-2612271601772cb3-27
+- At the greater sciatic notch, branches of the superior gluteal artery run directly against the periosteum of the ilium. Collinge et al., Relationship Between the Superior Gluteal Vessels and Nerve at the Greater Sciatic Notch, Orthopedics 2015 <https://pubmed.ncbi.nlm.nih.gov/26488790/>
+- Image from rad1-26122700216cd-054: Image: Prabhakar G et al. (2021), CC BY, via PubMed Central (PMC8437079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437079>. Published caption: "Axial view of T1. MRI showing 6 cm x 5.6 cm x 4.5 cm mass along the right ilium extending into the ipsilateral sacroiliac joint."
+
+## step1-2612271601772cb3-21
+- A cyclops lesion is a focal nodule of fibrous tissue in the intercondylar notch, in front of the reconstructed anterior cruciate ligament. Localized anterior arthrofibrosis (cyclops lesion) after reconstruction of the anterior cruciate ligament: MR imaging findings (PubMed 7618562) <https://pubmed.ncbi.nlm.nih.gov/7618562/>
+- Image from rad1-261227000374e-026: Image: Ficek K et al. (2021), CC BY, via PubMed Central (PMC8425156). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8425156>. Published caption: "Cyclops lesion"
+
+## step1-2612271601772cb3-05
+- The posterior interosseous nerve passes in front of the radial head, separated from the joint capsule by fat, and then enters the supinator. Distance of the posterior interosseous nerve from the radial head, cadaver study <https://pubmed.ncbi.nlm.nih.gov/29270544/>
+- Image from rad1-26122700211e5-007: Image: Cha J et al. (2014), CC BY, via PubMed Central (PMC3919107). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3919107>. Published caption: "T2 turbo spin-echo weighted magnetic resonance imaging demonstrating a space-occupying lesion in the radial tunnel. L indicates lesion; R, proximal radius."
+
+## step1-2612271601772cb3-20
+- The flexor hallucis longus tendon runs in the groove between the medial and lateral tubercles of the posterior process of the talus. Talus Fracture of the Medial Tubercle of the Posterior Process (PubMed) <https://pubmed.ncbi.nlm.nih.gov/29456077/>
+- Image from rad1-26122616190a6-064: Image: Lavery KP et al. (2016), CC BY, via PubMed Central (PMC5016963). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5016963>. Published caption: "A T2-weighted MRI with reactive edema surrounding an os trigonum"
+
+## step1-2612271601772cb3-02
+- An enlarged iliopsoas bursa at the front of the hip can press on the femoral nerve, with weak hip flexion and femoral nerve palsy. Enlarged Iliopsoas Bursa Compressing the Femoral Nerve Resulting in Femoral Mononeuropathy (PubMed 40529974) <https://pubmed.ncbi.nlm.nih.gov/40529974/>
+- Image from rad1-2612270017c2a-051: Image: Fujii M et al. (2022), CC BY, via PubMed Central (PMC9041229). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9041229>. Published caption: "Preoperative MRI, axial view, shows the high-intensity mass between the iliopsoas muscle and anterior capsule."
+
+## step1-2612271601772cb3-19
+- In 17 dissected feet, the medial end branch of the deep fibular (peroneal) nerve supplied sensation to the first toe space and the facing sides of the first and second toes. Lawrence and Botte, The deep peroneal nerve in the foot and ankle: an anatomic study, Foot Ankle Int 1995 <https://pubmed.ncbi.nlm.nih.gov/8589813/>
+- Image from rad1-2612270012860-051: Image: Asaad SK et al. (2021), CC BY, via PubMed Central (PMC8371222). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371222>. Published caption: "MRI of the foot (Sagital T2WI) shows a well defined fusiform shape soft tissue mass on the dorsum of proximal phalanx of the big toe, with intermediate signal intensity, scalloping underlying bone without destruction."
+
+## step1-2612271601772cb3-28
+- The sartorius originates from the anterior superior iliac spine, where it can pull off a piece of bone in adolescents. White KK, Williams SK, Mubarak SJ. J Pediatr Orthop 2002 <https://pubmed.ncbi.nlm.nih.gov/12198457/>
+- Image from rad1-26122700481b8-006: Image: Ali HM (2018), CC BY, via PubMed Central (PMC6159151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Sagittal T2 fast spin echo MR image showed heterogeneous hyperintense lesion (black arrows) involving the right iliac wing and extending to the false pelvis, approaching the right paraspinal region and right gluteal region."

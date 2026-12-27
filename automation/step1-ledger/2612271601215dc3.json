@@ -1,88 +1,117 @@
 {
  "run": "2612271601215dc3",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:33+00:00",
  "questions": {
-  "rad1-2612262037211-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-012": {
-   "status": "claimed"
-  },
   "rad1-2612270021e10-028": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-038": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destructive skull lesions, neither the bone nor a cause is named"
   },
   "rad1-2612270110f7f-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several deep gray nuclei bright at once, no cause and no single place"
   },
   "rad1-2612270122988-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right-sided mass, neither type nor exact place given"
   },
   "rad1-2612270054d22-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint signal change that a student could not see on one small image"
   },
   "rad1-2612270148433-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass through the skull, neither type nor which bone or lobe given"
   },
   "rad1-2612270148b85-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "skull mass at the vertex, neither type nor bone named"
   },
   "rad1-26122700545a0-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "subcortical white matter; the oligodendrocyte and conduction facts are used up"
   },
   "rad1-2612270110410-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass across orbit wall, zygomatic bone and temporal lobe, no type and no single place"
   },
   "rad1-2612262030e14-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the parietal lesion is very faint on this X-ray"
+  },
+  "rad1-2612270049eeb-067": {
+   "status": "failed",
+   "note": "tester chose Processing what the eyes see; finding not visible; Two areas look abnormal: bright bands around the occipital horns (vision) and diffusely bright cerebellar white matter (timing of movement); no arrow says which, so two answers can be defended."
+  },
+  "rad1-2612262037211-007": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-26122700481b8-012": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%"
+  },
+  "rad1-261227001218c-038": {
+   "status": "failed",
+   "note": "confidence 62; The scan can be read as hydrocephalus with fluid seeping into the white matter, which fits a child with headaches; then no option, including space left by lost tissue, is correct."
+  },
+  "rad1-2612270049eeb-010": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
+  },
+  "rad1-2612262024b44-016": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-24",
+   "fact": "small-front-part-of-the-pituitary-gland-be1e55"
+  },
+  "rad1-2612270002330-005": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-17",
+   "fact": "occipital-infarct-af4c4e"
+  },
+  "rad1-2612270021e10-017": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-10",
+   "fact": "right-cerebellar-mass-c472e4"
+  },
+  "rad1-2612262125fd6-054": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-01",
+   "fact": "subdural-hematoma-79d9e5"
+  },
+  "rad1-2612270011c2d-003": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-07",
+   "fact": "periventricular-white-matter-lesions-9f9a43"
+  },
+  "rad1-2612270012860-026": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-12",
+   "fact": "right-frontal-skull-mass-growing-inward-e1de0a"
   },
   "rad1-26122700286f3-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601215dc3-26",
+   "fact": "lytic-lesions-of-the-skull-9b0b87"
+  },
+  "rad1-2612270110410-035": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-19",
+   "fact": "enlarged-ventricles-with-tight-sulci-at-ab22f3"
+  },
+  "rad1-2612262124a08-087": {
+   "status": "used",
+   "question": "step1-2612271601215dc3-21",
+   "fact": "bony-lesions-of-the-skull-c6aaad"
   }
  }
 }

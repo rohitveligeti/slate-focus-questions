@@ -1,22 +1,21 @@
 {
  "run": "261227160108f2ad",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:38+00:00",
  "questions": {
-  "rad1-2612262003b9f-069": {
-   "status": "claimed"
+  "rad1-261227001077c-036": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
   },
   "rad1-2612270025f03-023": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227160108f2ad-01",
+   "fact": "foreign-object-in-the-bladder-2d8583"
   },
   "rad1-2612270042188-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227160108f2ad-04",
+   "fact": "left-adrenal-area-mass-87a78f"
   }
  }
 }

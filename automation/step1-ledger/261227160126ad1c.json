@@ -1,25 +1,22 @@
 {
  "run": "261227160126ad1c",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:38+00:00",
  "questions": {
-  "rad1-261227014814c-096": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-049": {
-   "status": "claimed"
+  "rad1-2612270055a38-009": {
+   "status": "used",
+   "question": "step1-261227160126ad1c-04",
+   "fact": "dilated-right-pelvicalyceal-system-1a1a62"
   },
   "rad1-2612270021c89-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227160126ad1c-02",
+   "fact": "bladder-mass-4012df"
   },
-  "rad1-26122617295da-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-009": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-024": {
-   "status": "claimed"
+  "rad1-261227002793e-049": {
+   "status": "used",
+   "question": "step1-261227160126ad1c-01",
+   "fact": "mass-in-the-sella-2bc278"
   }
  }
 }

@@ -5000,3 +5000,99 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227152107b57b-08
 - The sinoatrial node lies at the junction of the superior vena cava and right atrium, next to the crista terminalis. Kalyanasundaram et al, Three-dimensional functional anatomy of the human sinoatrial node <https://pubmed.ncbi.nlm.nih.gov/36113768/>
 - Image from rad1-2612270042f42-082: Image: Siddiqui MU et al. (2013), CC BY, via PubMed Central (PMC5358202). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358202>. Published caption: "Short axis view at aortic valve showing right atrial mass."
+
+## step1-261227160137d7b9-00
+- A meta-analysis of cohort studies examined fluoroquinolones, a class that includes levofloxacin, and linked their use to a higher risk of aortic dissection. Chen et al., fluoroquinolones and aortic aneurysm or dissection, meta-analysis <https://pubmed.ncbi.nlm.nih.gov/41678806/>
+- Image from rad1-2612261614554-087: Image: Zughaib MT et al. (2021), CC BY, via PubMed Central (PMC8432422). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432422>. Published caption: "CT chest demonstrating a new dissection of the ascending thoracic aorta with false lumen adjacent to the true lumen. Arrow in figure pointing to dissection."
+
+## step1-261227160137d7b9-14
+- The left atrium is the most posterior part of the heart and lies directly in front of the esophagus. Mori et al., What is the real cardiac anatomy?, Clin Anat <https://pmc.ncbi.nlm.nih.gov/articles/PMC6849845/>
+- Image from rad1-261227004211d-011: Image: Al-Musawi M et al. (2020), CC BY, via PubMed Central (PMC7431988). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431988>. Published caption: "Mobile mass in left atrium"
+
+## step1-261227160137d7b9-04
+- The crista terminalis is a smooth muscular ridge that divides the right atrium into a smooth and a trabeculated part. Prominent crista terminalis mimicking a right atrial mass: a case report and brief review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8666457/>
+- Image from rad1-261226232956d-008: Image: Harrison S (2022), CC BY, via PubMed Central (PMC8898869). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898869>. Published caption: "CT abdomen axial view with arterial contrast. Arrow pointing to the right atrial mass. RA = right atrium; RV = right ventricle; VS = interventricular septum; LV = left ventricle; LA = left atrium; DA = descending aorta."
+
+## step1-261227160137d7b9-11
+- Pulmonary hypertension with right ventricular dilatation developed in a patient who had taken the appetite suppressants fenfluramine and phentermine. Tomita et al., Autopsy findings in pulmonary hypertension associated with fenfluramine and phentermine <https://pubmed.ncbi.nlm.nih.gov/11834685/>
+- Image from rad1-2612270034181-012: Image: Zaalouk TM et al. (2021), CC BY, via PubMed Central (PMC8142407). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142407>. Published caption: "Parasternal short‐axis view showing dilated right ventricle (RV) with interventricular septum (IVS) shifted toward small left ventricle (LV)"
+
+## step1-261227160137d7b9-03
+- Procainamide can cause drug-induced lupus, which has presented with a large pericardial effusion. Stein et al., Procainamide-induced lupus erythematosus with a large pericardial effusion <https://pubmed.ncbi.nlm.nih.gov/522101/>
+- Image from rad1-2612261620373-094: Image: Busaleh F et al. (2021), CC BY, via PubMed Central (PMC8191643). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8191643>. Published caption: "Echocardiogram subcostal short axis at the level of the papillary muscle showing pericardial effusion."
+
+## step1-261227160137d7b9-13
+- Truncating variants of the titin gene (TTN) are the most common genetic cause of dilated cardiomyopathy. Titin-related Cardiomyopathy: Is it a Distinct Disease? <https://pubmed.ncbi.nlm.nih.gov/35759169/>
+- Image from rad1-26122700546c0-074: Image: Toutai C et al. (2020), CC BY, via PubMed Central (PMC7846958). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846958>. Published caption: "Transthoracic echocardiography showing left ventricular dilatation"
+
+## step1-261227160137d7b9-07
+- The right ventricle is a modification of the bulbus cordis of the embryonic heart. The arterial switch operation in transposition of the great arteries: anatomic indications and contraindications <https://pubmed.ncbi.nlm.nih.gov/1788848/>
+- Image from rad1-261227001077c-061: Image: Murali S et al. (2022), CC BY, via PubMed Central (PMC9249055). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249055>. Published caption: "Case 1 transthoracic echocardiogram subcostal view.The arrow indicates dilated right ventricle comparable in size to the left ventricle."
+
+## step1-261227160137d7b9-02
+- Variants of the PROS1 gene cause hereditary protein S deficiency, which can present with deep vein thrombosis and pulmonary embolism. Wei et al., Hereditary protein S deficiency with pulmonary embolism, Chinese Journal of Pediatrics 2022 <https://pubmed.ncbi.nlm.nih.gov/35090231/>
+- Image from rad1-2612262120163-096: Image: Li C et al. (2018), CC BY, via PubMed Central (PMC6200469). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6200469>. Published caption: "Computed tomography pulmonary angiography revealed multiple pulmonary embolisms, including a complete embolism of the left pulmonary artery (PA) and partial in the branches of the right PA."
+
+## step1-2612271601763759-04
+- The left atrium is the most posterior part of the heart and lies directly in front of the esophagus. Mori et al., What is the real cardiac anatomy?, Clin Anat <https://pmc.ncbi.nlm.nih.gov/articles/PMC6849845/>
+- Image from rad1-26122700546c0-063: Image: Karima T et al. (2020), CC BY, via PubMed Central (PMC7934194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934194>. Published caption: "left atrial mass on transthoracic echocardiography (apical view)"
+
+## step1-2612271601763759-08
+- The pericardial sac depends on the pleuropericardial membranes: their incomplete development in the embryo leaves the sac partly or completely absent. Jafari F et al. Congenital unilateral pericardial agenesis. J Cardiothorac Surg 2025 <https://pubmed.ncbi.nlm.nih.gov/39955569/>
+- Image from rad1-2612261613755-069: Image: Chapra AF et al. (2021), CC BY, via PubMed Central (PMC8136297). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136297>. Published caption: "Sagittal contrast CT (arterial phase) images showing a large, heterogeneously enhancing pericardial mass (arrowhead) with pericardial effusion (star)"
+
+## step1-2612271601763759-02
+- Venous thromboembolism, including pulmonary embolism, is substantially more frequent in myeloma patients treated with thalidomide or lenalidomide plus dexamethasone or chemotherapy. Zangari et al., Venous thromboembolic risk in multiple myeloma <https://pubmed.ncbi.nlm.nih.gov/21575928/>
+- Image from rad1-26122622286c6-069: Image: Hashmi R (2017), CC BY, via PubMed Central (PMC5482921). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482921>. Published caption: "Post contrast image of CT chest of an elderly male on day 2 after a total knee replacement shows a filling defect in the left pulmonary artery (asterisk) suggesting pulmonary embolism. A small filling defect is also noted in the right pulmonary artery"
+
+## step1-2612271601763759-01
+- A meta-analysis of cohort studies examined fluoroquinolones, a class that includes levofloxacin, and linked their use to a higher risk of aortic dissection. Chen et al., fluoroquinolones and aortic aneurysm or dissection, meta-analysis <https://pubmed.ncbi.nlm.nih.gov/41678806/>
+- Image from rad1-2612261614554-092: Image: Landa E et al. (2022), CC BY, via PubMed Central (PMC8963726). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963726>. Published caption: "Extensive aortic dissection extending to the iliac arteries"
+
+## step1-2612271601763759-00
+- Procainamide may cause a lupus-like syndrome in which pericarditis with effusion can be prominent. Ghose, Pericardial tamponade: a presenting manifestation of procainamide-induced lupus <https://pubmed.ncbi.nlm.nih.gov/1124794/>
+- Image from rad1-2612262237589-086: Image: Ahmed T et al. (2021), CC BY, via PubMed Central (PMC8071825). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071825>. Published caption: "Transthoracic echocardiogram two-dimensional subcostal view of the heart showing moderate size circumferential pericardial effusion without tamponade (yellow arrows). LA, Left atrium; LV, left ventricle; RA, right atrium; RV, right ventricle."
+
+## step1-261227160168cabc-02
+- In normal individuals the right and left coronary arteries arise from the corresponding sinuses of Valsalva within the aortic root. Comprehensive Review of Coronary Artery Anatomy Relevant to Cardiac Surgery (PMC12060931) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12060931/>
+- Image from rad1-2612270116d5a-002: Image: Qi Y et al. (2016), CC BY, via PubMed Central (PMC5070738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5070738>. Published caption: "Single-line type of the intimal flap on an axial CT image."
+
+## step1-261227160168cabc-01
+- The pulmonary trunk leads from the pulmonary valve to a bifurcation into the right and left pulmonary arteries. Soszyn et al., CT normative values of right ventricular outflow tract structures <https://pubmed.ncbi.nlm.nih.gov/38502199/>
+- Image from rad1-2612262135cc8-007: Image: Al Sinani A et al. (2021), CC BY, via PubMed Central (PMC8346263). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346263>. Published caption: "A cut of CT pulmonary angiography image showing filling defects in the pulmonary vasculature. A saddle embolus in the pulmonary artery extending into the left and right main pulmonary artery. Large embolus of interlobar, lobar, segmental, subsegmental left and right pulmonary arteries"
+
+## step1-261227160168cabc-04
+- The left atrium is the most posterior part of the heart and lies directly in front of the esophagus. Mori et al., What is the real cardiac anatomy?, Clin Anat <https://pmc.ncbi.nlm.nih.gov/articles/PMC6849845/>
+- Image from rad1-261227014824b-002: Image: Morka A et al. (2020), CC BY, via PubMed Central (PMC7432637). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7432637>. Published caption: "Two-dimensional echocardiography: parasternal long axis image obtained in a 16-year boy shows a huge hyperechoic mass (*) in the left atrium (LA) which was significantly hindering the flow of blood to the left ventricle through the mitral valve. RV—Right Ventricle; IVS—Interventricular Septum; LV— Left Ventricle; LA—Left Atrium; Ao—Aorta."
+
+## step1-261227160168cabc-00
+- The pericardium gets its blood from pericardiacophrenic branches of the internal thoracic arteries. StatPearls: Anatomy, Thorax, Pericardium <https://www.ncbi.nlm.nih.gov/books/NBK482256/>
+- Image from rad1-2612262027b41-075: Image: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8253457). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253457>. Published caption: "Two-dimensional echocardiography long-axis view showing pericardial effusion."
+
+## step1-261227160184aafc-02
+- A patient with type B aortic dissection had obstructed flow to the legs, with bilateral leg pain and absent femoral pulses. Rescue stent placement in acute type B aortic dissection: a case report <https://pmc.ncbi.nlm.nih.gov/articles/PMC12815723/>
+- Image from rad1-2612262030e14-073: Image: Bhogal S et al. (2018), CC BY, via PubMed Central (PMC6037334). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037334>. Published caption: "Computed tomography scan showing evidence of dissection in the aortic arch (upper arrow) and extension into the abdominal aorta (lower arrow)."
+
+## step1-261227160184aafc-04
+- A patient with a left atrial mass had a diastolic murmur at the apex on auscultation. Hammami et al., A neovascularized left atrial mass <https://pmc.ncbi.nlm.nih.gov/articles/PMC3337590/>
+- Image from rad1-2612270055a38-061: Image: Prousi GS et al. (2019), CC BY, via PubMed Central (PMC6472717). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472717>. Published caption: "Transesophageal echocardiographic image showing left atrial mass (red arrow) seated above the aortic valve"
+
+## step1-261227160189f921-04
+- The coronary sinus returns most of the venous blood of the heart to the right atrium, and the Thebesian valve guards its opening. Anderson et al, Developmental, normal, and abnormal anatomy of the coronary sinus <https://pubmed.ncbi.nlm.nih.gov/41344945/>
+- Image from rad1-2612270122ba6-044: Image: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "T2-Weighted Cardiac Magnetic Resonance Image Showing the Right Atrial Mass"
+
+## step1-261227160189f921-00
+- The pulmonary trunk leads from the pulmonary valve to a bifurcation into the right and left pulmonary arteries. Soszyn et al., CT normative values of right ventricular outflow tract structures <https://pubmed.ncbi.nlm.nih.gov/38502199/>
+- Image from rad1-2612261530834-049: Image: Lim SL et al. (2020), CC BY, via PubMed Central (PMC7522179). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522179>. Published caption: "CTA of the chest showed pulmonary emboli throughout the right lung, with the greatest clot burden at the right middle lobe (red arrows)CTA, computed tomography angiogram"
+
+## step1-26122716015b48d3-05
+- The mitral valve lets blood flow into the left ventricle during diastole and stops flow back into the left atrium during systole. Yetkin et al., Accessory mitral valve tissue: anatomical and clinical perspectives <https://pubmed.ncbi.nlm.nih.gov/32882373/>
+- Image from rad1-2612262030e14-012: Image: Güner A (2018), CC BY, via PubMed Central (PMC6246433). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6246433>. Published caption: "Parasternal long-axis view of transthoracic echocardiography, showing a non-homogenous spherical mass in the left atrium, simulating a myxoma (arrow)."
+
+## step1-26122716015b48d3-00
+- The pulmonary arteries carry deoxygenated blood to be oxygenated in the capillaries that line the walls of the alveoli. Pulmonary Vascular Dynamics <https://pubmed.ncbi.nlm.nih.gov/31187894/>
+- Image from rad1-2612261614554-091: Image: Kim JY et al. (2021), CC BY, via PubMed Central (PMC8142415). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142415>. Published caption: "Chest computed tomography (CT) showing multiple pulmonary emboli (arrow)"
+
+## step1-26122716015b48d3-03
+- Blood flows from the right atrium through the tricuspid valve into the right ventricle. Anatomy, Thorax, Heart, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-261227014824b-031: Image: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "T1-Weighted Cardiac Magnetic Resonance Image Showing the Right Atrial Mass"

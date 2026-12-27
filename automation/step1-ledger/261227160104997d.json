@@ -1,97 +1,131 @@
 {
  "run": "261227160104997d",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:30+00:00",
  "questions": {
-  "rad1-261226215690a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-096": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-052": {
-   "status": "claimed"
-  },
   "rad1-2612270013fb3-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-057": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-015": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "extraperitoneal mass in the iliac fossa that bulges forward; nearest organ cannot be named from one slice"
   },
   "rad1-2612270122205-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "collection between pancreas and stomach; circle covers several organs"
   },
   "rad1-26122701487e4-083": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "20 mm mass hard to tell from nearby bowel loops"
   },
   "rad1-2612270012860-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-088": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thin stalk to the caudate lobe cannot be seen by a student; mass looks like it comes from another organ"
   },
   "rad1-2612270034181-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "1.5 cm jejunal lesion is too small"
   },
   "rad1-261227011003d-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "portacaval space cannot be made out on this scan without contrast"
+  },
+  "rad1-261227012805a-060": {
+   "status": "failed",
+   "note": "tester chose Pumps out acid with a proton pump; finding not visible; Organ of origin cannot be determined on this single unenhanced slice; stomach and pancreas both plausible; text alone: right at 30% and 36%"
+  },
+  "rad1-2612262319dac-096": {
+   "status": "failed",
+   "note": "also defensible: Ferments fiber into butyrate"
+  },
+  "rad1-2612270042188-057": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Secretes chymotrypsinogen; Two abnormal organs are visible (liver lesions and a mass at the pancreatic tail), nothing is marked, and options 0 and 3 each fit one of them"
+  },
+  "rad1-26122701104e8-058": {
+   "status": "failed",
+   "note": "also defensible: Right adrenal gland"
+  },
+  "rad1-2612270012860-094": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
+  },
+  "rad1-2612270129fbf-052": {
+   "status": "failed",
+   "note": "also defensible: Pancreaticoduodenal arcades"
+  },
+  "rad1-26122619297a9-040": {
+   "status": "used",
+   "question": "step1-261227160104997d-12",
+   "fact": "tumor-in-the-head-of-the-pancreas-303178"
+  },
+  "rad1-26122700355ad-062": {
+   "status": "used",
+   "question": "step1-261227160104997d-14",
+   "fact": "lesion-in-the-right-side-of-the-liver-eb7a8c"
+  },
+  "rad1-261226215690a-016": {
+   "status": "used",
+   "question": "step1-261227160104997d-00",
+   "fact": "free-air-in-the-abdomen-3e0fa4"
+  },
+  "rad1-2612270148bae-015": {
+   "status": "used",
+   "question": "step1-261227160104997d-15",
+   "fact": "wall-thickening-of-the-cecum-and-ascendi-22bddf"
+  },
+  "rad1-2612270045296-089": {
+   "status": "used",
+   "question": "step1-261227160104997d-06",
+   "fact": "masses-beside-the-spine-and-sacrum-431b96"
+  },
+  "rad1-2612262354373-025": {
+   "status": "used",
+   "question": "step1-261227160104997d-25",
+   "fact": "right-retroperitoneal-mass-behind-the-ve-22e036"
+  },
+  "rad1-261227004912c-053": {
+   "status": "used",
+   "question": "step1-261227160104997d-05",
+   "fact": "stomach-mass-a68642"
+  },
+  "rad1-2612270045296-092": {
+   "status": "used",
+   "question": "step1-261227160104997d-28",
+   "fact": "left-basal-consolidation-ce5ec8"
+  },
+  "rad1-2612270129fbf-045": {
+   "status": "used",
+   "question": "step1-261227160104997d-21",
+   "fact": "retroperitoneal-hematoma-399447"
+  },
+  "rad1-2612270002330-031": {
+   "status": "used",
+   "question": "step1-261227160104997d-08",
+   "fact": "cystic-mass-in-the-bowel-mesentery-209046"
+  },
+  "rad1-2612262246b51-036": {
+   "status": "used",
+   "question": "step1-261227160104997d-01",
+   "fact": "intussusception-c2f8f8"
+  },
+  "rad1-26122621262b3-087": {
+   "status": "used",
+   "question": "step1-261227160104997d-26",
+   "fact": "air-collection-behind-the-cecum-28a62f"
+  },
+  "rad1-2612262125a3b-093": {
+   "status": "used",
+   "question": "step1-261227160104997d-02",
+   "fact": "ascites-82f0ef"
+  },
+  "rad1-2612270148433-057": {
+   "status": "used",
+   "question": "step1-261227160104997d-03",
+   "fact": "dilated-small-bowel-loops-60a3e2"
   }
  }
 }

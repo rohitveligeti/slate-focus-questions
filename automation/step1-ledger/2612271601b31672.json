@@ -1,97 +1,117 @@
 {
  "run": "2612271601b31672",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:30+00:00",
  "questions": {
-  "rad1-26122621565ef-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-091": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-046": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-004": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-024": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-045": {
-   "status": "claimed"
-  },
   "rad1-2612270122988-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mesenteric mass is hazy and hard to tell from bowel and vessels on this photo"
   },
   "rad1-2612270148932-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "place between liver and kidney cannot be told from a mass inside the liver on this slice"
   },
   "rad1-2612270148148-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Villi with a central lacteal; On this single slice the thick-walled segment cannot be assigned with confidence to colon or small bowel (a contrast-filled lumen with a thick wall also fits small-bowel lymphoma), so villi with a central lacteal is also defensible."
+  },
+  "rad1-2612270013f13-004": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-26122701228ad-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122621565ef-082": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Crypts with goblet cells, no villi; finding not visible"
+  },
+  "rad1-261227002243c-070": {
+   "status": "failed",
+   "note": "tester chose Villi with a central lacteal; finding not visible; Unenhanced slice does not separate a duodenal from a pancreatic head process; villi and islets are both defensible"
+  },
+  "rad1-2612262037211-025": {
+   "status": "used",
+   "question": "step1-2612271601b31672-05",
+   "fact": "narrowed-bile-ducts-inside-the-liver-b2b7a1"
+  },
+  "rad1-26122701104e8-044": {
+   "status": "used",
+   "question": "step1-2612271601b31672-24",
+   "fact": "subcutaneous-emphysema-of-the-abdominal-4d0937"
+  },
+  "rad1-26122621588e7-024": {
+   "status": "used",
+   "question": "step1-2612271601b31672-12",
+   "fact": "large-collection-in-the-liver-85e6c1"
+  },
+  "rad1-2612262246b51-059": {
+   "status": "used",
+   "question": "step1-2612271601b31672-09",
+   "fact": "retroperitoneal-cyst-3326b7"
+  },
+  "rad1-26122700211e5-014": {
+   "status": "used",
+   "question": "step1-2612271601b31672-17",
+   "fact": "large-lymph-node-mass-flattening-the-ven-a7be59"
+  },
+  "rad1-26122701104e8-030": {
+   "status": "used",
+   "question": "step1-2612271601b31672-15",
+   "fact": "mass-in-the-tail-of-the-pancreas-e193cf"
+  },
+  "rad1-2612270004f09-026": {
+   "status": "used",
+   "question": "step1-2612271601b31672-22",
+   "fact": "rectal-varices-92c32e"
+  },
+  "rad1-2612262041548-046": {
+   "status": "used",
+   "question": "step1-2612271601b31672-03",
+   "fact": "pancreatic-head-lesion-92d957"
+  },
+  "rad1-2612261525fd4-045": {
+   "status": "used",
+   "question": "step1-2612271601b31672-19",
+   "fact": "retroperitoneal-tumor-ff7a3e"
+  },
+  "rad1-2612270122af5-022": {
+   "status": "used",
+   "question": "step1-2612271601b31672-14",
+   "fact": "mass-in-the-remaining-pancreas-14ba37"
+  },
+  "rad1-2612262319dac-035": {
+   "status": "used",
+   "question": "step1-2612271601b31672-11",
+   "fact": "dilated-small-bowel-loops-01b31b"
+  },
+  "rad1-26122700211e5-028": {
+   "status": "used",
+   "question": "step1-2612271601b31672-10",
+   "fact": "bone-destroying-lesion-of-the-right-pubi-fe042b"
+  },
+  "rad1-26122700546c0-097": {
+   "status": "used",
+   "question": "step1-2612271601b31672-25",
+   "fact": "extensive-lymph-node-enlargement-c4a451"
+  },
+  "rad1-2612262125a3b-091": {
+   "status": "used",
+   "question": "step1-2612271601b31672-01",
+   "fact": "free-air-under-the-diaphragm-3027eb"
+  },
+  "rad1-26122701223de-030": {
+   "status": "used",
+   "question": "step1-2612271601b31672-16",
+   "fact": "mesenteric-mass-4ebbd2"
   },
   "rad1-2612262354373-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601b31672-28",
+   "fact": "dilated-colon-583b47"
   }
  }
 }

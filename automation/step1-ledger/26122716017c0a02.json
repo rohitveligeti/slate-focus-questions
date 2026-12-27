@@ -1,97 +1,148 @@
 {
  "run": "26122716017c0a02",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:35+00:00",
  "questions": {
-  "rad1-2612262139bb0-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-059": {
-   "status": "claimed"
-  },
-  "rad1-dx-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-016": {
-   "status": "claimed"
-  },
   "rad1-2612262355772-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "several node groups plus lung disease, no single clear finding"
   },
   "rad1-2612262355530-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-035": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs with no cause stated"
   },
   "rad1-2612262354373-082": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass fills several compartments, no single site"
   },
   "rad1-2612270022437-015": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-003": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-035": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-005": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-001": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "aberrant vessels with no diagnosis stated"
   },
   "rad1-261227004912c-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612270122205-007": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: A clot blocks a lung artery; finding not visible"
   },
   "rad1-2612262319dac-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612262157df4-059": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-dx-053": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 26%"
+  },
+  "rad1-26122620291d5-023": {
+   "status": "failed",
+   "note": "Calcifications like these are classically DCIS, in which the myoepithelial layer is preserved; its loss marks invasive cancer, which this image does not show"
+  },
+  "rad1-261226182224c-035": {
+   "status": "failed",
+   "note": "also defensible: It can damage support cells for smell"
+  },
+  "rad1-26122700484c0-016": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Bronchi and lung vessels pass through it; The option 'Bronchi and lung vessels pass through it' is also true of the left lung, since bronchi and pulmonary vessels run through the lung as well as the hilum, so there is a second right option and the reason given against it does not hold."
+  },
+  "rad1-26122619297a9-051": {
+   "status": "failed",
+   "note": "The caption gives only 'posterior basal (S10) segment' and no side, but the key and explanation depend on the left lower lobe; if the nodule were on the right, 'Inhaled objects lodge here most often' would be the right option."
+  },
+  "rad1-2612270034f1f-005": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-25",
+   "fact": "solid-breast-mass-with-small-calcificati-d44173"
+  },
+  "rad1-2612270042b20-056": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-24",
+   "fact": "right-breast-mass-dea312"
+  },
+  "rad1-2612270034181-005": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-07",
+   "fact": "anterior-mediastinal-mass-b0d557"
+  },
+  "rad1-2612262319dac-093": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-03",
+   "fact": "left-hilar-abnormality-609994"
+  },
+  "rad1-261227000371d-001": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-26",
+   "fact": "cluster-of-small-breast-calcifications-d44da2"
+  },
+  "rad1-261226202563a-004": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-11",
+   "fact": "pleural-effusion-45a2f3"
+  },
+  "rad1-2612270148fb2-003": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-21",
+   "fact": "right-lower-lobe-mass-e5618d"
+  },
+  "rad1-2612262139bb0-019": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-00",
+   "fact": "large-right-pleural-effusion-127af6"
+  },
+  "rad1-2612262246b51-034": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-20",
+   "fact": "chronic-pulmonary-thromboembolism-7b83e9"
+  },
+  "rad1-2612270029119-024": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-15",
+   "fact": "left-chest-wall-nodule-f5ac70"
+  },
+  "rad1-261227000374e-047": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-18",
+   "fact": "left-chest-wall-mass-eroding-the-ribs-ab7cea"
+  },
+  "rad1-2612262355530-012": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-09",
+   "fact": "left-lung-apex-nodule-cf9077"
+  },
+  "rad1-26122700353e0-019": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-12",
+   "fact": "aortic-dissection-of-the-descending-aort-fc59bd"
+  },
+  "rad1-2612270054d22-035": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-10",
+   "fact": "e-cigarette-or-vaping-product-use-associ-ab024c"
+  },
+  "rad1-261227014824b-044": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-23",
+   "fact": "left-lung-apex-nodule-cf9077"
+  },
+  "rad1-2612270122d52-039": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-16",
+   "fact": "left-lower-lobe-finding-6da3a9"
+  },
+  "rad1-2612261625c75-045": {
+   "status": "used",
+   "question": "step1-26122716017c0a02-19",
+   "fact": "infrahyoid-neck-mass-extending-to-the-su-3a49b2"
   }
  }
 }

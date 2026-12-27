@@ -1,82 +1,123 @@
 {
  "run": "2612271601ed8efb",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:39+00:00",
  "questions": {
-  "rad1-2612262120163-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-032": {
-   "status": "claimed"
-  },
   "rad1-2612270128a91-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-023": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the dilated veins are tiny dark dots, too fine for a phone-size image"
   },
   "rad1-2612270004f09-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint cord signal next to a much brighter surgical bed"
   },
   "rad1-2612270029119-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not settle whether the lesion is in or beside the cord"
   },
   "rad1-2612270042188-071": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cord signal change is too faint to see on one slice"
   },
   "rad1-2612270049603-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cord signal change is too faint to see on one slice"
   },
-  "rad1-26122700552ed-042": {
-   "status": "claimed"
+  "rad1-26122700546c0-066": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
   },
-  "rad1-26122702027e8-036": {
-   "status": "claimed"
+  "rad1-26122701223d8-028": {
+   "status": "failed",
+   "note": "The caption gives only \"cervical spine\" with multiple right-sided foramina remodeled and no level, so placing the lesion in the \"lower neck\" at C8-T1 goes beyond it, and \"Skin around the lower ear\" (C2-C3) could also be right."
   },
   "rad1-2612262319dac-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Load exceeds the strength of the bone; The hemangioma sentence is garbled and wrong as written (\"This explains a hemangioma, here a large soft tissue mass\"): it calls the mass here a hemangioma or belongs to another question, and gives no valid reason to reject the option."
   },
-  "rad1-2612270029119-014": {
-   "status": "claimed"
+  "rad1-2612262003b9f-070": {
+   "status": "failed",
+   "note": "also defensible: A gel core rich in proteoglycans"
   },
-  "rad1-26122700429ad-008": {
-   "status": "claimed"
+  "rad1-26122617295da-051": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 37%"
+  },
+  "rad1-26122621254a9-022": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Osteoclasts dissolve the vertebral body; A single axial image cannot separate an aggressive hemangioma from a malignant infiltrating mass, so osteoclastic bone destruction is also defensible"
   },
   "rad1-261227012805a-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Tracer binds newly formed bone mineral"
+  },
+  "rad1-26122702027e8-036": {
+   "status": "failed",
+   "note": "The hemangioma line says 'here a large soft tissue mass', which is left over from another question; this scan shows a split C5 lamina with a sclerotic lesion and no such mass."
+  },
+  "rad1-2612262045e18-079": {
+   "status": "failed",
+   "note": "The hemangioma line says 'here a large soft tissue mass', which is left over from another question; this scan shows a fractured vertebral body and no such mass."
+  },
+  "rad1-2612270029119-014": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-22",
+   "fact": "high-bone-tracer-uptake-in-the-right-man-54a63d"
+  },
+  "rad1-2612262125fd6-008": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-17",
+   "fact": "abnormal-signal-inside-the-cervical-cord-0cdc4d"
+  },
+  "rad1-26122700355ad-005": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-06",
+   "fact": "enlarged-veins-along-the-spinal-cord-25025a"
+  },
+  "rad1-2612262120163-004": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-00",
+   "fact": "scoliosis-fe5927"
+  },
+  "rad1-2612262354cff-021": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-14",
+   "fact": "knife-in-the-thoracic-spinal-canal-c09cbb"
+  },
+  "rad1-26122700429ad-008": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-23",
+   "fact": "left-parotid-gland-nodule-0901c5"
+  },
+  "rad1-26122700552ed-042": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-19",
+   "fact": "bony-mass-pressing-on-the-thoracic-cord-0120a1"
+  },
+  "rad1-26122700211e5-032": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-03",
+   "fact": "bony-mass-of-the-lower-thoracic-spine-bb4653"
+  },
+  "rad1-2612270028b94-032": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-12",
+   "fact": "epidural-mass-0401f4"
+  },
+  "rad1-2612270148d27-051": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-05",
+   "fact": "burst-fracture-of-l3-with-canal-stenosis-3b5877"
+  },
+  "rad1-2612270021e10-023": {
+   "status": "used",
+   "question": "step1-2612271601ed8efb-07",
+   "fact": "enhancing-lesion-at-the-cervicomedullary-8da654"
   }
  }
 }

@@ -1,97 +1,149 @@
 {
  "run": "2612271601995bbd",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:32+00:00",
  "questions": {
-  "rad1-26122621565ef-001": {
-   "status": "claimed"
-  },
   "rad1-2612270122af5-012": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "only a finding on the third toe; no Step 1 fact about this place with a source that states it"
   },
   "rad1-261227002820a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-007": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-051": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-033": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only calcification in the right thigh, with no exact place"
   },
   "rad1-2612270033928-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "skin-level shoulder mass; no deep structure, nerve or cause can be tied to it"
   },
   "rad1-2612270054d22-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-046": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-014": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-006": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only soft tissue shadow"
   },
   "rad1-2612270148148-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which thigh muscles or compartment"
   },
   "rad1-2612270122988-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-261227000374e-009": {
+   "status": "failed",
+   "note": "also defensible: Hip adduction; The caption says only high signal in the thigh muscles, so naming the outer quadriceps goes beyond it, and \"Hip adduction\" is equally supported by the caption because the adductors are also thigh muscles."
+  },
+  "rad1-261227001218c-039": {
+   "status": "failed",
+   "note": "also defensible: Knee extension"
+  },
+  "rad1-26122701102e7-083": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 29%"
+  },
+  "rad1-2612270029119-005": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 28%"
+  },
+  "rad1-2612270129fbf-011": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 29%"
+  },
+  "rad1-2612262355796-078": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Gracilis"
+  },
+  "rad1-26122621565ef-001": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-26122701223d8-033": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-10",
+   "fact": "anteroinferior-glenoid-rim-fracture-065ac5"
+  },
+  "rad1-26122701481a3-067": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-27",
+   "fact": "shoulder-dislocation-with-greater-tubero-07a150"
+  },
+  "rad1-2612262340ee7-033": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-19",
+   "fact": "mass-beside-the-femoral-artery-and-vein-6f4b17"
+  },
+  "rad1-26122700481b8-014": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-23",
+   "fact": "destructive-lesion-of-the-clavicle-3901a8"
+  },
+  "rad1-2612262356905-007": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-08",
+   "fact": "iliac-bone-lesion-4a3bdf"
   },
   "rad1-26122701105c1-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601995bbd-29",
+   "fact": "bone-fragment-pressing-on-the-brachial-p-301ac7"
+  },
+  "rad1-26122701481a3-040": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-02",
+   "fact": "lytic-lesion-of-the-left-iliac-wing-681985"
+  },
+  "rad1-2612270013f13-058": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-03",
+   "fact": "brachydactyly-acf932"
+  },
+  "rad1-261227004912c-051": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-09",
+   "fact": "enlarged-left-ischiopubic-synchondrosis-333d01"
+  },
+  "rad1-2612270029119-065": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-05",
+   "fact": "acromioclavicular-dislocation-5a2931"
+  },
+  "rad1-2612270110f7f-008": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-15",
+   "fact": "subdeltoid-bursitis-1b70e7"
+  },
+  "rad1-2612270003e25-046": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-21",
+   "fact": "mass-at-the-medial-end-of-the-clavicle-26274f"
+  },
+  "rad1-2612270042188-050": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-13",
+   "fact": "anterior-tibial-artery-pseudoaneurysm-0c8347"
+  },
+  "rad1-261227001077c-054": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-11",
+   "fact": "osteolytic-lesion-of-the-left-12th-rib-8f795d"
+  },
+  "rad1-26122700481b8-021": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-07",
+   "fact": "mass-at-the-front-of-the-right-hip-joint-9014a8"
+  },
+  "rad1-261227002243c-006": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-24",
+   "fact": "malignant-mass-beside-the-humeral-neck-a-0c863f"
+  },
+  "rad1-26122701105c1-088": {
+   "status": "used",
+   "question": "step1-2612271601995bbd-12",
+   "fact": "lytic-lesions-of-the-thoracic-vertebrae-e3a8e8"
   }
  }
 }

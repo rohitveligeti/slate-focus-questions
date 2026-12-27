@@ -1,19 +1,21 @@
 {
  "run": "2612271601fc7b80",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:31+00:00",
  "questions": {
-  "rad1-261226232956d-014": {
-   "status": "claimed"
+  "rad1-2612270034f1f-059": {
+   "status": "failed",
+   "note": "also defensible: Makes alpha-1 antitrypsin"
   },
   "rad1-26122700216cd-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601fc7b80-01",
+   "fact": "enlarged-spleen-with-varices-bb354d"
   },
-  "rad1-2612270034f1f-059": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-032": {
-   "status": "claimed"
+  "rad1-261226232956d-014": {
+   "status": "used",
+   "question": "step1-2612271601fc7b80-00",
+   "fact": "several-lesions-in-the-liver-d163d9"
   }
  }
 }

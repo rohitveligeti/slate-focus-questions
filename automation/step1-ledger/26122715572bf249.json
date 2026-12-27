@@ -1,25 +1,35 @@
 {
  "run": "26122715572bf249",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:30+00:00",
  "questions": {
-  "rad1-2612261525fd4-028": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-097": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause beyond an infectious process"
   },
   "rad1-2612270002330-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral ground-glass opacities, no cause in caption"
   },
   "rad1-2612262354cff-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Bronchial arteries often feed it; Mass abuts the anterior mediastinum broadly, so a thymic tumor (organ shrinks with age) is a defensible second answer"
+  },
+  "rad1-2612261525fd4-028": {
+   "status": "failed",
+   "note": "also defensible: Bronchial arteries often feed it"
+  },
+  "rad1-2612261826e3b-073": {
+   "status": "used",
+   "question": "step1-26122715572bf249-04",
+   "fact": "lung-tumor-add392"
+  },
+  "rad1-261226212503b-097": {
+   "status": "used",
+   "question": "step1-26122715572bf249-01",
+   "fact": "covid-19-pneumonia-4a8a49"
   }
  }
 }

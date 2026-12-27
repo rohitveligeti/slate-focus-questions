@@ -1,97 +1,150 @@
 {
  "run": "2612271601f9d9df",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:34+00:00",
  "questions": {
-  "rad1-2612262143ed4-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-094": {
-   "status": "claimed"
-  },
   "rad1-26122617256b0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "lung recoil and splash facts for air plus fluid used up"
   },
   "rad1-261227004912c-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass blends with the heart border, site cannot be named"
   },
   "rad1-261226161402e-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "several lobes, consolidation facts used up"
   },
   "rad1-26122700136a0-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left lower lobe facts used up; infiltrates have no stated cause"
   },
   "rad1-2612270017c2a-063": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bronchus and lobe cannot be recognized in the distorted right chest"
   },
   "rad1-2612262355530-030": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "upper lobe in caption, slice at heart level, arrow points at normal lung"
   },
   "rad1-2612270027dcf-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass near the trachea, side and level not stated"
   },
   "rad1-2612270011c2d-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-048": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-045": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "1.3 cm node too small to see"
   },
   "rad1-261226161402e-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left lower lobe facts used up"
+  },
+  "rad1-26122700545a0-070": {
+   "status": "failed",
+   "note": "tester chose The azygos vein can split off its apex; Right upper lobe disease can also hide the superior vena cava edge, so options 0 and 3 are both true; lobe (upper vs superior segment of lower) is also uncertain on one sagittal slice"
+  },
+  "rad1-2612270035d77-006": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612262337178-018": {
+   "status": "failed",
+   "note": "Second right option: the caption marks enlarged mediastinal as well as axillary nodes, and the pulmonary artery lies in the mediastinum, so 'Its large artery has oxygen-poor blood' also fits, and the reason given (nodes fill the armpits and the mediastinum) does not exclude it."
+  },
+  "rad1-2612261826e3b-064": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Its main bronchus is the longer one; Two arrows mark two different lobes; the left lower lobe (black arrow) makes option 2 (longer main bronchus) also true"
+  },
+  "rad1-26122700592be-078": {
+   "status": "failed",
+   "note": "tester chose Its cause proofreads its own RNA copies; One-sided upper lobe infiltrate with small lucencies fits cavitating tuberculosis as well as coronavirus pneumonia, so liquefied dead lung is also defensible"
+  },
+  "rad1-2612270029119-035": {
+   "status": "failed",
+   "note": "The caption says the collection extends into the anterior mediastinum, so the option 'T cells mature here' (thymus) also fits, and the explanation rejects it by saying the collection is only in the front chest wall, which contradicts the caption."
   },
   "rad1-26122702027e8-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Its large artery has oxygen-poor blood; Two true answers for lung: resident macrophages clean the alveoli, and the lung's large (pulmonary) artery carries oxygen-poor blood"
   },
-  "rad1-26122700481b8-018": {
-   "status": "claimed"
+  "rad1-261227014824b-009": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-11",
+   "fact": "enlarged-subcarinal-lymph-nodes-0e8589"
+  },
+  "rad1-26122622286c6-004": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-14",
+   "fact": "mediastinal-mass-241a61"
+  },
+  "rad1-2612270148b85-009": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-18",
+   "fact": "right-lower-lobe-mass-e5618d"
+  },
+  "rad1-2612262340ee7-074": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-12",
+   "fact": "covid-19-pneumonia-b813d9"
+  },
+  "rad1-2612270012860-042": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-03",
+   "fact": "anomalous-vein-draining-away-from-the-le-58f6a4"
+  },
+  "rad1-2612261525fd4-008": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-09",
+   "fact": "consolidation-in-the-right-lower-lobe-73b996"
   },
   "rad1-2612270148148-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271601f9d9df-29",
+   "fact": "lung-cancer-in-the-left-upper-lobe-71c9a9"
+  },
+  "rad1-2612262215b45-094": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-01",
+   "fact": "thoracic-lymph-leak-922331"
+  },
+  "rad1-26122700481b8-018": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-28",
+   "fact": "right-upper-lobe-mass-91699b"
+  },
+  "rad1-26122700484c0-048": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-19",
+   "fact": "opacities-in-the-left-lower-lung-zone-1e0519"
+  },
+  "rad1-261227002793e-036": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-21",
+   "fact": "left-lower-lobe-finding-863a22"
+  },
+  "rad1-2612270021c89-025": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-25",
+   "fact": "left-upper-lobe-finding-e258f2"
+  },
+  "rad1-2612262143ed4-094": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-00",
+   "fact": "covid-19-pneumonia-43668a"
+  },
+  "rad1-26122701105c1-045": {
+   "status": "used",
+   "question": "step1-2612271601f9d9df-20",
+   "fact": "pulmonary-embolism-27bfe2"
   }
  }
 }

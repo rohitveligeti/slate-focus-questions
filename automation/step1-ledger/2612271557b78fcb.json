@@ -1,97 +1,119 @@
 {
  "run": "2612271557b78fcb",
- "state": "working",
- "started": "2026-12-27T15:57:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:29+00:00",
  "questions": {
   "rad1-2612262157df4-050": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "effusion, infiltrate, collapse and nodes together; no single finding fits a set"
   },
   "rad1-26122616190a6-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "several findings on one slice, answer names only one"
   },
   "rad1-2612270148fb2-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities without a cause"
   },
   "rad1-2612270055545-091": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates without a cause"
   },
   "rad1-26122700484c0-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates without a cause"
   },
   "rad1-2612270012386-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates after transfusion, cause not named"
   },
   "rad1-2612270028b94-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-009": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "node sites not stated"
   },
   "rad1-26122701105c1-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "disease in many nodes and bones"
   },
   "rad1-2612262246b51-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two separate node sites, no single place"
   },
   "rad1-2612270122d52-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two unrelated places"
   },
   "rad1-26122700429ad-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "disease in many organs"
   },
   "rad1-2612262333cd6-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-027": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lobe and side not stated"
   },
   "rad1-2612270049603-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny spot, lobe cannot be told from the slice"
+  },
+  "rad1-2612270034181-068": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Inactivates bradykinin; Two major unmarked abnormalities (avid spleen and a large left chest opacity) point to different options, 1 and 4"
+  },
+  "rad1-261227012805a-005": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612270043fbd-027": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
+  },
+  "rad1-26122701049c3-009": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-13",
+   "fact": "abnormal-enlarged-lymph-node-2d16c4"
+  },
+  "rad1-261227004211d-034": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-14",
+   "fact": "large-right-breast-mass-8633f3"
+  },
+  "rad1-2612270043fbd-038": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-12",
+   "fact": "esophageal-mass-3076b7"
+  },
+  "rad1-2612270148d27-010": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-11",
+   "fact": "abnormal-tracer-uptake-in-the-sternum-a9b3e0"
+  },
+  "rad1-2612270013f13-009": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-23",
+   "fact": "mass-arising-from-a-rib-23d27e"
+  },
+  "rad1-2612270004f09-021": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-03",
+   "fact": "covid-19-pneumonia-7b17d1"
+  },
+  "rad1-2612270003ea2-056": {
+   "status": "used",
+   "question": "step1-2612271557b78fcb-25",
+   "fact": "enlarged-axillary-lymph-nodes-64558b"
   }
  }
 }

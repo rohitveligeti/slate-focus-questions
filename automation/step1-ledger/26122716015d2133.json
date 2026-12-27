@@ -1,97 +1,151 @@
 {
  "run": "26122716015d2133",
- "state": "working",
- "started": "2026-12-27T16:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:21:35+00:00",
  "questions": {
-  "rad1-261227012805a-012": {
-   "status": "claimed"
-  },
   "rad1-2612270013fb3-048": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-042": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "dense lesion is hard to see and lies among several tooth size anomalies"
   },
   "rad1-2612270129bb7-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "lesion covers most of the mandible, so no single place can be tested"
   },
   "rad1-2612270110410-089": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-032": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "jaw destruction is ill defined and several areas look abnormal"
   },
   "rad1-26122701228ad-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "posterior mandible facts used up; lesion covers half the mandible"
   },
   "rad1-261227004912c-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "posterior mandible nerve and muscle facts used up; caption gives only the side"
   },
   "rad1-2612262340ee7-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "body of mandible: nerve and foramen facts used up"
   },
   "rad1-26122700211e5-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cortical expansion with no cause or exact site"
   },
   "rad1-2612270042188-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "third molar area facts used up, mixed lesion with no cause"
   },
   "rad1-261227002243c-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion on both sides of the mandible with no cause"
   },
   "rad1-261227014814c-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "dense lesion at a baby molar root with no cause in the caption"
   },
   "rad1-2612270110410-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass area with no cause named in the caption"
   },
   "rad1-2612270055545-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right mandible only, no cause and no exact site"
   },
   "rad1-2612270129bb7-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ramus lesion is too faint on this small image"
   },
   "rad1-261227001077c-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ill-defined lytic lesion with no cause"
   },
   "rad1-261227014814c-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "third molar area facts used up"
   },
   "rad1-2612270034e74-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "poor image quality hides the edges of the lesion"
   },
   "rad1-2612270049eeb-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "first molar area of the mandible: facts used up"
   },
-  "rad1-26122702027e8-008": {
-   "status": "claimed"
+  "rad1-26122700355ad-056": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small faint lesion on a small image"
+  },
+  "rad1-2612270035faf-030": {
+   "status": "failed",
+   "note": "also defensible: Submandibular gland"
+  },
+  "rad1-261227002793e-013": {
+   "status": "failed",
+   "note": "also defensible: Buccinator"
+  },
+  "rad1-261227012805a-012": {
+   "status": "failed",
+   "note": "The unerupted, still-forming premolars and canines show a mixed dentition of a child of about 9 to 12 years, which contradicts a 24-year-old woman."
+  },
+  "rad1-261227002243c-030": {
+   "status": "failed",
+   "note": "also defensible: Submandibular gland"
   },
   "rad1-2612270110f7f-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 52%"
+  },
+  "rad1-26122700136a0-042": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-26122701487e4-063": {
+   "status": "used",
+   "question": "step1-26122716015d2133-19",
+   "fact": "lytic-lesion-of-the-right-maxilla-fb7e2d"
+  },
+  "rad1-2612270148433-013": {
+   "status": "used",
+   "question": "step1-26122716015d2133-17",
+   "fact": "lucent-area-of-the-right-mandibular-body-e243ba"
+  },
+  "rad1-26122702027e8-008": {
+   "status": "used",
+   "question": "step1-26122716015d2133-28",
+   "fact": "round-lucency-around-the-crown-of-an-imp-0e201e"
+  },
+  "rad1-261227011003d-032": {
+   "status": "used",
+   "question": "step1-26122716015d2133-08",
+   "fact": "unilocular-lucency-around-the-roots-of-t-294f2d"
+  },
+  "rad1-26122700552ed-084": {
+   "status": "used",
+   "question": "step1-26122716015d2133-06",
+   "fact": "multilocular-lucency-of-the-left-mandibl-5e1180"
+  },
+  "rad1-261227011003d-019": {
+   "status": "used",
+   "question": "step1-26122716015d2133-09",
+   "fact": "dense-lesions-just-below-the-right-mandi-a7a346"
   }
  }
 }
