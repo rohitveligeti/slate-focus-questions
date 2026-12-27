@@ -4135,3 +4135,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-094
 - Image rocov2-train-015121: Sedassari Ade A et al. (2015), CC BY, via PubMed Central (PMC4567360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4567360>. Published caption: "Ultrasonography of cervical region. In this case, the thyroid gland (arrows indicating the right and left lobes) presents with much reduced dimensions and increased echogenicity."
+
+## rad1-2612270110f8b-001
+- Image rocov2-train-037550: Prasad P et al. (2017), CC BY, via PubMed Central (PMC5554814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554814>. Published caption: "Ct Scan Showing Enhancing Lesion In The Subcutaneous Plane"
+
+## rad1-2612270110f8b-005
+- Image rocov2-test-001557: Aziz A et al. (2022), CC BY, via PubMed Central (PMC9427330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427330>. Published caption: "The axial view of MRI (T2 weighted image) showed a lesion abutting sphenoid cavernous sinuses posteriorly"
+
+## rad1-2612270110f8b-007
+- Image rocov2-train-052951: Spinzia A et al. (2014), CC BY, via PubMed Central (PMC4096438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096438>. Published caption: "Postoperative computed tomography scan in axial projection one month after surgery demonstrating significant calcification of fibers of the left lateral pterygoid muscle (arrow)."
+
+## rad1-2612270110f8b-012
+- Image rocov2-valid-002997: Goyack LE et al. (2021), CC BY, via PubMed Central (PMC8610452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610452>. Published caption: "Point-of-care ultrasound images with extensive cervical reactive lymphadenopathy (white arrows)."
+
+## rad1-2612270110f8b-026
+- Image rocov2-train-033776: Aleid HM et al. (2021), CC BY, via PubMed Central (PMC8396415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396415>. Published caption: "Non-contrast axial CT scan showing bilateral subcutaneous emphysema in the neck, more prominent in the right side, with mild pneumomediastinum."
+
+## rad1-2612270110f8b-035
+- Image rocov2-train-039413: Takahashi Y et al. (2016), CC BY, via PubMed Central (PMC4951151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4951151>. Published caption: "Internal bright signal in the inferior rectus muscle.A high intensity area in the inferior rectus muscle is measured on a T1-weighted coronal magnetic resonance image (arrow)."
+
+## rad1-2612270110f8b-047
+- Image rocov2-train-058394: Zou H et al. (2016), CC BY, via PubMed Central (PMC4891064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4891064>. Published caption: "Contrast brain computed tomography shows diffuse swelling of the posterior wall of the pharynx with mild enhancement"
+
+## rad1-2612270110f8b-059
+- Image rocov2-train-057387: Asgary S (2007), CC BY, via PubMed Central (PMC3857520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857520>. Published caption: "Preoperative radiograph demonstrated periapical radiolucency and abnormal roots"
+
+## rad1-2612270110f8b-061
+- Image rocov2-valid-001714: Ali R et al. (2022), CC BY, via PubMed Central (PMC8937040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8937040>. Published caption: "CT cervical spine without contrast showing large abnormality in the posterior subcutaneous region of the upper cervical spine at the midline and towards the left (arrows)CT: computed tomography"
+
+## rad1-2612270110f8b-064
+- Image rocov2-valid-009267: Chatzisouleiman I et al. (2022), CC BY, via PubMed Central (PMC9400376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400376>. Published caption: "Sagittal plane: Cranial computed tomography scan.Arrows indicate the osteolytic regions of the hard palate and posterior table of the frontal sinus."
+
+## rad1-2612270110f8b-080
+- Image rocov2-train-016353: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "Cataract. This is a 65-year-old man with a cataract. USG reveals reflective material in the lens substance, with a marked posterior capsular echo (arrow). The whole lens is seen with a totally opaque cortex. This highly reflective lens is suggestive of catarac"
+
+## rad1-2612270110f8b-092
+- Image rocov2-valid-004412: Loroch A et al. (2022), CC BY, via PubMed Central (PMC8881992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881992>. Published caption: "Follow-up CT of the neck with contrast (axial plane) showing calcification of the elongated right stylohyoid ligament (red arrow)."

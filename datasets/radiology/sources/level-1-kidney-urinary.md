@@ -3007,3 +3007,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-068
 - Image rocov2-valid-000970: Truong MH et al. (2022), CC BY, via PubMed Central (PMC9550429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550429>. Published caption: "Retrograde urethrogram. The arrow indicates the contrast defect suggesting the posterior urethral stricture with a length of 4 centimeters."
+
+## rad1-2612270110f8b-004
+- Image rocov2-train-034648: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8009464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009464>. Published caption: "Coronal view demonstrating the presence of air in the bladder lumen (Red arrow)"
+
+## rad1-2612270110f8b-046
+- Image rocov2-train-042203: Weissman S et al. (2018), CC BY, via PubMed Central (PMC6300388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300388>. Published caption: "CT scan showing a fistulous tract involving the para-spinal muscles. CT: computed tomography"
+
+## rad1-2612270110f8b-049
+- Image rocov2-train-025310: Sahnoun W et al. (2020), CC BY, via PubMed Central (PMC7700774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700774>. Published caption: "Emergency CT-scan showing intraperitoneal swallowing (blue arrows) due to a fistulization of the bladder (green arrow)."
+
+## rad1-2612270110f8b-060
+- Image rocov2-valid-005200: Muheilan M et al. (2022), CC BY, via PubMed Central (PMC9592149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592149>. Published caption: "Computed tomography on presentation showing multifocal areas of hypoattenuation throughout the left renal cortex (arrows)."
+
+## rad1-2612270110f8b-075
+- Image rocov2-train-004947: Turunc T et al. (2008), CC BY, via PubMed Central (PMC2531125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531125>. Published caption: "Intravenous urographic demonstration of fibroepithelial polyps in distal ureter with filling defects."
+
+## rad1-2612270110f8b-079
+- Image rocov2-train-018109: Parisio-Poldiak N et al. (2020), CC BY, via PubMed Central (PMC7781874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781874>. Published caption: "CT scan showing blood clot inside the bladder"
+
+## rad1-2612270110f8b-099
+- Image rocov2-train-005465: Aggarwal G et al. (2016), CC BY, via PubMed Central (PMC4936092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4936092>. Published caption: "CECT with arrow demonstrating contrast leak from the upper ureter, well away from the fornix"

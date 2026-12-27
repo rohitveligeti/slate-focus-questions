@@ -4036,3 +4036,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-079
 - Image rocov2-train-049127: Forde K et al. (2021), CC BY, via PubMed Central (PMC7913425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913425>. Published caption: "MRI at 2 weeks of age showing right hemimegalencephaly and polymicrogyria of the parietal lobe (patient two)"
+
+## rad1-2612270110f8b-008
+- Image rocov2-train-057284: Shrestha S et al. (2020), CC BY, via PubMed Central (PMC7752560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752560>. Published caption: "Contrast MRI brain showing a large heterogeneous enhancing lesion in left parieto‐occipital region reaching up to ventricle"
+
+## rad1-2612270110f8b-010
+- Image rocov2-train-006817: Cezar-Junior AB et al. (2020), CC BY, via PubMed Central (PMC7748374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748374>. Published caption: "Axial CT-scans showing an acute IHSH associated with SAH (Fisher III), in a 71-year-old patient with confirmed COVID-19."
+
+## rad1-2612270110f8b-042
+- Image rocov2-train-041734: Wei Y et al. (2018), CC BY, via PubMed Central (PMC5854235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854235>. Published caption: "MRI of the brain before treatment.MRI of the brain before treatment shows an occupied lesion in the left occipital region."
+
+## rad1-2612270110f8b-053
+- Image rocov2-test-005030: Rao AR et al. (2022), CC BY, via PubMed Central (PMC9158926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9158926>. Published caption: "X-ray showing Falx cerebrum calcification."
+
+## rad1-2612270110f8b-073
+- Image rocov2-train-044933: Sadiq MF et al. (2014), CC BY, via PubMed Central (PMC3932826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932826>. Published caption: "Anteroposterior radiograph of the skull demonstrating a focus of calcification to the left of the midline (arrow)."

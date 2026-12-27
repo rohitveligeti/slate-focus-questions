@@ -1435,3 +1435,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-063
 - Image rocov2-train-056857: He L et al. (2013), CC BY, via PubMed Central (PMC3789079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789079>. Published caption: "CT scan of the scrotum demonstrating a large hyperdense mass measuring ∼5.5×5 cm in the right testicular region. CT, computed tomography."
+
+## rad1-2612270110f8b-017
+- Image rocov2-train-007960: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 26-week fetus with thoracopagus conjoined twins. Fetal CMR SSTSE four-chamber view image shows the two adjacent unshared fetal heart and shared pericardium (arrow)"
+
+## rad1-2612270110f8b-071
+- Image rocov2-valid-008443: Cendal I et al. (2021), CC BY, via PubMed Central (PMC8721094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8721094>. Published caption: "Ultrasound views at 24 weeks and 4 days of gestation showing multiple dilatation of the bowel loops filled with fluid."
+
+## rad1-2612270110f8b-086
+- Image rocov2-train-014095: Abdul Rashid S et al. (2012), CC BY, via PubMed Central (PMC3432257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432257>. Published caption: "Contrast enhanced pelvic CT in axial section showing a heterogeneous mass in the pelvis with calcification (white arrow) and the surrounding bowels are poorly separated from this mass (black arrows)."

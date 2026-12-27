@@ -1690,3 +1690,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-073
 - Image rocov2-train-044435: Kamio S et al. (2021), CC BY, via PubMed Central (PMC8364545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364545>. Published caption: "Antero–posterior view of the thoracic spine radiograph. Soft tissue density mass is visualized on the left of Th9–10 (white arrow). The mass makes the left transverse process and posterior rib indistinct. This suggests paravertebral lesion"
+
+## rad1-2612270110f8b-015
+- Image rocov2-valid-002635: Nieder C et al. (2022), CC BY, via PubMed Central (PMC8815442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815442>. Published caption: "Axial PET-CT scan (tracer 18F-fluorodeoxyglucose) showing intraspinal tracer uptake at the level of the seventh thoracic vertebra, clearly separated from the lung primary.PET-CT, positron emission tomography-computed tomography"
+
+## rad1-2612270110f8b-024
+- Image rocov2-test-008094: Iyer RD et al. (2022), CC BY, via PubMed Central (PMC8988902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988902>. Published caption: "Preoperative sagittal T2-weighted MRI of spine showing the extent of damage to the spinal cord and posterior ligamentous complex"

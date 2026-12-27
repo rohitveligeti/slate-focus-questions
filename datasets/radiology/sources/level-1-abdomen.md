@@ -9754,3 +9754,93 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-093
 - Image rocov2-train-023863: Hees A et al. (2020), CC BY, via PubMed Central (PMC7599407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7599407>. Published caption: "CT abdomen with evidence of ileus most localized in the area of the ileocecal valve with questionable characteristics. No evidence of intra-abdominal free air or peri/subhepatic ascites."
+
+## rad1-2612270110f8b-003
+- Image rocov2-train-024064: Ishikawa M et al. (2021), CC BY, via PubMed Central (PMC8091778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8091778>. Published caption: "Abdominal X-ray demonstrating niveau formation in 6th POD"
+
+## rad1-2612270110f8b-013
+- Image rocov2-train-003394: Docekal J et al. (2014), CC BY, via PubMed Central (PMC3965923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965923>. Published caption: "Abdominal radiograph reveals air distended loops of descending and transverse colon. Additionally, a loop of bowel may be seen extending into the pericardial space."
+
+## rad1-2612270110f8b-014
+- Image rocov2-valid-004212: Li Y et al. (2022), CC BY, via PubMed Central (PMC9524915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9524915>. Published caption: "The contrast retention in the right kidney and gallbladder."
+
+## rad1-2612270110f8b-020
+- Image rocov2-train-024092: El Zemity H et al. (2020), CC BY, via PubMed Central (PMC7660124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7660124>. Published caption: "CT Abdomen showing intra-abdominal mass congaing air bubbles and hyperdense linear structure."
+
+## rad1-2612270110f8b-022
+- Image rocov2-train-029717: Mejia Buritica L et al. (2020), CC BY, via PubMed Central (PMC7641469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641469>. Published caption: "Computed tomography scan showing an enlarged liver and spleen"
+
+## rad1-2612270110f8b-028
+- Image rocov2-test-002296: Sawa J et al. (2022), CC BY, via PubMed Central (PMC8812924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8812924>. Published caption: "Contrast CT scan on the 17th day. The CT revealed portal vein gas in the liver.CT, computed tomography"
+
+## rad1-2612270110f8b-031
+- Image rocov2-train-004005: Karaman I et al. (2008), CC BY, via PubMed Central (PMC2810823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810823>. Published caption: "Computerized abdominal tomography shows a multilobed heterogeneous mass lesion."
+
+## rad1-2612270110f8b-033
+- Image rocov2-test-004698: Thomas J et al. (2022), CC BY, via PubMed Central (PMC9100483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9100483>. Published caption: "CT scan showing grossly distended stomach (red arrow) with thickening of the pylorus (yellow arrow) and distension of the proximal duodenum."
+
+## rad1-2612270110f8b-036
+- Image rocov2-train-043027: Kashfi S et al. (2021), CC BY, via PubMed Central (PMC8410229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8410229>. Published caption: "Fecal mass (arrow) compressing the bladder."
+
+## rad1-2612270110f8b-038
+- Image rocov2-test-004136: Chan WF et al. (2022), CC BY, via PubMed Central (PMC9477558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477558>. Published caption: "Contrast-enhanced CT in the portal venous phase, done on admission, showing hypoenhancing regions in the pancreatic neck and body"
+
+## rad1-2612270110f8b-039
+- Image rocov2-train-014186: Khattri S et al. (2011), CC BY, via PubMed Central (PMC3036637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3036637>. Published caption: "Multiple hypodensities noted in the liver, and an isolated lesion noted in the head of the spleen."
+
+## rad1-2612270110f8b-041
+- Image rocov2-train-031181: Haddad FG et al. (2018), CC BY, via PubMed Central (PMC6089697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089697>. Published caption: "Abdominal computed tomography scan, axial view, showing an irregular 5.5 cm soft tissue mass abutting the right colon medially"
+
+## rad1-2612270110f8b-048
+- Image rocov2-train-033548: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8262579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262579>. Published caption: "CT abdomen. A contrast-enhanced CT scan in the coronal plane shows an ill-defined heterogeneously enhancing right hepatic lobe mass measuring 5 cm in the maximum dimension, which has a mild mass effect on the inferior vena cava (marked by white arrow)."
+
+## rad1-2612270110f8b-050
+- Image rocov2-train-050343: Al Shehi M et al. (2012), CC BY, via PubMed Central (PMC4420417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420417>. Published caption: "Figure 1: Plain film of abdomen showing gastric displacement by the mass."
+
+## rad1-2612270110f8b-052
+- Image rocov2-train-031773: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Axial MIP image showing stomal collaterals (arrows)"
+
+## rad1-2612270110f8b-054
+- Image rocov2-train-041931: Khan SA et al. (2008), CC BY, via PubMed Central (PMC2572607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572607>. Published caption: "Plain X – Ray showing bottle fragment in situ."
+
+## rad1-2612270110f8b-055
+- Image rocov2-train-032705: Kadakia KC et al. (2015), CC BY, via PubMed Central (PMC4596504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4596504>. Published caption: "MRI Liver at the time of clinical progression. Axial T2-weighted MRI shows interval development of innumerable solid lesions in the liver, replacing a majority of the parenchyma in both hepatic lobes with development of a pseudocirrhotic appearance of the live"
+
+## rad1-2612270110f8b-056
+- Image rocov2-train-028426: Chen JX et al. (2013), CC BY, via PubMed Central (PMC3738520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3738520>. Published caption: "Typical image of involved liver in contrast-enhanced computerized tomography.The section shows the enlarged liver and spleen. The clusters of low density masses (arrows) in livers indicate the winding migration route of parasite."
+
+## rad1-2612270110f8b-058
+- Image rocov2-test-000667: Anjum R et al. (2021), CC BY, via PubMed Central (PMC8592799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592799>. Published caption: "X-ray abdomen showing free air under the diaphragm"
+
+## rad1-2612270110f8b-070
+- Image rocov2-train-000102: Takabatake K et al. (2016), CC BY, via PubMed Central (PMC5120162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120162>. Published caption: "A 30-mm-wide mass in the ascending colon"
+
+## rad1-2612270110f8b-076
+- Image rocov2-test-006118: Lofgran T et al. (2022), CC BY, via PubMed Central (PMC9418664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9418664>. Published caption: "Coronal view CT of the abdomen and pelvis. The white arrow is directed toward the swirling mesentery."
+
+## rad1-2612270110f8b-078
+- Image rocov2-train-017339: Mahmood R et al. (2021), CC BY, via PubMed Central (PMC8244180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8244180>. Published caption: "2/2017 significant abnormal radiotracer uptake within the spleen and scattered foci of hypermetabolic activity within the liver."
+
+## rad1-2612270110f8b-081
+- Image rocov2-valid-007251: Beji H et al. (2022), CC BY, via PubMed Central (PMC9142543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142543>. Published caption: "CT scan in the sagittal plane showing the megarectum after the first surgery."
+
+## rad1-2612270110f8b-082
+- Image rocov2-train-045089: Flores R et al. (2021), CC BY, via PubMed Central (PMC8059672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059672>. Published caption: "Abdominal CT scan with IV contrast revealing an inflammatory process involving the cecum and ascending colon."
+
+## rad1-2612270110f8b-083
+- Image rocov2-train-047800: Hafez HZ (2008), CC BY, via PubMed Central (PMC2763770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763770>. Published caption: "CT scan showing enlarged head of pancreas with heterogeneous soft tissue mass measuring 5 × 5 cm. with multiple porta hepatis and paraaortic lymph nodes with no evidence of hepatic focal lesions"
+
+## rad1-2612270110f8b-084
+- Image rocov2-train-004656: Sakamoto R et al. (2021), CC BY, via PubMed Central (PMC8426449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8426449>. Published caption: "Preoperative computed tomography (axial view). Enhanced computed tomography showed a dilated common bile duct (arrow) with a partial defect in continuity (arrowhead) and peritoneal fluid around the liver"
+
+## rad1-2612270110f8b-087
+- Image rocov2-train-057575: Yildiz AE et al. (2013), CC BY, via PubMed Central (PMC3654276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3654276>. Published caption: "Axial contrast enhanced CT image with oral contrast medium reveals a hyperdense mass posterior to the stomach and medial to the spleen. The gas bubble anterior to the mass (arrow) helps gastric diverticulum in differentiating it from an accessory spleen."
+
+## rad1-2612270110f8b-091
+- Image rocov2-train-059916: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5045328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045328>. Published caption: "A Computed Tomography Scan of the Pelvis The arrows show loss of normal mucosal pattern with an ahaustral appearance of the colon with normal wall thickness of the rectum. The perirectal fat planes appeared to be preserved."
+
+## rad1-2612270110f8b-093
+- Image rocov2-train-040038: Chen T et al. (2016), CC BY, via PubMed Central (PMC5203886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5203886>. Published caption: "CT abdomen and pelvis without contrast. Coronal view showing small amount of high density perisplenic fluid (white arrows) tracking in the left paracolic gutter and extending into the pelvis."
+
+## rad1-2612270110f8b-096
+- Image rocov2-test-004139: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8794462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794462>. Published caption: "Computed tomography axial view of the abdomen (light green arrows) demonstrates massive pneumoperitoneum."

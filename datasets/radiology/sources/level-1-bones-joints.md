@@ -4312,3 +4312,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-091
 - Image rocov2-train-023604: Kaynak G et al. (2013), CC BY, via PubMed Central (PMC3733015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733015>. Published caption: "A 61-year-old diabetic male patient with a Charcot foot.(Source: Archives of Istanbul University, Cerrahpaşa Medical Faculty, Department of Orthopedics and Traumatology.)"
+
+## rad1-2612270110f8b-027
+- Image rocov2-train-059392: Burnei C et al. (2011), CC BY, via PubMed Central (PMC3227137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227137>. Published caption: "Implant failure due to insufficient stability in femoral neck and head."
+
+## rad1-2612270110f8b-034
+- Image rocov2-valid-003534: Bajuri MY et al. (2021), CC BY, via PubMed Central (PMC8516324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8516324>. Published caption: "Preoperative X-ray of the left foot showing medial deviation of proximal phalanx of the great toe at the metatarsophalangeal (MTP) joint with an accessory bone over the medial cuneiform."
+
+## rad1-2612270110f8b-072
+- Image rocov2-train-038037: Kütahya H et al. (2013), CC BY, via PubMed Central (PMC3766574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3766574>. Published caption: "MRI revealed a 11 × 9 mm mass located in flexor tendons which has intermediate signal on T1-weighted images and hyperintense signal on T2-fat weighted images."
+
+## rad1-2612270110f8b-085
+- Image rocov2-valid-009934: Zhang L et al. (2022), CC BY, via PubMed Central (PMC8867427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8867427>. Published caption: "Measurement of the severity of KOA. Coronal intermediate‐weighted fat suppressed MRI shows focal cartilage damage (red arrow)."
+
+## rad1-2612270110f8b-088
+- Image rocov2-test-001508: Hansen JA et al. (2021), CC BY, via PubMed Central (PMC8577215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8577215>. Published caption: "Bilateral anterior-posterior (AP) X-rays upon patient presentation with spontaneous recurrence of right acromioclavicular (AC) deformity and pain at eight weeks after hook plate removal"
+
+## rad1-2612270110f8b-089
+- Image rocov2-train-040697: Mundell T et al. (2014), CC BY, via PubMed Central (PMC4215591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4215591>. Published caption: "Sagittal T2, right wrist demonstrating avulsed second dorsal compartment (arrow)."
+
+## rad1-2612270110f8b-090
+- Image rocov2-train-005416: Nieder C et al. (2018), CC BY, via PubMed Central (PMC6093752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6093752>. Published caption: "Axial computed tomography (CT) scan. Large sacral and pre-sacral mass."
+
+## rad1-2612270110f8b-095
+- Image rocov2-valid-009538: Doehring MC et al. (2022), CC BY, via PubMed Central (PMC9197751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197751>. Published caption: "Plain radiograph of the right knee demonstrating mild suprapatellar soft tissue swelling (arrow)."

@@ -5893,3 +5893,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701102e7-095
 - Image rocov2-train-013771: Mansour B et al. (2016), CC BY, via PubMed Central (PMC5059553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059553>. Published caption: "Tricuspid septal leaflet vegetation."
+
+## rad1-2612270110f8b-018
+- Image rocov2-train-037252: Nakamaru R et al. (2017), CC BY, via PubMed Central (PMC5516357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516357>. Published caption: "Cardiac computed tomography demonstrated a calcified cardiac mass in the mitral annulus with heavy mitral annular calcification"
+
+## rad1-2612270110f8b-021
+- Image rocov2-train-021834: Shaikh GA et al. (2018), CC BY, via PubMed Central (PMC6199144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6199144>. Published caption: "Rudimentary LAD, which is seen to end abruptly.LAD: left anterior descending artery"
+
+## rad1-2612270110f8b-025
+- Image rocov2-train-026169: Li S et al. (2021), CC BY, via PubMed Central (PMC8360435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8360435>. Published caption: "CT angiography depicting the origin of the left pulmonary artery arising from the posterior aspect of the right pulmonary artery and travelling between the esophagus and trachea towards supplying the left lung."
+
+## rad1-2612270110f8b-040
+- Image rocov2-train-024483: Khalil C et al. (2018), CC BY, via PubMed Central (PMC6135310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6135310>. Published caption: "CT-angiogram coronal plan showing PAPVCA CT-angiogram of the pulmonary arteries, coronal plan, revealing the incidental finding of a left partial anomalous pulmonary venous return (red arrows), returning blood to the left brachiocephalic vein (A), which leads "
+
+## rad1-2612270110f8b-044
+- Image rocov2-valid-009945: Mamatov JM et al. (2021), CC BY, via PubMed Central (PMC8752401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752401>. Published caption: "Axial CT image at the level of the aortic arch demonstrates a right SVC and a left SVC.SVC: superior vena cava."
+
+## rad1-2612270110f8b-045
+- Image rocov2-train-030592: Høyer-Nielsen AK et al. (2018), CC BY, via PubMed Central (PMC6022317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022317>. Published caption: "Illustration of the patient's transesophageal echocardiography demonstrating the vegetation on the aortic valve by the white arrow."
+
+## rad1-2612270110f8b-067
+- Image rocov2-valid-000501: Braiteh N et al. (2022), CC BY, via PubMed Central (PMC9256456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9256456>. Published caption: "Right coronary angiogram (left anterior oblique 30°/cranial 30°) revealing an anomalous LCx artery (white arrows), the second small LAD artery (blue arrows), 1st and second diagonal arteries (yellow arrows), and 1st and second obtuse marginal arteries (blue ar"
+
+## rad1-2612270110f8b-069
+- Image rocov2-train-021464: Sotiriadis C et al. (2017), CC BY, via PubMed Central (PMC5385326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385326>. Published caption: "After contrast media injection, a small pouch of contrast is visible at the tip of the catheter as long as a retrograde contrast tracking along the catheter (arrows), indicating fibrin sheath formation."
+
+## rad1-2612270110f8b-077
+- Image rocov2-train-057403: Jakhere SG et al. (2011), CC BY, via PubMed Central (PMC3056365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056365>. Published caption: "Coronal reformatted maximum intensity projection CT scan shows the varicosity of the communicating vein between the left renal vein and the left ascending lumbar vein in close proximity to the left renal artery. (The arrows point to the same structures as in F"
+
+## rad1-2612270110f8b-094
+- Image rocov2-train-043250: Lossnitzer D et al. (2010), CC BY, via PubMed Central (PMC3026994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3026994>. Published caption: "Four-chamber CE-MRI revealed an extensive transmural anterior AMI with septal involvement."
+
+## rad1-2612270110f8b-098
+- Image rocov2-train-044187: Bekker T et al. (2019), CC BY, via PubMed Central (PMC6458857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6458857>. Published caption: "Transesophageal echocardiogram displaying a 10 mm mobile mass appreciated on 2D and 3D views consistent with vegetation (yellow circle)."
+
+## rad1-2612270110f8b-100
+- Image rocov2-test-002325: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8857986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857986>. Published caption: "CMR showing features of ARVC such as LGE (blue arrow)Arrhythmogenic right ventricular cardiomyopathy (ARVC); non-specific late gadolinium enhancement (LGE)"
