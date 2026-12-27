@@ -24,7 +24,7 @@ Keep any helper script inside your own `W`, never in `/tmp`, because other write
 
        {"i": 3, "dx": "Tension pneumothorax",
         "fact": {"dx": "Tension pneumothorax", "angle": "physiology", "fact": "one specific sentence", "answer": "short answer", "url": "https://pubmed.ncbi.nlm.nih.gov/...", "source": "Author, title or StatPearls chapter", "more": [{"fact": "...", "url": "..."}]},
-        "question": "vignette ... Which of the following ...?",
+        "set": "A", "question": "vignette ... Which of the following ...?",
         "answer": "right option",
         "distractors": [{"text": "wrong option", "why": "one plain sentence on why it is wrong here"}, 4 in all],
         "why": "why the answer is right, naming the diagnosis",
@@ -51,6 +51,24 @@ Keep any helper script inside your own `W`, never in `/tmp`, because other write
 - The diagnosis is the one in the caption. Never add a detail (stage, cause, cell type) that the caption does not give. If the fact holds only for a subtype, the caption must name it. A cause named only in the article does not count, and if the article contradicts the caption, mark the question `caption-mismatch`. Invented age, sex and side must fit the image and caption.
 - Options are the same kind of thing and similar in length, at most 40 characters. The right one is not the longest.
 - Plain, original wording. Never copy from UWorld, NBME, First Aid, AMBOSS or any other bank.
+
+## Matched sets
+
+A test-taker with no images guessed 73% of the last batch, even after careful wording. So the text must carry no information at all. The way to do that: 3 to 5 different images share ONE question sentence, ONE complaint and ONE list of five options, and each image has a DIFFERENT right answer. Then no wording can give the answer away.
+
+How to build a set
+1. In your folder, group source questions with clearly different findings that could share a complaint and a kind of question (mechanism, histology, embryology, nerve or artery, murmur or exam finding, organism, gene, drug target, and so on). Example, chest: pneumothorax, effusion, lobar pneumonia, emphysema, pulmonary edema.
+2. Write five options. Each is a Step 1 fact that is true of one finding in the set and false of the others. If the set has only 3 or 4 images, the extra options belong to other common findings of that region. All five have the same form and about the same length.
+3. Each image in the set gets the same five option texts, word for word, and the same question sentence, word for word. The complaint is also the same. Only age and sex change ("A 61-year-old man has shortness of breath. What best explains this scan?"). Pick age and sex that fit the image and caption without hinting at the diagnosis: not the classic patient. In a set, say "this scan" or "the arrow" the same way for every image. If only some images have arrows, do not mention arrows.
+4. The complaint must be possible for every finding in the set, such as shortness of breath, abdominal pain, headache, swelling, or "is seen in clinic".
+5. Check every image against every option: exactly one option may be true of it. An image with two findings from the set cannot be used in it.
+6. Each question still has its own fact, checked in a source, its own explanation, and its own reasons why each other option is wrong for this image.
+
+Example set: "A 57-year-old man has shortness of breath. What best explains this scan?" Options: Lung recoils as pleural pressure rises / Fluid enters the pleura faster than it drains / Excess elastase destroys alveolar walls / Exudate and neutrophils fill the alveoli / Left atrial pressure pushes fluid into the lungs. Used with a pneumothorax, an effusion, emphysema, a lobar pneumonia and pulmonary edema.
+
+In questions.json give every question a "set" name, such as "set": "A". `build` checks that a set has at least 3 questions, the same options, the same question sentence and different answers. At most 2 questions per folder may have no set ("set": ""), and only if you are sure the text gives nothing away.
+
+Make as many sets as the folder allows, and vary the kind of question between sets. Source questions that fit no set: leave them out of both files, and they go back to the pool (do not call them unusable for that reason).
 
 ## Screen (main chat)
 In the first big round only 34% passed, because testers guessed over half the answers from the text. So screen before the real test:

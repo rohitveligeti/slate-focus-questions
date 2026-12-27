@@ -182,6 +182,15 @@ def build(W):
         rnd.shuffle(o); Q.append(dict(q, area=c["area"], fact_id=F["id"], options=o, correctIndex=o.index(q["answer"]),
             explanation=f"{q['answer'].rstrip('.')}. {q['why'].strip()}\n\nOn the image: {q['shows'].strip()}\n\nWhy not the others:\n" + "\n".join(f"• {d['text']}: {d['why']}" for d in D)))
         Image.open(W / "images" / f"{i}.jpg").load()
+    sets = collections.defaultdict(list); last = lambda q: re.split(r"(?<=[.!?])\s+", q["question"].strip())[-1]
+    for q in Q: sets[q.get("set") or ""].append(q)
+    if len(sets.get("", [])) > 2: E.append(f"{len(sets[''])} questions have no set. At most 2 per folder")
+    for k, L in sets.items():
+        if not k: continue
+        if len(L) < 3: E.append(f"set {k} has {len(L)} questions, needs at least 3")
+        if len({frozenset(q["options"]) for q in L}) != 1: E.append(f"set {k}: the five options must be word for word the same")
+        if len({q["answer"] for q in L}) != len(L): E.append(f"set {k}: every question needs a different right answer")
+        if len({last(q) for q in L}) != 1: E.append(f"set {k}: the question sentence must be word for word the same")
     left = [i for i in range(len(C)) if i not in seen and i not in bad]
     if left: N.append(f"source questions in neither file go back to the pool: {left}")
     if N: print("CHECK\n  " + "\n  ".join(N))
