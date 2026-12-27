@@ -6568,3 +6568,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-079
 - Image rocov2-test-009551: Akimana G et al. (2022), CC BY, via PubMed Central (PMC9440400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440400>. Published caption: "Transesophageal image showing a pedicled mass of the sidewall of the right atrium measuring 17 mm × 7 mm."
+
+## rad1-2612270128a91-005
+- Image rocov2-test-008152: Valiton V et al. (2022), CC BY, via PubMed Central (PMC8883139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883139>. Published caption: "TEE midesophageal two-dimensional bicaval (102°) view after VA ECMO implantation. The hyperechoic mass (arrow) is trapped around the venous cannula of the VA ECMO (arrowheads). LA, Left atrium; IVC, inferior vena cava; RA, right atrium; SVC, superior vena cava"
+
+## rad1-2612270128a91-011
+- Image rocov2-train-028978: Topyła-Putowska W et al. (2021), CC BY, via PubMed Central (PMC8348437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8348437>. Published caption: "Enlarged right atrium with an area of 67.2 cm2. 2D-TTE, 4CH view. 2D-TTE: two-dimensional transthoracic echocardiography; 4CH: four-chamber."
+
+## rad1-2612270128a91-021
+- Image rocov2-train-023655: Dunay SN et al. (2015), CC BY, via PubMed Central (PMC4411873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4411873>. Published caption: "Low-dose prospectively gated multidetector computed tomography (MDCT) right ventriculogram, showing a QPV, a patent foramen ovale, and a normal right ventricular volume."
+
+## rad1-2612270128a91-024
+- Image rocov2-test-002287: Porwal KH et al. (2022), CC BY, via PubMed Central (PMC9166473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166473>. Published caption: "Close-up transoesophageal echocardiogram demonstrating posteriorly directed eccentric jet of severe mitral regurgitation."
+
+## rad1-2612270128a91-034
+- Image rocov2-train-007650: Martins P et al. (2008), CC BY, via PubMed Central (PMC2577629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577629>. Published caption: "This subcostal view shows the left ventricle originating a vessel that bifurcates, which is thus identified as the pulmonary artery."
+
+## rad1-2612270128a91-041
+- Image rocov2-valid-000348: Minciună IA et al. (2022), CC BY, via PubMed Central (PMC9318642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9318642>. Published caption: "Multidetector computed tomography angiography confirming the presence of two separate left atrial chambers, the superoposterior atrial chamber which receives the pulmonary veins and the inferoanterior atrial chamber, separated by a membrane (red arrows). RSPV—"
+
+## rad1-2612270128a91-042
+- Image rocov2-test-007507: Durongpisitkul K et al. (2022), CC BY, via PubMed Central (PMC9584733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9584733>. Published caption: "Echocardiography showing a four-chamber view with partial anomalous right pulmonary venous drainage with blood flow from the right lower pulmonary vein to inferior vena cava. LA: left atrium; RA: right atrium; RPV: right pulmonary vein."
+
+## rad1-2612270128a91-044
+- Image rocov2-train-022979: Grapow MT et al. (2011), CC BY, via PubMed Central (PMC3110114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3110114>. Published caption: "Follow-up CT-scan. Red arrow demonstrates the close relationship between one of the metal bars and the annuloaortic ectasia."
+
+## rad1-2612270128a91-057
+- Image rocov2-train-014157: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295572>. Published caption: "Chest X-ray in antero-posterior view showing the tip of the pacing lead directed towards left ventricle."
+
+## rad1-2612270128a91-059
+- Image rocov2-test-005520: Johnson JN et al. (2021), CC BY, via PubMed Central (PMC8504030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504030>. Published caption: "Case 6: Figure 2. Cine bSSFP short axis. Isointense mass (arrow) on the tricuspid valve"
+
+## rad1-2612270128a91-060
+- Image rocov2-test-004723: Rugbeer Y et al. (2022), CC BY, via PubMed Central (PMC8956493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956493>. Published caption: "Two-chamber view (end-diastole)Arrow indicates near-complete cavity obliteration of the apex in end-diastole."
+
+## rad1-2612270128a91-064
+- Image rocov2-train-053299: Shatila W et al. (2014), CC BY, via PubMed Central (PMC4131800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131800>. Published caption: "Transthoracic echocardiogram showing a mitral valve leaflet vegetation (arrow)."
+
+## rad1-2612270128a91-065
+- Image rocov2-test-008969: Titus A et al. (2022), CC BY, via PubMed Central (PMC9044692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9044692>. Published caption: "CT with contrast demonstrating apical hypertrophy and ace-of-spades appearance of the left ventricle"
+
+## rad1-2612270128a91-067
+- Image rocov2-train-050789: Ahmed M et al. (2020), CC BY, via PubMed Central (PMC7575310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7575310>. Published caption: "CTA of the patient. The image showed mid-LAD deep myocardial bridging, the tunneled segment of about 1.8 cm with about 5 mm depth in the myocardium. CTA: computed tomography angiography; LAD: left anterior descending"
+
+## rad1-2612270128a91-071
+- Image rocov2-train-057790: Chaudhuri AA et al. (2016), CC BY, via PubMed Central (PMC4786083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4786083>. Published caption: "2D transesophageal echocardiogram shows a large left atrial mass that protrudes through the mitral valve during diastole."
+
+## rad1-2612270128a91-074
+- Image rocov2-train-056042: Sauneuf B et al. (2009), CC BY, via PubMed Central (PMC2769345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769345>. Published caption: "Angiogram of the left subclavian artery and his branches. Vascular lake due to extravasation of contrast product (black arrow)."
+
+## rad1-2612270128a91-087
+- Image rocov2-train-059923: Hovey J et al. (2021), CC BY, via PubMed Central (PMC8346277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346277>. Published caption: "Coronary angiogram showing a 90% stenotic lesion of the proximal portion of the right coronary artery."
+
+## rad1-2612270128a91-097
+- Image rocov2-train-055987: Okoro KU et al. (2017), CC BY, via PubMed Central (PMC5471576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5471576>. Published caption: "Transesophageal echocardiogram with color flow Doppler showing the aortic regurgitant jet (blue color) contacting the septal wall of the left ventricular outflow tract at the attachment site of the mass (red arrow). Ao = aorta and AV = aortic valve."

@@ -3340,3 +3340,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-068
 - Image rocov2-train-008885: Parker WP et al. (2014), CC BY, via PubMed Central (PMC4118757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4118757>. Published caption: "Scrotal ultrasound of the right testicle in transverse revealing a hypoechogenic lesion within the central testicle with an anechoic central core."
+
+## rad1-2612270128a91-007
+- Image rocov2-train-049253: Nicola M et al. (2021), CC BY, via PubMed Central (PMC7888511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7888511>. Published caption: "CT scan of the abdomen. CT scan showing 4-cm heterogeneous intravesical mass, located at the posterior and lateral right wall of the urinary bladder (arrow)CT: computed tomography"
+
+## rad1-2612270128a91-008
+- Image rocov2-valid-005626: Al Rashed AA et al. (2022), CC BY, via PubMed Central (PMC9358131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358131>. Published caption: "Axial view CT Abdomen with IV contrast enhancement demonstrating right renal mass"
+
+## rad1-2612270128a91-009
+- Image rocov2-train-033442: Youssef M et al. (2021), CC BY, via PubMed Central (PMC7947959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7947959>. Published caption: "Computed tomography (CT) revealing a large insinuating left renal soft tissue mass measuring 140 × 105 mm."
+
+## rad1-2612270128a91-093
+- Image rocov2-train-002259: Zhou YM et al. (2018), CC BY, via PubMed Central (PMC6278994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6278994>. Published caption: "Computed tomography (CT) of abdomen showing multiple metastasis.CT image showing 1) multiple new hepatic lesions, likely metastases (red arrow) and 2) heterogeneous lesion involving the lower pole of the right kidney with extension into the right psoas muscle "
+
+## rad1-2612270128a91-094
+- Image rocov2-train-050838: Fei X et al. (2017), CC BY, via PubMed Central (PMC5507924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5507924>. Published caption: "Prostatic calcifications with acoustic shadowing. Legend: The ultrasound image of patients with prostate calcification on the first clinic visit The prostate calcification appeared as the hyper echogeneous foci (black arrow). The acoustic shadowing appeared as"
+
+## rad1-2612270128a91-095
+- Image rocov2-train-052468: Okeke LI (2008), CC BY, via PubMed Central (PMC2491652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2491652>. Published caption: "A retrograde urethrogram showing a tight ring urethral stricture in the middle third of the penile urethra."

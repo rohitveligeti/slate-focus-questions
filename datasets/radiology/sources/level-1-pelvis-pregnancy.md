@@ -1693,3 +1693,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-062
 - Image rocov2-train-055143: Rauff S et al. (2013), CC BY, via PubMed Central (PMC3580938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3580938>. Published caption: "CT scan of patient showing dilated small bowel loops and part of the fetus."
+
+## rad1-2612270128a91-075
+- Image rocov2-train-002422: Osto M et al. (2021), CC BY, via PubMed Central (PMC8452376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8452376>. Published caption: "Coronal MRI showing a 7.7 cm x 6.6 cm right adnexal mass along with intrauterine pregnancy."
+
+## rad1-2612270128a91-080
+- Image rocov2-train-026042: Akiyama T et al. (2009), CC BY, via PubMed Central (PMC2827175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827175>. Published caption: "Computed tomography revealed the capsular lesion including air density with a diameter of 5 cm between the posterior wall of the uterine body and the sigmoid colon."
+
+## rad1-2612270128a91-086
+- Image rocov2-train-029551: Irani M et al. (2014), CC BY, via PubMed Central (PMC4020476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020476>. Published caption: "Left ovary measuring 75.4 mm × 55.4 mm."
+
+## rad1-2612270128a91-089
+- Image rocov2-train-059237: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "Hysterosalpingography in a 27-year-old woman with primary infertility of 5 years. The uterus is bicornuate with a low cervical communication and left atretic hemicervix. The cannula is located in the right hemicervix. The right external os is visible. Injectio"

@@ -11101,3 +11101,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-081
 - Image rocov2-train-026902: Berritto D et al. (2014), CC BY, via PubMed Central (PMC4248370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4248370>. Published caption: "Abdominal CT scan showing free intraperitoneal air near the liver."
+
+## rad1-2612270128a91-003
+- Image rocov2-train-030788: Tanna R et al. (2020), CC BY, via PubMed Central (PMC7704267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704267>. Published caption: "Coronal view of a CT scan showing the cocaine packets distributed in the abdomen."
+
+## rad1-2612270128a91-015
+- Image rocov2-train-055560: Pandit N et al. (2020), CC BY, via PubMed Central (PMC7584950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584950>. Published caption: "CT image showing distended stomach, concentric thickened pylorus without mass lesion, and an atrophic pancreas."
+
+## rad1-2612270128a91-025
+- Image rocov2-train-006865: Buell KG et al. (2017), CC BY, via PubMed Central (PMC5811161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5811161>. Published caption: "Computed tomography scan - axial view demonstrating fat stranding around the greater omentum."
+
+## rad1-2612270128a91-028
+- Image rocov2-train-051438: Feres GA et al. (2008), CC BY, via PubMed Central (PMC2684391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684391>. Published caption: "Patient 2: Abdominal computed tomography (CT) revealing large retroperitoneal mass"
+
+## rad1-2612270128a91-030
+- Image rocov2-test-009709: Li Y et al. (2021), CC BY, via PubMed Central (PMC8582598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582598>. Published caption: "The KUB of a PEDUF patient in an involuntary state showing that the rectum was dilated, and there were many intestinal contents."
+
+## rad1-2612270128a91-035
+- Image rocov2-train-007781: Gobishangar S et al. (2021), CC BY, via PubMed Central (PMC8279100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279100>. Published caption: "Transabodimal USG of the gallbladder.Mixed echogenic materials and non-acoustic shadowing. USG, ultrasonography"
+
+## rad1-2612270128a91-038
+- Image rocov2-train-055503: Muhammad B et al. (2021), CC BY, via PubMed Central (PMC7850036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7850036>. Published caption: "Case one: a plain abdominal film consistent with postoperative ileus."
+
+## rad1-2612270128a91-045
+- Image rocov2-train-052095: Vining CC et al. (2020), CC BY, via PubMed Central (PMC8175251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8175251>. Published caption: "Endoscopic ultrasound demonstrating a well-circumscribed hypoechoic pancreatic lesion without pancreatic ductal dilation. Red arrow denotes the pancreatic lesion."
+
+## rad1-2612270128a91-048
+- Image rocov2-train-049632: Al-Katib S et al. (2018), CC BY, via PubMed Central (PMC5937617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937617>. Published caption: "Grayscale longitudinal sonographic image of the right upper quadrant shows a decompressed gallbladder wall with diffuse wall thickening. The gallbladder wall has a striated appearance without increased vascularity."
+
+## rad1-2612270128a91-058
+- Image rocov2-train-048964: Fonseca EKUN et al. (2018), CC BY, via PubMed Central (PMC6223945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6223945>. Published caption: "Axial computed tomography showing hemoperitoneum (circle) and right colon parietal thickening (arrows)"
+
+## rad1-2612270128a91-061
+- Image rocov2-train-018512: Dhingra R et al. (2018), CC BY, via PubMed Central (PMC5922499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922499>. Published caption: "Computed Tomography (CT) of the Abdomen with Intravenous contrast. Axial image at the level of the liver demonstrates a mildly enlarged liver without a discrete focal mass (arrow)"
+
+## rad1-2612270128a91-062
+- Image rocov2-train-023155: Patel NM (2009), CC BY, via PubMed Central (PMC5139887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139887>. Published caption: "Showing portal venous air in the left hepatic lobe."
+
+## rad1-2612270128a91-066
+- Image rocov2-train-037474: Rees JR et al. (2010), CC BY, via PubMed Central (PMC2931397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931397>. Published caption: "Coronal computerised tomography image showing diffuse inflammation affecting the peritoneum of the left side of the abdomen, the pelvis and the left psoas and retroperitoneum. (Marked by white arrow)."
+
+## rad1-2612270128a91-069
+- Image rocov2-valid-003705: Mustafa A et al. (2022), CC BY, via PubMed Central (PMC9249389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249389>. Published caption: "Ultrasound showing severe ascites"
+
+## rad1-2612270128a91-073
+- Image rocov2-train-013806: Eitler K et al. (2021), CC BY, via PubMed Central (PMC7981884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981884>. Published caption: "Multiple splenules—multiple spleens often related to SIT"
+
+## rad1-2612270128a91-078
+- Image rocov2-train-041163: Yamamoto Y et al. (2017), CC BY, via PubMed Central (PMC5574302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574302>. Published caption: "Computed tomography (CT) showed microfree air (arrow) in the omental bursa."
+
+## rad1-2612270128a91-092
+- Image rocov2-train-008921: Joshi D et al. (2007), CC BY, via PubMed Central (PMC2034582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2034582>. Published caption: "Abdominal CT demonstrating a calcified mass in duodenum."
+
+## rad1-2612270128a91-096
+- Image rocov2-valid-009407: Korsch LA et al. (2021), CC BY, via PubMed Central (PMC8580733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580733>. Published caption: "The thickened appendix shows complete loss of the regular bowel layers, in general is hypoechoic (between arrows). There is no marked hyperperfusion of the tissue."

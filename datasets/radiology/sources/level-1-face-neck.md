@@ -4900,3 +4900,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-080
 - Image rocov2-train-044188: Bhuyan L et al. (2017), CC BY, via PubMed Central (PMC5458042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5458042>. Published caption: "Orthopantomogram showing mixed radiolucent and radiopaque mass with diffuse border in the left maxilla."
+
+## rad1-2612270128a91-004
+- Image rocov2-train-021670: Aldandan A et al. (2019), CC BY, via PubMed Central (PMC6334347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6334347>. Published caption: "Computed tomography (CT) scan showing a mass causing an opacification of the right nasal cavity, ethmoid and maxillary sinuses."
+
+## rad1-2612270128a91-010
+- Image rocov2-test-006074: Abesi F et al. (2022), CC BY, via PubMed Central (PMC9498644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498644>. Published caption: "Axial view of cone-beam computed tomography showing a complete septum in the posterior area of the right maxillary sinus."
+
+## rad1-2612270128a91-012
+- Image rocov2-test-000724: Raubaite R et al. (2022), CC BY, via PubMed Central (PMC9126415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126415>. Published caption: "Preoperative axial computed tomography imaging of the paranasal sinuses showing an intranasal tooth (white arrow)."
+
+## rad1-2612270128a91-013
+- Image rocov2-train-006666: Kim SB et al. (2016), CC BY, via PubMed Central (PMC5035652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5035652>. Published caption: "Preoperative PNS CT view. Dome-shaped radiopacity is observed in the right maxillary sinus"
+
+## rad1-2612270128a91-016
+- Image rocov2-train-046089: Schnieder M et al. (2021), CC BY, via PubMed Central (PMC7831102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7831102>. Published caption: "Ultrasound of orbital cavity with a retrobulbar spot sign (arrow) in central retinal artery."
+
+## rad1-2612270128a91-019
+- Image rocov2-train-014941: Schraven SP et al. (2011), CC BY, via PubMed Central (PMC3216896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3216896>. Published caption: "Axial MR image. (T2-weighted) of a 2 × 2 cm mass with hyperintense signal (arrow) directly bordering the lateral part of left sternocleidomastoid muscle (asterisk) and displacing the extern jugular vein (arrow head) dorsally. Cranially there was no clear demar"
+
+## rad1-2612270128a91-049
+- Image rocov2-train-034861: Reimer P et al. (2013), CC BY, via PubMed Central (PMC3846498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846498>. Published caption: "CT scan of the neck before starting belinostat therapy (January 2010) showing multiple lymph nodes mainly at the right site of the neck (arrow)."
+
+## rad1-2612270128a91-050
+- Image rocov2-train-025301: Doan H et al. (2021), CC BY, via PubMed Central (PMC8157818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8157818>. Published caption: "Initial CT with contrast demonstrating bilateral palatine tonsil enlargement."
+
+## rad1-2612270128a91-055
+- Image rocov2-train-019335: Peters P et al. (2010), CC BY, via PubMed Central (PMC2830934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2830934>. Published caption: "Axial T2 Fat saturated MRI representing mass invading right base of tongue extending across the midline involving the right faucial tonsil. Mass shows immediate T2 signal enhancement with bright focus within."
+
+## rad1-2612270128a91-070
+- Image rocov2-train-006513: Matsuyama J et al. (2015), CC BY, via PubMed Central (PMC4355565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4355565>. Published caption: "Initial panoramic radiograph: case  1. Complete impaction and mesiolingual inclination of the mandibular right second primary molar in the mandibular bone."
+
+## rad1-2612270128a91-076
+- Image rocov2-train-057921: Ali Azhar D et al. (2013), CC BY, via PubMed Central (PMC3549384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3549384>. Published caption: "Orthopantomograph showing radiopaque structure with impacted mandibular left second molar."
+
+## rad1-2612270128a91-079
+- Image rocov2-train-046268: Kim H (2021), CC BY, via PubMed Central (PMC8041725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8041725>. Published caption: "18F-fluorodeoxyglucose positron emission tomography-computed tomography (18FDG PET-CT): abnormally increased 18F-FDG activity in the right lobe of thyroid (white arrow)."
+
+## rad1-2612270128a91-084
+- Image rocov2-train-031184: Koukoutsis G et al. (2013), CC BY, via PubMed Central (PMC3860152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860152>. Published caption: "Lateral radiograph of the neck showing extensive subcutaneous emphysema (arrows)."

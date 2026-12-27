@@ -4567,3 +4567,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-054
 - Image rocov2-train-027531: Younes S et al. (2013), CC BY, via PubMed Central (PMC3747382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747382>. Published caption: "Cerebral MRI axial section diffusion sequence showed bilateral capsule lenticular ischemic lesions (ancient at the right and recent at the left)."
+
+## rad1-2612270128a91-002
+- Image rocov2-train-030460: Godasi R et al. (2017), CC BY, via PubMed Central (PMC5714403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5714403>. Published caption: "Axial computerized tomography scan of the head showing a hyperintense signal in the bilateral occipital lobes (red arrows)"
+
+## rad1-2612270128a91-006
+- Image rocov2-train-000319: Felbaum D et al. (2016), CC BY, via PubMed Central (PMC4829397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4829397>. Published caption: "Preoperative MRISagittal MRI with contrast revealing an enhancing pineal region lesion suspicious for a glial-type lesion."
+
+## rad1-2612270128a91-017
+- Image rocov2-train-041938: Akdemir A et al. (2014), CC BY, via PubMed Central (PMC5558370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558370>. Published caption: "A bullet with 9x6 mm can be seen in the left posterior parieto-occipital area in the cranial CT horizontal cross-section"
+
+## rad1-2612270128a91-043
+- Image rocov2-train-022317: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 3-month-old patient. Sagittal T1-weighted MRI slice, without contrast, showing diffuse tapering of the corpus callosum (arrows). Note also the craniofacial disproportion with a microcephalic aspect."
+
+## rad1-2612270128a91-051
+- Image rocov2-train-008092: Wali AR et al. (2016), CC BY, via PubMed Central (PMC5037063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5037063>. Published caption: "Axial CTThe right carotid canal and left hypoplastic carotid canal are demarcated by arrows."
+
+## rad1-2612270128a91-052
+- Image rocov2-train-012774: Marzuillo P et al. (2013), CC BY, via PubMed Central (PMC3598247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598247>. Published caption: "The arrow indicates the pituitary gland, which is hypoplastic."
+
+## rad1-2612270128a91-053
+- Image rocov2-train-010844: Kanehisa M et al. (2012), CC BY, via PubMed Central (PMC3556152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556152>. Published caption: "MRI of the brain and dilated lateral ventricle."
+
+## rad1-2612270128a91-068
+- Image rocov2-train-029133: Abdelghany M et al. (2014), CC BY, via PubMed Central (PMC3970396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970396>. Published caption: "Axial Flair shows hyperintense signal in the right caudothalamic groove near the right foramen of Monro and in the left putamen."
+
+## rad1-2612270128a91-072
+- Image rocov2-train-052461: Pandey K et al. (2009), CC BY, via PubMed Central (PMC2827167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827167>. Published caption: "Computerized tomography (CT) of the brain showing bilateral subependymal periventricular tubers."
+
+## rad1-2612270128a91-091
+- Image rocov2-valid-004736: Khan BA et al. (2022), CC BY, via PubMed Central (PMC8843975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8843975>. Published caption: "Dilated lateral ventricle consistent with hydrocephalus."

@@ -11341,3 +11341,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-078
 - Image rocov2-train-005794: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "Left pneumopericardium (solid white arrow). Note that the JVP line is also falling short of the SVC (hollow white arrow). The tip of Swan-Ganz catheter lies within the right main pulmonary artery"
+
+## rad1-2612270128a91-001
+- Image rocov2-train-036449: Katzilakis N et al. (2009), CC BY, via PubMed Central (PMC2740203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740203>. Published caption: "X-ray shows the pellets in the thorax and abdomen."
+
+## rad1-2612270128a91-018
+- Image rocov2-train-002187: Kamath SD et al. (2021), CC BY, via PubMed Central (PMC8346278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346278>. Published caption: "Chest radiograph showing bilateral peripheral opacities in mid and lower zones."
+
+## rad1-2612270128a91-020
+- Image rocov2-train-018159: Zheng C et al. (2018), CC BY, via PubMed Central (PMC6078649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6078649>. Published caption: "A chest CT scan revealing an oval soft tissue mass measuring 2 × 1.7 cm in size (arrow)."
+
+## rad1-2612270128a91-023
+- Image rocov2-train-031232: Siddiqui RS et al. (2020), CC BY, via PubMed Central (PMC7749819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749819>. Published caption: "CT chest showing right lung opacity. A: Right middle lobe opacity"
+
+## rad1-2612270128a91-026
+- Image rocov2-train-002557: Foà R et al. (2014), CC BY, via PubMed Central (PMC4170978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4170978>. Published caption: "An axial CT scan at recurrence, showing a contrast-enhanced solid tissue (arrow) along the right chest wall, infiltrating the intercostal muscles and the pectoralis muscles, demonstrated at biopsy as recurrence of AF."
+
+## rad1-2612270128a91-027
+- Image rocov2-test-007477: Bakhati B et al. (2022), CC BY, via PubMed Central (PMC8850186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8850186>. Published caption: "Chest radiograph. Chest radiograph showing diffuse bilateral alveolar infiltrates (red arrows). An endotracheal tube terminates above the carina (blue arrow). An orogastric tube extends toward the stomach reaching at least the distal esophagus (black arrow)."
+
+## rad1-2612270128a91-029
+- Image rocov2-train-056615: Khanam R et al. (2021), CC BY, via PubMed Central (PMC8012257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012257>. Published caption: "Oval hypoechoic circumscribed mass measuring 0.6 x 0.4 x 0.6 cm is identified in the 01:00 region (arrow) 7 cm from the nipple"
+
+## rad1-2612270128a91-032
+- Image rocov2-train-054869: Pata R et al. (2021), CC BY, via PubMed Central (PMC8279906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279906>. Published caption: "Axial CT scan of the chest with contrast demonstrating anomalous pulmonary vein arising from intralobar sequestration"
+
+## rad1-2612270128a91-033
+- Image rocov2-train-025698: Patel L et al. (2021), CC BY, via PubMed Central (PMC8418556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418556>. Published caption: "Chest radiograph revealed bilateral opacities"
+
+## rad1-2612270128a91-036
+- Image rocov2-train-010526: Katano K et al. (2020), CC BY, via PubMed Central (PMC7721852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721852>. Published caption: "CT revealed a mass lesion with a linear shadow between the mass and nipple in the patient’s left breast"
+
+## rad1-2612270128a91-039
+- Image rocov2-test-008433: Fantin A et al. (2021), CC BY, via PubMed Central (PMC8720493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720493>. Published caption: "Chest CT showing infiltration of the main neoplastic lesion into the right pulmonary artery (white arrowhead)CT: computed tomography"
+
+## rad1-2612270128a91-046
+- Image rocov2-valid-005312: Misumi Y et al. (2021), CC BY, via PubMed Central (PMC8828172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828172>. Published caption: "Infiltrative shadows at the center of the inferior lobe of the left lung"
+
+## rad1-2612270128a91-054
+- Image rocov2-valid-004484: Kumar S et al. (2022), CC BY, via PubMed Central (PMC8923311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923311>. Published caption: "Chest X-ray demonstrating left pneumonectomy status with right functional lung."
+
+## rad1-2612270128a91-063
+- Image rocov2-train-001451: Alahwal MS et al. (2012), CC BY, via PubMed Central (PMC3461274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3461274>. Published caption: "CT scan showing hypodensity (arrow) at the right upper lobe with significant compression to the superior venacava."
+
+## rad1-2612270128a91-085
+- Image rocov2-train-023801: Boré P et al. (2018), CC BY, via PubMed Central (PMC6186987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6186987>. Published caption: "Fusion image in axial cut. It is found that the mass is well-located behind the tracheabronchial axis."
+
+## rad1-2612270128a91-088
+- Image rocov2-test-006941: Alqaisi S et al. (2022), CC BY, via PubMed Central (PMC9012597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012597>. Published caption: "Fused axial image from gallium dotatate PET-MRI demonstrating focal radiotracer uptake in the left breast reflecting metastasis to the breast. PET, positron emission tomography; MRI, magnetic resonance imaging."
+
+## rad1-2612270128a91-090
+- Image rocov2-valid-006315: Borza ML et al. (2022), CC BY, via PubMed Central (PMC9506324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506324>. Published caption: "An upright chest radiograph with silhouetting of the right heart border and air bronchograms."
+
+## rad1-2612270128a91-099
+- Image rocov2-train-036820: Malik B et al. (2021), CC BY, via PubMed Central (PMC8047761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047761>. Published caption: "Chest X-ray at week six: diffuse bilateral pulmonic opacities, predominantly interstitial, are once again noted."
+
+## rad1-2612270128a91-100
+- Image rocov2-train-047050: Aparicio G et al. (2014), CC BY, via PubMed Central (PMC3996492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3996492>. Published caption: "Anteroposterior chest radiograph after nailing. Note the diffuse bilateral infiltrates."

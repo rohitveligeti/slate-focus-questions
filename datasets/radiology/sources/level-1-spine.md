@@ -1885,3 +1885,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-048
 - Image rocov2-train-008680: Toshkezi G et al. (2015), CC BY, via PubMed Central (PMC4641720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641720>. Published caption: "T1 axial images with contrast. MRI of the thoracic spine at T1 with contrast axial images revealed an approximately 2.9 x 3.8 x 3.7 cm extradural midline mass centered in the posterior elements of T5. The mass was extending into the spinal canal with severe th"
+
+## rad1-2612270128a91-047
+- Image rocov2-train-000831: Kamimura Y et al. (2021), CC BY, via PubMed Central (PMC7921269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921269>. Published caption: "Magnetic resonance imaging (T2-weighted image) in the lumbar level at 32 weeks of gestation. Flow voids (the arrows) suggest dilated draining veins"
+
+## rad1-2612270128a91-056
+- Image rocov2-train-010041: Zantah M et al. (2016), CC BY, via PubMed Central (PMC4773541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4773541>. Published caption: "MRI of spine showing intramedullary demyelination in the spinal cord, evident as enhanced T2 signal, with peripheral contrast enhancement, extending from C2 to T1 vertebral body (arrows)."

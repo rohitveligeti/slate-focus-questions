@@ -4882,3 +4882,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-066
 - Image rocov2-train-032965: Batra S et al. (2008), CC BY, via PubMed Central (PMC2248167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2248167>. Published caption: "4 months later, severe destruction of femoral heads on both sides."
+
+## rad1-2612270128a91-014
+- Image rocov2-valid-002066: Elahi L et al. (2022), CC BY, via PubMed Central (PMC9376670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9376670>. Published caption: "MRI scan of the gluteal region (transversal view): accumulation of poorly defined fillers in different fat layers of both buttocks (white arrows) extending from the gluteal groove to the anterolateral area of the thigh."
+
+## rad1-2612270128a91-022
+- Image rocov2-train-014794: Koh YH et al. (2010), CC BY, via PubMed Central (PMC2930660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930660>. Published caption: "A 32-year-old male with concurrent sternal and pulmonary LCH.(a) Sagittal ultrasonogram of the sternum shows a heterogeneous low-echoic mass causing cortical disruption and soft-tissue extension."
+
+## rad1-2612270128a91-031
+- Image rocov2-test-005423: Hansra SS et al. (2022), CC BY, via PubMed Central (PMC8829534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829534>. Published caption: "Sagittal T1W image demonstrates the “split-fat” sign – tapered fatty rinds on either end of an intramuscular mass."
+
+## rad1-2612270128a91-037
+- Image rocov2-train-015777: Anisau A et al. (2018), CC BY, via PubMed Central (PMC6196578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6196578>. Published caption: "Cone beam CT of the right elbow, sagittal reformatted image. The capitellum has an increased density. There is a subchondral crescent-shaped vacuum phenomenon (black arrows)."
+
+## rad1-2612270128a91-040
+- Image rocov2-train-023961: Shang C et al. (2017), CC BY, via PubMed Central (PMC5728870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728870>. Published caption: "B-type US revealed a threadlike dense echo about 2.2 cm in the right groin. The ultrasound doctor considered that it was a sewing needle. US = ultrasonography."
+
+## rad1-2612270128a91-077
+- Image rocov2-train-031742: Delaney R et al. (2011), CC BY, via PubMed Central (PMC3505894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505894>. Published caption: "AP pelvis radiograph showing the bullet in the right femoral head. The tip of the paper clip shows the entry wound."
+
+## rad1-2612270128a91-081
+- Image rocov2-train-023602: Miri O et al. (2018), CC BY, via PubMed Central (PMC6305014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6305014>. Published caption: "MRI, T1 sequence of the left knee: visible villonodular thickening of the synovial membrane with hemosiderin deposition."
+
+## rad1-2612270128a91-082
+- Image rocov2-train-050434: Jandou I et al. (2021), CC BY, via PubMed Central (PMC8093895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093895>. Published caption: "Abdomino-pelvic CT scan showing Bone lesion of the left acetabulum, with reaction of the periosteum burning grass."
+
+## rad1-2612270128a91-083
+- Image rocov2-valid-008846: Ge L et al. (2022), CC BY, via PubMed Central (PMC9282108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9282108>. Published caption: "Multiple weak echo masses can be seen in the tendon sheath, with a maximum of about 0.7 × 0.4 cm, oval shape, clear boundary, no obvious blood flow signal in it."
+
+## rad1-2612270128a91-098
+- Image rocov2-train-029970: Chen S et al. (2021), CC BY, via PubMed Central (PMC8407998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407998>. Published caption: "Injury of the supraspinatus tendon in tendon 1."
