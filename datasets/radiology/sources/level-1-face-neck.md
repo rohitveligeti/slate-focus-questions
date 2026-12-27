@@ -1924,3 +1924,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-086
 - Image rocov2-train-046022: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "A 74-year-old man with a history of ocular trauma 20 years earlier. Axial US image of the right eye shows increased echogenicity of both walls of the lens, with intraocular echoes. There is also a synechia between the iris and the lens, causing the iris to cur"
+
+## rad1-2612262356905-002
+- Image rocov2-train-002772: Aboulenain S et al. (2020), CC BY, via PubMed Central (PMC7430656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430656>. Published caption: "Coronal plane of computed tomography (CT) scan of the face demonstrating bilateral obliteration of ethmoid (upper yellow arrow) and maxillary sinuses (lower yellow arrow). Bilateral submandibular gland enlargement (blue arrow)."
+
+## rad1-2612262356905-009
+- Image rocov2-train-019090: Gosein MA et al. (2016), CC BY, via PubMed Central (PMC4973052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4973052>. Published caption: "Axial contrast enhanced CT at the level of the thyroid gland. Left thyroidectomy noted with multinodular enlargement of the right thyroid lobe with marked tracheal deviation to the left"
+
+## rad1-2612262356905-022
+- Image rocov2-train-038205: Azık FM et al. (2012), CC BY, via PubMed Central (PMC3986959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3986959>. Published caption: "Orbital MRI shows a 2 x 1.5-cm mass lesion with irregular borders completely filling the bulbus oculi."
+
+## rad1-2612262356905-024
+- Image rocov2-train-010334: Kim DI et al. (2019), CC BY, via PubMed Central (PMC6519496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519496>. Published caption: "Coronal non-enhanced CT of the head demonstrates symmetric enlargement of the extraocular muscles in a 63-year-old male presenting with an acute episode of blurry vision and two months of headache and intermittent nausea."
+
+## rad1-2612262356905-044
+- Image rocov2-valid-007431: Nilius M et al. (2022), CC BY, via PubMed Central (PMC9130171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130171>. Published caption: "Preoperative OPT of a 72 y old male showing highly alveolar ridge atrophy in the maxilla before treatment"
+
+## rad1-2612262356905-045
+- Image rocov2-train-030228: Cella L et al. (2011), CC BY, via PubMed Central (PMC3175443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3175443>. Published caption: "Clinical Onset: computed tomography scan shows bone destruction."
+
+## rad1-2612262356905-046
+- Image rocov2-train-040629: Yoshihara S et al. (2014), CC BY, via PubMed Central (PMC4131414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131414>. Published caption: "Initial axial computerized tomography scan. The thyroid mass in the inferior thyroid gland with a central necrotic area."
+
+## rad1-2612262356905-053
+- Image rocov2-train-057641: Al-Balawi MM et al. (2015), CC BY, via PubMed Central (PMC4517638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517638>. Published caption: "Computed tomography of the neck. Arrow pointing to a defect involving the left lateral wall of upper trachea with associated extensive pneumomediastinum and subcutaneous emphysema"
+
+## rad1-2612262356905-054
+- Image rocov2-valid-007710: Singh SP et al. (2021), CC BY, via PubMed Central (PMC8764427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8764427>. Published caption: "Coronal section of CEMRI PNS showing frontal sinuses with retained secretions"
+
+## rad1-2612262356905-059
+- Image rocov2-train-008067: Mohamed Ali AA et al. (2016), CC BY, via PubMed Central (PMC6243298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243298>. Published caption: "CT imaging of the neck shows an ill-defined homogeneously enhancing lesion in the left preauricular region of the scalp extending into the left masticator space causing erosion of the squamous part of the temporal bone with intracranial extension (arrow)."
+
+## rad1-2612262356905-064
+- Image rocov2-train-011525: Agrawal A et al. (2008), CC BY, via PubMed Central (PMC2788446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788446>. Published caption: "Computed tomography (bone window) showing swelling of the left parotid gland and no evidence of bony injury"
+
+## rad1-2612262356905-068
+- Image rocov2-train-023607: Karthikeyan P et al. (2017), CC BY, via PubMed Central (PMC5592419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5592419>. Published caption: "Barium esophagram showing the presence of Cervical-Esophageal Web."

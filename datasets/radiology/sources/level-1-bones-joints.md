@@ -2944,3 +2944,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-075
 - Image rocov2-valid-000418: Conte B et al. (2022), CC BY, via PubMed Central (PMC9534530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534530>. Published caption: "T2-weighted, fat-suppressed MRI image of the left humerus with white arrow demonstrating osseous metastases. MRI, magnetic resonance imaging."
+
+## rad1-2612262356905-005
+- Image rocov2-train-019518: Kawamura R et al. (2021), CC BY, via PubMed Central (PMC8139034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139034>. Published caption: "Fluorodeoxyglucose-positron-emission tomography showing high fluorodeoxyglucose accumulations in multiple discrete bone structures and mild accumulation in the left adrenal gland, but no significant accumulation observed in solid organs or lymph nodes"
+
+## rad1-2612262356905-007
+- Image rocov2-train-029921: El Ochi MR et al. (2016), CC BY, via PubMed Central (PMC4772458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4772458>. Published caption: "Axial computed tomography showing a solid aggressive osteolytic mass of the left iliac bone with extensive soft tissue invasion"
+
+## rad1-2612262356905-028
+- Image rocov2-train-027016: Mifune Y et al. (2016), CC BY, via PubMed Central (PMC5059584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059584>. Published caption: "The plain radiograph shows a bony mallet thumb."
+
+## rad1-2612262356905-065
+- Image rocov2-train-023522: Harnett PR et al. (2008), CC BY, via PubMed Central (PMC2840822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840822>. Published caption: "Preoperative axillary shoulder radiograph; the arrow is pointing to the os acromiale"

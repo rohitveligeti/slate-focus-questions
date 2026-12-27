@@ -694,3 +694,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-055
 - Image rocov2-train-014650: Ahmadi F et al. (2018), CC BY, via PubMed Central (PMC5899827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5899827>. Published caption: "Spectral Doppler ultrasound shows high velocity and low-resistance flow with little variation between systolic and diastolic velocities, compatible with a uterine AVM"
+
+## rad1-2612262356905-011
+- Image rocov2-train-048358: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "TB SIN-like. Penetration of contrast medium between the mucosal folds produces small diverticular-like outpouchings with a bizarre pattern. Entire of both tube involved (arrows). Moderate hydrosalpinx is seen in the right side (open arrow)."
+
+## rad1-2612262356905-052
+- Image rocov2-train-030105: Kozłowski M et al. (2020), CC BY, via PubMed Central (PMC7579596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7579596>. Published caption: "Sonogram of a 13-year-old patient imaging two uterine bodies with endometrium. There was no blood in the uterus."

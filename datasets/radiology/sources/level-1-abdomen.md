@@ -5863,3 +5863,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-092
 - Image rocov2-train-036103: Angelino V et al. (2017), CC BY, via PubMed Central (PMC5854280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854280>. Published caption: "Contrast-enhanced CT, MPR reformats. Large amounts of intramural gas in the stomach (arrow) with no evidence of free peritoneal air."
+
+## rad1-2612262356905-001
+- Image rocov2-test-009572: Haq MS et al. (2021), CC BY, via PubMed Central (PMC8592291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592291>. Published caption: "CT scan of the abdomen showing indeterminate complex hypodense lesion at the posterior right hepatic lobe measuring 3.6 x 3.6 cm (white arrow)"
+
+## rad1-2612262356905-003
+- Image rocov2-train-028649: Chen WM et al. (2021), CC BY, via PubMed Central (PMC7842840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7842840>. Published caption: "CT abdomen/pelvis with IV contrast – demonstrating 16 x 10 x 13.7 cm retroperitoneal mass encasing and displacing the IVC anteriorly, the ureter medially, and the aorta laterally. The mass extends from the renal vessels to the common iliac vessels."
+
+## rad1-2612262356905-006
+- Image rocov2-train-018834: Yamasaki Y et al. (2016), CC BY, via PubMed Central (PMC4921103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4921103>. Published caption: "Upper gastrointestinal series. A severe stricture measuring 85 mm along the longitudinal axis was observed extending from the middle to lower thoracic esophagus"
+
+## rad1-2612262356905-008
+- Image rocov2-valid-008880: Nakamura S et al. (2022), CC BY, via PubMed Central (PMC9156395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156395>. Published caption: "FDG-PET/CT image at the first hospitalization. Abnormal accumulation in the S8 region of the liver (white arrows) is shown.FDG-PET/CT: 18F-fluorodeoxyglucose positron emission tomography/computed tomography."
+
+## rad1-2612262356905-017
+- Image rocov2-train-025172: Akalın Ç et al. (2020), CC BY, via PubMed Central (PMC7455384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455384>. Published caption: "CT scan, axial plane. Red arrows are showing the hepatic portal venous gas in the center and left  lobe of liver"
+
+## rad1-2612262356905-018
+- Image rocov2-train-043773: Ushiki A et al. (2012), CC BY, via PubMed Central (PMC3275446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3275446>. Published caption: "Abdominal X-ray showed distension sign of the stomach with air fluid level and duodenal gas."
+
+## rad1-2612262356905-021
+- Image rocov2-train-054201: Kesarwani V et al. (2009), CC BY, via PubMed Central (PMC2772243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2772243>. Published caption: "Saggittal section of the abdomen showing severe gastric and intestinal dilatation"
+
+## rad1-2612262356905-025
+- Image rocov2-valid-005400: Gara TM et al. (2022), CC BY, via PubMed Central (PMC9202490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202490>. Published caption: "Gastric Lap Band visualized in place just distal to the gastroesophageal junction (red arrow)"
+
+## rad1-2612262356905-026
+- Image rocov2-train-042703: Fujii L et al. (2010), CC BY, via PubMed Central (PMC2901617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901617>. Published caption: "Portable abdominal X-ray showing retroperitoneal and intraperitoneal-free air."
+
+## rad1-2612262356905-030
+- Image rocov2-train-017106: Atas H et al. (2017), CC BY, via PubMed Central (PMC5663784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5663784>. Published caption: "Magnetic resonance imaging of the lesion on the superior pole of the spleen"
+
+## rad1-2612262356905-031
+- Image rocov2-train-038129: Litkouhi B et al. (2013), CC BY, via PubMed Central (PMC3582070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582070>. Published caption: "Coronal CT of the abdomen demonstrates dilated, thick-walled appendix (arrow) containing an appendicolith."
+
+## rad1-2612262356905-037
+- Image rocov2-train-014522: El Ammari JE et al. (2010), CC BY, via PubMed Central (PMC2966583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966583>. Published caption: "Computed tomography showed scattered gas collection (arrow) over the left psoas, latero-vertebral muscles, fascias, and subcutaneous lower abdominal tissues"
+
+## rad1-2612262356905-047
+- Image rocov2-train-005680: Matheny LN et al. (2016), CC BY, via PubMed Central (PMC4837669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837669>. Published caption: "CT abdomen/pelvis with contrast obtained for evaluation of hypercortisolism. Note the presence of new low-density liver lesions not seen 3 months prior, consistent with metastases. Also, new bilateral adrenal hyperplasia."
+
+## rad1-2612262356905-051
+- Image rocov2-test-002671: Maienza E et al. (2022), CC BY, via PubMed Central (PMC9054486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054486>. Published caption: "Absence of the spleen in the left hypochondrium."
+
+## rad1-2612262356905-061
+- Image rocov2-train-012418: Williamson JM et al. (2012), CC BY, via PubMed Central (PMC3957503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957503>. Published caption: "Computed tomography showing a 2cm submucosal lesion in the mid body of the stomach"
+
+## rad1-2612262356905-063
+- Image rocov2-train-040314: Patel P et al. (2021), CC BY, via PubMed Central (PMC8062125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8062125>. Published caption: "Intrahepatic and extrahepatic biliary ductal dilatation."
+
+## rad1-2612262356905-069
+- Image rocov2-train-043880: Kulkarni A et al. (2018), CC BY, via PubMed Central (PMC5771933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771933>. Published caption: "Transverse view of resolving rectal fecalith (triangular arrow)."
+
+## rad1-2612262356905-070
+- Image rocov2-train-040212: Goldfisher R et al. (2014), CC BY, via PubMed Central (PMC4131098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131098>. Published caption: "Abdominal radiograph demonstrating a large mass in the left lower quadrant, displacing bowel loops."
+
+## rad1-2612262356905-071
+- Image rocov2-test-007181: Rahman SH et al. (2022), CC BY, via PubMed Central (PMC9559925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559925>. Published caption: "Focal wall thickening (red arrow) along the proximal lesser curvature of stomach."

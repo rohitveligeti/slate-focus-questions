@@ -1987,3 +1987,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-085
 - Image rocov2-train-022742: Rodriguez RR et al. (2021), CC BY, via PubMed Central (PMC8006354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8006354>. Published caption: "CT scan demonstrating left renal mass"
+
+## rad1-2612262356905-012
+- Image rocov2-train-000300: Riyach O et al. (2014), CC BY, via PubMed Central (PMC3930078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3930078>. Published caption: "Drip infusion pyelogram showing important dilatation of the upper urinary tract with a partial defect of the distal ureter."
+
+## rad1-2612262356905-016
+- Image rocov2-train-005982: Fatima Z et al. (2018), CC BY, via PubMed Central (PMC6101466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101466>. Published caption: "Contrast-enhanced computed tomography (CT) scan of the abdomen. Red arrows: Enlarged right adrenal gland with a heterogenous hyperdense area. A similar hetrogenous lesion is present in lateral limb of left adrenal gland."
+
+## rad1-2612262356905-034
+- Image rocov2-valid-006699: Rawal N et al. (2022), CC BY, via PubMed Central (PMC9587691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587691>. Published caption: "Axial CT image throughout the pelvis shows a 7 mm calcification (arrow) attached to the midline of the anterior wall of the urinary bladder."
+
+## rad1-2612262356905-042
+- Image rocov2-train-009532: Gite VA et al. (2016), CC BY, via PubMed Central (PMC4920567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4920567>. Published caption: "RGP showing left upper ureteric stricture."
+
+## rad1-2612262356905-043
+- Image rocov2-train-055582: Chowdhury W et al. (2018), CC BY, via PubMed Central (PMC5953511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5953511>. Published caption: "Pelvic computed tomography (CT) scan showing a mass lesion on the right adrenal gland (red circle)"

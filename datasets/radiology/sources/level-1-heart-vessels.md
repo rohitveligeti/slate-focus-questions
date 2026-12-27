@@ -3901,3 +3901,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-091
 - Image rocov2-test-006865: Casey B et al. (2022), CC BY, via PubMed Central (PMC9542002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9542002>. Published caption: "Three-month follow-up transesophageal echocardiogram demonstrating a more organized/nodular anterior mitral valve vegetation"
+
+## rad1-2612262356905-014
+- Image rocov2-train-016324: Farhat SB et al. (2020), CC BY, via PubMed Central (PMC7666705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666705>. Published caption: "chest radiography demonstrating an enlarged heart shadow"
+
+## rad1-2612262356905-020
+- Image rocov2-train-037725: França LA et al. (2013), CC BY, via PubMed Central (PMC4878599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4878599>. Published caption: "Apical 4-chambers view showing the mass located in posterior mitral valve annulus"
+
+## rad1-2612262356905-033
+- Image rocov2-train-001382: Yokoyama A et al. (2021), CC BY, via PubMed Central (PMC8416007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8416007>. Published caption: "Transthoracic echocardiography findings. Transthoracic echocardiography long-axis view of the 4 cavities shows severe calcification of the aortic valve and restricted aortic valve leaflet motion during systole (white arrows)."
+
+## rad1-2612262356905-040
+- Image rocov2-train-029060: Sinha A et al. (2017), CC BY, via PubMed Central (PMC5370493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5370493>. Published caption: "Radiograph of the chest posteroanterior view, with the right sided aortic arch (white arrow)."
+
+## rad1-2612262356905-055
+- Image rocov2-test-002246: Murali S et al. (2022), CC BY, via PubMed Central (PMC9249055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249055>. Published caption: "Four-chamber transthoracic echocardiogram for case 2. White arrows demonstrate an enlarged right atrium and ventricle in comparison to the left."
+
+## rad1-2612262356905-058
+- Image rocov2-train-032181: Cherry RA et al. (2011), CC BY, via PubMed Central (PMC3113950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113950>. Published caption: "Patient # 10 - Intraoperative Pelvic Angiogram. Arrows point to areas of active contrast extravasation."
+
+## rad1-2612262356905-066
+- Image rocov2-test-004397: Kawamura J et al. (2022), CC BY, via PubMed Central (PMC9510673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9510673>. Published caption: "Transthoracic echocardiography from the apical 4-chamber window showing dilated left atrium and left ventricle. LA, Left atrium; LV, left ventricle; RA, right atrium; RV, right ventricle."

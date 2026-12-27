@@ -1033,3 +1033,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-024
 - Image rocov2-train-040193: Tuz Zahra F et al. (2021), CC BY, via PubMed Central (PMC8336382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336382>. Published caption: "MRI of thoracic spine, T1 sagittal view with intravenous contrast and fat suppression.Moderate enhancement on intra-medullary lesion with intravenous contrast."
+
+## rad1-2612262356905-032
+- Image rocov2-train-054254: Moritoki Y et al. (2012), CC BY, via PubMed Central (PMC3384936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384936>. Published caption: "MRI showed the absence of the sacral bone under S2 and distal lumbar vertebrae (arrowhead). The level of the spinal cord terminus was situated as T-12 (arrow)."

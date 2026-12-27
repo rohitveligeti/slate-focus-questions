@@ -5935,3 +5935,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-077
 - Image rocov2-valid-000155: Dlewati MM et al. (2021), CC BY, via PubMed Central (PMC8666094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666094>. Published caption: "Chest X-ray day 10 of admission revealing extensive bilateral infiltrates with pneumomediastinum and subcutaneous emphysema."
+
+## rad1-2612262356905-004
+- Image rocov2-train-021904: van Heijl M et al. (2009), CC BY, via PubMed Central (PMC2801469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2801469>. Published caption: "X-ray of chest on day of injury. Black arrows: subcutaneous emphysema. White arrows: pneumomediastinum"
+
+## rad1-2612262356905-010
+- Image rocov2-train-005265: Pescatore J et al. (2021), CC BY, via PubMed Central (PMC8262262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262262>. Published caption: "Cross-sectional CT Chest of Right Upper Lobe Opacity"
+
+## rad1-2612262356905-013
+- Image rocov2-test-008850: Chaar-Hernandez A et al. (2022), CC BY, via PubMed Central (PMC9233478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9233478>. Published caption: "Anteroposterior chest X-ray.An anteroposterior chest X-ray was obtained in the emergency department upon initial presentation. A large left parahilar cavitation was observed."
+
+## rad1-2612262356905-015
+- Image rocov2-train-030448: De Bels D et al. (2012), CC BY, via PubMed Central (PMC3292808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292808>. Published caption: "Unenhanced computed tomography scan through the thorax showing alveolar type infiltrates of the two lung field with air bronchograms."
+
+## rad1-2612262356905-023
+- Image rocov2-train-053845: Khalid I et al. (2008), CC BY, via PubMed Central (PMC2628896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2628896>. Published caption: "Computed scout image of the chest; arrows showing the extravasated contrast in the superior mediastinum."
+
+## rad1-2612262356905-027
+- Image rocov2-train-049238: Jesrani G et al. (2021), CC BY, via PubMed Central (PMC8330509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330509>. Published caption: "Chest x-ray posteroanterior view demonstrating bilateral (right more than left) peripheral patchy opacities."
+
+## rad1-2612262356905-029
+- Image rocov2-train-049499: Palama E et al. (2009), CC BY, via PubMed Central (PMC2769394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769394>. Published caption: "CT scan image of the pulmonary parenchyma showing multiple bilaterally diffused opacities giving the picture of ‘bud in tree’."
+
+## rad1-2612262356905-035
+- Image rocov2-train-014773: Schils R et al. (2021), CC BY, via PubMed Central (PMC8406023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8406023>. Published caption: "Chest CT showing the condensation in the left upper lobe (red arrows). The bilateral ground glass opacities are not present on this section. (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of thi"
+
+## rad1-2612262356905-036
+- Image rocov2-train-002255: Gangwani MK et al. (2017), CC BY, via PubMed Central (PMC5655119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5655119>. Published caption: "Image showing the computed tomography scan.A large ill-defined enhancing mediastinal soft tissue density mass encasing the heart and major vessels (white arrow)."
+
+## rad1-2612262356905-039
+- Image rocov2-train-007560: Nair G et al. (2008), CC BY, via PubMed Central (PMC2853042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853042>. Published caption: "Chest X-Ray PA view showing mediastinal mass"
+
+## rad1-2612262356905-041
+- Image rocov2-train-040477: Kobak S et al. (2014), CC BY, via PubMed Central (PMC3972845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972845>. Published caption: "Thorax CT showed multiple mediastinal and hilar lymphadenopathies."
+
+## rad1-2612262356905-049
+- Image rocov2-valid-000933: Phan AT et al. (2021), CC BY, via PubMed Central (PMC8671050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671050>. Published caption: "Chest computed tomography with intravenous contrast demonstrating bilateral ground-glass opacities."
+
+## rad1-2612262356905-050
+- Image rocov2-test-003850: Elkattawy S et al. (2022), CC BY, via PubMed Central (PMC9092521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9092521>. Published caption: "CT chest shows peripheral cavitary opacities in the right upper lobe"
+
+## rad1-2612262356905-056
+- Image rocov2-train-005501: Allena N et al. (2021), CC BY, via PubMed Central (PMC8232997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232997>. Published caption: "Chest X-ray showing bilateral patchy infiltrates"
+
+## rad1-2612262356905-057
+- Image rocov2-train-055220: Wong T et al. (2016), CC BY, via PubMed Central (PMC4877348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877348>. Published caption: "Retroglandular position of implants. T1-weighted axial MR image shows the retroglandular position of bilateral silicone gel-filled implants, which are entirely anterior to the pectoral muscles (arrows)"
+
+## rad1-2612262356905-060
+- Image rocov2-valid-002920: Shaikh N et al. (2021), CC BY, via PubMed Central (PMC8529628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529628>. Published caption: "Chest X-ray image showing subcutaneous emphysema"
+
+## rad1-2612262356905-062
+- Image rocov2-train-014845: Kopparthy P et al. (2021), CC BY, via PubMed Central (PMC8011980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8011980>. Published caption: "Computed Tomography of the Thorax: Axial plane view demonstrating posterior paraspinal masses, particularly a large right posterior paraspinal mass."
+
+## rad1-2612262356905-067
+- Image rocov2-train-001913: Ariza-Prota MA et al. (2016), CC BY, via PubMed Central (PMC4775775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775775>. Published caption: "Chest X-ray on admission: left lower lobe alveolar infiltrate."
+
+## rad1-2612262356905-072
+- Image rocov2-train-031867: Clausen E et al. (2014), CC BY, via PubMed Central (PMC4237318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4237318>. Published caption: "Selected CT image showing emphysema in HIV patient."
+
+## rad1-2612262356905-073
+- Image rocov2-train-055847: Wade P et al. (2016), CC BY, via PubMed Central (PMC4977383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4977383>. Published caption: "Chest radiograph revealed diffuse infiltration in right lung with thick walled cavities in mid and lower zone. Infiltrations were also seen in left upper parahilar region."

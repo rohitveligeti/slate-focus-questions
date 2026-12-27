@@ -2569,3 +2569,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-034
 - Image rocov2-valid-002617: Alexandri M et al. (2022), CC BY, via PubMed Central (PMC8796183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796183>. Published caption: "FLAIR axial images demonstrating high signal alterations in the dorsal pons"
+
+## rad1-2612262356905-019
+- Image rocov2-train-042734: Feidert A (2020), CC BY, via PubMed Central (PMC7449631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449631>. Published caption: "Three-dimensional T1 weighted sequence with axial reformatting. Enlarged left parietal lobe (white arrows) with polymicrogyria pattern and cortex with decreased signal intensity (dotted white arrow)."
+
+## rad1-2612262356905-038
+- Image rocov2-train-016204: Ziu E et al. (2016), CC BY, via PubMed Central (PMC4959818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959818>. Published caption: "Pre-Treatment Catheter AngiogramPre-treatment catheter angiogram in the venous phase demonstrates no flow in the distal sagittal sinus, torcula, or transverse sinus, with the beginning of some flow in the sigmoid."
+
+## rad1-2612262356905-048
+- Image rocov2-train-039363: Pallangyo P et al. (2016), CC BY, via PubMed Central (PMC5175312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175312>. Published caption: "Brain magnetic resonance imaging (T2 weighted) displaying a partially formed corpus callosum (arrow 1)"
