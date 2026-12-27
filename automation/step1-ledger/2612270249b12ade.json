@@ -1,52 +1,68 @@
 {
  "run": "2612270249b12ade",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-26122701104e8-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-079": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-007": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-044": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-085": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-064": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss with no cause in the caption"
   },
   "rad1-2612270021e10-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dark area in the jaw with no diagnosis in the caption"
+  },
+  "rad1-26122615209e0-016": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262037211-044": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 37%"
+  },
+  "rad1-2612261614554-085": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible; text alone: right at 60% and 48%"
   },
   "rad1-26122615209e0-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation says most of the globe forms from the optic cup, but the cup forms the retina and the iris and ciliary epithelium, while the sclera, choroid and corneal stroma come mainly from neural crest and mesoderm; the caption also gives no site for the foreign body."
+  },
+  "rad1-261226182173b-063": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-11",
+   "fact": "laryngeal-cancer-2e7acf"
+  },
+  "rad1-261226182224c-010": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-04",
+   "fact": "ethmoid-osteoma-ab0892"
+  },
+  "rad1-2612262125fd6-021": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-12",
+   "fact": "tumor-spread-along-the-mandibular-nerve-6c0be9"
+  },
+  "rad1-2612270055545-079": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-01",
+   "fact": "solitary-median-incisor-90de65"
+  },
+  "rad1-26122701228ad-028": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-07",
+   "fact": "large-jaw-cyst-with-an-impacted-tooth-f0f446"
+  },
+  "rad1-2612270110f8b-007": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-03",
+   "fact": "calcified-lateral-pterygoid-muscle-dbf56b"
+  },
+  "rad1-26122620151fe-043": {
+   "status": "used",
+   "question": "step1-2612270249b12ade-02",
+   "fact": "regional-odontodysplasia-5afeb3"
   }
  }
 }

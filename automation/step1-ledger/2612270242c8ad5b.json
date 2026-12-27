@@ -1,52 +1,79 @@
 {
  "run": "2612270242c8ad5b",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122701105c1-014": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small, hazy sinus with no cause in the caption, and the change is subtle"
   },
   "rad1-261227011001a-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "expanded mandible with dense trabeculae, no cause in the caption"
   },
   "rad1-2612270128a91-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "impacted molar under an unnamed radiopaque structure"
   },
   "rad1-261227002793e-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fused tooth and talon cusps are too hard to make out"
   },
   "rad1-26122621254a9-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes one vertical partly impacted tooth with a likely cyst, but the image shows tilted impacted molars on both sides"
+  },
+  "rad1-26122621582d0-010": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: It drains into the middle meatus; Asterisk marks orbital air, not the broken wall, so 'abnormal structure' is unclear; the air can be taken for a sinus that drains to the middle meatus"
+  },
+  "rad1-26122701105c1-014": {
+   "status": "failed",
+   "note": "also defensible: Facial nerve"
+  },
+  "rad1-26122700546c0-034": {
+   "status": "failed",
+   "note": "The caption does not give a side for the sub/supraclavicular nodes, but the key and explanation depend on them being on the left; the thoracic duct does not end on the right, so the answer goes beyond the caption."
+  },
+  "rad1-2612270011c2d-009": {
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-12",
+   "fact": "high-fdg-uptake-in-the-right-parotid-gla-d938ac"
+  },
+  "rad1-2612270116d5a-018": {
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-03",
+   "fact": "left-upper-jugular-lymph-node-with-high-45eceb"
+  },
+  "rad1-2612270005409-014": {
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-11",
+   "fact": "opacified-right-maxillary-sinus-with-pal-6d71bb"
+  },
+  "rad1-2612270021d9c-050": {
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-07",
+   "fact": "thickened-enhancing-optic-nerves-0a2a97"
+  },
+  "rad1-2612270122ba6-004": {
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-10",
+   "fact": "adenoid-cystic-carcinoma-of-the-maxillar-fb4f56"
   },
   "rad1-26122616178d9-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-14",
+   "fact": "subglottic-cyst-87d050"
+  },
+  "rad1-2612270003ea2-084": {
+   "status": "used",
+   "question": "step1-2612270242c8ad5b-06",
+   "fact": "inverted-extra-tooth-in-the-front-upper-861ccd"
   }
  }
 }

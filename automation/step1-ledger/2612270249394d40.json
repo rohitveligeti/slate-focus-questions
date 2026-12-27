@@ -1,52 +1,45 @@
 {
  "run": "2612270249394d40",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-26122702027e8-095": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-046": {
-   "status": "claimed"
-  },
   "rad1-2612262030e14-018": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-029": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-016": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Moving the vocal cords"
   },
   "rad1-261227002808b-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ethmoid air cells entered a turbinate; Two right answers: large bilateral concha bullosa is more obvious than the small outlined Haller cell, and the stem does not point to the outline"
+  },
+  "rad1-2612270128a91-016": {
+   "status": "used",
+   "question": "step1-2612270249394d40-12",
+   "fact": "retrobulbar-spot-sign-in-the-central-ret-98d3ea"
+  },
+  "rad1-2612262030e14-029": {
+   "status": "used",
+   "question": "step1-2612270249394d40-10",
+   "fact": "jaw-cyst-with-a-displaced-tooth-6552ab"
   },
   "rad1-26122701102e7-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249394d40-14",
+   "fact": "calcified-thyroid-lobe-pushing-the-trach-23a969"
+  },
+  "rad1-26122702027e8-095": {
+   "status": "used",
+   "question": "step1-2612270249394d40-00",
+   "fact": "displaced-disc-of-the-jaw-joint-8d76f2"
+  },
+  "rad1-26122701105c1-098": {
+   "status": "used",
+   "question": "step1-2612270249394d40-01",
+   "fact": "concha-bullosa-ab816b"
+  },
+  "rad1-2612262158f09-090": {
+   "status": "used",
+   "question": "step1-2612270249394d40-02",
+   "fact": "mucor-sinusitis-with-bone-destruction-2788f1"
   }
  }
 }

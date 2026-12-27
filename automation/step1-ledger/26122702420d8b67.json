@@ -1,52 +1,62 @@
 {
  "run": "26122702420d8b67",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122617209fb-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-013": {
-   "status": "claimed"
-  },
   "rad1-261227002808b-078": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sinus disease pressing on the globe, no cause in the caption"
   },
   "rad1-261226215690a-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodule edges are hard to make out on this ultrasound"
   },
-  "rad1-2612261826e3b-080": {
-   "status": "claimed"
+  "rad1-2612262355772-013": {
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612262125a3b-084": {
-   "status": "claimed"
+  "rad1-2612261915812-073": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Glossopharyngeal nerve; The arrow marks an air-fluid collection in the retropharyngeal space, which has no nerve supply; the 'abnormal structure' is undefined and both vagus and glossopharyngeal supply the pharyngeal wall."
+  },
+  "rad1-2612270033928-090": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 52%"
   },
   "rad1-26122701224d4-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Trigeminal nerve (maxillary); finding not visible; Finding is unmarked and subtle on a soft-tissue window; a student may not be able to tell which structure is abnormal"
   },
-  "rad1-261226232956d-001": {
-   "status": "claimed"
+  "rad1-26122621582d0-043": {
+   "status": "failed",
+   "note": "The circled abnormality is an abscess in neck soft tissue, which has no embryonic origin; the key only works if the student infers the mastoid air cells are meant"
+  },
+  "rad1-26122617209fb-068": {
+   "status": "used",
+   "question": "step1-26122702420d8b67-00",
+   "fact": "osteoma-of-the-maxillary-sinus-b4b992"
+  },
+  "rad1-2612262125a3b-084": {
+   "status": "used",
+   "question": "step1-26122702420d8b67-12",
+   "fact": "papillary-thyroid-carcinoma-80bea1"
+  },
+  "rad1-2612261826e3b-080": {
+   "status": "used",
+   "question": "step1-26122702420d8b67-11",
+   "fact": "papillary-thyroid-carcinoma-d78de4"
+  },
+  "rad1-2612261613755-042": {
+   "status": "used",
+   "question": "step1-26122702420d8b67-07",
+   "fact": "foreign-body-in-the-throat-at-c5-c6-2759b6"
+  },
+  "rad1-2612270110f7f-068": {
+   "status": "used",
+   "question": "step1-26122702420d8b67-08",
+   "fact": "air-in-the-parotid-duct-7feb7c"
   }
  }
 }

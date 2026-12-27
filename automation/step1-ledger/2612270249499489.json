@@ -1,52 +1,73 @@
 {
  "run": "2612270249499489",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-26122700211e5-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-042": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-021": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-024": {
-   "status": "claimed"
-  },
   "rad1-2612261630c29-052": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-036": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-077": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which part of the heart the aneurysm comes from"
   },
   "rad1-261227002820a-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a dilated coronary sinus with no cause"
+  },
+  "rad1-2612262027b41-042": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
   "rad1-261227001077c-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose The phrenic nerve carries its pain; A plain film cannot separate pericardial effusion from chamber enlargement, so a right atrium answer is arguable"
+  },
+  "rad1-26122617256b0-065": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
+  },
+  "rad1-26122700211e5-053": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: A clot from the heart blocks an artery; No fistula is visible on this single slice; the round bright structure beside the aorta can also be read as a contained rupture/pseudoaneurysm, so two answers are defensible"
+  },
+  "rad1-261226232956d-077": {
+   "status": "used",
+   "question": "step1-2612270249499489-10",
+   "fact": "coronary-collateral-vessels-d22308"
+  },
+  "rad1-26122700546c0-010": {
+   "status": "used",
+   "question": "step1-2612270249499489-01",
+   "fact": "superior-mesenteric-artery-syndrome-6465f2"
+  },
+  "rad1-2612261925fa9-049": {
+   "status": "used",
+   "question": "step1-2612270249499489-02",
+   "fact": "splenic-artery-pseudoaneurysm-3cd6c3"
+  },
+  "rad1-26122701104e8-024": {
+   "status": "used",
+   "question": "step1-2612270249499489-07",
+   "fact": "super-dominant-right-coronary-artery-f784d2"
+  },
+  "rad1-26122621565ef-021": {
+   "status": "used",
+   "question": "step1-2612270249499489-06",
+   "fact": "metastatic-lymph-node-invading-the-right-6ab2c4"
+  },
+  "rad1-261227000371d-036": {
+   "status": "used",
+   "question": "step1-2612270249499489-09",
+   "fact": "air-embolism-in-the-pulmonary-trunk-9f6708"
+  },
+  "rad1-261226182996d-055": {
+   "status": "used",
+   "question": "step1-2612270249499489-11",
+   "fact": "pericardial-effusion-50d010"
   },
   "rad1-2612270048fb6-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249499489-14",
+   "fact": "left-anterior-descending-artery-from-the-770b02"
   }
  }
 }

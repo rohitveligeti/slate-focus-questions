@@ -1,52 +1,69 @@
 {
  "run": "2612270242e4edb8",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612261620373-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-093": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-023": {
-   "status": "claimed"
+  "rad1-26122700571c6-073": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
   "rad1-26122700353e0-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Thin-walled vessels in fibrous tissue; Bilateral avidly enhancing submandibular masses are not specific; the bare stem gives nothing to separate IgG4 disease from vascular lesions"
   },
-  "rad1-26122700571c6-073": {
-   "status": "claimed"
+  "rad1-2612262120163-055": {
+   "status": "failed",
+   "note": "also defensible: Osteoclasts failed to resorb bone; text alone: right at 45% and 42%"
   },
-  "rad1-2612270013f13-017": {
-   "status": "claimed"
+  "rad1-2612261620373-064": {
+   "status": "failed",
+   "note": "confidence 65; The explanation says IgG4-related disease is seen in both salivary glands and not as one sinus mass, which is false: it can form a sinonasal pseudotumor, including in the sphenoid sinus (Lee et al. 2022, doi 10.3390/medicina58020236)."
+  },
+  "rad1-2612261925fa9-061": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-2612262220634-041": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Neutrophils and tissue debris"
   },
   "rad1-26122701104e8-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; finding not visible"
+  },
+  "rad1-2612270013f13-017": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 42%"
+  },
+  "rad1-2612261530834-027": {
+   "status": "used",
+   "question": "step1-2612270242e4edb8-02",
+   "fact": "misplaced-tooth-in-the-maxillary-sinus-825e83"
+  },
+  "rad1-261226182224c-023": {
+   "status": "used",
+   "question": "step1-2612270242e4edb8-07",
+   "fact": "parotid-abscess-d4bdd9"
+  },
+  "rad1-2612262041548-093": {
+   "status": "used",
+   "question": "step1-2612270242e4edb8-06",
+   "fact": "parotid-abscess-b45682"
+  },
+  "rad1-2612270122ba6-038": {
+   "status": "used",
+   "question": "step1-2612270242e4edb8-05",
+   "fact": "contrast-leak-into-the-soft-tissues-of-t-e18555"
+  },
+  "rad1-261226232471b-095": {
+   "status": "used",
+   "question": "step1-2612270242e4edb8-12",
+   "fact": "papillary-thyroid-cancer-fd2462"
   },
   "rad1-2612262315cd8-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242e4edb8-14",
+   "fact": "unerupted-maxillary-canine-df1f2a"
   }
  }
 }

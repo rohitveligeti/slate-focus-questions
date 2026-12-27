@@ -378,3 +378,97 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702496dd966-14
 - Solitary plasmacytoma is a localized growth of neoplastic monoclonal plasma cells. Grammatico et al., Solitary Plasmacytoma <https://pubmed.ncbi.nlm.nih.gov/28894561/>
 - Image from rad1-261226182224c-051: Image: Healy CF et al. (2011), CC BY, via PubMed Central (PMC3200072). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200072>. Published caption: "Axial fused PET/CT thorax at the level of the pulmonary bifurcation: massive right-sided chest wall plasmacytoma (arrow)."
+
+## step1-2612270249c22625-12
+- Intraperitoneal pressure is normally 7 to 20 cmH2O higher than intrapleural pressure. El Bakouri et al., Post-traumatic diaphragmatic rupture with pericardial denudation <https://pmc.ncbi.nlm.nih.gov/articles/PMC8163962/>
+- Image from rad1-2612261513248-061: Image: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "Axial CT on the same patient as Figure 13 showing diaphragmatic rupture and herniation of the stomach into the left hemithorax."
+
+## step1-2612270249c22625-08
+- In adults, proliferating blood-forming marrow lies mostly in the central skeleton, which includes the sternum. Hayman et al., Distribution of proliferating bone marrow in adult cancer patients determined using FLT-PET imaging <https://pubmed.ncbi.nlm.nih.gov/20472367/>
+- Image from rad1-261227002808b-024: Image: Ji Y et al. (2011), CC BY, via PubMed Central (PMC3192669). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3192669>. Published caption: "At the level of sixth thoracic vertebra, CT scan shows marked sternal rotation (the sternum is rotated by almost 90 degrees) and depression, with a pectus index of 3.9."
+
+## step1-2612270249c22625-00
+- The esophagus is lined by nonkeratinized stratified squamous epithelium. The Integrity of the Esophageal Mucosa (PMC2995989) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2995989/>
+- Image from rad1-2612270042b20-052: Image: Elbalal M et al. (2014), CC BY, via PubMed Central (PMC4191700). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191700>. Published caption: "Barium swallow showing the large diverticulum"
+
+## step1-2612270249fa37e3-14
+- Pleural fluid leaves partly through lymphatic openings (stomata) in the parietal pleura, the main exit for cells and large proteins. Agostoni and Zocchi, Pleural liquid and its exchanges <https://pubmed.ncbi.nlm.nih.gov/17884738/>
+- Image from rad1-2612262009a3c-006: Image: Mohamed M et al. (2017), CC BY, via PubMed Central (PMC5965409). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965409>. Published caption: "Computed tomography of the chest with contrast showing bilateral pleural effusions more remarkable on the left side (white arrows)."
+
+## step1-2612270249fa37e3-11
+- Aspergillomas are fungal masses that form inside lung cavities that already exist. Chronic forms of pulmonary aspergillosis <https://pubmed.ncbi.nlm.nih.gov/11525215/>
+- Image from rad1-261226202563a-020: Image: Hayes GE et al. (2016), CC BY, via PubMed Central (PMC5753080). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753080>. Published caption: "Solitary aspergilloma—Chest X-ray (CXR) demonstrating a left upper lobe aspergilloma in a patient with sarcoidosis."
+
+## step1-2612270249fa37e3-04
+- TP53 is the most commonly altered gene in pulmonary large cell neuroendocrine carcinoma, and loss of p53 lets tumor cells with DNA damage keep cycling. Next-Generation Sequencing of Pulmonary Large Cell Neuroendocrine Carcinoma <https://pubmed.ncbi.nlm.nih.gov/26960398/>
+- p53 loss enables tumor cells with DNA damage to continue cycling. <https://pubmed.ncbi.nlm.nih.gov/24658082/>
+- Image from rad1-26122700592be-062: Image: Chen Y et al. (2021), CC BY, via PubMed Central (PMC7881654). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881654>. Published caption: "Imaging characteristics of peripheral pLCNEC. Chest CT showed a lobulated mass with a clear boundary and obvious short burrs"
+
+## step1-2612270249fa37e3-05
+- Hypertrophic osteoarthropathy, which combines finger clubbing with new periosteal bone, can occur with lung cancer. Reversal of pulmonary hypertrophic osteoarthropathy in surgically treated lung cancer <https://pubmed.ncbi.nlm.nih.gov/21226306/>
+- Image from rad1-26122621577a8-087: Image: Okudan B et al. (2018), CC BY, via PubMed Central (PMC5996602). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996602>. Published caption: "A 67-year-old male patient suffering from chest pain, cough, shortness of breath and extremity pain was referred to the department of radiology for imaging. Computed tomography of the chest showed a large mass in the right lung and biopsy cytology results were positive for adenocarcinoma. The patient was then referred to the department of nuclear medicine for whole-body bone scintigraphy (WBBS) due to extremity pain."
+
+## step1-261227024910cfe2-13
+- When abdominal contents herniate through the diaphragm, bowel sounds may be heard in the chest. StatPearls, Diaphragm Rupture <https://statpearls.com/point-of-care/20470>
+- Image from rad1-26122621274b9-001: Image: Kawamura N et al. (2016), CC BY, via PubMed Central (PMC4904537). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904537>. Published caption: "Coronal postcontrast CT image showing bronchopulmonary sequestration in a left paraspinal location. Herniated bowel loops and the superior mesenteric artery are seen in the left hemithorax. A branch from coeliac artery is seen supplying spleen, which is located in the left lower paraspinal region."
+
+## step1-261227024910cfe2-11
+- Patients with hiatal hernia have less than half the usual elastin in the phrenoesophageal ligament, which offers a structural basis for the hernia. Curci et al, Elastic fiber depletion in the supporting ligaments of the gastroesophageal junction, J Am Coll Surg 2008 <https://pubmed.ncbi.nlm.nih.gov/18656046/>
+- Image from rad1-2612262157df4-043: Image: Patel S et al. (2020), CC BY, via PubMed Central (PMC7431299). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431299>. Published caption: "Axial CT angiogram of the chest featuring a distorted mediastinal anatomy and pleural cavity due to a massive hiatal hernia. Retrosuperior displacement of the aorta (purple arrow) and inferior vena cava (red arrow) without compression of critical vasculature is appreciated, as the hiatal hernia with intra-abdominal contents (yellow outline) is seen protruding into the thorax. The intra-abdominal contents within the hiatal hernia include the pancreas and associated fat content (blue arrow) and stomach (green arrow)."
+
+## step1-261227024910cfe2-02
+- Hamman sign, a crunching sound in time with the heartbeat, is a physical finding of pneumomediastinum. A clinical review of spontaneous pneumomediastinum <https://pmc.ncbi.nlm.nih.gov/articles/PMC10839511/>
+- Image from rad1-2612270128199-037: Image: Hogan G (2021), CC BY, via PubMed Central (PMC8546193). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8546193>. Published caption: "Sagittal CTPA slice demonstrating pneumomediastinum. CTPA: computed tomography pulmonary angiogram"
+
+## step1-261227024910cfe2-00
+- In the Macklin effect, alveoli rupture and air tracks along the bronchovascular sheaths into the mediastinum. The Macklin effect: a frequent etiology for pneumomediastinum in severe blunt chest trauma <https://pubmed.ncbi.nlm.nih.gov/11502656/>
+- Image from rad1-26122701102e7-096: Image: Rachid C et al. (2022), CC BY, via PubMed Central (PMC9109653). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9109653>. Published caption: "Thoracic CT scan demonstrates a massive pneumomediastinum.The CT scan image confirms air collection along the perivascular connective tissue, the Macklin effect in the peripheric area and the perihilar area, and massive pneumomediastinum."
+
+## step1-261227024910cfe2-07
+- People usually get cystic echinococcosis by swallowing soil, water or food contaminated with tapeworm eggs from the feces of an infected dog. CDC: Echinococcosis, epidemiology and risk factors <https://www.cdc.gov/parasites/echinococcosis/epi.html>
+- Image from rad1-2612262037211-089: Image: Rachid B et al. (2012), CC BY, via PubMed Central (PMC3542785). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542785>. Published caption: "Posteroanterior radiograph of the giant pulmonary hydatid Cyst which pushed the heart to the right side"
+
+## step1-261227024910cfe2-04
+- The trachea is lined by ciliated pseudostratified columnar epithelium with goblet cells. StatPearls, Histology, Respiratory Epithelium <https://www.ncbi.nlm.nih.gov/books/NBK541061/>
+- Image from rad1-2612270004f09-073: Image: Kameda T et al. (2014), CC BY, via PubMed Central (PMC4105106). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4105106>. Published caption: "A chest X-ray taken on admission. The chest X-ray image indicated narrowing of the trachea (arrows)."
+
+## step1-26122702496036e9-13
+- Lymphatic vessels of the lung run in the bronchovascular bundles, the interlobular septa and the visceral pleura. Egashira et al., Anatomy of Pulmonary Lymphatics and Lymphoid Tissues <https://pubmed.ncbi.nlm.nih.gov/40706642/>
+- Image from rad1-2612270025f03-039: Image: Adair D et al. (2021), CC BY, via PubMed Central (PMC8100182). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8100182>. Published caption: "High resolution chest CT showing diffuse thickening of the interlobular septae (white arrows) in the right lung."
+
+## step1-26122702496036e9-09
+- An intercostal lung hernia is protrusion of lung through a defect in the intercostal muscles or thoracic wall. Arora et al., Cureus 2025 <https://pubmed.ncbi.nlm.nih.gov/40291216/>
+- Image from rad1-2612262041548-053: Image: Jastrow KM et al. (2009), CC BY, via PubMed Central (PMC2642787). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2642787>. Published caption: "Chest computer tomography showing right-sided lung hernia."
+
+## step1-26122702496036e9-02
+- In the hepatization stages of pneumonia, alveoli are filled with neutrophils and fibrin. Pneumonia Pathology, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK526116/>
+- Image from rad1-2612261925fa9-073: Image: Gara TM et al. (2022), CC BY, via PubMed Central (PMC9202490). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202490>. Published caption: "Right upper lobe and right middle lobe aspiration pneumonia marked by the white arrow. This image demonstrates the marked distal esophageal dilation (yellow arrow)"
+
+## step1-26122702496036e9-10
+- An intercostal lung hernia can be congenital, follow trauma or surgery, or arise spontaneously from raised pressure in the chest. Arora et al, Through the Gap: A Rare Case of Intercostal Lung Hernia, Cureus 2025 <https://pubmed.ncbi.nlm.nih.gov/40291216/>
+- Image from rad1-2612262020e1a-018: Image: Hamid M et al. (2018), CC BY, via PubMed Central (PMC6107042). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107042>. Published caption: "CT chest axial view showing a small portion of the right lung herniating through the right posterolateral seventh and eighth rib space (arrow) with mild subcutaneous emphysema (arrowhead)CT: computed tomography"
+
+## step1-26122702496036e9-08
+- In tuberculosis specimens, the tree part of tree-in-bud is an inflamed bronchiole within the lobule, and the buds are filled alveolar ducts. Im and Itoh, Tree-in-Bud Pattern of Pulmonary Tuberculosis on Thin-Section CT, Korean J Radiol 2018 <https://pubmed.ncbi.nlm.nih.gov/30174474/>
+- Image from rad1-2612270021e10-081: Image: Beg M et al. (2019), CC BY, via PubMed Central (PMC6467430). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6467430>. Published caption: "Computed tomography of the chest showed tree-in-bud opacities along with bronchial wall thickening (arrow) consistent with an infectious process."
+
+## step1-26122702496036e9-01
+- Pleural effusion occurs when filtration of pleural fluid exceeds the maximum flow of the pleural lymphatics. Miserocchi, Physiology and pathophysiology of pleural fluid turnover, Eur Respir J 1997 <https://pubmed.ncbi.nlm.nih.gov/9032518/>
+- Image from rad1-2612261614554-094: Image: Abu-Zaid A et al. (2013), CC BY, via PubMed Central (PMC3697234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3697234>. Published caption: "A chest plain radiograph (X-ray) showing bilateral pleural effusion, partial bibasilar atelectasis, and linear pleural calcifications involving the right lung."
+
+## step1-261227024956b1a2-14
+- Terminal duct lobular units are the main structures where breast cancers begin. Bodelon et al., NPJ Breast Cancer 2020 <https://pubmed.ncbi.nlm.nih.gov/32964115/>
+- Ductal carcinoma in situ starts in the terminal duct lobular unit. <https://pubmed.ncbi.nlm.nih.gov/10526872/>
+- Image from rad1-2612261915812-019: Image: Gontarz M et al. (2022), CC BY, via PubMed Central (PMC8918298). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918298>. Published caption: "CT axial view of the chest showing huge breast cancer on the left side"
+
+## step1-261227024956b1a2-13
+- Dullness to conventional percussion is the most accurate examination finding for pleural effusion, and tactile fremitus is also useful. Wong et al., Does this patient have a pleural effusion?, JAMA 2009 <https://pubmed.ncbi.nlm.nih.gov/19155458/>
+- Image from rad1-2612262045e18-025: Image: Vest M et al. (2022), CC BY, via PubMed Central (PMC8971073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971073>. Published caption: "CT chest with contrast showing trace right pleural effusion, large left pleural effusion (red arrows), and bilateral ground glass opacities."
+
+## step1-261227024956b1a2-06
+- True random small nodules in the lungs are characteristic of infection spread through the blood or of miliary metastases. Shah et al, Interstitial Lung Diseases Presenting as Small Nodules, Semin Roentgenol 2026 <https://pubmed.ncbi.nlm.nih.gov/41513509/>
+- Image from rad1-2612262237589-050: Image: Raffali MA et al. (2021), CC BY, via PubMed Central (PMC8571798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571798>. Published caption: "Chest Radiography Showing Diffuse Miliary Changes of the Lungs"
+
+## step1-261227024956b1a2-04
+- Absent, lax or long suspensory ligaments of the transverse colon predispose to bowel lying between the liver and the diaphragm. Ruiz Pardo et al, Chilaiditi's sign, Rev Esp Enferm Dig 2020 <https://pubmed.ncbi.nlm.nih.gov/31985259/>
+- Image from rad1-2612270028b94-019: Image: Kimura Y et al. (2021), CC BY, via PubMed Central (PMC8446140). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8446140>. Published caption: "Chest radiography. Chest radiography reveals a massive abnormal intestinal gas above the right lobe of the liver"

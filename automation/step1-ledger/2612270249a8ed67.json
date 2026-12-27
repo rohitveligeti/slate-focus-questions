@@ -1,52 +1,46 @@
 {
  "run": "2612270249a8ed67",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-2612262237589-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-099": {
-   "status": "claimed"
-  },
   "rad1-2612262220634-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-002": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-012": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
   },
   "rad1-2612270042f42-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249a8ed67-06",
+   "fact": "underdeveloped-lower-jaw-817d81"
   },
   "rad1-2612270055545-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-097": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-023": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249a8ed67-08",
+   "fact": "adenoid-cystic-carcinoma-of-the-maxillar-fb4f56"
   },
   "rad1-261226202563a-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249a8ed67-13",
+   "fact": "neck-abscess-376f13"
   },
-  "rad1-26122701104e8-039": {
-   "status": "claimed"
+  "rad1-2612270148bae-083": {
+   "status": "used",
+   "question": "step1-2612270249a8ed67-10",
+   "fact": "tooth-decay-bb663e"
+  },
+  "rad1-2612262237589-083": {
+   "status": "used",
+   "question": "step1-2612270249a8ed67-00",
+   "fact": "subperiosteal-hematoma-of-the-orbit-c35770"
+  },
+  "rad1-2612270122ba6-099": {
+   "status": "used",
+   "question": "step1-2612270249a8ed67-01",
+   "fact": "nodules-in-both-parotid-glands-3fec47"
+  },
+  "rad1-26122700211e5-062": {
+   "status": "used",
+   "question": "step1-2612270249a8ed67-09",
+   "fact": "displaced-tooth-root-in-the-submandibula-1899aa"
   }
  }
 }

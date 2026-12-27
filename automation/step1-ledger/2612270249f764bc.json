@@ -1,52 +1,73 @@
 {
  "run": "2612270249f764bc",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-2612262157df4-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-019": {
-   "status": "claimed"
-  },
   "rad1-2612270034e74-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a stricture of the ascending colon, with no cause"
   },
   "rad1-2612262143ed4-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Gas absorbed from an unventilated lung; No option clearly describes pneumonia; necrosis from clotted vessels and resorption atelectasis are both arguable, and two sets of arrows leave the main finding unclear"
+  },
+  "rad1-2612262139bb0-030": {
+   "status": "failed",
+   "note": "The caption reports only right-lung hyperaeration with herniation to the left and names no cause, so the ball-valve airway mechanism goes beyond it, and the distractor 'Gas absorbed from an unventilated lung' could also explain the picture (collapsed left lung with compensatory right overinflation).; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612261826e3b-025": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 52%"
+  },
+  "rad1-2612270012386-092": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Postaxial limb part that failed to form"
+  },
+  "rad1-2612262132f08-029": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-05",
+   "fact": "fibular-hemimelia-6fa2a2"
+  },
+  "rad1-2612262157df4-034": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-00",
+   "fact": "atelectasis-eaa4ed"
+  },
+  "rad1-26122621264f7-062": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-07",
+   "fact": "encephalocele-9f9ea3"
+  },
+  "rad1-2612270034f1f-058": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-11",
+   "fact": "short-ribs-1ba3a3"
+  },
+  "rad1-2612270148bae-019": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-09",
+   "fact": "hypertrophic-pyloric-stenosis-2034ba"
+  },
+  "rad1-2612262156138-082": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-12",
+   "fact": "ectopic-cervical-thymus-eb2acf"
+  },
+  "rad1-2612262233d3e-028": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-01",
+   "fact": "duplication-cyst-of-the-gut-4077fa"
+  },
+  "rad1-2612262132f08-044": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-03",
+   "fact": "vesicoureteral-reflux-8478e3"
+  },
+  "rad1-2612270021d9c-033": {
+   "status": "used",
+   "question": "step1-2612270249f764bc-08",
+   "fact": "sacral-agenesis-64516e"
   }
  }
 }

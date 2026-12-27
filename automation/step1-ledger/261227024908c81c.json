@@ -1,52 +1,54 @@
 {
  "run": "261227024908c81c",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-2612262337178-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-093": {
-   "status": "claimed"
+  "rad1-26122700429ad-064": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: The enamel organ folded outward; finding not visible; text alone: right at 35% and 30%"
   },
   "rad1-2612270003ea2-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 58%"
   },
-  "rad1-26122700286f3-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-015": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-088": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-046": {
-   "status": "claimed"
+  "rad1-26122701228ad-093": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Cyst lined by palisaded basal cells; also defensible: Squamous nests with keratin pearls; finding not visible; Image is not specific: a lytic maxillary lesion around a dense tooth-like body with loss of the lateral wall could be osteonecrosis, an odontogenic keratocyst or a carcinoma, and the stem gives nothing to separate them"
   },
   "rad1-26122701228ad-012": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024908c81c-13",
+   "fact": "apical-radiolucency-9fb3e3"
+  },
+  "rad1-2612262132f08-030": {
+   "status": "used",
+   "question": "step1-261227024908c81c-06",
+   "fact": "invasive-pulmonary-aspergillosis-2f5f7f"
+  },
+  "rad1-2612261613755-097": {
+   "status": "used",
+   "question": "step1-261227024908c81c-04",
+   "fact": "neck-hematoma-afff55"
+  },
+  "rad1-2612262337178-029": {
+   "status": "used",
+   "question": "step1-261227024908c81c-00",
+   "fact": "subperiosteal-orbital-abscess-8d57e5"
+  },
+  "rad1-261226182173b-046": {
+   "status": "used",
+   "question": "step1-261227024908c81c-12",
+   "fact": "salivary-stone-in-the-submandibular-duct-8b9b27"
   },
   "rad1-261227002793e-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024908c81c-14",
+   "fact": "talon-cusp-5e688a"
+  },
+  "rad1-261227000371d-010": {
+   "status": "used",
+   "question": "step1-261227024908c81c-10",
+   "fact": "both-maxillary-sinuses-filled-in-c166e3"
   }
  }
 }

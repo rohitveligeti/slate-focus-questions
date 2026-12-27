@@ -1,52 +1,78 @@
 {
  "run": "26122702428bcff2",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122621588e7-076": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-045": {
-   "status": "claimed"
-  },
   "rad1-26122621269c7-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "benign pelvicalyceal cyst; origin is disputed and simple cyst facts are already used"
   },
   "rad1-2612262157df4-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mild pyeloectasis after an operation, no cause in the caption"
+  },
+  "rad1-2612270148433-058": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible; The opacified structure cannot be identified with confidence: no sex, history or landmark says what was injected, so the blood supply is a guess."
   },
   "rad1-2612270045296-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
+  },
+  "rad1-26122700136a0-081": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Renal artery; also defensible: Superior rectal artery; finding not visible; The abnormal structure cannot be identified with confidence from one unlabeled sagittal slice: ureter, bladder diverticulum and bowel all fit, and each has a different supply among the options; Neither the stem nor the caption limits the finding to the pelvic ureter, and the renal artery sup"
+  },
+  "rad1-2612262037211-045": {
+   "status": "failed",
+   "note": "also defensible: Splenic artery"
+  },
+  "rad1-2612261925fa9-024": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-10",
+   "fact": "simple-renal-cyst-e23720"
+  },
+  "rad1-2612262126cee-018": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-06",
+   "fact": "gas-in-the-perinephric-space-0d6848"
+  },
+  "rad1-2612262355a03-023": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-03",
+   "fact": "absent-left-kidney-d503da"
+  },
+  "rad1-26122621582d0-041": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-04",
+   "fact": "horseshoe-kidney-with-stones-bc0649"
+  },
+  "rad1-26122621588e7-076": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-00",
+   "fact": "kidney-stones-20d741"
+  },
+  "rad1-2612270110410-023": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-09",
+   "fact": "non-hodgkin-lymphoma-18c5a0"
+  },
+  "rad1-261226163458a-006": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-01",
+   "fact": "staghorn-kidney-stone-2c314f"
+  },
+  "rad1-2612262017f26-008": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-02",
+   "fact": "kidney-stones-05fc21"
+  },
+  "rad1-2612270128199-089": {
+   "status": "used",
+   "question": "step1-26122702428bcff2-05",
+   "fact": "gas-in-the-perinephric-space-c49166"
   }
  }
 }

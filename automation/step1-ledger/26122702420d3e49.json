@@ -1,52 +1,74 @@
 {
  "run": "26122702420d3e49",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612262224c4e-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-056": {
-   "status": "claimed"
-  },
   "rad1-2612270122205-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "swollen abdomen with little gas, no cause in caption"
   },
   "rad1-26122701223de-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-036": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "swallowed bottle cap, no fair second step beyond the object"
   },
   "rad1-2612270034181-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 27%"
   },
-  "rad1-2612261625c75-033": {
-   "status": "claimed"
+  "rad1-2612262224c4e-053": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Inhaled material inactivated surfactant; Diffuse branching opacities and left lung haze accompany the cystic area, so hydrocarbon or other aspiration injury is hard to exclude without history"
+  },
+  "rad1-2612262045e18-039": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-2612262355772-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702420d3e49-12",
+   "fact": "rickets-f09edd"
   },
-  "rad1-2612270027dcf-061": {
-   "status": "claimed"
+  "rad1-26122701481a3-012": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-01",
+   "fact": "swallowed-magnets-8a15f1"
+  },
+  "rad1-2612261525fd4-071": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-08",
+   "fact": "anorectal-malformation-8eeb5d"
+  },
+  "rad1-2612261630c29-036": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-07",
+   "fact": "intraventricular-hemorrhage-2a23e0"
+  },
+  "rad1-2612262139bb0-056": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-02",
+   "fact": "medial-epicondyle-fracture-dae65c"
   },
   "rad1-261227000371d-080": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702420d3e49-14",
+   "fact": "rickets-fa03a9"
+  },
+  "rad1-2612261625c75-033": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-11",
+   "fact": "right-lung-agenesis-18206f"
+  },
+  "rad1-26122701104e8-049": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-06",
+   "fact": "rectobulbar-fistula-d3a2e7"
+  },
+  "rad1-2612270148474-077": {
+   "status": "used",
+   "question": "step1-26122702420d3e49-04",
+   "fact": "meconium-aspiration-6636d6"
   }
  }
 }

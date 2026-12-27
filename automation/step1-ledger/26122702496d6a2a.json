@@ -1,52 +1,67 @@
 {
  "run": "26122702496d6a2a",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612270122d52-057": {
-   "status": "claimed"
-  },
   "rad1-2612270110410-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives ascites and thick peritoneum with no cause"
   },
   "rad1-26122700286f3-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-020": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612262009a3c-019": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Feeling full after a few bites; also defensible: Feeding tube that clogs or leaks; finding not visible; Finding is unmarked and its nature (gastric balloon, tube balloon, stone) cannot be settled from one slice, so the answer is a guess"
   },
   "rad1-26122616126cf-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 42; also defensible: Noncaseating granulomas; also defensible: Fibrous wall with no epithelium; finding not visible; Mass is nonspecific on this one unmarked slice; hematoma, inflammatory mass and tumor cannot be told apart"
+  },
+  "rad1-2612262233d3e-078": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
+  },
+  "rad1-2612262034a81-020": {
+   "status": "failed",
+   "note": "also defensible: Dark urine and pale stools"
+  },
+  "rad1-2612261815c73-011": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-03",
+   "fact": "gastric-varices-7c3925"
+  },
+  "rad1-26122701488a3-057": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-04",
+   "fact": "gastric-varices-bd18d6"
+  },
+  "rad1-2612262156138-023": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-12",
+   "fact": "pneumatosis-cystoides-intestinalis-3271a7"
+  },
+  "rad1-26122617256b0-048": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-09",
+   "fact": "pancreatic-pseudocyst-74ce39"
+  },
+  "rad1-2612262156138-080": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-06",
+   "fact": "sigmoid-colon-tumor-with-a-colovesical-f-5872f5"
+  },
+  "rad1-2612262354cff-074": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-02",
+   "fact": "gastric-varices-f8f0b3"
+  },
+  "rad1-26122701105c1-070": {
+   "status": "used",
+   "question": "step1-26122702496d6a2a-11",
+   "fact": "buried-bumper-of-a-feeding-tube-f614f7"
   }
  }
 }

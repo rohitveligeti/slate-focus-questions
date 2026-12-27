@@ -1,52 +1,67 @@
 {
  "run": "26122702499fabaf",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612262132f08-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-022": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-046": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-022": {
-   "status": "claimed"
-  },
   "rad1-2612262027b41-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only cyst, not arachnoid cyst"
   },
   "rad1-26122621264f7-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives a respiratory-type lining, which conflicts with an arachnoid cyst"
   },
   "rad1-261227001218c-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "debris layering with no cause in the caption"
+  },
+  "rad1-2612262132f08-005": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-26122615209e0-077": {
+   "status": "failed",
+   "note": "The key is a consequence and not a cause: the explanation itself says the displaced tonsils block the fluid flow, so blocked flow at the foramen magnum does not explain the tonsillar herniation that the stem asks about."
+  },
+  "rad1-2612262319dac-052": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 58%"
+  },
+  "rad1-2612262157df4-022": {
+   "status": "failed",
+   "note": "Stem asks what a biopsy would show 'in a month', but tubers are developmental and do not evolve; the time phrase makes no sense and hints at a changing lesion such as a hemorrhage"
+  },
+  "rad1-2612262034a81-022": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 24%"
+  },
+  "rad1-2612262124fa1-012": {
+   "status": "used",
+   "question": "step1-26122702499fabaf-09",
+   "fact": "tuberous-sclerosis-758ec9"
+  },
+  "rad1-2612261616ac3-046": {
+   "status": "used",
+   "question": "step1-26122702499fabaf-07",
+   "fact": "cerebellar-tonsillar-herniation-0c2f97"
+  },
+  "rad1-2612261621f7b-021": {
+   "status": "used",
+   "question": "step1-26122702499fabaf-12",
+   "fact": "arachnoid-cyst-9cd489"
+  },
+  "rad1-261227001077c-015": {
+   "status": "used",
+   "question": "step1-26122702499fabaf-05",
+   "fact": "left-frontal-and-mesial-temporal-flair-a-369ff4"
+  },
+  "rad1-2612270110f7f-094": {
+   "status": "used",
+   "question": "step1-26122702499fabaf-03",
+   "fact": "open-lip-schizencephaly-b76772"
   }
  }
 }

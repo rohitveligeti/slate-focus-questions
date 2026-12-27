@@ -1,52 +1,52 @@
 {
  "run": "2612270249fa37e3",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612262135cc8-070": {
-   "status": "claimed"
-  },
   "rad1-2612270034f1f-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-096": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cavity without a cause"
   },
   "rad1-26122701223d8-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Filtering a lubricating fluid; Key is shaky: a lymph node filters lymph, and B cells mature mainly in bone marrow (they are activated in nodes); the filtering option is confusingly close"
+  },
+  "rad1-2612262041548-011": {
+   "status": "failed",
+   "note": "'Loss of liver dullness' is a second right option, since a right pneumothorax can abolish hepatic dullness when enough air overlies the liver, and the explanation also adds a diagnosis of pneumonia when the caption reports only consolidation, ground-glass opacity and pneumatoceles."
   },
   "rad1-2612262355530-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Hyperresonance on percussion' is a second right option: free abdominal air makes the abdomen hyperresonant (reported in PubMed 23060378), and loss of liver dullness is itself resonance replacing dullness; the option names no site."
   },
   "rad1-dx-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-076": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation says B cells mature in lymph nodes, but they mature mainly in the bone marrow (then the spleen); lymph nodes are where mature B cells are activated, so this distractor's reason teaches a wrong Step 1 fact."
   },
   "rad1-2612262017f26-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Pumping blood; finding not visible; The film does not show which structure is abnormal: high basal opacities could be effusions, raised diaphragms or an enlarged heart or pericardium, so pleura and heart are both defensible.; The explanation says B cells mature in lymph nodes, but they mature mainly in the bone marrow (then the spleen); lymph nodes are where mature "
   },
   "rad1-2612262009a3c-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249fa37e3-14",
+   "fact": "pleural-effusion-392f62"
+  },
+  "rad1-261226202563a-020": {
+   "status": "used",
+   "question": "step1-2612270249fa37e3-11",
+   "fact": "aspergilloma-d65ae3"
+  },
+  "rad1-26122700592be-062": {
+   "status": "used",
+   "question": "step1-2612270249fa37e3-04",
+   "fact": "large-cell-neuroendocrine-carcinoma-of-t-a3b6fc"
+  },
+  "rad1-26122621577a8-087": {
+   "status": "used",
+   "question": "step1-2612270249fa37e3-05",
+   "fact": "lung-cancer-d488e0"
   }
  }
 }

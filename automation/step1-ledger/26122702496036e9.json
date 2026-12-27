@@ -1,52 +1,69 @@
 {
  "run": "26122702496036e9",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-261226201373d-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-099": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-047": {
-   "status": "claimed"
-  },
   "rad1-2612270148fb2-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue in a bronchus with no cause given"
   },
   "rad1-26122621262b3-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "chest wall tumor, type not given"
   },
   "rad1-2612262126cee-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type only suggested"
   },
   "rad1-2612270055a38-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small lungs with more markings, no cause given"
+  },
+  "rad1-2612262034a81-099": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-261226201373d-072": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612270035d77-052": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 47%"
+  },
+  "rad1-2612270025f03-039": {
+   "status": "used",
+   "question": "step1-26122702496036e9-13",
+   "fact": "thickened-interlobular-septa-413014"
+  },
+  "rad1-2612262041548-053": {
+   "status": "used",
+   "question": "step1-26122702496036e9-09",
+   "fact": "lung-hernia-through-the-chest-wall-92f9e8"
+  },
+  "rad1-2612261925fa9-073": {
+   "status": "used",
+   "question": "step1-26122702496036e9-02",
+   "fact": "pneumonia-with-consolidation-47b047"
+  },
+  "rad1-2612262020e1a-018": {
+   "status": "used",
+   "question": "step1-26122702496036e9-10",
+   "fact": "lung-hernia-f5fd0d"
+  },
+  "rad1-2612270021e10-081": {
+   "status": "used",
+   "question": "step1-26122702496036e9-08",
+   "fact": "tree-in-bud-pattern-95677d"
+  },
+  "rad1-2612261614554-094": {
+   "status": "used",
+   "question": "step1-26122702496036e9-01",
+   "fact": "pleural-effusion-1e2242"
   }
  }
 }

@@ -1,52 +1,78 @@
 {
  "run": "26122702423eaf88",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
   "rad1-26122700481b8-073": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the thick septum is too faint to outline on this dim short-axis view"
   },
   "rad1-2612262319dac-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the dividing line is short and faint and could pass for the back wall of the atrium"
   },
   "rad1-261227000374e-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a thick mitral leaflet, with no cause"
   },
   "rad1-2612261620373-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
   },
-  "rad1-2612261620373-096": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-048": {
-   "status": "claimed"
+  "rad1-2612270128a91-041": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612270148fb2-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-26122700546c0-096": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261513248-025": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-09",
+   "fact": "internal-carotid-artery-stenosis-e2b4cf"
+  },
+  "rad1-2612262125a3b-083": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-07",
+   "fact": "popliteal-artery-occlusion-65a09c"
+  },
+  "rad1-2612261525fd4-025": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-05",
+   "fact": "popliteal-artery-occlusion-50254a"
+  },
+  "rad1-261227000374e-036": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-01",
+   "fact": "hypertrophic-cardiomyopathy-f7ac74"
   },
   "rad1-2612261620821-087": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702423eaf88-14",
+   "fact": "left-atrial-thrombus-a7abc1"
+  },
+  "rad1-2612261620373-096": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-11",
+   "fact": "internal-carotid-artery-stenosis-bed25d"
+  },
+  "rad1-261227004211d-048": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-12",
+   "fact": "tortuous-bronchial-artery-bde4b7"
+  },
+  "rad1-2612261620373-025": {
+   "status": "used",
+   "question": "step1-26122702423eaf88-06",
+   "fact": "popliteal-artery-occlusion-edebfa"
   }
  }
 }

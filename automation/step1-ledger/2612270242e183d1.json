@@ -1,52 +1,74 @@
 {
  "run": "2612270242e183d1",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122621264f7-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-093": {
-   "status": "claimed"
-  },
   "rad1-2612270129fbf-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated surgical wire"
   },
   "rad1-2612270055a38-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "femoral head destruction with no cause given"
   },
   "rad1-2612261620373-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Torn arteries are a consequence of the fracture, not the process shown"
   },
-  "rad1-26122616190a6-078": {
-   "status": "claimed"
+  "rad1-2612262354373-035": {
+   "status": "failed",
+   "note": "also defensible: Straightening the wrist; The damaged bone is the whole humerus as worded, and the wrist extensor tendons also attach to it at the lateral epicondyle; the stem should say 'the damaged part of the bone'; The explanation says the socket is also eroded, and the long head of the triceps (infraglenoid tubercle) and long head of the biceps (supraglenoid tubercle) attach by tendon to the "
   },
-  "rad1-2612261826e3b-040": {
-   "status": "claimed"
+  "rad1-2612270055545-074": {
+   "status": "failed",
+   "note": "confidence 72; Central erosions with new bone at the distal and proximal finger joints fit erosive osteoarthritis as well as psoriatic arthritis; only psoriatic disease links to bowel inflammation, so the keyed link may be false."
   },
-  "rad1-2612262120163-011": {
-   "status": "claimed"
+  "rad1-2612262355a03-043": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-06",
+   "fact": "subchondral-insufficiency-fracture-of-th-04a140"
   },
   "rad1-2612270025f03-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242e183d1-11",
+   "fact": "osteolysis-of-the-olecranon-7f82db"
   },
   "rad1-26122621582d0-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242e183d1-14",
+   "fact": "posterior-labral-tear-with-paralabral-cy-cc08f5"
+  },
+  "rad1-2612261826e3b-040": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-09",
+   "fact": "displaced-femoral-neck-fractures-4f75fe"
+  },
+  "rad1-2612261613755-093": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-02",
+   "fact": "genu-valgum-fdb048"
+  },
+  "rad1-26122621264f7-084": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-00",
+   "fact": "psoriatic-arthritis-529a8a"
+  },
+  "rad1-26122621239dc-043": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-12",
+   "fact": "large-thigh-hematoma-a84f75"
+  },
+  "rad1-2612262120163-011": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-10",
+   "fact": "femoral-shaft-fractures-ccb649"
+  },
+  "rad1-2612270021c89-071": {
+   "status": "used",
+   "question": "step1-2612270242e183d1-13",
+   "fact": "heterotopic-ossification-of-the-hip-4b010e"
   }
  }
 }

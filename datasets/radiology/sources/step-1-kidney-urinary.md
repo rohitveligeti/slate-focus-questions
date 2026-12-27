@@ -217,3 +217,40 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270249834c42-12
 - A grade IV kidney injury is a laceration that reaches the collecting system, which lets urine leak out. Conservative management of grade IV renal injury with complete transection: a case report <https://pmc.ncbi.nlm.nih.gov/articles/PMC2531172>
 - Image from rad1-2612270012860-088: Image: Healy C et al. (2008), CC BY, via PubMed Central (PMC2531172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531172>. Published caption: "Polar diastasis and urinary extravasation as seen on IVP."
+
+## step1-26122702428bcff2-10
+- A simple renal cyst has a smooth wall lined by a single layer of epithelial cells. How simple are 'simple renal cysts'? (PMC4158337) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4158337/>
+- Image from rad1-2612261925fa9-024: Image: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Simple cyst with posterior enhancement in an adult kidney. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line."
+
+## step1-26122702428bcff2-06
+- The ascending and descending colon are retroperitoneal, so perforation during colonoscopy can cause free retroperitoneal gas. Review of gas from bowel perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- Image from rad1-2612262126cee-018: Image: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Conal portal venous CT shows gas in the perinephric space (arrowhead), demonstrating its longitudinal conal orientation and that it contains both the kidney and the adrenal (arrow). The gas was secondary to a perforation during colonoscopy"
+
+## step1-26122702428bcff2-03
+- A kidney does not develop when the ureteric bud fails to form or to invade the metanephric mesenchyme. Cell and molecular biology of kidney development (PMC2789488) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2789488/>
+- Image from rad1-2612262355a03-023: Image: Zantour B et al. (2010), CC BY, via PubMed Central (PMC2934777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934777>. Published caption: "Abdominal CT: unilateral left renal aplasia."
+
+## step1-26122702428bcff2-04
+- In over 90% of horseshoe kidneys, the two kidneys are fused at the lower pole. Taghavi et al., The horseshoe kidney: surgical anatomy and embryology, J Pediatr Urol 2016 <https://pubmed.ncbi.nlm.nih.gov/27324557/>
+- Image from rad1-26122621582d0-041: Image: Muttarak M et al. (2012), CC BY, via PubMed Central (PMC3432226). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432226>. Published caption: "Abdominal radiograph in a 50-year-old man who presented with abdominal pain shows medial deviation of the lower poles of both kidneys and the visible isthmus (arrows). There are multiple stones in the left kidney and stones in the lower pole locate medially while stones in the upper pole locate laterally."
+
+## step1-26122702428bcff2-00
+- Topiramate inhibits carbonic anhydrase, which lowers urinary citrate and raises the risk of kidney stones. Lamb et al., Topiramate increases biochemical risk of nephrolithiasis, Ann Clin Biochem 2004 <https://pubmed.ncbi.nlm.nih.gov/15025812/>
+- Carbonic anhydrase inhibitors such as topiramate can cause metabolically induced stones. <https://pubmed.ncbi.nlm.nih.gov/29264783/>
+- Image from rad1-26122621588e7-076: Image: Chou SF et al. (2021), CC BY, via PubMed Central (PMC8284755). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8284755>. Published caption: "Preoperative computed tomography was arranged to identify the relative positions of the ureteropelvic junction stone, renal stones, and D-J stent. D-J = double-J catheter."
+
+## step1-26122702428bcff2-09
+- About 85 to 90% of non-Hodgkin lymphomas arise from clonal expansion of B cells. B-cell Non-Hodgkin lymphomas (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12261310/>
+- Image from rad1-2612270110410-023: Image: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced CT reveals soft-tissue mass involving the right kidney (long arrows) with lymphomatous infiltration of the renal sinus and encasement of vessels (short arrows)."
+
+## step1-26122702428bcff2-01
+- Staghorn stones are usually struvite and form during infection with urease-producing bacteria such as Proteus; few E. coli strains make urease. Staghorn renal stones: what the urologist needs to know (PMC7527092) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7527092/>
+- Image from rad1-261226163458a-006: Image: Abo-Zed A et al. (2022), CC BY, via PubMed Central (PMC9394533). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9394533>. Published caption: "Abdominal and pelvic CT. The cut showed a 2.8 cm staghorn stone in the upper pole of the right kidney and a 8 mm non-obstructing stone in the interpolar region of the left kidney."
+
+## step1-26122702428bcff2-02
+- Citrate in urine inhibits calcium stone formation, so low urinary citrate is a common abnormality in stone formers. Zomorodian and Moe, Citrate and calcium kidney stones, Clin Kidney J 2025 <https://pubmed.ncbi.nlm.nih.gov/40978115/>
+- Image from rad1-2612262017f26-008: Image: Harada N et al. (2022), CC BY, via PubMed Central (PMC9249645). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249645>. Published caption: "CT showing right middle and lower calyx stones (the longest diameter: 36 mm, the average CT value: 798 Hounsfield unit)."
+
+## step1-26122702428bcff2-05
+- The perirenal space is shaped like an inverted cone, contains the kidney and adrenal gland, and is bounded by the anterior and posterior renal fasciae. Coffin et al., Radioanatomy of the retroperitoneal space, Diagn Interv Imaging 2015 <https://pubmed.ncbi.nlm.nih.gov/25547251/>
+- Image from rad1-2612270128199-089: Image: Li Q et al. (2015), CC BY, via PubMed Central (PMC4627350). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627350>. Published caption: "Abnormal perinephric gas shadowing (arrow)"

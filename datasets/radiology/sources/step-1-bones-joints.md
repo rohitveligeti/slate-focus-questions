@@ -165,3 +165,131 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702499c6aea-12
 - The flexor hallucis longus tendon runs in the groove between the medial and lateral tubercles of the posterior process of the talus. Talus Fracture of the Medial Tubercle of the Posterior Process (PubMed) <https://pubmed.ncbi.nlm.nih.gov/29456077/>
 - Image from rad1-26122621588e7-049: Image: Sharma S et al. (2021), CC BY, via PubMed Central (PMC8701958). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8701958>. Published caption: "CT scan obtained after closed reduction and percutaneous pinning of a medial subtalar dislocation, which was unstable after reduction. Note the posterior process fracture extending into the subtalar joint. Large fragments such as these need to be fixed."
+
+## step1-261227024275bfdf-11
+- The infraspinatus inserts on the greater tuberosity of the humerus. StatPearls, Anatomy, Shoulder and Upper Limb, Infraspinatus Muscle <https://www.ncbi.nlm.nih.gov/sites/books/NBK513255/>
+- Image from rad1-2612261920338-003: Image: Alkaduhimi H et al. (2022), CC BY, via PubMed Central (PMC9091784). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9091784>. Published caption: "A shoulder dislocation with a concomitant greater tuberosity fracture."
+
+## step1-261227024275bfdf-05
+- The patella acts as a spacer and a lever that increases the moment arm of the quadriceps. Yamaguchi and Zajac, J Biomech 1989 <https://pubmed.ncbi.nlm.nih.gov/2914967/>
+- Image from rad1-261227014804b-073: Image: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2769382). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769382>. Published caption: "Lateral radiograph of the knee showed unusual early ossification of the patella."
+
+## step1-261227024275bfdf-08
+- The pronator quadratus arises from the distal third of the ulna and inserts on the distal third of the radius. Detailed morphometric analysis of the pronator quadratus muscle, cadaver study <https://pubmed.ncbi.nlm.nih.gov/40618068/>
+- Image from rad1-2612261530834-016: Image: Ozaki A et al. (2016), CC BY, via PubMed Central (PMC4902418). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4902418>. Published caption: "An x-ray showing left distal radius fracture of the patient (arrow)."
+
+## step1-261227024275bfdf-03
+- The distal tibiofibular syndesmosis is a fibrous joint in which four ligaments link the tibia and fibula. Hermans et al., J Anat 2010 <https://pubmed.ncbi.nlm.nih.gov/21108526/>
+- Image from rad1-2612261915812-021: Image: Rozis M et al. (2022), CC BY, via PubMed Central (PMC9249369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249369>. Published caption: "Stress view in dorsiflexion and external rotation. Both medial and tibiofibular clear space has profoundly increased, demonstrating massive instability of the syndesmosis."
+
+## step1-261227024275bfdf-02
+- Calcium pyrophosphate crystal deposition is linked to raised inorganic pyrophosphate levels in the joint, formed when extracellular ATP is broken down. Halverson and Derfus, Curr Opin Rheumatol 2001 <https://pubmed.ncbi.nlm.nih.gov/11333353/>
+- Image from rad1-2612262215b45-048: Image: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "80-year-old male with CPPD arthropathy. Severe first carpometacarpal osteoarthritis, chondrocalcinosis (blue arrow), degenerative changes and hook osteophytes in the second and third metacarpals (yellow arrows) are findings to lead to the diagnosis."
+
+## step1-261227024275bfdf-04
+- The pubic symphysis links the two pubic bones by a fibrocartilage disc. Becker et al., The adult human pubic symphysis, J Anat 2010 <https://pubmed.ncbi.nlm.nih.gov/20840351/>
+- Image from rad1-2612270055a38-075: Image: Çıçek H et al. (2015), CC BY, via PubMed Central (PMC4452851). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4452851>. Published caption: "Anteroposterior radiograph of the pelvis demonstrating gross disruption of the pubic symphysis, with a separation of 2.4 cm and disruption of the left sacroiliac joint."
+
+## step1-261227024275bfdf-12
+- The latissimus dorsi inserts on the floor of the intertubercular sulcus of the humerus. StatPearls: Proximal Humerus Fracture <https://www.statpearls.com/point-of-care/27907>
+- Image from rad1-2612262157ca5-003: Image: Patel NJ et al. (2021), CC BY, via PubMed Central (PMC8764970). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8764970>. Published caption: "X-ray of LUE: Left humeral head, transverse fractures across the humeral neck with longitudinal fracture extending into the mid-shaft. Medial angulation of the proximal fracture fragments.Arrows indicate left humeral head, transverse fractures across the humeral neck with longitudinal fracture extending into the mid-shaft. Medial angulation of the proximal fracture fragments.LUE - left upper extremity"
+
+## step1-261227024275bfdf-00
+- Articular cartilage traps water, and its charged proteoglycans and type II collagen give it strength against compression. Hyaluronan and synovial joint: function, distribution and healing (PMC3967437) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3967437/>
+- Image from rad1-26122700429ad-030: Image: Salzmann GM et al. (2016), CC BY, via PubMed Central (PMC4967685). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967685>. Published caption: "Sagittal T2-weighted MRI of left knee joint depicting cartilage lesion and large underlying BME at dorsomedial femoral condyle."
+
+## step1-261227024275bfdf-09
+- Type B synoviocytes in the synovial membrane secrete hyaluronan into the joint fluid. Hyaluronan and synovial joint: function, distribution and healing (PMC3967437) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3967437/>
+- Image from rad1-2612270122af5-023: Image: Ali GA et al. (2021), CC BY, via PubMed Central (PMC8406155). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8406155>. Published caption: "MRI of the left hip demonstrating synovial thickening (Blue) and inflammatory changes involving the surrounding muscles including the iliopsoas (Red). For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article."
+
+## step1-2612270242ea8cd1-14
+- Nine of 12 people with isolated macrodactyly carried a mosaic PIK3CA mutation in affected tissue. An investigation of PIK3CA mutations in isolated macrodactyly <https://pubmed.ncbi.nlm.nih.gov/29661094/>
+- Image from rad1-2612270148474-001: Image: Khan RA et al. (2010), CC BY, via PubMed Central (PMC2987908). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987908>. Published caption: "X-ray image showing hypertrophy of the soft tissues of the 2nd digit of right foot. The phalanges of the involved digit also appear enlarged."
+
+## step1-2612270242ea8cd1-09
+- Lead inhibits delta-aminolevulinic acid dehydratase, an enzyme of heme synthesis. Lead and delta-aminolevulinic acid dehydratase polymorphism, meta-analysis <https://pubmed.ncbi.nlm.nih.gov/17366816/>
+- A lead bullet kept in a joint can dissolve in synovial fluid and cause lead poisoning many years later. <https://pubmed.ncbi.nlm.nih.gov/373435/>
+- Image from rad1-26122702027e8-019: Image: Kaya A et al. (2016), CC BY, via PubMed Central (PMC4764739). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4764739>. Published caption: "Transverse cut view of chest CT shows a bullet in the left shoulder at proximal humerus."
+
+## step1-2612270242ea8cd1-06
+- Intramuscular myxoma is a benign, hypocellular soft tissue tumor with abundant myxoid stroma. Identification of novel GNAS mutations in intramuscular myxoma <https://pubmed.ncbi.nlm.nih.gov/30736805/>
+- Image from rad1-26122616178d9-076: Image: Theodorou D et al. (2011), CC BY, via PubMed Central (PMC3108943). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108943>. Published caption: "Coronal T2-weighted MRI of left groin Intramuscular myxoma."
+
+## step1-2612270242ea8cd1-04
+- A multilayered patella is a characteristic finding of recessive multiple epiphyseal dysplasia, which is caused by variants in the sulfate transporter gene SLC26A2 (DTDST). Multilayered patella in pseudoachondroplasia and recessive multiple epiphyseal dysplasia <https://pubmed.ncbi.nlm.nih.gov/18546327/>
+- Image from rad1-26122621274b9-011: Image: Milants A et al. (2017), CC BY, via PubMed Central (PMC5854308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854308>. Published caption: "Sagittal PD fat-sat image confirming the double-layered patella. This image also demonstrates a significant intra-articular fluid effusion, as well as some fluid in the Hoffa patpad. A: anterior patellar segment; P: posterior patellar segment."
+
+## step1-2612270242e183d1-06
+- Subchondral insufficiency fracture of the knee is a type of stress fracture caused by repetitive, excessive stress on the subchondral bone. Subchondral insufficiency fracture of the knee: review of current concepts (PubMed 34843043) <https://pubmed.ncbi.nlm.nih.gov/34843043/>
+- Image from rad1-2612262355a03-043: Image: Ochi J et al. (2022), CC BY, via PubMed Central (PMC9068663). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068663>. Published caption: "Plain radiograph of SIFK in a 75-year-old female patient. Saucerized defect (arrow) of the epiphysis can be observed in the medial femoral condyle of the left knee"
+
+## step1-2612270242e183d1-11
+- The triceps tendon inserts on the olecranon, and its rupture causes inability or weakness in extending the elbow. Homen D et al. Triceps Tendon Rupture, J Orthop Case Rep 2020 <https://pubmed.ncbi.nlm.nih.gov/32953652/>
+- The triceps tendon has a dome-shaped insertion on the olecranon. <https://pubmed.ncbi.nlm.nih.gov/20056450/>
+- Image from rad1-2612270025f03-056: Image: Fukui S et al. (2015), CC BY, via PubMed Central (PMC4616402). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616402>. Published caption: "X-ray of the patient's right elbow joint. Osteolysis is seen (arrow)."
+
+## step1-2612270242e183d1-14
+- A cyst at the spinoglenoid notch can compress the suprascapular nerve, which weakens the infraspinatus and external rotation of the shoulder. Promsang T et al. Arthrosc Tech 2018 <https://pubmed.ncbi.nlm.nih.gov/30258779/>
+- Suprascapular nerve entrapment at the spinoglenoid notch specifically affects the infraspinatus and can cause isolated external rotation weakness. <https://pubmed.ncbi.nlm.nih.gov/23664748/>
+- Image from rad1-26122621582d0-034: Image: Omoumi P (2016), CC BY, via PubMed Central (PMC6100670). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100670>. Published caption: "MR arthrogram of a 54-year-old male with chronic shoulder instability, showing hypoplasia of posterior glenoid with labral and cartilaginous hypertrophy. There is posterior detachment of the posterior labrum (long arrow) and paralabral cysts formation (short arrow)."
+
+## step1-2612270242e183d1-09
+- Avascular necrosis of the femoral head developed in about a quarter of hips after internal fixation of an intracapsular femoral neck fracture, and displacement affected the risk. Min BW, Kim SJ. Orthopedics 2011 <https://pubmed.ncbi.nlm.nih.gov/21598895/>
+- Image from rad1-2612261826e3b-040: Image: Parker S et al. (2014), CC BY, via PubMed Central (PMC4241333). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241333>. Published caption: "AP X-ray pelvis showing bilateral displaced intracapsular neck of femur fractures."
+
+## step1-2612270242e183d1-02
+- Valgus alignment increases load on the lateral tibiofemoral compartment, and varus alignment increases load on the medial compartment. Sharma L et al. Ann Rheum Dis 2010 <https://pubmed.ncbi.nlm.nih.gov/20511608/>
+- Image from rad1-2612261613755-093: Image: Ramphul K et al. (2018), CC BY, via PubMed Central (PMC5935432). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5935432>. Published caption: "X-ray showed genu valgum in lower extremities with bowing of lower legs. No scoliosis was observed."
+
+## step1-2612270242e183d1-00
+- The flexor digitorum profundus inserts on the base of the distal phalanx, and its avulsion causes inability to flex the distal interphalangeal joint. Putnam JG, Yao J. J Hand Surg Asian Pac Vol 2021 <https://pubmed.ncbi.nlm.nih.gov/34789112/>
+- The flexor digitorum profundus tendon inserts onto the base of the distal phalanx. <https://pubmed.ncbi.nlm.nih.gov/32115085/>
+- Image from rad1-26122621264f7-084: Image: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "79-year-old male with psoriatic arthritis. Hand radiographs demonstrate diffuse soft-tissue swelling in the index finger (sausage finger). Small marginal erosions are present in the DIP joint along with mild fluffy periosteal reaction."
+
+## step1-2612270242e183d1-12
+- In bruises 3 to 7 days old, macrophages fill the area of bleeding and contain hemosiderin left from the breakdown of red blood cells. Kostadinova-Petrova I et al. Histological Characteristics of Bruises with Different Age, 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5771278>
+- Image from rad1-26122621239dc-043: Image: Papaioannou I et al. (2022), CC BY, via PubMed Central (PMC9038585). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038585>. Published caption: "Coronal computed tomography angiography image indicates the huge hematoma formation of the left thigh (green arrows)."
+
+## step1-2612270242e183d1-10
+- Pulmonary fat embolism can complicate a fracture of the femoral shaft. Zhang MR et al. Trauma Case Rep 2024 <https://pubmed.ncbi.nlm.nih.gov/38784218/>
+- Image from rad1-2612262120163-011: Image: Michałus I et al. (2022), CC BY, via PubMed Central (PMC9031194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031194>. Published caption: "Fractures of the femurs in an adult patient with infantile HPP."
+
+## step1-2612270242e183d1-13
+- Heterotopic ossification is the formation of ectopic bone in soft tissue; it passes through inflammation, cartilage formation and then osteoblast differentiation. Liu F et al. Cell Commun Signal 2024 <https://pubmed.ncbi.nlm.nih.gov/38439078/>
+- Image from rad1-2612270021c89-071: Image: Mackiewicz-Milewska M et al. (2021), CC BY, via PubMed Central (PMC8073802). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073802>. Published caption: "Case 3, heterotopic ossification of left hip."
+
+## step1-261227024981412e-03
+- The flexor pollicis longus tendon passes through the carpal tunnel to insert on the base of the distal phalanx of the thumb. StatPearls, Anatomy, Shoulder and Upper Limb, Forearm Muscles <https://www.ncbi.nlm.nih.gov/books/NBK536975>
+- Image from rad1-26122700286f3-065: Image: Marzuillo P et al. (2013), CC BY, via PubMed Central (PMC3598247). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598247>. Published caption: "This hand wrist radiograph was made when she was 14 years old. The arrow shows a duplication of terminal phalanx of the thumb."
+
+## step1-261227024981412e-07
+- Heterotopic ossification is the formation of ectopic bone in soft tissue; it passes through inflammation, cartilage formation and then osteoblast differentiation. Liu F et al. Cell Commun Signal 2024 <https://pubmed.ncbi.nlm.nih.gov/38439078/>
+- Image from rad1-2612262017f26-011: Image: Ampadiotaki MM et al. (2021), CC BY, via PubMed Central (PMC8158068). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8158068>. Published caption: "Anteroposterior X-ray of a 38-year-old paraplegic patient showing neurogenic heterotopic ossification in both hips following T1 fracture."
+
+## step1-261227024981412e-04
+- In the unifying articular theory, joint fluid escapes through a breach in the capsule and tracks along an articular nerve branch to form an intraneural ganglion cyst. Broekx, Intraneural ganglion cyst of the common peroneal nerve causing foot drop in a 12-year old child, 2021 <https://pubmed.ncbi.nlm.nih.gov/34500339/>
+- Image from rad1-2612261621f7b-034: Image: Mayer SL et al. (2021), CC BY, via PubMed Central (PMC8005316). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005316>. Published caption: "Sagittal T2-weighted TSE fat-saturated image (transverse view) demonstrating signal hyperintensity due to multilobulated tubular cysts within the tibial nerve. TSE, turbo spin echo"
+
+## step1-261227024981412e-00
+- Most bacterial infections cause liquefactive necrosis, in which hydrolytic enzymes digest dying cells into a viscous mass called pus. Necrosis Pathology, StatPearls <https://www.ncbi.nlm.nih.gov/sites/books/NBK557627/>
+- Image from rad1-26122621577a8-030: Image: Poh F et al. (2014), CC BY, via PubMed Central (PMC4158253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158253>. Published caption: "Coronal T1-weighted fat-suppressed image postcontrast shows inferior extension of the rim-enhancing abscess along the medial aspect of the right thigh (white arrows). Note: associated bilateral dermal induration best seen in the perineum with abnormal enhancement (∗)."
+
+## step1-261227024981412e-05
+- The dorsal interossei of the hand arise from the facing sides of adjacent metacarpals. StatPearls, Anatomy, Shoulder and Upper Limb, Hand Dorsal Interossei Muscle <https://statpearls.com/point-of-care/20666>
+- Image from rad1-26122616178d9-011: Image: Gupta R et al. (2007), CC BY, via PubMed Central (PMC2989123). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989123>. Published caption: "Preoperative radiographs showing transverse fracture of 2nd metacarpal; and fracture neck of 3rd and 4th metacarpals"
+
+## step1-261227024981412e-08
+- Histology of heterotopic ossification shows mature lamellar bone forming within soft tissue. StatPearls, Heterotopic Ossification <https://www.statpearls.com/point-of-care/22857>
+- Image from rad1-26122701223de-031: Image: Tiwari V et al. (2018), CC BY, via PubMed Central (PMC6132596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132596>. Published caption: "Plain radiograph of pelvis with bilateral hips – anteroposterior view.Broadening of femoral neck with bridge like heterotopic ossifications extending across both the hip joints as well as lateral to the right iliac bone (white arrows)."
+
+## step1-261227024981412e-01
+- The flexor digitorum profundus tendons insert on the bases of the distal phalanges of the four fingers. StatPearls, Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle <https://www.statpearls.com/point-of-care/21818>
+- Image from rad1-2612262124fa1-025: Image: Bandi S et al. (2020), CC BY, via PubMed Central (PMC7593213). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7593213>. Published caption: "Radiograph marked transverse displacement of the distal phalanx (blue arrow), with small soft tissue gas noted at the fracture site (yellow arrow)"
+
+## step1-261227024981412e-13
+- In osteonecrosis of the femoral head, the percentage of empty osteocyte lacunae on histology is used to measure severity. Applying deep learning to quantify empty lacunae in histologic sections of osteonecrosis of the femoral head (PubMed) <https://pubmed.ncbi.nlm.nih.gov/34676596/>
+- Image from rad1-26122621274b9-076: Image: Singh MP et al. (2008), CC BY, via PubMed Central (PMC2759594). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759594>. Published caption: "X-ray antero posterior view showing avascular necrosis and collapse of femoral head following primary valgus osteotomy and osteosynthesis, at two years follow-up"
+
+## step1-261227024981412e-12
+- The abductor hallucis inserts on the base of the proximal phalanx of the great toe and abducts the toe. StatPearls, Anatomy, Bony Pelvis and Lower Limb, Foot Muscles <https://www.ncbi.nlm.nih.gov/books/NBK539705/>
+- Image from rad1-2612270110f8b-034: Image: Bajuri MY et al. (2021), CC BY, via PubMed Central (PMC8516324). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8516324>. Published caption: "Preoperative X-ray of the left foot showing medial deviation of proximal phalanx of the great toe at the metatarsophalangeal (MTP) joint with an accessory bone over the medial cuneiform."

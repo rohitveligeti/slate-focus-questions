@@ -1,52 +1,57 @@
 {
  "run": "261227024956b1a2",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
   "rad1-261227000374e-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active lymph node with no cause given"
   },
   "rad1-26122701488a3-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-019": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule under the skin, no cause given"
   },
   "rad1-261227002808b-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
-  "rad1-2612262003b9f-075": {
-   "status": "claimed"
+  "rad1-2612262126cee-054": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
   },
   "rad1-26122617295da-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
-  "rad1-2612262045e18-025": {
-   "status": "claimed"
+  "rad1-2612270003e25-037": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-261226182224c-053": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Disease seeded the lungs through blood; The stem gives no trauma, and the cavity with patchy consolidation also fits necrotizing or septic lung infection, so blood-borne seeding is defensible."
   },
   "rad1-2612261915812-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024956b1a2-14",
+   "fact": "breast-carcinoma-06842d"
+  },
+  "rad1-2612262045e18-025": {
+   "status": "used",
+   "question": "step1-261227024956b1a2-13",
+   "fact": "pleural-effusion-6ffba4"
+  },
+  "rad1-2612262237589-050": {
+   "status": "used",
+   "question": "step1-261227024956b1a2-06",
+   "fact": "miliary-lung-disease-8f6fd3"
+  },
+  "rad1-2612270028b94-019": {
+   "status": "used",
+   "question": "step1-261227024956b1a2-04",
+   "fact": "chilaiditi-sign-3283e2"
   }
  }
 }

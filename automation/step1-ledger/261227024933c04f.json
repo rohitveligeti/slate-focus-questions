@@ -1,52 +1,75 @@
 {
  "run": "261227024933c04f",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-2612262315cd8-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-005": {
-   "status": "claimed"
-  },
   "rad1-2612270148fb2-089": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only L2-L3 disc narrowing with endplate destruction, no cause"
   },
   "rad1-2612261625c75-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Weak thumb abduction; Level cannot be counted reliably on this oblique slice (C6-C7 versus C7-T1), so weak thumb abduction is also defensible; \"aching in the upper back\" badly undersells an unstable fracture-dislocation, and cord injury could also cause the leg and trunk deficits"
   },
   "rad1-2612261826e3b-051": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 75% and 75%"
   },
   "rad1-26122617295da-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024933c04f-09",
+   "fact": "adolescent-idiopathic-scoliosis-5efe2d"
   },
-  "rad1-2612262003b9f-010": {
-   "status": "claimed"
+  "rad1-2612270128199-035": {
+   "status": "used",
+   "question": "step1-261227024933c04f-05",
+   "fact": "arteriovenous-fistula-of-the-leg-ff2087"
   },
-  "rad1-26122617256b0-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-055": {
-   "status": "claimed"
+  "rad1-2612262315cd8-053": {
+   "status": "used",
+   "question": "step1-261227024933c04f-00",
+   "fact": "thoracic-disc-protrusion-69f89c"
   },
   "rad1-2612261630c29-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024933c04f-14",
+   "fact": "fracture-of-the-dens-e46732"
+  },
+  "rad1-2612262003b9f-010": {
+   "status": "used",
+   "question": "step1-261227024933c04f-10",
+   "fact": "paraspinal-muscle-abscess-3b5950"
+  },
+  "rad1-2612270003ea2-043": {
+   "status": "used",
+   "question": "step1-261227024933c04f-01",
+   "fact": "spinal-cord-plaques-9b0d3f"
+  },
+  "rad1-2612270003ea2-005": {
+   "status": "used",
+   "question": "step1-261227024933c04f-02",
+   "fact": "cervical-rib-28d31d"
+  },
+  "rad1-261226201373d-040": {
+   "status": "used",
+   "question": "step1-261227024933c04f-04",
+   "fact": "plasmacytoma-44c7b8"
+  },
+  "rad1-26122617256b0-054": {
+   "status": "used",
+   "question": "step1-261227024933c04f-11",
+   "fact": "muscle-abscess-near-the-spine-77d5e4"
+  },
+  "rad1-261226182224c-093": {
+   "status": "used",
+   "question": "step1-261227024933c04f-08",
+   "fact": "scoliosis-c397b5"
+  },
+  "rad1-2612262024b44-055": {
+   "status": "used",
+   "question": "step1-261227024933c04f-13",
+   "fact": "spondylodiscitis-22d03b"
   }
  }
 }

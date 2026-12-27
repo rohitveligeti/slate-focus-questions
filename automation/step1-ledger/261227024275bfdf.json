@@ -1,52 +1,75 @@
 {
  "run": "261227024275bfdf",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122700429ad-030": {
-   "status": "claimed"
-  },
   "rad1-2612270122af5-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-075": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-073": {
-   "status": "claimed"
-  },
-  "rad1-dx-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "healed pelvic rotation shown by angle lines only"
   },
   "rad1-2612270049603-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid at tensor fascia lata with no cause in the caption"
   },
   "rad1-2612261915812-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the nondisplaced break cannot be seen reliably on this single side view"
+  },
+  "rad1-2612261614554-043": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612261525fd4-013": {
+   "status": "failed",
+   "note": "also defensible: Osteoclasts outpace osteoblasts; 'Osteoclasts outpace osteoblasts' is a second defensible answer, because it describes osteoporosis, the classic background of a dorsally angulated distal radius fracture in an adult of unstated age, and the explanation wrongly treats it as only making a dark hole in bone."
+  },
+  "rad1-2612261920338-003": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-11",
+   "fact": "shoulder-dislocation-with-greater-tubero-07a150"
+  },
+  "rad1-261227014804b-073": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-05",
+   "fact": "early-ossification-of-the-patella-a7b552"
+  },
+  "rad1-2612261530834-016": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-08",
+   "fact": "fracture-of-the-radius-and-ulna-e29b0a"
+  },
+  "rad1-2612261915812-021": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-03",
+   "fact": "ankle-syndesmosis-injury-257748"
+  },
+  "rad1-2612262215b45-048": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-02",
+   "fact": "calcium-pyrophosphate-deposition-disease-6c7114"
+  },
+  "rad1-2612270055a38-075": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-04",
+   "fact": "pubic-symphysis-and-sacroiliac-joint-dis-f51907"
+  },
+  "rad1-2612262157ca5-003": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-12",
+   "fact": "proximal-humerus-fracture-093d62"
+  },
+  "rad1-26122700429ad-030": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-00",
+   "fact": "cartilage-lesion-of-the-femoral-condyle-fb2c0a"
+  },
+  "rad1-2612270122af5-023": {
+   "status": "used",
+   "question": "step1-261227024275bfdf-09",
+   "fact": "hip-synovitis-with-muscle-inflammation-c2cfec"
   }
  }
 }

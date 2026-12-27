@@ -1,52 +1,59 @@
 {
  "run": "261227024910cfe2",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122701102e7-096": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-073": {
-   "status": "claimed"
-  },
   "rad1-2612262157ca5-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "loose object in the neck, exact place and nature not given"
   },
   "rad1-2612262355796-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active nodule and nodes with no cause in the caption"
   },
   "rad1-2612261625c75-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612262237589-027": {
+   "status": "failed",
+   "note": "also defensible: Ciliated pseudostratified epithelium"
+  },
+  "rad1-26122700570b5-058": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-26122621274b9-001": {
+   "status": "used",
+   "question": "step1-261227024910cfe2-13",
+   "fact": "diaphragmatic-hernia-5c16ce"
+  },
+  "rad1-2612262157df4-043": {
+   "status": "used",
+   "question": "step1-261227024910cfe2-11",
+   "fact": "hiatal-hernia-a82dc6"
+  },
+  "rad1-2612270128199-037": {
+   "status": "used",
+   "question": "step1-261227024910cfe2-02",
+   "fact": "pneumomediastinum-9fbc15"
+  },
+  "rad1-26122701102e7-096": {
+   "status": "used",
+   "question": "step1-261227024910cfe2-00",
+   "fact": "pneumomediastinum-d1629e"
+  },
+  "rad1-2612262037211-089": {
+   "status": "used",
+   "question": "step1-261227024910cfe2-07",
+   "fact": "hydatid-disease-of-the-spine-eeed88"
+  },
+  "rad1-2612270004f09-073": {
+   "status": "used",
+   "question": "step1-261227024910cfe2-04",
+   "fact": "tear-of-the-windpipe-with-air-in-the-sof-1bad35"
   }
  }
 }

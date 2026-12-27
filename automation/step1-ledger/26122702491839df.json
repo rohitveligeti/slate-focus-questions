@@ -1,52 +1,73 @@
 {
  "run": "26122702491839df",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-261227004912c-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-056": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-077": {
-   "status": "claimed"
-  },
   "rad1-2612270013fb3-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "vegetations cannot be told apart from the bright prosthesis"
   },
   "rad1-2612262220634-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-063": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says anteroseptum, arrows point to the opposite wall"
   },
   "rad1-2612270128a91-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one frontal X-ray cannot show which ventricle holds the tip"
+  },
+  "rad1-2612262143ed4-092": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
   },
   "rad1-2612270055545-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60%"
   },
   "rad1-2612270033928-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Sixth aortic arch; text alone: right at 30% and 40%"
+  },
+  "rad1-2612262124fa1-077": {
+   "status": "failed",
+   "note": "The explanation says the fibrous pericardium comes from the septum transversum, but standard embryology derives it from the pleuropericardial membranes, with the septum transversum mainly forming the central tendon of the diaphragm (StatPearls supports the item, other embryology teaching contradicts"
+  },
+  "rad1-2612262155a7d-002": {
+   "status": "used",
+   "question": "step1-26122702491839df-03",
+   "fact": "pericardial-effusion-959e47"
+  },
+  "rad1-261226161402e-019": {
+   "status": "used",
+   "question": "step1-26122702491839df-02",
+   "fact": "cervical-internal-carotid-artery-aneurys-ca645d"
+  },
+  "rad1-26122700216cd-037": {
+   "status": "used",
+   "question": "step1-26122702491839df-08",
+   "fact": "atrial-septal-defect-4735d3"
+  },
+  "rad1-261227004912c-026": {
+   "status": "used",
+   "question": "step1-26122702491839df-00",
+   "fact": "severe-mitral-regurgitation-d669b4"
+  },
+  "rad1-2612270012860-056": {
+   "status": "used",
+   "question": "step1-26122702491839df-01",
+   "fact": "coarctation-of-the-aorta-3cf2b6"
+  },
+  "rad1-2612270005409-063": {
+   "status": "used",
+   "question": "step1-26122702491839df-09",
+   "fact": "ostium-secundum-atrial-septal-defect-24f7d7"
+  },
+  "rad1-26122701228ad-043": {
+   "status": "used",
+   "question": "step1-26122702491839df-11",
+   "fact": "severe-atrioventricular-valve-regurgitat-d81c82"
   }
  }
 }

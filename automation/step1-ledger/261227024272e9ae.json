@@ -1,52 +1,69 @@
 {
  "run": "261227024272e9ae",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122700216cd-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-075": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-066": {
-   "status": "claimed"
+  "rad1-2612262124a08-009": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-261226201373d-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given against palatal jerks is wrong: the inferior olive's links include the central tegmental tract, which runs through the pons supplied by the blocked basilar artery, and brainstem stroke is a leading cause of palatal tremor."
   },
   "rad1-2612262337178-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Loss of touch in the left hand; The bright right medullary lesion reaches the midline and can be read as a medial medullary infarct, which would make loss of touch in the left hand correct as well"
+  },
+  "rad1-2612261915812-004": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-03",
+   "fact": "pituitary-macroadenoma-with-optic-chiasm-77706a"
   },
   "rad1-2612270110410-010": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024272e9ae-07",
+   "fact": "enhancement-along-both-optic-nerves-8ba76e"
   },
   "rad1-2612270048b26-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024272e9ae-14",
+   "fact": "nonfluent-variant-primary-progressive-ap-24b1d0"
+  },
+  "rad1-2612270012860-039": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-11",
+   "fact": "pathologic-fracture-through-a-lytic-bone-0b51c8"
+  },
+  "rad1-26122700216cd-003": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-00",
+   "fact": "cerebral-microbleeds-c72e22"
+  },
+  "rad1-2612261616ac3-075": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-01",
+   "fact": "pituitary-macroadenoma-4c2a6b"
+  },
+  "rad1-2612270148932-008": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-12",
+   "fact": "bilateral-carotid-stenosis-with-a-blocke-83885b"
+  },
+  "rad1-2612262355a03-066": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-04",
+   "fact": "pulmonary-embolism-1fcbd8"
+  },
+  "rad1-26122700546c0-013": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-13",
+   "fact": "bright-signal-in-the-right-putamen-d2232e"
+  },
+  "rad1-26122615209e0-059": {
+   "status": "used",
+   "question": "step1-261227024272e9ae-02",
+   "fact": "pituitary-macroadenoma-f8d72d"
   }
  }
 }

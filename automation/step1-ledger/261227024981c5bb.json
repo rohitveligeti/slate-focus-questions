@@ -1,52 +1,58 @@
 {
  "run": "261227024981c5bb",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-2612270148d27-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-005": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-027": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-070": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports only a fluid collection within the pericardial sleeves, with no large effusion or chamber compression, so 'surrounds the heart' and limited chamber filling as the most likely result go beyond it."
   },
   "rad1-2612261525fd4-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%; The explanation diagnoses a 'large' pericardial effusion, and the low-voltage answer rests on that size, but the caption says only 'pericardial effusion'."
+  },
+  "rad1-2612270022437-070": {
+   "status": "failed",
+   "note": "also defensible: The chordae tendineae lost their hold; Sternal wires and a huge heart on one plain film fit chamber enlargement from valve disease as well as effusion; the film alone cannot separate them."
+  },
+  "rad1-26122619297a9-086": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 35%"
+  },
+  "rad1-2612261925fa9-032": {
+   "status": "failed",
+   "note": "The caption says only 'floating thrombosis' with no vessel named, but the key and explanation depend on it being in the ascending aorta, which goes beyond the caption (a venous thrombus would not cause arterial emboli to the brain or bowel without a shunt)."
+  },
+  "rad1-2612270148d27-026": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 58%"
+  },
+  "rad1-26122700592be-093": {
+   "status": "failed",
+   "note": "also defensible: Arterial emboli to the brain or bowel"
+  },
+  "rad1-26122700481b8-071": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262354373-063": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Diastolic rumble after an opening snap; finding not visible; One still frame without Doppler shows thick mitral leaflets with a gap; stenosis (diastolic rumble) and regurgitation (holosystolic murmur) are both defensible."
+  },
+  "rad1-2612262017f26-017": {
+   "status": "used",
+   "question": "step1-261227024981c5bb-10",
+   "fact": "aortic-dissection-e61b05"
+  },
+  "rad1-26122700545a0-030": {
+   "status": "used",
+   "question": "step1-261227024981c5bb-03",
+   "fact": "flail-mitral-valve-leaflet-6a168f"
+  },
+  "rad1-2612261915812-016": {
+   "status": "used",
+   "question": "step1-261227024981c5bb-01",
+   "fact": "aortic-thrombus-3dea72"
   }
  }
 }

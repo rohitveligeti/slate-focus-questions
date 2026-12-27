@@ -1,52 +1,70 @@
 {
  "run": "2612270249feab0e",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-26122620151fe-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-013": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-001": {
-   "status": "claimed"
+  "rad1-2612270042b20-064": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a long bright cord signal, no cause"
   },
   "rad1-26122700216cd-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption only says scoliotic vertebrae"
   },
-  "rad1-2612262120163-005": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-050": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-008": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-060": {
-   "status": "claimed"
+  "rad1-2612270148bae-013": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-26122616190a6-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612261613755-001": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-05",
+   "fact": "scoliosis-fe5927"
+  },
+  "rad1-26122701228ad-056": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-11",
+   "fact": "vertebral-metastases-7f2114"
+  },
+  "rad1-261226215676c-042": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-09",
+   "fact": "acute-calcific-tendinitis-of-the-longus-d205ad"
+  },
+  "rad1-2612262120163-005": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-07",
+   "fact": "thoracic-vertebral-fractures-847527"
+  },
+  "rad1-2612270011c2d-008": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-10",
+   "fact": "fish-vertebrae-5f5bc0"
+  },
+  "rad1-2612262009a3c-060": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-13",
+   "fact": "l5-s1-spondylodiscitis-073115"
+  },
+  "rad1-261226215676c-076": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-02",
+   "fact": "spinal-cord-compression-from-vertebral-m-486074"
+  },
+  "rad1-26122700216cd-050": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-08",
+   "fact": "rib-tumor-invading-the-spine-0e2297"
+  },
+  "rad1-26122621264f7-049": {
+   "status": "used",
+   "question": "step1-2612270249feab0e-03",
+   "fact": "multiple-vertebral-and-rib-malformations-16ffdc"
   }
  }
 }

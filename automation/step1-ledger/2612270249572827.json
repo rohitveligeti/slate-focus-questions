@@ -1,52 +1,77 @@
 {
  "run": "2612270249572827",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-26122621269c7-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-068": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-074": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-082": {
-   "status": "claimed"
-  },
   "rad1-2612262139bb0-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-056": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names no diagnosis, and the article describes osteonecrosis in children treated for blood cancer, not Perthes disease"
   },
   "rad1-2612270207a5d-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only bright lungs squeezing the heart, with no cause"
+  },
+  "rad1-26122617295da-037": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
   "rad1-2612262143ed4-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation names miliary tuberculosis, but the caption describes only miliary nodules, consolidation and bronchiectasis and gives no cause, so the diagnosis goes beyond the caption."
+  },
+  "rad1-26122700355ad-052": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Belly pressure drives bowel upward; Multiple left chest lucencies with mediastinal shift also mimic congenital diaphragmatic hernia; text alone: right at 35% and 28%"
+  },
+  "rad1-2612261513248-019": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-26122621269c7-084": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-2612270122205-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249572827-14",
+   "fact": "anorectal-malformation-5bb021"
+  },
+  "rad1-2612262315cd8-056": {
+   "status": "used",
+   "question": "step1-2612270249572827-09",
+   "fact": "duodenal-atresia-7ab2b9"
+  },
+  "rad1-2612262045e18-082": {
+   "status": "used",
+   "question": "step1-2612270249572827-07",
+   "fact": "legg-calve-perthes-disease-076460"
+  },
+  "rad1-2612262139bb0-021": {
+   "status": "used",
+   "question": "step1-2612270249572827-06",
+   "fact": "angiomyolipoma-in-tuberous-sclerosis-13e903"
+  },
+  "rad1-2612261620373-074": {
+   "status": "used",
+   "question": "step1-2612270249572827-03",
+   "fact": "fetal-ovarian-cyst-223e15"
+  },
+  "rad1-2612261620821-068": {
+   "status": "used",
+   "question": "step1-2612270249572827-01",
+   "fact": "cardiac-rhabdomyoma-006941"
+  },
+  "rad1-2612270048b26-056": {
+   "status": "used",
+   "question": "step1-2612270249572827-11",
+   "fact": "persistent-cloaca-4cf02d"
+  },
+  "rad1-261227002793e-070": {
+   "status": "used",
+   "question": "step1-2612270249572827-10",
+   "fact": "rickets-cedace"
   }
  }
 }

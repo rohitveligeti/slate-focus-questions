@@ -1,52 +1,77 @@
 {
  "run": "261227024246cbe4",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612270148474-048": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-046": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-033": {
-   "status": "claimed"
+  "rad1-2612262045e18-097": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "on this CT the calcified frontal lesion cannot be told from a calcified tumor such as oligodendroglioma"
   },
   "rad1-26122700484c0-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Arteries empty straight into veins; finding not visible; Tangle on this angiogram can also be read as an arteriovenous malformation nidus; no view or clue separates it from moyamoya, so two answers compete"
   },
-  "rad1-2612262125fd6-100": {
-   "status": "claimed"
+  "rad1-26122701481a3-064": {
+   "status": "failed",
+   "note": "confidence 70; The thick, lens-shaped density could equally be read as an occipital epidural hematoma, which lies between skull and dura and has no matching option"
   },
   "rad1-26122701049c3-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
   },
   "rad1-261227002793e-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Missing the target when reaching' is a second right option: the caption includes the posterior parietal lobes, whose damage causes optic ataxia (misreaching, PubMed 24607223), so the explanation is wrong that this points only to the cerebellum."
+  },
+  "rad1-26122617150d7-033": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612262009a3c-046": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-03",
+   "fact": "bilateral-carotid-stenosis-with-a-blocke-83885b"
   },
   "rad1-2612270003e25-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024246cbe4-13",
+   "fact": "diffuse-anoxic-brain-injury-8de9eb"
+  },
+  "rad1-261226201373d-030": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-01",
+   "fact": "bilateral-carotid-stenosis-with-a-blocke-83885b"
+  },
+  "rad1-26122701049c3-008": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-08",
+   "fact": "bright-signal-in-the-basal-ganglia-on-bo-bd51b5"
+  },
+  "rad1-2612270148474-048": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-00",
+   "fact": "radiation-change-in-both-temporal-lobes-e5a53a"
+  },
+  "rad1-26122621577a8-062": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-09",
+   "fact": "multiple-brain-abscesses-7b3963"
+  },
+  "rad1-26122700481b8-030": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-10",
+   "fact": "arteriovenous-malformation-b1acfd"
   },
   "rad1-26122616178d9-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024246cbe4-14",
+   "fact": "fragile-x-tremor-ataxia-syndrome-e198c5"
+  },
+  "rad1-2612262125fd6-100": {
+   "status": "used",
+   "question": "step1-261227024246cbe4-06",
+   "fact": "bleeding-into-the-ventricles-c6e29e"
   }
  }
 }

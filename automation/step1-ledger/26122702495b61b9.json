@@ -1,52 +1,69 @@
 {
  "run": "26122702495b61b9",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
   "rad1-2612270128a91-035": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-040": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-021": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-024": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed echogenic material in the gallbladder, no diagnosis in the caption"
   },
   "rad1-2612270122d52-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-077": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-032": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free fluid around the spleen, no cause in the caption"
   },
   "rad1-2612261618136-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Peristalsis drags bowel into bowel"
+  },
+  "rad1-261227002793e-024": {
+   "status": "failed",
+   "note": "Printed label \"LONG GALLBLADDER SUPINE\" names the organ the question asks the student to identify; text alone: right at 40% and 36%"
+  },
+  "rad1-26122620291d5-015": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-26122701223d8-005": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-06",
+   "fact": "narrow-superior-mesenteric-artery-angle-9b7bc8"
+  },
+  "rad1-26122617209fb-021": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-03",
+   "fact": "intussusception-1abcce"
+  },
+  "rad1-261227014804b-001": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-05",
+   "fact": "stomach-greatly-stretched-by-food-1f8511"
+  },
+  "rad1-2612270049603-041": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-12",
+   "fact": "markedly-widened-small-bowel-from-adhesi-6b7c5f"
+  },
+  "rad1-261226232956d-082": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-11",
+   "fact": "blood-in-the-lesser-sac-5f6836"
+  },
+  "rad1-2612262020e1a-077": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-09",
+   "fact": "intestinal-lipoma-56528e"
   },
   "rad1-2612262135cc8-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702495b61b9-14",
+   "fact": "hiatal-hernia-with-an-intrathoracic-stom-337692"
+  },
+  "rad1-2612262158f09-037": {
+   "status": "used",
+   "question": "step1-26122702495b61b9-08",
+   "fact": "liver-abscess-spreading-from-the-appendi-97f46f"
   }
  }
 }

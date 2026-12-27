@@ -1,52 +1,66 @@
 {
  "run": "261227024981412e",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-26122621577a8-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-031": {
-   "status": "claimed"
-  },
   "rad1-2612270129fbf-066": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-034": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destroyed femoral heads with no cause in the caption"
   },
   "rad1-2612270148bae-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "raised uptake in the humerus with no cause in the caption"
+  },
+  "rad1-26122701481a3-027": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-26122700286f3-065": {
+   "status": "used",
+   "question": "step1-261227024981412e-03",
+   "fact": "thumb-duplication-85dc2b"
+  },
+  "rad1-2612262017f26-011": {
+   "status": "used",
+   "question": "step1-261227024981412e-07",
+   "fact": "heterotopic-ossification-of-the-hip-4b010e"
+  },
+  "rad1-2612261621f7b-034": {
+   "status": "used",
+   "question": "step1-261227024981412e-04",
+   "fact": "intraneural-ganglion-cyst-ca2df6"
+  },
+  "rad1-26122621577a8-030": {
+   "status": "used",
+   "question": "step1-261227024981412e-00",
+   "fact": "perirectal-abscess-aac1ec"
+  },
+  "rad1-26122616178d9-011": {
+   "status": "used",
+   "question": "step1-261227024981412e-05",
+   "fact": "metacarpal-fractures-0f1e9b"
+  },
+  "rad1-26122701223de-031": {
+   "status": "used",
+   "question": "step1-261227024981412e-08",
+   "fact": "heterotopic-ossification-de6200"
+  },
+  "rad1-2612262124fa1-025": {
+   "status": "used",
+   "question": "step1-261227024981412e-01",
+   "fact": "distal-phalanx-fracture-5e292a"
+  },
+  "rad1-26122621274b9-076": {
+   "status": "used",
+   "question": "step1-261227024981412e-13",
+   "fact": "osteonecrosis-of-the-femoral-head-2f4a55"
+  },
+  "rad1-2612270110f8b-034": {
+   "status": "used",
+   "question": "step1-261227024981412e-12",
+   "fact": "hallux-varus-567a6a"
   }
  }
 }

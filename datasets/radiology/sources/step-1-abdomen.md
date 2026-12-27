@@ -551,3 +551,63 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702492f3253-02
 - Vitamin B12 bound to intrinsic factor is taken up by the cubam receptor in the terminal ileum. Bell, Metformin-induced vitamin B12 deficiency, Diabetes Obes Metab 2022 <https://pubmed.ncbi.nlm.nih.gov/35491956/>
 - Image from rad1-26122617256b0-064: Image: Alharbi OT et al. (2022), CC BY, via PubMed Central (PMC9536811). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536811>. Published caption: "Axial view of the foreign body in distal ileum (yellow arrow)."
+
+## step1-26122702496d6a2a-03
+- Gastric varices are dilated submucosal collateral veins that develop in the setting of portal hypertension. StatPearls, Gastric Varices <https://statpearls.com/point-of-care/130650>
+- Image from rad1-2612261815c73-011: Image: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Axial CECT image showing multiple collaterals in the gastric mucosa (arrowhead) and perigastric region (arrow). The patient also had a right lobe hepatocellular carcinoma (asterisk)"
+
+## step1-26122702496d6a2a-04
+- Gastric varices bleed less often than esophageal varices, but the bleeding tends to be more severe. StatPearls, Gastric Varices <https://statpearls.com/point-of-care/130650>
+- Image from rad1-26122701488a3-057: Image: Zafar M et al. (2022), CC BY, via PubMed Central (PMC9199563). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199563>. Published caption: "Computed tomography pulmonary angiogram (CTPA) with gastric varices (blue arrows)."
+
+## step1-26122702496d6a2a-12
+- Disruption of the mucosa is present in all proposed causes of pneumatosis intestinalis, in which gas collects in the bowel wall. StatPearls, Pneumatosis Intestinalis <https://www.statpearls.com/point-of-care/27341>
+- Image from rad1-2612262156138-023: Image: Devgun P et al. (2013), CC BY, via PubMed Central (PMC3747401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747401>. Published caption: "Coronal CT image demonstrates pnemo periotneum in the right upper quadrant of the abdomen, above the liver (arrow). Multiple large “cysts” are seen within multiple loops of small bowel (dashed arrows), consistent with “pneumatosis cystoides intestinalis” seen in this patient with scleroderma."
+
+## step1-26122702496d6a2a-09
+- Disruption of the pancreatic ducts lets enzyme-rich fluid leak into nearby tissue, where it becomes walled off as a pseudocyst. StatPearls, Pancreatic Pseudocyst <https://www.statpearls.com/point-of-care/27930>
+- Image from rad1-26122617256b0-048: Image: Abdullah M et al. (2022), CC BY, via PubMed Central (PMC9447472). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447472>. Published caption: "CT scan with contrast of the abdomen and pelvis, axial view showing pancreatic pseudocyst."
+
+## step1-26122702496d6a2a-06
+- Colovesical fistula causes pneumaturia, fecaluria and repeated urinary infections. StatPearls, Colovesical and Other Enterovesical Fistulas <https://www.statpearls.com/point-of-care/21792>
+- Image from rad1-2612262156138-080: Image: Yagi Y et al. (2014), CC BY, via PubMed Central (PMC4030041). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030041>. Published caption: "Enhanced MRI T1-weighted image. Between the sigmoid colon and the urinary bladder, the solid tumor was connected via the fistula, showing a dumbbell-shaped appearance. The sigmoid colon tumor protruded into the urinary bladder lumen (arrows) via the colovescal fistula (arrowheads)."
+
+## step1-26122702496d6a2a-02
+- Gastric varices are dilated veins in the submucosa of the stomach. StatPearls, Gastric Varices <https://statpearls.com/point-of-care/130650>
+- Image from rad1-2612262354cff-074: Image: Menasherian-Yaccobe L et al. (2013), CC BY, via PubMed Central (PMC3776550). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776550>. Published caption: "CT demonstrated periportal collateral circulation and gastric varices."
+
+## step1-26122702496d6a2a-11
+- Buried bumper syndrome typically causes inability to insert the tube, loss of patency and leakage around it. Cyrany et al., Buried bumper syndrome <https://pmc.ncbi.nlm.nih.gov/articles/PMC4716063>
+- Image from rad1-26122701105c1-070: Image: Satiya J et al. (2019), CC BY, via PubMed Central (PMC6538410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6538410>. Published caption: "An axial view of the computed tomography scan of the abdomen demonstrating the erosion of the percutaneous endoscopic gastrostomy (PEG) tube through the stomach wall i.e. "buried bumper""
+
+## step1-26122702495b61b9-06
+- Superior mesenteric artery syndrome is caused by a narrowed angle between the aorta and the superior mesenteric artery, due to loss of the pad of fat between them. Superior mesenteric artery syndrome, Indian J Tuberc 2022 <https://pubmed.ncbi.nlm.nih.gov/36460412/>
+- Image from rad1-26122701223d8-005: Image: Haidar A et al. (2020), CC BY, via PubMed Central (PMC7746062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746062>. Published caption: "Image 1: A computer tomography image of the abdomen and pelvis with intravenous contrast showed a significantly fluid distended stomach and SMA angle of 6 degrees (yellow arrow)."
+
+## step1-26122702495b61b9-03
+- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. StatPearls: Intussusception in Adults <https://pubmed.ncbi.nlm.nih.gov/31424848/>
+- Image from rad1-26122617209fb-021: Image: Eze VN (2016), CC BY, via PubMed Central (PMC6180850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Cross-sectional ultrasound showing small bowel intussusceptionwith a “targetoid” appearance measuring 5.5 × 4.1 cm."
+
+## step1-26122702495b61b9-05
+- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. StatPearls: Vitamin B12 Deficiency <https://pubmed.ncbi.nlm.nih.gov/28722952/>
+- Image from rad1-261227014804b-001: Image: Tweed-Kent AM et al. (2010), CC BY, via PubMed Central (PMC2966577). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966577>. Published caption: "Coronal image of an abdominal CT scan, which reveal a distended stomach containing air and circular radiodense material, which was later revealed to be pasta"
+
+## step1-26122702495b61b9-12
+- Matted adhesions cause small bowel obstruction by angulation and kinking or by torsion of the intestine. Multidetector CT appearance of adhesion-induced small bowel obstructions, Jpn J Radiol 2012 <https://pubmed.ncbi.nlm.nih.gov/22911101/>
+- Image from rad1-2612270049603-041: Image: Nakamura H et al. (2018), CC BY, via PubMed Central (PMC5799644). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799644>. Published caption: "Abdominal radiograph revealing marked dilation of the small bowel due to adhesive ileus."
+
+## step1-26122702495b61b9-11
+- The omental bursa (lesser sac) forms dorsal to the rotated stomach. Initial morphological symmetry breaking in the foregut and development of the omental bursa in human embryos, J Anat 2021 <https://pubmed.ncbi.nlm.nih.gov/33145764/>
+- Image from rad1-261226232956d-082: Image: Shively J et al. (2020), CC BY, via PubMed Central (PMC7444847). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444847>. Published caption: "Axial CT scan showing a large amount of blood (arrow) in the lesser sac"
+
+## step1-26122702495b61b9-09
+- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. StatPearls: Physiology, Gastric Intrinsic Factor <https://pubmed.ncbi.nlm.nih.gov/31536261/>
+- Image from rad1-2612262020e1a-077: Image: Araki A et al. (2012), CC BY, via PubMed Central (PMC3492030). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492030>. Published caption: "Abdominal computed tomography. Abdominal computed tomography showed a 3.0-cm low-density tumor in the ileum, suggesting a diagnosis of intestinal lipoma."
+
+## step1-26122702495b61b9-14
+- Weakness of the phrenoesophageal connective tissue at the hiatus predisposes to a paraesophageal hiatal hernia. StatPearls, Hiatal Hernia <https://www.statpearls.com/point-of-care/22859>
+- Image from rad1-2612262135cc8-048: Image: Navarro F et al. (2022), CC BY, via PubMed Central (PMC9481408). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481408>. Published caption: "Computed tomography of the thorax, abdomen, and pelvis. Coronal reconstruction showing a giant HH involving the stomach and part of the duodenum and transverse colon. The blue arrow corresponds to the esophagus compressed by the hiatal hernia; the red arrow corresponds to the duodenum."
+
+## step1-26122702495b61b9-08
+- A liver abscess is a pus-filled mass that can develop from liver injury or from an infection elsewhere in the abdomen. StatPearls: Liver Abscess <https://pubmed.ncbi.nlm.nih.gov/30855818/>
+- Image from rad1-2612262158f09-037: Image: Armstrong T et al. (2020), CC BY, via PubMed Central (PMC7709073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709073>. Published caption: "Sagittal CT scan with reconstruction to demonstrate the contiguous nature of the large pyogenic abscess extending from the right hepatic lobe inferiorly through multiple lobulated interconnected fluid collections which can be seen arising from the appendiceal tip (white arrow) in turn arising from the retrocaecum."

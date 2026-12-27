@@ -1,52 +1,66 @@
 {
  "run": "2612270242734985",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
   "rad1-261227014814c-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air and debris in the uterus with no cause in the caption"
   },
   "rad1-2612262215b45-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "shows one large blood-filled vagina; the double uterus cannot be seen and an imperforate hymen is defensible"
+  },
+  "rad1-2612262003b9f-077": {
+   "status": "failed",
+   "note": "The explanation for 'Nests of malignant squamous cells' says the cancer is 'here spread to a lymph node in the groin', which is false for this scan of a cervical leiomyoma and appears to be left over from another question."
   },
   "rad1-261227004211d-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'It drains to the external iliac nodes' can be defended as a second true statement, because the fallopian tube drains to pelvic as well as para-aortic nodes (StatPearls NBK547660) and the external iliac nodes are pelvic nodes."
   },
   "rad1-261226202563a-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Malignant clear and hobnail cells; PET cannot separate squamous from clear cell carcinoma, and no history narrows it; the brightest area is normal bladder activity"
   },
   "rad1-2612261620821-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason for the squamous cell option says 'here spread to a lymph node in the groin', which describes a different image; nothing in this caption shows squamous cancer or a groin node."
   },
   "rad1-261226182224c-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason for the squamous cell option says 'here spread to a lymph node in the groin', which describes a different image; nothing in this caption shows squamous cancer or a groin node."
   },
-  "rad1-2612262045e18-034": {
-   "status": "claimed"
+  "rad1-2612261925fa9-034": {
+   "status": "failed",
+   "note": "also defensible: Bundles of bland smooth muscle only; The reason for the squamous cell option says 'here spread to a lymph node in the groin', which describes a different image; nothing in this caption shows squamous cancer or a groin node."
   },
   "rad1-2612262340ee7-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242734985-14",
+   "fact": "two-intrauterine-devices-copper-t-61ecbd"
+  },
+  "rad1-2612270049eeb-051": {
+   "status": "used",
+   "question": "step1-2612270242734985-09",
+   "fact": "arteriovenous-shunting-in-the-pelvis-39f768"
+  },
+  "rad1-26122616158d9-092": {
+   "status": "used",
+   "question": "step1-2612270242734985-02",
+   "fact": "degenerated-uterine-fibroid-in-pregnancy-f74f13"
+  },
+  "rad1-2612262158f09-067": {
+   "status": "used",
+   "question": "step1-2612270242734985-03",
+   "fact": "uterine-fibroids-a57f87"
+  },
+  "rad1-2612270049eeb-074": {
+   "status": "used",
+   "question": "step1-2612270242734985-10",
+   "fact": "active-lymph-node-in-the-left-groin-8d11e3"
   }
  }
 }

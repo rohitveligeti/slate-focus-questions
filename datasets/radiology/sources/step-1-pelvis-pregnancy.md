@@ -42,3 +42,23 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702497f5cfc-08
 - Pelvic varicosities arise from reflux of blood in the ovarian veins due to the absence of functioning valves. Freedman J et al., Pelvic congestion syndrome: the role of interventional radiology. 2010 <https://pubmed.ncbi.nlm.nih.gov/21106807/>
 - Image from rad1-261227004211d-038: Image: Alonso-Arroyo V et al. (2021), CC BY, via PubMed Central (PMC8354767). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8354767>. Published caption: "Venography image showing a group of pelvic varicose veins (white star) with a maximum caliber of 8 to 9 mm, draining into the left ovarian and internal iliac veins."
+
+## step1-2612270242734985-14
+- Copper ions from a copper intrauterine device reach levels in genital tract fluid that are toxic to sperm. Ortiz ME, Croxatto HB, Copper-T intrauterine device and levonorgestrel intrauterine system. Contraception 2007 <https://pubmed.ncbi.nlm.nih.gov/17531610/>
+- Image from rad1-2612262340ee7-011: Image: Akpinar F et al. (2014), CC BY, via PubMed Central (PMC4129669). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4129669>. Published caption: "Plain pelvic X-ray showing two copper-T devices."
+
+## step1-2612270242734985-09
+- An arteriovenous shunt can produce a high-output state with low systemic vascular resistance. Habibi Z et al., A case report of high-output heart failure due to arteriovenous shunt. Eur Heart J Case Rep 2023 <https://pubmed.ncbi.nlm.nih.gov/37681059/>
+- Image from rad1-2612270049eeb-051: Image: Subrat P et al. (2021), CC BY, via PubMed Central (PMC8311843). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311843>. Published caption: "Angiography of left internal iliac artery demonstrates the abnormal vascular blush with arterio-venous shunting from the posterior division."
+
+## step1-2612270242734985-02
+- A fibroid causes pain in pregnancy when it outgrows its blood supply and becomes ischemic. Uterine fibroids in pregnancy (PMC9177202) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9177202/>
+- Image from rad1-26122616158d9-092: Image: Odagami M et al. (2021), CC BY, via PubMed Central (PMC7813020). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813020>. Published caption: "Coronal T2‐weighted magnetic resonance imaging showing a leiomyoma with partial high signal intensity at the uterine fundus, which was considered to be a degenerated leiomyoma"
+
+## step1-2612270242734985-03
+- Over 70% of uterine leiomyomas carry MED12 mutations, mostly in exon 2. Li Y et al., Somatic MED12 Mutations in Myometrial Cells. Cells 2024 <https://pubmed.ncbi.nlm.nih.gov/39273004/>
+- Image from rad1-2612262158f09-067: Image: Matsushima H et al. (2021), CC BY, via PubMed Central (PMC8380159). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380159>. Published caption: "Magnetic resonance image 11 months following uterine artery embolization. T2-weighted axial image demonstrates further shrinkage of the residual fibroid (white arrow) and improvement of the endometrial irregularity. The asterisk (∗) shows another degenerative uterine fibroid."
+
+## step1-2612270242734985-10
+- The superficial and deep inguinal lymph nodes drain into the external iliac nodes. StatPearls, Anatomy, Abdomen and Pelvis: Inguinal Lymph Node <https://www.ncbi.nlm.nih.gov/books/NBK557639/>
+- Image from rad1-2612270049eeb-074: Image: Chhabra A et al. (2014), CC BY, via PubMed Central (PMC4220572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4220572>. Published caption: "Initial staging PET-CT revealed SUV uptake at the base of the penis (not shown) as well as SUV uptake in a left inguinal lymph node (shown above)."

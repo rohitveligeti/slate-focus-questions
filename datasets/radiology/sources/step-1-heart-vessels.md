@@ -330,3 +330,141 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702492c67b9-09
 - The abdominal aorta runs from T12 to about L4, where it divides into the two common iliac arteries. Multiple Variations in Abdominal Aorta Branching and Their Clinical Significance, Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11441833/>
 - Image from rad1-261226182996d-032: Image: Lo WL et al. (2015), CC BY, via PubMed Central (PMC4463952). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4463952>. Published caption: "Sonography image showing an AAA in a longitudinal section. It shows the continuity of the aneurysm with the rest of the abdominal aorta"
+
+## step1-26122702423eaf88-09
+- The common carotid artery divides into the internal and external carotid arteries, normally at the upper border of the thyroid cartilage. A Cadaveric Study on the Course of the Cervical Segment of the Internal Carotid Artery and Its Variations <https://pmc.ncbi.nlm.nih.gov/articles/PMC7224583/>
+- Image from rad1-2612261513248-025: Image: Mousa A et al. (2022), CC BY, via PubMed Central (PMC9046801). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9046801>. Published caption: "DSA showing tight left internal carotid artery stenosis.Foot note: DSA, Digital Subtraction Angiography."
+
+## step1-26122702423eaf88-07
+- Popliteal artery thrombosis can abolish the dorsalis pedis and posterior tibial pulses. Popliteal Artery Aneurysm Thrombosis Diagnosed with Point-of-Care Ultrasound <https://pmc.ncbi.nlm.nih.gov/articles/PMC13517977/>
+- Image from rad1-2612262125a3b-083: Image: Saa L et al. (2019), CC BY, via PubMed Central (PMC6516627). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6516627>. Published caption: "Left lower extremity popliteal artery exhibiting significant collateral arteries. Arrows depict popliteal artery occlusion without vascular flow."
+
+## step1-26122702423eaf88-05
+- In the popliteal fossa the tibial nerve lies superficial to the popliteal vessels. Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK532891/>
+- Image from rad1-2612261525fd4-025: Image: Helboob M et al. (2022), CC BY, via PubMed Central (PMC8808662). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8808662>. Published caption: "CT angiogram showing right and left-sided popliteal artery occlusion (lateral view)."
+
+## step1-26122702423eaf88-01
+- Mutations in MYH7 (beta-myosin heavy chain) and MYBPC3 account for most variant-positive hypertrophic cardiomyopathy. Hypertrophic Cardiomyopathy, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK430788/>
+- Image from rad1-261227000374e-036: Image: Făgărășan A et al. (2022), CC BY, via PubMed Central (PMC9097645). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9097645>. Published caption: "Transthoracic echocardiography parasternal long axis view: hypertrophic cardiomyopathy predominantly septal (IVS-interventricular septum, LPW-left posterior ventricular wall, LA-left atrium, AoV-aortic valve)"
+
+## step1-26122702423eaf88-14
+- Marked stasis of blood in a dilated left atrium leads to left atrial thrombus. Left Atrial Thrombus in the Setting of Mitral Stenosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC10453952/>
+- Image from rad1-2612261620821-087: Image: Argov O et al. (2013), CC BY, via PubMed Central (PMC3548697). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3548697>. Published caption: "TEE showing a thrombus in the left atrium (arrow)."
+
+## step1-26122702423eaf88-11
+- The vagus nerve lies in the carotid sheath, usually posterolateral to the carotid arteries. Carotid Endarterectomy, StatPearls <https://www.ncbi.nlm.nih.gov/sites/books/NBK441947/>
+- Image from rad1-2612261620373-096: Image: Bencheikh Y et al. (2016), CC BY, via PubMed Central (PMC5854994). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854994>. Published caption: "Gadolinium chelates enhanced MR angiography confirming the stenosis of the tapered left internal carotid artery (arrowheads)."
+
+## step1-26122702423eaf88-12
+- The bronchial arteries most often arise from the descending thoracic aorta at about the T5 to T6 level. Anatomy Insights and Key Pearls for Bronchial Artery Embolization <https://pmc.ncbi.nlm.nih.gov/articles/PMC12077955/>
+- Image from rad1-261227004211d-048: Image: Mopeli RK et al. (2020), CC BY, via PubMed Central (PMC8203073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203073>. Published caption: "Angiogram showing the torturous right bronchial artery (Indicated by arrow)"
+
+## step1-26122702423eaf88-06
+- The popliteal artery is the continuation of the femoral artery after it passes through the adductor hiatus. Anatomy, Bony Pelvis and Lower Limb: Popliteal Region, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK532891/>
+- Image from rad1-2612261620373-025: Image: Nagori EK et al. (2021), CC BY, via PubMed Central (PMC8485964). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8485964>. Published caption: "Catheter directed contrast evaluation of left popliteal artery occlusion prior to thrombolysis."
+
+## step1-2612270249fdba8c-10
+- Pulmonary embolism lowers capillary blood flow while ventilation continues, creating dead-space ventilation. Acute Pulmonary Embolism, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK560551/>
+- Image from rad1-2612262120163-082: Image: Sadiq W et al. (2017), CC BY, via PubMed Central (PMC5823484). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5823484>. Published caption: "CT pulmonary angiogram showing thrombus in the right pulmonary artery. CT: computed tomography"
+
+## step1-2612270249fdba8c-06
+- In coarctation of the aorta the direction of flow in the intercostal arteries is reversed, so that blood runs from them into the distal aorta. Krieger et al., Is paraplegia after repair of coarctation of the aorta due principally to distal hypotension during aortic cross-clamping?, Surgery 1985 <https://pubmed.ncbi.nlm.nih.gov/3966226/>
+- Image from rad1-261227014804b-012: Image: Ibrahim A et al. (2017), CC BY, via PubMed Central (PMC5551473). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5551473>. Published caption: "CT of left upper limb showing coarctation of the aorta at the isthmus."
+
+## step1-2612270249fdba8c-12
+- Clot and hypoxic vasoconstriction raise pulmonary vascular resistance in pulmonary embolism, which increases right ventricular afterload. StatPearls: Acute Pulmonary Embolism <https://www.ncbi.nlm.nih.gov/books/NBK560551/>
+- Image from rad1-26122621150eb-003: Image: Barnawi RM et al. (2022), CC BY, via PubMed Central (PMC8857318). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857318>. Published caption: "CT pulmonary angiography shows bilateral pulmonary embolism (arrows).CT: computed tomography"
+
+## step1-2612270249fdba8c-05
+- Ductal tissue is invariably present in the ridge of an aortic coarctation. Elzenga et al., Localised coarctation of the aorta. An age dependent spectrum, Br Heart J 1983 <https://pubmed.ncbi.nlm.nih.gov/6830664/>
+- Image from rad1-2612262337178-059: Image: Man Harun S et al. (2006), CC BY, via PubMed Central (PMC3097614). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097614>. Published caption: "2D reconstruction showing hypoplastic aortic arch (arrowheads) with coarctation of aorta (arrow)."
+
+## step1-2612270249fdba8c-04
+- Turner syndrome is linked to an 18% incidence of coarctation of the aorta. Management of adults with coarctation of aorta, World J Cardiol 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7284000/>
+- Image from rad1-26122701104e8-029: Image: Saadi RP et al. (2021), CC BY, via PubMed Central (PMC8641778). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641778>. Published caption: "Dominus® Coarctation Aorta delivery system advanced retrogradely until the tip of the sheath is slightly beyond the coarctation zone."
+
+## step1-2612270249fdba8c-08
+- Hypothyroidism (myxedema) is a recognized cause of pericardial effusion. StatPearls, Pericardial Effusion <https://www.ncbi.nlm.nih.gov/books/NBK431089/>
+- Image from rad1-2612262030e14-074: Image: Naqvi SGZ et al. (2020), CC BY, via PubMed Central (PMC7594656). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594656>. Published caption: "Echocardiography (parasternal view) demonstrating moderate pericardial effusion"
+
+## step1-2612270249fdba8c-07
+- Muffled heart sounds are part of the Beck triad, which is seen in a minority of patients with pericardial effusion. StatPearls: Pericardial Effusion <https://www.ncbi.nlm.nih.gov/books/NBK431089/>
+- Image from rad1-2612261530834-054: Image: Kassim T et al. (2018), CC BY, via PubMed Central (PMC6233954). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6233954>. Published caption: "Short axis parasternal view showing a moderate-sized pericardial effusion"
+
+## step1-2612270249fdba8c-03
+- A right-sided aorta with an aberrant left subclavian artery indicates regression of the left fourth aortic arch in the embryo. Hua et al., Successful Prediction of a Left Nonrecurrent Laryngeal Nerve in a Patient With Right-Sided Aorta, Ann Otol Rhinol Laryngol 2018 <https://pubmed.ncbi.nlm.nih.gov/29199443/>
+- Image from rad1-26122700545a0-093: Image: Zammit A et al. (2013), CC BY, via PubMed Central (PMC3671511). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671511>. Published caption: "Axial CT scan at T5 revealing the presence of an incidental right-sided thoracic aorta."
+
+## step1-2612270249499489-10
+- When a major coronary artery is blocked, a steep pressure gradient across preexisting anastomoses raises flow and shear stress in them, so collaterals grow. The collateral circulation of the heart, BMC Medicine 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3689049/>
+- Image from rad1-261226232956d-077: Image: Ajayi NO et al. (2017), CC BY, via PubMed Central (PMC5488059). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5488059>. Published caption: "Coronary angiogram in the right anterior oblique view showing the filling of the posterior descending artery of an obstructed right coronary artery (RCA) by grade 1 collateral vessel (red arrows) originating from the septal branch of the left anterior descending (LAD) artery. LCA, left coronary artery; Cx, circumflex; SB, septal branch; PDA, posterior descending artery."
+
+## step1-2612270249499489-01
+- Superior mesenteric artery syndrome occurs when loss of mesenteric fat between the aorta and the superior mesenteric artery lets them compress the third part of the duodenum. Superior Mesenteric Artery Syndrome: A Forgotten Cause of Duodenal Obstruction (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7595650/>
+- Image from rad1-26122700546c0-010: Image: Pillay Y (2016), CC BY, via PubMed Central (PMC5215251). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5215251>. Published caption: "CT sagittal view showing an angle of 14.7 degrees between the SMA and aorta (Case Report Two)."
+
+## step1-2612270249499489-02
+- Pseudoaneurysms result from arterial wall disruption, where blood leakage is contained by surrounding tissue or remaining arterial layers. Pseudoaneurysm case report, Ann Med Surg 2025 <https://pubmed.ncbi.nlm.nih.gov/40787543/>
+- Image from rad1-2612261925fa9-049: Image: Mulpuri VB et al. (2022), CC BY, via PubMed Central (PMC9536313). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536313>. Published caption: "Post coil embolization abdominal CECT showed a giant splenic artery pseudoaneurysm which was still active. Black arrow: giant pseudoaneurysm. Orange arrow: calcifications."
+
+## step1-2612270249499489-07
+- The artery to the atrioventricular node most often arises from the right coronary artery. Study of the atrioventricular node artery, J Tehran Univ Heart Cent, 2012 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3537199>
+- Image from rad1-26122701104e8-024: Image: Lin AN et al. (2018), CC BY, via PubMed Central (PMC5856409). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5856409>. Published caption: "Right coronary artery multilevel narrowing (black arrows) during diagnostic angiography"
+
+## step1-2612270249499489-06
+- The right recurrent laryngeal nerve leaves the vagus near the right subclavian artery and loops around that artery, while the left one loops around the aortic arch. StatPearls, Anatomy, Head and Neck: Laryngeal Nerves <https://www.statpearls.com/point-of-care/21480>
+- Image from rad1-26122621565ef-021: Image: Tien YC et al. (2011), CC BY, via PubMed Central (PMC3114796). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114796>. Published caption: "Chest computed tomography (CT) in sagital oblique reformation: a pseudoaneurysm size over 6*6 cm arises from aortic arch (black arrow) and suspicious hemorrhage into pericardium."
+
+## step1-2612270249499489-09
+- Air enters a vein when central venous pressure is below atmospheric pressure. Air Embolism: Diagnosis, Clinical Management and Outcomes <https://pmc.ncbi.nlm.nih.gov/articles/PMC5373014/>
+- Image from rad1-261227000371d-036: Image: Dá Mesquita Faustino F et al. (2022), CC BY, via PubMed Central (PMC9464420). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464420>. Published caption: "Thoracic computed tomography angiography image in the sagittal plane, identifying the air-fluid level in the lumen of the right ventricle and pulmonary trunk (arrows)."
+
+## step1-2612270249499489-11
+- The pericardial sac normally holds about 10 to 50 mL of fluid. Pericardial Effusion: Overview of Aetiology, Pathophysiology, Diagnosis, and Management, Cureus 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12515519/>
+- The pericardial space normally contains 15 to 50 mL of serous fluid. <https://pmc.ncbi.nlm.nih.gov/articles/PMC6441059/>
+- Image from rad1-261226182996d-055: Image: Khalid U et al. (2017), CC BY, via PubMed Central (PMC5965226). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965226>. Published caption: "Apical four-chamber view illustrating a pericardial effusion (straight arrow) along with right atrial collapse (curved arrow) during ventricular systole (Note the mitral valve [arrowhead] is closed.)"
+
+## step1-2612270249499489-14
+- The left anterior descending artery supplies the anterior two-thirds of the interventricular septum. StatPearls: Anatomy, Thorax, Heart <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-2612270048fb6-031: Image: Parikh V et al. (2013), CC BY, via PubMed Central (PMC3556635). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556635>. Published caption: "Coronary angiogram showing origin of right coronary artery, RV marginal, and LAD artery from right coronary cusp ostium. LAD indicates left anterior descending; RCA, right coronary artery; RV, right ventricle."
+
+## step1-26122702491839df-03
+- Electrical alternans, a beat-to-beat change in QRS height, is a specific but not sensitive ECG sign of a large pericardial effusion or tamponade. Pericardial Effusion, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK431089/>
+- Image from rad1-2612262155a7d-002: Image: Alizadeh B et al. (2021), CC BY, via PubMed Central (PMC8614089). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614089>. Published caption: "Transthoracic echocardiogram. The heart is seen surrounded by a very large pericardial effusion, without any sign of tamponade sign (15 mm left side & 18 mm right side)"
+
+## step1-26122702491839df-02
+- The internal carotid artery develops from the third aortic arch and the dorsal aorta. Yousaf A et al. Surg Radiol Anat 2023 <https://pubmed.ncbi.nlm.nih.gov/36705691/>
+- Image from rad1-261226161402e-019: Image: Dong F et al. (2016), CC BY, via PubMed Central (PMC5021652). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021652>. Published caption: "The angiogram shows a pseudo-aneurysm (white arrow) in the middle part of the right internal carotid artery at the nasopharyngeal level with the adjacent parent vessel, exhibiting moderate stenosis"
+
+## step1-26122702491839df-08
+- An unrepaired atrial septal defect may cause volume overload of the right heart. Bradley and Zaidi, Atrial Septal Defect <https://pubmed.ncbi.nlm.nih.gov/32622487/>
+- Image from rad1-26122700216cd-037: Image: Rao PS (2022), CC BY, via PubMed Central (PMC9222141). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222141>. Published caption: "Transesophageal echocardiographic study of a fenestrated atrial septal defect in short projection demonstrating left-to-right shunt across a fenestrated atrial defect (arrows). LA, Left atrium; RA, right atrium. Reproduced from Reference [4]."
+
+## step1-26122702491839df-00
+- The murmur of mitral regurgitation is holosystolic, loudest at the cardiac apex and radiates to the left axilla. StatPearls: Mitral Regurgitation <https://www.ncbi.nlm.nih.gov/books/NBK553135/>
+- Aortic stenosis gives a crescendo-decrescendo systolic murmur that may radiate to the carotids; aortic regurgitation gives a diastolic decrescendo murmur; patent ductus arteriosus gives a continuous murmur. <https://www.ncbi.nlm.nih.gov/books/NBK525958/>
+- Image from rad1-261227004912c-026: Image: Muñoz-Rodríguez R et al. (2022), CC BY, via PubMed Central (PMC9319327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9319327>. Published caption: "Transesophageal echocardiography. Disproportional mitral regurgitation in a non-ischemic dilated cardiomyopathy."
+
+## step1-26122702491839df-01
+- In moderate or severe coarctation, pulses in the legs may be faint or absent, with higher blood pressure in the arms than in the legs. Coarctation of the Aorta: Modern Paradigms across the Lifespan <https://pmc.ncbi.nlm.nih.gov/articles/PMC10530495/>
+- Image from rad1-2612270012860-056: Image: Nigro Stimato V et al. (2015), CC BY, via PubMed Central (PMC4367175). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4367175>. Published caption: "Suprasternal view of the aortic arch with severe narrowing of the aortic isthmus and aliasing of flow. Abbreviations: Asc Ao, ascending aorta; Desc Ao, descending aorta."
+
+## step1-26122702491839df-09
+- Ostium secundum defects may result from excessive resorption of the septum primum or poor growth of the septum secundum. The Congenital Malformation of the Interatrial Septum: A Review of Its Development and Embryology <https://pmc.ncbi.nlm.nih.gov/articles/PMC12372156/>
+- Image from rad1-2612270005409-063: Image: Pinho E et al. (2013), CC BY, via PubMed Central (PMC5358187). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358187>. Published caption: "1.9 cm ostium secundum type atrial septal defect in subcostal view."
+
+## step1-26122702491839df-11
+- When the valve between the left atrium and the ventricle leaks, blood flows backward from the ventricle into the atrium during systole. StatPearls, Mitral Regurgitation <https://www.ncbi.nlm.nih.gov/books/NBK553135/>
+- Image from rad1-26122701228ad-043: Image: Parikh V et al. (2013), CC BY, via PubMed Central (PMC3556635). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556635>. Published caption: "Transesophageal echocardiogram color Doppler showing severe systemic atrioventricular valve regurgitation."
+
+## step1-261227024981c5bb-10
+- A blood pressure difference of more than 20 mm Hg between the arms is a warning sign of aortic dissection. StatPearls, Aortic Dissection <https://www.ncbi.nlm.nih.gov/books/NBK441963/>
+- Image from rad1-2612262017f26-017: Image: Graup V et al. (2020), CC BY, via PubMed Central (PMC7731855). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731855>. Published caption: "Thoraco-abdominal CT scan on the day of the first diagnosis, showing aortic aneurysm and dissection membrane."
+
+## step1-261227024981c5bb-03
+- Rupture of the chordae tendineae leaves a flail mitral leaflet, which can be seen on echocardiography. Nonrheumatic mitral incompetence <https://pubmed.ncbi.nlm.nih.gov/1184367/>
+- Image from rad1-26122700545a0-030: Image: Cohen J et al. (2009), CC BY, via PubMed Central (PMC7860775). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7860775>. Published caption: "Transesophageal echocardiogram visualizing a flail posterior leaflet of the mitral valve."
+
+## step1-261227024981c5bb-01
+- Floating aortic thrombus is thought to arise from the parts of Virchow's triad: endothelial injury, hypercoagulability and abnormal flow. Floating Thrombus on the Ascending Aorta and/or Aortic Arch: Two Case Reports and a Literature Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC12295192/>
+- Image from rad1-2612261915812-016: Image: Strýčková A et al. (2022), CC BY, via PubMed Central (PMC9436625). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436625>. Published caption: "Fluttering aortic thrombosis on CT angiography (case no. 2)."

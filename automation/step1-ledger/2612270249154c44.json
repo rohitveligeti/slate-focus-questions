@@ -1,52 +1,69 @@
 {
  "run": "2612270249154c44",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612270013f13-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-052": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dark temporal pole with no cause in the caption"
   },
   "rad1-26122701049c3-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright caudate and cortex with no diagnosis in the caption"
   },
   "rad1-2612270148148-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "posterior bright signal with no cause in the caption"
   },
   "rad1-261226212503b-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Holding back unwanted movements; finding not visible; The key names the wrong function: the cornea and lens focus light, whereas a posterior coloboma is a defect of the retina, choroid or optic nerve, so what is at risk is sensing the image (visual acuity or field), and the explanation itself never supports loss of focusing."
+  },
+  "rad1-2612262021965-044": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 31%; The reason given for 'Focusing a clear image on the retina' is wrong: focusing is done by the cornea and lens, and a coloboma of the back wall of the eye impairs the retina or optic nerve rather than focusing."
   },
   "rad1-2612270122d52-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blocked artery stops cell sodium pumps; Two major abnormalities: a gas and fluid collection with a calcified wall on one side and wide low density in the other hemisphere. The stem does not say which, so infarction is defensible."
   },
-  "rad1-2612270055a38-079": {
-   "status": "claimed"
+  "rad1-2612270013f13-063": {
+   "status": "used",
+   "question": "step1-2612270249154c44-00",
+   "fact": "wernicke-encephalopathy-c906f2"
   },
-  "rad1-2612270012e3a-042": {
-   "status": "claimed"
+  "rad1-2612270048b26-052": {
+   "status": "used",
+   "question": "step1-2612270249154c44-01",
+   "fact": "pachygyria-7b1951"
   },
-  "rad1-2612261513248-007": {
-   "status": "claimed"
+  "rad1-2612262143ed4-010": {
+   "status": "used",
+   "question": "step1-2612270249154c44-07",
+   "fact": "intraventricular-hemorrhage-00ea01"
   },
   "rad1-261226212503b-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249154c44-13",
+   "fact": "acute-ischemic-stroke-5e9047"
   },
-  "rad1-2612262009a3c-003": {
-   "status": "claimed"
+  "rad1-2612270110f7f-054": {
+   "status": "used",
+   "question": "step1-2612270249154c44-06",
+   "fact": "small-left-cerebral-peduncle-303d19"
+  },
+  "rad1-2612261513248-007": {
+   "status": "used",
+   "question": "step1-2612270249154c44-12",
+   "fact": "diffuse-anoxic-brain-injury-8de9eb"
+  },
+  "rad1-2612270055a38-079": {
+   "status": "used",
+   "question": "step1-2612270249154c44-10",
+   "fact": "atrophy-of-the-caudate-nucleus-fce5ce"
   }
  }
 }

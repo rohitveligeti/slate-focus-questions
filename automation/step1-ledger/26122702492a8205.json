@@ -1,52 +1,62 @@
 {
  "run": "26122702492a8205",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:17+00:00",
  "questions": {
-  "rad1-26122619297a9-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-003": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-036": {
-   "status": "claimed"
+  "rad1-261226212503b-064": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not named in the caption"
   },
   "rad1-2612270048fb6-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-040": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Cell nests in a Swiss cheese pattern; finding not visible; Arrowed tissue is subtle; it could equally be read as an accessory parotid gland tumor; The explanation applies main-parotid histology to an accessory gland, but 8 of 30 accessory parotid glands examined had mixed serous and mucous acini (Toh 1993, PMID 8363063), so 'acini made only of serous cells' is not r"
   },
   "rad1-261226215676c-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Nests of malignant squamous cells; Squamous cell carcinoma and adenoid cystic carcinoma are both options and this MRI cannot separate them, so there are two defensible answers"
   },
-  "rad1-2612270129fbf-057": {
-   "status": "claimed"
+  "rad1-26122700545a0-003": {
+   "status": "failed",
+   "note": "tester chose Area that sends taste through nerve IX; The site is ambiguous on one lateral film: oropharynx or tongue base and retropharyngeal space can both be argued; text alone: right at 30% and 42%"
+  },
+  "rad1-2612262333cd6-095": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
+  },
+  "rad1-2612261530834-009": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Layers of calcium phosphate; The scan looks like a sphenoid fungus ball, usually Aspergillus with septate, acutely branching hyphae; the only fungal option describes Mucorales (broad, few septa), which the image cannot establish"
+  },
+  "rad1-2612270148d27-009": {
+   "status": "used",
+   "question": "step1-26122702492a8205-02",
+   "fact": "subperiosteal-orbital-abscess-8d57e5"
+  },
+  "rad1-26122701223de-040": {
+   "status": "used",
+   "question": "step1-26122702492a8205-10",
+   "fact": "parotid-duct-stone-db8c5c"
   },
   "rad1-2612262155a7d-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702492a8205-14",
+   "fact": "cyst-at-the-base-of-the-tongue-92408c"
+  },
+  "rad1-26122701105c1-036": {
+   "status": "used",
+   "question": "step1-26122702492a8205-05",
+   "fact": "widened-optic-nerve-sheath-104651"
+  },
+  "rad1-2612270116d5a-071": {
+   "status": "used",
+   "question": "step1-26122702492a8205-09",
+   "fact": "goiter-5e9954"
+  },
+  "rad1-261227011003d-081": {
+   "status": "used",
+   "question": "step1-26122702492a8205-04",
+   "fact": "retinal-detachment-96aea8"
   }
  }
 }

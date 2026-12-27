@@ -1,52 +1,53 @@
 {
  "run": "2612270249c22625",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
-  "rad1-2612270042b20-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-027": {
-   "status": "claimed"
-  },
   "rad1-2612262355796-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-079": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only small nodules without a cause"
   },
   "rad1-261226232471b-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cavity without a cause"
+  },
+  "rad1-2612270011c2d-078": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only gas in the esophageal wall without a cause"
+  },
+  "rad1-2612270042b20-031": {
+   "status": "failed",
+   "note": "also defensible: Nonkeratinized squamous cells; If the material is leaked oral contrast from an esophageal perforation, the main abnormal structure could be taken as the esophagus (squamous cells); arrow marks the pleura"
+  },
+  "rad1-2612262215b45-066": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Belly pressure exceeds pleural pressure; finding not visible; Dense left lower lobe consolidation is nonspecific and no immunosuppression is given; a reactivated virus cannot be inferred from the scan"
+  },
+  "rad1-2612270012386-027": {
+   "status": "failed",
+   "note": "confidence 70"
   },
   "rad1-2612270035d77-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key says chyle escapes from the thoracic duct, but the caption reports only 'thoracic lymphatic leakage' and does not name the duct as the source."
   },
   "rad1-2612261513248-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249c22625-12",
+   "fact": "diaphragmatic-hernia-d53013"
   },
-  "rad1-2612261613755-004": {
-   "status": "claimed"
+  "rad1-261227002808b-024": {
+   "status": "used",
+   "question": "step1-2612270249c22625-08",
+   "fact": "pectus-excavatum-edadf3"
   },
-  "rad1-2612261630c29-079": {
-   "status": "claimed"
+  "rad1-2612270042b20-052": {
+   "status": "used",
+   "question": "step1-2612270249c22625-00",
+   "fact": "esophageal-perforation-a09173"
   }
  }
 }

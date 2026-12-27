@@ -1,52 +1,78 @@
 {
  "run": "2612270242ea8cd1",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:16+00:00",
  "questions": {
   "rad1-26122619297a9-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says right hip, image shows the left"
   },
   "rad1-261227014804b-010": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "saw injury with several fractures, no single structure to ask about"
   },
   "rad1-2612270035faf-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone scan uptake with no cause in the caption"
   },
   "rad1-2612270148433-029": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-097": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free air over the hip with no cause in the caption"
   },
   "rad1-2612270148bae-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "slipped implant, no fair second-step question"
   },
   "rad1-26122621274b9-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destructive bone process with no cause in the caption"
   },
   "rad1-26122701224d4-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hip erosions with no cause in the caption"
+  },
+  "rad1-2612262220634-039": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: EXT1; Bone-window slice near the ischium could also be read as an osteochondroma with a distended bursa (EXT1); arrow marks only the cystic part"
+  },
+  "rad1-2612261614554-074": {
+   "status": "failed",
+   "note": "tester chose PIK3CA; One bright intramuscular mass cannot separate venous malformation (PIK3CA) from intramuscular myxoma (GNAS); the stem gives no clue, so two answers are defensible"
+  },
+  "rad1-261226202563a-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612270122d52-097": {
+   "status": "failed",
+   "note": "confidence 66; finding not visible; text alone: right at 28% and 48%"
   },
   "rad1-2612270148474-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242ea8cd1-14",
+   "fact": "macrodactyly-of-the-second-toe-8774e3"
+  },
+  "rad1-26122702027e8-019": {
+   "status": "used",
+   "question": "step1-2612270242ea8cd1-09",
+   "fact": "bullet-at-the-proximal-humerus-6b818a"
+  },
+  "rad1-26122616178d9-076": {
+   "status": "used",
+   "question": "step1-2612270242ea8cd1-06",
+   "fact": "intramuscular-myxoma-10e875"
+  },
+  "rad1-26122621274b9-011": {
+   "status": "used",
+   "question": "step1-2612270242ea8cd1-04",
+   "fact": "double-layered-patella-57b341"
   }
  }
 }
