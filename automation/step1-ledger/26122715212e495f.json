@@ -1,97 +1,155 @@
 {
  "run": "26122715212e495f",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:16+00:00",
  "questions": {
   "rad1-26122617209fb-090": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion facts used up"
   },
   "rad1-26122700481b8-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left lower lobe facts used up"
   },
   "rad1-26122701481a3-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "cavity and left lower lobe facts used up"
   },
   "rad1-26122701104e8-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "cavity and right upper lobe facts used up"
   },
   "rad1-26122619297a9-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "esophagus compression facts used up; arrow finding is hard to see"
   },
   "rad1-26122700484c0-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612270011c2d-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612270148bae-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612270027dcf-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules, no cause"
   },
   "rad1-261227000371d-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities, no cause"
   },
   "rad1-2612270033928-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very faint patches"
   },
   "rad1-2612262319dac-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612261530834-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two findings, both lungs, no stated cause"
   },
   "rad1-2612270129bb7-025": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left lower lobe facts used up"
   },
   "rad1-2612270122988-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "blood spread facts used up; no cause given"
   },
   "rad1-26122700136a0-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-26122701481a3-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts used up"
   },
   "rad1-2612270034f1f-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right upper lobe facts used up"
   },
   "rad1-26122701104e8-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-26122700274d4-046": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small node hidden by the measuring marks"
   },
   "rad1-2612262354cff-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
+  },
+  "rad1-2612261513248-053": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Caseating granulomas"
+  },
+  "rad1-26122701224d4-011": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%; The caption says only 'prevascular region' with no side, yet the key and every distractor reason depend on nodes 'along the left side of the aortic arch', which goes beyond the caption; without that side the right phrenic nerve is also defensible."
+  },
+  "rad1-2612270033928-031": {
+   "status": "used",
+   "question": "step1-26122715212e495f-21",
+   "fact": "bone-destroying-lesion-of-a-thoracic-ver-d06044"
+  },
+  "rad1-2612262242a77-032": {
+   "status": "used",
+   "question": "step1-26122715212e495f-19",
+   "fact": "right-hilar-mass-25dcc6"
+  },
+  "rad1-2612270017c2a-011": {
+   "status": "used",
+   "question": "step1-26122715212e495f-24",
+   "fact": "mass-between-the-pectoral-muscles-499678"
+  },
+  "rad1-261226182224c-027": {
+   "status": "used",
+   "question": "step1-26122715212e495f-18",
+   "fact": "anterior-mediastinal-mass-a70e91"
+  },
+  "rad1-26122621254a9-069": {
+   "status": "used",
+   "question": "step1-26122715212e495f-01",
+   "fact": "covid-19-pneumonia-a18c19"
+  },
+  "rad1-2612270049eeb-013": {
+   "status": "used",
+   "question": "step1-26122715212e495f-09",
+   "fact": "consolidation-in-the-back-of-the-left-lu-d366cb"
+  },
+  "rad1-261226215676c-039": {
+   "status": "used",
+   "question": "step1-26122715212e495f-28",
+   "fact": "tuberculous-lymphadenitis-bdb83a"
   }
  }
 }

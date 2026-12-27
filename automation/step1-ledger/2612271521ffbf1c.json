@@ -1,97 +1,119 @@
 {
  "run": "2612271521ffbf1c",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:18+00:00",
  "questions": {
-  "rad1-261227002243c-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-047": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-045": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-023": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-056": {
-   "status": "claimed"
-  },
   "rad1-2612270148b85-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-056": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several lucent lesions in both jaws, with no cause and no single place"
   },
   "rad1-26122700136a0-008": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-26122700353e0-022": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-261226232471b-033": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Temporalis; also defensible: Mylohyoid; Masseter, temporalis, mylohyoid and lateral pterygoid all attach to the mandible, and the lesion at the body-ramus junction fits more than one of them"
+  },
+  "rad1-2612270122d52-023": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 38%"
+  },
+  "rad1-261226232956d-023": {
+   "status": "failed",
+   "note": "also defensible: Anterior superior alveolar nerve; text alone: right at 38% and 30%"
+  },
+  "rad1-2612262237589-036": {
+   "status": "failed",
+   "note": "Leftover distractor sentences from another question: the odontoblast line says the finding 'is not a buried tooth' and the chondrocyte line refers to the nasal septum, neither of which relates to a retropharyngeal abscess."
+  },
+  "rad1-2612270049eeb-045": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Mental nerve; finding not visible; No marker and several abnormalities: a displaced upper canine (infraorbital nerve) and an unerupted lower premolar (mental nerve) give two defensible answers"
+  },
+  "rad1-26122700570b5-047": {
+   "status": "failed",
+   "note": "Osteoclasts are a second defensible answer: the finding is a tooth that failed to erupt, and eruption needs osteoclasts to resorb alveolar bone and open the eruption pathway (PubMed 19419449, https://doi.org/10.1111/j.1601-6343.2009.01439.x; PubMed 12191959, https://doi.org/10.1177/15441113020130040"
+  },
+  "rad1-26122701224d4-008": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-27",
+   "fact": "bone-destruction-in-the-lower-jaw-9b5406"
+  },
+  "rad1-2612270034f1f-013": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-13",
+   "fact": "mixed-lesion-of-the-mandibular-body-and-e6de1f"
+  },
+  "rad1-26122701481a3-050": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-22",
+   "fact": "periapical-lesions-3dcc3c"
+  },
+  "rad1-261227011003d-020": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-08",
+   "fact": "deviated-nasal-septum-147bd7"
+  },
+  "rad1-2612270003ea2-052": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-16",
+   "fact": "lucent-lesion-below-the-left-second-prim-f37e31"
+  },
+  "rad1-2612270029119-055": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-18",
+   "fact": "lucent-lesion-between-the-central-inciso-b55478"
+  },
+  "rad1-2612270027dcf-056": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-24",
+   "fact": "fracture-of-the-jaw-condyle-b9e056"
+  },
+  "rad1-2612270122af5-046": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-23",
+   "fact": "lucency-in-the-right-mandibular-ramus-2be1f7"
+  },
+  "rad1-26122701102e7-039": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-17",
+   "fact": "dense-mass-in-the-left-lower-jaw-589203"
+  },
+  "rad1-2612270033928-053": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-04",
+   "fact": "partly-opacified-maxillary-sinuses-baafaf"
+  },
+  "rad1-2612270116d5a-045": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-01",
+   "fact": "lesion-in-the-left-maxilla-2393a9"
+  },
+  "rad1-261227002243c-028": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-00",
+   "fact": "lucency-around-the-crown-of-an-impacted-0c8692"
+  },
+  "rad1-26122700481b8-050": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-14",
+   "fact": "multiple-lytic-bone-lesions-984b43"
+  },
+  "rad1-26122700546c0-087": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-10",
+   "fact": "partly-calcified-mass-at-the-mental-regi-539b55"
+  },
+  "rad1-2612270049eeb-075": {
+   "status": "used",
+   "question": "step1-2612271521ffbf1c-05",
+   "fact": "severe-alveolar-bone-loss-6c399b"
   }
  }
 }

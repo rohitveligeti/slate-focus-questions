@@ -1,31 +1,36 @@
 {
  "run": "2612271521e3abe0",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:26+00:00",
  "questions": {
-  "rad1-2612261925fa9-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-091": {
-   "status": "claimed"
+  "rad1-2612270110fdf-049": {
+   "status": "failed",
+   "note": "also defensible: Trigger epinephrine release"
   },
   "rad1-26122616158d9-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521e3abe0-02",
+   "fact": "bladder-stone-11d48d"
   },
   "rad1-26122700592be-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-087": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521e3abe0-04",
+   "fact": "bladder-mass-at-the-trigone-dba2c5"
   },
   "rad1-26122700481b8-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521e3abe0-07",
+   "fact": "right-renal-mid-pole-mass-116c35"
+  },
+  "rad1-2612270003e25-087": {
+   "status": "used",
+   "question": "step1-2612271521e3abe0-06",
+   "fact": "right-adrenal-mass-eee8d6"
+  },
+  "rad1-2612262319dac-082": {
+   "status": "used",
+   "question": "step1-2612271521e3abe0-03",
+   "fact": "left-adrenal-mass-1f1290"
   }
  }
 }

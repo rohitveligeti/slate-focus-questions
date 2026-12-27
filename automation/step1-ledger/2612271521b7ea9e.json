@@ -1,97 +1,121 @@
 {
  "run": "2612271521b7ea9e",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:10+00:00",
  "questions": {
-  "rad1-2612262143ed4-098": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-009": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Bedside signs and mechanisms of pneumomediastinum are used up"
   },
   "rad1-261226161402e-015": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Pleural effusion facts are used up"
   },
   "rad1-2612262020e1a-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Consolidation facts are used up"
   },
   "rad1-26122701228ad-064": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Widespread ground glass, no cause"
   },
   "rad1-261227011001a-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Mixed opacities, no cause"
   },
   "rad1-26122617295da-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-031": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Lower lobe collapse plus opacities in both lungs, no cause"
   },
   "rad1-26122700353e0-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Nodules and merged masses, cause not in caption"
   },
   "rad1-26122700571c6-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption says lateral pleura; the measured lesion looks joined to the dome of the liver"
   },
   "rad1-2612261525fd4-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Mass spans several lobes and the chest wall"
   },
   "rad1-2612270048b26-038": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Diffuse opacities, no cause"
   },
   "rad1-2612270122205-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Hazy patch in two lobes, called equivocal in the caption"
   },
-  "rad1-26122621254a9-008": {
-   "status": "claimed"
+  "rad1-26122616158d9-013": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 30%"
+  },
+  "rad1-2612270035d77-019": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; Blue arrow points to a large mass that has replaced the muscle layers; the muscle (trapezius, rhomboid or erector spinae) cannot be identified"
+  },
+  "rad1-2612270116d5a-031": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: RANK ligand; RANK ligand is also closely linked to breast epithelium and breast cancer bone disease, so two options can be defended; RANK ligand is a second defensible option: besides its role in bone, it drives progesterone-induced mammary epithelial growth and is implicated in breast cancer (PMID 27881737, 21493182), so dismissing it as only a bone signal is wrong"
   },
   "rad1-2612270148474-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-26122621254a9-008": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-2612262143ed4-098": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612262319dac-007": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-07",
+   "fact": "large-right-breast-mass-8633f3"
+  },
+  "rad1-26122701488a3-026": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-21",
+   "fact": "crazy-paving-pattern-132b12"
+  },
+  "rad1-2612270122ba6-019": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-10",
+   "fact": "abnormal-infraclavicular-lymph-nodes-f96647"
+  },
+  "rad1-26122616190a6-009": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-01",
+   "fact": "pneumothorax-37c078"
+  },
+  "rad1-2612262242a77-010": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-06",
+   "fact": "lung-metastases-b2ac8c"
+  },
+  "rad1-26122700216cd-033": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-08",
+   "fact": "abnormal-enhancement-of-several-lumbar-v-7dcb9c"
+  },
+  "rad1-26122700353e0-002": {
+   "status": "used",
+   "question": "step1-2612271521b7ea9e-20",
+   "fact": "destruction-of-the-manubrium-dc87ff"
   }
  }
 }

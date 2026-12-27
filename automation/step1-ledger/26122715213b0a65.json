@@ -1,97 +1,130 @@
 {
  "run": "26122715213b0a65",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:09+00:00",
  "questions": {
   "rad1-26122616178d9-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumothorax and COVID-19 together, facts used up"
   },
   "rad1-2612262143ed4-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusions and consolidation together, facts used up"
   },
   "rad1-261226202563a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-086": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "three findings together; hydropneumothorax facts used up"
   },
   "rad1-2612262120163-049": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumomediastinum facts used up"
   },
   "rad1-2612270033928-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612270110f7f-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-26122701105c1-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
   },
   "rad1-26122700429ad-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pleural site not clear on this slice"
   },
   "rad1-261226182996d-076": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fills the hemithorax, origin not stated"
   },
   "rad1-261227014814c-061": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
   },
   "rad1-26122621582d0-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion, consolidation and fibrosis together, facts used up"
   },
   "rad1-2612270128199-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities, no cause"
   },
   "rad1-2612270055545-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-048": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
   },
   "rad1-2612270012860-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
+  },
+  "rad1-2612270148d27-081": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-26122700286f3-005": {
+   "status": "failed",
+   "note": "also defensible: Superior vena cava"
+  },
+  "rad1-261227002808b-004": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-16",
+   "fact": "right-breast-mass-f51618"
+  },
+  "rad1-26122621577a8-053": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-22",
+   "fact": "mass-compressing-the-superior-vena-cava-ea97b0"
+  },
+  "rad1-2612270013fb3-008": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-09",
+   "fact": "egfr-mutant-lung-cancer-ee6e62"
+  },
+  "rad1-2612262355796-060": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-17",
+   "fact": "left-chest-wall-mass-eroding-the-ribs-ab7cea"
+  },
+  "rad1-261227001077c-005": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-14",
+   "fact": "pulmonary-fibrosis-0b4a5f"
+  },
+  "rad1-26122701104e8-090": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-25",
+   "fact": "mediastinal-mass-next-to-the-esophagus-d56eb3"
   },
   "rad1-2612261925fa9-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715213b0a65-27",
+   "fact": "pulmonary-edema-f2b47c"
   },
-  "rad1-2612270122d52-039": {
-   "status": "claimed"
+  "rad1-2612262034a81-086": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-03",
+   "fact": "covid-19-pneumonia-d9eb52"
   },
-  "rad1-2612262246b51-034": {
-   "status": "claimed"
+  "rad1-26122617209fb-079": {
+   "status": "used",
+   "question": "step1-26122715213b0a65-04",
+   "fact": "pleural-effusion-45a2f3"
   }
  }
 }

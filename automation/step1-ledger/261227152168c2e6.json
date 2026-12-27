@@ -1,97 +1,149 @@
 {
  "run": "261227152168c2e6",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:14+00:00",
  "questions": {
-  "rad1-2612262233d3e-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-063": {
-   "status": "claimed"
-  },
   "rad1-2612270116d5a-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "day 12 repeat film, bilateral opacities only"
   },
   "rad1-2612270042f42-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122701488a3-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "middle and lower lobe facts at 3 uses"
   },
   "rad1-2612270035faf-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse, no cause"
   },
   "rad1-2612261613755-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "middle lobe and lingula facts used up"
   },
   "rad1-261226232956d-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only reduced permeability of the right lung field"
   },
   "rad1-26122701223de-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270148932-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270021d9c-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-261227011003d-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-261227012805a-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left upper lobe facts at 3 uses"
   },
   "rad1-2612270128a91-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270017c2a-019": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270148474-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts at 3 uses"
   },
   "rad1-261226232471b-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270035faf-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mid and lower zones, no lobe or cause"
   },
   "rad1-2612270012e3a-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left upper lobe facts at 3 uses"
   },
   "rad1-261227014824b-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Mitral regurgitation may flood it"
   },
   "rad1-2612262125a3b-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose This space comes from the coelom"
+  },
+  "rad1-2612262233d3e-071": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Its lymphoid gland shrinks with age; text alone: right at 28% and 28%"
+  },
+  "rad1-2612262356905-041": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-25",
+   "fact": "right-hilar-lymph-node-enlargement-0e07cc"
+  },
+  "rad1-2612262242a77-027": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-23",
+   "fact": "anterior-mediastinal-tumor-a28c85"
+  },
+  "rad1-261226232956d-088": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-17",
+   "fact": "left-lung-nodule-4f5fec"
+  },
+  "rad1-2612270029119-036": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-18",
+   "fact": "tracheobronchomegaly-5e6dde"
   },
   "rad1-2612270034181-023": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152168c2e6-28",
+   "fact": "cavitating-lung-opacities-3f1504"
+  },
+  "rad1-26122700546c0-012": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-09",
+   "fact": "right-upper-lobe-finding-aa2ede"
   },
   "rad1-2612270122d52-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152168c2e6-29",
+   "fact": "left-lower-lobe-infiltrate-1942ce"
+  },
+  "rad1-2612262158f09-022": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-08",
+   "fact": "enlarged-left-ventricle-2f63d8"
+  },
+  "rad1-2612262155a7d-063": {
+   "status": "used",
+   "question": "step1-261227152168c2e6-01",
+   "fact": "covid-19-pneumonia-83809d"
   }
  }
 }

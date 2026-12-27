@@ -1,97 +1,140 @@
 {
  "run": "261227152190af28",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:03+00:00",
  "questions": {
-  "rad1-261227002793e-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-098": {
-   "status": "claimed"
-  },
   "rad1-2612270122d52-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-046": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass without a stated organ or side"
   },
   "rad1-26122621588e7-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal mass, origin not stated"
   },
   "rad1-2612270033928-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass fills abdomen and pelvis, no place stated"
   },
   "rad1-2612262233d3e-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "giant cystic lesion, no organ or space stated"
   },
   "rad1-26122701104e8-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion in the right iliac fossa, organ not stated"
   },
   "rad1-2612270012386-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge right abdominal mass, organ not stated"
   },
   "rad1-26122702027e8-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge abdominal mass, organ not stated"
   },
-  "rad1-2612262037211-004": {
-   "status": "claimed"
+  "rad1-261227002820a-047": {
+   "status": "failed",
+   "note": "Second right option and false reason: vitamin A-storing stellate cells are also normal cells of the pancreas, not only of the liver as the explanation implies (PubMed 19642878, https://doi.org/10.1515/BC.2009.121; PubMed 26904552, https://doi.org/10.3978/j.issn.2304-3881.2015.09.03)."
+  },
+  "rad1-2612270148bae-082": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-2612270004f09-043": {
+   "status": "failed",
+   "note": "tester chose Vomiting of blood"
   },
   "rad1-2612270110f8b-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
+  },
+  "rad1-26122700216cd-062": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Swelling of both legs; also defensible: Long prothrombin time; also defensible: Vomiting of blood; Perihepatic and perisplenic fluid alone does not establish peritonitis; if it is read as ascites from liver disease, leg swelling, a long prothrombin time or variceal bleeding are equally defensible."
   },
   "rad1-2612270122ba6-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Cystic duct nodes; text alone: right at 25% and 38%"
+  },
+  "rad1-2612262024b44-011": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612262037211-004": {
+   "status": "used",
+   "question": "step1-261227152190af28-26",
+   "fact": "liver-laceration-504ead"
+  },
+  "rad1-2612270055a38-048": {
+   "status": "used",
+   "question": "step1-261227152190af28-19",
+   "fact": "low-attenuation-lesions-in-the-right-hep-dceb83"
+  },
+  "rad1-2612262356905-030": {
+   "status": "used",
+   "question": "step1-261227152190af28-07",
+   "fact": "multiple-small-spleen-lesions-1a0068"
+  },
+  "rad1-2612262242a77-062": {
+   "status": "used",
+   "question": "step1-261227152190af28-10",
+   "fact": "abnormal-lymph-node-in-the-fat-around-th-0f1e71"
+  },
+  "rad1-2612262354cff-046": {
+   "status": "used",
+   "question": "step1-261227152190af28-04",
+   "fact": "gallbladder-mass-growing-into-the-liver-ebf65b"
+  },
+  "rad1-2612270011c2d-098": {
+   "status": "used",
+   "question": "step1-261227152190af28-02",
+   "fact": "mass-in-the-body-and-tail-of-the-pancrea-48e78f"
+  },
+  "rad1-2612270017c2a-057": {
+   "status": "used",
+   "question": "step1-261227152190af28-15",
+   "fact": "stricture-of-the-left-intrahepatic-bile-fa255a"
+  },
+  "rad1-2612270021d9c-010": {
+   "status": "used",
+   "question": "step1-261227152190af28-12",
+   "fact": "multiple-liver-tumors-6b9964"
+  },
+  "rad1-2612270129fbf-022": {
+   "status": "used",
+   "question": "step1-261227152190af28-01",
+   "fact": "jejunal-mass-6f5038"
   },
   "rad1-261226232471b-097": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152190af28-29",
+   "fact": "pancreatic-mass-c41d4f"
+  },
+  "rad1-26122700211e5-050": {
+   "status": "used",
+   "question": "step1-261227152190af28-13",
+   "fact": "mass-compressing-the-common-bile-duct-0cd484"
+  },
+  "rad1-2612270005409-036": {
+   "status": "used",
+   "question": "step1-261227152190af28-20",
+   "fact": "mass-in-the-tail-of-the-pancreas-e814aa"
+  },
+  "rad1-26122701224d4-040": {
+   "status": "used",
+   "question": "step1-261227152190af28-08",
+   "fact": "mass-invading-the-pancreatic-tail-and-sp-ad9f2e"
+  },
+  "rad1-2612262246b51-054": {
+   "status": "used",
+   "question": "step1-261227152190af28-16",
+   "fact": "small-bowel-tumor-4dc28a"
   }
  }
 }

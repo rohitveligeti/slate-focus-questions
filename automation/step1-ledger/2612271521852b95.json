@@ -1,97 +1,127 @@
 {
  "run": "2612271521852b95",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:16+00:00",
  "questions": {
-  "rad1-2612262037211-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-054": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-2612262319dac-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-2612270148bae-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-2612262354373-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-2612262337178-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-020": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-26122700353e0-047": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-2612262355530-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-26122700274d4-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-021": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
   "rad1-26122700211e5-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in the lungs with no cause or single place"
   },
-  "rad1-2612270122205-007": {
-   "status": "claimed"
+  "rad1-2612270122d52-053": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass with no compartment given"
+  },
+  "rad1-2612262155a7d-069": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings in different places on one slice"
+  },
+  "rad1-2612262315cd8-060": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many nodules, no cause or lobe"
+  },
+  "rad1-2612270202110-037": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "pattern alone cannot show the drug cause"
+  },
+  "rad1-2612262124fa1-084": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "facts about this lobe are used up"
+  },
+  "rad1-2612270110f7f-005": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "facts about this lobe are used up"
+  },
+  "rad1-2612270049603-090": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "facts about this lobe are used up"
+  },
+  "rad1-26122700429ad-043": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "facts about this lobe are used up"
+  },
+  "rad1-2612262355a03-021": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612262020e1a-027": {
+   "status": "failed",
+   "note": "also defensible: Club cells defend small airways; text alone: right at 45% and 38%"
+  },
+  "rad1-26122700355ad-073": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Gas trades with capillary blood; Disease involves both small airways and alveoli, so club cells and gas exchange can both be defended as the affected site"
+  },
+  "rad1-261226212503b-008": {
+   "status": "failed",
+   "note": "The caption places the tumor in the 'anterior middle' mediastinum, but the explanation calls it only anterior; lymph nodes are normal tissue in the middle (and anterior) mediastinum, so 'Lymph sacs that bud from veins' is a defensible second right option and the reason given against it does not excl"
+  },
+  "rad1-261227002793e-039": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Lung buds of the foregut; A single low-density mass beside the left main bronchus could be a lymph node, a bronchogenic cyst or a central lung tumor, so lymph sacs and lung buds are both defensible"
+  },
+  "rad1-26122701105c1-020": {
+   "status": "used",
+   "question": "step1-2612271521852b95-14",
+   "fact": "tonsil-calcifications-75c20c"
+  },
+  "rad1-26122700355ad-004": {
+   "status": "used",
+   "question": "step1-2612271521852b95-08",
+   "fact": "anterior-mediastinal-mass-ca60f8"
+  },
+  "rad1-2612262037211-010": {
+   "status": "used",
+   "question": "step1-2612271521852b95-00",
+   "fact": "large-left-pleural-effusion-274a9b"
   }
  }
 }

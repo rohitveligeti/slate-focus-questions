@@ -3509,3 +3509,258 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227144989c6df-17
 - The superficial palmar arch, a major blood supply of the hand, is formed by the ulnar artery joining the superficial branch of the radial artery. Incomplete superficial palmar arch and bilateral persistent median artery (PMID 31078992) <https://pubmed.ncbi.nlm.nih.gov/31078992/>
 - Image from rad1-2612270054d22-050: Image: Kütahya H et al. (2013), CC BY, via PubMed Central (PMC3766574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3766574>. Published caption: "6 mm diameter mass in the palm which has intermediate signal on T1-weighted images and hyperintense signal on T2-fat weighted images was detected."
+
+## step1-26122715213f9135-08
+- The superficial palmar arch, usually formed by the ulnar artery and a branch of the radial artery, is a major source of blood to the hand. Buch et al., Incomplete superficial palmar arch and bilateral persistent median artery, Int J Surg Case Rep 2019 <https://pubmed.ncbi.nlm.nih.gov/31078992/>
+- Image from rad1-2612262009a3c-057: Image: Desai K et al. (2022), CC BY, via PubMed Central (PMC9558361). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9558361>. Published caption: "X-ray of the hand showing an expansile lytic lesion with a pathologic fracture of the third proximal phalanx"
+
+## step1-26122715213f9135-01
+- Impingement, in which the neck of a hip implant strikes the edge of the cup, can lever the head out and dislocate it. Brown et al., Impingement and dislocation in total hip arthroplasty, Iowa Orthop J 2014 <https://pubmed.ncbi.nlm.nih.gov/25328453/>
+- Image from rad1-2612261826e3b-001: Image: Pace TB et al. (2013), CC BY, via PubMed Central (PMC3690678). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3690678>. Published caption: "Ten year old hip with dislocation."
+
+## step1-26122715213f9135-04
+- In a cadaver study of the muscles on the clavicle, the sternocleidomastoid attached to the upper surface of the bone near its inner end. Imazato et al., Insertion sites of the muscles attached to the clavicle: a cadaveric study, BMC Musculoskelet Disord 2023 <https://pubmed.ncbi.nlm.nih.gov/36864447/>
+- Image from rad1-2612262125fd6-081: Image: Kocutar T et al. (2016), CC BY, via PubMed Central (PMC6180849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180849>. Published caption: "X-ray image of the right shoulder. A wide, lucent fracture line without dislocation between the fragments is seen at the distal third of the right clavicle (black arrow). The X-ray was taken during the patient’s first visit to the emergency department and was misinterpreted as normal."
+
+## step1-26122715213f9135-24
+- The deep femoral artery is the largest branch of the common femoral artery and, with its circumflex branches, supplies the thigh muscles, the hip joint and the femur. Tzouma et al., Anatomic Variations of the Deep Femoral Artery and Its Branches, Cureus 2020 <https://pubmed.ncbi.nlm.nih.gov/32489722/>
+- Image from rad1-2612270202110-025: Image: Noguchi H et al. (2022), CC BY, via PubMed Central (PMC9420460). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420460>. Published caption: "Intramuscular mass in the right thigh. The dotted white oval shows an intramuscular mass in the right thigh on a T2-weighted magnetic resonance image."
+
+## step1-26122715213f9135-03
+- Pertrochanteric fractures are extracapsular, and the blood supply to the femoral head is unaffected. Antapur et al., Fractures in the elderly: when is hip replacement a necessity?, Clin Interv Aging 2011 <https://pubmed.ncbi.nlm.nih.gov/21472086/>
+- Image from rad1-dx-049: Image: Vande Voorde K et al. (2018), CC BY, via PubMed Central (PMC6174776). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6174776>. Published caption: "Plain X-ray of the painful hip and pelvis diagnosed a comminuted intertrochanteric hip fracture (grade 31 A2 according to the AO classification)."
+
+## step1-26122715213f9135-09
+- The soleus arises from the back of the fibula and the soleal line of the tibia. StatPearls: Leg Posterior Compartment <https://statpearls.com/point-of-care/36325>
+- Image from rad1-2612270042f42-024: Image: Salik M et al. (2021), CC BY, via PubMed Central (PMC8369975). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369975>. Published caption: "X-ray right distal tibia and fibula AP radiograph showing lesion in the distal tibia involving the physis and metaphysis"
+
+## step1-26122715213f9135-28
+- Branches of the thoracoacromial artery run to the periosteum of the clavicle, which is the main blood supply of the middle third of the bone. Havet et al., Vascular anatomical basis of clavicular non-union, Surg Radiol Anat 2008 <https://pubmed.ncbi.nlm.nih.gov/18038111/>
+- Image from rad1-26122700136a0-060: Image: Aladaileh M et al. (2022), CC BY, via PubMed Central (PMC9403025). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403025>. Published caption: "Contrast-enhanced MRI with huge clavicular mass."
+
+## step1-26122715213f9135-06
+- The transverse head of the adductor hallucis inserts into the lateral sesamoid of the great toe, the first metatarsophalangeal joint capsule and the lateral base of the first proximal phalanx. Arakawa et al., Anatomical study of human adductor hallucis muscle, Ann Anat 2003 <https://pubmed.ncbi.nlm.nih.gov/14704005/>
+- The adductor hallucis reaches the base of the proximal phalanx of the great toe with the flexor hallucis brevis, through the lateral sesamoid. <https://pubmed.ncbi.nlm.nih.gov/11310858/>
+- Image from rad1-2612270035faf-003: Image: Bonilla-Abadía F et al. (2012), CC BY, via PubMed Central (PMC3509375). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509375>. Published caption: "X-ray of right foot showing erosive and lytic lesion with cortical disruption in the proximal phalanx of the right hallux associated with soft tissue swelling."
+
+## step1-26122715213f9135-12
+- The short head of the biceps femoris arises from the lateral lip of the linea aspera of the femur. StatPearls: Anatomy, Bony Pelvis and Lower Limb: Posterior Thigh Muscles <https://www.statpearls.com/point-of-care/32252>
+- Image from rad1-261227011003d-007: Image: Sharifudin MA et al. (2021), CC BY, via PubMed Central (PMC8614162). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614162>. Published caption: "The plain radiograph one year before the patient succumbed to death. There was an extensive involvement of the proximal right femur with no evidence of a similar lesion within the visualized contralateral femur. The left femoral nail remained in situ. R: right."
+
+## step1-26122715213f9135-07
+- In an MRI study of 245 patients, all prominent nutrient vessels of the ilium arose from the iliolumbar artery. Albanese et al., Nutrient channels of the ilium bone on MR imaging, Skeletal Radiol 2025 <https://pubmed.ncbi.nlm.nih.gov/40439734/>
+- Image from rad1-2612262340ee7-052: Image: Ebrahimi A et al. (2007), CC BY, via PubMed Central (PMC2045672). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045672>. Published caption: "Plain x ray of the pelvis revealed marked lytic and sclerotic lesions involving the right hemipelvis."
+
+## step1-26122715213f9135-00
+- The Reimers migration percentage measures how far the femoral head has moved sideways beyond the outer edge of the acetabulum. Heim et al., Changes in hip migration after selective dorsal rhizotomy, J Neurosurg 1995 <https://pubmed.ncbi.nlm.nih.gov/7897515/>
+- In cerebral palsy, the femoral head can migrate beyond the lateral edge of the acetabulum, and the Reimers percentage is an index of its severity. <https://pubmed.ncbi.nlm.nih.gov/8142281/>
+- Image from rad1-2612270055545-066: Image: Singh S et al. (2021), CC BY, via PubMed Central (PMC8345911). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345911>. Published caption: "Prehospital admission anterior-posterior radiograph of pelvis indicating preexisting hip subluxation with a Reimers migration index of 40%."
+
+## step1-26122715217d366b-08
+- The superior gluteal artery supplies the upper two-fifths of the gluteus maximus, and the inferior gluteal artery supplies the rest. Song et al., Superior and inferior gluteal arteries in the gluteus maximus muscle, J Plast Reconstr Aesthet Surg 2006 <https://pubmed.ncbi.nlm.nih.gov/16920585/>
+- Image from rad1-261227001077c-011: Image: Al-Maghraby HQ et al. (2010), CC BY, via PubMed Central (PMC2861822). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2861822>. Published caption: "CT imaging of the pelvis with contrast. A contrast enhancing mass was identified in the right intra-gluteal muscle and measured 4.4 × 3.8 cm (arrow)"
+
+## step1-26122715217d366b-10
+- The internal thoracic artery gives sternal, anterior intercostal and perforating branches, and it is the main blood supply of the sternum. Variations in collateral contributions to the blood supply to the sternum <https://pubmed.ncbi.nlm.nih.gov/12497215/>
+- Image from rad1-261227011003d-028: Image: Chandrakumaran A et al. (2018), CC BY, via PubMed Central (PMC6151222). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151222>. Published caption: "CT chest with contrast showing lesions in the ribs and sternum."
+
+## step1-26122715217d366b-19
+- The oblique part of the vastus medialis inserts on the medial side of the patella. Variation of the vastus medialis obliquus insertion, MRI and cadaver study <https://pubmed.ncbi.nlm.nih.gov/18514881/>
+- Image from rad1-261227001218c-019: Image: Chida S et al. (2012), CC BY, via PubMed Central (PMC3410295). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3410295>. Published caption: "Computed tomography showing an intraosseous osteolytic lesion and soft tissue extension at the anterior part to the patella."
+
+## step1-26122715217d366b-17
+- The circumflex scapular artery usually arises from the subscapular artery, is a major vessel of the back of the shoulder and joins the suprascapular artery. Ekiz et al., Anatomical organisation of the circumflex scapular artery, Ann Anat 2027 <https://pubmed.ncbi.nlm.nih.gov/42962936/>
+- Scapular bone flaps can be supplied by the circumflex scapular artery through its periosteal branch. <https://pubmed.ncbi.nlm.nih.gov/37433202/>
+- Image from rad1-261226232471b-013: Image: Samanta DR et al. (2015), CC BY, via PubMed Central (PMC4553198). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4553198>. Published caption: "Contrast enhanced CT scan showing huge scapular swelling."
+
+## step1-26122715217d366b-16
+- The sternocleidomastoid muscle connects the manubrium of the sternum and the clavicle to the mastoid process and the occipital bone. Silawal, The sternocleidomastoid muscle variations: a mini literature review, Folia Morphol 2023 <https://pubmed.ncbi.nlm.nih.gov/35607877/>
+- Image from rad1-26122701228ad-011: Image: Udongwo N et al. (2021), CC BY, via PubMed Central (PMC8325918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325918>. Published caption: "CT scan showing expansile, lytic lesion involving the manubrium (red arrows)A - anterior"
+
+## step1-26122715217d366b-22
+- The lateral sacral arteries run among the presacral structures close to the front of the sacrum. Guvencer M et al. Surg Radiol Anat 2009 <https://pubmed.ncbi.nlm.nih.gov/18998043/>
+- Thirteen sacral dural arteriovenous fistulas were all supplied by lateral sacral arteries, which are seen on internal iliac angiography. <https://pubmed.ncbi.nlm.nih.gov/29025963/>
+- Image from rad1-2612262333cd6-071: Image: Alshahri J et al. (2021), CC BY, via PubMed Central (PMC8040199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040199>. Published caption: "Lumbar computed tomography indicated a large midline, destructive, osseous, sacrococcygeal mass with a large presacral mass with soft tissue components and linear calcification measuring 12.5 × 10.4 × 10.6 cm"
+
+## step1-26122715217d366b-28
+- The teres major originates from the dorsum of the inferior angle of the scapula. Variant insertion of the teres major muscle <https://pubmed.ncbi.nlm.nih.gov/23094211/>
+- Image from rad1-26122700570b5-069: Image: Kazakos CJ et al. (2006), CC BY, via PubMed Central (PMC1555585). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1555585>. Published caption: "Axial CT scan revealed a soft tissue mass localized in the lower scapular region with intralesional calcifications and a secondary osseous invasion of the lower scapula."
+
+## step1-26122715217d366b-15
+- The lumbar multifidus originates from the mammillary processes of the lumbar vertebrae and the posterior surface of the sacrum. Pictorial essay on ultrasound and MRI of paraspinal muscles for myofascial pain syndrome, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC11051048/>
+- Image from rad1-2612262319dac-020: Image: Vaishya R et al. (2015), CC BY, via PubMed Central (PMC4524749). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4524749>. Published caption: "Computer tomography (CT scan) showing a large lytic lesion involving the sacrum (Case #2)."
+
+## step1-26122715217d366b-06
+- The deep femoral (profunda femoris) artery is a branch of the femoral artery that supplies skin and muscles of the thigh and the upper femur. Dhaminirithika et al., Unveiling the secrets of the profunda femoris artery, Turk J Surg 2025 <https://pubmed.ncbi.nlm.nih.gov/40150944/>
+- Image from rad1-2612270025f03-025: Image: Lungu CN et al. (2022), CC BY, via PubMed Central (PMC9498625). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498625>. Published caption: "The CT angiographic scan of the lower limb shows the nodular formation with a vascular pedicle connected to the profound femoral artery. Blood vessels are also noticed inside (Supplemental Figure S1)."
+
+## step1-26122715217d366b-26
+- The internal oblique, external oblique and transversus abdominis attach to the lower ribs and to the iliac crest. Mehta et al., Side Strain and Impact Injuries at the Iliac Crest Attachment of Lateral Abdominal Wall Musculature <https://pubmed.ncbi.nlm.nih.gov/34556921/>
+- Image from rad1-2612262340ee7-021: Image: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Axial CT in bone density, demonstrates a lytic expansible lesion with cortical breakthrough at the left iliac bone (arrows) and a smaller one at the left sacral wing at the level of S2 (arrowhead)."
+
+## step1-26122715217d366b-27
+- The gracilis has an attachment area on the front of the pubis, close to the adductor longus and adductor brevis. Surface Mapping of the Musculotendinous Attachments at the Pubic Symphysis in Cadaveric Specimens <https://pubmed.ncbi.nlm.nih.gov/31395170/>
+- Image from rad1-2612262355a03-018: Image: Nakayama S et al. (2012), CC BY, via PubMed Central (PMC3517754). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517754>. Published caption: "Axial computed tomography of the pelvis demonstrating a solitary, lytic, expansile lesion in the left superior pubic ramus."
+
+## step1-26122715217d366b-03
+- The levator scapulae typically runs from the transverse process of the atlas to the superior angle of the scapula. Variant Prevertebral Muscle: Unique Cadaveric Findings <https://pubmed.ncbi.nlm.nih.gov/28959510/>
+- Image from rad1-2612262355772-005: Image: Onesti JK et al. (2011), CC BY, via PubMed Central (PMC3222610). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222610>. Published caption: "Preoperative CT scan demonstrating large scapular mass."
+
+## step1-26122715217d366b-01
+- Inside the hip capsule, the deep branch of the medial femoral circumflex artery runs along the femoral neck and divides into retinacular vessels. Gautier et al., Anatomy of the medial femoral circumflex artery and its surgical implications <https://pubmed.ncbi.nlm.nih.gov/10963165/>
+- Image from rad1-261226182224c-019: Image: Li Y et al. (2022), CC BY, via PubMed Central (PMC9098045). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098045>. Published caption: "Fracture classification and displacement degree.Radiograph showing a Delbet type-Ⅲ femoral neck fracture with significant displacement."
+
+## step1-26122715217d366b-02
+- Sciatic nerve injury is a rare but severe complication of dislocation of a total hip replacement. Near-Complete Transection of the Sciatic Nerve After Closed Reduction Attempt of a Dislocated Total Hip Arthroplasty <https://pubmed.ncbi.nlm.nih.gov/38274906/>
+- Image from rad1-2612262224c4e-016: Image: Lidder S et al. (2009), CC BY, via PubMed Central (PMC2767143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767143>. Published caption: "An anterioposterior radiograph of the pelvis showing degenerative changes of the left hip and the dislocated right Exeter total hip replacement, with the prosthetic femoral head articulating freely within a neoacetabulum."
+
+## step1-26122715217d366b-11
+- The short head of the biceps femoris arises from the linea aspera, the ridge on the back of the femoral shaft. George et al., Tensor fasciae suralis arising from linea aspera along with short head of biceps femoris <https://pubmed.ncbi.nlm.nih.gov/30984459/>
+- Image from rad1-26122701487e4-008: Image: Kothari SS et al. (2010), CC BY, via PubMed Central (PMC2831910). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831910>. Published caption: "A coronal computed tomography shows osteolytic lesion in the lower third of right femur."
+
+## step1-26122715217d366b-23
+- Posterior shoulder dislocation can cause an impression fracture of the anteromedial humeral head, called a reverse Hill-Sachs lesion. Alkaduhimi et al., Segmental Reconstruction of Reverse Hill-Sachs Lesions, Tech Hand Up Extrem Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/28441305/>
+- A reverse Hill-Sachs lesion is an anteromedial impression fracture of the humeral head and is commonly present with posterior shoulder dislocation. <https://pubmed.ncbi.nlm.nih.gov/38090925/>
+- Image from rad1-26122702027e8-093: Image: Daoudi A et al. (2020), CC BY, via PubMed Central (PMC7545983). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545983>. Published caption: "CT image showing a reverse Hill-Sachs lesion"
+
+## step1-26122715217d366b-20
+- Radiographic and clinical evidence shows that the upper half of the trapezius is supplied mainly by the transverse cervical artery. Panje, Myocutaneous trapezius flap, Head Neck Surg 1980 <https://pubmed.ncbi.nlm.nih.gov/7353952/>
+- The transverse cervical artery is one of the feeding arteries of the trapezius. <https://pubmed.ncbi.nlm.nih.gov/32813906/>
+- Image from rad1-26122700211e5-034: Image: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7661012). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7661012>. Published caption: "CT scan of sagittal section showing left trapezius muscle mass (white arrow)"
+
+## step1-26122715217d366b-00
+- A displaced lesser trochanter fragment of a pertrochanteric femur fracture can perforate the deep femoral (profunda femoris) artery. Secondary profunda femoris artery injury in a pertrochanteric femur fracture <https://pubmed.ncbi.nlm.nih.gov/31346724/>
+- Image from rad1-2612261925fa9-066: Image: van Hoef S et al. (2016), CC BY, via PubMed Central (PMC4893580). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893580>. Published caption: "Anteroposterior X-ray showing a pertrochanteric fracture of the left femur."
+
+## step1-261227152181af1c-10
+- The hallmark of a white adipocyte is a single, large lipid droplet. Maestri et al., Aerobic glycolysis drives differentiation of unilocular adipocytes, J Lipid Res 2026 <https://pubmed.ncbi.nlm.nih.gov/41850682/>
+- Image from rad1-2612262126cee-007: Image: Sharma PK et al. (2021), CC BY, via PubMed Central (PMC8412882). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412882>. Published caption: "Magnetic resonance imaging of the right ankle at presentation. The T1-weighted sagittal image demonstrated a 3 x 2.5 cm lytic lesion in the body of calcaneum (black arrow), with hyperintense signals characteristic of fatty tissue, in addition to minimal effusion in the plantar fascia and an intact calcaneum."
+
+## step1-261227152181af1c-21
+- The talus lacks muscular attachments and depends on a mostly extraosseous blood supply, which favors osteonecrosis after injury. Melenevsky et al., Talar Fractures and Dislocations, Radiographics 2015 <https://pubmed.ncbi.nlm.nih.gov/25969933/>
+- Image from rad1-26122622286c6-021: Image: Sahoo SS et al. (2021), CC BY, via PubMed Central (PMC8418272). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418272>. Published caption: "Magnetic resonance imaging of left ankle at presentation The T1 weighted image shows a hypointense lesion in the talus bone with surrounding marrow edema without any cortical breach (yellow arrow)."
+
+## step1-261227152181af1c-28
+- A Hill-Sachs lesion is an impression fracture of the posterolateral humeral head from impact with the anterior glenoid rim during shoulder subluxation or dislocation. Deutsch and Kroll, Decreased range of motion following arthroscopic remplissage, Orthopedics 2008 <https://pubmed.ncbi.nlm.nih.gov/19292311/>
+- Image from rad1-26122701228ad-085: Image: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Hill Sachs lesion. Axial gradient echo image through superior part of the humeral head shows Hill-Sachs lesion as a smooth impression on its posterior aspect (arrow)."
+
+## step1-261227152181af1c-18
+- Lipomas, including giant lipomas of the hand, are benign tumors that consist of mature adipocytes. Chatterton et al., An exceptionally large giant lipoma of the hand, BMJ Case Rep 2013 <https://pubmed.ncbi.nlm.nih.gov/23839616/>
+- Image from rad1-26122700481b8-003: Image: Shah RK et al. (2022), CC BY, via PubMed Central (PMC9238300). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238300>. Published caption: "Axial MRI view demonstrating volar and dorsal extension of the fatty lesion from the middle of the palm."
+
+## step1-261227152181af1c-15
+- The Achilles tendon is formed by the tendons of the medial and lateral gastrocnemius and the soleus and inserts on the calcaneal tuberosity. Naňka et al., Anatomy of the Achilles tendon, Orthopadie 2024 <https://pubmed.ncbi.nlm.nih.gov/39212710/>
+- Image from rad1-2612270122988-011: Image: Son IS et al. (2021), CC BY, via PubMed Central (PMC8667231). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8667231>. Published caption: "Left leg T2 weighted MRI coronal image showed increased signal intensity on T2 weighted image and diffuse enhancement in gastrocnemius muscle (white arrow)."
+
+## step1-261227152181af1c-09
+- The gluteus medius tendon has two insertion sites on the greater trochanter, the lateral facet and the superoposterior facet. Robertson et al., Anatomy and dimensions of the gluteus medius tendon insertion, Arthroscopy 2008 <https://pubmed.ncbi.nlm.nih.gov/18237695/>
+- Image from rad1-2612270012386-013: Image: Kapoor C et al. (2017), CC BY, via PubMed Central (PMC5323026). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5323026>. Published caption: "MRI T2-weighted section. Shows a lytic lesion in the proximal portion of the right femur."
+
+## step1-261227152181af1c-19
+- In cadaver arms the axillary nerve crossed the humerus an average of 1.7 cm from the surgical neck. Bono et al., Radial and axillary nerves, Clin Orthop Relat Res 2000 <https://pubmed.ncbi.nlm.nih.gov/10810486/>
+- Image from rad1-2612270055545-028: Image: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "MRI of the proximal humerus showing high signal of the bone and adjacent soft tissues."
+
+## step1-261227152181af1c-14
+- The quadratus femoris is an external rotator of the hip. Dalmau-Carolà, Myofascial pain syndrome affecting the quadratus femoris, Pain Pract 2010 <https://pubmed.ncbi.nlm.nih.gov/20158622/>
+- Image from rad1-2612262157ca5-065: Image: Chua E et al. (2022), CC BY, via PubMed Central (PMC8906143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906143>. Published caption: "Left quadratus femoris HADD in a 25-year-old female presenting with ischiofemoral impingement. Axial PD FS MRI shows a 6-mm low signal deposit within the left quadratus femoris muscle (arrow), associated with marked high signal and expansion in keeping with muscle oedema."
+
+## step1-261227152181af1c-01
+- The adductor canal contains the femoral vessels and the saphenous nerve. de Oliveira et al., The connective tissue of the adductor canal, J Anat 2009 <https://pubmed.ncbi.nlm.nih.gov/19245505/>
+- Image from rad1-261227011001a-029: Image: Ghani UHM et al. (2021), CC BY, via PubMed Central (PMC8338125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8338125>. Published caption: "MRI of right thigh showed heterogeneously enhancing mass at the anteromedial aspect of the right thigh as shown on the white arrow."
+
+## step1-261227152181af1c-11
+- The gastrocnemius and soleus tendons fuse into the Achilles tendon, which inserts on the back of the calcaneal tuberosity. Naňka et al., Anatomy of the Achilles tendon, Orthopadie 2024 <https://pubmed.ncbi.nlm.nih.gov/39212710/>
+- Image from rad1-26122700136a0-031: Image: Rustagi A et al. (2021), CC BY, via PubMed Central (PMC8323439). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8323439>. Published caption: "MRI showing the mass involving the calcaneum and subcutaneous tissue. MRI: Magnetic Resonance Imaging"
+
+## step1-261227152181af1c-29
+- Rice bodies are small fibrinous nodules that form with inflammation of synovial joints, bursae or tendon sheaths. Rush et al., Bilateral Subacromial-Subdeltoid Rice Bodies in the Shoulder, Case Rep Orthop 2024 <https://pubmed.ncbi.nlm.nih.gov/38601875/>
+- Image from rad1-26122700570b5-004: Image: Edison MN et al. (2016), CC BY, via PubMed Central (PMC5010379). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010379>. Published caption: "Magnetic Resonance Imaging (MRI) Imaging of a Shoulder Mass in a 28-Year-Old Female. A T2 fat-saturated sequence demonstrates a 10.6 cm hyperintense fluid collection (white arrowheads) with multiple foci of internal debris, consistent with rice body formation (black arrows)."
+
+## step1-261227152181af1c-00
+- Mechanical loads affect bone architecture, an idea known as Wolff's law; bone modeling and remodeling respond to strain in load-bearing bones such as the hip. Frost, A 2003 update of bone physiology and Wolff's Law for clinicians, Angle Orthod 2004 <https://pubmed.ncbi.nlm.nih.gov/15038485/>
+- Image from rad1-2612262157df4-030: Image: Lidder S et al. (2009), CC BY, via PubMed Central (PMC2767143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767143>. Published caption: "A radiograph of the right lateral hip showing the dislocated right Exeter total hip replacement, with the prosthetic femoral head articulating freely within a neoacetabulum."
+
+## step1-261227152181af1c-04
+- At L4 to L5 the femoral nerve lies within the psoas major in most people, so blood or fluid in the iliopsoas can irritate it and send pain to the front of the thigh. Lumbar plexus and psoas major muscle: not always as expected, Reg Anesth Pain Med 2008 <https://pubmed.ncbi.nlm.nih.gov/18299090/>
+- An iliopsoas hematoma causes groin and flank pain that spreads to the front of the thigh. <https://pubmed.ncbi.nlm.nih.gov/2336120/>
+- Image from rad1-26122700570b5-095: Image: Keikhaei B et al. (2011), CC BY, via PubMed Central (PMC3224508). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224508>. Published caption: "MRI scan shows a large hyper signal mass in the right iliopsoas muscle"
+
+## step1-26122715211f05b1-29
+- The posterior superior iliac spine is the preferred site for bone marrow aspiration and biopsy in adults. Madenberg et al., Bone Marrow Biopsies <https://pubmed.ncbi.nlm.nih.gov/43045177/>
+- Image from rad1-2612270034e74-018: Image: Ali HM (2018), CC BY, via PubMed Central (PMC6159151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Coronal T2 fast spin echo MR image showed heterogeneous, predominantly hyperintense lesion (white arrows) involving the right iliac wing and extending to the false pelvis, approaching the right paraspinal region and right gluteal region."
+
+## step1-26122715211f05b1-05
+- The flexor digitorum profundus runs to the distal phalanx, and isolated distal interphalangeal joint flexion tests whether its tendon is intact. Murphy and Mass, Zone I flexor tendon injuries, Hand Clin 2005 <https://pubmed.ncbi.nlm.nih.gov/15882595/>
+- Image from rad1-261227011003d-015: Image: Casal D et al. (2012), CC BY, via PubMed Central (PMC3514372). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514372>. Published caption: "Magnetic resonance image of a coronal section of the hand showing a large mass around the palmar structures of the hand, but with no bone involvement."
+
+## step1-26122715211f05b1-03
+- A Hill-Sachs lesion is an impression fracture of the posterolateral humeral head from impact with the anterior glenoid rim during shoulder subluxation or dislocation. Deutsch and Kroll, Decreased range of motion following arthroscopic remplissage, Orthopedics 2008 <https://pubmed.ncbi.nlm.nih.gov/19292311/>
+- Image from rad1-2612262315cd8-038: Image: Baudi P et al. (2017), CC BY, via PubMed Central (PMC5646151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5646151>. Published caption: "Measure of the lenght of Hill-Sachs lesion on CT sagittal view 55x46mm (150 x 150 DPI)."
+
+## step1-26122715211f05b1-02
+- At the greater sciatic notch, branches of the superior gluteal artery run directly against the periosteum of the ilium. Collinge et al., Relationship Between the Superior Gluteal Vessels and Nerve at the Greater Sciatic Notch, Orthopedics 2015 <https://pubmed.ncbi.nlm.nih.gov/26488790/>
+- Image from rad1-2612270148d27-032: Image: Prabhakar G et al. (2021), CC BY, via PubMed Central (PMC8437079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437079>. Published caption: "Coronal view of T1. MRI showing 6 cm x 5.6 cm x 4.5 cm mass along the right ilium extending into the ipsilateral sacroiliac joint.MRI showing 6 cm x 5.6 cm x 4.5 cm mass along the right ilium extending into the ipsilateral sacroiliac joint."
+
+## step1-26122715211f05b1-07
+- The serratus anterior arises from the first nine ribs and inserts on the costal surface of the medial border of the scapula. Martin and Fish, Scapular winging: anatomical review, diagnosis, and treatments, Curr Rev Musculoskelet Med 2008 <https://pubmed.ncbi.nlm.nih.gov/19468892/>
+- Image from rad1-2612270013f13-036: Image: Balani A et al. (2014), CC BY, via PubMed Central (PMC4190274). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190274>. Published caption: "T2 fast spin echo axial image showing well-defined hyperintense lesion (black asterisk) with the multilobulated hypointense bony excrescence (white asterisk) arising from inferior border of left scapula."
+
+## step1-26122715211f05b1-16
+- Injury to the gluteus medius muscle or the superior gluteal nerve can cause hip abductor insufficiency with weak abduction. Pearce, Abductor Insufficiency After Total Hip Replacement <https://pubmed.ncbi.nlm.nih.gov/35725034/>
+- Image from rad1-2612262246b51-002: Image: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Coronal T1-weighted MRI demonstrates decreased signal at the left iliac bone (arrows) and at the left sacral wing (curved arrow)."
+
+## step1-26122715211f05b1-20
+- Ramp lesions of the medial meniscus are common in knees with an anterior cruciate ligament injury, reported in 8% to 24% of cases in one review. Feroe et al., Management of Meniscus Pathology with Concomitant Anterior Cruciate Ligament Injury, Curr Rev Musculoskelet Med 2024 <https://pubmed.ncbi.nlm.nih.gov/38822979/>
+- Image from rad1-26122621264f7-036: Image: Willinger L et al. (2022), CC BY, via PubMed Central (PMC9033723). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033723>. Published caption: "Sagittal fat-suppressed proton density weighted MRI shows a separation of the posteromedial capsule and the posterior horn of the medial meniscus (ramp lesion, long →) and bone oedema at the posterior medial tibial plateau (thick →)"
+
+## step1-26122715211f05b1-06
+- The anterior cruciate ligament connects the femur to the tibia and is the primary restraint to anterior tibial translation. Moffat et al., Characterization of the anterior cruciate ligament-to-bone insertion site, Conf Proc IEEE Eng Med Biol Soc 2006 <https://pubmed.ncbi.nlm.nih.gov/17946954/>
+- Image from rad1-2612270148b85-021: Image: Curd ED et al. (2021), CC BY, via PubMed Central (PMC8121693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121693>. Published caption: "Sagittal T3 MRI image (proton density fat saturation) of knee showing large mass filling the notch of the knee and covering the ACL."
+
+## step1-26122715211f05b1-15
+- In cadaver hips the external iliac artery lay on average 6.6 to 15.3 mm from retractors placed at the anterior wall of the acetabulum. Sullivan et al., Safe Zones for Anterior Acetabular Retractor Placement, J Am Acad Orthop Surg 2019 <https://pubmed.ncbi.nlm.nih.gov/30676517/>
+- Image from rad1-2612270043fbd-061: Image: Lachance AD et al. (2021), CC BY, via PubMed Central (PMC7930501). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7930501>. Published caption: "Metal artifact reduction sequence (MARS) magnetic resonance imaging (MRI) demonstrates a distinct anterior hip mass (a), emanating from the hip joint and encroaching on the anterior vascular structures (b)."
+
+## step1-26122715211f05b1-11
+- At the front of the ankle, the anterior tibial artery runs with the deep peroneal (fibular) nerve in the anterior neurovascular bundle. Stotter et al., Anterocentral Portal in Ankle Arthroscopy <https://pubmed.ncbi.nlm.nih.gov/32546005/>
+- Image from rad1-2612270128199-018: Image: Essien F et al. (2021), CC BY, via PubMed Central (PMC8666948). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666948>. Published caption: "MRI right tibia‐fibula, coronal image, showing infiltrative enhancing lesion involving the distal tibia with satellite lesions suggested throughout the remainder of the tibia and central portion of the talus"
+
+## step1-26122715211f05b1-22
+- The best known insertion of the iliotibial band is on Gerdy's tubercle of the anterolateral tibia. Rajakulasingam et al., An accessory iliotibial band insertion, Skeletal Radiol 2021 <https://pubmed.ncbi.nlm.nih.gov/34075435/>
+- Image from rad1-261227000371d-049: Image: van der Wal WA et al. (2011), CC BY, via PubMed Central (PMC3141698). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141698>. Published caption: "T1-weighted magnetic resonance imaging scan of our patient. Axial spin echo T1-weighted pre-contrast magnetic resonance imaging (MRI) scan of the left knee reveals two well-delineated masses (arrows) with a homogeneous low signal intensity in the lateral retinaculum and in the lateral tibia plateau."
+
+## step1-26122715211f05b1-24
+- The deep branch of the medial femoral circumflex artery runs along the back and top of the femoral neck and divides into retinacular vessels that supply the head. Gautier et al., Anatomy of the medial femoral circumflex artery, J Bone Joint Surg Br 2000 <https://pubmed.ncbi.nlm.nih.gov/10963165/>
+- Image from rad1-2612270110f7f-067: Image: Nehme AH et al. (2012), CC BY, via PubMed Central (PMC3530226). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530226>. Published caption: "MR arthrogram of the right hip showing a lesion located at the base of the femoral neck."
+
+## step1-26122715211f05b1-23
+- Blocking the axillary nerve, which paralyzes the deltoid, lowers shoulder abduction strength to 76% at 0 degrees and 25% at 120 degrees of abduction. Hecker et al., Deltoid muscle contribution to shoulder flexion and abduction strength, J Shoulder Elbow Surg 2021 <https://pubmed.ncbi.nlm.nih.gov/32540315/>
+- Image from rad1-261226232471b-014: Image: Williams JL et al. (2020), CC BY, via PubMed Central (PMC7434258). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434258>. Published caption: "Magnetic resonance imaging of the right humerus demonstrates a large, heterogeneous mass (arrow) adjacent to the right humeral neck and head, which extends peripherally into the soft tissues, representing malignancy. Arrowhead denotes the normal humeral head."
+
+## step1-26122715211f05b1-09
+- The dorsalis pedis artery, the continuation of the anterior tibial artery, supplies the dorsum of the foot. Attinger et al., Angiosomes of the foot and ankle, Plast Reconstr Surg 2006 <https://pubmed.ncbi.nlm.nih.gov/16799395/>
+- Image from rad1-2612270122988-041: Image: Gulati V et al. (2012), CC BY, via PubMed Central (PMC3485492). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485492>. Published caption: "Coronal T1 MRI of right foot large subcutaneous soft tissue lesion anterolaterally (arrow) with a large prominent proximal feeding vessel (arrow)."
+
+## step1-26122715211f05b1-10
+- The lateral circumflex femoral artery supplies the greater trochanter and the vastus lateralis, as well as the head and neck of the femur. Tomaszewski et al., The variable origin of the lateral circumflex femoral artery, Folia Morphol 2017 <https://pubmed.ncbi.nlm.nih.gov/27714726/>
+- Image from rad1-261227014804b-099: Image: Sakamoto M et al. (2014), CC BY, via PubMed Central (PMC3971571). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971571>. Published caption: "T2-weighted image showing a high intensity lesion with partial low signal intensity, which extends from the lateral aspect of the greater trochanter to the anterior intermuscle of the thigh."
+
+## step1-26122715211f05b1-26
+- The NF1 gene encodes neurofibromin, which turns down RAS signaling; its loss keeps RAS active and promotes nerve sheath tumors. Lu et al., Neurofibromatosis Type 1: Genetic Mechanisms and Advances in Therapeutic Innovation, Cancers 2025 <https://pubmed.ncbi.nlm.nih.gov/41374990/>
+- Image from rad1-261226212503b-046: Image: Agnollitto PM et al. (2017), CC BY, via PubMed Central (PMC5487234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5487234>. Published caption: "32-year-old male patient with a history of neurofibromatosis, presenting with pain in the left leg and enlargement of the left gluteal region. Contrast-enhanced axial T1-weighted slice showing an expansile dumbbell-shaped formation (arrows) on the sciatic nerve in the region of the sciatic notch, consistent with malignant peripheral nerve sheath tumor, as was confirmed by histopathology."
+
+## step1-26122715211f05b1-12
+- Tarsal coalition is attributed to failure of segmentation and differentiation of the primitive mesenchyme. Kulik and Clanton, Tarsal coalition, Foot Ankle Int 1996 <https://pubmed.ncbi.nlm.nih.gov/8734800/>
+- Image from rad1-26122621269c7-079: Image: Awan O et al. (2015), CC BY, via PubMed Central (PMC4321666). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4321666>. Published caption: "Sagittal STIR unenhanced MR image of the right foot in a 17-year-old male with cuboid-navicular coalition reveals abnormal articulation between the cuboid and navicular as well as marrow edema along both sides of the coalition (arrows)."
+
+## step1-26122715211f05b1-25
+- The shaft of the ulna gets its blood from the anterior and posterior interosseous arteries, and the distal metaphysis from the end branches of the anterior one. Wright and Glowczewskie, Vascular anatomy of the ulna, J Hand Surg Am 1998 <https://pubmed.ncbi.nlm.nih.gov/9763252/>
+- Image from rad1-261227001077c-013: Image: Mohammadi A et al. (2012), CC BY, via PubMed Central (PMC3443572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443572>. Published caption: "T2 W coronal image showed a well-defined high signal ovoid intramedullary lesion measured 2*1 cm in the distal diaphysis of left ulnar bone that was protruding exophytically from medial surface of ulna bone."
+
+## step1-26122715211f05b1-04
+- The hamstring muscles, which flex the knee, are innervated by branches of the sciatic nerve. Farfán et al., Innervation patterns of hamstring muscles, Surg Radiol Anat 2024 <https://pubmed.ncbi.nlm.nih.gov/38652253/>
+- Image from rad1-2612270122988-077: Image: Elahi F et al. (2014), CC BY, via PubMed Central (PMC4082899). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082899>. Published caption: "Axial MRI-STIR of the pelvis without contrast. There is asymmetric high T2 signal and enlargement of the left sciatic nerve as seen on axial STIR image localized to pelvic region (marked by yellow arrow)."
+
+## step1-26122715211f05b1-08
+- The iliolumbar artery is the largest nutrient pedicle of the ilium and most often arises from the internal iliac artery. Rusu et al., The iliolumbar artery, Clin Anat 2010 <https://pubmed.ncbi.nlm.nih.gov/19918866/>
+- Image from rad1-2612270129fbf-019: Image: Stefanidis K et al. (2011), CC BY, via PubMed Central (PMC3033348). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033348>. Published caption: "Coronal STIR.MRI image shows an increased signal at the left iliac bone (arrows) and at the left sacral wing (curved arrow)."

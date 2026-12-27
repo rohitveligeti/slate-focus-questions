@@ -1,97 +1,132 @@
 {
  "run": "2612271521366cc6",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:04+00:00",
  "questions": {
   "rad1-26122700571c6-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass on SMA angiogram, no organ given"
   },
   "rad1-26122701049c3-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver facts used up"
   },
   "rad1-2612262158f09-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver cancer facts used up"
   },
   "rad1-2612261630c29-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "liver facts used up"
   },
   "rad1-2612270004f09-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, no organ"
   },
   "rad1-2612270002330-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-013": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-089": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass at the arrow looks like the right kidney"
   },
   "rad1-2612270048b26-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no organ"
   },
   "rad1-2612261630c29-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass looks like the gallbladder"
   },
   "rad1-26122621239dc-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two large organs, no cause"
   },
   "rad1-261226232956d-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal lesion, no organ"
   },
   "rad1-26122700353e0-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no organ given"
   },
   "rad1-261226202563a-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bright bile duct next to the duct stones confuses the finding"
   },
-  "rad1-2612270013fb3-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-032": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-035": {
-   "status": "claimed"
+  "rad1-2612262337178-022": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-15",
+   "fact": "ovarian-artery-aneurysm-e471b7"
   },
   "rad1-2612262246b51-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521366cc6-24",
+   "fact": "mass-in-the-rectus-abdominis-muscle-f96485"
   },
-  "rad1-26122701224d4-021": {
-   "status": "claimed"
+  "rad1-2612262246b51-032": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-21",
+   "fact": "mass-in-the-head-of-the-pancreas-3f1851"
+  },
+  "rad1-2612261616ac3-013": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-08",
+   "fact": "large-mass-in-the-spleen-3d4837"
+  },
+  "rad1-2612270013fb3-028": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-20",
+   "fact": "left-adrenal-area-mass-87a78f"
+  },
+  "rad1-2612270028b94-090": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-04",
+   "fact": "dilated-common-bile-duct-464616"
+  },
+  "rad1-2612270129fbf-003": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-17",
+   "fact": "thickened-stomach-wall-04fc9c"
   },
   "rad1-2612262157df4-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521366cc6-26",
+   "fact": "recurrent-cystic-liver-tumor-03cc85"
   },
-  "rad1-26122701228ad-038": {
-   "status": "claimed"
+  "rad1-26122617256b0-089": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-09",
+   "fact": "fluid-collection-in-the-wall-of-the-pylo-ea07b3"
   },
   "rad1-261227014824b-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521366cc6-28",
+   "fact": "lesion-in-the-pancreatic-head-1e847c"
   },
   "rad1-2612270148fb2-024": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521366cc6-29",
+   "fact": "replaced-right-hepatic-artery-83cdab"
+  },
+  "rad1-26122701228ad-038": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-27",
+   "fact": "dilated-small-bowel-loops-01b31b"
+  },
+  "rad1-261227014804b-044": {
+   "status": "used",
+   "question": "step1-2612271521366cc6-22",
+   "fact": "large-right-adrenal-mass-b706ce"
   }
  }
 }

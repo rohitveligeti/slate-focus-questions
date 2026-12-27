@@ -1,97 +1,114 @@
 {
  "run": "26122715214162da",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:20+00:00",
  "questions": {
-  "rad1-2612262041548-096": {
-   "status": "claimed"
-  },
   "rad1-26122700429ad-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-032": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-015": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-046": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "close view of a mass without the landmarks needed to place it"
   },
   "rad1-26122700571c6-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "paranasal sinuses only, no sinus or side stated"
   },
   "rad1-2612262246b51-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in several bones, no single place or cause"
   },
   "rad1-2612261525fd4-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-008": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption gives neither a place nor a diagnosis"
   },
   "rad1-2612270148d27-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Closing the eyelids tightly"
+  },
+  "rad1-2612270042f42-046": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612270021c89-014": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-2612270042188-013": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-2612270002330-032": {
+   "status": "failed",
+   "note": "tester chose Feeling in the lower lip"
+  },
+  "rad1-26122701488a3-021": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612262041548-096": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-2612270148148-098": {
+   "status": "failed",
+   "note": "confidence 60; The optic nerve and ophthalmic artery pass through the optic canal, which is not offered; the superior orbital fissure is wrong for this finding"
+  },
+  "rad1-2612262124a08-062": {
+   "status": "used",
+   "question": "step1-26122715214162da-23",
+   "fact": "soft-tissue-mass-over-the-front-of-the-l-d5545a"
+  },
+  "rad1-26122701105c1-016": {
+   "status": "used",
+   "question": "step1-26122715214162da-09",
+   "fact": "right-thyroid-lobe-mass-bcd73c"
+  },
+  "rad1-2612270148bae-044": {
+   "status": "used",
+   "question": "step1-26122715214162da-21",
+   "fact": "mass-expanding-the-nasal-septum-765f03"
+  },
+  "rad1-2612262126cee-008": {
+   "status": "used",
+   "question": "step1-26122715214162da-25",
+   "fact": "elongated-styloid-processes-98a63c"
+  },
+  "rad1-26122615209e0-032": {
+   "status": "used",
+   "question": "step1-26122715214162da-26",
+   "fact": "nasal-cavity-tumor-along-the-olfactory-f-0d6237"
+  },
+  "rad1-2612270110f7f-052": {
+   "status": "used",
+   "question": "step1-26122715214162da-17",
+   "fact": "mass-involving-the-left-jugular-canal-b75907"
+  },
+  "rad1-261227014824b-015": {
+   "status": "used",
+   "question": "step1-26122715214162da-04",
+   "fact": "right-thyroid-tumor-be042e"
+  },
+  "rad1-2612270035faf-074": {
+   "status": "used",
+   "question": "step1-26122715214162da-13",
+   "fact": "ulcerated-lesion-at-the-base-of-the-tong-a4bae7"
+  },
+  "rad1-261227002808b-047": {
+   "status": "used",
+   "question": "step1-26122715214162da-07",
+   "fact": "abnormal-supraclavicular-lymph-nodes-ff4640"
   },
   "rad1-26122700286f3-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715214162da-29",
+   "fact": "submandibular-sialadenitis-6f312b"
+  },
+  "rad1-2612270049eeb-043": {
+   "status": "used",
+   "question": "step1-26122715214162da-19",
+   "fact": "enlarged-adenoids-ef1d9e"
   }
  }
 }

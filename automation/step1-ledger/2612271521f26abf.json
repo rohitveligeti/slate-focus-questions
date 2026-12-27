@@ -1,43 +1,64 @@
 {
  "run": "2612271521f26abf",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:24+00:00",
  "questions": {
-  "rad1-2612261616ac3-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-059": {
-   "status": "claimed"
-  },
   "rad1-26122700545a0-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged silhouette only, no cause or chamber in the caption"
   },
   "rad1-2612270013fb3-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart only, no cause or chamber in the caption"
   },
   "rad1-261226161402e-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart only, no cause or chamber in the caption"
+  },
+  "rad1-2612261630c29-001": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 44%"
+  },
+  "rad1-2612262355a03-059": {
+   "status": "failed",
+   "note": "also defensible: Coronary sinus opening"
+  },
+  "rad1-2612270049eeb-058": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Left bundle branch"
+  },
+  "rad1-2612270049eeb-004": {
+   "status": "used",
+   "question": "step1-2612271521f26abf-07",
+   "fact": "mass-in-the-right-atrium-and-superior-ve-6632de"
+  },
+  "rad1-2612270005409-041": {
+   "status": "used",
+   "question": "step1-2612271521f26abf-04",
+   "fact": "left-atrial-mass-bc8eb1"
+  },
+  "rad1-2612270045296-014": {
+   "status": "used",
+   "question": "step1-2612271521f26abf-06",
+   "fact": "right-atrial-thrombus-3aa0b5"
+  },
+  "rad1-2612270042188-078": {
+   "status": "used",
+   "question": "step1-2612271521f26abf-01",
+   "fact": "pulmonary-embolism-216049"
+  },
+  "rad1-2612261616ac3-080": {
+   "status": "used",
+   "question": "step1-2612271521f26abf-00",
+   "fact": "pericardial-effusion-c282dc"
+  },
+  "rad1-2612262340ee7-072": {
+   "status": "used",
+   "question": "step1-2612271521f26abf-05",
+   "fact": "dilated-cardiomyopathy-8dc471"
   }
  }
 }

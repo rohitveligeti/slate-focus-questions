@@ -1,97 +1,109 @@
 {
  "run": "2612271521d8d2eb",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:15+00:00",
  "questions": {
-  "rad1-2612262125fd6-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-075": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-045": {
-   "status": "claimed"
-  },
   "rad1-261226232956d-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-035": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy ground-glass change, no cause"
   },
   "rad1-2612270048fb6-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodes in many mediastinal stations, no single place"
   },
   "rad1-2612270116d5a-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause"
   },
   "rad1-26122700592be-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no mediastinal station for the node"
   },
   "rad1-2612262355796-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "miliary pattern with patchy opacities, no cause"
   },
   "rad1-2612270148433-005": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass in both lungs, no cause"
   },
   "rad1-2612262355a03-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung mass with no side or lobe in the caption"
   },
   "rad1-2612270027dcf-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-044": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-003": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-024": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right lung mass with no lobe in the caption"
   },
   "rad1-2612262157df4-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid, hilar mass and pleural masses together, no cause"
   },
   "rad1-2612270003ea2-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left lung mass with no lobe in the caption"
   },
   "rad1-2612270021e10-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny nodule, and no place in the caption"
+  },
+  "rad1-2612262224c4e-014": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612262045e18-044": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Superior vena cava; The mass spans the level of the minor fissure on this single coronal slice, so the lobe is uncertain: middle lobe gives right atrium, upper lobe gives superior vena cava"
+  },
+  "rad1-26122701223d8-081": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Right superior pulmonary vein; The mass could be mediastinal or arise in the right upper lobe on this single slice, so azygos vein and right superior pulmonary vein are both defensible"
   },
   "rad1-2612270148bae-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-28",
+   "fact": "large-left-chest-mass-with-shift-to-the-36059e"
   },
-  "rad1-26122700545a0-070": {
-   "status": "claimed"
+  "rad1-2612262125fd6-012": {
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-00",
+   "fact": "massive-pleural-effusion-ac867c"
+  },
+  "rad1-261227014814c-003": {
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-21",
+   "fact": "suspicious-mass-in-the-left-lower-lobe-dc63cf"
+  },
+  "rad1-2612270122205-014": {
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-17",
+   "fact": "right-lower-lobe-lung-mass-b53898"
+  },
+  "rad1-261226202563a-024": {
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-15",
+   "fact": "left-lung-consolidation-e86a0f"
+  },
+  "rad1-2612262157df4-006": {
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-09",
+   "fact": "mass-beside-the-spine-in-the-back-of-the-288825"
+  },
+  "rad1-26122616178d9-040": {
+   "status": "used",
+   "question": "step1-2612271521d8d2eb-02",
+   "fact": "cavitary-lung-lesion-283db8"
   }
  }
 }

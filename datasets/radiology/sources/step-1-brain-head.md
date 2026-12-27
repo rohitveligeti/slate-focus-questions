@@ -3698,3 +3698,129 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271449620d21-27
 - Multiciliated ependymal cells line the cerebral ventricles and move cerebrospinal fluid by the beating of their cilia. Groh et al., Multiciliated ependymal cells: an update on biology and pathology in the adult brain, Acta Neuropathol 2024 <https://pubmed.ncbi.nlm.nih.gov/39254862/>
 - Image from rad1-2612270042f42-014: Image: Sieg EP et al. (2016), CC BY, via PubMed Central (PMC5156626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5156626>. Published caption: "Initial MRI (pre-contrast)T1 axial pre-contrast MRI showing a hypodense lesion in the left lateral ventricle."
+
+## step1-2612271521485da9-15
+- The vestibulocochlear nerve crosses the internal auditory canal between the inner ear and the brainstem. The Vestibulocochlear Nerve: Anatomy and Pathology, 2023 <https://pubmed.ncbi.nlm.nih.gov/37055143/>
+- Image from rad1-2612270002330-009: Image: Bertot B et al. (2017), CC BY, via PubMed Central (PMC5790211). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5790211>. Published caption: "Axial fast imaging employing steady-state acquisition (FIESTA) sequence magnetic resonance imaging (MRI)Image demonstrates a 17-mm hyperintense mass in the left cerebellopontine angle (CPA) with moderate mass effect on brainstem and surrounding structures. Arrow highlights involvement of cranial nerves VII and VIII."
+
+## step1-2612271521485da9-18
+- Fibers from the prefrontal cortex of both hemispheres pass through the genu and rostrum of the corpus callosum. Park et al., Corpus callosal connection mapping, Hum Brain Mapp 2008 <https://pubmed.ncbi.nlm.nih.gov/17133394/>
+- Image from rad1-2612270128199-054: Image: Paidipati Gopalkishna Murthy K (2014), CC BY, via PubMed Central (PMC4190267). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190267>. Published caption: "Post-Gadolinium axial T1 weighted image showing lack of enhancement of the hypointense lesions involving the corpus callosum (white arrow)."
+
+## step1-2612271521485da9-22
+- Fiber tracking in people shows that fibers through the splenium of the corpus callosum reach the occipital cortex through the forceps major and the tapetum. Caspers et al., Target sites for transcallosal fibers in human visual cortex, Cortex 2015 <https://pubmed.ncbi.nlm.nih.gov/25697048/>
+- Image from rad1-2612270202110-010: Image: Mimouni Y et al. (2022), CC BY, via PubMed Central (PMC9248999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9248999>. Published caption: "Brain magnetic resonance imaging performed before the antibiotic therapy (axial section, fluid-attenuated inversion recovery (FLAIR) imaging).FLAIR shows a focal, isolated, ovoid, hyperintense signal on the splenium of the corpus callosum (arrow)."
+
+## step1-2612271521485da9-10
+- Chronic hypoparathyroidism is associated with calcification of the basal ganglia, found in 25% of 142 patients. Zavatta et al., Basal Ganglia Calcification Is Associated With Local and Systemic Metabolic Mechanisms in Adult Hypoparathyroidism, J Clin Endocrinol Metab 2021 <https://pubmed.ncbi.nlm.nih.gov/33788935/>
+- Image from rad1-2612262355a03-002: Image: Menon B et al. (2009), CC BY, via PubMed Central (PMC2812743). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2812743>. Published caption: "Plain CT head shows bilateral calcification in the anterior lentiform nucleus, caudate nucleus, and dentate nucleus of cerebellum"
+
+## step1-2612271521485da9-16
+- In human specimens, the posterior inferior cerebellar artery supplied most of the choroid plexus in the roof and the median opening of the fourth ventricle. Sharifi et al., The choroid plexus of the fourth ventricle and its arteries, Folia Morphol 2005 <https://pubmed.ncbi.nlm.nih.gov/16228955/>
+- Image from rad1-261227001218c-075: Image: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "Enhanced MRI brain (T1) axial post-contrast showing an ill-defined lesion in the fourth ventricle (yellow arrow)"
+
+## step1-2612271521485da9-25
+- In a series of lobar brain hemorrhages, bleeding in the occipital lobe caused dense hemianopia. Ropper and Davis, Lobar cerebral hemorrhages: acute clinical syndromes in 26 cases <https://pubmed.ncbi.nlm.nih.gov/7425568/>
+- Image from rad1-26122701224d4-041: Image: Chin RI et al. (2017), CC BY, via PubMed Central (PMC5385231). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385231>. Published caption: "Axial images of diffusion-weighted MRI of the brain with contrast showing hyperintensity in the temporal and occipital lobes."
+
+## step1-2612271521485da9-29
+- A sellar tumor that extended above the sella and pressed on the optic chiasm caused progressive bitemporal hemianopia. Vezzosi et al., Primary sellar melanocytic tumor, Pituitary 2009 <https://pubmed.ncbi.nlm.nih.gov/18034307/>
+- Image from rad1-2612270012860-010: Image: Alghamdi K et al. (2021), CC BY, via PubMed Central (PMC8487248). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487248>. Published caption: "T1-weighted brain MRI post-contrast sagittal view shows the large sellar/supraseller mass engulfing the anterior portion of the circle of the Willis with extension to the third ventricle."
+
+## step1-2612271521485da9-20
+- A lesion of the motor fibers in the posterior limb of the internal capsule causes weakness of the opposite side of the body. StatPearls, Neuroanatomy, Internal Capsule <https://www.statpearls.com/point-of-care/886>
+- Image from rad1-2612270129bb7-018: Image: Truzzi GM et al. (2021), CC BY, via PubMed Central (PMC8663728). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8663728>. Published caption: "MRI of the brain shows a residual lesion in the left nucleocapsular region (red arrow)."
+
+## step1-2612271521485da9-17
+- Lesions of the left posterior parietal lobule (angular gyrus) can cause Gerstmann syndrome: left-right disorientation, acalculia, finger agnosia and agraphia. Vallar, Spatial neglect, Balint-Homes' and Gerstmann's syndrome, and other spatial disorders, CNS Spectr 2007 <https://pubmed.ncbi.nlm.nih.gov/17603404/>
+- Image from rad1-26122701487e4-004: Image: Kalita J et al. (2008), CC BY, via PubMed Central (PMC2771959). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771959>. Published caption: "Cranial MRI, T2 sequence shows hyperintense subcortical lesion in left parietooccipital region in a patient with chronic lymphocytic leukemia, following fluderabine therapy"
+
+## step1-2612271521485da9-28
+- Cerebrospinal fluid flows from the lateral ventricles to the third and fourth ventricles and then to the subarachnoid space. Ji et al., Ependymal cilia: physiology and role in hydrocephalus, Front Mol Neurosci 2022 <https://pubmed.ncbi.nlm.nih.gov/35903173/>
+- Image from rad1-2612270011c2d-075: Image: Amorim RP et al. (2022), CC BY, via PubMed Central (PMC9380847). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380847>. Published caption: "Brain T2-weighted MRI showing dilatation of the ventricular system and deviation of the septum pellucidum to the left (arrow showing the septum pellucidum and green line showing midline)"
+
+## step1-2612271521a539dd-27
+- Calcification that follows the gyri of the cerebral cortex, usually on one side, is a main feature of encephalotrigeminal angiomatosis. Feller et al., Encephalotrigeminal angiomatosis, SADJ 2003 <https://pubmed.ncbi.nlm.nih.gov/14964051/>
+- Image from rad1-2612262337178-015: Image: Gandhi M et al. (2009), CC BY, via PubMed Central (PMC2900036). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900036>. Published caption: "Lateral skull x-ray showing Tram Track calcifications in the left frontoparietal region"
+
+## step1-2612271521a539dd-19
+- Germ cell tumors arise from primordial germ cells, most often in the gonads or along the midline of the body. Weil BR, Billmire DF, Management of germ cell tumors in pediatric patients, Surg Oncol Clin N Am 2021 <https://pubmed.ncbi.nlm.nih.gov/33706903/>
+- Image from rad1-261226215690a-003: Image: Soleman J et al. (2021), CC BY, via PubMed Central (PMC8084800). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8084800>. Published caption: "Bifocal (suprasellar/pineal) germ cell tumor (BGCT): sagittal T1-contrast-enhanced MRI of a 13-year-old boy presenting with obstructive hydrocephalus and diabetes insipidus. MRI shows a “bifocal–pineal and suprasellar” tumor. A shunt was placed. CSF and blood markers (AFP + BHCG) were negative. Patient was treated for a presumed germinoma and is tumor-free for more than 5 years. One year after shunt insertion, he underwent an endoscopic third ventriculostomy (ETV) due to a shunt malfunction"
+
+## step1-2612271521a539dd-21
+- Radial glia that line the ventricles of the embryonic telencephalon give rise to all excitatory and inhibitory neurons of the cerebral cortex. Shohayeb et al., Conservation of neural progenitor identity and the emergence of neocortical neuronal diversity, Semin Cell Dev Biol 2021 <https://pubmed.ncbi.nlm.nih.gov/34083116/>
+- Image from rad1-2612262030e14-010: Image: Sasani M et al. (2009), CC BY, via PubMed Central (PMC2740260). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740260>. Published caption: "Coronal FLAIR image shows approximately 3 × 4 cm in diameters cystic mass in the left frontal lobe. Cystic mass has a nodulary portion with different signal at the medial wall."
+
+## step1-2612271521a539dd-24
+- Osteolytic bone lesions are the end result of osteoclast activity, which osteoblast-derived RANKL drives. Chen et al., Breast cancer metastasis to the bone: mechanisms of bone loss <https://pubmed.ncbi.nlm.nih.gov/21176175/>
+- Image from rad1-26122700552ed-014: Image: Healy CF et al. (2011), CC BY, via PubMed Central (PMC3200072). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200072>. Published caption: "Lateral radiograph skull: diffuse lytic lesions giving classical “pepper pot skull” appearance."
+
+## step1-2612271521a539dd-25
+- Osteoclasts are multinucleated bone-resorbing cells that come from the monocyte and macrophage lineage and form by repeated fusion of precursor cells. Takito and Nonaka, Osteoclasts at bone remodeling: order from order, Results Probl Cell Differ 2024 <https://pubmed.ncbi.nlm.nih.gov/37996681/>
+- Image from rad1-26122700136a0-011: Image: Idowu BM (2018), CC BY, via PubMed Central (PMC5799632). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799632>. Published caption: "Lateral plain radiograph of the skull showing diffuse osteolytic lesions scattered all over the calvarium"
+
+## step1-2612271521a539dd-05
+- More than 95% of the neurons in the striatum are GABAergic medium spiny neurons. Matamales et al., Striatal medium-sized spiny neurons, PLoS One 2009 <https://pubmed.ncbi.nlm.nih.gov/19274089/>
+- Image from rad1-2612270004f09-086: Image: Sharma N et al. (2022), CC BY, via PubMed Central (PMC8878572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8878572>. Published caption: "T2-weighted magnetic resonance image showing bilateral symmetric signal abnormality involving the caudate and putamen (blue arrows)."
+
+## step1-2612271521a539dd-07
+- The middle meningeal artery is an important branch that supplies the cranial dura mater. Chmielewski et al., Clinical importance of the middle meningeal artery, Folia Med Cracov 2013 <https://pubmed.ncbi.nlm.nih.gov/24858329/>
+- Image from rad1-2612262333cd6-043: Image: Lu YY et al. (2012), CC BY, via PubMed Central (PMC3522372). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522372>. Published caption: "Axial T1-weighted view of cranial MRI after intravenous administration of gadolinium. Pachymeningeal enhancement at the bilateral cerebral convexity with more irregular dural thickening at the left frontal convexity is demonstrated. This enhancement is due to small, thin-walled dilated blood vessels in the subdural zone"
+
+## step1-2612271521a539dd-20
+- The pericallosal part of the anterior cerebral artery supplies the front two thirds of the medial surface of the hemispheres and can end on the precuneus of the parietal lobe. Kakou et al., Microanatomy of the pericallosal arterial complex, J Neurosurg 2000 <https://pubmed.ncbi.nlm.nih.gov/11014546/>
+- Image from rad1-2612270129bb7-030: Image: Tuncer ZS et al. (2012), CC BY, via PubMed Central (PMC3539383). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3539383>. Published caption: "Cranial CT scan: lesion on the right parietal lobe."
+
+## step1-2612271521a539dd-17
+- The hypothalamus emerges from the ventral diencephalon. Byerly and Blackshaw, Vertebrate retina and hypothalamus development, Wiley Interdiscip Rev Syst Biol Med 2009 <https://pubmed.ncbi.nlm.nih.gov/20836003/>
+- Image from rad1-2612270122205-013: Image: Johns CE et al. (2020), CC BY, via PubMed Central (PMC7682679). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682679>. Published caption: "MRI of the pituitary w/wo contrast showed suprasellar mass arising from either the hypothalamus or less likely the chiasm."
+
+## step1-2612271521a539dd-11
+- The abducens nerve runs along the bony clivus between the pons and the cavernous sinus, so a lesion of the clivus can cause a sixth nerve palsy. Prostate cancer metastasis to clivus causing cranial nerve VI palsy (2007) <https://pubmed.ncbi.nlm.nih.gov/17258159/>
+- Image from rad1-2612270034e74-024: Image: Zribi A et al. (2020), CC BY, via PubMed Central (PMC7648472). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648472>. Published caption: "cerebro-spinal MRI, a locally aggressive lesion of the clivus invading the right cavernous sinus (coronal cut of brain)"
+
+## step1-2612271521a539dd-26
+- The parietal bone arises from paraxial mesoderm, while the frontal bone is of neural crest origin. Li, Activation of FGF signaling mediates proliferative and osteogenic differences between neural crest derived frontal and mesoderm parietal derived bone (2010) <https://pubmed.ncbi.nlm.nih.gov/21124973/>
+- Image from rad1-2612270017c2a-039: Image: Kilaikode S et al. (2013), CC BY, via PubMed Central (PMC5649852). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649852>. Published caption: "X-ray of the skull showing lytic lesion in the right parietal region."
+
+## step1-2612271521a539dd-03
+- A subdural hygroma forms when the interface between the dura and the arachnoid separates. Lee KS, et al. Origin of chronic subdural haematoma and relation to traumatic subdural lesions. 1998 <https://pubmed.ncbi.nlm.nih.gov/9839025/>
+- Image from rad1-2612262319dac-065: Image: El Soufi H et al. (2021), CC BY, via PubMed Central (PMC7875643). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875643>. Published caption: "Axial postcontrast T1-weighted MRI brain showing a subdural collection along the right convexity measuring up to 0.9 cm in thickness."
+
+## step1-2612271521a539dd-28
+- Most severe osteopetrosis is caused by defects in the proton pump or chloride channel that osteoclasts use to acidify the resorption lacuna. Osteopetrosis (review, PMC2654865) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2654865/>
+- Osteoclasts with defective proton pumps, chloride channels or carbonic anhydrase II cannot resorb bone effectively. <https://www.ncbi.nlm.nih.gov/books/NBK557529/>
+- Image from rad1-2612262355530-055: Image: Balan A et al. (2011), CC BY, via PubMed Central (PMC5030498). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5030498>. Published caption: "Lateral skull view showing increased radiopacity of the base of the skull, roof of the orbit and narrowing of the sella turcica. Increased radiopacity of maxilla and mandible with multiple unerrupted tooth buds. Note the typical “endobone” or bone within bone appearance in the cervical vertebrae."
+
+## step1-2612271521225e51-04
+- Osteoclasts are large, multinucleated, bone-resorbing cells that are central to many osteolytic diseases. AlQranei and Chellaiah, Osteoclastogenesis in periodontal diseases, J Oral Biosci 2020 <https://pubmed.ncbi.nlm.nih.gov/32081710/>
+- Osteoclasts play a central role in pathological bone resorption, including inflammatory bone disease and osteolysis caused by cancer cells. <https://pubmed.ncbi.nlm.nih.gov/32637413/>
+- Image from rad1-261227001077c-009: Image: Martinez-Cordero H et al. (2019), CC BY, via PubMed Central (PMC6561613). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6561613>. Published caption: "Multiple cranial lytic lesions."
+
+## step1-2612271521225e51-00
+- After an intracerebral hemorrhage, microglia and macrophages from the blood engulf and process the red blood cells that leaked into the brain. Zhao et al., Hematoma resolution as a therapeutic target: the role of microglia/macrophages, Stroke 2009 <https://pubmed.ncbi.nlm.nih.gov/19064796/>
+- Image from rad1-2612262125a3b-024: Image: Sun G et al. (2021), CC BY, via PubMed Central (PMC7907243). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7907243>. Published caption: "In the keyhole endoscopy group, the hematoma in the endoscopic channel has negative pressure relative to the remaining hematoma and brain tissue, thus forming a pressure gradient of “brain-hematoma-endoscopic channel”. Thus, the brain tissue further retracts, forcing the intracerebral hematoma to shift into the work channel area, and hematoma removal can be completed under synthetic action without any extraneous tissue exposure."
+
+## step1-2612271521225e51-09
+- The motor circuits of the basal ganglia are thought to facilitate desired movement and inhibit unwanted movement. Marsden, The functions of the basal ganglia, Brain 1994 <https://pubmed.ncbi.nlm.nih.gov/7922472/>
+- Image from rad1-261226232956d-005: Image: Karimzadeh P (2015), CC BY, via PubMed Central (PMC4322494). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4322494>. Published caption: "Abnormal Signal in Bilateral Basal Ganglia and Brain Atrophy in an MRI from a 4-year-old boy with propionic-acidemia"
+
+## step1-2612271521225e51-02
+- The dorsal raphe of the nuchal ligament is firmly attached to the external occipital protuberance and to the spinous process of C7. Mercer and Bogduk, Clinical anatomy of ligamentum nuchae, Clin Anat 2003 <https://pubmed.ncbi.nlm.nih.gov/14566894/>
+- Image from rad1-2612270011c2d-019: Image: Sharma R et al. (2016), CC BY, via PubMed Central (PMC5094824). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5094824>. Published caption: "Lateral X-ray of the skull, showing a large, ill-defined, well-demarcated, expansile, multiloculated osteolytic lesion in the occipital bone."
+
+## step1-2612271521225e51-13
+- The secretory epithelium of the choroid plexus is the predominant supplier of cerebrospinal fluid for the ventricles. Spector, A balanced view of choroid plexus structure and function (2015) <https://pubmed.ncbi.nlm.nih.gov/25747036/>
+- Image from rad1-2612270055a38-036: Image: Palmisciano P et al. (2022), CC BY, via PubMed Central (PMC9221214). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9221214>. Published caption: "[68Ga]Ga-DOTATOC PET/CT scan showing a left intraventricular lesion with high tracer uptake in a patient with a history of carcinoid. GK treatment was planned by contouring the margins of the lesion with tracer uptake."
+
+## step1-2612271521f7bfde-03
+- The diploe, the spongy layer of the skull bones, holds a blood-forming (hematopoietic) niche that supplies myeloid cells to the meninges. The emergence of the calvarial hematopoietic niche in health and disease, 2022 <https://pubmed.ncbi.nlm.nih.gov/35880587/>
+- Image from rad1-2612270042188-058: Image: Jain A et al. (2020), CC BY, via PubMed Central (PMC7590541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7590541>. Published caption: "Radiograph of the skull showing multiple osteolytic lesions giving a characteristic “pepper-pot” appearance."
+
+## step1-2612271521f7bfde-01
+- Growth hormone is made, stored and released by the somatotroph cells of the anterior pituitary gland. Yovich et al., The Concept of Growth Hormone Deficiency Affecting Clinical Prognosis in IVF, 2019 <https://pubmed.ncbi.nlm.nih.gov/31636602/>
+- Image from rad1-2612262157df4-060: Image: Asa SL et al. (2021), CC BY, via PubMed Central (PMC8196981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8196981>. Published caption: "Magnetic resonance imaging of mammosomatotroph tumor. The sella turcica is enlarged and contains a tumor that compresses the normal gland upwards and to the left; the tumor infiltrates laterally to invade the right cavernous sinus (white arrow)."
+
+## step1-2612271521f7bfde-02
+- The striatum and its connections control procedural or habit memory, while the hippocampus and nearby temporal structures control declarative memory. Izquierdo et al., The connection between the hippocampal and the striatal memory systems, Neurotox Res 2006 <https://pubmed.ncbi.nlm.nih.gov/17062373/>
+- Image from rad1-2612270148433-045: Image: Thapa L et al. (2022), CC BY, via PubMed Central (PMC9297353). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297353>. Published caption: "MRI (T2WI) of the brain showing abnormal hyperintensity in bilateral basal ganglia."

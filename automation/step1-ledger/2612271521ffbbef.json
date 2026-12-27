@@ -1,97 +1,135 @@
 {
  "run": "2612271521ffbbef",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:19+00:00",
  "questions": {
-  "rad1-2612270148148-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-083": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-043": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-005": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-022": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-011": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-076": {
-   "status": "claimed"
-  },
   "rad1-2612270012860-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "age and other scan record text are printed on the image"
   },
   "rad1-2612270122205-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-26122701102e7-050": {
+   "status": "failed",
+   "note": "also defensible: Masseter"
+  },
+  "rad1-2612270022437-016": {
+   "status": "failed",
+   "note": "also defensible: Ophthalmic artery; text alone: right at 30% and 42%"
+  },
+  "rad1-2612262337178-048": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Follicular dendritic cells"
+  },
+  "rad1-2612270021e10-006": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-261227014804b-005": {
+   "status": "failed",
+   "note": "'Numb upper lip' is a defensible second right option: the caption describes lytic destruction of the greater wing of the sphenoid, the bone pierced by the foramen rotundum, and maxillary nerve (V2) damage there numbs the upper lip; the explanation wrongly treats this as only an infraorbital nerve pr"
+  },
+  "rad1-2612270013fb3-083": {
+   "status": "failed",
+   "note": "also defensible: Follicles filled with colloid; text alone: right at 25% and 37%"
+  },
+  "rad1-2612270033928-010": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-23",
+   "fact": "mass-in-the-right-side-of-the-thyroid-ee906c"
+  },
+  "rad1-2612262354cff-011": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-18",
+   "fact": "lesion-in-the-ethmoid-sinus-c9efdb"
+  },
+  "rad1-2612270148148-090": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-00",
+   "fact": "deviated-nasal-septum-d47e53"
+  },
+  "rad1-26122621588e7-083": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-02",
+   "fact": "left-parotid-gland-tumor-8706d7"
+  },
+  "rad1-2612270110f8b-061": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-17",
+   "fact": "large-subcutaneous-abnormality-at-the-ba-ea0d92"
+  },
+  "rad1-26122621262b3-083": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-03",
+   "fact": "papillary-thyroid-carcinoma-80bea1"
+  },
+  "rad1-26122700274d4-068": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-22",
+   "fact": "thyroid-nodule-c3fb9d"
+  },
+  "rad1-261226232956d-054": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-07",
+   "fact": "right-supraclavicular-lymphadenopathy-aea38d"
   },
   "rad1-26122617256b0-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521ffbbef-29",
+   "fact": "subperiosteal-orbital-abscess-8d57e5"
+  },
+  "rad1-2612270003e25-027": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-25",
+   "fact": "foreign-body-in-the-nose-be52a1"
+  },
+  "rad1-26122621274b9-022": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-14",
+   "fact": "orbital-floor-fracture-8c8614"
+  },
+  "rad1-261227004211d-076": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-15",
+   "fact": "mass-in-the-oropharynx-55d4ba"
+  },
+  "rad1-2612270148474-022": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-26",
+   "fact": "dense-mass-of-the-left-maxilla-that-exte-13b092"
+  },
+  "rad1-261226232471b-076": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-19",
+   "fact": "dilated-left-superior-ophthalmic-vein-c17f4f"
+  },
+  "rad1-2612270012860-019": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-24",
+   "fact": "soft-tissue-mass-over-the-front-of-the-l-d5545a"
+  },
+  "rad1-2612270148fb2-049": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-11",
+   "fact": "masses-in-both-orbits-277916"
+  },
+  "rad1-26122700484c0-014": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-04",
+   "fact": "mass-in-the-posterior-ethmoid-and-spheno-e849dd"
+  },
+  "rad1-2612270148148-027": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-01",
+   "fact": "right-neck-mass-connected-to-a-branch-of-b87e8d"
+  },
+  "rad1-26122700274d4-059": {
+   "status": "used",
+   "question": "step1-2612271521ffbbef-27",
+   "fact": "enlarged-hilar-and-subcarinal-lymph-node-39f9c3"
   }
  }
 }

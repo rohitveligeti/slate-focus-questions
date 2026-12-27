@@ -1,97 +1,130 @@
 {
  "run": "26122715213f9135",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:05+00:00",
  "questions": {
-  "rad1-2612270055545-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-020": {
-   "status": "claimed"
-  },
-  "rad1-dx-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-024": {
-   "status": "claimed"
-  },
   "rad1-26122701228ad-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-011": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not name the bone, and the thin shell is faint"
   },
   "rad1-2612270048fb6-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the muscle cannot be recognized on this Doppler image"
   },
   "rad1-2612270004f09-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a fluid collection, not a bursa or cause"
   },
   "rad1-2612270129fbf-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no place or cause in the caption"
   },
   "rad1-261227012805a-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the shoulder cannot be recognized on the ultrasound"
   },
   "rad1-2612270122205-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the thigh site cannot be recognized on the ultrasound"
   },
   "rad1-26122700286f3-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the site cannot be recognized on this single ultrasound"
   },
   "rad1-261227002243c-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the forearm cannot be recognized on the ultrasound"
   },
   "rad1-2612270128a91-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small tendon sheath masses with no cause"
   },
   "rad1-2612270110fdf-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the clavicle cannot be recognized on the ultrasound"
   },
   "rad1-261227004912c-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "femoral nerve, hip flexion and insertion facts are used up"
   },
   "rad1-26122700211e5-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place or cause"
   },
-  "rad1-26122700136a0-060": {
-   "status": "claimed"
+  "rad1-26122621565ef-020": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
   },
   "rad1-261226232471b-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 31% and 34%"
+  },
+  "rad1-2612262009a3c-057": {
+   "status": "used",
+   "question": "step1-26122715213f9135-08",
+   "fact": "pathologic-fracture-through-a-finger-bon-3770da"
+  },
+  "rad1-2612261826e3b-001": {
+   "status": "used",
+   "question": "step1-26122715213f9135-01",
+   "fact": "dislocated-hip-replacement-ed126c"
+  },
+  "rad1-2612262125fd6-081": {
+   "status": "used",
+   "question": "step1-26122715213f9135-04",
+   "fact": "clavicle-fracture-882863"
+  },
+  "rad1-2612270202110-025": {
+   "status": "used",
+   "question": "step1-26122715213f9135-24",
+   "fact": "mass-within-a-thigh-muscle-f78dfb"
+  },
+  "rad1-dx-049": {
+   "status": "used",
+   "question": "step1-26122715213f9135-03",
+   "fact": "intertrochanteric-fracture-952c62"
+  },
+  "rad1-2612270042f42-024": {
+   "status": "used",
+   "question": "step1-26122715213f9135-09",
+   "fact": "tibiofibular-synostosis-4a7ef5"
+  },
+  "rad1-26122700136a0-060": {
+   "status": "used",
+   "question": "step1-26122715213f9135-28",
+   "fact": "clavicle-fracture-aceff9"
+  },
+  "rad1-2612270035faf-003": {
+   "status": "used",
+   "question": "step1-26122715213f9135-06",
+   "fact": "hallux-valgus-24527c"
+  },
+  "rad1-261227011003d-007": {
+   "status": "used",
+   "question": "step1-26122715213f9135-12",
+   "fact": "femoral-shaft-fracture-ebe263"
+  },
+  "rad1-2612262340ee7-052": {
+   "status": "used",
+   "question": "step1-26122715213f9135-07",
+   "fact": "lytic-and-sclerotic-lesions-of-the-right-86df90"
+  },
+  "rad1-2612270055545-066": {
+   "status": "used",
+   "question": "step1-26122715213f9135-00",
+   "fact": "hip-subluxation-501a4e"
   }
  }
 }

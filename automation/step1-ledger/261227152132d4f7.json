@@ -1,97 +1,123 @@
 {
  "run": "261227152132d4f7",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:02+00:00",
  "questions": {
-  "rad1-26122622286c6-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-095": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-062": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-080": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-082": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-061": {
-   "status": "claimed"
-  },
   "rad1-2612262246b51-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large abdominal mass; caption gives no organ or place"
   },
   "rad1-2612270148b85-008": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 45%"
+  },
+  "rad1-2612270148433-063": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 36%"
+  },
+  "rad1-2612262319dac-075": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 35%"
+  },
+  "rad1-261226212503b-030": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-26122701102e7-033": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612262340ee7-023": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Both mesenteric arteries; The compartment of origin (retroperitoneal or mesenteric) cannot be settled from this single slice, so more than one artery answer is defensible; The caption describes a retroperitoneal pelvic mass, but the explanation drops 'pelvic' and says the lumbar arteries normally bring the most blood to the region; the pelvis is supplied mainly by t"
+  },
+  "rad1-261227002793e-062": {
+   "status": "failed",
+   "note": "tester chose Its lining adds bicarbonate to bile; Dilated gas-filled colon is also prominent, so a student could reasonably pick the colon option"
+  },
+  "rad1-2612270011c2d-023": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612262237589-077": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Loss of ejaculation"
+  },
+  "rad1-2612270021c89-043": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-13",
+   "fact": "absent-spleen-92ba38"
+  },
+  "rad1-26122621262b3-055": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-03",
+   "fact": "mass-of-the-lesser-curvature-of-the-stom-ce52a2"
+  },
+  "rad1-2612262124a08-034": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-10",
+   "fact": "splenomegaly-b3f0d9"
+  },
+  "rad1-2612270025f03-080": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-11",
+   "fact": "coarse-calcifications-in-the-pancreatic-93710a"
+  },
+  "rad1-261226232471b-065": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-15",
+   "fact": "mass-in-the-skin-fat-of-the-right-lower-0d460e"
+  },
+  "rad1-2612270128a91-061": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-23",
+   "fact": "loculated-liver-mass-546caa"
+  },
+  "rad1-26122622286c6-075": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-00",
+   "fact": "free-air-in-the-abdomen-22524c"
+  },
+  "rad1-2612270110fdf-075": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-20",
+   "fact": "wall-thickening-at-the-hepatic-and-splen-28b9f2"
+  },
+  "rad1-2612270122205-092": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-26",
+   "fact": "bile-duct-stricture-eb7915"
+  },
+  "rad1-2612270122ba6-095": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-06",
+   "fact": "right-kidney-mass-fc8dd6"
+  },
+  "rad1-26122621588e7-082": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-14",
+   "fact": "dilated-bile-duct-inside-the-liver-247cdf"
+  },
+  "rad1-2612270028b94-035": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-19",
+   "fact": "mass-at-the-superior-mesenteric-plexus-233e41"
+  },
+  "rad1-26122621239dc-048": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-12",
+   "fact": "tumor-in-segment-3-of-the-liver-13f0ac"
+  },
+  "rad1-2612270035faf-044": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-21",
+   "fact": "fluid-collection-in-the-pancreatic-bed-f4b948"
+  },
+  "rad1-2612270148433-054": {
+   "status": "used",
+   "question": "step1-261227152132d4f7-02",
+   "fact": "mass-in-the-front-abdominal-wall-693e11"
   }
  }
 }

@@ -1,97 +1,91 @@
 {
  "run": "2612271521da0798",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:17+00:00",
  "questions": {
-  "rad1-26122621254a9-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-039": {
-   "status": "claimed"
-  },
   "rad1-26122701104e8-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause or single place"
   },
   "rad1-2612270013f13-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause or single place"
   },
   "rad1-2612270148bae-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause or single place"
   },
   "rad1-2612262355530-007": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause or single place"
   },
   "rad1-2612270055545-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-080": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-013": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause or single place"
   },
   "rad1-26122701223de-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "soft tissue of the upper back, no muscle or structure named"
   },
   "rad1-2612270013f13-096": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass with no compartment given"
   },
   "rad1-261227000374e-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large left chest mass, tissue or space not given"
+  },
+  "rad1-2612270003e25-080": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227004211d-007": {
+   "status": "used",
+   "question": "step1-2612271521da0798-19",
+   "fact": "spiculated-breast-lesion-e22dc0"
+  },
+  "rad1-2612270128199-007": {
+   "status": "used",
+   "question": "step1-2612271521da0798-09",
+   "fact": "mass-in-the-front-chest-wall-invading-th-917750"
+  },
+  "rad1-2612262224c4e-070": {
+   "status": "used",
+   "question": "step1-2612271521da0798-24",
+   "fact": "thymic-tumor-9d116c"
+  },
+  "rad1-26122700546c0-021": {
+   "status": "used",
+   "question": "step1-2612271521da0798-23",
+   "fact": "left-lung-apex-mass-aa51df"
   },
   "rad1-2612262315cd8-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521da0798-26",
+   "fact": "pectoralis-major-tear-3b19d2"
   },
-  "rad1-2612262355530-018": {
-   "status": "claimed"
+  "rad1-2612270029119-052": {
+   "status": "used",
+   "question": "step1-2612271521da0798-11",
+   "fact": "left-lung-nodule-4f5fec"
   },
-  "rad1-2612270034181-025": {
-   "status": "claimed"
+  "rad1-2612262220634-013": {
+   "status": "used",
+   "question": "step1-2612271521da0798-18",
+   "fact": "left-perihilar-mass-1fc6f4"
   },
-  "rad1-2612270129fbf-028": {
-   "status": "claimed"
+  "rad1-26122701223de-072": {
+   "status": "used",
+   "question": "step1-2612271521da0798-10",
+   "fact": "dilated-esophagus-8b7377"
   }
  }
 }

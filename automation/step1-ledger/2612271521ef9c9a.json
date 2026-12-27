@@ -1,97 +1,140 @@
 {
  "run": "2612271521ef9c9a",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:24+00:00",
  "questions": {
-  "rad1-2612261616ac3-003": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-070": {
-   "status": "claimed"
-  },
   "rad1-2612270049603-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "fetal heart masses, caption gives no cause"
   },
   "rad1-2612262356905-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-044": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left heart chamber facts used up or already tested in this folder"
   },
   "rad1-2612270110410-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "tricuspid valve facts already tested in this folder"
   },
   "rad1-26122700571c6-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Right ventricular overload; text alone: right at 27% and 36%"
   },
-  "rad1-2612262356905-055": {
-   "status": "claimed"
+  "rad1-2612270021c89-070": {
+   "status": "failed",
+   "note": "also defensible: High right atrial pressure"
   },
-  "rad1-2612270122205-050": {
-   "status": "claimed"
+  "rad1-2612270148d27-088": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Phrenic nerve; Phrenic nerve also runs along the lateral pericardium at the arrowed area, so two answers are defensible"
+  },
+  "rad1-261226215676c-026": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: High right atrial pressure; The stem gives leg swelling as the complaint, but the caption says this 58-year-old woman returned with chest pain 12 days after discharge following an acute MI."
+  },
+  "rad1-26122700274d4-070": {
+   "status": "failed",
+   "note": "The stem asks about 'the abnormal chamber', but the caption calls both chambers abnormal (RV much enlarged, LV very small at 31 mm), so 'Aortic valve' (outflow of the abnormally small LV) is a second defensible answer; the stem should say 'enlarged chamber'."
+  },
+  "rad1-261227004912c-041": {
+   "status": "failed",
+   "note": "also defensible: Phrenic nerve; Two defensible answers: the right phrenic nerve runs along the pericardium over the right atrium, so 'Phrenic nerve' also fits 'in or beside' the area, along with the AV node; 'Phrenic nerve' is a second right option for 'in or beside' the right atrium, because the right phrenic nerve runs on the pericardium along the superior vena cava, cavoatrial junction and righ"
+  },
+  "rad1-2612270043fbd-049": {
+   "status": "failed",
+   "note": "tester chose Fragments travel to the lungs; The caption describes a mass that protrudes into the left ventricle during diastole, which implies it comes through or from the mitral valve or left atrium, but the explanation states it is 'a long mass in the left ventricle'; a mass crossing the mitral valve can also keep the leaflets from meeting,"
+  },
+  "rad1-2612270122988-064": {
+   "status": "failed",
+   "note": "also defensible: Three leaflets with chordae; text alone: right at 55% and 40%"
+  },
+  "rad1-2612270148fb2-095": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Three leaflets with chordae; finding not visible; Unlabelled single echo frame: cannot tell whether the mass sits on the pulmonic or the tricuspid valve, and both are options"
+  },
+  "rad1-2612270128199-065": {
+   "status": "failed",
+   "note": "also defensible: Fragments travel to the brain; The tricuspid distractor is rejected because a dilated right atrium is 'not the finding here', but the caption reports bilateral atrial enlargement, so the reason is false and functional tricuspid regurgitation becomes a plausible second answer."
+  },
+  "rad1-2612262135cc8-032": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: High right ventricular afterload; The sac projects anteriorly behind the sternum, away from the superior vena cava; compression of the right ventricular outflow or pulmonary artery (high right ventricular afterload) is also defensible"
   },
   "rad1-2612270148433-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: High right ventricular afterload"
+  },
+  "rad1-2612261815c73-086": {
+   "status": "failed",
+   "note": "also defensible: Circumflex artery; Red and white arrows mark two different findings and the stem does not say which arrow is meant; Esophagus is a second right option: the stem asks what lies 'in or beside' the pericardial effusion, and the esophagus runs directly behind the pericardium at the left atrium (PMID 16129790, https://doi.org/10.1161/CIRCULATIONAHA.105.551291), so the reason that it is"
+  },
+  "rad1-2612270110410-056": {
+   "status": "failed",
+   "note": "also defensible: Two leaflets with chordae"
+  },
+  "rad1-2612270122205-050": {
+   "status": "failed",
+   "note": "also defensible: Lower left sternal border; The murmur type is not specified, and an oscillating aortic valve mass often causes aortic regurgitation, whose murmur is usually heard best along the left sternal border, so 'Lower left sternal border' is a defensible second answer and calling it only the tricuspid area is incomplete."
+  },
+  "rad1-2612262356905-055": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Fragments travel to the lungs; finding not visible; Arrows mark both right heart chambers: dilation favours tricuspid regurgitation, but clot in the chambers would make pulmonary embolization equally right"
+  },
+  "rad1-2612261616ac3-003": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 47%"
+  },
+  "rad1-26122700429ad-022": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-23",
+   "fact": "right-atrial-thrombus-6d6fd3"
+  },
+  "rad1-26122701223de-032": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-17",
+   "fact": "mass-on-the-tricuspid-valve-35f1f6"
+  },
+  "rad1-2612270128a91-005": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-12",
+   "fact": "right-atrial-aneurysm-b521eb"
+  },
+  "rad1-2612270012e3a-010": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-21",
+   "fact": "left-ventricular-thrombus-a91acb"
+  },
+  "rad1-2612262237589-008": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-03",
+   "fact": "aortic-dissection-a5de99"
+  },
+  "rad1-2612270110fdf-044": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-25",
+   "fact": "thickened-mitral-valve-obstructing-flow-bb2884"
+  },
+  "rad1-2612270017c2a-016": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-15",
+   "fact": "tumor-in-the-left-atrium-331055"
+  },
+  "rad1-2612270034e74-044": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-18",
+   "fact": "dilated-cardiomyopathy-8dc471"
+  },
+  "rad1-2612270048b26-065": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-10",
+   "fact": "right-ventricular-mass-5fcf9b"
+  },
+  "rad1-2612270048fb6-073": {
+   "status": "used",
+   "question": "step1-2612271521ef9c9a-13",
+   "fact": "mass-pressing-on-the-left-atrium-846475"
   }
  }
 }

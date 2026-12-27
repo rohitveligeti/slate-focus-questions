@@ -1,97 +1,148 @@
 {
  "run": "261227152181af1c",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:06+00:00",
  "questions": {
-  "rad1-2612262157df4-030": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-029": {
-   "status": "claimed"
-  },
   "rad1-26122701105c1-002": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-099": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed fatty and non-fatty thigh mass, no diagnosis and only 'right thigh' as the place"
   },
   "rad1-261227014814c-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a mass, with no place"
   },
   "rad1-26122701224d4-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a myxoid and fibrous pattern, with no place or diagnosis"
   },
   "rad1-261226232956d-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only 'left wrist', no compartment or diagnosis"
   },
   "rad1-26122700571c6-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a bright lesion and its size, with no place"
   },
   "rad1-2612270011c2d-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-092": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-021": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "no opened source states a fact about the second intermetatarsal space"
   },
   "rad1-26122700211e5-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only 'bony involvement'"
   },
   "rad1-26122701224d4-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a bright lesion, with no place or diagnosis"
+  },
+  "rad1-2612270045296-099": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Synoviocyte"
+  },
+  "rad1-26122700481b8-011": {
+   "status": "failed",
+   "note": "Printed coil label \"QUADKNEE\" contradicts the wrist anatomy and points students to the wrong option, knee extension"
+  },
+  "rad1-26122700286f3-050": {
+   "status": "failed",
+   "note": "also defensible: Saphenous nerve; text alone: right at 28% and 36%"
+  },
+  "rad1-261227011001a-010": {
+   "status": "failed",
+   "note": "The caption places the signal in the myofascial planes of the iliopsoas, gluteal, obturator, pectineus and hamstring muscles, but the explanation says it is in the muscles of both thighs, so the site is misstated and the muscle stem cell (satellite cell) does not match a fascial process."
+  },
+  "rad1-2612262333cd6-092": {
+   "status": "failed",
+   "note": "The caption places the mass in the distal gastrocnemius, but the image description places it at the calf muscle origin just behind the lower femur, which is the proximal end of the muscle."
+  },
+  "rad1-261226232956d-099": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270122ba6-003": {
+   "status": "failed",
+   "note": "The caption says only 'left humerus', yet the key and all distractor reasons depend on a shaft location; a proximal humeral mass would make the axillary nerve right, so the site goes beyond the caption."
+  },
+  "rad1-2612270110f8b-072": {
+   "status": "failed",
+   "note": "also defensible: Radial nerve; The caption gives only 'flexor tendons' with no limb or site, so the wrist location in the explanation goes beyond it, and 'Tibial nerve' would be right if these were ankle flexor tendons; the key depends entirely on the picture, which could not be checked here."
+  },
+  "rad1-2612270054d22-049": {
+   "status": "failed",
+   "note": "confidence 33; also defensible: Adipocyte; also defensible: Osteoblast; finding not visible; A nonspecific bright marrow lesion on a single MRI sequence; the image does not determine the cell type, so several options are defensible."
+  },
+  "rad1-2612262126cee-007": {
+   "status": "used",
+   "question": "step1-261227152181af1c-10",
+   "fact": "fat-containing-lesion-of-the-calcaneus-0bf28a"
+  },
+  "rad1-26122622286c6-021": {
+   "status": "used",
+   "question": "step1-261227152181af1c-21",
+   "fact": "bone-lesion-of-the-talus-b671c2"
   },
   "rad1-26122701228ad-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152181af1c-28",
+   "fact": "hill-sachs-lesion-855dd5"
+  },
+  "rad1-26122700481b8-003": {
+   "status": "used",
+   "question": "step1-261227152181af1c-18",
+   "fact": "fatty-mass-in-the-palm-lipoma-e7c4fa"
+  },
+  "rad1-2612270122988-011": {
+   "status": "used",
+   "question": "step1-261227152181af1c-15",
+   "fact": "abnormal-gastrocnemius-muscle-signal-c87cc5"
+  },
+  "rad1-2612270012386-013": {
+   "status": "used",
+   "question": "step1-261227152181af1c-09",
+   "fact": "lytic-lesion-in-the-proximal-right-femur-9f35a5"
+  },
+  "rad1-2612270055545-028": {
+   "status": "used",
+   "question": "step1-261227152181af1c-19",
+   "fact": "abnormal-bright-signal-in-the-proximal-h-86f4d2"
+  },
+  "rad1-2612262157ca5-065": {
+   "status": "used",
+   "question": "step1-261227152181af1c-14",
+   "fact": "calcium-deposit-in-the-quadratus-femoris-6b9f7b"
+  },
+  "rad1-261227011001a-029": {
+   "status": "used",
+   "question": "step1-261227152181af1c-01",
+   "fact": "enhancing-mass-in-the-anteromedial-thigh-bd52cb"
+  },
+  "rad1-26122700136a0-031": {
+   "status": "used",
+   "question": "step1-261227152181af1c-11",
+   "fact": "mass-of-the-calcaneus-af7a7e"
   },
   "rad1-26122700570b5-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152181af1c-29",
+   "fact": "shoulder-fluid-collection-with-rice-bodi-4cf08d"
+  },
+  "rad1-2612262157df4-030": {
+   "status": "used",
+   "question": "step1-261227152181af1c-00",
+   "fact": "dislocated-hip-replacement-with-a-neoace-eb59d4"
+  },
+  "rad1-26122700570b5-095": {
+   "status": "used",
+   "question": "step1-261227152181af1c-04",
+   "fact": "fluid-collection-in-the-left-iliopsoas-m-fd7198"
   }
  }
 }

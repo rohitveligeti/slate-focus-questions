@@ -1,97 +1,130 @@
 {
  "run": "2612271521ad69e3",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:26+00:00",
  "questions": {
   "rad1-26122701224d4-077": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-087": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-007": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-051": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-026": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "microcolon only, no cause in the caption, and one poorly filled image"
   },
   "rad1-2612270110410-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal mass with calcified bone-like parts, organ and nature not stated"
   },
   "rad1-2612270110410-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass, compartment not stated"
   },
   "rad1-2612270043fbd-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel with no cause or segment"
+  },
+  "rad1-2612270042b20-014": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Foregut fails to split into two tubes"
+  },
+  "rad1-2612270045296-071": {
+   "status": "failed",
+   "note": "tester chose Chief cells that make pepsinogen"
+  },
+  "rad1-2612262233d3e-002": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 42%"
+  },
+  "rad1-2612270116d5a-024": {
+   "status": "failed",
+   "note": "also defensible: Adductor pollicis"
+  },
+  "rad1-2612262120163-031": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Rhombencephalon; finding not visible"
+  },
+  "rad1-26122621577a8-095": {
+   "status": "failed",
+   "note": "confidence 72; text alone: right at 45% and 48%"
+  },
+  "rad1-26122700216cd-087": {
+   "status": "failed",
+   "note": "tester chose Brunner glands that make bicarbonate; finding not visible; The abnormal organ cannot be told from this film: contrast fills both stomach, which has filling defects, and duodenum, so stomach (chief cells) is as defensible as duodenum."
+  },
+  "rad1-26122700286f3-017": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-10",
+   "fact": "esophageal-atresia-985a99"
+  },
+  "rad1-261227001218c-007": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-08",
+   "fact": "thumb-duplication-6aeb1e"
+  },
+  "rad1-2612270042b20-036": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-22",
+   "fact": "glutaric-aciduria-type-1-dc1e55"
+  },
+  "rad1-2612270110f7f-069": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-23",
+   "fact": "subependymal-nodules-in-tuberous-scleros-b34ec1"
+  },
+  "rad1-26122620291d5-082": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-09",
+   "fact": "pneumothorax-in-a-newborn-4ca9b4"
+  },
+  "rad1-2612262034a81-051": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-15",
+   "fact": "bowel-obstruction-from-a-foreign-body-265700"
+  },
+  "rad1-2612270017c2a-061": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-28",
+   "fact": "pubic-ramus-fracture-035d1f"
+  },
+  "rad1-2612270054d22-015": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-06",
+   "fact": "pneumoperitoneum-6f5f3f"
+  },
+  "rad1-26122700484c0-063": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-17",
+   "fact": "enlarged-left-occipital-lobe-49943c"
+  },
+  "rad1-26122701481a3-028": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-16",
+   "fact": "pyriform-aperture-stenosis-ea16f4"
+  },
+  "rad1-26122622286c6-097": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-20",
+   "fact": "mixed-lytic-and-sclerotic-lesion-of-the-fad5b0"
+  },
+  "rad1-2612262233d3e-051": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-24",
+   "fact": "cirrhosis-5d7d62"
+  },
+  "rad1-2612270055545-051": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-25",
+   "fact": "bronchopulmonary-sequestration-37ce31"
+  },
+  "rad1-26122621264f7-026": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-19",
+   "fact": "septo-optic-dysplasia-96cc63"
+  },
+  "rad1-2612262132f08-045": {
+   "status": "used",
+   "question": "step1-2612271521ad69e3-02",
+   "fact": "sigmoid-wall-thickening-with-diverticula-958055"
   }
  }
 }

@@ -1,97 +1,135 @@
 {
  "run": "261227152136152f",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:00:59+00:00",
  "questions": {
-  "rad1-2612270148433-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-093": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-059": {
-   "status": "claimed"
-  },
   "rad1-26122700570b5-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-033": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-066": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-096": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-065": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-067": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a mass size, no place"
   },
   "rad1-2612270042f42-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "scan date and demographic text printed on the image"
+  },
+  "rad1-2612261621f7b-014": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 36%"
+  },
+  "rad1-2612262215b45-089": {
+   "status": "failed",
+   "note": "also defensible: Fluid and gas collect behind a blockage"
+  },
+  "rad1-261227012805a-065": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Lymph from the testes drains here"
+  },
+  "rad1-2612262045e18-016": {
+   "status": "failed",
+   "note": "also defensible: Simple squamous cells line it; The explanation goes beyond the caption: the caption says only that the cystic mass is adjacent to the right kidney, not that it is retroperitoneal, and the key and the rejection of the peritoneal option both depend on that location."
+  },
+  "rad1-26122702027e8-020": {
+   "status": "failed",
+   "note": "also defensible: Vomiting of bile; 'Dullness that shifts when rolling over' is a second right option: the explanation itself says a blocked inferior vena cava causes leg edema and ascites, and then gives ascites as the cause of shifting dullness."
+  },
+  "rad1-2612262246b51-016": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-2612270110410-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-2612261630c29-002": {
+   "status": "used",
+   "question": "step1-261227152136152f-13",
+   "fact": "large-dark-lesion-of-the-spleen-f8b44a"
+  },
+  "rad1-2612270012386-033": {
+   "status": "used",
+   "question": "step1-261227152136152f-25",
+   "fact": "large-mass-inside-the-stomach-25ee33"
   },
   "rad1-2612270035faf-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152136152f-28",
+   "fact": "round-mass-next-to-the-duodenum-1b99d9"
   },
   "rad1-261227014804b-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152136152f-29",
+   "fact": "mass-in-the-fat-under-the-skin-of-the-ab-9acf25"
+  },
+  "rad1-2612261815c73-025": {
+   "status": "used",
+   "question": "step1-261227152136152f-22",
+   "fact": "hepatosplenomegaly-43bcf5"
+  },
+  "rad1-2612270122205-060": {
+   "status": "used",
+   "question": "step1-261227152136152f-01",
+   "fact": "several-lesions-in-the-liver-d163d9"
+  },
+  "rad1-2612270029119-066": {
+   "status": "used",
+   "question": "step1-261227152136152f-15",
+   "fact": "fluid-collection-in-the-gallbladder-foss-7141ac"
+  },
+  "rad1-2612270048b26-046": {
+   "status": "used",
+   "question": "step1-261227152136152f-14",
+   "fact": "pancreatic-mass-c41d4f"
+  },
+  "rad1-261227002808b-046": {
+   "status": "used",
+   "question": "step1-261227152136152f-07",
+   "fact": "pneumoperitoneum-with-ascites-1d9cdf"
+  },
+  "rad1-26122700353e0-043": {
+   "status": "used",
+   "question": "step1-261227152136152f-21",
+   "fact": "mucocele-of-the-appendix-09ca69"
+  },
+  "rad1-2612270148433-088": {
+   "status": "used",
+   "question": "step1-261227152136152f-00",
+   "fact": "pneumoperitoneum-c83146"
+  },
+  "rad1-261226232471b-059": {
+   "status": "used",
+   "question": "step1-261227152136152f-09",
+   "fact": "dilated-small-bowel-loops-60a3e2"
+  },
+  "rad1-261227002793e-053": {
+   "status": "used",
+   "question": "step1-261227152136152f-16",
+   "fact": "large-rectal-mass-57dcfa"
+  },
+  "rad1-26122701104e8-043": {
+   "status": "used",
+   "question": "step1-261227152136152f-04",
+   "fact": "ascites-a1c530"
+  },
+  "rad1-261227000374e-067": {
+   "status": "used",
+   "question": "step1-261227152136152f-19",
+   "fact": "duodenal-stricture-524bf3"
+  },
+  "rad1-261227002243c-038": {
+   "status": "used",
+   "question": "step1-261227152136152f-20",
+   "fact": "bilateral-axillary-adenopathy-d9683f"
+  },
+  "rad1-26122700552ed-096": {
+   "status": "used",
+   "question": "step1-261227152136152f-17",
+   "fact": "cystic-testicular-lesion-6b539d"
+  },
+  "rad1-2612261625c75-093": {
+   "status": "used",
+   "question": "step1-261227152136152f-06",
+   "fact": "mass-in-the-tail-of-the-pancreas-26b091"
   }
  }
 }

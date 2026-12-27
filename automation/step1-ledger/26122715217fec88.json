@@ -1,97 +1,140 @@
 {
  "run": "26122715217fec88",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:25+00:00",
  "questions": {
-  "rad1-2612262120163-087": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-075": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-034": {
-   "status": "claimed"
-  },
   "rad1-26122620291d5-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two marked findings in different organs"
   },
   "rad1-2612270021d9c-056": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-064": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass behind the bladder, no organ or cause given"
   },
   "rad1-26122700274d4-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "kidneys and nodes both marked, organ facts cannot single one out"
   },
   "rad1-261227011003d-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bladder dome cannot be told apart from uterus and bowel uptake on this slice"
   },
   "rad1-261227001218c-044": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption lists cystic areas but names no diagnosis"
   },
   "rad1-26122621577a8-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Printed label \"Right Testicle\" names the organ the question asks the student to identify"
   },
-  "rad1-26122621254a9-007": {
-   "status": "claimed"
+  "rad1-26122700570b5-035": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Mitotane; Origin from kidney rather than adrenal is not certain on one slice, and a very distended gallbladder is a second abnormality"
+  },
+  "rad1-261227004211d-060": {
+   "status": "failed",
+   "note": "also defensible: Its tubules activate vitamin D"
+  },
+  "rad1-26122621565ef-055": {
+   "status": "failed",
+   "note": "also defensible: Its medulla releases epinephrine"
+  },
+  "rad1-2612270048b26-078": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
+  },
+  "rad1-2612262120163-087": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 47%"
+  },
+  "rad1-2612261613755-072": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Renal fibrosis from blocked urine flow; finding not visible; Fluid-filled spaces in the kidney look like dilated calyces, so obstruction is also defensible."
+  },
+  "rad1-2612270035d77-018": {
+   "status": "used",
+   "question": "step1-26122715217fec88-06",
+   "fact": "left-adrenal-mass-5c544a"
+  },
+  "rad1-2612270148d27-025": {
+   "status": "used",
+   "question": "step1-26122715217fec88-08",
+   "fact": "left-adrenal-tumor-e52e91"
+  },
+  "rad1-2612270128a91-008": {
+   "status": "used",
+   "question": "step1-26122715217fec88-07",
+   "fact": "right-renal-mass-aa1650"
   },
   "rad1-26122701223d8-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715217fec88-27",
+   "fact": "mass-in-a-hydronephrotic-left-kidney-0e1933"
+  },
+  "rad1-2612270148433-061": {
+   "status": "used",
+   "question": "step1-26122715217fec88-18",
+   "fact": "ureteral-stricture-d21330"
+  },
+  "rad1-2612270012860-069": {
+   "status": "used",
+   "question": "step1-26122715217fec88-05",
+   "fact": "thickened-bladder-wall-0dbb4b"
+  },
+  "rad1-2612262125fd6-048": {
+   "status": "used",
+   "question": "step1-26122715217fec88-02",
+   "fact": "adrenal-adenoma-6eb6b2"
+  },
+  "rad1-261227014824b-027": {
+   "status": "used",
+   "question": "step1-26122715217fec88-24",
+   "fact": "ovarian-tumors-3d358a"
+  },
+  "rad1-2612270049603-042": {
+   "status": "used",
+   "question": "step1-26122715217fec88-19",
+   "fact": "right-adrenal-mass-eee8d6"
   },
   "rad1-2612270110f7f-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715217fec88-28",
+   "fact": "ectopic-ureter-draining-into-the-vagina-8014fe"
   },
-  "rad1-261226202563a-025": {
-   "status": "claimed"
+  "rad1-26122621254a9-007": {
+   "status": "used",
+   "question": "step1-26122715217fec88-26",
+   "fact": "testicular-adrenal-rest-tumors-93e09a"
+  },
+  "rad1-26122700136a0-075": {
+   "status": "used",
+   "question": "step1-26122715217fec88-09",
+   "fact": "bladder-tumor-5a205e"
+  },
+  "rad1-26122621582d0-091": {
+   "status": "used",
+   "question": "step1-26122715217fec88-22",
+   "fact": "extra-testis-f8ff08"
+  },
+  "rad1-26122700552ed-044": {
+   "status": "used",
+   "question": "step1-26122715217fec88-13",
+   "fact": "dark-right-corpus-cavernosum-edb4fe"
+  },
+  "rad1-26122701223de-083": {
+   "status": "used",
+   "question": "step1-26122715217fec88-17",
+   "fact": "low-density-lesions-in-the-prostate-32bc59"
+  },
+  "rad1-261227002243c-064": {
+   "status": "used",
+   "question": "step1-26122715217fec88-16",
+   "fact": "prostate-mass-eade92"
   }
  }
 }

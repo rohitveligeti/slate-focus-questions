@@ -1,97 +1,137 @@
 {
  "run": "26122715210d64cd",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:11+00:00",
  "questions": {
-  "rad1-261226215690a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-036": {
-   "status": "claimed"
+  "rad1-2612270128a91-046": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left lower lobe facts are used up"
   },
   "rad1-2612270034181-037": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause"
   },
   "rad1-261227011001a-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small nodes, hard to see, left fluid also present"
   },
   "rad1-2612270034f1f-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pattern only, no cause"
   },
   "rad1-2612270021d9c-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "faint pattern, no cause"
   },
   "rad1-2612262354cff-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "septal thickening facts are used up"
   },
   "rad1-2612262337178-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-014": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no lobe or side"
   },
   "rad1-2612262354cff-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities, no cause"
   },
   "rad1-2612262319dac-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multifocal opacities, no cause"
   },
   "rad1-2612270128a91-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place"
   },
   "rad1-2612262319dac-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "drug not named"
+  },
+  "rad1-2612270128199-003": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
   "rad1-261227014824b-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption gives only a left-sided mass on a basal cut and names no lobe; the lingula (upper lobe) also reaches the left base, so calling it the lower lobe goes beyond the caption and leaves 'Its lingula can collapse repeatedly' as a possible second right option."
+  },
+  "rad1-2612270148474-019": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Passes gas across thin, flat cells; The arrow sits in a mass filling the left upper chest; a mediastinal (thymic) mass and a lung mass cannot be told apart for certain, so gas exchange is also defensible"
+  },
+  "rad1-26122700429ad-036": {
+   "status": "failed",
+   "note": "also defensible: Faint breath sounds on one side"
+  },
+  "rad1-2612270110f8b-062": {
+   "status": "failed",
+   "note": "also defensible: Fused anterior and medial basal segments"
+  },
+  "rad1-26122700481b8-054": {
+   "status": "failed",
+   "note": "also defensible: Passes gas across thin, flat cells; Image has two marker types: arrow on the breast, arrowheads on lung nodules; 'arrow(s)' leaves gas exchange in the lung defensible"
+  },
+  "rad1-26122616158d9-002": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: It often collapses after heart surgery; No fissure is visible on this slice near the carina, so left upper lobe and superior segment of left lower lobe cannot be separated, and both are options"
+  },
+  "rad1-2612261826e3b-057": {
+   "status": "failed",
+   "note": "The stem says the woman is 'seen in clinic', but the caption says the CT was taken on admission to the intensive care unit."
+  },
+  "rad1-2612270110410-019": {
+   "status": "failed",
+   "note": "also defensible: Hoarse voice"
+  },
+  "rad1-26122700481b8-029": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%; The caption gives only 'superior middle mediastinum' with no side, yet the key rests on a left-sided mass by the aortic arch; the right phrenic nerve also runs through this region, so 'High right side of the diaphragm' is a defensible second answer."
+  },
+  "rad1-261226215690a-085": {
+   "status": "used",
+   "question": "step1-26122715210d64cd-00",
+   "fact": "left-pleural-effusion-d73bf4"
   },
   "rad1-261227014814c-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715210d64cd-29",
+   "fact": "covid-19-pneumonia-b813d9"
+  },
+  "rad1-261226232471b-053": {
+   "status": "used",
+   "question": "step1-26122715210d64cd-18",
+   "fact": "mass-inside-the-esophagus-5ca814"
+  },
+  "rad1-2612270148d27-015": {
+   "status": "used",
+   "question": "step1-26122715210d64cd-14",
+   "fact": "subpleural-mass-in-the-upper-left-chest-17897f"
+  },
+  "rad1-2612270110f7f-022": {
+   "status": "used",
+   "question": "step1-26122715210d64cd-07",
+   "fact": "right-upper-lobe-mass-with-enlarged-medi-272d30"
+  },
+  "rad1-26122700571c6-032": {
+   "status": "used",
+   "question": "step1-26122715210d64cd-24",
+   "fact": "irregular-shadow-in-the-right-upper-lobe-db802f"
+  },
+  "rad1-2612270003ea2-014": {
+   "status": "used",
+   "question": "step1-26122715210d64cd-17",
+   "fact": "dilated-esophagus-8b7377"
   }
  }
 }

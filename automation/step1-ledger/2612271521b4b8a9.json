@@ -1,97 +1,130 @@
 {
  "run": "2612271521b4b8a9",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:26+00:00",
  "questions": {
-  "rad1-2612262157ca5-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-056": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-087": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-066": {
-   "status": "claimed"
-  },
   "rad1-26122701228ad-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "very large pelvic mass, no organ or space given"
   },
   "rad1-2612270042f42-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "presacral mass also fills the perineum, so its place is not unique on this slice"
   },
   "rad1-2612262337178-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge pelvic and buttock mass, no clear place of origin"
   },
   "rad1-2612270148d27-090": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "upper vagina cannot be told from the cervix on this one slice"
   },
   "rad1-26122700484c0-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ovarian origin cannot be recognized on this slice"
   },
   "rad1-2612270122d52-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a mass lesion"
   },
   "rad1-261227000374e-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "left ovarian origin cannot be recognized on this slice"
   },
   "rad1-2612270035faf-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says CT and presacral, image is MRI with a left-sided mass"
   },
   "rad1-261227004211d-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a pelvic mass"
   },
   "rad1-261227014824b-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ovarian origin cannot be recognized on this slice"
   },
   "rad1-2612270110f7f-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass with no stated origin"
+  },
+  "rad1-26122700484c0-066": {
+   "status": "failed",
+   "note": "tester chose Paramesonephric duct; also defensible: Genital ridge"
   },
   "rad1-26122701223de-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262126cee-033": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Villi in a scar with little decidua"
+  },
+  "rad1-2612270049eeb-077": {
+   "status": "failed",
+   "note": "tester chose Posterior vaginal fornix; also defensible: External anal sphincter; finding not visible"
+  },
+  "rad1-2612262354cff-054": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-261227012805a-087": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Ligament of the ovary; finding not visible"
+  },
+  "rad1-2612262333cd6-056": {
+   "status": "failed",
+   "note": "confidence 72; The film shows only an intrauterine device; thin endometrium with atrophic glands fits a progestin device, not a copper one, and the stem does not say which"
+  },
+  "rad1-26122701049c3-042": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-25",
+   "fact": "large-mass-of-the-cervix-526783"
+  },
+  "rad1-26122701224d4-023": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-16",
+   "fact": "mass-in-the-left-labium-majus-c869e0"
+  },
+  "rad1-2612270033928-048": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-02",
+   "fact": "cesarean-scar-pregnancy-027cba"
+  },
+  "rad1-2612262157ca5-099": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-00",
+   "fact": "uterine-fibroid-cervical-leiomyoma-0349d8"
+  },
+  "rad1-2612270148932-064": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-27",
+   "fact": "seminal-vesicle-mass-6dbb2b"
+  },
+  "rad1-2612262215b45-072": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-04",
+   "fact": "ulcerated-fallopian-tube-with-a-tufted-e-95582c"
+  },
+  "rad1-261227011001a-076": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-07",
+   "fact": "rigid-pipe-like-fallopian-tubes-546ac3"
+  },
+  "rad1-2612270034f1f-084": {
+   "status": "used",
+   "question": "step1-2612271521b4b8a9-17",
+   "fact": "soft-tissue-tumor-beside-the-anus-c2b955"
   }
  }
 }

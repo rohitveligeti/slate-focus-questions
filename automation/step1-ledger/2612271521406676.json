@@ -1,97 +1,109 @@
 {
  "run": "2612271521406676",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:27+00:00",
  "questions": {
-  "rad1-2612270042b20-034": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-034": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-075": {
-   "status": "claimed"
-  },
   "rad1-2612270004f09-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated vessels only \"possibly\" reach the bladder, no diagnosis in the caption"
   },
   "rad1-261227012805a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "preset label reads uterus and the honeycomb look suggests a mole, ovary not recognizable"
   },
   "rad1-2612270054d22-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a thick-walled pelvic mass, no organ"
   },
   "rad1-2612261925fa9-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass in the vagina looks like one in the uterus on this slice"
   },
   "rad1-2612270055a38-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass with no organ or space"
   },
   "rad1-2612270054d22-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the enlarged ovary cannot be told from the uterus and a second mass on this slice"
   },
   "rad1-261227000374e-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "arrow points at bowel gas beside the mass, uterine origin cannot be recognized"
   },
   "rad1-26122700546c0-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass with no organ of origin"
   },
   "rad1-26122700552ed-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large left pelvic structure, organ not stated"
   },
   "rad1-26122701487e4-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "upper vagina cannot be told from the cervix on this axial slice"
+  },
+  "rad1-26122701488a3-050": {
+   "status": "failed",
+   "note": "tester chose Theca cells that make androgens"
+  },
+  "rad1-2612262157df4-016": {
+   "status": "failed",
+   "note": "Printed label \"RT OVARY\" names the organ the question asks the student to identify; text alone: right at 38% and 38%"
+  },
+  "rad1-2612270042b20-034": {
+   "status": "failed",
+   "note": "text alone: right at 29% and 35%"
+  },
+  "rad1-261227002243c-045": {
+   "status": "used",
+   "question": "step1-2612271521406676-01",
+   "fact": "interstitial-ectopic-pregnancy-c52dda"
+  },
+  "rad1-2612270110f7f-050": {
+   "status": "used",
+   "question": "step1-2612271521406676-26",
+   "fact": "ovarian-vein-thrombosis-b2beb1"
+  },
+  "rad1-2612262333cd6-081": {
+   "status": "used",
+   "question": "step1-2612271521406676-17",
+   "fact": "large-mass-of-the-cervix-526783"
+  },
+  "rad1-2612270027dcf-060": {
+   "status": "used",
+   "question": "step1-2612271521406676-21",
+   "fact": "mass-of-the-female-urethra-b92241"
+  },
+  "rad1-26122700286f3-007": {
+   "status": "used",
+   "question": "step1-2612271521406676-22",
+   "fact": "mass-in-the-inguinal-canal-58d263"
+  },
+  "rad1-26122700545a0-075": {
+   "status": "used",
+   "question": "step1-2612271521406676-06",
+   "fact": "extensive-lymph-node-enlargement-a9a461"
+  },
+  "rad1-2612270148474-038": {
+   "status": "used",
+   "question": "step1-2612271521406676-16",
+   "fact": "cyst-behind-the-rectum-6b0571"
+  },
+  "rad1-26122701102e7-035": {
+   "status": "used",
+   "question": "step1-2612271521406676-09",
+   "fact": "meconium-pseudocyst-bd798e"
   }
  }
 }

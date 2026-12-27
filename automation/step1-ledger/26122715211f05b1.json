@@ -1,97 +1,153 @@
 {
  "run": "26122715211f05b1",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:07+00:00",
  "questions": {
-  "rad1-26122700546c0-079": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-077": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-041": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a lobulated mass of the right hand"
   },
   "rad1-26122702027e8-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only 'upper arm', with no compartment, bone or diagnosis"
   },
   "rad1-2612262246b51-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a bright mass of the right hand"
   },
   "rad1-2612270042f42-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a sharply outlined enhancing mass, with no place"
   },
   "rad1-26122700570b5-081": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-006": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-049": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-067": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-013": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes a sagittal image but the image is axial"
   },
   "rad1-2612270129fbf-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "scan header shows sex, age, part of a number and the scan date"
+  },
+  "rad1-2612270012386-006": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
+  },
+  "rad1-26122700546c0-079": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 36%"
   },
   "rad1-26122701223d8-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-261226232956d-021": {
+   "status": "failed",
+   "note": "text alone: right at 29% and 33%"
   },
   "rad1-2612270034e74-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715211f05b1-29",
+   "fact": "calcified-lesion-of-the-left-ilium-5b2954"
+  },
+  "rad1-261227011003d-015": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-05",
+   "fact": "soft-tissue-mass-on-the-flexor-side-of-t-01fba2"
+  },
+  "rad1-2612262315cd8-038": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-03",
+   "fact": "hill-sachs-lesion-855dd5"
+  },
+  "rad1-2612270148d27-032": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-02",
+   "fact": "mass-along-the-right-ilium-at-the-sacroi-b648d5"
+  },
+  "rad1-2612270013f13-036": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-07",
+   "fact": "bony-outgrowth-of-the-lower-scapula-f88c89"
+  },
+  "rad1-2612262246b51-002": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-16",
+   "fact": "bleeding-into-the-gluteus-medius-ba16f8"
+  },
+  "rad1-26122621264f7-036": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-20",
+   "fact": "ramp-lesion-of-the-medial-meniscus-fd1278"
+  },
+  "rad1-2612270148b85-021": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-06",
+   "fact": "mass-in-the-intercondylar-notch-00a36c"
+  },
+  "rad1-2612270043fbd-061": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-15",
+   "fact": "anterior-hip-mass-51af31"
+  },
+  "rad1-2612270128199-018": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-11",
+   "fact": "bone-lesion-in-the-lower-tibia-e25ec4"
+  },
+  "rad1-261227000371d-049": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-22",
+   "fact": "masses-in-the-lateral-retinaculum-and-la-2ce75c"
+  },
+  "rad1-2612270110f7f-067": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-24",
+   "fact": "lesion-at-the-base-of-the-right-femoral-e99fed"
+  },
+  "rad1-261226232471b-014": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-23",
+   "fact": "malignant-mass-beside-the-humeral-neck-a-0c863f"
+  },
+  "rad1-2612270122988-041": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-09",
+   "fact": "soft-tissue-lesion-of-the-front-outer-fo-990ca1"
+  },
+  "rad1-261227014804b-099": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-10",
+   "fact": "lesion-from-the-greater-trochanter-to-th-80b4a6"
+  },
+  "rad1-261226212503b-046": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-26",
+   "fact": "malignant-peripheral-nerve-sheath-tumor-d8d185"
+  },
+  "rad1-26122621269c7-079": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-12",
+   "fact": "cuboid-navicular-coalition-629290"
+  },
+  "rad1-261227001077c-013": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-25",
+   "fact": "bone-lesion-of-the-distal-ulna-2b38e2"
+  },
+  "rad1-2612270122988-077": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-04",
+   "fact": "enlarged-left-sciatic-nerve-fd5fc6"
+  },
+  "rad1-2612270129fbf-019": {
+   "status": "used",
+   "question": "step1-26122715211f05b1-08",
+   "fact": "abnormal-bright-signal-in-the-left-iliac-f25de1"
   }
  }
 }

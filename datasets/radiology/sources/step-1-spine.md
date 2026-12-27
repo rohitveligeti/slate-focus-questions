@@ -1291,3 +1291,118 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271449d25d4c-05
 - Groin pain from ilioinguinal, iliohypogastric or genitofemoral neuralgia can come from an L1 nerve root lesion. Kale A et al., selective spinal nerve block in groin neuralgia <https://pubmed.ncbi.nlm.nih.gov/30829381/>
 - Image from rad1-26122622286c6-012: Image: Tian Y et al. (2020), CC BY, via PubMed Central (PMC7732459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732459>. Published caption: "MRI T2WI (axis image) showing hyperintense signal of an oval solid-cystic cavity at the right side of the vertebral body and across through the enlarged L1~L2 intervertebral foramen. Left arrow: The part outside of the spinal canal. Right arrow: The part passing through the intervertebral foramen and inside of the spinal canal."
+
+## step1-2612271521658342-16
+- The T10 dermatome lies at the umbilicus. StatPearls: Dermatomes <https://www.statpearls.com/point-of-care/29335>
+- Image from rad1-261227002820a-046: Image: Bhardwaj PV et al. (2022), CC BY, via PubMed Central (PMC9547554). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547554>. Published caption: "Sagittal T2 mildly hyperintense and enhancing soft tissue within the epidural space at mid T9 extending inferiorly through T12 (see white arrow)"
+
+## step1-2612271521658342-15
+- The external anal sphincter responds to S2 root stimulation and is supplied through the pudendal nerve from S2, S3 and S4. Usefulness of external anal sphincter EMG recording for intraoperative neuromonitoring of the sacral roots <https://pubmed.ncbi.nlm.nih.gov/33064201/>
+- Image from rad1-2612270148bae-010: Image: Nasim S et al. (2020), CC BY, via PubMed Central (PMC7710341). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710341>. Published caption: "T1W-MRI showing a large, hypointense lesion in the presacral space T1W, T1-weighted; MRI, magnetic resonance imaging"
+
+## step1-2612271521658342-22
+- The great auricular nerve, from the cervical plexus, supplies sensation to the lower part of the auricle and the skin over the angle of the mandible. Brennan et al., Great auricular communication with the marginal mandibular nerve, 2008 <https://pubmed.ncbi.nlm.nih.gov/18242803/>
+- Image from rad1-2612270129fbf-015: Image: Shanthi V et al. (2010), CC BY, via PubMed Central (PMC3021939). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021939>. Published caption: "Hyperintense well-defined mass at the C2-C3 level of cervical spinal cord with wide dural attachment on T1W images of the MRI scan"
+
+## step1-2612271521658342-27
+- The posterior intercostal and lumbar arteries give off branches that penetrate the vertebral bodies. Topographical characteristics of the blood vessels of the human spine (cadaver angiography study), PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/7889151/>
+- The posterior intercostal and lumbar arteries are the arteries of the thoracic and lumbar spine. <https://pubmed.ncbi.nlm.nih.gov/2316333/>
+- Image from rad1-26122701488a3-024: Image: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Sagittal T1 weighted MRI of thoracic spine with contrast. Sagittal T1 weighted magnetic resonance imaging (MRI) of the thoracic spine with contrast demonstrating a homogeneously enhancing mass lesion in the T7 vertebral body invading superiorly and inferiorly into the intervertebral discs."
+
+## step1-2612271521658342-13
+- Sacral sparing, tested by S4-S5 touch and pin prick, anal sensation and voluntary anal contraction, separates incomplete from complete spinal cord injury. van Middendorp et al., Validation of the ASIA sacral sparing criteria, Spinal Cord 2009 <https://pubmed.ncbi.nlm.nih.gov/19468282/>
+- Image from rad1-2612270027dcf-016: Image: Gely L et al. (2017), CC BY, via PubMed Central (PMC5237461). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5237461>. Published caption: "MRI image showing mass extending to sacral vertebras."
+
+## step1-2612271521658342-01
+- In cadaver dissections, the crura of the diaphragm arose from the L1 to L3 vertebrae. The Anatomic Characteristics of the Retroperitoneal Oblique Corridor to the L1-S1 Intervertebral Disc Spaces, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/30475333/>
+- Image from rad1-2612262020e1a-054: Image: Ozaki A et al. (2016), CC BY, via PubMed Central (PMC4902418). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4902418>. Published caption: "An x-ray showing L-1 compression fracture of the patient (arrow)."
+
+## step1-2612271521658342-28
+- The shoulder is the key point for testing the C4 dermatome. Davey et al., Somatopy of perceptual threshold to cutaneous electrical stimulation in man, Exp Physiol 2001 <https://pubmed.ncbi.nlm.nih.gov/11434326/>
+- The C4 sensory dermatome is represented at the shoulder. <https://pubmed.ncbi.nlm.nih.gov/20856260/>
+- Image from rad1-26122701104e8-033: Image: Yamada C et al. (2021), CC BY, via PubMed Central (PMC8187537). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187537>. Published caption: "A cervical spine sagittal T2-weighted magnetic resonance image showing a C3-C4 spinal cord lesion"
+
+## step1-2612271521658342-02
+- Red bone marrow mainly contains blood-forming cells, and in adults it lies principally in the axial skeleton. A fast method for the quantification of fat fraction and relaxation times: comparison of five sites of bone marrow, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/28263827/>
+- Image from rad1-261226202563a-066: Image: Žatecký J et al. (2022), CC BY, via PubMed Central (PMC8978402). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978402>. Published caption: "MRI scan confirming multiple compression fractures of thoracic vertebrae"
+
+## step1-2612271521658342-24
+- The rhomboid major muscles run from the upper thoracic vertebrae to the lower two thirds of the medial border of the scapula. Ulkir et al., Folia Morphol 2021 <https://pubmed.ncbi.nlm.nih.gov/32159847/>
+- Image from rad1-2612270148148-046: Image: Kurosawa S et al. (2022), CC BY, via PubMed Central (PMC8863998). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863998>. Published caption: "Preoperative sagittal T1-weighted magnetic resonance imaging revealed a mass in the posterior portion of the third thoracic vertebra"
+
+## step1-2612271521658342-21
+- In a Klumpke (lower brachial plexus) palsy with damage to the C8 and T1 roots, the intrinsic and thenar muscles of the hand were paralyzed. Soldado et al., Extensor carpi radialis brevis motor branch transfer to repair intrinsic hand palsy, Microsurgery 2023 <https://pubmed.ncbi.nlm.nih.gov/37209029/>
+- Image from rad1-2612270202110-034: Image: Talon A et al. (2020), CC BY, via PubMed Central (PMC7416983). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416983>. Published caption: "MRI cervical spine. Left epidural enhancing mass measuring 1.4 x 3.5 x 4.6 cm causing severe spinal cord compression from C6-T1, with infiltrative spread into the paravertebral soft tissues."
+
+## step1-2612271521658342-18
+- The obliquus capitis inferior links the transverse process of the atlas (C1) to the spinous process of the axis (C2). Marked non-uniformity of fiber-type composition in the primate suboccipital muscle obliquus capitis inferior, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/10100971/>
+- In people, the obliquus capitis inferior is reached with a needle placed midway between the C2 spinous process and the C1 transverse process. <https://pubmed.ncbi.nlm.nih.gov/31662275/>
+- Image from rad1-2612262237589-035: Image: Goldstein A et al. (2018), CC BY, via PubMed Central (PMC6188173). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188173>. Published caption: "Parasagittal magnetic resonance imaging (MRI) of lesion.T1 weighted MRI of cervical spine with parasagittal image showing a hypointense mass in posterior elements from C2 to C4 measuring approximately 3.5 cm x 1.7 cm x 1.6 cm."
+
+## step1-2612271521658342-17
+- The first-order neurons of the dorsal column pathway have their cell bodies in the dorsal root ganglia. StatPearls: Dorsal Column Medial Lemniscus pathway <https://statpearls.com/sp/al/13/27490/>
+- Image from rad1-2612270054d22-056: Image: Arunath V et al. (2021), CC BY, via PubMed Central (PMC7812643). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7812643>. Published caption: "– Sagittal T2-weighted MRI image showing increased signal intensity (arrows) in posterior columns of the spinal cord extending from cervico-medullary junction to the upper border of the T12 vertebra"
+
+## step1-2612271521658342-06
+- Groin pain from ilioinguinal, iliohypogastric or genitofemoral neuralgia can come from an L1 nerve root lesion. Kale A et al., selective spinal nerve block in groin neuralgia <https://pubmed.ncbi.nlm.nih.gov/30829381/>
+- Image from rad1-261227014814c-073: Image: Nangolo HT et al. (2014), CC BY, via PubMed Central (PMC4407935). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4407935>. Published caption: "Thoracic spine x-ray showing Osteolytic Left L1 lesion with missing pedicle (blue arrow)"
+
+## step1-26122715212bc976-28
+- The lumbar paraspinal compartment holds the erector spinae (iliocostalis and longissimus) and the multifidus. Creze et al., Organization of the fascia and aponeurosis in the lumbar paraspinal compartment, Surg Radiol Anat 2018 <https://pubmed.ncbi.nlm.nih.gov/30171298/>
+- Image from rad1-2612270116d5a-049: Image: Kim Y et al. (2017), CC BY, via PubMed Central (PMC5481882). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5481882>. Published caption: "Non-contrast-enhanced L-spine MRI taken a month after the onset of back pain and camptocormia. Axial T2-weighted imaging shows alterations in muscle signal intensity in the right paraspinal muscles (red circle) at the L1–2 level"
+
+## step1-26122715212bc976-22
+- In cadaver dissections, fascicles of the gluteus maximus originated from the sacrum, coccyx, ilium and nearby fascia and ligaments. Anatomy and biomechanics of gluteus maximus and the thoracolumbar fascia at the sacroiliac joint, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/23959791/>
+- Image from rad1-26122617256b0-009: Image: Endo K et al. (2014), CC BY, via PubMed Central (PMC3997712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997712>. Published caption: "Magnetic resonance image demonstrated a large sacral tumor that spread into the soft tissue and compressed the rectum."
+
+## step1-26122715212bc976-07
+- The lumbar arteries supply the muscles, vertebrae, discs and ligaments along their path. Anatomical Variations of Lumbar Arteries and Their Clinical Implications: A Cadaveric Study <https://pmc.ncbi.nlm.nih.gov/articles/PMC4392946/>
+- Image from rad1-2612262155a7d-042: Image: Moghazy D et al. (2014), CC BY, via PubMed Central (PMC4234994). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234994>. Published caption: "Computed tomography of the abdomen/pelvis with contrast showing a heterogenous 4-cm mass involving the body and pedicle of the L3 vertebra on the right; there is severe loss of vertebral body height and retropulsion of bony fragments into the spinal canal, creating severe stenosis."
+
+## step1-26122715212bc976-14
+- Osteolytic lesions are the end result of osteoclast activity. Breast cancer metastasis to the bone: mechanisms of bone loss, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/21176175/>
+- The primary cellular mechanism of osteolytic bone metastases is osteoclast activation. <https://pubmed.ncbi.nlm.nih.gov/22929916/>
+- Image from rad1-26122700545a0-044: Image: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "CT of the chest with contrast showing the bone lytic lesions in the thoracic vertebrae."
+
+## step1-26122715212bc976-12
+- The posterior intercostal and lumbar arteries give off branches that penetrate the vertebral bodies. Topographical characteristics of the blood vessels of the human spine (cadaver angiography study), PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/7889151/>
+- The posterior intercostal and lumbar arteries are the arteries of the thoracic and lumbar spine. <https://pubmed.ncbi.nlm.nih.gov/2316333/>
+- Image from rad1-2612262355772-017: Image: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Sagittal CT of the thoracic spine Sagittal computed tomography (CT) of the thoracic spine demonstrating a lytic bone lesion primarily involving the T7 vertebra with some extension cranially into T6 and mild caudal extension into the superior endplate of T8."
+
+## step1-26122715212bc976-25
+- L5 radiculopathy can weaken the extensor hallucis longus. Spontaneous perineural hematoma of a lumbar nerve root presenting as radiculopathy <https://pubmed.ncbi.nlm.nih.gov/42475740/>
+- An L5 root problem weakened the left extensor hallucis longus and tibialis anterior. <https://pubmed.ncbi.nlm.nih.gov/21441749/>
+- Image from rad1-2612270110fdf-084: Image: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "MRI of the lumbar spine without contrast showing the L5 lytic lesion."
+
+## step1-26122715212bc976-27
+- In reported cases of posterior spinal artery syndrome, the posterior columns of the spinal cord were affected. Kaneki et al., Infarction of the unilateral posterior horn and lateral column of the spinal cord, J Neurol Neurosurg Psychiatry 1994 <https://pubmed.ncbi.nlm.nih.gov/8201340/>
+- An autopsy case of posterior spinal artery syndrome showed myelin loss in both posterior columns, with the anterior columns unremarkable in most segments. <https://pubmed.ncbi.nlm.nih.gov/23433332/>
+- Image from rad1-26122700286f3-076: Image: Kirkland Z et al. (2022), CC BY, via PubMed Central (PMC9205276). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205276>. Published caption: "MRI cervical spine, axial T2 at the level of C3-4 showing dorsal column hyperintensity in a classic ‘inverted V’ pattern typical for subacute combined degeneration/copper myeloneuropathy (arrow)."
+
+## step1-26122715212bc976-02
+- The great auricular nerve, from the cervical plexus, supplies sensation to the lower part of the auricle and the skin over the angle of the mandible. Brennan et al., Great auricular communication with the marginal mandibular nerve, 2008 <https://pubmed.ncbi.nlm.nih.gov/18242803/>
+- Image from rad1-2612270034181-027: Image: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Sagittal fused PET-CT scan of his cervical spine showing a small focus of intense tracer uptake in the spinal canal at C2-C3 level in his neck."
+
+## step1-26122715212bc976-13
+- In cadaver dissections, the crura of the diaphragm arose from the L1 to L3 vertebrae. The Anatomic Characteristics of the Retroperitoneal Oblique Corridor to the L1-S1 Intervertebral Disc Spaces, PubMed abstract <https://pubmed.ncbi.nlm.nih.gov/30475333/>
+- Image from rad1-261227002808b-008: Image: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "Mid sagittal CT image demonstrates a sclerotic lesion in the L2 vertebral body with irregular margins and destruction of the posterior cortex. No mineralization is seen in the epidural soft tissue component. No other suspicious lesion was identified on this CT of the chest, abdomen, and pelvis with IV contrast."
+
+## step1-26122715212bc976-11
+- Overstimulated osteoblasts add bone volume, which gives the dense, sclerotic look of prostate cancer deposits in bone. Mercadante, The use of bisphosphonates in the management of bone metastatic prostate cancer, Curr Urol Rep 2002 <https://pubmed.ncbi.nlm.nih.gov/12084196/>
+- Image from rad1-2612270148d27-013: Image: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "Representative image showing CT-guided biopsy of the L2 vertebral body sclerotic lesion from a right posterolateral approach."
+
+## step1-26122715212bc976-26
+- The epidural veins are the most widely accepted source of a spinal epidural hematoma, because this valveless plexus is poorly protected from pressure surges and trauma. Spontaneous spinal epidural hematoma management: a case series and literature review <https://pmc.ncbi.nlm.nih.gov/articles/PMC5289268/>
+- Image from rad1-26122701481a3-087: Image: Lampen R et al. (2005), CC BY, via PubMed Central (PMC1289282). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1289282>. Published caption: "multi-planar, multi-sequence MRI imaging of the thoracic spine. Pre and post contrast sagittal and axial T1, and turbo T2 sequences acquired. An irregular masslike density predominantly T1 and T2 hyperintense with a serpiginous contour is demonstrated in epidural location, as a mass surrounding the thoracic cord. The lesion extends from the T1 level distally through the lower thoracic spine."
+
+## step1-26122715212bc976-20
+- C7 radiculopathy weakens the triceps brachii, so C7 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
+- Image from rad1-26122700481b8-065: Image: Awang SM et al. (2009), CC BY, via PubMed Central (PMC2737773). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737773>. Published caption: "Sagittal T2-weighted image of the cervical spine showing an intramedullary lesion at the C5-C7 spinal vertebrae level."
+
+## step1-26122715212bc976-21
+- Most spinal cord ischemia occurs in the territory of the anterior spinal artery, which supplies the anterior and middle thirds of the cord. Spinal cord ischemia, review (2021) <https://pubmed.ncbi.nlm.nih.gov/33580807/>
+- Image from rad1-2612270028b94-068: Image: Fernandes J et al. (2022), CC BY, via PubMed Central (PMC8816955). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8816955>. Published caption: "Sagittal, T2-weighted MRI of the cervical spine. Red arrow indicating a hyperintense lesion along the central grey matter extending from lower medulla-T1"
+
+## step1-26122715212bc976-29
+- The rhomboid major muscles run from the upper thoracic vertebrae to the lower two thirds of the medial border of the scapula. Ulkir et al., Folia Morphol 2021 <https://pubmed.ncbi.nlm.nih.gov/32159847/>
+- Image from rad1-26122701104e8-016: Image: Toshkezi G et al. (2015), CC BY, via PubMed Central (PMC4641720). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641720>. Published caption: "Preoperative Short TI Inversion Recovery (STIR) sagittal images. MRI of the thoracic spine STIR sagittal images revealed an extradural midline mass centered in the posterior elements of T5. The mass was extending into the spinal canal, with severe thoracic cord compression."

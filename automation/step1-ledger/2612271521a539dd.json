@@ -1,97 +1,134 @@
 {
  "run": "2612271521a539dd",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:08+00:00",
  "questions": {
-  "rad1-2612261613755-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-066": {
-   "status": "claimed"
-  },
   "rad1-2612270148474-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ring-enhancing lesions with no cause or site"
   },
   "rad1-2612261618136-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives edema around a tumor with no site or type"
   },
   "rad1-2612270122ba6-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-026": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-024": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a mass with no site or type"
   },
   "rad1-2612270049eeb-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a calcified lesion with no site or cause"
   },
   "rad1-2612270035d77-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-002": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "oligodendrocyte and myelin facts are used up"
   },
   "rad1-2612262333cd6-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the lytic areas are too faint on this X-ray"
   },
-  "rad1-26122700552ed-014": {
-   "status": "claimed"
+  "rad1-2612262135cc8-021": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 28%"
   },
-  "rad1-26122700136a0-011": {
-   "status": "claimed"
+  "rad1-2612262126cee-026": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
   },
-  "rad1-2612270017c2a-039": {
-   "status": "claimed"
+  "rad1-2612270042f42-002": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Germ cells settle outside the gonads; also defensible: Cerebellar tonsils block the foramen; A single slice shows only lateral ventricle enlargement; obstruction from a pineal germ cell tumor or tonsillar descent fits a 21-year-old equally well; text alone: right at 33% and 32%"
+  },
+  "rad1-26122700211e5-002": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
+  },
+  "rad1-261226232956d-019": {
+   "status": "failed",
+   "note": "also defensible: Loss of half of the visual field"
+  },
+  "rad1-26122701224d4-066": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Giant cells of the monocyte line; The mass involves both the sella and the sphenoid sinus and the arrow sits at the sellar edge, so the site asked about is unclear"
+  },
+  "rad1-26122701105c1-080": {
+   "status": "failed",
+   "note": "also defensible: Paraxial mesoderm"
+  },
+  "rad1-2612261613755-060": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 28%"
   },
   "rad1-2612262337178-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521a539dd-27",
+   "fact": "tram-track-calcification-of-the-brain-8c9795"
+  },
+  "rad1-261226215690a-003": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-19",
+   "fact": "germ-cell-tumor-0e90e9"
+  },
+  "rad1-2612262030e14-010": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-21",
+   "fact": "small-lesion-in-the-left-frontal-cortex-8d25ee"
+  },
+  "rad1-26122700552ed-014": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-24",
+   "fact": "lytic-lesions-of-the-left-femur-3117ea"
+  },
+  "rad1-26122700136a0-011": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-25",
+   "fact": "lytic-lesions-of-the-skull-9b0b87"
+  },
+  "rad1-2612270004f09-086": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-05",
+   "fact": "ischemic-stroke-of-the-left-basal-gangli-c00233"
+  },
+  "rad1-2612262333cd6-043": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-07",
+   "fact": "mass-with-a-dural-tail-504467"
+  },
+  "rad1-2612270129bb7-030": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-20",
+   "fact": "right-parasagittal-parietal-mass-20bd25"
+  },
+  "rad1-2612270122205-013": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-17",
+   "fact": "hypothalamic-hamartoma-9fa05c"
+  },
+  "rad1-2612270034e74-024": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-11",
+   "fact": "destructive-lesion-of-the-clivus-feaa3a"
+  },
+  "rad1-2612270017c2a-039": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-26",
+   "fact": "bony-lesions-of-the-skull-c6aaad"
+  },
+  "rad1-2612262319dac-065": {
+   "status": "used",
+   "question": "step1-2612271521a539dd-03",
+   "fact": "subdural-fluid-collection-3f38e6"
   },
   "rad1-2612262355530-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-062": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521a539dd-28",
+   "fact": "osteopetrosis-6b46e4"
   }
  }
 }

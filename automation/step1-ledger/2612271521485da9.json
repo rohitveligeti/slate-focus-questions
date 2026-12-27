@@ -1,97 +1,137 @@
 {
  "run": "2612271521485da9",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:08+00:00",
  "questions": {
-  "rad1-2612261925fa9-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-026": {
-   "status": "claimed"
-  },
   "rad1-26122701223d8-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "a rod through the skull; the frontal sinus question would be given away by the wound"
   },
   "rad1-261227001218c-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "a 1 mm calcification with no cause"
   },
   "rad1-26122701223d8-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "ependyma and choroid plexus facts on wide ventricles are used up"
   },
   "rad1-26122620291d5-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-058": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-100": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "same ventricle and basal ganglia calcium facts are used up"
   },
   "rad1-261227014804b-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-009": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "splenium signal is too subtle on this slice"
   },
   "rad1-2612270148b85-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ring-enhancing lesions with no cause"
   },
   "rad1-26122701223de-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "oligodendrocyte and myelin facts are used up"
   },
   "rad1-2612270029119-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "oligodendrocyte and myelin facts are used up"
   },
-  "rad1-26122701224d4-041": {
-   "status": "claimed"
+  "rad1-26122615209e0-100": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612261925fa9-035": {
+   "status": "failed",
+   "note": "Stem says 36-year-old man, but the CT shows an infant skull with wide open sutures"
+  },
+  "rad1-26122701104e8-003": {
+   "status": "failed",
+   "note": "All four wrong-option sentences say the scan shows 'a normal brain beneath' the dura, but the caption reports only diffuse posterior dural enhancement and says nothing about the brain; diffuse dural enhancement with headache is often intracranial hypotension, where brain sagging and subdural collect"
+  },
+  "rad1-26122621239dc-026": {
+   "status": "failed",
+   "note": "The caption's lead finding is bilateral confluent subcortical lesions with vasogenic edema and the hydrocephalus is only secondary, but the explanation never mentions the lesions; since the stem asks about 'the finding', 'Infection of a heart valve' (septic emboli with multiple abscesses and edema) "
+  },
+  "rad1-2612270022437-001": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fibers joining the frontal lobes; The caption labels the patient 'case 23M', which most naturally reads as male (possibly a 23-year-old male), but the stem describes a 29-year-old woman."
+  },
+  "rad1-2612270021e10-058": {
+   "status": "failed",
+   "note": "The caption reports meningeal enhancement as well as dilated ventricles, and the stem asks only about 'the abnormal area', so the middle meningeal artery (supplies the dura) is a defensible second answer; the explanation never mentions the enhancement."
+  },
+  "rad1-261227002243c-024": {
+   "status": "failed",
+   "note": "tester chose Side vision toward both temples; also defensible: Strength on the right side of the body; finding not visible; Lesion lies left of midline near the optic tract; expected right homonymous loss is not offered and bitemporal, left eye and right-sided weakness are all arguable"
+  },
+  "rad1-2612270021d9c-002": {
+   "status": "failed",
+   "note": "also defensible: Fluid bound for the third ventricle; The caption's main finding is hypoattenuation in the anterior right thalamus, with basal ganglia calcification noted secondarily; the stem's 'abnormal area' does not say which is meant, and the key and explanation ignore the thalamic lesion."
   },
   "rad1-2612262354373-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Sound signals from the inner ear; Unmarked image: wide cerebellopontine angle cisterns make the sound-signal option defensible as well as the climbing-fiber option"
   },
-  "rad1-2612270110f7f-029": {
-   "status": "claimed"
+  "rad1-2612261925fa9-071": {
+   "status": "failed",
+   "note": "tester chose Middle meningeal artery; Unclear whether the mass is dural or within the brain on this single slice, so middle cerebral artery is also defensible"
   },
-  "rad1-2612270011c2d-075": {
-   "status": "claimed"
+  "rad1-2612270002330-009": {
+   "status": "used",
+   "question": "step1-2612271521485da9-15",
+   "fact": "common-cavity-malformation-of-the-inner-725004"
+  },
+  "rad1-2612270128199-054": {
+   "status": "used",
+   "question": "step1-2612271521485da9-18",
+   "fact": "frontal-lobe-mass-crossing-the-midline-ac6023"
+  },
+  "rad1-2612270202110-010": {
+   "status": "used",
+   "question": "step1-2612271521485da9-22",
+   "fact": "lesion-in-the-splenium-of-the-corpus-cal-a4892b"
+  },
+  "rad1-2612262355a03-002": {
+   "status": "used",
+   "question": "step1-2612271521485da9-10",
+   "fact": "calcification-of-the-deep-gray-nuclei-ef4931"
+  },
+  "rad1-261227001218c-075": {
+   "status": "used",
+   "question": "step1-2612271521485da9-16",
+   "fact": "fourth-ventricle-lesion-2af942"
+  },
+  "rad1-26122701224d4-041": {
+   "status": "used",
+   "question": "step1-2612271521485da9-25",
+   "fact": "intracerebral-hemorrhage-f772a2"
   },
   "rad1-2612270012860-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521485da9-29",
+   "fact": "sellar-and-suprasellar-mass-986a8d"
+  },
+  "rad1-2612270129bb7-018": {
+   "status": "used",
+   "question": "step1-2612271521485da9-20",
+   "fact": "intracerebral-hemorrhage-8204fa"
+  },
+  "rad1-26122701487e4-004": {
+   "status": "used",
+   "question": "step1-2612271521485da9-17",
+   "fact": "left-parieto-occipital-brain-lesion-e215f4"
+  },
+  "rad1-2612270011c2d-075": {
+   "status": "used",
+   "question": "step1-2612271521485da9-28",
+   "fact": "enlarged-brain-ventricles-ae7ebd"
   }
  }
 }

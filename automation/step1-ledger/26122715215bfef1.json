@@ -1,97 +1,149 @@
 {
  "run": "26122715215bfef1",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:23+00:00",
  "questions": {
-  "rad1-2612270042188-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-045": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-028": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-086": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-081": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-098": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-029": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-012": {
-   "status": "claimed"
-  },
   "rad1-2612270148fb2-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-068": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-049": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "nodes on one side; accessory nerve, germinal center and venule facts are used up or used here"
   },
   "rad1-2612270042f42-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "the inferior alveolar artery and nerve and first arch facts are used up or used here"
   },
-  "rad1-2612270128a91-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-001": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-050": {
-   "status": "claimed"
+  "rad1-2612270207a5d-019": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thickening spread over palate, masseter and nasopharynx, no single clear place"
   },
   "rad1-2612270027dcf-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot name the organ from this gray Doppler picture"
+  },
+  "rad1-26122700545a0-050": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 36%"
+  },
+  "rad1-26122700484c0-012": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 32%"
+  },
+  "rad1-26122700274d4-064": {
+   "status": "failed",
+   "note": "also defensible: Frowning with the eyebrows"
+  },
+  "rad1-261226232956d-046": {
+   "status": "failed",
+   "note": "also defensible: Second pharyngeal pouch"
+  },
+  "rad1-2612270128a91-050": {
+   "status": "failed",
+   "note": "also defensible: Lingual artery"
+  },
+  "rad1-2612270013f13-001": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-261227001077c-032": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-261227014804b-086": {
+   "status": "failed",
+   "note": "tester chose Refining antibody responses; The mass lies at the parotid tail as well as the upper jugular region, so salivary gland and lymph node are both defensible on this slice."
+  },
+  "rad1-2612270003ea2-028": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-05",
+   "fact": "mandible-fracture-f66e9f"
+  },
+  "rad1-2612262354373-021": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-21",
+   "fact": "enlarged-right-axillary-lymph-node-bf38be"
+  },
+  "rad1-26122701487e4-020": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-10",
+   "fact": "left-parotid-lesion-40f24f"
+  },
+  "rad1-261227000374e-051": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-03",
+   "fact": "mass-in-the-upper-part-of-both-nasal-cav-489ff7"
+  },
+  "rad1-2612270128a91-013": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-23",
+   "fact": "dome-shaped-opacity-in-the-maxillary-sin-627409"
+  },
+  "rad1-26122701228ad-054": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-13",
+   "fact": "hypopharyngeal-mass-d35326"
+  },
+  "rad1-2612270122d52-046": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-14",
+   "fact": "papillary-thyroid-cancer-322d0a"
+  },
+  "rad1-261226232471b-098": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-09",
+   "fact": "mass-in-the-left-posterior-triangle-of-t-3cdc10"
+  },
+  "rad1-2612262246b51-053": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-01",
+   "fact": "erosion-of-the-front-wall-of-the-maxilla-cfce55"
+  },
+  "rad1-261227001218c-049": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-18",
+   "fact": "left-parotid-gland-nodule-0901c5"
+  },
+  "rad1-2612270011c2d-029": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-11",
+   "fact": "deviated-nasal-septum-d47e53"
+  },
+  "rad1-2612270013f13-081": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-08",
+   "fact": "nasopharyngeal-mass-26ef49"
+  },
+  "rad1-2612270028b94-045": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-02",
+   "fact": "right-parapharyngeal-abscess-a53f32"
+  },
+  "rad1-2612270042188-064": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-00",
+   "fact": "soft-tissue-lesion-at-the-inner-side-of-f6067d"
+  },
+  "rad1-261227002243c-052": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-12",
+   "fact": "fluid-collection-beside-the-larynx-187851"
+  },
+  "rad1-261227001218c-009": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-07",
+   "fact": "retropharyngeal-fluid-collection-003c35"
+  },
+  "rad1-26122700484c0-068": {
+   "status": "used",
+   "question": "step1-26122715215bfef1-17",
+   "fact": "mass-in-the-left-floor-of-the-mouth-941b44"
   },
   "rad1-2612262355796-075": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715215bfef1-29",
+   "fact": "ulcerated-lesion-at-the-base-of-the-tong-a4bae7"
   }
  }
 }

@@ -1,97 +1,123 @@
 {
  "run": "2612271521bd18e8",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:15+00:00",
  "questions": {
-  "rad1-26122616158d9-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-059": {
-   "status": "claimed"
-  },
   "rad1-261227001077c-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy infiltrates in both lungs, no cause"
   },
   "rad1-2612270042b20-016": {
-   "status": "claimed"
-  },
-  "rad1-dx-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities in both lungs, no cause"
   },
   "rad1-2612270034181-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities in several zones, no cause"
   },
   "rad1-26122700570b5-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-2612270148148-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612262355796-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy ground-glass opacities, no cause"
   },
   "rad1-2612270055a38-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed ground-glass and emphysema, no cause"
   },
   "rad1-2612270148148-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings in two places, no cause"
   },
   "rad1-2612262354cff-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the small nodule at the arrow is too faint"
   },
   "rad1-261227014814c-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass with crazy paving, no cause"
   },
   "rad1-261226232956d-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many nodules in both lungs, cause not stated"
   },
   "rad1-2612270017c2a-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no lobe or organism in the caption"
   },
   "rad1-2612270148474-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "basal ground-glass with septal thickening, no cause"
+  },
+  "rad1-2612270148d27-075": {
+   "status": "failed",
+   "note": "tester chose Shows trapped antigen to B cells"
+  },
+  "rad1-26122701488a3-012": {
+   "status": "failed",
+   "note": "also defensible: Right atrium"
   },
   "rad1-26122700552ed-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612270035d77-027": {
+   "status": "failed",
+   "note": "The caption also marks a gastrohepatic lymph node (yellow triangles) as abnormal, so 'Shows trapped antigen to B cells' is a defensible second right option, and the explanation's statement that 'the finding does not lie in a lymph node' contradicts the caption; the stem should name the rib or the la"
+  },
+  "rad1-2612262319dac-056": {
+   "status": "used",
+   "question": "step1-2612271521bd18e8-22",
+   "fact": "enlarged-axillary-lymph-nodes-64558b"
+  },
+  "rad1-2612270035faf-041": {
+   "status": "used",
+   "question": "step1-2612271521bd18e8-19",
+   "fact": "enlarged-hilar-and-subcarinal-lymph-node-39f9c3"
   },
   "rad1-2612270045296-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521bd18e8-27",
+   "fact": "lower-lobe-lung-mass-2ea190"
+  },
+  "rad1-2612270012860-086": {
+   "status": "used",
+   "question": "step1-2612271521bd18e8-14",
+   "fact": "right-hilar-mass-narrowing-the-airways-84b8ef"
   },
   "rad1-2612270122d52-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521bd18e8-28",
+   "fact": "foreign-body-in-the-right-main-bronchus-cc5539"
   },
-  "rad1-2612270017c2a-063": {
-   "status": "claimed"
+  "rad1-2612270055a38-002": {
+   "status": "used",
+   "question": "step1-2612271521bd18e8-12",
+   "fact": "right-upper-lobe-nodule-683ef9"
+  },
+  "rad1-2612270035d77-015": {
+   "status": "used",
+   "question": "step1-2612271521bd18e8-08",
+   "fact": "anterior-mediastinal-mass-13d900"
   }
  }
 }

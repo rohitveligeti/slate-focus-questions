@@ -1,97 +1,119 @@
 {
  "run": "26122715212bc976",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:27+00:00",
  "questions": {
   "rad1-2612270049603-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-027": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-008": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-042": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "vertebral rotation in scoliosis is used 3 times"
   },
   "rad1-2612270017c2a-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-017": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed lytic and sclerotic lesions, no cause or level"
   },
   "rad1-261227000374e-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lytic lesions with no site in the caption"
   },
   "rad1-26122701223d8-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "azygos vein and thoracic duct beside the spine are used 3 times"
   },
   "rad1-2612262355a03-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-068": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "transverse ligament of the atlas is used 3 times"
   },
   "rad1-2612270110f7f-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "long cord lesions, disease not named in the caption"
   },
-  "rad1-26122617295da-051": {
-   "status": "claimed"
+  "rad1-2612262340ee7-002": {
+   "status": "failed",
+   "note": "also defensible: Extensor hallucis longus; The caption places the mass at S1 to S3, but the explanation justifies the key with S4 and S5, which leave below that level, and extensor hallucis longus (L5 with an S1 contribution) could then be argued as a second right option."
   },
-  "rad1-2612270110fdf-084": {
-   "status": "claimed"
+  "rad1-2612262132f08-043": {
+   "status": "failed",
+   "note": "also defensible: Osteoclasts resorb the bone"
   },
-  "rad1-26122701481a3-087": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-076": {
-   "status": "claimed"
+  "rad1-261227004912c-004": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
   },
   "rad1-2612270116d5a-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715212bc976-28",
+   "fact": "signal-change-in-the-right-lumbar-parasp-9ffb03"
+  },
+  "rad1-26122617256b0-009": {
+   "status": "used",
+   "question": "step1-26122715212bc976-22",
+   "fact": "large-sacral-tumor-cac724"
+  },
+  "rad1-2612262155a7d-042": {
+   "status": "used",
+   "question": "step1-26122715212bc976-07",
+   "fact": "type-ii-endoleak-from-lumbar-arteries-4c27a8"
+  },
+  "rad1-26122700545a0-044": {
+   "status": "used",
+   "question": "step1-26122715212bc976-14",
+   "fact": "lytic-lesions-of-the-thoracic-vertebrae-e3a8e8"
+  },
+  "rad1-2612262355772-017": {
+   "status": "used",
+   "question": "step1-26122715212bc976-12",
+   "fact": "lytic-lesion-of-the-t7-vertebra-42f33e"
+  },
+  "rad1-2612270110fdf-084": {
+   "status": "used",
+   "question": "step1-26122715212bc976-25",
+   "fact": "discitis-at-l4-l5-with-epidural-spread-d08945"
+  },
+  "rad1-26122700286f3-076": {
+   "status": "used",
+   "question": "step1-26122715212bc976-27",
+   "fact": "dorsal-column-signal-change-at-c3-c4-5a3a06"
+  },
+  "rad1-2612270034181-027": {
+   "status": "used",
+   "question": "step1-26122715212bc976-02",
+   "fact": "calcified-soft-tissue-mass-in-the-upper-4f0ad0"
+  },
+  "rad1-261227002808b-008": {
+   "status": "used",
+   "question": "step1-26122715212bc976-13",
+   "fact": "sclerotic-lesion-of-the-l2-vertebral-bod-f50f4a"
+  },
+  "rad1-2612270148d27-013": {
+   "status": "used",
+   "question": "step1-26122715212bc976-11",
+   "fact": "increased-bone-density-of-the-sternum-23b5f9"
+  },
+  "rad1-26122701481a3-087": {
+   "status": "used",
+   "question": "step1-26122715212bc976-26",
+   "fact": "spinal-epidural-hematoma-0ca387"
+  },
+  "rad1-26122700481b8-065": {
+   "status": "used",
+   "question": "step1-26122715212bc976-20",
+   "fact": "facet-dislocation-at-c6-c7-5d814b"
+  },
+  "rad1-2612270028b94-068": {
+   "status": "used",
+   "question": "step1-26122715212bc976-21",
+   "fact": "spinal-cord-ischemia-7bd31f"
   },
   "rad1-26122701104e8-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715212bc976-29",
+   "fact": "scapula-fracture-626c18"
   }
  }
 }

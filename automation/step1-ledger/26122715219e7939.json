@@ -1,97 +1,124 @@
 {
  "run": "26122715219e7939",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:09+00:00",
  "questions": {
   "rad1-2612262041548-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumonia and effusion together, shared facts used up"
   },
   "rad1-2612261621f7b-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "emphysema and hernia together; hernia facts used up"
   },
   "rad1-2612262027b41-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion and pneumothorax facts used up"
   },
   "rad1-2612270034e74-046": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-038": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumothorax facts used up"
   },
   "rad1-2612262157df4-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumonia and effusion together, facts used up"
   },
   "rad1-2612261621f7b-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumomediastinum facts used up; also has pneumothoraces"
   },
   "rad1-2612270013f13-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick esophagus with air, no cause given; large effusion too"
   },
   "rad1-26122620151fe-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumonia and effusions together, facts used up"
   },
   "rad1-26122621239dc-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion and white lung together, facts used up"
   },
   "rad1-2612262125fd6-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion and consolidation together, facts used up"
   },
   "rad1-2612262233d3e-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "three viruses at once, no single second step"
   },
   "rad1-2612270012386-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "B-line and COVID-19 facts used up"
   },
   "rad1-2612270202110-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses with no stated origin"
   },
   "rad1-26122701223d8-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse haze, no cause"
   },
   "rad1-2612262333cd6-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules, no cause"
   },
   "rad1-2612270013f13-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy infiltrates, no cause"
   },
   "rad1-2612270034e74-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
+  },
+  "rad1-2612261915812-098": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Interleukin-8; finding not visible; Two abnormalities (left lucency and right lung opacity) and a tiny unclear red mark; film too small to show a definite pleural line, so the intended finding is ambiguous"
+  },
+  "rad1-26122700211e5-075": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Interleukin-8; text alone: right at 24% and 30%"
+  },
+  "rad1-2612270148932-042": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Albumin; also defensible: BMP receptor type 2"
+  },
+  "rad1-26122621150eb-093": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Hassall corpuscles; Two findings are marked: arrows on a widened mediastinum and an asterisk on the left effusion; the stem does not say which is the abnormal area"
+  },
+  "rad1-2612270029119-075": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Mesothelium with microvilli; finding not visible; No single clear abnormal area: patchy right lung opacity (pores of Kohn) and a large cardiac outline (pericardial or pleural mesothelium) both fit"
+  },
+  "rad1-2612262021965-065": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Interleukin-8; The scan shows both bilateral effusions (albumin, oncotic pressure) and lower lobe consolidation (interleukin-8, neutrophil recruitment). The stem does not say which finding is meant, so two options are defensible.; text alone: right at 28% and 30%"
+  },
+  "rad1-26122701102e7-038": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Pores of Kohn; also defensible: Mesothelium with microvilli; finding not visible; Fistula tract crosses liver, diaphragm, pleura and lung, so muscle fibers, mesothelium and pores of Kohn are all defensible; Second right option: the diaphragm is covered by mesothelium on both its pleural and peritoneal surfaces, so 'Mesothelium with microvilli' is also normally found"
+  },
+  "rad1-2612270110f7f-097": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Pores of Kohn"
   }
  }
 }

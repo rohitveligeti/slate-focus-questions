@@ -1,34 +1,42 @@
 {
  "run": "2612271521ffb956",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:05+00:00",
  "questions": {
-  "rad1-261227011001a-038": {
-   "status": "claimed"
-  },
   "rad1-2612270043fbd-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, no organ or cause"
   },
   "rad1-26122700274d4-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large retroperitoneal mass, no organ or cause"
   },
   "rad1-2612262242a77-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mild enlargement of both liver and spleen, no cause"
   },
-  "rad1-26122621269c7-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-081": {
-   "status": "claimed"
+  "rad1-261227011001a-038": {
+   "status": "used",
+   "question": "step1-2612271521ffb956-00",
+   "fact": "cystic-lesion-of-the-pancreas-f252f4"
   },
   "rad1-2612270148bae-047": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521ffb956-06",
+   "fact": "recurrent-cystic-liver-tumor-03cc85"
   },
   "rad1-2612270110410-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521ffb956-08",
+   "fact": "dilated-small-bowel-loops-41c0e8"
+  },
+  "rad1-2612262220634-081": {
+   "status": "used",
+   "question": "step1-2612271521ffb956-05",
+   "fact": "enlarged-spleen-eab4ea"
   }
  }
 }

@@ -1,40 +1,59 @@
 {
  "run": "2612271521c4e329",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:24+00:00",
  "questions": {
-  "rad1-2612261630c29-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-001": {
-   "status": "claimed"
-  },
   "rad1-2612262333cd6-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cardiac enlargement only, no chamber or cause given"
   },
   "rad1-2612262246b51-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart shadow only, no chamber or cause given"
   },
-  "rad1-2612270048b26-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-087": {
-   "status": "claimed"
+  "rad1-26122701487e4-001": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
   "rad1-26122700211e5-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Crista terminalis"
   },
   "rad1-2612262354373-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Tricuspid regurgitation jet velocity; Two defensible answers: the mass straddles the tricuspid valve, so jugular venous pulse (right atrium) and tricuspid regurgitation jet (right ventricle) both fit"
+  },
+  "rad1-2612262135cc8-005": {
+   "status": "used",
+   "question": "step1-2612271521c4e329-01",
+   "fact": "pneumopericardium-a63325"
   },
   "rad1-2612270034f1f-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521c4e329-09",
+   "fact": "left-atrial-mass-ae2719"
+  },
+  "rad1-2612270048b26-008": {
+   "status": "used",
+   "question": "step1-2612271521c4e329-05",
+   "fact": "large-mass-in-the-right-atrium-022f52"
   },
   "rad1-2612270110fdf-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521c4e329-10",
+   "fact": "right-ventricular-mass-cc52b8"
+  },
+  "rad1-2612261630c29-087": {
+   "status": "used",
+   "question": "step1-2612271521c4e329-00",
+   "fact": "dilated-pulmonary-arteries-0a6b46"
+  },
+  "rad1-26122700570b5-087": {
+   "status": "used",
+   "question": "step1-2612271521c4e329-06",
+   "fact": "dilated-left-ventricle-d1303c"
   }
  }
 }

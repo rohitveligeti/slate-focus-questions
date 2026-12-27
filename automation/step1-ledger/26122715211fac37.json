@@ -1,76 +1,111 @@
 {
  "run": "26122715211fac37",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:04+00:00",
  "questions": {
-  "rad1-2612270033928-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-040": {
-   "status": "claimed"
-  },
   "rad1-26122700592be-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says T2 but the printed settings show another sequence"
   },
   "rad1-26122621264f7-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "liver and spleen both abnormal, no cause, no single place"
   },
   "rad1-26122621269c7-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "liver and spleen both enlarged, no cause"
   },
   "rad1-26122701049c3-028": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large retroperitoneal mass, no organ or cause"
   },
   "rad1-2612270055a38-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-024": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, no organ or cause"
   },
   "rad1-2612270049603-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodes and spleen both abnormal, no cause"
   },
   "rad1-2612270013fb3-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says MRI, image is a CT"
   },
   "rad1-261227001218c-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-056": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says MR cholangiogram, image is a CT"
   },
   "rad1-261227001218c-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "the organ name is printed on the scan"
+  },
+  "rad1-2612270034f1f-089": {
+   "status": "failed",
+   "note": "also defensible: Cholesterol 7-alpha-hydroxylase"
   },
   "rad1-2612270034181-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715211fac37-20",
+   "fact": "dilated-small-bowel-loops-406759"
   },
-  "rad1-2612262242a77-057": {
-   "status": "claimed"
+  "rad1-2612262124a08-024": {
+   "status": "used",
+   "question": "step1-26122715211fac37-11",
+   "fact": "enlarged-retroperitoneal-lymph-nodes-1bfdad"
+  },
+  "rad1-2612270033928-035": {
+   "status": "used",
+   "question": "step1-26122715211fac37-00",
+   "fact": "right-adrenal-mass-a68185"
+  },
+  "rad1-26122700274d4-040": {
+   "status": "used",
+   "question": "step1-26122715211fac37-01",
+   "fact": "liver-tumor-c6c2b2"
+  },
+  "rad1-2612270049603-012": {
+   "status": "used",
+   "question": "step1-26122715211fac37-15",
+   "fact": "stomach-mass-a68642"
   },
   "rad1-2612262356905-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715211fac37-22",
+   "fact": "complex-liver-lesion-with-septations-e820c5"
+  },
+  "rad1-261226182173b-065": {
+   "status": "used",
+   "question": "step1-26122715211fac37-09",
+   "fact": "stomach-tumor-9a66c2"
+  },
+  "rad1-2612262242a77-057": {
+   "status": "used",
+   "question": "step1-26122715211fac37-21",
+   "fact": "rectal-mass-ca1d02"
+  },
+  "rad1-2612270049603-056": {
+   "status": "used",
+   "question": "step1-26122715211fac37-17",
+   "fact": "small-bowel-mass-320e87"
+  },
+  "rad1-2612270049eeb-022": {
+   "status": "used",
+   "question": "step1-26122715211fac37-03",
+   "fact": "left-adrenal-mass-a389f0"
+  },
+  "rad1-261227001077c-056": {
+   "status": "used",
+   "question": "step1-26122715211fac37-18",
+   "fact": "papillary-stenosis-3e1937"
   }
  }
 }

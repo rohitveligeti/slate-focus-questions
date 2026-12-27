@@ -1,97 +1,135 @@
 {
  "run": "26122715213ad641",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:01+00:00",
  "questions": {
-  "rad1-2612262125a3b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-098": {
-   "status": "claimed"
-  },
   "rad1-2612270034e74-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass cannot be told apart from the pancreas on this slice"
   },
   "rad1-26122700274d4-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass is so large that its organ cannot be recognized"
   },
   "rad1-261226215690a-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-013": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-022": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two large organs with no cause in the caption"
   },
   "rad1-2612270148474-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption gives no organ or space for the mass"
   },
   "rad1-2612270122af5-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass with no clear site"
   },
   "rad1-26122701487e4-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the nodes are too small to recognize on this slice"
   },
   "rad1-261226232956d-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption does not say where the nodes are"
   },
   "rad1-261226161402e-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 40%"
+  },
+  "rad1-26122701488a3-042": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Secretin"
+  },
+  "rad1-2612270045296-022": {
+   "status": "used",
+   "question": "step1-26122715213ad641-11",
+   "fact": "narrowed-bile-ducts-inside-the-liver-b2b7a1"
+  },
+  "rad1-2612270003ea2-024": {
+   "status": "used",
+   "question": "step1-26122715213ad641-19",
+   "fact": "liver-metastasis-cedc72"
+  },
+  "rad1-2612262354373-013": {
+   "status": "used",
+   "question": "step1-26122715213ad641-05",
+   "fact": "tumor-of-the-stomach-wall-045d6c"
+  },
+  "rad1-2612270148fb2-013": {
+   "status": "used",
+   "question": "step1-26122715213ad641-22",
+   "fact": "axillary-lymph-node-metastasis-52e8db"
+  },
+  "rad1-2612270048fb6-074": {
+   "status": "used",
+   "question": "step1-26122715213ad641-07",
+   "fact": "common-bile-duct-stones-5d2357"
+  },
+  "rad1-261227014824b-023": {
+   "status": "used",
+   "question": "step1-26122715213ad641-06",
+   "fact": "enlarged-pancreatic-head-11b514"
+  },
+  "rad1-2612262355530-025": {
+   "status": "used",
+   "question": "step1-26122715213ad641-14",
+   "fact": "large-mass-in-the-spleen-3d4837"
+  },
+  "rad1-2612270004f09-057": {
+   "status": "used",
+   "question": "step1-26122715213ad641-27",
+   "fact": "blood-in-the-abdominal-cavity-hemoperito-6dd04f"
+  },
+  "rad1-26122700570b5-022": {
+   "status": "used",
+   "question": "step1-26122715213ad641-10",
+   "fact": "mucocele-of-the-appendix-09ca69"
+  },
+  "rad1-26122700136a0-093": {
+   "status": "used",
+   "question": "step1-26122715213ad641-20",
+   "fact": "mesenteric-mass-4ebbd2"
+  },
+  "rad1-26122700570b5-050": {
+   "status": "used",
+   "question": "step1-26122715213ad641-15",
+   "fact": "liver-lesion-in-segment-4-b025d6"
   },
   "rad1-2612270021e10-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715213ad641-29",
+   "fact": "duodenal-obstruction-06a8af"
+  },
+  "rad1-2612261826e3b-034": {
+   "status": "used",
+   "question": "step1-26122715213ad641-08",
+   "fact": "gastrointestinal-stromal-tumor-of-the-sm-c5aa2e"
+  },
+  "rad1-2612270025f03-013": {
+   "status": "used",
+   "question": "step1-26122715213ad641-09",
+   "fact": "mass-in-the-head-of-the-pancreas-3f1851"
+  },
+  "rad1-2612262354373-048": {
+   "status": "used",
+   "question": "step1-26122715213ad641-13",
+   "fact": "nodule-at-the-ampulla-of-vater-a8361d"
+  },
+  "rad1-2612261920338-098": {
+   "status": "used",
+   "question": "step1-26122715213ad641-01",
+   "fact": "intussusception-bcc586"
+  },
+  "rad1-2612270002330-063": {
+   "status": "used",
+   "question": "step1-26122715213ad641-23",
+   "fact": "large-mass-in-the-right-liver-lobe-300eb3"
   }
  }
 }

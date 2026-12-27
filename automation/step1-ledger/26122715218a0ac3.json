@@ -1,97 +1,143 @@
 {
  "run": "26122715218a0ac3",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:23+00:00",
  "questions": {
-  "rad1-26122621274b9-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-033": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-086": {
-   "status": "claimed"
-  },
   "rad1-261226161402e-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student could not name the pericardium as the site of this mass from one slice"
   },
   "rad1-26122700274d4-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny low-resolution image, site not clear without contrast"
   },
   "rad1-2612270129bb7-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-057": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "site of uptake cannot be told on this whole-body slice"
   },
   "rad1-261227014814c-097": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-100": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass and pericardial space hard to recognize on this view"
   },
   "rad1-2612270129bb7-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which atrium"
   },
   "rad1-2612270029119-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "chamber cannot be identified on this poor image"
+  },
+  "rad1-2612262355a03-015": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left ventricular origin and flow facts are used up"
+  },
+  "rad1-2612270122988-015": {
+   "status": "failed",
+   "note": "The reason given for the option 'Left atrium' is false or misleading as written: it says this 'is not where the finding lies', but the mass is in the left atrium; it should say that the left atrium is the affected chamber itself, not the source of its inflow."
+  },
+  "rad1-2612262017f26-039": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 38%"
+  },
+  "rad1-26122702027e8-072": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Second right intercostal space; finding not visible; Calcification lies where the aortic and mitral valves meet; one slice cannot separate them and both listening sites are options"
+  },
+  "rad1-26122621274b9-092": {
+   "status": "failed",
+   "note": "also defensible: Cardiac muscle cells"
+  },
+  "rad1-26122616190a6-038": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Primitive ventricle; Common teaching (First Aid) gives trabeculated ventricle to the primitive ventricle, so primitive ventricle and bulbus cordis can both be defended"
+  },
+  "rad1-2612270003e25-077": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Left atrium; finding not visible; The uptake spans the anterior heart and the fused image does not show clearly whether the arrow is in the right or left ventricle, so right atrium and left atrium are both arguable"
+  },
+  "rad1-2612270122d52-086": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; The key and explanation assert raised right atrial pressure as the cause, but the caption reports only an enlarged inferior vena cava and right atrium and gives no pressure or cause (high flow, for example, could also enlarge both)."
+  },
+  "rad1-2612270003ea2-057": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612270122ba6-033": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612261618136-097": {
+   "status": "failed",
+   "note": "text alone: right at 48% and 52%"
+  },
+  "rad1-26122621262b3-040": {
+   "status": "failed",
+   "note": "tester chose Primitive ventricle; also defensible: Bulbus cordis; The rim-calcified mass sits at the inferior heart border and could be in the ventricular wall, the right ventricle or the pericardial space. One slice does not settle the site, so primitive ventricle, bulbus cordis and pericardial coelom are all defensible."
+  },
+  "rad1-2612262120163-007": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612261620821-030": {
+   "status": "failed",
+   "note": "tester chose Proteases destroy elastin in the wall"
+  },
+  "rad1-26122701105c1-025": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612270034f1f-034": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-13",
+   "fact": "calcified-coronary-artery-plaques-eea350"
   },
   "rad1-2612262355772-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715218a0ac3-29",
+   "fact": "large-mass-in-the-right-atrium-022f52"
+  },
+  "rad1-2612270122d52-060": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-01",
+   "fact": "aortic-dissection-b87258"
+  },
+  "rad1-2612261925fa9-010": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-03",
+   "fact": "pericardial-effusion-f5490f"
+  },
+  "rad1-2612270148d27-012": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-27",
+   "fact": "dilation-of-all-four-heart-chambers-01e0af"
+  },
+  "rad1-26122700136a0-068": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-25",
+   "fact": "mass-on-the-aortic-valve-ceef22"
+  },
+  "rad1-26122700570b5-100": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-24",
+   "fact": "mitral-annular-calcification-1757f5"
+  },
+  "rad1-2612262355772-053": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-14",
+   "fact": "complete-atrioventricular-septal-defect-dba92a"
+  },
+  "rad1-2612270148474-070": {
+   "status": "used",
+   "question": "step1-26122715218a0ac3-19",
+   "fact": "right-atrial-mass-59fea8"
   }
  }
 }

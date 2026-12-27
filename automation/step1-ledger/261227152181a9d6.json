@@ -1,97 +1,143 @@
 {
  "run": "261227152181a9d6",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:17+00:00",
  "questions": {
   "rad1-2612270110f7f-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says fluid on both sides and normal lung, image shows right-sided fluid and collapsed lung"
   },
   "rad1-2612262220634-099": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thin lines and faint patches are too subtle, and several findings compete"
   },
   "rad1-2612270054d22-016": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-074": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "haze is nonspecific; only naming the vaping history leads to EVALI, and that gives the answer"
   },
   "rad1-2612270017c2a-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-2612270116d5a-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass with no compartment, and the image also shows right lung involvement"
   },
   "rad1-26122701224d4-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-26122701223de-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-261227014804b-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-2612270122d52-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass cannot be told from the liver dome on this slice"
   },
   "rad1-2612270054d22-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities with no cause"
   },
   "rad1-2612270012e3a-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multiple nodules with no cause"
   },
   "rad1-2612270049603-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-004": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-074": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint spot, and the caption gives no side or lobe"
   },
   "rad1-2612270045296-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "right breast lesion but the marked nodes are in the opposite armpit; two findings at once"
   },
-  "rad1-26122701102e7-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-008": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-029": {
-   "status": "claimed"
+  "rad1-261227014804b-074": {
+   "status": "failed",
+   "note": "Second right option: the caption also reports multiple small nodules in the right middle zone of the lung, so 'the organ with the finding' can be the lung, whose normal job includes inactivating bradykinin (PubMed 1363432, https://doi.org/10.1097/00004872-199210120-00006); the explanation ignores th"
   },
   "rad1-26122700274d4-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Bronchial arteries; Organ of origin cannot be told from this single image: a subcarinal mass could be nodal/bronchogenic (bronchial arteries) or esophageal (esophageal branches), so two options are defensible"
+  },
+  "rad1-26122702027e8-022": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122621264f7-005": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612270025f03-008": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-27",
+   "fact": "right-breast-mass-f51618"
+  },
+  "rad1-2612262135cc8-063": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-10",
+   "fact": "right-paratracheal-mass-44f085"
+  },
+  "rad1-26122621274b9-046": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-08",
+   "fact": "tree-in-bud-nodules-fcde71"
+  },
+  "rad1-261227000374e-024": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-24",
+   "fact": "catheter-in-the-internal-thoracic-vein-47bec3"
+  },
+  "rad1-2612270017c2a-024": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-21",
+   "fact": "enlarged-left-axillary-lymph-nodes-320a08"
+  },
+  "rad1-26122700211e5-013": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-22",
+   "fact": "mass-between-the-pectoral-muscles-572be4"
+  },
+  "rad1-261227004211d-045": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-06",
+   "fact": "cyst-of-the-posterior-mediastinum-826c46"
+  },
+  "rad1-2612270148b85-004": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-19",
+   "fact": "anterior-mediastinal-mass-13d900"
+  },
+  "rad1-26122620151fe-014": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-02",
+   "fact": "consolidation-in-the-back-of-the-left-lu-d366cb"
+  },
+  "rad1-26122701102e7-026": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-26",
+   "fact": "intercostal-artery-pseudoaneurysm-effb8a"
+  },
+  "rad1-261227014814c-029": {
+   "status": "used",
+   "question": "step1-261227152181a9d6-28",
+   "fact": "left-breast-mass-dd018f"
   }
  }
 }

@@ -1,97 +1,113 @@
 {
  "run": "26122715217614c0",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:18+00:00",
  "questions": {
-  "rad1-2612270035faf-049": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-019": {
-   "status": "claimed"
-  },
   "rad1-2612262340ee7-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass haze with no cause"
   },
   "rad1-26122700216cd-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules only suspicious for infection, no confirmed cause"
   },
   "rad1-2612270035d77-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no mediastinal compartment"
   },
   "rad1-26122700353e0-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-2612270110410-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-006": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the large arrow covers most of the small nodule"
   },
   "rad1-2612262319dac-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-2612270202110-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-2612270048b26-037": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-028": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
   "rad1-26122701102e7-056": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-056": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "inner quadrant cannot be told from this side view, and nature of the lesion is not given"
   },
   "rad1-2612270122d52-043": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense mass with no place or cause"
   },
   "rad1-2612262355530-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "round mass with no place in the breast or cause"
   },
   "rad1-2612270048fb6-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
   },
-  "rad1-26122620291d5-023": {
-   "status": "claimed"
+  "rad1-261227014804b-071": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Fibrous strands extend from a lesion; The stem hides the patient's sex and the image also shows an outlined cancer-like mass with retraction, so strands extending from a lesion can also be defended"
+  },
+  "rad1-2612270148474-044": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: It sieves tissue fluid for antigen; The mass could be thymic or nodal (lymphoma) and the image does not separate them, so option 0 is also defensible"
+  },
+  "rad1-26122620291d5-019": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
+  },
+  "rad1-26122621577a8-005": {
+   "status": "used",
+   "question": "step1-26122715217614c0-25",
+   "fact": "cluster-of-small-breast-calcifications-d44da2"
+  },
+  "rad1-261227004912c-001": {
+   "status": "used",
+   "question": "step1-26122715217614c0-18",
+   "fact": "large-right-breast-mass-8633f3"
+  },
+  "rad1-2612270012e3a-007": {
+   "status": "used",
+   "question": "step1-26122715217614c0-24",
+   "fact": "right-breast-mass-dea312"
+  },
+  "rad1-261227002808b-079": {
+   "status": "used",
+   "question": "step1-26122715217614c0-10",
+   "fact": "tree-in-bud-nodules-fcde71"
+  },
+  "rad1-26122701049c3-006": {
+   "status": "used",
+   "question": "step1-26122715217614c0-09",
+   "fact": "paratracheal-lymph-node-metastasis-0e3041"
+  },
+  "rad1-261226202563a-028": {
+   "status": "used",
+   "question": "step1-26122715217614c0-15",
+   "fact": "left-lung-nodule-4f5fec"
+  },
+  "rad1-26122700136a0-073": {
+   "status": "used",
+   "question": "step1-26122715217614c0-13",
+   "fact": "enlarged-hilar-and-subcarinal-lymph-node-39f9c3"
   }
  }
 }

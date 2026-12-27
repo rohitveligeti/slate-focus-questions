@@ -1,97 +1,144 @@
 {
  "run": "26122715212d7fb7",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:04+00:00",
  "questions": {
   "rad1-2612270110410-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "perforated viscus and liver dullness facts are used up"
   },
   "rad1-2612262157ca5-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass looks like the pancreatic head; liver and kidney cysts also show"
   },
   "rad1-2612262354cff-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no organ or place"
   },
   "rad1-2612270012e3a-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very faint lesion"
   },
   "rad1-261227002793e-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, organ of origin unclear"
   },
   "rad1-261227011001a-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "arrow is off the mass and the gallbladder also looks abnormal"
   },
   "rad1-2612261618136-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two large organs, no cause"
   },
   "rad1-2612270013fb3-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, no organ"
   },
   "rad1-26122615209e0-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small image, nodes hard to tell from bowel"
   },
   "rad1-2612270013fb3-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-031": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mesenteric mass hard to tell from bowel and uterus"
   },
   "rad1-26122700571c6-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place"
   },
   "rad1-2612270004f09-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "subtle duct tissue"
   },
   "rad1-2612262337178-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass only described as separate from the portal vein"
   },
   "rad1-2612270042f42-023": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-014": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no organ"
   },
   "rad1-2612270004f09-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Stem says woman, but the coronal image appears to show a scrotum and base of penis below the pubic symphysis (male patient)"
+  },
+  "rad1-2612270013fb3-086": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Tracts with bile duct, artery and vein"
+  },
+  "rad1-2612262124a08-059": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122621582d0-030": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-11",
+   "fact": "lesion-in-the-right-lobe-of-the-liver-338be3"
+  },
+  "rad1-2612261815c73-042": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-05",
+   "fact": "enlarged-spleen-eab4ea"
+  },
+  "rad1-2612262246b51-014": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-23",
+   "fact": "fluid-filled-lesion-in-the-left-liver-lo-d41a68"
+  },
+  "rad1-2612270021e10-031": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-18",
+   "fact": "common-bile-duct-dilatation-a7ec94"
+  },
+  "rad1-2612270148b85-026": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-19",
+   "fact": "dilated-bile-ducts-95ba53"
+  },
+  "rad1-2612270129bb7-035": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-25",
+   "fact": "mesenteric-mass-4ebbd2"
+  },
+  "rad1-2612270012386-086": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-28",
+   "fact": "enlarged-adrenal-glands-on-both-sides-3f96ff"
+  },
+  "rad1-261226232956d-061": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-22",
+   "fact": "anal-canal-mass-9c23f0"
+  },
+  "rad1-2612270029119-038": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-26",
+   "fact": "pelvic-lipomatosis-710728"
+  },
+  "rad1-261227014814c-077": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-24",
+   "fact": "large-dark-lesion-of-the-spleen-f8b44a"
+  },
+  "rad1-2612270012e3a-031": {
+   "status": "used",
+   "question": "step1-26122715212d7fb7-13",
+   "fact": "pancreatic-head-tumor-0a5365"
   }
  }
 }

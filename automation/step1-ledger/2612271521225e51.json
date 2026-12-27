@@ -1,55 +1,85 @@
 {
  "run": "2612271521225e51",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:09+00:00",
  "questions": {
-  "rad1-2612262125a3b-024": {
-   "status": "claimed"
-  },
   "rad1-2612270048b26-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "subtle thinning at the edge of the skull, and the caption place spans two bones"
   },
   "rad1-26122701105c1-076": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names parietal lesions only, but the largest defect is frontal"
   },
   "rad1-26122700353e0-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered lytic lesions, no cause and no single bone named"
   },
   "rad1-2612270110f8b-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny calcification, caption only says left of the midline"
   },
   "rad1-261227014804b-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense mass in the frontal area, not said whether bone or brain"
   },
   "rad1-26122700571c6-006": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-009": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass of orbit and brain, several structures and wide ventricles together"
   },
   "rad1-2612270116d5a-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "place above the sella cannot be told from this single axial slice"
   },
   "rad1-2612270025f03-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place or cause for the two masses"
   },
   "rad1-261227014814c-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only lesion areas, no place or cause"
+  },
+  "rad1-2612262027b41-009": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-261227004211d-005": {
+   "status": "failed",
+   "note": "The explanation says 'This is a tumor in the pineal region', but the caption only reports an enhancing pineal region lesion and gives no tumor diagnosis."
+  },
+  "rad1-261227001077c-009": {
+   "status": "used",
+   "question": "step1-2612271521225e51-04",
+   "fact": "multiple-lytic-skull-lesions-680065"
+  },
+  "rad1-2612262125a3b-024": {
+   "status": "used",
+   "question": "step1-2612271521225e51-00",
+   "fact": "intracerebral-hemorrhage-cd7cb8"
+  },
+  "rad1-261226232956d-005": {
+   "status": "used",
+   "question": "step1-2612271521225e51-09",
+   "fact": "bright-signal-in-both-basal-ganglia-996638"
+  },
+  "rad1-2612270011c2d-019": {
+   "status": "used",
+   "question": "step1-2612271521225e51-02",
+   "fact": "expansile-lytic-lesion-of-the-occipital-951ebe"
+  },
+  "rad1-2612270055a38-036": {
+   "status": "used",
+   "question": "step1-2612271521225e51-13",
+   "fact": "mass-in-the-lateral-ventricle-759482"
   }
  }
 }

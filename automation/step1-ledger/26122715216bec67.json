@@ -1,97 +1,137 @@
 {
  "run": "26122715216bec67",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:20+00:00",
  "questions": {
   "rad1-2612270128a91-055": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes an axial fat-saturated T2 scan, the image is a sagittal T1 scan"
   },
   "rad1-26122700546c0-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-032": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-039": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-080": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "facial mass over many regions at once, no single place"
   },
   "rad1-26122621262b3-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tissue infiltration through all structures of both orbits, no single place"
   },
-  "rad1-2612270148d27-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-017": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-063": {
-   "status": "claimed"
+  "rad1-2612270025f03-032": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Turning the eye downward"
   },
   "rad1-2612261630c29-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 32%"
   },
-  "rad1-261227000371d-072": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-088": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-072": {
-   "status": "claimed"
+  "rad1-2612270148d27-029": {
+   "status": "failed",
+   "note": "also defensible: Makes most of the salivary amylase"
   },
   "rad1-2612262333cd6-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
-  "rad1-2612270110f8b-005": {
-   "status": "claimed"
+  "rad1-2612262155a7d-088": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Closing the eyelids tightly; Mass at the angle of the jaw could be a level II node (accessory nerve) or a parotid tail tumour (facial nerve); the image does not settle it, and two lesions are marked"
   },
   "rad1-2612270012860-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715216bec67-25",
+   "fact": "nodule-in-the-right-lobe-of-the-thyroid-64aaf5"
   },
-  "rad1-26122700429ad-039": {
-   "status": "claimed"
+  "rad1-2612270049603-023": {
+   "status": "used",
+   "question": "step1-26122715216bec67-05",
+   "fact": "nasopharyngeal-mass-7b510d"
   },
-  "rad1-26122700274d4-028": {
-   "status": "claimed"
+  "rad1-261227000374e-013": {
+   "status": "used",
+   "question": "step1-26122715216bec67-09",
+   "fact": "masses-in-both-orbits-a0cb2c"
+  },
+  "rad1-26122701102e7-072": {
+   "status": "used",
+   "question": "step1-26122715216bec67-22",
+   "fact": "deep-parotid-gland-mass-89c6a6"
+  },
+  "rad1-2612262354cff-009": {
+   "status": "used",
+   "question": "step1-26122715216bec67-04",
+   "fact": "displaced-lateral-rectus-muscles-d34c81"
+  },
+  "rad1-2612270110f8b-005": {
+   "status": "used",
+   "question": "step1-26122715216bec67-24",
+   "fact": "mass-reaching-the-cavernous-sinuses-89e833"
   },
   "rad1-2612270028b94-064": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715216bec67-28",
+   "fact": "lesion-at-the-base-of-the-tongue-61b72c"
   },
   "rad1-261227001218c-024": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715216bec67-29",
+   "fact": "mass-in-the-left-parapharyngeal-space-34fce0"
+  },
+  "rad1-2612270043fbd-017": {
+   "status": "used",
+   "question": "step1-26122715216bec67-14",
+   "fact": "enlarged-left-optic-nerve-938e0e"
+  },
+  "rad1-26122700274d4-028": {
+   "status": "used",
+   "question": "step1-26122715216bec67-27",
+   "fact": "nasal-and-sinus-lesion-spreading-to-the-15a7ea"
+  },
+  "rad1-2612261915812-005": {
+   "status": "used",
+   "question": "step1-26122715216bec67-11",
+   "fact": "left-parotid-gland-nodule-0901c5"
+  },
+  "rad1-26122700429ad-039": {
+   "status": "used",
+   "question": "step1-26122715216bec67-26",
+   "fact": "swollen-inferior-rectus-muscles-7ae043"
+  },
+  "rad1-2612262126cee-060": {
+   "status": "used",
+   "question": "step1-26122715216bec67-10",
+   "fact": "optic-nerve-glioma-c18414"
+  },
+  "rad1-261227014804b-080": {
+   "status": "used",
+   "question": "step1-26122715216bec67-08",
+   "fact": "left-sided-subglottic-mass-1ec325"
+  },
+  "rad1-2612270129bb7-017": {
+   "status": "used",
+   "question": "step1-26122715216bec67-15",
+   "fact": "mass-of-the-left-maxilla-b940cf"
+  },
+  "rad1-26122702027e8-039": {
+   "status": "used",
+   "question": "step1-26122715216bec67-07",
+   "fact": "tumor-spread-along-the-facial-nerve-625ea0"
+  },
+  "rad1-26122701481a3-063": {
+   "status": "used",
+   "question": "step1-26122715216bec67-16",
+   "fact": "buccal-space-mass-6f55dc"
+  },
+  "rad1-261227000371d-072": {
+   "status": "used",
+   "question": "step1-26122715216bec67-18",
+   "fact": "inflamed-eye-muscles-in-both-orbits-d65e89"
+  },
+  "rad1-26122702027e8-041": {
+   "status": "used",
+   "question": "step1-26122715216bec67-01",
+   "fact": "nasal-mass-af8409"
   }
  }
 }

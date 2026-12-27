@@ -1,97 +1,139 @@
 {
  "run": "2612271521d31c84",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:14+00:00",
  "questions": {
   "rad1-2612262132f08-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "the good COVID-19 facts are used up"
   },
   "rad1-26122701104e8-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no side or lobe, plus diffuse changes"
   },
   "rad1-261227002808b-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fine nodules and thickening, no cause"
   },
   "rad1-26122701223de-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patches in both lungs, no cause"
   },
   "rad1-261227002808b-068": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "lung base and diaphragm facts are used up"
   },
   "rad1-26122701223de-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "septal and ground-glass changes in several places, no cause"
   },
   "rad1-261227001077c-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion in the right lung with no lobe"
   },
   "rad1-2612270017c2a-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says S10, slice is near the carina"
   },
   "rad1-2612270021c89-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "lobe cannot be judged from this slice"
   },
   "rad1-2612270045296-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "lung lymphatic facts are used up"
   },
   "rad1-26122701487e4-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many nodules, no cause or single place"
+  },
+  "rad1-26122700552ed-046": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 30%"
+  },
+  "rad1-2612261618136-009": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-26122701224d4-047": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 30%"
+  },
+  "rad1-2612270035d77-041": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-10",
+   "fact": "lung-mass-growing-into-the-chest-wall-cd4d35"
+  },
+  "rad1-26122701228ad-031": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-04",
+   "fact": "opacity-in-the-right-middle-lobe-76b432"
+  },
+  "rad1-2612262242a77-013": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-09",
+   "fact": "left-upper-lobe-finding-e258f2"
+  },
+  "rad1-2612262355772-010": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-07",
+   "fact": "enlarged-left-axillary-lymph-nodes-e137ff"
+  },
+  "rad1-2612270003e25-043": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-24",
+   "fact": "large-mediastinal-mass-1cf80b"
+  },
+  "rad1-2612262021965-003": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-01",
+   "fact": "large-right-pleural-effusion-127af6"
+  },
+  "rad1-2612270042b20-023": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-23",
+   "fact": "anterior-mediastinal-mass-437edf"
+  },
+  "rad1-26122700571c6-077": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-15",
+   "fact": "mass-compressing-the-right-pulmonary-art-5416a1"
+  },
+  "rad1-26122700355ad-027": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-13",
+   "fact": "interlobular-septal-thickening-1c43b0"
+  },
+  "rad1-2612270110f7f-007": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-25",
+   "fact": "right-lower-lung-opacity-75727c"
+  },
+  "rad1-2612262319dac-018": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-26",
+   "fact": "right-hilar-mass-0a1df9"
+  },
+  "rad1-26122700355ad-009": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-06",
+   "fact": "opacity-in-the-left-upper-lung-zone-97fffc"
+  },
+  "rad1-2612270055a38-046": {
+   "status": "used",
+   "question": "step1-2612271521d31c84-19",
+   "fact": "tree-in-bud-pattern-95677d"
   }
  }
 }

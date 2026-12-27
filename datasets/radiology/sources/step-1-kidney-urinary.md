@@ -2122,3 +2122,187 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271449521d47-28
 - Lymph from the prostate drains primarily from the periprostatic area to the deep branches of the internal iliac lymphatics. A better understanding of lymphatic drainage of the prostate with modern imaging and surgical techniques <https://pubmed.ncbi.nlm.nih.gov/23820065/>
 - Image from rad1-26122621239dc-019: Image: Choi TS et al. (2021), CC BY, via PubMed Central (PMC8471782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8471782>. Published caption: "Prostate MRI showed a large cystic mass approximately 13 cm in size, multiple septa and lobulating contours in the prostate, and no visible solid lesions."
+
+## step1-26122715213b4de2-23
+- The ureter moves urine toward the bladder by peristalsis that starts in pacemaker cells of the renal pelvis. Osman et al., Ureteral motility, Acta Physiol Hung 2009 <https://pubmed.ncbi.nlm.nih.gov/19942548/>
+- Image from rad1-2612270148bae-077: Image: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Coronal contrast CT showing mild dilatation of the left ureter in comparison with the other side one week post traumatic injury (red arrow)"
+
+## step1-26122715213b4de2-02
+- A urethral stricture is an abnormal narrowing of the urethra due to spongiofibrosis of the urethral mucosa and the underlying corpus spongiosum. Urethral reconstruction, review, Urologie 2024 <https://pubmed.ncbi.nlm.nih.gov/38833015/>
+- Image from rad1-26122622286c6-013: Image: Albano D et al. (2021), CC BY, via PubMed Central (PMC8192650). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8192650>. Published caption: "Urinary disorders in a 72-year-old man after pelvic RT due to prostate cancer. Retrograde cystourethrogram, oblique view, shows dilatation of the membranous urethra (white arrow) due to a long stenosis of the bulbar segment (black arrow)"
+
+## step1-26122715213b4de2-07
+- In autosomal dominant polycystic kidney disease, cysts are thought to form when a second, somatic mutation inactivates the normal copy of the PKD gene. Torra R et al. A loss-of-function model for cystogenesis in human ADPKD type 2. Am J Hum Genet 1999 <https://pubmed.ncbi.nlm.nih.gov/10417277/>
+- Image from rad1-261226215676c-014: Image: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 56-year-old female patient with known ADPKD. Axial plane postcontrast CT image shows enlarged kidneys with innumerable cysts and a solid mass in the right kidney (arrow). Histopathological examination after surgery revealed papillary type renal cell carcinoma"
+
+## step1-26122715213b4de2-18
+- Aldosterone, secreted by the zona glomerulosa of the adrenal cortex, takes part in the control of blood volume and serum potassium. Torpy et al, Hyper- and hypoaldosteronism, Vitam Horm 1999 <https://pubmed.ncbi.nlm.nih.gov/10232050/>
+- Image from rad1-2612270002330-003: Image: Eslahi A et al. (2022), CC BY, via PubMed Central (PMC9463070). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9463070>. Published caption: "Abdominal computed tomography image showing the bilateral adrenal masses (arrows)."
+
+## step1-26122715213b4de2-27
+- The second part of the duodenum lies close to the right renal pelvis with no peritoneum between them, so fistulas between kidney and duodenum usually involve it. Anand A et al. Pyeloduodenal fistula: A rare case report. Urol Case Rep 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7184250/>
+- Image from rad1-2612270022437-079: Image: Dong B et al. (2014), CC BY, via PubMed Central (PMC4063624). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063624>. Published caption: "CT scan showing a well-defined 2–3-cm mass invading the right renal pelvis. The mass shows poor contrast enhancement."
+
+## step1-26122715213b4de2-20
+- The only source of renin in the circulation is the juxtaglomerular cells of the kidney, which line the afferent arterioles. Juxtaglomerular Cell Phenotypic Plasticity, High Blood Press Cardiovasc Prev 2017 <https://pubmed.ncbi.nlm.nih.gov/28527017/>
+- Image from rad1-2612270129fbf-021: Image: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "A 39-year-old female with dyspnea. Chest CT showing a very low-density lesion (arrow) in the right kidney."
+
+## step1-26122715213b4de2-11
+- Oxybutynin acts on the bladder mainly by blocking cholinergic transmission from the pelvic nerve to the detrusor smooth muscle. Fowler, Intravesical treatment of overactive bladder, Urology 2000 <https://pubmed.ncbi.nlm.nih.gov/10767456/>
+- Image from rad1-2612270003e25-069: Image: Şatırtav G et al. (2016), CC BY, via PubMed Central (PMC5200827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5200827>. Published caption: "Abdominal computed tomography showing mass in the bladder"
+
+## step1-26122715213b4de2-28
+- The left renal vein normally passes anterior to the aorta, just below the origin of the superior mesenteric artery, to reach the inferior vena cava. Absence of middle hepatic vein combined with retro-aortic left renal vein, 2012 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4115865/>
+- Image from rad1-2612262237589-006: Image: Yaegashi H et al. (2015), CC BY, via PubMed Central (PMC4652441). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4652441>. Published caption: "Contrast-enhanced computed tomography examination prior to treatment. A tumor with a 13-cm diameter was detected in the left kidney"
+
+## step1-26122715213b4de2-14
+- Aldosterone synthase (CYP11B2), the last enzyme of aldosterone synthesis, is found in the zona glomerulosa of the normal adrenal cortex. Gomez-Sanchez et al, Disordered CYP11B2 Expression in Primary Aldosteronism, Horm Metab Res 2017 <https://pubmed.ncbi.nlm.nih.gov/29202495/>
+- Image from rad1-2612270003e25-061: Image: Penukonda SK et al. (2021), CC BY, via PubMed Central (PMC8664276). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664276>. Published caption: "Coronal MPR CT image with contrast demonstrating heterogeneously enhancing left adrenal mass (black arrow).MPR: multiplanar reformation; CT: computed tomography"
+
+## step1-26122715213b4de2-16
+- In a cadaver study, the vesical venous plexus ran beside the bladder and drained into the internal iliac veins. Pathi SD et al. Variability of the retropubic space anatomy in female cadavers. Am J Obstet Gynecol 2009 <https://pubmed.ncbi.nlm.nih.gov/19766984/>
+- Image from rad1-26122617150d7-060: Image: Lu J et al. (2012), CC BY, via PubMed Central (PMC3305464). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305464>. Published caption: "CT showed a tumor at posterior wall of the bladder which has not invaded the perivesical spaces and uterus."
+
+## step1-26122715213b4de2-21
+- Parasympathetic fibers from S2 to S4 form the pelvic splanchnic nerves, which make the detrusor muscle contract to empty the bladder. StatPearls: Anatomy, Abdomen and Pelvis, Bladder <https://www.ncbi.nlm.nih.gov/books/NBK531465/>
+- Image from rad1-261227011001a-063: Image: Sevilla C et al. (2017), CC BY, via PubMed Central (PMC5248551). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5248551>. Published caption: "Second image of CT abdomen showing maximal extent of bladder lesion indicated by white arrow."
+
+## step1-26122715213b4de2-04
+- Dapagliflozin inhibits SGLT2, which lies mainly in the proximal tubule of the nephron and takes back about 90% of the filtered glucose. Ghosh RK et al. Sodium Glucose Co-transporter 2 Inhibitors and Heart Failure. Am J Cardiol 2019 <https://pubmed.ncbi.nlm.nih.gov/31627834/>
+- Image from rad1-2612270021d9c-053: Image: Singh A et al. (2021), CC BY, via PubMed Central (PMC8589336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589336>. Published caption: "Computed tomography demonstrating the large heterogeneous solid renal mass on the left measuring 9.7 x 7.8 x 8.6 cm with extension through Gerota’s fascia and metastases to regional lymph nodes with no renal vein involvement (arrow) or distant metastatic foci noted"
+
+## step1-26122715213b4de2-24
+- The superior adrenal arteries are small branches of the inferior phrenic artery. StatPearls, Anatomy, Adrenal Glands <https://www.ncbi.nlm.nih.gov/sites/books/NBK482264/>
+- Image from rad1-2612270148d27-043: Image: Alqahtani A et al. (2022), CC BY, via PubMed Central (PMC9071462). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071462>. Published caption: "Axial CT of the abdomen showing the right adrenal mass in Patient 1 (white arrow)."
+
+## step1-26122715213b4de2-08
+- The ureter is classically narrowest at the ureteropelvic junction, where it crosses the iliac vessels, and at the ureterovesical junction. El-Barky E et al., Site of impaction of ureteric calculi requiring surgical intervention, Urolithiasis 2014 <https://pubmed.ncbi.nlm.nih.gov/24057120/>
+- Image from rad1-26122702027e8-024: Image: Hammond EJ et al. (2022), CC BY, via PubMed Central (PMC9566666). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566666>. Published caption: "CT sagittal view revealing hydronephroureter. CT: computed tomography"
+
+## step1-26122715217fec88-06
+- The three zones of the adrenal cortex differ in function: the glomerulosa makes aldosterone, the fasciculata cortisol and the reticularis DHEA. Bassett et al., NGFI-B family in adrenal zonation, Endocr Res 2004 <https://pubmed.ncbi.nlm.nih.gov/15666793/>
+- Image from rad1-2612270035d77-018: Image: Martin JT et al. (2009), CC BY, via PubMed Central (PMC2740135). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740135>. Published caption: "Abdominal CT scan, arrow depicts right adrenal mass."
+
+## step1-26122715217fec88-08
+- Mitotane, a drug approved for adrenocortical carcinoma, inhibits SOAT1 and cortisol production in cells of the adrenal cortex. van Koetsveld et al, Efficacy of Mitotane in Human Primary Adrenocortical Carcinoma Cultures, J Clin Endocrinol Metab 2020 <https://pubmed.ncbi.nlm.nih.gov/31586196/>
+- Mitotane acts by inhibiting the SOAT1 enzyme, which leads to a buildup of toxic lipids in adrenocortical cells. <https://pubmed.ncbi.nlm.nih.gov/29474877/>
+- Image from rad1-2612270148d27-025: Image: De Miguel Sánchez C et al. (2016), CC BY, via PubMed Central (PMC4854223). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4854223>. Published caption: "CT-scan showing a bilateral heterogeneous mass of about 6 cm in diameter in both adrenal glands."
+
+## step1-26122715217fec88-07
+- The proximal tubule cells of the human kidney have a brush border on their luminal surface. Secretion of alpha-glucosidase from the brush border of human kidney proximal tubule cells, Eur J Cell Biol 1989 <https://pubmed.ncbi.nlm.nih.gov/2697557/>
+- Image from rad1-2612270128a91-008: Image: Al Rashed AA et al. (2022), CC BY, via PubMed Central (PMC9358131). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358131>. Published caption: "Axial view CT Abdomen with IV contrast enhancement demonstrating right renal mass"
+
+## step1-26122715217fec88-27
+- In the collecting duct of the kidney, vasopressin binds to the V2 receptor and raises water permeability by moving aquaporin-2 to the luminal membrane. The vasopressin-aquaporin-2 pathway syndromes, Handb Clin Neurol 2021 <https://pubmed.ncbi.nlm.nih.gov/34238461/>
+- Image from rad1-26122701223d8-015: Image: Matteo J et al. (2018), CC BY, via PubMed Central (PMC6217869). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6217869>. Published caption: "Angiography demonstrating areas of vascular supply of the renal mass (yellow arrow)."
+
+## step1-26122715217fec88-18
+- The ureter and the gonadal blood vessels are closely related, and a crossing testicular vein can obstruct the ureter. Ureteric obstruction by the right testicular vein: CT diagnosis, 1992 <https://pubmed.ncbi.nlm.nih.gov/1598749/>
+- Image from rad1-2612270148433-061: Image: Šoštarič K et al. (2021), CC BY, via PubMed Central (PMC8451527). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451527>. Published caption: "PET-CT whole body MIP after two months of treatment. The arrow is showing a dilated left ureter.PET-CT: positron emission tomography-computed tomography; MIP: maximum intensity projection"
+
+## step1-26122715217fec88-05
+- From week four a septum divides the cloaca, and its front part, the urogenital sinus, grows to form the bladder. StatPearls: bladder anatomy and development <https://www.statpearls.com/point-of-care/36194>
+- Image from rad1-2612270012860-069: Image: Gaughan EM et al. (2009), CC BY, via PubMed Central (PMC2746230). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2746230>. Published caption: "CT scan of Case 1. large lobulated, enhancing soft tissue mass affecting the left side of the bladder (a)."
+
+## step1-26122715217fec88-02
+- The adrenal cortex is of mesodermal origin, while the medulla comes from neural crest cells. StatPearls, Anatomy, Abdomen and Pelvis: Adrenal Glands <https://www.ncbi.nlm.nih.gov/sites/books/NBK482264/>
+- Image from rad1-2612262125fd6-048: Image: Mirza N et al. (2022), CC BY, via PubMed Central (PMC9284839). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284839>. Published caption: "Computer tomography image of chest/abdomen/pelvis showing adrenal mass on coronal plane. Image showing heterogenous 7.7 cm lesion in length (black arrow) appearing to be arising from left adrenal glands in contact with the upper pole of left kidney with areas of hypodensity suggesting necrosis."
+
+## step1-26122715217fec88-24
+- Primordial germ cells migrate from the yolk sac to the genital ridge, the site of the future ovary or testis. Looijenga and Oosterhuis, Pathobiology of testicular germ cell tumors, Anal Quant Cytol Histol 2002 <https://pubmed.ncbi.nlm.nih.gov/12408559/>
+- Image from rad1-261227014824b-027: Image: Sajadi KP et al. (2009), CC BY, via PubMed Central (PMC2612754). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2612754>. Published caption: "Ultrasound of the right testis, longitudinal view. A hypoechoic lesion (arrow) is seen in the posterior testis, near the mediastinum testis."
+
+## step1-26122715217fec88-19
+- Acetylcholine released by the sympathetic splanchnic nerve activates nicotinic receptors on adrenal chromaffin cells and triggers catecholamine secretion. Criado M, Acetylcholine nicotinic receptor subtypes in chromaffin cells, Pflugers Arch 2018 <https://pubmed.ncbi.nlm.nih.gov/28791474/>
+- Epinephrine is the main catecholamine made by adrenal chromaffin cells in most species, and the adrenal gland is the body's primary source of it. <https://pubmed.ncbi.nlm.nih.gov/12746560/>
+- Image from rad1-2612270049603-042: Image: González ID et al. (2021), CC BY, via PubMed Central (PMC7856918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856918>. Published caption: "Positron emission tomography following 18F-FDG uptake. An infiltrative, hyper-metabolic nodule dependent on the right adrenal gland can be seen in the image. It measured 24 x 19 mm and exhibited a soft tissue density and an SUVmax of 6. 8. SUVmax: maximum standardized uptake value; 18F-FDG: 2-deoxy-2-fluoro(fluorine-18)-D-glucose."
+
+## step1-26122715217fec88-28
+- An ectopic ureter is caused by a delay in, or failure of, separation of the ureteric bud from the mesonephric duct during development. Ansari et al., Ectopic ureter with urinary incontinence <https://pubmed.ncbi.nlm.nih.gov/12601520/>
+- Image from rad1-2612270110f7f-015: Image: Zheng K et al. (2016), CC BY, via PubMed Central (PMC4900698). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4900698>. Published caption: "Retrograde pyelography. Showing the marked bilateral dilatation of the ureter and renal pelvis."
+
+## step1-26122715217fec88-26
+- Testicular adrenal rest tumors are benign masses that grow under chronic ACTH stimulation and are typically seen in congenital adrenal hyperplasia. Tresoldi AS et al. Bilateral testicular masses and adrenal insufficiency. J Endocrinol Invest 2021 <https://pubmed.ncbi.nlm.nih.gov/32691371/>
+- Image from rad1-26122621254a9-007: Image: Faizah M et al. (2012), CC BY, via PubMed Central (PMC3432225). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432225>. Published caption: "Twelve year-old boy who was diagnosed earlier with congenital adrenal hyperplasia at the age of 2 and was on steroid treatment. An ultrasound of the testis was performed because of resistance to steroid therapy. It shows multiple hypoechoic lesions within the testis (arrows) representing testicular adrenal rest tumour."
+
+## step1-26122715217fec88-09
+- Oxybutynin acts on the bladder mainly by blocking cholinergic transmission from the pelvic nerve to the detrusor smooth muscle. Fowler, Intravesical treatment of overactive bladder, Urology 2000 <https://pubmed.ncbi.nlm.nih.gov/10767456/>
+- Image from rad1-26122700136a0-075: Image: Muheilan M et al. (2022), CC BY, via PubMed Central (PMC9592149). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592149>. Published caption: "Computed tomography on presentation showing a bladder mass (arrow)."
+
+## step1-26122715217fec88-22
+- Luteinizing hormone acts on the Leydig cells of the testis and stimulates them to make testosterone. Zirkin BR, Papadopoulos V. Leydig cells: formation, function, and regulation. Biol Reprod 2018 <https://pubmed.ncbi.nlm.nih.gov/29566165/>
+- Image from rad1-26122621582d0-091: Image: Libert F et al. (2016), CC BY, via PubMed Central (PMC6102943). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6102943>. Published caption: "Right testicular CCRCC metastasis in a 69-year-old man. Longitudinal US of the right testicular upper pole showing a slightly heterogeneous and hyperechoic tumor, containing multiple anechoic areas and bounded by a non-continuous hypoechoic halo."
+
+## step1-26122715217fec88-13
+- Nitric oxide released by nerves and endothelium in the corpora cavernosa raises cGMP, which relaxes the smooth muscle and allows erection. The role of nitric oxide in erectile dysfunction: implications for medical therapy (PMID 17170606) <https://pubmed.ncbi.nlm.nih.gov/17170606/>
+- Image from rad1-26122700552ed-044: Image: Cholin L et al. (2015), CC BY, via PubMed Central (PMC4578833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578833>. Published caption: "MRI showing low signal lesions invading the corpora cavernosa."
+
+## step1-26122715217fec88-17
+- In the prostate, dihydrotestosterone is made by 5-alpha-reductase, and finasteride and dutasteride inhibit this enzyme. Pathophysiology of Benign Prostatic Hyperplasia and Benign Prostatic Enlargement, Gerontology 2019 <https://pubmed.ncbi.nlm.nih.gov/30943489/>
+- Image from rad1-26122701223de-083: Image: Zeng W et al. (2022), CC BY, via PubMed Central (PMC8989602). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8989602>. Published caption: "Ga68-DOTANOC PET/CT demonstrating increased DOTANOC avidity seen in the inferior aspect of the right side of the prostate gland (red arrow)."
+
+## step1-26122715217fec88-16
+- Normal and benign prostate glands have a basal epithelial cell layer beneath the luminal cells, and the two layers stain for different markers. Rehman et al., S100A6 is a prostate basal cell marker absent in prostate cancer, Br J Cancer 2004 <https://pubmed.ncbi.nlm.nih.gov/15280928/>
+- In normal prostate glands c-met protein was seen in the basal epithelial layer but not in the luminal epithelial cells. <https://pubmed.ncbi.nlm.nih.gov/7539865/>
+- Image from rad1-261227002243c-064: Image: Tang J et al. (2015), CC BY, via PubMed Central (PMC4467074). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4467074>. Published caption: "MRI—Transverse section. T2 weighted phase. Multiple nodules of long T2 signal are visible in the right area of the prostate"
+
+## step1-2612271521b9cbe4-08
+- In adults erythropoietin is made mainly in the kidney, by interstitial fibroblasts around the tubules. Nezu M et al., Renal erythropoietin-producing cells and kidney disease, Nihon Rinsho 2014 <https://pubmed.ncbi.nlm.nih.gov/25518424/>
+- Image from rad1-261227014814c-044: Image: Geiger KW et al. (2020), CC BY, via PubMed Central (PMC7431987). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431987>. Published caption: "CT of the abdomen showing right renal mass (red arrow)"
+
+## step1-2612271521b9cbe4-05
+- The zona reticularis, the inner zone of the human adrenal cortex, makes dehydroepiandrosterone and its sulfate. Hornsby PJ, Aging of the human adrenal cortex <https://pubmed.ncbi.nlm.nih.gov/15342924/>
+- Image from rad1-26122701481a3-010: Image: Rai HK et al. (2021), CC BY, via PubMed Central (PMC8221647). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221647>. Published caption: "Adrenal mass noted on CT scan"
+
+## step1-2612271521b9cbe4-07
+- Umbrella cells at the surface of the human urothelium express uroplakins, which are markers of terminal differentiation. Jafari NV and Rohn JL, three-dimensional human urothelial model, Front Cell Infect Microbiol 2023 <https://pubmed.ncbi.nlm.nih.gov/37051302/>
+- Image from rad1-2612262157df4-076: Image: Lu J et al. (2012), CC BY, via PubMed Central (PMC3305464). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305464>. Published caption: "Two months after second TUR, CT showed that the tumor recurrence again at the anterior wall and the neck, invading urethra downward."
+
+## step1-2612271521b9cbe4-18
+- The extent of bladder calcification on X-ray in Schistosoma haematobium infection roughly follows the number of calcified eggs in the bladder. Cheever AW et al., Calcification of Schistosoma haematobium eggs, Trans R Soc Trop Med Hyg 1975 <https://pubmed.ncbi.nlm.nih.gov/1240666/>
+- Image from rad1-26122701228ad-009: Image: Abouelkheir RT et al. (2021), CC BY, via PubMed Central (PMC8000909). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8000909>. Published caption: "Continuous curved line of calcification of bilharzial bladder wall (R mark: right side)."
+
+## step1-2612271521b9cbe4-10
+- Etomidate inhibits 11-beta-hydroxylase and suppresses cortisol production by the adrenal gland. Fengler BT, Should etomidate be used for rapid-sequence intubation in septic patients? Am J Emerg Med 2008 <https://pubmed.ncbi.nlm.nih.gov/18272107/>
+- Image from rad1-2612262355772-061: Image: Carlson AL et al. (2013), CC BY, via PubMed Central (PMC3562608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3562608>. Published caption: "T2-weighted MRI of the abdomen showing bilateral adrenal masses. The left mass measures 4.3 cm and the right mass measures 2.8 cm in greatest dimension."
+
+## step1-2612271521b9cbe4-00
+- Aminoglycosides such as gentamicin cause nephrotoxicity by entering and accumulating in proximal tubule cells of the kidney. Mahi-Birjand M et al., Aminoglycoside-induced nephrotoxicity: a systematic review, Expert Opin Drug Saf 2020 <https://pubmed.ncbi.nlm.nih.gov/31914328/>
+- Image from rad1-dx-097: Image: Naranji I et al. (2013), CC BY, via PubMed Central (PMC3637467). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637467>. Published caption: "Ultrasound demonstrating hydronephrosis."
+
+## step1-2612271521b9cbe4-06
+- Chromaffin cells of the adrenal medulla contain phenylethanolamine N-methyltransferase (PNMT), which makes epinephrine from norepinephrine. Wong DL, Why is the adrenal adrenergic?, Endocr Pathol 2003 <https://pubmed.ncbi.nlm.nih.gov/12746560/>
+- Image from rad1-2612261920338-088: Image: Petrovska J et al. (2015), CC BY, via PubMed Central (PMC4877914). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877914>. Published caption: "Adrenal tumor on abdominal CT."
+
+## step1-2612271521b9cbe4-02
+- Cyclophosphamide is metabolized to acrolein, which builds up in the urothelium and causes hemorrhagic cystitis; mesna is used to prevent it. Sherif I, Cyclophosphamide-induced urinary bladder toxicity: a comprehensive review, 2020 <https://pubmed.ncbi.nlm.nih.gov/32978915/>
+- Image from rad1-261227004211d-071: Image: Jandou I et al. (2021), CC BY, via PubMed Central (PMC7937653). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937653>. Published caption: "Ultrasound bladder revealed a heterogeneous tissue process budding endovesically."
+
+## step1-2612271521b9cbe4-11
+- From week four a septum divides the cloaca, and its front part, the urogenital sinus, grows to form the bladder. StatPearls: bladder anatomy and development <https://www.statpearls.com/point-of-care/36194>
+- Image from rad1-2612270012860-068: Image: Ghadian A et al. (2013), CC BY, via PubMed Central (PMC3614322). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614322>. Published caption: "IVU Shows Normal Kidneys With Large Mass in the Base of Bladder"
+
+## step1-2612271521b9cbe4-14
+- The genital tubercle forms the penis in males and the clitoris in females. Cunha GR et al., Androgen-independent events in penile development in humans and animals, Differentiation 2020 <https://pubmed.ncbi.nlm.nih.gov/31783219/>
+- Image from rad1-26122700353e0-006: Image: Sulistio PA et al. (2022), CC BY, via PubMed Central (PMC9529555). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9529555>. Published caption: "A plain abdominal radiograph showed soft tissue swelling in the penile region, with no diastasis pubic symphysis and opaque shadow in the urinary tract."
+
+## step1-2612271521e3abe0-02
+- Sympathetic stimulation relaxes the detrusor muscle and contracts the urethral sphincter, so the bladder can fill. StatPearls, bladder anatomy and histology chapter <https://www.statpearls.com/point-of-care/18355>
+- Image from rad1-26122616158d9-087: Image: Chalokia R et al. (2021), CC BY, via PubMed Central (PMC8491794). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491794>. Published caption: "Coronal computed tomography view of the tumor in the bladder (red arrow pointing to the tumor)"
+
+## step1-2612271521e3abe0-04
+- Tolterodine is a competitive muscarinic receptor antagonist that inhibits bladder contraction and is used for overactive bladder. Hills CJ et al., Tolterodine, Drugs 1998 <https://pubmed.ncbi.nlm.nih.gov/9617596/>
+- Image from rad1-26122700592be-069: Image: Zachariou A et al. (2020), CC BY, via PubMed Central (PMC7542762). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7542762>. Published caption: "CT confirmed the presence of a solid, well-delineated mass measuring 41 × 24 mm that appeared to arise from the bladder trigone wall"
+
+## step1-2612271521e3abe0-07
+- Thiazide diuretics block the sodium chloride cotransporter in the distal convoluted tubule of the kidney. McCormick JA and Ellison DH, Distal convoluted tubule, Compr Physiol 2015 <https://pubmed.ncbi.nlm.nih.gov/25589264/>
+- Image from rad1-26122700481b8-033: Image: Rashid S et al. (2018), CC BY, via PubMed Central (PMC5822868). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5822868>. Published caption: "Computed tomography with contrast (CT) coronal image demonstrates a heterogeneously enhancing hypodense right renal mid pole mass (red arrow) occupying the renal cortex and renal pelvis with mild surrounding fat stranding."
+
+## step1-2612271521e3abe0-06
+- Acetylcholine released by the sympathetic splanchnic nerve activates nicotinic receptors on adrenal chromaffin cells and triggers catecholamine secretion. Criado M, Acetylcholine nicotinic receptor subtypes in chromaffin cells, Pflugers Arch 2018 <https://pubmed.ncbi.nlm.nih.gov/28791474/>
+- Epinephrine is the main catecholamine made by adrenal chromaffin cells in most species, and the adrenal gland is the body's primary source of it. <https://pubmed.ncbi.nlm.nih.gov/12746560/>
+- Image from rad1-2612270003e25-087: Image: Alqahtani A et al. (2022), CC BY, via PubMed Central (PMC9071462). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071462>. Published caption: "Axial CT of the abdomen showing the right adrenal mass in Patient 2 (white arrow)."
+
+## step1-2612271521e3abe0-03
+- A cosyntropin stimulation test measures the cortisol response of the adrenal cortex and can confirm adrenal insufficiency. Younes N et al., Latent Adrenal Insufficiency: From Concept to Diagnosis, Front Endocrinol 2021 <https://pubmed.ncbi.nlm.nih.gov/34512551/>
+- Image from rad1-2612262319dac-082: Image: Elkammash A et al. (2022), CC BY, via PubMed Central (PMC9527081). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527081>. Published caption: "Multiphasic CT of adrenal glands coronal section showing a left adrenal heterogenous mass pushing the left kidney downwards (arrow)."

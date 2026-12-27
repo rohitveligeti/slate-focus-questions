@@ -709,3 +709,68 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227144920005c-10
 - The pelvic veins of women are richly connected, and when the usual collecting veins are obstructed the blood drains by other routes such as the ovarian veins and vertebral plexuses. Kamina and Chansigaud, Functional anatomy of the pelvic veins in women, Phlebologie 1989 <https://pubmed.ncbi.nlm.nih.gov/2626460/>
 - Image from rad1-2612262319dac-041: Image: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Sagittal MIP image showing multiple uterine and vaginal collaterals (arrows and arrowheads, respectively)"
+
+## step1-2612271521b4b8a9-25
+- Cervical mucus takes up more water in the days before ovulation, and this makes it easier for sperm to penetrate. Katz et al., Analysis of pre-ovulatory changes in cervical mucus hydration and sperm penetrability, Adv Contracept 1997 <https://pubmed.ncbi.nlm.nih.gov/9288332/>
+- Image from rad1-26122701049c3-042: Image: Akbar SA et al. (2016), CC BY, via PubMed Central (PMC5021459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021459>. Published caption: "Sagittal view of pelvic MRI showing 4.3 × 3.6 cm cervical mass extending to the lower uterine segment (LUS) and left vaginal fornix with evidence of parametrial invasion on the left side."
+
+## step1-2612271521b4b8a9-16
+- The genital (labioscrotal) swellings become the labia majora in humans. Inomata et al., Development of external genitalia in fetal and neonatal domestic cats, J Vet Med Sci 2009 <https://pubmed.ncbi.nlm.nih.gov/19262023/>
+- Image from rad1-26122701224d4-023: Image: Jayi S et al. (2014), CC BY, via PubMed Central (PMC4077142). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4077142>. Published caption: "Axial T1-weighted magnetic resonance image shows a homogenous, hyperintense mass with a well-defined margin in the left labium majus (arrow)."
+
+## step1-2612271521b4b8a9-02
+- In cesarean scar pregnancy, placental villi invade the myometrium or scar tissue with little or no decidua between them, just as in early placenta accreta. Timor-Tritsch et al., Cesarean scar pregnancy and early placenta accreta share common histology, Ultrasound Obstet Gynecol 2014 <https://pubmed.ncbi.nlm.nih.gov/24357257/>
+- Image from rad1-2612270033928-048: Image: Kutlesic R et al. (2020), CC BY, via PubMed Central (PMC7598584). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598584>. Published caption: "Cesarean scar pregnancy: A gestational sac (GS) containing an embryo with heart action and a crown–rump length (CRL) of 9.6 mm, which corresponded to 7 weeks and 1 day of gestation."
+
+## step1-2612271521b4b8a9-00
+- Uterine leiomyomas consist of bland smooth muscle cells in intersecting bundles, with rare mitoses. Educational Case: Smooth Muscle Tumors of the Uterus (PMC7307400) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7307400/>
+- Image from rad1-2612262157ca5-099: Image: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Leiomyoma of the broad ligament with hydropic degeneration in a 43-year-old woman. Coronal T2-weighted imaging showing a markedly heterogeneous tumor (asterisk) with an inferior solid component, displaying isosignal to the muscle in T2 (1) and a superior part comprising multiple large cystic areas showing high T2 signal (2), with cord-like solid components (3), which is clearly demarked from the right ovary (arrow) and the uterus (triangle)."
+
+## step1-2612271521b4b8a9-27
+- Fructose in semen is used as a marker of seminal vesicle function, because the seminal vesicles secrete it. Gonzales, Function of seminal vesicles and their role on male fertility, Asian J Androl 2001 <https://pubmed.ncbi.nlm.nih.gov/11753468/>
+- A corrected seminal fructose level is a marker of seminal vesicle function in men. <https://pubmed.ncbi.nlm.nih.gov/2653253/>
+- Image from rad1-2612270148932-064: Image: Shah S et al. (2017), CC BY, via PubMed Central (PMC6159234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159234>. Published caption: "Axial T2 weighted MRI image showing dilated, tortuous seminal vesicle."
+
+## step1-2612271521b4b8a9-04
+- In women with genital tuberculosis, histology showed caseous necrosis, usually together with epithelioid and giant cell granulomas, and the tubes and ovaries were the sites most affected. Djiwa et al., Patterns of female genital tuberculosis among Togolese patients, Pan Afr Med J 2022 <https://pubmed.ncbi.nlm.nih.gov/36523278/>
+- Image from rad1-2612262215b45-072: Image: Farrokh D et al. (2015), CC BY, via PubMed Central (PMC4515237). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515237>. Published caption: "A 28-year-old woman with genital tuberculosis. Hysterosalpingogram shows terminal sacculation in right fallopian tube due to the peritoneal adhesion, Left tube is occluded (arrows). Uterine cavity is normal."
+
+## step1-2612271521b4b8a9-07
+- The fallopian tube moves eggs, sperm and embryos by muscle contractions, ciliary beating and flow of secretions. Lyons RA et al., The reproductive significance of human Fallopian tube cilia. Hum Reprod Update 2006 <https://pubmed.ncbi.nlm.nih.gov/16565155/>
+- Image from rad1-261227011001a-076: Image: Covali R (2017), CC BY, via PubMed Central (PMC5771253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771253>. Published caption: "Normal sized uterine cavity. Small isthmical synaechiaea on the left. The right fallopian tube is entirely visible, looks normal, but no contrast agent could pass beyond its end. Left hydrosalpinx . The contrast agent also opacified the periuterine veins, around the lower half of the uterus."
+
+## step1-2612271521b4b8a9-17
+- Branches of the inferior rectal and perineal nerves cross the ischiorectal fossa beside the anus and innervate the external anal sphincter. Anatomy of the pudendal nerve and its terminal branches: a cadaver study <https://pubmed.ncbi.nlm.nih.gov/14725700/>
+- Image from rad1-2612270034f1f-084: Image: Eliachevsky C et al. (2021), CC BY, via PubMed Central (PMC8010385). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010385>. Published caption: "Transverse plane of pelvic MRI depicting the perianal mass."
+
+## step1-2612271521406676-01
+- Chlamydia trachomatis infection can lead to salpingitis, pelvic inflammatory disease, ectopic pregnancy and tubal infertility. Malhotra et al., Genital Chlamydia trachomatis: an update, Indian J Med Res 2013 <https://pubmed.ncbi.nlm.nih.gov/24135174/>
+- Image from rad1-261227002243c-045: Image: Restaino S et al. (2022), CC BY, via PubMed Central (PMC9316431). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316431>. Published caption: "Transvaginal ultrasound showing the interstitial pregnancy."
+
+## step1-2612271521406676-26
+- The ovarian vessels run in the infundibulopelvic ligament, also called the suspensory ligament of the ovary. Jadoul et al., Laparoscopic ovariectomy for whole ovary cryopreservation, Fertil Steril 2007 <https://pubmed.ncbi.nlm.nih.gov/17173904/>
+- Image from rad1-2612270110f7f-050: Image: Choy J et al. (2022), CC BY, via PubMed Central (PMC9576432). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576432>. Published caption: "Coronal view of the lesion within the left adnexa, which contains a thin septation measuring 4.3 cm and adjacent free fluid extending to the posterior cul-de-sac and a homogeneously enlarged liver."
+
+## step1-2612271521406676-17
+- Cervical mucus takes up more water in the days before ovulation, and this makes it easier for sperm to penetrate. Katz et al., Analysis of pre-ovulatory changes in cervical mucus hydration and sperm penetrability, Adv Contracept 1997 <https://pubmed.ncbi.nlm.nih.gov/9288332/>
+- Image from rad1-2612262333cd6-081: Image: Clure C et al. (2018), CC BY, via PubMed Central (PMC6080739). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080739>. Published caption: "Magnetic resonance image (MRI) of the cervical mass. Magnetic resonance imaging, sagittal view. Arrow indicates cervical mass with elevated T2 signal encircling the external cervical os."
+
+## step1-2612271521406676-21
+- The paraurethral (Skene) glands are found around the female urethra and are homologous to the prostate. Tepper et al., Homology between the female paraurethral (Skene's) glands and the prostate, Arch Pathol Lab Med 1984 <https://pubmed.ncbi.nlm.nih.gov/6546868/>
+- Image from rad1-2612270027dcf-060: Image: Moon KS et al. (2011), CC BY, via PubMed Central (PMC3033851). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033851>. Published caption: "Enhanced pelvic CT scan demonstrates a heterogeneously enhanced mass on female urethra."
+
+## step1-2612271521406676-22
+- When the ilioinguinal nerve has sensory branches to the groin, they supply the mons pubis and inguinal crease and the root of the penis or labia majora. Rab M et al., Anatomic variability of the ilioinguinal and genitofemoral nerve, Plast Reconstr Surg 2001 <https://pubmed.ncbi.nlm.nih.gov/11711938/>
+- Image from rad1-26122700286f3-007: Image: Kim JY et al. (2012), CC BY, via PubMed Central (PMC3502436). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502436>. Published caption: "Contrast-enhanced CT scan on the pelvis. It reveals an oval shaped, low attenuation mass (asterisk), measuring 5.0x2.5x2.1 cm, and showing a well demarcated smooth margin in the right inguinal area."
+
+## step1-2612271521406676-06
+- A lymph node has a cortex, a paracortex and a medulla, with B and T cells in separate areas. Willard-Mack, Normal structure, function, and histology of lymph nodes <https://pubmed.ncbi.nlm.nih.gov/17067937/>
+- Image from rad1-26122700545a0-075: Image: Adhikari S et al. (2015), CC BY, via PubMed Central (PMC4380374). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380374>. Published caption: "Enlarged inguinal lymph node (arrows) demonstrating flow in the hilar region with Color Doppler (arrowheads)."
+
+## step1-2612271521406676-16
+- The median sacral vessels run in front of the sacrum, in the presacral region behind the rectum. The median sacral artery in rectal blood supply: A cadaveric study. Clin Anat (PMID 32319711) <https://pubmed.ncbi.nlm.nih.gov/32319711/>
+- Image from rad1-2612270148474-038: Image: Arroud M et al. (2009), CC BY, via PubMed Central (PMC2702966). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702966>. Published caption: "The pelvic T1-weighted magnetic resonance imaging in the sagittal slice showing a presacral mass with rectal compression"
+
+## step1-2612271521406676-09
+- Fetal bowel perforation typically results in sterile meconium ascites, pseudocysts or calcification in the fetus. Fetal extraperitoneal rectal perforation: a rare neonatal emergency <https://pubmed.ncbi.nlm.nih.gov/19573670/>
+- Image from rad1-26122701102e7-035: Image: Erol SA et al. (2018), CC BY, via PubMed Central (PMC6085520). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6085520>. Published caption: "Preoperative ultrasonographic examination showed a 370 mm fetal abdominal circumference and an enlarged intestinal ring of 30 mm in diameter with intraabdominal calcifications at 38th gestational weeks"

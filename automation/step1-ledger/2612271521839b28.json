@@ -1,97 +1,130 @@
 {
  "run": "2612271521839b28",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:02+00:00",
  "questions": {
-  "rad1-261227000374e-091": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-056": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-080": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-089": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-016": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-026": {
-   "status": "claimed"
-  },
   "rad1-26122621239dc-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic mass fills the whole abdomen; caption gives no organ of origin or place"
   },
   "rad1-2612262354cff-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fat-containing mass; caption gives no organ or place"
   },
-  "rad1-26122616126cf-012": {
-   "status": "claimed"
+  "rad1-2612261620821-031": {
+   "status": "failed",
+   "note": "The explanation states 'This is cirrhosis' (and repeats it for every wrong option), but the caption only says the nodular contour is 'concerning for' cirrhosis."
   },
-  "rad1-261227001077c-039": {
-   "status": "claimed"
+  "rad1-26122700429ad-056": {
+   "status": "failed",
+   "note": "confidence 72; The mass looks centered in the neck/body, which comes from the dorsal pancreatic bud; keying the ventral bud (uncinate process and lower head) teaches a wrong origin for this location"
   },
-  "rad1-2612261826e3b-056": {
-   "status": "claimed"
+  "rad1-2612270035d77-032": {
+   "status": "failed",
+   "note": "The arrows mark an abdominal mass and the liver, not the situs inversus the question depends on, so 'the finding' is ambiguous; text alone: right at 26% and 34%"
+  },
+  "rad1-261227000374e-091": {
+   "status": "failed",
+   "note": "The reason for 'Wet cough and sinusitis for years' brings in heterotaxy, which has nothing to do with free peritoneal air and appears to be a sentence left over from another question."
+  },
+  "rad1-2612270034181-026": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 45%"
+  },
+  "rad1-26122617256b0-062": {
+   "status": "failed",
+   "note": "The reason given for 'Wet cough and sinusitis for years' (poor cilia 'which are linked to heterotaxy') is left over from another question; heterotaxy has nothing to do with this intussusception scan."
   },
   "rad1-261227014824b-091": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
   },
   "rad1-2612270013f13-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521839b28-28",
+   "fact": "mass-in-segment-8-of-the-liver-b5859f"
+  },
+  "rad1-2612262237589-014": {
+   "status": "used",
+   "question": "step1-2612271521839b28-08",
+   "fact": "large-dark-lesion-in-the-spleen-79ac79"
+  },
+  "rad1-2612262233d3e-089": {
+   "status": "used",
+   "question": "step1-2612271521839b28-06",
+   "fact": "contrast-leaking-around-the-spleen-2275dd"
+  },
+  "rad1-26122616126cf-012": {
+   "status": "used",
+   "question": "step1-2612271521839b28-23",
+   "fact": "large-retroperitoneal-cystic-mass-943987"
+  },
+  "rad1-26122619297a9-024": {
+   "status": "used",
+   "question": "step1-2612271521839b28-05",
+   "fact": "tumor-of-the-stomach-wall-045d6c"
+  },
+  "rad1-26122700545a0-016": {
+   "status": "used",
+   "question": "step1-2612271521839b28-14",
+   "fact": "dilated-loop-of-small-bowel-ef7f70"
+  },
+  "rad1-2612270029119-063": {
+   "status": "used",
+   "question": "step1-2612271521839b28-11",
+   "fact": "cecal-mass-f847eb"
+  },
+  "rad1-26122700545a0-038": {
+   "status": "used",
+   "question": "step1-2612271521839b28-20",
+   "fact": "mass-in-the-right-lobe-of-the-liver-a4629b"
+  },
+  "rad1-26122702027e8-021": {
+   "status": "used",
+   "question": "step1-2612271521839b28-03",
+   "fact": "enlarged-pancreatic-head-11b514"
+  },
+  "rad1-26122701224d4-055": {
+   "status": "used",
+   "question": "step1-2612271521839b28-09",
+   "fact": "masses-in-the-liver-4ce8da"
+  },
+  "rad1-261227001077c-039": {
+   "status": "used",
+   "question": "step1-2612271521839b28-24",
+   "fact": "dilated-esophagus-70d1df"
+  },
+  "rad1-2612270025f03-015": {
+   "status": "used",
+   "question": "step1-2612271521839b28-19",
+   "fact": "enlarged-liver-cbd51c"
   },
   "rad1-26122616158d9-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521839b28-29",
+   "fact": "small-dark-lesion-in-the-left-lobe-of-th-9d25c0"
+  },
+  "rad1-2612270035d77-046": {
+   "status": "used",
+   "question": "step1-2612271521839b28-10",
+   "fact": "severely-dilated-colon-767e3c"
+  },
+  "rad1-2612270055a38-034": {
+   "status": "used",
+   "question": "step1-2612271521839b28-13",
+   "fact": "cyst-behind-the-rectum-6b0571"
+  },
+  "rad1-26122621254a9-080": {
+   "status": "used",
+   "question": "step1-2612271521839b28-04",
+   "fact": "tumor-at-the-hepatic-flexure-221d6b"
+  },
+  "rad1-261227014814c-039": {
+   "status": "used",
+   "question": "step1-2612271521839b28-15",
+   "fact": "mass-in-the-central-mesentery-275dfb"
   }
  }
 }

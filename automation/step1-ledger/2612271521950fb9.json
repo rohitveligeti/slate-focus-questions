@@ -1,97 +1,148 @@
 {
  "run": "2612271521950fb9",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:26+00:00",
  "questions": {
-  "rad1-2612262319dac-053": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-008": {
-   "status": "claimed"
-  },
   "rad1-26122700570b5-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse granular infiltrates, no cause stated"
   },
   "rad1-2612270003ea2-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas shadow beside the spine, organ not stated"
   },
   "rad1-2612270013f13-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "gas pattern cannot be told from a dilated stomach and duodenum"
   },
   "rad1-2612270034f1f-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loop, segment not stated"
   },
   "rad1-2612270129bb7-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loop, segment not stated"
   },
   "rad1-2612270027dcf-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass effect on the right, organ not stated"
   },
   "rad1-2612270003ea2-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "subtle basal infiltrate with no cause"
   },
   "rad1-26122621565ef-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor in the right chest, tissue of origin not stated"
   },
   "rad1-2612270148b85-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "metaphyseal modelling defect with lucent bands, no cause stated"
   },
   "rad1-26122701105c1-093": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-033": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "diffuse infiltrates do not point to the infection named in the caption"
   },
   "rad1-2612261625c75-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mild cardiomegaly does not point to the disease named in the caption"
   },
   "rad1-2612270129fbf-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "heart and thymus shadow enlarged together, organ not separated"
   },
   "rad1-2612270148fb2-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticulogranular opacities, no diagnosis stated"
   },
   "rad1-2612270002330-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse alveolar opacities, no cause stated"
   },
   "rad1-2612270021e10-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel, caption unsure of the segment"
   },
   "rad1-261227014824b-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loops, segment not stated"
+  },
+  "rad1-2612262319dac-053": {
+   "status": "failed",
+   "note": "also defensible: Enterocytes and Paneth cells"
+  },
+  "rad1-261226182173b-055": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: AIRE protein; The film cannot separate a huge heart from a huge thymus in an infant, so AIRE protein is also defensible; the picture is poor quality"
+  },
+  "rad1-2612270054d22-054": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Mesothelial cells; also defensible: Enterocytes and Paneth cells"
+  },
+  "rad1-26122701049c3-099": {
+   "status": "failed",
+   "note": "confidence 65; finding not visible"
+  },
+  "rad1-261226202563a-008": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
   },
   "rad1-2612270054d22-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible; The fetal organ is hard to identify on this single unlabeled ultrasound view; a student could not tell kidneys from other echogenic masses; text alone: right at 38% and 48%"
+  },
+  "rad1-26122701228ad-006": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Air leaks in through a torn pleura"
+  },
+  "rad1-2612270021d9c-066": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Natriuretic peptide (ANP); finding not visible"
+  },
+  "rad1-2612270003ea2-015": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-26122621588e7-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521950fb9-29",
+   "fact": "mass-in-the-lateral-ventricle-759482"
+  },
+  "rad1-26122700484c0-033": {
+   "status": "used",
+   "question": "step1-2612271521950fb9-18",
+   "fact": "mass-at-the-inner-upper-leg-0b4c3e"
+  },
+  "rad1-2612262017f26-052": {
+   "status": "used",
+   "question": "step1-2612271521950fb9-06",
+   "fact": "nasopharyngeal-carcinoma-90eb01"
+  },
+  "rad1-26122700484c0-054": {
+   "status": "used",
+   "question": "step1-2612271521950fb9-07",
+   "fact": "dilated-fetal-bowel-loops-3e046c"
+  },
+  "rad1-2612270202110-054": {
+   "status": "used",
+   "question": "step1-2612271521950fb9-12",
+   "fact": "dilated-small-bowel-loops-406759"
   }
  }
 }

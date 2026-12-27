@@ -1,97 +1,140 @@
 {
  "run": "26122715213b4de2",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:25+00:00",
  "questions": {
-  "rad1-2612261915812-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-032": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-029": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-014": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-069": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-025": {
-   "status": "claimed"
-  },
   "rad1-2612262354373-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-095": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two marked findings in different organs, spread fact is used up"
   },
   "rad1-2612262242a77-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-021": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-063": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "perinephric space facts used 3 times, no cause given"
   },
   "rad1-2612261513248-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two marked findings, organ facts cannot single one out"
   },
   "rad1-26122700274d4-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612261915812-043": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; The abnormal organ cannot be identified with confidence: the stone lies near the midline on a noisy single slice with no visible ureter"
+  },
+  "rad1-26122700552ed-025": {
+   "status": "failed",
+   "note": "also defensible: Segmental branches of the renal artery"
+  },
+  "rad1-261226182173b-095": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Dapagliflozin"
+  },
+  "rad1-261226215690a-043": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 42%"
+  },
+  "rad1-2612270110fdf-098": {
+   "status": "failed",
+   "note": "also defensible: Uroplakin"
+  },
+  "rad1-26122701481a3-076": {
+   "status": "failed",
+   "note": "also defensible: Left lobe of the liver"
+  },
+  "rad1-2612262139bb0-035": {
+   "status": "failed",
+   "note": "The explanation calls this a 'right renal calculus' and the key places the crystals in the kidney, but the caption only says a large calculus on the right side of a KUB film with a ureteral stent, so a ureteral site is not excluded; a plain film also cannot show whether the calyces are dilated, as t"
+  },
+  "rad1-2612270028b94-077": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Plexus to the internal iliac veins; finding not visible; No clear abnormality is identifiable: the right renal bulge is isodense and unmarked, and the unopacified bladder is also a candidate organ"
+  },
+  "rad1-2612270049eeb-076": {
+   "status": "failed",
+   "note": "The caption puts the lesion on the superior wall of the bladder, but the 'On the image' sentence says it lies where the front wall meets the urine, which contradicts the published site."
+  },
+  "rad1-2612270202110-047": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 42%"
+  },
+  "rad1-2612261920338-032": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
+  },
+  "rad1-2612270148bae-077": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-23",
+   "fact": "right-ureter-shifted-toward-the-midline-8370dc"
+  },
+  "rad1-26122622286c6-013": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-02",
+   "fact": "urethral-stricture-bf24b9"
+  },
+  "rad1-261226215676c-014": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-07",
+   "fact": "autosomal-dominant-polycystic-kidney-dis-9ec7d6"
+  },
+  "rad1-2612270002330-003": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-18",
+   "fact": "mass-in-the-left-suprarenal-region-0ca73c"
+  },
+  "rad1-2612270022437-079": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-27",
+   "fact": "right-kidney-mass-704e12"
+  },
+  "rad1-2612270129fbf-021": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-20",
+   "fact": "multicystic-right-kidney-mass-6b6b32"
+  },
+  "rad1-2612270003e25-069": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-11",
+   "fact": "bladder-tumor-5a205e"
+  },
+  "rad1-2612262237589-006": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-28",
+   "fact": "left-kidney-mass-4a03a7"
+  },
+  "rad1-2612270003e25-061": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-14",
+   "fact": "left-adrenal-mass-96f4c1"
+  },
+  "rad1-26122617150d7-060": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-16",
+   "fact": "bladder-tumor-abfaeb"
+  },
+  "rad1-261227011001a-063": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-21",
+   "fact": "bullet-in-the-sacral-canal-dcd4aa"
+  },
+  "rad1-2612270021d9c-053": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-04",
+   "fact": "hydronephrosis-73d86b"
+  },
+  "rad1-2612270148d27-043": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-24",
+   "fact": "adrenal-gland-tumor-a40196"
+  },
+  "rad1-26122702027e8-024": {
+   "status": "used",
+   "question": "step1-26122715213b4de2-08",
+   "fact": "ureter-stone-add588"
   }
  }
 }

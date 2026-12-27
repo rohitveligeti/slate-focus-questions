@@ -1,97 +1,147 @@
 {
  "run": "261227152144cd81",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:21+00:00",
  "questions": {
-  "rad1-261227004211d-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-004": {
-   "status": "claimed"
-  },
   "rad1-261227002808b-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-012": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-092": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-020": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass beside the parotid with no clear space or organ"
   },
   "rad1-26122700136a0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-040": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodular lesion in level II, tissue not stated"
   },
   "rad1-26122700484c0-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several masses inside and outside the muscle cone, no single place"
   },
   "rad1-2612270003e25-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodes blend with muscle on this coronal slice"
   },
   "rad1-26122701223d8-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collections in many spaces, cause not stated"
   },
   "rad1-2612270128199-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "three findings in three places, cause not stated"
+  },
+  "rad1-26122701488a3-040": {
+   "status": "failed",
+   "note": "also defensible: Acini mixed with fat"
+  },
+  "rad1-2612270148b85-092": {
+   "status": "failed",
+   "note": "tester chose Dry eye on one side; Unmarked mass spans the pterygopalatine fossa, sphenoid and nasopharyngeal roof; dry eye and middle ear effusion can both be defended"
+  },
+  "rad1-261227011003d-049": {
+   "status": "failed",
+   "note": "The caption says the lesion also fills the right parapharyngeal space, which the explanation leaves out; parapharyngeal tumors are a known cause of middle ear effusion (14 of 82 cases in PMID 31608684, with a normal nasopharynx), so 'Fluid behind the eardrum' is a defensible second right option and "
+  },
+  "rad1-2612270122ba6-077": {
+   "status": "failed",
+   "note": "also defensible: Infraorbital nerve"
+  },
+  "rad1-2612270148b85-042": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 45%"
+  },
+  "rad1-26122700481b8-007": {
+   "status": "used",
+   "question": "step1-261227152144cd81-23",
+   "fact": "large-neck-mass-pushing-the-windpipe-asi-80159c"
+  },
+  "rad1-2612262355772-043": {
+   "status": "used",
+   "question": "step1-261227152144cd81-20",
+   "fact": "mass-of-the-right-sphenoid-sinus-6e847e"
+  },
+  "rad1-261227014804b-023": {
+   "status": "used",
+   "question": "step1-261227152144cd81-17",
+   "fact": "bony-mass-on-the-right-mandible-9ef1ef"
+  },
+  "rad1-2612262124a08-012": {
+   "status": "used",
+   "question": "step1-261227152144cd81-03",
+   "fact": "left-parotid-gland-mass-88f41b"
+  },
+  "rad1-2612262354cff-061": {
+   "status": "used",
+   "question": "step1-261227152144cd81-28",
+   "fact": "orbital-mass-44d5b5"
+  },
+  "rad1-2612262355772-002": {
+   "status": "used",
+   "question": "step1-261227152144cd81-14",
+   "fact": "mass-in-the-left-floor-of-the-mouth-941b44"
+  },
+  "rad1-2612270048fb6-004": {
+   "status": "used",
+   "question": "step1-261227152144cd81-01",
+   "fact": "mass-in-the-right-parotid-gland-a46dda"
+  },
+  "rad1-2612270148433-065": {
+   "status": "used",
+   "question": "step1-261227152144cd81-18",
+   "fact": "nodule-in-the-left-upper-pole-of-the-thy-a3238f"
+  },
+  "rad1-2612270012e3a-034": {
+   "status": "used",
+   "question": "step1-261227152144cd81-24",
+   "fact": "right-thyroid-mass-c753cb"
+  },
+  "rad1-26122701228ad-074": {
+   "status": "used",
+   "question": "step1-261227152144cd81-22",
+   "fact": "right-middle-ear-lesion-with-erosion-at-506685"
+  },
+  "rad1-26122700571c6-026": {
+   "status": "used",
+   "question": "step1-261227152144cd81-07",
+   "fact": "cystic-mass-in-the-side-of-the-neck-b38fde"
+  },
+  "rad1-2612270129fbf-020": {
+   "status": "used",
+   "question": "step1-261227152144cd81-11",
+   "fact": "left-infraorbital-lesion-841cad"
+  },
+  "rad1-261227004211d-026": {
+   "status": "used",
+   "question": "step1-261227152144cd81-00",
+   "fact": "dense-mass-of-the-left-maxilla-that-exte-13b092"
+  },
+  "rad1-2612270034f1f-015": {
+   "status": "used",
+   "question": "step1-261227152144cd81-08",
+   "fact": "left-orbital-mass-in-the-upper-outer-qua-14a5ec"
+  },
+  "rad1-2612270055545-008": {
+   "status": "used",
+   "question": "step1-261227152144cd81-10",
+   "fact": "right-parotid-gland-tumor-5c504d"
+  },
+  "rad1-261226232471b-070": {
+   "status": "used",
+   "question": "step1-261227152144cd81-12",
+   "fact": "deviated-nasal-septum-0bb3ad"
+  },
+  "rad1-2612270022437-035": {
+   "status": "used",
+   "question": "step1-261227152144cd81-19",
+   "fact": "expansile-lesion-of-the-mandible-fc6989"
+  },
+  "rad1-2612270122988-027": {
+   "status": "used",
+   "question": "step1-261227152144cd81-05",
+   "fact": "left-parapharyngeal-space-tumor-8f64a0"
   }
  }
 }

@@ -1,97 +1,128 @@
 {
  "run": "26122715217d366b",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:06+00:00",
  "questions": {
-  "rad1-2612261925fa9-066": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-005": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-054": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-008": {
-   "status": "claimed"
-  },
   "rad1-2612262354373-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the pelvic origin cannot be recognized on this single slice"
   },
   "rad1-26122701224d4-062": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-011": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in several regions with no cause"
   },
   "rad1-2612270042188-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the talus cannot be recognized on this single slice"
   },
-  "rad1-261227001218c-019": {
-   "status": "claimed"
+  "rad1-261227014814c-041": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 40%"
   },
-  "rad1-26122700211e5-034": {
-   "status": "claimed"
+  "rad1-2612270148b85-054": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 42%"
+  },
+  "rad1-2612270110410-005": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
   },
   "rad1-2612270110fdf-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Head slips forward and hits front rim"
+  },
+  "rad1-261227001077c-011": {
+   "status": "used",
+   "question": "step1-26122715217d366b-08",
+   "fact": "mass-in-the-gluteal-muscle-885a18"
+  },
+  "rad1-261227011003d-028": {
+   "status": "used",
+   "question": "step1-26122715217d366b-10",
+   "fact": "sunken-chest-wall-74e00a"
+  },
+  "rad1-261227001218c-019": {
+   "status": "used",
+   "question": "step1-26122715217d366b-19",
+   "fact": "superior-patellar-dislocation-e32cf3"
+  },
+  "rad1-261226232471b-013": {
+   "status": "used",
+   "question": "step1-26122715217d366b-17",
+   "fact": "large-soft-tissue-mass-around-the-scapul-d7b7a8"
+  },
+  "rad1-26122701228ad-011": {
+   "status": "used",
+   "question": "step1-26122715217d366b-16",
+   "fact": "fluid-collection-over-the-manubrium-4bc19f"
   },
   "rad1-2612262333cd6-071": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-093": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715217d366b-22",
+   "fact": "mass-destroying-the-sacrum-ccdc91"
   },
   "rad1-26122700570b5-069": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715217d366b-28",
+   "fact": "bony-outgrowth-from-the-tip-of-the-scapu-bf4dc3"
   },
-  "rad1-2612270054d22-002": {
-   "status": "claimed"
+  "rad1-2612262319dac-020": {
+   "status": "used",
+   "question": "step1-26122715217d366b-15",
+   "fact": "absent-sacrum-57ec12"
+  },
+  "rad1-2612270025f03-025": {
+   "status": "used",
+   "question": "step1-26122715217d366b-06",
+   "fact": "vascular-mass-on-the-thigh-9732a4"
+  },
+  "rad1-2612262340ee7-021": {
+   "status": "used",
+   "question": "step1-26122715217d366b-26",
+   "fact": "bone-destroying-lesion-of-the-left-ilium-08fde4"
+  },
+  "rad1-2612262355a03-018": {
+   "status": "used",
+   "question": "step1-26122715217d366b-27",
+   "fact": "acetabular-fracture-4dc0c6"
+  },
+  "rad1-2612262355772-005": {
+   "status": "used",
+   "question": "step1-26122715217d366b-03",
+   "fact": "bone-destroying-lesion-of-the-scapula-a1d4b9"
+  },
+  "rad1-261226182224c-019": {
+   "status": "used",
+   "question": "step1-26122715217d366b-01",
+   "fact": "femoral-neck-fracture-f8e6da"
+  },
+  "rad1-2612262224c4e-016": {
+   "status": "used",
+   "question": "step1-26122715217d366b-02",
+   "fact": "dislocated-hip-replacement-29cffa"
+  },
+  "rad1-26122701487e4-008": {
+   "status": "used",
+   "question": "step1-26122715217d366b-11",
+   "fact": "lucent-lesion-of-the-femoral-shaft-0b7aea"
+  },
+  "rad1-26122702027e8-093": {
+   "status": "used",
+   "question": "step1-26122715217d366b-23",
+   "fact": "reverse-hill-sachs-lesion-2a9b59"
+  },
+  "rad1-26122700211e5-034": {
+   "status": "used",
+   "question": "step1-26122715217d366b-20",
+   "fact": "trapezius-muscle-mass-73e4d1"
+  },
+  "rad1-2612261925fa9-066": {
+   "status": "used",
+   "question": "step1-26122715217d366b-00",
+   "fact": "intertrochanteric-fracture-c38d7f"
   }
  }
 }

@@ -1,97 +1,121 @@
 {
  "run": "26122715210042bf",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:00:59+00:00",
  "questions": {
-  "rad1-2612270012e3a-086": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-001": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-046": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-014": {
-   "status": "claimed"
-  },
   "rad1-26122700429ad-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-033": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says bowel loops without the segment"
   },
   "rad1-2612270012860-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-091": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no organ or clear place for the mass"
   },
   "rad1-26122701224d4-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the abnormal enhancement is too subtle on one small image"
   },
   "rad1-2612262158f09-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny nodule that cannot be told from other bright liver nodules"
   },
   "rad1-261227002793e-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot see that the mass starts in the gallbladder"
+  },
+  "rad1-26122700216cd-052": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-26122700274d4-065": {
+   "status": "failed",
+   "note": "also defensible: Its villi hold lacteals; text alone: right at 32% and 36%"
+  },
+  "rad1-26122700571c6-033": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pelvic nerves from S2 to S4 supply it; Several dilated loops look smooth without clear valvulae, so a distended redundant colon cannot be excluded on this film"
+  },
+  "rad1-26122616178d9-079": {
+   "status": "failed",
+   "note": "also defensible: One bowel segment slides into the next; text alone: right at 30% and 33%"
+  },
+  "rad1-2612270012e3a-086": {
+   "status": "failed",
+   "note": "also defensible: Its cecal end is most likely to burst"
+  },
+  "rad1-261227014814c-008": {
+   "status": "failed",
+   "note": "tester chose Right paracolic gutter fluid flows here; The calcification lies over the right iliac fossa, where iliacus arises and where right paracolic gutter fluid also tracks, so two options are true.; The option 'Right paracolic gutter fluid flows here' is a second right answer and the reason given for rejecting it is wrong: fluid in the right paracolic gutter also runs down to the right iliac "
+  },
+  "rad1-2612270004f09-097": {
+   "status": "used",
+   "question": "step1-26122715210042bf-19",
+   "fact": "rectal-cancer-4f9727"
+  },
+  "rad1-2612270048b26-024": {
+   "status": "used",
+   "question": "step1-26122715210042bf-04",
+   "fact": "ascites-a1c530"
+  },
+  "rad1-261227011003d-030": {
+   "status": "used",
+   "question": "step1-26122715210042bf-21",
+   "fact": "swallowed-foreign-body-in-the-small-bowe-ba2bd2"
+  },
+  "rad1-2612270021d9c-040": {
+   "status": "used",
+   "question": "step1-26122715210042bf-26",
+   "fact": "mass-beside-the-rectum-68b6d0"
+  },
+  "rad1-2612270013fb3-014": {
+   "status": "used",
+   "question": "step1-26122715210042bf-09",
+   "fact": "mass-of-the-small-bowel-0d4ecf"
+  },
+  "rad1-2612270148474-007": {
+   "status": "used",
+   "question": "step1-26122715210042bf-22",
+   "fact": "complex-liver-lesion-with-septations-e820c5"
+  },
+  "rad1-26122701102e7-031": {
+   "status": "used",
+   "question": "step1-26122715210042bf-28",
+   "fact": "duodenal-hematoma-d8cac0"
+  },
+  "rad1-2612262155a7d-061": {
+   "status": "used",
+   "question": "step1-26122715210042bf-05",
+   "fact": "liver-metastases-614dc1"
+  },
+  "rad1-26122621582d0-021": {
+   "status": "used",
+   "question": "step1-26122715210042bf-23",
+   "fact": "mass-in-the-tail-of-the-pancreas-e62454"
+  },
+  "rad1-2612270043fbd-009": {
+   "status": "used",
+   "question": "step1-26122715210042bf-16",
+   "fact": "blood-in-the-lesser-sac-5f6836"
+  },
+  "rad1-2612270148d27-091": {
+   "status": "used",
+   "question": "step1-26122715210042bf-20",
+   "fact": "dilated-bile-ducts-in-the-liver-0bd1b7"
+  },
+  "rad1-26122701488a3-001": {
+   "status": "used",
+   "question": "step1-26122715210042bf-01",
+   "fact": "nodular-liver-with-ascites-ab7e00"
+  },
+  "rad1-2612270013fb3-061": {
+   "status": "used",
+   "question": "step1-26122715210042bf-27",
+   "fact": "cystic-lesion-of-the-pancreas-f252f4"
   }
  }
 }

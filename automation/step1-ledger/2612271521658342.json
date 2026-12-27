@@ -1,97 +1,131 @@
 {
  "run": "2612271521658342",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:27+00:00",
  "questions": {
   "rad1-2612261513248-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-054": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "vertebral rotation in scoliosis is used 3 times"
   },
   "rad1-2612262125fd6-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-079": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "infection hard to see on one axial slice"
   },
   "rad1-2612270122af5-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bony mass beside the spine, no level in the caption"
   },
   "rad1-2612270054d22-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-005": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-010": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "failed somite segmentation is used 3 times"
   },
   "rad1-2612270122988-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "sympathetic trunk beside the thoracic spine is used 3 times"
   },
   "rad1-2612270122205-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small lesion, level cannot be told from the image"
   },
   "rad1-2612270110f7f-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "only slight enlargement of the C1 arch"
   },
-  "rad1-26122701488a3-024": {
-   "status": "claimed"
+  "rad1-2612262124a08-036": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 32%; Second right option and false reason: central axons of dorsal root ganglion cells run through the intradural space in the dorsal roots and in the posterior columns, so 'but the finding here is inside the dura' does not exclude 'Dorsal root ganglion axons'."
   },
-  "rad1-26122701104e8-033": {
-   "status": "claimed"
+  "rad1-26122700353e0-065": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Posterior spinal artery; finding not visible; The arrow points at the dorsolateral cord while the bright signal spans the central cord, so both anterior and posterior spinal artery are defensible"
   },
   "rad1-26122700546c0-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Anterior spinal artery"
+  },
+  "rad1-26122621582d0-062": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Skin over the angle of the jaw; finding not visible; No marker, and the abnormality spans several cervical levels including the upper ones, so the spinal level asked about cannot be fixed; C7 (triceps) and C2-C3 (jaw angle) are both arguable"
+  },
+  "rad1-2612270011c2d-032": {
+   "status": "failed",
+   "note": "also defensible: Cerebrospinal fluid"
+  },
+  "rad1-2612270110fdf-013": {
+   "status": "failed",
+   "note": "The explanation states the mass is in the sacrum and the key (piriformis) depends on it, but the caption never names the bone, so the site goes beyond the caption."
+  },
+  "rad1-261227002820a-046": {
+   "status": "used",
+   "question": "step1-2612271521658342-16",
+   "fact": "burst-fracture-of-the-third-thoracic-ver-6b085b"
+  },
+  "rad1-2612270148bae-010": {
+   "status": "used",
+   "question": "step1-2612271521658342-15",
+   "fact": "tumor-in-the-sacrum-that-fills-the-canal-5d8b53"
+  },
+  "rad1-2612270129fbf-015": {
+   "status": "used",
+   "question": "step1-2612271521658342-22",
+   "fact": "calcified-soft-tissue-mass-in-the-upper-4f0ad0"
+  },
+  "rad1-26122701488a3-024": {
+   "status": "used",
+   "question": "step1-2612271521658342-27",
+   "fact": "enhancing-mass-in-the-t7-vertebral-body-c8485b"
+  },
+  "rad1-2612270027dcf-016": {
+   "status": "used",
+   "question": "step1-2612271521658342-13",
+   "fact": "gunshot-injury-with-destruction-of-the-s-66bc31"
+  },
+  "rad1-2612262020e1a-054": {
+   "status": "used",
+   "question": "step1-2612271521658342-01",
+   "fact": "l1-compression-fracture-49dbfe"
+  },
+  "rad1-26122701104e8-033": {
+   "status": "used",
+   "question": "step1-2612271521658342-28",
+   "fact": "spinal-cord-lesion-at-c3-c4-c4dbfa"
+  },
+  "rad1-261226202563a-066": {
+   "status": "used",
+   "question": "step1-2612271521658342-02",
+   "fact": "compression-fractures-of-thoracic-verteb-13474d"
+  },
+  "rad1-2612270148148-046": {
+   "status": "used",
+   "question": "step1-2612271521658342-24",
+   "fact": "scapula-fracture-626c18"
+  },
+  "rad1-2612270202110-034": {
+   "status": "used",
+   "question": "step1-2612271521658342-21",
+   "fact": "epidural-mass-from-c6-to-t1-59b4e0"
+  },
+  "rad1-2612262237589-035": {
+   "status": "used",
+   "question": "step1-2612271521658342-18",
+   "fact": "mass-in-the-posterior-elements-of-c2-to-dcea11"
+  },
+  "rad1-2612270054d22-056": {
+   "status": "used",
+   "question": "step1-2612271521658342-17",
+   "fact": "posterior-column-lesion-of-the-cervical-c37968"
+  },
+  "rad1-261227014814c-073": {
+   "status": "used",
+   "question": "step1-2612271521658342-06",
+   "fact": "cystic-mass-through-the-right-l1-l2-fora-6b8684"
   }
  }
 }

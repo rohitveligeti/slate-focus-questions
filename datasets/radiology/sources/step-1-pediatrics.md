@@ -758,3 +758,84 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271319905937-06
 - Surfactant from type II alveolar cells lowers alveolar surface tension and prevents atelectasis; immature lungs of preterm infants do not make enough of it. Magnani and Donn, Curr Pediatr Rev 2020 <https://pubmed.ncbi.nlm.nih.gov/31544695/>
 - Image from rad1-26122621239dc-096: Image: Iovine E et al. (2021), CC BY, via PubMed Central (PMC8066390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066390>. Published caption: "Neonatal respiratory distress syndrome (NRDS). Coalescent B-lines, irregularity of the pleural line and subpleural consolidation are visible."
+
+## step1-2612271521ad69e3-10
+- The esophagus and trachea form from one foregut tube, and disruption of its division into two tubes can result in esophageal atresia. Billmyre KK, One shall become two: Separation of the esophagus and trachea from the common foregut tube <https://pubmed.ncbi.nlm.nih.gov/25329576/>
+- Image from rad1-26122700286f3-017: Image: Tanimoto T et al. (2022), CC BY, via PubMed Central (PMC9378802). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9378802>. Published caption: "Chest radiography taken after birth showing folding of the nasogastric tube in the upper pouch and hypoplasia of the left lung"
+
+## step1-2612271521ad69e3-08
+- Part of the adductor pollicis tendon inserts into the lateral tubercle of the proximal phalanx of the thumb. Sato T, Intramuscular Tendon of the Adductor Pollicis and Underlying Capsule of the Metacarpophalangeal Joint <https://pubmed.ncbi.nlm.nih.gov/29395587/>
+- Image from rad1-261227001218c-007: Image: Bouguenouch L et al. (2017), CC BY, via PubMed Central (PMC6011001). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6011001>. Published caption: "Pouce bifide, observation 5"
+
+## step1-2612271521ad69e3-22
+- Glutaric aciduria type 1 is an inherited disorder of lysine and tryptophan metabolism that can present with subdural hemorrhages. Zinnanti WJ, Mechanism of metabolic stroke and spontaneous cerebral hemorrhage in glutaric aciduria type I <https://pubmed.ncbi.nlm.nih.gov/24468193/>
+- Image from rad1-2612270042b20-036: Image: Vester ME et al. (2016), CC BY, via PubMed Central (PMC4908155). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4908155>. Published caption: "T2-weighted MRI of a boy at 6 months old (patient no. 14) with subdural collections. MRI settings: T2 SE, slice thickness 6 mm, TR: 3465, TE 150, flip angle 90°, NSA: 1. Clinical history revealed a consistent macrocephaly and mild retardation, no signs of acute neurological deterioration. MRI shows symmetrical fronto-parieto-occipital subdural collections (asterisk), atrophy of the frontal lobes, and bilateral wide Sylvian fissures (arrows). The imaging findings are consistent with GA1. The work-up for child abuse revealed no concern"
+
+## step1-2612271521ad69e3-23
+- Tuberous sclerosis results from loss of TSC1 or TSC2 function, which increases mTOR signaling, and its brain lesions include subependymal nodules. Gelot AB, Progression of Fetal Brain Lesions in Tuberous Sclerosis Complex <https://pubmed.ncbi.nlm.nih.gov/32973442/>
+- Image from rad1-2612270110f7f-069: Image: B GR et al. (2009), CC BY, via PubMed Central (PMC2747421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747421>. Published caption: "Single live gestation at 30 weeks. T1W axial MRI image at the level of the lateral ventricles shows tubers as subependymal hyperintense nodules (arrows)."
+
+## step1-2612271521ad69e3-09
+- Air leaks in the newborn occur when overdistended alveoli or terminal airways let air dissect into spaces outside the alveoli. Kastein and Coe, Management of Air Leaks in the Newborn (Adv Neonatal Care 2023) <https://pubmed.ncbi.nlm.nih.gov/36719092/>
+- Image from rad1-26122620291d5-082: Image: Yavuz S et al. (2021), CC BY, via PubMed Central (PMC8362863). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362863>. Published caption: "Chest radiography revealed newly developed left-sided pneumothorax."
+
+## step1-2612271521ad69e3-15
+- A swallowed object can lodge anywhere in the gastrointestinal tract and cause small bowel obstruction, as with a water bead in a child. Castro A, Small bowel obstruction with bowel ischemia due to ingestion of water-absorbing bead <https://pubmed.ncbi.nlm.nih.gov/37517873/>
+- Image from rad1-2612262034a81-051: Image: Abuzneid YS et al. (2022), CC BY, via PubMed Central (PMC8783755). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783755>. Published caption: "Dilated bowel loops with a radioopaque foreign body (indicated with an arrow)."
+
+## step1-2612271521ad69e3-28
+- The adductor part of the adductor magnus originates from the inferior pubic ramus and the ischial ramus. StatPearls: Anatomy, Bony Pelvis and Lower Limb, Thigh Adductor Magnus Muscle <https://www.statpearls.com/point-of-care/17186>
+- Image from rad1-2612270017c2a-061: Image: Schneider KN et al. (2021), CC BY, via PubMed Central (PMC8231411). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8231411>. Published caption: "Typical enlargement of the IPS in a 14-year-old female patient with right-sided VND."
+
+## step1-2612271521ad69e3-06
+- In 68 newborns with gastric perforation, pneumoperitoneum was the most common radiographic finding. Yang T, Neonatal Gastric Perforation: Case Series and Literature Review <https://pubmed.ncbi.nlm.nih.gov/29392435/>
+- Image from rad1-2612270054d22-015: Image: Muñoz-Murillo KL et al. (2021), CC BY, via PubMed Central (PMC8363819). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8363819>. Published caption: "Abdominal X-ray showing signs of pneumoperitoneum."
+
+## step1-2612271521ad69e3-17
+- The cerebrum develops from the telencephalic vesicles, whose walls form the six-layered neocortex. Veeresh et al. Microanatomical study of the precentral cerebral wall in human fetuses. Clin Neurol Neurosurg 2025 <https://pubmed.ncbi.nlm.nih.gov/39754831/>
+- Image from rad1-26122700484c0-063: Image: Wijerathne BT et al. (2012), CC BY, via PubMed Central (PMC3945765). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945765>. Published caption: "CT image of 2 days old newborns brain.Dilated third ventricle (V) with absent thalami and basal ganglia and cerebral cortex."
+
+## step1-2612271521ad69e3-16
+- The maxillary prominence of the first branchial arch gives rise to the maxilla, which borders the pyriform aperture of the nose. Takahashi K, Ontogeny of the jaw <https://pubmed.ncbi.nlm.nih.gov/15632480/>
+- Image from rad1-26122701481a3-028: Image: Iemura-Kashiwagi M et al. (2022), CC BY, via PubMed Central (PMC8890608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890608>. Published caption: "CT results on day 7 after birth.Axial CT scan on day 7 after birth showed a narrow nasal pyriform aperture. The width of the pyriform aperture was 4 mm."
+
+## step1-2612271521ad69e3-20
+- The pes anserinus, on the anteromedial surface of the proximal tibia, is formed by the joined insertions of the sartorius, gracilis and semitendinosus. Complex accessory tendon anatomy of the pes anserinus <https://pubmed.ncbi.nlm.nih.gov/41685830/>
+- Image from rad1-26122622286c6-097: Image: Hauth E et al. (2017), CC BY, via PubMed Central (PMC5241985). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241985>. Published caption: "Girl with pain on the tibia after jumping on the trampoline. Coronal STIR sequence shows a fracture (arrow) of the proximal tibia metaphysis with surrounding soft tissue damage"
+
+## step1-2612271521ad69e3-24
+- Activated hepatic stellate cells are major collagen-producing cells in the injured liver, and advanced fibrosis results in cirrhosis. Bataller R, Brenner DA. Liver fibrosis <https://pubmed.ncbi.nlm.nih.gov/15690074/>
+- Image from rad1-2612262233d3e-051: Image: Priestley JRC et al. (2020), CC BY, via PubMed Central (PMC7422996). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422996>. Published caption: "Non-contrast, T1-weighted abdominal MRI from DOL 68 showing the patient’s liver enlargement and irregular surface consistent with cirrhosis and multiple regenerative nodules (white arrows). The spleen is also enlarged, and there is abdominal distention secondary to ascites."
+
+## step1-2612271521ad69e3-25
+- Bronchopulmonary sequestration is abnormal lung tissue that lacks a normal bronchial communication and is supplied by an anomalous systemic artery. Walker CM, The imaging spectrum of bronchopulmonary sequestration <https://pubmed.ncbi.nlm.nih.gov/24791614/>
+- Image from rad1-2612270055545-051: Image: Houda el M et al. (2014), CC BY, via PubMed Central (PMC4317071). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317071>. Published caption: "Coronal prenatal MR image: left-sided triangular pulmonary mass of increased signal intensity. Note systemic feeding artery arising from the abdominal aorta (arraw)"
+
+## step1-2612271521ad69e3-19
+- Two siblings with septo-optic dysplasia had a homozygous HESX1 missense mutation that destroyed the ability of its homeodomain to bind DNA. Dattani MT, Mutations in the homeobox gene HESX1/Hesx1 associated with septo-optic dysplasia in human and mouse <https://pubmed.ncbi.nlm.nih.gov/9620767/>
+- Image from rad1-26122621264f7-026: Image: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Septo-optic dysplasia plus. A 6-year-old male with eyelid myoclonus. Coronal T2-weighted MRI scan showing absence of the septum pellucidum and a wide cerebrospinal fluid-filled cleft (arrow) in the right frontal lobe (extending from the polar region to the medium convexity) and the anterior horn of the right lateral ventricle, wrapped in a thickened cortex. The right Sylvian fissure was flat and vertical, with thickened cortical segments, and there was, on the ipsilateral side, polymicrogyria of the insula and frontal operculum (not shown)."
+
+## step1-2612271521ad69e3-02
+- Goblet cells of the colon secrete mucus continuously to maintain the inner mucus layer. Birchenough et al., New developments in goblet cell mucus secretion and function <https://pubmed.ncbi.nlm.nih.gov/25872481/>
+- The colon loses its villi around birth, which leaves a flat mucosa with deep crypts. <https://pubmed.ncbi.nlm.nih.gov/22920573/>
+- Image from rad1-2612262132f08-045: Image: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Small left colon syndrome: Frontal radiograph of the abdomen as part of a contrast enema examination using iodinated contrast (gastrografin) shows a narrow caliber of the left colon, with an abrupt transition at the splenic flexure. Multiple filling defects in the left colon are due to meconium plugs (arrow). Also note the rectum is quite distensible"
+
+## step1-2612271521950fb9-29
+- The secretory epithelium of the choroid plexus is the predominant supplier of cerebrospinal fluid for the ventricles. Spector, A balanced view of choroid plexus structure and function (2015) <https://pubmed.ncbi.nlm.nih.gov/25747036/>
+- Image from rad1-26122621588e7-029: Image: Al Sanei E et al. (2022), CC BY, via PubMed Central (PMC8782631). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782631>. Published caption: "Ultrasound after the fourth transfusion showing severe ventriculomegaly (24 mm)"
+
+## step1-2612271521950fb9-18
+- The superficial inguinal lymph nodes that drain the leg lie around the saphenous opening, and lymph vessels of the lower leg run up past the inner side of the knee to reach them. Kubik S, Topographic relationship of the ventromedial lymphatic bundle and the superficial inguinal nodes to the subcutaneous veins <https://pubmed.ncbi.nlm.nih.gov/7535176/>
+- Image from rad1-26122700484c0-033: Image: Kosmidis I et al. (2010), CC BY, via PubMed Central (PMC2931496). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931496>. Published caption: "Case 1- Plain radiograph of the left tibia, demonstrating the mass in the inner-upper part."
+
+## step1-2612271521950fb9-06
+- Lymph from the posterior wall of the nasopharynx flows mainly to the retropharyngeal and level II nodes. The lymph vessel system of the mouth cavity and pharynx, 1995 <https://pubmed.ncbi.nlm.nih.gov/8672202/>
+- Image from rad1-2612262017f26-052: Image: Hashimoto A et al. (2018), CC BY, via PubMed Central (PMC5971261). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5971261>. Published caption: "Lateral neck X-ray. Obstruction of the nasopharyngeal airway due to adenoid hypertrophy is apparent."
+
+## step1-2612271521950fb9-07
+- Absorptive epithelial cells (enterocytes), goblet cells and Paneth cells are among the cells of the intestine. Aquaporin water channels in stomach and intestines, 2016 <https://pubmed.ncbi.nlm.nih.gov/27589719/>
+- Image from rad1-26122700484c0-054: Image: Palle L et al. (2010), CC BY, via PubMed Central (PMC2963747). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963747>. Published caption: "Frontal radiograph from a barium meal follow-through study shows dilated contrast-opacified small bowel (arrows); gastroesophageal reflux is seen"
+
+## step1-2612271521950fb9-12
+- Sucrase-isomaltase is a brush border enzyme of the small intestine that digests disaccharides. Gudmand-Hoyer and Skovbjerg, Disaccharide digestion and maldigestion, Scand J Gastroenterol Suppl 1996 <https://pubmed.ncbi.nlm.nih.gov/8726284/>
+- Image from rad1-2612270202110-054: Image: Oukhouya MA et al. (2018), CC BY, via PubMed Central (PMC6691295). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6691295>. Published caption: "plain abdominal radiograph reveals air fluid levels and dilated loops of small bowel"

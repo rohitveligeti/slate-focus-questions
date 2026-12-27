@@ -4802,3 +4802,201 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227144926e5e6-17
 - The right ventricle lies at the front of the heart, behind the sternum. Anatomy for right ventricular lead implantation (PMC9411240) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9411240/>
 - Image from rad1-2612270129fbf-069: Image: Burghouwt DE et al. (2015), CC BY, via PubMed Central (PMC4330024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4330024>. Published caption: "MRI in axial view shows the heart in diastole with a dilated right ventricle and trabeculation (arrow)."
+
+## step1-26122715218a0ac3-13
+- Atherosclerosis forms plaques through inflammation, necrosis, fibrosis and calcification of the intima. Bentzon et al., Mechanisms of plaque formation and rupture, Circ Res 2014 <https://pubmed.ncbi.nlm.nih.gov/24902970/>
+- Image from rad1-2612270034f1f-034: Image: Eckert J et al. (2015), CC BY, via PubMed Central (PMC4346923). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4346923>. Published caption: "Native calcium scan with severe calcification of left main, left anterior descending (LAD) and the aorta."
+
+## step1-26122715218a0ac3-29
+- Normal right atrial pressure is usually about 5 mm Hg or less. StatPearls, Pulmonary Capillary Wedge Pressure <https://www.statpearls.com/point-of-care/28012>
+- Image from rad1-2612262355772-079: Image: Valiton V et al. (2022), CC BY, via PubMed Central (PMC8883139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883139>. Published caption: "TEE midesophageal two-dimensional modified four-chamber (3°) view showing right atrial and ventricular dilatation after cardiac resuscitation. The hyperechoic mass is visible in the right atrium (white arrow). The interatrial septum is shifted toward left atrium due to increase right atrial pressure. LA, Left atrium; LV, left ventricle; RA, right atrium."
+
+## step1-26122715218a0ac3-01
+- Mean arterial pressure is approximately the diastolic pressure plus one third of the pulse pressure, so a pressure of 120/80 mm Hg has a mean of about 93. Valach, Mean blood pressure and velocity for calculation of ventricular systolic work, Acta Medica (PMID 9588070) <https://pubmed.ncbi.nlm.nih.gov/9588070/>
+- Image from rad1-2612270122d52-060: Image: Robu M et al. (2022), CC BY, via PubMed Central (PMC9609154). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9609154>. Published caption: "CT showing intimal flap at the level of the ascending aorta, aortic arch, thoracic and abdominal aortas and superior mesenteric artery. Celiac trunk with origin in a small true aortic lumen."
+
+## step1-26122715218a0ac3-03
+- The potential space of the pericardial cavity lies between the parietal and visceral layers of the serous pericardium. StatPearls, Anatomy, Thorax, Heart and Pericardial Cavity <https://www.ncbi.nlm.nih.gov/books/NBK482256/>
+- Image from rad1-2612261925fa9-010: Image: Elkholy KO et al. (2020), CC BY, via PubMed Central (PMC7495962). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495962>. Published caption: "CT chest shows bilateral pleural effusions (white asterisks) and pericardial effusion (blue arrows)."
+
+## step1-26122715218a0ac3-27
+- Chronic volume overload leads to eccentric hypertrophy, in which heart muscle cells grow longer by adding sarcomeres in series and the ventricular cavity enlarges. Kerckhoffs et al., growth law for concentric and eccentric cardiac growth <https://pubmed.ncbi.nlm.nih.gov/22639476/>
+- Image from rad1-2612270148d27-012: Image: Chan KH et al. (2021), CC BY, via PubMed Central (PMC8051530). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051530>. Published caption: "Echocardiogram four-chamber views showing severely dilated right atrium and right ventricle, with no evidence of vegetations."
+
+## step1-26122715218a0ac3-25
+- Valve interstitial cells are the major cell type within aortic valve leaflets. Mechanoregulation of aortic valvular interstitial cell life and death (PMID 25955003) <https://pubmed.ncbi.nlm.nih.gov/25955003/>
+- Image from rad1-26122700136a0-068: Image: De Portu G et al. (2013), CC BY, via PubMed Central (PMC4010041). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010041>. Published caption: "Ultrasound parasternal short axis view showing the aortic valve with the circular well circumscribed hyperechoic area, consistent with a vegetation or valvular mass."
+
+## step1-26122715218a0ac3-24
+- Mitral annular calcification is a chronic, degenerative process in the fibrous base of the mitral valve. Abramowitz et al., Mitral Annulus Calcification, J Am Coll Cardiol 2015 <https://pubmed.ncbi.nlm.nih.gov/26493666/>
+- Image from rad1-26122700570b5-100: Image: Thekekara J et al. (2022), CC BY, via PubMed Central (PMC8815709). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815709>. Published caption: "Transesophageal mid-esophageal view at zero-degree orientation showing the annular density CMAC (arrowhead). Though the orientation has changed, chamber labeling remains the same. LA = left atrium, LV= left ventricle, CMAC = caseous mitral annular calcification."
+
+## step1-26122715218a0ac3-14
+- Complete atrioventricular canal defect arises when the endocardial cushions fail to fuse normally, which affects the atrial septum, the atrioventricular valve and the ventricular septum. Nathan et al. Balanced atrioventricular canal defect: distilling the data <https://pubmed.ncbi.nlm.nih.gov/42091303/>
+- Image from rad1-2612262355772-053: Image: Hooks GJ et al. (2022), CC BY, via PubMed Central (PMC9128147). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128147>. Published caption: "Cardiac-gated CT demonstrating severe mitral annular calcification with annular dimensions of 42.5 mm × 23.2 mm"
+
+## step1-26122715218a0ac3-19
+- The systemic venous part of the right atrium receives the superior vena cava at its roof and the inferior vena cava at its floor. Mori et al., What is the real cardiac anatomy?, Clin Anat <https://pmc.ncbi.nlm.nih.gov/articles/PMC6849845/>
+- Image from rad1-2612270148474-070: Image: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Fluorodeoxyglucose–Positron Emission Tomography Showing Moderate Uptake in the Right Atrial Mass"
+
+## step1-2612271521ef9c9a-23
+- Blood flows from the right atrium through the tricuspid valve into the right ventricle. Anatomy, Thorax, Heart, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-26122700429ad-022: Image: Waness A et al. (2015), CC BY, via PubMed Central (PMC5295525). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295525>. Published caption: "Transesophageal echocardiogram (TOE): transverse view of the right chambers. There is a large firm infiltrating mass (M) in the right atrium (RA), with a propagation (arrow) within the right atrial cavity. RA: right atrium; TV: tricuspide valve; RV: right ventricle."
+
+## step1-2612271521ef9c9a-17
+- Tricuspid regurgitation causes a pansystolic murmur at the lower left sternal border. Kelley and Guntheroth, Pansystolic murmur in the newborn, Arch Dis Child 1988 <https://pubmed.ncbi.nlm.nih.gov/3196072/>
+- Image from rad1-26122701223de-032: Image: Seol SH et al. (2009), CC BY, via PubMed Central (PMC2749808). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749808>. Published caption: "Modified four-chamber apical view showing an oval (1.1 × 0.9 cm in size) mass having refractive appearance with echolucent areas on the septal leaflet of tricuspid vlave. LA = left atrium; RA = right atrium; LV = left ventricle; RV = right ventricle."
+
+## step1-2612271521ef9c9a-12
+- A clot in the right atrium can travel to the lungs, while a clot in the left heart can travel to systemic arteries. Right atrial thrombus and paradoxical embolism risk in a trauma patient with patent foramen ovale: case report <https://pubmed.ncbi.nlm.nih.gov/40599605/>
+- Right atrial aneurysm may be found with arrhythmia or clots inside the chamber. <https://pubmed.ncbi.nlm.nih.gov/38040948/>
+- Image from rad1-2612270128a91-005: Image: Valiton V et al. (2022), CC BY, via PubMed Central (PMC8883139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883139>. Published caption: "TEE midesophageal two-dimensional bicaval (102°) view after VA ECMO implantation. The hyperechoic mass (arrow) is trapped around the venous cannula of the VA ECMO (arrowheads). LA, Left atrium; IVC, inferior vena cava; RA, right atrium; SVC, superior vena cava."
+
+## step1-2612271521ef9c9a-21
+- The aortic valve keeps blood flowing one way, from the left ventricle to the aorta. Back et al., Biomechanical factors in the biology of aortic wall and aortic valve diseases <https://pubmed.ncbi.nlm.nih.gov/23459103/>
+- Image from rad1-2612270012e3a-010: Image: Zaidi SH et al. (2022), CC BY, via PubMed Central (PMC9196964). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9196964>. Published caption: "Transthoracic echocardiogram apical 4-chamber view demonstrates multiple left ventricle masses (arrows) with the largest mass measuring 2.5 cm × 1.5 cm. LV, left ventricle; RV, right ventricle."
+
+## step1-2612271521ef9c9a-03
+- In type B aortic dissection, collapse of the true lumen of the abdominal aorta can cut off blood flow to the legs and abolish the distal pulses. Rescue bare-metal stent placement restoring multilevel perfusion in acute type B aortic dissection <https://pmc.ncbi.nlm.nih.gov/articles/PMC12815723/>
+- Image from rad1-2612262237589-008: Image: Maleux G et al. (2011), CC BY, via PubMed Central (PMC3090327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3090327>. Published caption: "Thoracic aortic CT-scan at admission reveals a classic Stanford type B aortic dissection without clear false lumen dilatation."
+
+## step1-2612271521ef9c9a-25
+- In a study of mitral stenosis, the ordinary low-pitched diastolic rumble was heard best at the apex in all patients. Kawano K et al., J Cardiol 1989 <https://pubmed.ncbi.nlm.nih.gov/2810035/>
+- Image from rad1-2612270110fdf-044: Image: Kataoka G et al. (2017), CC BY, via PubMed Central (PMC5378835). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5378835>. Published caption: "Preoperative transthoracic echocardiogram. Extended calcification of the posterior leaflet of the mitral annulus, part of the left ventricle, and papillary muscles (white arrows) is shown. Ao, aorta; LA, left atrium; LV, left ventricle; RV, right ventricle."
+
+## step1-2612271521ef9c9a-15
+- A left atrial tumor such as a myxoma can mimic mitral stenosis by blocking blood flow at the mitral valve. Jamal et al., Atrial myxoma and rheumatic mitral stenosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC12093133/>
+- Image from rad1-2612270017c2a-016: Image: Salem M et al. (2022), CC BY, via PubMed Central (PMC8909683). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909683>. Published caption: "Echocardiographic imaging of a CM located in the left atrium."
+
+## step1-2612271521ef9c9a-18
+- A model of dilated cardiomyopathy holds that heart muscle cells grow longer by adding sarcomeres in series, which widens the chamber. Gerdes and Capasso, Structural remodeling and mechanical dysfunction of cardiac myocytes in heart failure <https://pubmed.ncbi.nlm.nih.gov/7602601/>
+- Image from rad1-2612270034e74-044: Image: Martins AC et al. (2014), CC BY, via PubMed Central (PMC3945074). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945074>. Published caption: "Four-chamber echocardiographic image showing marked dilation of the left ventricle. RA = right atrium, LA = left atrium, RV = right ventricle, LV = Left ventricle."
+
+## step1-2612271521ef9c9a-10
+- The right bundle branch reaches the moderator band, which crosses the right ventricle to its outer wall. Anatomy for right ventricular lead implantation (PMC9411240) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9411240/>
+- Image from rad1-2612270048b26-065: Image: Tregubenko P et al. (2021), CC BY, via PubMed Central (PMC8259892). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259892>. Published caption: "Patient's transthoracic echocardiogram with a large soft-tissue mass (arrow) involving the right ventricle (RV) wall and cavity from the tricuspid annulus to the RV outflow tract.Maximal dimension recorded was 4.6 cm x 3.6 cm."
+
+## step1-2612271521ef9c9a-13
+- The esophagus runs along the back of the left atrium, and its wall is often less than 5 mm from the endocardium. Sanchez-Quintana et al., Anatomic relations between the esophagus and left atrium, Circulation 2005 <https://pubmed.ncbi.nlm.nih.gov/16129790/>
+- Image from rad1-2612270048fb6-073: Image: Tzikas S et al. (2016), CC BY, via PubMed Central (PMC5227134). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5227134>. Published caption: "Echocardiography (four-chamber view) of the heart depicting a mass compressing the left atrium."
+
+## step1-2612271521ae0b0d-03
+- The media of the human thoracic aorta is built of lamellar units, with elastic lamellae, collagen and smooth muscle cells, which give the aorta its distensibility. Dingemans et al., Extracellular matrix of the human aortic media, Anat Rec 2000 <https://pubmed.ncbi.nlm.nih.gov/10603443/>
+- Image from rad1-2612261630c29-082: Image: Jain MS et al. (2022), CC BY, via PubMed Central (PMC9172894). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9172894>. Published caption: "Axial CT angiography of the abdomen with contrast showing aortic dissection"
+
+## step1-2612271521ae0b0d-16
+- The coronary arteries arise from the aortic sinuses in the aortic root. Origins of the Coronary Arteries and Their Significance <https://pmc.ncbi.nlm.nih.gov/articles/PMC2815286/>
+- Image from rad1-2612270013fb3-009: Image: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9210755). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210755>. Published caption: "Aortic root dilation. bSSFP cine image in a vertical long-axis view through the inlet and outlet of the LV demonstrates a significant dilation of the aortic root. Ao  aorta, LA  left atrium, LV left ventricle"
+
+## step1-2612271521ae0b0d-08
+- In the right ventricle the septomarginal trabeculation forms the supraventricular crest and continues into the moderator band. Anatomy for right ventricular lead implantation (PMC9411240) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9411240/>
+- Image from rad1-2612270148bae-064: Image: Rey C et al. (2007), CC BY, via PubMed Central (PMC2018713). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2018713>. Published caption: "Cardiac magnetic resonance. Cardiac magnetic resonance showing right ventricle dilatation with increased wall thinning."
+
+## step1-2612271521ae0b0d-15
+- The left ventricle typically has two papillary muscle groups, the anterolateral and the posteromedial, which attach to its free wall. Magnetic resonance imaging of the papillary muscles of the left ventricle: normal anatomy, variants, and abnormalities <https://pmc.ncbi.nlm.nih.gov/articles/PMC6702502/>
+- Image from rad1-2612270129bb7-093: Image: Raza N et al. (2021), CC BY, via PubMed Central (PMC8189833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189833>. Published caption: "A cardiac MRI revealing a gigantic LV mass.LV, left ventricle; LA, left atrium; RV, right ventricle; RA, right atrium"
+
+## step1-2612271521ae0b0d-00
+- The ligamentum arteriosum is the fibrous remnant of the ductus arteriosus and connects the left pulmonary artery to the aortic arch. Iwanaga et al., A histological study of the adult ligamentum arteriosum, Clin Anat 2024 <https://pubmed.ncbi.nlm.nih.gov/37792451/>
+- Image from rad1-26122621150eb-090: Image: Shoaib Khan M et al. (2021), CC BY, via PubMed Central (PMC8559656). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559656>. Published caption: "CT angiogram, axial view: Yellow arrows pointing at emboli (grey area) within pulmonary arteries"
+
+## step1-2612271521ae0b0d-18
+- The right bundle branch reaches the moderator band, which crosses the right ventricle to its outer wall. Anatomy for right ventricular lead implantation (PMC9411240) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9411240/>
+- Image from rad1-26122700211e5-042: Image: Ouarradi AE et al. (2021), CC BY, via PubMed Central (PMC8051227). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051227>. Published caption: "echocardiography - an apical four chamber view showing the presence of a mass on the lateral wall of the right ventricle (arrow)"
+
+## step1-2612271521ae0b0d-19
+- The intercalated disc is a structure unique to cardiac muscle that helps synchronize and transmit force. Overview of the Muscle Cytoskeleton <https://pmc.ncbi.nlm.nih.gov/articles/PMC5890934/>
+- Image from rad1-2612270110f7f-096: Image: Gangadhar TC et al. (2008), CC BY, via PubMed Central (PMC2633360). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633360>. Published caption: "Echocardiograph showing dilatation of the left ventricle in the acute phase."
+
+## step1-2612271521ae0b0d-13
+- The sinoatrial node lies at the junction of the superior vena cava and right atrium, next to the crista terminalis. Kalyanasundaram et al, Three-dimensional functional anatomy of the human sinoatrial node <https://pubmed.ncbi.nlm.nih.gov/36113768/>
+- Image from rad1-2612270110fdf-037: Image: Gonçalves I et al. (2021), CC BY, via PubMed Central (PMC8794415). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794415>. Published caption: "Cardiac MRI.Mass of 8 x 3.5 x 2 cm at the anterior wall of the right atrium (arrow)."
+
+## step1-2612271521ae0b0d-23
+- The coronary vessels have several embryonic sources, including the proepicardium, the sinus venosus and the endocardium. Ramai et al., Coronary artery development, J Cardiovasc Pharmacol Ther 2018 <https://pubmed.ncbi.nlm.nih.gov/29642708/>
+- Image from rad1-26122700552ed-018: Image: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295524). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295524>. Published caption: "RAO (right anterior oblique) view of dilated and tortuous right coronary artery."
+
+## step1-2612271521ae0b0d-09
+- The Bachmann bundle is a band of heart muscle that conducts the electrical impulse from the right atrium to the left atrium. Pisarek et al., The Bachmann's bundle connection, Folia Morphol 2026 <https://pubmed.ncbi.nlm.nih.gov/41685977/>
+- Image from rad1-2612270207a5d-001: Image: Prousi GS et al. (2019), CC BY, via PubMed Central (PMC6472717). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472717>. Published caption: "Cardiac magnetic resonance image depicting left atrial mass (red arrow)"
+
+## step1-2612271521ae0b0d-06
+- The coronary sinus opens into the right atrium, close to the opening of the inferior vena cava. Jimenez-Juan et al., CT and MRI of the coronary sinus, 2014 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4195839>
+- Image from rad1-26122700429ad-076: Image: Furukawa N et al. (2012), CC BY, via PubMed Central (PMC3514252). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514252>. Published caption: "Cardiac magnetic resonance imaging demonstrating a mass in the right atrium involving the left atrial dome and atrial septum."
+
+## step1-2612271521ae0b0d-12
+- The left gonadal vein arises from the distal (postrenal) part of the left subcardinal vein. Forte et al., Clinical implications of left ovarian vein incomplete duplicity, Surg Radiol Anat 2002 <https://pubmed.ncbi.nlm.nih.gov/12197014/>
+- Image from rad1-26122702027e8-074: Image: Alonso-Arroyo V et al. (2021), CC BY, via PubMed Central (PMC8354767). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8354767>. Published caption: "Magnetic resonance imaging showing a dilated left ovarian vein (white arrow) with a caliber of 8 mm and a grade II reflux, draining into the retroaortic component of the left renal vein."
+
+## step1-2612271521f26abf-07
+- The sinoatrial node lies at the junction of the superior vena cava and right atrium, next to the crista terminalis. Kalyanasundaram et al, Three-dimensional functional anatomy of the human sinoatrial node <https://pubmed.ncbi.nlm.nih.gov/36113768/>
+- Image from rad1-2612270049eeb-004: Image: Harrison S (2022), CC BY, via PubMed Central (PMC8898869). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898869>. Published caption: "Transoesophageal echocardiogram mid oesophageal aortic valve short axis view demonstrating an echogenic mass in the right atrium (RA) and aortic valve (AV)."
+
+## step1-2612271521f26abf-04
+- The Bachmann bundle is a band of heart muscle that conducts the electrical impulse from the right atrium to the left atrium. Pisarek et al., The Bachmann's bundle connection, Folia Morphol 2026 <https://pubmed.ncbi.nlm.nih.gov/41685977/>
+- Image from rad1-2612270005409-041: Image: Sugawara Y et al. (2016), CC BY, via PubMed Central (PMC5069928). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069928>. Published caption: "Transthoracic echocardiography showing a 33 × 30-mm mass in the left atrium (white arrow)"
+
+## step1-2612271521f26abf-06
+- The coronary sinus opens into the right atrium, close to the opening of the inferior vena cava. Jimenez-Juan et al., CT and MRI of the coronary sinus, 2014 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4195839>
+- Image from rad1-2612270045296-014: Image: Ho YL et al. (2021), CC BY, via PubMed Central (PMC8164241). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164241>. Published caption: "Echogenicity mass (arrow) in right atrium attached by a stalk to interatrial septum"
+
+## step1-2612271521f26abf-01
+- The ligamentum arteriosum is the fibrous remnant of the ductus arteriosus and connects the left pulmonary artery to the aortic arch. Iwanaga et al., A histological study of the adult ligamentum arteriosum, Clin Anat 2024 <https://pubmed.ncbi.nlm.nih.gov/37792451/>
+- Image from rad1-2612270042188-078: Image: Nemoto A et al. (2013), CC BY, via PubMed Central (PMC3701557). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3701557>. Published caption: "CT scan showing submassive PE."
+
+## step1-2612271521f26abf-00
+- When a pericardial effusion causes tamponade, the right ventricle collapses in diastole, a highly specific echocardiographic sign. What echocardiographic findings suggest a pericardial effusion is causing tamponade? <https://pubmed.ncbi.nlm.nih.gov/30471929/>
+- Image from rad1-2612261616ac3-080: Image: Faraj R et al. (2021), CC BY, via PubMed Central (PMC7826081). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826081>. Published caption: "Parasternal long axis view, showing pericardial effusion."
+
+## step1-2612271521f26abf-05
+- A model of dilated cardiomyopathy holds that heart muscle cells grow longer by adding sarcomeres in series, which widens the chamber. Gerdes and Capasso, Structural remodeling and mechanical dysfunction of cardiac myocytes in heart failure <https://pubmed.ncbi.nlm.nih.gov/7602601/>
+- Image from rad1-2612262340ee7-072: Image: Tahir H et al. (2015), CC BY, via PubMed Central (PMC4352732). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352732>. Published caption: "Echocardiogram showing dilated LV and EF of 10%."
+
+## step1-2612271521c4e329-01
+- The transverse sinus is a recess of the pericardial cavity that lies behind the ascending aorta and pulmonary trunk. Levy-Ravetch M. CT of the pericardial recesses <https://pubmed.ncbi.nlm.nih.gov/3872026/>
+- Image from rad1-2612262135cc8-005: Image: Cypierre A et al. (2012), CC BY, via PubMed Central (PMC3353206). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3353206>. Published caption: "Contrast-enhanced thoracic CT scan: circumferential pericardial effusion without other anormalities, in particular aortic lesion."
+
+## step1-2612271521c4e329-09
+- When blood is drawn from the wedge position, the pulmonary artery wedge pressure matches the left atrial pressure. Morris and Chapman, Wedge pressure confirmation by aspiration of pulmonary capillary blood, Crit Care Med 1985 <https://pubmed.ncbi.nlm.nih.gov/3928259/>
+- Image from rad1-2612270034f1f-007: Image: Moss DE et al. (2022), CC BY, via PubMed Central (PMC9337784). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337784>. Published caption: "TEE with four-chamber view illustrating a left atrial mass (red arrow) measuring 5 × 2 cm attached to the atrial septum prolapsing the mitral valve.TEE: transesophageal echocardiogram"
+
+## step1-2612271521c4e329-05
+- Normal right atrial pressure is usually about 5 mm Hg or less. StatPearls, Pulmonary Capillary Wedge Pressure <https://www.statpearls.com/point-of-care/28012>
+- Image from rad1-2612270048b26-008: Image: Harrison S (2022), CC BY, via PubMed Central (PMC8898869). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898869>. Published caption: "Transthoracic echocardiogram, four chamber view. Mass depicted in the right atrium, not obstructing the tricuspid valve. RV = right ventricle; LV = left ventricle; RA = right atrium; LA = left atrium; MV = mitral valve; TV = tricuspid valve."
+
+## step1-2612271521c4e329-10
+- Normal right ventricular pressure is about 25 mm Hg in systole and about 5 mm Hg at the end of diastole. StatPearls, Pulmonary Capillary Wedge Pressure <https://www.statpearls.com/point-of-care/28012>
+- Patients without right heart failure had a right ventricular end-diastolic pressure of about 6 mm Hg. <https://pubmed.ncbi.nlm.nih.gov/12918130/>
+- Image from rad1-2612270110fdf-051: Image: Jain A et al. (2008), CC BY, via PubMed Central (PMC2483704). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2483704>. Published caption: "Axial end-diastolic bright-blood image from a patient with ARVD showing RV dilatation. Note the diameter of RV is greater than LV at the mid-ventricular level."
+
+## step1-2612271521c4e329-00
+- Echocardiography estimates pulmonary artery systolic pressure from the peak velocity of the tricuspid regurgitation jet plus right atrial pressure. Montani et al., Pulmonary arterial hypertension, Orphanet J Rare Dis 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3750932/>
+- Image from rad1-2612261630c29-087: Image: El-Majzoub N et al. (2015), CC BY, via PubMed Central (PMC4548102). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4548102>. Published caption: "Computed tomography scan of the chest with contrast showing a pulmonary embolus in the right main pulmonary artery (arrow head), with calcified lymph nodes (arrow), in addition to right pleural effusion (asterisk)."
+
+## step1-2612271521c4e329-06
+- The left ventricle typically has two papillary muscle groups, the anterolateral and the posteromedial, which attach to its free wall. Magnetic resonance imaging of the papillary muscles of the left ventricle: normal anatomy, variants, and abnormalities <https://pmc.ncbi.nlm.nih.gov/articles/PMC6702502/>
+- Image from rad1-26122700570b5-087: Image: Gribaa R et al. (2014), CC BY, via PubMed Central (PMC4086689). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086689>. Published caption: "Transthoracic echocardiography. Dilated left ventricle."
+
+## step1-261227152107b57b-07
+- When blood is drawn from the wedge position, the pulmonary artery wedge pressure matches the left atrial pressure. Morris and Chapman, Wedge pressure confirmation by aspiration of pulmonary capillary blood, Crit Care Med 1985 <https://pubmed.ncbi.nlm.nih.gov/3928259/>
+- Image from rad1-26122701228ad-010: Image: Gukop P et al. (2012), CC BY, via PubMed Central (PMC4008344). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008344>. Published caption: "Transthoracic echocardiogram showing left atrial mass obstructing left ventricular outlet tract and originating from left superior pulmonary vein."
+
+## step1-261227152107b57b-02
+- The transverse sinus is a recess of the pericardial cavity that lies behind the ascending aorta and pulmonary trunk. Levy-Ravetch M. CT of the pericardial recesses <https://pubmed.ncbi.nlm.nih.gov/3872026/>
+- Image from rad1-2612262143ed4-100: Image: Nkoke C et al. (2017), CC BY, via PubMed Central (PMC5715493). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5715493>. Published caption: "Echocardiogram of a subject with pericardial effusion"
+
+## step1-261227152107b57b-06
+- The left ventricle typically has two papillary muscle groups, the anterolateral and the posteromedial, which attach to its free wall. Magnetic resonance imaging of the papillary muscles of the left ventricle: normal anatomy, variants, and abnormalities <https://pmc.ncbi.nlm.nih.gov/articles/PMC6702502/>
+- Image from rad1-261227011003d-072: Image: Paiva M et al. (2012), CC BY, via PubMed Central (PMC4008351). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008351>. Published caption: "ETT showing dilatation of left ventricle."
+
+## step1-261227152107b57b-00
+- Echocardiography estimates pulmonary artery systolic pressure from the peak velocity of the tricuspid regurgitation jet plus right atrial pressure. Montani et al., Pulmonary arterial hypertension, Orphanet J Rare Dis 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3750932/>
+- Image from rad1-26122615209e0-011: Image: Abdelmahmuod EA et al. (2021), CC BY, via PubMed Central (PMC8405528). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405528>. Published caption: "CT chest showed left side pulmonary embolism"
+
+## step1-261227152107b57b-01
+- The bronchial arteries most commonly originate from the descending thoracic aorta. Evaluation of the bronchial arteries: normal findings, hypertrophy and embolization in patients with hemoptysis <https://pmc.ncbi.nlm.nih.gov/articles/PMC7237606/>
+- Image from rad1-261226232471b-025: Image: Mowafy A et al. (2021), CC BY, via PubMed Central (PMC8289394). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289394>. Published caption: "CT angiogram of the chest demonstrating the descending aorta double lumen"
+
+## step1-261227152107b57b-08
+- The sinoatrial node lies at the junction of the superior vena cava and right atrium, next to the crista terminalis. Kalyanasundaram et al, Three-dimensional functional anatomy of the human sinoatrial node <https://pubmed.ncbi.nlm.nih.gov/36113768/>
+- Image from rad1-2612270042f42-082: Image: Siddiqui MU et al. (2013), CC BY, via PubMed Central (PMC5358202). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358202>. Published caption: "Short axis view at aortic valve showing right atrial mass."

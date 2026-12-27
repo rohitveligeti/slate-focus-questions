@@ -1,97 +1,134 @@
 {
  "run": "26122715219c23de",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:11+00:00",
  "questions": {
-  "rad1-261227002793e-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-100": {
-   "status": "claimed"
-  },
   "rad1-2612270110fdf-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-088": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Macklin effect, Hamman sign, crepitus and fascial plane facts are used up"
   },
   "rad1-2612270048fb6-010": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says middle lobe, slice at the aortic arch shows an upper lobe mass"
   },
   "rad1-2612270011c2d-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral patchy infiltrates, no cause"
   },
   "rad1-261226182996d-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-043": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multifocal consolidation, no cause"
   },
   "rad1-2612270148fb2-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass in both lungs, no cause"
   },
   "rad1-26122700592be-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass and septal thickening, no cause"
   },
   "rad1-2612270148b85-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass in both lungs, no cause in the caption"
   },
-  "rad1-26122702027e8-009": {
-   "status": "claimed"
+  "rad1-2612270129bb7-050": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Trouble swallowing; Subcarinal nodes lie against the esophagus, so trouble swallowing is as defensible as lobar collapse"
   },
-  "rad1-26122701488a3-046": {
-   "status": "claimed"
+  "rad1-2612270045296-024": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612270005409-061": {
+   "status": "failed",
+   "note": "also defensible: Intercostal nerve"
+  },
+  "rad1-2612270148474-020": {
+   "status": "failed",
+   "note": "tester chose Has a separate medial basal segment; The mass surrounds the right hilum and reaches both the right bronchus and the lower lobe, so 'wider and steeper than its left twin' and 'separate medial basal segment' are both defensible"
+  },
+  "rad1-261227002793e-054": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122700429ad-057": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Type I pneumocytes"
+  },
+  "rad1-2612262355796-043": {
+   "status": "failed",
+   "note": "The caption says only 'hilar involvement' and gives no side, yet the key and explanation depend on the right hilum; at the left hilum the left recurrent laryngeal nerve option would be the better answer."
+  },
+  "rad1-26122621269c7-026": {
+   "status": "failed",
+   "note": "also defensible: Type I pneumocytes; The caption reports several abnormal areas (wide main bronchi, a subpleural reticular pattern, traction bronchiectasis and bronchiolectasis), so 'the main abnormal area' does not single out the main bronchi, and type I pneumocytes (subpleural lung) and club cells (bronchioles) are also defensible; t"
+  },
+  "rad1-2612261915812-100": {
+   "status": "used",
+   "question": "step1-26122715219c23de-01",
+   "fact": "ruptured-thoracic-aortic-pseudoaneurysm-273483"
+  },
+  "rad1-2612270003e25-007": {
+   "status": "used",
+   "question": "step1-26122715219c23de-09",
+   "fact": "uptake-in-left-axillary-and-supraclavicu-620ebb"
+  },
+  "rad1-261227001218c-013": {
+   "status": "used",
+   "question": "step1-26122715219c23de-13",
+   "fact": "pulmonary-arteriovenous-malformation-575312"
+  },
+  "rad1-2612270148474-011": {
+   "status": "used",
+   "question": "step1-26122715219c23de-19",
+   "fact": "bone-destroying-mass-of-the-sternum-c6f287"
+  },
+  "rad1-2612270035faf-032": {
+   "status": "used",
+   "question": "step1-26122715219c23de-16",
+   "fact": "masses-beside-the-thoracic-spine-bf2a75"
+  },
+  "rad1-26122621565ef-088": {
+   "status": "used",
+   "question": "step1-26122715219c23de-03",
+   "fact": "right-pneumothorax-06b101"
   },
   "rad1-2612262220634-032": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715219c23de-27",
+   "fact": "consolidation-in-the-right-lower-lobe-73b996"
+  },
+  "rad1-2612270110f7f-033": {
+   "status": "used",
+   "question": "step1-26122715219c23de-17",
+   "fact": "increased-bone-density-of-the-sternum-23b5f9"
+  },
+  "rad1-26122701488a3-046": {
+   "status": "used",
+   "question": "step1-26122715219c23de-26",
+   "fact": "mediastinal-mass-next-to-the-esophagus-d56eb3"
+  },
+  "rad1-261227014814c-069": {
+   "status": "used",
+   "question": "step1-26122715219c23de-06",
+   "fact": "pleural-metastasis-f3e477"
   },
   "rad1-2612270027dcf-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122715219c23de-28",
+   "fact": "right-middle-lobe-mass-50c7c4"
   },
-  "rad1-26122701105c1-045": {
-   "status": "claimed"
+  "rad1-2612270005409-020": {
+   "status": "used",
+   "question": "step1-26122715219c23de-23",
+   "fact": "enlarged-subcarinal-lymph-nodes-0e8589"
   }
  }
 }

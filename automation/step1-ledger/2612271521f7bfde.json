@@ -1,22 +1,31 @@
 {
  "run": "2612271521f7bfde",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:09+00:00",
  "questions": {
+  "rad1-261227012805a-007": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only lytic lesion in the skull, no bone or cause named"
+  },
   "rad1-2612262017f26-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Storing habits and motor skills"
   },
   "rad1-2612270042188-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521f7bfde-03",
+   "fact": "lytic-lesions-of-the-skull-60d0ce"
   },
-  "rad1-261227012805a-007": {
-   "status": "claimed"
+  "rad1-2612262157df4-060": {
+   "status": "used",
+   "question": "step1-2612271521f7bfde-01",
+   "fact": "sellar-mass-2676a0"
+  },
+  "rad1-2612270148433-045": {
+   "status": "used",
+   "question": "step1-2612271521f7bfde-02",
+   "fact": "basal-ganglia-calcification-6de0b3"
   }
  }
 }

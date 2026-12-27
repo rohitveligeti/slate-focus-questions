@@ -1,97 +1,150 @@
 {
  "run": "2612271521834cb5",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:10+00:00",
  "questions": {
-  "rad1-2612262237589-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-054": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-090": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-077": {
-   "status": "claimed"
-  },
   "rad1-261227011001a-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-068": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "The image alone does not show that this node lies in the armpit"
   },
   "rad1-2612261620373-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption does not say where the mass is"
   },
   "rad1-261227012805a-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-033": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-084": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Chest wall only, no level or layer given; large effusion also visible"
   },
   "rad1-2612270042b20-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Diffuse ground glass, no cause in caption"
   },
   "rad1-26122701223d8-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Mixed shadows in several lobes, no cause"
   },
   "rad1-26122701487e4-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Peripheral opacities, no cause"
   },
   "rad1-26122700545a0-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Findings in three lobes, no cause"
   },
   "rad1-2612270148b85-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Bilateral infiltrates, no cause"
   },
   "rad1-26122701049c3-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "5 mm nodule, and other opacities are visible"
+  },
+  "rad1-2612270054d22-080": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Neural crest cells; The structure holding the mass is not evident on this single slice; foregut cyst and neurogenic tumor both fit"
+  },
+  "rad1-2612270128199-025": {
+   "status": "failed",
+   "note": "confidence 70; text alone: right at 22% and 36%"
+  },
+  "rad1-2612262233d3e-094": {
+   "status": "failed",
+   "note": "finding not visible; A single dim ultrasound view with calipers; a student could not reliably recognize consolidated lung here; text alone: right at 32% and 34%"
+  },
+  "rad1-2612262237589-068": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 55%"
+  },
+  "rad1-261226232956d-085": {
+   "status": "failed",
+   "note": "confidence 55; No protein offered is linked to a benign breast lump; oxytocin receptor belongs to normal breast myoepithelium, not to the finding, so the stem's 'most closely linked to the finding' misleads"
+  },
+  "rad1-2612270034f1f-033": {
+   "status": "failed",
+   "note": "The caliper marks a non-calcified left hilar soft-tissue mass, which calcium deposition does not explain; the stem does not say the calcified nodes are the target"
+  },
+  "rad1-26122616158d9-084": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262124a08-077": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-06",
+   "fact": "retroareolar-breast-mass-cb896c"
+  },
+  "rad1-2612270045296-054": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-12",
+   "fact": "contrast-leaking-through-a-dehiscent-ste-3cbe90"
+  },
+  "rad1-26122701488a3-014": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-21",
+   "fact": "right-posterior-mediastinal-mass-81b13f"
+  },
+  "rad1-2612261618136-090": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-03",
+   "fact": "hydropneumothorax-43ed98"
+  },
+  "rad1-26122701105c1-007": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-20",
+   "fact": "left-upper-lobe-mass-a70fb5"
+  },
+  "rad1-26122700353e0-075": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-23",
+   "fact": "ground-glass-opacity-1a6ca0"
+  },
+  "rad1-2612270122af5-068": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-08",
+   "fact": "swollen-left-armpit-lymph-nodes-761806"
+  },
+  "rad1-2612270122ba6-067": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-05",
+   "fact": "breast-mass-2e313b"
+  },
+  "rad1-2612261513248-054": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-01",
+   "fact": "pneumothorax-485e7f"
+  },
+  "rad1-26122621577a8-061": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-04",
+   "fact": "covid-19-pneumonia-4a8a49"
+  },
+  "rad1-2612260900aaa-017": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-02",
+   "fact": "pneumomediastinum-e45c85"
+  },
+  "rad1-26122700592be-006": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-16",
+   "fact": "feeding-tube-misplaced-into-the-left-low-2ed068"
+  },
+  "rad1-2612270012860-011": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-14",
+   "fact": "left-upper-lobe-lung-nodule-2277be"
+  },
+  "rad1-26122701481a3-090": {
+   "status": "used",
+   "question": "step1-2612271521834cb5-17",
+   "fact": "fluid-collection-over-the-manubrium-4bc19f"
   }
  }
 }

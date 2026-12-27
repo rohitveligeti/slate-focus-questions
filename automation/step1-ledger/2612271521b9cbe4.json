@@ -1,79 +1,91 @@
 {
  "run": "2612271521b9cbe4",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:25+00:00",
  "questions": {
-  "rad1-dx-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-079": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-086": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-076": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-006": {
-   "status": "claimed"
-  },
   "rad1-2612270002330-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a calcification overlying the lower pole of the right kidney; its organ is not stated"
   },
   "rad1-2612270012860-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "an unnamed lesion outside the bladder dents it; neither lesion nor its place is given"
   },
-  "rad1-2612262233d3e-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-002": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-025": {
-   "status": "claimed"
+  "rad1-2612270110f7f-070": {
+   "status": "failed",
+   "note": "The explanation states 'This is a mass in the right adrenal gland', but the caption only says a mass in the expected location of the right adrenal gland, so adrenal origin, on which the key depends, goes beyond the caption."
   },
   "rad1-26122620291d5-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cloaca; Cloaca is a defensible second right option: immunohistochemistry of human fetal prostates (Shapiro et al., J Urol 2004, PMID 15371806) shows the utricle arises from the urogenital sinus, a cloacal derivative, not the Mullerian duct, so the explanation's dismissal of the cloaca is unsafe; the caption"
   },
-  "rad1-2612261620373-020": {
-   "status": "claimed"
+  "rad1-2612270034181-045": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 55%"
   },
-  "rad1-2612270048fb6-070": {
-   "status": "claimed"
+  "rad1-2612270013fb3-079": {
+   "status": "failed",
+   "note": "Dehydroepiandrosterone is a second right option and the reason given ('not from the testis') is false: the normal testis also secretes DHEA, shown in spermatic vein blood of men (PMID 6231417, https://doi.org/10.1016/0022-4731(84)90207-3; PMID 7439411, https://doi.org/10.1016/s0015-0282(16)45138-1)."
+  },
+  "rad1-2612262233d3e-029": {
+   "status": "failed",
+   "note": "tester chose Detrusor works against a blockage; The stem says repeated urinary infections, but the caption describes a third episode of left acute epididymitis."
+  },
+  "rad1-2612270048fb6-086": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
+  },
+  "rad1-261227014814c-044": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-08",
+   "fact": "right-renal-mass-349658"
+  },
+  "rad1-26122701481a3-010": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-05",
+   "fact": "right-adrenal-mass-a1f8c9"
+  },
+  "rad1-2612262157df4-076": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-07",
+   "fact": "bladder-tumor-96a938"
+  },
+  "rad1-26122701228ad-009": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-18",
+   "fact": "bladder-wall-calcification-from-schistos-5998f0"
+  },
+  "rad1-2612262355772-061": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-10",
+   "fact": "bilateral-adrenal-masses-4cb467"
+  },
+  "rad1-dx-097": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-00",
+   "fact": "hydronephrosis-ceefa1"
+  },
+  "rad1-2612261920338-088": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-06",
+   "fact": "adrenal-tumor-87c026"
+  },
+  "rad1-261227004211d-071": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-02",
+   "fact": "bladder-mass-2c5c29"
+  },
+  "rad1-2612270012860-068": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-11",
+   "fact": "thickened-bladder-wall-0dbb4b"
+  },
+  "rad1-26122700353e0-006": {
+   "status": "used",
+   "question": "step1-2612271521b9cbe4-14",
+   "fact": "large-clitoral-mass-b5c180"
   }
  }
 }

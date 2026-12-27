@@ -1,79 +1,109 @@
 {
  "run": "2612271521ae0b0d",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:24+00:00",
  "questions": {
-  "rad1-26122621150eb-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-001": {
-   "status": "claimed"
-  },
   "rad1-2612270042f42-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the borders of the right atrial wall cannot be told apart on this single slice"
   },
   "rad1-2612270013fb3-010": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass spans two chambers, so no single place can be tested"
   },
   "rad1-261227004211d-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which chamber or vessel holds the mass"
   },
   "rad1-2612261625c75-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart only, no cause or chamber in the caption"
   },
   "rad1-26122621577a8-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart only, no cause or chamber in the caption"
   },
   "rad1-2612270129bb7-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged outline only, no cause or chamber in the caption"
+  },
+  "rad1-2612270148932-065": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Primitive pulmonary vein; finding not visible; Both the left atrium and the aortic root look enlarged and nothing marks which is meant, so two answers are defensible"
+  },
+  "rad1-2612270021c89-067": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-2612262143ed4-097": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 42%"
+  },
+  "rad1-2612261630c29-082": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-03",
+   "fact": "aortic-dissection-6acf29"
+  },
+  "rad1-2612270013fb3-009": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-16",
+   "fact": "dilated-aortic-root-f0bc39"
+  },
+  "rad1-2612270148bae-064": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-08",
+   "fact": "dilated-right-ventricle-85b028"
+  },
+  "rad1-2612270129bb7-093": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-15",
+   "fact": "dilated-left-ventricle-d1303c"
+  },
+  "rad1-26122621150eb-090": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-00",
+   "fact": "pulmonary-embolism-216049"
+  },
+  "rad1-26122700211e5-042": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-18",
+   "fact": "right-ventricular-mass-5fcf9b"
+  },
+  "rad1-2612270110f7f-096": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-19",
+   "fact": "enlarged-left-ventricle-2f63d8"
+  },
+  "rad1-2612270110fdf-037": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-13",
+   "fact": "mass-in-the-right-atrium-and-superior-ve-6632de"
   },
   "rad1-26122700552ed-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-23",
+   "fact": "single-origin-of-both-coronary-arteries-7fe2c2"
+  },
+  "rad1-2612270207a5d-001": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-09",
+   "fact": "left-atrial-mass-bc8eb1"
+  },
+  "rad1-26122700429ad-076": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-06",
+   "fact": "right-atrial-thrombus-3aa0b5"
+  },
+  "rad1-26122702027e8-074": {
+   "status": "used",
+   "question": "step1-2612271521ae0b0d-12",
+   "fact": "dilated-left-ovarian-vein-48948b"
   }
  }
 }

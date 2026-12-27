@@ -1,97 +1,151 @@
 {
  "run": "26122715218b4e89",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:11+00:00",
  "questions": {
-  "rad1-2612262139bb0-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-089": {
-   "status": "claimed"
-  },
   "rad1-26122616158d9-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "pneumomediastinum facts are used up"
   },
   "rad1-26122700570b5-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612262158f09-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "heart shadow, effusion and congestion together, no cause"
   },
   "rad1-26122616190a6-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "basal consolidation on both sides, no cause"
   },
   "rad1-261227014814c-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide mediastinum, no cause or structure named"
   },
   "rad1-26122701104e8-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multiple opacities, no cause"
   },
   "rad1-261226232956d-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "miliary opacities, no cause"
   },
   "rad1-2612270013fb3-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612262354cff-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause"
   },
   "rad1-2612270128199-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy opacities in both lungs, no cause"
   },
   "rad1-26122700211e5-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-261227011003d-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-068": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peripheral opacities in both lungs, no cause"
   },
   "rad1-26122702027e8-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "basal infiltrates in both lungs, no cause"
   },
   "rad1-2612270012386-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peripheral opacities, no cause"
   },
   "rad1-2612270011c2d-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause"
   },
   "rad1-26122701104e8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacity, no cause"
   },
   "rad1-26122620291d5-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large heart with effusion, no cause"
+  },
+  "rad1-26122701487e4-080": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the density and air bronchogram are too faint on one small image"
+  },
+  "rad1-2612270055545-075": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "necrosis and amphoric breath sound facts about cavities are used up"
+  },
+  "rad1-26122700136a0-039": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "cavity facts are used up, and the image shows two findings"
+  },
+  "rad1-26122700481b8-075": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Low pressure here keeps the lung open; A single frontal film cannot separate left lower lobe from lingula or pleura, so the lobe-specific answer is not proven by the image"
+  },
+  "rad1-2612270012386-073": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-27",
+   "fact": "large-left-chest-mass-with-shift-to-the-36059e"
+  },
+  "rad1-2612261618136-022": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-01",
+   "fact": "bilateral-pleural-effusions-2035ba"
+  },
+  "rad1-26122701224d4-016": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-28",
+   "fact": "cardiomegaly-0cfc62"
+  },
+  "rad1-2612261620373-036": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-26",
+   "fact": "lung-consolidation-15b017"
+  },
+  "rad1-2612262139bb0-015": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-00",
+   "fact": "bilateral-pleural-effusions-f1c4d3"
+  },
+  "rad1-2612270148d27-055": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-12",
+   "fact": "right-lower-lung-opacity-75727c"
+  },
+  "rad1-261227012805a-019": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-21",
+   "fact": "cardiomegaly-4722e8"
+  },
+  "rad1-2612270048fb6-068": {
+   "status": "used",
+   "question": "step1-26122715218b4e89-20",
+   "fact": "right-upper-lobe-mass-7ce862"
   }
  }
 }

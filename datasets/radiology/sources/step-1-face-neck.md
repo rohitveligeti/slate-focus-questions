@@ -3192,3 +3192,527 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271449715f5f-01
 - In surgery above the clavicle, the phrenic nerve is found on the medial edge of the anterior scalene muscle, under the scalene fat pad. Sanders RJ and Annest SJ, Supraclavicular decompression for thoracic outlet syndrome, J Vasc Surg 2015 <https://pubmed.ncbi.nlm.nih.gov/25600336/>
 - Image from rad1-2612270029119-040: Image: Kassel TW et al. (2013), CC BY, via PubMed Central (PMC3626614). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3626614>. Published caption: "Initial chest radiograph of patient 2 shows clear lungs and right supraclavicular lymphadenopathy (arrowheads) which compresses and deviates the trachea."
+
+## step1-2612271521ffbf1c-27
+- The inferior alveolar nerve runs within the mandible, and its mental branch exits at the mental foramen in the premolar region. Kqiku, Histology and intramandibular course of the inferior alveolar nerve <https://pubmed.ncbi.nlm.nih.gov/20737177/>
+- Image from rad1-26122701224d4-008: Image: Toro C et al. (2007), CC BY, via PubMed Central (PMC1783647). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1783647>. Published caption: "panoramic radiograph showing left mandibular lesion in patient n°1."
+
+## step1-2612271521ffbf1c-13
+- Meckel cartilage is a temporary structure that supports the formation of the mandible in the human fetus. An atlas of early human mandibular signaling regions of Meckel's cartilage, PNAS 2025 <https://pubmed.ncbi.nlm.nih.gov/40096606/>
+- Image from rad1-2612270034f1f-013: Image: Thankappan S et al. (2009), CC BY, via PubMed Central (PMC2765180). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765180>. Published caption: "OPG shows a mixed radiopaque–radiolucent lesion (arrows) involving the body and ramus of the mandible"
+
+## step1-2612271521ffbf1c-22
+- Periapical lesions develop where infected root pulp meets the periodontal ligament, as the host responds to microbes from the root canal. Nair, Pathogenesis of apical periodontitis and the causes of endodontic failures, 2004 <https://pubmed.ncbi.nlm.nih.gov/15574679/>
+- Image from rad1-26122701481a3-050: Image: Bougatef H et al. (2020), CC BY, via PubMed Central (PMC7707965). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7707965>. Published caption: "First mandibular molar with periapical lesions appended to the two root apices."
+
+## step1-2612271521ffbf1c-08
+- Human nasal septal cartilage is a common source of chondrocytes for cartilage tissue engineering. Compressive biomechanical properties of human nasal septal cartilage (PubMed 17063745) <https://pubmed.ncbi.nlm.nih.gov/17063745/>
+- Image from rad1-261227011003d-020: Image: Yamaguchi K et al. (2022), CC BY, via PubMed Central (PMC9012776). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012776>. Published caption: "Method for measuring NSD. NSD nasal septal deviation"
+
+## step1-2612271521ffbf1c-16
+- The mental foramen lies most often between the first and second lower premolars or near the tip of the second premolar. Mental Foramen Position, Shape, Continuity, and Symmetry (PubMed 38269222) <https://pubmed.ncbi.nlm.nih.gov/38269222/>
+- Image from rad1-2612270003ea2-052: Image: Lamba G et al. (2015), CC BY, via PubMed Central (PMC4472876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4472876>. Published caption: "Panoramic radiograph at first examination showing unilocular radiolucent lesion, below the left second primary molar, displacing the successive permanent second premolar apically"
+
+## step1-2612271521ffbf1c-18
+- The nasopalatine (incisive) canal lies in the midline of the palate, behind the maxillary central incisors, and opens at the incisive foramen. Morphological and Dimensional Analysis of the Nasopalatine Canal (PubMed 38870101) <https://pubmed.ncbi.nlm.nih.gov/38870101/>
+- Image from rad1-2612270029119-055: Image: Ghalayani P et al. (2013), CC BY, via PubMed Central (PMC3927671). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3927671>. Published caption: "Panoramic radiograph showing a unilocular radiolucent area between central incisors. Note the roots of two central incisors are displaced distally"
+
+## step1-2612271521ffbf1c-24
+- The trunk of the auriculotemporal nerve runs along the medial side of the condylar neck of the mandible and touches it directly. Schmidt BL et al., The distribution of the auriculotemporal nerve around the temporomandibular joint, 1998 <https://pubmed.ncbi.nlm.nih.gov/9720090/>
+- Image from rad1-2612270027dcf-056: Image: Terauchi M et al. (2022), CC BY, via PubMed Central (PMC8947689). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947689>. Published caption: "Panoramic radiograph from the first visit. The ill-defined calcification around the mandibular condyle is shown (yellow arrows)."
+
+## step1-2612271521ffbf1c-23
+- The mandibular foramen lies on the medial surface of the ramus of the mandible and admits the inferior alveolar nerve. PubMed 38678231, mandibular foramen anatomy <https://pubmed.ncbi.nlm.nih.gov/38678231/>
+- Image from rad1-2612270122af5-046: Image: Castellani A et al. (2015), CC BY, via PubMed Central (PMC4402163). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4402163>. Published caption: "OPT show radiolucency in the right mandibular ramus."
+
+## step1-2612271521ffbf1c-17
+- The mylohyoid muscle attaches to the mylohyoid line on the inner surface of the body of the mandible. Rusu MC et al. The sand watch mandible. Folia Morphol 2023 <https://pubmed.ncbi.nlm.nih.gov/35112336/>
+- Image from rad1-26122701102e7-039: Image: Avninder S et al. (2006), CC BY, via PubMed Central (PMC1705808). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1705808>. Published caption: "OPG showing a radiolucent lesion with irregular bony margins, partly destroying the left mandibular body (arrow)."
+
+## step1-2612271521ffbf1c-04
+- The sinuous canal runs within the walls of the maxillary sinus and carries the anterior superior alveolar nerve and artery to the front teeth. Transantral intraseptal sinuous canal (PubMed) <https://pubmed.ncbi.nlm.nih.gov/33511628/>
+- Image from rad1-2612270033928-053: Image: Kamiloglu B et al. (2014), CC BY, via PubMed Central (PMC4057553). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057553>. Published caption: "Panoramic image showing bilateral impacted canine in a female patient."
+
+## step1-2612271521ffbf1c-01
+- The levator anguli oris arises from the maxilla, just lateral to a small lip muscle whose origin begins at the incisive fossa. Hur MS. Anatomical features of the incisivus labii superioris muscle. Sci Rep 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6110756/>
+- Image from rad1-2612270116d5a-045: Image: Galluccio G et al. (2021), CC BY, via PubMed Central (PMC8395768). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8395768>. Published caption: "Pretreatment panorex of patient L.C.: high vestibular impaction of 2.3; α angle 48°, α sector 2–3."
+
+## step1-2612271521ffbf1c-00
+- Dental follicles surround developing teeth and can undergo cystic change, with fluid between the crown of the unerupted tooth and its reduced enamel epithelium. Analysis of mast cells in dental follicle and dentigerous cyst (PubMed 40248629) <https://pubmed.ncbi.nlm.nih.gov/40248629/>
+- Image from rad1-261227002243c-028: Image: Buchholzer S et al. (2021), CC BY, via PubMed Central (PMC8028169). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028169>. Published caption: "Case 1: Initial orthopantomogram revealing a round, well-circumscribed radiolucency around the upper cervical margin of the impacted left mandibular canine #33"
+
+## step1-2612271521ffbf1c-14
+- The osteoclast is the normal bone-resorbing cell, and it carries out the bone destruction in osteolytic disease. Pathogenesis of myeloma bone disease (PubMed 15003820) <https://pubmed.ncbi.nlm.nih.gov/15003820/>
+- Image from rad1-26122700481b8-050: Image: Velez I et al. (2011), CC BY, via PubMed Central (PMC3350266). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350266>. Published caption: "Case 3. Lytic area with displaced floating tooth, right mandible."
+
+## step1-2612271521ffbf1c-10
+- The mental nerve supplies the skin and mucosa of the lower lip and chin area after it leaves the mental foramen. Neuroanastomosis and the innervation territory of the mental nerve (PubMed 24222330) <https://pubmed.ncbi.nlm.nih.gov/24222330/>
+- Image from rad1-26122700546c0-087: Image: de Castro JF et al. (2014), CC BY, via PubMed Central (PMC4312690). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4312690>. Published caption: "A well-defined multilocular mixed image, with sclerotic borders, located between the roots of the left mandibular second premolar and first molar."
+
+## step1-2612271521ffbf1c-05
+- Periodontitis results from infection by mainly gram-negative bacteria that settle deep in the gingival sulcus and then in the periodontal pocket, and it leads to alveolar bone loss. Trindade et al., Uncovering the molecular networks in periodontitis, 2014 <https://pubmed.ncbi.nlm.nih.gov/24828325/>
+- Image from rad1-2612270049eeb-075: Image: Abu Saleh T et al. (2008), CC BY, via PubMed Central (PMC2483705). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2483705>. Published caption: "Orthopantomograph showed severe horizontal alveolar bone loss anteriorly, and vertical bone loss around 31 and 36."
+
+## step1-2612271521ffbbef-23
+- Thyroid hormones influence energy expenditure by regulating cellular respiration and heat production and by determining the resting metabolic rate. Obesity and Thyroid Axis (review), 2021 <https://pubmed.ncbi.nlm.nih.gov/34574358/>
+- Image from rad1-2612270033928-010: Image: Sen M et al. (2021), CC BY, via PubMed Central (PMC8116379). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116379>. Published caption: "Enhanced CT of the neck. The mass lesion shows poor contrast on the posterior side of the left lobe of the thyroid. No extraglandular infiltration or cervical lymphadenopathy is observed"
+
+## step1-2612271521ffbbef-18
+- The anterior ethmoidal artery arises from the ophthalmic artery in the orbit, and in most cadaver halves studied it ran within the ethmoid cavities below the skull base. The tortuous course of the anterior ethmoidal artery in the orbit: a cadaveric study (PubMed 38367956) <https://pubmed.ncbi.nlm.nih.gov/38367956/>
+- Image from rad1-2612262354cff-011: Image: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8520139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520139>. Published caption: "Preoperative CT scan: coronal view shows lesion extension from left ethmoid sinus into left orbital cavity."
+
+## step1-2612271521ffbbef-00
+- The nasopalatine nerve carries sensation from the nasal septum and the palate. The effect of nasal septum surgery on anterior maxillary teeth sensation, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12321928/>
+- Image from rad1-2612270148148-090: Image: Park P et al. (2017), CC BY, via PubMed Central (PMC5758121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5758121>. Published caption: "Assessment of septal deviation with computed tomography (CT). The presence of septal deviation was evaluated using coronal CT scans. The superior insertion of the nasal septum at the crista galli (C), its inferior insertion at the level of the anterior nasal spine (S), and the apex of the nasal septal deviation (A) were all marked on the CT scan. The septal deviation angle was defined as the angle between the midline (C–S line) and the line from the crista gali to most markedly deviated point (C–A line). CT = computed tomography."
+
+## step1-2612271521ffbbef-02
+- The opening of the parotid duct lies in the cheek near the contact between the upper first and second molars. Suzuki et al., Influence of the location of the parotid duct orifice on oral clearance, Arch Oral Biol 2009 <https://pubmed.ncbi.nlm.nih.gov/19135186/>
+- Image from rad1-26122621588e7-083: Image: Johnson JM et al. (2021), CC BY, via PubMed Central (PMC7813040). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813040>. Published caption: "61‐y‐old man with benign mixed tumor (pleomorphic adenoma) of the left parotid gland. Initial CT of the neck with contrast reveals a heterogeneously enhancing, relatively hypointense, well‐defined lesion in the left parotid gland measuring 2.6 × 2.1 × 1.9 cm"
+
+## step1-2612271521ffbbef-17
+- The right and left upper trapezius interweave in the dorsal raphe of the ligamentum nuchae, which spans the back of the neck from the external occipital protuberance to C7. Mercer and Bogduk, Clinical anatomy of ligamentum nuchae, 2003 <https://pubmed.ncbi.nlm.nih.gov/14566894/>
+- Image from rad1-2612270110f8b-061: Image: Ali R et al. (2022), CC BY, via PubMed Central (PMC8937040). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8937040>. Published caption: "CT cervical spine without contrast showing large abnormality in the posterior subcutaneous region of the upper cervical spine at the midline and towards the left (arrows)CT: computed tomography"
+
+## step1-2612271521ffbbef-03
+- The sternothyroid is a strap muscle that lies over the thyroid gland, deep to the sternohyoid. StatPearls, Anatomy, Head and Neck: Anterior Cervical Region <https://www.ncbi.nlm.nih.gov/books/NBK557475/>
+- Image from rad1-26122621262b3-083: Image: Tang KL et al. (2014), CC BY, via PubMed Central (PMC3895851). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895851>. Published caption: "Enhanced CT scanning of the thyroid gland shows a cystic-solid low density mass, which is located underneath lateral lobes of the thyroid gland and manifested as inhomogeneous enhancement (Black arrow). Inside of the mass, a lamellar non-enhanced area is visible. The mass is projected into the gaps of surrounding vessels. The cervical part shows no obvious enlarged lymph nodes."
+
+## step1-2612271521ffbbef-22
+- The main arteries of the thyroid gland are the superior and inferior thyroid arteries, from the external carotid artery and the thyrocervical trunk. Origin of superior thyroid artery: under the surgeon's knife, 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6375267/>
+- Image from rad1-26122700274d4-068: Image: Conzo G et al. (2014), CC BY, via PubMed Central (PMC3961299). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961299>. Published caption: "Computed tomography scan depicting a nodular lesion of the right lobe of the thyroid gland."
+
+## step1-2612271521ffbbef-07
+- In surgery above the clavicle, the phrenic nerve is found on the medial edge of the anterior scalene muscle, under the scalene fat pad. Sanders RJ and Annest SJ, Supraclavicular decompression for thoracic outlet syndrome, J Vasc Surg 2015 <https://pubmed.ncbi.nlm.nih.gov/25600336/>
+- Image from rad1-261226232956d-054: Image: Jaffet MF et al. (2022), CC BY, via PubMed Central (PMC9472472). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9472472>. Published caption: "CT chest axial view showing a large ill-defined left supraclavicular mass (area pointed at by the three arrows)"
+
+## step1-2612271521ffbbef-29
+- The medial rectus, supplied by the oculomotor nerve, adducts the eye. StatPearls, Neuroanatomy, Cranial Nerve 3 (Oculomotor) <https://www.ncbi.nlm.nih.gov/books/NBK537126/>
+- Image from rad1-26122617256b0-015: Image: Rose AM et al. (2017), CC BY, via PubMed Central (PMC5741819). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5741819>. Published caption: "CT scan showing left orbital melanoma, with a typical configuration suggesting a well-defined benign mass; the rapid onset of symptoms over a few months, however, belies the sinister nature of the condition."
+
+## step1-2612271521ffbbef-25
+- Blockage in the nasal cavity can cause conductive loss of smell, with reduced air flow in the olfactory cleft. Asama 2022, conductive olfactory dysfunction <https://pubmed.ncbi.nlm.nih.gov/35020767/>
+- Image from rad1-2612270003e25-027: Image: Virbalas JM et al. (2012), CC BY, via PubMed Central (PMC3420220). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420220>. Published caption: "A head CT with contrast demonstrating an LCH in the left nasal cavity."
+
+## step1-2612271521ffbbef-14
+- Fractures of the orbital floor often reduce feeling in the area of the infraorbital nerve. Assessment of Infraorbital Hypesthesia Following Orbital Floor and Zygomaticomaxillary Complex Fractures, 2019 <https://pubmed.ncbi.nlm.nih.gov/29975327/>
+- The infraorbital canal runs below the orbit, and its nerve supplies the skin below the eye and above the mouth. <https://pubmed.ncbi.nlm.nih.gov/19303117/>
+- Image from rad1-26122621274b9-022: Image: Saraceni C et al. (2013), CC BY, via PubMed Central (PMC3647105). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3647105>. Published caption: "CT image of the brain, axial view – There is a large expansile soft tissue mass centered within the left maxillary sinus with extensive osseous dehiscence. Tumor extends into the left orbital floor, nasal cavity, left nasopharynx, left pterygopalatine fossa, left premaxillary space, and left infratemporal fossa."
+
+## step1-2612271521ffbbef-15
+- The glossopharyngeal nerve enters the oropharynx, gives branches to the palatine tonsil and forms the pharyngeal plexus with branches of the vagus and sympathetic nerves. Sakamoto, Morphological features of the glossopharyngeal nerve in the peripharyngeal space, the oropharynx, and the tongue <https://pubmed.ncbi.nlm.nih.gov/30383337/>
+- Image from rad1-261227004211d-076: Image: Hamid K et al. (2022), CC BY, via PubMed Central (PMC9233862). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9233862>. Published caption: "Computed tomography scan of the neck. Transverse section showing 3.1 × 3.3 cm abnormal soft tissue density and air density opacifying the oral pharyngeal and hypopharyngeal airway."
+
+## step1-2612271521ffbbef-26
+- The posterior superior alveolar artery divides into gingival and dental branches and joins the infraorbital artery in the side wall of the maxillary sinus. Kqiku L et al., Arterial blood architecture of the maxillary sinus, Croat Med J 2013 <https://pubmed.ncbi.nlm.nih.gov/23630145/>
+- Image from rad1-2612270148474-022: Image: Ohta N et al. (2013), CC BY, via PubMed Central (PMC3606777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606777>. Published caption: "A 36-year-old female had a 2-month history of recurrent epistaxis. Initial coronal contrast-enhanced computed tomography scan of the paranasal sinuses revealed a 36 × 24 mm heterogeneous enhanced mass in the right maxillary sinus. The central region of the mass was strongly enhanced. Compression and thinning of the lateral wall of the right nasal cavity were observed (case III)."
+
+## step1-2612271521ffbbef-19
+- The superior ophthalmic vein leaves the orbit through the superior orbital fissure and drains into the cavernous sinus. Microsurgical anatomy of the superior orbital fissure (PMID 17080461) <https://pubmed.ncbi.nlm.nih.gov/17080461/>
+- Image from rad1-261226232471b-076: Image: Mishima M et al. (2015), CC BY, via PubMed Central (PMC4627619). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627619>. Published caption: "Follow-up plain computed tomography scan conducted on day 3 to screen for head injuries. The yellow-green arrowhead indicates the dilated left superior ophthalmic vein (to 4.8 mm)"
+
+## step1-2612271521ffbbef-24
+- The eye gets its blood mainly from the ophthalmic artery, whose anterior ciliary branches supply the conjunctiva, sclera, ciliary body and iris. Karti O et al. Vascular supply of the eye: clinical anatomy. 2024 <https://pubmed.ncbi.nlm.nih.gov/40065801/>
+- Image from rad1-2612270012860-019: Image: Chang M et al. (2022), CC BY, via PubMed Central (PMC9243040). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9243040>. Published caption: "Initial presentation of an elderly Caucasian female with EBV-positive DLBCL. CT scan showing a left orbital lesion corresponding to the left upper lid lesion."
+
+## step1-2612271521ffbbef-11
+- The lacrimal nerve, a branch of the ophthalmic nerve, supplies feeling to the outer part of the upper eyelid. Mayr-Riedler et al., Sensory Innervation of the Upper Eyelid, 2023 <https://pubmed.ncbi.nlm.nih.gov/36877568/>
+- Image from rad1-2612270148fb2-049: Image: Das JK et al. (2009), CC BY, via PubMed Central (PMC2903920). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2903920>. Published caption: "Patient 1 – CT scan of the orbit showing an infiltrative mass with irregular margins arising from the lateral orbital wall"
+
+## step1-2612271521ffbbef-04
+- In cadavers the natural opening of the sphenoid sinus always lay just medial to the superior turbinate. Millar and Orlandi, The sphenoid sinus natural ostium is consistently medial to the superior turbinate, 2006 <https://pubmed.ncbi.nlm.nih.gov/16686384/>
+- Image from rad1-26122700484c0-014: Image: Wardas P et al. (2015), CC BY, via PubMed Central (PMC4676836). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4676836>. Published caption: "Computed tomography of paranasal sinuses. Axial projection. Hipodensive masses in the posterior ethmoid and sphenoid sinuses with expansion to nasal cavities. Partially pneumatised ethmoid cells are visible"
+
+## step1-2612271521ffbbef-01
+- The subclavian artery is a major vessel that supplies the neck and the upper limbs. Kotil et al., The subclavian artery branching patterns, Surg Radiol Anat 2025 <https://pubmed.ncbi.nlm.nih.gov/40205262/>
+- Image from rad1-2612270148148-027: Image: Ruan J et al. (2015), CC BY, via PubMed Central (PMC4432982). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4432982>. Published caption: "Computed Tomography Carotid Angiography showing the higher density mass (3.6*5.9 cm) of right neck connected with a branch of the subclavicular artery and compressed the right carotid artery and trachea."
+
+## step1-2612271521ffbbef-27
+- Follicular dendritic cells in B-cell follicles capture, retain and present antigens to surrounding B cells. Facchetti F, Lorenzi L. Follicular dendritic cells and related sarcoma. Semin Diagn Pathol 2016 <https://pubmed.ncbi.nlm.nih.gov/27318412/>
+- Image from rad1-26122700274d4-059: Image: Wu W et al. (2017), CC BY, via PubMed Central (PMC5747170). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5747170>. Published caption: "Enhanced neck CT showing multiple swollen lymph nodes of varying sizes fused into a 54 × 39 × 83 mm mass with irregular edges and heterogeneous enhancement"
+
+## step1-26122715216bec67-25
+- Iodination of the tyrosyl residues of thyroglobulin, by thyroid peroxidase, comes before the formation of thyroid hormone. Thyroid hormone biosynthesis and release (PubMed 28153798) <https://pubmed.ncbi.nlm.nih.gov/28153798/>
+- Image from rad1-2612270012860-014: Image: Topaloglu O et al. (2013), CC BY, via PubMed Central (PMC3806406). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806406>. Published caption: "Magnetic resonance imaging scan showing heterogeneous mass in relation to the left thyroid lobe marked with an arrow."
+
+## step1-26122715216bec67-05
+- The adenoids (nasopharyngeal tonsils) are lymphoid tissue at the junction of the roof and back wall of the nasopharynx, and are part of Waldeyer's ring. Adenoid hypertrophy in children: a narrative review of pathogenesis and clinical relevance <https://pubmed.ncbi.nlm.nih.gov/37045541/>
+- Image from rad1-2612270049603-023: Image: Sturgis CD et al. (2015), CC BY, via PubMed Central (PMC4441986). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4441986>. Published caption: "Magnetic resonance imaging of the head and neck revealed a nasopharyngeal mass with extension into the left pterygopalatine fossa. Bony involvement of the greater wings of the sphenoid and clivus was described."
+
+## step1-26122715216bec67-09
+- The lacrimal nerve, a trigeminal branch, supplies feeling to the outer end of the upper eyelid. Hwang et al., Sensory Innervation of the Upper Eyelid, 2018 <https://pubmed.ncbi.nlm.nih.gov/29509174/>
+- Image from rad1-261227000374e-013: Image: Chean CS et al. (2021), CC BY, via PubMed Central (PMC8629006). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8629006>. Published caption: "Coronal section of T2-weighted sequence of magnetic resonance imaging (MRI) of the orbits showing large tubular lesion in the extraconal space of the left orbit sparing the medial portion of the orbit with globe distortion."
+
+## step1-26122715216bec67-22
+- The retromandibular vein is a landmark on scans for telling deep lobe from superficial lobe tumors of the parotid gland. Diagnostic value of various criteria for deep lobe involvement in radiologic studies with parotid mass <https://pubmed.ncbi.nlm.nih.gov/36018486/>
+- Image from rad1-26122701102e7-072: Image: Kitavi W et al. (2014), CC BY, via PubMed Central (PMC4261793). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4261793>. Published caption: "MRI of the neck, axial section (T1-weighted), showing a mass in the deep lobe of the right parotid gland (arrow)."
+
+## step1-26122715216bec67-04
+- The lateral rectus, supplied by the abducens nerve, abducts the eye. StatPearls: anatomy of the extraocular muscles <https://www.statpearls.com/point-of-care/26289>
+- Image from rad1-2612262354cff-009: Image: Pyon RE et al. (2022), CC BY, via PubMed Central (PMC9308857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308857>. Published caption: "MRI brain on admission. The right orbital mass (blue arrow) exerted a local mass effect on the lateral rectus muscle and the posterior lateral globe. The left orbital mass (red arrow) exerted a mild mass effect on the lateral rectus muscle. MRI: magnetic resonance imaging"
+
+## step1-26122715216bec67-24
+- The abducens nerve passes through Dorello's canal, enters the cavernous sinus and runs on to the lateral rectus. The Abducens Nerve: Anatomy and Pathology <https://pubmed.ncbi.nlm.nih.gov/36116854/>
+- Image from rad1-2612270110f8b-005: Image: Aziz A et al. (2022), CC BY, via PubMed Central (PMC9427330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427330>. Published caption: "The axial view of MRI (T2 weighted image) showed a lesion abutting sphenoid cavernous sinuses posteriorly"
+
+## step1-26122715216bec67-28
+- The taste buds of the tongue sit in three kinds of papillae: fungiform, foliate and circumvallate. Cellular mechanisms in taste buds <https://pubmed.ncbi.nlm.nih.gov/18360101/>
+- Image from rad1-2612270028b94-064: Image: Chen MY et al. (2017), CC BY, via PubMed Central (PMC5632446). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5632446>. Published caption: "MRI of lesion in base of tongue."
+
+## step1-26122715216bec67-29
+- The carotid bodies are sensory organs that lie on each side at the bifurcation of the carotid artery. Role of the carotid body chemoreceptors in glucose homeostasis and thermoregulation in humans, J Physiol <https://pubmed.ncbi.nlm.nih.gov/29377157/>
+- Image from rad1-261227001218c-024: Image: Chahed H et al. (2017), CC BY, via PubMed Central (PMC5516674). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516674>. Published caption: "Hyperintense with heterogeneous appearance (pepper and salt) in sequence T2 located in the right carotid space"
+
+## step1-26122715216bec67-14
+- Disease of the optic nerve causes an afferent pupil defect, because the nerve carries the incoming signal of the pupillary light reflex. McCrary JA. Pupil in clinical diagnosis. Light reflex anatomy and the afferent pupil defect. 1977 <https://pubmed.ncbi.nlm.nih.gov/929800/>
+- Image from rad1-2612270043fbd-017: Image: Yamashita S et al. (2022), CC BY, via PubMed Central (PMC9020172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020172>. Published caption: "Findings of T1‐weighted orbital magnetic resonance imaging with contrast enhancement and fat suppression on admission. T1‐weighted orbital imaging with contrast enhancement and fat suppression using volumetric interpolated breath‐hold examination sequences shows swollen enhanced lesion in the left optic nerve (arrow)"
+
+## step1-26122715216bec67-27
+- The human olfactory epithelium is found on the superior turbinate and the part of the nasal septum opposite it. Heterogeneous distribution of mature olfactory sensory neurons in human olfactory epithelium <https://pubmed.ncbi.nlm.nih.gov/34538025/>
+- Image from rad1-26122700274d4-028: Image: Kishimoto I et al. (2017), CC BY, via PubMed Central (PMC5615809). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615809>. Published caption: "Contrast-enhanced magnetic resonance imaging (MRI), axial view. A strongly enhanced lesion was observed in the nasal septum, ethmoid sinuses, bilateral orbital apexes, and cavernous sinus"
+
+## step1-26122715216bec67-11
+- The great auricular nerve, the largest sensory branch of the cervical plexus, arises from C2 and C3 and can be injured in parotid surgery, with loss of feeling around the lower ear. Becelli R et al. Great auricular nerve preservation during parotidectomy for benign tumors. J Craniofac Surg 2014 <https://pubmed.ncbi.nlm.nih.gov/24448539/>
+- The great auricular nerve arises from C2 and C3 and climbs from the back edge of the sternocleidomastoid toward the ear. <https://pubmed.ncbi.nlm.nih.gov/30703599/>
+- Image from rad1-2612261915812-005: Image: Srinivasan B et al. (2011), CC BY, via PubMed Central (PMC3420567). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420567>. Published caption: "MRI demonstrating tumour in the right parotid gland."
+
+## step1-26122715216bec67-26
+- The inferior rectus depresses the eye and is supplied by the oculomotor nerve. StatPearls, extraocular muscles <https://www.statpearls.com/point-of-care/26289>
+- Image from rad1-26122700429ad-039: Image: Monteiro ML et al. (2016), CC BY, via PubMed Central (PMC5221384). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5221384>. Published caption: "Coronal T1-weighted gadolinium-enhanced magnetic resonance imaging of the orbits showing marked hyperintense enlarged inferior rectus muscle on the left"
+
+## step1-26122715216bec67-10
+- The vertebrate eye is a lateral extension of the forebrain: the optic vesicle bulges out and forms the neural retina, the optic stalk and the retinal pigment epithelium. Compartmentalization of vertebrate optic neuroepithelium: external cues and transcription factors <https://pubmed.ncbi.nlm.nih.gov/22450691/>
+- The optic stalk is the route of the future optic nerve. <https://pmc.ncbi.nlm.nih.gov/articles/PMC13812623>
+- Image from rad1-2612262126cee-060: Image: Bag AK et al. (2021), CC BY, via PubMed Central (PMC8295117). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8295117>. Published caption: "Optic nerve glioma mimicking optic nerve sheath meningioma. The postcontrast coronal T1-weighted image through the orbit shows the tumor around the central hypointense, minimally enlarged right optic nerve. There is no appreciable enhancement of the optic nerve proper. Minimal nerve enlargement may be the only difference between optic nerve glioma and optic nerve sheath meningioma"
+
+## step1-26122715216bec67-08
+- The subglottis ends at the lower margin of the cricoid cartilage, which forms its border and is the only complete cartilage ring around the airway. Kutta H et al. Anatomical definition of the subglottic region. Cells Tissues Organs 2007 <https://pubmed.ncbi.nlm.nih.gov/17409747/>
+- The subglottis is the only part of the larynx completely surrounded by cartilage, the cricoid ring. <https://pubmed.ncbi.nlm.nih.gov/35533130/>
+- Image from rad1-261227014804b-080: Image: Keogh I et al. (2017), CC BY, via PubMed Central (PMC5303848). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303848>. Published caption: "T1-weighted MRI scan showing homogenous soft tissue mass in the left subglottic region."
+
+## step1-26122715216bec67-15
+- Most of the maxillofacial bones derive from cranial neural crest cells, while long bones arise from mesoderm. Identification of human cranio-maxillofacial skeletal stem cells for mandibular development <https://pubmed.ncbi.nlm.nih.gov/39742474/>
+- Image from rad1-2612270129bb7-017: Image: Salvatori P et al. (2017), CC BY, via PubMed Central (PMC5443715). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5443715>. Published caption: "Pt no. 2. Coronal plane of the preoperative CT scan showing a radiopaque mass of the left maxilla"
+
+## step1-26122715216bec67-07
+- The facial nerve supplies the orbicularis oculi, the muscle that closes the eyelids. StatPearls, Anatomy, Head and Neck: Orbicularis Oculi Muscle <https://www.statpearls.com/point-of-care/26287>
+- Image from rad1-26122702027e8-039: Image: Palluch F et al. (2011), CC BY, via PubMed Central (PMC3086854). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3086854>. Published caption: "A coronal T2-weighted MRI of the head and neck region (36th week of pregnancy). The left parotid mass is seen distorting the pharynx. The outline of the heterogeneous lesion is clearly demarcated, and tissue planes preserved."
+
+## step1-26122715216bec67-16
+- The buccal space contains the buccal fat pad, along with the parotid duct and the facial vessels. CT and MR imaging of the buccal space and buccal space masses <https://pubmed.ncbi.nlm.nih.gov/7624561/>
+- Image from rad1-26122701481a3-063: Image: Karatzanis A et al. (2020), CC BY, via PubMed Central (PMC7787848). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787848>. Published caption: "MR T2 sequence showing a buccal space mass."
+
+## step1-26122715216bec67-18
+- Human extraocular muscles develop from mesoderm within the orbit. Sevel D et al., A reappraisal of the origin of human extraocular muscles, 1981 <https://pubmed.ncbi.nlm.nih.gov/7322484/>
+- Image from rad1-261227000371d-072: Image: Payne C et al. (2014), CC BY, via PubMed Central (PMC4247931). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247931>. Published caption: "Coronal T1 MRI demonstrating enlargement of all of the extraocular muscles of the right orbit."
+
+## step1-26122715216bec67-01
+- The middle turbinate and nasal septum are innervated by the anterior ethmoidal nerve, a branch of the ophthalmic division of the trigeminal nerve. Middle turbinate headache syndrome <https://pubmed.ncbi.nlm.nih.gov/9074295/>
+- Image from rad1-26122702027e8-041: Image: Villwock JA et al. (2013), CC BY, via PubMed Central (PMC3874948). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874948>. Published caption: "Axial MRI T2 FLAIR image of the nasal lesion with relatively homogeneous, low intensity signal."
+
+## step1-26122715214162da-23
+- The eye gets its blood mainly from the ophthalmic artery, whose anterior ciliary branches supply the conjunctiva, sclera, ciliary body and iris. Karti O et al. Vascular supply of the eye: clinical anatomy. 2024 <https://pubmed.ncbi.nlm.nih.gov/40065801/>
+- Image from rad1-2612262124a08-062: Image: Soror NN et al. (2021), CC BY, via PubMed Central (PMC8378301). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378301>. Published caption: "Cranial MRI axial section showing the infiltrating right orbit tumor.MRI: magnetic resonance imaging"
+
+## step1-26122715214162da-09
+- Calcitonin-containing C cells of the human thyroid lie singly and in small groups within and beside the follicles, mostly in the upper two thirds of the lateral lobes. Wolfe HJ et al. Distribution of calcitonin-containing cells in the normal neonatal human thyroid gland. J Clin Endocrinol Metab 1975 <https://pubmed.ncbi.nlm.nih.gov/1206094/>
+- Image from rad1-26122701105c1-016: Image: Blackburn J et al. (2018), CC BY, via PubMed Central (PMC6207865). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6207865>. Published caption: "Thyroid ultrasound scan shows a round well circumscribed heterogeneous, highly vascular mass arising from the right lobe of the thyroid, measuring 21 x 17 x 17 mm."
+
+## step1-26122715214162da-21
+- The medial nasal prominences, which form the middle of the nose with its septum, derive from the frontonasal prominence. Median cleft of the lip: its significance and surgical repair <https://pubmed.ncbi.nlm.nih.gov/8418880/>
+- The nasal septum is split when the paired medial nasal prominences do not merge. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7016607/>
+- Image from rad1-2612270148bae-044: Image: Tolman CJ et al. (2016), CC BY, via PubMed Central (PMC6243326). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243326>. Published caption: "Axial T2 weighted turbo inversion recovery magnitude MRI showing a lobulated soft tissue mass (red circle) expanding the nasal septum bilaterally with slight hyperintense signal. Some hypointensities, possible flow voids, are seen."
+
+## step1-26122715214162da-25
+- The facial nerve leaves the skull through the stylomastoid foramen, which lies between the styloid process and the mastoid process. Morphological Study of Stylomastoid Foramen at the Base of Skull, 2023 <https://pubmed.ncbi.nlm.nih.gov/37253242/>
+- Image from rad1-2612262126cee-008: Image: Pilavaki M et al. (2010), CC BY, via PubMed Central (PMC2853553). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853553>. Published caption: "Axial T2-weighted image reveals an enlargement of the left parotid gland and a total replacement of the normal parenchyma with mixed-type solid and cystic lesions."
+
+## step1-26122715214162da-26
+- Foramina of the cribriform plate let the olfactory nerve fibers cross from the nasal cavity to the olfactory bulb. Cribriform Plate Foramina Count in Patients With Acquired and Congenital Anosmia <https://pubmed.ncbi.nlm.nih.gov/39428867/>
+- Image from rad1-26122615209e0-032: Image: Verim A et al. (2014), CC BY, via PubMed Central (PMC4131105). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131105>. Published caption: "Sagittal MRI view of glomangiopericytoma extending along the olfactory fissure area."
+
+## step1-26122715214162da-17
+- The internal jugular vein and the spinal accessory nerve leave the skull together through the jugular foramen. Anatomic relationship between the spinal accessory nerve and the jugular vein: a cadaveric study <https://pubmed.ncbi.nlm.nih.gov/20959982/>
+- Image from rad1-2612270110f7f-052: Image: Taori K et al. (2011), CC BY, via PubMed Central (PMC3522327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522327>. Published caption: "Post-Contrast Sagittal 3D Gradient (TFE) T1 Weighted Images Show Involvement of the Left Jugular Canal."
+
+## step1-26122715214162da-04
+- The external branch of the superior laryngeal nerve runs close to the superior thyroid vessels and drives the cricothyroid muscle, which raises voice pitch. Potenza et al., Injury of the external branch of the superior laryngeal nerve in thyroid surgery, Gland Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/29142848/>
+- Image from rad1-261227014824b-015: Image: Wang C et al. (2022), CC BY, via PubMed Central (PMC9525777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525777>. Published caption: "This is the thyroid ultrasound of patient 5 who underwent endoscopic surgery 8 months after the initial surgery. The ultrasound showed a local recurrence in the right lobe of the thyroid, with unclear margins and irregular shape."
+
+## step1-26122715214162da-13
+- The lingual artery and its dorsal branches run through the base of the tongue and are at risk in surgery there. Establishing a danger zone: anatomic study of the lingual artery in base of tongue surgery, Laryngoscope <https://pubmed.ncbi.nlm.nih.gov/27238879/>
+- Image from rad1-2612270035faf-074: Image: Crosetti E et al. (2013), CC BY, via PubMed Central (PMC3892013). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3892013>. Published caption: "Maxillofacial and neck magnetic resonance imaging (sagittal view): voluminous mass at the base of the tongue."
+
+## step1-26122715214162da-07
+- The compartments of a lymph node run from the subcapsular sinus, near where afferent lymph arrives, to the medullary sinus in its depth. The Impact of Mast Cells on the Anatomy, Cellular Communication, and Molecular Immune Network of Lymph Nodes <https://pubmed.ncbi.nlm.nih.gov/40175843/>
+- Image from rad1-261227002808b-047: Image: Hiller N et al. (2021), CC BY, via PubMed Central (PMC7994368). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7994368>. Published caption: "Ultrasound image of the supraclavicular area demonstrating hypoechoic rounded lymph nodes without identifiable hilum and without visible blood flow."
+
+## step1-26122715214162da-29
+- The submandibular gland is a mixed gland, with mostly serous acinar cells and fewer mucous cells. Salivary gland development and anatomy review (PMC4048853) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4048853/>
+- Image from rad1-26122700286f3-011: Image: Marcotullio D et al. (2015), CC BY, via PubMed Central (PMC4639669). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4639669>. Published caption: "Preoperative MRI, coronal T2-W: 5 × 4 × 3 cm mass originating from the left submandibular gland. Two different multilobed neoformations with colliquate areas (black square and black trapezius) delimited by a thick pathological peripheral tissue are clearly visible."
+
+## step1-26122715214162da-19
+- Adenoid enlargement can cause Eustachian tube dysfunction, which leads to otitis media with effusion and hearing loss. The effect of adenoid hypertrophy on hearing thresholds in children with otitis media with effusion (PubMed 31176025) <https://pubmed.ncbi.nlm.nih.gov/31176025/>
+- Image from rad1-2612270049eeb-043: Image: Duarte VM et al. (2013), CC BY, via PubMed Central (PMC3727118). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3727118>. Published caption: "MRI coronal image demonstrating a pedunculated 3.1 × 1.7 × 1.2 cm nonvascular mass emanating from the left nasopharynx."
+
+## step1-261227152144cd81-23
+- Large masses at the base of the neck that compress the trachea, such as massive goiters, cause progressive shortness of breath and stridor. Farahani et al., Massive multinodular goiter causing airway compression, Int J Surg Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/41061398/>
+- Image from rad1-26122700481b8-007: Image: Chiofalo MG et al. (2005), CC BY, via PubMed Central (PMC1187928). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1187928>. Published caption: "CT Scan showing a large solid left neck mass, with extension to the mediastinum and displacement of the trachea, oesophagus and great vessels."
+
+## step1-261227152144cd81-20
+- The pituitary gland lies just beyond the sellar floor, in the wall of the sphenoid sinus, so surgeons reach it through this sinus. Virtual endoscopy for transsphenoidal pituitary surgery, 2004 <https://pubmed.ncbi.nlm.nih.gov/15346317/>
+- Anatomic study of the sphenoid sinus and sellar floor for the transsphenoidal approach to sellar lesions. <https://pubmed.ncbi.nlm.nih.gov/21235317/>
+- Image from rad1-2612262355772-043: Image: Aziz A et al. (2022), CC BY, via PubMed Central (PMC9427330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427330>. Published caption: "CT scan (coronal view) showing the tissue mass occupying the sinonasal cavity with the erosion of the sphenoid and clivus (yellow arrow)"
+
+## step1-261227152144cd81-17
+- Osteons, or Haversian systems, are the structural and functional units of cortical bone. Chang and Liu, Osteon: Structure, Turnover, and Regeneration, 2022 <https://pubmed.ncbi.nlm.nih.gov/33487116/>
+- Image from rad1-261227014804b-023: Image: Kate A et al. (2009), CC BY, via PubMed Central (PMC2876704). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876704>. Published caption: "Computed tomogram of mandible showing large expansile lytic lesion in the right hemimandibular region"
+
+## step1-261227152144cd81-03
+- The auriculotemporal nerve is a sensory branch of the mandibular nerve that supplies the jaw joint, the temporal region, the outer ear and the parotid gland. Komarnitki et al., Clinical anatomy of the auriculotemporal nerve, Folia Morphol 2012 <https://pubmed.ncbi.nlm.nih.gov/22936556/>
+- Image from rad1-2612262124a08-012: Image: Sasaki A et al. (2016), CC BY, via PubMed Central (PMC5071171). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5071171>. Published caption: "Axial T2-weighted image showing a heterogeneous, hyper-intense, cystic lesion in the right parotid."
+
+## step1-261227152144cd81-28
+- In dissections through the orbital roof, the levator and the superior rectus were the muscles met first on the way down to the optic nerve. Natori and Rhoton, Transcranial approach to the orbit: microsurgical anatomy, J Neurosurg 1994 <https://pubmed.ncbi.nlm.nih.gov/8207530/>
+- Image from rad1-2612262354cff-061: Image: Sawalha K et al. (2021), CC BY, via PubMed Central (PMC8161439). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161439>. Published caption: "Axial view of Brain CT scan showing left periorbital soft tissue swelling with hyper dense mass. This appears to be located above the superior rectus muscle (Arrow)."
+
+## step1-261227152144cd81-14
+- The lingual nerve, a branch of the mandibular nerve, carries sensation from the floor of the mouth, the sublingual gland and the anterior two thirds of the tongue. Kitagawa et al., Lingual nerve revisited, Part I, Clin Anat 2025 <https://pubmed.ncbi.nlm.nih.gov/39118432/>
+- Image from rad1-2612262355772-002: Image: Suárez A et al. (2020), CC BY, via PubMed Central (PMC7744208). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744208>. Published caption: "Magnetic resonance imaging of the face and neck.Involvement of the mucosa and the superior longitudinal, vertical, and transverse muscles of the lateral dorsum of the left hemilanguage was observed by a mass of well-defined and regular contours with increased intensity of signal in the T2-weighted sequences, with intense and homogeneous enhancement with the contrast medium, with measurements of 21 mm x 26 mm x 21 mm."
+
+## step1-261227152144cd81-01
+- Salivary amylase is formed mainly in the parotid gland and cleaves the alpha-1,4 bonds of polysaccharides such as starch. Salivary amylase - The enzyme of unspecialized euryphagous animals <https://pubmed.ncbi.nlm.nih.gov/26043446/>
+- Image from rad1-2612270048fb6-004: Image: Povlow MR et al. (2021), CC BY, via PubMed Central (PMC8281787). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281787>. Published caption: "Axial fat-saturated post-contrast MRI at the level of the parotid glands showing homogeneous enhancement of left parotid space mass (white arrow). The irregular margins show infiltration into the deep parotid space at its medial aspect."
+
+## step1-261227152144cd81-18
+- Iodination of the tyrosyl residues of thyroglobulin, by thyroid peroxidase, comes before the formation of thyroid hormone. Thyroid hormone biosynthesis and release (PubMed 28153798) <https://pubmed.ncbi.nlm.nih.gov/28153798/>
+- Image from rad1-2612270148433-065: Image: Parelkar S et al. (2009), CC BY, via PubMed Central (PMC2885883). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2885883>. Published caption: "Computerized tomography scan of the neck showing left thyroid nodule"
+
+## step1-261227152144cd81-24
+- The inferior thyroid artery usually arises from the thyrocervical trunk and supplies the lower pole of the thyroid lobe. Sherman and Colborn, Absence of the left inferior thyroid artery: clinical implications, Clin Anat 2003 <https://pubmed.ncbi.nlm.nih.gov/14566904/>
+- Image from rad1-2612270012e3a-034: Image: Cooper K et al. (2014), CC BY, via PubMed Central (PMC4020368). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020368>. Published caption: "Staging CT showing a large (6.7 cm × 5.8 cm × 6.1 cm) heterogeneous mass in the left lobe and isthmus of the thyroid."
+
+## step1-261227152144cd81-22
+- The ossicles of the mammalian middle ear connect the eardrum to the cochlea and transmit sound. An evolutionary perspective on middle ears (PubMed 19786082) <https://pubmed.ncbi.nlm.nih.gov/19786082/>
+- Image from rad1-26122701228ad-074: Image: Metz CM et al. (2019), CC BY, via PubMed Central (PMC7746053). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746053>. Published caption: "Figure 2 Axial-cut CT Showing Left Middle Ear Mass"
+
+## step1-261227152144cd81-07
+- In dissection of the side of the neck, the sternocleidomastoid is pulled back to expose the carotid sheath, which holds the common carotid artery, internal jugular vein and vagus nerve. Step-by-step cadaveric dissection of the carotid region (PMC13647243) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13647243/>
+- Image from rad1-26122700571c6-026: Image: Vaidhyanath R et al. (2008), CC BY, via PubMed Central (PMC2467397). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2467397>. Published caption: "T1 Coronal image: There is a well defined mass (long white arrow) inferior to the right parotid gland (short white arrow) & medial to the sternocleidomastoid muscle (arrowheads)."
+
+## step1-261227152144cd81-11
+- The infraorbital nerve, the terminal branch of the maxillary nerve, supplies the skin and mucous membranes of the middle part of the face. Hu et al., Topographic distribution area of the infraorbital nerve, 2007 <https://pubmed.ncbi.nlm.nih.gov/17585363/>
+- Image from rad1-2612270129fbf-020: Image: AlMadan NM et al. (2022), CC BY, via PubMed Central (PMC9447937). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447937>. Published caption: "Head MRI shows well-defined lobulated soft tissue mass noted at the anterior left cheek subcutaneous area, with low to iso signal intensity"
+
+## step1-261227152144cd81-00
+- The posterior superior alveolar artery divides into gingival and dental branches and joins the infraorbital artery in the side wall of the maxillary sinus. Kqiku L et al., Arterial blood architecture of the maxillary sinus, Croat Med J 2013 <https://pubmed.ncbi.nlm.nih.gov/23630145/>
+- Image from rad1-261227004211d-026: Image: Tos SM et al. (2022), CC BY, via PubMed Central (PMC9486536). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486536>. Published caption: "Brain MRI showed right maxillary sinus mass extending to the nasal cavity and two small osteolytic skull lesions."
+
+## step1-261227152144cd81-08
+- The lacrimal gland makes and secretes lysozyme, lactoferrin and secretory IgA into tears. Origin and biosynthesis of human tear fluid proteins <https://pubmed.ncbi.nlm.nih.gov/6841010/>
+- Image from rad1-2612270034f1f-015: Image: Ibrahim U et al. (2017), CC BY, via PubMed Central (PMC5364085). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364085>. Published caption: "MRI OrbitsGross enlargement of the bilateral lacrimal glands with displacement of the extraocular muscles and globes is seen."
+
+## step1-261227152144cd81-10
+- The transverse facial artery supplies the lateral face, including the parotid gland and duct, the masseter and the skin. Trzeciak M et al. The complete anatomy of the transverse facial artery. Folia Morphol 2024 <https://pubmed.ncbi.nlm.nih.gov/37957940/>
+- The transverse facial artery supplies the parotid gland and duct and usually arises from the superficial temporal artery within the gland. <https://pubmed.ncbi.nlm.nih.gov/19918875/>
+- Image from rad1-2612270055545-008: Image: Angouridakis N et al. (2011), CC BY, via PubMed Central (PMC3038985). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038985>. Published caption: "Magnetic resonance image showing a soft tissue mass associated with the parotid gland."
+
+## step1-261227152144cd81-12
+- Human nasal cartilage, including the nasal septal cartilage, is hyaline cartilage. Holden PK et al., Human nasal cartilage ultrastructure, Laryngoscope 2008 <https://pubmed.ncbi.nlm.nih.gov/18438266/>
+- Image from rad1-261226232471b-070: Image: Jahandideh H et al. (2020), CC BY, via PubMed Central (PMC7752441). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752441>. Published caption: "IV contrast T1‐weighted MRI. nonenhancing mass in left anterior part of the nasal septum"
+
+## step1-261227152144cd81-19
+- The inferior alveolar artery, a branch of the maxillary artery, is the major blood supply of the mandible and its teeth. Jergenson et al., Unique origin of the inferior alveolar artery, Clin Anat 2005 <https://pubmed.ncbi.nlm.nih.gov/16187317/>
+- Image from rad1-2612270022437-035: Image: Pratas E et al. (2019), CC BY, via PubMed Central (PMC6777012). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6777012>. Published caption: "Lesion in the right alveolar ridge of the mandible with bone reabsorption; Presence of a cervical enlarged lymph nodes."
+
+## step1-261227152144cd81-05
+- The parapharyngeal space lies between the medial pterygoid muscle on its lateral side and the superior constrictor on its medial side. Dallan et al., Transoral endoscopic anatomy of the parapharyngeal space, Head Neck 2011 <https://pubmed.ncbi.nlm.nih.gov/20665735/>
+- Image from rad1-2612270122988-027: Image: Fareed MM et al. (2012), CC BY, via PubMed Central (PMC3349527). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349527>. Published caption: "MRI showing 5 × 6 × 3.3 cm enhancing left parapharyngeal mass compressing the upper internal jugular vein."
+
+## step1-2612271521b6e8c6-19
+- Exophthalmos is the leading sign of space-occupying lesions of the orbit. Poloschek et al., Clinical and neuroradiological diagnostics of orbital tumors, Ophthalmologe 2011 <https://pubmed.ncbi.nlm.nih.gov/21695605/>
+- Image from rad1-2612262337178-011: Image: Moro A et al. (2018), CC BY, via PubMed Central (PMC5863316). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5863316>. Published caption: "CT scan showing the orbital involvement with the lateral wall of the orbit infiltration."
+
+## step1-2612271521b6e8c6-27
+- The inferior alveolar nerve runs within the mandible, and its mental branch exits at the mental foramen in the premolar region. Kqiku, Histology and intramandibular course of the inferior alveolar nerve <https://pubmed.ncbi.nlm.nih.gov/20737177/>
+- Image from rad1-2612270042188-032: Image: Krishna KB et al. (2013), CC BY, via PubMed Central (PMC4086594). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086594>. Published caption: "CT axial section shows multilocular expansile lytic lesion in body of mandible right side with significant enhancing soft tissue matrix"
+
+## step1-2612271521b6e8c6-09
+- At the root of the tongue the glossopharyngeal nerve sends posterior branches to the epiglottic vallecula. Morphological Features of the Glossopharyngeal Nerve in the Peripharyngeal Space, the Oropharynx, and the Tongue, 2019 <https://pubmed.ncbi.nlm.nih.gov/30383337/>
+- Image from rad1-2612270034e74-048: Image: da Silva Ferreira M et al. (2020), CC BY, via PubMed Central (PMC7752596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752596>. Published caption: "CT scan (sagittal plane)—homogeneous 22 × 18 mm nodular formation in the posterior region of the base of the tongue"
+
+## step1-2612271521b6e8c6-20
+- Numb chin syndrome is new numbness of the lower lip and chin in the area of the mental or inferior alveolar nerve. Smith et al., Numb Chin Syndrome, Curr Pain Headache Rep 2015 <https://pubmed.ncbi.nlm.nih.gov/26210355/>
+- Image from rad1-2612270042f42-034: Image: Manor E et al. (2012), CC BY, via PubMed Central (PMC3423771). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423771>. Published caption: "Axial CT of the mandible demonstrates a radiolucent-radiopaque lesion with well-defined borders affecting the left body of the mandible."
+
+## step1-2612271521b6e8c6-07
+- Two or three branches of the supraclavicular nerve cross the clavicle in 97% of specimens. Nathe et al., The anatomy of the supraclavicular nerve during surgical approach to the clavicular shaft, 2011 <https://pubmed.ncbi.nlm.nih.gov/20936387/>
+- Image from rad1-261227011001a-047: Image: Ogundipe T et al. (2018), CC BY, via PubMed Central (PMC5969803). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969803>. Published caption: "Computed tomography scan of the neck with supraclavicular mass"
+
+## step1-2612271521b6e8c6-10
+- The lacrimal gland lies in the superolateral orbit, and its artery runs along the superolateral orbit to reach it. Allen RC, Diab MM. A swinging upper eyelid approach for excision of lacrimal gland masses. Orbit <https://pubmed.ncbi.nlm.nih.gov/38743616/>
+- The lacrimal artery reaches the lacrimal gland in the lateral orbit. <https://pubmed.ncbi.nlm.nih.gov/25708184/>
+- Image from rad1-2612262158f09-083: Image: Froelich NT et al. (2019), CC BY, via PubMed Central (PMC6433455). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6433455>. Published caption: "CT of lytic lesion concerning for eosinophilic granuloma (EG) or hematologic malignancy (HM).Sharply defined lytic lesion zygomatic process of the left frontal bone forming the superolateral wall of the left orbit with intraorbital extension; also extension to the left temporal fossa as described. Findings probably indicate eosinophilic granuloma. Differential is hematologic malignancy; mild left proptosis; hematologic workup requested for further assessment; biopsy of the lesion with imaging guidance can be considered following metastatic and hematologic workup."
+
+## step1-2612271521b6e8c6-12
+- Thyroid hormones influence energy expenditure by regulating cellular respiration and heat production and by determining the resting metabolic rate. Obesity and Thyroid Axis (review), 2021 <https://pubmed.ncbi.nlm.nih.gov/34574358/>
+- Image from rad1-261227001218c-035: Image: Brotfain E et al. (2013), CC BY, via PubMed Central (PMC3638568). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638568>. Published caption: "Patient's CT imaging showing a remarkable inflammatory process on the posterior portion of the neck and upper back. Note the accidental findings of diffusive enlargement of right lobe and isthmus of thyroid gland (see two black arrows) related to unrecognized subclinical goiter."
+
+## step1-2612271521b6e8c6-02
+- The normal adult parotid gland contains acini and a widely varying amount of fat, which tends to increase with age. A quantitative study of histological changes in the human parotid gland occurring with adult age (PMID 3127564) <https://pubmed.ncbi.nlm.nih.gov/3127564/>
+- Image from rad1-2612261618136-036: Image: Parosanu A et al. (2022), CC BY, via PubMed Central (PMC9537597). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537597>. Published caption: "A well-defined tumor with calcification was identified in the left parotid gland"
+
+## step1-2612271521b6e8c6-29
+- Tumors of the hypopharynx, the space that includes the area behind the cricoid, cause food sticking and later dysphagia. Bradley, Symptoms and Signs, Staging and Co-Morbidity of Hypopharyngeal Cancer, Adv Otorhinolaryngol 2019 <https://pubmed.ncbi.nlm.nih.gov/30943511/>
+- Image from rad1-26122700545a0-095: Image: O'Neill RJ et al. (2022), CC BY, via PubMed Central (PMC9246281). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246281>. Published caption: "CT neck; post-cricoid mass containing an air locule with a 3-mm hyperdense mass (red circle) in the caudal end of this."
+
+## step1-2612271521b6e8c6-25
+- Saliva of the submandibular gland drains through the Wharton duct into the floor of the mouth beside the lingual frenulum. Salivary glands: applied anatomy and clinical correlates (PubMed 15181704) <https://pubmed.ncbi.nlm.nih.gov/15181704/>
+- Image from rad1-2612270054d22-008: Image: Ishida M et al. (2011), CC BY, via PubMed Central (PMC4412090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4412090>. Published caption: "Cervical CT images of Case 1. Bilateral swelling of the submandibular glands (arrows)."
+
+## step1-2612271521b6e8c6-13
+- Calcitonin-containing C cells of the human thyroid lie singly and in small groups within and beside the follicles, mostly in the upper two thirds of the lateral lobes. Wolfe HJ et al. Distribution of calcitonin-containing cells in the normal neonatal human thyroid gland. J Clin Endocrinol Metab 1975 <https://pubmed.ncbi.nlm.nih.gov/1206094/>
+- Image from rad1-2612262355796-057: Image: Ghosh S et al. (2014), CC BY, via PubMed Central (PMC4005064). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005064>. Published caption: "CECT neck showing a 5.9 cm × 4.3 cm lesion involving the left lobe of thyroid and isthmus encasing the left common carotid artery and subclavian artery and extending into the left carotid space and anterosuperior mediastinum."
+
+## step1-2612271521b6e8c6-22
+- The postcricoid wall of the hypopharynx is made of the cricoid cartilage covered with laryngeal muscles and mucosa. Chitose et al., Histoanatomical characteristics to increase the success in transoral surgery for hypopharyngeal cancer, Laryngoscope 2016 <https://pubmed.ncbi.nlm.nih.gov/27010355/>
+- Image from rad1-2612262355530-063: Image: Baraças C et al. (2021), CC BY, via PubMed Central (PMC8454463). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454463>. Published caption: "Axial contrast-enhanced computed tomography.Contrast-enhanced CT shows a well-circumscribed solid lesion in the right postcricoid region of the hypopharynx (black arrow). The lesion shows mild homogeneous enhancement. The right vocal cord is slightly medially deviated (yellow arrow)."
+
+## step1-2612271521b6e8c6-04
+- The facial artery, a branch of the external carotid, passes through the capsule of the submandibular gland and then crosses the lower border of the mandible. Anatomy, biogenesis, and regeneration of salivary glands (PMC4048853) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4048853/>
+- Image from rad1-2612270054d22-032: Image: Shi W et al. (2015), CC BY, via PubMed Central (PMC4301507). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4301507>. Published caption: "Computed tomography scan of a soft-tissue mass located adjacent to the right submandibular gland."
+
+## step1-2612271521b6e8c6-00
+- The internal branch of the superior laryngeal nerve supplies the arytenoid region and epiglottis, and schwannomas arising from this branch present as supraglottic masses. Mu and Sanders, Sensory nerve supply of the human oro- and laryngopharynx, Anat Rec 2000 <https://pubmed.ncbi.nlm.nih.gov/10737859/>
+- Laryngeal schwannomas normally present as supraglottic masses because they may arise from the internal branch of the superior laryngeal nerve. <https://pubmed.ncbi.nlm.nih.gov/22197446/>
+- Image from rad1-2612262319dac-046: Image: Ebmeyer J et al. (2009), CC BY, via PubMed Central (PMC2717088). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2717088>. Published caption: "CT image of the well defined, hypodense, round to oval submucosal mass in the left supraglottic larynx (arrow)."
+
+## step1-2612271521b6e8c6-18
+- Lymph nodes act as a filter of the lymph system and are important in defense against infection. Lymph node dissection: understanding the immunological function of lymph nodes <https://pubmed.ncbi.nlm.nih.gov/22861359/>
+- Image from rad1-26122621577a8-074: Image: Han AY et al. (2016), CC BY, via PubMed Central (PMC5093268). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093268>. Published caption: "Computed tomography scan of the neck without contrast showing enlarged bilateral lymph nodes. On the patient's left, the largest lymph node (4.1 × 2.7 cm; white arrow) has a central hypodensity (1.9 × 1.2 cm) consistent with fatty necrosis. Additionally, the right internal jugular (IJ) vein measured 0.95 cm in the greatest diameter whereas the left IJ vein was 0.24."
+
+## step1-2612271521b6e8c6-03
+- The lingual artery and its dorsal branches run through the base of the tongue and are at risk in surgery there. Establishing a danger zone: anatomic study of the lingual artery in base of tongue surgery, Laryngoscope <https://pubmed.ncbi.nlm.nih.gov/27238879/>
+- Image from rad1-2612262354373-006: Image: Khamassi K et al. (2015), CC BY, via PubMed Central (PMC4393890). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4393890>. Published caption: "Axial CT: rounded lesion at the base of the tongue."
+
+## step1-2612271521b6e8c6-15
+- The superior laryngeal artery is the main feeding artery of the larynx and pharynx. Jia et al., Clinical anatomy of superior laryngeal artery via transoral approach, 2022 <https://pubmed.ncbi.nlm.nih.gov/35734056/>
+- Image from rad1-26122701105c1-035: Image: Zheng Y et al. (2014), CC BY, via PubMed Central (PMC4081290). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081290>. Published caption: "Computed tomography findings of case three showed a 3.3×4.0-cm mass on the posterior wall of the hypopharynx."
+
+## step1-2612271521b6e8c6-16
+- On CT and MR images of the buccal space of the cheek, the buccinator muscle, parotid duct, buccal fat pad and facial vessels can be seen. Tart et al., CT and MR imaging of the buccal space and buccal space masses, Radiographics 1995 <https://pubmed.ncbi.nlm.nih.gov/7624561/>
+- Image from rad1-2612270029119-013: Image: Yu L et al. (2014), CC BY, via PubMed Central (PMC4214473). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4214473>. Published caption: "Computed tomography scan revealing a soft-tissue mass with dense calcification located in the right buccal region."
+
+## step1-2612271521b6e8c6-05
+- Plasma cells produce antibodies, and short-lived plasma cells sit in the medullary cords of lymph nodes. Roth K et al. Tracking plasma cell differentiation and survival. Cytometry A 2014 <https://pubmed.ncbi.nlm.nih.gov/24700574/>
+- Image from rad1-261227001218c-031: Image: Rast F et al. (2018), CC BY, via PubMed Central (PMC6054328). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054328>. Published caption: "Computed tomography of cervical soft tissue. Diffusely enlarged lymph nodes; the largest, most superficial, and most amenable to  percutaneous biopsy measuring 2.3 cm in the short axis diameter in the right submandibular region."
+
+## step1-26122715215bfef1-05
+- A mandible fracture that crosses the inferior alveolar nerve canal can cause numbness of the lower lip. Scott RA et al., Displacement of mandibular fractures: is there a correlation with sensory loss and recovery?, 2014 <https://pubmed.ncbi.nlm.nih.gov/24393568/>
+- Image from rad1-2612270003ea2-028: Image: Hoshi I et al. (2022), CC BY, via PubMed Central (PMC8947915). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947915>. Published caption: "Cone-beam computed tomography showing the mass connected to the cortical bone of the mandible. The mass spread to the left mandibular body (arrowhead)."
+
+## step1-26122715215bfef1-21
+- BCL6 is a transcriptional repressor and a critical regulator of germinal centers, where B cells are selected for high-affinity antibodies. Basso K, BCL6: master regulator of the germinal center reaction. Adv Immunol 2010 <https://pubmed.ncbi.nlm.nih.gov/20510734/>
+- Image from rad1-2612262354373-021: Image: Smith B et al. (2012), CC BY, via PubMed Central (PMC4207595). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4207595>. Published caption: "CT neck with contrast revealed diffuse cervical adenopathy (arrows demonstrate lymphadenopathy)."
+
+## step1-26122715215bfef1-10
+- The temporal branch of the facial nerve supplied the corrugator muscle, which pulls the eyebrow medially, in most published dissections. Hwang et al., Anatomy of the Corrugator Muscle, J Craniofac Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/28005653/>
+- The temporal branch of the facial nerve leaves the parotid gland and crosses the zygomatic arch. <https://pubmed.ncbi.nlm.nih.gov/7634735/>
+- Image from rad1-26122701487e4-020: Image: Nachtsheim L et al. (2020), CC BY, via PubMed Central (PMC7752436). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752436>. Published caption: "Axial CT scan with contrast. The arrow points toward the parotid lesion on the left side"
+
+## step1-26122715215bfef1-03
+- Olfactory neurons are replaced throughout life from a population of slowly dividing basal cells in the olfactory epithelium. Transduction and coding (PMID 16733331) <https://pubmed.ncbi.nlm.nih.gov/16733331/>
+- Image from rad1-261227000374e-051: Image: Barbosa EB et al. (2018), CC BY, via PubMed Central (PMC5889891). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889891>. Published caption: "CT demonstrates lesion occupying ethmoid cells, nasal cavity, and maxillary sinus and extending through the lamina papyracea."
+
+## step1-26122715215bfef1-23
+- The anterior superior alveolar nerve runs within the front wall of the maxillary sinus and supplied the upper central incisors in most people tested. Meyer et al., Effectiveness of nasopalatine nerve block for anesthesia of maxillary central incisors, Braz Dent J 2007 <https://pubmed.ncbi.nlm.nih.gov/17639205/>
+- The anterior superior alveolar nerve, a branch of the infraorbital nerve, runs within the anterior wall of the maxillary sinus. <https://pubmed.ncbi.nlm.nih.gov/26631255/>
+- Image from rad1-2612270128a91-013: Image: Kim SB et al. (2016), CC BY, via PubMed Central (PMC5035652). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5035652>. Published caption: "Preoperative PNS CT view. Dome-shaped radiopacity is observed in the right maxillary sinus"
+
+## step1-26122715215bfef1-13
+- Numbing the internal branch of the superior laryngeal nerve let fluid enter the larynx in 15 of 16 healthy adults, so its sensory signal helps to close the larynx during swallowing. Jafari et al., Sensory regulation of swallowing and airway protection, J Physiol 2003 <https://pubmed.ncbi.nlm.nih.gov/12754311/>
+- The internal branch of the superior laryngeal nerve pierces the thyrohyoid membrane and supplies the mucosa of the piriform recess. <https://pubmed.ncbi.nlm.nih.gov/10089032/>
+- Image from rad1-26122701228ad-054: Image: Sanwal C et al. (2019), CC BY, via PubMed Central (PMC6485520). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485520>. Published caption: "Axial contrast-enhanced computed tomography (CT) image of the neck. Yellow arrows indicate the mass (located within the right hypopharynx). Orange arrow signals the normal contralateral left hypopharyngeal wall."
+
+## step1-26122715215bfef1-14
+- The recurrent laryngeal nerve is expected in the tracheoesophageal groove, where it is looked for in thyroid surgery. Yussuf and Iftikhar, Non-recurrent laryngeal nerve with dual branch pattern and merging <https://pubmed.ncbi.nlm.nih.gov/42931958/>
+- Image from rad1-2612270122d52-046: Image: Stadlhofer R et al. (2021), CC BY, via PubMed Central (PMC8698238). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698238>. Published caption: "CT scan showing right-sided subglottic mass (2.2 cm x 1.5 cm) (white arrow)."
+
+## step1-26122715215bfef1-09
+- Injury of the spinal accessory nerve in the posterior triangle of the neck makes it hard to abduct the shoulder. Suzuki et al., Iatrogenic spinal accessory nerve palsy after lymph node needle biopsy, BMC Musculoskelet Disord 2020 <https://pubmed.ncbi.nlm.nih.gov/33129299/>
+- Image from rad1-261226232471b-098: Image: Loh TL et al. (2014), CC BY, via PubMed Central (PMC4190691). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190691>. Published caption: "CT scan 6 months post-op, showing haemorrhagic node and level V lymphadenopathy (arrow)."
+
+## step1-26122715215bfef1-01
+- The anterior superior alveolar nerve, a branch of the infraorbital nerve, runs within the anterior wall of the maxillary sinus. von Arx and Lozanoff, Anterior superior alveolar nerve, Swiss Dent J 2015 <https://pubmed.ncbi.nlm.nih.gov/26631255/>
+- Image from rad1-2612262246b51-053: Image: Ma XH et al. (2016), CC BY, via PubMed Central (PMC5110863). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5110863>. Published caption: "Precontrast axial CT scan shows a large round expansile mass hypoattenuating to the facial muscles and centered in the right maxillary sinus with plenty of calcifications."
+
+## step1-26122715215bfef1-18
+- The great auricular nerve, the largest sensory branch of the cervical plexus, arises from C2 and C3 and can be injured in parotid surgery, with loss of feeling around the lower ear. Becelli R et al. Great auricular nerve preservation during parotidectomy for benign tumors. J Craniofac Surg 2014 <https://pubmed.ncbi.nlm.nih.gov/24448539/>
+- The great auricular nerve arises from C2 and C3 and climbs from the back edge of the sternocleidomastoid toward the ear. <https://pubmed.ncbi.nlm.nih.gov/30703599/>
+- Image from rad1-261227001218c-049: Image: Roos DE et al. (2019), CC BY, via PubMed Central (PMC6399187). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6399187>. Published caption: "Axial planning CT showing diffuse infiltration of the left parotid and subcutaneous soft tissues (anatomical distortion due to rotated head position for electron treatment)."
+
+## step1-26122715215bfef1-11
+- The nasopalatine nerve carries sensation from the nasal septum and the palate. The effect of nasal septum surgery on anterior maxillary teeth sensation, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12321928/>
+- Image from rad1-2612270011c2d-029: Image: Ward BK et al. (2009), CC BY, via PubMed Central (PMC2806868). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806868>. Published caption: "Axial non-contrast computed tomography scan demonstrating mass at posterior septum with extension into hard palate."
+
+## step1-26122715215bfef1-08
+- The Eustachian tube connects the tympanic cavity with the nasal part of the pharynx and equalizes air pressure across the eardrum. Li et al., Morphology and ciliary motion of mucosa in the Eustachian tube, PLoS One 2014 <https://pubmed.ncbi.nlm.nih.gov/24925141/>
+- The Eustachian (auditory) tube connects the middle ear to the nasopharynx. <https://pubmed.ncbi.nlm.nih.gov/29794454/>
+- Image from rad1-2612270013f13-081: Image: Luan CW et al. (2021), CC BY, via PubMed Central (PMC7922535). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7922535>. Published caption: "An axial view of a computed tomography scan reveals a mass, indicated by a white arrow, in the entire nasopharynx with ill-defined margins and heterogenous enhancement but that did not extend to the lateral pharyngeal space."
+
+## step1-26122715215bfef1-02
+- The poststyloid part of the parapharyngeal space contains the carotid artery, the jugular vein and cranial nerves IX, X, XI and XII. Pandolfo et al., CT of the parapharyngeal space, Radiol Med 1987 <https://pubmed.ncbi.nlm.nih.gov/3615977/>
+- Image from rad1-2612270028b94-045: Image: Sargar K (2013), CC BY, via PubMed Central (PMC3770022). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770022>. Published caption: "Computed tomography of the neck shows a heterogeneously enhancing hypodense mass on the left carotid space causing splaying of carotid bifurcation."
+
+## step1-26122715215bfef1-00
+- The skin at the inner end of the upper eyelid is supplied by the supratrochlear and infratrochlear nerves. Hwang K et al. Sensory Innervation of the Upper Eyelid. J Craniofac Surg 2018 <https://pubmed.ncbi.nlm.nih.gov/29509174/>
+- Image from rad1-2612270042188-064: Image: Vasan S et al. (2015), CC BY, via PubMed Central (PMC4709753). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4709753>. Published caption: "Axial image at the level of optic nerves shows a sheet like soft tissue mass at the root of nose and bilateral medial canthi with retained secretions in bilateral ethmoid sinuses"
+
+## step1-26122715215bfef1-12
+- During swallowing, the airway is protected by brief closure of the larynx and a pause in breathing. Jafari et al., Sensory regulation of swallowing and airway protection, J Physiol 2003 <https://pubmed.ncbi.nlm.nih.gov/12754311/>
+- Image from rad1-261227002243c-052: Image: Chianetta E et al. (2021), CC BY, via PubMed Central (PMC7897435). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897435>. Published caption: "Neck CT scan shows a polylobed collection in right para-laryngeal situs and its anatomical relationships"
+
+## step1-26122715215bfef1-07
+- The longus colli and longus capitis are deep muscles that flex the cervical spine and head. Management of Anterocapitis and Anterocollis: ultrasound guided approach to longus colli and longus capitis <https://pubmed.ncbi.nlm.nih.gov/33008043/>
+- Image from rad1-261227001218c-009: Image: Pollak N et al. (2013), CC BY, via PubMed Central (PMC3728529). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728529>. Published caption: "Axial CT of the neck with IV contrast shows calcifications anterior to the body of C2 (arrow)."
+
+## step1-26122715215bfef1-17
+- The lingual nerve, a branch of the mandibular nerve, carries sensation from the floor of the mouth, the sublingual gland and the anterior two thirds of the tongue. Kitagawa et al., Lingual nerve revisited, Part I, Clin Anat 2025 <https://pubmed.ncbi.nlm.nih.gov/39118432/>
+- Image from rad1-26122700484c0-068: Image: Krishnan S et al. (2022), CC BY, via PubMed Central (PMC9270951). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270951>. Published caption: "Cone-beam computed tomography scan showing radiopaque nonhomogeneous mass with calcification flecks on the lingual aspect of the right bicuspid region (arrow)."
+
+## step1-26122715215bfef1-29
+- The lingual artery and its dorsal branches run through the base of the tongue and are at risk in surgery there. Establishing a danger zone: anatomic study of the lingual artery in base of tongue surgery, Laryngoscope <https://pubmed.ncbi.nlm.nih.gov/27238879/>
+- Image from rad1-2612262355796-075: Image: Nisa L et al. (2011), CC BY, via PubMed Central (PMC3420782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420782>. Published caption: "Magnetic resonance imaging of the head and neck assessing the deep extension of the tongue mass."
+
+## step1-2612271521ac5250-02
+- Afferent lymph enters a lymph node at the subcapsular sinus, where macrophages capture particles from the lymph. Jana S et al., The Multifaceted Effects of Breast Cancer on Tumor-Draining Lymph Nodes <https://pmc.ncbi.nlm.nih.gov/articles/PMC8351123>
+- Macrophages on the floor of the subcapsular sinus of lymph nodes capture viral particles from the lymph. <https://pubmed.ncbi.nlm.nih.gov/17934446/>
+- Image from rad1-2612270128a91-049: Image: Reimer P et al. (2013), CC BY, via PubMed Central (PMC3846498). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846498>. Published caption: "CT scan of the neck before starting belinostat therapy (January 2010) showing multiple lymph nodes mainly at the right site of the neck (arrow)."
+
+## step1-2612271521ac5250-03
+- Salivary amylase is formed mainly in the parotid gland and cleaves the alpha-1,4 bonds of polysaccharides such as starch. Salivary amylase - The enzyme of unspecialized euryphagous animals <https://pubmed.ncbi.nlm.nih.gov/26043446/>
+- Image from rad1-2612270110fdf-023: Image: Wu CJ et al. (2013), CC BY, via PubMed Central (PMC3788856). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3788856>. Published caption: "Computed tomography scan (axial view) of a mass, indicated by the arrow, identified in the parotid gland."
+
+## step1-2612271521ac5250-09
+- The glomus cells of the carotid body are chemoreceptors that sense low oxygen in arterial blood and trigger faster breathing. Lopez-Barneo et al., Carotid body oxygen sensing and adaptation to hypoxia, 2016 <https://pubmed.ncbi.nlm.nih.gov/26373853/>
+- Image from rad1-26122617209fb-007: Image: Davidovic LB et al. (2005), CC BY, via PubMed Central (PMC552324). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC552324>. Published caption: "Selective carotid angiography showed carotid body paraganglioma. The typical separation (''lyre sign") of external and internal carotid arteries, are presented."
+
+## step1-2612271521ac5250-00
+- In dissection of the side of the neck, the sternocleidomastoid is pulled back to expose the carotid sheath, which holds the common carotid artery, internal jugular vein and vagus nerve. Step-by-step cadaveric dissection of the carotid region (PMC13647243) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13647243/>
+- Image from rad1-2612270002330-049: Image: Faria C et al. (2021), CC BY, via PubMed Central (PMC8668199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668199>. Published caption: "Computed tomography showing multiple cervical lymphadenopathies. Orange arrow showing lymphadenopathies"
+
+## step1-2612271521ac5250-06
+- The parapharyngeal space lies between the medial pterygoid muscle on its lateral side and the superior constrictor on its medial side. Dallan et al., Transoral endoscopic anatomy of the parapharyngeal space, Head Neck 2011 <https://pubmed.ncbi.nlm.nih.gov/20665735/>
+- Image from rad1-2612270012860-013: Image: Cengiz K et al. (2013), CC BY, via PubMed Central (PMC3874359). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874359>. Published caption: "In the contrasted neck MRI, there was 3 × 3 cm axial size, hyperintense in T2 weighted, left parapharyngeal space occupying lesion on the left infratemporal fossa adjacent to the medial-inferior border."
+
+## step1-2612271521ac5250-01
+- Human nasal cartilage, including the nasal septal cartilage, is hyaline cartilage. Holden PK et al., Human nasal cartilage ultrastructure, Laryngoscope 2008 <https://pubmed.ncbi.nlm.nih.gov/18438266/>
+- Image from rad1-2612270054d22-070: Image: Kuo CC et al. (2021), CC BY, via PubMed Central (PMC8570767). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570767>. Published caption: "Axial CT scan without contrast at the level of the maxillary sinus in soft tissue window depicting the erosive, right sided nasal mass arising from the cartilaginous septum (arrow)."
+
+## step1-2612271521ac5250-08
+- The Eustachian tube connects the tympanic cavity with the nasal part of the pharynx and equalizes air pressure across the eardrum. Li et al., Morphology and ciliary motion of mucosa in the Eustachian tube, PLoS One 2014 <https://pubmed.ncbi.nlm.nih.gov/24925141/>
+- The Eustachian (auditory) tube connects the middle ear to the nasopharynx. <https://pubmed.ncbi.nlm.nih.gov/29794454/>
+- Image from rad1-2612270013fb3-018: Image: Taib BG et al. (2015), CC BY, via PubMed Central (PMC4456717). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4456717>. Published caption: "T2-weighted axial magnetic resonance image depicting a left-sided nasopharyngeal mass (arrow) and fluid filling left mastoid air cells."
+
+## step1-2612271521ac5250-07
+- The striated and excretory ducts of the parotid gland contain 11 beta-hydroxysteroid dehydrogenase type II, an enzyme found in epithelia that transport sodium. Smith et al., Localization of 11 beta-hydroxysteroid dehydrogenase type II in human epithelial tissues, J Clin Endocrinol Metab 1996 <https://pubmed.ncbi.nlm.nih.gov/8784076/>
+- Image from rad1-2612270148433-010: Image: Piątkowski J et al. (2022), CC BY, via PubMed Central (PMC9336062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336062>. Published caption: "Axial T2-weighted MRI image post right total parotidectomy presenting a standard view of the post-operative site with one remaining lesion in the superficial lobe of the left parotid gland"

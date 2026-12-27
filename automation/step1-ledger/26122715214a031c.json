@@ -1,97 +1,151 @@
 {
  "run": "26122715214a031c",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:16+00:00",
  "questions": {
-  "rad1-26122621582d0-099": {
-   "status": "claimed"
-  },
   "rad1-2612261513248-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "effusion facts are used up; a lung mass is also marked"
   },
   "rad1-261227014804b-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left upper lobe facts used up"
   },
   "rad1-261227002820a-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right hilar facts used up"
   },
   "rad1-261227014814c-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-26122700286f3-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "left upper lobe facts used up"
   },
   "rad1-2612270012860-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612270022437-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities, no cause"
   },
   "rad1-2612270013f13-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
   },
   "rad1-2612270122ba6-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass with septa, no cause"
   },
   "rad1-2612262354cff-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts used up"
   },
   "rad1-26122700216cd-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause"
   },
   "rad1-26122701228ad-063": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very small faint nodule"
   },
   "rad1-2612270028b94-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no compartment"
   },
   "rad1-2612270034e74-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
   },
   "rad1-26122701104e8-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no side or lobe"
   },
   "rad1-2612270004f09-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nodule looks like the vessels beside it"
   },
   "rad1-2612262157df4-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass, no cause"
+  },
+  "rad1-2612270048fb6-011": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Delete self-reactive T cells; also defensible: Let lymphocytes in from the blood; Two separate abnormalities: a left upper lobe mass and an anterior mediastinal (thymic-bed or nodal) mass. The stem's 'abnormal area' does not say which, so ciliary clearance and thymic T-cell deletion are both defensible."
+  },
+  "rad1-2612262354cff-085": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Cancer enzymes digest nearby matrix; A solitary thin-walled cavity has several causes; necrosis with liquefaction and cavitating cancer (matrix invasion) are both defensible and nothing in the stem separates them."
+  },
+  "rad1-26122621582d0-099": {
+   "status": "failed",
+   "note": "The four distractor reasons say 'hazy patches throughout both lungs', but the caption describes parahilar ground-glass opacity (and the explanation itself says central parts of the lungs)."
+  },
+  "rad1-2612262233d3e-015": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-26122701223de-055": {
+   "status": "failed",
+   "note": "text alone: right at 31% and 36%"
+  },
+  "rad1-26122701102e7-055": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 30%"
+  },
+  "rad1-2612270012386-004": {
+   "status": "used",
+   "question": "step1-26122715214a031c-02",
+   "fact": "lung-metastases-3e3a1f"
+  },
+  "rad1-26122700355ad-047": {
+   "status": "used",
+   "question": "step1-26122715214a031c-25",
+   "fact": "masses-beside-the-thoracic-spine-bf2a75"
+  },
+  "rad1-2612262125a3b-006": {
+   "status": "used",
+   "question": "step1-26122715214a031c-03",
+   "fact": "right-lower-lobe-consolidation-fe3e36"
+  },
+  "rad1-2612270034f1f-046": {
+   "status": "used",
+   "question": "step1-26122715214a031c-05",
+   "fact": "abnormal-shadow-on-the-right-side-of-the-139dbd"
+  },
+  "rad1-2612270148148-050": {
+   "status": "used",
+   "question": "step1-26122715214a031c-09",
+   "fact": "right-lower-lobe-lesion-with-a-halo-sign-877bd8"
+  },
+  "rad1-26122619297a9-092": {
+   "status": "used",
+   "question": "step1-26122715214a031c-19",
+   "fact": "inflammatory-myofibroblastic-tumor-61d272"
+  },
+  "rad1-2612270035d77-076": {
+   "status": "used",
+   "question": "step1-26122715214a031c-11",
+   "fact": "anterior-mediastinal-mass-437edf"
   }
  }
 }

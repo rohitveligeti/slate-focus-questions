@@ -1,97 +1,147 @@
 {
  "run": "26122715218e8fe9",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:00+00:00",
  "questions": {
-  "rad1-26122617295da-099": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-002": {
-   "status": "claimed"
-  },
   "rad1-2612262354cff-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the uncinate process cannot be recognized on this endoscopic ultrasound"
   },
   "rad1-261227002793e-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the left lobe cannot be recognized on this single ultrasound view"
   },
   "rad1-2612270042188-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only calcifications, with an uncertain site"
   },
   "rad1-2612270129fbf-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass and the hepatic dome are hard to make out"
   },
   "rad1-26122702027e8-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-051": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas is only likely and no cause is given"
   },
   "rad1-2612270128199-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass with no clear site, plus a second active node"
   },
   "rad1-2612262337178-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-079": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-025": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two separate abnormal places, liver and esophagogastric junction"
   },
   "rad1-26122700546c0-035": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-048": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two separate abnormal places, liver and stomach"
   },
   "rad1-2612270004f09-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-027": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass with no clear site, plus nodes in several places"
   },
   "rad1-261227012805a-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two separate abnormal places, sigmoid colon and supraclavicular nodes"
+  },
+  "rad1-2612262337178-014": {
+   "status": "failed",
+   "note": "The explanation states 'This is a pancreatic neuroendocrine tumor' (and repeats it for every wrong option), but the caption only reports pathological 68Ga-DOTATOC uptake in a pancreatic lesion and gives no tumor type."
+  },
+  "rad1-2612270116d5a-058": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 40%"
+  },
+  "rad1-26122621565ef-079": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Makes the elastase found in stool; also defensible: Relaxes a sphincter when stretched; also defensible: Concentrates the urine; finding not visible; The organ of origin of this huge left upper quadrant mass cannot be told from the single slice; spleen, pancreatic tail, stomach and kidney are all defensible"
+  },
+  "rad1-261227000374e-029": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
+  },
+  "rad1-2612270042b20-051": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Paneth cells"
+  },
+  "rad1-26122701228ad-002": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-21",
+   "fact": "liver-mass-d9c002"
+  },
+  "rad1-26122700429ad-016": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-22",
+   "fact": "enlarged-retroperitoneal-lymph-nodes-aro-572bd5"
+  },
+  "rad1-26122701224d4-061": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-18",
+   "fact": "bladder-tumor-adfc83"
+  },
+  "rad1-26122617295da-099": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-00",
+   "fact": "intussusception-bcc586"
+  },
+  "rad1-2612270055a38-022": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-17",
+   "fact": "rectal-mass-c4bc50"
+  },
+  "rad1-2612270148474-039": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-15",
+   "fact": "mass-in-the-spleen-6b4e11"
+  },
+  "rad1-2612270049603-027": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-27",
+   "fact": "liver-lesion-09b04a"
+  },
+  "rad1-261226215690a-042": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-25",
+   "fact": "mass-in-segment-8-of-the-liver-b5859f"
+  },
+  "rad1-2612270042188-067": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-16",
+   "fact": "loculated-liver-mass-546caa"
+  },
+  "rad1-261226232471b-048": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-24",
+   "fact": "enlarged-hilar-lymph-nodes-d3d6bf"
+  },
+  "rad1-26122701487e4-002": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-01",
+   "fact": "pneumoperitoneum-844f67"
+  },
+  "rad1-26122700429ad-047": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-14",
+   "fact": "thickened-cecal-wall-with-dilated-small-65588c"
+  },
+  "rad1-2612270122af5-025": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-20",
+   "fact": "coarse-calcifications-in-the-pancreatic-93710a"
+  },
+  "rad1-26122701228ad-098": {
+   "status": "used",
+   "question": "step1-26122715218e8fe9-12",
+   "fact": "large-rectal-mass-57dcfa"
   }
  }
 }

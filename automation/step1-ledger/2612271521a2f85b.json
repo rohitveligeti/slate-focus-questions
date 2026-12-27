@@ -1,97 +1,144 @@
 {
  "run": "2612271521a2f85b",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:15+00:00",
  "questions": {
-  "rad1-2612262020e1a-006": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-026": {
-   "status": "claimed"
-  },
   "rad1-261226232956d-013": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122700355ad-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270017c2a-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270042f42-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122701223de-051": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270012e3a-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270042b20-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "repeat film, both lungs, no cause"
   },
   "rad1-2612270012e3a-054": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "repeat film, both lungs, no cause"
   },
   "rad1-2612270027dcf-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small patches in both lungs, no cause"
   },
   "rad1-26122701224d4-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-063": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-006": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-261226182996d-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
+  },
+  "rad1-2612270048fb6-075": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "right lower lobe facts used up; opacity also faint"
+  },
+  "rad1-261226232956d-045": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "mediastinal and hilar node facts used up"
+  },
+  "rad1-2612262355796-041": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Blood flows past airless alveoli"
+  },
+  "rad1-2612270043fbd-034": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 35%"
+  },
+  "rad1-2612262041548-063": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612262020e1a-006": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-261226232471b-063": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 34%"
+  },
+  "rad1-261227012805a-017": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Descending aorta"
+  },
+  "rad1-2612270048b26-042": {
+   "status": "failed",
+   "note": "tester chose Blood flows past airless alveoli"
+  },
+  "rad1-26122616190a6-026": {
+   "status": "failed",
+   "note": "also defensible: Spoken vibrations are stronger over it"
+  },
+  "rad1-2612261513248-027": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-21",
+   "fact": "right-lower-lobe-consolidation-fe3e36"
+  },
+  "rad1-2612270048b26-039": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-27",
+   "fact": "right-lower-lobe-lung-mass-b53898"
   },
   "rad1-2612262354cff-023": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271521a2f85b-29",
+   "fact": "cavitating-lung-mass-f33252"
+  },
+  "rad1-2612270116d5a-023": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-15",
+   "fact": "right-breast-mass-f51618"
+  },
+  "rad1-261227001077c-016": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-20",
+   "fact": "opacity-in-the-left-upper-lung-zone-97fffc"
+  },
+  "rad1-2612262354cff-003": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-23",
+   "fact": "left-lower-lobe-infiltrate-1942ce"
+  },
+  "rad1-26122616126cf-084": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-03",
+   "fact": "lung-consolidation-15b017"
+  },
+  "rad1-2612262124a08-082": {
+   "status": "used",
+   "question": "step1-2612271521a2f85b-06",
+   "fact": "thymoma-with-myasthenia-gravis-fc5b33"
   }
  }
 }

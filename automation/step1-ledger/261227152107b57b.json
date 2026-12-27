@@ -1,34 +1,51 @@
 {
  "run": "261227152107b57b",
- "state": "working",
- "started": "2026-12-27T15:21:48+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:01:24+00:00",
  "questions": {
-  "rad1-26122615209e0-011": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-100": {
-   "status": "claimed"
-  },
   "rad1-2612262356905-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart shadow only, no chamber or cause given"
   },
   "rad1-2612270148b85-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart only, no chamber or cause given"
   },
   "rad1-2612270148bae-063": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Tricuspid regurgitation jet velocity"
   },
   "rad1-26122701228ad-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152107b57b-07",
+   "fact": "left-atrial-mass-ae2719"
+  },
+  "rad1-2612262143ed4-100": {
+   "status": "used",
+   "question": "step1-261227152107b57b-02",
+   "fact": "pneumopericardium-a63325"
+  },
+  "rad1-261227011003d-072": {
+   "status": "used",
+   "question": "step1-261227152107b57b-06",
+   "fact": "dilated-left-ventricle-d1303c"
+  },
+  "rad1-26122615209e0-011": {
+   "status": "used",
+   "question": "step1-261227152107b57b-00",
+   "fact": "dilated-pulmonary-arteries-0a6b46"
+  },
+  "rad1-261226232471b-025": {
+   "status": "used",
+   "question": "step1-261227152107b57b-01",
+   "fact": "aortic-dissection-of-the-descending-aort-fc59bd"
   },
   "rad1-2612270042f42-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227152107b57b-08",
+   "fact": "mass-in-the-right-atrium-and-superior-ve-6632de"
   }
  }
 }
