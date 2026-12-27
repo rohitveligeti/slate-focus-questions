@@ -1099,3 +1099,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-068
 - Image rocov2-train-004121: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Representative axial T2-weighted image of the spine at the level of T9 at five years of age shows a slit-like syrinx (gray arrow)"
+
+## rad1-2612270004f09-017
+- Image rocov2-train-041641: Antonopoulos C et al. (2009), CC BY, via PubMed Central (PMC2806391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806391>. Published caption: "Abdominal MRI showing a well-defined encapsulated mass, in the left paraspinal region at the L5 level along the posterior side of left psoas muscle."
+
+## rad1-2612270004f09-027
+- Image rocov2-train-026273: Rai PV (2009), CC BY, via PubMed Central (PMC2981850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2981850>. Published caption: "The lateral cervical spine radiograph of this young patient with dysphagia shows flowing ossification along the anterior aspect of the cervical vertebrae, with relative preservation of the disc spaces"
+
+## rad1-2612270004f09-030
+- Image rocov2-train-026754: Kassim NK et al. (2021), CC BY, via PubMed Central (PMC8043642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043642>. Published caption: "Another MRI of cervical and thoracic spine at day 34 post injury showed an increased T2 weighted signal from C4 to C5 with cord."
+
+## rad1-2612270004f09-040
+- Image rocov2-train-016883: Mohapatra A et al. (2020), CC BY, via PubMed Central (PMC7641463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641463>. Published caption: "MRI spine (T1-sagittal) showing leptomeningeal enhancement along the lower thoracic and lumbar cord (red arrow)"
+
+## rad1-2612270004f09-052
+- Image rocov2-test-003368: Algahtani AY et al. (2022), CC BY, via PubMed Central (PMC9527564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527564>. Published caption: "Magnetic resonance imaging scan sagittal view, post posterior laminectomy showed signal changes at C5/6.Magnetic resonance imaging scan revealed the high signal changes at the level C5/6 (at level of cord swelling) after the second surgery. The posterior spina"
+
+## rad1-2612270004f09-063
+- Image rocov2-train-040610: Nituleasa A et al. (2021), CC BY, via PubMed Central (PMC8206866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8206866>. Published caption: "MRI cervical spine reveals pannus formation (arrow) at C1-C2 region. MRI: magnetic resonance imaging. C. 1: cervical vertebra one. C. 2: cervical vertebra two"

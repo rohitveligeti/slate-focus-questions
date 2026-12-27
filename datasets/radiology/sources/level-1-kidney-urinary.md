@@ -2119,3 +2119,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-064
 - Image rocov2-train-020936: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2803993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803993>. Published caption: "Drip infusion pyelography (18 April 1986) shows clubbing of calyces and thinning of left renal cortex. There is dilatation of the pelvicalyceal system in the malrotated right kidney."
+
+## rad1-2612270004f09-050
+- Image rocov2-test-004506: Noh JJ et al. (2022), CC BY, via PubMed Central (PMC9225248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9225248>. Published caption: "Sagittal image of urography CT (computed tomography) showing left distal ureteral contrast leakage with profuse amount of fluid collection in the abdominal cavity."
+
+## rad1-2612270004f09-054
+- Image rocov2-train-058051: Taleb A et al. (2009), CC BY, via PubMed Central (PMC2827129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827129>. Published caption: "T1 weighted coronal section after injection of gadolinium shows abnormal enhancement of the prostate and the bladder base."
+
+## rad1-2612270004f09-090
+- Image rocov2-train-045107: Ozdoğan O et al. (2013), CC BY, via PubMed Central (PMC3759313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759313>. Published caption: "Posterior projection of whole body bone scan. A marked and diffuse increase in renal uptake is observed"
+
+## rad1-2612270004f09-096
+- Image rocov2-train-044703: Burnei G et al. (2009), CC BY, via PubMed Central (PMC5051477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051477>. Published caption: "Aortography and renal arteriography. Right hypoplasic kidney"
+
+## rad1-2612270004f09-099
+- Image rocov2-train-007285: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Anterior urethral diverticulum arising from the distal penile urethra and having a very narrow neck. A double-contrast RGU (using air and iodinated contrast agent) image provides an excellent delineation of the diverticulum and its communication with the penil"

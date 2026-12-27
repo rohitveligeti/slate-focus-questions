@@ -4147,3 +4147,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-090
 - Image rocov2-train-024525: Dhulipala V et al. (2018), CC BY, via PubMed Central (PMC6305019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6305019>. Published caption: "Cardiac catheterization with apical ballooning."
+
+## rad1-2612270004f09-008
+- Image rocov2-train-010326: Wagdi P (2013), CC BY, via PubMed Central (PMC5358182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358182>. Published caption: "Severe calcification of the radial and ulnar artery in an 81-year-old patient with patent radial and ulnar pulse, precluding carotid or coronary intervention using radial access."
+
+## rad1-2612270004f09-014
+- Image rocov2-train-058179: Pecha S et al. (2016), CC BY, via PubMed Central (PMC4847909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4847909>. Published caption: "Chest-X-Ray with abandoned LV Lead fragment after extraction failure."
+
+## rad1-2612270004f09-045
+- Image rocov2-train-006397: Guo S et al. (2007), CC BY, via PubMed Central (PMC2045103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045103>. Published caption: "Echocardiogram shows the presence of a large PFO."
+
+## rad1-2612270004f09-058
+- Image rocov2-train-041539: Akcay M (2019), CC BY, via PubMed Central (PMC6560260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6560260>. Published caption: "Anteroposterior coronary angiographic view of the subclavian artery and left internal mammary artery (LIMA), showing the proximal LIMA compression and severe flow interruption associated with the hyperabduction of left arm (The arrow indicates the area of the "
+
+## rad1-2612270004f09-064
+- Image rocov2-train-033768: Ireifej B et al. (2021), CC BY, via PubMed Central (PMC8365431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8365431>. Published caption: "Transesophageal echocardiogram (TEE) confirming vegetation on the Eustachian valve, likely from E. coli ESBL."
+
+## rad1-2612270004f09-072
+- Image rocov2-train-006754: Choi Y et al. (2021), CC BY, via PubMed Central (PMC7923602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7923602>. Published caption: "Representative image of a carotid plaque. The asterisk indicates a 1.0 × 0.3-cm plaque in the left internal carotid artery of a 54-year-old man"
+
+## rad1-2612270004f09-075
+- Image rocov2-train-023774: Smer A et al. (2015), CC BY, via PubMed Central (PMC4561312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561312>. Published caption: "Coronal section of the chest CT shows markedly enlarged left sinus of Valsalva (asterisk). Also note that the course of the left main (LM) coronary artery is displaced superiorly and passing through the dilated sinus of Valsalva and main pulmonary artery (PA)."
+
+## rad1-2612270004f09-076
+- Image rocov2-train-020090: Kasai Y et al. (2021), CC BY, via PubMed Central (PMC7981727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981727>. Published caption: "Chest radiograph shows cardiac apex points to the right, indicating situs inversus totalis. Insertable cardiac monitor can be seen in the right margin of the 3rd to 6th intercostal sternum along the long axis shadow of the heart"
+
+## rad1-2612270004f09-082
+- Image rocov2-train-047512: Dinoto E et al. (2021), CC BY, via PubMed Central (PMC8178093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8178093>. Published caption: "Intraoperative Angiography showing endoleak."
+
+## rad1-2612270004f09-083
+- Image rocov2-train-029627: Martinez HR et al. (2021), CC BY, via PubMed Central (PMC8113776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8113776>. Published caption: "Two-dimensional, apical 4-chamber echocardiographic image depicting small, restrictive ventricles and significant biatrial enlargement in a patient with restrictive cardiomyopathy."
+
+## rad1-2612270004f09-085
+- Image rocov2-train-025608: Rubin CB et al. (2015), CC BY, via PubMed Central (PMC4575993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575993>. Published caption: "Initial coronary angiography showing two high grade lesions in series in the left anterior descending artery."

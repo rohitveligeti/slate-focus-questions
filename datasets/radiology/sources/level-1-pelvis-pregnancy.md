@@ -769,3 +769,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-087
 - Image rocov2-train-035314: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 14. A 34-year-old with multiple cesarean scar defects"
+
+## rad1-2612270004f09-038
+- Image rocov2-train-029307: Armstrong-Kempter S et al. (2018), CC BY, via PubMed Central (PMC5874981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874981>. Published caption: "Large dilated vessels (arrowed) in the placental bed (P), possibly extending into bladder (B)."

@@ -2227,3 +2227,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-084
 - Image rocov2-test-009701: Ghosh S et al. (2022), CC BY, via PubMed Central (PMC8888113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8888113>. Published caption: "Intraoral periapical radiograph showing talon's cusp with dens invaginatus in maxillary left lateral incisor."
+
+## rad1-2612270004f09-013
+- Image rocov2-train-018121: Murthy R et al. (2009), CC BY, via PubMed Central (PMC2651909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651909>. Published caption: "CT scan axial view revealed a diffuse soft tissue mass involving the left superotemporal orbit."
+
+## rad1-2612270004f09-015
+- Image rocov2-valid-001155: Wolf-Grotto I et al. (2022), CC BY, via PubMed Central (PMC8742411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742411>. Published caption: "Computed tomography of the lesion in an axial cut, evidencing the mushroom-like shape attached to the alveolar process of the mandible and the radiographic characteristics of a normal bone, with central areal similar to medullary bone, surrounded by thin corti"
+
+## rad1-2612270004f09-036
+- Image rocov2-test-008284: Kimura T et al. (2022), CC BY, via PubMed Central (PMC9022234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022234>. Published caption: "Coronal computed tomographic images of first recurrence indicated that the recurrent lesion was infiltrated into right submandibular glands and involving enlarged lymph nodes with peripheral rim enhancement"
+
+## rad1-2612270004f09-044
+- Image rocov2-train-031085: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "(case 5): Section of the cone beam computed tomography showing a heterogenous DBI (see arrow) around and distal to the root of LR4"
+
+## rad1-2612270004f09-046
+- Image rocov2-train-010477: Cousin T et al. (2017), CC BY, via PubMed Central (PMC5474343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5474343>. Published caption: "Panoramic radiograph at first presentation. This panoramic radiograph was taken at first presentation and displays a well-demarcated, multilocular radiolucency with scalloped border between teeth #19-23. The teeth are pushed apart, especially area between #21 "
+
+## rad1-2612270004f09-047
+- Image rocov2-test-006918: Yamagishi T et al. (2022), CC BY, via PubMed Central (PMC9276329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276329>. Published caption: "Contrast-enhanced computed tomography (CECT) in the axial view showing a low-density lesion (17.5 mm × 14.7 mm) with a ring-enhanced layer from the left-side tonsilla to the upper pharynx (red arrow)."
+
+## rad1-2612270004f09-059
+- Image rocov2-train-058878: Sennaroğlu L et al. (2017), CC BY, via PubMed Central (PMC5635626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635626>. Published caption: "Absent cochleovestibular nerve. In a case of complete labyrinthine aplasia only facial nerve (FN) is present. Cochleovestibular nerve is absent. FN enters the temporal more anteriorly than its usual entry point."
+
+## rad1-2612270004f09-062
+- Image rocov2-test-004313: Passi N et al. (2022), CC BY, via PubMed Central (PMC8906162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906162>. Published caption: "NCCT PNS (coronal section) showing bony dehiscence (arrowhead), intraorbital soft tissue component (star) reaching up to the medial rectus (arrow) with loss of fat planes with it. NCCT, non-contrast CT; PNS, paranasal sinus."
+
+## rad1-2612270004f09-066
+- Image rocov2-test-007743: Singh SP et al. (2021), CC BY, via PubMed Central (PMC8764427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8764427>. Published caption: "T2 weighted coronal section on MRI showing involvement of the right frontal and maxillary sinuses"
+
+## rad1-2612270004f09-067
+- Image rocov2-train-051541: Koçak-Berberoğlu H et al. (2012), CC BY, via PubMed Central (PMC3505693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505693>. Published caption: "Panoramic radiograph of a KCOT occupying mandibular symphsis, between the right and left second premolars. Note the root resorptions of the anterior mandibular incisors. Slight appearance of the radiolucent areas in the right and left ramus, and in the posteri"
+
+## rad1-2612270004f09-071
+- Image rocov2-train-019224: Nammalwar RB et al. (2014), CC BY, via PubMed Central (PMC4144053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4144053>. Published caption: "Panoramic radiograph showing a single calcified mass"
+
+## rad1-2612270004f09-087
+- Image rocov2-train-011890: Chan CY et al. (2021), CC BY, via PubMed Central (PMC8349271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349271>. Published caption: "Computed tomography scan of the temporal bone with the arrowhead pointing to the electrodes outside the cochlear."

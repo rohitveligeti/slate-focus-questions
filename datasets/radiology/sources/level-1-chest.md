@@ -6454,3 +6454,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-088
 - Image rocov2-train-027889: Andolfi M et al. (2016), CC BY, via PubMed Central (PMC4939552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4939552>. Published caption: "CT image demonstrating the tracheal lesion at presentation"
+
+## rad1-2612270004f09-002
+- Image rocov2-train-013316: Poh ME et al. (2019), CC BY, via PubMed Central (PMC6718027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6718027>. Published caption: "Fluorine‐18 (18F‐) fluorodeoxyglucose (FDG) positron emission tomography (PET)‐CT scan revealed high uptake of 18F‐FDG by the right upper lobe mass (6.8 cm x 6.4 cm x 6.4 cm) with no distant 18F‐FDG avid lesions."
+
+## rad1-2612270004f09-003
+- Image rocov2-train-007450: Marques P et al. (2020), CC BY, via PubMed Central (PMC7815289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815289>. Published caption: "Non-contrast chest CT, lung window, and axial plane. Non-contrast chest CT, lung window, and axial plane show slight reduction in the extent of pneumomediastinum (green arrows) and subcutaneous emphysema (blue arrows). Note bilateral subcutaneous tubes (purple"
+
+## rad1-2612270004f09-009
+- Image rocov2-train-025380: Khan YA (2011), CC BY, via PubMed Central (PMC3418023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418023>. Published caption: "Figure 2: X-ray neck and chest: Showing opaque shadow of a 5 Rupee coin in the cervical esophagus in the 1st patient"
+
+## rad1-2612270004f09-021
+- Image rocov2-valid-009490: Shen J et al. (2022), CC BY, via PubMed Central (PMC9676490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9676490>. Published caption: "Chest CT image of a COVID-19 patient with hyposmia. Axis chest CT scan showed bilateral patchy ground-glass opacities consistent with typical moderate COVID-19."
+
+## rad1-2612270004f09-025
+- Image rocov2-test-009662: Alzahrani KM (2022), CC BY, via PubMed Central (PMC9389028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389028>. Published caption: "Chest x-ray showing elevated left hemidiaphragm."
+
+## rad1-2612270004f09-028
+- Image rocov2-train-040208: Chu A et al. (2018), CC BY, via PubMed Central (PMC6029738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029738>. Published caption: "Computed tomography (CT) scan of the thorax showing ground glass infiltrate in the right lower lobe (red arrow)"
+
+## rad1-2612270004f09-031
+- Image rocov2-train-022454: Jearsirikul T et al. (2021), CC BY, via PubMed Central (PMC8462478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8462478>. Published caption: "Chest radiograph showing multiple, round, variably sized masses scattering in both lungs, compatible with pulmonary metastasis."
+
+## rad1-2612270004f09-033
+- Image rocov2-valid-007222: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9352445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9352445>. Published caption: "PET-CT scan showing the hypermetabolic nodule with a SUV of 5.7, concerning for a possible primary pulmonary malignancy."
+
+## rad1-2612270004f09-037
+- Image rocov2-valid-003141: Sugg K et al. (2022), CC BY, via PubMed Central (PMC9386329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386329>. Published caption: "Core needle biopsy (CT-guided) of the right lung mass (arrow)."
+
+## rad1-2612270004f09-041
+- Image rocov2-train-056686: Daga BV et al. (2009), CC BY, via PubMed Central (PMC2797742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2797742>. Published caption: "Axial CT scan of the neck shows the caudal (distal) end of the lesion (arrow), extending into the superior mediastinum, and its relation to the thymus"
+
+## rad1-2612270004f09-068
+- Image rocov2-train-050346: Sutcliffe RP et al. (2007), CC BY, via PubMed Central (PMC2194669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2194669>. Published caption: "Oesophageal thickening and intraluminal mass seen on computed tomograghy (lung windows)."
+
+## rad1-2612270004f09-069
+- Image rocov2-train-050625: Silverman AL et al. (2020), CC BY, via PubMed Central (PMC7197363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7197363>. Published caption: "CXR: Coarsening of interstitial lung markings with reticulonodular opacities scattered throughout the lung fields bilaterally"
+
+## rad1-2612270004f09-073
+- Image rocov2-train-039980: Kameda T et al. (2014), CC BY, via PubMed Central (PMC4105106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4105106>. Published caption: "A chest X-ray taken on admission. The chest X-ray image indicated narrowing of the trachea (arrows)."
+
+## rad1-2612270004f09-077
+- Image rocov2-train-049779: Khalid S et al. (2018), CC BY, via PubMed Central (PMC6141060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6141060>. Published caption: "Computed tomography (CT) scan of the chest showing the anterior mediastinal mass"
+
+## rad1-2612270004f09-078
+- Image rocov2-train-019328: Salamo RM et al. (2018), CC BY, via PubMed Central (PMC6159143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159143>. Published caption: "Sagittal CECT demonstrating a large amount of pneumomediastinum in the middle mediastinum with apparent discontinuity of the posterior esophageal wall. CECT, contrast-enhanced CT."
+
+## rad1-2612270004f09-089
+- Image rocov2-train-009048: Chopra A et al. (2015), CC BY, via PubMed Central (PMC4325218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4325218>. Published caption: "CT scan, representative cut showing b/l ground glass opacities with septal thickening from acute lung injury."
+
+## rad1-2612270004f09-092
+- Image rocov2-train-052506: Kukwa W et al. (2014), CC BY, via PubMed Central (PMC4114646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4114646>. Published caption: "Computed tomography scan of the chest in axial section showing metastatic lesions."
+
+## rad1-2612270004f09-093
+- Image rocov2-test-004670: Ramdani H et al. (2022), CC BY, via PubMed Central (PMC9123384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123384>. Published caption: "Chest x-rays of the patient, a 14-year-old girl, showed bilateral rounded nodules with cannonball appearance (arrows), highly evocative of pulmonary metastases."
+
+## rad1-2612270004f09-095
+- Image rocov2-train-011944: Shaikhrezai K et al. (2011), CC BY, via PubMed Central (PMC3072318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3072318>. Published caption: "ICD (arrows) penetrating the lung parenchyma."
+
+## rad1-2612270004f09-100
+- Image rocov2-train-019455: Baba M et al. (2015), CC BY, via PubMed Central (PMC4449963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4449963>. Published caption: "Dense nodule in the right lower lobe measuring 17 × 13 mm."

@@ -2725,3 +2725,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-089
 - Image rocov2-train-047277: Mazek H et al. (2016), CC BY, via PubMed Central (PMC4861776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4861776>. Published caption: "MRI with fast fluid-attenuated inversion showing hyperintensity at bilateral thalamic areas."
+
+## rad1-2612270004f09-001
+- Image rocov2-valid-006771: Kamath S et al. (2022), CC BY, via PubMed Central (PMC8869280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8869280>. Published caption: "Non-Contrast CT of the brain, axial view. This image shows bilateral calcification of the basal ganglia."
+
+## rad1-2612270004f09-005
+- Image rocov2-test-006154: Hooper MJ et al. (2022), CC BY, via PubMed Central (PMC9188744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9188744>. Published caption: "Initial MRI of the brain taken early in the patient’s hospital stay. Multiple areas of hyperintensity were noted but without significant mass effect."
+
+## rad1-2612270004f09-007
+- Image rocov2-train-046674: Ojha N et al. (2020), CC BY, via PubMed Central (PMC7505636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505636>. Published caption: "MRI brain without contrast showing age-related mild volume loss(upper blue arrow) and prominent ventricles(lower black arrow)."
+
+## rad1-2612270004f09-016
+- Image rocov2-train-011855: Watanabe T et al. (2010), CC BY, via PubMed Central (PMC2997228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2997228>. Published caption: "Gadolinium-enhaced T1-weighted MR image of the brain demonstrating an enhancing mass with diffuse infiltration into the clivus and petrous bone"
+
+## rad1-2612270004f09-024
+- Image rocov2-valid-001900: Puglisi V et al. (2022), CC BY, via PubMed Central (PMC8953299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8953299>. Published caption: "Sagittal brain computed tomography scan showing a giant mass lesion (>5.5 cm diameter) expanding upward to the suprasellar cistern and to the third ventricle, over-running the sphenoid sinus, and with lateral invasion of the cavernous sinus."
+
+## rad1-2612270004f09-079
+- Image rocov2-test-003432: Bal SK et al. (2022), CC BY, via PubMed Central (PMC8784707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8784707>. Published caption: "Radiograph of the lateral aspect of the calvarium. The radiograph of the lateral aspect of the calvarium demonstrates characteristic “salt and pepper” lesions with a granular appearance."
+
+## rad1-2612270004f09-084
+- Image rocov2-valid-006960: Hosoe T et al. (2022), CC BY, via PubMed Central (PMC9229462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9229462>. Published caption: "Computed tomography images of the head. Images of the whole brain indicated hypoxic encephalopathy"
+
+## rad1-2612270004f09-086
+- Image rocov2-test-002818: Sharma N et al. (2022), CC BY, via PubMed Central (PMC8878572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8878572>. Published caption: "T2-weighted magnetic resonance image showing bilateral symmetric signal abnormality involving the caudate and putamen (blue arrows)."

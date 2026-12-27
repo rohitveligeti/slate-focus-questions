@@ -3103,3 +3103,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-081
 - Image rocov2-train-020107: Abass K et al. (2008), CC BY, via PubMed Central (PMC2577109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577109>. Published caption: "MRI of the left thigh revealed extension of inflammation along the fascial plains."
+
+## rad1-2612270004f09-006
+- Image rocov2-train-005576: Sezgin B et al. (2008), CC BY, via PubMed Central (PMC2763739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763739>. Published caption: "Fusiform, expansive heterogenous material filling the diaphysis of the fourth metacarpal bone describing spina ventosa"
+
+## rad1-2612270004f09-010
+- Image rocov2-train-022735: Valk J et al. (2020), CC BY, via PubMed Central (PMC7746131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746131>. Published caption: "Figure 1: PA radiograph of left hand revealing the radiopaque lesion on the ulnar aspect of the third digit, centered at the PIP joint."
+
+## rad1-2612270004f09-012
+- Image rocov2-train-010952: Nagasawa H et al. (2010), CC BY, via PubMed Central (PMC2853795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853795>. Published caption: "Anteroposterior radiogram of the distal phalanx of the little finger shows distension and thinning of the cortex around a radiolucent lesion."
+
+## rad1-2612270004f09-020
+- Image rocov2-train-026666: Keles-Celik N et al. (2017), CC BY, via PubMed Central (PMC5786346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5786346>. Published caption: "Lateral radiograph of the foot that demonstrates os supranaviculare (white arrow)"
+
+## rad1-2612270004f09-032
+- Image rocov2-train-036983: Martin B et al. (2016), CC BY, via PubMed Central (PMC6243343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243343>. Published caption: "Coronal proton density fat saturation MRI [repetition time (TR) = 4500/echo time (TE) = 32.18] of the left knee showing high signal around the tibiofibular ligament complex (thin arrow) and lateral translation of the fibular head (thick arrow)."
+
+## rad1-2612270004f09-042
+- Image rocov2-train-054139: Vanhegan IS et al. (2012), CC BY, via PubMed Central (PMC3539348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3539348>. Published caption: "Ultrasound appearance of fluid collection lying anterior to extensor mechanism of right knee."
+
+## rad1-2612270004f09-048
+- Image rocov2-train-054102: Botwin A et al. (2018), CC BY, via PubMed Central (PMC6219867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6219867>. Published caption: "Posteroanterior Radiograph of the Chest.Non-aggressive periarticular sclerotic lesions (yellow arrows) are visualized at the bilateral glenohumeral joints."
+
+## rad1-2612270004f09-070
+- Image rocov2-train-056613: Uwagbale E et al. (2021), CC BY, via PubMed Central (PMC8212848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212848>. Published caption: "Bone scan showing multiple areas of increased uptake. The arrow points to increased uptake in T12."
+
+## rad1-2612270004f09-080
+- Image rocov2-train-001844: Malaty S et al. (2021), CC BY, via PubMed Central (PMC7834836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834836>. Published caption: "Periosteal thickening involving the metacarpals, proximal phalanges, distal radius, and ulna."
+
+## rad1-2612270004f09-081
+- Image rocov2-train-029278: Kaissi AA et al. (2015), CC BY, via PubMed Central (PMC4625807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4625807>. Published caption: "Lower limb standing radiograph showed a hypoplastic iliac bones, severe coxa valga, associated moderate subluxation of the hip because of incomplete development of the acetabulae with over-tubulation of the long bones."
+
+## rad1-2612270004f09-098
+- Image rocov2-train-056202: MacLean S et al. (2013), CC BY, via PubMed Central (PMC3964674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3964674>. Published caption: "Plain lateral x-ray of the knee showing prepatellar soft tissue swelling; no obvious bony lesion"
