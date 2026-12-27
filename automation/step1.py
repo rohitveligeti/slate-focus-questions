@@ -97,7 +97,7 @@ def uses(fact, B, led, skip=None):
     return n
 
 def pick(jobs, n, match=None):
-    """jobs: list of (W, area or None). All folders are claimed in one commit. Groups of the same diagnosis stay together, so one checked fact can serve up to 3 questions."""
+    """jobs: list of (W, area or None). All folders are claimed in one commit. """
     for W, _ in jobs:
         if W.exists() and any(W.iterdir()): sys.exit(f"{W} is not empty. Use a new folder.")
     runs = [now().strftime("%y%m%d%H%M") + uuid.uuid4().hex[:6] for _ in jobs]; got = []
@@ -106,20 +106,22 @@ def pick(jobs, n, match=None):
         for q in sources():
             if q["source"] in led or not q["caption"] or (match and not re.search(match, q["answer"], re.I)): continue
             T[1 if VAGUE.search(q["answer"]) else 0][norm(q["answer"])].append(q)
-        G = []
         for t in T:
-            L = []
-            for g in t.values():
-                rnd.shuffle(g); L += [g[k:k + LIMIT] for k in range(0, len(g), LIMIT)]
-            rnd.shuffle(L); G += L
+            for g in t.values(): rnd.shuffle(g)
+        def scan(q):
+            v = q["view"].lower(); return next((m for m, r in (("ultrasound", "ultrasound|echo|sonogr|doppler"), ("angiogram", "angiogra|venogra"), ("mri", "mri|mr "), ("nuclear", r"\bpet|scintigra|bone scan"), ("ct", r"\bct\b"), ("xray", "x-ray|radiograph|swallow|barium|contrast study|urogra")) if re.search(r, v)), "other")
         for (W, area), run in zip(jobs, runs):
-            C = []; seen = set()
-            for g in G:
-                if len(C) >= n: break
-                k = [q for q in g if not area or q["area"] == area][:n - len(C)]
-                if not k or norm(k[0]["answer"]) in seen: continue
-                seen.add(norm(k[0]["answer"])); C += k
-                for q in k: g.remove(q)
+            # A folder holds one kind of scan of one area and different diagnoses, so its questions can form matched sets.
+            C = []
+            for t in T:
+                kinds = collections.Counter(scan(q) for g in t.values() for q in g if not area or q["area"] == area)
+                while kinds and len(C) < n:
+                    kind = C and scan(C[0]) in kinds and scan(C[0]) or rnd.choices(list(kinds), list(kinds.values()))[0]; keys = list(t); rnd.shuffle(keys)
+                    for k in keys:
+                        if len(C) >= n: break
+                        q = next((q for q in t[k] if scan(q) == kind and (not area or q["area"] == area)), None)
+                        if q and not any(norm(q["answer"]) == norm(x["answer"]) for x in C): t[k].remove(q); C.append(q)
+                    kinds.pop(kind)
             got.append(C)
             if C: dump(LED / f"{run}.json", {"run": run, "state": "working", "started": now().isoformat(timespec="seconds"), "questions": {q["source"]: {"status": "claimed"} for q in C}})
         if not any(got): sys.exit("NO SOURCE QUESTIONS LEFT for this choice.")
