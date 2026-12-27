@@ -4,6 +4,8 @@
   step1.py round DIR --plan chest=4,spine=2 [--n 15]   the same for many writers at once, in DIR/chest-01 and so on
   step1.py facts WORDS...           search the shared bank of checked facts (shows how often each was used)
   step1.py build W                  check questions.json and unusable.txt, save new facts to the shared bank
+  step1.py screen OUT W [W...]      before the real test: folders for text-only screeners (OUT/screenN)
+  step1.py feedback OUT             write W/guessed.txt: what the screener guessed and why, so the writer can fix it
   step1.py blind OUT W [W...]       make blind-test (OUT/testN), text-only (OUT/textN) and fact-review (OUT/reviewN) folders
   step1.py grade OUT                apply the bar, write graded.json in each W, print the pass rate
   step1.py publish W [W...]         add the passed questions, record every source question, push
@@ -191,6 +193,23 @@ def build(W):
                 if x["id"] not in have: f.write(json.dumps(x, ensure_ascii=False) + "\n")
     dump(SHARED / "pending" / f"{S['run']}.json", [q["fact_id"] for q in Q]); dump(W / "built.json", {"questions": Q, "bad": bad}); print(f"BUILT {len(Q)} questions, {len(bad)} unusable, {len(new)} new facts")
 
+def screen(OUT, Ws, size=90):
+    if OUT.exists(): sys.exit(f"{OUT} exists. Use a new folder.")
+    L = [(str(W), q) for W in Ws for q in load(W / "built.json")["questions"]]; random.Random(str(OUT)).shuffle(L); n = max(1, round(len(L) / size)); M = {}
+    task = [" ".join(l.lstrip("> ") for l in b.splitlines()) for b in re.findall(r"(?:^>.*\n?)+", (ROOT / "automation/STEP1.md").read_text("utf-8"), re.M)][0]
+    for g in range(n):
+        B = []
+        for j, (W, q) in enumerate(L[g::n]): k = f"s{g}-{j:02d}"; M[k] = [W, q["i"]]; B.append({"id": k, "question": q["question"], "options": q["options"]})
+        d = OUT / f"screen{g}"; dump(d / "blind.json", B); (d / "TASK.txt").write_text(task.replace("FOLDER", str(d)) + "\n", "utf-8")
+    dump(OUT / ".key/map.json", M); print(f"{len(L)} questions, {n} screen folders in {OUT}")
+def feedback(OUT):
+    M = load(OUT / ".key/map.json"); A = {a["id"]: a for f in OUT.glob("screen*/text_answers.json") for a in load(f)}; by = collections.defaultdict(list); bad = 0
+    for k, (W, i) in M.items():
+        q = next(q for q in load(pathlib.Path(W) / "built.json")["questions"] if q["i"] == i); a = A.get(k); by[W]
+        if a and a["answer"] == q["correctIndex"]: bad += 1; by[W].append(f"{i} | guessed at {a['confidence']}% | {a.get('hint', '')}")
+    for W, L in by.items(): (pathlib.Path(W) / "guessed.txt").write_text("\n".join(L) + "\n", "utf-8")
+    print(f"{bad} of {len(A)} guessed from the text ({len(M) - len(A)} unanswered)")
+
 UNLOCK = '''#!/usr/bin/env python3
 """python3 unlock.py testN   Freezes the text-only answers, then unpacks the images."""
 import json, pathlib, sys, zipfile
@@ -213,7 +232,7 @@ def blind(OUT, Ws, size=40):
                 B.append({"id": k, "question": q["question"], "options": q["options"]}); F = bank()[q["fact_id"]]
                 R.append({"id": k, "published_caption": c["caption"], "question": q["question"], "options": q["options"], "key": q["answer"], "explanation": q["explanation"], "tested_fact": F["fact"], "source": f"{F['source']} <{F['url']}>"})
         dump(d / "blind.json", B); dump(OUT / f"text{g}" / "blind.json", B); dump(r / "review.json", R)
-    P = [" ".join(l.lstrip("> ") for l in b.splitlines()) for b in re.findall(r"(?:^>.*\n?)+", (ROOT / "automation/STEP1.md").read_text("utf-8"), re.M)]  # tester, text-only tester, reviewer
+    P = [" ".join(l.lstrip("> ") for l in b.splitlines()) for b in re.findall(r"(?:^>.*\n?)+", (ROOT / "automation/STEP1.md").read_text("utf-8"), re.M)][1:]  # tester, text-only tester, reviewer
     for t, x in zip(("test", "text", "review"), P):
         for g in range(n): (OUT / f"{t}{g}" / "TASK.txt").write_text(x.replace("FOLDER", str(OUT / f"{t}{g}")).replace("OUT/unlock.py testN", f"{OUT}/unlock.py test{g}") + "\n", "utf-8")
     (OUT / "unlock.py").write_text(UNLOCK); dump(OUT / ".key/map.json", M); print(f"{len(L)} questions, {n} test and {n} review folders in {OUT}")
@@ -290,7 +309,7 @@ def verify():
     print("\n".join(E[:40]) or f"VERIFIED FILES: {n} Step 1 questions, ids unique, images present, live catalog matches")
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("cmd", choices=["pick", "round", "facts", "build", "blind", "grade", "publish", "progress", "verify"]); ap.add_argument("args", nargs="*"); ap.add_argument("--n", type=int, default=14); ap.add_argument("--area", choices=AREAS); ap.add_argument("--match"); ap.add_argument("--plan"); a = ap.parse_args(); P = [pathlib.Path(x).resolve() for x in a.args]
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("cmd", choices=["pick", "round", "facts", "build", "screen", "feedback", "blind", "grade", "publish", "progress", "verify"]); ap.add_argument("args", nargs="*"); ap.add_argument("--n", type=int, default=14); ap.add_argument("--area", choices=AREAS); ap.add_argument("--match"); ap.add_argument("--plan"); a = ap.parse_args(); P = [pathlib.Path(x).resolve() for x in a.args]
     if a.cmd == "pick": pick([(P[0], a.area)], a.n, a.match)
     elif a.cmd == "round": pick([(P[0] / f"{x}-{k:02d}", x) for x, c in (t.split("=") for t in a.plan.split(",")) for k in range(1, int(c) + 1) if x in AREAS], a.n, a.match)
     elif a.cmd == "facts":
@@ -298,6 +317,8 @@ if __name__ == "__main__":
         for x in B.values():
             if all(t in norm(x["dx"] + " " + x["fact"] + " " + x["answer"]) for t in T): print(f"{x['id']} [{x['angle']}, used {uses(x, B, led, "-")}] {x['fact']} ANSWER: {x['answer']} <{x['url']}>")
     elif a.cmd == "build": build(P[0])
+    elif a.cmd == "screen": screen(P[0], P[1:])
+    elif a.cmd == "feedback": feedback(P[0])
     elif a.cmd == "blind": blind(P[0], P[1:])
     elif a.cmd == "grade": grade(P[0])
     elif a.cmd == "publish": publish(P)

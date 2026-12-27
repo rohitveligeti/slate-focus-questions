@@ -38,12 +38,29 @@ Keep any helper script inside your own `W`, never in `/tmp`, because other write
 - **Keep the explanation short too**: `why` at most two sentences, `shows` one, each `why` for a wrong option one.
 - **The image must be needed. This is the main way questions fail.** In the first pilot, testers with no image picked the right answer 70% of the time. The stem must fit all five options equally until the image is seen. Leave out risk factors, classic ages, telltale signs and labs, and the name of the finding. Do not describe what the image shows.
 - **Make each wrong option the true answer for a different diagnosis that the stem also allows**, so a student who misreads the image has a wrong option to pick.
-- **The right answer must not be the best guess from the text.** Cover the image and rank the options by how common or how expected each is for that stem. If the right one comes first, change the stem or add a more expected wrong option, such as the classic cause of that symptom. Do not let the right option stand out by being more specific, more on topic for the body part, or the only one that matches the scan type or an arrow.
+- **The right answer must not be the best guess from the text.** Do the swap test: for each of the five options, name a different finding on this kind of scan that would make that option right with the same stem. If you cannot do it for all five, the stem leaks. Then rank the options by how expected each is for the stem. The right one must come third or lower. If it does not, use a complaint that fits the wrong options better, or add a wrong option that is the classic cause of that complaint.
+- **Ask in neutral words.** Do not let the question describe the finding. Leaks seen in testing:
+  - "mid-back pain. How does the disease reach the spine?" (says it is a spinal infection)
+  - "leg swelling. What started his kidneys' sodium retention?" (points to cirrhosis)
+  - "What lines the tubes at the arrows?" (says airway)
+  - "locked knee. Which muscle inserts on the bone out of place?" (only one muscle is at the knee cap)
+  - Better: "What best explains the finding?", "What would a biopsy show?", "Which is most closely linked to this finding?", with options that belong to five different findings a doctor could expect on that scan.
+- Anatomy questions leak most (over half were guessed). The options must all lie in the region of the complaint, each tied to a different structure that could be the abnormal one.
 - Only one option may be true of the diagnosis in the image. Check each wrong option against it.
 - The question asks for the second step and never for the diagnosis or its management. The stem must not say "this fracture" or "this tumor" if that narrows the options.
 - The diagnosis is the one in the caption. Never add a detail (stage, cause, cell type) that the caption does not give. If the fact holds only for a subtype, the caption must name it. A cause named only in the article does not count, and if the article contradicts the caption, mark the question `caption-mismatch`. Invented age, sex and side must fit the image and caption.
 - Options are the same kind of thing and similar in length, at most 40 characters. The right one is not the longest.
 - Plain, original wording. Never copy from UWorld, NBME, First Aid, AMBOSS or any other bank.
+
+## Screen (main chat)
+In the first big round only 34% passed, because testers guessed over half the answers from the text. So screen before the real test:
+
+    python3 automation/step1.py screen SOUT W1 W2 ...        # start one fresh agent per SOUT/screenN with its TASK.txt
+    python3 automation/step1.py feedback SOUT                # writes guessed.txt in each W
+
+> You are an expert test-taker. The images of this USMLE Step 1 style test failed to load. Open only FOLDER/blind.json. From the text alone, pick the most likely option for every question, using any hint in the wording, base rates and how the options differ. Guess when you must. Write FOLDER/text_answers.json: an array of {"id", "answer" (0-based option index), "confidence" (0-100, honest: 20 is a pure guess), "hint" (under 15 words: what in the stem or options pointed to your choice)}. Keep any helper script inside FOLDER. Reply only with the number written.
+
+Then send each writer back to fix the questions listed in its `guessed.txt`, and build again. The real test below uses fresh agents that know nothing of the screen.
 
 ## Test (main chat)
 
