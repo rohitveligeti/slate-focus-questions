@@ -1261,3 +1261,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-096
 - Image rocov2-train-026044: Almedaifer SF et al. (2018), CC BY, via PubMed Central (PMC6338410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6338410>. Published caption: "Frog-leg lateral radiograph. The radiograph showed bilateral SCFE with valgus deformity. The right and left femoral neck-shaft angles measured 154.3 and 148.2 degrees, respectively.SCFE: slipped capital femoral epiphysis"
+
+## rad1-2612270148433-074
+- Image rocov2-train-031159: Pickett AT et al. (2019), CC BY, via PubMed Central (PMC6649879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6649879>. Published caption: "Left lateral view from the cranial X-ray series. Blue arrow depicts the presence of Wormian bone in the anterior fontanelle."
+
+## rad1-2612270148433-084
+- Image rocov2-train-003909: Yu X et al. (2020), CC BY, via PubMed Central (PMC7562827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562827>. Published caption: "Patient E underwent uneventful Epicutaneo cava catheter (ECC) insertion, but several hours after ECC infusion, the routine postoperative chest X-ray showed that the tip was too deep."

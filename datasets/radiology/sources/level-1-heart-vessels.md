@@ -6823,3 +6823,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-100
 - Image rocov2-train-004726: Mir WAY et al. (2021), CC BY, via PubMed Central (PMC8389860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389860>. Published caption: "Transverse section of CT pelvis showing compression of the left common iliac vein (black arrow) by the right common Iliac artery (red arrow) in the pelvis.CT: computed tomography"
+
+## rad1-2612270148433-039
+- Image rocov2-train-028977: Topyła-Putowska W et al. (2021), CC BY, via PubMed Central (PMC8348437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8348437>. Published caption: "D-sign, enlarged right ventricle, ventricular septum displaced towards LV. 2D-TTE, short-axis view (SAX). LV: left ventricle; 2D-TTE: two-dimensional transthoracic echocardiography."
+
+## rad1-2612270148433-041
+- Image rocov2-train-045309: Di J et al. (2014), CC BY, via PubMed Central (PMC4251359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4251359>. Published caption: "Diffuse small artery calcification of lower legs."
+
+## rad1-2612270148433-048
+- Image rocov2-train-024804: Esmail H et al. (2016), CC BY, via PubMed Central (PMC5050014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5050014>. Published caption: "Method for determining Cardiothoracic Ratio.Digital Posterior-Anterior Chest Radiograph (CXR) with maximal cardiac diameter in red and maximal thoracic diameter in green. Cardiothoracic ratio (CTR) is 0.57."
+
+## rad1-2612270148433-059
+- Image rocov2-valid-001929: Ushioda R et al. (2022), CC BY, via PubMed Central (PMC8784176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8784176>. Published caption: "Transthoracic echocardiogram. A well-defined densely calcified mass noted on the anterior mitral leaflet in the apical four-chamber view."
+
+## rad1-2612270148433-078
+- Image rocov2-train-041174: Annunziata F et al. (2019), CC BY, via PubMed Central (PMC6584787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6584787>. Published caption: "Angiography showing an aberrant artery originating from the celiac trunk to the right lower lobe."
+
+## rad1-2612270148433-080
+- Image rocov2-valid-005535: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "TEE findings noted mitral valve vegetations on the lateral posterior P2 segment (red arrow) and severe mitral regurgitation with systolic reversal of the right pulmonary vein."
+
+## rad1-2612270148433-083
+- Image rocov2-train-030542: Fu F et al. (2015), CC BY, via PubMed Central (PMC4406020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4406020>. Published caption: "Coronary angiography. The entire coronary arterial circulation is supplied by a single right coronary artery (RCA) arising from the right sinus of Valsalva."
+
+## rad1-2612270148433-086
+- Image rocov2-train-015191: Mohapatra M et al. (2012), CC BY, via PubMed Central (PMC3485908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485908>. Published caption: "CT angiography axial image depicts smaller calibre right pulmonary artery (arrow head), normal calibre left pulmonary artery (thin arrow), main pulmonary artery (MPA)."
+
+## rad1-2612270148433-089
+- Image rocov2-train-051765: Sabade S et al. (2010), CC BY, via PubMed Central (PMC2933485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933485>. Published caption: "Transthoracic 2D echo: parasternal long axis view showing Cor–triatriatum"
+
+## rad1-2612270148433-097
+- Image rocov2-train-013522: Khanna M et al. (2013), CC BY, via PubMed Central (PMC3879513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3879513>. Published caption: "Angiogram showing the aberrant right subclavian artery originating distal to the left subclavian artery, coursing toward the right upper extremity (red arrows)."
+
+## rad1-2612270148433-098
+- Image rocov2-test-007347: Aguilar-Gallardo JS et al. (2022), CC BY, via PubMed Central (PMC9123346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123346>. Published caption: "Chest X-ray. Enlarged cardiac silhouette corresponding to a “water bottle sign”"

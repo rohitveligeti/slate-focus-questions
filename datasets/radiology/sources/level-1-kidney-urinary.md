@@ -3499,3 +3499,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-094
 - Image rocov2-train-008762: Nakamaru R et al. (2019), CC BY, via PubMed Central (PMC6787834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6787834>. Published caption: "Abdominal computed tomography scan showed an approximate 13 mm left adrenal mass (red arrow)"
+
+## rad1-2612270148433-018
+- Image rocov2-train-007278: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Hypospadiac type of partial urethral duplication (Effmann type IIA2) in a 12-year-old boy with a history of a double urinary stream. An oblique VCUG image reveals two separate meati, two incomplete urethral channels joining at the posterior urethra. The ventra"
+
+## rad1-2612270148433-043
+- Image rocov2-test-002270: Sanford DI et al. (2022), CC BY, via PubMed Central (PMC9419541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419541>. Published caption: "Computerized tomography scan of the abdomen and pelvis with contrast.Showing enlarged, heterogeneous left testicular mass measuring 7.0 × 6.0 cm."
+
+## rad1-2612270148433-046
+- Image rocov2-train-044676: El-Ghazzawy OS et al. (2020), CC BY, via PubMed Central (PMC7413569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7413569>. Published caption: "Axial image showing persistence of right para-renal fluid collection"
+
+## rad1-2612270148433-058
+- Image rocov2-test-007369: Alyami A et al. (2021), CC BY, via PubMed Central (PMC8526077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526077>. Published caption: "Retrograde urethrogram shows outpouching along the ventral aspect of the anterior urethra"
+
+## rad1-2612270148433-061
+- Image rocov2-train-038219: Šoštarič K et al. (2021), CC BY, via PubMed Central (PMC8451527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451527>. Published caption: "PET-CT whole body MIP after two months of treatment. The arrow is showing a dilated left ureter.PET-CT: positron emission tomography-computed tomography; MIP: maximum intensity projection"
+
+## rad1-2612270148433-100
+- Image rocov2-test-002742: Liu C et al. (2022), CC BY, via PubMed Central (PMC8966176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8966176>. Published caption: "Selective angiography showed a 2 cm filling defect at the initiation site of the left renal vein"

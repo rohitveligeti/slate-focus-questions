@@ -11605,3 +11605,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-091
 - Image rocov2-train-024281: Cabral Correia P et al. (2017), CC BY, via PubMed Central (PMC5690396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690396>. Published caption: "Magnetic resonance cholangiopancreatography showing intrahepatic biliary ectasia (arrow)."
+
+## rad1-2612270148433-004
+- Image rocov2-train-001046: Almas T et al. (2020), CC BY, via PubMed Central (PMC7455375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455375>. Published caption: "A sagittal CT scan (abdomen and pelvis) depicting an exorbitant mass (arrow) compressing the surrounding abdominal structures."
+
+## rad1-2612270148433-006
+- Image rocov2-train-028891: Nuño-Guzmán CM et al. (2012), CC BY, via PubMed Central (PMC3268705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268705>. Published caption: "Protrusion of the left hepatic lobe (arrow heads) through the abdominal wall defect (arrow) on axial view of computed tomography."
+
+## rad1-2612270148433-008
+- Image rocov2-train-041271: Mashoori N et al. (2012), CC BY, via PubMed Central (PMC3954308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954308>. Published caption: "Mesenteric mass"
+
+## rad1-2612270148433-011
+- Image rocov2-train-034781: Gomes DC et al. (2017), CC BY, via PubMed Central (PMC5622839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622839>. Published caption: "Coronal CT scan with contrast, demonstrating vascular encasement within the mesenteric lesion"
+
+## rad1-2612270148433-015
+- Image rocov2-train-058626: Hooft N et al. (2015), CC BY, via PubMed Central (PMC4503585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4503585>. Published caption: "Esophagram showing classic “bird's beak” tapering with distal narrowing of the esophagus at the gastroesophageal junction with hang-up of contrast."
+
+## rad1-2612270148433-019
+- Image rocov2-train-054449: El Khoury M et al. (2017), CC BY, via PubMed Central (PMC5494411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494411>. Published caption: "Chest X‐ray showing a calcified lesion in the right upper quadrant of the abdomen."
+
+## rad1-2612270148433-021
+- Image rocov2-train-032326: Naumeri F et al. (2018), CC BY, via PubMed Central (PMC6041548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6041548>. Published caption: "Ingested nail seen on X Ray erect abdomen."
+
+## rad1-2612270148433-027
+- Image rocov2-train-053163: Ahmed M et al. (2019), CC BY, via PubMed Central (PMC6502284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6502284>. Published caption: "Computed tomography (CT) scan abdomen.Stomach (blue arrow). None enhancing mass (red arrow)."
+
+## rad1-2612270148433-037
+- Image rocov2-train-026370: Heikkila AJ et al. (2011), CC BY, via PubMed Central (PMC3132325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3132325>. Published caption: "Axial 5 mm CT slice, at the level of the renal hilum, demonstrating dense omental caking, high density fluid with increased omental vascularity."
+
+## rad1-2612270148433-042
+- Image rocov2-train-058292: Upadhyaya EV et al. (2009), CC BY, via PubMed Central (PMC2740069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740069>. Published caption: "Lateral view X-ray showing double coin in upper esophagus."
+
+## rad1-2612270148433-044
+- Image rocov2-train-041109: Hakyemez IN et al. (2012), CC BY, via PubMed Central (PMC3375743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375743>. Published caption: "Axial CT scan at late arterial phase demonstrates multiple noduler non-enhancing hypodense lesions (arrows), distributed within periportal areas, in hepatic segments 5 and 6."
+
+## rad1-2612270148433-047
+- Image rocov2-valid-000460: Thapa S et al. (2022), CC BY, via PubMed Central (PMC9136593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9136593>. Published caption: "Abdominal X‐ray showing distended jejunal loops"
+
+## rad1-2612270148433-052
+- Image rocov2-valid-004248: Cheema AY et al. (2022), CC BY, via PubMed Central (PMC9587337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587337>. Published caption: "CT scan showing diffuse long segment mucosal thickening in the distal ileum, which extended over more than 12 cm.Arrow shows several enlarged lymph nodes on the right side of the bowel."
+
+## rad1-2612270148433-053
+- Image rocov2-test-003111: Menakuru SR et al. (2021), CC BY, via PubMed Central (PMC8802664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802664>. Published caption: "A CT scan of the chest reveals massive confluent lymphadenopathy in the mesentery"
+
+## rad1-2612270148433-054
+- Image rocov2-train-052061: Larentzakis A et al. (2008), CC BY, via PubMed Central (PMC2561010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2561010>. Published caption: "CT-scan of the abdomen: This image shows an umbilical mass measured 3 cm, with indefinite margins."
+
+## rad1-2612270148433-055
+- Image rocov2-train-029558: Siderits R et al. (2012), CC BY, via PubMed Central (PMC3502795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502795>. Published caption: "Apple core lesion in small bowel, see circle (computed tomography)."
+
+## rad1-2612270148433-057
+- Image rocov2-train-011345: Khan YA et al. (2014), CC BY, via PubMed Central (PMC4090815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090815>. Published caption: "Figure 1: CT scan abdomen showing dilated fluid filled bowel loops with a heterogeneous mass in the small bowel lumen with spongiform appearance."
+
+## rad1-2612270148433-063
+- Image rocov2-train-030705: Kabbage L et al. (2017), CC BY, via PubMed Central (PMC5724728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5724728>. Published caption: "Abdominal CT: heterogeneous hepatic masse misdiagnosed as GIST"
+
+## rad1-2612270148433-067
+- Image rocov2-train-049143: Engin G et al. (2007), CC BY, via PubMed Central (PMC2164961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2164961>. Published caption: "Abdominal CT image of slightly more distal of figure 3 shows multiple, homogenous or central necrotic (black arrows) or calcific (white arrow) masses invaded to the small bowel mesentery and left ureter (arrowhead)."
+
+## rad1-2612270148433-069
+- Image rocov2-train-027850: Upadhyay J et al. (2014), CC BY, via PubMed Central (PMC4138934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4138934>. Published caption: "CT scan of the abdomen and pelvis with oral and intravenous contrast showing bilateral adrenal enlargement (black arrows)."
+
+## rad1-2612270148433-070
+- Image rocov2-valid-008980: Khazindar AR (2022), CC BY, via PubMed Central (PMC8936510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8936510>. Published caption: "Coronal CT image of the abdomen and pelvis without contrast. There is around 1 cm appendicolith seen at the appendices orifice with consequent dilatation of the residual appendix. The diameter of the residual appendix measures about 1.1 X 2 cm. The residual ap"
+
+## rad1-2612270148433-072
+- Image rocov2-train-028831: Piachas A et al. (2021), CC BY, via PubMed Central (PMC8190684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190684>. Published caption: "Abdominal radiograph showing an ossified mass projecting at the right paraspinal area (arrows)"
+
+## rad1-2612270148433-079
+- Image rocov2-train-055003: Spiro A et al. (2020), CC BY, via PubMed Central (PMC7533747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533747>. Published caption: "CT scan showing a 2.6 cm left adrenal mass."
+
+## rad1-2612270148433-082
+- Image rocov2-valid-006400: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Abdominal x-ray with distended gastric outline (blue arrows).Ring-shaped calcification can be seen in the right upper quadrant of the abdomen (red arrow). L: left."
+
+## rad1-2612270148433-088
+- Image rocov2-test-002230: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8782632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782632>. Published caption: "CT scan of the abdomen, lung window level.Blue arrow: Pockets of free air seen on lung window."

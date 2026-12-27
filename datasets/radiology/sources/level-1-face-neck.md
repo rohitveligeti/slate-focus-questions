@@ -5173,3 +5173,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-099
 - Image rocov2-train-022795: Sargar K (2013), CC BY, via PubMed Central (PMC3770022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770022>. Published caption: "Computed tomography of the neck shows heterogeneously enhancing hypodense mass in left carotid space causing splaying of carotid bifurcation."
+
+## rad1-2612270148433-002
+- Image rocov2-train-059100: Tsukahara K et al. (2013), CC BY, via PubMed Central (PMC3686065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3686065>. Published caption: "CT findings. The left sphenoid sinus shows a soft tissue shadow without bone damage."
+
+## rad1-2612270148433-007
+- Image rocov2-train-010228: Gallego L et al. (2013), CC BY, via PubMed Central (PMC3606738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606738>. Published caption: "Axial CT image showing an infiltrative mass in the left maxillary region with destruction of the maxillary bone anteriorly wall, invading skin."
+
+## rad1-2612270148433-010
+- Image rocov2-valid-009361: Piątkowski J et al. (2022), CC BY, via PubMed Central (PMC9336062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336062>. Published caption: "Axial T2-weighted MRI image post right total parotidectomy presenting a standard view of the post-operative site with one remaining lesion in the superficial lobe of the left parotid gland"
+
+## rad1-2612270148433-013
+- Image rocov2-train-017203: Pinto AS et al. (2016), CC BY, via PubMed Central (PMC5071551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5071551>. Published caption: "Panoramic radiograph: radiolucid image of right mandibular body and ramus, with involvement of the included tooth #47."
+
+## rad1-2612270148433-016
+- Image rocov2-train-054347: Nasra K et al. (2020), CC BY, via PubMed Central (PMC7676443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676443>. Published caption: "Sagittal view - Non-contrast CT showing markedly expanded mandible with prominent dense trabeculae. Calvarium appears abnormal, thickened with a smoking appearance."
+
+## rad1-2612270148433-030
+- Image rocov2-test-000012: Quintero Montealegre S et al. (2022), CC BY, via PubMed Central (PMC8992874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8992874>. Published caption: "Neck CT showing a left lymph node conglomerate with hypodense images due to necrotic changes, loss of cleavage plane with muscle structures, and mass effect on the ipsilateral jugular vein.CT: computed tomography"
+
+## rad1-2612270148433-034
+- Image rocov2-train-025078: Satish V et al. (2011), CC BY, via PubMed Central (PMC5034075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034075>. Published caption: "Radiograph of complex odontome"
+
+## rad1-2612270148433-049
+- Image rocov2-train-029517: Colton B et al. (2016), CC BY, via PubMed Central (PMC4752374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4752374>. Published caption: "Transverse CT image taken from Patient 1 before treatment.This image shows a left supraclavicular adenopathy measuring 1.4 x 2.0 cm."
+
+## rad1-2612270148433-065
+- Image rocov2-train-015269: Parelkar S et al. (2009), CC BY, via PubMed Central (PMC2885883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2885883>. Published caption: "Computerized tomography scan of the neck showing left thyroid nodule"
+
+## rad1-2612270148433-087
+- Image rocov2-train-031747: Paranthaman A et al. (2017), CC BY, via PubMed Central (PMC5685647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5685647>. Published caption: "Plain paranasal sinus view showing mixed radiopaque/radiolucent lesion on the whole right maxilla and the maxillary sinus (marked by the yellow arrow)."

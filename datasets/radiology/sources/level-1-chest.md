@@ -11830,3 +11830,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-086
 - Image rocov2-train-045587: Harmon TS et al. (2018), CC BY, via PubMed Central (PMC6257493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6257493>. Published caption: "Post-Surgical Chest RadiographA post-surgical chest radiograph is shown after surgical clamping of the patient's inferior vena cava. A radiopaque bullet is shown overlying the right heart (red arrow)."
+
+## rad1-2612270148433-005
+- Image rocov2-valid-006671: Dumitrescu F et al. (2021), CC BY, via PubMed Central (PMC8620343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8620343>. Published caption: "Aspects of pulmonary CT-ground-glass opacities. Repeated pulmonary CT scan (after three weeks) showing the same aspects."
+
+## rad1-2612270148433-028
+- Image rocov2-train-047177: Qureshi JM et al. (2016), CC BY, via PubMed Central (PMC5143738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143738>. Published caption: "(MR T1 postcontrast) heterogeneous anterior mediastinal mass (yellow arrow) without obvious enhancement."
+
+## rad1-2612270148433-035
+- Image rocov2-test-004525: Diamantidis D et al. (2022), CC BY, via PubMed Central (PMC9378939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9378939>. Published caption: "Chest X-ray showing the distal tip of the catheter into the right internal jugular vein"
+
+## rad1-2612270148433-038
+- Image rocov2-train-006189: Thompson RJ et al. (2010), CC BY, via PubMed Central (PMC2823759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823759>. Published caption: "Computed tomography pulmonary angiogram demonstrating cavitating mass in right lung."
+
+## rad1-2612270148433-050
+- Image rocov2-train-001001: Chuang C et al. (2007), CC BY, via PubMed Central (PMC2147019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2147019>. Published caption: "Chest CT displaying diffuse nodular parenchymal infiltrates with partial confluence."
+
+## rad1-2612270148433-062
+- Image rocov2-train-019082: Kesieme EB et al. (2011), CC BY, via PubMed Central (PMC3251163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3251163>. Published caption: "Chest radiograph showing the stomach in the left thoracic cavity."
+
+## rad1-2612270148433-064
+- Image rocov2-train-058054: Abbas A et al. (2008), CC BY, via PubMed Central (PMC2628382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2628382>. Published caption: "Chest radiograph showing shadowing in the right upper zone."
+
+## rad1-2612270148433-068
+- Image rocov2-train-005654: Kroll RR et al. (2016), CC BY, via PubMed Central (PMC4904544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904544>. Published caption: "Initial chest radiograph, posterior-anterior view, showing hazy airspace opacification of the lower lobes bilaterally."
+
+## rad1-2612270148433-071
+- Image rocov2-test-007424: Jay AM et al. (2022), CC BY, via PubMed Central (PMC9078803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9078803>. Published caption: "T2-weighted sequence: anterior mediastinal mass consisting of matted lymphadenopathy."
+
+## rad1-2612270148433-073
+- Image rocov2-test-004077: Busch BH et al. (2022), CC BY, via PubMed Central (PMC9162905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162905>. Published caption: "Chest x-ray showing the presence of a mass-like opacity in the medial right lung base measuring 4.1 x 4.0 cm with potential cavitation, as indicated by the arrow."
+
+## rad1-2612270148433-076
+- Image rocov2-train-002461: Ratnayake A et al. (2021), CC BY, via PubMed Central (PMC8440072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8440072>. Published caption: "Chest radiograph of case 1 on day 3 of ICU showing progression of air space opacification in both lungs."
+
+## rad1-2612270148433-081
+- Image rocov2-test-009207: Gupta S et al. (2022), CC BY, via PubMed Central (PMC9162032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162032>. Published caption: "Non-contrast computed tomography scan showing lung metastasis with largest size of metastatic nodule measuring 17 x 18 mm in poster basal segment of right lower lobe."
+
+## rad1-2612270148433-090
+- Image rocov2-train-018708: Dotson J et al. (2018), CC BY, via PubMed Central (PMC6284869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6284869>. Published caption: "Positron emission tomography-computed tomography (PET-CT) scan of the patient showing a hypermetabolic, enlarged periaortic lymph node to the right of the aorta at the level of the diaphragm (see arrow)."
+
+## rad1-2612270148433-091
+- Image rocov2-train-058110: Yu Lee-Mateus A et al. (2021), CC BY, via PubMed Central (PMC7934969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934969>. Published caption: "Chest computed tomography Chest computed tomography showing endobronchial mass compromising left upper lobe (red arrow)."
+
+## rad1-2612270148433-094
+- Image rocov2-train-010320: Chen HY (2012), CC BY, via PubMed Central (PMC3279508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279508>. Published caption: "Chest radiography shows a soft tissue lesion at left apex."
+
+## rad1-2612270148433-096
+- Image rocov2-train-014797: Jeong JY et al. (2014), CC BY, via PubMed Central (PMC3930902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3930902>. Published caption: "Chest computed tomographic scan showing asymmetric depression of chest wall."
+
+## rad1-2612270148433-099
+- Image rocov2-train-021962: Mirza B et al. (2012), CC BY, via PubMed Central (PMC4420392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420392>. Published caption: "Figure 1: X-ray chest showing eventration of diaphragm."

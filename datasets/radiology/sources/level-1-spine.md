@@ -1987,3 +1987,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-097
 - Image rocov2-valid-007528: Moodie T et al. (2022), CC BY, via PubMed Central (PMC8933995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933995>. Published caption: "MRI thoracic spine, axial T2: showed central intra medullary T2 hyper intense signal"
+
+## rad1-2612270148433-023
+- Image rocov2-train-020233: Mamo G et al. (2021), CC BY, via PubMed Central (PMC7872494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872494>. Published caption: "CT of the chest without contrast, coronal view.This view demonstrates a T10 butterfly vertebra as well as fusion of T9-T10 and T10-T11."
+
+## rad1-2612270148433-085
+- Image rocov2-train-003927: Nawawi O et al. (2012), CC BY, via PubMed Central (PMC3569554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3569554>. Published caption: "Axial T2 fat suppressed MR image at the level of T3 showing a paravertebral mass extending into the spinal canal causing spinal cord displacement and compression. The mass has also indented the posterior wall of the trachea (white arrow) and displacing the eso"
+
+## rad1-2612270148433-093
+- Image rocov2-train-003019: Maloney E et al. (2018), CC BY, via PubMed Central (PMC6136886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136886>. Published caption: "Sagittal view of thoracic spine magnetic resonance imaging (MRI).MRI of thoracic spine showing epidural phlegmon measuring approximately 13.4 cm by 1.7 cm."
+
+## rad1-2612270148433-095
+- Image rocov2-test-008943: Alsalamah NM et al. (2022), CC BY, via PubMed Central (PMC9307888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307888>. Published caption: "MRI of the lumbar spine before treatment showing bulging of the discs between L5 and L2 region"

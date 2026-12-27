@@ -4807,3 +4807,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-066
 - Image rocov2-train-036539: Conde-Díaz C et al. (2017), CC BY, via PubMed Central (PMC5319094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5319094>. Published caption: "Cranial computed tomography scan shows a mass of soft tissue (arrow) surrounding the internal jugular vein and the carotid artery at the left jugular foramen with signs of bone erosion and destruction. The lesion extends medially and causes bone destruction of"
+
+## rad1-2612270148433-001
+- Image rocov2-train-032003: Yassin A et al. (2020), CC BY, via PubMed Central (PMC7585839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585839>. Published caption: "MRI-FLAIR of patient 2; showing hyperintensity of bilateral mesial temporal areas including unci/hippocampi. FLAIR: Fluid-Attenuated Inversion Recovery."
+
+## rad1-2612270148433-003
+- Image rocov2-train-053980: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8405177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405177>. Published caption: "MRI of the brain showing right medial cerebellum mass."
+
+## rad1-2612270148433-009
+- Image rocov2-train-005888: Zhang F et al. (2014), CC BY, via PubMed Central (PMC4081412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081412>. Published caption: "Computed tomography of the cerebrum after one year of follow-up showed a large mass in the cerebrum."
+
+## rad1-2612270148433-012
+- Image rocov2-train-022318: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 2-month-old patient. Sagittal T1-weighted MRI slice, without contrast, showing hypoplasia of the pons (arrow), with loss of the usual convexity. Also shown are an enlarged cisterna magna (asterisk), reduced cerebellar volume, and excessive skin in the nuchal"
+
+## rad1-2612270148433-014
+- Image rocov2-valid-004548: Raval DM et al. (2022), CC BY, via PubMed Central (PMC9535966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535966>. Published caption: "Hyperintense signal changes in the deep white matter in MRI T2 FLAIR image. MRI - Magnetic resonance imaging; FLAIR - Fluid-attenuated inversion recovery"
+
+## rad1-2612270148433-022
+- Image rocov2-train-019273: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5464794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5464794>. Published caption: "Axial T1 sequence after gadolinium contrast demonstrates the large trancalvarial mass with both intracranial (single arrow) and extracranial (asterisk) components. There is also adjacent thickening and enhancement of the dura (double arrows)."
+
+## rad1-2612270148433-024
+- Image rocov2-train-049674: Salameh A et al. (2012), CC BY, via PubMed Central (PMC3533611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3533611>. Published caption: "Multiple ring-enhancing and punctate areas of abnormal enhancement in the cerebral hemispheres bilaterally with some lesions demonstrating restricted diffusion."
+
+## rad1-2612270148433-026
+- Image rocov2-train-038080: Al-Hashel JY et al. (2013), CC BY, via PubMed Central (PMC3755436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3755436>. Published caption: "MRI brain T2W axial image showing hyperintense left parietal lesion."
+
+## rad1-2612270148433-033
+- Image rocov2-test-003373: Gabay S et al. (2022), CC BY, via PubMed Central (PMC9306024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306024>. Published caption: "Non-contrast computed tomography (CT) scan performed in the emergency department showing a right parietal hypodense area"
+
+## rad1-2612270148433-040
+- Image rocov2-valid-006115: Jarry VM et al. (2022), CC BY, via PubMed Central (PMC9380611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380611>. Published caption: "Sagittal T1WI showing marked atrophy of the cerebellum, pons, and spinal cord. The patient was diagnosed with Friedreich’s ataxia."
+
+## rad1-2612270148433-045
+- Image rocov2-test-002643: Thapa L et al. (2022), CC BY, via PubMed Central (PMC9297353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297353>. Published caption: "MRI (T2WI) of the brain showing abnormal hyperintensity in bilateral basal ganglia."
+
+## rad1-2612270148433-060
+- Image rocov2-train-013224: Vale TC et al. (2013), CC BY, via PubMed Central (PMC4880396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4880396>. Published caption: "Contrasted T1-weighted magnetic resonance imaging sequence showing nonspecific hyperintensities in cerebellar hemispheres (red arrows)"
+
+## rad1-2612270148433-066
+- Image rocov2-train-008581: Poulin S et al. (2007), CC BY, via PubMed Central (PMC1774568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1774568>. Published caption: "Magnetic resonance imaging. Axial T2-weighted sequence showing diffuse cortical atrophy predominating at the left sylvian fissure."
+
+## rad1-2612270148433-075
+- Image rocov2-train-024802: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5354398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5354398>. Published caption: "Axial T2 cervical spine MRI at the skull base demonstrating crowding of the foramen magnum and inferior descent of the cerebellar tonsils"
+
+## rad1-2612270148433-092
+- Image rocov2-train-006200: Douleh DG et al. (2018), CC BY, via PubMed Central (PMC5871324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5871324>. Published caption: "Preoperative head computed tomography (CT) without contrast demonstrating sellar mass extending into the left cavernous sinus."

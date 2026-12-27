@@ -5092,3 +5092,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148d27-095
 - Image rocov2-train-024348: Arumugam E et al. (2015), CC BY, via PubMed Central (PMC4636194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4636194>. Published caption: "Radiograph of hands showing increased radio-opacity"
+
+## rad1-2612270148433-017
+- Image rocov2-train-021426: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5519313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519313>. Published caption: "Hip X-ray showing osteoblastic lesion involving the left iliac bone (arrow)."
+
+## rad1-2612270148433-020
+- Image rocov2-train-022475: Ely Cheikh T et al. (2021), CC BY, via PubMed Central (PMC8339141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339141>. Published caption: "The X-ray of the pelvis showed an enlargement of the pubic symphysis evaluated at 15 mm."
+
+## rad1-2612270148433-025
+- Image rocov2-train-051289: Balaji G et al. (2016), CC BY, via PubMed Central (PMC5333658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333658>. Published caption: "Radiograph of the right knee lateral view shows a bony mass arising from the tibial tuberosity."
+
+## rad1-2612270148433-029
+- Image rocov2-train-032092: Sauer J et al. (2017), CC BY, via PubMed Central (PMC5965236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965236>. Published caption: "Anterior-posterior left hip radiograph demonstrating free air (arrow) overlying the left acetabulum."
+
+## rad1-2612270148433-031
+- Image rocov2-train-021617: Chen W et al. (2021), CC BY, via PubMed Central (PMC7869226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869226>. Published caption: "Plain radiograph showing hypertrophy of phalanges and metatarsal bones in the first, second, and third ray as well as advanced bone maturation in the second and third metatarsal capital epiphyses. The phalangeal basal epiphyses were well formed and larger than"
+
+## rad1-2612270148433-032
+- Image rocov2-valid-000913: Tirta M et al. (2022), CC BY, via PubMed Central (PMC9441153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441153>. Published caption: "Two years after the initial infection there is a significant remodelling of the femoral head.The yellow arrow the remodeling of the femoral head after two years. The patient has no symptoms and is able to bear weight."
+
+## rad1-2612270148433-036
+- Image rocov2-train-051473: Balani A et al. (2014), CC BY, via PubMed Central (PMC4190274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190274>. Published caption: "Plain radiograph of left shoulder joint showing a radiolucent lesion (white arrow) with underlying irregular osseous protuberance (black arrow) arising from the inferior tip of scapula."
+
+## rad1-2612270148433-051
+- Image rocov2-train-013994: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Perthes lesion. Axial fat-saturated T1 weighted MR arthrographic image demonstrates a pathological variant of Bankart lesion including a torn undisplaced labrum paired with a medially stripped but intact periosteal sleeve (small arrows outline the torn labrum "
+
+## rad1-2612270148433-056
+- Image rocov2-train-001870: Wale J et al. (2010), CC BY, via PubMed Central (PMC2890926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890926>. Published caption: "Oblique radiograph of the left forearm shows fine nodular opacities at the site of injection (arrow)"
