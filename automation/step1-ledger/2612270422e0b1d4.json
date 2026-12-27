@@ -1,0 +1,67 @@
+{
+ "run": "2612270422e0b1d4",
+ "state": "working",
+ "started": "2026-12-27T04:22:58+00:00",
+ "questions": {
+  "rad1-2612262337178-079": {
+   "status": "claimed"
+  },
+  "rad1-261226215690a-066": {
+   "status": "claimed"
+  },
+  "rad1-26122700286f3-068": {
+   "status": "claimed"
+  },
+  "rad1-2612270055545-040": {
+   "status": "claimed"
+  },
+  "rad1-261226182224c-017": {
+   "status": "claimed"
+  },
+  "rad1-26122615209e0-017": {
+   "status": "claimed"
+  },
+  "rad1-2612261826e3b-090": {
+   "status": "claimed"
+  },
+  "rad1-2612262354cff-002": {
+   "status": "claimed"
+  },
+  "rad1-261226215676c-061": {
+   "status": "claimed"
+  },
+  "rad1-2612270035d77-004": {
+   "status": "claimed"
+  },
+  "rad1-2612261616ac3-002": {
+   "status": "claimed"
+  },
+  "rad1-2612262246b51-004": {
+   "status": "claimed"
+  },
+  "rad1-261226182173b-061": {
+   "status": "claimed"
+  },
+  "rad1-2612270148148-066": {
+   "status": "claimed"
+  },
+  "rad1-2612262041548-010": {
+   "status": "claimed"
+  },
+  "rad1-2612262017f26-001": {
+   "status": "claimed"
+  },
+  "rad1-261227002243c-047": {
+   "status": "claimed"
+  },
+  "rad1-2612262224c4e-089": {
+   "status": "claimed"
+  },
+  "rad1-26122701223d8-053": {
+   "status": "claimed"
+  },
+  "rad1-2612261630c29-032": {
+   "status": "claimed"
+  }
+ }
+}
