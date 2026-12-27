@@ -3049,3 +3049,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-071
 - Image rocov2-train-034710: Cherrad T et al. (2020), CC BY, via PubMed Central (PMC7676958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676958>. Published caption: "Anteroposterior plain films of the left knee showing an osteophytic protuberance in the neck of the fibula."
+
+## rad1-261227000371d-002
+- Image rocov2-train-020136: Chen YW et al. (2020), CC BY, via PubMed Central (PMC7590711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7590711>. Published caption: "Radiograph showing osteolytic bone destruction of the left ilium, pubis, ischium, and femoral head, and subluxation of the left hip joint"
+
+## rad1-261227000371d-025
+- Image rocov2-train-031076: Di Pietro GM et al. (2021), CC BY, via PubMed Central (PMC8001213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8001213>. Published caption: "Magnetic resonance imaging (MRI) of the right knee (contrast-enhanced, axial, T1 fat-suppressed image) confirmed the presence of fluid in the suprapatellar bursa surrounded by a thickened synovial line with homogeneous contrast enhancement (arrows). Moreover, "
+
+## rad1-261227000371d-034
+- Image rocov2-train-004252: Beckmann NM (2016), CC BY, via PubMed Central (PMC5155096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5155096>. Published caption: "Calcific tendinopathy of the pectoralis major. Pectoralis major calcific tendinopathy can be seen along the anterior cortex of the proximal humerus diaphysis on lateral humerus or internal rotation AP shoulder radiographs (arrow)."
+
+## rad1-261227000371d-044
+- Image rocov2-valid-003028: Jayarajah U et al. (2022), CC BY, via PubMed Central (PMC9046790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9046790>. Published caption: "X-ray showing bilateral destruction of the hip joints which was more severe on the right side."
+
+## rad1-261227000371d-049
+- Image rocov2-train-017542: van der Wal WA et al. (2011), CC BY, via PubMed Central (PMC3141698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141698>. Published caption: "T1-weighted magnetic resonance imaging scan of our patient. Axial spin echo T1-weighted pre-contrast magnetic resonance imaging (MRI) scan of the left knee reveals two well-delineated masses (arrows) with a homogeneous low signal intensity in the lateral retin"
+
+## rad1-261227000371d-058
+- Image rocov2-train-013287: Somford MP et al. (2009), CC BY, via PubMed Central (PMC2817495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2817495>. Published caption: "Thickening of the lateral cortex (arrow) at the site of the pain in the left thigh."
+
+## rad1-261227000371d-059
+- Image rocov2-train-048634: Iba K et al. (2010), CC BY, via PubMed Central (PMC2887900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2887900>. Published caption: "Radiography of patient 2 showed pagetic changes as osteolytic (white arrow) and sclerotic (white arrowhead) changes in the left acetabulum, half of the ilium, and the pubic bone."
+
+## rad1-261227000371d-075
+- Image rocov2-train-030291: Botchu R et al. (2010), CC BY, via PubMed Central (PMC2890914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890914>. Published caption: "Ganglion. Longitudinal USG shows a multiloculated, anoechoic lesion (arrow) with posterior acoustic enhancement"
+
+## rad1-261227000371d-078
+- Image rocov2-valid-004563: Horner KJ et al. (2022), CC BY, via PubMed Central (PMC9219595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9219595>. Published caption: "Left ankle radiograph.Left ankle radiograph showing an infiltrative soft tissue mass involving the calcaneus and adjacent posterior soft tissues. Permeative osteolysis is present (red arrow), and the calcaneus has a mottled appearance (orange arrow)."

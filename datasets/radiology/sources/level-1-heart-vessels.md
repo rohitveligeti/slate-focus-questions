@@ -4063,3 +4063,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-089
 - Image rocov2-valid-005990: Aknouk M et al. (2022), CC BY, via PubMed Central (PMC8860702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860702>. Published caption: "Mitral Regurgitation (four-chamber view on echocardiogram)"
+
+## rad1-261227000371d-020
+- Image rocov2-test-003716: Robalo MM et al. (2022), CC BY, via PubMed Central (PMC9375829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375829>. Published caption: "Transthoracic echocardiogram showing the left atrium filled with a mass measuring about 60x40 mm."
+
+## rad1-261227000371d-022
+- Image rocov2-train-004743: Salaskar A et al. (2018), CC BY, via PubMed Central (PMC6319533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319533>. Published caption: "Pre-recanalization venogram showing completely occluded abdominal IVC and multiple abdominal-pelvic collaterals reconstituting flow through dilated azygos system"
+
+## rad1-261227000371d-036
+- Image rocov2-test-002303: Dá Mesquita Faustino F et al. (2022), CC BY, via PubMed Central (PMC9464420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464420>. Published caption: "Thoracic computed tomography angiography image in the sagittal plane, identifying the air-fluid level in the lumen of the right ventricle and pulmonary trunk (arrows)."
+
+## rad1-261227000371d-043
+- Image rocov2-valid-008305: Khan Z et al. (2022), CC BY, via PubMed Central (PMC9572945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9572945>. Published caption: "CTPA showing enlarged left atrium (blue arrow)CTPA: computed tomography pulmonary angiogram"
+
+## rad1-261227000371d-056
+- Image rocov2-train-010966: Iuliano L et al. (2011), CC BY, via PubMed Central (PMC3118206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118206>. Published caption: "A trans-esophageal echocardiographic scan showing an intra-luminal pyramidal lesion 1.4 cm×1.5 cm in size with an irregular surface on the anterior wall of the descending aorta (arrow)."
+
+## rad1-261227000371d-079
+- Image rocov2-train-026376: Morgan LG et al. (2015), CC BY, via PubMed Central (PMC4302353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4302353>. Published caption: "Venous angiogram showing contrast coursing through the persistent left superior vena cava and merging with the coronary sinus before emptying into the right atrium."

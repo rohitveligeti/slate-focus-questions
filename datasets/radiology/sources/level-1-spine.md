@@ -1075,3 +1075,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-062
 - Image rocov2-train-033841: Valliani S et al. (2020), CC BY, via PubMed Central (PMC7781713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781713>. Published caption: "CT scan showing lytic bone lesions."
+
+## rad1-261227000371d-060
+- Image rocov2-train-020313: Elyassi AR et al. (2011), CC BY, via PubMed Central (PMC3104365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3104365>. Published caption: "Sagittal T2-weighted MRI showing narrowing of spinal canal at C3-C7."

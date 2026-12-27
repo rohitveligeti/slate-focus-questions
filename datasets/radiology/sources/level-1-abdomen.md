@@ -6199,3 +6199,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-093
 - Image rocov2-train-016376: Thornton SL et al. (2015), CC BY, via PubMed Central (PMC4644057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644057>. Published caption: "White arrows demonstrate medial displacement of viscera. Free air is present."
+
+## rad1-261227000371d-012
+- Image rocov2-train-011832: Wolde TG et al. (2019), CC BY, via PubMed Central (PMC6776981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6776981>. Published caption: "Seventh month follow-up. Abdominal CT showing parenchyma calcification. Red arrow: pancreatic calcification."
+
+## rad1-261227000371d-013
+- Image rocov2-train-056778: Nunn R et al. (2015), CC BY, via PubMed Central (PMC4573614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4573614>. Published caption: "Coronal CT section demonstrating gross distension of the stomach."
+
+## rad1-261227000371d-015
+- Image rocov2-valid-007784: Rahate NP et al. (2022), CC BY, via PubMed Central (PMC9421101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9421101>. Published caption: "Abdominal x-ray showing a radio-opaque collection of secretions in the gallbladder."
+
+## rad1-261227000371d-018
+- Image rocov2-train-043626: Madhab G et al. (2014), CC BY, via PubMed Central (PMC5736958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5736958>. Published caption: "Axial CT scanning of the same patient shows markedly reduced AMD of about 5 mm between SMA (long arrow) and aorta (*) with distension of proximal duodenum (short arrow)"
+
+## rad1-261227000371d-019
+- Image rocov2-train-040374: Ben Slama Trabelsi A et al. (2013), CC BY, via PubMed Central (PMC3806171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806171>. Published caption: "MRI cholangiopancreatography: wall regular thickening of the main bile duct with distal stenoses."
+
+## rad1-261227000371d-021
+- Image rocov2-train-007090: Nishida K et al. (2020), CC BY, via PubMed Central (PMC7644325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7644325>. Published caption: "The contrast-enhanced computed tomography (CT) scan of the abdomen showed a shattered spleen and contrast blush (arrow)."
+
+## rad1-261227000371d-031
+- Image rocov2-train-051274: Abbasi D et al. (2018), CC BY, via PubMed Central (PMC6280234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280234>. Published caption: "CTA abdomen hyperdense hemorrhaging vessel."
+
+## rad1-261227000371d-035
+- Image rocov2-train-025870: Muraoka S et al. (2017), CC BY, via PubMed Central (PMC5815695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5815695>. Published caption: "There were no irregular erosions or depressions within the field of view. Upper gastrointestinal series revealed gastric fold swelling extending from the gastric corpus to the fundus."
+
+## rad1-261227000371d-046
+- Image rocov2-train-027726: Kosar MN et al. (2021), CC BY, via PubMed Central (PMC7931289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931289>. Published caption: "Computer Tomography (CT) image of battery in the 2nd part of the duodenum."
+
+## rad1-261227000371d-048
+- Image rocov2-train-016647: Chen SH et al. (2014), CC BY, via PubMed Central (PMC4006573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006573>. Published caption: "Massive hyperdense ascites surrounded around the spleen without free air."
+
+## rad1-261227000371d-052
+- Image rocov2-train-050608: Hamid M et al. (2017), CC BY, via PubMed Central (PMC5660300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660300>. Published caption: "Preoperative CT scan: frontal image of the gastro-duodenal trichobezoar"
+
+## rad1-261227000371d-066
+- Image rocov2-train-009062: Venesmaa S et al. (2013), CC BY, via PubMed Central (PMC5074813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074813>. Published caption: "In the first ERCP the cannula is in the pancreatic duct. The duct appears normal at the head and the body but within the body-tail junction the duct is interrupted (arrow) and no contrast is seen in the pancreatic tail duct. No contrast leakage is seen at this"
+
+## rad1-261227000371d-067
+- Image rocov2-train-020709: Nakhla SG et al. (2015), CC BY, via PubMed Central (PMC4670721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670721>. Published caption: "Abdominal CT scan showing large exophytic enhancing mass in the rectosigmoid colon with diffuse wall thickening."
+
+## rad1-261227000371d-071
+- Image rocov2-valid-002362: Matli VVK et al. (2022), CC BY, via PubMed Central (PMC8766225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8766225>. Published caption: "CT of the abdomen and pelvis with contrast.Showing jejunal diverticulum with thickened walls and marginal stranding of the mesenteric fat (pointed yellow arrow)."
+
+## rad1-261227000371d-074
+- Image rocov2-train-026603: Beltrame V et al. (2014), CC BY, via PubMed Central (PMC4000617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4000617>. Published caption: "Abdominal CT scan showing a 2-cm, contrast-enhanced mass (arrow) in the uncinate process of the pancreas."
+
+## rad1-261227000371d-077
+- Image rocov2-train-042628: Takiyama A et al. (2016), CC BY, via PubMed Central (PMC5080717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080717>. Published caption: "Case 1: 3-cm mass involving the sigmoid colon, cecum, and terminal ileum (arrows)"

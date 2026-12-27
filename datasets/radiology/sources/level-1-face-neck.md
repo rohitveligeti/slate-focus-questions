@@ -2101,3 +2101,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-052
 - Image rocov2-train-015179: Bonilla-Abadía F et al. (2013), CC BY, via PubMed Central (PMC3655507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3655507>. Published caption: "Neck computed tomography shows lymph node clusters in the neck associated with bilateral increase in size of parotid tissue."
+
+## rad1-261227000371d-003
+- Image rocov2-train-055681: Akbulut N et al. (2014), CC BY, via PubMed Central (PMC4015047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4015047>. Published caption: "A panoramic roentgen of a patient (MD) operated for removal of mandibular third molars. The classifications of third molars were compatible with Class II, in Mesio-Angular position according to Archer Third Molar Classification."
+
+## rad1-261227000371d-006
+- Image rocov2-train-000552: Sekido K et al. (2021), CC BY, via PubMed Central (PMC8363815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8363815>. Published caption: "Panoramic radiology of the initial visit.Prolongation of the styloid process beyond the mandibular plane was observed (arrows)."
+
+## rad1-261227000371d-009
+- Image rocov2-train-047035: Nik Abdul Ghani NR et al. (2020), CC BY, via PubMed Central (PMC7455399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455399>. Published caption: "Periapical radiograph showing 2 × 2 cm well‐circumscribed radiolucent lesion involving apices of upper left central incisor and upper left lateral incisor"
+
+## rad1-261227000371d-010
+- Image rocov2-test-005263: Paliwal J et al. (2022), CC BY, via PubMed Central (PMC9162907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162907>. Published caption: "CBCT showing right and left maxillary sinus radio-opacity. CBCT: cone-beam computed tomography"
+
+## rad1-261227000371d-016
+- Image rocov2-train-027476: Nakayama M et al. (2011), CC BY, via PubMed Central (PMC3206830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206830>. Published caption: "Carotid artery calcification detected by multi-detector computed tomography at the initiation of hemodialysis was seen at the origin of the bilateral internal carotid arteries and left external carotid artery (arrows)."
+
+## rad1-261227000371d-029
+- Image rocov2-train-059233: Wang X et al. (2014), CC BY, via PubMed Central (PMC4081394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081394>. Published caption: "Axial computed tomography (CT) scan showing a large heterogenous mass in the left parotid region crossing the carotid arteries, without the underlying bone."
+
+## rad1-261227000371d-032
+- Image rocov2-valid-005052: Tahiri I et al. (2022), CC BY, via PubMed Central (PMC9451107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9451107>. Published caption: "Scannographic presentation of the right submandibular mass showing high enhancement after injection of the contrast product.Contrasted areas (blue arrow)"
+
+## rad1-261227000371d-050
+- Image rocov2-train-026280: Pereira OH et al. (2013), CC BY, via PubMed Central (PMC3860146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860146>. Published caption: "A panoramic radiograph showing a unilocular, radiolucent lesion, diffuse, associated with dental element 37."
+
+## rad1-261227000371d-051
+- Image rocov2-train-037039: Van de Voorde N et al. (2019), CC BY, via PubMed Central (PMC6598616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6598616>. Published caption: "Axial contrast-enhanced CT: A biconcave lesion lining the superolateral left orbital wall."
+
+## rad1-261227000371d-053
+- Image rocov2-train-029885: Trivedi BD et al. (2013), CC BY, via PubMed Central (PMC4034639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034639>. Published caption: "Lateral cephalogram showing aplastic lower jaw"
+
+## rad1-261227000371d-055
+- Image rocov2-train-012201: Mashyakhy M et al. (2021), CC BY, via PubMed Central (PMC8026304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026304>. Published caption: "CBCT axial section at midroots of first and second mandibular molars showing the presence of a third root (arrows)."
+
+## rad1-261227000371d-061
+- Image rocov2-valid-003455: Tresoldi M et al. (2021), CC BY, via PubMed Central (PMC8660213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8660213>. Published caption: "Temporomandibular joint rotational anteromedial disc displacement."
+
+## rad1-261227000371d-062
+- Image rocov2-valid-000442: Aldilaijan K et al. (2022), CC BY, via PubMed Central (PMC9491683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491683>. Published caption: "Non-contrasted paranasal sinuses CT scan, coronal view for case 3.It shows bilateral inferior turbinate pneumatization of the bulbous type with communication to the inferior meatus."
+
+## rad1-261227000371d-068
+- Image rocov2-train-026405: Gupta M et al. (2021), CC BY, via PubMed Central (PMC8429032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8429032>. Published caption: "Axial-section T2-weighted MRI sequence showing a well-marginated lesion involving whole of the left parotid gland, hyperintense with lobulated hypointense foci within it."
+
+## rad1-261227000371d-070
+- Image rocov2-test-005979: Alarcón J et al. (2022), CC BY, via PubMed Central (PMC9406540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406540>. Published caption: "Panoramic X-ray. Bimaxillary partial edentulousness. Presence of multiple root remnants. The presence of supernumerary tooth located between teeth 1.1 and 2.1 is observed. Yellow arrows—location of mesiodens."
+
+## rad1-261227000371d-072
+- Image rocov2-train-052117: Payne C et al. (2014), CC BY, via PubMed Central (PMC4247931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247931>. Published caption: "Coronal T1 MRI demonstrating enlargement of all of the extraocular muscles of the right orbit."

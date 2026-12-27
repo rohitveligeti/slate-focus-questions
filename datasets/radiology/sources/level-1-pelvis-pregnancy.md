@@ -748,3 +748,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-090
 - Image rocov2-train-018463: Aydin C et al. (2013), CC BY, via PubMed Central (PMC3867918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867918>. Published caption: "Echogenic bowel."
+
+## rad1-261227000371d-040
+- Image rocov2-train-023343: Khanchel-Lakhoua F et al. (2012), CC BY, via PubMed Central (PMC3468336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3468336>. Published caption: "Figure 1: Abdominal and pelvic magnetic resonance imaging of the pelvis displays a large heterogeneous pelvic mass extending into the right gluteal region with significant mass-effect on adjacent organs. It shows infiltration of lower sacral spinal canal."

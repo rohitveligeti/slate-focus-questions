@@ -757,3 +757,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-078
 - Image rocov2-train-020546: Smith JC et al. (2009), CC BY, via PubMed Central (PMC2726474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726474>. Published caption: "Anteroposterior radiograph demonstrating a moderate to large right-sided pleural fluid collection which is predominantly subpulmonic in location."
+
+## rad1-261227000371d-033
+- Image rocov2-train-001743: Riazulhaq M et al. (2012), CC BY, via PubMed Central (PMC3418037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418037>. Published caption: "Figure 1: Tube esophagram showing a contrast within the tracheobronchial tree suggestive of TEF."
+
+## rad1-261227000371d-038
+- Image rocov2-test-001825: Almuaytiq YM et al. (2022), CC BY, via PubMed Central (PMC8849507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849507>. Published caption: "Posteroanterior abdomen showing the presence of stainless steel crown at the sacral level"
+
+## rad1-261227000371d-065
+- Image rocov2-train-057084: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2533000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533000>. Published caption: "Anteroposterior chest radiograph Chest radiogram showed a narrow upper thoracic cage (Bell-like) but with normal heart borders."
+
+## rad1-261227000371d-076
+- Image rocov2-train-022561: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Bilateral dilatation of the ureters due to vesicoureteric reflux in a pediatric patient."
+
+## rad1-261227000371d-080
+- Image rocov2-valid-002779: Boddu SK et al. (2022), CC BY, via PubMed Central (PMC9452693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9452693>. Published caption: "X-Ray chest: Both humeri were noted to be severely osteopenic with significant changes of rickets at proximal metaphyseal ends (arrows)."

@@ -6265,3 +6265,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-092
 - Image rocov2-valid-002869: Taylor E et al. (2022), CC BY, via PubMed Central (PMC9339376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339376>. Published caption: "Contrast-enhanced chest CT (4th day of tube thoracostomy) showing no full expansion of the right lung, subcutaneous emphysema, and bilateral areas of small nodular and linear opacities."
+
+## rad1-261227000371d-001
+- Image rocov2-train-043633: Skendelas JP et al. (2018), CC BY, via PubMed Central (PMC6293152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6293152>. Published caption: "Right mediolateral mammogram (RMLM) of the breast demonstrating a spiculated mass with pleomorphic calcifications in the 10:00 position abutting the pectoralis muscle, BI‐RADS 5"
+
+## rad1-261227000371d-005
+- Image rocov2-train-002263: Harridine J et al. (2021), CC BY, via PubMed Central (PMC8437209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437209>. Published caption: "Subcutaneous emphysema chest X-ray"
+
+## rad1-261227000371d-007
+- Image rocov2-train-055549: Masab M et al. (2018), CC BY, via PubMed Central (PMC5908719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908719>. Published caption: "Computed tomography (CT) of the chest with contrast revealing a 11.5 x 15.9 x 11.9 cm anterior calcified mediastinal mass (blue arrow) involving the manubrium and sternum, extending anteriorly into the pectoral muscles"
+
+## rad1-261227000371d-008
+- Image rocov2-train-024571: Faheem B et al. (2020), CC BY, via PubMed Central (PMC7769493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769493>. Published caption: "There is extensive axillary lymphadenopathy with a conglomeration of all of the lymph nodes in the right axilla measuring approximately 6.5 cm. The largest lymph node within this conglomeration is 3.6 cm on the right and 3.3 cm on the left."
+
+## rad1-261227000371d-011
+- Image rocov2-train-006775: Palasamudram Shekar S et al. (2018), CC BY, via PubMed Central (PMC6136889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136889>. Published caption: "Computed tomography of the chest.Axial view of computed tomography of the chest at the level of lower lobes indicating bronchiectatic changes of the airway (arrow)."
+
+## rad1-261227000371d-023
+- Image rocov2-train-016923: Down B et al. (2020), CC BY, via PubMed Central (PMC7217801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7217801>. Published caption: "CT imaging of a 34-year-old female, who required intubation and ventilation for severe type 1 respiratory failure due to COVID-19. Bilateral ground glass opacification is demonstrated."
+
+## rad1-261227000371d-024
+- Image rocov2-train-049132: Packard E et al. (2019), CC BY, via PubMed Central (PMC6663119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6663119>. Published caption: "Non-contrast CT scan of the chest revealing an expansile lytic lesion involving the right rib with soft tissue involvement (red arrow) concerning for malignancy. CT: Computed tomography"
+
+## rad1-261227000371d-026
+- Image rocov2-valid-008758: Ma X et al. (2022), CC BY, via PubMed Central (PMC9262469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262469>. Published caption: "Digital imaging of lung nodules."
+
+## rad1-261227000371d-028
+- Image rocov2-train-025566: Shah HP et al. (2021), CC BY, via PubMed Central (PMC8490073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8490073>. Published caption: "Chest CTA (lung window) at presentation showing multifocal consolidated and ground-glass opacities in the bilateral lungs."
+
+## rad1-261227000371d-030
+- Image rocov2-train-048806: Nitta K et al. (2016), CC BY, via PubMed Central (PMC5107846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5107846>. Published caption: "Chest radiograph showing infiltrates bilaterally."
+
+## rad1-261227000371d-037
+- Image rocov2-test-004694: Koritala T et al. (2021), CC BY, via PubMed Central (PMC8695666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8695666>. Published caption: "A chest radiograph anteroposterior view showing multifocal bilateral nodular airspace opacities (arrows)."
+
+## rad1-261227000371d-039
+- Image rocov2-train-052152: Hannan LM et al. (2012), CC BY, via PubMed Central (PMC3572892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3572892>. Published caption: "Representative image from re-staging CT January 2009; bilateral peripheral subpleural reticular changes and interlobular septal thickening without evidence of lung metastases."
+
+## rad1-261227000371d-041
+- Image rocov2-train-024081: Carvalho RS et al. (2008), CC BY, via PubMed Central (PMC2267203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2267203>. Published caption: "Follow-up (12 mo.) chest CT scan in the same patient on maintenance 6-mercaptopurine therapy with a residual cavitary lesion within the lingual of the left lung."
+
+## rad1-261227000371d-045
+- Image rocov2-train-058583: Chen J et al. (2020), CC BY, via PubMed Central (PMC7746377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746377>. Published caption: "Case 5, focal high-density shadow in right lung."
+
+## rad1-261227000371d-047
+- Image rocov2-train-000761: Emre JC et al. (2014), CC BY, via PubMed Central (PMC4085949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085949>. Published caption: "The chest X-ray image revealed bilaterally increased non-homogeneous density on all zones"
+
+## rad1-261227000371d-063
+- Image rocov2-test-005462: Provenzano N et al. (2022), CC BY, via PubMed Central (PMC9270098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270098>. Published caption: "A computed tomography scan showing an increase in the size of a known left upper lobe nodule"
+
+## rad1-261227000371d-064
+- Image rocov2-train-029121: Tazi MF et al. (2013), CC BY, via PubMed Central (PMC3645951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3645951>. Published caption: "CT image of the thorax shows mediastinal lymph nodes."
+
+## rad1-261227000371d-069
+- Image rocov2-valid-003233: Kim HY et al. (2021), CC BY, via PubMed Central (PMC9191369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9191369>. Published caption: "Chest radiography indicates increased opacities in the right lower lung field with an air-fluid level."
+
+## rad1-261227000371d-081
+- Image rocov2-valid-007081: Weber B et al. (2022), CC BY, via PubMed Central (PMC9397488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397488>. Published caption: "CT Chest with Contrast 2/9 showing bilateral axillary adenopathy (Red circles)."

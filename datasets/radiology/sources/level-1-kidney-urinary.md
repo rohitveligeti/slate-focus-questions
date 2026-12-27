@@ -2080,3 +2080,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-066
 - Image rocov2-train-059581: Plagakis S et al. (2016), CC BY, via PubMed Central (PMC4996582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996582>. Published caption: "Case 2—CT urogram; coronal image showing the lateral pelvic position of the renal transplant."
+
+## rad1-261227000371d-014
+- Image rocov2-train-019960: Wani MM et al. (2010), CC BY, via PubMed Central (PMC3008953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3008953>. Published caption: "MRI showing empty renal fossae (thin arrow) and pelvic kidney in relation to bladder (thick arrow)"
+
+## rad1-261227000371d-017
+- Image rocov2-train-011342: Morales JP et al. (2008), CC BY, via PubMed Central (PMC2259369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2259369>. Published caption: "Contrast enhanced CT scan shows a right kidney mass suggestive of primary RCC measuring 3.2 × 3.2 × 3.8 cm with a central portion adjacent to the renal pelvis (black arrow)."
+
+## rad1-261227000371d-027
+- Image rocov2-train-028050: Ibebuogu UN et al. (2007), CC BY, via PubMed Central (PMC2169208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2169208>. Published caption: "Abdominal computed tomography scan showing multiple wedge defects in both kidneys."
+
+## rad1-261227000371d-054
+- Image rocov2-train-032876: Dakwar A et al. (2016), CC BY, via PubMed Central (PMC4983321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983321>. Published caption: "Percutaneous nephrogram illustrating dilated and tortuous ureter."

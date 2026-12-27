@@ -2653,3 +2653,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227000374e-080
 - Image rocov2-test-000541: R R et al. (2022), CC BY, via PubMed Central (PMC9073406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9073406>. Published caption: "Axial CT at the skull base reveals erosion of basisphenoid bone."
+
+## rad1-261227000371d-004
+- Image rocov2-train-024519: Bhaskar H et al. (2010), CC BY, via PubMed Central (PMC3065218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065218>. Published caption: "MRI image of the brain in an axial view showing the “post-contrast FLAIR image”. Note the abnormal lesions (circled) in the per ventricular area do not show any enhancement with contrast injection."
+
+## rad1-261227000371d-042
+- Image rocov2-test-001494: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC9373880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9373880>. Published caption: "MRI of the brain - image 2The red arrow is showing the chronic left occipital lobe lesion on this T2-weighted MRI image. MRI: magnetic resonance imaging"
+
+## rad1-261227000371d-057
+- Image rocov2-train-034514: Vlădăreanu AM et al. (2008), CC BY, via PubMed Central (PMC3018960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018960>. Published caption: "Skull x – ray showing multiple lytic areas – P.N. case"
+
+## rad1-261227000371d-073
+- Image rocov2-valid-000626: Yossef K et al. (2022), CC BY, via PubMed Central (PMC9119666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119666>. Published caption: "MRI of the brain with contrast T1 weighted sagittal cross section highlighting abnormal enhancement and thickening demonstrating inflammation of the pituitary gland and stalk"
