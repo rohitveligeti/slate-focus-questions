@@ -808,3 +808,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-100
 - Image rocov2-train-046394: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-axial image shows bilateral pelvic varices in broad ligament. The varix is larger on the left (long arrow) as compared to the right (short arrow) side. Dilated distal left ovarian vein is also noted (arrowhead)"
+
+## rad1-2612270012e3a-006
+- Image rocov2-train-006281: Wejih DM et al. (2019), CC BY, via PubMed Central (PMC6607269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6607269>. Published caption: "Abdominal CT scan showing a large pelvic mass"
+
+## rad1-2612270012e3a-011
+- Image rocov2-valid-003279: Lai PH et al. (2022), CC BY, via PubMed Central (PMC9371877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9371877>. Published caption: "The transvaginal sonography revealed a right adnexal complex mass measuring 8.1 × 3.8 cm that did not resolve after three months of expectant management."
+
+## rad1-2612270012e3a-050
+- Image rocov2-train-008335: Mohd Nor H et al. (2009), CC BY, via PubMed Central (PMC3097785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097785>. Published caption: "Venous intravasation seen as a network of thin vessels on top of uterus and in a pattern that could be confused with tubal filling."
+
+## rad1-2612270012e3a-058
+- Image rocov2-train-057439: Galani A et al. (2021), CC BY, via PubMed Central (PMC7807208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7807208>. Published caption: "No detectable fetal pole into the gestational sac, 3 weeks after discharge."
+
+## rad1-2612270012e3a-059
+- Image rocov2-test-002703: Tow CM et al. (2022), CC BY, via PubMed Central (PMC8935751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935751>. Published caption: "Coronal T1-weighted post contrast MRI of penile nodules. Coronal T1-weighted post contrast MRI showing penile nodules of low signal intensity with homogenous and avid post contrast enhancement (arrows)"
+
+## rad1-2612270012e3a-072
+- Image rocov2-train-057929: Cansaran S et al. (2015), CC BY, via PubMed Central (PMC4447471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4447471>. Published caption: "Figure 1: Fetal MRI showing a cervico-mandibular mass."

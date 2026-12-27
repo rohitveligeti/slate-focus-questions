@@ -2857,3 +2857,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-092
 - Image rocov2-train-058456: Yassaad OM et al. (2016), CC BY, via PubMed Central (PMC5267914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267914>. Published caption: "Axial CT scan slide, showing the metastatic frontal bone lytic lesion (arrow)"
+
+## rad1-2612270012e3a-042
+- Image rocov2-train-025985: Zeng X et al. (2018), CC BY, via PubMed Central (PMC5977025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977025>. Published caption: "Images obtained from a 10-year-old female with IMT of the frontal bone. The CT scan showed destruction of the inner and outer plates, clear and sharp boundaries, and no calcification or ossification."
+
+## rad1-2612270012e3a-075
+- Image rocov2-test-000324: Ahmad M et al. (2022), CC BY, via PubMed Central (PMC8873417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873417>. Published caption: "Axial T1 post-contrast of sinus pericranii.The image is showing dilated scalp vein that enhances with contrast (yellow arrow) in stark comparison to APCs. APCs do not enhance due to their fibrous nature.APC: atretic parietal encephaloceles"

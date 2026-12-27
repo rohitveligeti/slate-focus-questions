@@ -2206,3 +2206,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-088
 - Image rocov2-train-054286: Healy C et al. (2008), CC BY, via PubMed Central (PMC2531172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531172>. Published caption: "Polar diastasis and urinary extravasation as seen on IVP."
+
+## rad1-2612270012e3a-018
+- Image rocov2-train-028177: Quiroga-Garza G et al. (2012), CC BY, via PubMed Central (PMC3313901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3313901>. Published caption: "Imaging, Computed tomography (CT) showed the presence of two incidental well-circumscribed masses with similar density in the right kidney. The larger lesion was solid and enhancing and measured 3.5 cm; it was located in the upper pole and approached but did n"
+
+## rad1-2612270012e3a-040
+- Image rocov2-train-017860: Biswas S et al. (2020), CC BY, via PubMed Central (PMC7557717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7557717>. Published caption: "Extravasation on the left side of the bladder neck (arrow)"
+
+## rad1-2612270012e3a-041
+- Image rocov2-train-031954: Shahrour W et al. (2018), CC BY, via PubMed Central (PMC6280311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280311>. Published caption: "RGU demonstration of a bulbar stricture (>4.5 Fr and <6.5 Fr)."
+
+## rad1-2612270012e3a-055
+- Image rocov2-train-030128: Di Maida F et al. (2016), CC BY, via PubMed Central (PMC5203876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5203876>. Published caption: "MRI scan section: the MRI scan revealed vesical thickened walls, more evident in the lower third of the bladder, associated with an exophytic lesion."
+
+## rad1-2612270012e3a-065
+- Image rocov2-valid-008624: Sangey TI et al. (2022), CC BY, via PubMed Central (PMC9448560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448560>. Published caption: "Contrast axial view section shows an ill-defined margin between the exophytic mass and the kidney (curved yellow arrow)."

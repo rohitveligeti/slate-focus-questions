@@ -1150,3 +1150,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-088
 - Image rocov2-test-003129: Loh YL et al. (2022), CC BY, via PubMed Central (PMC9276152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276152>. Published caption: "Axial T2 sequence image of MRI spine demonstrated increase signal in central cord at T6 level. MRI = magnetic resonance imaging."
+
+## rad1-2612270012e3a-005
+- Image rocov2-test-001673: Trinh GM et al. (2022), CC BY, via PubMed Central (PMC9501139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9501139>. Published caption: "Lumbar spondylolisthesis. L: lumbar vertebra, S: sacral vertebra, A: slip distance between two vertebrae, B: width of the superior vertebra."
+
+## rad1-2612270012e3a-052
+- Image rocov2-train-015530: Giblin E et al. (2007), CC BY, via PubMed Central (PMC2910379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2910379>. Published caption: "MRI showing a 1.5 × 3.0 cm mass along the lateral margin of the vertebral body. No extension into the neural foramen or spinal canal is demonstrated"
+
+## rad1-2612270012e3a-085
+- Image rocov2-train-023682: Zimmer V (2020), CC BY, via PubMed Central (PMC7562894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562894>. Published caption: "Sagittal images likewise indicate curvilinear periodontoid calcifications in the transverse ligament and the atlantoaxial space"

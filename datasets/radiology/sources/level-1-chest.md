@@ -6778,3 +6778,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-099
 - Image rocov2-train-035241: Scriven JE et al. (2018), CC BY, via PubMed Central (PMC5775074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5775074>. Published caption: "Chest X-ray on Day+1, diffuse interstitial shadowing noted throughout both lung fields, greater on the right."
+
+## rad1-2612270012e3a-001
+- Image rocov2-train-059346: Murray LW et al. (2021), CC BY, via PubMed Central (PMC8352576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352576>. Published caption: "CT axial view of penetrating solar powered garden light demonstrating proximity of metal shaft to heart and the plastic tip resting against the posterior thorax."
+
+## rad1-2612270012e3a-004
+- Image rocov2-test-005514: Vivian F L et al. (2022), CC BY, via PubMed Central (PMC8880886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8880886>. Published caption: "A barium swallow depicting the typical “bird’s beak” narrowing at the lower esophageal sphincter"
+
+## rad1-2612270012e3a-007
+- Image rocov2-valid-008495: Orguc S et al. (2022), CC BY, via PubMed Central (PMC9101982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9101982>. Published caption: "Low-energy mammogram in medio-lateral oblique (MLO) position of the left breast demonstrates giant breast mass with no calcifications"
+
+## rad1-2612270012e3a-014
+- Image rocov2-train-046577: Salah O et al. (2020), CC BY, via PubMed Central (PMC7544614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544614>. Published caption: "Bilateral air-fluid level mostly on the left lung"
+
+## rad1-2612270012e3a-017
+- Image rocov2-valid-005542: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8760893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760893>. Published caption: "Computed tomography chest showing subcutaneous emphysema (blue arrow)"
+
+## rad1-2612270012e3a-022
+- Image rocov2-train-044611: Khan M et al. (2015), CC BY, via PubMed Central (PMC4385621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4385621>. Published caption: "Coronal IV contrast-enhanced CT image shows right (white arrow) and left (white arrowhead) paratracheal lymphadenopathy. LVAD inflow cannula within the left ventricle (black arrow)."
+
+## rad1-2612270012e3a-023
+- Image rocov2-valid-003172: Ahmad A et al. (2021), CC BY, via PubMed Central (PMC8747975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747975>. Published caption: "Chest CT showing patchy bilateral ground-glass infiltrates (arrows)"
+
+## rad1-2612270012e3a-028
+- Image rocov2-train-053780: Wu K et al. (2021), CC BY, via PubMed Central (PMC7912515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912515>. Published caption: "CT of the chest in lung window demonstrated a 4.4 cm mass (arrow) located at LUL of lung"
+
+## rad1-2612270012e3a-037
+- Image rocov2-train-041390: Tejwani D et al. (2011), CC BY, via PubMed Central (PMC3038958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038958>. Published caption: "Chest radiograph showing bilateral interstitial-alveolar pattern."
+
+## rad1-2612270012e3a-047
+- Image rocov2-train-041138: Prakasan AM et al. (2016), CC BY, via PubMed Central (PMC4842386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4842386>. Published caption: "Chest X-ray showing right sided hilar mass."
+
+## rad1-2612270012e3a-054
+- Image rocov2-train-018854: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7515790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515790>. Published caption: "Day 4: portable chest X-ray showing worsening bilateral interstitial infiltrates"
+
+## rad1-2612270012e3a-057
+- Image rocov2-test-001907: Mansour MM et al. (2022), CC BY, via PubMed Central (PMC9287622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9287622>. Published caption: "Barium esophagogram showing extrinsic impression on the left aspect of the thoracic esophagus (red arrow)"
+
+## rad1-2612270012e3a-060
+- Image rocov2-train-053834: Rzanny-Owczarzak M et al. (2021), CC BY, via PubMed Central (PMC7922940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7922940>. Published caption: "Chest CT with numerous metastatic lesions in both lungs."
+
+## rad1-2612270012e3a-066
+- Image rocov2-valid-005853: Khatri Chhetri RC et al. (2022), CC BY, via PubMed Central (PMC9271357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271357>. Published caption: "Diffuse parenchymal opacity in the lower lung fields with ground-glass opacities."
+
+## rad1-2612270012e3a-077
+- Image rocov2-valid-005700: Stepien KM et al. (2022), CC BY, via PubMed Central (PMC8935042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935042>. Published caption: "Cross sectional thoracic CT scan shows bronchomalacia in adult MPS IV."
+
+## rad1-2612270012e3a-080
+- Image rocov2-train-056605: Tawa A et al. (2016), CC BY, via PubMed Central (PMC4835622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4835622>. Published caption: "Multiple pulmonary nodules."

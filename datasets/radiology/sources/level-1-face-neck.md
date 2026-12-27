@@ -2398,3 +2398,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-098
 - Image rocov2-train-054036: Idowu BM (2018), CC BY, via PubMed Central (PMC5799632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799632>. Published caption: "Sonography of the left supraclavicular swelling showing an oval, hypoechoic enlarged lymph node with effaced central hilum. The brachiocephalic vessel and cortex of the left clavicle are seen posteriorly"
+
+## rad1-2612270012e3a-002
+- Image rocov2-train-029082: Ali EA et al. (2015), CC BY, via PubMed Central (PMC4733487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4733487>. Published caption: "Axial CT scan showing destruction of the bone and soft tissues enhancement that extended buccally and lingually"
+
+## rad1-2612270012e3a-003
+- Image rocov2-train-046961: Gill KS et al. (2015), CC BY, via PubMed Central (PMC4706871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706871>. Published caption: "Coronal CT of the sinuses reveals right nasal maxillary mass with medial orbital wall destruction."
+
+## rad1-2612270012e3a-013
+- Image rocov2-train-004549: Agarwal A et al. (2012), CC BY, via PubMed Central (PMC3431059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3431059>. Published caption: "Orthopantamograph showing radiolucent area with irregular borders with no evidence of calcification or ossifications (arrows)."
+
+## rad1-2612270012e3a-024
+- Image rocov2-train-004101: Upile T et al. (2006), CC BY, via PubMed Central (PMC1676021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1676021>. Published caption: "Plain lateral neck radiograph showing a large air filled sac arising from posterior pharyngeal wall."
+
+## rad1-2612270012e3a-027
+- Image rocov2-train-002840: Aslan G (2013), CC BY, via PubMed Central (PMC3599746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599746>. Published caption: "Coronal view on computed tomography showing a well-circumscribed septal mass."
+
+## rad1-2612270012e3a-034
+- Image rocov2-train-016871: Cooper K et al. (2014), CC BY, via PubMed Central (PMC4020368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020368>. Published caption: "Staging CT showing a large (6.7 cm × 5.8 cm × 6.1 cm) heterogeneous mass in the left lobe and isthmus of the thyroid."
+
+## rad1-2612270012e3a-036
+- Image rocov2-train-048474: Soub HA et al. (2021), CC BY, via PubMed Central (PMC8352853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352853>. Published caption: "CT of the neck demonstrating left multiples supraclavicular lymphadenopathy the largest measured 10 × 11 mm (arrowed)."
+
+## rad1-2612270012e3a-069
+- Image rocov2-train-051314: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "Reconstructed coronal view of CBCT shows right maxillary sinus hypoplasia (yellow arrow) and marked deviation of nasal septum to right side-with septal spur on the right (red arrow)."
+
+## rad1-2612270012e3a-070
+- Image rocov2-train-025771: Arruda JA et al. (2016), CC BY, via PubMed Central (PMC5141330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141330>. Published caption: "Periapical radiograph showing radiopaque image of the roots of teeth 21 and 22, which are compatible with root canal filling material, obtained from a radiolucent image of the blurred boundaries in the region of the upper incisors."
+
+## rad1-2612270012e3a-071
+- Image rocov2-train-043418: Renkonen S et al. (2017), CC BY, via PubMed Central (PMC5633621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5633621>. Published caption: "Fused, metastatic T1 hyperintense Level II lymph nodes. The minimal diameter of the largest node is 16 mm. Contrary to CT or US, MRI can identify increased T1 signal intensity indicating thyroglobulin"
+
+## rad1-2612270012e3a-078
+- Image rocov2-train-054019: Mahdi Y et al. (2015), CC BY, via PubMed Central (PMC4416247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4416247>. Published caption: "MRI aspect in admission. Axial T2-weighted MR image shows hyperintense signal and enlargement of the left optic nerve (arrow)."
+
+## rad1-2612270012e3a-083
+- Image rocov2-train-004594: Mishra SK et al. (2010), CC BY, via PubMed Central (PMC4993830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993830>. Published caption: "Panoramic radiograph showing a submerged deciduous mandibular left second molar"

@@ -6664,3 +6664,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-095
 - Image rocov2-train-022437: Gray SC et al. (2020), CC BY, via PubMed Central (PMC7433248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433248>. Published caption: "Follow-up imaging – Axial contrast-enhanced computed tomography of the abdomen (portal venous phase) shows the mass within the left upper abdomen. A thin pedicle is seen connecting the mass to the caudate lobe of the liver (arrowheads). This confirms a peduncu"
+
+## rad1-2612270012e3a-008
+- Image rocov2-train-017153: Bin Waqar SH et al. (2019), CC BY, via PubMed Central (PMC6759422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6759422>. Published caption: "Axial non-contrast computed tomography (CT) showing interposition of the large intestine (*) in between the liver (L) and diaphragm (dotted lines)"
+
+## rad1-2612270012e3a-009
+- Image rocov2-train-029054: Kourounis G et al. (2015), CC BY, via PubMed Central (PMC4623358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4623358>. Published caption: "Erect abdominal X-ray on admission with distended bowels showing fluid levels."
+
+## rad1-2612270012e3a-012
+- Image rocov2-train-043918: Hasan B et al. (2017), CC BY, via PubMed Central (PMC5459556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5459556>. Published caption: "Computed tomographic (CT) scan of the abdomen showing marked amount of abdominal ascites (arrow) with fluid surrounding the spleen and the liver."
+
+## rad1-2612270012e3a-016
+- Image rocov2-valid-009732: Pardo-Pol A et al. (2022), CC BY, via PubMed Central (PMC9413464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9413464>. Published caption: "CT scan showing chronic inflammation of the liver with moderate ascites."
+
+## rad1-2612270012e3a-019
+- Image rocov2-train-059228: Miltiadou K et al. (2020), CC BY, via PubMed Central (PMC7499273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499273>. Published caption: "Abdominal X-ray: arrow showing 3 metallic objects (screw, coin, and plastic head pin) in the stomach, and arrow head showing another plastic head pin well into the small intestine. Note that the small metal scrap that was later seen on endoscopy is not evident"
+
+## rad1-2612270012e3a-021
+- Image rocov2-train-052292: Samlali A et al. (2021), CC BY, via PubMed Central (PMC8140734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8140734>. Published caption: "plain abdominal X-ray showing dilated colon (a) and air-fluid levels (b)"
+
+## rad1-2612270012e3a-030
+- Image rocov2-train-059200: Agarwal N (2009), CC BY, via PubMed Central (PMC2822176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822176>. Published caption: "Pre-operative CT scan showing splenic injury and collection"
+
+## rad1-2612270012e3a-031
+- Image rocov2-valid-002072: Vidal Panduro DA et al. (2022), CC BY, via PubMed Central (PMC9387875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9387875>. Published caption: "Abdominal magnetic resonance cholangiopancreatography (MRCP) showed the presence of a 47 x 30 x 45 mm lesion at the level of the head and body of the pancreas towards the posterior region with poorly defined irregular borders. Suggestive image of neoproliferat"
+
+## rad1-2612270012e3a-032
+- Image rocov2-valid-007944: Pansari M et al. (2022), CC BY, via PubMed Central (PMC9076040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076040>. Published caption: "Pancreaticolith"
+
+## rad1-2612270012e3a-038
+- Image rocov2-train-058703: Rabie ME et al. (2015), CC BY, via PubMed Central (PMC4674614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4674614>. Published caption: "Air along the upper and lower borders of the pancreas (red arrows)."
+
+## rad1-2612270012e3a-043
+- Image rocov2-train-049780: Khalid S et al. (2018), CC BY, via PubMed Central (PMC6141060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6141060>. Published caption: "Computed tomography (CT) scan of the liver showing a mass in the left lobe"
+
+## rad1-2612270012e3a-045
+- Image rocov2-train-038922: Tsangaridou I et al. (2010), CC BY, via PubMed Central (PMC2909771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909771>. Published caption: "Metastatic lesion of the right iliopsoas muscle."
+
+## rad1-2612270012e3a-046
+- Image rocov2-valid-007934: Nahar R et al. (2022), CC BY, via PubMed Central (PMC9232361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9232361>. Published caption: "Fluoroscopy from previous endoscopic retrograde cholangiopancreatography demonstrating a hilar stricture with proximal dilation of the intrahepatic biliary tree."
+
+## rad1-2612270012e3a-049
+- Image rocov2-train-042036: Grewal JS et al. (2021), CC BY, via PubMed Central (PMC8216704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216704>. Published caption: "Chest radiograph. Minimal radiological evidence of extensive pneumoperitoneum (blue arrows)."
+
+## rad1-2612270012e3a-051
+- Image rocov2-train-059140: Chandrasegaram MD et al. (2013), CC BY, via PubMed Central (PMC3679691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3679691>. Published caption: "CT abdomen with “sausage-shaped” pancreas."
+
+## rad1-2612270012e3a-053
+- Image rocov2-test-008817: Patel SP et al. (2022), CC BY, via PubMed Central (PMC9380330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380330>. Published caption: "Coronal Slice of CT Abdomen revealing 6.6 m diameter right-sided adrenal mass"
+
+## rad1-2612270012e3a-056
+- Image rocov2-test-004657: Patel T et al. (2021), CC BY, via PubMed Central (PMC8536649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8536649>. Published caption: "CECT abdomen showing pneumoretroperitoneum and hypodense collection on the right side. CECT, contrast-enhanced computed tomography."
+
+## rad1-2612270012e3a-063
+- Image rocov2-train-019662: Dissanayake R et al. (2017), CC BY, via PubMed Central (PMC5260067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5260067>. Published caption: "Magnetic resonance imaging showing multiple nodules in the liver"
+
+## rad1-2612270012e3a-073
+- Image rocov2-train-020838: Evola G et al. (2021), CC BY, via PubMed Central (PMC8250448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8250448>. Published caption: "Preoperative abdominal computed tomography scan showing the protrusion of greater omentum and small bowel loop through the umbilical ring."
+
+## rad1-2612270012e3a-074
+- Image rocov2-valid-009860: Canakis A et al. (2022), CC BY, via PubMed Central (PMC9142439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142439>. Published caption: "Mixed type IPMN"
+
+## rad1-2612270012e3a-076
+- Image rocov2-train-037770: Yeo SA et al. (2012), CC BY, via PubMed Central (PMC3444833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3444833>. Published caption: "Transverse colon inflammation."
+
+## rad1-2612270012e3a-079
+- Image rocov2-train-026371: Heikkila AJ et al. (2011), CC BY, via PubMed Central (PMC3132325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3132325>. Published caption: "Coronal CT view demonstrating marked omental caking with interspersed high density fluid filling the left hypocondrium and left peritoneal region."
+
+## rad1-2612270012e3a-081
+- Image rocov2-train-036009: Zhang KS et al. (2021), CC BY, via PubMed Central (PMC8213475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213475>. Published caption: "Abdominal X-ray demonstrating severe gaseous distention of the entire stomach with the balloon of presumed gastrostomy projecting over the right abdomen. The tip of a jejunostomy tube placed through the gastrostomy projects over the left midabdomen (yellow arr"
+
+## rad1-2612270012e3a-086
+- Image rocov2-train-057661: Lin HT et al. (2021), CC BY, via PubMed Central (PMC7899259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899259>. Published caption: "Football sign. Football sign in a patient with acute abdominal pain. A vertically oriented oval radiolucency in the central part of the abdomen (white arrows) indicating pneumoperitoneum can be seen on this supine abdominal x-ray."

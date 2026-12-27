@@ -4303,3 +4303,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-096
 - Image rocov2-train-022580: Wang W et al. (2016), CC BY, via PubMed Central (PMC5011196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5011196>. Published caption: "Upper right atrium and superior vena cava mass. Subcostal view of dual atrium demonstrated a lobulated and echo reflectant mass (arrow) in upper right atrium and superior vena cava."
+
+## rad1-2612270012e3a-010
+- Image rocov2-valid-001370: Zaidi SH et al. (2022), CC BY, via PubMed Central (PMC9196964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9196964>. Published caption: "Transthoracic echocardiogram apical 4-chamber view demonstrates multiple left ventricle masses (arrows) with the largest mass measuring 2.5 cm × 1.5 cm. LV, left ventricle; RV, right ventricle."
+
+## rad1-2612270012e3a-015
+- Image rocov2-train-050830: Wärja M et al. (2020), CC BY, via PubMed Central (PMC7754582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7754582>. Published caption: "X-ray of the chest after HD visualizing a dilated heart"
+
+## rad1-2612270012e3a-026
+- Image rocov2-train-036736: Bartus K et al. (2020), CC BY, via PubMed Central (PMC7731837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731837>. Published caption: "Parasagittal magnetic resonance imaging of the thorax. We observed a giant left atrium (dark arrows) occupied by irregular smooth mass (white arrows)."
+
+## rad1-2612270012e3a-035
+- Image rocov2-train-038865: Tran AT et al. (2021), CC BY, via PubMed Central (PMC8063688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063688>. Published caption: "The telangiectatic superficial veins (yellow arrows) as seen in the venous phase of computed tomography scan. (Color version of figure is available online.)"
+
+## rad1-2612270012e3a-048
+- Image rocov2-train-006571: Tödt T et al. (2012), CC BY, via PubMed Central (PMC3359186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3359186>. Published caption: "Late gadolinium enhancement of lateral subendocardial scar in the shortaxis view of the left ventricle. Same patient as in Additional files 1, 2, 3. The time from first medical contact (FMC) to patent artery in this particular patient was 105 minutes."
+
+## rad1-2612270012e3a-061
+- Image rocov2-train-008431: Salih M et al. (2020), CC BY, via PubMed Central (PMC7494410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7494410>. Published caption: "Right anterior oblique (RAO) projection: Anomalous origin of the RCA from the mid LAD. The anomalous RCA courses anteriorly across the right ventricular outflow tract in an epicardial fashion into the atrioventricular groove.RCA, right coronary artery; LAD, le"
+
+## rad1-2612270012e3a-062
+- Image rocov2-train-043746: Colak MC et al. (2009), CC BY, via PubMed Central (PMC2740028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740028>. Published caption: "Coronal multiplanar reformation CT image demonstrates the absence of inferior vena cava (black arrow) and hepatic veins draining directly into the right atrium (white arrow)."
+
+## rad1-2612270012e3a-064
+- Image rocov2-train-032274: Yang L et al. (2017), CC BY, via PubMed Central (PMC5371465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371465>. Published caption: "B-mode shows the intimal flap in the lumen of the left vertebral artery."
+
+## rad1-2612270012e3a-067
+- Image rocov2-train-058795: Gupta MD et al. (2011), CC BY, via PubMed Central (PMC3262515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262515>. Published caption: "Echocardiography showing ostium secundum atrial septal defect."
+
+## rad1-2612270012e3a-082
+- Image rocov2-train-014264: John ES et al. (2014), CC BY, via PubMed Central (PMC4105866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4105866>. Published caption: "TEE demonstrated a large aortic valve vegetation (at arrow) and severe aortic regurgitation."
+
+## rad1-2612270012e3a-087
+- Image rocov2-train-028660: Chioukh FZ et al. (2016), CC BY, via PubMed Central (PMC5268805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268805>. Published caption: "Chest x-ray showing increase of the cardiac area"

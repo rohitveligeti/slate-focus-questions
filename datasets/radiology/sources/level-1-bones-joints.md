@@ -3202,3 +3202,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-087
 - Image rocov2-train-005701: Kumar NL et al. (2010), CC BY, via PubMed Central (PMC2924301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924301>. Published caption: "Magnetic resonance imaging (MRI) of the left foot. The MRI demonstrates the entire cuboid bone replaced with abnormal signal intensity. There is no associated soft tissue mass."
+
+## rad1-2612270012e3a-020
+- Image rocov2-test-007500: Iqbal M et al. (2022), CC BY, via PubMed Central (PMC9206709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206709>. Published caption: "Lateral radiograph of the left knee joint: circumscribed septate osteolytic lesions seen in the patella."
+
+## rad1-2612270012e3a-025
+- Image rocov2-train-037037: Chin KR et al. (2021), CC BY, via PubMed Central (PMC8282264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8282264>. Published caption: "Preoperative CT scan showing bilateral SIJ vacuum sign. CT: computed tomography; SIJ: sacroiliac joint"
+
+## rad1-2612270012e3a-029
+- Image rocov2-train-014574: Baur D et al. (2021), CC BY, via PubMed Central (PMC8199455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8199455>. Published caption: "Longitudinal B-mode ultrasound image of a 50-year-old patient with plantar fascia shows hypoechogenicity and thickening of the plantar fascia of 7 mm."
+
+## rad1-2612270012e3a-033
+- Image rocov2-train-045252: Nishio J et al. (2014), CC BY, via PubMed Central (PMC4113653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4113653>. Published caption: "Plain radiograph reveals a faintly calcified soft tissue mass (indicated by the white arrows) without bone involvement."
+
+## rad1-2612270012e3a-039
+- Image rocov2-test-007189: Arase S et al. (2022), CC BY, via PubMed Central (PMC8720710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720710>. Published caption: "Computed tomography showing degenerative changes accompanied by erosion of the pubic symphysis (red arrow) and pubic osteophytes (blue arrows)."
+
+## rad1-2612270012e3a-044
+- Image rocov2-train-028255: Chang MJ et al. (2014), CC BY, via PubMed Central (PMC4081463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081463>. Published caption: "In this proton density sagittal image, no anterior cruciate ligament (ACL) is seen in the notch of the knee (arrow). Nonvisualization is defined as a failure to visualize the ACL on the image."
+
+## rad1-2612270012e3a-068
+- Image rocov2-train-026621: Popelka S et al. (2012), CC BY, via PubMed Central (PMC3517407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517407>. Published caption: "Plantar gapping of medial cuneometatarsal joint. Lateral X-ray weight bearing picture shows the plantar gapping (wedging) of the medial cuneometatarsal joint (white arrow)."
+
+## rad1-2612270012e3a-084
+- Image rocov2-train-024338: Electricwala AJ et al. (2017), CC BY, via PubMed Central (PMC5356992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5356992>. Published caption: "A plain X-ray showing dispersed calcification close to the periosteum of the greater trochanter of the femur"
