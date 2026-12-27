@@ -12373,3 +12373,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-099
 - Image rocov2-train-045566: Fotedar S et al. (2010), CC BY, via PubMed Central (PMC2946724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946724>. Published caption: "Chest radiograph (PA view) after chest tube removal showing fully expanded lungs with diffuse reticulonodular shadows"
+
+## rad1-2612270202110-002
+- Image rocov2-train-042768: Yang GE et al. (2017), CC BY, via PubMed Central (PMC6159296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159296>. Published caption: "Positron emission tomography/CT scan was performed on the same day with enhanced CT scan, showing very strong uptake at the mediastinal mass and lymph nodes."
+
+## rad1-2612270202110-007
+- Image rocov2-train-003525: Shah FA et al. (2021), CC BY, via PubMed Central (PMC7904502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904502>. Published caption: "Chest CT scan illustrated a 5.6 X 5.2 X 4.2 cm mass abutting the left lateral pericardium adjacent to the left atrial appendage."
+
+## rad1-2612270202110-009
+- Image rocov2-train-009051: Shil RSK et al. (2021), CC BY, via PubMed Central (PMC8360741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8360741>. Published caption: "CT thorax showing the cavitary lesion in the right upper lobe of the lung."
+
+## rad1-2612270202110-014
+- Image rocov2-train-038410: Zora V (2021), CC BY, via PubMed Central (PMC8321424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321424>. Published caption: "Computed tomography angiography (CTA): Extensive pulmonary opacities and right upper lobe cavitary lesion in a distribution most worrisome for post primary TB"
+
+## rad1-2612270202110-015
+- Image rocov2-train-037706: Li D et al. (2020), CC BY, via PubMed Central (PMC7523409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523409>. Published caption: "Single ground-glass opacity."
+
+## rad1-2612270202110-018
+- Image rocov2-train-032504: Ben Chaib R et al. (2021), CC BY, via PubMed Central (PMC8215879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215879>. Published caption: "Chest scan in axial section of the parenchymal window showing bilateral ground-glass opacities with 80% severe parenchymal damage."
+
+## rad1-2612270202110-021
+- Image rocov2-train-012110: Hamid K et al. (2021), CC BY, via PubMed Central (PMC8486545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486545>. Published caption: "Computed tomographic angiogram of the chest showing bilateral infiltrates more extensive on the left."
+
+## rad1-2612270202110-022
+- Image rocov2-train-051716: Anisau A et al. (2018), CC BY, via PubMed Central (PMC6266964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266964>. Published caption: "CECT of the thorax, lung window, coronal reformatted image. Hyperinflation of the left lung, smaller volume of the right lung. Mediastinal shift to the right side (red arrow pointing to displaced trachea). Thickened intralobular and interlobular septa (yellow "
+
+## rad1-2612270202110-027
+- Image rocov2-test-002049: Acuña Pinzon CL et al. (2021), CC BY, via PubMed Central (PMC8759708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8759708>. Published caption: "Chest tomography (axial view) showing peribronchial thickening of the left main bronchus (white arrow)."
+
+## rad1-2612270202110-031
+- Image rocov2-test-000314: de Faria Ferreira M et al. (2022), CC BY, via PubMed Central (PMC8897171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897171>. Published caption: "Chest X-ray with diffuse bilateral reticular infiltrate."
+
+## rad1-2612270202110-037
+- Image rocov2-train-046109: Tokman S et al. (2016), CC BY, via PubMed Central (PMC4860238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4860238>. Published caption: "High-resolution axial computed tomography scan of the chest shows diffuse ground-glass abnormalities with interlobular septal thickening in the characteristic “crazy paving” pattern after initiation of everolimus therapy."
+
+## rad1-2612270202110-048
+- Image rocov2-train-010116: Hayek H et al. (2011), CC BY, via PubMed Central (PMC3163218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163218>. Published caption: "Chest radiograph showing loss of volume of her right lung with displacement of the mediastinum to the right."
+
+## rad1-2612270202110-050
+- Image rocov2-train-003488: Surani SR et al. (2013), CC BY, via PubMed Central (PMC3639672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639672>. Published caption: "Chest CT showing ground-glass nodular opacities, with poorly defined nodules."
+
+## rad1-2612270202110-055
+- Image rocov2-train-059400: Kobak S et al. (2013), CC BY, via PubMed Central (PMC3638518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638518>. Published caption: "Bilateral hilar lymphadenopathy on thoracic CT."
+
+## rad1-2612270202110-057
+- Image rocov2-test-002462: Amisha F et al. (2021), CC BY, via PubMed Central (PMC8645533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645533>. Published caption: "CT chest with contrast-diffuse mosaic attenuation with ground-glass and reticulonodular opacifications on a background of previously visualized fibrotic and bronchiectatic changes with lower lobe predominance and pleural thickening."
+
+## rad1-2612270202110-058
+- Image rocov2-train-018294: Kodadhala V et al. (2016), CC BY, via PubMed Central (PMC5004012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5004012>. Published caption: "CT chest, noncontrast. Multiple cavitary lesions in left upper lobe."
+
+## rad1-2612270202110-061
+- Image rocov2-train-045021: Mizuhashi K et al. (2021), CC BY, via PubMed Central (PMC8005851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005851>. Published caption: "Chest radiographs taken on admission to Toyama Rosai Hospital (May 2010)The inside of the right thorax was mostly occupied by multiple masses, and the mediastinum is displaced to the left."

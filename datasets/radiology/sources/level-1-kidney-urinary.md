@@ -3613,3 +3613,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-090
 - Image rocov2-train-060146: Cattaneo F et al. (2016), CC BY, via PubMed Central (PMC5098126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5098126>. Published caption: "Retrograde pyelography reveals a filling defect (arrow) at the level of the ureteropelvic junction (UPJ)."
+
+## rad1-2612270202110-001
+- Image rocov2-train-029431: Joseph R et al. (2018), CC BY, via PubMed Central (PMC5965114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965114>. Published caption: "Transabdominal ultrasound, in transverse, demonstrating a Foley catheter with balloon inflated (red arrow) in the right side of the urinary bladder"
+
+## rad1-2612270202110-008
+- Image rocov2-train-032052: Tufano A et al. (2021), CC BY, via PubMed Central (PMC8166765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8166765>. Published caption: "CECT scan showing a 22 mm mass on the left wall of the urinary bladder."
+
+## rad1-2612270202110-047
+- Image rocov2-valid-001407: Vohra M et al. (2022), CC BY, via PubMed Central (PMC9104494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9104494>. Published caption: "CECT abdomen and pelvis showing enlarged prostate (arrow)CECT: contrast-enhanced computed tomography"

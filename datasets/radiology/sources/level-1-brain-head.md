@@ -5044,3 +5044,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-096
 - Image rocov2-train-035334: Silva F et al. (2021), CC BY, via PubMed Central (PMC8065947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065947>. Published caption: "Cerebral magnetic resonance T2-weighted image showing a small recent frontoparietal ischemic lesion"
+
+## rad1-2612270202110-006
+- Image rocov2-train-009948: Finneran MM et al. (2021), CC BY, via PubMed Central (PMC8077246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8077246>. Published caption: "Admission radiograph, portable lateral skull radiograph revealing one bolt embedded in the left parietal skull, penetrating into the brain. The adjacent bolt is superficially abutting the skull"
+
+## rad1-2612270202110-010
+- Image rocov2-valid-005762: Mimouni Y et al. (2022), CC BY, via PubMed Central (PMC9248999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9248999>. Published caption: "Brain magnetic resonance imaging performed before the antibiotic therapy (axial section, fluid-attenuated inversion recovery (FLAIR) imaging).FLAIR shows a focal, isolated, ovoid, hyperintense signal on the splenium of the corpus callosum (arrow)."
+
+## rad1-2612270202110-012
+- Image rocov2-train-001748: Gezercan Y et al. (2016), CC BY, via PubMed Central (PMC5102997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5102997>. Published caption: "Unenhanced BT section showing ossification within a mass located in the sellar and suprasellar cisterns"
+
+## rad1-2612270202110-019
+- Image rocov2-train-032541: Sieg EP et al. (2016), CC BY, via PubMed Central (PMC5156626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5156626>. Published caption: "Initial MRI (pre-contrast)T1 sagittal pre-contrast MRI scan showing mass effect of the lesion on the foramen of Monro."
+
+## rad1-2612270202110-026
+- Image rocov2-train-041800: Douzenis A et al. (2010), CC BY, via PubMed Central (PMC2847999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847999>. Published caption: "Coronal T1 Large area of porencephaly in the left frontal and parietal lobes, in the anatomic distribution of left middle cerebral artery branches. Wallerian degeneration of the ipsilateral cerebral peduncle was also present (not shown)."
+
+## rad1-2612270202110-029
+- Image rocov2-train-055147: Ramcharan K et al. (2014), CC BY, via PubMed Central (PMC4087279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4087279>. Published caption: "Sagittal T1 weighted MR image of the brain shows thinning of the corpus callosum (arrows). Cerebellar atrophy also evident with enlargement of cerebellar sulci."
+
+## rad1-2612270202110-033
+- Image rocov2-test-005031: Rao AR et al. (2022), CC BY, via PubMed Central (PMC9158926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9158926>. Published caption: "CT shows calcification in falx cerebri and tentorium cerebellum"
+
+## rad1-2612270202110-053
+- Image rocov2-test-009461: Inchingolo AD et al. (2021), CC BY, via PubMed Central (PMC8709258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709258>. Published caption: "Teleradiography X-ray of sagittal plane in 2021, presence of open cranial sutures (red arrows)."

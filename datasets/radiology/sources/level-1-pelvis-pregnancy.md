@@ -1852,3 +1852,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-086
 - Image rocov2-train-011403: Güney C et al. (2019), CC BY, via PubMed Central (PMC6787606) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6787606>. Published caption: "Magnetic resonance image (MRI) of a patient diagnosed with preoperative isolated fallopian tube torsion. T1A sections show blue arrow torsion, red arrow indicates hydrohematosalpinx."
+
+## rad1-2612270202110-044
+- Image rocov2-train-035317: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 17. A 28-year-old lady without a history of cesarean section with a pouch on the right side of the uterine isthmus due to uterine curettage"
+
+## rad1-2612270202110-063
+- Image rocov2-train-001443: Genc M et al. (2014), CC BY, via PubMed Central (PMC4221523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4221523>. Published caption: "Transvaginal color Doppler interrogation demonstrates a solid mass lesion with smooth contour and a central vascular flow at the anterior wall of the uterine isthmus."

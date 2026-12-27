@@ -5446,3 +5446,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-095
 - Image rocov2-test-003430: Tresoldi M et al. (2021), CC BY, via PubMed Central (PMC8660213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8660213>. Published caption: "Temporomandibular joint posterior disc displacement."
+
+## rad1-2612270202110-003
+- Image rocov2-train-031185: Koukoutsis G et al. (2013), CC BY, via PubMed Central (PMC3860152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860152>. Published caption: "Axial computed tomography of the neck at the level of the inferior alveolar ridge reveals subcutaneous emphysema. The arrows indicate the presence of air in the neck."
+
+## rad1-2612270202110-016
+- Image rocov2-train-056510: Bavle RM et al. (2017), CC BY, via PubMed Central (PMC5510976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510976>. Published caption: "Orthopantomogram showing a well-defined unilocular radiolucent lesion extending from 44 to the retromolar area displacing and impacting 46, 47. The alveolar bone is destroyed in the 46 to 48 area, with intact lower border (Arrow)."
+
+## rad1-2612270202110-017
+- Image rocov2-train-054713: Saleem S (2018), CC BY, via PubMed Central (PMC6128602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6128602>. Published caption: "Computed tomography (CT) of neck showing a bone in the esophagus at the level of cervical vertebra 7-thoracic vertebra 1"
+
+## rad1-2612270202110-030
+- Image rocov2-train-023107: Shaariyah MM et al. (2010), CC BY, via PubMed Central (PMC2994166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994166>. Published caption: "CT revealing the fish bone transversely located at the right sternocleidomastoid muscle."
+
+## rad1-2612270202110-036
+- Image rocov2-train-053931: Lee WH et al. (2021), CC BY, via PubMed Central (PMC7809117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7809117>. Published caption: "The hyoid bone (black square) observed in the image of videofluoroscopic swallowing study. Liquid bolus was aspirated in the airway (arrow head)."
+
+## rad1-2612270202110-049
+- Image rocov2-test-007843: Nishiori H et al. (2022), CC BY, via PubMed Central (PMC9347335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9347335>. Published caption: "Sagittal view of computed tomography imaging showing the plate‐shaped object adhered to the posterior wall of the pharynx (arrow)."

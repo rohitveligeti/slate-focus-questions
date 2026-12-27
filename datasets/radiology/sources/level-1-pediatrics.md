@@ -1303,3 +1303,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-083
 - Image rocov2-train-019423: Ciurea AV et al. (2011), CC BY, via PubMed Central (PMC3227159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227159>. Published caption: "Skull X-ray in scaphocephaly lateral imaging"
+
+## rad1-2612270202110-011
+- Image rocov2-valid-007166: Jin Y et al. (2022), CC BY, via PubMed Central (PMC9316800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316800>. Published caption: "The x-ray showed that the foreign bodies were in the middle and lower abdomen. The patient had obvious symptoms of abdominal pain and vomiting. After laparotomy, it was found that the foreign bodies were in the stomach and small intestine, which attracted each"
+
+## rad1-2612270202110-028
+- Image rocov2-train-043270: Karagüzel G et al. (2010), CC BY, via PubMed Central (PMC3005677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3005677>. Published caption: "Wide pubic symphysis and coxa vara"
+
+## rad1-2612270202110-041
+- Image rocov2-train-055899: Anderson JL et al. (2015), CC BY, via PubMed Central (PMC4530918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530918>. Published caption: "Infant with endotracheal tube in the esophagus; nasogastric tube present in the stomach. White arrow indicates endotracheal tube tip. Black arrow indicates low lung volumes."
+
+## rad1-2612270202110-054
+- Image rocov2-train-002834: Oukhouya MA et al. (2018), CC BY, via PubMed Central (PMC6691295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6691295>. Published caption: "plain abdominal radiograph reveals air fluid levels and dilated loops of small bowel"
+
+## rad1-2612270202110-056
+- Image rocov2-train-019054: Robbins CA (2021), CC BY, via PubMed Central (PMC8303124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8303124>. Published caption: "A 7-year-old child who failed acute valgus-producing osteotomy due to medial physeal bar formation; note the medial tibial plateau depression and limb length discrepancy."

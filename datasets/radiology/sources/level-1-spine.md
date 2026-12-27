@@ -2062,3 +2062,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-059
 - Image rocov2-train-025232: Savelli G et al. (2014), CC BY, via PubMed Central (PMC5649877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649877>. Published caption: "Same patient and acquisition parameters of Fig. 3. 68Ga-DOTANOC transaxial PET/CT at the level of fourth lumbar vertebra showing increased uptake of the radiopharmaceutical in a mixed metastasis."
+
+## rad1-2612270202110-034
+- Image rocov2-train-055509: Talon A et al. (2020), CC BY, via PubMed Central (PMC7416983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416983>. Published caption: "MRI cervical spine. Left epidural enhancing mass measuring 1.4 x 3.5 x 4.6 cm causing severe spinal cord compression from C6-T1, with infiltrative spread into the paravertebral soft tissues."

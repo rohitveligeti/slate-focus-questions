@@ -7108,3 +7108,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-094
 - Image rocov2-train-026087: Adhikary AB et al. (2021), CC BY, via PubMed Central (PMC8473938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8473938>. Published caption: "CASE 12: pneumopericardium on CT image"
+
+## rad1-2612270202110-005
+- Image rocov2-test-001885: Hanif MA et al. (2022), CC BY, via PubMed Central (PMC9252853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9252853>. Published caption: "Cardiac MRI showing anteroseptal wall thickness of 19.8 mm and posterior lateral wall thickness of 25.9 mm."
+
+## rad1-2612270202110-023
+- Image rocov2-valid-003341: Drożdż G et al. (2022), CC BY, via PubMed Central (PMC9141955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9141955>. Published caption: "Chest X-ray in posteroanterior view with implanted leadless pacing system in the interventricular septum in the right ventricle."
+
+## rad1-2612270202110-024
+- Image rocov2-train-054010: Rigby M (2021), CC BY, via PubMed Central (PMC7918985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7918985>. Published caption: "Echocardiographic four chamber section from a heart with complete AVSD, hypoplastic left ventricle and the morphological criteria for the double inlet right ventricle."
+
+## rad1-2612270202110-032
+- Image rocov2-train-031272: Petik B et al. (2016), CC BY, via PubMed Central (PMC6100572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100572>. Published caption: "Coronal MIP image from 64-slice MDCT shows severe hypoplasia in the bilateral vertebral arteries in the patient with PHA (Case 2) (black arrows)."
+
+## rad1-2612270202110-038
+- Image rocov2-train-002332: Koshy CG et al. (2011), CC BY, via PubMed Central (PMC3056373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056373>. Published caption: "Lateral DSA image shows venous drainage of the AVM (long arrow) into the left internal jugular vein (short arrow)"
+
+## rad1-2612270202110-043
+- Image rocov2-test-005481: Kocaaga A et al. (2022), CC BY, via PubMed Central (PMC9192171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9192171>. Published caption: "Echocardiography demonstrating asymmetrical hypertrophy of the interventricular septum. The arrow is an indication of the echocardiography of the patient showing asymmetric septal hypertrophy."
+
+## rad1-2612270202110-046
+- Image rocov2-train-016866: Almuqamam M et al. (2021), CC BY, via PubMed Central (PMC8442634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8442634>. Published caption: "MRA of the abdomen on axial acquisition.The red circle reveals the retro-aortic left renal vein being compressed between the fifth lumbar vertebrae and the abdominal aorta. MRA, magnetic resonance angiogram"
+
+## rad1-2612270202110-052
+- Image rocov2-train-036267: Hashmi AT et al. (2018), CC BY, via PubMed Central (PMC6318085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318085>. Published caption: "Invasion of the left inferior pulmonary vein with extension into the left atrium"
+
+## rad1-2612270202110-060
+- Image rocov2-train-037459: Kersjes WH et al. (2020), CC BY, via PubMed Central (PMC7666649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7666649>. Published caption: "Abdominal angiography in lateral projection with a Sidewinder 1-catheter in the stump of chronically occluded SMA. Attempt of antegrade recanalization was not successful"
+
+## rad1-2612270202110-062
+- Image rocov2-train-015818: Bardo DM et al. (2008), CC BY, via PubMed Central (PMC2780825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2780825>. Published caption: "Normal left anterior descending (LAD) and right coronary (RCA) arteries are shown in a 2D curved planar reformatted image from a retrospectively ECG-gated MDCT data set. A punctuate focus of calcification is in the proximal left circumflex artery (arrow)."

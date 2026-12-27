@@ -5275,3 +5275,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-093
 - Image rocov2-train-039599: Daoudi A et al. (2020), CC BY, via PubMed Central (PMC7545983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545983>. Published caption: "CT image showing a reverse Hill-Sachs lesion"
+
+## rad1-2612270202110-013
+- Image rocov2-train-008627: Aigner N et al. (2008), CC BY, via PubMed Central (PMC2329633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2329633>. Published caption: "The MR investigation shows a shift of a large BME to the medial and the lateral tibial plateau, and a reduction in the size of the BME in the medial femoral condyle 3 months later."
+
+## rad1-2612270202110-025
+- Image rocov2-valid-003467: Noguchi H et al. (2022), CC BY, via PubMed Central (PMC9420460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420460>. Published caption: "Intramuscular mass in the right thigh. The dotted white oval shows an intramuscular mass in the right thigh on a T2-weighted magnetic resonance image."
+
+## rad1-2612270202110-040
+- Image rocov2-test-006077: Goto A et al. (2022), CC BY, via PubMed Central (PMC8971102) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971102>. Published caption: "Anteroposterior radiograph of the left humerus taken at the first visit showing a diaphyseal osteolytic bone lesion and a periosteal reaction (arrowhead)."
+
+## rad1-2612270202110-059
+- Image rocov2-train-053847: Mahbouba J et al. (2015), CC BY, via PubMed Central (PMC4650796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4650796>. Published caption: "Osteopoikilotic lesions on the hand"

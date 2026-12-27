@@ -12121,3 +12121,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122702027e8-100
 - Image rocov2-test-009058: Sasaki T et al. (2022), CC BY, via PubMed Central (PMC8983120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8983120>. Published caption: "Abdominal contrast-enhanced computed tomography. The arterial phase of abdominal contrast-enhanced computed tomography revealed a lobulated polyp 10 mm in size in the fundus of the gallbladder as a hyper-enhanced lesion."
+
+## rad1-2612270202110-004
+- Image rocov2-train-010191: Karateke F et al. (2013), CC BY, via PubMed Central (PMC3603618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603618>. Published caption: "X-rays showed a glass inserted in the rectum."
+
+## rad1-2612270202110-020
+- Image rocov2-valid-002752: Koutlas NJ et al. (2022), CC BY, via PubMed Central (PMC9012023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012023>. Published caption: "Endoscopic ultrasound showing dilated common bile duct in the head of the pancreas.CBD: common bile duct, PD: pancreatic duct, PV: portal vein"
+
+## rad1-2612270202110-035
+- Image rocov2-train-002592: Chowdhry M et al. (2016), CC BY, via PubMed Central (PMC5112309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5112309>. Published caption: "Oesophageal diverticulum with air-fluid level. Barium swallow."
+
+## rad1-2612270202110-039
+- Image rocov2-train-012071: Andromanakos N et al. (2014), CC BY, via PubMed Central (PMC4077116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4077116>. Published caption: "Abdominal X-ray revealing several air-fluid levels of the small bowel and a large air-fluid level of the sigmoid colon."
+
+## rad1-2612270202110-042
+- Image rocov2-test-003467: Tan HH et al. (2022), CC BY, via PubMed Central (PMC9200430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200430>. Published caption: "Repeat CT abdomen pelvis with contrast in the portal venous phase showed (C) filling defect in the superior mesenteric vein. Multiple dilated small bowel loops without a clear transition point were also evident, suggestive of ileus."
+
+## rad1-2612270202110-045
+- Image rocov2-train-019002: Mitra I et al. (2016), CC BY, via PubMed Central (PMC6243301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243301>. Published caption: "Coronal reconstruction of CT scan of the abdomen. Abnormal soft tissue with coarse calcified deposits centred by the mesenteric root (star) and a thick-walled first part of the duodenum (arrow)."
+
+## rad1-2612270202110-051
+- Image rocov2-test-009183: Mizumoto R et al. (2022), CC BY, via PubMed Central (PMC9170846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170846>. Published caption: "Contrast-enhanced abdominal computed tomographic scan showing sub-circular wall thickening of the transverse colon near the splenic flexure (yellow arrows)"
