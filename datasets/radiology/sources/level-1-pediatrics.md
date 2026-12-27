@@ -1201,3 +1201,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-092
 - Image rocov2-train-007928: Spitz L (2007), CC BY, via PubMed Central (PMC1884133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1884133>. Published caption: "Plain X-ray of the chest and abdomen showing the radio-opaque tube in the blind upper oesophageal pouch. Air in the stomach indicates the presence of a distal tracheooesophageal fistula."
+
+## rad1-2612270122988-007
+- Image rocov2-train-024302: Downing B et al. (2020), CC BY, via PubMed Central (PMC7464602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7464602>. Published caption: "Plain abdominal radiograph taken soon after birth, showing a double-bubble in the lower abdomen."

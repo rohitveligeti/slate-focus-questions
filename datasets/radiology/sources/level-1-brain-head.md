@@ -4384,3 +4384,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-083
 - Image rocov2-train-013979: Melka D (2020), CC BY, via PubMed Central (PMC8047278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047278>. Published caption: "Magnetic resonance imaging studies. Axial T2-weighted Magnetic resonance imaging of the brain showed normal finding except for the presence of right side atrophied optic nerve"
+
+## rad1-2612270122988-002
+- Image rocov2-train-011874: Alshammari J et al. (2012), CC BY, via PubMed Central (PMC3520714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3520714>. Published caption: "Computed tomography scan showing presence of air in the subarachnoid spaces and ventricles."
+
+## rad1-2612270122988-004
+- Image rocov2-valid-008706: Mandura RA et al. (2022), CC BY, via PubMed Central (PMC8879619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8879619>. Published caption: "Axial view of brain magnetic imaging resonance showing molar tooth sign (red circle), deep interpeduncular fossa (blue arrow) with thick and elongated superior cerebellar peduncles (red arrow)."
+
+## rad1-2612270122988-006
+- Image rocov2-train-032720: Sethi P et al. (2017), CC BY, via PubMed Central (PMC5573036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5573036>. Published caption: "MRI of the brain (sagittal view) shows a large right cerebellar ring-enhancing lesion indicated by the arrow.MRI of the brain from the side (sagittal view) shows a large ring-enhancing mass in the cerebellum, which is seen as an irregular oval-appearing lesion"
+
+## rad1-2612270122988-009
+- Image rocov2-valid-007624: Aichouni N et al. (2021), CC BY, via PubMed Central (PMC8606043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606043>. Published caption: "Axial T1 contrast gadolinium-enhanced image of brain secondary lesions"
+
+## rad1-2612270122988-017
+- Image rocov2-valid-006395: Mohammed A et al. (2022), CC BY, via PubMed Central (PMC9001859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001859>. Published caption: "Axial T1-weighted MRI of the brain.MRI of the brain showing symmetrical hyperintensity on T1-weighted images in the globus pallidus (arrows)."
+
+## rad1-2612270122988-024
+- Image rocov2-train-049336: Chandradevan R et al. (2019), CC BY, via PubMed Central (PMC6701904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701904>. Published caption: "Brain MRI showing right corona radiata and right basal ganglia ischemic lesion (red arrows) in T2-weighted MRI (axial plane)MRI: magnetic resonance imaging"
+
+## rad1-2612270122988-054
+- Image rocov2-train-008054: McGeary R et al. (2021), CC BY, via PubMed Central (PMC8450016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8450016>. Published caption: "Neonatal MRI: HeterotopiaCoronal T2-weighted MRI image demonstrates severe dilatation of the lateral ventricles. Multiple gray matter heterotopias (arrows) that are isointense to gray matter are seen along the lining of lateral ventricles."
+
+## rad1-2612270122988-060
+- Image rocov2-train-043208: Karna S et al. (2017), CC BY, via PubMed Central (PMC5442449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5442449>. Published caption: "Digital subtraction angiography, antero-posterior view, left sided. Pooling of contrast material in the cavernous sinus with a direct communication (arrow) between the internal carotid artery and the cavernous sinus is seen, suggestive of Barrow’s type A carot"
+
+## rad1-2612270122988-069
+- Image rocov2-train-050303: Ju C et al. (2017), CC BY, via PubMed Central (PMC5655161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5655161>. Published caption: "Delayed magnetic resonance angiography (MRA).MRA obtained at the time of neurologic change demonstrated severe left middle cerebral artery (MCA) vasospasm. Note the proximal and distal vessel spasm (red arrows), as compared to the contralateral vessel caliber."
+
+## rad1-2612270122988-070
+- Image rocov2-valid-001562: Abu-Abaa M et al. (2022), CC BY, via PubMed Central (PMC9509528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9509528>. Published caption: "Initial MRI brain. MRI of the brain obtained initially showing bilateral thalami hyperintensities (arrow)."
+
+## rad1-2612270122988-098
+- Image rocov2-train-027920: McClement AP et al. (2016), CC BY, via PubMed Central (PMC5149622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149622>. Published caption: "Postcontrast, T1 weighted coronal MRI of brain, showing extension of right side mass (large arrow) through the squamosal suture (small arrow)."

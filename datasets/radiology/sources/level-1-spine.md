@@ -1828,3 +1828,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-030
 - Image rocov2-train-050914: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5349742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349742>. Published caption: "Sagittal right side of cervical spine.Sagittal T2 sequence through the right side of the cervical spine demonstrates the hyperintense and enlarged foramina consistent with pseudomeningoceles in the lower cervical spine. There are no nerve roots exiting the for"
+
+## rad1-2612270122988-019
+- Image rocov2-train-047646: Luo Y et al. (2013), CC BY, via PubMed Central (PMC3759280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759280>. Published caption: "MRI shows asymmetrical soft tissue mass with a stringy appearance surrounding the thoracic vertebral bodies. On November 15, 2009, an MRI was performed. The upper arrow indicated soft tissue masses with a stringy appearance surrounding the thoracic vertebral b"
+
+## rad1-2612270122988-048
+- Image rocov2-train-020450: Suresh S et al. (2010), CC BY, via PubMed Central (PMC2844747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844747>. Published caption: "Frontal radiograph of the lumbar spine showing metaphyseal bands (white arrow heads)"
+
+## rad1-2612270122988-096
+- Image rocov2-train-044936: Kulkarni KP et al. (2009), CC BY, via PubMed Central (PMC2846570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2846570>. Published caption: "Skiagram of the spine showing inferior beaking of the lumbar vertebrae"

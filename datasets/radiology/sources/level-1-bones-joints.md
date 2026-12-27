@@ -4690,3 +4690,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-086
 - Image rocov2-train-014670: Ording Muller LS et al. (2015), CC BY, via PubMed Central (PMC4444796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4444796>. Published caption: "MRI can be used to depict bone destruction. Coronal T1 TSE of the pelvis shows joint space narrowing and erosions of the right hip; the same case as in Fig. 2 (arrows)"
+
+## rad1-2612270122988-008
+- Image rocov2-test-006140: Pacella S (2022), CC BY, via PubMed Central (PMC9588851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588851>. Published caption: "Multiple hypermetabolic nodular lesions in various skeletal muscle (image 1)"
+
+## rad1-2612270122988-011
+- Image rocov2-valid-004483: Son IS et al. (2021), CC BY, via PubMed Central (PMC8667231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8667231>. Published caption: "Left leg T2 weighted MRI coronal image showed increased signal intensity on T2 weighted image and diffuse enhancement in gastrocnemius muscle (white arrow)."
+
+## rad1-2612270122988-012
+- Image rocov2-train-037415: Abu Alnasr AA et al. (2021), CC BY, via PubMed Central (PMC8502758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502758>. Published caption: "Pre-operative x-rays showing mix osteolytic osteosclerotic lesion involving the proximal tibial metaphysioepiphyseal with a narrow zone of transition and multiple lobulations, also a cortical breakthrough."
+
+## rad1-2612270122988-014
+- Image rocov2-train-053854: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2651856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651856>. Published caption: "Anteroposterior radiograph of the tibia showed a thick and broad ballooning occupies the diaphyses (proximally and distally) there is gaining in the diameter comes from subperiosteal new bone apposition by intramembraneous bone formation."
+
+## rad1-2612270122988-021
+- Image rocov2-train-013947: Patolia S et al. (2012), CC BY, via PubMed Central (PMC5649893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649893>. Published caption: "X ray of the pelvis showing multiple osteolytic lesions in the left femur."
+
+## rad1-2612270122988-025
+- Image rocov2-train-035301: Chebbi W et al. (2014), CC BY, via PubMed Central (PMC4137595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137595>. Published caption: "Coronal T2-weighted fat-suppressed MR image of the pelvis shows an increased signal intensity of the right sacroiliac joint (black arrow) and diffuse hyper intensity of the adjacent iliacus and gluteal muscles (white arrows)."
+
+## rad1-2612270122988-031
+- Image rocov2-train-031441: Meter ME et al. (2017), CC BY, via PubMed Central (PMC5366798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366798>. Published caption: "PET scan identifies intensely hypermetabolic cutaneous lesion of the back. This patient has a history of multiple hypermetabolic cutaneous lesions with excisions."
+
+## rad1-2612270122988-038
+- Image rocov2-train-048403: Aldhilan AS (2014), CC BY, via PubMed Central (PMC4086045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086045>. Published caption: "Axial T1 of the elbow shows lobulated mass (arrow) noted between biceps tendon (star) and radial head (R)"
+
+## rad1-2612270122988-041
+- Image rocov2-train-005148: Gulati V et al. (2012), CC BY, via PubMed Central (PMC3485492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485492>. Published caption: "Coronal T1 MRI of right foot large subcutaneous soft tissue lesion anterolaterally (arrow) with a large prominent proximal feeding vessel (arrow)."
+
+## rad1-2612270122988-046
+- Image rocov2-train-043183: Sharma S et al. (2009), CC BY, via PubMed Central (PMC2651116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651116>. Published caption: "Lateral radiograph of ankle showing a radiolucent lesion occupying the talus with expansion and thinning of the cortex."
+
+## rad1-2612270122988-052
+- Image rocov2-train-034131: von Engelhardt LV et al. (2010), CC BY, via PubMed Central (PMC2906436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2906436>. Published caption: "Axial PD-weighted TSE MRI of a 29-year-old male with a recurrent LPD. MRI shows a fibrillation, fissuring, or erosion composing < 50% of the cartilage thickness at the central dome and the lateral facet of the retropatellar articular surface (black arrow). Thi"
+
+## rad1-2612270122988-053
+- Image rocov2-train-051903: Albano D et al. (2021), CC BY, via PubMed Central (PMC8007494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8007494>. Published caption: "Right shoulder US of a 62-year-old male patient with calcific enthesopathy. US image (A) shows a small lamellar hyperechoic area at the insertion of the supraspinatus tendon (arrows)"
+
+## rad1-2612270122988-063
+- Image rocov2-train-028429: Elias I et al. (2008), CC BY, via PubMed Central (PMC2542399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542399>. Published caption: "Sagittal T1 weighted spin echo MR image (TR/TE = 500/12 ms) demonstrates a typical bipartite medial cuneiform noted in case #1."
+
+## rad1-2612270122988-072
+- Image rocov2-train-039368: Essabar L et al. (2014), CC BY, via PubMed Central (PMC4085888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085888>. Published caption: "Pelvis and lower limbs radiograph. Note generalized bone density with bone in bone appearance (black arrows) and bowlegs (red arrow)"
+
+## rad1-2612270122988-077
+- Image rocov2-train-034797: Elahi F et al. (2014), CC BY, via PubMed Central (PMC4082899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082899>. Published caption: "Axial MRI-STIR of the pelvis without contrast. There is asymmetric high T2 signal and enlargement of the left sciatic nerve as seen on axial STIR image localized to pelvic region (marked by yellow arrow)."
+
+## rad1-2612270122988-078
+- Image rocov2-train-024443: Appleton ES et al. (2017), CC BY, via PubMed Central (PMC5582312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582312>. Published caption: "Osteosclerotic lesions seen on CT chest, abdomen, and pelvis."

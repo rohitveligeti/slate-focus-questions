@@ -1621,3 +1621,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-023
 - Image rocov2-train-044344: Jayi S et al. (2014), CC BY, via PubMed Central (PMC4077142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4077142>. Published caption: "Axial T1-weighted magnetic resonance image shows a homogenous, hyperintense mass with a well-defined margin in the left labium majus (arrow)."
+
+## rad1-2612270122988-016
+- Image rocov2-train-043042: Tarchouli M et al. (2015), CC BY, via PubMed Central (PMC4581409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581409>. Published caption: "Magnetic resonance imaging findings: sagittal T2-weighted image showing a large pelvic mass with high signal intensity and heterogeneous content but without bone or bladder invasion or any evident communication with the lumen of the rectum"
+
+## rad1-2612270122988-034
+- Image rocov2-train-029308: Armstrong-Kempter S et al. (2018), CC BY, via PubMed Central (PMC5874981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874981>. Published caption: "Ongoing evidence of adherent placenta (P) with likely bladder (B) invasion (arrowed) and dilated vesical and uterine vessels."
+
+## rad1-2612270122988-042
+- Image rocov2-train-030467: Tok Ch et al. (2006), CC BY, via PubMed Central (PMC3097809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097809>. Published caption: "Sagittal T2-weighted section of MRI pelvis demonstrating large low signal intensity mass with multiple areas of high signal intensity within it arising from the anterior uterine wall. The normal endometrial stripe (white arrow) noted with normal thickness, dif"
+
+## rad1-2612270122988-055
+- Image rocov2-train-023942: Chou B et al. (2016), CC BY, via PubMed Central (PMC5175324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175324>. Published caption: "Transvaginal ultrasound. Uterus measuring 7.1×4.6×5.4 cm. The endometrium is distended with homogenous echogenic fluid"
+
+## rad1-2612270122988-074
+- Image rocov2-train-058219: Arriola-Montenegro L et al. (2021), CC BY, via PubMed Central (PMC8483602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483602>. Published caption: "Patient's ultrasound with evidence of hydro-hematocolpos that extended into the vaginal canal"
+
+## rad1-2612270122988-099
+- Image rocov2-train-018366: Fasoulakis Z et al. (2017), CC BY, via PubMed Central (PMC5529625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5529625>. Published caption: "Ascites in the peritoneal cavity with the two umbilical arteries encircling the urinary bladder."

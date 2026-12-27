@@ -10978,3 +10978,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-094
 - Image rocov2-train-027210: Ali R et al. (2021), CC BY, via PubMed Central (PMC8482808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482808>. Published caption: "Computed tomography (CT) chest  demonstrated bilateral extensive ground-glass opacification at the peripheral lung zones"
+
+## rad1-2612270122988-003
+- Image rocov2-train-010562: Khalid S et al. (2018), CC BY, via PubMed Central (PMC5910010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910010>. Published caption: "CT chest showing an anterior mediastinal mass measuring 6.47 cm"
+
+## rad1-2612270122988-022
+- Image rocov2-test-008350: Kommineni SK et al. (2022), CC BY, via PubMed Central (PMC9187274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187274>. Published caption: "CT scan of the chest showing 21 mm (about 0.83 in) subpleural density in the posterior aspect of the left upper lobe. A white arrow shows subpleural density."
+
+## rad1-2612270122988-023
+- Image rocov2-train-035020: Alnofal WY et al. (2021), CC BY, via PubMed Central (PMC7931777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931777>. Published caption: "Chest X-ray showed bilateral subcutaneous emphysema within the upper chest wall. Small pneumomediastinum was also noted with no focal lung lesion appreciated"
+
+## rad1-2612270122988-033
+- Image rocov2-train-031115: Alikhan M et al. (2013), CC BY, via PubMed Central (PMC3745931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745931>. Published caption: "Chest CT scan demonstrating a large, rounded mass in the periphery of the right middle lobe."
+
+## rad1-2612270122988-039
+- Image rocov2-valid-001068: Hundal J et al. (2022), CC BY, via PubMed Central (PMC9279128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9279128>. Published caption: "Computed Tomography (CT) of the chest demonstrating a 2.2 cm x 2.8 cm left perihilar stellate-shaped mass lesions with a probable invasion of adjacent lingular bronchus and possibly left main pulmonary artery."
+
+## rad1-2612270122988-040
+- Image rocov2-train-053840: Gowrinath K et al. (2010), CC BY, via PubMed Central (PMC2946726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946726>. Published caption: "Chest radiograph showing a solitary pulmonary mass lesion in the right upper lobe"
+
+## rad1-2612270122988-043
+- Image rocov2-train-030738: Sarkar PK et al. (2014), CC BY, via PubMed Central (PMC4005070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005070>. Published caption: "CXR showing right lower lobe mass lesion at the time of presentation."
+
+## rad1-2612270122988-049
+- Image rocov2-train-051719: Mazzucco A et al. (2021), CC BY, via PubMed Central (PMC8249766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249766>. Published caption: "A CT scan showing a solid lesion with well-defined margins in the anterior segment of the inferior lobe of the right lung."
+
+## rad1-2612270122988-050
+- Image rocov2-train-036013: Suda T et al. (2021), CC BY, via PubMed Central (PMC7813103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813103>. Published caption: "Radiograph of the neck showing pneumomediastinum, extending to the laryngopharynx, and air in the retropharyngeal space"
+
+## rad1-2612270122988-056
+- Image rocov2-train-054994: Mehmood S et al. (2021), CC BY, via PubMed Central (PMC8302076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302076>. Published caption: "CT scan chest coronal view: Figure demonstrates a mass lesion at the right lung base with an area of calcification. White arrows demonstrate the edges of the mass lesion. Yellow arrow denotes the area of calcification in the mass."
+
+## rad1-2612270122988-058
+- Image rocov2-train-054462: Bruminhent J et al. (2011), CC BY, via PubMed Central (PMC3114546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114546>. Published caption: "High resolution CT of the chest showed diffuse ground glass opacities mainly involving the upper lobes."
+
+## rad1-2612270122988-059
+- Image rocov2-train-056380: Malaty S et al. (2020), CC BY, via PubMed Central (PMC7451088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7451088>. Published caption: "PET/CT scan in February 2017The image shows FDG-avid lymphadenopathy in the right cervical, supraclavicular, mediastinal, and bilateral hilar regions (blue circles)PET: positron emission tomography; CT: computed tomography; FDG: fluorodeoxyglucose"
+
+## rad1-2612270122988-062
+- Image rocov2-train-021714: Qiu Y et al. (2014), CC BY, via PubMed Central (PMC4030576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030576>. Published caption: "Chest HRCT showed that the lesions had grown in size and that a cavity was present in the left upper lung."
+
+## rad1-2612270122988-066
+- Image rocov2-train-033321: Di Crescenzo V et al. (2013), CC BY, via PubMed Central (PMC3851001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3851001>. Published caption: "Chest computed tomography (CT) scan demonstrated an 4 cm pulmonary mass in the left lower lobe, without enlargement of intrapulmonary or mediastinal lymph nodes."
+
+## rad1-2612270122988-067
+- Image rocov2-train-055520: Kevric J et al. (2014), CC BY, via PubMed Central (PMC4137748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137748>. Published caption: "Chest X-ray showing large mediastinal mass."
+
+## rad1-2612270122988-071
+- Image rocov2-train-029710: Zia Z et al. (2020), CC BY, via PubMed Central (PMC7520401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7520401>. Published caption: "Lung window view of bilateral pulmonary nodules. Arrows point towards a miliary pattern indicating bilateral pulmonary nodules"
+
+## rad1-2612270122988-084
+- Image rocov2-valid-009938: Mpe MJ et al. (2021), CC BY, via PubMed Central (PMC8573813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8573813>. Published caption: "Hypoplastic and oligemic left lung."
+
+## rad1-2612270122988-087
+- Image rocov2-train-058548: Deana C et al. (2021), CC BY, via PubMed Central (PMC7826035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826035>. Published caption: "CT scan (day 28) demonstrating a large septated cavity in the lung parenchyma suspected to be an Aspergillus lesion (blue arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-2612270122988-089
+- Image rocov2-train-058933: Westgeest AC et al. (2020), CC BY, via PubMed Central (PMC8336041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336041>. Published caption: "CT imaging of the thorax of patient 1 showing interstitial pulmonary infiltrates."
+
+## rad1-2612270122988-091
+- Image rocov2-train-017946: Yousaf Z et al. (2020), CC BY, via PubMed Central (PMC7521360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7521360>. Published caption: "Bilateral infiltrates with multiple cavitary lesions."
+
+## rad1-2612270122988-094
+- Image rocov2-valid-005262: Baikpour M et al. (2022), CC BY, via PubMed Central (PMC9025720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025720>. Published caption: "Bilateral—not diffuse—hazy infiltrates with a left predominance."
+
+## rad1-2612270122988-100
+- Image rocov2-train-008162: Saran A et al. (2020), CC BY, via PubMed Central (PMC7672942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7672942>. Published caption: "A CT scan of the chest revealed massive, cylindrical and saccular bronchiectases, with some segments of the bronchi filled with fluid content. Furthermore, diffuse areas of ground-glass opacification were also observed"

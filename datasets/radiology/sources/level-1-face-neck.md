@@ -4717,3 +4717,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-087
 - Image rocov2-train-057684: Gil P et al. (2015), CC BY, via PubMed Central (PMC4624886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4624886>. Published caption: "Brain computerized tomography at 2 months showing bilateral thickening of the medial rectus muscles, associated with increased spontaneous density."
+
+## rad1-2612270122988-018
+- Image rocov2-valid-008557: Paouris D et al. (2022), CC BY, via PubMed Central (PMC9465693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465693>. Published caption: "Axial plane HRCT scan – bilateral SCE evident at the level of C1‐C2, between the suboccipital muscles bilateraly"
+
+## rad1-2612270122988-020
+- Image rocov2-train-042879: Sarna K et al. (2021), CC BY, via PubMed Central (PMC8493447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8493447>. Published caption: "T2‐weighted contrast enhanced MRI sagittal section showing a hyperintense mass on the tongue. Small foci (yellow arrows) can be seen within the lesion corresponding to flow voids"
+
+## rad1-2612270122988-026
+- Image rocov2-test-000059: Kahlon GK et al. (2021), CC BY, via PubMed Central (PMC8547371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547371>. Published caption: "CT scan of the maxillofacial area without contrast showing lytic lesion of the right mandible."
+
+## rad1-2612270122988-027
+- Image rocov2-train-035178: Fareed MM et al. (2012), CC BY, via PubMed Central (PMC3349527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349527>. Published caption: "MRI showing 5 × 6 × 3.3 cm enhancing left parapharyngeal mass compressing the upper internal jugular vein."
+
+## rad1-2612270122988-029
+- Image rocov2-train-023360: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 20-year-old male patient, with incomplete partition type III and malposition of the electrode in the internal auditory canal. CBCT paraaxial maximum intensity projection image shows part of the electrode array in the basal turn (arrow), but the rest of the e"
+
+## rad1-2612270122988-045
+- Image rocov2-valid-007616: Bhat SV et al. (2022), CC BY, via PubMed Central (PMC9057319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9057319>. Published caption: "Preoperative CBCT scan (axial section) showing mixed lesion with well-defined borders (arrow)CBCT: cone-beam computed tomography."
+
+## rad1-2612270122988-061
+- Image rocov2-train-011576: Khalaf K et al. (2018), CC BY, via PubMed Central (PMC6304893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304893>. Published caption: "Impacted lower right supernumerary premolar."
+
+## rad1-2612270122988-075
+- Image rocov2-train-030775: Swain BP et al. (2020), CC BY, via PubMed Central (PMC7577311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7577311>. Published caption: "Fluoroscopic image (lateral view) showing the elongated styloid process depicted by black arrows"
+
+## rad1-2612270122988-076
+- Image rocov2-train-055686: Bocchini S et al. (2017), CC BY, via PubMed Central (PMC5610404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610404>. Published caption: "Ultrasonography of the neck showed absence of thyroid tissue"
+
+## rad1-2612270122988-092
+- Image rocov2-train-017225: Parida PK et al. (2013), CC BY, via PubMed Central (PMC3838813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3838813>. Published caption: "CT fistulogram with coronal reconstruction showing the fistula tract (marked as 1) passing through the deeper part the parotid gland. The cutaneous opening is marked as 2."

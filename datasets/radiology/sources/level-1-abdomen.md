@@ -10723,3 +10723,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-091
 - Image rocov2-train-040864: Lambe G et al. (2021), CC BY, via PubMed Central (PMC7921502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921502>. Published caption: "Abdominal x-ray showing a focally dilated bowel loop in the right upper quadrant (red arrow); the so called ‘sentinel loop’ sign."
+
+## rad1-2612270122988-001
+- Image rocov2-train-006098: Lin A et al. (2019), CC BY, via PubMed Central (PMC6512031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6512031>. Published caption: "Five linear round radiopaque opacities in the epigastrium of an asymptomatic child."
+
+## rad1-2612270122988-005
+- Image rocov2-train-053684: Lordan JT et al. (2007), CC BY, via PubMed Central (PMC2092434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2092434>. Published caption: "Computed tomography of the abdomen showing large mass lesion."
+
+## rad1-2612270122988-010
+- Image rocov2-train-041239: Conley A et al. (2012), CC BY, via PubMed Central (PMC3410316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3410316>. Published caption: "Computed tomographic axial image demonstrating anterior epigastric mass and dilated stomach and duodenum."
+
+## rad1-2612270122988-028
+- Image rocov2-train-010341: Hsu E et al. (2019), CC BY, via PubMed Central (PMC6485538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485538>. Published caption: "CT angiography abdomen and pelvis with contrast.Contrast extravasation within the duodenum compatible with gastrointestinal bleed."
+
+## rad1-2612270122988-032
+- Image rocov2-train-018012: Carter JS et al. (2013), CC BY, via PubMed Central (PMC3862315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3862315>. Published caption: "Computed tomography image of extensive subcutaneous emphysema surrounding the IP catheter."
+
+## rad1-2612270122988-035
+- Image rocov2-train-036483: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7445095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445095>. Published caption: "Upper GI series using barium showing organo-axial malrotation of the stomach."
+
+## rad1-2612270122988-036
+- Image rocov2-train-032179: Korgali E et al. (2014), CC BY, via PubMed Central (PMC4137535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137535>. Published caption: "127 × 143 × 144 mm (RL × AP × KK) mass in the left adrenal surgical space, pushing down the left kidney on CT and the rib metastasis."
+
+## rad1-2612270122988-037
+- Image rocov2-train-002759: Mittapalli D et al. (2011), CC BY, via PubMed Central (PMC3097565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097565>. Published caption: "CT scan demonstrating a cecal mass"
+
+## rad1-2612270122988-044
+- Image rocov2-train-030837: Saeed S et al. (2017), CC BY, via PubMed Central (PMC5602445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602445>. Published caption: "Computed tomography (CT) abdomen with a massive pneumoperitonium"
+
+## rad1-2612270122988-051
+- Image rocov2-train-040622: Ghaouti M et al. (2013), CC BY, via PubMed Central (PMC3546909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3546909>. Published caption: "Axial computed tomography image after intravenous contrast enhancement reveals an intraluminal pedunculated hyperdense enhancing mass in the gallbladder without thickening of the gallbladder wall."
+
+## rad1-2612270122988-057
+- Image rocov2-test-001426: Korkut E et al. (2022), CC BY, via PubMed Central (PMC9392680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392680>. Published caption: "Axial section CT image of the sample patient with a fascial defect of approximately 24 cm"
+
+## rad1-2612270122988-065
+- Image rocov2-train-022858: Vezakis A et al. (2014), CC BY, via PubMed Central (PMC4096521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096521>. Published caption: "Magnetic resonance cholangiopancreatography shows complete disruption of the pancreatic duct (long arrow). A communication (short arrow) between the duct upstream of the disruption and a fluid collection (asterisk) is also clearly demonstrated."
+
+## rad1-2612270122988-073
+- Image rocov2-train-053319: Li X et al. (2018), CC BY, via PubMed Central (PMC5882420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882420>. Published caption: "Abdominal radiography revealed air-fluid levels (red arrows) and massive gas accumulation in the dilated intestinal canal (yellow arrow)."
+
+## rad1-2612270122988-082
+- Image rocov2-train-031155: Goel R et al. (2013), CC BY, via PubMed Central (PMC3603602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603602>. Published caption: "Plain abdominal X-ray showing retained capsule."
+
+## rad1-2612270122988-095
+- Image rocov2-train-059933: Theodosiou E et al. (2009), CC BY, via PubMed Central (PMC2792225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2792225>. Published caption: "CT scan of the abdomen showed a mass involving the mesentery at the edge of which lays a loop of small intestine with thickened wall."
+
+## rad1-2612270122988-097
+- Image rocov2-test-005204: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "Transverse CT image without intravenous contrast of a 24-year-old female. Diffuse-symmetric wall thickening of the ileal segment is noted (arrows). Ileal TB"

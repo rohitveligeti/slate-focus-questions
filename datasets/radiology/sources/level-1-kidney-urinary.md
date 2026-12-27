@@ -3244,3 +3244,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-075
 - Image rocov2-train-046396: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-axial image (cranial to figure 2a) shows narrowing of left renal vein in aorto-mesenteric segment (arrow). The altered dimensions of the left renal vein are quantified in terms of LRV ratio, which is raised in this case"
+
+## rad1-2612270122988-047
+- Image rocov2-train-057983: Pinggera GM et al. (2009), CC BY, via PubMed Central (PMC2740007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740007>. Published caption: "Abdominal CT (contrast enhanced) scan image showing hypodense renal mass involving the right kidney with perinephric extension."
+
+## rad1-2612270122988-081
+- Image rocov2-train-021214: Elmoheen A et al. (2021), CC BY, via PubMed Central (PMC7803400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803400>. Published caption: "Computed tomography (CT) abdomen, axial view showing the tip of the suprapubic catheter inserted at the left ureterovesical junction (red arrow)."
+
+## rad1-2612270122988-086
+- Image rocov2-valid-006190: Augustin D et al. (2022), CC BY, via PubMed Central (PMC9256011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9256011>. Published caption: "Right intratesticular nodules"

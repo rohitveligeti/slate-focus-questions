@@ -6394,3 +6394,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701224d4-089
 - Image rocov2-train-043251: Lossnitzer D et al. (2010), CC BY, via PubMed Central (PMC3026994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3026994>. Published caption: "Short axis MRI shows the hemodynamically significant IVSD."
+
+## rad1-2612270122988-013
+- Image rocov2-train-050341: Lee D et al. (2021), CC BY, via PubMed Central (PMC8396283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396283>. Published caption: "A case of PDA in a 56 -year-old female patient (group 2) missed on both the initial CT report and by the two blind readers. On axial post-contrast images with 3 mm slice-thickness at the level of tracheal carina, a small linear enhancing structure (arrow) conn"
+
+## rad1-2612270122988-015
+- Image rocov2-train-039971: Ali R et al. (2018), CC BY, via PubMed Central (PMC6029746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029746>. Published caption: "Computed tomography (CT) scan of ChestBlue arrow pointing towards hypodense mass in left atrium"
+
+## rad1-2612270122988-030
+- Image rocov2-train-055032: Eckert J et al. (2015), CC BY, via PubMed Central (PMC4346923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4346923>. Published caption: "Calcified and noncalcified plaques in LAD."
+
+## rad1-2612270122988-064
+- Image rocov2-train-035970: Fu X et al. (2017), CC BY, via PubMed Central (PMC5655321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5655321>. Published caption: "Echocardiogram, four-chamber view. The 70-year-old female patient developed a space-occupying lesion in the left atrium. The echocardiogram shows a 4.05×1.39 cm echogenic mass attached to the mitral valve. The arrow indicates the mass."
+
+## rad1-2612270122988-068
+- Image rocov2-train-050979: Cao D et al. (2020), CC BY, via PubMed Central (PMC7220763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220763>. Published caption: "CT scan of azygous vein. The azygos vein was thickened with ostial size of 10 mm (arrow)."
+
+## rad1-2612270122988-079
+- Image rocov2-train-001740: Bellamkonda SK et al. (2015), CC BY, via PubMed Central (PMC6180821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180821>. Published caption: "Quadricuspid aortic valve images in systole."
+
+## rad1-2612270122988-080
+- Image rocov2-valid-004668: Rugbeer Y et al. (2022), CC BY, via PubMed Central (PMC8956493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956493>. Published caption: "Two-chamber view (end-systole)Arrow indicates near-complete cavity obliteration of the apex in end-systole."
+
+## rad1-2612270122988-083
+- Image rocov2-train-022487: Muhammad O et al. (2021), CC BY, via PubMed Central (PMC8265184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8265184>. Published caption: "Plain chest X-ray of the patient showing bilaterally enlarged cardiac silhouette (arrow)"
+
+## rad1-2612270122988-085
+- Image rocov2-train-020093: Szkup PL (2012), CC BY, via PubMed Central (PMC3310745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3310745>. Published caption: "Angiogram of the aortic arch in Case 1 showing a misplaced central venous catheter (white arrow) entering the arterial system beyond the origin of the right vertebral artery. The tip of the catheter is in the aortic arch (black arrow)."
+
+## rad1-2612270122988-088
+- Image rocov2-train-050409: Archie M et al. (2017), CC BY, via PubMed Central (PMC5489954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5489954>. Published caption: "Left subclavian arteriography in an ATOS patient in stress position demonstrating a totally occluded subclavian artery."
+
+## rad1-2612270122988-090
+- Image rocov2-train-016848: Sreeram N et al. (2008), CC BY, via PubMed Central (PMC2363726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2363726>. Published caption: "Femoral venous angiogram demonstrating azygos continuation in an infant with visceral heterotaxy and recurrent SVT."
+
+## rad1-2612270122988-093
+- Image rocov2-train-042569: Jafry AH et al. (2021), CC BY, via PubMed Central (PMC8324358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8324358>. Published caption: "TEE-modified transgastric right ventricle inflow view: large hyperechoic lobulated mass across the tricuspid valve and occupying the body of the right ventricle."
