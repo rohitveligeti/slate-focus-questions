@@ -3394,3 +3394,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-060
 - Image rocov2-train-041773: Haider AS et al. (2018), CC BY, via PubMed Central (PMC5929888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929888>. Published caption: "Noncontrast head computed tomography demonstrates markedly asymmetric density in the distal right middle cerebral artery (arrow) compatible with the dense middle cerebral artery sign"
+
+## rad1-2612270042188-007
+- Image rocov2-train-012029: Byju N et al. (2011), CC BY, via PubMed Central (PMC3108085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108085>. Published caption: "Axial T1 weighted image at the level of mid-brain interpeduncular fossa showing classical molar tooth sign (white arrow)"
+
+## rad1-2612270042188-015
+- Image rocov2-train-026439: Kawagoe Y et al. (2018), CC BY, via PubMed Central (PMC6189680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6189680>. Published caption: "Cranial-enhanced MRI T1-weighted images reveal abnormal linear hyperintensity mainly on the left lateral lobe."
+
+## rad1-2612270042188-022
+- Image rocov2-train-029304: Alhashem AT et al. (2021), CC BY, via PubMed Central (PMC8010915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010915>. Published caption: "CT brain without contrast - right midline shift"
+
+## rad1-2612270042188-036
+- Image rocov2-train-006816: Cezar-Junior AB et al. (2020), CC BY, via PubMed Central (PMC7748374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748374>. Published caption: "Cranial CT scan (axial slice) shows foci of SAH in both Sylvian fissures (more marked on the right side) and acute hydrocephalus."
+
+## rad1-2612270042188-041
+- Image rocov2-valid-000579: Atwi B et al. (2022), CC BY, via PubMed Central (PMC9400375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400375>. Published caption: "Latest MRI done of coronal cut image showing an isointense pituitary lesion to the grey matter of 1cm x 1.3cm invading the left cavernous sinus with 180 degrees encasement of the cavernous portion of the left carotid artery."
+
+## rad1-2612270042188-058
+- Image rocov2-train-028508: Jain A et al. (2020), CC BY, via PubMed Central (PMC7590541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7590541>. Published caption: "Radiograph of the skull showing multiple osteolytic lesions giving a characteristic “pepper-pot” appearance."
+
+## rad1-2612270042188-060
+- Image rocov2-train-020156: Wu SG et al. (2015), CC BY, via PubMed Central (PMC4791284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4791284>. Published caption: "Magnetic resonance image of a patient who has a hippocampal metastasis. The red contour represents the hippocampal metastasis."
+
+## rad1-2612270042188-091
+- Image rocov2-train-039366: Essabar L et al. (2014), CC BY, via PubMed Central (PMC4085888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085888>. Published caption: "Lateral skull radiograph. Note increased thickness of skull base"

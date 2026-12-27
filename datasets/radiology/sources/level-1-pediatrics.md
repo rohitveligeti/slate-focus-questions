@@ -967,3 +967,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-001
 - Image rocov2-test-009656: Stephenson SG et al. (2022), CC BY, via PubMed Central (PMC8859820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8859820>. Published caption: "Repeat anterior radiograph showing alignment of all six magnets just right of midline, but no obstructive bowel gas pattern."
+
+## rad1-2612270042188-035
+- Image rocov2-valid-009714: Alkhudari A et al. (2022), CC BY, via PubMed Central (PMC9340143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9340143>. Published caption: "Follow-up abdomen radiograph showing distal tip of VP shunt projects over right scrotal sac."

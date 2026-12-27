@@ -3757,3 +3757,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-075
 - Image rocov2-train-008130: Rex C et al. (2011), CC BY, via PubMed Central (PMC3259103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3259103>. Published caption: "Postoperative lateral radiograph of 28 year female showing the well formed elbow joint(marked by thin black arrows) with unexcised static HO anteriorly (shown by thick black arrow) at 8 months follow up."
+
+## rad1-2612270042188-006
+- Image rocov2-train-052414: Alexander L (2021), CC BY, via PubMed Central (PMC8078144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8078144>. Published caption: "X-ray image showing soft tissue involvement of the affected ring finger (yellow arrow)."
+
+## rad1-2612270042188-011
+- Image rocov2-train-056891: Cengiz A et al. (2016), CC BY, via PubMed Central (PMC5100086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5100086>. Published caption: "Maximum intensity projection images show multiple nodular lesions with increased fluorodeoxyglucose uptake on the skin and subcutaneous tissues of the legs (SUVmax: 6.1), and hypermetabolic lymph nodes at bilateral inguinal and popliteal sites"
+
+## rad1-2612270042188-017
+- Image rocov2-test-005002: Bellato E et al. (2022), CC BY, via PubMed Central (PMC8788494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788494>. Published caption: "The “double arc sign” suggests the involvement of the capitellum (larger arc, red arrow) as well as the trochlea (smaller arc, yellow arrow)."
+
+## rad1-2612270042188-019
+- Image rocov2-train-005632: Sioros VS et al. (2010), CC BY, via PubMed Central (PMC2919461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919461>. Published caption: "Anteroposteriorradiograph of the right humerus showing atrophic nonunion of the humeral shaft 18 months after treatment with open reduction and internal fixation."
+
+## rad1-2612270042188-046
+- Image rocov2-train-018327: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2769382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769382>. Published caption: "A-P radiograph of the hand showed multiple carpal ossification centres equivalent to bone age of 7 years 4 months. Supernumerary phalange characteristically situated between the metacarpal and proximal phalanx of the index finger, and existence of metaphyseal "
+
+## rad1-2612270042188-050
+- Image rocov2-train-053469: Okada A et al. (2009), CC BY, via PubMed Central (PMC2852764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2852764>. Published caption: "Postcontrast CT showed a 4×6 cm sized mass with central low signal density (asterisk) and peripheral high density, suggesting fluid and peripheral calcification. The space between the tibia and fibula was also enhanced (arrow)."
+
+## rad1-2612270042188-061
+- Image rocov2-test-003891: Usman M et al. (2021), CC BY, via PubMed Central (PMC8590463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590463>. Published caption: "Further superior displacement of Left Hemipelvis after left sided Illiosacral screws"
+
+## rad1-2612270042188-065
+- Image rocov2-train-027356: Ali HM et al. (2020), CC BY, via PubMed Central (PMC7526995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526995>. Published caption: "Conventional X-ray pelvis anteroposterior projection revealed right lower iliac bone irregular osteolytic areas with well-defined sclerotic rim. The osteolytic areas involved the superolateral and the superomedial aspects of the right acetabulum (black arrows)"
+
+## rad1-2612270042188-073
+- Image rocov2-train-046041: Natarajan S et al. (2015), CC BY, via PubMed Central (PMC5349338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349338>. Published caption: "Preoperative radiograph Showing Haglund Deformity."
+
+## rad1-2612270042188-081
+- Image rocov2-train-012933: Nomura E et al. (2016), CC BY, via PubMed Central (PMC5039273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5039273>. Published caption: "MRI of Case 2 (T2 weighted image). The middle and posterior portions of the lateral meniscus are torn."
+
+## rad1-2612270042188-086
+- Image rocov2-train-043490: Shetty SR et al. (2011), CC BY, via PubMed Central (PMC3335498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335498>. Published caption: "Radiograph of the lower limbs showing bowing of the femur, with widening of the metaphases."
+
+## rad1-2612270042188-087
+- Image rocov2-train-043184: Sharma S et al. (2009), CC BY, via PubMed Central (PMC2651116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651116>. Published caption: "CT scan of ankle showing an expansile lytic lesion in the talus causing cortical destruction and extending into soft tissues."

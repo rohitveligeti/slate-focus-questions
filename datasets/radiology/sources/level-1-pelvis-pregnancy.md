@@ -1117,3 +1117,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-059
 - Image rocov2-train-011431: Sultan A et al. (2021), CC BY, via PubMed Central (PMC8022761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022761>. Published caption: "MRI T2-weighted fat saturation images showing a hyperintense tubular structure in pelvis representing thickened left spermatic cord."
+
+## rad1-2612270042188-030
+- Image rocov2-valid-001781: Owaidah MT et al. (2022), CC BY, via PubMed Central (PMC9123334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123334>. Published caption: "Sagittal T1-weighted MRI. Well-defined left inguinal canal lesion abutting the anterior aspect of the spermatic cord. The mass measured 3 x 3 x 5.5 cm in maximum anteroposterior, transverse, and craniocaudal diameter, respectively. The lesion demonstrates low "
+
+## rad1-2612270042188-069
+- Image rocov2-valid-003769: Wu X et al. (2022), CC BY, via PubMed Central (PMC9245709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9245709>. Published caption: "The presence of the “double-bubble” sign."
+
+## rad1-2612270042188-082
+- Image rocov2-train-007817: Tannus S et al. (2009), CC BY, via PubMed Central (PMC2804733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804733>. Published caption: "Ct scan of the abdomen reveals a uterus (U) with dilated cavity (arrow) on top of the dilated cervix (C)."
+
+## rad1-2612270042188-085
+- Image rocov2-train-008970: Rampersad FS et al. (2021), CC BY, via PubMed Central (PMC8189540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189540>. Published caption: "Axial CT image through the pelvis, with rectal contrast, revealing a circumscribed pelvic mass containing fat and soft tissue density arising from the uterus (white arrow)."

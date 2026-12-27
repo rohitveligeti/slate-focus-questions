@@ -5074,3 +5074,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-073
 - Image rocov2-train-055691: Kossaify A (2011), CC BY, via PubMed Central (PMC3202123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3202123>. Published caption: "Cardiac echogram (apical view) showing severe dilation of 4 cavities."
+
+## rad1-2612270042188-018
+- Image rocov2-train-050963: Knoll F et al. (2012), CC BY, via PubMed Central (PMC3536710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3536710>. Published caption: "X-ray of right ankle. Severe calcification of the anterior and posterior tibial and plantar arteries is evident (white arrows)."
+
+## rad1-2612270042188-024
+- Image rocov2-train-050334: Hajsadeghi S et al. (2021), CC BY, via PubMed Central (PMC8403714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403714>. Published caption: "Mediastinal window of the chest CT demonstrated left ventricle wall and cavity penetration by nail (white arrowhead)."
+
+## rad1-2612270042188-029
+- Image rocov2-train-026070: Wilson C et al. (2017), CC BY, via PubMed Central (PMC5749946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749946>. Published caption: "Axial 3D time of flight MRI of the head, noting the unusual origin of the left internal carotid artery (arrow) from the contralateral cavernous segment of the right internal carotid artery. Note the course of the left internal carotid artery through the floor "
+
+## rad1-2612270042188-072
+- Image rocov2-train-003239: Hussain T et al. (2015), CC BY, via PubMed Central (PMC4623280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4623280>. Published caption: "8-year old boy with ventriculo-arterial discordance showing single coronary artery. Echocardiography was not able to demonstrate this"
+
+## rad1-2612270042188-075
+- Image rocov2-test-005519: Johnson JN et al. (2021), CC BY, via PubMed Central (PMC8504030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504030>. Published caption: "Case 6: Figure 1. Cine bSSFP four chamber. Isointense mass (arrow) on the tricuspid valve"
+
+## rad1-2612270042188-077
+- Image rocov2-train-058140: Ranjan R et al. (2015), CC BY, via PubMed Central (PMC4320934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4320934>. Published caption: "Color Doppler image shows flow from the left ventricle through the fistulous tract (single head arrow) into the pericardial space."
+
+## rad1-2612270042188-078
+- Image rocov2-train-026378: Nemoto A et al. (2013), CC BY, via PubMed Central (PMC3701557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3701557>. Published caption: "CT scan showing submassive PE."
+
+## rad1-2612270042188-080
+- Image rocov2-train-016716: Ali A et al. (2018), CC BY, via PubMed Central (PMC6338398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6338398>. Published caption: "Lateral view of the right common carotid artery injection shows the direct origin of the right vertebral artery (arrowhead) distal from the origin of the right common carotid artery"
+
+## rad1-2612270042188-092
+- Image rocov2-valid-004451: Masarone D et al. (2021), CC BY, via PubMed Central (PMC8699946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699946>. Published caption: "Short-axis view at trans thoracic echocardiography two months after heart transplantation. Note the concentric and symmetric hypertrophy of the left ventricle (red arrows)."

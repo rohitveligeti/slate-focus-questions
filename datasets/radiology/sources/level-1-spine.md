@@ -1414,3 +1414,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-035
 - Image rocov2-train-023681: Zimmer V (2020), CC BY, via PubMed Central (PMC7562894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562894>. Published caption: "Axial CT of the cervical spine indicating linear calcifications of the transverse ligament of the atlas"
+
+## rad1-2612270042188-002
+- Image rocov2-train-032484: Natsui S et al. (2017), CC BY, via PubMed Central (PMC5965188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965188>. Published caption: "Sagittal view of the patient’s neck computed tomography demonstrates pneumorrhachis (arrow)."
+
+## rad1-2612270042188-008
+- Image rocov2-valid-000559: Alshammari FA et al. (2021), CC BY, via PubMed Central (PMC8660959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8660959>. Published caption: "Magnetic resonance image demonstrating the mass lesion (arrow) with contrast-enhancement with extension to the neural foramen (short arrow)."
+
+## rad1-2612270042188-056
+- Image rocov2-train-007393: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "Delayed Whole Body images, anterior (L) and posterior showing focal tracer uptake in right L3/L4 facet joint region (continuous black arrow)."
+
+## rad1-2612270042188-059
+- Image rocov2-train-050601: Yamazaki A et al. (2013), CC BY, via PubMed Central (PMC3732620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3732620>. Published caption: "Computed tomography myelography (CTM) revealed a pouch-like total blockage at the L1 level (short arrow) and a 1 cm distance between the body surface and the dura mater with atrophied back muscles."
+
+## rad1-2612270042188-070
+- Image rocov2-train-026548: Kumar J et al. (2020), CC BY, via PubMed Central (PMC7667616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7667616>. Published caption: "Anteroposterior pelvic radiograph showing sacralization of the lumbar vertebrae (blue arrow)"
+
+## rad1-2612270042188-071
+- Image rocov2-train-034930: Bakir M et al. (2021), CC BY, via PubMed Central (PMC8489542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489542>. Published caption: "Sagittal short tau inversion recovery MRI of the dorsal spine pretreatment.The MRI demonstrates long segment intramedullary abnormal high signal intensity.MRI: magnetic resonance imaging"
+
+## rad1-2612270042188-088
+- Image rocov2-train-056739: Al Kaissi A et al. (2007), CC BY, via PubMed Central (PMC2045086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045086>. Published caption: "Spinal column: Platyspondyly. Narrowing of the intervertebral disc spaces in the upper lumbar and lower thoracic spine and clefting of the posterior end plates at L2-4 (arrow)."

@@ -2632,3 +2632,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-061
 - Image rocov2-train-014087: Numan L et al. (2019), CC BY, via PubMed Central (PMC6701887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701887>. Published caption: "Computed tomography scan of the abdomen and pelvis showing the renocolic fistula"
+
+## rad1-2612270042188-016
+- Image rocov2-train-034678: Morita T et al. (2009), CC BY, via PubMed Central (PMC2740210) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740210>. Published caption: "Abdominal CT before radical nephrectomy.Abdominal CT showed right hypervascular renal mass compatible with RCC."
+
+## rad1-2612270042188-021
+- Image rocov2-train-022597: Añazco PH et al. (2021), CC BY, via PubMed Central (PMC8061971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8061971>. Published caption: "Multiple perfusion defects in both kidneys, predominantly in left kidney."
+
+## rad1-2612270042188-033
+- Image rocov2-train-012089: Fernandes GH et al. (2010), CC BY, via PubMed Central (PMC2966986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966986>. Published caption: "Nuclear magnetic resonance showing a mass in the left adrenal topography"
+
+## rad1-2612270042188-049
+- Image rocov2-train-027688: Sidhu HS et al. (2021), CC BY, via PubMed Central (PMC7869122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869122>. Published caption: "Axial T2 weighted image of upper abdomen showed absent right kidney and normal left kidney."
+
+## rad1-2612270042188-093
+- Image rocov2-test-006391: Robinson DA et al. (2022), CC BY, via PubMed Central (PMC8786527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786527>. Published caption: "A contrast-enhanced computed tomography (CT) image demonstrating two nodules in the right adrenal gland (small arrows) and a large, left adrenal mass with calcifications (large arrow) and suspected invasion of the left adrenal mass into the tail of the pancrea"

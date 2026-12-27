@@ -8425,3 +8425,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-076
 - Image rocov2-train-052622: Kannan J et al. (2009), CC BY, via PubMed Central (PMC2902217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902217>. Published caption: "CT chest (2007 ) shows recurrence of anterior mediastinal mass extenting into right side of chest"
+
+## rad1-2612270042188-010
+- Image rocov2-train-025957: Chetambath R et al. (2010), CC BY, via PubMed Central (PMC2893432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893432>. Published caption: "X-ray chest PA showing cavity with fluid level"
+
+## rad1-2612270042188-012
+- Image rocov2-train-022992: Jerjes W et al. (2010), CC BY, via PubMed Central (PMC2882907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882907>. Published caption: "Distant metastasis-PA chest X-ray showing extensive cannon ball metastasis of the lungs."
+
+## rad1-2612270042188-020
+- Image rocov2-valid-009503: Nasser A et al. (2022), CC BY, via PubMed Central (PMC9439882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439882>. Published caption: "On day 1 postesophageal dilatation, the lining of the pericardium is visualized by the extravasation of the contrast during an upper gastrointestinal study."
+
+## rad1-2612270042188-026
+- Image rocov2-valid-005165: Tan ML et al. (2022), CC BY, via PubMed Central (PMC9170430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170430>. Published caption: "Sagittal view of a computed tomography scan of the thorax demonstrating pneumomediastinum (black arrows)"
+
+## rad1-2612270042188-028
+- Image rocov2-train-055608: Stoner P et al. (2017), CC BY, via PubMed Central (PMC5736938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5736938>. Published caption: "Chest X-ray showing a curvilinear metallic object overlying the upper mediastinum."
+
+## rad1-2612270042188-031
+- Image rocov2-valid-003702: Stolpa W et al. (2022), CC BY, via PubMed Central (PMC9611557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9611557>. Published caption: "The CT of the chest with nodules within the right and left lungs (marked with an arrows)."
+
+## rad1-2612270042188-034
+- Image rocov2-train-048814: Khan R et al. (2015), CC BY, via PubMed Central (PMC4554223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554223>. Published caption: "Chest CT without contrast: consolidative changes of lower lobes."
+
+## rad1-2612270042188-039
+- Image rocov2-train-039891: Agarwal S et al. (2005), CC BY, via PubMed Central (PMC1310521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1310521>. Published caption: "Computed Tomography Scan of the chest showed mediastinal lymphadenopathy and multiple bilateral pulmonary nodules."
+
+## rad1-2612270042188-042
+- Image rocov2-train-031706: Stroehle M et al. (2017), CC BY, via PubMed Central (PMC5628234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628234>. Published caption: "Chest X‐ray showing ARDS, bilateral chest drains, central venous lines as well as ECMO cannulas and the final position of the aortic stent graft (Valiant Thoracic, Proximal FreeFlo Straight, 24 × 127; Medtronic)."
+
+## rad1-2612270042188-043
+- Image rocov2-test-003727: Vajta Gomez JP et al. (2022), CC BY, via PubMed Central (PMC9499834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499834>. Published caption: "Chest CT with intravenous contrast on readmission two weeks after initial discharge.Extensive enlargement of right pleural masses (orange arrows), consistent with progression of pleural malignancy."
+
+## rad1-2612270042188-048
+- Image rocov2-train-010438: Auer J et al. (2012), CC BY, via PubMed Central (PMC3311031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3311031>. Published caption: "Computed tomography shows a large mass in the left pleural space."
+
+## rad1-2612270042188-051
+- Image rocov2-train-035940: Alpantaki K et al. (2011), CC BY, via PubMed Central (PMC3099200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099200>. Published caption: "The posteroanterior chest radiograph shows a well-defined radiopaque lesion."
+
+## rad1-2612270042188-054
+- Image rocov2-valid-002037: Lee C et al. (2021), CC BY, via PubMed Central (PMC8148622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8148622>. Published caption: "CT chest with contrast demonstrating extensive random miliary nodules bilaterally with an upper lobe predominance."
+
+## rad1-2612270042188-068
+- Image rocov2-train-041377: Averbukh LD et al. (2019), CC BY, via PubMed Central (PMC6650182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6650182>. Published caption: "CT thorax with contrast showing 7.5-cm mass at the GE Junction (between red arrows).GE: Gastroesophageal"
+
+## rad1-2612270042188-076
+- Image rocov2-train-054393: Ozkalemkas F et al. (2004), CC BY, via PubMed Central (PMC517508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC517508>. Published caption: "CT showing cavitary lesions in both lungs"
+
+## rad1-2612270042188-079
+- Image rocov2-valid-003965: Persad S et al. (2021), CC BY, via PubMed Central (PMC8579906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8579906>. Published caption: "CT scan showing characteristic appearance of LAM"
+
+## rad1-2612270042188-089
+- Image rocov2-train-002642: Saburi A et al. (2020), CC BY, via PubMed Central (PMC7716750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7716750>. Published caption: "A 9-year-old case with the proven COVID-19 PCR test and bilateral lower lobes GGO."
+
+## rad1-2612270042188-094
+- Image rocov2-train-049394: Viljoen C et al. (2018), CC BY, via PubMed Central (PMC5850318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5850318>. Published caption: "Chest radiograph with bilateral hilar lymphadenopathy and bilateral nodular pulmonary infiltrates."

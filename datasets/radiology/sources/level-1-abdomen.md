@@ -8242,3 +8242,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-077
 - Image rocov2-train-027899: Dhali A et al. (2021), CC BY, via PubMed Central (PMC8302456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302456>. Published caption: "CECT showing an ill-defined heterogeneously enhancing wall thickening in the fundus of the gallbladder extending into the segment IV a, IV b, and V of the liver (blue arrow)"
+
+## rad1-2612270042188-003
+- Image rocov2-test-006433: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Coronal computed tomography image of the abdomen showing a grossly distended stomach (blue arrows)."
+
+## rad1-2612270042188-004
+- Image rocov2-train-020365: Egorov VI et al. (2014), CC BY, via PubMed Central (PMC4066689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4066689>. Published caption: "Stomach and duodenum X-ray with barium contrast. Patient 51 y.o. Duodenal dystrophy. Stenosed vertical branch of the duodenum (arrow)."
+
+## rad1-2612270042188-005
+- Image rocov2-valid-007187: Delimpaltadaki DG et al. (2021), CC BY, via PubMed Central (PMC8665721) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8665721>. Published caption: "CT scan showing a low‐density intragastric mass which contains air bubbles and exhibits a characteristic mottled appearance. The arrow is demonstrating the intragastric mass"
+
+## rad1-2612270042188-009
+- Image rocov2-train-003480: Jones DD et al. (2020), CC BY, via PubMed Central (PMC7676810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676810>. Published caption: "Point-of-care ultrasound of the right upper quadrant of the abdomen demonstrating free fluid in Morison’s pouch (arrow)."
+
+## rad1-2612270042188-027
+- Image rocov2-train-015730: Vecchio E et al. (2018), CC BY, via PubMed Central (PMC6098868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6098868>. Published caption: "Coronal view with colonic wall thickening and submucosal and intraluminal air (arrow)."
+
+## rad1-2612270042188-037
+- Image rocov2-train-056806: Papadopoulou I et al. (2011), CC BY, via PubMed Central (PMC3068103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3068103>. Published caption: "Axial computed tomography image showing intrahepatic duct dilatation."
+
+## rad1-2612270042188-040
+- Image rocov2-valid-006485: Zhou Y et al. (2022), CC BY, via PubMed Central (PMC8886753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8886753>. Published caption: "Axial slice of arterial phase contrast computed tomography abdominal scan showing a jet of active arterial bleeding (red arrow) from the right inferior epigastric artery"
+
+## rad1-2612270042188-045
+- Image rocov2-train-050043: Chauhan NS et al. (2011), CC BY, via PubMed Central (PMC3056364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056364>. Published caption: "Axial contrast-enhanced CT scan showing the sigmoid colon seed bezoar along with the inflammatory wall thickening (arrows)"
+
+## rad1-2612270042188-047
+- Image rocov2-train-024860: Katakura Y et al. (2012), CC BY, via PubMed Central (PMC5051127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051127>. Published caption: "Abdominal CT showed the presence of the SEMS in the stomach (arrow)."
+
+## rad1-2612270042188-052
+- Image rocov2-train-017645: Balzarotti R et al. (2015), CC BY, via PubMed Central (PMC4315022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4315022>. Published caption: "Ultrasound examination revealing a regular oval-shaped hypoechoic mass of the left abdominal wall, with internal linear hyperechoic structures, that is well-demarcated from the sourrounding structures."
+
+## rad1-2612270042188-055
+- Image rocov2-train-017133: Nyabera A et al. (2020), CC BY, via PubMed Central (PMC7683163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683163>. Published caption: "2-view abdominal X-ray showing dilated loops of small bowel."
+
+## rad1-2612270042188-057
+- Image rocov2-train-028279: Nam SJ et al. (2015), CC BY, via PubMed Central (PMC4247007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247007>. Published caption: "Computed tomography scan of abdomen following seven weeks of imatinib treatment. The previously noted hepatic mass had increased in size and the right intrahepatic duct dilatation was aggravated by the mass."
+
+## rad1-2612270042188-062
+- Image rocov2-test-006540: Almahmeed E et al. (2022), CC BY, via PubMed Central (PMC9054471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054471>. Published caption: "NCCT abdomen showing left lumbar regional mesenteric swirling sign (red box), and mildly dilated abnormally located proximal jejunal loops at the left upper quadrant (yellow arrow)."
+
+## rad1-2612270042188-063
+- Image rocov2-train-029002: Wang D et al. (2018), CC BY, via PubMed Central (PMC6014577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6014577>. Published caption: "Contrast extravasation in the pelvis and around the descending colon."
+
+## rad1-2612270042188-066
+- Image rocov2-train-016426: Herrero-Ruiz A et al. (2017), CC BY, via PubMed Central (PMC5687133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5687133>. Published caption: "(CT) tail of pancreas with hypervascular heterogeneous and well-defined mass with lobulated edges measuring 6.8 × 7.7 × 6.4 cm."
+
+## rad1-2612270042188-067
+- Image rocov2-train-026179: Sasaki S et al. (2019), CC BY, via PubMed Central (PMC6339384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6339384>. Published caption: "PET imaging revealed abnormal uptake in S5 that was consistent with the site of bile duct dilatation, as observed from CT/MRI findings (arrow)"
+
+## rad1-2612270042188-083
+- Image rocov2-train-000976: Subahi EA et al. (2021), CC BY, via PubMed Central (PMC7981700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981700>. Published caption: "Patent main left colic artery, with poor contrast filling of its distal branches (blue arrow), poorly perfused vas recta, and associated overall poor bowel wall enhancement"
+
+## rad1-2612270042188-084
+- Image rocov2-train-059152: De Bonis A et al. (2021), CC BY, via PubMed Central (PMC8469705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8469705>. Published caption: "The US examination taken as a guide for the liver biopsy showed mineralizations within the liver parenchyma, most likely quadrate lobe (white arrows)."

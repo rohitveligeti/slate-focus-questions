@@ -3268,3 +3268,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270035d77-068
 - Image rocov2-train-031812: Ng JJ et al. (2021), CC BY, via PubMed Central (PMC7797429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797429>. Published caption: "Axial view of HRCT of the right temporal bone. The lesion is displacing the malleus and incus superolaterally. Note the erosion at the incudomalleolar joint (white arrow).HRCT - high-resolution computed tomography"
+
+## rad1-2612270042188-001
+- Image rocov2-valid-009833: Alsaegh MA et al. (2022), CC BY, via PubMed Central (PMC9310489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310489>. Published caption: "An orthopantomogram (OPG) illustrating the method of measurement used in the study. The impacted lower right third molar is classified as class II and level C according to Pell and Gregory's classification. The long axis of the impacted lower left third molar "
+
+## rad1-2612270042188-013
+- Image rocov2-train-051128: Ishikawa S et al. (2013), CC BY, via PubMed Central (PMC4029278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4029278>. Published caption: "Preoperative magnetic resonance imaging shows the lesion in the right maxilla (arrows)."
+
+## rad1-2612270042188-014
+- Image rocov2-train-034905: Jang HS et al. (2021), CC BY, via PubMed Central (PMC8077825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8077825>. Published caption: "Contrast-enhanced chest computed tomography (CT) taken before ultrasound-guided fine needle aspiration (FNA) of the thyroid gland reveals well-defined low density nodule in right lobe of thyroid gland"
+
+## rad1-2612270042188-023
+- Image rocov2-train-018093: Baral R et al. (2020), CC BY, via PubMed Central (PMC7580318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580318>. Published caption: "Orthopatomogram (OPG) showing mixed radiolucent and radiopaque lesion involving impacted mandibular right third molar."
+
+## rad1-2612270042188-025
+- Image rocov2-train-050286: Bhaduri G et al. (2010), CC BY, via PubMed Central (PMC2907038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907038>. Published caption: "X-ray film showing handle of spoon in soft tissue with intact bony anatomy"
+
+## rad1-2612270042188-032
+- Image rocov2-train-045319: Krishna KB et al. (2013), CC BY, via PubMed Central (PMC4086594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086594>. Published caption: "CT axial section shows multilocular expansile lytic lesion in body of mandible right side with significant enhancing soft tissue matrix"
+
+## rad1-2612270042188-038
+- Image rocov2-valid-009842: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a hyperechoic nodule. Note the heterogeneous echotexture of the thyroid parenchyma, especially the presence of nodules with well-defined margins and echogenicity greater than that of the rest of the parenchyma. The nodule pictured was solid (2 points)"
+
+## rad1-2612270042188-044
+- Image rocov2-train-012525: Spinella A et al. (2012), CC BY, via PubMed Central (PMC3423660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423660>. Published caption: "CT scan—mucous obliteration of the maxillary sinus (complete in the left, partial in the right); thickened and swollen nose soft tissues without osteostructural alterations."
+
+## rad1-2612270042188-053
+- Image rocov2-train-013740: Yadav SK et al. (2014), CC BY, via PubMed Central (PMC3926341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3926341>. Published caption: "Sialography of the left parotid gland showing contrast flow in the distal part of Stensen's duct with pooling of contrast in the area of the lesion."
+
+## rad1-2612270042188-064
+- Image rocov2-train-029191: Vasan S et al. (2015), CC BY, via PubMed Central (PMC4709753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4709753>. Published caption: "Axial image at the level of optic nerves shows a sheet like soft tissue mass at the root of nose and bilateral medial canthi with retained secretions in bilateral ethmoid sinuses"
+
+## rad1-2612270042188-074
+- Image rocov2-test-002029: Thuduvage VS (2021), CC BY, via PubMed Central (PMC8435090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435090>. Published caption: "X-ray of the neck. Arrow pointing the fish bone in the X-Ray"
+
+## rad1-2612270042188-090
+- Image rocov2-train-005479: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "Videoflouroscophic examination of the esophagus showing compression by osteophytes at C4–5 and C5–6 levels."
