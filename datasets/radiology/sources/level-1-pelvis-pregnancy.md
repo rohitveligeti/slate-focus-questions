@@ -1657,3 +1657,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-090
 - Image rocov2-train-024528: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "MRI (coronal plane) showing ovary in inguinal region"
+
+## rad1-261227012805a-015
+- Image rocov2-test-003800: Sorrentino F et al. (2022), CC BY, via PubMed Central (PMC9516977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9516977>. Published caption: "Transvaginal ultrasound finding of interstitial pregnancy."
+
+## rad1-261227012805a-027
+- Image rocov2-train-021506: Gaurilcikas A et al. (2020), CC BY, via PubMed Central (PMC7763161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7763161>. Published caption: "Multilocular ovarian lesion with more than 10 locules."
+
+## rad1-261227012805a-043
+- Image rocov2-train-021618: Artunc Ulkumen B et al. (2013), CC BY, via PubMed Central (PMC3819796) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819796>. Published caption: "The gray-scale ultrasonography of Case 1 showing 7 × 7 × 6 cm hypoechoic, well-circumscribed intraplacental mass with some anechoic areas."
+
+## rad1-261227012805a-063
+- Image rocov2-train-043003: Chan-Tiopianco M et al. (2021), CC BY, via PubMed Central (PMC8297110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297110>. Published caption: "Abdominal CT scan – axial view showing massive ascites (asterisk), right adnexal mass (arrow), and soft tissue seeding. CT: computed tomography"
+
+## rad1-261227012805a-073
+- Image rocov2-train-040536: Bryant K et al. (2015), CC BY, via PubMed Central (PMC4489603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4489603>. Published caption: "Sagittal T2-weighted image following 3 months of GnRH agonist therapy, showing a 281 cc fibroid representing a 40% reduction in volume."
+
+## rad1-261227012805a-076
+- Image rocov2-train-016570: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3914485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914485>. Published caption: "A 29-year-old woman with history of seven curettages. HSG shows irregular contour of uterine cavity and asymmetry in both corn and adhesion in right corn. Due to adhesive changes, result reveals an image mimicking bicorne or septate uterus"
+
+## rad1-261227012805a-081
+- Image rocov2-train-059860: Garg MK (2008), CC BY, via PubMed Central (PMC2747465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747465>. Published caption: "USG of the fetus in the coronal plane, at the level of the thorax shows a dilated trachea (white arrow). The black arrow points towards the flattened diaphragm"
+
+## rad1-261227012805a-087
+- Image rocov2-train-035637: Salihi R et al. (2014), CC BY, via PubMed Central (PMC3988897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3988897>. Published caption: "Sagittal T2-weighted MR image shows polylobular masses in the pouch of Douglas with very low signal intensity."
+
+## rad1-261227012805a-091
+- Image rocov2-train-013763: Černiauskaitė M et al. (2020), CC BY, via PubMed Central (PMC7466362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7466362>. Published caption: "Transvaginal ultrasonography image showing free intraperitoneal fluid in pelvis."

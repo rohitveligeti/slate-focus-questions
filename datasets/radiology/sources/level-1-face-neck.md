@@ -4852,3 +4852,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-092
 - Image rocov2-train-049912: Orlandi A et al. (2011), CC BY, via PubMed Central (PMC3117826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3117826>. Published caption: "Panoramic radiography showing generalized alveolysis."
+
+## rad1-261227012805a-012
+- Image rocov2-train-014549: Gonzalez SM et al. (2011), CC BY, via PubMed Central (PMC3138438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3138438>. Published caption: "Cropped pantomograph obtained in July 2008 showing the impacted mandibular canines and a well-defined, radiolucent area around the crown of the impacted mandibular right canine."
+
+## rad1-261227012805a-013
+- Image rocov2-test-008207: Shires CB et al. (2022), CC BY, via PubMed Central (PMC9359114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9359114>. Published caption: "Axial view, CT soft tissue neck. Large multilobulated calcified mass"
+
+## rad1-261227012805a-026
+- Image rocov2-train-040627: Shahi N et al. (2010), CC BY, via PubMed Central (PMC2821392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2821392>. Published caption: "Computed tomography (CT) scan of the neck and the thoracic outlet. This shows a large thyroid mass predominantly affecting the right lobe of the thyroid gland. The trachea has been pushed over to the left."
+
+## rad1-261227012805a-028
+- Image rocov2-valid-000561: R R et al. (2022), CC BY, via PubMed Central (PMC9073406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9073406>. Published caption: "Axial MR STIR sequence reveals heterogeneously increased signal intensities in the right paravertebral space extending to the prevertebral space at the skull base."
+
+## rad1-261227012805a-046
+- Image rocov2-train-012106: Galluccio G et al. (2021), CC BY, via PubMed Central (PMC8395768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8395768>. Published caption: "Pretreatment panorex of patient B.R.: vestibular impaction of 2.3, partial superimposition of the canine crown on the lateral incisor root; α angle 26°, sector 3."
+
+## rad1-261227012805a-050
+- Image rocov2-train-001426: Ghabanchi J et al. (2015), CC BY, via PubMed Central (PMC4445855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4445855>. Published caption: "A case of bilateral tonsilloliths accompanied with unilateral elongated styloid process on the right"
+
+## rad1-261227012805a-059
+- Image rocov2-train-008145: Salvatori P et al. (2017), CC BY, via PubMed Central (PMC5443715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5443715>. Published caption: "Pt no. 1. CT scan showing a radiolucent area involving the socket of tooth 24 and the surrounding bone"
+
+## rad1-261227012805a-074
+- Image rocov2-train-026662: Kuklani RM et al. (2010), CC BY, via PubMed Central (PMC3010637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010637>. Published caption: "Parasagittal cone beam computed tomography view showing bony changes in the left maxilla with lack of eruption of teeth."
+
+## rad1-261227012805a-079
+- Image rocov2-test-008344: Rehman O et al. (2021), CC BY, via PubMed Central (PMC8697787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8697787>. Published caption: "T1W MRI scan showing mass filling the entire left eye"

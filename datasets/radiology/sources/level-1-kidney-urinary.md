@@ -3322,3 +3322,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-096
 - Image rocov2-train-022564: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Same patient as in Figure 16 with measurement of the pelvis dilation in the transverse scan plane illustrated on the US image with ‘+’ and a dashed line."
+
+## rad1-261227012805a-038
+- Image rocov2-train-049356: Versteegh HP et al. (2013), CC BY, via PubMed Central (PMC3852820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852820>. Published caption: "The MRI of our patient showed a double bladder with urinary output of both kidneys to the bladders."
+
+## rad1-261227012805a-078
+- Image rocov2-train-022575: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Renal trauma with laceration of the lower pole and subcapsular fluid collection below the kidney."

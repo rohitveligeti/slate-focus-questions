@@ -4837,3 +4837,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-099
 - Image rocov2-train-046707: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "X-ray of the left shoulder shows periosteal reaction with new bone formation."
+
+## rad1-261227012805a-053
+- Image rocov2-train-004546: Kouwenberg IC et al. (2009), CC BY, via PubMed Central (PMC2827071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827071>. Published caption: "Roentgenogram upper leg with gauze in situ."
+
+## rad1-261227012805a-068
+- Image rocov2-train-025554: Maheshwari AV et al. (2010), CC BY, via PubMed Central (PMC2826299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2826299>. Published caption: "An axial T2 MRI showing the fatty atrophy and retraction of the right ilio-psoas tendon (arrow) all the way to the level of the sacro-iliac joint."
+
+## rad1-261227012805a-072
+- Image rocov2-train-025859: Hassan M et al. (2021), CC BY, via PubMed Central (PMC8215566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215566>. Published caption: "Ultrasound of the mass. Ovoid heterogeneous mass involving the subcutaneous tissue of the posterior left shoulder with the associated crescentic hypoechoic area."
+
+## rad1-261227012805a-080
+- Image rocov2-train-024340: Electricwala AJ et al. (2017), CC BY, via PubMed Central (PMC5356992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5356992>. Published caption: "Fluoro-deoxy-glucose (FDG) bone scan showing a metabolically active lesion arising from the posterior aspect of the greater trochanter"

@@ -4504,3 +4504,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-097
 - Image rocov2-test-009049: Meshref M et al. (2022), CC BY, via PubMed Central (PMC9577847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577847>. Published caption: "Non-contrast CT brain showed right tempro-parietal hypodense area denonting ischemic insult."
+
+## rad1-261227012805a-001
+- Image rocov2-valid-008206: Haider A et al. (2022), CC BY, via PubMed Central (PMC8933265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933265>. Published caption: "Computed tomography scan of the brain showing bilateral calcification (arrows)"
+
+## rad1-261227012805a-002
+- Image rocov2-train-018099: Al-Hameed M et al. (2020), CC BY, via PubMed Central (PMC7746315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746315>. Published caption: "Sagittal pre-contrast T1-weighted MRI of the brain. Sagittal pre-contrast T1-weighted MRI of the brain demonstrates a hyperintense lesion (red arrows) along the anterior and posterior aspects of the superior margin of the corpus callosum, curving around the sp"
+
+## rad1-261227012805a-003
+- Image rocov2-train-003376: Clarençon F et al. (2017), CC BY, via PubMed Central (PMC5667824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5667824>. Published caption: "Example of a satisfactory registration of the DGM on a T2 FSE axial slice passing through the thalami (delineated in green) and striatum (delineated in blue).Note the punctuate lesion involving the left thalamus (arrow)."
+
+## rad1-261227012805a-007
+- Image rocov2-train-059820: Dehkordi NR et al. (2010), CC BY, via PubMed Central (PMC3082786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3082786>. Published caption: "Lytic lesion in the skull"
+
+## rad1-261227012805a-009
+- Image rocov2-train-006224: Paidipati Gopalkishna Murthy K (2014), CC BY, via PubMed Central (PMC4190267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190267>. Published caption: "Axial T2 weighted image revealing cortical-subcortical hyperintensity involving the right frontal lobe (white arrow)."
+
+## rad1-261227012805a-020
+- Image rocov2-train-053739: Pellegrini JR et al. (2021), CC BY, via PubMed Central (PMC8346262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346262>. Published caption: "MRI of the brain showing a small focus of bright signal (hyperintensity) on T2-FLAIRT2-FLAIR: T2-weighted fluid-attenuated inversion recovery"
+
+## rad1-261227012805a-039
+- Image rocov2-train-017507: Mujawar Q et al. (2009), CC BY, via PubMed Central (PMC2740175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740175>. Published caption: "Skull X-ray showing obtuse angled mandible, open anterior and posterior fontanelle and non pneumatised sinuses."
+
+## rad1-261227012805a-049
+- Image rocov2-train-016001: Şenol Ö et al. (2016), CC BY, via PubMed Central (PMC5075467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075467>. Published caption: "T1-weighted sagittal MR image with contrast showing a thalamic ring-enhancing lesion and artifact due to shrapnel in left frontal bone"
+
+## rad1-261227012805a-056
+- Image rocov2-train-009001: Toms J et al. (2014), CC BY, via PubMed Central (PMC4053235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4053235>. Published caption: "Left vertebral artery injection. There is no filling of the PICA and the corresponding territory."
+
+## rad1-261227012805a-061
+- Image rocov2-valid-000132: Makhchoune M et al. (2022), CC BY, via PubMed Central (PMC8978096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8978096>. Published caption: "CT SCAN voluminous hypodense formation located on the left cerebellopontine angle."
+
+## rad1-261227012805a-066
+- Image rocov2-valid-004098: Sharma A et al. (2021), CC BY, via PubMed Central (PMC8507941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507941>. Published caption: "Parieto occipital -Middle Cerebral and posterior cerebral area showing white matter changes"
+
+## rad1-261227012805a-090
+- Image rocov2-train-027858: Rai B et al. (2017), CC BY, via PubMed Central (PMC5582363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582363>. Published caption: "Sagittal T1 flair MRI image showing missing anterior part of the corpus callosum"

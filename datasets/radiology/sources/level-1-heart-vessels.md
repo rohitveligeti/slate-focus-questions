@@ -6517,3 +6517,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-085
 - Image rocov2-valid-006495: Manole S et al. (2022), CC BY, via PubMed Central (PMC9600947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9600947>. Published caption: "US showed a solid mass (arrows) located within the brachial artery wall, encasing the vessel."
+
+## rad1-261227012805a-006
+- Image rocov2-train-033866: Chu ZG et al. (2010), CC BY, via PubMed Central (PMC2992482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2992482>. Published caption: "This image shows many calcified plaques, the density of which is significantly higher than contrast-enhanced lumen."
+
+## rad1-261227012805a-010
+- Image rocov2-train-043704: Schäfer VS et al. (2020), CC BY, via PubMed Central (PMC7505874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505874>. Published caption: "Halo sign of the common superficial temporal artery. Typical halo sign of the common superficial temporal artery, transverse scan, in a patient with newly diagnosed GCA"
+
+## rad1-261227012805a-022
+- Image rocov2-train-059057: Reardon L et al. (2009), CC BY, via PubMed Central (PMC2729320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2729320>. Published caption: "Left main pulmonary angiogram demonstrating extensive distal peripheral arterial stenoses (indicated by arrows) and areas of pulmonary hypovascularity."
+
+## rad1-261227012805a-031
+- Image rocov2-train-046320: Bedanie G et al. (2021), CC BY, via PubMed Central (PMC8110295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110295>. Published caption: "Chest x-ray: mediastinal widening with positive calcium sign (inward displacement of aortic wall calcification by more than 10 millimeters)."
+
+## rad1-261227012805a-036
+- Image rocov2-train-041932: Kwok TC et al. (2016), CC BY, via PubMed Central (PMC5343145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343145>. Published caption: "The mitral valve vegetation shown on a trans-thoracic echocardiograph (circled in red)."
+
+## rad1-261227012805a-040
+- Image rocov2-train-054136: Mauricio R et al. (2016), CC BY, via PubMed Central (PMC5214451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5214451>. Published caption: "Cardiac MRI image showing a large lobulated heterogenous mass in the right ventricle which limited the opening of the tricuspid valve."
+
+## rad1-261227012805a-055
+- Image rocov2-train-059015: Kulkarni DV et al. (2014), CC BY, via PubMed Central (PMC4279784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279784>. Published caption: "Coronal CT pulmonary angiography reveals a large subaortic VSD with overriding of the aorta (thick arrow)."
+
+## rad1-261227012805a-057
+- Image rocov2-train-054460: Stöllberger C et al. (2011), CC BY, via PubMed Central (PMC3113932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113932>. Published caption: "Thoracic CT from August 2004 - Thoracic CT from August 2004 showing an increase in the thickness of the aortic wall."
+
+## rad1-261227012805a-070
+- Image rocov2-train-047559: Pinho E et al. (2013), CC BY, via PubMed Central (PMC5358187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358187>. Published caption: "Dilatated right cardiac chambers and left atrium in four chamber apical view."
+
+## rad1-261227012805a-089
+- Image rocov2-train-045076: Wang HD et al. (2017), CC BY, via PubMed Central (PMC5413856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5413856>. Published caption: "The fetus has complete atrioventricular septal defect. The four‐chamber view of the fetus shows the disappearance of cross section with a 6.75‐mm defect"

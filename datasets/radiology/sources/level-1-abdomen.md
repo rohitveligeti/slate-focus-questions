@@ -10990,3 +10990,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-100
 - Image rocov2-train-018024: Lee KH et al. (2009), CC BY, via PubMed Central (PMC2769314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769314>. Published caption: "Computed tomography scan of the abdomen shows a large liver mass with heterogeneous enhancement in the right hepatic lobe."
+
+## rad1-261227012805a-004
+- Image rocov2-train-024995: Chetrit M et al. (2012), CC BY, via PubMed Central (PMC3334678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3334678>. Published caption: "Contrast Enhanced Tomography of the abdominal mass under investigation. Contrast enhanced computer tomography scan showed a polylobulated mass measuring 10.1 × 7 cm in right hemiabdomen and right lower quadrant."
+
+## rad1-261227012805a-014
+- Image rocov2-train-030779: Otabor IA et al. (2009), CC BY, via PubMed Central (PMC2662841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2662841>. Published caption: "CT scan of the abdomen with oral contrast demonstrating markedly dilated stomach, abnormal thickening in the region of the antrum and pylorus of the stomach, and adjacent pancreas thinned due to compression from dilated stomach. There was no intra-abdominal ad"
+
+## rad1-261227012805a-023
+- Image rocov2-train-013519: Philips C et al. (2017), CC BY, via PubMed Central (PMC5409820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409820>. Published caption: "Computed tomographic venogram of the abdomen. A computed tomographic venogram of the abdomen showing cirrhotic architecture of the liver (asterisk) and associated large tortuous lieno-renal-shunt (arrows)."
+
+## rad1-261227012805a-024
+- Image rocov2-train-030532: Gajendran M et al. (2011), CC BY, via PubMed Central (PMC3213015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3213015>. Published caption: "Computed tomography (CT) scan showing multiple low attenuation liver lesions."
+
+## rad1-261227012805a-034
+- Image rocov2-valid-006397: Ikeda T et al. (2021), CC BY, via PubMed Central (PMC8557236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557236>. Published caption: "The X-ray shows the dilation and the niveau formation of the small bowel"
+
+## rad1-261227012805a-045
+- Image rocov2-valid-003659: Aqsa A et al. (2022), CC BY, via PubMed Central (PMC9012564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012564>. Published caption: "Coronal CT scan of abdomen and pelvis showing dilation of proximal small bowel up to 4.2 cm with a transition point at the superior mesenteric artery take-off. CT, computed tomography"
+
+## rad1-261227012805a-047
+- Image rocov2-valid-009175: Faisal M et al. (2022), CC BY, via PubMed Central (PMC9382218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9382218>. Published caption: "PET/CT showed a thickening of the distal sigmoid colon and distant lymph nodes in the left supraclavicular region."
+
+## rad1-261227012805a-048
+- Image rocov2-test-001833: Abello Vaamonde JA et al. (2022), CC BY, via PubMed Central (PMC9307268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307268>. Published caption: "Axial abdominal CT at admission: 20 cm nodular lesion occupying the right liver lobe."
+
+## rad1-261227012805a-051
+- Image rocov2-train-007917: Sasi W et al. (2010), CC BY, via PubMed Central (PMC2967567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2967567>. Published caption: "A giant colonic diverticulum on computed tomography."
+
+## rad1-261227012805a-060
+- Image rocov2-train-012003: Negmadjanov U et al. (2019), CC BY, via PubMed Central (PMC6695238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6695238>. Published caption: "Axial view demonstrating a mixed density collection around the region of the pancreas and adjacent mesentery"
+
+## rad1-261227012805a-065
+- Image rocov2-train-029108: Desai S et al. (2021), CC BY, via PubMed Central (PMC8236304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236304>. Published caption: "Axial image from CT of the abdomen and pelvis with oral and IV contrast demonstrates a cluster of enlarged mesenteric lymph nodes in the right lower quadrant (red arrow)."
+
+## rad1-261227012805a-067
+- Image rocov2-valid-002122: Cruz Centeno N et al. (2021), CC BY, via PubMed Central (PMC8599024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599024>. Published caption: "Axial view of the abdominopelvic CT scan with oral contrast showing a well-circumscribed gastric soft tissue attenuation. P: Posterior."
+
+## rad1-261227012805a-069
+- Image rocov2-train-015212: Malik MN et al. (2019), CC BY, via PubMed Central (PMC6634277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6634277>. Published caption: "Dilated CBD on abdominal CT scan. CBD, common bile duct; CT, computed tomography"
+
+## rad1-261227012805a-075
+- Image rocov2-test-002831: Qafisheh Q et al. (2022), CC BY, via PubMed Central (PMC8888984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8888984>. Published caption: "Abdominal Ultrasound showing Focal area of Wall thickening involving the first part of the duodenum."
+
+## rad1-261227012805a-082
+- Image rocov2-valid-007250: Beji H et al. (2022), CC BY, via PubMed Central (PMC9142543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142543>. Published caption: "CT scan in the axial plane showing the megarectum after the first surgery."
+
+## rad1-261227012805a-083
+- Image rocov2-test-002247: Nakano Y et al. (2022), CC BY, via PubMed Central (PMC9428367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428367>. Published caption: "Abdominal computed tomography showing a mass in the right lower abdomen"
+
+## rad1-261227012805a-085
+- Image rocov2-test-003684: Passoni S et al. (2021), CC BY, via PubMed Central (PMC8605256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605256>. Published caption: "Endo-US showing a suspect nodule in the head of pancreas measuring 2.34 cm in diameter."
+
+## rad1-261227012805a-086
+- Image rocov2-train-002293: Pata R et al. (2021), CC BY, via PubMed Central (PMC8093103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093103>. Published caption: "Ultrasonogram (US) abdomen showing free fluid collection in right lower quadrant which was later confirmed to be biliary"
+
+## rad1-261227012805a-088
+- Image rocov2-train-012103: Jeragh F et al. (2020), CC BY, via PubMed Central (PMC7530230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7530230>. Published caption: "This is a coronal view of the CT scan showing the midline liver."
+
+## rad1-261227012805a-092
+- Image rocov2-train-024110: Harsch IA et al. (2019), CC BY, via PubMed Central (PMC6334349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6334349>. Published caption: "CT of the abdomen: picture of a mechanical small bowel ileus. The colon is not involved. Thus, the caliber jump is most likely in the preterminal ileum, but this cannot be demonstrated on the CT pictures."

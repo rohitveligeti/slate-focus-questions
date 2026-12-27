@@ -1216,3 +1216,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-091
 - Image rocov2-valid-008963: Michałus I et al. (2022), CC BY, via PubMed Central (PMC9369845) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9369845>. Published caption: "A 5-year-old girl diagnosed with hypophosphatemic rickets; significant varus deformity of the lower extremities."
+
+## rad1-261227012805a-030
+- Image rocov2-train-043167: Dixit R et al. (2010), CC BY, via PubMed Central (PMC2946725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946725>. Published caption: "X-ray chest showing bilateral, severely hypoplastic clavicles seen only in lateral aspects"
+
+## rad1-261227012805a-032
+- Image rocov2-train-002588: Ottonello G et al. (2013), CC BY, via PubMed Central (PMC3857982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857982>. Published caption: "X-ray of the lower limbs 15 days after admission (1 month of age) shows osteolysis of the upper metaphysis of the right tibia."

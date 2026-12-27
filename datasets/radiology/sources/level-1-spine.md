@@ -1867,3 +1867,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128199-035
 - Image rocov2-train-038539: Ozpeynirci Y et al. (2017), CC BY, via PubMed Central (PMC5807022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5807022>. Published caption: "Case 2DSA AP view demonstrates the fistula (white arrow) supplied by the left D6 segmental branch. A thin artery (black arrow), which is a contributor to the anterior spinal arterial circulation, seems to be originating just from the level of the fistula.DSA: "
+
+## rad1-261227012805a-025
+- Image rocov2-train-012163: Puffer RC et al. (2011), CC BY, via PubMed Central (PMC3052469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3052469>. Published caption: "Preoperative T1-axial MRI with contrast shows an enhancing paraspinal mass with foraminal extension"
+
+## rad1-261227012805a-033
+- Image rocov2-train-018911: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "CT of the chest with contrast showing the bone lytic lesions in the thoracic vertebrae and L1 vertebra."
+
+## rad1-261227012805a-084
+- Image rocov2-test-009041: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "PET/CT demonstrates increased FDG uptake in the posterior aspect of the L2 vertebral body and associated soft tissue mass with SUV max of 4.2. Physiologic radiotracer uptake is seen in the bilateral kidneys and left ureter. No other hypermetabolic lesion was i"
