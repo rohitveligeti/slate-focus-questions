@@ -3583,3 +3583,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-086
 - Image rocov2-valid-006856: Khan A et al. (2022), CC BY, via PubMed Central (PMC9355918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9355918>. Published caption: "A computed tomography scan of the pelvis revealed prostatic enlargement with a distended bladder"
+
+## rad1-261227014814c-013
+- Image rocov2-train-039543: Mayne KJ et al. (2021), CC BY, via PubMed Central (PMC8289448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289448>. Published caption: "Testicular ultrasound showing hypoechoic lesion right testis and normal left testis"
+
+## rad1-261227014814c-014
+- Image rocov2-train-049889: Koutalellis GE et al. (2009), CC BY, via PubMed Central (PMC2769348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769348>. Published caption: "Contrast-enhanced abdominal computed tomography (CT) revealed a 6 cm × 5 cm × 4 cm solid mass at the upper and mid pole of the right kidney that consisted of heterogeneous and enhanced areas and also bilateral involvement of the adrenal glands (arrows)."
+
+## rad1-261227014814c-021
+- Image rocov2-train-034647: Gbadamosi WA et al. (2021), CC BY, via PubMed Central (PMC8009464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009464>. Published caption: "Axial CT demonstrating the presence of air in the bladder wall (blue arrow) and bladder lumen (red arrow)"
+
+## rad1-261227014814c-044
+- Image rocov2-train-056442: Geiger KW et al. (2020), CC BY, via PubMed Central (PMC7431987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431987>. Published caption: "CT of the abdomen showing right renal mass (red arrow)"
+
+## rad1-261227014814c-046
+- Image rocov2-train-059580: Plagakis S et al. (2016), CC BY, via PubMed Central (PMC4996582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996582>. Published caption: "Case 2—CT urogram; axial image with renal transplant located lateral in pelvis."
+
+## rad1-261227014814c-088
+- Image rocov2-train-013581: Mirzakhani H et al. (2020), CC BY, via PubMed Central (PMC7499334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499334>. Published caption: "Noncontrast CT abdomen in transverse plane again demonstrates enlarged bladder with no appreciable surrounding enlarged lymph nodes."
+
+## rad1-261227014814c-096
+- Image rocov2-train-053279: Agunloye AM et al. (2011), CC BY, via PubMed Central (PMC3155893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155893>. Published caption: "Follow-up scan of left kidney in figure 2 showing worsened calyceal dilatation."

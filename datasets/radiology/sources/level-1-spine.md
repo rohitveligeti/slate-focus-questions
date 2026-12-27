@@ -2050,3 +2050,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-085
 - Image rocov2-train-056407: Lin CL (2010), CC BY, via PubMed Central (PMC2912321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2912321>. Published caption: "Sagittal magnetic resonance image of the cervical spine showing the syrinx. Although tubular hypointensity is observed on T2-weighted images, there is no connection with the fourth ventricle."
+
+## rad1-261227014814c-034
+- Image rocov2-test-007785: Xu X et al. (2022), CC BY, via PubMed Central (PMC8980277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980277>. Published caption: "A 44-year-old female with migraine and normal neurologic examination. Lateral radiograph showed the right-sided partial ponticulus posticus, an anomalous bony bridge formed from the superior articulating surface of the atlas but not fused to the posterior arch"
+
+## rad1-261227014814c-073
+- Image rocov2-train-043072: Nangolo HT et al. (2014), CC BY, via PubMed Central (PMC4407935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4407935>. Published caption: "Thoracic spine x-ray showing Osteolytic Left L1 lesion with missing pedicle (blue arrow)"

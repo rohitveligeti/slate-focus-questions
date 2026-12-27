@@ -11998,3 +11998,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-088
 - Image rocov2-train-056989: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Arrowhead sign. Plain CT scan shows an arrowhead-shaped contrast collection in the cecum (arrow) due to extension of inflammation from the appendix to the cecum. The inflamed appendix is also seen"
+
+## rad1-261227014814c-002
+- Image rocov2-train-011354: Kaman L et al. (2010), CC BY, via PubMed Central (PMC5139740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139740>. Published caption: "Contrast enhanced computed tomography (CECT) abdomen revealed 13.2 x 13.5 x 7.3 cm well defined mass lesion involving segment IV, V and VIII of liver. There was rim enhancement on arterial phase and no contrast retention on venous phase."
+
+## rad1-261227014814c-006
+- Image rocov2-train-006265: Khalsa B et al. (2014), CC BY, via PubMed Central (PMC4179939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4179939>. Published caption: "Sagittal view showing massive gastric distension with no passage of oral contrast beyond the gastric fundus. The visualized loops of bowel are decompressed."
+
+## rad1-261227014814c-008
+- Image rocov2-train-013000: Qureshi SA et al. (2009), CC BY, via PubMed Central (PMC2827046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827046>. Published caption: "X-ray of the abdomen showing calcification in right iliac fossa."
+
+## rad1-261227014814c-027
+- Image rocov2-train-038632: Mathur P et al. (2010), CC BY, via PubMed Central (PMC2938464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938464>. Published caption: "CT scan superior to the umbilicus shows a large, right-sided retroperitoneal mass with bone and soft tissue."
+
+## rad1-261227014814c-033
+- Image rocov2-train-048719: AlShabyli N (2014), CC BY, via PubMed Central (PMC4119460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119460>. Published caption: "Axial view of the peritoneal component of the mass is invading the anterior abdominal wall muscles and protruding to the subcutaneous fat through linea alba"
+
+## rad1-261227014814c-039
+- Image rocov2-train-051429: Coufal NG et al. (2011), CC BY, via PubMed Central (PMC3114431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114431>. Published caption: "CT at the time of symptom recurrence exhibiting dilated small bowel with mural stratification."
+
+## rad1-261227014814c-052
+- Image rocov2-train-029110: Desai S et al. (2021), CC BY, via PubMed Central (PMC8236304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236304>. Published caption: "Coronal reconstructed image from CT abdomen and pelvis performed seven weeks after the initial CT shows stable enlarged mesenteric lymph nodes in the right lower quadrant (red arrows)."
+
+## rad1-261227014814c-063
+- Image rocov2-train-000106: Jagjit SD et al. (2020), CC BY, via PubMed Central (PMC7691400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7691400>. Published caption: "Positive SSLOW Exam. Positive SSLOW exam with free fluid in the bowel interloops. The patient had a penetrating wound to the right lower quadrant and was found to have an injury to the cecum on exploratory laparotomy"
+
+## rad1-261227014814c-071
+- Image rocov2-test-006225: Salehi AM et al. (2022), CC BY, via PubMed Central (PMC9166980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166980>. Published caption: "CT scan (axial view) with duodenal compression (black arrow) between the aorta and superior mesenteric artery (white arrows)."
+
+## rad1-261227014814c-072
+- Image rocov2-train-035564: Koo CS et al. (2020), CC BY, via PubMed Central (PMC7720534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720534>. Published caption: "Cholangiogram demonstrating a large filling defect (red arrow) obstructing the distal left hepatic duct"
+
+## rad1-261227014814c-077
+- Image rocov2-train-011564: Abd Kahar NN et al. (2021), CC BY, via PubMed Central (PMC7816843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816843>. Published caption: "MRI image of a splenic mass"
+
+## rad1-261227014814c-079
+- Image rocov2-train-052889: Kijmassuwan T et al. (2021), CC BY, via PubMed Central (PMC8199822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8199822>. Published caption: "ERP demonstrated irregular and dilated of pancreatic duct. Short segment stricture and disruption of pancreatic duct (arrow) connected to pleural space was showed at pancreatic neck level"
+
+## rad1-261227014814c-085
+- Image rocov2-train-021808: Abdul Wahab A et al. (2013), CC BY, via PubMed Central (PMC3668301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668301>. Published caption: "Coronal magnetic resonance imaging (MRI) scan of the chest and abdomen section: dilated portal vein (long arrow) and congested mesenteric veins (short arrow)."
+
+## rad1-261227014814c-086
+- Image rocov2-train-013261: Alsahwan AG et al. (2021), CC BY, via PubMed Central (PMC8176354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176354>. Published caption: "A axial plane of CT abdomen showing an intraluminal mass in the ileum, pointed by the white arrow."
+
+## rad1-261227014814c-087
+- Image rocov2-test-009101: Naqvi S et al. (2022), CC BY, via PubMed Central (PMC9015059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015059>. Published caption: "Selected axial section of the CT abdomen demonstrating a hypodense metastatic liver lesion (red arrow)."
+
+## rad1-261227014814c-093
+- Image rocov2-train-021748: Wu CX et al. (2013), CC BY, via PubMed Central (PMC3573988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3573988>. Published caption: "Abdominal computed tomography. Contrast-enhanced computed tomography during the arterial phase shows a hypodense lesion (arrows) in the left lobe of the liver, with infiltration to the surrounding tissue."
+
+## rad1-261227014814c-095
+- Image rocov2-train-054228: Ercolino GR et al. (2019), CC BY, via PubMed Central (PMC6519491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519491>. Published caption: "Abdominal CECT. Mesenteric lymph nodes (arrow) and pelvis ascites (thin arrow). CECT, contrast enhanced CT."

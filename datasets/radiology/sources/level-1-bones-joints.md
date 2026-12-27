@@ -5227,3 +5227,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-068
 - Image rocov2-train-010492: Federico A et al. (2013), CC BY, via PubMed Central (PMC5051120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051120>. Published caption: "Total body bone scintigraphy showed increased activity in right humerus."
+
+## rad1-261227014814c-004
+- Image rocov2-train-019365: Pezzillo F et al. (2008), CC BY, via PubMed Central (PMC2570438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570438>. Published caption: "Preoperative radiography showed a relatively dense and well-demarcated ossified mass at a juxtacortical lesion of the distal femur."
+
+## rad1-261227014814c-032
+- Image rocov2-train-003711: Papathanassiou ZG et al. (2011), CC BY, via PubMed Central (PMC3372285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3372285>. Published caption: "Case 2 - post gadolinium images. The mass has low SI on and displays moderate heterogeneous enhancement after contrast medium injection."
+
+## rad1-261227014814c-041
+- Image rocov2-train-027470: Mukkada PJ et al. (2010), CC BY, via PubMed Central (PMC2844749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844749>. Published caption: "Axial plain CT scan of the right tibia demonstrates severe cortical thickening, with almost complete obliteration of the medullary cavity (arrows)"
+
+## rad1-261227014814c-045
+- Image rocov2-train-005700: Kumar NL et al. (2010), CC BY, via PubMed Central (PMC2924301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924301>. Published caption: "Computed tomography (CT) of the left foot. The CT scan demonstrates a 2-3 cm lytic lesion within the left cuboid, with extreme thinning of the overlying cortex and possible cortical interruption."
+
+## rad1-261227014814c-051
+- Image rocov2-train-015741: Popat R et al. (2020), CC BY, via PubMed Central (PMC7686009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686009>. Published caption: "Red line represents a physeal scar which is seen to extend along the lateral margin of the femoral head–neck creating a CAM-type deformity"
+
+## rad1-261227014814c-090
+- Image rocov2-train-008629: Aigner N et al. (2008), CC BY, via PubMed Central (PMC2329633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2329633>. Published caption: "44-year-old woman with a extensive BME in the medial femoral condyle which is not limited to the subchondral area on the T2-weighted MR investigation (STIR)."

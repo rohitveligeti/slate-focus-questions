@@ -1831,3 +1831,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-080
 - Image rocov2-train-058380: Saad-Naguib M et al. (2017), CC BY, via PubMed Central (PMC5643034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643034>. Published caption: "US image of intrauterine pregnancy."
+
+## rad1-261227014814c-025
+- Image rocov2-train-057328: Covali R (2017), CC BY, via PubMed Central (PMC5771253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771253>. Published caption: "Uterine hypoplasia. Both right and left hydrosalpinx. Spina bifida S1."
+
+## rad1-261227014814c-035
+- Image rocov2-train-009500: Khan AJJ et al. (2020), CC BY, via PubMed Central (PMC7584330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584330>. Published caption: "CT (coronal view) of the abdomen and pelvis with contrast showing large pelvic mass (red arrow)"
+
+## rad1-261227014814c-091
+- Image rocov2-test-002479: Vukmer NA et al. (2021), CC BY, via PubMed Central (PMC8568552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8568552>. Published caption: "Transvaginal ultrasound performed in the emergency department. Foul-smelling discharge noted in addition to heterogeneous material and air within the uterus."
+
+## rad1-261227014814c-098
+- Image rocov2-valid-003663: Browne IL (2022), CC BY, via PubMed Central (PMC9427201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427201>. Published caption: "Pyometra with moderate ascites."

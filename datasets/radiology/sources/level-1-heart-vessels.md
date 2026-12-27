@@ -7048,3 +7048,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-074
 - Image rocov2-test-004746: Antala D et al. (2022), CC BY, via PubMed Central (PMC9113610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113610>. Published caption: "Diffuse nodular and thickened enhancing soft tissue replacement of the pericardium"
+
+## rad1-261227014814c-018
+- Image rocov2-train-027030: Gan F et al. (2012), CC BY, via PubMed Central (PMC3508820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3508820>. Published caption: "Coronary angiography. The right coronary artery was acutely and totally occluded at the midportion."
+
+## rad1-261227014814c-031
+- Image rocov2-train-001409: Goyal SK et al. (2008), CC BY, via PubMed Central (PMC2576163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576163>. Published caption: "Transthoracic echocardiogram, parasternal long axis view, illustrating a dilated coronary sinus (CS). Other chambers visible are the left ventricle (LV), aorta (Ao), and left atrium (LA)."
+
+## rad1-261227014814c-055
+- Image rocov2-train-051857: Matsushita Y et al. (2020), CC BY, via PubMed Central (PMC7469844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7469844>. Published caption: "Renal arteriography revealing 15‐mm long string‐of‐beads pattern at the main right renal artery."
+
+## rad1-261227014814c-059
+- Image rocov2-train-058205: Brasil IRC et al. (2018), CC BY, via PubMed Central (PMC5844440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844440>. Published caption: "CT angiography reconstruction by maximum intensity projection in the coronal plane, showing the common hepatic artery (arrowhead) emerging from the superior mesenteric artery (arrow)."
+
+## rad1-261227014814c-082
+- Image rocov2-train-015642: Shi YP et al. (2018), CC BY, via PubMed Central (PMC5841999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5841999>. Published caption: "Aortic angiography revealed fistulae (red arrows show the range) between the internal mammary artery and pulmonary vein."
+
+## rad1-261227014814c-084
+- Image rocov2-train-007457: Bendahmash A et al. (2020), CC BY, via PubMed Central (PMC7495816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495816>. Published caption: "Echocardiography of Case 1 showing Multiple clots seen in left ventricular apex"
+
+## rad1-261227014814c-089
+- Image rocov2-train-002746: Koeth O et al. (2008), CC BY, via PubMed Central (PMC2599899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2599899>. Published caption: "Isolated midventricular ballooning (akinesia anterolateral and diaphragmal)."
+
+## rad1-261227014814c-092
+- Image rocov2-test-003526: Kaur P et al. (2022), CC BY, via PubMed Central (PMC9123336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123336>. Published caption: "Cardiac catheterization sequence depicting octopus appearance. Cardiac left heart catherization image with contrast during systole showing base of the heart, top arrow showing good contraction and akinesis of apex marked with bottom arrow, depicting octopus’ a"
+
+## rad1-261227014814c-097
+- Image rocov2-valid-004697: Antala D et al. (2022), CC BY, via PubMed Central (PMC9113610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113610>. Published caption: "Transthoracic echocardiogram with echo dense mass in pericardial space"

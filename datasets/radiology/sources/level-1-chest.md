@@ -12226,3 +12226,93 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-084
 - Image rocov2-valid-000556: Kandhi S et al. (2022), CC BY, via PubMed Central (PMC9012425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012425>. Published caption: "Computed tomography (CT) of chest showing increased lung markings with scattered bilateral ground-glass opacities (GGO) (blue arrow)"
+
+## rad1-261227014814c-003
+- Image rocov2-train-031860: Fahim A et al. (2010), CC BY, via PubMed Central (PMC3018402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018402>. Published caption: "Computed tomography (CT) scan showing parenchymal opacity in the apical segment of the left lower lobe (arrow), highly suggestive of lung malignancy."
+
+## rad1-261227014814c-005
+- Image rocov2-train-018436: Jain BK et al. (2010), CC BY, via PubMed Central (PMC3056633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056633>. Published caption: "HRCT of the lungs shows multiple randomly distributed nodules (arrows) of varying sizes"
+
+## rad1-261227014814c-007
+- Image rocov2-train-003697: Brar AS et al. (2011), CC BY, via PubMed Central (PMC3140930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3140930>. Published caption: "Chest radiograph demonstrating free intra-abdominal air below the diaphragm. (Black arrows demonstrate the air below the diaphragm)."
+
+## rad1-261227014814c-012
+- Image rocov2-train-048171: Syal A et al. (2021), CC BY, via PubMed Central (PMC8022635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022635>. Published caption: "Radiograph of the chest showing a cavity (red arrow) and opacity (blue arrow) in the right upper zone along with bilateral areas of haziness (yellow arrows)."
+
+## rad1-261227014814c-015
+- Image rocov2-valid-003648: Robinson B et al. (2022), CC BY, via PubMed Central (PMC9385214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9385214>. Published caption: "Chest x-ray, posterior-anterior (PA) view, on initial presentation, illustrating left upper lobe interstitial and alveolar process."
+
+## rad1-261227014814c-017
+- Image rocov2-train-014905: Delgado D et al. (2020), CC BY, via PubMed Central (PMC7732047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732047>. Published caption: "Axial section of chest computed tomography showing several calcified pleural plaques in different territories of the same patient."
+
+## rad1-261227014814c-019
+- Image rocov2-valid-007319: Rahim F et al. (2022), CC BY, via PubMed Central (PMC9550205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550205>. Published caption: "X-ray chest (Posterior anterior view) showing multifocal infiltrates (arrows) involving both lung fields."
+
+## rad1-261227014814c-022
+- Image rocov2-train-016938: Dzefi-Tettey K et al. (2020), CC BY, via PubMed Central (PMC8042805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042805>. Published caption: "An axial non-contrast enhanced chest CT scan of a 62-year-old man with fever and breathlessness for 5 days. Lung window image shows diffuse bilateral ground glass opacities (Arrows) in a predominantly peripheral distribution. Typical features. RT-PCR confirmed"
+
+## rad1-261227014814c-023
+- Image rocov2-train-000003: Ng YR et al. (2015), CC BY, via PubMed Central (PMC4560124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560124>. Published caption: "Computed tomography of the chest showing the right breast nodule with irregular margins"
+
+## rad1-261227014814c-024
+- Image rocov2-train-027907: Mavridis S et al. (2013), CC BY, via PubMed Central (PMC3728039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728039>. Published caption: "Chest radiograph at time of admission demonstrating the bilateral pneumothoraces after reduction mammoplasty."
+
+## rad1-261227014814c-028
+- Image rocov2-train-016599: Gavric A et al. (2021), CC BY, via PubMed Central (PMC8116008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116008>. Published caption: "Contrast-enhanced computed tomography showing an extensive pneumomediastinum with pneumopericardium and subcutaneous emphysema of the anterior thoracic wall and neck."
+
+## rad1-261227014814c-029
+- Image rocov2-valid-003255: Jin Y et al. (2021), CC BY, via PubMed Central (PMC8615303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8615303>. Published caption: "MRI. A 3.7 × 5.6 × 4.7 cm mass at the lower inner portion of the left breast. MRI = magnetic resonance imaging."
+
+## rad1-261227014814c-036
+- Image rocov2-test-001635: Alobud SH et al. (2021), CC BY, via PubMed Central (PMC8760015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760015>. Published caption: "Chest CT (May 22, 2016) showing enlarged left axillary lymph node of 1.3 cm"
+
+## rad1-261227014814c-038
+- Image rocov2-train-044766: Mehta P et al. (2008), CC BY, via PubMed Central (PMC2517056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2517056>. Published caption: "Computed tomography scan of the thorax showing extensive honeycombing in both lungs with widespread ground glass opacification and patchy asymmetrical areas of normal lung tissue."
+
+## rad1-261227014814c-047
+- Image rocov2-valid-005764: Arnott W et al. (2022), CC BY, via PubMed Central (PMC9556265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9556265>. Published caption: "MRI of breasts showing left retro-areolar lesion."
+
+## rad1-261227014814c-048
+- Image rocov2-valid-005305: Morelli C et al. (2021), CC BY, via PubMed Central (PMC8541408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541408>. Published caption: "Reverse halo sign in right lower lobe in COVID-19."
+
+## rad1-261227014814c-050
+- Image rocov2-valid-001522: Alshengeti A et al. (2021), CC BY, via PubMed Central (PMC8520542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520542>. Published caption: "Chest radiograph (posteroanterior view).This radiograph, obtained after six weeks, shows marked improvement with remaining large pneumatoceles."
+
+## rad1-261227014814c-058
+- Image rocov2-test-005915: Marcucci V et al. (2022), CC BY, via PubMed Central (PMC9341304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9341304>. Published caption: "CT scan of the chest showing right-sided elevation/eventration of the diaphragm concerning for phrenic nerve injury (Red arrow); post-operative changes to LUE stump (Blue arrow)."
+
+## rad1-261227014814c-061
+- Image rocov2-train-004800: Weinreich MA et al. (2017), CC BY, via PubMed Central (PMC5347118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347118>. Published caption: "Chest CT of patient prior to treatment with mycophenolic acid showing multiple infiltrates."
+
+## rad1-261227014814c-064
+- Image rocov2-train-051275: Doan T et al. (2021), CC BY, via PubMed Central (PMC7948305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948305>. Published caption: "Axial Computed Tomography Scan of the Chest in Soft Tissue WindowProminent hilar (yellow circle) and mediastinal (green circle) lymphadenopathy is seen."
+
+## rad1-261227014814c-065
+- Image rocov2-train-023207: Valencia-Manrique JC et al. (2021), CC BY, via PubMed Central (PMC8451520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451520>. Published caption: "Computerized tomography of the chest without contrast, showing a mass abutting pleura in the apico-posterior segment of the left upper lobe (black arrow). Bilateral tiny reticulo-nodular densities can be seen as well."
+
+## rad1-261227014814c-067
+- Image rocov2-train-034824: Condé K et al. (2020), CC BY, via PubMed Central (PMC7875779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875779>. Published caption: "Frosted glass opacifications posterior basal peripheral and bilateral (yellow arrow); thickening of the interlobral septa (green arrow)"
+
+## rad1-261227014814c-069
+- Image rocov2-train-045925: Ali S et al. (2018), CC BY, via PubMed Central (PMC6101459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101459>. Published caption: "Axial contrast enhanced computed tomography (CT) chest (lung window) demonstrating a lobulated pleural-based mass in the poster segment of the right upper lobe (yellow circle)."
+
+## rad1-261227014814c-075
+- Image rocov2-train-002169: Vijayakumar B et al. (2010), CC BY, via PubMed Central (PMC2900746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900746>. Published caption: "A closer view of the X-ray picture showing subcutaneous emphysema (white arrow)"
+
+## rad1-261227014814c-076
+- Image rocov2-valid-002652: Soni R et al. (2022), CC BY, via PubMed Central (PMC9138616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138616>. Published caption: "Pneumothroaces at the apex seen here with the pneumomediastinum and bilateral infiltrates"
+
+## rad1-261227014814c-080
+- Image rocov2-test-004609: Iwai K et al. (2022), CC BY, via PubMed Central (PMC8849505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849505>. Published caption: "Chest X-ray. Chest X-ray shows expanded mediastinal shadow. This is the first chest X-ray taken."
+
+## rad1-261227014814c-081
+- Image rocov2-train-034037: Cooper CJ et al. (2013), CC BY, via PubMed Central (PMC3866926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866926>. Published caption: "Chest X-ray- bilateral patchy opacities."
+
+## rad1-261227014814c-094
+- Image rocov2-train-015912: Soares RA et al. (2020), CC BY, via PubMed Central (PMC8217994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8217994>. Published caption: "Chest CT scan showing ground glass opacities and the crazy-paving pattern in the lungs."
+
+## rad1-261227014814c-099
+- Image rocov2-train-019665: Singham S et al. (2009), CC BY, via PubMed Central (PMC3097779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097779>. Published caption: "Coronal CT image demonstrates the duodenum compressed against the diaphragm. The distal body and antrum are distended with fluid and superior to the diaphragm. (White arrow: duodenum, Fat white arrow: diaphragm)"
+
+## rad1-261227014814c-100
+- Image rocov2-train-019153: Williams AB et al. (2021), CC BY, via PubMed Central (PMC7896838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896838>. Published caption: "Coronal slice from the CTPA, demonstrating the large, complex PAVM in the left lung’s lower lobe, with some subdiaphragmatic extension (red arrow)."

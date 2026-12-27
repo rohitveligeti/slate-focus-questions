@@ -5341,3 +5341,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-083
 - Image rocov2-test-005459: Sibal A et al. (2022), CC BY, via PubMed Central (PMC9419466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419466>. Published caption: "Pre-operative View Depicting Distant Proximal Caries With #35."
+
+## rad1-261227014814c-011
+- Image rocov2-train-007141: Alzahrani M et al. (2013), CC BY, via PubMed Central (PMC3880741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880741>. Published caption: "Axial high-resolution CT scan showing a right tympanomastoid homogenous opacity and petrous bone remodeling."
+
+## rad1-261227014814c-016
+- Image rocov2-test-008523: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8520139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520139>. Published caption: "Old CT scan of the patient (performed in 2008): coronal view shows small hyperdense lesion within left ethmoid sinus."
+
+## rad1-261227014814c-020
+- Image rocov2-train-039129: Nuvvula S et al. (2016), CC BY, via PubMed Central (PMC5055939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5055939>. Published caption: "Preoperative panoramic radiograph with radiopacity surrounded by a radiolucent border associated with mesial root of lower right second primary molar."
+
+## rad1-261227014814c-026
+- Image rocov2-train-013182: Chetty M et al. (2017), CC BY, via PubMed Central (PMC5831017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831017>. Published caption: "Partial opacification of the L and R maxillary sinuses (arrows) of DBN 4."
+
+## rad1-261227014814c-037
+- Image rocov2-train-058877: Sennaroğlu L et al. (2017), CC BY, via PubMed Central (PMC5635626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635626>. Published caption: "A hypoplastic cochleovestibular nerve (CVN) entering common cavity (CC). Size of the facial nerve (FN) is much larger than the CVN."
+
+## rad1-261227014814c-042
+- Image rocov2-train-029690: Facciolo MT et al. (2017), CC BY, via PubMed Central (PMC5474341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5474341>. Published caption: "Pre-operative orhopantomography showing well-demarcated radiolucent areas that involve all the dental elements belonging to the third, fourth and sixth sextant."
+
+## rad1-261227014814c-043
+- Image rocov2-train-058291: Upadhyaya EV et al. (2009), CC BY, via PubMed Central (PMC2740069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740069>. Published caption: "A.P. View X-ray chest showing coin in upper esophagus."
+
+## rad1-261227014814c-053
+- Image rocov2-train-058969: Isolan CP et al. (2018), CC BY, via PubMed Central (PMC6311408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311408>. Published caption: "Panoramic radiography performed before marsupialization of the lesion in which the presence of the radiolucent, unilocular lesion associated to the tooth is observed 48."
+
+## rad1-261227014814c-054
+- Image rocov2-train-005233: Frizzell JD et al. (2009), CC BY, via PubMed Central (PMC2762186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2762186>. Published caption: "Thyroid mass at the level of the inflated endotracheal tube cuff; the cuff at this level is presumed to be stenting the tracheal airway surrounding the tube. Due to the emergent nature of the case, an extubated radiograph was unable to be obtained."
+
+## rad1-261227014814c-056
+- Image rocov2-train-014799: Verim A et al. (2014), CC BY, via PubMed Central (PMC4287033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287033>. Published caption: "Images on paranasal sinus CT demonstrating the bony dehiscence."
+
+## rad1-261227014814c-057
+- Image rocov2-train-023028: Kanbour A et al. (2021), CC BY, via PubMed Central (PMC8068474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8068474>. Published caption: "Non-contrast CT TMJs. Sagittal view showing the left TMJ erosive lesion within the glenoid fossa and articular eminence (green arrow)."
+
+## rad1-261227014814c-060
+- Image rocov2-train-048688: Tabatabaei SH et al. (2014), CC BY, via PubMed Central (PMC4164898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4164898>. Published caption: "Panoramic view: a soap bubble multilocular radiolucency with well-defined margins in mesial, distal and periapical of third molar (white circle)."
+
+## rad1-261227014814c-062
+- Image rocov2-train-051361: Bernardino CR (2010), CC BY, via PubMed Central (PMC2892132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892132>. Published caption: "Computerized axial tomography (CAT) scan, bone window, coronal cut of the same patient in Figure 1. Note the poorly formed remnant of globe and hypoplastic bone structure of the right socket compared to the left"
+
+## rad1-261227014814c-068
+- Image rocov2-train-012539: Sagar P et al. (2018), CC BY, via PubMed Central (PMC6064767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6064767>. Published caption: "CECT nose (axial section) showing enhancing soft tissue mass lesion in the superior aspect of both the nasal cavities measuring 2.0 × 1.8 × 2.8 cm (AP × TR × CC), eroding intervening nasal septum, frontal and nasal bones (CECT, Contrast enhanced computed tomog"
+
+## rad1-261227014814c-070
+- Image rocov2-train-052931: Sharifi R et al. (2020), CC BY, via PubMed Central (PMC7752351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752351>. Published caption: "Computed tomography (CT) scan coronal view. The third molar bud was displaced to the sublingual space"
+
+## rad1-261227014814c-074
+- Image rocov2-test-000783: Lachkar A et al. (2022), CC BY, via PubMed Central (PMC9205677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205677>. Published caption: "Coronal computed tomography image showing the mass with soft tissue density filling the middle ear cavity."
+
+## rad1-261227014814c-083
+- Image rocov2-train-007501: Tijanić M et al. (2020), CC BY, via PubMed Central (PMC7459491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7459491>. Published caption: "Cropped panoramic image showing pathologically elongated styloid process ending at the inner side of angle of mandible. The length of styloid process is 46 mm (conventional manual measurement with straight ruler)."

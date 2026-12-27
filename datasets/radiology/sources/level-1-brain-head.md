@@ -4996,3 +4996,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-065
 - Image rocov2-test-002566: Alexandri M et al. (2022), CC BY, via PubMed Central (PMC8796183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796183>. Published caption: "FLAIR axial images demonstrating high signal alterations in the mamillary bodies"
+
+## rad1-261227014814c-001
+- Image rocov2-train-048485: Lu CY et al. (2019), CC BY, via PubMed Central (PMC7398305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7398305>. Published caption: "PETCT scan showed a high-level metabolism in the lesion areas"
+
+## rad1-261227014814c-009
+- Image rocov2-train-025723: Kato M (2015), CC BY, via PubMed Central (PMC4439546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4439546>. Published caption: "Anterior pachygyria and posterior agyria in a LIS1 mutation patient (Grade 3 on the severity scale). T2-weighted axial MRI image. Note the difference in the width of gyri, the depth of sulci and the thickness of the cortex (bars) between anterior and posterior"
+
+## rad1-261227014814c-010
+- Image rocov2-train-019240: Liao X et al. (2017), CC BY, via PubMed Central (PMC5762592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5762592>. Published caption: "In September 2016, MR scan showed brain occupancy"
+
+## rad1-261227014814c-030
+- Image rocov2-train-029336: Arsad A et al. (2021), CC BY, via PubMed Central (PMC7987489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7987489>. Published caption: "Axial T1-weighted post contrast-enhanced image showing an incomplete ring-enhancing lesion (short arrow) in the left frontal lobe. An eccentric focus of mural enhancement is seen (dashed arrow)."
+
+## rad1-261227014814c-040
+- Image rocov2-train-004716: Yuasa T et al. (2015), CC BY, via PubMed Central (PMC4581509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581509>. Published caption: "Lateral radiograph of the skull showed separated sutures, open fontanelle, and obtuse angle of mandible."
+
+## rad1-261227014814c-049
+- Image rocov2-valid-007690: Bayas A et al. (2022), CC BY, via PubMed Central (PMC9428390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428390>. Published caption: "Bilateral thickened cranial nerve V (red arrows).MRI of the patient courtesy of Dr. Marc Swerdloff, August 2021."
+
+## rad1-261227014814c-066
+- Image rocov2-train-030239: Madkhali MA (2021), CC BY, via PubMed Central (PMC8372676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8372676>. Published caption: "MRI brain showing diffuse abnormalities of bilateral posterior temporal lobes consistent with acute ischemia."
+
+## rad1-261227014814c-078
+- Image rocov2-train-026503: Darwish A et al. (2021), CC BY, via PubMed Central (PMC8501469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501469>. Published caption: "Sagittal T1 demonstrates engorged dural venous sinuses (arrowhead), flattening of the belly of the pons (dash-dot arrow), and reduced mammilopontine angle = 2 mm. These findings represent sequelae of intracranial hypotension."
