@@ -5371,3 +5371,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-093
 - Image rocov2-valid-009534: Tokonami A et al. (2022), CC BY, via PubMed Central (PMC8863119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863119>. Published caption: "Cardiac tamponade on the subsequent CT (arrows)CT: computed tomography"
+
+## rad1-2612270049eeb-002
+- Image rocov2-test-004304: Restrepo CS et al. (2022), CC BY, via PubMed Central (PMC9416361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9416361>. Published caption: "Left pulmonary artery sling (LPAS) in a 3-month-old girl with a cardiac murmur. Axial thin chest CTA shows an anomalous left pulmonary artery (LPA) arising from the posterior part of the proximal right pulmonary artery (RPA) and coursing between the left main "
+
+## rad1-2612270049eeb-004
+- Image rocov2-test-001970: Harrison S (2022), CC BY, via PubMed Central (PMC8898869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898869>. Published caption: "Transoesophageal echocardiogram mid oesophageal aortic valve short axis view demonstrating an echogenic mass in the right atrium (RA) and aortic valve (AV)."
+
+## rad1-2612270049eeb-023
+- Image rocov2-valid-009109: Kostov S et al. (2022), CC BY, via PubMed Central (PMC8879527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8879527>. Published caption: "Bilateral double inferior vena cava (Type IIIA). Abdominal CT in the coronal plane."
+
+## rad1-2612270049eeb-029
+- Image rocov2-train-010278: Peighambari M et al. (2014), CC BY, via PubMed Central (PMC4253742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4253742>. Published caption: "Transesophageal Echocardiography Showing Membrane Within Left Atrium (Arrow), Just Above Left Atrial AppendageLA, left atrium; LAA, left atrial appendage; LV, left ventricle."
+
+## rad1-2612270049eeb-039
+- Image rocov2-valid-000067: Karikalan S et al. (2021), CC BY, via PubMed Central (PMC8606039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606039>. Published caption: "Coronary angiogram image showing type III (yellow arrow) left anterior descending artery arising from the right ostium (red arrow) supplying up to the apex. The right coronary artery shows multiple lesions (green arrow)."
+
+## rad1-2612270049eeb-048
+- Image rocov2-train-019497: Bharati AH et al. (2008), CC BY, via PubMed Central (PMC2747463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747463>. Published caption: "Sagittal image of the fetal thorax reveals a large subaortic VSD (arrow) between the right ventricle (RV) and the left ventricle (LV). Aorta (AO) is seen arising from the LV"
+
+## rad1-2612270049eeb-050
+- Image rocov2-train-024701: Kammari CB et al. (2020), CC BY, via PubMed Central (PMC7361504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7361504>. Published caption: "CT of chest without contrast showing left ventricular and right ventricular enlargement."
+
+## rad1-2612270049eeb-053
+- Image rocov2-train-015414: Lee TL et al. (2017), CC BY, via PubMed Central (PMC5301382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5301382>. Published caption: "Contrast-enhanced CT revealed decreased myocardial enhancement over the interventricular septum and the left ventricular apex (arrowhead)"
+
+## rad1-2612270049eeb-054
+- Image rocov2-train-029151: Rahi MS et al. (2021), CC BY, via PubMed Central (PMC8365540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8365540>. Published caption: "Angiographic image of the left intercostal arteries showing active extravasation from the ninth intercostal artery, denoted by blue arrows"
+
+## rad1-2612270049eeb-058
+- Image rocov2-train-028305: Rao S et al. (2020), CC BY, via PubMed Central (PMC7478924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478924>. Published caption: "On higher magnification of the mass in the prior image, it is a large 1.62 cm x 2.45 cm mass within the right ventricle that is attached to the septum. The mass appears suspicious for a neoplastic process"
+
+## rad1-2612270049eeb-062
+- Image rocov2-train-015787: Koniuch KL et al. (2018), CC BY, via PubMed Central (PMC6110037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6110037>. Published caption: "CT angiogram of the patient's right thigh showing the superficial femoral artery (A) and active extravasation from a small branch of the SFA (B)."
+
+## rad1-2612270049eeb-081
+- Image rocov2-train-004002: Pushpakumara J et al. (2017), CC BY, via PubMed Central (PMC5687147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5687147>. Published caption: "Vegetation (7 × 4 mm) seen on the tricuspid valve in transoesophageal echocardiogram (TOE)."

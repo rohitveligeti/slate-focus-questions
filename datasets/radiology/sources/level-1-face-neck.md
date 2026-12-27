@@ -3589,3 +3589,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-073
 - Image rocov2-train-031084: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Periapical radiographs of cases 4 showing DBIs (see arrows) in the mandibular left quadrant, in close proximity with the roots of the adjacent teeth"
+
+## rad1-2612270049eeb-009
+- Image rocov2-train-018122: Murthy R et al. (2009), CC BY, via PubMed Central (PMC2651909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651909>. Published caption: "CT scan coronal view showed the superior and lateral rectus muscles could not be differentiated from the mass."
+
+## rad1-2612270049eeb-018
+- Image rocov2-valid-007568: Watkins L et al. (2021), CC BY, via PubMed Central (PMC8248201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8248201>. Published caption: "Axial ultrasound image showing a predominantly solid, isoechoic nodule in the right lobe with central punctate echogenic foci which was more difficult to classify using BTA. BTA, British Thyroid Association"
+
+## rad1-2612270049eeb-019
+- Image rocov2-train-053260: Sharma G et al. (2011), CC BY, via PubMed Central (PMC3335525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335525>. Published caption: "Panoramic radiograph showing transmigrated 33 lying below the apices of mandibular incisors."
+
+## rad1-2612270049eeb-028
+- Image rocov2-valid-004698: Antala D et al. (2022), CC BY, via PubMed Central (PMC9113610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113610>. Published caption: "CT soft tissue neck with contrast with lobulated irregular enhancing mass in the expected location of pharynx and larynx"
+
+## rad1-2612270049eeb-036
+- Image rocov2-test-009881: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule with peripheral calcifications and acoustic shadowing that obscures its central content. According to the ACR TI-RADS, when the internal characteristics of a nodule cannot be determined because of acoustic shadowing, it is prudent to assume t"
+
+## rad1-2612270049eeb-043
+- Image rocov2-train-035280: Duarte VM et al. (2013), CC BY, via PubMed Central (PMC3727118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3727118>. Published caption: "MRI coronal image demonstrating a pedunculated 3.1 × 1.7 × 1.2 cm nonvascular mass emanating from the left nasopharynx."
+
+## rad1-2612270049eeb-044
+- Image rocov2-train-023187: Rahmat K et al. (2007), CC BY, via PubMed Central (PMC3097684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097684>. Published caption: "Orthopantomogram shows lytic destruction of the left side involving the left first molar bed (arrow) and the root of the 2nd premolar."
+
+## rad1-2612270049eeb-045
+- Image rocov2-train-007506: Osório LB et al. (2013), CC BY, via PubMed Central (PMC3867880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867880>. Published caption: "Initial panoramic radiography: retention of the upper right second premolar and upper right canine with increased pericoronal space, vertical impaction, and root dilaceration; root resorption of primary teeth; opacity of the right maxillary sinus."
+
+## rad1-2612270049eeb-065
+- Image rocov2-test-000597: Alfayez N et al. (2021), CC BY, via PubMed Central (PMC8577476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8577476>. Published caption: "CT scan coronal cut showing the nasal tooth."
+
+## rad1-2612270049eeb-070
+- Image rocov2-train-047125: Ahmadi A et al. (2020), CC BY, via PubMed Central (PMC7533787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533787>. Published caption: "CT scan (axial view): an infiltrative mass at the left supraglottic area with extension to the left TVC."
+
+## rad1-2612270049eeb-075
+- Image rocov2-train-057083: Abu Saleh T et al. (2008), CC BY, via PubMed Central (PMC2483705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2483705>. Published caption: "Orthopantomograph showed severe horizontal alveolar bone loss anteriorly, and vertical bone loss around 31 and 36."
+
+## rad1-2612270049eeb-082
+- Image rocov2-train-015845: Farrukh H et al. (2021), CC BY, via PubMed Central (PMC8412197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412197>. Published caption: "Computed Tomography (CT) of the head (without contrast) demonstrating retinal detachment with evidence of high attenuation material within the left ocular globe"

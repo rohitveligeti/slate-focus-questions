@@ -3655,3 +3655,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-080
 - Image rocov2-train-016139: Hammed A et al. (2021), CC BY, via PubMed Central (PMC8055212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055212>. Published caption: "Intra-operation skull X-ray revealed that bullet had inversed and migrated upwards inside the left cerebellar hemisphere."
+
+## rad1-2612270049eeb-003
+- Image rocov2-train-046900: Nagarajan E et al. (2018), CC BY, via PubMed Central (PMC6039156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6039156>. Published caption: "T2/FLAIR sequence of the axial view of the MRI brain shows the bilateral thalamic hyperintensities (red and white arrows)Abbreviations:FLAIR = fluid attenuation inversion recovery; MRI = magnetic resonance imaging"
+
+## rad1-2612270049eeb-005
+- Image rocov2-train-027856: Rai B et al. (2017), CC BY, via PubMed Central (PMC5582363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582363>. Published caption: "T2 weighted MRI of the brain showing horse shoe lateral ventricle with fused frontal lobe anteriorly"
+
+## rad1-2612270049eeb-008
+- Image rocov2-train-015512: Katabami K et al. (2016), CC BY, via PubMed Central (PMC4987464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987464>. Published caption: "Axial T2-weighted MRI image in a patient with severe methemoglobinemia shows increased signal intensity bilaterally in the globus pallidus."
+
+## rad1-2612270049eeb-010
+- Image rocov2-train-024635: Katyal N et al. (2018), CC BY, via PubMed Central (PMC5898835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898835>. Published caption: "Magnetic resonance imaging (MRI)MRI showing increased signal intensity in the left caudate head on diffusion-weighted imaging (DWI)."
+
+## rad1-2612270049eeb-046
+- Image rocov2-train-005530: Munir M et al. (2021), CC BY, via PubMed Central (PMC7935245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935245>. Published caption: "MRI brain with contrast, coronal section. Red arrows showing metastatic lesions."
+
+## rad1-2612270049eeb-052
+- Image rocov2-train-046921: Uduma FU et al. (2013), CC BY, via PubMed Central (PMC4776813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4776813>. Published caption: "Coronal enhanced T1W image showing left hemicerebral atrophy with ipsilateral frontal horn enlargement and left parietal lobe lesion"
+
+## rad1-2612270049eeb-055
+- Image rocov2-valid-002232: Bin Waqar SH et al. (2022), CC BY, via PubMed Central (PMC8926082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8926082>. Published caption: "Coronal T1-weighted MRI sequence showing hypointense 35 mm × 33 mm clivus mass extending to partially encase cavernous segment of the internal carotid artery (green arrow).MRI: magnetic resonance imaging"
+
+## rad1-2612270049eeb-061
+- Image rocov2-train-005374: Gopalakrishnan MS et al. (2018), CC BY, via PubMed Central (PMC6256258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6256258>. Published caption: "Hydrocephalus. Computed tomography depicting a case of hydrocephalus after craniectomy."
+
+## rad1-2612270049eeb-067
+- Image rocov2-train-051494: Karunarathne S et al. (2012), CC BY, via PubMed Central (PMC3284420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3284420>. Published caption: "Coronal magnetic resonance imaging showing hyperintense areas in his cerebellar white matter in a T2-weighted sequence."
+
+## rad1-2612270049eeb-069
+- Image rocov2-test-001707: De Jesus O et al. (2021), CC BY, via PubMed Central (PMC8253461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253461>. Published caption: "Axial brain MRI gradient echo sequence showing that the lesion (black arrow) appears as a dark lesion, indicating a calcium-containing object."

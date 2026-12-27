@@ -3967,3 +3967,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-056
 - Image rocov2-test-005893: Makiev KG et al. (2022), CC BY, via PubMed Central (PMC9290229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9290229>. Published caption: "Magnetic resonance imaging (MRI) mid-coronal view of the right knee, where the tibial eminences are most prominent. Medial meniscal extrusion (MME) is measured 5.6 mm"
+
+## rad1-2612270049eeb-016
+- Image rocov2-test-002480: Riecke J et al. (2021), CC BY, via PubMed Central (PMC8667449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8667449>. Published caption: "Mortise view x-ray showing a pathognomonic bony avulsion next to the lateral malleolus, the pathognomonic “fleck-sign”"
+
+## rad1-2612270049eeb-017
+- Image rocov2-train-056346: Bassir RA et al. (2014), CC BY, via PubMed Central (PMC4317074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317074>. Published caption: "Lateral plain radiograph showing multiple soft tissue calcifications within and outside the joint capsule of the right knee"
+
+## rad1-2612270049eeb-047
+- Image rocov2-train-045613: Ennaciri B et al. (2015), CC BY, via PubMed Central (PMC4575704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575704>. Published caption: "Lateral radiograph of the left knee showing pseudo-synovial membrane ossification around the knee megaprosthesis"
+
+## rad1-2612270049eeb-066
+- Image rocov2-test-008880: Toliopoulos A (2022), CC BY, via PubMed Central (PMC9080343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9080343>. Published caption: "MRI STIR Sequence Coronary ViewCoronary view of the right hip. Intense signal (Grade II muscle strain) in the obturator internus at the intrapelvic route. The red arrow shows the obturator internus.STIR: Short Tau Inversion Recovery Image"
+
+## rad1-2612270049eeb-068
+- Image rocov2-train-026955: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2759591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759591>. Published caption: "Radiograph of both feet shows acro-osteolysis"

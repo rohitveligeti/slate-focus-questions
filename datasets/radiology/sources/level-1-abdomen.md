@@ -8773,3 +8773,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-096
 - Image rocov2-train-022920: Tiang KW et al. (2014), CC BY, via PubMed Central (PMC5345512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5345512>. Published caption: "T1 weighted MRI (axial view): Liver lesion consistent with focal nodular hyperplasia (arrow)."
+
+## rad1-2612270049eeb-006
+- Image rocov2-valid-005314: Chhabra S et al. (2022), CC BY, via PubMed Central (PMC9068955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068955>. Published caption: "CT scan obtained at presentation, coronal view demonstrating a mass spanning from the pelvis to left upper quadrant."
+
+## rad1-2612270049eeb-022
+- Image rocov2-train-001797: Muhanna A et al. (2021), CC BY, via PubMed Central (PMC8409462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409462>. Published caption: "Transversal T1-weighted image of the abdomen without contrast. Transversal T1-weighted image of the abdomen without contrast showing left adrenal mass measuring 4.7 cm x 3.0 cm"
+
+## rad1-2612270049eeb-027
+- Image rocov2-test-006510: Catalano M et al. (2022), CC BY, via PubMed Central (PMC8758018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758018>. Published caption: "Computed tomography scan 5 months after surgery: gastric thickening at the greater curvature side of 1.5 cm in size."
+
+## rad1-2612270049eeb-030
+- Image rocov2-train-001368: Mugo GW et al. (2021), CC BY, via PubMed Central (PMC8486939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486939>. Published caption: "abdomino-pelvic CT scan in axial view, showing distension of the stomach and intestines; the distended large bowel anterior to the liver displaced it medially, suggestive of a long-standing process"
+
+## rad1-2612270049eeb-031
+- Image rocov2-valid-000129: Sequeira M et al. (2022), CC BY, via PubMed Central (PMC9123383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123383>. Published caption: "CT scan (orange arrow) highlighting parietal thickening involving duodenum and proximal jejunum of probable inflammatory nature."
+
+## rad1-2612270049eeb-032
+- Image rocov2-train-028721: McHugh SM et al. (2009), CC BY, via PubMed Central (PMC2649932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649932>. Published caption: "Pre-operative CT Abdomen-Pelvis image showing polypoid rectal lesion extending into the lumen."
+
+## rad1-2612270049eeb-033
+- Image rocov2-train-049080: Margonis E et al. (2016), CC BY, via PubMed Central (PMC4775811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775811>. Published caption: "Plain abdominal radiograph revealing a gauze in abdominal cavity."
+
+## rad1-2612270049eeb-037
+- Image rocov2-train-038737: Gündüz E et al. (2015), CC BY, via PubMed Central (PMC4352736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352736>. Published caption: "Arrows point to the diffuse enlargement in the size of the pancreas (40.09 mm) (AP) (normal size of pancreas 10 mm up to 30 mm)."
+
+## rad1-2612270049eeb-040
+- Image rocov2-valid-001140: V SK et al. (2022), CC BY, via PubMed Central (PMC9464356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464356>. Published caption: "Computed tomography of the abdomen showing situs inversus with necrotic collection (red arrow) in the pancreas"
+
+## rad1-2612270049eeb-049
+- Image rocov2-train-006916: Liu MY et al. (2014), CC BY, via PubMed Central (PMC4082853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082853>. Published caption: "Low gastrointestinal series shows the thick and long colon and the abdomen full of the colon."
+
+## rad1-2612270049eeb-056
+- Image rocov2-train-038387: Elwir S et al. (2017), CC BY, via PubMed Central (PMC5566631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5566631>. Published caption: "Thickening in pyloric wall, with an enhancing lesion in the proximal duodenum. Note sharply demarcated pancreatic borders with no stranding."
+
+## rad1-2612270049eeb-060
+- Image rocov2-train-031782: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal oblique MIP image showing a trans-splenic shunt (interrupted arrow) draining into the intercostal vein (arrowhead)"
+
+## rad1-2612270049eeb-064
+- Image rocov2-test-007693: Martins AR et al. (2022), CC BY, via PubMed Central (PMC9056061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056061>. Published caption: "Coronal sections of abdominal CT images indicate a heterogeneous mass, presenting as enterocutaneous fistula (yellow circle)."
+
+## rad1-2612270049eeb-072
+- Image rocov2-train-053736: Bostanci H et al. (2018), CC BY, via PubMed Central (PMC5987158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5987158>. Published caption: "Abdominal CT image of the lesion in the head of pancreas"
+
+## rad1-2612270049eeb-073
+- Image rocov2-train-014811: Rong Y et al. (2010), CC BY, via PubMed Central (PMC2912803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2912803>. Published caption: "Abdominal computed tomography. Abdominal computed tomography showed a low density mass at the pancreatic head (arrows)."
+
+## rad1-2612270049eeb-079
+- Image rocov2-train-031809: Tang KL et al. (2014), CC BY, via PubMed Central (PMC3895851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895851>. Published caption: "Plain CT scanning of the adrenal gland shows a uneven mass (Black arrow, about 6.2 × 6.7 × 7.8 cm) with intact capsule and punctate calcifications located at the right adrenal gland, which shares a unclear boundary with margo interior hepatics."
+
+## rad1-2612270049eeb-080
+- Image rocov2-train-013260: Alsahwan AG et al. (2021), CC BY, via PubMed Central (PMC8176354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176354>. Published caption: "A axial plane of CT abdomen showing a large intra-gastric mass, pointed by the red arrow."

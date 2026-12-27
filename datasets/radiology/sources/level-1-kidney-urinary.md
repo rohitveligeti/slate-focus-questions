@@ -2803,3 +2803,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-074
 - Image rocov2-train-023279: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2827048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827048>. Published caption: "Computerized tomography scan showing urinary bladder wall thickening."
+
+## rad1-2612270049eeb-011
+- Image rocov2-train-017942: Simaioforidis V et al. (2008), CC BY, via PubMed Central (PMC2586631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2586631>. Published caption: "CT demonstrates pneumoscrotum (red arrows)."
+
+## rad1-2612270049eeb-012
+- Image rocov2-valid-005765: Hoppe H et al. (2022), CC BY, via PubMed Central (PMC8814092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814092>. Published caption: "Contrast enhanced computed tomography cavernosography (maximum intensity projection) demonstrating major venous leakage from deep dorsal penile veins via bilateral periprostatic veins (arrows) draining into internal pudendal veins and bilateral iliohypogastric"
+
+## rad1-2612270049eeb-059
+- Image rocov2-train-057488: Ashuvanth S et al. (2020), CC BY, via PubMed Central (PMC7822391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822391>. Published caption: "CECT showing the prostate gland replaced by a mass (yellow arrow) that seems to infiltrate the lateral pelvic wall (red arrows)CECT - contrast-enhanced computerized tomography"
+
+## rad1-2612270049eeb-063
+- Image rocov2-train-011734: Prattley S et al. (2019), CC BY, via PubMed Central (PMC6500643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6500643>. Published caption: "Left arteriocavernous fistula supplied by both the left internal pudendal artery and an accessory pudendal branch of the anterior prostatic artery from the obturator artery."
+
+## rad1-2612270049eeb-076
+- Image rocov2-train-004023: Hu X et al. (2018), CC BY, via PubMed Central (PMC6277215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6277215>. Published caption: "Computed tomography revealed a small lesion on the superior wall of the urinary bladder."

@@ -1543,3 +1543,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-094
 - Image rocov2-train-052103: Lee YM et al. (2020), CC BY, via PubMed Central (PMC7557577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7557577>. Published caption: "Lumbar spine magnetic resonance imaging (MRI). (A) Fast spin-echo T1-weighted MRI and (B) T2-weighted MRI. Lumbar spine MRI showed diffuse inflammation in the back muscle at the lumbar 3-sacral 1 level."
+
+## rad1-2612270049eeb-025
+- Image rocov2-valid-001242: Holden R et al. (2022), CC BY, via PubMed Central (PMC9056654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056654>. Published caption: "X-ray image of the pelvis depicting intrathecal pump delivering Ziconotide."

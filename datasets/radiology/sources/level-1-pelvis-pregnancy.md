@@ -1240,3 +1240,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-091
 - Image rocov2-train-037836: Tannus SR et al. (2009), CC BY, via PubMed Central (PMC2804732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804732>. Published caption: "Ct scan of the abdomen reveals a uterus (U) with dilated cavity (arrow) on top of the dilated cervix (C)."
+
+## rad1-2612270049eeb-051
+- Image rocov2-train-019810: Subrat P et al. (2021), CC BY, via PubMed Central (PMC8311843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311843>. Published caption: "Angiography of left internal iliac artery demonstrates the abnormal vascular blush with arterio-venous shunting from the posterior division."
+
+## rad1-2612270049eeb-074
+- Image rocov2-train-001811: Chhabra A et al. (2014), CC BY, via PubMed Central (PMC4220572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4220572>. Published caption: "Initial staging PET-CT revealed SUV uptake at the base of the penis (not shown) as well as SUV uptake in a left inguinal lymph node (shown above)."
+
+## rad1-2612270049eeb-077
+- Image rocov2-test-006568: Cifuentes S et al. (2022), CC BY, via PubMed Central (PMC9556572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9556572>. Published caption: "Coronal view of pelvic magnetic resonance image showing enlarged bilateral periprostatic venous plexus ≤8 mm in diameter."

@@ -9028,3 +9028,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227004912c-097
 - Image rocov2-train-002848: Jerraya H et al. (2011), CC BY, via PubMed Central (PMC3085331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3085331>. Published caption: "Elevation of the right diaphragmatic dome."
+
+## rad1-2612270049eeb-001
+- Image rocov2-train-034084: Alzaraa A et al. (2007), CC BY, via PubMed Central (PMC1820595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1820595>. Published caption: "Computed tomography showing well-defined, round mass in the right breast (arrow)."
+
+## rad1-2612270049eeb-007
+- Image rocov2-train-021747: Kothadia JP et al. (2012), CC BY, via PubMed Central (PMC3321533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3321533>. Published caption: "Positron emission tomography (PET) scan showing a hypermetabolic mediastinal mass (see arrows)."
+
+## rad1-2612270049eeb-013
+- Image rocov2-train-054395: Zinzuwadia S et al. (2021), CC BY, via PubMed Central (PMC8111450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111450>. Published caption: "CT demonstrating a 2.2 cm right lower lobe pulmonary nodule abutting the bronchovascular bundle (arrow)."
+
+## rad1-2612270049eeb-014
+- Image rocov2-train-051065: Sargın G et al. (2012), CC BY, via PubMed Central (PMC3514810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514810>. Published caption: "High resolution computed tomography revealed extensive ground-glass infiltrates in both lungs."
+
+## rad1-2612270049eeb-015
+- Image rocov2-train-049198: Kelly B et al. (2020), CC BY, via PubMed Central (PMC7547563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7547563>. Published caption: "Non-contrast MR lymphography of adult Fontan patient suffering from protein-losing enteropathy. Dilated and tortuous thoracic duct marked by arrowhead. Substantial amounts of abdominal fluid around liver and spleen marked by arrows"
+
+## rad1-2612270049eeb-020
+- Image rocov2-train-043296: Singh NK et al. (2009), CC BY, via PubMed Central (PMC2769360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769360>. Published caption: "CECT chest (lung window) shows multiple varying nodules in both lungs."
+
+## rad1-2612270049eeb-021
+- Image rocov2-train-027477: Imperatori A et al. (2015), CC BY, via PubMed Central (PMC4522059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4522059>. Published caption: "Chest Computed Tomography (CT). Chest CT scan coronal view showing 5-cm right hilar mass bulging into the main bronchus"
+
+## rad1-2612270049eeb-024
+- Image rocov2-train-042995: Paraschiv M (2014), CC BY, via PubMed Central (PMC4233436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4233436>. Published caption: "Chest x-ray showing the hyperinflated endotracheal cuff"
+
+## rad1-2612270049eeb-034
+- Image rocov2-train-005298: Takahashi T et al. (2014), CC BY, via PubMed Central (PMC3977687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3977687>. Published caption: "Chest computed tomography showing a 36 × 21 × 30 mm superior mediastinal mass located between the left common carotid and subclavian arteries, trachea, and spine."
+
+## rad1-2612270049eeb-035
+- Image rocov2-test-006971: Ueckermann V et al. (2022), CC BY, via PubMed Central (PMC9202192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202192>. Published caption: "Lung ultrasound image showing the presence of multiple B-lines, the so-called “B-profile” in a patient with P. jirovecii"
+
+## rad1-2612270049eeb-038
+- Image rocov2-train-058020: Hayati F et al. (2016), CC BY, via PubMed Central (PMC5078647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5078647>. Published caption: "Coronal view of the CT scan showing that the mass occupies the whole of the left thoracic space with mediastinal shift to the right."
+
+## rad1-2612270049eeb-041
+- Image rocov2-valid-001791: Zhou W et al. (2021), CC BY, via PubMed Central (PMC8570766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570766>. Published caption: "Case 2: A 55-year-old woman with MMBC presented with a hypoechoic mass (1.9 × 1.6 × 1.5cm) in the right breast. The mass presented with a non-circumscribed margin (white arrow)."
+
+## rad1-2612270049eeb-042
+- Image rocov2-test-008032: Qamar Y et al. (2022), CC BY, via PubMed Central (PMC9123347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123347>. Published caption: "Computed tomography (CT) scan of the chest, in coronal view, showing an enlarged right axillary lymph node."
+
+## rad1-2612270049eeb-057
+- Image rocov2-train-031299: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 70 years old. MDCT shows parenchymal bands/fibroatelectatic band opacities on the pulmonary periphery. Additionally, other opacities with ground-glass attenuation are observed. Positive RT-PCR for SARS-CoV-2."
+
+## rad1-2612270049eeb-071
+- Image rocov2-train-024721: Liu Y et al. (2014), CC BY, via PubMed Central (PMC4069069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4069069>. Published caption: "Left and right upper lungs displayed diffuse, ground-glass shadows with increased intensity."
+
+## rad1-2612270049eeb-078
+- Image rocov2-train-028188: Kawamura N et al. (2016), CC BY, via PubMed Central (PMC4904537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904537>. Published caption: "Coronal CT image showing feeding artery to sequestrated lung segment arising from the descending aorta and draining vein from the sequestration entering into left atrium."
+
+## rad1-2612270049eeb-083
+- Image rocov2-valid-006533: Nanev V et al. (2022), CC BY, via PubMed Central (PMC9505786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9505786>. Published caption: "Findings from the mammography (craniocaudal position); a strong lobulated shadow can be observed (red arrow marks the breast LELC)."
+
+## rad1-2612270049eeb-084
+- Image rocov2-train-045590: Kumar R et al. (2020), CC BY, via PubMed Central (PMC7465735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7465735>. Published caption: "PA chest radiograph demonstrating bilateral, mid and lower zone, patchy parenchymal infiltrates in keeping with moderate Covid-19 pulmonary infection. PA, posteroanterior."

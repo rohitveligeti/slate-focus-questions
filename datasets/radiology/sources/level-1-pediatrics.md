@@ -1054,3 +1054,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-084
 - Image rocov2-train-020459: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Blind end of rectum with faecal residue. The rectum is greatly distended and extending above the level of ischial tuberosities and so suggestive of an intermediate type of ARM. It is also significantly loaded with meconium / faecal residue (arrow marks rectum)"
+
+## rad1-2612270049eeb-026
+- Image rocov2-train-002741: Merjaneh L et al. (2014), CC BY, via PubMed Central (PMC4148676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4148676>. Published caption: "Bone age radiograph of patient’s younger brother showing the cone shaped epiphyses with diffuse shortening of the phalanges."
