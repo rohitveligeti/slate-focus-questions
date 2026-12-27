@@ -1,0 +1,787 @@
+{
+"run": "26122700552ed",
+"state": "working",
+"started": "2026-12-27T00:56:19+00:00",
+"images": {
+"rocov2-train-013898": {
+"status": "claimed"
+},
+"rocov2-train-040526": {
+"status": "claimed"
+},
+"rocov2-train-021111": {
+"status": "claimed"
+},
+"rocov2-train-048535": {
+"status": "claimed"
+},
+"rocov2-train-039428": {
+"status": "claimed"
+},
+"rocov2-train-056049": {
+"status": "claimed"
+},
+"rocov2-test-001551": {
+"status": "claimed"
+},
+"rocov2-train-024978": {
+"status": "claimed"
+},
+"rocov2-train-025672": {
+"status": "claimed"
+},
+"rocov2-train-027772": {
+"status": "claimed"
+},
+"rocov2-train-024509": {
+"status": "claimed"
+},
+"rocov2-train-047618": {
+"status": "claimed"
+},
+"rocov2-train-019902": {
+"status": "claimed"
+},
+"rocov2-train-054058": {
+"status": "claimed"
+},
+"rocov2-test-005561": {
+"status": "claimed"
+},
+"rocov2-train-047780": {
+"status": "claimed"
+},
+"rocov2-valid-001418": {
+"status": "claimed"
+},
+"rocov2-train-047663": {
+"status": "claimed"
+},
+"rocov2-train-049380": {
+"status": "claimed"
+},
+"rocov2-train-021848": {
+"status": "claimed"
+},
+"rocov2-train-043752": {
+"status": "claimed"
+},
+"rocov2-train-040290": {
+"status": "claimed"
+},
+"rocov2-train-043232": {
+"status": "claimed"
+},
+"rocov2-valid-004498": {
+"status": "claimed"
+},
+"rocov2-valid-007561": {
+"status": "claimed"
+},
+"rocov2-train-032736": {
+"status": "claimed"
+},
+"rocov2-test-000444": {
+"status": "claimed"
+},
+"rocov2-train-034071": {
+"status": "claimed"
+},
+"rocov2-train-012225": {
+"status": "claimed"
+},
+"rocov2-valid-002516": {
+"status": "claimed"
+},
+"rocov2-valid-006133": {
+"status": "claimed"
+},
+"rocov2-train-045821": {
+"status": "claimed"
+},
+"rocov2-train-033642": {
+"status": "claimed"
+},
+"rocov2-train-025157": {
+"status": "claimed"
+},
+"rocov2-valid-009535": {
+"status": "claimed"
+},
+"rocov2-train-039460": {
+"status": "claimed"
+},
+"rocov2-train-008762": {
+"status": "claimed"
+},
+"rocov2-train-024736": {
+"status": "claimed"
+},
+"rocov2-train-017077": {
+"status": "claimed"
+},
+"rocov2-valid-004771": {
+"status": "claimed"
+},
+"rocov2-train-012896": {
+"status": "claimed"
+},
+"rocov2-train-006057": {
+"status": "claimed"
+},
+"rocov2-valid-005006": {
+"status": "claimed"
+},
+"rocov2-valid-000300": {
+"status": "claimed"
+},
+"rocov2-train-044521": {
+"status": "claimed"
+},
+"rocov2-train-015106": {
+"status": "claimed"
+},
+"rocov2-train-000036": {
+"status": "claimed"
+},
+"rocov2-train-018193": {
+"status": "claimed"
+},
+"rocov2-train-005841": {
+"status": "claimed"
+},
+"rocov2-test-003606": {
+"status": "claimed"
+},
+"rocov2-train-049888": {
+"status": "claimed"
+},
+"rocov2-train-013690": {
+"status": "claimed"
+},
+"rocov2-valid-009661": {
+"status": "claimed"
+},
+"rocov2-train-001204": {
+"status": "claimed"
+},
+"rocov2-train-058772": {
+"status": "claimed"
+},
+"rocov2-train-007655": {
+"status": "claimed"
+},
+"rocov2-test-008938": {
+"status": "claimed"
+},
+"rocov2-train-012147": {
+"status": "claimed"
+},
+"rocov2-train-005579": {
+"status": "claimed"
+},
+"rocov2-train-025708": {
+"status": "claimed"
+},
+"rocov2-train-049914": {
+"status": "claimed"
+},
+"rocov2-test-006256": {
+"status": "claimed"
+},
+"rocov2-train-059092": {
+"status": "claimed"
+},
+"rocov2-train-007387": {
+"status": "claimed"
+},
+"rocov2-train-012932": {
+"status": "claimed"
+},
+"rocov2-test-002169": {
+"status": "claimed"
+},
+"rocov2-train-001872": {
+"status": "claimed"
+},
+"rocov2-train-051213": {
+"status": "claimed"
+},
+"rocov2-train-030772": {
+"status": "claimed"
+},
+"rocov2-train-041568": {
+"status": "claimed"
+},
+"rocov2-train-040054": {
+"status": "claimed"
+},
+"rocov2-train-031821": {
+"status": "claimed"
+},
+"rocov2-train-037991": {
+"status": "claimed"
+},
+"rocov2-train-019238": {
+"status": "claimed"
+},
+"rocov2-train-017335": {
+"status": "claimed"
+},
+"rocov2-test-008682": {
+"status": "claimed"
+},
+"rocov2-test-008341": {
+"status": "claimed"
+},
+"rocov2-train-026595": {
+"status": "claimed"
+},
+"rocov2-train-028056": {
+"status": "claimed"
+},
+"rocov2-train-014118": {
+"status": "claimed"
+},
+"rocov2-train-032679": {
+"status": "claimed"
+},
+"rocov2-train-040596": {
+"status": "claimed"
+},
+"rocov2-train-038218": {
+"status": "claimed"
+},
+"rocov2-train-026953": {
+"status": "claimed"
+},
+"rocov2-train-042731": {
+"status": "claimed"
+},
+"rocov2-test-005772": {
+"status": "claimed"
+},
+"rocov2-test-003758": {
+"status": "claimed"
+},
+"rocov2-test-005788": {
+"status": "claimed"
+},
+"rocov2-train-003409": {
+"status": "claimed"
+},
+"rocov2-test-000688": {
+"status": "claimed"
+},
+"rocov2-train-023068": {
+"status": "claimed"
+},
+"rocov2-train-013424": {
+"status": "claimed"
+},
+"rocov2-valid-008500": {
+"status": "claimed"
+},
+"rocov2-train-031343": {
+"status": "claimed"
+},
+"rocov2-valid-008842": {
+"status": "claimed"
+},
+"rocov2-train-055581": {
+"status": "claimed"
+},
+"rocov2-train-024661": {
+"status": "claimed"
+},
+"rocov2-train-001662": {
+"status": "claimed"
+},
+"rocov2-valid-006918": {
+"status": "claimed"
+},
+"rocov2-train-029736": {
+"status": "claimed"
+},
+"rocov2-train-005112": {
+"status": "claimed"
+},
+"rocov2-train-046626": {
+"status": "claimed"
+},
+"rocov2-train-034585": {
+"status": "claimed"
+},
+"rocov2-train-023518": {
+"status": "claimed"
+},
+"rocov2-train-041742": {
+"status": "claimed"
+},
+"rocov2-test-006734": {
+"status": "claimed"
+},
+"rocov2-train-029684": {
+"status": "claimed"
+},
+"rocov2-train-002726": {
+"status": "claimed"
+},
+"rocov2-train-035513": {
+"status": "claimed"
+},
+"rocov2-valid-009379": {
+"status": "claimed"
+},
+"rocov2-train-047591": {
+"status": "claimed"
+},
+"rocov2-train-027012": {
+"status": "claimed"
+},
+"rocov2-train-015846": {
+"status": "claimed"
+},
+"rocov2-train-022361": {
+"status": "claimed"
+},
+"rocov2-train-008149": {
+"status": "claimed"
+},
+"rocov2-train-013117": {
+"status": "claimed"
+},
+"rocov2-train-034560": {
+"status": "claimed"
+},
+"rocov2-train-041346": {
+"status": "claimed"
+},
+"rocov2-train-006455": {
+"status": "claimed"
+},
+"rocov2-train-023951": {
+"status": "claimed"
+},
+"rocov2-train-013771": {
+"status": "claimed"
+},
+"rocov2-train-019828": {
+"status": "claimed"
+},
+"rocov2-train-055118": {
+"status": "claimed"
+},
+"rocov2-test-002241": {
+"status": "claimed"
+},
+"rocov2-train-029440": {
+"status": "claimed"
+},
+"rocov2-train-035528": {
+"status": "claimed"
+},
+"rocov2-train-044974": {
+"status": "claimed"
+},
+"rocov2-test-000226": {
+"status": "claimed"
+},
+"rocov2-valid-008410": {
+"status": "claimed"
+},
+"rocov2-valid-008811": {
+"status": "claimed"
+},
+"rocov2-train-001124": {
+"status": "claimed"
+},
+"rocov2-valid-008763": {
+"status": "claimed"
+},
+"rocov2-test-006517": {
+"status": "claimed"
+},
+"rocov2-train-024577": {
+"status": "claimed"
+},
+"rocov2-train-038820": {
+"status": "claimed"
+},
+"rocov2-test-000890": {
+"status": "claimed"
+},
+"rocov2-train-011016": {
+"status": "claimed"
+},
+"rocov2-test-006520": {
+"status": "claimed"
+},
+"rocov2-train-028013": {
+"status": "claimed"
+},
+"rocov2-train-043955": {
+"status": "claimed"
+},
+"rocov2-valid-005059": {
+"status": "claimed"
+},
+"rocov2-train-012858": {
+"status": "claimed"
+},
+"rocov2-valid-004378": {
+"status": "claimed"
+},
+"rocov2-train-000906": {
+"status": "claimed"
+},
+"rocov2-train-056389": {
+"status": "claimed"
+},
+"rocov2-train-000099": {
+"status": "claimed"
+},
+"rocov2-valid-007336": {
+"status": "claimed"
+},
+"rocov2-train-046380": {
+"status": "claimed"
+},
+"rocov2-valid-001933": {
+"status": "claimed"
+},
+"rocov2-train-023817": {
+"status": "claimed"
+},
+"rocov2-train-008719": {
+"status": "claimed"
+},
+"rocov2-train-059699": {
+"status": "claimed"
+},
+"rocov2-train-004433": {
+"status": "claimed"
+},
+"rocov2-test-007335": {
+"status": "claimed"
+},
+"rocov2-train-041176": {
+"status": "claimed"
+},
+"rocov2-train-036752": {
+"status": "claimed"
+},
+"rocov2-train-057985": {
+"status": "claimed"
+},
+"rocov2-train-036323": {
+"status": "claimed"
+},
+"rocov2-train-053031": {
+"status": "claimed"
+},
+"rocov2-train-022765": {
+"status": "claimed"
+},
+"rocov2-train-023802": {
+"status": "claimed"
+},
+"rocov2-train-001859": {
+"status": "claimed"
+},
+"rocov2-train-048684": {
+"status": "claimed"
+},
+"rocov2-train-012476": {
+"status": "claimed"
+},
+"rocov2-train-023849": {
+"status": "claimed"
+},
+"rocov2-valid-000455": {
+"status": "claimed"
+},
+"rocov2-train-048391": {
+"status": "claimed"
+},
+"rocov2-train-010621": {
+"status": "claimed"
+},
+"rocov2-test-003230": {
+"status": "claimed"
+},
+"rocov2-train-033527": {
+"status": "claimed"
+},
+"rocov2-train-030442": {
+"status": "claimed"
+},
+"rocov2-valid-006014": {
+"status": "claimed"
+},
+"rocov2-train-016703": {
+"status": "claimed"
+},
+"rocov2-train-028984": {
+"status": "claimed"
+},
+"rocov2-test-008046": {
+"status": "claimed"
+},
+"rocov2-train-042673": {
+"status": "claimed"
+},
+"rocov2-train-008116": {
+"status": "claimed"
+},
+"rocov2-test-008136": {
+"status": "claimed"
+},
+"rocov2-train-019393": {
+"status": "claimed"
+},
+"rocov2-valid-003398": {
+"status": "claimed"
+},
+"rocov2-train-000744": {
+"status": "claimed"
+},
+"rocov2-train-045346": {
+"status": "claimed"
+},
+"rocov2-train-051787": {
+"status": "claimed"
+},
+"rocov2-train-034902": {
+"status": "claimed"
+},
+"rocov2-valid-009825": {
+"status": "claimed"
+},
+"rocov2-train-040319": {
+"status": "claimed"
+},
+"rocov2-valid-000297": {
+"status": "claimed"
+},
+"rocov2-train-001947": {
+"status": "claimed"
+},
+"rocov2-train-055493": {
+"status": "claimed"
+},
+"rocov2-train-024558": {
+"status": "claimed"
+},
+"rocov2-train-037658": {
+"status": "claimed"
+},
+"rocov2-test-002447": {
+"status": "claimed"
+},
+"rocov2-train-027665": {
+"status": "claimed"
+},
+"rocov2-valid-006279": {
+"status": "claimed"
+},
+"rocov2-test-000719": {
+"status": "claimed"
+},
+"rocov2-valid-008981": {
+"status": "claimed"
+},
+"rocov2-train-029144": {
+"status": "claimed"
+},
+"rocov2-train-000364": {
+"status": "claimed"
+},
+"rocov2-train-035674": {
+"status": "claimed"
+},
+"rocov2-train-013838": {
+"status": "claimed"
+},
+"rocov2-train-052897": {
+"status": "claimed"
+},
+"rocov2-train-035544": {
+"status": "claimed"
+},
+"rocov2-test-007583": {
+"status": "claimed"
+},
+"rocov2-train-025958": {
+"status": "claimed"
+},
+"rocov2-test-005688": {
+"status": "claimed"
+},
+"rocov2-train-053843": {
+"status": "claimed"
+},
+"rocov2-train-016805": {
+"status": "claimed"
+},
+"rocov2-train-012470": {
+"status": "claimed"
+},
+"rocov2-train-004326": {
+"status": "claimed"
+},
+"rocov2-test-002151": {
+"status": "claimed"
+},
+"rocov2-train-023857": {
+"status": "claimed"
+},
+"rocov2-train-040496": {
+"status": "claimed"
+},
+"rocov2-train-028138": {
+"status": "claimed"
+},
+"rocov2-train-040299": {
+"status": "claimed"
+},
+"rocov2-train-039646": {
+"status": "claimed"
+},
+"rocov2-train-020198": {
+"status": "claimed"
+},
+"rocov2-train-012652": {
+"status": "claimed"
+},
+"rocov2-train-013079": {
+"status": "claimed"
+},
+"rocov2-train-053863": {
+"status": "claimed"
+},
+"rocov2-train-051191": {
+"status": "claimed"
+},
+"rocov2-train-001938": {
+"status": "claimed"
+},
+"rocov2-train-055964": {
+"status": "claimed"
+},
+"rocov2-train-008728": {
+"status": "claimed"
+},
+"rocov2-train-038924": {
+"status": "claimed"
+},
+"rocov2-train-040076": {
+"status": "claimed"
+},
+"rocov2-test-006910": {
+"status": "claimed"
+},
+"rocov2-train-014828": {
+"status": "claimed"
+},
+"rocov2-train-011361": {
+"status": "claimed"
+},
+"rocov2-train-007181": {
+"status": "claimed"
+},
+"rocov2-train-034626": {
+"status": "claimed"
+},
+"rocov2-train-020455": {
+"status": "claimed"
+},
+"rocov2-train-006002": {
+"status": "claimed"
+},
+"rocov2-valid-003360": {
+"status": "claimed"
+},
+"rocov2-train-013049": {
+"status": "claimed"
+},
+"rocov2-train-035536": {
+"status": "claimed"
+},
+"rocov2-train-015550": {
+"status": "claimed"
+},
+"rocov2-train-048361": {
+"status": "claimed"
+},
+"rocov2-train-012441": {
+"status": "claimed"
+},
+"rocov2-valid-000149": {
+"status": "claimed"
+},
+"rocov2-train-047947": {
+"status": "claimed"
+},
+"rocov2-train-019514": {
+"status": "claimed"
+},
+"rocov2-test-003205": {
+"status": "claimed"
+},
+"rocov2-test-006808": {
+"status": "claimed"
+},
+"rocov2-train-058730": {
+"status": "claimed"
+},
+"rocov2-train-032803": {
+"status": "claimed"
+},
+"rocov2-train-022504": {
+"status": "claimed"
+},
+"rocov2-train-001971": {
+"status": "claimed"
+},
+"rocov2-train-016852": {
+"status": "claimed"
+},
+"rocov2-train-044671": {
+"status": "claimed"
+},
+"rocov2-test-009699": {
+"status": "claimed"
+},
+"rocov2-train-045147": {
+"status": "claimed"
+},
+"rocov2-train-058847": {
+"status": "claimed"
+},
+"rocov2-train-044977": {
+"status": "claimed"
+},
+"rocov2-test-000306": {
+"status": "claimed"
+},
+"rocov2-train-011567": {
+"status": "claimed"
+},
+"rocov2-train-009606": {
+"status": "claimed"
+},
+"rocov2-train-042037": {
+"status": "claimed"
+},
+"rocov2-train-038148": {
+"status": "claimed"
+},
+"rocov2-valid-003354": {
+"status": "claimed"
+},
+"rocov2-train-024077": {
+"status": "claimed"
+}
+}
+}
