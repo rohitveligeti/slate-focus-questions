@@ -7408,3 +7408,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-068
 - Image rocov2-train-058526: Zou YP et al. (2010), CC BY, via PubMed Central (PMC2834672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2834672>. Published caption: "Abdominal ultrasound examination showing a mass (arrow) in the gallbladder."
+
+## rad1-2612270022437-011
+- Image rocov2-train-047031: Mhadgut H et al. (2021), CC BY, via PubMed Central (PMC8373439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8373439>. Published caption: "CT abdomen/pelvis with contrast for surveillance showing a 3.25 cm lesion in the left rectus abdominis"
+
+## rad1-2612270022437-012
+- Image rocov2-train-023066: Cheng Y et al. (2017), CC BY, via PubMed Central (PMC5340446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5340446>. Published caption: "X-ray plain abdominal imaging shows dilatation and air-fluid level within intestine, and multiple high-density nodules with clear boundary in pelvic cavity (arrow)."
+
+## rad1-2612270022437-013
+- Image rocov2-train-037882: Shamsian BS et al. (2013), CC BY, via PubMed Central (PMC3876591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3876591>. Published caption: "CT scan of abdomen and chest; large abdominal mass in right side and paravertebral mediastinal mass in left side."
+
+## rad1-2612270022437-027
+- Image rocov2-train-043291: Goto M et al. (2021), CC BY, via PubMed Central (PMC8206437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8206437>. Published caption: "Abdominal CT. Abdominal CT revealed a mass with peripheral enhancement approximately 5 cm in diameter (arrow)"
+
+## rad1-2612270022437-028
+- Image rocov2-train-045533: Reda el OM et al. (2015), CC BY, via PubMed Central (PMC4802801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4802801>. Published caption: "Abdominal X-ray showing the presence of air-fluid levels"
+
+## rad1-2612270022437-032
+- Image rocov2-train-015929: Koushk Jalali B et al. (2016), CC BY, via PubMed Central (PMC4842028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4842028>. Published caption: "CT image showing bezoar extension from stomach into duodenum."
+
+## rad1-2612270022437-033
+- Image rocov2-test-003788: Van den Eede S et al. (2022), CC BY, via PubMed Central (PMC8992766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8992766>. Published caption: "Axial Computed Tomography in the porto-venous phase depicts a sharply delineated lesion anteriorly in the spleen with relative hypo-enhancement compared to the surrounding splenic parenchyma."
+
+## rad1-2612270022437-043
+- Image rocov2-train-022497: Shanker BA et al. (2013), CC BY, via PubMed Central (PMC3789281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789281>. Published caption: "Post-hepatectomy ERCP. Post-hepatectomy ERCP demonstrating extravasation of contrast (black arrow) from the confluence of the right hepatic duct and left hepatic duct stumps."
+
+## rad1-2612270022437-048
+- Image rocov2-train-037639: Aminian A (2008), CC BY, via PubMed Central (PMC2567300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2567300>. Published caption: "Plain X-ray of the abdomen showing the radio-opaque marker of the retained gauze in the center of abdomen."
+
+## rad1-2612270022437-057
+- Image rocov2-train-008654: Yagnik VD (2010), CC BY, via PubMed Central (PMC2946731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946731>. Published caption: "Chilaiditi sign."
+
+## rad1-2612270022437-061
+- Image rocov2-train-031107: Glover M et al. (2017), CC BY, via PubMed Central (PMC5496108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496108>. Published caption: "Abdominal computed tomography showing diffuse circumferential thickening of the colonic wall. The arrows refer to circumferential thickening of the transverse colon."
+
+## rad1-2612270022437-062
+- Image rocov2-train-015542: Alzaraa A et al. (2009), CC BY, via PubMed Central (PMC2769347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769347>. Published caption: "Abdominal Ct showing an apple-core lesion of the transverse colon (arrow) in an 86 years-old male patient."
+
+## rad1-2612270022437-066
+- Image rocov2-train-026578: Mota LM et al. (2020), CC BY, via PubMed Central (PMC7414330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7414330>. Published caption: "Coronal image of abdomen tomography with stenosing lesions in sigmoid presenting impregnation with contrast, as shown by the pointing arrow."

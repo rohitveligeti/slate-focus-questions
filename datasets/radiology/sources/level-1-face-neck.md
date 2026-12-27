@@ -2794,3 +2794,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-061
 - Image rocov2-train-019726: Farhangi H et al. (2017), CC BY, via PubMed Central (PMC5610378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610378>. Published caption: "T1 MRI showing a large high-signal soft tissue mass in the nasopharyngeal area and left parapharyngeal space with ill-defined margin and significant airway narrowing"
+
+## rad1-2612270022437-002
+- Image rocov2-train-054312: Kasamatsu A et al. (2015), CC BY, via PubMed Central (PMC4659956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4659956>. Published caption: "An axial CT image shows a soft tissue density mass eroding the anterior and lateral walls of right maxillary sinus (arrows)."
+
+## rad1-2612270022437-005
+- Image rocov2-train-015927: Wang JM et al. (2017), CC BY, via PubMed Central (PMC5707172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707172>. Published caption: "Computed tomography (CT) of head: axial view through the maxillary sinus.Blue arrow: the globe with intact lens sitting within the maxillary sinus."
+
+## rad1-2612270022437-016
+- Image rocov2-test-001556: Aziz A et al. (2022), CC BY, via PubMed Central (PMC9427330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427330>. Published caption: "CT scan (coronal view) showing the soft tissue mass occupying the sinonasal cavity with the erosion of the septum (yellow arrow)"
+
+## rad1-2612270022437-020
+- Image rocov2-train-012300: Al Mastour AS et al. (2012), CC BY, via PubMed Central (PMC3532909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3532909>. Published caption: "CT showing rhinolith."
+
+## rad1-2612270022437-024
+- Image rocov2-train-050571: Sugimoto R et al. (2017), CC BY, via PubMed Central (PMC5610711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610711>. Published caption: "Neck CT scans on admission. Low density masses are recognized (white arrow) in the left deep neck region."
+
+## rad1-2612270022437-035
+- Image rocov2-train-009247: Pratas E et al. (2019), CC BY, via PubMed Central (PMC6777012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6777012>. Published caption: "Lesion in the right alveolar ridge of the mandible with bone reabsorption; Presence of a cervical enlarged lymph nodes."
+
+## rad1-2612270022437-036
+- Image rocov2-train-041033: Schmitt W et al. (2018), CC BY, via PubMed Central (PMC6293139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6293139>. Published caption: "Barium swallow study depicted a left barium‐filled sac protruding from the left anterolateral wall of the cervical esophagus (black arrow)"
+
+## rad1-2612270022437-063
+- Image rocov2-valid-001947: Imanimoghaddam M et al. (2021), CC BY, via PubMed Central (PMC8507950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507950>. Published caption: "Panoramic radiograph showing opacification in the right maxillary sinus with root resorption of teeth"
+
+## rad1-2612270022437-071
+- Image rocov2-train-029426: Lucín Yagual TA et al. (2021), CC BY, via PubMed Central (PMC8142605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142605>. Published caption: "Lateral cephalic X-ray. Mandibular prognathism was observed at the expense of maxillary hypoplasia (star). In soft tissues, there was drooping nasal tip (arrow); however, an unobstructed airway and preserved diameters were observed"

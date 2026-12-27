@@ -7474,3 +7474,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-038
 - Image rocov2-train-054018: Diri H et al. (2015), CC BY, via PubMed Central (PMC4460207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460207>. Published caption: "Thorax CT image showing situs inversus and an 11 cm mass opacity at the apex of right lung."
+
+## rad1-2612270022437-003
+- Image rocov2-train-047773: Bauer PK et al. (2021), CC BY, via PubMed Central (PMC7840639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7840639>. Published caption: "Chest X‑ray (in expiration) with subtotal opacity of the right lung and merely residual ventilation of the right upper lobe (arrow) as well as a mediastinal shift to the left"
+
+## rad1-2612270022437-004
+- Image rocov2-train-005655: Kroll RR et al. (2016), CC BY, via PubMed Central (PMC4904544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904544>. Published caption: "CT of the thorax depicting diffuse bilateral ground-glass opacities with intralobular septal thickening; the findings are reported by the radiologist to be a crazy paving pattern."
+
+## rad1-2612270022437-006
+- Image rocov2-test-005424: Alqudaihi HMA et al. (2022), CC BY, via PubMed Central (PMC9026680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9026680>. Published caption: "Chest CT shows a 1-cm sized, lobulating contoured nodule in the right middle lobe, attaching to the minor fissure"
+
+## rad1-2612270022437-007
+- Image rocov2-train-037895: Torres PP et al. (2016), CC BY, via PubMed Central (PMC4851482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4851482>. Published caption: "A 27-year-old female patient with a history of exposure to mold. Axial high-resolution computed tomography scans of the chest (lung window) at the level of the lower lobes showing extensive ground-glass opacities (asterisks), with overlapping foci of lobular a"
+
+## rad1-2612270022437-009
+- Image rocov2-train-012169: Al-Ghanem S et al. (2008), CC BY, via PubMed Central (PMC2700454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700454>. Published caption: "Multiple bilateral airspace and interstitial patchy opacities"
+
+## rad1-2612270022437-015
+- Image rocov2-train-033809: Biswas D et al. (2010), CC BY, via PubMed Central (PMC2988180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988180>. Published caption: "CECT thorax showing abberant vessels in left lower lobe"
+
+## rad1-2612270022437-025
+- Image rocov2-train-046450: Aibe N et al. (2014), CC BY, via PubMed Central (PMC4014169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4014169>. Published caption: "The pretreatment interstitial shadow of Case 2."
+
+## rad1-2612270022437-026
+- Image rocov2-valid-007173: Fujimoto K et al. (2022), CC BY, via PubMed Central (PMC9234253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234253>. Published caption: "Chest computed tomography scan revealed ground-glass opacity in the basal area of both lungs and nodule in the left lower lobe."
+
+## rad1-2612270022437-029
+- Image rocov2-test-001616: Wang C et al. (2022), CC BY, via PubMed Central (PMC9525777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525777>. Published caption: "This is the chest wall ultrasound of patient 5. That showed a chest wall recurrence a year after the initial surgery, presented with occupation and irregular margins."
+
+## rad1-2612270022437-037
+- Image rocov2-valid-006431: Hasan L et al. (2022), CC BY, via PubMed Central (PMC9015068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9015068>. Published caption: "Tracheoesophageal fistula on chest CT.CT scan of the chest reveals tracheoesophageal fistula (blue arrow: trachea, black arrow: esophagus). CT: computed tomography."
+
+## rad1-2612270022437-039
+- Image rocov2-train-059196: Sung J et al. (2020), CC BY, via PubMed Central (PMC7270942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7270942>. Published caption: "Chest X-ray on admission showing bilateral interstitial infiltrates predominantly in the lower lung fields."
+
+## rad1-2612270022437-040
+- Image rocov2-train-014206: Arıkan Akdağlı S et al. (2014), CC BY, via PubMed Central (PMC4454048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454048>. Published caption: "Invasive Aspergillus infection showing a nodule with a halo sign at the periphery (arrows)."
+
+## rad1-2612270022437-041
+- Image rocov2-train-027826: Tan L et al. (2016), CC BY, via PubMed Central (PMC4902362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4902362>. Published caption: "Chest x-ray showed migration of a bent Kirschner wire from the right clavicle. It was 9 cm in length, with its tip in the mediastinal shadow (black arrow)."
+
+## rad1-2612270022437-044
+- Image rocov2-train-019839: Sinha N et al. (2013), CC BY, via PubMed Central (PMC3880734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880734>. Published caption: "Chest CT showing mediastinal lymphadenopathy (arrow)."
+
+## rad1-2612270022437-045
+- Image rocov2-train-045923: Ali S et al. (2018), CC BY, via PubMed Central (PMC6101459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101459>. Published caption: "Coronal contrast enhanced computed tomography (CT) chest (soft tissue window) demonstrating a solid heterogeneously enhancing esophageal mass (yellow circle)."
+
+## rad1-2612270022437-047
+- Image rocov2-train-031884: Bataduwaarachchi VR et al. (2015), CC BY, via PubMed Central (PMC4696084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4696084>. Published caption: "Contrast-enhanced thoracic computed tomography at presentation. Multifocal alveolar infiltrates are visible"
+
+## rad1-2612270022437-049
+- Image rocov2-train-056174: Harmon TS et al. (2018), CC BY, via PubMed Central (PMC6333250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333250>. Published caption: "Axial Computed Tomography of a Small Pulmonary Nodule.An axial computed tomography study demonstrates a ground-glass nodular opacity in the left lower lobe (yellow circle)."
+
+## rad1-2612270022437-050
+- Image rocov2-test-004742: Afonso C et al. (2022), CC BY, via PubMed Central (PMC9078817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9078817>. Published caption: "18F-FDG PET/CT performed at initial presentation showing hypermetabolic involvement of the spleen and lymph nodes above and below the diaphragm, as well as small, 18F-FDG-avid pulmonary nodules and focal skeleton/bone marrow hypermetabolic involvement."
+
+## rad1-2612270022437-075
+- Image rocov2-test-002945: Winstead RC et al. (2022), CC BY, via PubMed Central (PMC9107306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107306>. Published caption: "X-ray showing bowel passing through the diaphragmatic defect into thoracic cavity"
+
+## rad1-2612270022437-076
+- Image rocov2-train-024423: Gharekhanloo F et al. (2020), CC BY, via PubMed Central (PMC7479738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479738>. Published caption: "Interlobular septal thickening and reticular density in both lower lobes and right-sided pleural thickening"
+
+## rad1-2612270022437-078
+- Image rocov2-train-045580: Chaudhry LA et al. (2014), CC BY, via PubMed Central (PMC4406385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4406385>. Published caption: "Marked narrowing of the right main bronchus with non-negotiable terminal end"

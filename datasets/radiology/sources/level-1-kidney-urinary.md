@@ -2425,3 +2425,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-069
 - Image rocov2-train-035056: Ramaema DP et al. (2012), CC BY, via PubMed Central (PMC3474232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474232>. Published caption: "16-year-old adolescent male with left-to-right crossed renal ectopia. Axial CT scan with intravenous contrast-delayed phase demonstrates two normal enhancing kidneys on the right."
+
+## rad1-2612270022437-008
+- Image rocov2-train-048613: Anne M et al. (2013), CC BY, via PubMed Central (PMC5649784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649784>. Published caption: "Coronal CT (with oral and intravenous contrast enhancement) showing large heterogeneously enhancing mass replacing lower pole of the right kidney."
+
+## rad1-2612270022437-034
+- Image rocov2-train-034750: Panuganti S et al. (2015), CC BY, via PubMed Central (PMC4996548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996548>. Published caption: "Axial cut of a contrast-enhanced MRI showing a 7.0 × 7.3 × 5.2 cm anterior, mid-to-lower pole left renal mass (blue arrow) and a 1.5 × 1.9 × 1.6 cm medial lower pole right renal mass (red arrow)."
+
+## rad1-2612270022437-079
+- Image rocov2-train-007913: Dong B et al. (2014), CC BY, via PubMed Central (PMC4063624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063624>. Published caption: "CT scan showing a well-defined 2–3-cm mass invading the right renal pelvis. The mass shows poor contrast enhancement."

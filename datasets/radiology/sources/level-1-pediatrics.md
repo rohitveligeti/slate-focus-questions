@@ -865,3 +865,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-051
 - Image rocov2-train-025614: Kamaraj SG et al. (2020), CC BY, via PubMed Central (PMC7455810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455810>. Published caption: "Ultrasound showing severe left PUJO at presentation."
+
+## rad1-2612270022437-030
+- Image rocov2-valid-000377: Lukish AC et al. (2022), CC BY, via PubMed Central (PMC8913177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8913177>. Published caption: "KUB X-ray on postoperative day 5. A 21 mm disc battery is located in the left lower quadrant and pneumoperitoneum is evident."
+
+## rad1-2612270022437-051
+- Image rocov2-train-049755: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with pallor and wrist tenderness Wrist X-ray reveals metaphyseal lucent band (arrow head) in radial and ulnar metaphyses. Note the lucent bony lesions of the first and third metacarpal bone on the right side (arrows)."
+
+## rad1-2612270022437-056
+- Image rocov2-train-039635: Alanay Y et al. (2011), CC BY, via PubMed Central (PMC3245489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245489>. Published caption: "Infantile hypophosphatasia"
+
+## rad1-2612270022437-074
+- Image rocov2-train-029207: Mazzini JP et al. (2009), CC BY, via PubMed Central (PMC2769407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769407>. Published caption: "Anteroposterior radiograph of the pelvis shows coxa vara and growth arrest with the femoral neck shortening and an elevated greater trochanter."
+
+## rad1-2612270022437-077
+- Image rocov2-test-003339: Chavan S et al. (2022), CC BY, via PubMed Central (PMC9079322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9079322>. Published caption: "Chest radiograph in transient tachypnea of the newborn The radiograph shows typical features of TTN. Straightened ribs and increased intercostal space due to mild hyperinflation lungs. streaky infiltrates (white asterisks), fluid in horizontal lung fissures (w"

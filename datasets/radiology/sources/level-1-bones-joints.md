@@ -3481,3 +3481,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-071
 - Image rocov2-train-039833: Mackiewicz-Milewska M et al. (2021), CC BY, via PubMed Central (PMC8073802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073802>. Published caption: "Case 3, heterotopic ossification of left hip."
+
+## rad1-2612270022437-014
+- Image rocov2-train-054408: Liu M et al. (2014), CC BY, via PubMed Central (PMC3984396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3984396>. Published caption: "X-ray radiograph showed a large osteolytic lesion of the distal region of the left radius."
+
+## rad1-2612270022437-017
+- Image rocov2-train-018026: Bernhard Z et al. (2021), CC BY, via PubMed Central (PMC7935200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935200>. Published caption: "AP pelvis injury radiograph demonstrating APC type II pelvic ring injury.AP: anteroposterior; APC: anteroposterior compression"
+
+## rad1-2612270022437-018
+- Image rocov2-train-018381: Hocar O et al. (2011), CC BY, via PubMed Central (PMC3262540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262540>. Published caption: "Radiograph showing soft tissue mass with calcification."
+
+## rad1-2612270022437-019
+- Image rocov2-test-000326: Gowd AK et al. (2022), CC BY, via PubMed Central (PMC9399470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399470>. Published caption: "Anteroposterior radiograph of the hip demonstrating the cross oversign associated with acetabular retroversion. In the image the yellow line represents the anterior rim of the acetabulum, blue line reprents the posterior rim, and the red dot is the middle of t"
+
+## rad1-2612270022437-021
+- Image rocov2-train-033347: Sethi A et al. (2021), CC BY, via PubMed Central (PMC8026086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026086>. Published caption: "PET scan. A large lytic lesion is identified at the right sacrum, with a maximum SUV of 11.4SUV: standardized uptake value; PET: positron emission tomography"
+
+## rad1-2612270022437-031
+- Image rocov2-train-047856: Purohit S et al. (2007), CC BY, via PubMed Central (PMC2989147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989147>. Published caption: "X-rays of GCT of proximal humerus showing extensive cortical destruction."
+
+## rad1-2612270022437-064
+- Image rocov2-valid-003336: Graef J et al. (2021), CC BY, via PubMed Central (PMC8626366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626366>. Published caption: "Radiologic criteria indicating if a Lisfranc injury is present in a plain dorsoplantar radiography, as published by Buehren [5]. Buehren A: The shaft axis of the second metatarsal bone physiologically points at the center of the second cuneiform. In this examp"
+
+## rad1-2612270022437-068
+- Image rocov2-train-001551: Tonogai I et al. (2021), CC BY, via PubMed Central (PMC8219836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219836>. Published caption: "Radiograph showing incongruency of the first metatarsophalangeal joint due to overcorrection during surgery for hallux valgus, leading to hallux varus."
+
+## rad1-2612270022437-073
+- Image rocov2-train-048267: Michel CR et al. (2021), CC BY, via PubMed Central (PMC8246404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8246404>. Published caption: "Lateral X-ray of patient's right wrist demonstrating moderate volar soft tissue swelling"

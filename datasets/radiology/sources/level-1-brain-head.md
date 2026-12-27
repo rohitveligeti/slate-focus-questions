@@ -3076,3 +3076,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-004
 - Image rocov2-test-006522: Sankhyan M et al. (2022), CC BY, via PubMed Central (PMC9433789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9433789>. Published caption: "Pre-operative, T1-weighted, axial MRI image with contrast demonstrating right cerebellar lesion.Arrow: right cerebellar lesion"
+
+## rad1-2612270022437-001
+- Image rocov2-test-005439: Ammendola S et al. (2022), CC BY, via PubMed Central (PMC8775267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8775267>. Published caption: "Magnetic resonance imaging of case 23M, showing IVM within the third and lateral ventricles."
+
+## rad1-2612270022437-055
+- Image rocov2-test-002395: Umar Z et al. (2022), CC BY, via PubMed Central (PMC9236687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236687>. Published caption: "CT scan of the head without contrast showing diffuse encephalomalacia (white arrows)."
+
+## rad1-2612270022437-072
+- Image rocov2-train-042423: Kumar R et al. (2007), CC BY, via PubMed Central (PMC1839762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839762>. Published caption: "Axial FLAIR sequence magnetic resonance image of brain at admission. There are hyperintense multifocal lesions in the deep grey nuclei, subcortical white matter and cortex."

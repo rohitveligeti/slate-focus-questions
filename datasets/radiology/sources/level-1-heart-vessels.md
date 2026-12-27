@@ -4636,3 +4636,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-070
 - Image rocov2-train-039442: Gulati V et al. (2018), CC BY, via PubMed Central (PMC5965145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965145>. Published caption: "Point-of-care cardiac ultrasound, short-axis view demonstrating right ventricular dilation (asterisk) and paradoxical septal position (arrow)."
+
+## rad1-2612270022437-010
+- Image rocov2-train-040328: De Martino A et al. (2021), CC BY, via PubMed Central (PMC7868313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7868313>. Published caption: "Preoperative angiography showing a dilated ascending aorta (57 mm) and root (55 mm at the sino-tubular junction)"
+
+## rad1-2612270022437-023
+- Image rocov2-train-044459: Vendramin I et al. (2021), CC BY, via PubMed Central (PMC8305208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8305208>. Published caption: "Preoperative computed tomography scan of a 79-year-old man who had undergone a modified Bentall procedure using a 27 mm Prima Plus stentless bioprosthesis, showing the extensively calcified porcine aortic root (*) after 11 years. The porcine aortic valve was r"
+
+## rad1-2612270022437-046
+- Image rocov2-train-018945: Wong E et al. (2016), CC BY, via PubMed Central (PMC5136629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5136629>. Published caption: "FDG PET demonstrating avid uptake at the pericardium and heart."
+
+## rad1-2612270022437-054
+- Image rocov2-valid-003258: Waymack J et al. (2022), CC BY, via PubMed Central (PMC8885219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885219>. Published caption: "Coronal view of a computed tomography angiogram depicting the central venous line coursing through the internal carotid artery and terminating at the aortic arch (arrow)."
+
+## rad1-2612270022437-058
+- Image rocov2-train-050614: Bolster L et al. (2010), CC BY, via PubMed Central (PMC2901265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901265>. Published caption: "Angiographic image from the right distal upper extremity demonstrating poor distal flow."
+
+## rad1-2612270022437-059
+- Image rocov2-train-004907: Desai N et al. (2013), CC BY, via PubMed Central (PMC3886212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3886212>. Published caption: "Superior mesenteric arteriogram (with injector device) demonstrates arteriojejunal fistula via the right external iliac artery."
+
+## rad1-2612270022437-065
+- Image rocov2-train-033075: Silva AF et al. (2016), CC BY, via PubMed Central (PMC5073401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073401>. Published caption: "Coronal T2-weighted spin-echo magnetic resonance imaging showing Kommerell's diverticulum (arrow)."
+
+## rad1-2612270022437-067
+- Image rocov2-train-001080: Kim S et al. (2021), CC BY, via PubMed Central (PMC7911238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7911238>. Published caption: "The arteriogram obtained after contrast injection at the ostium of the left subclavian artery confirmed the extravasation (arrow) from the diverticular segment of the aberrant left subclavian artery."
+
+## rad1-2612270022437-070
+- Image rocov2-train-054103: Soon SY et al. (2009), CC BY, via PubMed Central (PMC2736945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2736945>. Published caption: "CXR showing patients enlarged mediastinal shadowing from chylopericardium."

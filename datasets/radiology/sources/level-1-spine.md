@@ -1276,3 +1276,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-047
 - Image rocov2-train-014482: Yin Z et al. (2015), CC BY, via PubMed Central (PMC4619028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4619028>. Published caption: "Computed tomography scan of the thoracic vertebra. A destructive focus (single-headed arrow) in the bilateral vertebral plates and transverse processes was detected"
+
+## rad1-2612270022437-060
+- Image rocov2-train-056786: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2526066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2526066>. Published caption: "Lateral spine radiograph shows platyspondyly of the thoracic vertebral bodies associated with widening of the intervertebral spaces."

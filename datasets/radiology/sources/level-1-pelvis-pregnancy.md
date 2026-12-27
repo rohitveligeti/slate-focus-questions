@@ -946,3 +946,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021c89-072
 - Image rocov2-train-031224: Inal HA et al. (2015), CC BY, via PubMed Central (PMC4377430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4377430>. Published caption: "CT scan shows the intrauterine device in the right upper front part of the abdomen."
+
+## rad1-2612270022437-022
+- Image rocov2-train-023310: Li ZQ et al. (2010), CC BY, via PubMed Central (PMC2927596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2927596>. Published caption: "CT scan showing smaller masses located in the pelvis cavity."
+
+## rad1-2612270022437-038
+- Image rocov2-train-040280: Scarpa MG et al. (2021), CC BY, via PubMed Central (PMC8244243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8244243>. Published caption: "Coronal scan of pelvic MRI showing hydrosalpinx in case 1. B = bladder; RFT = right fallopian tube (C-shaped dilated tubular structure)"
+
+## rad1-2612270022437-042
+- Image rocov2-train-041802: Dell'Edera D et al. (2021), CC BY, via PubMed Central (PMC8058992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8058992>. Published caption: "Nuclear magnetic resonance imaging. Medium sagittal image enhanced in T2. The absence of the uterus (star) is confirmed"
+
+## rad1-2612270022437-052
+- Image rocov2-train-015967: Schwitkis A et al. (2017), CC BY, via PubMed Central (PMC5965420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965420>. Published caption: "Abdominal computed tomography, coronal view, demonstrating massive fibroid filled uterus (u) and hemoperitoneum (asterisks)."
+
+## rad1-2612270022437-053
+- Image rocov2-train-044906: Rehder P et al. (2014), CC BY, via PubMed Central (PMC4166646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166646>. Published caption: "The dorsal urethral diverticulum (long white arrow), adjacent to the urethral lumen (short white arrow), as seen on MR examination. V = vagina; A = anus."
+
+## rad1-2612270022437-069
+- Image rocov2-test-001484: Hayat AM et al. (2022), CC BY, via PubMed Central (PMC8899131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8899131>. Published caption: "Axial MRI pelvis demonstrates hematocolpos with compressed leftt hemivagina."
