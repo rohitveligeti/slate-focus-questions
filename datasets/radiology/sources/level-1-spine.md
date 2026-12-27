@@ -1294,3 +1294,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-082
 - Image rocov2-train-051878: Vijay S et al. (2017), CC BY, via PubMed Central (PMC5393119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5393119>. Published caption: "Anteroposterior view of lumbosacral spine showing L4-L5 spina bifida."
+
+## rad1-26122700274d4-049
+- Image rocov2-test-002667: Risos K et al. (2022), CC BY, via PubMed Central (PMC9329150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329150>. Published caption: "Computed tomography sagittal view of the thoracic spine from the initial visit. This demonstrates bony destruction of the T9 and T10 endplates."
+
+## rad1-26122700274d4-058
+- Image rocov2-train-015804: Alaqeel AA (2014), CC BY, via PubMed Central (PMC4382066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4382066>. Published caption: "Fused vertebral bodies and absent posterior elements seen throughout the cervical spine with severe hyperextension. The cervical spine is flattened and there is splitting of the cervical portion of the cord extending up into the lower medulla"
+
+## rad1-26122700274d4-062
+- Image rocov2-train-058157: Veli C et al. (2015), CC BY, via PubMed Central (PMC4484203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4484203>. Published caption: "The plate is broken at the level of the anterior disc space C45 is seen"

@@ -2458,3 +2458,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-088
 - Image rocov2-train-001588: Wang G et al. (2021), CC BY, via PubMed Central (PMC8383176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8383176>. Published caption: "Enhanced computed tomography of the scrotum showed a nodular hyperdense shadow in the right epididymis (arrow)."
+
+## rad1-26122700274d4-021
+- Image rocov2-train-016640: Kaur A et al. (2019), CC BY, via PubMed Central (PMC6402740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6402740>. Published caption: "Positron emission tomography/computed tomography (PET/CT) on presentation. Left supraclavicular and retroperitoneal lymphadenopathy (white arrows) with hypermetabolic bilateral renal masses (red arrows)."
+
+## rad1-26122700274d4-043
+- Image rocov2-train-006998: Vos N et al. (2018), CC BY, via PubMed Central (PMC6032655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032655>. Published caption: "UECT showing bilateral and multiple AMLs in a patient with TSC. Each lesion contains attenuation numbers less than –10 HU, consistent with fat-rich AML [3]."
+
+## rad1-26122700274d4-061
+- Image rocov2-train-041642: Syler LB et al. (2021), CC BY, via PubMed Central (PMC7904501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904501>. Published caption: "Outside imaging of left renal mass (CT scan)Arrow: Indicates the left renal mass"

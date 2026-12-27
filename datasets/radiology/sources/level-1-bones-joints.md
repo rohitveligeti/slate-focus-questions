@@ -3550,3 +3550,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-086
 - Image rocov2-train-009507: Sivasubramanian G (2021), CC BY, via PubMed Central (PMC8111254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111254>. Published caption: "Right shoulder X Ray showing air in the soft tissues around shoulder."
+
+## rad1-26122700274d4-044
+- Image rocov2-train-000789: Segal D et al. (2020), CC BY, via PubMed Central (PMC7539506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7539506>. Published caption: "A standing X ray radiograph of a patient with bilateral hallux rigidus that was considered as severe"
+
+## rad1-26122700274d4-060
+- Image rocov2-train-050324: Wasnik AP et al. (2007), CC BY, via PubMed Central (PMC2981900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2981900>. Published caption: "Axial CT showing absent left hemi sacrum with bony strutarising from the ilium"
+
+## rad1-26122700274d4-066
+- Image rocov2-train-052655: Kaiser D et al. (2015), CC BY, via PubMed Central (PMC4473828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4473828>. Published caption: "Case 1: Imaging data of CNO involving pelvis in a 12-year-old girl. Coronal STIR MRI reveal increased signal in the right and left acetabulum"
+
+## rad1-26122700274d4-072
+- Image rocov2-train-006245: Hou Z et al. (2011), CC BY, via PubMed Central (PMC3025835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3025835>. Published caption: "X-rays showing the symphysis pubis with 4.0 cm diastasis initially."

@@ -3133,3 +3133,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-085
 - Image rocov2-train-049900: Souirti Z et al. (2014), CC BY, via PubMed Central (PMC4194199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4194199>. Published caption: "(case 14) CT scan after contrast product injection, axial sequence of the posterior fossa showing empty right lateral sinus (arrow)"
+
+## rad1-26122700274d4-007
+- Image rocov2-train-043478: Zisimopoulou V et al. (2013), CC BY, via PubMed Central (PMC3595685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3595685>. Published caption: "CT scan axial view demonstrating calcifications in both cerebellar hemispheres."
+
+## rad1-26122700274d4-011
+- Image rocov2-train-054668: Navarro-Ballester A et al. (2021), CC BY, via PubMed Central (PMC8351525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351525>. Published caption: "Magnetic resonance imaging of the brain.Brain magnetic resonance T2‐weighted‐FLAIR (fluid‐attenuated inversion recovery) imaging coronal section shows hyperintensity in the midbrain (arrow)."
+
+## rad1-26122700274d4-015
+- Image rocov2-train-040010: Chiavazza C et al. (2018), CC BY, via PubMed Central (PMC6033255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6033255>. Published caption: "Contrast-enhanced axial T1-weighted MRI showing a PCNSL located in corpus callosum."
+
+## rad1-26122700274d4-017
+- Image rocov2-train-000275: Kühnel TS et al. (2015), CC BY, via PubMed Central (PMC4702055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702055>. Published caption: "Pneu-encephalon with Mount Fuji sign in the axial CT scan"
+
+## rad1-26122700274d4-020
+- Image rocov2-train-026751: Tang R et al. (2021), CC BY, via PubMed Central (PMC8458754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8458754>. Published caption: "MRI of the patient during his first time in the hospital, T2/fluid-attenuated inversion recovery (FLAIR) showing abnormally high signals around the midbrain aqueduct (arrow)."
+
+## rad1-26122700274d4-041
+- Image rocov2-train-046260: Rajapakse P et al. (2021), CC BY, via PubMed Central (PMC8319755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319755>. Published caption: "MRI brain with contrast showing a non-enhancing mass-like lesion in the left cerebellum."
+
+## rad1-26122700274d4-048
+- Image rocov2-train-044948: Kim WH et al. (2009), CC BY, via PubMed Central (PMC2796043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2796043>. Published caption: "Magnetic resonance imaging. The midsagittal image shows marked atrophy of the midbrain tegmentum and the "penguin silhouette" sign (arrow). The midbrain area was 65 mm2 and the pons area was 550 mm2. Therefore, the ratio of the midbrain area to the pons area w"

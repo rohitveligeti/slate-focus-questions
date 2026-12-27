@@ -7531,3 +7531,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-084
 - Image rocov2-train-042018: Peck J et al. (2020), CC BY, via PubMed Central (PMC7444993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444993>. Published caption: "Percutaneous transhepatic cholangiography showing dilation of the intrahepatic bile ducts (dashed arrow) and common bile duct (straight arrow). Transhepatic needle shown (curved arrow, left)."
+
+## rad1-26122700274d4-004
+- Image rocov2-train-031156: Cordesmeyer S et al. (2011), CC BY, via PubMed Central (PMC3187736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3187736>. Published caption: "Computed tomography showing multiple hypoattenuating lesions (arrows)."
+
+## rad1-26122700274d4-010
+- Image rocov2-train-018655: Verhoef PA et al. (2009), CC BY, via PubMed Central (PMC2783065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783065>. Published caption: "Barium swallow X-ray with small bowel follow-through demonstrating obstructed flow of contrast at the mid-third portion of the duodenum."
+
+## rad1-26122700274d4-013
+- Image rocov2-train-031820: Zhang Z et al. (2014), CC BY, via PubMed Central (PMC3992153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3992153>. Published caption: "Epigastrium computed tomography: an ill-defined mass at the umbilical area shown by the red arrow."
+
+## rad1-26122700274d4-030
+- Image rocov2-train-009194: Bharathi A et al. (2008), CC BY, via PubMed Central (PMC2788470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788470>. Published caption: "CT scan shows large irregular solid heterogenous enhancing mass in the right lobe of liver"
+
+## rad1-26122700274d4-031
+- Image rocov2-train-015022: Rafay Khan Niazi M et al. (2021), CC BY, via PubMed Central (PMC8213380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213380>. Published caption: "CT scan of the abdomen with intravenous contrast. An axial section image of CT abdomen with intravenous contrast showing a 3.6-cm well-demarcated lobular hypoattenuating mass in the uncinate process of the pancreas (arrow)CT: computed tomography"
+
+## rad1-26122700274d4-032
+- Image rocov2-valid-003220: Uwagbale E et al. (2022), CC BY, via PubMed Central (PMC9288860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9288860>. Published caption: "Small bowel study with red arrow showing persistent focal dilation of small bowel loops"
+
+## rad1-26122700274d4-034
+- Image rocov2-train-054914: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2955231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955231>. Published caption: "Sagittal reformation CT shows the fat density mass with some more dense components inside, interposed between liver and upper pole of right kidney"
+
+## rad1-26122700274d4-035
+- Image rocov2-train-037769: Yeo SA et al. (2012), CC BY, via PubMed Central (PMC3444833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3444833>. Published caption: "Ascending colon inflammation."
+
+## rad1-26122700274d4-037
+- Image rocov2-valid-006319: Abi-Saleh SP et al. (2022), CC BY, via PubMed Central (PMC9012552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012552>. Published caption: "Necrotic collection in the left pararenal space measuring 7.08 x 6.6 cm.R: right."
+
+## rad1-26122700274d4-038
+- Image rocov2-train-014381: Pahwa M et al. (2010), CC BY, via PubMed Central (PMC2995105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995105>. Published caption: "Fistulogram showing the enterocutaneous fistula"
+
+## rad1-26122700274d4-039
+- Image rocov2-valid-006241: Dutra B et al. (2022), CC BY, via PubMed Central (PMC8869564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8869564>. Published caption: "Complex right hepatic lobe necrotic collection measuring 13 by 8 cm with internal gas bubble formation (yellow arrow) with endovascular coils noted in branches of the hepatic artery (yellow cross)."
+
+## rad1-26122700274d4-040
+- Image rocov2-train-018758: Sperling J et al. (2014), CC BY, via PubMed Central (PMC4099142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4099142>. Published caption: "Magnetic resonance imaging of the transplant liver before selective internal radiation therapy (SIRT). The arrow points to the ICC in segment VII of the transplant liver."
+
+## rad1-26122700274d4-052
+- Image rocov2-train-047364: Bilaj F et al. (2012), CC BY, via PubMed Central (PMC3469376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3469376>. Published caption: "Axial in-phase gradient echo (GRE) T1-weighted magnetic resonance imaging (MRI) scan, obtained as a part of dual GRE (chemical shift) sequences, showing a focal mass in the right lobe to be hypointense when compared to liver parenchyma, but iso-intense compare"
+
+## rad1-26122700274d4-054
+- Image rocov2-test-005496: Dhruv S et al. (2022), CC BY, via PubMed Central (PMC9391665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391665>. Published caption: "CT scan of the abdomen showing four hyperdense substances (yellow arrows) in the stomach."
+
+## rad1-26122700274d4-057
+- Image rocov2-train-037808: Grasso E et al. (2014), CC BY, via PubMed Central (PMC4082922) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082922>. Published caption: "Computed tomography (CT) of the abdomen and the pelvis confirming the presence of a 22 × 19 × 8 cm retroperitoneal mass, extending anteriorly to abdominal wall of right upper quadrant and winding the entire distal right kidney."
+
+## rad1-26122700274d4-065
+- Image rocov2-train-045393: Chiacchio S et al. (2021), CC BY, via PubMed Central (PMC8124019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8124019>. Published caption: "Upright abdominal X-ray showing dilated colon"
+
+## rad1-26122700274d4-071
+- Image rocov2-train-037702: Heng JS et al. (2015), CC BY, via PubMed Central (PMC4465708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4465708>. Published caption: "Abdominal X-ray at presentation showing hugely dilated caecum and transverse colon with paucity of gas in the descending colon."
+
+## rad1-26122700274d4-073
+- Image rocov2-train-016943: Naik PR et al. (2013), CC BY, via PubMed Central (PMC4208437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4208437>. Published caption: "CECT Showing the huge mass from the left lobe of liver, compressing liver and spleen."
+
+## rad1-26122700274d4-075
+- Image rocov2-test-009826: Tapasak B et al. (2022), CC BY, via PubMed Central (PMC8863397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863397>. Published caption: "CT abdomen/pelvis with stomach mass."

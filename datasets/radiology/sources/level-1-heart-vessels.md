@@ -4723,3 +4723,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-089
 - Image rocov2-train-037727: França LA et al. (2013), CC BY, via PubMed Central (PMC4878599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4878599>. Published caption: "Transgastric view by transesophageal echocardiogram in mitral valve level showing the same mass located in the posterior mitral valve annulus close to P2 segment"
+
+## rad1-26122700274d4-012
+- Image rocov2-train-050827: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8244924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8244924>. Published caption: "Coronary angiography showing RCA dilation and tortuosity, with right circulation extending to the LV.RCA, right coronary artery; LV, left ventricle"
+
+## rad1-26122700274d4-018
+- Image rocov2-train-027733: Kumar P et al. (2015), CC BY, via PubMed Central (PMC5295571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295571>. Published caption: "Ebstein anomaly, 2.3 cm apical displacement of septal leaflet (arrow head showing STL, septal leaflet of TV) and massively dilated RA."
+
+## rad1-26122700274d4-022
+- Image rocov2-valid-008111: Valiton V et al. (2022), CC BY, via PubMed Central (PMC8883139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883139>. Published caption: "TEE midesophageal two-dimensional bicaval (111°) view immediately after cardiac resuscitation. Heterogeneous hyperechoic mobile content inside the right atrium is trapped within the Chiari network and measures 5.8 cm (white double arrow). IVC, Inferior vena ca"
+
+## rad1-26122700274d4-027
+- Image rocov2-train-039548: Peck JR et al. (2012), CC BY, via PubMed Central (PMC3514081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514081>. Published caption: "PET scan showing intense uptake in the myocardium (arrow)."
+
+## rad1-26122700274d4-042
+- Image rocov2-train-058120: Cardoso C et al. (2013), CC BY, via PubMed Central (PMC3651723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3651723>. Published caption: "Mitral plasty regurgitation."
+
+## rad1-26122700274d4-045
+- Image rocov2-train-000970: Hinojos A et al. (2017), CC BY, via PubMed Central (PMC7746079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746079>. Published caption: "Figure 2CT Chest Demonstrating Misplaced Single Lead Pacemaker"
+
+## rad1-26122700274d4-050
+- Image rocov2-train-013670: Sadiq AM et al. (2021), CC BY, via PubMed Central (PMC7885140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885140>. Published caption: "CT chest coronal view shows collaterals (blue arrow) originating separately from the descending aorta."
+
+## rad1-26122700274d4-063
+- Image rocov2-train-058129: Aggarwal A et al. (2015), CC BY, via PubMed Central (PMC6159133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159133>. Published caption: "Axial non-contrast CT image showing a large left pericardial lesion."
+
+## rad1-26122700274d4-067
+- Image rocov2-train-030096: Lee JH et al. (2021), CC BY, via PubMed Central (PMC7837973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837973>. Published caption: "Computed tomography showing a 3.5-cm filling defect at the right atrium of the heart."
+
+## rad1-26122700274d4-069
+- Image rocov2-train-004887: Morales-Roselló J et al. (2012), CC BY, via PubMed Central (PMC3395183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3395183>. Published caption: "Color Doppler ultrasound showing the “Y sign”. Blood flow passes from the right and left ventricles, through the VSD (arrow), into an overriding enlarged aorta. Turbulent flow is shown as reddish areas around the aortic valve."
+
+## rad1-26122700274d4-070
+- Image rocov2-test-003856: Ono M (2022), CC BY, via PubMed Central (PMC9579441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579441>. Published caption: "Long-axis view at end-diastolic phase of transthoracic echocardiography in Case 3. Note that the right ventricle is much larger than the left ventricle, and the left ventricle is very small (end-diastolic dimension 31 mm)."
+
+## rad1-26122700274d4-076
+- Image rocov2-train-030110: Iwazawa J et al. (2008), CC BY, via PubMed Central (PMC2768641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768641>. Published caption: "Contrast-enhanced CT scan shows a prominent median arcuate ligament (arrow) compressing the origin of the celiac axis"

@@ -985,3 +985,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-079
 - Image rocov2-valid-001412: Restaino S et al. (2022), CC BY, via PubMed Central (PMC9408466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408466>. Published caption: "Ultrasound examination demonstrating a 10 + 4 weeks’ tubal pregnancy with a fetal heartbeat."
+
+## rad1-26122700274d4-005
+- Image rocov2-train-037303: Ceran C et al. (2012), CC BY, via PubMed Central (PMC3423797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423797>. Published caption: "Posteroanterior pelvic radiogram of case  1. There is a linear, radio-opaque FB in the pelvis."
+
+## rad1-26122700274d4-025
+- Image rocov2-train-054118: Shapiro JR et al. (2013), CC BY, via PubMed Central (PMC3688672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3688672>. Published caption: "Prenatal ultrasound at 22 weeks showing bowing of the femur (the crosshairs show the extremities of the femur)."
+
+## rad1-26122700274d4-047
+- Image rocov2-train-037928: O'Sullivan C et al. (2017), CC BY, via PubMed Central (PMC5402237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5402237>. Published caption: "Enlargement of the cisterna magna."
+
+## rad1-26122700274d4-056
+- Image rocov2-test-003224: O'Connell A et al. (2022), CC BY, via PubMed Central (PMC9436496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436496>. Published caption: "Coronal T2 weighted magnetic resonance imaging of the pelvis demonstrates a 7-centimeter fluid signal tubal mass (star) with a twisted appearance of the torsed right fallopian tube (arrow)."

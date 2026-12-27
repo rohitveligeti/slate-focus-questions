@@ -2884,3 +2884,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-090
 - Image rocov2-train-042316: Johnson PB et al. (2014), CC BY, via PubMed Central (PMC3972884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972884>. Published caption: "Axial CT: mucosal thickening of the left maxillary antrum is noted with mural bony thickening (yellow arrow). There are erosive changes involving the lateral pterygoid plates (red arrows)."
+
+## rad1-26122700274d4-002
+- Image rocov2-valid-001184: Mohsin SF et al. (2022), CC BY, via PubMed Central (PMC9532655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9532655>. Published caption: "The Panoramic radiograph shows a single, roughly oval, large, well-defined radiopaque mass in the right body of the mandible."
+
+## rad1-26122700274d4-009
+- Image rocov2-train-021782: Abdelaziz TT et al. (2020), CC BY, via PubMed Central (PMC7437031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437031>. Published caption: "Primary NI-RADS 4, Neck NI-RADS 2 of lip SCC, post treatment CECT scan shows aggressive soft tissue mass invading the mandible with skin invasion (white arrows). Right level II LN with no definite suspicious morphology (Black arrow)"
+
+## rad1-26122700274d4-014
+- Image rocov2-test-007024: Elsayed M et al. (2022), CC BY, via PubMed Central (PMC9549761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9549761>. Published caption: "CT PNS showed extreme right septal deviation.CT PNS: CT scan of paranasal sinus cavities."
+
+## rad1-26122700274d4-026
+- Image rocov2-train-040637: Tachamo N et al. (2017), CC BY, via PubMed Central (PMC5440789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5440789>. Published caption: "Transverse view of the CT neck that showed presence of a neck mass measuring 28.6 mm × 18.2 mm."
+
+## rad1-26122700274d4-028
+- Image rocov2-train-030048: Kishimoto I et al. (2017), CC BY, via PubMed Central (PMC5615809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615809>. Published caption: "Contrast-enhanced magnetic resonance imaging (MRI), axial view. A strongly enhanced lesion was observed in the nasal septum, ethmoid sinuses, bilateral orbital apexes, and cavernous sinus"
+
+## rad1-26122700274d4-036
+- Image rocov2-train-044098: Shakya H et al. (2013), CC BY, via PubMed Central (PMC3638548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638548>. Published caption: "Lateral cephalogram of the patient showing expansion of the lower border of mandible."
+
+## rad1-26122700274d4-059
+- Image rocov2-train-045273: Wu W et al. (2017), CC BY, via PubMed Central (PMC5747170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5747170>. Published caption: "Enhanced neck CT showing multiple swollen lymph nodes of varying sizes fused into a 54 × 39 × 83 mm mass with irregular edges and heterogeneous enhancement"
+
+## rad1-26122700274d4-064
+- Image rocov2-train-047419: Graham SR (2021), CC BY, via PubMed Central (PMC8281801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281801>. Published caption: "CT scan showing orbital mass affecting medial rectus muscle."
+
+## rad1-26122700274d4-068
+- Image rocov2-train-017886: Conzo G et al. (2014), CC BY, via PubMed Central (PMC3961299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961299>. Published caption: "Computed tomography scan depicting a nodular lesion of the right lobe of the thyroid gland."

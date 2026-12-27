@@ -7648,3 +7648,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-081
 - Image rocov2-train-022082: Shinohara T et al. (2013), CC BY, via PubMed Central (PMC3670557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3670557>. Published caption: "Computed tomography at the time when our patient complained of severe dyspnea. CT of the chest revealing widespread patchy ground glass changes in bilateral lobes."
+
+## rad1-26122700274d4-001
+- Image rocov2-train-055379: Kotov G et al. (2018), CC BY, via PubMed Central (PMC6089485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089485>. Published caption: "Computed tomography (CT) of the chest - coronal image; azygos lobe (arrow)"
+
+## rad1-26122700274d4-006
+- Image rocov2-train-044118: Haberal MA et al. (2021), CC BY, via PubMed Central (PMC8420840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8420840>. Published caption: "Thorax computed tomography shows diffuse air density around the heart (red arrow), ground glass appearance in bilateral parenchyma (blue arrow) and diffuse air entrapment under the skin (green arrow)."
+
+## rad1-26122700274d4-008
+- Image rocov2-valid-003863: Zhou Z et al. (2021), CC BY, via PubMed Central (PMC9191309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9191309>. Published caption: "Chest CT showed a huge mass in the right breast."
+
+## rad1-26122700274d4-016
+- Image rocov2-train-041746: Patel R et al. (2021), CC BY, via PubMed Central (PMC8109046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8109046>. Published caption: "Frontal chest X-ray showing improving diffuse bilateral alveolar infiltrates (red arrows) compared to prior images after initiation of treatment"
+
+## rad1-26122700274d4-019
+- Image rocov2-train-050865: Muneeb A et al. (2018), CC BY, via PubMed Central (PMC6390888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390888>. Published caption: "Saggital CT of the chest (with contrast)Redemonstrated well-defined, rounded, soft tissue density (arrow) between the left pectoralis major and minor muscles.CT: computed tomography"
+
+## rad1-26122700274d4-023
+- Image rocov2-valid-008276: Jaber JF et al. (2022), CC BY, via PubMed Central (PMC9048082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9048082>. Published caption: "Transverse cut of a high resolution computed tomographic scan of the chest on inspiration using maximal intensity projection using bone windowing demonstrating the diffuse parenchymal calcifications throughout the bilateral lower lobes of the lungs."
+
+## rad1-26122700274d4-024
+- Image rocov2-test-002732: Dolkar T et al. (2022), CC BY, via PubMed Central (PMC9435960) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9435960>. Published caption: "CT chest showing the ground-glass appearance of bilateral lungs. CT: computed tomography"
+
+## rad1-26122700274d4-029
+- Image rocov2-train-014607: Bayraktar UD et al. (2008), CC BY, via PubMed Central (PMC2546416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2546416>. Published caption: "Computed tomography of the chest demonstrating esophageal thickening (compound line) compressing the left atrium (dashed line)."
+
+## rad1-26122700274d4-033
+- Image rocov2-test-004661: Nakamura T et al. (2022), CC BY, via PubMed Central (PMC8976752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8976752>. Published caption: "Chest radiography revealing bilateral hilar enlargement at the first visit."
+
+## rad1-26122700274d4-046
+- Image rocov2-train-051185: Ammannagari N et al. (2013), CC BY, via PubMed Central (PMC3637286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637286>. Published caption: "Computed tomography of the thorax showing the anterior superior mediastinal node measuring 1.7×1.3cm."
+
+## rad1-26122700274d4-051
+- Image rocov2-train-013076: Hunter K et al. (2016), CC BY, via PubMed Central (PMC6195923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195923>. Published caption: "An axial CT image of the chest, with intravenous contrast, demonstrates a 2.3-cm right basilar nodule (arrow), confirmed to be a metastatic focus. Multiple additional smaller pulmonary nodules were seen throughout the lung parenchyma (not shown)."
+
+## rad1-26122700274d4-053
+- Image rocov2-test-001024: Beji H et al. (2022), CC BY, via PubMed Central (PMC9027349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027349>. Published caption: "Chest MRI showing esophageal tissular mass (white arrow)."
+
+## rad1-26122700274d4-055
+- Image rocov2-train-050831: Nagarakanti S et al. (2021), CC BY, via PubMed Central (PMC7935691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935691>. Published caption: "Chest X-ray showing bilateral infiltrates"
+
+## rad1-26122700274d4-074
+- Image rocov2-valid-003040: Thompson C et al. (2021), CC BY, via PubMed Central (PMC8575327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575327>. Published caption: "Bilateral breast MRIRight breast irregular enhancing mass (yellow arrow) at the 3:00 axis next to the implant measuring 1.9 cm anterior-posterior by 0.8 cm transverse by 0.9 cm craniocaudal located 2.7 cm from the nipple."

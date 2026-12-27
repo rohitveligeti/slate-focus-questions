@@ -895,3 +895,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270033928-076
 - Image rocov2-train-025097: Lee SJ et al. (2010), CC BY, via PubMed Central (PMC2873572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873572>. Published caption: "Sibling C - X-ray of right ankle showing abnormal osteolytic process of epiphyses of distal tibia and fibula, aged 8 yo."
+
+## rad1-26122700274d4-003
+- Image rocov2-train-034616: Garg MK (2009), CC BY, via PubMed Central (PMC2766887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766887>. Published caption: "Chest radiograph of the baby with contrast shows the blindending upper end of the esophagus (long white arrow), contrast in the trachea (black arrow), the lower end of the esophagus communicating with the trachea (black arrow head) and contrast in the stomach "
