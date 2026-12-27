@@ -1,67 +1,68 @@
 {
  "run": "261227051516bafa",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-261227011003d-012": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-072": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-064": {
-   "status": "claimed"
-  },
   "rad1-2612262124a08-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption gives only bowel caught in a fracture"
   },
   "rad1-261226212896b-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'metastatic bone tumor' in the T9 arch and never says lytic, so the osteoclast key goes beyond it and 'Osteoblasts lay down bone by a tumor' is not excluded by the published diagnosis."
+  },
+  "rad1-2612262143ed4-037": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: The front column fails in compression"
+  },
+  "rad1-2612262157df4-072": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612270110410-074": {
+   "status": "failed",
+   "note": "confidence 72; The arrows mark side-to-side asymmetry (rotatory or lateral subluxation), not a forward shift of C1, so the best option misdescribes what is shown.; text alone: right at 24% and 27%"
+  },
+  "rad1-2612262337178-025": {
+   "status": "used",
+   "question": "step1-261227051516bafa-14",
+   "fact": "ossification-of-the-posterior-longitudin-0aca75"
   },
   "rad1-26122621565ef-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051516bafa-18",
+   "fact": "cleft-of-the-posterior-arch-of-c1-c26bd0"
   },
-  "rad1-26122620151fe-011": {
-   "status": "claimed"
+  "rad1-2612270148fb2-012": {
+   "status": "used",
+   "question": "step1-261227051516bafa-06",
+   "fact": "pneumorrhachis-11ad95"
+  },
+  "rad1-2612270129fbf-040": {
+   "status": "used",
+   "question": "step1-261227051516bafa-10",
+   "fact": "basilar-invagination-56e00f"
+  },
+  "rad1-2612261920338-064": {
+   "status": "used",
+   "question": "step1-261227051516bafa-04",
+   "fact": "spondylolisthesis-547c85"
+  },
+  "rad1-26122622286c6-092": {
+   "status": "used",
+   "question": "step1-261227051516bafa-01",
+   "fact": "vertebral-compression-fracture-851655"
+  },
+  "rad1-26122700429ad-059": {
+   "status": "used",
+   "question": "step1-261227051516bafa-12",
+   "fact": "sclerotic-bone-metastases-776e49"
+  },
+  "rad1-261227011003d-012": {
+   "status": "used",
+   "question": "step1-261227051516bafa-00",
+   "fact": "osteolysis-of-a-vertebral-body-db2a0b"
   }
  }
 }

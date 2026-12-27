@@ -1,67 +1,86 @@
 {
  "run": "2612270515cd5459",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-26122621274b9-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-003": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-024": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-065": {
-   "status": "claimed"
+  "rad1-2612262355796-021": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sinus opacity and bone loss, caption gives no cause"
   },
   "rad1-26122701487e4-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "partial sinus opacity, caption gives no cause"
   },
-  "rad1-2612262355796-021": {
-   "status": "claimed"
+  "rad1-261227002243c-046": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612270110410-003": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-06",
+   "fact": "pneumomediastinum-a4251e"
   },
   "rad1-2612261621f7b-095": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515cd5459-17",
+   "fact": "denture-stuck-in-the-cervical-esophagus-ff9f7e"
+  },
+  "rad1-2612270025f03-035": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-04",
+   "fact": "nodules-in-both-parotid-glands-3fec47"
+  },
+  "rad1-2612261620821-024": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-01",
+   "fact": "sinus-osteoma-cbce5f"
+  },
+  "rad1-26122621254a9-044": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-13",
+   "fact": "orbital-cellulitis-b9f9ec"
+  },
+  "rad1-261227014824b-001": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-07",
+   "fact": "retained-secretions-in-the-frontal-sinus-3c6274"
+  },
+  "rad1-2612262020e1a-069": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-10",
+   "fact": "spread-of-oral-cancer-to-neck-lymph-node-c33cce"
   },
   "rad1-2612262037211-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515cd5459-18",
+   "fact": "infraorbital-rim-fracture-0eb2fc"
+  },
+  "rad1-2612270004f09-062": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-02",
+   "fact": "subperiosteal-abscess-of-the-orbit-7556f3"
+  },
+  "rad1-2612270033928-065": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-14",
+   "fact": "elongated-styloid-process-eagle-syndrome-a87d05"
+  },
+  "rad1-26122621274b9-029": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-00",
+   "fact": "choroidal-detachment-with-hemorrhage-b850ca"
+  },
+  "rad1-2612270045296-066": {
+   "status": "used",
+   "question": "step1-2612270515cd5459-09",
+   "fact": "pneumolabyrinth-6bf935"
   },
   "rad1-2612261620821-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515cd5459-19",
+   "fact": "foreign-body-in-the-nose-be52a1"
   }
  }
 }

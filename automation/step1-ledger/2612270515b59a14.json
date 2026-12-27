@@ -1,67 +1,81 @@
 {
  "run": "2612270515b59a14",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-2612261614554-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-005": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-084": {
-   "status": "claimed"
+  "rad1-261226215690a-068": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "The view was taken after the vessel was blocked, and the caption says the sac was on the left while the dye is in the right artery"
   },
   "rad1-2612262027b41-017": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-065": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-064": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%; The caption says only that the chest CT shows a thrombus at the arrow; it names no vessel, so the diagnosis of pulmonary embolism and the stated site in the right pulmonary artery go beyond the caption."
   },
   "rad1-26122617256b0-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Dilated veins in the abdominal wall; The arrow lies over the unopacified inferior vena cava rather than the occluded aorta, so a reader could take caval thrombosis as the finding and choose dilated abdominal wall veins"
+  },
+  "rad1-26122621239dc-021": {
+   "status": "failed",
+   "note": "\"Infarction of the front heart wall\" is a second defensible option and its rebuttal (\"would need a coronary artery clot\") is false, because a pulmonary trunk aneurysm can compress the left main coronary artery and cause infarction (PubMed PMID 34316829, https://doi.org/10.1016/j.jaccas.2019.07.039)."
+  },
+  "rad1-2612262024b44-065": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Hoarseness from a compressed nerve; If read as an arch and descending aortic aneurysm with mural thrombus, hoarseness from recurrent laryngeal nerve compression is equally correct"
+  },
+  "rad1-2612262041548-005": {
+   "status": "failed",
+   "note": "also defensible: Loss of blood flow to both legs; Second right option: an abdominal aortic aneurysm can itself thrombose and cut off flow to both legs (PubMed 32909901, 40797387), so 'Loss of blood flow to both legs' is also a direct complication, and the explanation wrongly treats it as a separate disease."
   },
   "rad1-2612261621f7b-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: The artery is squeezed during systole; text alone: right at 28% and 31%; 'Complete heart block is a known risk' is also true of left anterior descending occlusion, since septal infarction can damage the conduction system below the AV node (PubMed 19258651, 9716213), so it is a second defensible option and the explanation is wrong to tie it only to right coronary disease."
   },
-  "rad1-261227014824b-077": {
-   "status": "claimed"
+  "rad1-2612261630c29-084": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-03",
+   "fact": "pericardial-effusion-f0032a"
+  },
+  "rad1-2612261614554-005": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-09",
+   "fact": "aortic-dissection-3e14c1"
+  },
+  "rad1-2612262034a81-064": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-12",
+   "fact": "hepatico-enterostomy-stricture-efc351"
   },
   "rad1-261226201373d-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515b59a14-19",
+   "fact": "superior-mesenteric-artery-stenosis-695506"
+  },
+  "rad1-2612262143ed4-030": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-08",
+   "fact": "calcified-blocked-inferior-vena-cava-a14ea5"
+  },
+  "rad1-26122621150eb-032": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-11",
+   "fact": "coronary-artery-aneurysm-aae5fe"
+  },
+  "rad1-2612261614554-064": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-00",
+   "fact": "pneumopericardium-d51988"
+  },
+  "rad1-26122700136a0-065": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-15",
+   "fact": "femoral-artery-injury-d9a8af"
+  },
+  "rad1-2612261620821-041": {
+   "status": "used",
+   "question": "step1-2612270515b59a14-14",
+   "fact": "right-coronary-artery-occlusion-878d1f"
   }
  }
 }

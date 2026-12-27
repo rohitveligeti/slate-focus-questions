@@ -1,67 +1,67 @@
 {
  "run": "2612270515296168",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-26122616190a6-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-034": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-001": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-002": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-026": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-010": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-020": {
-   "status": "claimed"
+  "rad1-2612261925fa9-055": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Bacteria spread into an artery wall; Eccentric saccular aneurysm could also be mycotic; degenerative and infected causes cannot be separated on this image alone; text alone: right at 35% and 45%"
   },
   "rad1-26122700274d4-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; also defensible: A torn intima lets blood split the media; One axial slice does not exclude an arterial dissection at the origin"
   },
-  "rad1-2612261621f7b-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-100": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-025": {
-   "status": "claimed"
+  "rad1-2612262120163-020": {
+   "status": "failed",
+   "note": "The stem says a 33-year-old man, but the published caption describes a 24-year-old male patient."
   },
   "rad1-2612262124a08-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second right option: a thoracic aortic aneurysm can shed mural thrombus and cause acute limb ischemia, so 'Cold and painful foot' is also a problem this finding could cause, and the reason given for rejecting it does not exclude embolism."
   },
-  "rad1-26122700545a0-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-094": {
-   "status": "claimed"
+  "rad1-2612262354cff-018": {
+   "status": "failed",
+   "note": "also defensible: Cold and painful foot"
   },
   "rad1-26122619297a9-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515296168-18",
+   "fact": "acute-limb-ischemia-10efc3"
   },
-  "rad1-2612262135cc8-032": {
-   "status": "claimed"
+  "rad1-261226182224c-001": {
+   "status": "used",
+   "question": "step1-2612270515296168-02",
+   "fact": "pulmonary-embolism-f8018f"
+  },
+  "rad1-2612261621f7b-007": {
+   "status": "used",
+   "question": "step1-2612270515296168-10",
+   "fact": "inferior-vena-cava-thrombosis-7a1b22"
+  },
+  "rad1-26122620291d5-016": {
+   "status": "used",
+   "question": "step1-2612270515296168-07",
+   "fact": "pneumopericardium-60c7f6"
+  },
+  "rad1-26122616158d9-026": {
+   "status": "used",
+   "question": "step1-2612270515296168-05",
+   "fact": "aortic-dissection-3e14c1"
+  },
+  "rad1-261226201373d-018": {
+   "status": "used",
+   "question": "step1-2612270515296168-03",
+   "fact": "aortic-intramural-hematoma-56aa97"
+  },
+  "rad1-26122616158d9-010": {
+   "status": "used",
+   "question": "step1-2612270515296168-06",
+   "fact": "pericardial-effusion-af3223"
+  },
+  "rad1-26122616190a6-039": {
+   "status": "used",
+   "question": "step1-2612270515296168-00",
+   "fact": "pericardial-cyst-99d8a8"
   }
  }
 }

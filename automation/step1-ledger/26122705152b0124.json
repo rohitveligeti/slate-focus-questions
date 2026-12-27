@@ -1,67 +1,86 @@
 {
  "run": "26122705152b0124",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-2612270004f09-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-027": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-071": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-054": {
-   "status": "claimed"
+  "rad1-2612270054d22-018": {
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "sex, age and scan data printed on the image"
   },
   "rad1-2612270048b26-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names only a subcutaneous lesion"
   },
-  "rad1-2612270054d22-018": {
-   "status": "claimed"
+  "rad1-2612262233d3e-065": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; The stem asks about 'the marked area', but the caption describes two marked areas (single arrow: multiloculated fluid collection; double arrow: pseudoaneurysm), so the stem does not identify what is asked and the key is right only for the double arrow."
   },
-  "rad1-261227014814c-037": {
-   "status": "claimed"
+  "rad1-2612262126cee-055": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
   },
-  "rad1-26122701104e8-096": {
-   "status": "claimed"
+  "rad1-2612261525fd4-054": {
+   "status": "failed",
+   "note": "also defensible: Moving the eye"
   },
-  "rad1-26122621262b3-024": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-072": {
-   "status": "claimed"
+  "rad1-2612262135cc8-066": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
   },
   "rad1-2612270035faf-019": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Many neutrophils and tissue debris; Gas bubbles in a retropharyngeal collection fit either fascial emphysema or a gas-containing abscess, more so with weeks of symptoms"
+  },
+  "rad1-26122621239dc-008": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Nests of malignant squamous cells; Two different areas are marked but the stem asks about one marked area, and sinus carcinoma growing into the cheek cannot be excluded on this single image; text alone: right at 30% and 40%"
+  },
+  "rad1-26122701049c3-048": {
+   "status": "used",
+   "question": "step1-26122705152b0124-04",
+   "fact": "dacryoadenitis-inflamed-lacrimal-gland-3f2a3e"
+  },
+  "rad1-26122616158d9-044": {
+   "status": "used",
+   "question": "step1-26122705152b0124-07",
+   "fact": "tumor-behind-the-eye-e34127"
+  },
+  "rad1-2612262041548-071": {
+   "status": "used",
+   "question": "step1-26122705152b0124-06",
+   "fact": "retinoblastoma-e9ae43"
   },
   "rad1-2612270122d52-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705152b0124-19",
+   "fact": "frontal-sinus-disease-through-the-front-1a3f39"
+  },
+  "rad1-26122621262b3-024": {
+   "status": "used",
+   "question": "step1-26122705152b0124-16",
+   "fact": "preseptal-cellulitis-with-an-abscess-6ff4e1"
+  },
+  "rad1-261227014814c-037": {
+   "status": "used",
+   "question": "step1-26122705152b0124-14",
+   "fact": "air-in-the-cochlea-dbef03"
+  },
+  "rad1-26122700355ad-020": {
+   "status": "used",
+   "question": "step1-26122705152b0124-05",
+   "fact": "anophthalmia-of-one-eye-4e7cdf"
+  },
+  "rad1-2612270148d27-035": {
+   "status": "used",
+   "question": "step1-26122705152b0124-08",
+   "fact": "fatty-wasting-of-the-chewing-muscles-223771"
+  },
+  "rad1-261227014824b-072": {
+   "status": "used",
+   "question": "step1-26122705152b0124-17",
+   "fact": "filling-defects-in-a-swollen-internal-ju-dae10b"
   }
  }
 }

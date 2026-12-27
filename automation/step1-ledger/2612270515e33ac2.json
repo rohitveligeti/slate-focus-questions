@@ -1,67 +1,72 @@
 {
  "run": "2612270515e33ac2",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
+  "rad1-2612270012e3a-016": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
   "rad1-2612262003b9f-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: The mesentery twists on its vessels; text alone: right at 30% and 36%"
   },
   "rad1-2612262135cc8-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Dullness over Traube space"
   },
   "rad1-26122616178d9-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-063": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-071": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Fibrin walls off a pool of neutrophils; Mottled gas in the gallbladder fossa also fits an abscess and no fistula tract is shown, so options 3 and 4 both fit"
   },
   "rad1-26122617209fb-018": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 37% and 36%"
   },
   "rad1-261226182224c-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515e33ac2-14",
+   "fact": "hydatid-cyst-of-the-liver-efdade"
   },
-  "rad1-2612261625c75-093": {
-   "status": "claimed"
+  "rad1-26122617150d7-031": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-13",
+   "fact": "portal-vein-thrombosis-cf8f07"
   },
-  "rad1-26122700481b8-060": {
-   "status": "claimed"
+  "rad1-2612261625c75-066": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-06",
+   "fact": "twisted-mesentery-whirlpool-sign-18f6bb"
   },
-  "rad1-261227001218c-090": {
-   "status": "claimed"
+  "rad1-261227002808b-027": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-05",
+   "fact": "chilaiditi-sign-9dcd31"
   },
-  "rad1-2612270021c89-023": {
-   "status": "claimed"
+  "rad1-26122621254a9-056": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-02",
+   "fact": "superior-mesenteric-vein-thrombosis-64aeb8"
   },
   "rad1-2612270034f1f-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515e33ac2-19",
+   "fact": "liver-laceration-074de7"
+  },
+  "rad1-2612270021c89-023": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-18",
+   "fact": "torsion-of-the-falciform-ligament-append-a85973"
+  },
+  "rad1-2612262021965-050": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-09",
+   "fact": "large-bowel-obstruction-from-an-anastomo-463b18"
+  },
+  "rad1-26122621274b9-063": {
+   "status": "used",
+   "question": "step1-2612270515e33ac2-04",
+   "fact": "tumor-of-the-duodenal-papilla-f51b0e"
   }
  }
 }

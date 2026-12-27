@@ -1,67 +1,80 @@
 {
  "run": "2612270515df0ac4",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-2612270048b26-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-035": {
-   "status": "claimed"
-  },
   "rad1-261226182224c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-006": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-024": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "early infarct is too faint, and printed numbers cover part of the scan"
   },
   "rad1-2612262155a7d-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; Trouble walking is not explained by an occipital white matter lesion, and the FLAIR signal is nonspecific"
   },
-  "rad1-26122617295da-060": {
-   "status": "claimed"
+  "rad1-26122616126cf-030": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
+  },
+  "rad1-2612262220634-050": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-11",
+   "fact": "epidural-empyema-f69069"
+  },
+  "rad1-2612262157df4-005": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-07",
+   "fact": "hydrocephalus-with-white-matter-disease-95e153"
+  },
+  "rad1-2612261513248-006": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-05",
+   "fact": "intraventricular-hemorrhage-c24fd9"
+  },
+  "rad1-2612262009a3c-071": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-01",
+   "fact": "ischemic-stroke-of-the-left-basal-gangli-c00233"
+  },
+  "rad1-2612270045296-095": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-15",
+   "fact": "multiple-system-atrophy-371985"
+  },
+  "rad1-2612270002330-001": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-02",
+   "fact": "pneumocephalus-47ca6f"
+  },
+  "rad1-26122617150d7-037": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-09",
+   "fact": "brain-bulging-through-a-craniectomy-989d47"
   },
   "rad1-2612261925fa9-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515df0ac4-19",
+   "fact": "arachnoid-cyst-907a8f"
+  },
+  "rad1-26122621274b9-024": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-12",
+   "fact": "cerebral-fat-embolism-5d271c"
+  },
+  "rad1-2612262009a3c-045": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-13",
+   "fact": "brain-tuberculoma-cd36f2"
+  },
+  "rad1-2612262135cc8-024": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-08",
+   "fact": "left-cerebellar-stroke-533daa"
+  },
+  "rad1-2612262030e14-069": {
+   "status": "used",
+   "question": "step1-2612270515df0ac4-10",
+   "fact": "cerebral-venous-sinus-thrombosis-1ab2fd"
   }
  }
 }

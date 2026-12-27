@@ -1,67 +1,83 @@
 {
  "run": "2612270515a5a94b",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
   "rad1-2612270148474-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare chest wall anomaly named only by an abbreviation in the caption"
   },
   "rad1-2612270029119-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "low quality image; cavities look like many other causes"
   },
   "rad1-26122621577a8-068": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 38% and 36%"
   },
   "rad1-26122620151fe-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
   },
-  "rad1-26122621577a8-056": {
-   "status": "claimed"
+  "rad1-2612262024b44-024": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 29%"
+  },
+  "rad1-2612270148474-032": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Dorsal part of the foregut; Arrow tip lies in soft tissue between trachea and esophagus, so a student could read it as esophageal (foregut)"
   },
   "rad1-26122619297a9-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515a5a94b-14",
+   "fact": "subcutaneous-emphysema-of-the-hand-32e3e1"
   },
   "rad1-26122621269c7-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515a5a94b-18",
+   "fact": "hiatal-hernia-with-an-intrathoracic-stom-337692"
+  },
+  "rad1-26122621577a8-054": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-11",
+   "fact": "pneumomediastinum-9fbc15"
+  },
+  "rad1-2612262030e14-026": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-17",
+   "fact": "aspergilloma-db2cea"
+  },
+  "rad1-2612262124fa1-058": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-02",
+   "fact": "pneumonia-with-consolidation-ccd714"
+  },
+  "rad1-2612262125fd6-007": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-08",
+   "fact": "pleural-effusion-9ec4ac"
+  },
+  "rad1-2612270027dcf-085": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-01",
+   "fact": "pleural-plaques-c0a44e"
+  },
+  "rad1-26122621269c7-076": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-09",
+   "fact": "esophageal-disease-05d50c"
+  },
+  "rad1-26122621239dc-067": {
+   "status": "used",
+   "question": "step1-2612270515a5a94b-15",
+   "fact": "mucormycosis-ee8fae"
   },
   "rad1-2612270042f42-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515a5a94b-19",
+   "fact": "underdeveloped-left-lung-c45187"
   }
  }
 }

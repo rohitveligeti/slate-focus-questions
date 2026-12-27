@@ -1,67 +1,59 @@
 {
  "run": "2612270515e411f5",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-261227001077c-046": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-045": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-073": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-045": {
-   "status": "claimed"
+  "rad1-2612262242a77-065": {
+   "status": "failed",
+   "note": "also defensible: Stroke with no clear cause"
   },
   "rad1-26122617256b0-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Stellate cells in a mucoid matrix"
+  },
+  "rad1-261227001077c-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
   },
   "rad1-2612270034f1f-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose High pressure in the pulmonary veins"
   },
-  "rad1-2612270116d5a-088": {
-   "status": "claimed"
+  "rad1-261226161402e-073": {
+   "status": "failed",
+   "note": "The reason given against thrombus is false: it says a thrombus would be a mass in a ventricle near its tip, but thrombi are common in the left atrium and its appendage and are a main mimic of left atrial myxoma (PubMed 8215768, 21523888)."
   },
-  "rad1-261226215690a-072": {
-   "status": "claimed"
+  "rad1-2612262024b44-045": {
+   "status": "failed",
+   "note": "The explanation states 'This is cardiac tamponade', but the caption reports only a large pericardial effusion with right atrial collapse, and the key (absent y descent) depends on that added diagnosis."
   },
-  "rad1-26122620151fe-035": {
-   "status": "claimed"
+  "rad1-2612270110f8b-045": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Bands of platelets wrapped in fibrin; Echo of a small aortic valve mass cannot separate vegetation from thrombus or another valve mass, and the stem gives no fever, bacteremia or other clue, so more than one tissue answer is defensible.; The caption says only 'vegetation' and the stem gives no fever or culture, so calling it infective goes beyond the caption; steril"
   },
-  "rad1-261227002820a-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-038": {
-   "status": "claimed"
+  "rad1-261226182224c-036": {
+   "status": "failed",
+   "note": "tester chose Injecting drugs into a vein; The vessel is not identifiable: a pseudoaneurysm from groin drug injection and an inferior epigastric one from an abdominal wall needle both fit"
   },
   "rad1-2612270004f09-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515e411f5-16",
+   "fact": "patent-foramen-ovale-1c8928"
   },
-  "rad1-2612270042f42-081": {
-   "status": "claimed"
+  "rad1-26122620151fe-035": {
+   "status": "used",
+   "question": "step1-2612270515e411f5-12",
+   "fact": "ulnar-artery-thrombosis-b121c6"
   },
-  "rad1-2612262242a77-065": {
-   "status": "claimed"
+  "rad1-261227014824b-032": {
+   "status": "used",
+   "question": "step1-2612270515e411f5-05",
+   "fact": "atrial-septal-defect-8ce133"
   },
-  "rad1-26122621588e7-001": {
-   "status": "claimed"
+  "rad1-2612262045e18-038": {
+   "status": "used",
+   "question": "step1-2612270515e411f5-15",
+   "fact": "pericardial-effusion-33be69"
   }
  }
 }

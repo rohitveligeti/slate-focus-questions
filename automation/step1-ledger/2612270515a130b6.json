@@ -1,67 +1,67 @@
 {
  "run": "2612270515a130b6",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-26122620151fe-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-069": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-056": {
-   "status": "claimed"
-  },
   "rad1-2612262030e14-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the caption says the bullet is in the left lower quadrant, the image shows two objects on the right"
   },
   "rad1-2612261620821-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-096": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
   },
   "rad1-2612270129bb7-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-26122620291d5-049": {
-   "status": "claimed"
+  "rad1-26122700286f3-018": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Magnetic pull that crushes bowel wall; also defensible: Lodging above a small bowel stricture; finding not visible; The small, uniformly dense object cannot be reliably identified as a bullet, magnet or endoscopy capsule, so more than one option is defensible"
   },
-  "rad1-2612270029119-043": {
-   "status": "claimed"
+  "rad1-261227001077c-040": {
+   "status": "failed",
+   "note": "tester chose Stratified squamous epithelium; also defensible: Villi with Paneth cells in the crypts; Air-fluid structure at the arrows could also be read as a dilated duodenum or bowel loop, which would change the answer"
+  },
+  "rad1-2612261920338-096": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-26122700570b5-001": {
+   "status": "used",
+   "question": "step1-2612270515a130b6-13",
+   "fact": "swallowed-metal-nails-689bf0"
+  },
+  "rad1-26122617256b0-067": {
+   "status": "used",
+   "question": "step1-2612270515a130b6-12",
+   "fact": "mid-esophageal-diverticulum-1ca201"
+  },
+  "rad1-26122620151fe-062": {
+   "status": "used",
+   "question": "step1-2612270515a130b6-00",
+   "fact": "gallstones-403ac1"
   },
   "rad1-2612270054d22-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515a130b6-18",
+   "fact": "peritoneal-catheter-5f45e4"
   },
-  "rad1-2612270034181-056": {
-   "status": "claimed"
+  "rad1-26122620291d5-049": {
+   "status": "used",
+   "question": "step1-2612270515a130b6-16",
+   "fact": "emphysematous-cholecystitis-4db710"
+  },
+  "rad1-2612262155a7d-072": {
+   "status": "used",
+   "question": "step1-2612270515a130b6-14",
+   "fact": "anastomotic-leak-b65344"
+  },
+  "rad1-2612270029119-043": {
+   "status": "used",
+   "question": "step1-2612270515a130b6-17",
+   "fact": "volvulus-15e1b9"
   }
  }
 }

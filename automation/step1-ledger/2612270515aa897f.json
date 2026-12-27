@@ -1,67 +1,69 @@
 {
  "run": "2612270515aa897f",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-26122616178d9-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-079": {
-   "status": "claimed"
+  "rad1-2612270042188-086": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives bowing and wide metaphyses with no cause"
   },
   "rad1-2612262125fd6-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-001": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
   },
   "rad1-26122620151fe-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-26122616178d9-001": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 45%"
+  },
+  "rad1-2612261915812-001": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-08",
+   "fact": "metacarpal-fractures-0f1e9b"
+  },
+  "rad1-2612270122d52-079": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-03",
+   "fact": "upward-displacement-of-the-second-metata-2ac5cb"
+  },
+  "rad1-2612270042188-061": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-12",
+   "fact": "upward-displacement-of-the-left-half-of-3332ab"
+  },
+  "rad1-2612262157df4-093": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-14",
+   "fact": "broken-stem-of-a-hip-replacement-7e0612"
+  },
+  "rad1-26122616178d9-059": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-09",
+   "fact": "lateral-clavicle-fracture-48d6c0"
   },
   "rad1-2612261525fd4-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515aa897f-16",
+   "fact": "talus-dislocation-0338cf"
   },
   "rad1-261227001218c-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515aa897f-19",
+   "fact": "growth-recovery-lines-in-the-tibia-7c34b4"
+  },
+  "rad1-2612261618136-071": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-17",
+   "fact": "osteochondroma-of-the-scapula-35e35e"
+  },
+  "rad1-2612262157ca5-095": {
+   "status": "used",
+   "question": "step1-2612270515aa897f-01",
+   "fact": "osteonecrosis-of-the-femoral-head-34e641"
   }
  }
 }

@@ -1,67 +1,73 @@
 {
  "run": "2612270515f91cf1",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-2612270122d52-005": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-081": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-075": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "miliary pattern with no cause in the caption"
   },
   "rad1-2612262319dac-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitary nodule with no cause in the caption"
   },
-  "rad1-2612262237589-058": {
-   "status": "claimed"
+  "rad1-2612261621f7b-088": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic lesion with no cause in the caption"
   },
-  "rad1-26122616178d9-056": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-006": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-080": {
-   "status": "claimed"
+  "rad1-2612270122d52-005": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause in the caption"
   },
   "rad1-2612262037211-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities with no cause in the caption"
   },
-  "rad1-2612261915812-018": {
-   "status": "claimed"
+  "rad1-2612262224c4e-081": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 38%"
   },
-  "rad1-2612262224c4e-046": {
-   "status": "claimed"
+  "rad1-261226212503b-075": {
+   "status": "failed",
+   "note": "also defensible: Somatic mesoderm layer; The diaphragm also has a contribution from body wall somatic mesoderm, so that option is partly defensible; \"Somatic mesoderm layer\" is a second right option: the pleuroperitoneal folds, which form the diaphragm's connective tissue and central tendon and whose defects cause congenital diaphragmatic hernia, come from lateral plate mesoderm (stated in the que"
   },
   "rad1-261226182173b-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 32%"
+  },
+  "rad1-26122616178d9-056": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Neural crest"
+  },
+  "rad1-261227014804b-006": {
+   "status": "used",
+   "question": "step1-2612270515f91cf1-12",
+   "fact": "retropharyngeal-and-mediastinal-emphysem-0bd939"
+  },
+  "rad1-2612261915812-018": {
+   "status": "used",
+   "question": "step1-2612270515f91cf1-15",
+   "fact": "pleural-effusion-848ef8"
+  },
+  "rad1-26122617295da-075": {
+   "status": "used",
+   "question": "step1-2612270515f91cf1-02",
+   "fact": "mediastinal-shift-0536e7"
   },
   "rad1-2612270055a38-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515f91cf1-18",
+   "fact": "kommerell-diverticulum-1fedb5"
   },
-  "rad1-261227014814c-048": {
-   "status": "claimed"
+  "rad1-26122617256b0-080": {
+   "status": "used",
+   "question": "step1-2612270515f91cf1-13",
+   "fact": "pneumocystis-pneumonia-2c45a6"
   }
  }
 }

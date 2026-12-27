@@ -1,67 +1,78 @@
 {
  "run": "26122705153eff78",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-2612261614554-004": {
-   "status": "claimed"
-  },
   "rad1-26122701481a3-006": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-069": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-019": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered dark spots with no cause in the caption"
   },
   "rad1-2612270003e25-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter changes with no cause in the caption"
   },
-  "rad1-2612261616ac3-073": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-022": {
-   "status": "claimed"
+  "rad1-2612260900aaa-009": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Tumor made of arachnoid cap cells; Mass abuts the convexity dura and enhances nearly throughout; glioblastoma and meningioma are both defensible on this single image"
   },
   "rad1-2612270148433-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Release of melatonin at night; finding not visible; Finding is subtle and unmarked; the prominent CSF space in the pineal region makes the melatonin option a fair reading"
   },
-  "rad1-26122615209e0-056": {
-   "status": "claimed"
+  "rad1-2612262155a7d-044": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Myelin loss with a glial scar; Multiple small enhancing nodules are nonspecific; active demyelination, including callosal lesions, is also defensible, and metastasis or other infection is likelier than any option"
+  },
+  "rad1-2612270122988-024": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: A mass makes nearby vessels leaky; also defensible: Neurons stop short of the cortex; A smooth lesion beside the ventricle on one FLAIR slice does not separate infarct from heterotopia or tumor"
+  },
+  "rad1-26122621577a8-022": {
+   "status": "used",
+   "question": "step1-26122705153eff78-13",
+   "fact": "pineal-cyst-f1090e"
   },
   "rad1-26122621565ef-009": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705153eff78-16",
+   "fact": "cavernous-malformation-082340"
+  },
+  "rad1-26122701104e8-019": {
+   "status": "used",
+   "question": "step1-26122705153eff78-06",
+   "fact": "multiple-sclerosis-4ecdbc"
+  },
+  "rad1-2612261614554-004": {
+   "status": "used",
+   "question": "step1-26122705153eff78-00",
+   "fact": "right-parietal-infarct-e60752"
+  },
+  "rad1-261226163458a-002": {
+   "status": "used",
+   "question": "step1-26122705153eff78-05",
+   "fact": "brain-metastasis-8b629e"
+  },
+  "rad1-2612261614554-022": {
+   "status": "used",
+   "question": "step1-26122705153eff78-03",
+   "fact": "cyst-above-the-sella-e11d4c"
+  },
+  "rad1-26122615209e0-056": {
+   "status": "used",
+   "question": "step1-26122705153eff78-15",
+   "fact": "cerebellar-tonsillar-herniation-c8e72d"
   },
   "rad1-26122621150eb-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705153eff78-17",
+   "fact": "meningioma-1f9b37"
   },
   "rad1-26122621239dc-090": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705153eff78-19",
+   "fact": "encephalomalacia-395632"
   }
  }
 }

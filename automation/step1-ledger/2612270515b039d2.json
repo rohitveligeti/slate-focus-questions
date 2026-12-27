@@ -1,67 +1,63 @@
 {
  "run": "2612270515b039d2",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
   "rad1-26122621577a8-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-064": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-065": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
   "rad1-2612270202110-038": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 38% and 55%"
   },
   "rad1-2612261620373-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
   },
   "rad1-26122621577a8-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Sudden loss of vision in one eye; Two marked occlusions: the carotid lesion fits vision loss and the missing subclavian fits a weak arm pulse, so two options are right; Second right option: the caption reports occlusion of the left carotid artery, and carotid occlusion in Takayasu arteritis can cause sudden visual loss (PubMed 30586029, 22247732), so 'Sudden loss of vision in one eye'"
+  },
+  "rad1-26122621577a8-023": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-03",
+   "fact": "aneurysm-of-a-saphenous-vein-graft-8aa249"
+  },
+  "rad1-2612270003ea2-065": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-05",
+   "fact": "left-circumflex-artery-from-the-pulmonar-61959a"
+  },
+  "rad1-2612262124fa1-034": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-08",
+   "fact": "left-ventricular-aneurysm-c6c3b2"
+  },
+  "rad1-261226182173b-014": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-12",
+   "fact": "hepatic-artery-aneurysm-183b2a"
+  },
+  "rad1-2612261614554-003": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-01",
+   "fact": "cerebral-aneurysm-add46e"
+  },
+  "rad1-2612261616ac3-095": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-09",
+   "fact": "left-main-coronary-artery-stenosis-dc658b"
   },
   "rad1-2612262155a7d-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515b039d2-19",
+   "fact": "left-brachiocephalic-vein-occlusion-d1a199"
+  },
+  "rad1-26122701049c3-027": {
+   "status": "used",
+   "question": "step1-2612270515b039d2-13",
+   "fact": "coronary-artery-fistula-to-the-pulmonary-729b01"
   }
  }
 }

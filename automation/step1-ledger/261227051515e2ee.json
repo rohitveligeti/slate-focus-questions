@@ -1,67 +1,83 @@
 {
  "run": "261227051515e2ee",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-2612261920338-081": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-085": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-096": {
-   "status": "claimed"
-  },
   "rad1-26122621239dc-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Fixed split of the second heart sound' is a second defensible option: the question's own source describes a wide, fixed split S2 with a loud pulmonic component in acute massive pulmonary embolism (PubMed, Susmano 1978, https://doi.org/10.1378/chest.74.1.45), so ruling it out as fitting only an atri"
   },
   "rad1-2612270021c89-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The arrowed left SVC comes from the left anterior cardinal vein; the common cardinal vein forms only its lowest part and the coronary sinus, so the keyed embryology is imprecise."
+  },
+  "rad1-26122622286c6-089": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: It begins where two iliac veins join; A dashed arrow marks the inferior vena cava and an arrowhead marks the ovarian vein, so the stem does not say which marked vessel is abnormal"
+  },
+  "rad1-26122616158d9-096": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 40%"
+  },
+  "rad1-26122621565ef-087": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-07",
+   "fact": "deep-vein-thrombosis-7ab441"
+  },
+  "rad1-2612270129bb7-012": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-06",
+   "fact": "persistent-left-superior-vena-cava-57842e"
+  },
+  "rad1-2612262125fd6-057": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-16",
+   "fact": "internal-carotid-artery-stenosis-edc479"
+  },
+  "rad1-2612270034181-073": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-04",
+   "fact": "calcified-coronary-artery-plaques-eea350"
+  },
+  "rad1-26122701102e7-069": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-05",
+   "fact": "celiac-artery-thrombosis-7fb04a"
+  },
+  "rad1-2612261920338-081": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-00",
+   "fact": "left-common-iliac-vein-occlusion-651c62"
+  },
+  "rad1-2612270021d9c-038": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-09",
+   "fact": "abdominal-aortic-aneurysm-2fc81a"
+  },
+  "rad1-2612261920338-085": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-13",
+   "fact": "pericardial-cyst-ce04dd"
+  },
+  "rad1-2612261614554-027": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-12",
+   "fact": "aortic-intramural-hematoma-0a1777"
+  },
+  "rad1-2612262340ee7-057": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-11",
+   "fact": "pneumopericardium-d85c52"
   },
   "rad1-261226215690a-087": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051515e2ee-18",
+   "fact": "pericardial-effusion-after-pembrolizumab-b2bf21"
   },
-  "rad1-2612261620821-057": {
-   "status": "claimed"
+  "rad1-2612261920338-083": {
+   "status": "used",
+   "question": "step1-261227051515e2ee-02",
+   "fact": "rupture-of-the-right-ventricle-3dcf56"
   }
  }
 }

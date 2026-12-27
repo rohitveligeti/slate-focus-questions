@@ -1,67 +1,60 @@
 {
  "run": "2612270515098ed7",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-26122700353e0-021": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-032": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-007": {
-   "status": "claimed"
-  },
   "rad1-2612270004f09-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several areas of uptake, no cause in the caption"
   },
   "rad1-2612270042188-011": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-030": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active skin nodules, no cause in the caption"
   },
   "rad1-2612270033928-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widespread uptake, no cause in the caption"
+  },
+  "rad1-2612270122988-008": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%; The caption describes multiple hypermetabolic lesions in various skeletal muscles and names no site, so the single 'abnormal spot' in the erector spinae, on which the key wholly depends, goes beyond the caption and other movements could also be affected."
   },
   "rad1-26122701481a3-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
   },
   "rad1-2612270042188-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515098ed7-15",
+   "fact": "nonunion-of-the-humeral-shaft-c913ca"
   },
   "rad1-2612262340ee7-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515098ed7-19",
+   "fact": "widened-pubic-symphysis-bc5cf5"
+  },
+  "rad1-2612262355796-025": {
+   "status": "used",
+   "question": "step1-2612270515098ed7-18",
+   "fact": "lateral-patellar-tilt-44b044"
+  },
+  "rad1-2612270122ba6-007": {
+   "status": "used",
+   "question": "step1-2612270515098ed7-05",
+   "fact": "high-tracer-uptake-in-the-calcaneus-c1b4fc"
+  },
+  "rad1-26122701228ad-032": {
+   "status": "used",
+   "question": "step1-2612270515098ed7-01",
+   "fact": "increased-tracer-uptake-in-the-trapezius-8ae509"
+  },
+  "rad1-2612262020e1a-068": {
+   "status": "used",
+   "question": "step1-2612270515098ed7-16",
+   "fact": "tuberculous-sacroiliitis-9bb553"
   }
  }
 }

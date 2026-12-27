@@ -1,67 +1,74 @@
 {
  "run": "261227051509e1f0",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-2612261915812-017": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-020": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-053": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-097": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-021": {
-   "status": "claimed"
-  },
   "rad1-2612262132f08-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-087": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "postmortem scan, does not fit a living patient"
   },
   "rad1-26122701223de-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 42; also defensible: Anchoring the jejunum and ileum; also defensible: Removing old red blood cells; finding not visible; Structure at the arrows cannot be identified with confidence; colon, mesentery and a pelvic spleen are all arguable"
+  },
+  "rad1-2612261920338-076": {
+   "status": "failed",
+   "note": "also defensible: Tumor cells lodge in the sinusoids; Small low-density liver foci on an unenhanced scan can be read as metastases, and the large cyst competes as the liver finding"
+  },
+  "rad1-2612270013f13-062": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
+  },
+  "rad1-26122621565ef-034": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-18",
+   "fact": "rectus-sheath-hematoma-4cfc3e"
+  },
+  "rad1-2612262021965-017": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-12",
+   "fact": "intussusception-191bc8"
+  },
+  "rad1-2612270048fb6-027": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-15",
+   "fact": "air-in-the-bile-ducts-f7a8ad"
+  },
+  "rad1-2612270043fbd-020": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-07",
+   "fact": "overfilled-gastric-balloon-027da3"
+  },
+  "rad1-26122617256b0-097": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-05",
+   "fact": "misty-mesentery-ef803d"
+  },
+  "rad1-26122701228ad-020": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-01",
+   "fact": "liver-laceration-263e3e"
+  },
+  "rad1-26122621588e7-020": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-03",
+   "fact": "tumors-in-the-pancreas-479146"
+  },
+  "rad1-2612262009a3c-072": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-02",
+   "fact": "splenic-infarct-256331"
+  },
+  "rad1-2612262135cc8-041": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-11",
+   "fact": "epiploic-appendagitis-22ac12"
+  },
+  "rad1-26122616126cf-051": {
+   "status": "used",
+   "question": "step1-261227051509e1f0-06",
+   "fact": "hydatid-cyst-of-the-liver-4c518b"
   }
  }
 }

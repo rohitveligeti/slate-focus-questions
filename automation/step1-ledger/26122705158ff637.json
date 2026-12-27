@@ -1,67 +1,68 @@
 {
  "run": "26122705158ff637",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-2612270129bb7-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-007": {
-   "status": "claimed"
-  },
   "rad1-2612261826e3b-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-028": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-039": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-041": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst with no cause or type in the caption"
   },
   "rad1-261227002820a-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fat stranding with no cause in the caption"
+  },
+  "rad1-26122621254a9-073": {
+   "status": "failed",
+   "note": "\"Swelling of both legs\" is a second defensible option, because a large pericardial effusion that raises systemic venous pressure can present with leg edema, and the rebuttal wrongly ties the sign only to a blocked inferior vena cava (PubMed case reports: https://doi.org/10.1093/ehjcr/ytae284, https:"
+  },
+  "rad1-2612261513248-041": {
+   "status": "failed",
+   "note": "confidence 68"
   },
   "rad1-2612262155a7d-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: High airway pressure burst alveoli; Anterior gas on a single slice could be read as pneumopericardium or pneumomediastinum, which would support barotrauma"
   },
-  "rad1-2612262337178-019": {
-   "status": "claimed"
+  "rad1-2612270048fb6-028": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-261227004912c-060": {
+   "status": "used",
+   "question": "step1-26122705158ff637-15",
+   "fact": "superior-vena-cava-blockage-d482e7"
+  },
+  "rad1-2612262155a7d-037": {
+   "status": "used",
+   "question": "step1-26122705158ff637-06",
+   "fact": "aortic-thrombus-18b31d"
+  },
+  "rad1-26122615209e0-068": {
+   "status": "used",
+   "question": "step1-26122705158ff637-04",
+   "fact": "pulmonary-artery-aneurysm-0e6cdc"
+  },
+  "rad1-2612270129bb7-052": {
+   "status": "used",
+   "question": "step1-26122705158ff637-00",
+   "fact": "absent-left-pulmonary-artery-e319fe"
+  },
+  "rad1-2612270027dcf-039": {
+   "status": "used",
+   "question": "step1-26122705158ff637-12",
+   "fact": "gas-around-an-aortic-graft-34d89b"
+  },
+  "rad1-26122621565ef-048": {
+   "status": "used",
+   "question": "step1-26122705158ff637-10",
+   "fact": "pulmonary-arteriovenous-malformation-a3846b"
+  },
+  "rad1-26122701487e4-057": {
+   "status": "used",
+   "question": "step1-26122705158ff637-07",
+   "fact": "single-origin-of-both-coronary-arteries-7fe2c2"
   }
  }
 }

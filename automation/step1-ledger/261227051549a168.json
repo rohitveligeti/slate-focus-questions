@@ -1,67 +1,73 @@
 {
  "run": "261227051549a168",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-2612270042188-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-081": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-050": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-015": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-036": {
-   "status": "claimed"
-  },
   "rad1-2612262020e1a-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-015": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-098": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-051": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
   },
   "rad1-2612261618136-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
   },
   "rad1-26122621577a8-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Gas escapes through a hole in the gut; Both retroperitoneal free gas (perforation) and gas within the colonic wall (pneumatosis) are visible, so options 0 and 1 are both defensible"
   },
-  "rad1-26122616178d9-029": {
-   "status": "claimed"
+  "rad1-26122700545a0-041": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
   },
-  "rad1-26122701481a3-023": {
-   "status": "claimed"
+  "rad1-2612262355a03-055": {
+   "status": "used",
+   "question": "step1-261227051549a168-08",
+   "fact": "aortoenteric-fistula-bfba83"
+  },
+  "rad1-261227001218c-012": {
+   "status": "used",
+   "question": "step1-261227051549a168-12",
+   "fact": "bowel-perforation-with-free-gas-db6073"
+  },
+  "rad1-2612262017f26-036": {
+   "status": "used",
+   "question": "step1-261227051549a168-06",
+   "fact": "metastasis-in-the-right-iliopsoas-muscle-ea3c80"
   },
   "rad1-2612262220634-078": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051549a168-18",
+   "fact": "liver-metastasis-398e96"
+  },
+  "rad1-26122616178d9-029": {
+   "status": "used",
+   "question": "step1-261227051549a168-16",
+   "fact": "intercostal-hernia-ddb04e"
+  },
+  "rad1-261226161402e-027": {
+   "status": "used",
+   "question": "step1-261227051549a168-05",
+   "fact": "gallstones-403ac1"
   },
   "rad1-2612261530834-059": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051549a168-19",
+   "fact": "metastases-in-the-pancreas-0c3af2"
+  },
+  "rad1-261227012805a-051": {
+   "status": "used",
+   "question": "step1-261227051549a168-11",
+   "fact": "perforated-diverticulitis-7b152a"
+  },
+  "rad1-26122702027e8-098": {
+   "status": "used",
+   "question": "step1-261227051549a168-10",
+   "fact": "gastric-cancer-8ad11d"
+  },
+  "rad1-261227000374e-050": {
+   "status": "used",
+   "question": "step1-261227051549a168-02",
+   "fact": "cancer-spread-to-the-omentum-and-abdomin-9db5d4"
   }
  }
 }

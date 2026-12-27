@@ -700,3 +700,210 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122705026cae03-06
 - Disc degeneration, facet hypertrophy and thickening of the ligamentum flavum usually take part in lumbar spinal stenosis in older people. Lumbar spinal stenosis in the elderly: an overview (2003) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3591819/>
 - Image from rad1-2612262017f26-061: Image: Mihevc M et al. (2021), CC BY, via PubMed Central (PMC8028780). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028780>. Published caption: "Magnetic resonance imaging of the lumbosacral spine revealing multilevel (L3-S1) degenerative lumbar spinal stenosis"
+
+## step1-261227051516bafa-14
+- In ossification of the posterior longitudinal ligament, ectopic bone and cartilage replace the ligament. Hasegawa M et al., Cervical Ossification of the Posterior Longitudinal Ligament in Native Hawaiians and/or Polynesians <https://pubmed.ncbi.nlm.nih.gov/35340937/>
+- Image from rad1-2612262337178-025: Image: Barrios-Anderson A et al. (2021), CC BY, via PubMed Central (PMC8059481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059481>. Published caption: "Sagittal CT myelogram demonstrating OPLL from C2-5 in the cervical spine. The arrows indicate few areas of ossification visible on the image slice.CT, computed tomography; OPLL, ossification of the posterior longitudinal ligament"
+
+## step1-261227051516bafa-18
+- Congenital defects of the posterior arch of the atlas, from partial clefts to complete absence, are a developmental failure of chondrogenesis. Sabuncuoglu et al., Congenital hypoplasia of the posterior arch of the atlas <https://pubmed.ncbi.nlm.nih.gov/21294100/>
+- Image from rad1-26122621565ef-042: Image: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Bilateral posterolateral rachischisis: axial CT image through the atlas (C1 vertebra) of the craniocervical junction of a 47-year-old female who suffered blunt trauma to the head and complained of neck pain. Bilateral developmental posterolateral rachischisis is evident (arrows). There was no acute fracture of the craniocervical junction present"
+
+## step1-261227051516bafa-06
+- Air can move along fascial planes and pass through the neural foramina into the epidural space, which gives pneumorrhachis. PubMed: Pneumorrhachis associated with bronchial asthma, subcutaneous emphysema and pneumomediastinum <https://pubmed.ncbi.nlm.nih.gov/22194136/>
+- Image from rad1-2612270148fb2-012: Image: Hindy J et al. (2014), CC BY, via PubMed Central (PMC3971857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971857>. Published caption: "Postcontrast sagittal CT demonstrating air in the prevertebral space (short arrow) and spinal canal (long arrow)."
+
+## step1-261227051516bafa-10
+- In basilar invagination, the odontoid process protrudes upward into the intracranial space and can compress the junction of the medulla and spinal cord. Chaudhry NS et al., Basilar Invagination: Case Report and Literature Review <https://pubmed.ncbi.nlm.nih.gov/25701769/>
+- Image from rad1-2612270129fbf-040: Image: Nie Y et al. (2021), CC BY, via PubMed Central (PMC8017883). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017883>. Published caption: "Computed Tomography demonstrates that the odontoid of the axis protrudes into the skull (black arrow). Multiple cervical vertebrae deformity and fusion are also seen (white arrows)"
+
+## step1-261227051516bafa-04
+- Forward slip of a vertebra is normally resisted by the posterior facets, the intact neural arch and pedicle, and the intervertebral disc. Evaluation and conservative management of spondylolisthesis (1993) <https://pubmed.ncbi.nlm.nih.gov/24573137/>
+- Image from rad1-2612261920338-064: Image: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative lateral supine CT scan with sagittal reconstruction showing the anterolisthesis of L4 and the avulsion L5 fracture (black arrow)."
+
+## step1-261227051516bafa-01
+- A compression fracture is basically stress failure of the anterior column of the spine with an intact middle column. PubMed: Denis, Spinal instability as defined by the three-column spine concept <https://pubmed.ncbi.nlm.nih.gov/6478705/>
+- Image from rad1-26122622286c6-092: Image: Buckens CF et al. (2013), CC BY, via PubMed Central (PMC3733867). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733867>. Published caption: "Moderate fracture.Degenerative spine showing a moderate (grade 2) wedge shaped fracture (solid arrow), with a reference vertebra immediately cranial (dashed arrow). Anterior, middle and posterior height measurement lines drawn on both. Measurements: For this patient, there is a fracture present, the worst fracture grade is 2, the cumulative fracture grade is 2 and the worst height loss of the fractured vertebra is the anterior height at 25%."
+
+## step1-261227051516bafa-12
+- Certain solid tumors spread to bone and cause an osteoblastic response, with new bone formation. Guise, Role of endothelin-1 in osteoblastic bone metastases <https://pubmed.ncbi.nlm.nih.gov/12548575/>
+- Image from rad1-26122700429ad-059: Image: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "G, Abdominal CT with bone window shows sclerotic metastasis in the vertebral body (blue arrow)."
+
+## step1-261227051516bafa-00
+- Osteolysis reflects an imbalance between bone formation by osteoblasts and bone resorption by osteoclasts. The Role of Autophagy and Mitophagy in Bone Metabolic Disorders (2020) <https://pubmed.ncbi.nlm.nih.gov/32792864/>
+- Image from rad1-261227011003d-012: Image: Mackel CE et al. (2016), CC BY, via PubMed Central (PMC4846392). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4846392>. Published caption: "Preoperative sagittal CTPreoperative sagittal CT demonstrating erosive, lytic changes of the T11 and T12 vertebrae with compression deformity of the T11 vertebra."
+
+## step1-26122705156039e1-05
+- A small sideways curve can load the vertebrae unevenly, which causes uneven growth and a curve that keeps getting worse during skeletal growth. Stokes IA. Mechanical modulation of spinal growth and progression of adolescent scoliosis <https://pubmed.ncbi.nlm.nih.gov/18401082/>
+- Image from rad1-26122621274b9-003: Image: Day G et al. (2008), CC BY, via PubMed Central (PMC2253511). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253511>. Published caption: "MRI T2-weighted Coronal Plane Image Idiopathic Scoliosis Patient #26. Schmorl's nodes on superior and inferior marker lines compared to normal discs at the adjacent levels."
+
+## step1-26122705156039e1-02
+- The brachial plexus supplies motor, sensory and sympathetic fibers to the upper limb and is typically formed by C5 to T1. PubMed: Neuroanatomy of the brachial plexus: normal and variant anatomy of its formation <https://pubmed.ncbi.nlm.nih.gov/20237781/>
+- Image from rad1-26122700592be-068: Image: Kodaira M et al. (2017), CC BY, via PubMed Central (PMC5607547). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5607547>. Published caption: "Magnetic resonance imaging of the brachial plexus. Maximum intensity projection imaging of short TI inversion recovery (STIR) (inversion time/repetition time/echo time = 160/2,838/69 ms) indicated enlargement and hyperintensity of bilateral brachial plexuses, predominantly on the left side (arrow: left side, arrowhead: right side)"
+
+## step1-26122705156039e1-10
+- Compression of the spinal cord above the lumbar level causes hyperreflexia, clonus and a Babinski sign. Degenerative Cervical Myelopathy: Recognition and Management <https://pubmed.ncbi.nlm.nih.gov/33320508/>
+- Image from rad1-2612261614554-033: Image: Wong V et al. (2022), CC BY, via PubMed Central (PMC8967071). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967071>. Published caption: "MRI showing loss of height at T6 vertebrae and cord compression (red arrow), demineralization (yellow arrow) at the T12 vertebrae, and diffuse mild spondylosis of the thoracic spine (blue arrows)."
+
+## step1-26122705156039e1-19
+- The spinal epidural space lies between the dura and the bony canal and holds fat, connective tissue and the internal vertebral venous plexus. StatPearls, Epidural Anesthesia <https://www.ncbi.nlm.nih.gov/books/NBK542219/>
+- Epidural abscesses favor the thoracic and lumbar canal, where the space is larger and holds more fat and the Batson venous plexus. <https://www.ncbi.nlm.nih.gov/books/NBK441890/>
+- Image from rad1-2612261826e3b-058: Image: Varikkodan I et al. (2021), CC BY, via PubMed Central (PMC8312997). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312997>. Published caption: "MRI showing C6/C7 infective spondylodiscitis (yellow arrow) with enhancing epidural soft tissue/phlegmon from C5 through C7 (black arrow) causing mild cervical cord compression."
+
+## step1-26122705156039e1-03
+- The leptomeninges are the arachnoid and the pia; the arachnoid covers vessels in the subarachnoid space and is reflected onto the cortex as the pia. Alcolado R et al. The cranial arachnoid and pia mater in man: anatomical and ultrastructural observations. 1988 <https://pubmed.ncbi.nlm.nih.gov/3374751/>
+- Image from rad1-2612270021d9c-065: Image: Eid AJ et al. (2015), CC BY, via PubMed Central (PMC4496644). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4496644>. Published caption: "Sagittal T1 postcontrast fat-suppressed image of the thoracic spine: linear leptomeningeal enhancement of the thoracic spinal cord and cauda equina nerve roots."
+
+## step1-26122705156039e1-16
+- In a review of acute pyogenic psoas abscess, 96% of 183 patients had a hip flexion deformity, and trying to extend the thigh was painful. PubMed: Hip flexion deformity secondary to acute pyogenic psoas abscess <https://pubmed.ncbi.nlm.nih.gov/3331188/>
+- Image from rad1-26122619297a9-098: Image: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Axial T2 scan showing erosion of anterior L4 vertebra and extending collection in the form a small abscess over the right paravertebral region within the right psoas muscle (arrow)."
+
+## step1-26122705156039e1-13
+- Kümmell disease is avascular necrosis of a vertebral body, with a compression deformity and a cleft in the vertebra after minor trauma. PubMed: Kummell disease <https://pubmed.ncbi.nlm.nih.gov/23814399/>
+- Image from rad1-2612262037211-015: Image: Ilangovan G et al. (2021), CC BY, via PubMed Central (PMC8553234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8553234>. Published caption: "Magnetic resonance image of the lumbosacral spine (sagittal T2-weighted image)A fluid cleft (arrow) below the superior endplates of L1 and L3, indicative of Kummell’s disease, is shown. L: lumbar."
+
+## step1-26122705156039e1-18
+- The alar ligaments limit axial rotation between the skull, atlas and axis. PubMed: Functional anatomy of the alar ligaments <https://pubmed.ncbi.nlm.nih.gov/3589810/>
+- Image from rad1-26122700136a0-086: Image: Demetrious J (2007), CC BY, via PubMed Central (PMC2253541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253541>. Published caption: "Axial T2 Weighted Image reveals hyperintense signal corresponding to Alar Ligament sprain disruption (White Arrow)."
+
+## step1-26122705156039e1-14
+- In a systematic review of pyogenic vertebral osteomyelitis, Staphylococcus aureus was the most commonly isolated organism. PubMed: Pyogenic vertebral osteomyelitis: a systematic review of clinical characteristics <https://pubmed.ncbi.nlm.nih.gov/18550153/>
+- Image from rad1-dx-057: Image: Beri A et al. (2008), CC BY, via PubMed Central (PMC2577102). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2577102>. Published caption: "MRI (STIR sequence) showing hyperintense signal from L5 and S1 vertebrae and the intervertebral disc suggestive of acute infective discitis."
+
+## step1-26122705156039e1-09
+- Mucopolysaccharidosis VI is a lysosomal storage disease in which arylsulfatase B deficiency lets dermatan sulfate build up. PubMed: Mucopolysaccharidosis VI (review) <https://pubmed.ncbi.nlm.nih.gov/20385007/>
+- Image from rad1-2612270110fdf-040: Image: Stepien KM et al. (2022), CC BY, via PubMed Central (PMC8935042). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935042>. Published caption: "Atlanto-axial instability in adult MPS VI adult MPS VI patient demonstrating atlanto-axial instability with hypoplasia of the dens (yellow arrow), reduction in spinal canal dimensions between posterior body of C2 and posterior arch of C (red arrow), exacerbated by GAG accumulation in the anterior spinal space (red asterix)."
+
+## step1-261227051593190b-02
+- A compression fracture is basically stress failure of the anterior column of the spine with an intact middle column. PubMed: Denis, Spinal instability as defined by the three-column spine concept <https://pubmed.ncbi.nlm.nih.gov/6478705/>
+- Image from rad1-261226215676c-028: Image: Cheng Y et al. (2022), CC BY, via PubMed Central (PMC9470857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9470857>. Published caption: "Plain radiograph showed the measurement of the anterior vertebral height (AVH) of the new fractured vertebral body, the posterior vertebral height (PVH1) of the adjacent cranial vertebral body, and the posterior vertebral height (PVH2) of the adjacent caudal vertebral body."
+
+## step1-261227051593190b-06
+- Caudal regression syndrome (sacral agenesis) is attributed to abnormal development of the caudal mesoderm. Porsch RM, Sacral agenesis: a pilot whole exome sequencing and copy number study, 2016 <https://pubmed.ncbi.nlm.nih.gov/28007035/>
+- Image from rad1-2612262356905-032: Image: Moritoki Y et al. (2012), CC BY, via PubMed Central (PMC3384936). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384936>. Published caption: "MRI showed the absence of the sacral bone under S2 and distal lumbar vertebrae (arrowhead). The level of the spinal cord terminus was situated as T-12 (arrow)."
+
+## step1-261227051593190b-09
+- Cervical fusion increases motion and intradiscal pressure at adjacent levels. Biomechanical study on the effect of cervical spine fusion on adjacent-level intradiscal pressure and segmental motion <https://pubmed.ncbi.nlm.nih.gov/12435970/>
+- Image from rad1-2612262155a7d-008: Image: Mahajan UV et al. (2021), CC BY, via PubMed Central (PMC8019583). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019583>. Published caption: "MRI of Cervical Spine. A mid-sagittal MRI T2 sequence of the cervical spine demonstrating multiple vertebral bodies that have auto-fused (white arrows.) Lying between these fused segments are multiple levels of disc bulges (blue arrows) causing significant cord signal change indicative of edema or myelomalacia (red arrows)."
+
+## step1-261227051593190b-03
+- Loss of the posterior restraint of the bony hook can let one vertebra move forward on the vertebra below. Hammerberg, New concepts on the pathogenesis and classification of spondylolisthesis, Spine 2005 <https://pubmed.ncbi.nlm.nih.gov/15767885/>
+- Image from rad1-2612261513248-043: Image: Zhou Q et al. (2021), CC BY, via PubMed Central (PMC8493756). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8493756>. Published caption: "Plain lateral radiographs for measuring local deformity sparameters of spondylolisthesis. SD: Slip degree; SL: Segment lordosis"
+
+## step1-261227051593190b-17
+- True synovial cysts of the spine hold watery fluid and are lined by synovial cells, unlike ganglion cysts, which have no lining. PubMed: Synovial excrescences and cysts of the spine: clinicopathological features <https://pubmed.ncbi.nlm.nih.gov/15074582/>
+- Image from rad1-26122617256b0-069: Image: Chaturvedi A et al. (2009), CC BY, via PubMed Central (PMC2747413). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747413>. Published caption: "Axial T2W MRI image at L3–4 shows a left facet synovial cyst (arrow)."
+
+## step1-261227051593190b-10
+- Drop metastases can arise when tumor cells of a brain tumor seed the cerebrospinal fluid and settle along the spine. Albert G et al. Intracranial glioblastoma with drop metastases to the spine after stereotactic biopsy <https://pubmed.ncbi.nlm.nih.gov/23804229/>
+- Image from rad1-2612261620373-081: Image: Lopez O et al. (2022), CC BY, via PubMed Central (PMC8884465). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884465>. Published caption: "Numerous intradural drop metastases causing severe spinal canal stenosis with compression of the distal spinal cord and cauda equina nerve roots."
+
+## step1-261227051593190b-00
+- A small sideways curve can load the vertebrae unevenly, which causes uneven growth and a curve that keeps getting worse during skeletal growth. Stokes IA. Mechanical modulation of spinal growth and progression of adolescent scoliosis <https://pubmed.ncbi.nlm.nih.gov/18401082/>
+- Image from rad1-261226215676c-063: Image: Alyasin S et al. (2015), CC BY, via PubMed Central (PMC4427779). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427779>. Published caption: "Flat upright X-ray that shows normal chest and scoliosis in thoracolumbar region."
+
+## step1-261227051593190b-16
+- Without vitamin B12 as a coenzyme, by-products build up and enter lipid metabolism, which leads to abnormal myelin and subacute combined degeneration. Recreational Nitrous Oxide-Induced Subacute Combined Degeneration of the Spinal Cord (2021) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8653952/>
+- Image from rad1-26122700481b8-059: Image: Porruvecchio E et al. (2022), CC BY, via PubMed Central (PMC8776518). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776518>. Published caption: "Axial MRI T2-weighted image showing abnormal bilateral high T2 cord signal in the dorsal columns over a relatively long length. The location of the signal abnormality and the length of the cord involvement are consistent with subacute combined degeneration of the cord (blue solid arrows)."
+
+## step1-261227051593190b-01
+- The atlantoaxial joint allows about 50% of the rotation of the cervical spine. C1-C2 Rotatory Subluxation in Adults: A Narrative Review, Diagnostics <https://pubmed.ncbi.nlm.nih.gov/35885520/>
+- Image from rad1-2612262246b51-051: Image: Hasegawa A et al. (2015), CC BY, via PubMed Central (PMC4458293). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458293>. Published caption: "Lateral view of the cervical radiograph showing atlantoaxial subluxation in the flexion position."
+
+## step1-261227051593190b-12
+- Epithelioid cell granulomas, often with necrosis and Langhans giant cells, are the most common histologic finding in spinal tuberculosis, seen in about 90%. Garg RK, Somvanshi DS. Spinal tuberculosis: A review <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184481/>
+- Image from rad1-26122616178d9-075: Image: Zhang T et al. (2016), CC BY, via PubMed Central (PMC4736612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736612>. Published caption: "Preoperative magnetic resonance image of a 43 year old male patient with lumbosacral tuberculosis"
+
+## step1-261227051593190b-04
+- A bulging lesion beside an aortic aneurysm can erode the neighboring vertebral bodies through its pulsating pressure. PubMed: Thoracic vertebral body erosion due to a perianeurysmal outpouching lesion <https://pubmed.ncbi.nlm.nih.gov/39773210/>
+- Image from rad1-2612261616ac3-030: Image: Sumrein HB et al. (2018), CC BY, via PubMed Central (PMC6159111). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159111>. Published caption: "Sagittal MRI STIR showing communication of aneurysmal sac with L4/5 disc (arrow) with endplate destruction. STIR, short tau inversion-recovery."
+
+## step1-261227051570616c-11
+- In tethered cord syndrome, an inelastic structure that fastens the lower end of the spinal cord puts traction on the lumbosacral cord. Pathophysiology of tethered cord syndrome and other complex factors (2004) <https://pubmed.ncbi.nlm.nih.gov/15494111/>
+- Image from rad1-26122701487e4-019: Image: Morimoto T et al. (2015), CC BY, via PubMed Central (PMC4337180). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4337180>. Published caption: "Sagittal T2-weighted magnetic resonance imaging showed a tethering cord with a fatty filum terminale (white arrow)."
+
+## step1-261227051570616c-09
+- The nucleus pulposus is a highly hydrated, proteoglycan-rich tissue that forms the inner part of the intervertebral disc. Merceron C et al., Loss of HIF-1alpha in the notochord results in cell death and complete disappearance of the nucleus pulposus <https://pubmed.ncbi.nlm.nih.gov/25338007/>
+- Image from rad1-2612270042b20-011: Image: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6122642). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6122642>. Published caption: "Magnetic resonance image of disc prolapse (sagittal view)Large L4-L5, L5-S1 disc bulges"
+
+## step1-261227051570616c-10
+- Lumbar spinal canal stenosis is associated with fibrosis, a lower elastin-to-collagen ratio and hypertrophy of the ligamentum flavum. Shemesh S et al., Diabetes mellitus is associated with increased elastin fiber loss in ligamentum flavum <https://pubmed.ncbi.nlm.nih.gov/28980077/>
+- Image from rad1-2612262125a3b-026: Image: Jacobson RE et al. (2017), CC BY, via PubMed Central (PMC5388364). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5388364>. Published caption: "MRI of lumbar spine with L4-5 stenosis. T. 2 sagittal MRI of L4-5 stenosis secondary to hypertrophied yellow ligament posteriorly (dashed white arrows) and minimal grade I L4-5 anterolisthesis with disc protrusion posteriorly (solid white arrow). Note that on T2 MRI, bone is a gray color and soft tissue, ligament, and disc annulus are darker.MRI: Magnetic resonance imaging."
+
+## step1-261227051570616c-00
+- Biopsy of a schwannoma can show palisading spindle cells forming Verocay bodies, with positive S-100 staining. Udyaver S et al., Intraocular schwannoma with extrascleral extension <https://pubmed.ncbi.nlm.nih.gov/32345045/>
+- Image from rad1-2612262220634-047: Image: Ahmed G et al. (2021), CC BY, via PubMed Central (PMC7946570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946570>. Published caption: "Axial T1 post-gadolinium MRI image at the T1 vertebral level.Note the homogenously enhancing intradural lesion (red arrow) in the right posterolateral aspect of the spinal cord. The lesion exhibits both intramedullary and extramedullary components, which are rarely reported in schwannomas."
+
+## step1-261227051570616c-04
+- Osteolysis reflects an imbalance between bone formation by osteoblasts and bone resorption by osteoclasts. The Role of Autophagy and Mitophagy in Bone Metabolic Disorders (2020) <https://pubmed.ncbi.nlm.nih.gov/32792864/>
+- Image from rad1-26122700546c0-051: Image: Wang CY et al. (2013), CC BY, via PubMed Central (PMC3835315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835315>. Published caption: "Magnetic resonance imaging showing the 12th thoracic vertebra with bony destruction."
+
+## step1-261227051570616c-03
+- A plasmacytoma of bone can show a diffuse proliferation of plasma cells with eccentric nuclei and a perinuclear halo. Okuno et al., Epstein-Barr virus-positive plasmacytoma in an immunocompetent female <https://pmc.ncbi.nlm.nih.gov/articles/PMC11528257>
+- Image from rad1-261226215690a-028: Image: Wert J et al. (2021), CC BY, via PubMed Central (PMC8216312). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216312>. Published caption: "Plasmacytoma with spinal cord compression. Sagittal view of thoracic spine via T2 MRI. Red arrow indicating large plasmacytoma at the level of T7-T8. Yellow arrow indicating lack of contrast indicating cord compression as a result of the plasmacytoma"
+
+## step1-261227051570616c-13
+- Tissue from an abscess inside the spinal cord can show softened cord tissue (myelomalacia) with a rim of neutrophils. Mereuta et al., Cervico-dorsal intramedullary spinal cord abscess <https://pmc.ncbi.nlm.nih.gov/articles/PMC10143747>
+- Neutrophils are a major component of Staphylococcus aureus abscesses and can damage host tissue. <https://pubmed.ncbi.nlm.nih.gov/25749135/>
+- Image from rad1-2612262224c4e-096: Image: Vo DT et al. (2016), CC BY, via PubMed Central (PMC5069864). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069864>. Published caption: "Magnetic resonance imaging scan of the cervical spinal cord of the intramedullary abscess upon admission. This sagittal T2-weighted image shows an expansile intramedullary area of increased T2 signaling present in the spinal cord from C2 to C5"
+
+## step1-26122705151dec24-18
+- The conus medullaris regularly ascends during fetal life, and most fetuses reach the normal adult range by 33 weeks. Arthurs OJ et al., Normal ascent of the conus medullaris: a post-mortem foetal MRI study <https://pubmed.ncbi.nlm.nih.gov/23211127/>
+- Image from rad1-2612270048fb6-015: Image: Ahmed S et al. (2017), CC BY, via PubMed Central (PMC5493835). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493835>. Published caption: "MRI Lumbosacral spine (Extradural fat component at 3rd to 5th lumbar vertebra with low lying conus at 4th lumbar vertebra"
+
+## step1-26122705151dec24-06
+- Forward slip of a vertebra is normally resisted by the posterior facets, the intact neural arch and pedicle, and the intervertebral disc. Evaluation and conservative management of spondylolisthesis (1993) <https://pubmed.ncbi.nlm.nih.gov/24573137/>
+- Image from rad1-dx-035: Image: Rodgers WB et al. (2012), CC BY, via PubMed Central (PMC3483667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483667>. Published caption: "MRI scan showing spinal stenosis and spondylolisthesis."
+
+## step1-26122705151dec24-19
+- A butterfly vertebra results when the two lateral chondrification centers of a vertebral body fail to fuse in the embryo. Katsuura Y et al. Butterfly Vertebrae: A Systematic Review of the Literature and Analysis <https://pmc.ncbi.nlm.nih.gov/articles/PMC6693069/>
+- Image from rad1-26122621588e7-017: Image: D'Amico A et al. (2022), CC BY, via PubMed Central (PMC8722249). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8722249>. Published caption: "Spine malformations in a 35-year-old male with ALGS. Coronal turbo spin echo T2 weighted image depicts severe vertebral dysmorphism, consisting of C5 and C6 fusion (segmentation anomaly) and typical median split of the vertebral body (butterfly vertebra) (white arrows). ALGS, alagille syndrome"
+
+## step1-26122705151dec24-17
+- Loss of CSF volume lowers the buoyancy of the brain, which can sag and stretch the meninges, causing a headache that is worse upright. Spontaneous Intracranial Hypotension: A Review of Neuroimaging and Current Concepts <https://pmc.ncbi.nlm.nih.gov/articles/PMC10723964/>
+- Image from rad1-26122701102e7-049: Image: Cohen PR et al. (2022), CC BY, via PubMed Central (PMC9217665). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217665>. Published caption: "Axial view of magnetic resonance imaging showing the cerebrospinal fluid leak. Twelve days after surgery, a magnetic resonance imaging of the lumber back of a 58-year-old man was performed on a 1.5 Tesla scanner, with axial T1-weighted and T2-weighted imaging. The axial view, at the level of the fourth lumbar vertebrae, demonstrates the vertebral body (white stars) and bilateral psoas muscles (labeled PM). Subcutaneous fat (labeled SF) can be seen. In addition, two collections of cerebrospinal fluid (black stars) are present in the soft tissue of the back; a tract (white arrow), extends from one of the soft tissue collections of cerebrospinal fluid to the surface of the skin surface."
+
+## step1-26122705151dec24-10
+- The spinal epidural space lies between the dura and the bony canal and holds fat, connective tissue and the internal vertebral venous plexus. StatPearls, Epidural Anesthesia <https://www.ncbi.nlm.nih.gov/books/NBK542219/>
+- Epidural abscesses favor the thoracic and lumbar canal, where the space is larger and holds more fat and the Batson venous plexus. <https://www.ncbi.nlm.nih.gov/books/NBK441890/>
+- Image from rad1-2612261915812-055: Image: Egídio de Sousa I et al. (2021), CC BY, via PubMed Central (PMC8159304). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159304>. Published caption: "Sagittal T1 MRI revealing hypointense epidural and prevertebral abscesses."
+
+## step1-26122705151dec24-13
+- Spinal pseudomeningoceles are extradural collections of cerebrospinal fluid that follow a breach in the dural-arachnoid layer, most often after surgery. Couture D and Branch CL, Spinal pseudomeningoceles and cerebrospinal fluid fistulas <https://pubmed.ncbi.nlm.nih.gov/15305842/>
+- Image from rad1-2612262143ed4-026: Image: Weng YJ et al. (2010), CC BY, via PubMed Central (PMC2848136). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848136>. Published caption: "A giant pseudomeningocele noted after surgery for C5-C6 recurrent disk herniation. A 53-year-old male underwent cervical laminectomy and discectomy for C5--C6 recurrent disk herniation. After surgery, a giant cervical pseudomeningocele (length, 11 cm; width, 5 cm; depth, 5 cm) was noted on T2-weighted MRI."
+
+## step1-26122705151dec24-01
+- Scoliosis reduces thoracic volume, and correcting the curve increases thoracic volume and total lung capacity in adolescents with severe restriction. Ledonio et al., J Orthop Res 2017 <https://pubmed.ncbi.nlm.nih.gov/27208463/>
+- Image from rad1-26122621262b3-025: Image: Armstrong A et al. (2013), CC BY, via PubMed Central (PMC3755417). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3755417>. Published caption: "Coronal Thoracic Spine MRI image, T2W. Abnormal high signal in T5 and T8 vertebral bodies with right atypical thoracic scoliosis."
+
+## step1-26122705151dec24-16
+- Gliomas, which include astrocytomas, arise from glial cells or their progenitors. van Bodegraven EJ et al., Importance of GFAP isoform-specific analyses in astrocytoma <https://pubmed.ncbi.nlm.nih.gov/30667110/>
+- Image from rad1-2612262126cee-095: Image: Hersh AM et al. (2022), CC BY, via PubMed Central (PMC9485889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9485889>. Published caption: "Sagittal T2-weighted MRI of pediatric patient with an intramedullary mass extending from C4-T3. Increased T2 signal is seen both cranially and caudally to the tumor. The lesion appears enhancing, although several areas of central non-enhancement consistent with necrosis are visible. Pathology was consistent with a Grade 2 astrocytoma."
+
+## step1-26122705158a6d1b-09
+- In tethered cord syndrome, an inelastic structure that fastens the lower end of the spinal cord puts traction on the lumbosacral cord. Pathophysiology of tethered cord syndrome and other complex factors (2004) <https://pubmed.ncbi.nlm.nih.gov/15494111/>
+- Image from rad1-2612262003b9f-024: Image: Kato T et al. (2021), CC BY, via PubMed Central (PMC7890608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7890608>. Published caption: "Magnetic resonance imaging of the synsacrum during the first visit. Sagittal T2-weighted image showing tethered spinal cord syndrome and syringomyelia (arrowheads)"
+
+## step1-26122705158a6d1b-08
+- Biallelic inactivation of the VHL tumor suppressor gene on chromosome 3p is involved in both sporadic and inherited hemangioblastomas. Glasker S et al., Reconsideration of biallelic inactivation of the VHL tumour suppressor gene in hemangioblastomas <https://pubmed.ncbi.nlm.nih.gov/11309459/>
+- Image from rad1-261226201373d-021: Image: Apaydin M et al. (2010), CC BY, via PubMed Central (PMC3423690). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423690>. Published caption: "Sagittal T1 post-contrast MR image shows cerebellar haemangioblastoma in the foremen magnum with spinal haemangioblastomas."
+
+## step1-26122705158a6d1b-01
+- A compression fracture is a stress failure of the anterior column of the spine with an intact middle column. Denis F, Spinal instability as defined by the three-column spine concept <https://pubmed.ncbi.nlm.nih.gov/6478705/>
+- Image from rad1-26122621264f7-039: Image: Wu W et al. (2022), CC BY, via PubMed Central (PMC9316733). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316733>. Published caption: "Measurement of vertebral compression ratio is done using the following formula: B/[(A + C)/2]. A Anterior vertebral height of upper vertebra, B anterior vertebral height of fracture level, C anterior vertebral height of lower vertebra"
+
+## step1-26122705158a6d1b-18
+- Hexokinase phosphorylates FDG to FDG-6-phosphate, which cannot be metabolized further and stays trapped in the cell. Fludeoxyglucose (18F), StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK557653/>
+- Image from rad1-2612262135cc8-045: Image: Kapoor N et al. (2014), CC BY, via PubMed Central (PMC4110079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110079>. Published caption: "29 year old male with unusually aggressive extraskeletal myxoid chondrosarcoma presenting in the calf. Axial FDG-PET/CT demonstrating significant FDG uptake (SUVmax 7.4) in bone metastasis in a patient with high density tumor burden."
+
+## step1-26122705158a6d1b-06
+- Lumbar spinal stenosis is almost always associated with neurogenic claudication, pain that is worse with standing or walking and relieved by lumbar flexion or sitting. Deer T, Minimally invasive lumbar decompression for the treatment of spinal stenosis <https://pubmed.ncbi.nlm.nih.gov/24645862/>
+- Image from rad1-26122617256b0-049: Image: Koakutsu T et al. (2012), CC BY, via PubMed Central (PMC3282246). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3282246>. Published caption: "MR images of the lumbar spine revealed spinal canal stenosis at L4/5 (T2-weighted image, sagittal section)."
+
+## step1-26122705158a6d1b-04
+- Herniation of the cerebellar tonsils through the foramen magnum can obstruct the flow of cerebrospinal fluid and compress the brainstem. Piscopo A et al. Chiari malformation type I resulting in acute respiratory failure: illustrative case. 2023 <https://pubmed.ncbi.nlm.nih.gov/38109716/>
+- Image from rad1-261226215690a-023: Image: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "Saggital T2 W image shows herniation of cerebellar tonsil(curved arrow in a) into the cervical canal (10mm) with syringomyelia (straight arrow)involving whole of spinal cord in a case of Chiari I with holochord syrinx in an 8 year child"
+
+## step1-26122705158a6d1b-12
+- A syrinx first compresses spinothalamic fibers crossing in the anterior white commissure, which removes pain and temperature sense but spares touch and vibration. StatPearls: Syringomyelia <https://www.statpearls.com/articlelibrary/viewarticle/29827>
+- Image from rad1-2612270049603-076: Image: Demetrious J (2007), CC BY, via PubMed Central (PMC2253541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253541>. Published caption: "T2 Weighted Image: Syrinx extending from C2-C7 (Large White Arrow)."

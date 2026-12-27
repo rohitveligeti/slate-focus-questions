@@ -1,67 +1,93 @@
 {
  "run": "261227051524c21d",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-261226232471b-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-095": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-077": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-072": {
-   "status": "claimed"
-  },
   "rad1-2612262155a7d-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-032": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "general sinusitis, no further detail in caption"
   },
   "rad1-2612270148474-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sinus opacity, caption gives no cause"
   },
   "rad1-2612262242a77-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sinus opacity, caption gives no cause"
   },
   "rad1-2612261620373-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not named in caption"
   },
   "rad1-2612261621f7b-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Neutrophils gather and damage tissue; Opacified right maxillary sinus can equally be read as sinusitis (neutrophils); image alone does not separate metastasis from primary tumor or inflammation"
+  },
+  "rad1-2612270054d22-095": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Detecting odors; Lesion sits at the frontoethmoid junction just in front of the cribriform plate, so loss of smell is also defensible"
+  },
+  "rad1-2612262003b9f-008": {
+   "status": "failed",
+   "note": "The scan shows a metal pin or device entering the anterior mandible, which does not fit a stem of one month of symptoms, and the intended finding is unclear.; The caption says only that there is a hooked foreign body on maxillofacial CT and gives no site; the key (lower lip sensation) and explanation rest entirely on a front-of-lower-jaw location that the caption does not state."
+  },
+  "rad1-2612261621f7b-097": {
+   "status": "failed",
+   "note": "tester chose Cancer cells come from another organ; A rim-enhancing low-density neck mass could be a necrotic nodal metastasis or an abscess, and the stem gives nothing to separate them; text alone: right at 28% and 32%"
+  },
+  "rad1-26122616178d9-009": {
+   "status": "used",
+   "question": "step1-261227051524c21d-10",
+   "fact": "salivary-duct-stone-44e954"
+  },
+  "rad1-26122616178d9-008": {
+   "status": "used",
+   "question": "step1-261227051524c21d-15",
+   "fact": "dislocated-eye-lens-600472"
+  },
+  "rad1-2612270148fb2-011": {
+   "status": "used",
+   "question": "step1-261227051524c21d-04",
+   "fact": "concha-bullosa-of-the-inferior-turbinate-43db37"
+  },
+  "rad1-2612261625c75-039": {
+   "status": "used",
+   "question": "step1-261227051524c21d-11",
+   "fact": "sinus-osteoma-cbce5f"
+  },
+  "rad1-261226232471b-029": {
+   "status": "used",
+   "question": "step1-261227051524c21d-00",
+   "fact": "opening-between-the-mouth-and-the-maxill-91ea3f"
+  },
+  "rad1-261227011003d-077": {
+   "status": "used",
+   "question": "step1-261227051524c21d-09",
+   "fact": "thickened-eye-muscles-d05343"
+  },
+  "rad1-26122700286f3-066": {
+   "status": "used",
+   "question": "step1-261227051524c21d-03",
+   "fact": "calcified-packing-left-in-the-nose-dfaba9"
+  },
+  "rad1-2612270049603-053": {
+   "status": "used",
+   "question": "step1-261227051524c21d-06",
+   "fact": "missing-left-thyroid-lobe-e802f6"
+  },
+  "rad1-2612262355a03-028": {
+   "status": "used",
+   "question": "step1-261227051524c21d-05",
+   "fact": "anophthalmia-of-one-eye-4e7cdf"
+  },
+  "rad1-2612262157ca5-083": {
+   "status": "used",
+   "question": "step1-261227051524c21d-01",
+   "fact": "ludwig-angina-b39fc7"
   }
  }
 }

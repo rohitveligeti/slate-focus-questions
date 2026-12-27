@@ -1,67 +1,69 @@
 {
  "run": "261227051516b657",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
   "rad1-2612262319dac-063": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-080": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-062": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-086": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption only says aggressive lesion, no tumor type"
   },
   "rad1-261226201373d-002": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%"
+  },
+  "rad1-2612270002330-021": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612261530834-089": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; The skyline knee view shows only subtle degenerative change, and the stem says leg pain, so the intended finding is not clearly supported by the image"
+  },
+  "rad1-2612261525fd4-003": {
+   "status": "used",
+   "question": "step1-261227051516b657-08",
+   "fact": "neurocysticercosis-d659fa"
+  },
+  "rad1-261226161402e-059": {
+   "status": "used",
+   "question": "step1-261227051516b657-01",
+   "fact": "rheumatoid-arthritis-f08b8b"
+  },
+  "rad1-26122619297a9-005": {
+   "status": "used",
+   "question": "step1-261227051516b657-15",
+   "fact": "fractures-of-the-tibia-and-fibula-53c8ae"
+  },
+  "rad1-261226182996d-009": {
+   "status": "used",
+   "question": "step1-261227051516b657-13",
+   "fact": "atypical-femoral-fracture-2aac38"
+  },
+  "rad1-2612261616ac3-050": {
+   "status": "used",
+   "question": "step1-261227051516b657-09",
+   "fact": "bone-metastasis-in-the-humerus-7bf2f0"
   },
   "rad1-2612270148d27-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051516b657-17",
+   "fact": "bone-destruction-of-the-right-ischium-f18c8d"
+  },
+  "rad1-26122621565ef-072": {
+   "status": "used",
+   "question": "step1-261227051516b657-07",
+   "fact": "uric-acid-crystals-on-the-knee-cartilage-be201e"
+  },
+  "rad1-2612262337178-037": {
+   "status": "used",
+   "question": "step1-261227051516b657-10",
+   "fact": "fusion-of-the-radius-to-the-humerus-7c8efa"
   },
   "rad1-261226232471b-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-047": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051516b657-18",
+   "fact": "aseptic-loosening-of-a-hip-replacement-e4db64"
   }
  }
 }

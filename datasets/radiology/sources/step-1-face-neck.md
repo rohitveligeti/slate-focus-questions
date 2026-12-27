@@ -1510,3 +1510,131 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270502552281-11
 - The retropharyngeal space descends to the posterior mediastinum, to about the level of the tracheal bifurcation. StatPearls, Retropharyngeal Abscess <https://www.statpearls.com/point-of-care/28484>
 - Image from rad1-2612270021c89-035: Image: Bolvardi E et al. (2014), CC BY, via PubMed Central (PMC4054972). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4054972>. Published caption: "Neck X-ray, lateral view; free air is indicated by arrows."
+
+## step1-2612270515cd5459-06
+- Air that enters the fascial planes of the neck can extend down into the mediastinum and cause pneumomediastinum. Ozenbas and Aydin, Pneumomediastinum following an endodontic procedure <https://pubmed.ncbi.nlm.nih.gov/40336404/>
+- Image from rad1-2612270110410-003: Image: Russell CR et al. (2022), CC BY, via PubMed Central (PMC9066593). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9066593>. Published caption: "Computerized tomography of the neck showing pneumomediastinum with subcutaneous gas throughout the neck soft tissue (red arrows)"
+
+## step1-2612270515cd5459-17
+- In the neck, both recurrent laryngeal nerves ascend in the tracheoesophageal groove, next to the esophagus and trachea. StatPearls, recurrent laryngeal nerve anatomy <https://www.statpearls.com/point-of-care/21480>
+- Image from rad1-2612261621f7b-095: Image: Piciu D et al. (2013), CC BY, via PubMed Central (PMC3751033). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3751033>. Published caption: "Pre-operative computed tomography of non- functional parathyroid carcinoma (arrowhead) displacing the trachea and the jugular vein, in the right anterior cervical area."
+
+## step1-2612270515cd5459-04
+- The facial nerve enters the parotid gland and divides there into the trunks that give rise to its five branches to the face. Facial Nerve Anatomy and Clinical Applications (StatPearls) <https://www.statpearls.com/point-of-care/49275>
+- Image from rad1-2612270025f03-035: Image: Komagamine J et al. (2022), CC BY, via PubMed Central (PMC8860495). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860495>. Published caption: "Contrast-enhanced computed tomography (CT) of the neck showing asymmetrical swelling and enhancement of the left parotid gland (arrows)."
+
+## step1-2612270515cd5459-01
+- Osteomas are benign, slow-growing tumors made of mature lamellar bone, and they often involve the paranasal sinuses. Arora 2023, hyoid osteoma report <https://pubmed.ncbi.nlm.nih.gov/37974889/>
+- Image from rad1-2612261620821-024: Image: Gima E et al. (2022), CC BY, via PubMed Central (PMC9508323). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508323>. Published caption: "Axial view of the patient’s CT PNSThe osteoma is indicated by the green arrow.CT: computed tomography; PNS: paranasal sinus"
+
+## step1-2612270515cd5459-13
+- Infection from the ethmoid sinuses is a likely cause of orbital cellulitis, because of the thin medial wall and valveless veins between the two. Yadalla et al., Bacterial orbital cellulitis: a review, 2023 <https://pubmed.ncbi.nlm.nih.gov/37417106/>
+- Image from rad1-26122621254a9-044: Image: Dankbaar JW et al. (2015), CC BY, via PubMed Central (PMC4569601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569601>. Published caption: "Orbital cellulitis: Axial ce. CT image in a soft tissue window showing opacification of the left ethmoid sinuses (E), infiltration and thickening of the eyelid (short white arrow) indicative of preseptal cellulitis, and infiltration of the postseptal/orbital fat (long white arrow) adjacent to the lamina papyracea (black arrow) indicative of orbital cellulitis and possibly early subperiosteal abscess"
+
+## step1-2612270515cd5459-07
+- The frontal sinus is supplied by the supraorbital nerve, a branch of the ophthalmic division of the trigeminal nerve. StatPearls: Anatomy, Head and Neck, Nose Sinuses <https://www.ncbi.nlm.nih.gov/books/NBK513272/>
+- Image from rad1-261227014824b-001: Image: Michali MC et al. (2021), CC BY, via PubMed Central (PMC8454594). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454594>. Published caption: "CT showing opacified right frontal sinus."
+
+## step1-2612270515cd5459-10
+- Lymph vessels drain the oral region to the submandibular nodes, a well described site of oral cancer metastasis. Abe 2003, lymph vessels of the submandibular nodes <https://pubmed.ncbi.nlm.nih.gov/12478545/>
+- Image from rad1-2612262020e1a-069: Image: Jerjes W et al. (2010), CC BY, via PubMed Central (PMC2882907). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882907>. Published caption: "Recurrence and locoregional spread-bilateral cervical lymphadenopathy of an oral cancer patient."
+
+## step1-2612270515cd5459-18
+- Fractures of the orbital floor and inferior orbital rim often cause loss of feeling in the area of the infraorbital nerve. Homer 2019, infraorbital hypesthesia after orbital fractures <https://pubmed.ncbi.nlm.nih.gov/29975327/>
+- Image from rad1-2612262037211-083: Image: Harish KM et al. (2019), CC BY, via PubMed Central (PMC6411341). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6411341>. Published caption: "Coronal computed tomography view demonstrating fracture at the infraorbital rim"
+
+## step1-2612270515cd5459-02
+- Loss of the medial rectus muscle markedly limits adduction of the eye. Elkamshoushy et al., Vertical muscle transposition for iatrogenic lost medial rectus <https://pubmed.ncbi.nlm.nih.gov/27128148/>
+- Image from rad1-2612270004f09-062: Image: Passi N et al. (2022), CC BY, via PubMed Central (PMC8906162). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906162>. Published caption: "NCCT PNS (coronal section) showing bony dehiscence (arrowhead), intraorbital soft tissue component (star) reaching up to the medial rectus (arrow) with loss of fat planes with it. NCCT, non-contrast CT; PNS, paranasal sinus."
+
+## step1-2612270515cd5459-14
+- In Eagle syndrome, an elongated styloid process or calcified stylohyoid ligament can press on the glossopharyngeal nerve. Battling the Eagle's sharp beak, Eagle syndrome; a case report <https://pubmed.ncbi.nlm.nih.gov/37132010/>
+- Image from rad1-2612270033928-065: Image: Alobaidi HA et al. (2022), CC BY, via PubMed Central (PMC8829662). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829662>. Published caption: "The CT image shows a prominent styloid process (arrows) in close proximity to vascular structures. CT: computed tomography"
+
+## step1-2612270515cd5459-00
+- Fluid under the choroid can stretch the posterior ciliary arteries until they rupture, which causes suprachoroidal hemorrhage. Wolter 1988, ciliochoroidal effusion before suprachoroidal hemorrhage <https://pubmed.ncbi.nlm.nih.gov/3399262/>
+- Image from rad1-26122621274b9-029: Image: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Axial CT acquisition reconstructed with a soft tissue algorithm of a choroidal detachment with choroidal hemorrhage, visible as hyperdense lentiform component on CT (white arrows), that diverges approaching to the optic disc (compared to the retinal detachment that converges to the optic disc)"
+
+## step1-2612270515cd5459-09
+- The semicircular canals sense angular acceleration to detect head rotation. Fetter 2007, vestibulo-ocular reflex <https://pubmed.ncbi.nlm.nih.gov/17314478/>
+- Image from rad1-2612270045296-066: Image: Sarna B et al. (2020), CC BY, via PubMed Central (PMC7522398). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522398>. Published caption: "Coronal CT of temporal bone showing extensive air in the cochlea, superior canal, horizontal canal, and vestibule (arrows)."
+
+## step1-2612270515cd5459-19
+- Blockage in the nasal cavity can cause conductive loss of smell, with reduced air flow in the olfactory cleft. Asama 2022, conductive olfactory dysfunction <https://pubmed.ncbi.nlm.nih.gov/35020767/>
+- Image from rad1-2612261620821-045: Image: Kelesidis T et al. (2010), CC BY, via PubMed Central (PMC2882928). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882928>. Published caption: "Coronal view of the intra-nasal foreign body."
+
+## step1-26122705152b0124-04
+- The lacrimal gland has mixed serous and mucinous acini, and serous acini predominate and secrete the watery part of tears. StatPearls, Anatomy, Head and Neck: Eye Lacrimal Gland <https://www.ncbi.nlm.nih.gov/books/NBK532914/>
+- Image from rad1-26122701049c3-048: Image: Cagini C et al. (2014), CC BY, via PubMed Central (PMC4275749). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4275749>. Published caption: "Coronal T1-weighted magnetic resonance imaging scan. Contrast agent was injected with fat suppression mode on. Peri-bulbar inflammation is more evident at the left lacrimal gland (red arrow)."
+
+## step1-26122705152b0124-07
+- Signs of an orbital tumor include proptosis, double vision and restricted movement of the extraocular muscles. Ulloa 1999, orbital fibrous histiocytoma <https://pubmed.ncbi.nlm.nih.gov/10457702/>
+- Image from rad1-26122616158d9-044: Image: Gassner HG et al. (2015), CC BY, via PubMed Central (PMC4940979). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4940979>. Published caption: "Retroorbital tumor of neuro-ectodermal origin. This 66-year-old patient presented with progredient diplopia and exophthalmos."
+
+## step1-26122705152b0124-06
+- Retinoblastoma is mainly driven by inactivation of both copies of the RB1 tumor suppressor gene in the developing retina. Toumasis 2027, retinoblastoma review <https://pubmed.ncbi.nlm.nih.gov/42982077/>
+- Image from rad1-2612262041548-071: Image: Aerts I et al. (2006), CC BY, via PubMed Central (PMC1586012). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1586012>. Published caption: "MRI pattern of retinoblastoma with optic nerve involvement (sagittal enhanced T1-weighted sequence)."
+
+## step1-26122705152b0124-19
+- The supraorbital nerve runs against the frontal bone, and injury to it reduces or removes sensation in the area it supplies. Ha 2024, supraorbital nerve patterns <https://pubmed.ncbi.nlm.nih.gov/37389650/>
+- Image from rad1-2612270122d52-070: Image: Hitt N et al. (2022), CC BY, via PubMed Central (PMC9187141). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187141>. Published caption: "Brain MRI T1/FLAIRComplete opacification of the frontal sinus with disruption of the anterior cortex of the frontal sinus and protuberance of the opacification within the frontal sinus into the subgaleal soft tissues (arrow). No evidence of secondary intracranial involvement."
+
+## step1-26122705152b0124-16
+- The preseptal form of cellulitis lies in front of the orbital septum, and the retroseptal form lies behind it. Mouriaux 2012, orbital cellulitis <https://pubmed.ncbi.nlm.nih.gov/22221713/>
+- Image from rad1-26122621262b3-024: Image: Jyani R et al. (2020), CC BY, via PubMed Central (PMC7485920). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485920>. Published caption: "Preseptal cellulitis with abscess: axial post gadolinium T1WI shows diffuse enhancement in the preseptal space with a small peripherally enhancing area medially (arrow), indicative of preseptal abscess. T. 1WI - T1-weighted image"
+
+## step1-26122705152b0124-14
+- Hair cells of the cochlea convert sound vibrations into electrical signals. Echoes of renewal: rebuilding the mammalian inner ear <https://pubmed.ncbi.nlm.nih.gov/42868226/>
+- Image from rad1-261227014814c-037: Image: Sennaroğlu L et al. (2017), CC BY, via PubMed Central (PMC5635626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635626>. Published caption: "A hypoplastic cochleovestibular nerve (CVN) entering common cavity (CC). Size of the facial nerve (FN) is much larger than the CVN."
+
+## step1-26122705152b0124-05
+- Optic vesicles fold inward to form the optic cup, and disrupted eye development in the embryo can cause anophthalmia. Fuhrmann 2010, eye morphogenesis and the optic vesicle <https://pubmed.ncbi.nlm.nih.gov/20959163/>
+- Image from rad1-26122700355ad-020: Image: Verma AS et al. (2007), CC BY, via PubMed Central (PMC2246098). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2246098>. Published caption: "T2-weighted MR scan of a patient with unilateral anophthalmia. Note the presence of amorphous tissue and structures resembling extraocular muscles within the anophthalmic right orbit. The right optic nerve/chiasm junction appears attenuated rather than absent suggesting possible residual optic nerve neural tissue."
+
+## step1-26122705152b0124-08
+- Muscles of mastication can undergo atrophy with replacement by fat, which MRI can show. Schellhas 1989, MR imaging of muscles of mastication <https://pubmed.ncbi.nlm.nih.gov/2773742/>
+- Image from rad1-2612270148d27-035: Image: Kämppi A et al. (2018), CC BY, via PubMed Central (PMC5930203). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5930203>. Published caption: "According to MRI scanning, the length of the condylar‐angulus measure asymmetry was 4 mm. Measurements were recorded from axial T1 weighted and coronal T2 weighted images. Muscle tissue replacement with fat tissue and atrophy of masticatory muscles were also seen in MRI scanning (red arrows)."
+
+## step1-26122705152b0124-17
+- The internal jugular vein is one of the great neck veins that drain the brain, and blocked flow can lead to clots in the cerebral veins. Singh 2024, venous drainage of the brain <https://pubmed.ncbi.nlm.nih.gov/38322186/>
+- Image from rad1-261227014824b-072: Image: Turan A et al. (2014), CC BY, via PubMed Central (PMC4241304). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241304>. Published caption: "Neck MRI with contrast showed internal jugular venous distention with a thickened enhancing wall and filling defects."
+
+## step1-261227051524c21d-10
+- Stones in the Wharton duct are made of calcium phosphate crystals such as hydroxyapatite and whitlockite. Teymoortash 2003, crystals of submandibular stones <https://pubmed.ncbi.nlm.nih.gov/12648561/>
+- Image from rad1-26122616178d9-009: Image: Thong HK et al. (2020), CC BY, via PubMed Central (PMC7813980). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813980>. Published caption: "CT scan of the neck (axial view) with a stone (white arrow) seen in the Wharton's duct"
+
+## step1-261227051524c21d-15
+- Zonular fibers center the lens in the eye, and fibrillin is the most abundant component of their microfibrils. Zinn's zonule (PubMed) <https://pubmed.ncbi.nlm.nih.gov/32980533/>
+- Image from rad1-26122616178d9-008: Image: Ibramsah AB et al. (2021), CC BY, via PubMed Central (PMC8714046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714046>. Published caption: "Axial cut of CT scan shows right globe rupture with posteriorly dislocated crystalline lens (red arrow)."
+
+## step1-261227051524c21d-04
+- Concha bullosa is pneumatization of a nasal turbinate, with air cells inside it, and is rare in the inferior turbinate. Alkhaldi, Concha Bullosa of the Inferior Turbinate: Report of Two Cases <https://pubmed.ncbi.nlm.nih.gov/34262817/>
+- Image from rad1-2612270148fb2-011: Image: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8259893). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259893>. Published caption: "CT image of patient 1 (axial view)Axial view demonstrates CB of the left inferior turbinate (white arrow)CB: Concha Bullosa"
+
+## step1-261227051524c21d-11
+- Osteomas are benign, slow-growing tumors made of mature lamellar bone, and they often involve the paranasal sinuses. Arora 2023, hyoid osteoma report <https://pubmed.ncbi.nlm.nih.gov/37974889/>
+- Image from rad1-2612261625c75-039: Image: Gima E et al. (2022), CC BY, via PubMed Central (PMC9508323). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508323>. Published caption: "Coronal view of the patient’s CT PNSThe osteoma is indicated by the green arrow.MT: middle turbinate; UP: uncinate process; CT: computed tomography; PNS: paranasal sinus"
+
+## step1-261227051524c21d-00
+- The posterior superior alveolar nerve runs in small canals in the lateral wall of the maxillary sinus or under the sinus lining. The superior alveolar nerves: their topographical relationship and distribution to the maxillary sinus <https://pubmed.ncbi.nlm.nih.gov/8041567/>
+- Image from rad1-261226232471b-029: Image: Martines F et al. (2014), CC BY, via PubMed Central (PMC4145834). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145834>. Published caption: "Coronal computed tomography scan showing the interruption of the sinus floor (black arrow) corresponding to alveolar process secondary to tooth extraction."
+
+## step1-261227051524c21d-09
+- A patient with enlargement of all extraocular muscles had double vision and restricted eye movements. Kumar 2019, extraocular muscle enlargement <https://pubmed.ncbi.nlm.nih.gov/30523726/>
+- Image from rad1-261227011003d-077: Image: Khairul-Anwar I et al. (2021), CC BY, via PubMed Central (PMC8272652). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272652>. Published caption: "Axial computed tomography of the brain and orbit showing thickened extraocular muscles (red arrow) and streakiness of intraconal fat (green arrow), with normal concavity of the superior ophthalmic vein and cavernous sinus."
+
+## step1-261227051524c21d-03
+- A calcified mass in the nasal cavity can cause nasal obstruction and loss of smell. Kose 2015, large rhinolith <https://pubmed.ncbi.nlm.nih.gov/25759270/>
+- Image from rad1-26122700286f3-066: Image: Kelesidis T et al. (2010), CC BY, via PubMed Central (PMC2882928). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882928>. Published caption: "Sagittal view of the calcified nasal packing."
+
+## step1-261227051524c21d-06
+- Thyroid hemiagenesis results from failure of one thyroid lobe to develop and usually affects the left side. Kocakusak et al., Left thyroid lobe hemiagenesis with hyperthyroidism <https://pubmed.ncbi.nlm.nih.gov/15108083/>
+- Image from rad1-2612270049603-053: Image: Tiwari PK et al. (2008), CC BY, via PubMed Central (PMC2747462). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747462>. Published caption: "CT scan of the neck shows absence of the right lobe of the thyroid. The left lobe is well seen (arrow)"
+
+## step1-261227051524c21d-05
+- Optic vesicles fold inward to form the optic cup, and disrupted eye development in the embryo can cause anophthalmia. Fuhrmann 2010, eye morphogenesis and the optic vesicle <https://pubmed.ncbi.nlm.nih.gov/20959163/>
+- Image from rad1-2612262355a03-028: Image: Jana M et al. (2010), CC BY, via PubMed Central (PMC3003857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003857>. Published caption: "Axial CECT image of orbit showing disorganized soft tissue replacing bilateral eyeballs (arrows), absent bilateral optic nerves and narrow orbital diameter. The extra-ocular muscles are present bilaterally (block arrows)"
+
+## step1-261227051524c21d-01
+- Ludwig angina is a rapidly spreading soft tissue infection that commonly follows a dental infection. Meena 2022, Ludwig's angina report <https://pubmed.ncbi.nlm.nih.gov/36726650/>
+- Image from rad1-2612262157ca5-083: Image: Rautaporras N et al. (2022), CC BY, via PubMed Central (PMC8916597). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916597>. Published caption: "Two days later the patient reappeared to the dentist due to difficulties in swallowing and mouth opening. Typical findings of Ludwig’s angina were observed: mouth floor swelling, difficulties in speaking and swallowing and limited mouth opening. The dentist referred the patient to hospital. Features of severe infection were detected also in infection parameters: Body temperature was 38.5, C-reactive protein level (CRP) was 342 mg/l and white blood cell count was 19.2 E9/l. Computer tomography images (see also Fig 3.) confirmed the clinical diagnose of bilateral abscess which had spread from the mandibular third molar area (arrows). The airway was also restricted."

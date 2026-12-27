@@ -1,67 +1,48 @@
 {
  "run": "2612270515630387",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-dx-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-007": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-008": {
-   "status": "claimed"
-  },
   "rad1-2612262037211-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-085": {
-   "status": "claimed"
-  },
-  "rad1-dx-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports only diffuse right lung consolidation, so 'This is pneumonia of the right lung' goes beyond it (hemorrhage, aspiration, edema or tumor can also consolidate a lung)."
   },
   "rad1-2612262034a81-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given for the plasmin option is false: pulmonary embolism is a recognized cause of pleural effusion, including bilateral effusions, so \"a clot in a lung artery would not cause this X-ray picture\" is wrong (according to PubMed, 9 of 23 patients with bilateral effusions and matching V/Q def"
   },
   "rad1-2612262233d3e-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Capillaries leaking protein-rich fluid; Diffuse bilateral lung opacity in an intubated patient also fits leaky capillaries (ARDS), a better cause of breathlessness; stem does not point to the soft tissue gas"
+  },
+  "rad1-2612261525fd4-052": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-dx-054": {
+   "status": "used",
+   "question": "step1-2612270515630387-00",
+   "fact": "dextrocardia-303f2d"
+  },
+  "rad1-dx-059": {
+   "status": "used",
+   "question": "step1-2612270515630387-11",
+   "fact": "pneumothorax-c20dfe"
   },
   "rad1-2612262003b9f-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515630387-17",
+   "fact": "multifocal-pneumonia-6d25f6"
   },
   "rad1-2612270013fb3-064": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515630387-19",
+   "fact": "acute-respiratory-distress-syndrome-cdd115"
+  },
+  "rad1-2612270122af5-085": {
+   "status": "used",
+   "question": "step1-2612270515630387-10",
+   "fact": "diaphragmatic-hernia-d2a6b0"
   }
  }
 }

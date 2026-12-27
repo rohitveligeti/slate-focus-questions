@@ -1,67 +1,74 @@
 {
  "run": "2612270515a3a838",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-26122621274b9-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-073": {
-   "status": "claimed"
-  },
   "rad1-26122621239dc-098": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-005": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-033": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption only says osteosclerotic tumour"
   },
   "rad1-2612270012e3a-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption only says dispersed calcification, no cause"
+  },
+  "rad1-261226161402e-074": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Cancer cells carried by the blood; Low-density intramuscular mass on one non-contrast slice could also be a soft tissue metastasis"
+  },
+  "rad1-2612270013fb3-072": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Hemoglobin breaking down in leaked blood; Rim-enhancing muscle mass is nonspecific: an organizing hematoma or abscess looks the same and the stem gives no cancer history"
+  },
+  "rad1-2612261618136-046": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262120163-016": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-11",
+   "fact": "sacral-fracture-87aed7"
+  },
+  "rad1-2612270029119-073": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-05",
+   "fact": "erosion-of-the-pubic-symphysis-1ca8f1"
+  },
+  "rad1-2612261826e3b-033": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-13",
+   "fact": "fractures-of-both-iliac-bones-33dbf5"
+  },
+  "rad1-261227014824b-030": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-14",
+   "fact": "erosion-of-the-sacrum-and-right-sacroili-ae3197"
+  },
+  "rad1-26122700570b5-005": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-08",
+   "fact": "widened-tibial-tunnel-after-ligament-rep-b47418"
+  },
+  "rad1-2612262157df4-045": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-15",
+   "fact": "intertrochanteric-fracture-dbd796"
+  },
+  "rad1-2612261815c73-075": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-04",
+   "fact": "osteoid-osteoma-6eb534"
+  },
+  "rad1-26122621274b9-057": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-00",
+   "fact": "periprosthetic-femoral-fracture-c460ab"
+  },
+  "rad1-26122700552ed-023": {
+   "status": "used",
+   "question": "step1-2612270515a3a838-16",
+   "fact": "bone-erosions-beside-the-finger-joint-0cd3d9"
   }
  }
 }

@@ -1,67 +1,79 @@
 {
  "run": "2612270515cdd207",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-26122616126cf-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-075": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-029": {
-   "status": "claimed"
-  },
   "rad1-2612262156138-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-073": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-056": {
-   "status": "claimed"
-  },
-  "rad1-dx-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 36%"
   },
   "rad1-2612262125fd6-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose New bone on dead trabeculae; also defensible: Osteoclast-like giant cells; Single fluid-sensitive image shows only nonspecific marrow edema in a small-bone head; osteonecrosis, infection and tumor cannot be separated from it, and the stem gives no clue."
   },
-  "rad1-2612262045e18-059": {
-   "status": "claimed"
+  "rad1-2612262135cc8-058": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
   },
-  "rad1-2612262020e1a-040": {
-   "status": "claimed"
+  "rad1-2612262156138-029": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-06",
+   "fact": "patella-fracture-631315"
   },
   "rad1-261226182996d-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515cdd207-18",
+   "fact": "achilles-tendon-tear-033028"
+  },
+  "rad1-dx-003": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-12",
+   "fact": "supraspinatus-tendon-tear-db9ef6"
+  },
+  "rad1-26122701481a3-026": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-09",
+   "fact": "prepatellar-bursitis-6e2a12"
+  },
+  "rad1-261226215676c-088": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-04",
+   "fact": "avulsion-of-the-lesser-trochanter-d4b4a5"
+  },
+  "rad1-26122616126cf-016": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-00",
+   "fact": "lateral-meniscus-tear-with-a-meniscal-cy-df7428"
   },
   "rad1-261227002808b-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515cdd207-19",
+   "fact": "osteonecrosis-of-the-femoral-head-b12ce8"
+  },
+  "rad1-2612262045e18-059": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-16",
+   "fact": "muscle-inflammation-myositis-2cd551"
+  },
+  "rad1-2612262020e1a-040": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-17",
+   "fact": "giant-cell-tumor-of-bone-a70967"
+  },
+  "rad1-2612261530834-062": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-13",
+   "fact": "malignant-peripheral-nerve-sheath-tumor-e27fe3"
+  },
+  "rad1-2612261915812-082": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-01",
+   "fact": "lateral-collateral-ligament-tear-618ae9"
+  },
+  "rad1-2612261925fa9-075": {
+   "status": "used",
+   "question": "step1-2612270515cdd207-03",
+   "fact": "medial-patellofemoral-ligament-tear-454962"
   }
  }
 }

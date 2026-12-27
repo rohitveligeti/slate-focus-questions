@@ -1,67 +1,63 @@
 {
  "run": "26122705156198be",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-2612262355772-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-065": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-072": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-076": {
-   "status": "claimed"
-  },
   "rad1-2612270021e10-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "needle in the chest wall and heart border, no basic science link"
   },
   "rad1-261227012805a-031": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives only signs (wide mediastinum, displaced calcium), no diagnosis"
   },
   "rad1-26122701223de-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Axillary nerve; finding not visible; The injected vessel is hard to identify; read as an axillary vein with the arm raised, another nerve would fit"
   },
   "rad1-261226182996d-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Left bundle branch block on the ECG; also defensible: Fixed splitting of heart sound two; A large globular heart on one X-ray cannot separate pericardial effusion from dilated cardiomyopathy or a large septal defect, so options 1, 2 and 4 all remain defensible."
+  },
+  "rad1-2612261625c75-069": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%; The key does not answer the question and goes beyond the caption: limited ventricular filling is a consequence of tamponade, not the explanation of a water-bottle heart, and the caption reports only a pericardial effusion."
+  },
+  "rad1-261226215676c-054": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 50%"
+  },
+  "rad1-2612270122ba6-054": {
+   "status": "used",
+   "question": "step1-26122705156198be-03",
+   "fact": "persistent-left-superior-vena-cava-fbbac8"
   },
   "rad1-261226163458a-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705156198be-19",
+   "fact": "situs-inversus-aa9705"
+  },
+  "rad1-26122617150d7-008": {
+   "status": "used",
+   "question": "step1-26122705156198be-10",
+   "fact": "left-ventricular-aneurysm-c6c3b2"
+  },
+  "rad1-2612270048fb6-076": {
+   "status": "used",
+   "question": "step1-26122705156198be-11",
+   "fact": "fistula-from-the-esophagus-to-the-perica-9fd4ea"
+  },
+  "rad1-261227004211d-065": {
+   "status": "used",
+   "question": "step1-26122705156198be-01",
+   "fact": "calcified-femoral-artery-1901c1"
+  },
+  "rad1-2612270012386-003": {
+   "status": "used",
+   "question": "step1-26122705156198be-07",
+   "fact": "pacemaker-with-a-lead-in-the-right-ventr-56dfa9"
   }
  }
 }

@@ -1,67 +1,57 @@
 {
  "run": "261227051591c207",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:28+00:00",
  "questions": {
-  "rad1-2612261620821-070": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-044": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-040": {
-   "status": "claimed"
+  "rad1-26122616126cf-065": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 40%"
   },
   "rad1-26122615209e0-074": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-001": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Gas escapes a perforated hollow organ; Both sides of the bowel wall appear outlined on the left, so free gas from a perforation is also defensible"
   },
   "rad1-261227014824b-008": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 38; also defensible: Stratified squamous cells, no keratin; also defensible: Villi, with Paneth cells in the crypts; finding not visible; A single frontal film cannot place the foreign body in the stomach, distal esophagus or duodenum, so the lining asked about is not determinable"
   },
   "rad1-2612270148433-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says this is a lateral view with a double coin, but the explanation describes 'a round, dense metal disc' lying 'in the midline', which cannot be judged on a lateral view and omits the second coin."
   },
-  "rad1-2612270027dcf-068": {
-   "status": "claimed"
+  "rad1-26122701224d4-034": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612261620821-070": {
+   "status": "used",
+   "question": "step1-261227051591c207-00",
+   "fact": "leak-from-the-lower-esophagus-eddab2"
   },
   "rad1-26122700355ad-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227051591c207-18",
+   "fact": "free-gas-from-a-perforated-bowel-e47da3"
   },
-  "rad1-2612270048fb6-071": {
-   "status": "claimed"
+  "rad1-26122700571c6-040": {
+   "status": "used",
+   "question": "step1-261227051591c207-04",
+   "fact": "fistula-from-the-pelvis-to-the-thigh-2ebc87"
+  },
+  "rad1-2612270027dcf-071": {
+   "status": "used",
+   "question": "step1-261227051591c207-10",
+   "fact": "ulcerative-colitis-afb66e"
+  },
+  "rad1-2612270028b94-079": {
+   "status": "used",
+   "question": "step1-261227051591c207-11",
+   "fact": "calcified-parasites-in-the-pelvis-22490a"
+  },
+  "rad1-2612270034181-044": {
+   "status": "used",
+   "question": "step1-261227051591c207-02",
+   "fact": "colon-behind-the-left-kidney-9ac46c"
   }
  }
 }

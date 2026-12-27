@@ -1,67 +1,93 @@
 {
  "run": "2612270515220752",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
   "rad1-261226161402e-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-017": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the caption places the infarcts in the left frontal and parietal lobes, but arrows also mark the other side"
   },
   "rad1-2612270049eeb-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-046": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-028": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-003": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-062": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-033": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one-sided atrophy with no cause in the caption"
   },
   "rad1-2612270148bae-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cropped, blurry image with a small faint finding"
+  },
+  "rad1-2612262337178-002": {
+   "status": "failed",
+   "note": "The caption reports only low-lying cerebellar tonsils, without a measured descent or a named cause, so the firm diagnosis of Chiari I malformation goes beyond it (low tonsils also occur as benign ectopia or with intracranial hypotension)."
+  },
+  "rad1-2612262158f09-017": {
+   "status": "failed",
+   "note": "The explanation says the arrows point to bright damaged areas at the back of the brain, but the caption says the arrows mark hemorrhagic transformation within the cerebellar hemisphere infarcts, so they do not mark the occipital damage on which the key depends."
+  },
+  "rad1-261226161402e-033": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 38%"
+  },
+  "rad1-2612262041548-032": {
+   "status": "failed",
+   "note": "The diagnosis goes beyond the caption, which says only 'the cyst' (orbitofrontal portion) and never calls it an arachnoid cyst, yet the key and explanation depend on that diagnosis."
+  },
+  "rad1-2612262139bb0-037": {
+   "status": "used",
+   "question": "step1-2612270515220752-12",
+   "fact": "bright-left-hippocampus-0df12d"
+  },
+  "rad1-261226212896b-008": {
+   "status": "used",
+   "question": "step1-2612270515220752-15",
+   "fact": "multiple-sclerosis-3f3521"
+  },
+  "rad1-2612262124fa1-014": {
+   "status": "used",
+   "question": "step1-2612270515220752-18",
+   "fact": "hemangioblastoma-421d90"
+  },
+  "rad1-26122702027e8-096": {
+   "status": "used",
+   "question": "step1-2612270515220752-11",
+   "fact": "frontoparietal-infarct-7c8dec"
+  },
+  "rad1-2612270148474-029": {
+   "status": "used",
+   "question": "step1-2612270515220752-04",
+   "fact": "subependymal-nodules-and-cortical-tubers-e36979"
+  },
+  "rad1-2612262017f26-003": {
+   "status": "used",
+   "question": "step1-2612270515220752-10",
+   "fact": "middle-cerebral-artery-occlusion-eab3a5"
+  },
+  "rad1-2612262124fa1-039": {
+   "status": "used",
+   "question": "step1-2612270515220752-01",
+   "fact": "thalamic-infarct-7dccb7"
+  },
+  "rad1-2612270048b26-062": {
+   "status": "used",
+   "question": "step1-2612270515220752-13",
+   "fact": "cyst-in-the-cerebellum-17ebba"
+  },
+  "rad1-2612270122af5-028": {
+   "status": "used",
+   "question": "step1-2612270515220752-08",
+   "fact": "focal-cortical-dysplasia-54c377"
+  },
+  "rad1-26122619297a9-017": {
+   "status": "used",
+   "question": "step1-2612270515220752-09",
+   "fact": "cyst-in-the-sellar-region-244857"
+  },
+  "rad1-261226212503b-086": {
+   "status": "used",
+   "question": "step1-2612270515220752-07",
+   "fact": "metal-pellet-in-the-left-middle-cerebral-ecad62"
   }
  }
 }

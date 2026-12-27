@@ -1,67 +1,62 @@
 {
  "run": "2612270515b6d76b",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-26122620291d5-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-088": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-092": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-018": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-016": {
-   "status": "claimed"
-  },
   "rad1-261226232471b-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several lung cavities with no cause in the caption"
   },
   "rad1-26122700429ad-029": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-085": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-099": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air in several spaces with no cause in the caption"
   },
   "rad1-2612262215b45-067": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Cells that digest type IV collagen; CT pattern is nonspecific: consolidation and ground glass could be hemorrhage, infection, edema or invasive mucinous adenocarcinoma, so the image alone does not establish hemorrhage"
   },
   "rad1-26122700353e0-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cells that digest type IV collagen"
+  },
+  "rad1-26122620291d5-005": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-2612262003b9f-023": {
+   "status": "failed",
+   "note": "also defensible: Gas cleared faster by breathing oxygen"
+  },
+  "rad1-26122621582d0-085": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612262037211-016": {
+   "status": "used",
+   "question": "step1-2612270515b6d76b-06",
+   "fact": "airspace-consolidation-e5c5c6"
+  },
+  "rad1-261227012805a-029": {
+   "status": "used",
+   "question": "step1-2612270515b6d76b-12",
+   "fact": "tracheal-diverticulum-afaae7"
+  },
+  "rad1-2612262156138-045": {
+   "status": "used",
+   "question": "step1-2612270515b6d76b-08",
+   "fact": "esophageal-cancer-1aa0a1"
+  },
+  "rad1-2612261614554-042": {
+   "status": "used",
+   "question": "step1-2612270515b6d76b-15",
+   "fact": "lung-cancer-with-lung-metastases-59763e"
+  },
+  "rad1-261226163458a-018": {
+   "status": "used",
+   "question": "step1-2612270515b6d76b-04",
+   "fact": "hemothorax-978e61"
   }
  }
 }

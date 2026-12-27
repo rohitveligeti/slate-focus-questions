@@ -1,67 +1,84 @@
 {
  "run": "2612270515f0e155",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-2612262315cd8-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-012": {
-   "status": "claimed"
-  },
-  "rad1-dx-024": {
-   "status": "claimed"
+  "rad1-2612262242a77-012": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption only says low density area in the middle cerebral artery area after death, not infarct"
   },
   "rad1-26122701049c3-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-085": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-064": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes a dense vein and swollen thalamus but gives no diagnosis"
   },
   "rad1-2612270128a91-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Nasopharynx"
   },
-  "rad1-2612262315cd8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-096": {
-   "status": "claimed"
+  "rad1-26122617209fb-011": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 38%"
   },
   "rad1-2612262224c4e-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-2612270110f8b-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-012": {
-   "status": "claimed"
+  "rad1-26122621150eb-012": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-03",
+   "fact": "arachnoid-cyst-da4f88"
   },
   "rad1-2612262155a7d-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515f0e155-19",
+   "fact": "occipital-infarct-af4c4e"
+  },
+  "rad1-26122700429ad-012": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-01",
+   "fact": "intraventricular-hemorrhage-1b2fea"
+  },
+  "rad1-261226182996d-075": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-07",
+   "fact": "cerebellar-infarct-58bca9"
+  },
+  "rad1-dx-024": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-04",
+   "fact": "subdural-hematoma-0b2809"
+  },
+  "rad1-2612261625c75-096": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-14",
+   "fact": "intracerebral-hemorrhage-469e58"
+  },
+  "rad1-2612262315cd8-061": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-00",
+   "fact": "pneumocephalus-e8873a"
+  },
+  "rad1-2612261525fd4-064": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-10",
+   "fact": "cerebral-edema-0200ec"
+  },
+  "rad1-2612262125a3b-030": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-09",
+   "fact": "angiofibroma-of-the-sphenoid-sinus-aa84cf"
+  },
+  "rad1-2612270033928-085": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-06",
+   "fact": "filling-defects-in-the-transverse-and-si-1090c1"
+  },
+  "rad1-2612270128a91-091": {
+   "status": "used",
+   "question": "step1-2612270515f0e155-17",
+   "fact": "hydrocephalus-4ecc53"
   }
  }
 }

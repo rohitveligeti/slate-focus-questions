@@ -1,67 +1,68 @@
 {
  "run": "2612270515134611",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-2612261620821-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-063": {
-   "status": "claimed"
-  },
-  "rad1-dx-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-081": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-055": {
-   "status": "claimed"
+  "rad1-2612270013fb3-070": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction in the foot, no cause in the caption"
   },
   "rad1-2612270148bae-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 33%"
   },
-  "rad1-2612270013fb3-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-003": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-037": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-063": {
-   "status": "claimed"
+  "rad1-2612262132f08-063": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 50%"
   },
   "rad1-2612270110f7f-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68"
   },
-  "rad1-26122622286c6-098": {
-   "status": "claimed"
+  "rad1-2612262027b41-003": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
   },
-  "rad1-2612262126cee-099": {
-   "status": "claimed"
+  "rad1-2612261620821-016": {
+   "status": "used",
+   "question": "step1-2612270515134611-00",
+   "fact": "anterior-shoulder-dislocation-2553f3"
   },
-  "rad1-26122701104e8-067": {
-   "status": "claimed"
+  "rad1-2612270012386-051": {
+   "status": "used",
+   "question": "step1-2612270515134611-10",
+   "fact": "avulsion-fracture-of-the-lesser-trochant-100766"
+  },
+  "rad1-261226215690a-034": {
+   "status": "used",
+   "question": "step1-2612270515134611-14",
+   "fact": "bone-fragment-at-the-upper-pole-of-the-p-b9d16f"
+  },
+  "rad1-dx-023": {
+   "status": "used",
+   "question": "step1-2612270515134611-02",
+   "fact": "knee-dislocation-4da671"
+  },
+  "rad1-2612270048fb6-043": {
+   "status": "used",
+   "question": "step1-2612270515134611-05",
+   "fact": "coalition-of-the-foot-bones-17af83"
+  },
+  "rad1-2612262021965-055": {
+   "status": "used",
+   "question": "step1-2612270515134611-04",
+   "fact": "pathologic-fracture-through-a-cyst-of-th-7c5145"
+  },
+  "rad1-261227002793e-055": {
+   "status": "used",
+   "question": "step1-2612270515134611-07",
+   "fact": "aseptic-loosening-of-a-hip-replacement-e4db64"
+  },
+  "rad1-2612262355a03-037": {
+   "status": "used",
+   "question": "step1-2612270515134611-13",
+   "fact": "pressure-erosion-of-the-triquetrum-1909a9"
   }
  }
 }

@@ -1,67 +1,79 @@
 {
  "run": "26122705156039e1",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-2612262237589-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-003": {
-   "status": "claimed"
+  "rad1-2612270148d27-060": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the bright vertebrae"
   },
   "rad1-261227014804b-024": {
-   "status": "claimed"
-  },
-  "rad1-dx-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny enhancing nodule with no cause"
   },
   "rad1-26122700429ad-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-015": {
-   "status": "claimed"
-  },
-  "rad1-dx-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; also defensible: Limits how far the head can rotate; finding not visible; The arrow lies near the dens and the alar ligament region, so the option on limiting rotation is arguable; text alone: right at 26% and 32%"
   },
   "rad1-26122617295da-090": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
   },
-  "rad1-26122619297a9-098": {
-   "status": "claimed"
+  "rad1-dx-048": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 40%"
   },
-  "rad1-2612270148d27-060": {
-   "status": "claimed"
+  "rad1-26122621274b9-003": {
+   "status": "used",
+   "question": "step1-26122705156039e1-05",
+   "fact": "scoliosis-2110f4"
   },
-  "rad1-26122700136a0-086": {
-   "status": "claimed"
+  "rad1-26122700592be-068": {
+   "status": "used",
+   "question": "step1-26122705156039e1-02",
+   "fact": "swollen-brachial-plexus-b150e3"
+  },
+  "rad1-2612261614554-033": {
+   "status": "used",
+   "question": "step1-26122705156039e1-10",
+   "fact": "spinal-cord-compression-from-vertebral-m-486074"
   },
   "rad1-2612261826e3b-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705156039e1-19",
+   "fact": "spinal-epidural-abscess-b1a911"
+  },
+  "rad1-2612270021d9c-065": {
+   "status": "used",
+   "question": "step1-26122705156039e1-03",
+   "fact": "leptomeningeal-enhancement-56da32"
+  },
+  "rad1-26122619297a9-098": {
+   "status": "used",
+   "question": "step1-26122705156039e1-16",
+   "fact": "psoas-abscess-94e3bc"
+  },
+  "rad1-2612262037211-015": {
+   "status": "used",
+   "question": "step1-26122705156039e1-13",
+   "fact": "k-mmell-disease-1ad91c"
+  },
+  "rad1-26122700136a0-086": {
+   "status": "used",
+   "question": "step1-26122705156039e1-18",
+   "fact": "alar-ligament-injury-705e6e"
+  },
+  "rad1-dx-057": {
+   "status": "used",
+   "question": "step1-26122705156039e1-14",
+   "fact": "infective-discitis-ac2f60"
+  },
+  "rad1-2612270110fdf-040": {
+   "status": "used",
+   "question": "step1-26122705156039e1-09",
+   "fact": "mucopolysaccharidosis-vi-63b0c5"
   }
  }
 }

@@ -1,67 +1,64 @@
 {
  "run": "2612270515594b78",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:31+00:00",
  "questions": {
-  "rad1-2612262041548-076": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-001": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-004": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-092": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-084": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-082": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-086": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-076": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-044": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widened mediastinum with no cause in the caption"
   },
   "rad1-2612270005409-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "prominent mediastinum with no cause in the caption"
+  },
+  "rad1-261227011003d-076": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "arrows also mark air high in the mediastinum and neck, not only around the heart"
+  },
+  "rad1-26122621254a9-004": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-2612262156138-055": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: BNP released from stretched ventricles; finding not visible; The film mainly shows a large right pleural effusion, which none of the options clearly describes; pneumonia and heart failure are both only inferred, so the keyed answer cannot be reached securely from the image."
+  },
+  "rad1-261226212503b-092": {
+   "status": "failed",
+   "note": "Air also outlines the aortic arch region and neck, which fits pneumomediastinum; mediastinal air lies outside the parietal pericardium, so 'air that touches the epicardium' describes pneumopericardium, not this film."
+  },
+  "rad1-2612261630c29-013": {
+   "status": "used",
+   "question": "step1-2612270515594b78-02",
+   "fact": "bilateral-pneumothorax-340b76"
+  },
+  "rad1-26122620151fe-082": {
+   "status": "used",
+   "question": "step1-2612270515594b78-13",
+   "fact": "pulmonary-edema-f2b47c"
+  },
+  "rad1-2612261815c73-018": {
+   "status": "used",
+   "question": "step1-2612270515594b78-09",
+   "fact": "dextrocardia-303f2d"
+  },
+  "rad1-26122619297a9-080": {
+   "status": "used",
+   "question": "step1-2612270515594b78-01",
+   "fact": "cardiomegaly-8868df"
+  },
+  "rad1-26122616158d9-029": {
+   "status": "used",
+   "question": "step1-2612270515594b78-14",
+   "fact": "feeding-tube-in-the-right-upper-lobe-bro-2df8cf"
+  },
+  "rad1-261226161402e-054": {
+   "status": "used",
+   "question": "step1-2612270515594b78-06",
+   "fact": "collapse-of-the-left-lung-734bc2"
   }
  }
 }

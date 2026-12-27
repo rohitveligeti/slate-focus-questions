@@ -1,67 +1,68 @@
 {
  "run": "261227051501b044",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-2612262143ed4-043": {
-   "status": "claimed"
-  },
   "rad1-26122701104e8-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air bronchogram with no cause in the caption"
   },
   "rad1-26122700545a0-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-027": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving with no cause in the caption"
   },
   "rad1-2612262126cee-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings at once: air, fluid and tubes"
   },
-  "rad1-2612270021d9c-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-069": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-074": {
-   "status": "claimed"
+  "rad1-2612262143ed4-043": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-2612262354cff-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; finding not visible; Finding is subtle: letters A to D are unexplained in the stem and mark several structures, so the student is not told which one is meant"
   },
-  "rad1-2612261915812-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-040": {
-   "status": "claimed"
+  "rad1-2612261915812-069": {
+   "status": "failed",
+   "note": "also defensible: Germ that blocks phagolysosome fusion"
   },
   "rad1-261226212503b-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Space lined by lateral plate mesoderm"
+  },
+  "rad1-2612270021d9c-027": {
+   "status": "used",
+   "question": "step1-261227051501b044-06",
+   "fact": "dilated-esophagus-54801e"
+  },
+  "rad1-2612262156138-081": {
+   "status": "used",
+   "question": "step1-261227051501b044-11",
+   "fact": "tuberculous-spondylitis-with-psoas-absce-4cc4c5"
+  },
+  "rad1-261227014814c-100": {
+   "status": "used",
+   "question": "step1-261227051501b044-07",
+   "fact": "pulmonary-arteriovenous-malformation-07ecd4"
+  },
+  "rad1-2612261920338-026": {
+   "status": "used",
+   "question": "step1-261227051501b044-12",
+   "fact": "chest-wall-hematoma-2aae8b"
+  },
+  "rad1-2612261915812-075": {
+   "status": "used",
+   "question": "step1-261227051501b044-17",
+   "fact": "tracheal-rupture-a5292d"
+  },
+  "rad1-26122616158d9-074": {
+   "status": "used",
+   "question": "step1-261227051501b044-15",
+   "fact": "tension-pneumothorax-c6e3a2"
   }
  }
 }

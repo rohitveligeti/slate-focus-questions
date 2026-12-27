@@ -1,67 +1,71 @@
 {
  "run": "2612270515e46846",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:29+00:00",
  "questions": {
-  "rad1-2612262021965-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-083": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-028": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-026": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-053": {
-   "status": "claimed"
+  "rad1-2612262041548-023": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stone and hematoma with no cause or site in the caption"
   },
   "rad1-26122616126cf-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Pus from liquefied dead tissue; also defensible: Rise in reticulocytes; A homogeneous fluid mass on one coronal slice cannot separate abscess, cystic lymphangioma and old hematoma; more than one option is defensible"
   },
-  "rad1-26122616178d9-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-031": {
-   "status": "claimed"
+  "rad1-2612270048b26-057": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible"
   },
   "rad1-2612270110f8b-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
   },
-  "rad1-2612262041548-023": {
-   "status": "claimed"
+  "rad1-2612262215b45-083": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 35%"
   },
-  "rad1-2612261613755-085": {
-   "status": "claimed"
+  "rad1-26122701223de-062": {
+   "status": "failed",
+   "note": "confidence 68"
+  },
+  "rad1-26122701223de-053": {
+   "status": "failed",
+   "note": "tester chose Rise in reticulocytes"
   },
   "rad1-2612262034a81-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515e46846-17",
+   "fact": "hernia-containing-sigmoid-colon-22db70"
   },
-  "rad1-2612270122988-032": {
-   "status": "claimed"
+  "rad1-2612261620821-035": {
+   "status": "used",
+   "question": "step1-2612270515e46846-04",
+   "fact": "volvulus-15e1b9"
+  },
+  "rad1-2612270110f8b-028": {
+   "status": "used",
+   "question": "step1-2612270515e46846-08",
+   "fact": "gas-in-the-portal-veins-76fabb"
+  },
+  "rad1-2612262021965-032": {
+   "status": "used",
+   "question": "step1-2612270515e46846-00",
+   "fact": "active-bleeding-from-the-splenic-artery-cdba23"
   },
   "rad1-26122617295da-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515e46846-19",
+   "fact": "air-in-the-bowel-wall-pneumatosis-1ab503"
+  },
+  "rad1-2612261613755-085": {
+   "status": "used",
+   "question": "step1-2612270515e46846-16",
+   "fact": "nodules-under-the-skin-of-the-abdomen-0aa64d"
+  },
+  "rad1-2612270128199-076": {
+   "status": "used",
+   "question": "step1-2612270515e46846-05",
+   "fact": "metal-nails-in-the-stomach-ea2d0d"
   }
  }
 }

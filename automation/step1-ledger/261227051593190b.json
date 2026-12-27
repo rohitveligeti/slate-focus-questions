@@ -1,67 +1,85 @@
 {
  "run": "261227051593190b",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-261226215676c-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-051": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-090": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-081": {
-   "status": "claimed"
-  },
   "rad1-26122700286f3-026": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "blurry patient text is printed at the top corner"
   },
   "rad1-2612270055a38-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives swelling and enhancement with no cause"
   },
   "rad1-2612270048b26-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright cord signal with no cause"
+  },
+  "rad1-2612262037211-036": {
+   "status": "failed",
+   "note": "also defensible: A lining of joint-type cells; text alone: right at 40% and 40%"
   },
   "rad1-2612262139bb0-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 29%"
+  },
+  "rad1-261226215676c-028": {
+   "status": "used",
+   "question": "step1-261227051593190b-02",
+   "fact": "vertebral-compression-fracture-851655"
+  },
+  "rad1-2612262356905-032": {
+   "status": "used",
+   "question": "step1-261227051593190b-06",
+   "fact": "sacral-agenesis-e1f0be"
+  },
+  "rad1-2612262155a7d-008": {
+   "status": "used",
+   "question": "step1-261227051593190b-09",
+   "fact": "fused-cervical-spine-fd6923"
+  },
+  "rad1-2612261513248-043": {
+   "status": "used",
+   "question": "step1-261227051593190b-03",
+   "fact": "spondylolisthesis-0fdcdf"
+  },
+  "rad1-26122617256b0-069": {
+   "status": "used",
+   "question": "step1-261227051593190b-17",
+   "fact": "facet-synovial-cyst-5e54af"
+  },
+  "rad1-2612261620373-081": {
+   "status": "used",
+   "question": "step1-261227051593190b-10",
+   "fact": "drop-metastases-to-the-spine-9d0690"
+  },
+  "rad1-261226215676c-063": {
+   "status": "used",
+   "question": "step1-261227051593190b-00",
+   "fact": "scoliosis-2110f4"
+  },
+  "rad1-26122700481b8-059": {
+   "status": "used",
+   "question": "step1-261227051593190b-16",
+   "fact": "subacute-combined-degeneration-597aee"
+  },
+  "rad1-2612262246b51-051": {
+   "status": "used",
+   "question": "step1-261227051593190b-01",
+   "fact": "fracture-of-the-dens-e46732"
+  },
+  "rad1-26122616178d9-075": {
+   "status": "used",
+   "question": "step1-261227051593190b-12",
+   "fact": "spinal-tuberculosis-4494cf"
+  },
+  "rad1-2612261616ac3-030": {
+   "status": "used",
+   "question": "step1-261227051593190b-04",
+   "fact": "aneurysm-eroding-a-vertebra-9a0e35"
   }
  }
 }

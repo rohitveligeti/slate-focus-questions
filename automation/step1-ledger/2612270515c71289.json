@@ -1,67 +1,99 @@
 {
  "run": "2612270515c71289",
- "state": "working",
- "started": "2026-12-27T05:15:17+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:32+00:00",
  "questions": {
-  "rad1-26122616126cf-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-070": {
-   "status": "claimed"
+  "rad1-26122700211e5-038": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "weak contraction with no cause in the caption"
   },
   "rad1-261226232956d-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-063": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-094": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-047": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
   "rad1-26122615209e0-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
   },
-  "rad1-26122700286f3-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-013": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-016": {
-   "status": "claimed"
+  "rad1-26122619297a9-094": {
+   "status": "failed",
+   "note": "also defensible: Lipoproteins lodge beneath endothelium; Two right answers: a proximal subclavian stenosis can cause reversed vertebral flow, but it is usually atherosclerotic, so lipoproteins lodging beneath the endothelium also fits.; The option 'Lipoproteins lodge beneath endothelium' is also defensible: atherosclerosis is the most common cause of subclavian artery stenosis (StatPearls NBK47022"
   },
   "rad1-2612262125a3b-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515c71289-18",
+   "fact": "vertebral-artery-injury-df91cf"
+  },
+  "rad1-2612270122af5-070": {
+   "status": "used",
+   "question": "step1-2612270515c71289-03",
+   "fact": "left-main-coronary-artery-atresia-15ae3b"
+  },
+  "rad1-26122621588e7-090": {
+   "status": "used",
+   "question": "step1-2612270515c71289-05",
+   "fact": "femoral-shaft-fracture-25f182"
+  },
+  "rad1-26122700286f3-037": {
+   "status": "used",
+   "question": "step1-2612270515c71289-13",
+   "fact": "arteriovenous-fistula-of-the-penis-5557a7"
+  },
+  "rad1-261226215690a-080": {
+   "status": "used",
+   "question": "step1-2612270515c71289-11",
+   "fact": "internal-carotid-artery-stenosis-edc479"
+  },
+  "rad1-2612262319dac-034": {
+   "status": "used",
+   "question": "step1-2612270515c71289-06",
+   "fact": "aortic-aneurysm-with-a-fistula-to-the-in-b860ba"
+  },
+  "rad1-2612261525fd4-063": {
+   "status": "used",
+   "question": "step1-2612270515c71289-07",
+   "fact": "deep-vein-thrombosis-of-the-femoral-vein-7fe030"
+  },
+  "rad1-2612262356905-058": {
+   "status": "used",
+   "question": "step1-2612270515c71289-02",
+   "fact": "active-bleeding-from-pelvic-arteries-984203"
   },
   "rad1-2612270148474-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515c71289-19",
+   "fact": "internal-carotid-artery-that-ends-in-the-fe5c4b"
+  },
+  "rad1-261226182173b-039": {
+   "status": "used",
+   "question": "step1-2612270515c71289-15",
+   "fact": "deep-vein-thrombosis-7ab441"
+  },
+  "rad1-26122700552ed-050": {
+   "status": "used",
+   "question": "step1-2612270515c71289-01",
+   "fact": "partial-anomalous-pulmonary-venous-retur-0cfbe3"
+  },
+  "rad1-2612261630c29-016": {
+   "status": "used",
+   "question": "step1-2612270515c71289-17",
+   "fact": "celiac-artery-stenosis-b95232"
+  },
+  "rad1-2612261513248-047": {
+   "status": "used",
+   "question": "step1-2612270515c71289-10",
+   "fact": "aortoiliac-occlusion-leriche-syndrome-2f5ae2"
+  },
+  "rad1-2612262041548-037": {
+   "status": "used",
+   "question": "step1-2612270515c71289-16",
+   "fact": "common-iliac-artery-aneurysm-7be8ea"
+  },
+  "rad1-26122616126cf-063": {
+   "status": "used",
+   "question": "step1-2612270515c71289-00",
+   "fact": "takotsubo-cardiomyopathy-5d7a02"
   }
  }
 }

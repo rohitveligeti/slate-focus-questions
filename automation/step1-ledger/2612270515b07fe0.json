@@ -1,67 +1,59 @@
 {
  "run": "2612270515b07fe0",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:30+00:00",
  "questions": {
-  "rad1-2612261920338-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-092": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-054": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-023": {
-   "status": "claimed"
+  "rad1-2612270122af5-044": {
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "patient initials and study date are printed on the image"
   },
   "rad1-2612262037211-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fluid filling a space left by surgery"
   },
-  "rad1-2612261815c73-022": {
-   "status": "claimed"
+  "rad1-261226161402e-077": {
+   "status": "failed",
+   "note": "tester chose It connects with deep spaces of the neck; finding not visible; Main finding is unclear and unmarked: hyperlucent right lung with leftward shift competes with subtle mediastinal air, so the lung option is also defensible"
+  },
+  "rad1-26122617256b0-036": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612262034a81-023": {
+   "status": "used",
+   "question": "step1-2612270515b07fe0-01",
+   "fact": "diaphragmatic-hernia-ac3005"
   },
   "rad1-2612262356905-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515b07fe0-15",
+   "fact": "air-in-the-danger-space-a7de4c"
   },
-  "rad1-2612270122af5-044": {
-   "status": "claimed"
+  "rad1-2612270035d77-054": {
+   "status": "used",
+   "question": "step1-2612270515b07fe0-05",
+   "fact": "retropharyngeal-and-mediastinal-emphysem-0bd939"
   },
-  "rad1-26122701102e7-038": {
-   "status": "claimed"
+  "rad1-2612262315cd8-017": {
+   "status": "used",
+   "question": "step1-2612270515b07fe0-08",
+   "fact": "covid-19-pneumonia-9fc131"
+  },
+  "rad1-2612270128a91-054": {
+   "status": "used",
+   "question": "step1-2612270515b07fe0-02",
+   "fact": "pneumonectomy-a91f30"
+  },
+  "rad1-2612261920338-025": {
+   "status": "used",
+   "question": "step1-2612270515b07fe0-00",
+   "fact": "cardiomegaly-0cfc62"
   },
   "rad1-2612270013fb3-030": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270515b07fe0-18",
+   "fact": "diaphragmatic-hernia-f46c08"
   }
  }
 }

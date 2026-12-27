@@ -1,67 +1,81 @@
 {
  "run": "26122705151dec24",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:33+00:00",
  "questions": {
   "rad1-2612270021d9c-073": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-062": {
-   "status": "claimed"
-  },
-  "rad1-dx-035": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enhancing nerve roots with no cause in the caption"
   },
   "rad1-2612270148148-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dural sac compression with no cause in the caption"
   },
   "rad1-2612261525fd4-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 48; also defensible: Granulomas with caseous necrosis form; finding not visible; The image does not separate a vertebral fracture from tuberculous or other infection: the vertebra is collapsed and the adjoining disc and endplate are irregular, so two answers are defensible."
   },
-  "rad1-2612262143ed4-026": {
-   "status": "claimed"
+  "rad1-26122700429ad-074": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Two cartilage centers never fuse; finding not visible; The image does not clearly separate ligament failure with pannus from os odontoideum: there is a small dens with a separate bright focus above it, so options 2 and 3 are both defensible."
+  },
+  "rad1-2612261915812-062": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 32%"
   },
   "rad1-2612262041548-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says this is a CT scan, but the explanation describes the abscess as a 'large bright collection'; a psoas abscess is low in attenuation (darker than muscle, with an enhancing rim) on CT."
   },
-  "rad1-2612262125fd6-073": {
-   "status": "claimed"
+  "rad1-2612262027b41-024": {
+   "status": "failed",
+   "note": "also defensible: Tumor in bone grows toward the cord"
   },
-  "rad1-2612262126cee-095": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-049": {
-   "status": "claimed"
+  "rad1-2612262220634-087": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Headache worse when upright; A ventral CSF collection on this image could also be a spinal CSF leak, which makes headache worse when upright a second defensible answer; text alone: right at 25% and 30%"
   },
   "rad1-2612270048fb6-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705151dec24-18",
+   "fact": "low-lying-conus-with-extradural-fat-73dfff"
+  },
+  "rad1-dx-035": {
+   "status": "used",
+   "question": "step1-26122705151dec24-06",
+   "fact": "spondylolisthesis-547c85"
   },
   "rad1-26122621588e7-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122705151dec24-19",
+   "fact": "butterfly-vertebra-61d9ce"
+  },
+  "rad1-26122701102e7-049": {
+   "status": "used",
+   "question": "step1-26122705151dec24-17",
+   "fact": "spinal-csf-leak-at-c2-c3-ebdaec"
+  },
+  "rad1-2612261915812-055": {
+   "status": "used",
+   "question": "step1-26122705151dec24-10",
+   "fact": "spinal-epidural-abscess-b1a911"
+  },
+  "rad1-2612262143ed4-026": {
+   "status": "used",
+   "question": "step1-26122705151dec24-13",
+   "fact": "pseudomeningocele-after-cervical-surgery-a18628"
+  },
+  "rad1-26122621262b3-025": {
+   "status": "used",
+   "question": "step1-26122705151dec24-01",
+   "fact": "adolescent-idiopathic-scoliosis-5efe2d"
+  },
+  "rad1-2612262126cee-095": {
+   "status": "used",
+   "question": "step1-26122705151dec24-16",
+   "fact": "intramedullary-astrocytoma-4c7f30"
   }
  }
 }

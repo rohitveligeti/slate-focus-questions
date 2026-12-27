@@ -1,67 +1,78 @@
 {
  "run": "261227051570616c",
- "state": "working",
- "started": "2026-12-27T05:15:18+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:42:33+00:00",
  "questions": {
-  "rad1-2612262220634-047": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-038": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-066": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-026": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-096": {
-   "status": "claimed"
-  },
   "rad1-261227000371d-060": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "narrow canal with no cause in the caption"
   },
   "rad1-2612262242a77-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "epidural phlegmon is hard to see on one small axial image"
   },
-  "rad1-26122621577a8-086": {
-   "status": "claimed"
+  "rad1-2612262037211-084": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the fracture lines are faint"
+  },
+  "rad1-26122701487e4-065": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the torn ligament is too subtle on the small image"
+  },
+  "rad1-2612261530834-086": {
+   "status": "failed",
+   "note": "confidence 40; also defensible: Spindle cells with palisading nuclei; Homogeneous posterior mass has no imaging feature that separates teratoma from a nerve sheath tumor, so histology cannot be chosen from this image"
+  },
+  "rad1-261227011003d-038": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Neutrophils liquefy part of the cord; The keyed idea (axon degeneration past a cut) is a consequence and does not explain the arrowed cord defect itself; The key does not answer the question: Wallerian degeneration is a later consequence of the cord transection, not what explains the main finding (a traumatic partial transection with contusion at C1-C2)."
+  },
+  "rad1-2612262157df4-089": {
+   "status": "failed",
+   "note": "confidence 73; also defensible: Elastic fibers are lost from a ligament"
+  },
+  "rad1-26122621254a9-050": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Synovial pannus erodes the dens; The visible narrowing sits at a disc level and looks like disc-osteophyte and ligament thickening; ossification of the posterior longitudinal ligament is not shown convincingly on this MRI and the dens also looks irregular, so the answer is not secure."
+  },
+  "rad1-26122701487e4-019": {
+   "status": "used",
+   "question": "step1-261227051570616c-11",
+   "fact": "tethered-spinal-cord-b504a8"
+  },
+  "rad1-2612270042b20-011": {
+   "status": "used",
+   "question": "step1-261227051570616c-09",
+   "fact": "lumbar-disc-herniation-d154c9"
+  },
+  "rad1-2612262125a3b-026": {
+   "status": "used",
+   "question": "step1-261227051570616c-10",
+   "fact": "lumbar-spinal-stenosis-from-ligamentum-f-09cfc6"
+  },
+  "rad1-2612262220634-047": {
+   "status": "used",
+   "question": "step1-261227051570616c-00",
+   "fact": "spinal-schwannoma-e4f62c"
+  },
+  "rad1-26122700546c0-051": {
+   "status": "used",
+   "question": "step1-261227051570616c-04",
+   "fact": "osteolysis-of-a-vertebral-body-db2a0b"
+  },
+  "rad1-261226215690a-028": {
+   "status": "used",
+   "question": "step1-261227051570616c-03",
+   "fact": "plasmacytoma-with-spinal-cord-compressio-07fb9e"
+  },
+  "rad1-2612262224c4e-096": {
+   "status": "used",
+   "question": "step1-261227051570616c-13",
+   "fact": "intramedullary-spinal-cord-abscess-a802a6"
   }
  }
 }
