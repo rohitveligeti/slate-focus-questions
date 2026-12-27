@@ -2347,3 +2347,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-094
 - Image rocov2-valid-000441: Aldilaijan K et al. (2022), CC BY, via PubMed Central (PMC9491683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491683>. Published caption: "Non-contrasted paranasal sinuses CT scan, coronal view for case 1.Nasal findings include a pneumatized right-side inferior turbinate with a large opening into the ipsilateral maxillary sinus (arrow). Note that the inferior turbinate pneumatization pattern is c"
+
+## rad1-2612270012860-003
+- Image rocov2-test-002608: Soni R et al. (2022), CC BY, via PubMed Central (PMC9138616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138616>. Published caption: "Neck CT showing extensive subcutaneous emphysema in the soft tissues of the neck"
+
+## rad1-2612270012860-013
+- Image rocov2-train-032407: Cengiz K et al. (2013), CC BY, via PubMed Central (PMC3874359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874359>. Published caption: "In the contrasted neck MRI, there was 3 × 3 cm axial size, hyperintense in T2 weighted, left parapharyngeal space occupying lesion on the left infratemporal fossa adjacent to the medial-inferior border."
+
+## rad1-2612270012860-014
+- Image rocov2-train-013956: Topaloglu O et al. (2013), CC BY, via PubMed Central (PMC3806406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806406>. Published caption: "Magnetic resonance imaging scan showing heterogeneous mass in relation to the left thyroid lobe marked with an arrow."
+
+## rad1-2612270012860-019
+- Image rocov2-test-005455: Chang M et al. (2022), CC BY, via PubMed Central (PMC9243040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9243040>. Published caption: "Initial presentation of an elderly Caucasian female with EBV-positive DLBCL. CT scan showing a left orbital lesion corresponding to the left upper lid lesion."
+
+## rad1-2612270012860-021
+- Image rocov2-train-043548: Chatzistefanou I et al. (2016), CC BY, via PubMed Central (PMC5086018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086018>. Published caption: "Computed tomography scan showing a suspicious expansive lytic lesion of the mandible with cortical erosion"
+
+## rad1-2612270012860-027
+- Image rocov2-train-039530: Ali EA et al. (2015), CC BY, via PubMed Central (PMC4607801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4607801>. Published caption: "Axial section CT scan showed left maxillary expansion with mixed radiolucency"
+
+## rad1-2612270012860-028
+- Image rocov2-train-048724: Aurilio G et al. (2010), CC BY, via PubMed Central (PMC3234019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3234019>. Published caption: "Axial CT scan of the neck showing a left supraclavicular mass that takes contact with the left jugular vein (narrowed and infiltrated) and the left sternocleidomastoid muscle."
+
+## rad1-2612270012860-041
+- Image rocov2-train-026267: Lamba G et al. (2015), CC BY, via PubMed Central (PMC4472876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4472876>. Published caption: "Occlusal radiograph showing buccal cortical plate expansion in relation to 75"
+
+## rad1-2612270012860-046
+- Image rocov2-train-004595: Mishra SK et al. (2010), CC BY, via PubMed Central (PMC4993830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993830>. Published caption: "Panoramic radiograph showing bilateral submerged primary second molars"
+
+## rad1-2612270012860-060
+- Image rocov2-valid-000757: Hoffer M et al. (2021), CC BY, via PubMed Central (PMC8610480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610480>. Published caption: "Magnetic resonance imaging of the neck (sagittal view) showing anterior fluid collection partially obstructing the trachea (blue arrow)."
+
+## rad1-2612270012860-076
+- Image rocov2-train-017064: Chan M et al. (2013), CC BY, via PubMed Central (PMC3837488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3837488>. Published caption: "A contrast-enhanced axial CT image shows an enhancing, lobulated mass in the left preauricular region."
+
+## rad1-2612270012860-085
+- Image rocov2-test-005723: Gupta N et al. (2022), CC BY, via PubMed Central (PMC8785391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785391>. Published caption: "T1 post-contrast axial sequence showing thickened enhancing right inferior alveolar nerve (arrow)"
+
+## rad1-2612270012860-089
+- Image rocov2-train-050165: Manne RK et al. (2012), CC BY, via PubMed Central (PMC3399348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3399348>. Published caption: "Panoramic radiograph showed a large well defined, sclerotic margined, multilocular radiolucent lesion with “soap bubble” appearance on right side mandible."
+
+## rad1-2612270012860-091
+- Image rocov2-train-044712: Ghassemzadeh S et al. (2021), CC BY, via PubMed Central (PMC8214591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214591>. Published caption: "A sialolith under right mandibular border"
+
+## rad1-2612270012860-093
+- Image rocov2-train-024158: Singaraju S et al. (2010), CC BY, via PubMed Central (PMC2995999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995999>. Published caption: "Orthopantamograph showing a unilocular radiolucent lesion extending from 14 to 17"
+
+## rad1-2612270012860-097
+- Image rocov2-train-015077: Hu L et al. (2020), CC BY, via PubMed Central (PMC7737283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7737283>. Published caption: "Ultrasonography showed a right thyroid mass"
+
+## rad1-2612270012860-098
+- Image rocov2-train-054036: Idowu BM (2018), CC BY, via PubMed Central (PMC5799632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799632>. Published caption: "Sonography of the left supraclavicular swelling showing an oval, hypoechoic enlarged lymph node with effaced central hilum. The brachiocephalic vessel and cortex of the left clavicle are seen posteriorly"

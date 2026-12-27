@@ -2176,3 +2176,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-053
 - Image rocov2-train-041035: Lallemand B et al. (2007), CC BY, via PubMed Central (PMC2721502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721502>. Published caption: "T2 weighted (TR/TE 4830/85) MR sagittal image reveals low signal intensity mass (M) arising from seminal vesicles. B, Bladder"
+
+## rad1-2612270012860-024
+- Image rocov2-train-022519: Iwase F et al. (2011), CC BY, via PubMed Central (PMC3161023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3161023>. Published caption: "Abdominal CT scan at 9 hours after surgery shows contrast retention in the perirenal retroperitoneum bilaterally."
+
+## rad1-2612270012860-037
+- Image rocov2-train-023626: Dunev V et al. (2021), CC BY, via PubMed Central (PMC7807249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7807249>. Published caption: "X-ray of the left kidney with two double J stents placed in it."
+
+## rad1-2612270012860-038
+- Image rocov2-train-001344: Devaraju S et al. (2012), CC BY, via PubMed Central (PMC3614304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614304>. Published caption: "Intravenous Urogram Showing Indentation of Bladder By the Lesion in Delayed Images"
+
+## rad1-2612270012860-044
+- Image rocov2-train-058628: Mulani SR et al. (2018), CC BY, via PubMed Central (PMC6192140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6192140>. Published caption: "CT of abdomen showing 8.1 cm heterogeneous left adrenal mass."
+
+## rad1-2612270012860-054
+- Image rocov2-train-030805: Duker AL et al. (2021), CC BY, via PubMed Central (PMC8139163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139163>. Published caption: "MR Angiogram of the abdomen of a 6year old male, demonstrating an accessory renal artery to the lower pole of the right kidney (arrow)"
+
+## rad1-2612270012860-067
+- Image rocov2-train-003735: Picken MM et al. (2018), CC BY, via PubMed Central (PMC6188733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188733>. Published caption: "Axial, contrast-enhanced CT demonstrates a centrally located lobulated mass invading the renal vein and extending into the lumen of the inferior vena cava."
+
+## rad1-2612270012860-068
+- Image rocov2-train-024043: Ghadian A et al. (2013), CC BY, via PubMed Central (PMC3614322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614322>. Published caption: "IVU Shows Normal Kidneys With Large Mass in the Base of Bladder"
+
+## rad1-2612270012860-069
+- Image rocov2-train-038077: Gaughan EM et al. (2009), CC BY, via PubMed Central (PMC2746230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2746230>. Published caption: "CT scan of Case 1. large lobulated, enhancing soft tissue mass affecting the left side of the bladder (a)."
+
+## rad1-2612270012860-077
+- Image rocov2-train-025880: Mouafo Tambo FF et al. (2016), CC BY, via PubMed Central (PMC4867060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4867060>. Published caption: "Stricture of the posterior urethra as shown on the lateral view of the MCUG (Case 3)."
+
+## rad1-2612270012860-088
+- Image rocov2-train-054286: Healy C et al. (2008), CC BY, via PubMed Central (PMC2531172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531172>. Published caption: "Polar diastasis and urinary extravasation as seen on IVP."

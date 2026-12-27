@@ -4282,3 +4282,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-099
 - Image rocov2-train-020710: Hames R et al. (2021), CC BY, via PubMed Central (PMC8266474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8266474>. Published caption: "Transesophageal echocardiography, midesophageal four-chamber view demonstrating severe tricuspid regurgitation in patient with a leadless pacemaker."
+
+## rad1-2612270012860-002
+- Image rocov2-train-047845: Kenyhercz WE et al. (2017), CC BY, via PubMed Central (PMC5729031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5729031>. Published caption: "Chest x-ray showing left ventricular assist device (LVAD)A = implantable cardioverter defibrillator (ICD)B = left ventricular assist device (LVAD)Courtesy of:"
+
+## rad1-2612270012860-035
+- Image rocov2-train-037726: França LA et al. (2013), CC BY, via PubMed Central (PMC4878599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4878599>. Published caption: "Transesophageal echocardiogram showing a heterogeneous mass and calcifications points located in posterior mitral valve annulus"
+
+## rad1-2612270012860-056
+- Image rocov2-train-008822: Nigro Stimato V et al. (2015), CC BY, via PubMed Central (PMC4367175) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4367175>. Published caption: "Suprasternal view of the aortic arch with severe narrowing of the aortic isthmus and aliasing of flow. Abbreviations: Asc Ao, ascending aorta; Desc Ao, descending aorta."
+
+## rad1-2612270012860-059
+- Image rocov2-train-026634: Parkerson S et al. (2020), CC BY, via PubMed Central (PMC7904697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904697>. Published caption: "Transthoracic Apical 4-chamber view showing left atrial and ventricular dilation suggestive of a hemodynamically significant PDA."
+
+## rad1-2612270012860-070
+- Image rocov2-valid-005756: Lin JC et al. (2022), CC BY, via PubMed Central (PMC8879893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8879893>. Published caption: "Transthoracic echocardiography revealing a 1.89 × 2.33 cm mass lesion in the left atrium."
+
+## rad1-2612270012860-078
+- Image rocov2-train-041278: Toyoshima H et al. (2021), CC BY, via PubMed Central (PMC8443433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8443433>. Published caption: "A polypoid lesion on the non‐coronary cusp (yellow arrow) with a calcified aortic valve on transesophageal echocardiography. LA, left atrium; RA, right atrium; RV, right ventricle"
+
+## rad1-2612270012860-096
+- Image rocov2-train-022580: Wang W et al. (2016), CC BY, via PubMed Central (PMC5011196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5011196>. Published caption: "Upper right atrium and superior vena cava mass. Subcostal view of dual atrium demonstrated a lobulated and echo reflectant mass (arrow) in upper right atrium and superior vena cava."

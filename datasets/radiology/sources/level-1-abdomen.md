@@ -6604,3 +6604,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-100
 - Image rocov2-train-055125: Seidel C et al. (2012), CC BY, via PubMed Central (PMC3404905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404905>. Published caption: "CT scan of the patient. GIST of the small bowel 18 x 10 cm in size when it was first diagnosed prior nedoadjuvant treatment."
+
+## rad1-2612270012860-004
+- Image rocov2-train-041468: Sioda NA et al. (2020), CC BY, via PubMed Central (PMC7493805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7493805>. Published caption: "MR Abdomen and pelvis with contrast demonstrating 31 × 25 cm intra-peritoneal mass."
+
+## rad1-2612270012860-009
+- Image rocov2-train-008039: Al-Sindy R et al. (2018), CC BY, via PubMed Central (PMC5831703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831703>. Published caption: "CT abdomen image demonstrating free fluid to the right upper quadrant and free air."
+
+## rad1-2612270012860-015
+- Image rocov2-train-041100: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7497767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497767>. Published caption: "Bullet fragment in the left upper quadrant"
+
+## rad1-2612270012860-017
+- Image rocov2-train-009005: Dindyal S et al. (2008), CC BY, via PubMed Central (PMC2584083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584083>. Published caption: "Barium meal showing filling defect due to trichobezoar. ."
+
+## rad1-2612270012860-031
+- Image rocov2-train-024246: Stathopoulos V et al. (2014), CC BY, via PubMed Central (PMC4142546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4142546>. Published caption: "CT of the abdomen showing the subcapsular collection (arrow)."
+
+## rad1-2612270012860-033
+- Image rocov2-train-030412: D'Onofrio M et al. (2021), CC BY, via PubMed Central (PMC8069159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8069159>. Published caption: "Pancreatic lesion with well-defined margins (arrow) on CT examination in portal-venous contrast phase."
+
+## rad1-2612270012860-043
+- Image rocov2-train-047028: Rast F et al. (2018), CC BY, via PubMed Central (PMC6054328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054328>. Published caption: "Computed tomography axial abdominal. Computed tomography demonstrates extensive lymphadenopathy, resulting in a mass effect on the medial aspect of the liver."
+
+## rad1-2612270012860-049
+- Image rocov2-train-054729: Kano T et al. (2021), CC BY, via PubMed Central (PMC8261649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8261649>. Published caption: "Preoperative computed tomography (CT) scan.Contrast-enhanced abdominal CT scan in a 29-year-old man who presented with chronic diarrhea, showed a 15 cm irregular thickening in the ileum, with focal calcifications."
+
+## rad1-2612270012860-055
+- Image rocov2-valid-005001: De Jesus O et al. (2022), CC BY, via PubMed Central (PMC9473727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9473727>. Published caption: "Abdominal CT scan axial image shows a maximum dilatation of 9.5 cm at the transverse colon and sigmoid (yellow arrows)"
+
+## rad1-2612270012860-061
+- Image rocov2-train-038898: James V et al. (2020), CC BY, via PubMed Central (PMC7714802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714802>. Published caption: "Appendicolith: Ultrasound abdomen of the right lower quadrant showing an appendicolith (long thin arrows), which is the echogenic area within the appendix lumen (distal appendix) (star). There is a posterior acoustic shadowing seen behind the echogenic foci (t"
+
+## rad1-2612270012860-064
+- Image rocov2-train-055284: Nakamura S et al. (2008), CC BY, via PubMed Central (PMC2478653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478653>. Published caption: "Abdominal radiograph showing a markedly dilated small intestine."
+
+## rad1-2612270012860-066
+- Image rocov2-test-004171: Frost JP et al. (2021), CC BY, via PubMed Central (PMC8522136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8522136>. Published caption: "CT abdomen/pelvis in the portal venous phase. Scan showing dominant liver metastasis of ~20 mm (red arrow). Surgical clips are seen in situ (black arrows) due to previous surgical resection of liver metastases."
+
+## rad1-2612270012860-071
+- Image rocov2-train-007241: Fatima Z et al. (2021), CC BY, via PubMed Central (PMC8301270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8301270>. Published caption: "Enlarged para-aortic lymph node measuring 3.1 cm."
+
+## rad1-2612270012860-073
+- Image rocov2-train-033528: Li J et al. (2021), CC BY, via PubMed Central (PMC8183787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183787>. Published caption: "Gastrointestinal radiographs showed that the descending duodenum was narrow."
+
+## rad1-2612270012860-075
+- Image rocov2-train-037784: Mulholland P et al. (2021), CC BY, via PubMed Central (PMC8010386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8010386>. Published caption: "Axial LAVA Sequence (Three-dimensional spoiled gradient echo pulse sequence) of liver. White arrow showing posterior segment VII lesion."
+
+## rad1-2612270012860-080
+- Image rocov2-test-000257: Chiang SW et al. (2022), CC BY, via PubMed Central (PMC8829056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829056>. Published caption: "Contrast extravasation in the sigmoid colon (Arrow)."
+
+## rad1-2612270012860-084
+- Image rocov2-train-006653: Kohisa J et al. (2018), CC BY, via PubMed Central (PMC6132140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132140>. Published caption: "Endoscopic retrograde pancreatography showed irregular narrowing and disruption of the pancreatic duct"
+
+## rad1-2612270012860-090
+- Image rocov2-test-003733: Zhao W et al. (2022), CC BY, via PubMed Central (PMC9004152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004152>. Published caption: "The ultrasound revealed an oval hypoechoic esophageal mass with homogeneous internal echo, originating from the muscularis propria, with a maximum cross section of 13 mm × 6 mm"
+
+## rad1-2612270012860-094
+- Image rocov2-train-054763: Rogers A et al. (2017), CC BY, via PubMed Central (PMC5933474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933474>. Published caption: "Computed tomography scan showing a 2 cm mass (arrow) in the pancreaticoduodenal groove near D1–D2."
+
+## rad1-2612270012860-095
+- Image rocov2-train-022437: Gray SC et al. (2020), CC BY, via PubMed Central (PMC7433248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433248>. Published caption: "Follow-up imaging – Axial contrast-enhanced computed tomography of the abdomen (portal venous phase) shows the mass within the left upper abdomen. A thin pedicle is seen connecting the mass to the caudate lobe of the liver (arrowheads). This confirms a peduncu"

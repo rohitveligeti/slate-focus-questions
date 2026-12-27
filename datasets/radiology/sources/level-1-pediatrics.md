@@ -799,3 +799,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-077
 - Image rocov2-train-046838: Khan YA et al. (2012), CC BY, via PubMed Central (PMC4420388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420388>. Published caption: "Figure 1: Upper GI barium study of the baby showing dilated stomach with failure of the passage of contrast beyond."
+
+## rad1-2612270012860-007
+- Image rocov2-train-008858: Grivas TB et al. (2006), CC BY, via PubMed Central (PMC1635062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1635062>. Published caption: "The method of thoracic ratios in the scoliotic rib – cage of a boy aged 1 year 7 months."

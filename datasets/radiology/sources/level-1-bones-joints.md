@@ -3190,3 +3190,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-096
 - Image rocov2-train-031062: Mandragos E et al. (2021), CC BY, via PubMed Central (PMC8396420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396420>. Published caption: "Joint space narrowing of the left hip at the age of 12."
+
+## rad1-2612270012860-025
+- Image rocov2-train-046357: Girish G et al. (2013), CC BY, via PubMed Central (PMC3621383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3621383>. Published caption: "Ultrasound double contour sign. Transverse ultrasound image of the suprapatellar knee joint demonstrates two parallel hyperechoic contours on either side of the hypoechoic hyaline cartilage (HC). The deep echogenic contour (long arrows) represents the femoral "
+
+## rad1-2612270012860-051
+- Image rocov2-valid-003747: Asaad SK et al. (2021), CC BY, via PubMed Central (PMC8371222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371222>. Published caption: "MRI of the foot (Sagital T2WI) shows a well defined fusiform shape soft tissue mass on the dorsum of proximal phalanx of the big toe, with intermediate signal intensity, scalloping underlying bone without destruction."
+
+## rad1-2612270012860-058
+- Image rocov2-train-040771: Takano Y et al. (2017), CC BY, via PubMed Central (PMC5494139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494139>. Published caption: "Magnetic resonance imaging of the right foot using short-tau inversion-recovery sequence revealed high signal intensity (white) in the soft tissue from the ankle to toe, indicating inflammatory changes"
+
+## rad1-2612270012860-087
+- Image rocov2-train-005701: Kumar NL et al. (2010), CC BY, via PubMed Central (PMC2924301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924301>. Published caption: "Magnetic resonance imaging (MRI) of the left foot. The MRI demonstrates the entire cuboid bone replaced with abnormal signal intensity. There is no associated soft tissue mass."

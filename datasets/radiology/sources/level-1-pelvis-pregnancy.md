@@ -799,3 +799,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-097
 - Image rocov2-valid-009156: Gupta S et al. (2022), CC BY, via PubMed Central (PMC9162032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162032>. Published caption: "Non-contrast computed tomography scan showing right inguinal lymphadenopathy of largest size measuring 2.7 x 1.6 cm."
+
+## rad1-2612270012860-023
+- Image rocov2-train-059234: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "Didelphys uterus in a 31 year-old-woman with 3 years of primary infertility. Hysterosalpingogram demonstrates two symmetrical separate cavities, two cervical canals and presence of double vagina."
+
+## rad1-2612270012860-081
+- Image rocov2-train-036505: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Coronal computed tomography scan image demonstrating uterine mass infiltrating the adjacent bowels and omentum (blue arrows)"
+
+## rad1-2612270012860-100
+- Image rocov2-train-046394: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-axial image shows bilateral pelvic varices in broad ligament. The varix is larger on the left (long arrow) as compared to the right (short arrow) side. Dilated distal left ovarian vein is also noted (arrowhead)"

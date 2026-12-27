@@ -2821,3 +2821,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270011c2d-095
 - Image rocov2-train-056826: Morishita T et al. (2016), CC BY, via PubMed Central (PMC4838620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4838620>. Published caption: "A T2 weighted MRI image showing thalamic lesion in case 2. An arrow indicates the stroke lesion in the right thalamus."
+
+## rad1-2612270012860-005
+- Image rocov2-train-001335: Almajali M et al. (2020), CC BY, via PubMed Central (PMC7781492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781492>. Published caption: "Brain MRI on initial presentation. Grossly symmetric high T2 fluid-attenuated inversion recovery (FLAIR) signal abnormality involving bilateral basal ganglia (with greater involvement of caudate nuclei and putamen than globus pallidus internus), thalami, porti"
+
+## rad1-2612270012860-010
+- Image rocov2-train-010286: Alghamdi K et al. (2021), CC BY, via PubMed Central (PMC8487248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487248>. Published caption: "T1-weighted brain MRI post-contrast sagittal view shows the large sellar/supraseller mass engulfing the anterior portion of the circle of the Willis with extension to the third ventricle."
+
+## rad1-2612270012860-016
+- Image rocov2-train-059990: Rossmeisl JH et al. (2016), CC BY, via PubMed Central (PMC4931820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4931820>. Published caption: "Coronal, post-contrast T1 image of a posterior human butterfly GBM."
+
+## rad1-2612270012860-026
+- Image rocov2-train-043527: Kuykendall LV et al. (2013), CC BY, via PubMed Central (PMC3922231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922231>. Published caption: "Left image: Magnetic resonance imaging coronal image of the head demonstrating enhancing mass of the right frontal bone with epidural extension into the extra-axial space overlying the right frontal lobe with mild associated mass effect."
+
+## rad1-2612270012860-034
+- Image rocov2-train-025151: LaPointe MM et al. (2014), CC BY, via PubMed Central (PMC4057563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057563>. Published caption: "Brain MRI of the index patient showing PNH."
+
+## rad1-2612270012860-036
+- Image rocov2-train-038199: Urbanek C et al. (2020), CC BY, via PubMed Central (PMC7655142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655142>. Published caption: "Brain Scan, 03/16/2020, swelling of whole brain"
+
+## rad1-2612270012860-039
+- Image rocov2-train-021456: Prasad R et al. (2011), CC BY, via PubMed Central (PMC3109839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109839>. Published caption: "Skull radiograph revealing multiple lytic lesions"
+
+## rad1-2612270012860-050
+- Image rocov2-valid-003270: Lung J et al. (2022), CC BY, via PubMed Central (PMC9357435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9357435>. Published caption: "Computed tomography of the head without contrast showing right frontal external vascular drain placement (red arrow). Also evident is diffuse loss of gray/white differentiation."
+
+## rad1-2612270012860-053
+- Image rocov2-train-016235: Kishitani T et al. (2017), CC BY, via PubMed Central (PMC5348154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5348154>. Published caption: "Brain MRI findings of a representative patient (Case 12). Fluid-attenuated inversion recovery images show abnormal hyperintense signals in the left medial temporal lobe (arrow). MRI = magnetic resonance imaging."
+
+## rad1-2612270012860-062
+- Image rocov2-train-050639: Decker L et al. (2016), CC BY, via PubMed Central (PMC5208633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5208633>. Published caption: "Neuroimaging of Pituitary MassT1 MRI with contrast showing a 2 cm ring-enhancing suprasellar mass with effacement of the optic chiasm."
+
+## rad1-2612270012860-083
+- Image rocov2-test-009145: Sokhal BS et al. (2022), CC BY, via PubMed Central (PMC9230701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9230701>. Published caption: "T2 sequence magnetic resonance imaging demonstrating large left cerebellar ischaemic stroke."
+
+## rad1-2612270012860-092
+- Image rocov2-train-058456: Yassaad OM et al. (2016), CC BY, via PubMed Central (PMC5267914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267914>. Published caption: "Axial CT scan slide, showing the metastatic frontal bone lytic lesion (arrow)"
