@@ -1960,3 +1960,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-068
 - Image rocov2-train-023607: Karthikeyan P et al. (2017), CC BY, via PubMed Central (PMC5592419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5592419>. Published caption: "Barium esophagram showing the presence of Cervical-Esophageal Web."
+
+## rad1-2612262354373-006
+- Image rocov2-train-018865: Khamassi K et al. (2015), CC BY, via PubMed Central (PMC4393890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4393890>. Published caption: "Axial CT: rounded lesion at the base of the tongue."
+
+## rad1-2612262354373-021
+- Image rocov2-train-007368: Smith B et al. (2012), CC BY, via PubMed Central (PMC4207595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4207595>. Published caption: "CT neck with contrast revealed diffuse cervical adenopathy (arrows demonstrate lymphadenopathy)."
+
+## rad1-2612262354373-032
+- Image rocov2-train-011482: Al-Dhahri SF et al. (2009), CC BY, via PubMed Central (PMC2712461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712461>. Published caption: "A neck CT scan with contrast of the patient showing a right thyroid lesion."
+
+## rad1-2612262354373-034
+- Image rocov2-train-055255: Benameur Y et al. (2017), CC BY, via PubMed Central (PMC5723077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723077>. Published caption: "Axial fused cervical single-photon emission computed tomography/computed tomography image showing pathological right parathyroid tissue"
+
+## rad1-2612262354373-047
+- Image rocov2-train-060024: Lee KP et al. (2017), CC BY, via PubMed Central (PMC5965225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965225>. Published caption: "Point-of-care ultrasound of the neck done by the emergency physician, showing hyperechoic soft-tissue emphysema (arrowheads) with posterior acoustic shadowing and reverberation artifacts (arrows)."
+
+## rad1-2612262354373-065
+- Image rocov2-train-015746: Biraggari SK et al. (2015), CC BY, via PubMed Central (PMC4615852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4615852>. Published caption: "Intraoral periapical radiograph showing vertical bone loss in relation to 46."
+
+## rad1-2612262354373-066
+- Image rocov2-train-059052: Munakomi S et al. (2017), CC BY, via PubMed Central (PMC5437950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437950>. Published caption: "Image showing abnormal hyperostotic changes within the right orbit in the computed tomography scan."

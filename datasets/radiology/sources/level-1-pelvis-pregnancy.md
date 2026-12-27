@@ -700,3 +700,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-052
 - Image rocov2-train-030105: Kozłowski M et al. (2020), CC BY, via PubMed Central (PMC7579596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7579596>. Published caption: "Sonogram of a 13-year-old patient imaging two uterine bodies with endometrium. There was no blood in the uterus."
+
+## rad1-2612262354373-015
+- Image rocov2-train-009095: Nasim S et al. (2020), CC BY, via PubMed Central (PMC7710341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710341>. Published caption: "T2W-MRI showing a large, slightly hyperintense lesion in the presacral space T2W, T2-weighted; MRI, magnetic resonance imaging"
+
+## rad1-2612262354373-026
+- Image rocov2-train-021488: Jutur PS et al. (2010), CC BY, via PubMed Central (PMC2890924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890924>. Published caption: "Coronal USG of the fetal kidneys shows bilateral echogenic enlarged kidneys (arrows)"
+
+## rad1-2612262354373-081
+- Image rocov2-train-039989: Spanoudaki A et al. (2008), CC BY, via PubMed Central (PMC2588583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2588583>. Published caption: "Contrast-enhanced axial computed tomography scan of the pelvis. Contrast-enhanced axial computed tomography scan of the pelvis demonstrates an enlarged uterus with deformed contour (arrow), consistent with leiomyomatous uterus. The uterus enhances heterogeneou"

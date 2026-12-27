@@ -2002,3 +2002,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-043
 - Image rocov2-train-055582: Chowdhury W et al. (2018), CC BY, via PubMed Central (PMC5953511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5953511>. Published caption: "Pelvic computed tomography (CT) scan showing a mass lesion on the right adrenal gland (red circle)"
+
+## rad1-2612262354373-002
+- Image rocov2-train-023036: Öztürk H (2015), CC BY, via PubMed Central (PMC4356352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356352>. Published caption: "Computed tomography imaging of the coronal reconstruction indicating the right renal mass (long arrow) and the left adrenal metastatic mass (short arrow)."
+
+## rad1-2612262354373-012
+- Image rocov2-valid-009601: Fernandez C et al. (2022), CC BY, via PubMed Central (PMC9197089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197089>. Published caption: "CT of the abdomen/pelvis with contrast showing low-attenuation masses present in both adrenal glands measuring 6.9 x 5.3 cm on the right (dark gray arrow) and 4.5 x 3.9 cm on the left (light gray arrow)"
+
+## rad1-2612262354373-041
+- Image rocov2-train-007038: Arriola AGP et al. (2017), CC BY, via PubMed Central (PMC5412906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5412906>. Published caption: "Massive bilateral perinephric masses with near‐complete obliteration of the left kidney and encasement of the right kidney."
+
+## rad1-2612262354373-042
+- Image rocov2-train-015583: Balestrieri A et al. (2016), CC BY, via PubMed Central (PMC5156792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5156792>. Published caption: "68 Gallium DOTATATE PET/CT image showing a high and diffuse uptake of the prostate."
+
+## rad1-2612262354373-061
+- Image rocov2-train-051192: Correa AF et al. (2012), CC BY, via PubMed Central (PMC3474240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474240>. Published caption: "Coronal oblique sonogram shows an oval solid hypoechoic mass (arrow) separate from the right and left testes (T)."

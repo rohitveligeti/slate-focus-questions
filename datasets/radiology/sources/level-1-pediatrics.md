@@ -727,3 +727,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355772-078
 - Image rocov2-train-046755: Li X et al. (2017), CC BY, via PubMed Central (PMC5690727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690727>. Published caption: "The sonographic examination of case 1 at 21 weeks’ gestational age. Four-chamber view of the fetal heart showed atrioventricular septal defect (white arrowhead)."
+
+## rad1-2612262354373-039
+- Image rocov2-test-005884: He X et al. (2022), CC BY, via PubMed Central (PMC9492974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9492974>. Published caption: "Radiographs of the child's hip joint show slightly flat and shallow bilateral acetabular fossa and enlarged bilateral acetabular angle."
+
+## rad1-2612262354373-051
+- Image rocov2-train-016359: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "PHPV. B-scan in a 5-month-old infant with leukocoria shows presence of a dense membrane containing the hyaloid artery (arrow) extending from the retrolental region to the optic disc. There is a retrolental mass (arrowhead)"
+
+## rad1-2612262354373-079
+- Image rocov2-train-046421: Stark Z et al. (2009), CC BY, via PubMed Central (PMC2654865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2654865>. Published caption: "Severe ARO: Right hand radiograph, age 2 weeks. Note metaphyseal lucent bands in the distal ulna and radius (arrows) and short tubular bones."

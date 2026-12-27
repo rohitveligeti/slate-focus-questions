@@ -2578,3 +2578,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-048
 - Image rocov2-train-039363: Pallangyo P et al. (2016), CC BY, via PubMed Central (PMC5175312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175312>. Published caption: "Brain magnetic resonance imaging (T2 weighted) displaying a partially formed corpus callosum (arrow 1)"
+
+## rad1-2612262354373-033
+- Image rocov2-train-006013: Mudekereza PS et al. (2021), CC BY, via PubMed Central (PMC8487558) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487558>. Published caption: "Bone window CT of a patient with PCCI showing a retained bullet in the cranium"
+
+## rad1-2612262354373-049
+- Image rocov2-test-008321: Bhandari S et al. (2021), CC BY, via PubMed Central (PMC8702392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702392>. Published caption: "Pneumocephalus in the ventricular system."
+
+## rad1-2612262354373-060
+- Image rocov2-train-038105: Kumar P et al. (2006), CC BY, via PubMed Central (PMC2913650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913650>. Published caption: "T2W axial image at the level of the medulla. T2 hyperintense lesions are seen in the cerebellar white matter."

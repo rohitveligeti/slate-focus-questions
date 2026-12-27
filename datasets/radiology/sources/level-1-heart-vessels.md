@@ -3922,3 +3922,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-066
 - Image rocov2-test-004397: Kawamura J et al. (2022), CC BY, via PubMed Central (PMC9510673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9510673>. Published caption: "Transthoracic echocardiography from the apical 4-chamber window showing dilated left atrium and left ventricle. LA, Left atrium; LV, left ventricle; RA, right atrium; RV, right ventricle."
+
+## rad1-2612262354373-024
+- Image rocov2-train-050564: Doshi A et al. (2019), CC BY, via PubMed Central (PMC6541936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6541936>. Published caption: "TEE showing extension of the mass into the IVC and a secundum ASD (white arrow). Left atrium: LA; right atrium: RA; right ventricle: RV."
+
+## rad1-2612262354373-027
+- Image rocov2-train-026314: Matsuo T et al. (2020), CC BY, via PubMed Central (PMC7670619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670619>. Published caption: "Coronal contrast-enhanced CT abdomen image demonstrates irregular wall thickening of the descending aorta having a wild, multilobulated appearance with surrounding soft tissue stranding"
+
+## rad1-2612262354373-045
+- Image rocov2-train-024576: Assamti M et al. (2020), CC BY, via PubMed Central (PMC7744213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744213>. Published caption: "Four-chamber view showing a hyperechogenic heterogeneous mass in the RA with a mobile element suspended to the anterior tricuspid leaflet. RV, right ventricle; RA, right atrium; LV, left ventricle"
+
+## rad1-2612262354373-057
+- Image rocov2-test-006902: Alnajjar M et al. (2022), CC BY, via PubMed Central (PMC8847143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847143>. Published caption: "CTA of the neck, axial sections showing a triple lumen sign just distal to the right common carotid artery bifurcation. The normal external carotid artery (ECA) anteriorly and the ICA posteriorly divided into two separate lumens with fine line"
+
+## rad1-2612262354373-063
+- Image rocov2-train-000714: Hsu P et al. (2020), CC BY, via PubMed Central (PMC7444964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444964>. Published caption: "Transesophageal echocardiogram demonstrating normal position of the anterior mitral leaflet (rightward-pointing arrow) and flail motion of the posterior mitral leaflet (leftward-pointing arrow). Ao, aortic root; LV, left ventricle; LA, left atrium."
+
+## rad1-2612262354373-068
+- Image rocov2-train-056938: Mujo T et al. (2016), CC BY, via PubMed Central (PMC4880677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4880677>. Published caption: "Attempted left internal iliac artery selective arteriogram with a 5 F SOS catheter shows the catheter tip in the left ureter and brisk flow of contrast into the left ureter (solid blue arrow) flowing caudad into the urinary bladder (solid red arrow). This conf"
+
+## rad1-2612262354373-076
+- Image rocov2-train-028535: Orchard P et al. (2013), CC BY, via PubMed Central (PMC3637401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637401>. Published caption: "Selective right femoral angiography and superior selective images of the profunda femoris branches showing two small bleeding sources (arrows)."
+
+## rad1-2612262354373-078
+- Image rocov2-train-000208: Shikata F et al. (2015), CC BY, via PubMed Central (PMC4595413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4595413>. Published caption: "An angiography image showing two aortopulmonary arteries connecting the descending aorta and the right pulmonary artery, and one collateral artery connecting the descending aorta and the left pulmonary artery"
+
+## rad1-2612262354373-080
+- Image rocov2-valid-003210: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "72-year-old male involved in a motor vehicle accident. Axial multidetector CT angiographic image shows a thin linear raised intimal flap in the left common carotid artery."

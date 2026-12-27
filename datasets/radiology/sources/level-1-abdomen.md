@@ -5920,3 +5920,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-071
 - Image rocov2-test-007181: Rahman SH et al. (2022), CC BY, via PubMed Central (PMC9559925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559925>. Published caption: "Focal wall thickening (red arrow) along the proximal lesser curvature of stomach."
+
+## rad1-2612262354373-001
+- Image rocov2-train-042705: Fujii L et al. (2010), CC BY, via PubMed Central (PMC2901617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901617>. Published caption: "Transverse section of CT abdomen showing subcutaneous emphysema, pneumoperitoneum, and pneumoretroperitoneum (arrow)."
+
+## rad1-2612262354373-003
+- Image rocov2-train-021177: Bomman S et al. (2021), CC BY, via PubMed Central (PMC8236270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236270>. Published caption: "Transverse CT image showing hyperinflated fluid and gas filled IGB. The air fluid level is indicated with an arrow. IGB, intragastric balloon"
+
+## rad1-2612262354373-009
+- Image rocov2-test-006339: Alothman AS et al. (2022), CC BY, via PubMed Central (PMC8967116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967116>. Published caption: "The metallic nail opposite the confinement of the right kidney."
+
+## rad1-2612262354373-013
+- Image rocov2-train-009027: Cho MJ et al. (2020), CC BY, via PubMed Central (PMC7478664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478664>. Published caption: "Abdominal computed tomography: a well-defined heterogeneously enhancing wall mass at the upper gastric body."
+
+## rad1-2612262354373-014
+- Image rocov2-train-054037: Idowu BM (2018), CC BY, via PubMed Central (PMC5799632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799632>. Published caption: "Contrast‐enhanced axial CT of the abdomen showing extensive retroperitoneal adenopathy encasing the abdominal aorta and inferior vena cava, displacing them anteriorly. Multiple lytic lesions are seen on the lumbar vertebra body"
+
+## rad1-2612262354373-016
+- Image rocov2-train-017990: Mascianà G et al. (2019), CC BY, via PubMed Central (PMC6403098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6403098>. Published caption: "CT scan of the abdomen and pelvis, demonstrating the mass in the right abdomen."
+
+## rad1-2612262354373-017
+- Image rocov2-train-043128: Takayassu TC et al. (2009), CC BY, via PubMed Central (PMC2627818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2627818>. Published caption: "Portal-stage contrast-enhanced helical CT of the upper abdomen. Impregnation by the contrast agent shows a large, solid, exofitic lesion compromising the left liver lobe. The enhancement is intense and heterogeneous, the dominant portion being in the periphery"
+
+## rad1-2612262354373-020
+- Image rocov2-valid-004481: Ardalan B et al. (2022), CC BY, via PubMed Central (PMC8683715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683715>. Published caption: "Multiple hepatic metastases, previously biopsied confirmed to of pancreatobiliary primary."
+
+## rad1-2612262354373-025
+- Image rocov2-train-028552: Jalikis FG et al. (2017), CC BY, via PubMed Central (PMC5451760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451760>. Published caption: "CT scan findings. 6.4 cm × 5.9 cm × 6.6 cm right retroperitoneal mass posterior to the retrohepatic inferior vena cava (arrow)."
+
+## rad1-2612262354373-028
+- Image rocov2-train-020683: Obana T et al. (2016), CC BY, via PubMed Central (PMC5028854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5028854>. Published caption: "A hypoenhanced, irregular-shaped mass in the pancreatic head (red circle), as visualized by CT. The distance from the skin to the liver surface exceeded 4 cm (red arrows)."
+
+## rad1-2612262354373-029
+- Image rocov2-test-006112: Grimm P et al. (2021), CC BY, via PubMed Central (PMC8534180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534180>. Published caption: "Arrow: A rounded 9 mm mesorectal lymph node with irregular border at 7 o’clock."
+
+## rad1-2612262354373-030
+- Image rocov2-train-021242: Tamura A et al. (2013), CC BY, via PubMed Central (PMC3710075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3710075>. Published caption: "Abdominal radiography showing the VPS catheter and a soft-tissue mass located in the upper abdomen."
+
+## rad1-2612262354373-046
+- Image rocov2-train-037374: Bhartia V et al. (2009), CC BY, via PubMed Central (PMC2843129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843129>. Published caption: "Distended bowel loops on the right side of the abdomen"
+
+## rad1-2612262354373-048
+- Image rocov2-train-038630: Lawless AK et al. (2017), CC BY, via PubMed Central (PMC5602373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602373>. Published caption: "Abdominal computed tomography (CT) scan demonstrates an ampullary mass"
+
+## rad1-2612262354373-052
+- Image rocov2-test-007804: Rotramel HE et al. (2021), CC BY, via PubMed Central (PMC8687798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8687798>. Published caption: "CT abdomen and pelvis with contrast, coronal plane showing diffuse colonic wall thickening"
+
+## rad1-2612262354373-054
+- Image rocov2-train-047347: Nachulewicz P et al. (2016), CC BY, via PubMed Central (PMC5008550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5008550>. Published caption: "Computed tomography—massive metastases in retroperitoneal space and posterior mediastinum."
+
+## rad1-2612262354373-055
+- Image rocov2-train-055054: Kapoor S et al. (2012), CC BY, via PubMed Central (PMC3356893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3356893>. Published caption: "ERCP demonstrating bile leak following liver laceration. The patient was managed conservatively with endoscopic stent placement."
+
+## rad1-2612262354373-067
+- Image rocov2-train-056593: Alam S et al. (2010), CC BY, via PubMed Central (PMC3003205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003205>. Published caption: "Cholangiogram showing multiple filling defects for Ascaris lumbricoides"
+
+## rad1-2612262354373-069
+- Image rocov2-train-012364: Shetty S et al. (2021), CC BY, via PubMed Central (PMC8432419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432419>. Published caption: "Thickening at the ileocecal valve and terminal ileum.Arrow showing terminal ileum."
+
+## rad1-2612262354373-070
+- Image rocov2-train-051775: Gerogianni I et al. (2009), CC BY, via PubMed Central (PMC2803839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803839>. Published caption: "An abdominal computed tomography scan showing para-aortic lymphadenopathy."
+
+## rad1-2612262354373-071
+- Image rocov2-train-057949: Russell L et al. (2013), CC BY, via PubMed Central (PMC3844346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844346>. Published caption: "CT abdomen (patient 1), sagittal view with contrast, again illustrating what is seen as mucous masses filling the abdominal cavity, but which by ultrasonographic examination was revealed as massively thickened peritoneum."

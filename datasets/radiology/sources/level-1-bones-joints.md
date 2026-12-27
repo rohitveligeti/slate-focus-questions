@@ -2956,3 +2956,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-065
 - Image rocov2-train-023522: Harnett PR et al. (2008), CC BY, via PubMed Central (PMC2840822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840822>. Published caption: "Preoperative axillary shoulder radiograph; the arrow is pointing to the os acromiale"
+
+## rad1-2612262354373-005
+- Image rocov2-train-034075: Futani H et al. (2021), CC BY, via PubMed Central (PMC8389876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389876>. Published caption: "A sagittal T1-weighted MRI shows the area of decreased signal intensity area in the calcaneal body and the extraosseous mass. MRI = magnetic resonance imaging."
+
+## rad1-2612262354373-008
+- Image rocov2-train-054782: McDonald LS et al. (2014), CC BY, via PubMed Central (PMC4022431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022431>. Published caption: "Lateral view of the right arm taken in the emergency department demonstrating significant subcutaneous free air."
+
+## rad1-2612262354373-019
+- Image rocov2-train-006100: Sharifah M et al. (2011), CC BY, via PubMed Central (PMC3265184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3265184>. Published caption: "Contrast-enhanced computed tomography of the pelvis and the abdomen showed huge expansile lytic lesion (arrow) arising from the illium and ischium. The bowels are displaced to the left. Small area of soft tissue component (open arrow). The cortex is thickened "
+
+## rad1-2612262354373-022
+- Image rocov2-train-026258: Weber W et al. (2018), CC BY, via PubMed Central (PMC6075503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075503>. Published caption: "Anterior-posterior radiograph of the pelvis demonstrating medial displacement of the acetabulum and femoral head (arrow) into the lesser pelvis."
+
+## rad1-2612262354373-035
+- Image rocov2-train-055845: Luenam S et al. (2013), CC BY, via PubMed Central (PMC3792536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3792536>. Published caption: "A plain radiograph showing severe glenohumeral joint destruction."
+
+## rad1-2612262354373-038
+- Image rocov2-train-036880: Galbraith JG et al. (2011), CC BY, via PubMed Central (PMC3064649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3064649>. Published caption: "Coronal MRI view of soft tissue swelling of left lower limb."

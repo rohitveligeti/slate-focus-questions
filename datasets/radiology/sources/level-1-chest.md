@@ -5995,3 +5995,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-073
 - Image rocov2-train-055847: Wade P et al. (2016), CC BY, via PubMed Central (PMC4977383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4977383>. Published caption: "Chest radiograph revealed diffuse infiltration in right lung with thick walled cavities in mid and lower zone. Infiltrations were also seen in left upper parahilar region."
+
+## rad1-2612262354373-004
+- Image rocov2-valid-005820: Devarakonda PK et al. (2022), CC BY, via PubMed Central (PMC8956490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956490>. Published caption: "There is a mass in the posterior aspect of the left apex that is inseparable from the pleura. This mass measures approximately 4.4 × 4.3 × 2.8 cm."
+
+## rad1-2612262354373-007
+- Image rocov2-train-059719: Watts A et al. (2021), CC BY, via PubMed Central (PMC8318610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318610>. Published caption: "CT showing involvement of outer one-third of lung zones."
+
+## rad1-2612262354373-010
+- Image rocov2-train-030617: Mulla N (2021), CC BY, via PubMed Central (PMC7887998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7887998>. Published caption: "Computed tomography (CT) of the chest showing a large mass in the superior mediastinum."
+
+## rad1-2612262354373-011
+- Image rocov2-train-050622: Ergün R et al. (2017), CC BY, via PubMed Central (PMC5450867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5450867>. Published caption: "There is a parenchymal solitary pulmonary nodule in the middle lobe of the right lung."
+
+## rad1-2612262354373-018
+- Image rocov2-train-036700: Zhang J et al. (2021), CC BY, via PubMed Central (PMC8008534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008534>. Published caption: "The preoperative computed tomography scanning. A 7-mm ground-glass nodule was identified at the posterior segment of the right upper lobe (arrow), the CT value was -400HU"
+
+## rad1-2612262354373-023
+- Image rocov2-train-009750: Noronha N et al. (2018), CC BY, via PubMed Central (PMC6276813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6276813>. Published caption: "Chest X-ray. Diffuse bilateral opacity with ill-defined edges, with a predominantly central location"
+
+## rad1-2612262354373-031
+- Image rocov2-train-048248: Xie C et al. (2020), CC BY, via PubMed Central (PMC7527008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527008>. Published caption: "After 3 months, the patient developed a new cough and the chest X-ray showed increase in size of the right lower nodule (4 cm)."
+
+## rad1-2612262354373-036
+- Image rocov2-train-054497: Mitha M et al. (2020), CC BY, via PubMed Central (PMC8203062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203062>. Published caption: "Computed tomography chest scan showing bilateral ground-glass opacities in case 1."
+
+## rad1-2612262354373-037
+- Image rocov2-train-026737: Ito S et al. (2021), CC BY, via PubMed Central (PMC8097988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8097988>. Published caption: "Enhanced computed tomography revealing wall thickening measuring 30 mm in size in the middle-third of the intrathoracic esophagus (arrow head), with no significant lymph node or distant metastasis"
+
+## rad1-2612262354373-040
+- Image rocov2-train-033808: Biswas D et al. (2010), CC BY, via PubMed Central (PMC2988180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988180>. Published caption: "Homogenous opacity in left lower zone in 1994"
+
+## rad1-2612262354373-043
+- Image rocov2-train-045111: Nozaki I et al. (2018), CC BY, via PubMed Central (PMC6332946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332946>. Published caption: "Chest X-ray showing an anterior mediastinum mass."
+
+## rad1-2612262354373-044
+- Image rocov2-train-010938: Munakomi S (2017), CC BY, via PubMed Central (PMC5538038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538038>. Published caption: "Chest X-ray revealing right sided apical lung lesion."
+
+## rad1-2612262354373-050
+- Image rocov2-train-028954: Koh LP et al. (2011), CC BY, via PubMed Central (PMC3103259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3103259>. Published caption: "Chest X-ray with black arrows showing patchy air-space changes in both lower zones and the right upper zone."
+
+## rad1-2612262354373-056
+- Image rocov2-train-057247: Pan A et al. (2011), CC BY, via PubMed Central (PMC3146430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3146430>. Published caption: "Imaging of the lung with interstitial thickening of the interlobular septa."
+
+## rad1-2612262354373-062
+- Image rocov2-train-017566: Wang SY et al. (2021), CC BY, via PubMed Central (PMC8415952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8415952>. Published caption: "Computed tomography of the chest shows a fistula between the left main bronchus and the gastric conduit, indicated by a white arrow at the level of the carina."
+
+## rad1-2612262354373-072
+- Image rocov2-train-043793: Fink RJ (2020), CC BY, via PubMed Central (PMC7752371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752371>. Published caption: "Chest radiograph which shows a band of gas curving around the cardiac chambers, with a sharp demarcation by the pericardium (black arrows)"
+
+## rad1-2612262354373-073
+- Image rocov2-valid-002956: Tavakolian K et al. (2022), CC BY, via PubMed Central (PMC9403216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403216>. Published caption: "CTA of chest demonstrating right hilar lymphadenopathy (yellow arrow).CTA: Computed tomography angiography."
+
+## rad1-2612262354373-074
+- Image rocov2-train-023398: Milla-Godoy GC et al. (2021), CC BY, via PubMed Central (PMC7883749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883749>. Published caption: "Chest x-ray showing patchy bilateral infiltrates (arrows)"
+
+## rad1-2612262354373-075
+- Image rocov2-test-002586: Fernandes A et al. (2022), CC BY, via PubMed Central (PMC9569230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9569230>. Published caption: "Barium swallow study demonstrating achalasia. There is significant narrowing at the lower esophageal sphincter (white arrow) with pooling of contrast in the distal esophagus (black arrow) and markedly delayed transit of contrast into the stomach."
+
+## rad1-2612262354373-082
+- Image rocov2-test-002148: Ghorishi AR et al. (2022), CC BY, via PubMed Central (PMC9126478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126478>. Published caption: "Chest CT demonstrating large infiltrative multicompartmental mediastinal mass with cervical extension on the left and inferior extension to the esophageal hiatus, encasing mediastinal structures."

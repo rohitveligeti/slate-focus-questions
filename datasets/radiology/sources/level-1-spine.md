@@ -1036,3 +1036,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262356905-032
 - Image rocov2-train-054254: Moritoki Y et al. (2012), CC BY, via PubMed Central (PMC3384936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384936>. Published caption: "MRI showed the absence of the sacral bone under S2 and distal lumbar vertebrae (arrowhead). The level of the spinal cord terminus was situated as T-12 (arrow)."
+
+## rad1-2612262354373-053
+- Image rocov2-valid-006830: Dupont J et al. (2022), CC BY, via PubMed Central (PMC9109183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9109183>. Published caption: "MRI T1-image of the lumbar spine April 2014. Blue arrows indicate T1 hypo-intense metastatic lesions at peduncle of Th12 and corpus of vertebra L3."
+
+## rad1-2612262354373-058
+- Image rocov2-train-059289: Kwok SSS et al. (2020), CC BY, via PubMed Central (PMC7724709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7724709>. Published caption: "Lateral x-ray of a patient with an ossification of the posterior longitudinal ligament. The black line demonstrates the K-line drawn by linking the mid-point of anteroposterior canal diameter at C2 and C7"
+
+## rad1-2612262354373-059
+- Image rocov2-train-038099: Pokhrel NB et al. (2020), CC BY, via PubMed Central (PMC7669400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669400>. Published caption: "Sagittal T1W image shows well‐defined iso to hypointense lesion extending from the lower level of T10 vertebral body to L2 vertebral level in extramedullary region (red arrow). The lesion is severely compressing the spinal cord. The vertebral bodies show norma"
+
+## rad1-2612262354373-064
+- Image rocov2-train-024186: Zwingenberger S et al. (2012), CC BY, via PubMed Central (PMC3404937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404937>. Published caption: "Magnetic resonance imaging of the cervical spine shows a compression of the spinal cord at C5-C6, C6-C7 und C7-T1 (preoperative)."
+
+## rad1-2612262354373-077
+- Image rocov2-test-005820: Chory RM et al. (2022), CC BY, via PubMed Central (PMC9020588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020588>. Published caption: "MRI of the lumbar spine without contrast showing diffuse lytic lesions (red arrow)."
