@@ -1,52 +1,73 @@
 {
  "run": "2612270242e4f532",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122621274b9-041": {
-   "status": "claimed"
-  },
   "rad1-2612270116d5a-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-059": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a filling defect with no cause"
   },
   "rad1-2612270110f8b-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names stomal collaterals but not portal hypertension or any cause"
   },
-  "rad1-261227001077c-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-062": {
-   "status": "claimed"
+  "rad1-26122620291d5-066": {
+   "status": "failed",
+   "note": "text alone: right at 60%"
   },
   "rad1-2612262034a81-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 65%"
+  },
+  "rad1-2612270148b85-078": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 65%"
+  },
+  "rad1-2612261826e3b-062": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
+  },
+  "rad1-2612270003e25-032": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 60%"
+  },
+  "rad1-26122700545a0-069": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 62%"
+  },
+  "rad1-26122621262b3-086": {
+   "status": "failed",
+   "note": "also defensible: Too little pancreatic lipase"
+  },
+  "rad1-2612270049603-009": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 78%"
+  },
+  "rad1-2612261618136-078": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 60%"
+  },
+  "rad1-2612262135cc8-059": {
+   "status": "used",
+   "question": "step1-2612270242e4f532-05",
+   "fact": "bile-duct-stricture-027aa2"
+  },
+  "rad1-261227001077c-017": {
+   "status": "used",
+   "question": "step1-2612270242e4f532-10",
+   "fact": "non-hodgkin-lymphoma-18c5a0"
+  },
+  "rad1-26122621274b9-041": {
+   "status": "used",
+   "question": "step1-2612270242e4f532-00",
+   "fact": "liver-metastases-68b914"
+  },
+  "rad1-2612270025f03-030": {
+   "status": "used",
+   "question": "step1-2612270242e4f532-11",
+   "fact": "non-hodgkin-lymphoma-6aa179"
   }
  }
 }

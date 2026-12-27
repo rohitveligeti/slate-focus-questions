@@ -1,52 +1,77 @@
 {
  "run": "2612270242a124a6",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
   "rad1-2612270148474-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter foci with no cause in the caption"
   },
   "rad1-261227011001a-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "FLAIR changes with no cause in the caption"
   },
   "rad1-2612270022437-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "diffuse low density is too subtle for a student"
   },
-  "rad1-26122621274b9-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-003": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-001": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-044": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-001": {
-   "status": "claimed"
+  "rad1-26122701228ad-059": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Leakage across the blood-brain barrier; Two defensible answers: the low density spares some cortex like vasogenic edema, but lacks mass effect and approaches fluid density beside a surgical site like encephalomalacia; the stem gives no history or timing to decide."
   },
   "rad1-2612261920338-019": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 50% and 45%"
+  },
+  "rad1-26122700552ed-040": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 48%"
+  },
+  "rad1-261227014804b-046": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 80%"
+  },
+  "rad1-26122617150d7-044": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-261227002793e-001": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-13",
+   "fact": "arteriovenous-malformation-eb375f"
+  },
+  "rad1-2612262125fd6-006": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-02",
+   "fact": "basal-ganglia-hemorrhage-6297ee"
+  },
+  "rad1-2612270013f13-003": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-07",
+   "fact": "eye-of-the-tiger-sign-d774e7"
+  },
+  "rad1-2612262220634-001": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-11",
+   "fact": "arteriovenous-malformation-4ca84a"
+  },
+  "rad1-26122621274b9-035": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-05",
+   "fact": "large-right-sided-brain-hemorrhage-7b3049"
+  },
+  "rad1-26122621262b3-061": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-10",
+   "fact": "midbrain-hemorrhage-45b908"
+  },
+  "rad1-2612270148433-040": {
+   "status": "used",
+   "question": "step1-2612270242a124a6-09",
+   "fact": "friedreich-ataxia-164fde"
   }
  }
 }

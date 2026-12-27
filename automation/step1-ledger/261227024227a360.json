@@ -1,52 +1,76 @@
 {
  "run": "261227024227a360",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612262030e14-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-069": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-002": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-062": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-014": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-014": {
-   "status": "claimed"
-  },
   "rad1-26122620291d5-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives only a tumor with a central scar and no tumor type"
   },
   "rad1-2612270003ea2-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "A patient name label is printed at the top right"
   },
   "rad1-26122617209fb-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 80% and 72%"
+  },
+  "rad1-2612262021965-038": {
+   "status": "failed",
+   "note": "confidence 74"
+  },
+  "rad1-261227000371d-014": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 60%"
+  },
+  "rad1-2612261620821-063": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 58%"
+  },
+  "rad1-2612262030e14-041": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 40%"
+  },
+  "rad1-2612261618136-002": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%"
+  },
+  "rad1-261227004912c-011": {
+   "status": "used",
+   "question": "step1-261227024227a360-07",
+   "fact": "pelvic-kidney-fa3866"
+  },
+  "rad1-2612262143ed4-041": {
+   "status": "used",
+   "question": "step1-261227024227a360-03",
+   "fact": "adrenal-adenoma-05ee9f"
+  },
+  "rad1-26122701049c3-012": {
+   "status": "used",
+   "question": "step1-261227024227a360-02",
+   "fact": "foreign-object-in-the-bladder-2d8583"
+  },
+  "rad1-261227014824b-014": {
+   "status": "used",
+   "question": "step1-261227024227a360-11",
+   "fact": "pelvic-kidney-bc988b"
+  },
+  "rad1-2612261620821-069": {
+   "status": "used",
+   "question": "step1-261227024227a360-06",
+   "fact": "kidney-hemorrhage-059718"
+  },
+  "rad1-26122616178d9-062": {
+   "status": "used",
+   "question": "step1-261227024227a360-09",
+   "fact": "renal-agenesis-4a8e33"
+  },
+  "rad1-2612261920338-055": {
+   "status": "used",
+   "question": "step1-261227024227a360-05",
+   "fact": "ureterosciatic-hernia-6c6138"
   }
  }
 }

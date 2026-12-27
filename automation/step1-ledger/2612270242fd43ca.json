@@ -1,52 +1,73 @@
 {
  "run": "2612270242fd43ca",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612262034a81-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-060": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-055": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-009": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-037": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-053": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-053": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-054": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only gauze in situ, not that it was left behind by mistake"
   },
   "rad1-26122621264f7-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "broken antibiotic spacer, no second step that needs the image"
   },
   "rad1-2612262125a3b-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "implant failure, no fair second-step question"
+  },
+  "rad1-26122617256b0-037": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 55%"
+  },
+  "rad1-261227001218c-030": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-261226202563a-054": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 48%"
+  },
+  "rad1-2612262003b9f-060": {
+   "status": "failed",
+   "note": "also defensible: Trochlea; text alone: right at 60% and 62%"
+  },
+  "rad1-26122617150d7-038": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible; text alone: right at 50% and 45%"
+  },
+  "rad1-2612261620821-055": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 85%"
   },
   "rad1-2612261625c75-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 68%"
+  },
+  "rad1-2612262034a81-072": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 58%"
+  },
+  "rad1-26122617209fb-005": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 65%"
+  },
+  "rad1-2612270027dcf-009": {
+   "status": "used",
+   "question": "step1-2612270242fd43ca-05",
+   "fact": "subcutaneous-emphysema-0dfde0"
+  },
+  "rad1-26122617150d7-073": {
+   "status": "used",
+   "question": "step1-2612270242fd43ca-04",
+   "fact": "proximal-femur-fracture-dislocation-8277d7"
+  },
+  "rad1-2612262124a08-053": {
+   "status": "used",
+   "question": "step1-2612270242fd43ca-08",
+   "fact": "acromioclavicular-joint-cyst-4d4096"
   }
  }
 }

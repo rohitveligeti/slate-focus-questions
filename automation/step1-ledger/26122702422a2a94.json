@@ -1,52 +1,72 @@
 {
  "run": "26122702422a2a94",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612270013f13-086": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-062": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-089": {
-   "status": "claimed"
-  },
   "rad1-2612262224c4e-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-070": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-050": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Reversed halo is shared by several diseases, so the image does not single out COVID-19"
   },
   "rad1-26122620151fe-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Caption itself says the pattern is typical of COVID-19, so the image cannot separate the two"
   },
   "rad1-2612262037211-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption is only suggestive, and the central pattern fits edema or infection too"
   },
   "rad1-2612270122ba6-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-089": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Filling defect with no cause in the caption"
   },
   "rad1-2612261815c73-015": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Intercostal nerve; Printed labels (Lung, (R) Colon, Liver) spell out the finding and give the diagnosis away; text alone: right at 50% and 52%"
+  },
+  "rad1-26122622286c6-062": {
+   "status": "failed",
+   "note": "text alone: right at 62%"
+  },
+  "rad1-261226201373d-027": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 65%"
+  },
+  "rad1-261226215676c-050": {
+   "status": "failed",
+   "note": "also defensible: Penicillin-binding protein"
+  },
+  "rad1-261226202563a-043": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%"
+  },
+  "rad1-26122616158d9-070": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 58%"
+  },
+  "rad1-26122621565ef-089": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 48%"
   },
   "rad1-26122701223d8-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122621254a9-070": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Acid-fast rods in caseous tissue"
+  },
+  "rad1-2612270013f13-086": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 65%"
+  },
+  "rad1-2612261915812-089": {
+   "status": "used",
+   "question": "step1-26122702422a2a94-11",
+   "fact": "pulmonary-embolism-47889b"
   }
  }
 }

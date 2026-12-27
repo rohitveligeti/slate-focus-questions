@@ -1,52 +1,77 @@
 {
  "run": "2612270242a4f907",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-261226182996d-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-069": {
-   "status": "claimed"
-  },
   "rad1-2612261614554-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-015": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-034": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "The twisted mesentery is not clear on this single slice, so volvulus cannot be told from other colon blockage"
   },
   "rad1-2612262125fd6-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Pancreatic duct cells; finding not visible"
   },
-  "rad1-2612262143ed4-087": {
-   "status": "claimed"
+  "rad1-2612270128a91-069": {
+   "status": "failed",
+   "note": "tester chose Lymphatics of the parietal pleura; finding not visible"
   },
   "rad1-2612262126cee-085": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 75% and 60%"
   },
   "rad1-2612270110f7f-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Second part of the duodenum; The scan also shows retroperitoneal air by the left adrenal and aorta and widespread abdominal wall air, so the air does not localize to a jejunal tear; an extraperitoneal source such as the duodenum is defensible."
+  },
+  "rad1-261227001077c-034": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 65%"
+  },
+  "rad1-261227000374e-010": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-12",
+   "fact": "pneumoperitoneum-11c885"
+  },
+  "rad1-2612262158f09-064": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-02",
+   "fact": "bile-duct-obstruction-ced35f"
+  },
+  "rad1-261226182996d-028": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-00",
+   "fact": "splenic-infarction-28a924"
+  },
+  "rad1-2612262124a08-048": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-08",
+   "fact": "paraumbilical-hernia-4c3aac"
   },
   "rad1-26122700552ed-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242a4f907-14",
+   "fact": "pneumoperitoneum-eb7a15"
+  },
+  "rad1-2612262126cee-015": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-05",
+   "fact": "superior-mesenteric-artery-syndrome-210e81"
+  },
+  "rad1-26122620291d5-074": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-07",
+   "fact": "cystic-tumor-of-the-pancreas-9e06db"
+  },
+  "rad1-2612270042b20-038": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-01",
+   "fact": "polypoid-gastric-lesion-on-the-greater-c-b64b23"
+  },
+  "rad1-2612262143ed4-087": {
+   "status": "used",
+   "question": "step1-2612270242a4f907-10",
+   "fact": "gallbladder-cancer-ae504d"
   }
  }
 }

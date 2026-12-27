@@ -1,52 +1,74 @@
 {
  "run": "26122702428c592f",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261618136-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-034": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-054": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-040": {
-   "status": "claimed"
-  },
   "rad1-2612261530834-076": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "silicosis, sarcoidosis and tuberculosis look the same here, so the stem would need the job history"
   },
   "rad1-26122621264f7-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "lobular type cannot be told from other cancers on MRI, and the E-cadherin fact is guessable from text"
   },
   "rad1-26122701102e7-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the marked small vessel is hard to judge, and large effusions distract"
+  },
+  "rad1-2612262355772-020": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 72%"
+  },
+  "rad1-26122621150eb-095": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 75%"
+  },
+  "rad1-261226215676c-067": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%"
+  },
+  "rad1-2612270048fb6-054": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 72%"
+  },
+  "rad1-2612270012860-072": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 52%"
+  },
+  "rad1-26122700216cd-038": {
+   "status": "failed",
+   "note": "text alone: right at 88% and 90%"
   },
   "rad1-2612270148b85-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Bacteria destroyed lung tissue; Two defensible answers: air-fluid level fills the left hemithorax against the chest wall, so pyopneumothorax from a bronchial leak cannot be excluded versus lung abscess."
+  },
+  "rad1-2612262017f26-034": {
+   "status": "failed",
+   "note": "text alone: right at 60%"
+  },
+  "rad1-2612261618136-092": {
+   "status": "used",
+   "question": "step1-26122702428c592f-00",
+   "fact": "pleural-effusion-772ac0"
+  },
+  "rad1-26122617256b0-021": {
+   "status": "used",
+   "question": "step1-26122702428c592f-08",
+   "fact": "pyopneumothorax-b1c96a"
+  },
+  "rad1-26122621262b3-084": {
+   "status": "used",
+   "question": "step1-26122702428c592f-10",
+   "fact": "breast-carcinoma-06842d"
+  },
+  "rad1-2612261614554-040": {
+   "status": "used",
+   "question": "step1-26122702428c592f-06",
+   "fact": "tumor-of-the-esophagus-0e6e62"
   }
  }
 }

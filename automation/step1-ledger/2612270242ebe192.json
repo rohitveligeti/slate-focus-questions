@@ -1,52 +1,72 @@
 {
  "run": "2612270242ebe192",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612262024b44-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-080": {
-   "status": "claimed"
+  "rad1-261227002808b-054": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the left vein fills only faintly and the darker right-sided veins and hemiazygos vein make the target ambiguous"
   },
   "rad1-2612262126cee-011": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-029": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-078": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-053": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-077": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 75% and 55%"
   },
   "rad1-2612261826e3b-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Pericardial sac"
   },
-  "rad1-2612262024b44-033": {
-   "status": "claimed"
+  "rad1-2612270003e25-053": {
+   "status": "failed",
+   "note": "confidence 60; Embryology error: a retroesophageal aortic diverticulum/aberrant subclavian is a remnant of the dorsal aorta/fourth arch, not the ductus arteriosus; no option is strictly correct.; The explanation says the thymus and lower parathyroids lie in front of the trachea, but the inferior parathyroids normally lie behind the lower poles of the thyroid; only the thymus lies in front of the t"
+  },
+  "rad1-2612262024b44-078": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 36%"
+  },
+  "rad1-261226232471b-058": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 80%"
   },
   "rad1-26122622286c6-008": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 65% and 60%"
+  },
+  "rad1-2612262024b44-033": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Diaphragm; text alone: right at 50% and 42%"
+  },
+  "rad1-261227004211d-052": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 65%"
+  },
+  "rad1-2612262319dac-077": {
+   "status": "failed",
+   "note": "also defensible: Ligamentum arteriosum; text alone: right at 40% and 82%"
+  },
+  "rad1-261227014824b-039": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 68%; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-26122619297a9-062": {
+   "status": "used",
+   "question": "step1-2612270242ebe192-05",
+   "fact": "cardiac-tamponade-31ed9e"
+  },
+  "rad1-26122621150eb-080": {
+   "status": "used",
+   "question": "step1-2612270242ebe192-01",
+   "fact": "pericardial-effusion-7db4eb"
+  },
+  "rad1-2612270042188-029": {
+   "status": "used",
+   "question": "step1-2612270242ebe192-04",
+   "fact": "left-internal-carotid-arising-from-the-r-a9b90d"
+  },
+  "rad1-2612262024b44-076": {
+   "status": "used",
+   "question": "step1-2612270242ebe192-00",
+   "fact": "pericardial-effusion-6fe610"
   }
  }
 }

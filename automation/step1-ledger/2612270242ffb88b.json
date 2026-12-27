@@ -1,52 +1,73 @@
 {
  "run": "2612270242ffb88b",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261530834-033": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-046": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-033": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-015": {
-   "status": "claimed"
-  },
   "rad1-26122621254a9-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bacterial cause cannot be told from the patchy ground-glass changes"
   },
   "rad1-2612261915812-068": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nonspecific hazy patches, no cause in caption"
   },
   "rad1-26122700355ad-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mixed patches, not a clear COVID-19 pattern on this slice"
   },
   "rad1-2612270021e10-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 50% and 62%"
+  },
+  "rad1-2612261530834-033": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 55%"
+  },
+  "rad1-2612270013fb3-033": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-2612262333cd6-029": {
+   "status": "failed",
+   "note": "tester chose T-cell driven granuloma formation; also defensible: Neutrophil activation by c-ANCA; The scan most resembles lung cancer with metastases, which is not an option. Among the options, granulomatosis with polyangiitis (c-ANCA) also fits a mass with multiple nodules, cough and weight loss, so there is no single best answer."
+  },
+  "rad1-261227014814c-076": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612270129bb7-014": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 70%"
+  },
+  "rad1-2612262120163-033": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 60%"
+  },
+  "rad1-26122617295da-027": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-26122621239dc-046": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Plane synovial; The gap appears to lie within the costal cartilage itself, with cartilage on both sides; neither the costochondral nor the sternocostal joint is clearly disrupted, so 'type of joint disrupted' may contradict the image."
+  },
+  "rad1-261226182996d-015": {
+   "status": "used",
+   "question": "step1-2612270242ffb88b-07",
+   "fact": "lung-hernia-through-the-chest-wall-92f9e8"
+  },
+  "rad1-2612262220634-075": {
+   "status": "used",
+   "question": "step1-2612270242ffb88b-05",
+   "fact": "lung-contusion-579f4a"
+  },
+  "rad1-2612270017c2a-022": {
+   "status": "used",
+   "question": "step1-2612270242ffb88b-12",
+   "fact": "covid-19-pneumonia-0d967c"
   }
  }
 }

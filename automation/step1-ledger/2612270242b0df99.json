@@ -1,52 +1,75 @@
 {
  "run": "2612270242b0df99",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261614554-093": {
-   "status": "claimed"
+  "rad1-2612270122ba6-015": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cavitary nodule, with no cause"
   },
   "rad1-26122620291d5-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-045": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-038": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-006": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-079": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-049": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Malignant squamous cells; Two defensible answers: consolidation with cystic air spaces in an 86-year-old with weight loss could be bronchiectasis or cavitating/cystic lung cancer, and the single unmarked image cannot settle it."
   },
   "rad1-26122621254a9-016": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 55% and 60%"
+  },
+  "rad1-2612261614554-093": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 70%"
+  },
+  "rad1-26122700545a0-037": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 52%"
+  },
+  "rad1-2612261826e3b-045": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Eosinophils; Two defensible answers: central bronchiectasis fits both ordinary bronchiectasis (neutrophils) and allergic bronchopulmonary aspergillosis (eosinophils); stem does not separate them."
+  },
+  "rad1-2612262354cff-079": {
+   "status": "failed",
+   "note": "tester chose Stratified squamous cells; The single CT slice does not separate an esophageal diverticulum (squamous lining) from a large hiatal hernia (gastric lining), so two answers can be defended"
+  },
+  "rad1-261226202563a-014": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 52%"
+  },
+  "rad1-261227014804b-037": {
+   "status": "used",
+   "question": "step1-2612270242b0df99-06",
+   "fact": "pulmonary-embolism-1fcbd8"
+  },
+  "rad1-2612261621f7b-006": {
+   "status": "used",
+   "question": "step1-2612270242b0df99-07",
+   "fact": "pulmonary-embolism-1441c9"
+  },
+  "rad1-261226212503b-049": {
+   "status": "used",
+   "question": "step1-2612270242b0df99-10",
+   "fact": "rib-tumor-invading-the-spine-0e2297"
+  },
+  "rad1-26122617150d7-083": {
+   "status": "used",
+   "question": "step1-2612270242b0df99-11",
+   "fact": "pneumothorax-b22449"
+  },
+  "rad1-26122615209e0-045": {
+   "status": "used",
+   "question": "step1-2612270242b0df99-03",
+   "fact": "bronchiectasis-4a7f38"
   },
   "rad1-26122617256b0-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242b0df99-13",
+   "fact": "pneumothorax-c20dfe"
   },
-  "rad1-2612270122ba6-015": {
-   "status": "claimed"
+  "rad1-2612261815c73-038": {
+   "status": "used",
+   "question": "step1-2612270242b0df99-05",
+   "fact": "pulmonary-contusion-ee4d76"
   }
  }
 }

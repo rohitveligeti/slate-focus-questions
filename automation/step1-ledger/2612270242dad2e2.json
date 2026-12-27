@@ -1,52 +1,72 @@
 {
  "run": "2612270242dad2e2",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-261227001218c-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-038": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-037": {
-   "status": "claimed"
-  },
   "rad1-26122621588e7-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bright collection cannot be told from abscess or cyst; no cause or compartment in caption"
   },
   "rad1-2612270110410-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-042": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a head posture, no cause"
   },
   "rad1-2612270148474-002": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 65% and 50%"
   },
   "rad1-2612261620373-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 50% and 55%"
+  },
+  "rad1-2612260900aaa-022": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 58%"
+  },
+  "rad1-2612262215b45-090": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 42%"
+  },
+  "rad1-26122700545a0-098": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 72%"
+  },
+  "rad1-261227001218c-085": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 50%"
+  },
+  "rad1-26122621269c7-002": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 75%"
+  },
+  "rad1-2612262158f09-038": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 58%"
+  },
+  "rad1-2612261915812-024": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
+  },
+  "rad1-2612262215b45-042": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 62%"
+  },
+  "rad1-2612261620821-037": {
+   "status": "used",
+   "question": "step1-2612270242dad2e2-05",
+   "fact": "hydatid-disease-of-the-spine-eeed88"
+  },
+  "rad1-2612262143ed4-001": {
+   "status": "used",
+   "question": "step1-2612270242dad2e2-12",
+   "fact": "scoliosis-fe5927"
+  },
+  "rad1-26122620151fe-042": {
+   "status": "used",
+   "question": "step1-2612270242dad2e2-10",
+   "fact": "facet-joint-septic-arthritis-with-epidur-b73283"
   }
  }
 }

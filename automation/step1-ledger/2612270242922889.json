@@ -1,52 +1,76 @@
 {
  "run": "2612270242922889",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-261226212503b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-025": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-058": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-010": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wedge-shaped dark area, no cause in the caption"
   },
   "rad1-26122620151fe-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Clear cells with delicate vessels; text alone: right at 55% and 55%"
+  },
+  "rad1-2612270122d52-025": {
+   "status": "failed",
+   "note": "text alone: right at 88% and 78%"
   },
   "rad1-26122616158d9-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: PAX8; text alone: right at 70% and 52%"
   },
-  "rad1-2612262037211-080": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-030": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-015": {
-   "status": "claimed"
+  "rad1-261226212503b-069": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
   },
   "rad1-2612262224c4e-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Coagulative necrosis; finding not visible; Gas-containing inflammatory mass is nonspecific: abscess gives liquefactive necrosis, infarcted bowel gives coagulative necrosis; both are options."
+  },
+  "rad1-26122621577a8-015": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 72%"
+  },
+  "rad1-26122616126cf-058": {
+   "status": "used",
+   "question": "step1-2612270242922889-03",
+   "fact": "ruptured-renal-artery-8a86da"
+  },
+  "rad1-2612270148148-010": {
+   "status": "used",
+   "question": "step1-2612270242922889-06",
+   "fact": "kink-of-the-upper-ureter-c4e26b"
+  },
+  "rad1-26122621269c7-030": {
+   "status": "used",
+   "question": "step1-2612270242922889-12",
+   "fact": "renal-artery-embolism-99509b"
+  },
+  "rad1-2612261613755-012": {
+   "status": "used",
+   "question": "step1-2612270242922889-01",
+   "fact": "horseshoe-kidney-0d3f9d"
+  },
+  "rad1-26122616126cf-025": {
+   "status": "used",
+   "question": "step1-2612270242922889-11",
+   "fact": "renal-artery-pseudoaneurysm-55e906"
+  },
+  "rad1-26122616190a6-066": {
+   "status": "used",
+   "question": "step1-2612270242922889-07",
+   "fact": "angiomyolipoma-in-tuberous-sclerosis-13e903"
+  },
+  "rad1-2612262037211-080": {
+   "status": "used",
+   "question": "step1-2612270242922889-10",
+   "fact": "renal-artery-pseudoaneurysm-e56745"
+  },
+  "rad1-2612262158f09-058": {
+   "status": "used",
+   "question": "step1-2612270242922889-04",
+   "fact": "transplanted-kidney-7790ff"
   }
  }
 }

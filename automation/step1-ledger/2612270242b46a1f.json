@@ -1,52 +1,76 @@
 {
  "run": "2612270242b46a1f",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122700481b8-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-029": {
-   "status": "claimed"
-  },
   "rad1-2612262045e18-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bone looks dense while the caption says thinning; not separable from other periosteal disease"
   },
   "rad1-2612270027dcf-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "hardware failure"
   },
   "rad1-2612270148148-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "severe degeneration with no cause given"
   },
   "rad1-26122617256b0-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption only suspects osteomyelitis; periosteal reaction not evident"
   },
-  "rad1-2612262027b41-044": {
-   "status": "claimed"
+  "rad1-26122621239dc-018": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 58%"
   },
-  "rad1-26122621262b3-013": {
-   "status": "claimed"
+  "rad1-2612262009a3c-047": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 60%"
   },
   "rad1-26122617150d7-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 65% and 60%"
   },
-  "rad1-2612262030e14-059": {
-   "status": "claimed"
+  "rad1-2612262355796-006": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
+  },
+  "rad1-2612261613755-029": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 80%"
   },
   "rad1-2612261925fa9-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 65%"
+  },
+  "rad1-26122621262b3-013": {
+   "status": "used",
+   "question": "step1-2612270242b46a1f-10",
+   "fact": "chondromyxoid-fibroma-of-the-superior-pu-c1a611"
+  },
+  "rad1-2612262030e14-059": {
+   "status": "used",
+   "question": "step1-2612270242b46a1f-12",
+   "fact": "proximal-humerus-fracture-57f2f2"
   },
   "rad1-2612262143ed4-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242b46a1f-14",
+   "fact": "psoriatic-arthritis-82fea2"
+  },
+  "rad1-26122700481b8-055": {
+   "status": "used",
+   "question": "step1-2612270242b46a1f-00",
+   "fact": "soft-tissue-metastasis-in-the-iliocostal-02f429"
+  },
+  "rad1-2612262027b41-044": {
+   "status": "used",
+   "question": "step1-2612270242b46a1f-09",
+   "fact": "brodie-abscess-0e58b8"
   }
  }
 }

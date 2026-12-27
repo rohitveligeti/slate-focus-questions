@@ -1,52 +1,75 @@
 {
  "run": "2612270242ae4c92",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261613755-082": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-072": {
-   "status": "claimed"
-  },
   "rad1-261226232471b-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives lucent jaw lesions and floating teeth with no cause"
   },
   "rad1-2612270122205-083": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-094": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-015": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-059": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a wall irregularity with no cause"
   },
   "rad1-2612270021d9c-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "foreign object near the eye, material not stated; red arrow does not touch it"
   },
   "rad1-2612270048fb6-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 50% and 50%"
+  },
+  "rad1-261226202563a-059": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 48%; COL1A1 is a second defensible option and its explanation is wrong: COL1A1 defects do not reliably leave a normal number of teeth, since hypodontia and oligodontia are reported in osteogenesis imperfecta with COL1A1/A2 mutations (PMID 32234057, https://doi.org/10.1186/s13023-020-01361-4)."
+  },
+  "rad1-2612270034f1f-072": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%"
+  },
+  "rad1-26122619297a9-058": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
+  },
+  "rad1-261227000371d-061": {
+   "status": "failed",
+   "note": "text alone: right at 90% and 82%"
+  },
+  "rad1-2612262356905-053": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Nonkeratinized stratified squamous; The arrow points at an air-filled ring with a dense wall that looks like the trachea, while the stem (painful swallowing after a procedure) points to the esophagus; the target is ambiguous and the two readings give different answers."
+  },
+  "rad1-2612262333cd6-015": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 80%"
+  },
+  "rad1-261227014814c-057": {
+   "status": "used",
+   "question": "step1-2612270242ae4c92-06",
+   "fact": "erosion-of-the-jaw-joint-socket-54940e"
+  },
+  "rad1-2612261613755-082": {
+   "status": "used",
+   "question": "step1-2612270242ae4c92-00",
+   "fact": "subperiosteal-abscess-of-the-orbit-ebc3d7"
+  },
+  "rad1-261227014814c-062": {
+   "status": "used",
+   "question": "step1-2612270242ae4c92-09",
+   "fact": "small-poorly-formed-right-eye-and-socket-0f5286"
+  },
+  "rad1-2612270148148-094": {
+   "status": "used",
+   "question": "step1-2612270242ae4c92-08",
+   "fact": "thymus-reaching-up-into-the-neck-50c12e"
+  },
+  "rad1-2612270012860-085": {
+   "status": "used",
+   "question": "step1-2612270242ae4c92-07",
+   "fact": "large-jaw-cyst-with-an-impacted-tooth-f0f446"
   }
  }
 }

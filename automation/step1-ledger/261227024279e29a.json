@@ -1,52 +1,69 @@
 {
  "run": "261227024279e29a",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612262120163-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-056": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-057": {
-   "status": "claimed"
+  "rad1-261227014824b-049": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "omental thickening with no cause in the caption"
   },
   "rad1-261227014824b-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 65%"
   },
   "rad1-2612262003b9f-014": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-033": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-005": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-002": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 55% and 58%"
   },
   "rad1-2612261513248-015": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 50%"
+  },
+  "rad1-26122616126cf-076": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; text alone: right at 45% and 50%"
+  },
+  "rad1-2612262120163-052": {
+   "status": "failed",
+   "note": "text alone: right at 80% and 75%"
+  },
+  "rad1-261227000371d-066": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 50%"
+  },
+  "rad1-26122700484c0-002": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 55%"
+  },
+  "rad1-2612262135cc8-015": {
+   "status": "failed",
+   "note": "text alone: right at 97% and 85%"
+  },
+  "rad1-261227002808b-033": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 48%"
+  },
+  "rad1-2612262215b45-056": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 62%"
+  },
+  "rad1-2612262124fa1-057": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 68%"
+  },
+  "rad1-2612262237589-089": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 72%"
+  },
+  "rad1-2612261620373-022": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 65%"
+  },
+  "rad1-2612270012386-005": {
+   "status": "used",
+   "question": "step1-261227024279e29a-11",
+   "fact": "subcutaneous-emphysema-c0ef4e"
   }
  }
 }

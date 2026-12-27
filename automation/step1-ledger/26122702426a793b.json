@@ -1,52 +1,71 @@
 {
  "run": "26122702426a793b",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612270045296-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-070": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-059": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss around a socket, no cause in the caption"
   },
   "rad1-261227001077c-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick nose tissue, no cause in the caption"
   },
   "rad1-26122701104e8-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "airway narrowing, caption does not name the cause"
+  },
+  "rad1-2612270122205-032": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 75%"
   },
   "rad1-2612261614554-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 48%"
+  },
+  "rad1-2612261621f7b-009": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 75%"
+  },
+  "rad1-26122621565ef-057": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
+  },
+  "rad1-261227014814c-070": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
+  },
+  "rad1-26122621274b9-089": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 85%"
+  },
+  "rad1-2612270045296-027": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 60%"
+  },
+  "rad1-2612261530834-025": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 78%"
+  },
+  "rad1-2612270148fb2-033": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 62%"
+  },
+  "rad1-2612270021e10-066": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 78%"
+  },
+  "rad1-2612262158f09-070": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 60%"
   },
   "rad1-2612262021965-056": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702426a793b-14",
+   "fact": "ethmoid-osteoma-ab0892"
   }
  }
 }

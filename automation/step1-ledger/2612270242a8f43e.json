@@ -1,52 +1,74 @@
 {
  "run": "2612270242a8f43e",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122617295da-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-072": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-058": {
-   "status": "claimed"
-  },
   "rad1-2612270021e10-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives only bony union of fingers; image suggests a band-type cause that the caption does not state"
   },
   "rad1-261226182173b-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "third dislocated hip replacement; no further distinct fact that fits the image"
   },
   "rad1-2612270042188-046": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "extra index finger bone with no syndrome or cause in the caption"
   },
   "rad1-261226202563a-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270049eeb-047": {
+   "status": "failed",
+   "note": "tester chose Macrophages reacting to plastic wear; also defensible: Bacteria growing on the implant; More than one right answer: the lucency around the stem fits particle osteolysis or infection, and the prominent bone behind the femur fits heterotopic ossification."
+  },
+  "rad1-26122621582d0-002": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 70%"
+  },
+  "rad1-26122617295da-074": {
+   "status": "failed",
+   "note": "The bodies lie in the subacromial-subdeltoid bursa and look like rice bodies (chronic inflammatory bursitis), not clearly cartilage from synovial chondromatosis."
+  },
+  "rad1-2612270028b94-072": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Greater trochanter; finding not visible"
+  },
+  "rad1-2612270122ba6-005": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 70%"
+  },
+  "rad1-2612270122d52-058": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 70%; Second right option: the caption reports sacroiliac as well as pubic disjunction, and piriformis arises from the front of the sacrum with some fibers from the sacroiliac joint capsule, so 'the widened joint' also fits Piriformis; the stem should name the front midline joint."
+  },
+  "rad1-2612262158f09-047": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 75%"
+  },
+  "rad1-26122701481a3-019": {
+   "status": "used",
+   "question": "step1-2612270242a8f43e-12",
+   "fact": "distal-fibula-fracture-6b04de"
+  },
+  "rad1-26122620291d5-045": {
+   "status": "used",
+   "question": "step1-2612270242a8f43e-02",
+   "fact": "calcaneal-avulsion-fracture-463352"
+  },
+  "rad1-261226212503b-066": {
+   "status": "used",
+   "question": "step1-2612270242a8f43e-11",
+   "fact": "brodie-abscess-of-the-patella-024e6c"
+  },
+  "rad1-2612261614554-001": {
+   "status": "used",
+   "question": "step1-2612270242a8f43e-08",
+   "fact": "dislocated-hip-replacement-ed126c"
   }
  }
 }

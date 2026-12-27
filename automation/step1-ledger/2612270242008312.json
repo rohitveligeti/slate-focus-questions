@@ -1,52 +1,72 @@
 {
  "run": "2612270242008312",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
   "rad1-2612270011c2d-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-052": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-038": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption lists bone shape changes with no cause, and the small odontoid is hard to see"
   },
   "rad1-2612270116d5a-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "swollen bright cord with no cause in the caption"
+  },
+  "rad1-2612270048fb6-067": {
+   "status": "failed",
+   "note": "also defensible: Lifting the big toe"
+  },
+  "rad1-2612270002330-014": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 70%"
+  },
+  "rad1-2612270110fdf-067": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 82%"
+  },
+  "rad1-26122622286c6-072": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 58%; The explanation calls this a burst fracture, but the caption says only a comminuted fracture of the T3 body and spinous process and does not report posterior wall (middle column) involvement; write 'comminuted fracture' (key unaffected)."
+  },
+  "rad1-2612261826e3b-094": {
+   "status": "failed",
+   "note": "also defensible: Weak thighs with normal sensation; finding not visible; text alone: right at 82% and 78%"
+  },
+  "rad1-2612270034e74-032": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 72%"
+  },
+  "rad1-2612270148433-095": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612262156138-083": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Normal cells, protein and pressure; finding not visible; Subtle unmarked cord signal on a small image; spinal cord infarction looks the same and would give normal CSF, so two answers can be defended"
+  },
+  "rad1-2612261620821-079": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 85%"
+  },
+  "rad1-261227002793e-015": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 82%"
+  },
+  "rad1-26122700481b8-031": {
+   "status": "used",
+   "question": "step1-2612270242008312-07",
+   "fact": "anterior-cervical-bone-overgrowth-1d2bba"
+  },
+  "rad1-2612270054d22-052": {
+   "status": "used",
+   "question": "step1-2612270242008312-03",
+   "fact": "vertebral-metastases-7f2114"
+  },
+  "rad1-2612262220634-038": {
+   "status": "used",
+   "question": "step1-2612270242008312-08",
+   "fact": "c6-c7-fracture-dislocation-337cbe"
   }
  }
 }

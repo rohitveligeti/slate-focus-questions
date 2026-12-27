@@ -1,52 +1,72 @@
 {
  "run": "26122702421b6029",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261815c73-063": {
-   "status": "claimed"
-  },
   "rad1-26122701223de-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the caption's osteogenesis imperfecta cannot be told from the image, and missing teeth alone have no cause"
   },
   "rad1-2612262024b44-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small, dark crop; myxoma cannot be told from other multilocular jaw lesions"
   },
   "rad1-2612270055545-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air pocket in swollen neck tissue with no cause in the caption"
   },
-  "rad1-2612262355772-048": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-093": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-052": {
-   "status": "claimed"
+  "rad1-2612262356905-054": {
+   "status": "failed",
+   "note": "also defensible: Posterior ethmoidal nerve"
   },
   "rad1-2612270022437-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Foramen ovale"
+  },
+  "rad1-2612261815c73-091": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-2612270042b20-048": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 72%"
+  },
+  "rad1-2612262024b44-052": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 55%"
+  },
+  "rad1-261227004912c-068": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 58%"
+  },
+  "rad1-2612270110f7f-093": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 65%"
   },
   "rad1-261226182996d-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612262355772-048": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 68%"
+  },
+  "rad1-2612261815c73-065": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 80%"
+  },
+  "rad1-2612261630c29-010": {
+   "status": "used",
+   "question": "step1-26122702421b6029-05",
+   "fact": "peri-implantitis-9cda9f"
+  },
+  "rad1-2612261815c73-063": {
+   "status": "used",
+   "question": "step1-26122702421b6029-00",
+   "fact": "nasal-septal-perforation-ab9d88"
   }
  }
 }

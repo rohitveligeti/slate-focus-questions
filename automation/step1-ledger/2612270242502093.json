@@ -1,52 +1,72 @@
 {
  "run": "2612270242502093",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
   "rad1-2612270013f13-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-061": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the pouches are hard to tell from normal bowel loops"
   },
   "rad1-2612270207a5d-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-042": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only a full stomach on ultrasound, no cause given"
   },
   "rad1-261227014804b-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 50% and 50%"
+  },
+  "rad1-2612270055545-035": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612261530834-098": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 62%"
+  },
+  "rad1-2612270048fb6-026": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 40%"
+  },
+  "rad1-2612262037211-093": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 68%"
+  },
+  "rad1-2612270029119-042": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 72%"
+  },
+  "rad1-2612262224c4e-083": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 72%; Calcium is a second defensible answer: active calcium uptake is mainly duodenal, but the largest total amount of calcium is absorbed in the ileum because transit there is so long (PMC3235806), so 'the main site that absorbs' does not single out bile acids; replace the calcium option."
+  },
+  "rad1-261226161402e-058": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 45%"
+  },
+  "rad1-2612262157df4-061": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 42%"
+  },
+  "rad1-2612261826e3b-072": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 78%"
+  },
+  "rad1-261227011003d-044": {
+   "status": "used",
+   "question": "step1-2612270242502093-11",
+   "fact": "distended-stomach-49f0a0"
+  },
+  "rad1-26122700216cd-006": {
+   "status": "used",
+   "question": "step1-2612270242502093-01",
+   "fact": "pneumoperitoneum-bef67c"
+  },
+  "rad1-2612270048fb6-013": {
+   "status": "used",
+   "question": "step1-2612270242502093-02",
+   "fact": "pneumoperitoneum-c83146"
   }
  }
 }

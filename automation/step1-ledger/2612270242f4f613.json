@@ -1,52 +1,71 @@
 {
  "run": "2612270242f4f613",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612270028b94-046": {
-   "status": "claimed"
-  },
   "rad1-2612262237589-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "trauma bleed whose vessel is not named in the caption; second step would not need the image"
   },
   "rad1-2612270034e74-025": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-005": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-016": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "knotted catheter; image cannot show that the vessel is the brachial artery"
   },
   "rad1-2612261525fd4-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large heart and pulmonary artery with no cause in the caption"
   },
-  "rad1-26122621150eb-074": {
-   "status": "claimed"
+  "rad1-261227002243c-009": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
   },
   "rad1-2612270122af5-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 55% and 42%"
+  },
+  "rad1-2612270012386-011": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 68%; The explanation says the bladder and rectum are fed mainly by internal iliac branches, but the rectum's main supply is the superior rectal artery from the inferior mesenteric artery (itself another common source of type II endoleak); the key is still right."
+  },
+  "rad1-2612270028b94-046": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 58%"
+  },
+  "rad1-26122616158d9-046": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inferior mesenteric nodes; finding not visible"
+  },
+  "rad1-2612270034e74-058": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 75% and 42%"
+  },
+  "rad1-2612270129bb7-001": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 48%"
+  },
+  "rad1-261227011003d-026": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 72%"
+  },
+  "rad1-26122621150eb-074": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Small dark cells with scant cytoplasm; text alone: right at 40% and 68%"
+  },
+  "rad1-2612261525fd4-016": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 58%"
+  },
+  "rad1-2612262021965-023": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 75%"
+  },
+  "rad1-2612262003b9f-005": {
+   "status": "used",
+   "question": "step1-2612270242f4f613-06",
+   "fact": "pulmonary-embolism-703027"
   }
  }
 }

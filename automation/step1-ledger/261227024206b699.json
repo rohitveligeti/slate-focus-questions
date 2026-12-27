@@ -1,52 +1,74 @@
 {
  "run": "261227024206b699",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
   "rad1-261227000371d-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "swallowed dental crown, no second-step basic science"
   },
   "rad1-2612262242a77-055": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-016": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-045": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cannot be told apart from other lytic skull lesions on this scan"
   },
   "rad1-261226163458a-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-022": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-008": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fractures in demineralized bone, no cause in caption"
   },
   "rad1-26122701049c3-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone dysplasia not named in caption"
   },
   "rad1-2612262215b45-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "patchy opacities look like other causes without the mineral oil history, which gives it away"
+  },
+  "rad1-2612270048fb6-084": {
+   "status": "failed",
+   "note": "also defensible: Left colic artery; text alone: right at 30% and 35%"
+  },
+  "rad1-26122616190a6-080": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Neural crest cell migration; finding not visible; Diagnosis is ambiguous: the rectum is the dilated segment with no narrow distal segment, which fits anorectal malformation; a student could defend Hirschsprung disease (neural crest migration). If the key is neural crest migration, the image contradicts it."
+  },
+  "rad1-26122617150d7-021": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-261226182173b-008": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612262315cd8-048": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 78%"
   },
   "rad1-2612262158f09-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 62%"
+  },
+  "rad1-26122700481b8-022": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 60%"
+  },
+  "rad1-2612262139bb0-016": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-26122617295da-038": {
+   "status": "used",
+   "question": "step1-261227024206b699-06",
+   "fact": "imperforate-anus-7b7a38"
+  },
+  "rad1-26122619297a9-045": {
+   "status": "used",
+   "question": "step1-261227024206b699-05",
+   "fact": "imperforate-anus-42d71f"
   }
  }
 }

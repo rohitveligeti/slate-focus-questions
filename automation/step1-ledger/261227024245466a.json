@@ -1,52 +1,74 @@
 {
  "run": "261227024245466a",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612262124fa1-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-088": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-077": {
-   "status": "claimed"
-  },
   "rad1-26122621150eb-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-004": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-016": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 68%"
   },
   "rad1-26122701223de-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Middle cerebral artery; finding not visible"
   },
   "rad1-2612261826e3b-023": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%"
   },
-  "rad1-2612262132f08-025": {
-   "status": "claimed"
+  "rad1-2612270110f7f-088": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Iron granules within myocytes; finding not visible"
+  },
+  "rad1-26122702027e8-077": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 35%"
+  },
+  "rad1-26122620291d5-080": {
+   "status": "failed",
+   "note": "tester chose Left fourth aortic arch; finding not visible; Unclear whether the bulge arises from the aortic arch (left fourth arch) or the left subclavian origin (seventh intersegmental artery); both are options."
+  },
+  "rad1-26122700570b5-036": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612270021d9c-031": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612262124fa1-021": {
+   "status": "used",
+   "question": "step1-261227024245466a-00",
+   "fact": "hypertrophic-cardiomyopathy-f7ac74"
+  },
+  "rad1-2612270122205-024": {
+   "status": "used",
+   "question": "step1-261227024245466a-07",
+   "fact": "double-inferior-vena-cava-9101ba"
+  },
+  "rad1-26122621565ef-004": {
+   "status": "used",
+   "question": "step1-261227024245466a-05",
+   "fact": "coronary-artery-calcification-b83f3f"
+  },
+  "rad1-2612270148bae-016": {
+   "status": "used",
+   "question": "step1-261227024245466a-08",
+   "fact": "double-inferior-vena-cava-4c3786"
+  },
+  "rad1-2612261620821-084": {
+   "status": "used",
+   "question": "step1-261227024245466a-10",
+   "fact": "right-atrial-thrombus-d30bf9"
   },
   "rad1-2612270003e25-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024245466a-14",
+   "fact": "absent-left-pulmonary-artery-e319fe"
+  },
+  "rad1-2612262132f08-025": {
+   "status": "used",
+   "question": "step1-261227024245466a-13",
+   "fact": "left-common-iliac-vein-occlusion-651c62"
   }
  }
 }

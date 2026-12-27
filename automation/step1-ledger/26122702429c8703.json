@@ -1,52 +1,75 @@
 {
  "run": "26122702429c8703",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
   "rad1-261227012805a-058": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a cavity but no cause"
   },
   "rad1-2612270122988-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives node uptake but no cause"
   },
   "rad1-26122621582d0-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-098": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "image looks the same as a fibroadenoma, and the lactation clue would give it away"
   },
   "rad1-26122615209e0-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "hazy nodule could be infection or cancer, and the caption gives no subtype"
+  },
+  "rad1-2612261925fa9-063": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
+  },
+  "rad1-26122621269c7-089": {
+   "status": "failed",
+   "note": "also defensible: Between the pleural layers"
+  },
+  "rad1-2612270148b85-098": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 55%"
+  },
+  "rad1-26122621269c7-013": {
+   "status": "failed",
+   "note": "text alone: right at 60%"
+  },
+  "rad1-26122701224d4-038": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 48%"
+  },
+  "rad1-26122617295da-001": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 65%; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612261513248-011": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 72%"
+  },
+  "rad1-26122621239dc-060": {
+   "status": "used",
+   "question": "step1-26122702429c8703-08",
+   "fact": "pneumothorax-de9a18"
+  },
+  "rad1-26122619297a9-055": {
+   "status": "used",
+   "question": "step1-26122702429c8703-01",
+   "fact": "diaphragmatic-hernia-5c80b2"
+  },
+  "rad1-2612262020e1a-003": {
+   "status": "used",
+   "question": "step1-26122702429c8703-09",
+   "fact": "pneumothorax-eeb236"
+  },
+  "rad1-2612262120163-092": {
+   "status": "used",
+   "question": "step1-26122702429c8703-05",
+   "fact": "bronchiectasis-dbe040"
   }
  }
 }

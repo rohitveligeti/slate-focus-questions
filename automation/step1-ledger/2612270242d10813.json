@@ -1,52 +1,73 @@
 {
  "run": "2612270242d10813",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261915812-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-029": {
-   "status": "claimed"
-  },
   "rad1-2612262124a08-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "bright blob near the skull could pass for an aneurysm or a tumor"
   },
   "rad1-2612261616ac3-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small blurred vessel cluster, and the arrow does not touch it"
+  },
+  "rad1-2612261915812-092": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 75%"
   },
   "rad1-2612262009a3c-033": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Tumor cells lined up around dead tissue"
   },
   "rad1-261226161402e-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 58%"
   },
   "rad1-2612261618136-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
   "rad1-261226212503b-020": {
-   "status": "claimed"
-  },
-  "rad1-dx-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 65%"
   },
   "rad1-2612262024b44-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612262157df4-067": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 82%"
+  },
+  "rad1-2612270003e25-021": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122700353e0-068": {
+   "status": "failed",
+   "note": "also defensible: Vasopressin"
+  },
+  "rad1-2612262021965-029": {
+   "status": "used",
+   "question": "step1-2612270242d10813-01",
+   "fact": "pituitary-macroadenoma-48e61d"
+  },
+  "rad1-261226182173b-038": {
+   "status": "used",
+   "question": "step1-2612270242d10813-07",
+   "fact": "intraventricular-hemorrhage-38543b"
+  },
+  "rad1-dx-090": {
+   "status": "used",
+   "question": "step1-2612270242d10813-12",
+   "fact": "intracerebral-hemorrhage-469e58"
+  },
+  "rad1-261227002808b-061": {
+   "status": "used",
+   "question": "step1-2612270242d10813-06",
+   "fact": "internal-carotid-artery-that-ends-in-the-fe5c4b"
   }
  }
 }

@@ -1,52 +1,76 @@
 {
  "run": "2612270242bf7770",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122615209e0-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-005": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-014": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-029": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-066": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-046": {
-   "status": "claimed"
-  },
   "rad1-2612262337178-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption describes tissue around the kidney and aorta but never names the disease"
   },
   "rad1-2612270110f8b-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives only patchy low density in the cortex, with no cause"
   },
   "rad1-2612262124fa1-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 75% and 78%"
+  },
+  "rad1-261227002808b-039": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 55%; The caption only reports gas in the area of the right kidney, not infection or gas inside the kidney, and the reason given against 'Acid erosion through the duodenum' is incomplete: a retroperitoneal duodenal perforation puts gas around the right kidney rather than under the diaphragm, so that optio; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-261227000374e-066": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 62%"
   },
   "rad1-2612262124fa1-008": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 70%"
+  },
+  "rad1-261227014814c-046": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 62%"
+  },
+  "rad1-2612262220634-029": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 55%"
+  },
+  "rad1-26122616178d9-014": {
+   "status": "used",
+   "question": "step1-2612270242bf7770-02",
+   "fact": "kidney-stone-2c3402"
+  },
+  "rad1-26122700216cd-031": {
+   "status": "used",
+   "question": "step1-2612270242bf7770-11",
+   "fact": "kidney-injury-3683c7"
   },
   "rad1-2612270021d9c-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242bf7770-14",
+   "fact": "thimble-bladder-67a870"
+  },
+  "rad1-2612270055545-038": {
+   "status": "used",
+   "question": "step1-2612270242bf7770-04",
+   "fact": "contrast-leaking-from-the-ureter-f41a92"
+  },
+  "rad1-26122700571c6-070": {
+   "status": "used",
+   "question": "step1-2612270242bf7770-05",
+   "fact": "contrast-leaking-from-the-ureter-db91d6"
+  },
+  "rad1-2612262124a08-005": {
+   "status": "used",
+   "question": "step1-2612270242bf7770-01",
+   "fact": "kidney-stone-4a3f42"
+  },
+  "rad1-26122615209e0-004": {
+   "status": "used",
+   "question": "step1-2612270242bf7770-00",
+   "fact": "kidney-stone-de5646"
   }
  }
 }

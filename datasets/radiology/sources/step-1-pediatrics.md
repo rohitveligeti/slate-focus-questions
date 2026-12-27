@@ -13,3 +13,11 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270220938-01
 - Low phosphate impairs the normal apoptosis of hypertrophic chondrocytes, so the hypertrophic zone of the growth plate expands in rickets. Sabbagh Y et al., Hypophosphatemia leads to rickets by impairing caspase-mediated apoptosis of hypertrophic chondrocytes. PNAS 2005 <https://pubmed.ncbi.nlm.nih.gov/15976027/>
 - Image from rad1-2612270128199-091: Image: Michałus I et al. (2022), CC BY, via PubMed Central (PMC9369845). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9369845>. Published caption: "A 5-year-old girl diagnosed with hypophosphatemic rickets; significant varus deformity of the lower extremities."
+
+## step1-261227024206b699-06
+- The urorectal septum divides the cloaca into a dorsal rectum and a ventral urogenital sinus, whose anterior part becomes the bladder. Lower urinary tract development and disease (PMC3627353) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3627353/>
+- Image from rad1-26122617295da-038: Image: Subbarao K (2008), CC BY, via PubMed Central (PMC2747425). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747425>. Published caption: "Imperforate anus. Wangensteen's technique in the inverted position with a metallic marker. Gas outlines the rectum"
+
+## step1-261227024206b699-05
+- In a series of 790 screened patients with anorectal malformations, 36% had a tethered spinal cord. Samuk, Tethered cord in children with anorectal malformations, Pediatr Surg Int 2019 <https://pubmed.ncbi.nlm.nih.gov/30413919/>
+- Image from rad1-26122619297a9-045: Image: Mirza B (2013), CC BY, via PubMed Central (PMC4420343). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420343>. Published caption: "Figure 1: High variety Imperforate anus."

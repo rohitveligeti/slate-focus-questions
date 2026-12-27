@@ -1,52 +1,73 @@
 {
  "run": "2612270242c35320",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122621264f7-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-063": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-087": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-064": {
-   "status": "claimed"
-  },
   "rad1-2612270055a38-032": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-092": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-100": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Ascites and thick bowel wall with no cause in the caption"
   },
   "rad1-dx-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 45; also defensible: Coagulative necrosis; finding not visible; Two defensible answers: image fits either a pyogenic abscess (liquefactive) or a necrotic solid tumor (coagulative); fatigue and weight loss without fever favors tumor, so the stem does not settle it."
+  },
+  "rad1-26122621264f7-083": {
+   "status": "failed",
+   "note": "also defensible: Cranial limb of the midgut loop; text alone: right at 60%"
+  },
+  "rad1-26122701224d4-029": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612261815c73-046": {
+   "status": "failed",
+   "note": "also defensible: Malignant glands in dense stroma"
+  },
+  "rad1-2612262355772-039": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 85%"
+  },
+  "rad1-2612262125fd6-059": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 72%"
+  },
+  "rad1-2612270128a91-030": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 62%"
+  },
+  "rad1-261227011003d-051": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 72%"
+  },
+  "rad1-261226182173b-087": {
+   "status": "failed",
+   "note": "also defensible: Scar bands from past surgery"
+  },
+  "rad1-2612262156138-092": {
+   "status": "used",
+   "question": "step1-2612270242c35320-10",
+   "fact": "tumor-thrombus-at-the-splenic-and-superi-639714"
+  },
+  "rad1-26122700136a0-100": {
+   "status": "used",
+   "question": "step1-2612270242c35320-12",
+   "fact": "dilated-small-bowel-loops-852ded"
+  },
+  "rad1-26122617209fb-064": {
+   "status": "used",
+   "question": "step1-2612270242c35320-05",
+   "fact": "large-bowel-obstruction-at-the-splenic-f-8f658b"
+  },
+  "rad1-2612261920338-057": {
+   "status": "used",
+   "question": "step1-2612270242c35320-08",
+   "fact": "gallbladder-adenocarcinoma-36e361"
+  },
+  "rad1-2612270034f1f-063": {
+   "status": "used",
+   "question": "step1-2612270242c35320-03",
+   "fact": "bleeding-from-the-inferior-pancreaticodu-67c5bd"
   }
  }
 }

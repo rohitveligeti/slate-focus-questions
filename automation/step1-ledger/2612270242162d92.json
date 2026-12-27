@@ -1,52 +1,76 @@
 {
  "run": "2612270242162d92",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261530834-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-058": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-034": {
-   "status": "claimed"
-  },
   "rad1-26122701223de-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-032": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-077": {
-   "status": "claimed"
-  },
-  "rad1-dx-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only \"growth\" at the distal duct, no tissue diagnosis"
   },
   "rad1-2612270022437-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colonic wall thickening with no cause in the caption"
   },
   "rad1-26122700136a0-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "swallowed archwire passing safely through the colon"
+  },
+  "rad1-dx-021": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 58%"
   },
   "rad1-26122615209e0-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 58%"
+  },
+  "rad1-261226182996d-049": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 45%"
+  },
+  "rad1-26122616158d9-058": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 60%"
+  },
+  "rad1-2612270122988-044": {
+   "status": "failed",
+   "note": "text alone: right at 65% and 55%"
+  },
+  "rad1-2612262120163-034": {
+   "status": "failed",
+   "note": "text alone: right at 88% and 88%"
+  },
+  "rad1-2612261618136-032": {
+   "status": "used",
+   "question": "step1-2612270242162d92-06",
+   "fact": "obturator-hernia-5f18de"
+  },
+  "rad1-2612262233d3e-023": {
+   "status": "used",
+   "question": "step1-2612270242162d92-03",
+   "fact": "retroperitoneal-hematoma-359d35"
+  },
+  "rad1-2612262156138-015": {
+   "status": "used",
+   "question": "step1-2612270242162d92-12",
+   "fact": "pneumoperitoneum-844f67"
+  },
+  "rad1-2612261530834-034": {
+   "status": "used",
+   "question": "step1-2612270242162d92-00",
+   "fact": "common-bile-duct-stones-1965f7"
+  },
+  "rad1-26122616126cf-077": {
+   "status": "used",
+   "question": "step1-2612270242162d92-07",
+   "fact": "obturator-hernia-d28e3f"
+  },
+  "rad1-2612270129bb7-033": {
+   "status": "used",
+   "question": "step1-2612270242162d92-11",
+   "fact": "pneumoperitoneum-92497d"
   }
  }
 }

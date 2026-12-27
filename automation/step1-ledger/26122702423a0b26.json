@@ -1,52 +1,73 @@
 {
  "run": "26122702423a0b26",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612270013fb3-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-020": {
-   "status": "claimed"
-  },
   "rad1-26122700545a0-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in two sites with no cause in the caption"
   },
   "rad1-2612270148932-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mediastinal gas is faint and the hilar enlargement has no cause in the caption"
   },
   "rad1-2612262337178-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "gas streaks are too faint at this size"
   },
   "rad1-26122615209e0-079": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-055": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cysts with no cause in the caption"
   },
   "rad1-2612270122ba6-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 60% and 75%"
+  },
+  "rad1-2612261513248-094": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inhaled respiratory droplets"
+  },
+  "rad1-2612270013fb3-051": {
+   "status": "failed",
+   "note": "also defensible: They would stay inside the scar capsule; finding not visible"
+  },
+  "rad1-2612270021d9c-001": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 60%"
+  },
+  "rad1-2612262126cee-091": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Caseating granulomas; A cavitating upper-lobe nodule with only fever and cough in the stem fits tuberculosis (caseating granulomas) about as well as a septic embolus; needs a clue such as injection drug use or an infected line.; text alone: right at 40% and 42%"
+  },
+  "rad1-261227004912c-020": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 85%"
+  },
+  "rad1-2612270042188-020": {
+   "status": "failed",
+   "note": "text alone: right at 75% and 75%"
   },
   "rad1-26122617150d7-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; The image is displayed upside down (spine at the top) with no note, and the diaphragm defect itself is not visible; the single slice can equally be read as a lung abscess or hydropneumothorax."
+  },
+  "rad1-26122701105c1-055": {
+   "status": "failed",
+   "note": "text alone: right at 80% and 70%"
+  },
+  "rad1-261226215690a-081": {
+   "status": "used",
+   "question": "step1-26122702423a0b26-10",
+   "fact": "diffuse-alveolar-hemorrhage-3e5cdf"
+  },
+  "rad1-2612262139bb0-038": {
+   "status": "used",
+   "question": "step1-26122702423a0b26-06",
+   "fact": "septic-emboli-00ba6c"
   }
  }
 }

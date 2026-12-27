@@ -1,52 +1,75 @@
 {
  "run": "26122702423dbbdf",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122621269c7-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-035": {
-   "status": "claimed"
-  },
-  "rad1-dx-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-047": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-010": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-045": {
-   "status": "claimed"
-  },
   "rad1-2612270122af5-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only restricted diffusion in the mesial temporal lobes, with no cause"
   },
   "rad1-2612261915812-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Optic nerve; finding not visible; Single frontal angiogram view cannot separate a cavernous aneurysm (abducens nerve) from a paraclinoid/superior hypophyseal one (optic nerve); the medial projection near the siphon fits both"
   },
-  "rad1-2612262027b41-074": {
-   "status": "claimed"
+  "rad1-2612262120163-045": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 48%"
   },
   "rad1-2612270012860-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 80% and 85%"
+  },
+  "rad1-2612262027b41-074": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 48%"
+  },
+  "rad1-dx-093": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Codeletion of 1p and 19q; Two defensible answers: necrotic enhancement favors glioblastoma (EGFR amplification), but a frontal tumor with a first seizure at 44 also fits a high-grade oligodendroglioma (1p/19q codeletion). MRI alone cannot settle it."
+  },
+  "rad1-2612261925fa9-011": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 68%"
+  },
+  "rad1-2612261815c73-035": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 55%"
+  },
+  "rad1-2612270035faf-047": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-06",
+   "fact": "hyperdense-basilar-artery-sign-2f7d1a"
+  },
+  "rad1-26122621269c7-010": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-08",
+   "fact": "bilateral-posterior-cerebral-artery-infa-aacb7e"
+  },
+  "rad1-261226202563a-013": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-09",
+   "fact": "superior-sagittal-sinus-thrombosis-22bad7"
+  },
+  "rad1-26122701488a3-047": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-03",
+   "fact": "ischemic-stroke-10825e"
+  },
+  "rad1-26122701049c3-025": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-07",
+   "fact": "bright-signal-in-the-middle-cerebral-art-c7052a"
+  },
+  "rad1-26122621269c7-034": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-00",
+   "fact": "cyst-in-the-cerebellum-17ebba"
+  },
+  "rad1-26122616178d9-083": {
+   "status": "used",
+   "question": "step1-26122702423dbbdf-01",
+   "fact": "ischemic-stroke-of-the-left-posterior-pa-df299e"
   }
  }
 }

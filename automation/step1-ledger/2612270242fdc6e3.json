@@ -1,52 +1,74 @@
 {
  "run": "2612270242fdc6e3",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-26122700546c0-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-087": {
-   "status": "claimed"
-  },
   "rad1-261226212503b-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nonspecific opacities, caption gives several patterns"
   },
   "rad1-261226215690a-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "caption names the organism from a culture, not from the image"
   },
   "rad1-261226232956d-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-098": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says sagittal and the image is axial"
   },
   "rad1-2612270029119-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one bright spot could be infection or fracture, metastasis cannot be told from the image"
+  },
+  "rad1-2612262139bb0-007": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612262158f09-008": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 60%"
+  },
+  "rad1-26122700546c0-058": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%"
+  },
+  "rad1-2612262120163-008": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 45%"
+  },
+  "rad1-26122700570b5-098": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 80% and 52%"
+  },
+  "rad1-26122617256b0-098": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Pleural cavity; finding not visible; The lucency above the liver can be read as subpulmonic pneumothorax or as free peritoneal air; the image alone does not settle it for a student."
+  },
+  "rad1-26122621239dc-080": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 48%"
+  },
+  "rad1-26122621254a9-058": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612270055545-067": {
+   "status": "used",
+   "question": "step1-2612270242fdc6e3-12",
+   "fact": "free-air-under-the-diaphragm-b16d0c"
+  },
+  "rad1-26122700216cd-076": {
+   "status": "used",
+   "question": "step1-2612270242fdc6e3-13",
+   "fact": "hypoplasia-of-the-left-lung-1202fd"
+  },
+  "rad1-2612262156138-087": {
+   "status": "used",
+   "question": "step1-2612270242fdc6e3-01",
+   "fact": "alveolar-hemorrhage-e447b6"
   }
  }
 }

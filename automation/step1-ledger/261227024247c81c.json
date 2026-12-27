@@ -1,52 +1,76 @@
 {
  "run": "261227024247c81c",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T02:53:06+00:00",
  "questions": {
-  "rad1-2612261513248-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-065": {
-   "status": "claimed"
-  },
   "rad1-2612270128a91-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says vein, but the vessel appears to arise from the aorta"
   },
   "rad1-2612270003e25-001": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption does not say where the ring is lodged"
   },
   "rad1-2612270035faf-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause of the compression"
   },
   "rad1-2612270042b20-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives miliary nodules but no cause"
   },
   "rad1-2612262045e18-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption does not say pneumonia"
   },
   "rad1-2612262125fd6-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "near-complete white-out could be several causes of effusion or collapse"
   },
   "rad1-2612262224c4e-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Small cells with scant cytoplasm; text alone: right at 35% and 42%"
+  },
+  "rad1-2612270025f03-065": {
+   "status": "failed",
+   "note": "tester chose Neural crest cells; Two defensible answers: a left basal paraspinal mass in a young adult fits both a neurogenic tumor (neural crest) and an extralobar sequestration (extra lung bud). The arrowhead near the aorta, possibly marking a feeding artery, is not explained in the stem."
+  },
+  "rad1-26122621264f7-064": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 55%"
+  },
+  "rad1-2612262009a3c-008": {
+   "status": "failed",
+   "note": "text alone: right at 85% and 72%"
+  },
+  "rad1-2612262037211-068": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
+  },
+  "rad1-2612262132f08-027": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 80%"
+  },
+  "rad1-2612270021e10-076": {
+   "status": "used",
+   "question": "step1-261227024247c81c-04",
+   "fact": "metastatic-lymph-node-invading-the-right-6ab2c4"
+  },
+  "rad1-261226215690a-033": {
+   "status": "used",
+   "question": "step1-261227024247c81c-08",
+   "fact": "malignant-pleural-effusion-bd0005"
+  },
+  "rad1-2612261513248-068": {
+   "status": "used",
+   "question": "step1-261227024247c81c-00",
+   "fact": "sarcomatoid-carcinoma-of-the-lung-90be30"
   }
  }
 }
