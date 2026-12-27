@@ -1183,3 +1183,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-007
 - Image rocov2-train-050222: Syed MK et al. (2020), CC BY, via PubMed Central (PMC7781882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781882>. Published caption: "A preoperative radiograph showing the presence of contrast material within the upper esophageal pouch (blue arrow). The presence of gas in the stomach is also noted (yellow arrow)."
+
+## rad1-26122701228ad-006
+- Image rocov2-train-047202: de Oliveira GA et al. (2015), CC BY, via PubMed Central (PMC4725401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725401>. Published caption: "A previously healthy 18-month-old, afebrile male child, presented vomiting during recovering from anesthesia for palpebral injury suture, progressing to respiratory failure requiring ventilatory assistance. Anteroposterior view of the chest demonstrating opaci"
+
+## rad1-26122701228ad-036
+- Image rocov2-valid-000811: Rodrigues Santos N et al. (2022), CC BY, via PubMed Central (PMC8918092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918092>. Published caption: "Axial CT scan shows a medial approximation of the nasal processes of the maxilla (arrows) causing a marked pyriform aperture narrowing and pyriform sinus hypoplasia (pointed out by white arrows and red ellipse)"

@@ -1798,3 +1798,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-095
 - Image rocov2-train-048836: Ghanchi H et al. (2020), CC BY, via PubMed Central (PMC7455467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455467>. Published caption: "Preoperative T2 sequence MRI, midsagittal cut, of the thoracic spine demonstrating dorsal lesion centered at Thoracic 5 causing spinal cord compression"
+
+## rad1-26122701228ad-056
+- Image rocov2-train-047044: Hawkesford MPH et al. (2015), CC BY, via PubMed Central (PMC6159164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159164>. Published caption: "CT scan (bone window) of abdomen performed 4 months prior to admission showing a lytic lesion of the L1 vertebra consistent with bony metastasis."
+
+## rad1-26122701228ad-070
+- Image rocov2-train-025899: Atencia S et al. (2014), CC BY, via PubMed Central (PMC4134465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134465>. Published caption: "Lateral radiograph of the cervical spine. A focal circular osteolytic area is present within the dorsal arch of the axis (arrow)."
+
+## rad1-26122701228ad-091
+- Image rocov2-train-005539: Segamwenge IL et al. (2012), CC BY, via PubMed Central (PMC3543206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3543206>. Published caption: "Computed tomography scan showing lytic lesions involving the entire spine."

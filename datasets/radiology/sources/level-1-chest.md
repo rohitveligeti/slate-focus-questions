@@ -10711,3 +10711,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-098
 - Image rocov2-train-060123: Tsarna E et al. (2020), CC BY, via PubMed Central (PMC7749808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749808>. Published caption: "PET scan showing hypermetabolic secondary lesions at the lungs bilaterally.PET, positron emission tomography"
+
+## rad1-26122701228ad-004
+- Image rocov2-train-048154: Khmao P et al. (2021), CC BY, via PubMed Central (PMC7896462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896462>. Published caption: "Antero‐posterior chest radiograph shows an air space surrounding the heart consistent with pneumopericardium. In addition, there are bilateral infiltrates in both lung fields"
+
+## rad1-26122701228ad-013
+- Image rocov2-valid-002597: Donato UM et al. (2022), CC BY, via PubMed Central (PMC9573803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573803>. Published caption: "Chest CT findings of a 56-year-old female patient: axial non-contrast CT section through lung base1 cm diameter right middle lobe nodule"
+
+## rad1-26122701228ad-015
+- Image rocov2-test-005277: Choudhury H et al. (2022), CC BY, via PubMed Central (PMC9371941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9371941>. Published caption: "Low dose CT scan lateral view Low dose CT scan lateral view showing the 1.9 cm × 1.8 cm × 1.4 cm mass with smooth margins abutting the right hemidiaphragm"
+
+## rad1-26122701228ad-019
+- Image rocov2-train-026250: Cuoco JA et al. (2020), CC BY, via PubMed Central (PMC7644842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7644842>. Published caption: "Whole-body PET scan. Numerous hypermetabolic lesions identified including the pineal region and left cerebellar hemisphere, bilateral cervical chain adenopathy, mediastinal/hilar adenopathy, bilateral axillary adenopathy, left cardiophrenic lymph node and left"
+
+## rad1-26122701228ad-021
+- Image rocov2-train-009197: Talwar D et al. (2021), CC BY, via PubMed Central (PMC8380461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380461>. Published caption: "HRCT Thorax showing ground glass opacity suggestive of COVID-19"
+
+## rad1-26122701228ad-026
+- Image rocov2-train-052619: Kannan J et al. (2009), CC BY, via PubMed Central (PMC2902217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902217>. Published caption: "Chest X ray PA view (2006) shows homogenous opacity in right mid and lower zone"
+
+## rad1-26122701228ad-031
+- Image rocov2-valid-000765: Hachem I et al. (2021), CC BY, via PubMed Central (PMC8710351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710351>. Published caption: "Thoracic computed tomography scan displaying bilateral pulmonary nodules (red arrows)"
+
+## rad1-26122701228ad-033
+- Image rocov2-test-002665: Alqahtani SA et al. (2021), CC BY, via PubMed Central (PMC8743048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8743048>. Published caption: "Coronal CT image demonstrates the aberrant bronchus of the apical segment of the upper lobe (arrow) originating directly from the trachea."
+
+## rad1-26122701228ad-039
+- Image rocov2-valid-007901: Khatri Chhetri RC et al. (2022), CC BY, via PubMed Central (PMC9273172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273172>. Published caption: "Chest radiography showing diffuse multifocal nodular opacities"
+
+## rad1-26122701228ad-042
+- Image rocov2-valid-003491: Leinert JL et al. (2022), CC BY, via PubMed Central (PMC9317719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9317719>. Published caption: "Imaging findings in patient 1. Chest X-ray showing a pneumomediastinum (black arrows) and a subcutaneous emphysema, more pronounced on the left site (white arrows)."
+
+## rad1-26122701228ad-048
+- Image rocov2-train-033231: Amzerin M et al. (2014), CC BY, via PubMed Central (PMC4275024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4275024>. Published caption: "FDG PET/CT image of the breast metastasis.Fused FDG PET/CT images showing an intense focal FDG uptake in the right breast coinciding with a dense breast nodule on CT images. The hot iron FDG PET scale represents intensity of FDG uptake, varying from black at t"
+
+## rad1-26122701228ad-053
+- Image rocov2-valid-002785: Patel P et al. (2022), CC BY, via PubMed Central (PMC9203247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203247>. Published caption: "CT chest showing pneumomediastinum (red arrow)"
+
+## rad1-26122701228ad-060
+- Image rocov2-train-026962: Sengoku T et al. (2018), CC BY, via PubMed Central (PMC5965126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965126>. Published caption: "Compressed trachea (arrow) by dilated esophagus (arrowhead) at the level of the sternoclavicular joint."
+
+## rad1-26122701228ad-062
+- Image rocov2-test-007007: Yavuz S et al. (2021), CC BY, via PubMed Central (PMC8633422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8633422>. Published caption: "Chest CT scan with contrast.Chest CT with contrast showed mosaic attenuation pattern in both lower lungs (red arrows), bilateral ground-glass opacities with areas of reduced attenuation (blue arrows), areas of oligemia, and air-trapping (black arrow)."
+
+## rad1-26122701228ad-063
+- Image rocov2-train-012827: Zhao L et al. (2021), CC BY, via PubMed Central (PMC8424933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8424933>. Published caption: "The nodule is on the anterior segment of the right upper lung lobe"
+
+## rad1-26122701228ad-064
+- Image rocov2-train-027916: Ahsan T et al. (2021), CC BY, via PubMed Central (PMC8477168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8477168>. Published caption: "HRCT of the chest showing ground glass opacities involving both upper and lower lobes. HRCT: High-resolution computed tomography"
+
+## rad1-26122701228ad-068
+- Image rocov2-train-020916: Suwanwongse K et al. (2020), CC BY, via PubMed Central (PMC7370643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7370643>. Published caption: "Chest x-ray showing bilateral multifocal ground-glass appearances"
+
+## rad1-26122701228ad-069
+- Image rocov2-train-015596: Zhou B et al. (2016), CC BY, via PubMed Central (PMC5126029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126029>. Published caption: "The PET–CT scan: axillary lymph nodes (arrow). Radioactive tracer: 18F-FDG"
+
+## rad1-26122701228ad-089
+- Image rocov2-train-055221: Wong T et al. (2016), CC BY, via PubMed Central (PMC4877348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877348>. Published caption: "Retropectoral position of implants. T2-weighted MR image on axial plane demonstrates the retropectoral position of the right silicone gel-filled implant. Note the right pectoral muscle (arrow) is split by the implant"
+
+## rad1-26122701228ad-092
+- Image rocov2-train-015114: Cağırgan S et al. (2012), CC BY, via PubMed Central (PMC3781618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3781618>. Published caption: "HRCT at the level of the upper lobes shows nodular ground glass opacities with a predominately centrilobular distribution."

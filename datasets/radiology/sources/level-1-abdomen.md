@@ -10441,3 +10441,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-096
 - Image rocov2-train-033947: Mohamed AA et al. (2021), CC BY, via PubMed Central (PMC8127644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8127644>. Published caption: "CT scan image (sagittal view) showing fluid collection next to the upper lateral aspect of the gastric tube with contrast leak (the white arrow). The yellow arrow illustrates the oral contrast within the gastric tube."
+
+## rad1-26122701228ad-002
+- Image rocov2-train-033708: Iguchi H et al. (2013), CC BY, via PubMed Central (PMC3678460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3678460>. Published caption: "Positron emission tomography- (PET-) CT. Fluorine-18 fluorodeoxyglucose positron emission tomography (FDG-PET) shows abnormal uptake in segmental 6. The arrowhead denotes abnormal uptake lesion."
+
+## rad1-26122701228ad-007
+- Image rocov2-train-008828: Bleibel F et al. (2012), CC BY, via PubMed Central (PMC3356866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3356866>. Published caption: "This computer tomography image of the abdomen and pelvis with oral and intravenous contrast shows multiple areas of small bowel wall thickening (arrowheads). Also notice the perihepatic accumulation of ascitic fluid (arrow)."
+
+## rad1-26122701228ad-008
+- Image rocov2-valid-001432: Girish S et al. (2021), CC BY, via PubMed Central (PMC8573194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8573194>. Published caption: "Contrast-enhanced CT abdomen image in portal venous phase showing a heterogeneously enhancing lesion in the neck and body of pancreas with normal main pancreatic duct and patent splenic vein."
+
+## rad1-26122701228ad-020
+- Image rocov2-train-043726: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Degree Ⅳ liver laceration. Arrow – right hepatic vein."
+
+## rad1-26122701228ad-030
+- Image rocov2-train-033948: Mohamed AA et al. (2021), CC BY, via PubMed Central (PMC8127644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8127644>. Published caption: "Abdominal CT scan image (coronal view) showing the fluid collection next to the upper lateral aspect of the gastric tube extending to the left subdiaphragmatic region with multiple air bubbles."
+
+## rad1-26122701228ad-034
+- Image rocov2-train-007779: Zhu R et al. (2016), CC BY, via PubMed Central (PMC4714509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4714509>. Published caption: "Computed tomography with intravenous and oral contrast from case 2. Coronal section of the abdomen and pelvis. Arrow points to 14.0 × 9.8 × 10.8 cm heterogeneous mass in the right upper quadrant abutting the ascending colon and duodenum. Oral contrast is seen "
+
+## rad1-26122701228ad-038
+- Image rocov2-train-039495: Khougali HS et al. (2021), CC BY, via PubMed Central (PMC8043257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043257>. Published caption: "Abdominal X-ray shows twisted dilated small bowel loops."
+
+## rad1-26122701228ad-046
+- Image rocov2-test-005446: Ajibola OA et al. (2022), CC BY, via PubMed Central (PMC9239776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239776>. Published caption: "CT of the abdomen and pelvis without contrast showing a moderate amount of stool throughout the colon, and mural thickening in the rectum and proximal sigmoid colon.The green arrows indicate areas of moderate amount of stool in the colon. The red arrow indicat"
+
+## rad1-26122701228ad-047
+- Image rocov2-train-001396: Al Attar L et al. (2018), CC BY, via PubMed Central (PMC6263492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6263492>. Published caption: "Retroperitoneal adenopathy encasing the aorta and inferior vena cava."
+
+## rad1-26122701228ad-051
+- Image rocov2-train-007622: Ioos V et al. (2011), CC BY, via PubMed Central (PMC3159900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3159900>. Published caption: "Assessment of intragastric position of a small bore enteral feeding tube by ultrasonography [31]. The probe is placed in the middle epigastric area and oriented toward the left upper abdominal quadrant to visualize the gastric area. The small bore feeding tube"
+
+## rad1-26122701228ad-052
+- Image rocov2-train-026320: Jagannathan M et al. (2014), CC BY, via PubMed Central (PMC5913908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5913908>. Published caption: "Plain abdomen X-ray taken on postoperative day 1 showing abrupt cut-off at the level of sigmoid colon (small bold arrow) and dilated large intestine (large bold arrow) and jejunum (dotted arrow). There is absence of rectal gas shadow"
+
+## rad1-26122701228ad-065
+- Image rocov2-train-019907: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced CT image shows low-attenuation nodules in the liver (short arrows) and spleen (long arrows)."
+
+## rad1-26122701228ad-067
+- Image rocov2-train-043666: Xu T et al. (2017), CC BY, via PubMed Central (PMC6159306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159306>. Published caption: "CT scan with intravenous and oral contrast showing air and a faint suggestion of oral contrast outside of the suture, late phase (arrow). P, posterior; R, right."
+
+## rad1-26122701228ad-071
+- Image rocov2-valid-004857: Okazaki K et al. (2022), CC BY, via PubMed Central (PMC8938398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938398>. Published caption: "Contrast-enhanced CT images of AIP with diffuse pancreatic enlargement. DCE-CT (pancreatic phase) shows diffuse pancreatic enlargement, straightened pancreatic margin, and capsule-like rim"
+
+## rad1-26122701228ad-073
+- Image rocov2-train-026742: Tharu S et al. (2020), CC BY, via PubMed Central (PMC7511069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7511069>. Published caption: "CT abdomen showing very little intra-abdominal fat, fluid-filled stomach, enlarged proximal duodenum measuring up to 37.7 mm"
+
+## rad1-26122701228ad-075
+- Image rocov2-train-026557: Hakeem A et al. (2009), CC BY, via PubMed Central (PMC2841425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841425>. Published caption: "Axial MDCT image showing markedly enhancing lesions in the jejunum"
+
+## rad1-26122701228ad-078
+- Image rocov2-train-010131: Ahmed M et al. (2019), CC BY, via PubMed Central (PMC6414183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6414183>. Published caption: "Splenic artery angiography. Splenic artery angiography demonstrates active bleeding (blush), which is demonstrated by the white arrow"
+
+## rad1-26122701228ad-083
+- Image rocov2-valid-000725: Brătucu MN et al. (2021), CC BY, via PubMed Central (PMC8703598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8703598>. Published caption: "Barium meal. Giant ulcer in the median third of the stomach, with a pseudodiverticular subcardial lumen deformity."
+
+## rad1-26122701228ad-095
+- Image rocov2-train-025788: Ebrahimi N et al. (2021), CC BY, via PubMed Central (PMC7963453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7963453>. Published caption: "Case 2 CT abdomen axial view showing a distal SBO."
+
+## rad1-26122701228ad-096
+- Image rocov2-train-003172: Tang W et al. (2021), CC BY, via PubMed Central (PMC8481375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481375>. Published caption: "Magnetic resonance cholangiopancreatography showing a suspicious filling defect at the upper common bile duct."
+
+## rad1-26122701228ad-097
+- Image rocov2-test-009302: McIntosh PG et al. (2021), CC BY, via PubMed Central (PMC8557451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557451>. Published caption: "CT thorax and abdomen, infused, immediately post-operative noting severe fatty infiltration within the liver and Veress needle track."
+
+## rad1-26122701228ad-098
+- Image rocov2-train-016479: Zheng G et al. (2017), CC BY, via PubMed Central (PMC5228670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5228670>. Published caption: "Axial view of FDG-PET/CT: hypermetabolic activity in upper rectum with average SUV of 5.0 and SUVmax of 10.0, 1.6 cm × 2.8 cm × 1.8 cm sizes."

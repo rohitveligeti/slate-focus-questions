@@ -1576,3 +1576,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-099
 - Image rocov2-test-009897: Évora F et al. (2021), CC BY, via PubMed Central (PMC8614163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614163>. Published caption: "Transvaginal ultrasound (axial plane) – gestational sac in the cervical canal containing an 8 mm embryo"
+
+## rad1-26122701228ad-016
+- Image rocov2-train-027326: Aguilera M et al. (2012), CC BY, via PubMed Central (PMC3424659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3424659>. Published caption: "Ultrasound image of twin pregnancy with molar component presenting as a placenta previa and coexisting normal twin at 14 + 1 weeks' gestation."
+
+## rad1-26122701228ad-018
+- Image rocov2-train-035341: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The additional image from the computed tomography (CT) of the abdomen and pelvis, performed in 2009, of the ovarian masses."
+
+## rad1-26122701228ad-022
+- Image rocov2-train-055731: Stevens PL et al. (2014), CC BY, via PubMed Central (PMC4190830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4190830>. Published caption: "CT scan of the pelvis at the level of the iliac crest reveals a 5.4 cm soft tissue mass. Bones of the pelvis demonstrate abnormal texture."
+
+## rad1-26122701228ad-023
+- Image rocov2-train-055445: Ouh YT et al. (2013), CC BY, via PubMed Central (PMC3637498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637498>. Published caption: "Pelvic magnetic resonance imaging scan of T2-weighted image. The mass shows iso- to slightly low signal intensity with heterogeneous enhancement. The uterus and sigmoid colon were displaced anteroinferiorly."
+
+## rad1-26122701228ad-037
+- Image rocov2-train-041713: Surya M et al. (2016), CC BY, via PubMed Central (PMC6180896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180896>. Published caption: "Fast spin echo T 2 weighted (TR 3840 ms, TE 62.8 ms) sagittal MRI showing obstructed right hemivagina containing hyperintense fluid (arrow), communicating with the right endometrial cavity."
+
+## rad1-26122701228ad-058
+- Image rocov2-train-059517: Mazouz A et al. (2015), CC BY, via PubMed Central (PMC4506800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4506800>. Published caption: "CT scan cut before chemotherapy showing peritoneal implants, right adnexal masse of 6.8 × 9.9 cm"
+
+## rad1-26122701228ad-079
+- Image rocov2-train-055831: Wijerathne BT et al. (2012), CC BY, via PubMed Central (PMC3945765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945765>. Published caption: "Prenatal ultrasound scans image of the fetus.Transabdominal transverse section of the fetal head at 38 weeks of gestation shows dilated third ventricle (V) with absent thalami and basal ganglia and cerebral cortex."
+
+## rad1-26122701228ad-081
+- Image rocov2-train-007160: Umazume T et al. (2011), CC BY, via PubMed Central (PMC3094260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094260>. Published caption: "Transabdominal ultrasound study. Placental parenchyma (asterisk) and dilated subchorionic vessels (arrows) at 35 weeks' gestation. These vessels are up to 2.5 centimeters in diameter."
+
+## rad1-26122701228ad-087
+- Image rocov2-train-007337: Riteau AS et al. (2014), CC BY, via PubMed Central (PMC3986371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3986371>. Published caption: "Uterine bulging into the bladder on MRI."

@@ -6271,3 +6271,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-082
 - Image rocov2-train-006876: Masuda S et al. (2015), CC BY, via PubMed Central (PMC4747926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4747926>. Published caption: "Two-dimensional transthoracic echocardiogram. Parasternal long-axis view demonstrating the high echoic mass (arrow heads) attached to the posterior mitral valve leaflet. LV, left ventricle; LA, left atrium; Ao, aorta."
+
+## rad1-26122701228ad-010
+- Image rocov2-train-030950: Gukop P et al. (2012), CC BY, via PubMed Central (PMC4008344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008344>. Published caption: "Transthoracic echocardiogram showing left atrial mass obstructing left ventricular outlet tract and originating from left superior pulmonary vein."
+
+## rad1-26122701228ad-043
+- Image rocov2-train-007894: Parikh V et al. (2013), CC BY, via PubMed Central (PMC3556635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556635>. Published caption: "Transesophageal echocardiogram color Doppler showing severe systemic atrioventricular valve regurgitation."
+
+## rad1-26122701228ad-050
+- Image rocov2-train-055373: Tindni A et al. (2008), CC BY, via PubMed Central (PMC2561009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2561009>. Published caption: "X-ray left thigh (lateral view) showing extensive vascular Calcification."
+
+## rad1-26122701228ad-072
+- Image rocov2-valid-000459: Mapelli M et al. (2021), CC BY, via PubMed Central (PMC8700345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700345>. Published caption: "Proximal ascending aorta narrowing. Cardiac echo (long axis view) showed a discrete narrowing of ascending aorta (hourglass deformity) just above the sino-tubular junction. Ascending aorta diameter was 11.8 cm (Z-SCORE = 3.2 SD)."
+
+## rad1-26122701228ad-080
+- Image rocov2-train-051518: Wang C et al. (2013), CC BY, via PubMed Central (PMC3641022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3641022>. Published caption: "Echocardiographic findings of the patient. Apparent left ventricular hypertrophy and “snowstorm” appearance of the myocardium are suggestive of an infiltrative cardiomyopathy."
+
+## rad1-26122701228ad-082
+- Image rocov2-valid-001491: Pająk J et al. (2021), CC BY, via PubMed Central (PMC8513314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8513314>. Published caption: "Aortography. Antero-posterior view showing wide right coronary artery (yellow arrow) with conal branch crossing right ventricular outlet tract. Absent left main coronary artery"
+
+## rad1-26122701228ad-094
+- Image rocov2-train-051223: Papadopoulos K et al. (2016), CC BY, via PubMed Central (PMC5298415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298415>. Published caption: "Selective coronary angiography of the right coronary artery (RCA) (RAO 30°) demonstrating that the left anterior descending (LAD) artery arose aberrantly from the right sinus of Valsalva and the proximal part of RCA (conus branch) supplying the area abandoned "

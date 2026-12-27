@@ -4306,3 +4306,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-056
 - Image rocov2-train-018868: Bu Y et al. (2020), CC BY, via PubMed Central (PMC7583296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7583296>. Published caption: "Plain computed tomography of the brain at presentation to the hospital showing patchy calcification in bilateral temporal cortico-subcortical areas (left > right)"
+
+## rad1-26122701228ad-001
+- Image rocov2-train-027383: Shams A et al. (2021), CC BY, via PubMed Central (PMC8016531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8016531>. Published caption: "Brain MR diffusion weighted (DWI) axial image. Bilateral anterior thalamic high signal intensity is seen."
+
+## rad1-26122701228ad-017
+- Image rocov2-train-054793: Thal DR et al. (2015), CC BY, via PubMed Central (PMC4632789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4632789>. Published caption: "Midsagittal T1 weighted MRI of the SGP7 index patient at age 70 years. The MRI shows mild vermian cerebellar atrophy (arrows)."
+
+## rad1-26122701228ad-027
+- Image rocov2-train-051961: Bantan NAA et al. (2021), CC BY, via PubMed Central (PMC7814591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7814591>. Published caption: "Scout view of preoperative CT scan showing parietal (yellow arrow) and occipital bony lesions. The occipital lesion was larger with internal trabeculations (red arrows), and a major intracranial part with spiculated margins (blue arrows)"
+
+## rad1-26122701228ad-029
+- Image rocov2-train-007492: Kumar P et al. (2020), CC BY, via PubMed Central (PMC7606226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606226>. Published caption: "Basal ganglia calcification in the magnetic resonance imaging"
+
+## rad1-26122701228ad-041
+- Image rocov2-test-007600: Garcia M et al. (2022), CC BY, via PubMed Central (PMC9358060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358060>. Published caption: "MRI of the brain without contrast in a T1-weighted axial view. The axial view shows an enlarged right mesial and lateral temporal lobes with abnormal signal intensity (red arrow)."
+
+## rad1-26122701228ad-055
+- Image rocov2-valid-004689: Gu A et al. (2022), CC BY, via PubMed Central (PMC9274972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9274972>. Published caption: "MRI scan of brain and orbit showing smooth enhancing lesion in retrobulbar region. Arrow shows hyperintense lesion along the optic nerve (arrow), extending to middle cranial fossa"
+
+## rad1-26122701228ad-059
+- Image rocov2-train-053825: Ashraf M et al. (2020), CC BY, via PubMed Central (PMC7444990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444990>. Published caption: "CT of the brain showing right sided encephalomalacia.CT of the brain denotes CT of the head."
+
+## rad1-26122701228ad-088
+- Image rocov2-train-016198: Ziu E et al. (2016), CC BY, via PubMed Central (PMC4959818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959818>. Published caption: "CT Angiogram at PresentationCT angiogram obtained at presentation in the sagittal view reveals no flow through sagittal sinus and flow through internal cerebral veins."
+
+## rad1-26122701228ad-099
+- Image rocov2-train-016034: Arshad HM et al. (2016), CC BY, via PubMed Central (PMC5011211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5011211>. Published caption: "CT scan of head without any intracranial lesion."

@@ -4570,3 +4570,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-091
 - Image rocov2-test-003835: Stine S et al. (2022), CC BY, via PubMed Central (PMC9415997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9415997>. Published caption: "Axial CT image of a pelvic malunion with internal rotation deformity of the right hemipelvis."
+
+## rad1-26122701228ad-003
+- Image rocov2-test-000084: Kimario OM et al. (2021), CC BY, via PubMed Central (PMC8645907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645907>. Published caption: "X-ray of the pelvis demonstrated a large lytic bubbly lesion (solid white arrows) within the left iliac wing extending to involve the left acetabulum but sparing the left femur demonstrating a lobulated sclerotic superior border and ill defined inferior, media"
+
+## rad1-26122701228ad-011
+- Image rocov2-train-057015: Udongwo N et al. (2021), CC BY, via PubMed Central (PMC8325918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325918>. Published caption: "CT scan showing expansile, lytic lesion involving the manubrium (red arrows)A - anterior"
+
+## rad1-26122701228ad-024
+- Image rocov2-valid-000699: Lucchini S et al. (2022), CC BY, via PubMed Central (PMC9164427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164427>. Published caption: "An axial slice of a CT showed the gas flap between ilium and the iliopsoas muscle in the right hip"
+
+## rad1-26122701228ad-025
+- Image rocov2-test-003966: Chory RM et al. (2022), CC BY, via PubMed Central (PMC9085706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9085706>. Published caption: "Pre-operative lower extremity X-ray showing the varus deformity bilaterally"
+
+## rad1-26122701228ad-032
+- Image rocov2-train-027948: Lenkeit C et al. (2020), CC BY, via PubMed Central (PMC7781885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781885>. Published caption: "Positron-emission tomographic (PET)-CT scan showing increased uptake in the left trapezius muscle measuring 3.1 cm x 1.9 cm (standardized uptake values (SUV) 2.1)."
+
+## rad1-26122701228ad-045
+- Image rocov2-train-057653: van Erp JHJ et al. (2021), CC BY, via PubMed Central (PMC8215033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215033>. Published caption: "A patient with severe, symptomatic, bilateral HO after THA"
+
+## rad1-26122701228ad-057
+- Image rocov2-train-026303: Feki J et al. (2012), CC BY, via PubMed Central (PMC3518093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518093>. Published caption: "Bone metastasis in the sternoclavicular joint invading adjacent soft tissues."
+
+## rad1-26122701228ad-066
+- Image rocov2-train-052649: Moy A et al. (2020), CC BY, via PubMed Central (PMC7586418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7586418>. Published caption: "Anterior-posterior view radiograph of the left knee demonstrating high-riding patella (red arrow)"
+
+## rad1-26122701228ad-084
+- Image rocov2-test-001339: Busch A et al. (2022), CC BY, via PubMed Central (PMC9238049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238049>. Published caption: "Axial CT shows field accumulation anterior to femoral bone. Due to beam hardening (black arrow), the soft tissue surrounding the periprosthetic bone is not evaluable"
+
+## rad1-26122701228ad-085
+- Image rocov2-train-013997: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Hill Sachs lesion. Axial gradient echo image through superior part of the humeral head shows Hill-Sachs lesion as a smooth impression on its posterior aspect (arrow)."
+
+## rad1-26122701228ad-086
+- Image rocov2-train-018824: Suresh SS et al. (2009), CC BY, via PubMed Central (PMC2649051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649051>. Published caption: "X-ray of the left ankle showing periosteal lesion with thin outer shell (white arrow heads)."
+
+## rad1-26122701228ad-100
+- Image rocov2-train-057713: Lee BC et al. (2021), CC BY, via PubMed Central (PMC8150991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8150991>. Published caption: "Unilateral foot ultrasonography: Cortical disruption at the dorsal aspect of right first distal phalanx (arrow)."

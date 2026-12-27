@@ -3181,3 +3181,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-090
 - Image rocov2-test-007661: Kakimoto K et al. (2021), CC BY, via PubMed Central (PMC8572418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572418>. Published caption: "Retrograde urography reveals deviation of the left ureter into the sciatic foramen"
+
+## rad1-26122701228ad-009
+- Image rocov2-train-041695: Abouelkheir RT et al. (2021), CC BY, via PubMed Central (PMC8000909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8000909>. Published caption: "Continuous curved line of calcification of bilharzial bladder wall (R mark: right side)."
+
+## rad1-26122701228ad-040
+- Image rocov2-train-021179: Denzinger S et al. (2007), CC BY, via PubMed Central (PMC2025600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2025600>. Published caption: "The preoperative retrograde urethrogram shows urethral leakage."
+
+## rad1-26122701228ad-077
+- Image rocov2-train-053278: Agunloye AM et al. (2011), CC BY, via PubMed Central (PMC3155893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155893>. Published caption: "USS of left kidney on 4th day of life showing dilated renal pelvis and calyces, renal parenchyma is thinned."

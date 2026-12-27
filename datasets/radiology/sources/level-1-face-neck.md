@@ -4561,3 +4561,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122af5-100
 - Image rocov2-train-040813: Zhu T et al. (2021), CC BY, via PubMed Central (PMC8011404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8011404>. Published caption: "Ultrasonography showed the left thyroid lobe was swelling with multiple funicular hypoechoic lesions"
+
+## rad1-26122701228ad-005
+- Image rocov2-train-056687: Daga BV et al. (2009), CC BY, via PubMed Central (PMC2797742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2797742>. Published caption: "Axial CT scan of the neck shows the relationship of the lesion (arrow) with the sternocleidomastoid muscle (arrowhead), carotid vessels (short arrow), and the thyroid gland (curved arrow)"
+
+## rad1-26122701228ad-012
+- Image rocov2-train-017673: Zemmouri Y et al. (2020), CC BY, via PubMed Central (PMC7813662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813662>. Published caption: "periapical radiograph showing an apical radiolucency, surrounding the apex of 31"
+
+## rad1-26122701228ad-014
+- Image rocov2-test-008264: Mahfuri A et al. (2022), CC BY, via PubMed Central (PMC9415736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9415736>. Published caption: "OPG shows the extension of the lesion in the mandible. Radiolucent lesion occupying nearly half the volume of the mandible on the left side, showing clear great bone absorption in the mandible.OPG: orthopantomogram"
+
+## rad1-26122701228ad-028
+- Image rocov2-train-009989: Wozniak L et al. (2021), CC BY, via PubMed Central (PMC8268335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268335>. Published caption: "Pantomographic image showing interrupted continuity of the bone structure of the mandibular body near the angle of the mandible, on the left side, with splinter displacement. R—right side."
+
+## rad1-26122701228ad-035
+- Image rocov2-train-027855: More CB et al. (2010), CC BY, via PubMed Central (PMC3056622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056622>. Published caption: "The orthopantomogram shows a Langlais type III styloid process (arrow)"
+
+## rad1-26122701228ad-044
+- Image rocov2-train-043028: Turhan O et al. (2016), CC BY, via PubMed Central (PMC5040803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040803>. Published caption: "Paranasal sinus computed tomography showing a soft tissue lesion eroding the left maxillary sinus medial wall, filling the ethmoidal cells and frontal sinus and destructing the lamina papyracea."
+
+## rad1-26122701228ad-049
+- Image rocov2-valid-007634: Azzahim L et al. (2022), CC BY, via PubMed Central (PMC8860537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860537>. Published caption: "CBCT sagittal section confirmed that it is a type II DI, showing a wide radiolucent periapical image measuring 25.82 mm × 23.39 mm communicating with the nasal cavity."
+
+## rad1-26122701228ad-054
+- Image rocov2-train-031151: Sanwal C et al. (2019), CC BY, via PubMed Central (PMC6485520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485520>. Published caption: "Axial contrast-enhanced computed tomography (CT) image of the neck. Yellow arrows indicate the mass (located within the right hypopharynx). Orange arrow signals the normal contralateral left hypopharyngeal wall."
+
+## rad1-26122701228ad-061
+- Image rocov2-valid-006799: Gontarz M et al. (2022), CC BY, via PubMed Central (PMC8918298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918298>. Published caption: "CT axial view of extensive local recurrence after radiotherapy of the tongue SCC on the right side (red arrow)"
+
+## rad1-26122701228ad-074
+- Image rocov2-train-039810: Metz CM et al. (2019), CC BY, via PubMed Central (PMC7746053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746053>. Published caption: "Figure 2 Axial-cut CT Showing Left Middle Ear Mass"
+
+## rad1-26122701228ad-076
+- Image rocov2-train-037353: Pichardo SEC et al. (2016), CC BY, via PubMed Central (PMC5851267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5851267>. Published caption: "Radiologic findings before surgery and nine months after surgery. (A) Panoramic radiograph with extensive osteolysis, extending from region 46 to 34 up to the inferior border in the region of the symphyse; (B) Panoramic radiograph nine months post-operatively "
+
+## rad1-26122701228ad-090
+- Image rocov2-test-002604: Choi H et al. (2022), CC BY, via PubMed Central (PMC9203382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203382>. Published caption: "Panoramic radiograph of the individual (4–7) in the family. In the panorama radiograph, enamel was hardly observed, and a very thin layer of enamel was observed only in some teeth. A space between the teeth was also observed because of the lack of enamel forma"
+
+## rad1-26122701228ad-093
+- Image rocov2-train-055594: Gallego L et al. (2012), CC BY, via PubMed Central (PMC3448310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3448310>. Published caption: "Axial CT image showing large sequestrum around third molar included (red arrow)."
