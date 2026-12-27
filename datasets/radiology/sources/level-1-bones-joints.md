@@ -4102,3 +4102,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-095
 - Image rocov2-train-002390: Keikhaei B et al. (2011), CC BY, via PubMed Central (PMC3224508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224508>. Published caption: "MRI scan shows a large hyper signal mass in the right iliopsoas muscle"
+
+## rad1-26122700545a0-014
+- Image rocov2-test-005503: Hechter S et al. (2022), CC BY, via PubMed Central (PMC8933863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933863>. Published caption: "Computerized tomography (CT) abdomen and pelvis with contrast anteroposterior view showing free air in left gluteal and hip regions (red arrows)"
+
+## rad1-26122700545a0-034
+- Image rocov2-train-048506: Szelerski Ł et al. (2020), CC BY, via PubMed Central (PMC7689488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689488>. Published caption: "Hypertrophic non-union of 1/3 distal tibia a–p view."
+
+## rad1-26122700545a0-039
+- Image rocov2-train-033218: Zhang X et al. (2014), CC BY, via PubMed Central (PMC4189048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189048>. Published caption: "Preoperative radiographs of the pelvis shows para-articular HO on the interior aspect of both the femoral necks."
+
+## rad1-26122700545a0-054
+- Image rocov2-train-037513: Khan H et al. (2013), CC BY, via PubMed Central (PMC3745924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745924>. Published caption: "Axial T2-weighted MRI scan showing collection in anterior aspect of subacromial bursa."
+
+## rad1-26122700545a0-084
+- Image rocov2-test-007393: Koutserimpas C et al. (2022), CC BY, via PubMed Central (PMC9315739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9315739>. Published caption: "Pre-operative X-ray: anteroposterior view of the revised knee arthroplasty. Loosening is evident especially at the tibia component."
+
+## rad1-26122700545a0-092
+- Image rocov2-train-046012: Kariminasab MH et al. (2012), CC BY, via PubMed Central (PMC3299302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3299302>. Published caption: "Anteroposterior radiography. This radiography shows right Sprengel's deformity associated with costal anomalies. Scapulovertebral bone is not seen."

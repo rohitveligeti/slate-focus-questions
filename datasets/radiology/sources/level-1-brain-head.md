@@ -3766,3 +3766,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-099
 - Image rocov2-train-013831: Turan A et al. (2014), CC BY, via PubMed Central (PMC4241304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241304>. Published caption: "Axial brain MRI with contrast showed filling defects in right sigmoid and transverse sinuses."
+
+## rad1-26122700545a0-008
+- Image rocov2-train-001581: Randhawa HS et al. (2021), CC BY, via PubMed Central (PMC8351400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351400>. Published caption: "Axial T2W image showing discrete and confluent hyperintensities involving bilateral subcortical white matter in frontoparietal region."
+
+## rad1-26122700545a0-025
+- Image rocov2-train-016419: Li P et al. (2009), CC BY, via PubMed Central (PMC2804018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804018>. Published caption: "T1-weighted sagittal MRI scans of the head. Optic chiasma is compressed."
+
+## rad1-26122700545a0-029
+- Image rocov2-train-019392: Sivák Š et al. (2016), CC BY, via PubMed Central (PMC4778314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4778314>. Published caption: "Diffuse T2/FLAIR hyperintensity in cerebellum, brainstem and cervical spinal cord (arrows)"
+
+## rad1-26122700545a0-033
+- Image rocov2-valid-001069: Udzik J et al. (2022), CC BY, via PubMed Central (PMC8874868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8874868>. Published caption: "Diffuse hyperintense areas of the subcortical white matter—Flair sequence (MRI imaging)."
+
+## rad1-26122700545a0-036
+- Image rocov2-train-021499: Arunath V et al. (2020), CC BY, via PubMed Central (PMC7509540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7509540>. Published caption: "Noncontrast CT scan showing the soft tissue swelling of the scalp (arrows)."
+
+## rad1-26122700545a0-040
+- Image rocov2-train-019649: Khan D et al. (2021), CC BY, via PubMed Central (PMC7899251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899251>. Published caption: "MRI-BrainMRI-brain showing brain metastasis (arrows)"
+
+## rad1-26122700545a0-057
+- Image rocov2-train-035655: Mittal A et al. (2010), CC BY, via PubMed Central (PMC3088002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3088002>. Published caption: "T2W axial magnetic resonance image in a 10-year-old child showing bilateral symmetrical subtle hyperintense lesions (arrow) in the white matter"
+
+## rad1-26122700545a0-082
+- Image rocov2-valid-008100: Alsallamin I et al. (2022), CC BY, via PubMed Central (PMC8857962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857962>. Published caption: "Brain MRI, multiplanar reconstructed sagittal. Sagittal brain MRI, showing cerebellar atrophy (red arrow)."

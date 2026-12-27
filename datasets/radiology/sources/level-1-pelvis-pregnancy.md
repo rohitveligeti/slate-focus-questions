@@ -1303,3 +1303,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-068
 - Image rocov2-train-014748: Haydardedeoğlu B et al. (2016), CC BY, via PubMed Central (PMC5558355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558355>. Published caption: "Ultrasonographic image of intrauterine device in the uterine cavity and the neocervix extending in the lower part of uterus"
+
+## rad1-26122700545a0-075
+- Image rocov2-train-030802: Adhikari S et al. (2015), CC BY, via PubMed Central (PMC4380374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380374>. Published caption: "Enlarged inguinal lymph node (arrows) demonstrating flow in the hilar region with Color Doppler (arrowheads)."
+
+## rad1-26122700545a0-099
+- Image rocov2-train-012662: Jimah BB et al. (2020), CC BY, via PubMed Central (PMC7752273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752273>. Published caption: "HSG image of right hydrosalpinx and left tubal patency."

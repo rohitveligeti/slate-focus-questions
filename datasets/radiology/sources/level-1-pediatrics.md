@@ -1081,3 +1081,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-031
 - Image rocov2-valid-007051: Sanchez A et al. (2022), CC BY, via PubMed Central (PMC8906957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906957>. Published caption: "CXR from day 9 of life shows worsening of diffuse, bilateral granular infiltrates (arrows)CXR -  chest x-ray"
+
+## rad1-26122700545a0-028
+- Image rocov2-test-006177: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Post-intubation, increased abdominal distension."

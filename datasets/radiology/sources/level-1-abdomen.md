@@ -9106,3 +9106,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-097
 - Image rocov2-train-056212: Sohail A et al. (2020), CC BY, via PubMed Central (PMC7673945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7673945>. Published caption: "Initial CT scan showing mass in the duodenum."
+
+## rad1-26122700545a0-009
+- Image rocov2-valid-000345: Kawasaki K et al. (2022), CC BY, via PubMed Central (PMC9502575) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9502575>. Published caption: "The PPF method demonstrated significantly delayed postoperative fluid collection in the pancreatic stump (arrowhead). However, all the cases improved with conservative treatment, such as antibiotic treatment, and did not require surgical intervention"
+
+## rad1-26122700545a0-015
+- Image rocov2-train-043718: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Degree Ⅳ liver laceration. Black arrow – segment Ⅷ metallic fragment"
+
+## rad1-26122700545a0-016
+- Image rocov2-train-039184: Azim D et al. (2020), CC BY, via PubMed Central (PMC7606176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606176>. Published caption: "Preoperative coronal computed tomography (CT) scan of the abdomen showing dilated small bowel loops (arrows)."
+
+## rad1-26122700545a0-024
+- Image rocov2-train-028541: Koo A et al. (2017), CC BY, via PubMed Central (PMC5965230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965230>. Published caption: "Computed tomography abdomen of the mass in axial plane demonstrating enhancing soft-tissue mass with irregular margins (arrow)."
+
+## rad1-26122700545a0-027
+- Image rocov2-train-055469: Onyeabor S et al. (2015), CC BY, via PubMed Central (PMC4564731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4564731>. Published caption: "CT abdomen showing diffuse portal venous gas in the liver."
+
+## rad1-26122700545a0-032
+- Image rocov2-test-008933: Khan HRA et al. (2022), CC BY, via PubMed Central (PMC9200295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200295>. Published caption: "CT abdomen demonstrating diffuse inflammation of the pancreas with ill-defined borders (blue arrows)."
+
+## rad1-26122700545a0-038
+- Image rocov2-train-033727: Albayrak A et al. (2021), CC BY, via PubMed Central (PMC8008916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008916>. Published caption: "Abdominal computed tomography: an irregular limited lesion area with a contoured lobule measuring 110 × 60 mm in the right lobe of the liver (arrows)."
+
+## rad1-26122700545a0-041
+- Image rocov2-train-038413: Laydi M et al. (2017), CC BY, via PubMed Central (PMC5429931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429931>. Published caption: "Abdominal contrast enhanced CT scan, portal phase distended gallbladder with focal enhancement defect."
+
+## rad1-26122700545a0-042
+- Image rocov2-train-014789: Samadov E et al. (2021), CC BY, via PubMed Central (PMC8428324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428324>. Published caption: "Axial native computer tomography. Right rectus abdominus muscle is markedly enlarged compared to the normal left due to a large heterodense (27 to 61 HU) mass, which extends to the subperitoneal space, causing bladder compression."
+
+## rad1-26122700545a0-053
+- Image rocov2-valid-004687: Higgs JA et al. (2022), CC BY, via PubMed Central (PMC9032410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9032410>. Published caption: "Incidental right adrenal nodule discovered on non-contrast CT. Case courtesy of Dr. Hani Makky Al Salam, radiopaedia.org. rID:10109 [9]."
+
+## rad1-26122700545a0-055
+- Image rocov2-train-044919: Theodosopoulos T et al. (2013), CC BY, via PubMed Central (PMC3659466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3659466>. Published caption: "CT scan depicting the left and right iliac fossa mass of the patient."
+
+## rad1-26122700545a0-060
+- Image rocov2-train-017477: Spiridis C et al. (2011), CC BY, via PubMed Central (PMC3113992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113992>. Published caption: "Abdominal CT scan. A loop of small intestine (that very probably belongs in the proximal part of ileum) in the left lesser pelvis, with abnormal wall thickening (approximately 10 mm), and a signet-ring-like unilateral thickening (marked by circle)."
+
+## rad1-26122700545a0-062
+- Image rocov2-train-031767: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal MIP image demonstrating multiple pericolonic collaterals (arrowheads) deriving their afferent supply from the superior mesenteric vein (arrow)"
+
+## rad1-26122700545a0-067
+- Image rocov2-train-013323: Marra P et al. (2021), CC BY, via PubMed Central (PMC8184909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184909>. Published caption: "CTA of a 8-year old female who presentend with hematemesis due to variceal bleeding. Axial CT image in the portal venous phase shows an aberrant mesenteric retroduodenal venous collateral (arrow)"
+
+## rad1-26122700545a0-069
+- Image rocov2-train-036562: Alawad M et al. (2020), CC BY, via PubMed Central (PMC7533630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533630>. Published caption: "X-ray abdomen (one shout) erect view with oral gastrografin outlined the stomach and duodenum with huge dilated funds and proximal body of stomach proximally to the site of a gastric band which is displaced downward, with no leak."
+
+## rad1-26122700545a0-072
+- Image rocov2-train-021437: Haider A et al. (2021), CC BY, via PubMed Central (PMC8022762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022762>. Published caption: "X-ray abdomen showing diffuse intestinal dilatation."
+
+## rad1-26122700545a0-083
+- Image rocov2-test-007276: Fukuhara S et al. (2022), CC BY, via PubMed Central (PMC8846929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846929>. Published caption: "Contrast-enhanced CT showed a well-defined mass in contact with the small intestine that had heterogeneous enhancement."
+
+## rad1-26122700545a0-085
+- Image rocov2-train-012660: Erguibi D et al. (2021), CC BY, via PubMed Central (PMC8361288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8361288>. Published caption: "Abdominal CT demonstrates a well-defined mass in the head of the pancreas."
+
+## rad1-26122700545a0-087
+- Image rocov2-test-003665: Moayerifar M et al. (2022), CC BY, via PubMed Central (PMC9045067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045067>. Published caption: "Supine abdominal X‐ray, red arrows show gas‐filled bowel loops, the green arrow points to Rigler sign"
+
+## rad1-26122700545a0-088
+- Image rocov2-train-037493: Anastasopoulos G et al. (2008), CC BY, via PubMed Central (PMC2566573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2566573>. Published caption: "Barium upper GI series showing a stricture (arrow) in the transition of the second to the third portion of the duodenum."
+
+## rad1-26122700545a0-090
+- Image rocov2-train-039394: Al-Balas H et al. (2021), CC BY, via PubMed Central (PMC8171144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171144>. Published caption: "Contrast-enhanced CT of the upper abdomen shows active contrast extravasation (black arrows) from the fundal gastric wall consistent with active bleeding."
+
+## rad1-26122700545a0-091
+- Image rocov2-train-012377: Ito Y et al. (2012), CC BY, via PubMed Central (PMC3422996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3422996>. Published caption: "A computed tomography scan showed pancreatic parenchyma disruption with a small amount of peripancreatic fluid at the pancreatic head."
+
+## rad1-26122700545a0-097
+- Image rocov2-train-032043: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4381724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381724>. Published caption: "CT abdomen/pelvis done at time of admission to outside hospital showing colonic thickening at the splenic flexure."

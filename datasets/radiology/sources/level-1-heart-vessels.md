@@ -5512,3 +5512,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-100
 - Image rocov2-valid-009868: Thekekara J et al. (2022), CC BY, via PubMed Central (PMC8815709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815709>. Published caption: "Transesophageal mid-esophageal view at zero-degree orientation showing the annular density CMAC (arrowhead). Though the orientation has changed, chamber labeling remains the same. LA = left atrium, LV= left ventricle, CMAC = caseous mitral annular calcificatio"
+
+## rad1-26122700545a0-011
+- Image rocov2-train-042856: Siddiqui MU et al. (2013), CC BY, via PubMed Central (PMC5358202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358202>. Published caption: "Four chamber view with right atrial mass."
+
+## rad1-26122700545a0-017
+- Image rocov2-train-042910: Jakanani GC et al. (2008), CC BY, via PubMed Central (PMC2572602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572602>. Published caption: "Selected axial MDCT slice at a lower level shows an infrarenal AAA with fistulous communication with the IVC. Note the absence of the normal fat plane between the aorta and IVC."
+
+## rad1-26122700545a0-022
+- Image rocov2-train-004289: Umer A et al. (2018), CC BY, via PubMed Central (PMC6318088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318088>. Published caption: "Chest radiograph showing enlarged cardiac silhouette"
+
+## rad1-26122700545a0-030
+- Image rocov2-train-036320: Cohen J et al. (2009), CC BY, via PubMed Central (PMC7860775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7860775>. Published caption: "Transesophageal echocardiogram visualizing a flail posterior leaflet of the mitral valve."
+
+## rad1-26122700545a0-048
+- Image rocov2-test-003674: Madani A et al. (2022), CC BY, via PubMed Central (PMC9290777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9290777>. Published caption: "CMR, four‐chamber SSFP cine views showed multiple hypo intense masses with focal signal loss, as compared to normal myocardium extending throughout the myocardium"
+
+## rad1-26122700545a0-049
+- Image rocov2-train-046166: Mohammad AN et al. (2021), CC BY, via PubMed Central (PMC7995800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7995800>. Published caption: "Cardiac CT showing the dilated sinus and the left SOVA"
+
+## rad1-26122700545a0-052
+- Image rocov2-train-031390: Rahalkar AM et al. (2009), CC BY, via PubMed Central (PMC2747404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747404>. Published caption: "Malignant RCA: VRT image shows a malignant RCA coursing between the aorta and the pulmonary artery"
+
+## rad1-26122700545a0-061
+- Image rocov2-train-059263: Basit A et al. (2020), CC BY, via PubMed Central (PMC7523547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523547>. Published caption: "CT image showing filling defect in the right and left gonadal vein (red arrows)CT: computed tomography"
+
+## rad1-26122700545a0-065
+- Image rocov2-train-037057: Fallah-Rad N et al. (2008), CC BY, via PubMed Central (PMC2244612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2244612>. Published caption: "Short axis phase sensitive reconstructed IR-TrueFISP image through the mid-ventricle demonstrates subepicardial linear late gadolinium enhancement (arrow) in the lateral wall of a patient who had received Trastuzumab."
+
+## rad1-26122700545a0-073
+- Image rocov2-train-055909: Macfadyen RJ et al. (2007), CC BY, via PubMed Central (PMC2222676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2222676>. Published caption: "Late intra-coronary injection of contrast in the straight antero-posterior view shows multiple transmural micro-channels emptying directly into the left ventricle."
+
+## rad1-26122700545a0-077
+- Image rocov2-valid-009769: Khatoun MA et al. (2022), CC BY, via PubMed Central (PMC9222494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222494>. Published caption: "Parasternal long-axis view showing interventricular septal hypertrophy and dilated left atrium. RVOT: right ventricle outflow tract; AO: aorta; AV: aortic valve; LV: left ventricle; LA: left atrium; IVS: interventricular septum"
+
+## rad1-26122700545a0-080
+- Image rocov2-train-042058: Li X et al. (2021), CC BY, via PubMed Central (PMC7899849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899849>. Published caption: "The right coronary artery forms side branches to the left coronary artery (Rentrop score: 3 points)."
+
+## rad1-26122700545a0-093
+- Image rocov2-train-044759: Zammit A et al. (2013), CC BY, via PubMed Central (PMC3671511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671511>. Published caption: "Axial CT scan at T5 revealing the presence of an incidental right-sided thoracic aorta."

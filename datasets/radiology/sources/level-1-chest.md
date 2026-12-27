@@ -9340,3 +9340,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-098
 - Image rocov2-train-030270: Gupta R et al. (2021), CC BY, via PubMed Central (PMC8312992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312992>. Published caption: "X-ray chest showing free gas under right hemidiaphragm."
+
+## rad1-26122700545a0-002
+- Image rocov2-train-044358: Jaensch S et al. (2019), CC BY, via PubMed Central (PMC6409058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6409058>. Published caption: "Axial CT showing free air surrounding mediastinal structures."
+
+## rad1-26122700545a0-004
+- Image rocov2-train-058391: Gaude GS et al. (2009), CC BY, via PubMed Central (PMC2862514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2862514>. Published caption: "CT scan of the thorax showing large well defined lobulated, nonhomogenous mass extending up to the pleural surface"
+
+## rad1-26122700545a0-006
+- Image rocov2-train-050626: Silverman AL et al. (2020), CC BY, via PubMed Central (PMC7197363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7197363>. Published caption: "Axial CT Chest Scan with IV contrast: Diffuse bilateral ground-glass opacities throughout both lungs, demonstrating predominantly a perihilar distribution, with areas of mild bronchial wall thickening. Several mildly prominent hilar lymph nodes, the largest me"
+
+## rad1-26122700545a0-010
+- Image rocov2-train-055176: Ferretti GR et al. (2016), CC BY, via PubMed Central (PMC4904605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904605>. Published caption: "Contrast-enhanced CT showing that the central fatty attenuation of the mass is not enhanced (star); the capsule shows a 50 HU increase in density (arrow)."
+
+## rad1-26122700545a0-012
+- Image rocov2-test-007951: Khatri Chhetri RC et al. (2022), CC BY, via PubMed Central (PMC9273172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273172>. Published caption: "Computed tomography with angiography of the chest showing diffuse multifocal opacities"
+
+## rad1-26122700545a0-018
+- Image rocov2-train-057237: Kapetanakis S et al. (2018), CC BY, via PubMed Central (PMC5799645) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799645>. Published caption: "Thorax CT, lung window. Pulmonary cavitation in right lower lobe is present, demonstrating parenchymal destruction."
+
+## rad1-26122700545a0-023
+- Image rocov2-test-004247: Rott G et al. (2022), CC BY, via PubMed Central (PMC8759770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8759770>. Published caption: "– Digital subtraction angiography of the mild dilated right intercostal-bronchial trunk showing disseminated tiny focal areas of patchy hypervascularization of the right lung representing inflammatory blushes."
+
+## rad1-26122700545a0-026
+- Image rocov2-train-023463: Sawai T et al. (2017), CC BY, via PubMed Central (PMC5390473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390473>. Published caption: "Chest CT on admission showed infiltration shadow in the right middle lobe and ground glass opacity in both lower lobes"
+
+## rad1-26122700545a0-031
+- Image rocov2-valid-007389: Najdawi F et al. (2021), CC BY, via PubMed Central (PMC8599095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599095>. Published caption: "Very large area of opacification in the right perihilar region measuring 12 × 6 cm shape (a) and right lung base involving mediastinum and transecting right bronchus (b)."
+
+## rad1-26122700545a0-037
+- Image rocov2-train-036308: Lively MW (2011), CC BY, via PubMed Central (PMC3163220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163220>. Published caption: "Pulmonary contusion in the right lung. CT of the chest obtained shortly after trauma showing opacity in the right middle lobe consistent with a pulmonary contusion."
+
+## rad1-26122700545a0-043
+- Image rocov2-train-002940: Yu MA et al. (2019), CC BY, via PubMed Central (PMC6683813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683813>. Published caption: "CT scan showing circumferential thickening of the distal esophagus."
+
+## rad1-26122700545a0-045
+- Image rocov2-train-006646: Higashi Y et al. (2011), CC BY, via PubMed Central (PMC3146448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3146448>. Published caption: "Fluorodeoxyglucose (FDG) positron emission tomographic scan showing areas of FDG accumulation in the mediastinum and left inguinal region."
+
+## rad1-26122700545a0-046
+- Image rocov2-train-021337: Sakamoto T et al. (2015), CC BY, via PubMed Central (PMC4356493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356493>. Published caption: "Dramatic effect of EGFR-TKI for a poor PS EGFR mutant. A chest CT scan obtained before treatment (A) and at 2 weeks after the administration of erlotinib (B) are shown. The diffuse granular shadow of the bilateral lung field had mostly disappeared after the in"
+
+## rad1-26122700545a0-051
+- Image rocov2-valid-008603: Shahrokh S et al. (2021), CC BY, via PubMed Central (PMC8720254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720254>. Published caption: "Patient’s chest X-ray on arrival showed multiple nodular opacities in bilateral lungs (as indicated with the red arrows)."
+
+## rad1-26122700545a0-058
+- Image rocov2-valid-007998: Aldehaim AY et al. (2022), CC BY, via PubMed Central (PMC8802277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802277>. Published caption: "Repeated chest X-ray at day 21, showing worsening infiltrates"
+
+## rad1-26122700545a0-059
+- Image rocov2-train-011356: Anand R et al. (2020), CC BY, via PubMed Central (PMC7755601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755601>. Published caption: "Transverse view of pneumopericardium, depicting a pericardial defect (red arrow)."
+
+## rad1-26122700545a0-064
+- Image rocov2-train-033842: Agrawal P et al. (2020), CC BY, via PubMed Central (PMC7746009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746009>. Published caption: "F-18-Fluorodeoxyglucose Positron Emission Tomography ScanA diagnostic FDG PET scan found moderate to marked hypermetabolism within the sternotomy line with maximum standard uptake value (SUV) 4.6.FDG PET: F-18-fluorodeoxyglucose positron emission tomography"
+
+## rad1-26122700545a0-066
+- Image rocov2-train-033984: Rodrigues JC et al. (2016), CC BY, via PubMed Central (PMC4860770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4860770>. Published caption: "Axial black blood image of the superior mediastinum acquired at the time of CMR showing a linear high signal entity in the apical segment of the right upper lobe (solid white arrows) consistent with an incidental azygous lobe fissure"
+
+## rad1-26122700545a0-070
+- Image rocov2-train-004775: Chaya S et al. (2018), CC BY, via PubMed Central (PMC8424777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8424777>. Published caption: "Computed tomography image with the mass-like opacification in the superior segment of the right lower lobe, and in close proximity to the oesophagus."
+
+## rad1-26122700545a0-071
+- Image rocov2-train-047686: El-Dawlatly A et al. (2011), CC BY, via PubMed Central (PMC3101759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101759>. Published caption: "CT lung scan showing crazy paving pattern"
+
+## rad1-26122700545a0-074
+- Image rocov2-train-032356: Altuwaijri F et al. (2020), CC BY, via PubMed Central (PMC7719479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719479>. Published caption: "Chest X-ray shows patchy infiltrate seen bilaterally."
+
+## rad1-26122700545a0-081
+- Image rocov2-train-018479: Shamji MF et al. (2011), CC BY, via PubMed Central (PMC3196872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3196872>. Published caption: "Upright portable chest radiograph obtained 9 days after surgery demonstrates rapid fluid accumulation in the right pneumonectomy space with contralateral shift of mediastinal structures to the left. Both findings are suggestive of excessive fluid volume in the"
+
+## rad1-26122700545a0-086
+- Image rocov2-train-048725: Moslehi MA et al. (2016), CC BY, via PubMed Central (PMC5056300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5056300>. Published caption: "PA chest X-ray demonstrating right lower lobe opacity."
+
+## rad1-26122700545a0-089
+- Image rocov2-train-016535: Vien LP et al. (2020), CC BY, via PubMed Central (PMC7781711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781711>. Published caption: "Initial axial chest CT two weeks prior shows interstitial emphysema along the bronchovascular bundle (red arrows)."

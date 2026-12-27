@@ -2884,3 +2884,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-075
 - Image rocov2-train-051856: Matsushita Y et al. (2020), CC BY, via PubMed Central (PMC7469844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7469844>. Published caption: "Contrast‐enhanced CT showing irregular lumen of the right renal artery (arrow)."
+
+## rad1-26122700545a0-013
+- Image rocov2-train-047197: Stravodimos KG et al. (2009), CC BY, via PubMed Central (PMC2649937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649937>. Published caption: "X-ray of kidney, ureter, bladder: coiled up radiopaque wire inside the bladder."
+
+## rad1-26122700545a0-021
+- Image rocov2-test-001011: Khan Z et al. (2022), CC BY, via PubMed Central (PMC9037051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9037051>. Published caption: "CTKUB Showing perinephric stranding in the left Kidney likely inflammatory or infectious in origin. CTKUB - Computerized tomography scan of kidneys, ureters, and bladder"
+
+## rad1-26122700545a0-096
+- Image rocov2-train-043796: Joshi P et al. (2021), CC BY, via PubMed Central (PMC8321762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321762>. Published caption: "MRI shows a dilated right proximal ureter and pelvicalyceal system."

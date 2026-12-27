@@ -1573,3 +1573,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055545-060
 - Image rocov2-valid-009544: Shi A et al. (2022), CC BY, via PubMed Central (PMC9040209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9040209>. Published caption: "Castellvi grade 3b. Appreciable bilateral fusion of transverse processes with sacrum"
+
+## rad1-26122700545a0-001
+- Image rocov2-train-046932: Akazawa T et al. (2021), CC BY, via PubMed Central (PMC8051536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051536>. Published caption: "Whole spine radiography.A whole spine radiography was obtained frontally with the patient upright. The radiography showed a 16-degree thoracic curve and a 25-degree lumbar curve."
+
+## rad1-26122700545a0-044
+- Image rocov2-train-018910: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "CT of the chest with contrast showing the bone lytic lesions in the thoracic vertebrae."
+
+## rad1-26122700545a0-094
+- Image rocov2-train-034104: Bhojraj SY et al. (2007), CC BY, via PubMed Central (PMC2989139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989139>. Published caption: "MRI appearance of a GCT in the thoracic spine. Note the lesion extending through the pedicle, affecting all three columns"
+
+## rad1-26122700545a0-098
+- Image rocov2-train-001686: Min CJ et al. (2021), CC BY, via PubMed Central (PMC8298177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298177>. Published caption: "Sagittal T2-weighted MRI of the cervical spine, demonstrating spinal cord compression at the level of C4-C5."

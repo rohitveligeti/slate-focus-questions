@@ -3757,3 +3757,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700570b5-091
 - Image rocov2-train-002206: Dayton K et al. (2014), CC BY, via PubMed Central (PMC4273473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273473>. Published caption: "CT image demonstrating tracheal compression secondary to a large expanding ranula."
+
+## rad1-26122700545a0-003
+- Image rocov2-train-044008: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4427763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427763>. Published caption: "X-ray of the neck showing the head of the toothbrush (tb) with the bristles (dotted lines) in the retropharyngeal space extending from the level of C1 to C5 vertebrae."
+
+## rad1-26122700545a0-005
+- Image rocov2-train-057676: James D et al. (2021), CC BY, via PubMed Central (PMC8114966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114966>. Published caption: "Coronal CT sinus showing near complete opacification of left anterior ethmoid sinus with obvious bony destruction. The mass effect on the left orbit is obvious with deviation to the left and the globe pushed anteriorly."
+
+## rad1-26122700545a0-007
+- Image rocov2-train-016328: Bouadel N et al. (2013), CC BY, via PubMed Central (PMC3800659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800659>. Published caption: "Contrast enhanced neck CT scan coronal cup: heterogenic left lateral tracheal tissue mass, probably a left diving thyroid nodule with 2 voluminous left lymphadenopathies with heterogenic density and no calcifications."
+
+## rad1-26122700545a0-019
+- Image rocov2-train-047861: Marzouk O et al. (2021), CC BY, via PubMed Central (PMC7850829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7850829>. Published caption: "Axial view of the initial temporal CT showed complete opacification of the external auditory canal, middle ear, and mastoid on the right side indicating a soft tissue mass."
+
+## rad1-26122700545a0-020
+- Image rocov2-train-022169: Arteagoitia MI et al. (2016), CC BY, via PubMed Central (PMC4765760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765760>. Published caption: "Panoramic radiograph showing an impacted lower third molar completely covered in bone, the tooth indicated for extraction in the case described in the survey."
+
+## rad1-26122700545a0-035
+- Image rocov2-test-001714: Sharifi R et al. (2021), CC BY, via PubMed Central (PMC8577245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8577245>. Published caption: "Panoramic radiograph showing deeply impacted supernumerary teeth in the anterior maxilla"
+
+## rad1-26122700545a0-047
+- Image rocov2-train-058274: Ozdogan F et al. (2018), CC BY, via PubMed Central (PMC5890379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5890379>. Published caption: "Preoperative axial paranasal sinus computerized tomography scan (white arrow: left medial wall of pneumatized middle turbinate)."
+
+## rad1-26122700545a0-050
+- Image rocov2-train-040363: Sharifi Haddad A et al. (2021), CC BY, via PubMed Central (PMC8339888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339888>. Published caption: "Ultrasonographic appearance of TI-RADS III nodule; they are solid or almost solid, iso-, or hyperechoic, well-defined oval shape nodule without echogenic foci"
+
+## rad1-26122700545a0-056
+- Image rocov2-train-028064: Pons Y et al. (2009), CC BY, via PubMed Central (PMC2704193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2704193>. Published caption: "Cervical CT-image (axial view, at the hyoid bone level) showing adenopathy invasion into the left common carotid artery."
+
+## rad1-26122700545a0-063
+- Image rocov2-train-023606: Shetty RM et al. (2010), CC BY, via PubMed Central (PMC4993826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993826>. Published caption: "Panoramic radiograph showing a unilocular radiolucency enveloping the unerupted left mandibular second premolar"
+
+## rad1-26122700545a0-068
+- Image rocov2-train-051311: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "A panoramic radiograph exhibits condylar hypoplasia bilaterally (red arrows) and anterior apertognathia."
+
+## rad1-26122700545a0-076
+- Image rocov2-train-055819: Ni H et al. (2012), CC BY, via PubMed Central (PMC3469247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3469247>. Published caption: "CT chest. Thyroid gland enlargement (right) with inhomogeneous contrast enhancement."
+
+## rad1-26122700545a0-078
+- Image rocov2-train-056503: Nada G et al. (2017), CC BY, via PubMed Central (PMC5398241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5398241>. Published caption: "Coronal reformation CT image: showed that this lesion (circle) is exerting a compression on the pyriform sinus and the larynx, with respect to the neck vessels"
+
+## rad1-26122700545a0-079
+- Image rocov2-train-030974: Suga SS et al. (2016), CC BY, via PubMed Central (PMC4894991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4894991>. Published caption: "Panoramic radiograph of the patient aged 20 years and 5 months showing a supplemental supernumerary tooth in the left mandibular premolar region."
+
+## rad1-26122700545a0-095
+- Image rocov2-test-002387: O'Neill RJ et al. (2022), CC BY, via PubMed Central (PMC9246281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246281>. Published caption: "CT neck; post-cricoid mass containing an air locule with a 3-mm hyperdense mass (red circle) in the caudal end of this."
+
+## rad1-26122700545a0-100
+- Image rocov2-train-018063: Xanthinaki AA et al. (2006), CC BY, via PubMed Central (PMC1660580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1660580>. Published caption: "Preoperative panoramic X-ray showing the left lower semi-impacted 3rd molar."
