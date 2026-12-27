@@ -3037,3 +3037,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-051
 - Image rocov2-train-040914: Moshref R et al. (2021), CC BY, via PubMed Central (PMC8381464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381464>. Published caption: "Preoperative image - CT brain axial cut shows obstructive hydrocephalus showing posterior fossa lesion"
+
+## rad1-2612270021e10-003
+- Image rocov2-train-015351: Gao Z et al. (2014), CC BY, via PubMed Central (PMC3953489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3953489>. Published caption: "White matter hyperintensities on T2-fluid-attenuated inversion recovery sequence (T2-FLAIR).Deep white matter hyperintensities (DWMH) and peri-ventricular hyperintensities (PVH) was indicated by arrow and arrow head, respectively."
+
+## rad1-2612270021e10-011
+- Image rocov2-train-007719: Ekici A et al. (2014), CC BY, via PubMed Central (PMC4276585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4276585>. Published caption: "T2-weighted axial image shows a single hyperintense focus in the left frontal white matter (Patient 5)."
+
+## rad1-2612270021e10-014
+- Image rocov2-test-001109: Giuliano FD et al. (2022), CC BY, via PubMed Central (PMC9108739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9108739>. Published caption: "CT scan shows a hypodense area in the right thalamus."
+
+## rad1-2612270021e10-017
+- Image rocov2-train-029739: Kurihara I et al. (2021), CC BY, via PubMed Central (PMC8294046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294046>. Published caption: "Magnetic resonance imaging of the brain. On diffusion‐weighted images, there is a high‐signal area on the left cerebellum (arrow head)"
+
+## rad1-2612270021e10-019
+- Image rocov2-train-058610: Mun-Wei L et al. (2018), CC BY, via PubMed Central (PMC6089490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089490>. Published caption: "Fluid-attenuated inversion-recovery image showing symmetrical hyperintensity in the bilateral pulvinar of thalamus (arrows)."
+
+## rad1-2612270021e10-028
+- Image rocov2-train-006251: Maqsood H et al. (2021), CC BY, via PubMed Central (PMC8049738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049738>. Published caption: "Magnetic resonance imaging scan of the brain showing destructive skull bone lesions along with compressing effect on the pons and the medulla oblongata."
+
+## rad1-2612270021e10-033
+- Image rocov2-train-040849: Villatoro R et al. (2011), CC BY, via PubMed Central (PMC3154863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3154863>. Published caption: "MRI scan with moderate degree of enhancement at the base of the skull, affecting the right occipital condyle and part of the right side of the basilar bone."
+
+## rad1-2612270021e10-048
+- Image rocov2-train-058645: Ekanem PE et al. (2020), CC BY, via PubMed Central (PMC7641380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641380>. Published caption: "MRI of a 13 year old with right spastic hemiparesis.MRI of a 13 year old male patient born at term with right spastic hemiparesis (Case 20) showing cortical and subcortical atrophy with increased subarachnoid space and adjacent T2 hyperintensity; most likely d"
+
+## rad1-2612270021e10-058
+- Image rocov2-valid-000560: R R et al. (2022), CC BY, via PubMed Central (PMC9073406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9073406>. Published caption: "Post-contrast axial CT brain reveals dilated bilateral lateral ventricles with meningeal enhancement."
+
+## rad1-2612270021e10-091
+- Image rocov2-train-032058: Xie Y et al. (2014), CC BY, via PubMed Central (PMC4186608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186608>. Published caption: "Brain magnetic resonance imaging of a nodule (black arrow) measuring 0.3 cm in the right side of the pons in November 2012."

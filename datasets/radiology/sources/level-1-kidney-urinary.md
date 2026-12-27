@@ -2383,3 +2383,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-056
 - Image rocov2-train-015958: Hernando Arteche A et al. (2013), CC BY, via PubMed Central (PMC3819793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819793>. Published caption: "Uro-NMR: retrovesical 12 × 14 cm mass cranial to the prostate and seminal vesicles and without communication with the bladder."
+
+## rad1-2612270021e10-024
+- Image rocov2-train-054912: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2955231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955231>. Published caption: "Noncontrast transverse CT image showing a large well-delineated fatty mass with some dense attenuation areas inside on the lateral aspect of right kidney which is displaced medially"
+
+## rad1-2612270021e10-047
+- Image rocov2-train-000150: Alnadhari I et al. (2018), CC BY, via PubMed Central (PMC6176287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6176287>. Published caption: "Retrograde urethrogram showed significant extravasation of contrast from anterior penile urethra to surrounding soft tissue."
+
+## rad1-2612270021e10-053
+- Image rocov2-train-011430: Sultan A et al. (2021), CC BY, via PubMed Central (PMC8022761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022761>. Published caption: "MRI T2-weighted images showing thickened left spermatic cord."
+
+## rad1-2612270021e10-054
+- Image rocov2-test-004710: Hartman NC et al. (2022), CC BY, via PubMed Central (PMC9033341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033341>. Published caption: "Scrotal ultrasound demonstrating left testis mass."
+
+## rad1-2612270021e10-059
+- Image rocov2-train-040558: Sekino Y et al. (2013), CC BY, via PubMed Central (PMC3545894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3545894>. Published caption: "Abdominal computed tomography showing a 6mm mass in the bladder."
+
+## rad1-2612270021e10-088
+- Image rocov2-train-023807: Van Praet C et al. (2020), CC BY, via PubMed Central (PMC7786393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7786393>. Published caption: "Pre-operative pyeloureterography demonstrating right-side mid-ureteral stricture at the level of the sacro-iliac joint."
+
+## rad1-2612270021e10-096
+- Image rocov2-train-006137: Salehipour M et al. (2010), CC BY, via PubMed Central (PMC4089220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4089220>. Published caption: "Non-contrast CT scan of the abdomen showing extensive extraperitoneal perinephric gas extending to paranephric space accompanied by renal parenchymal destruction"

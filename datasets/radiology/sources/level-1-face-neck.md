@@ -2713,3 +2713,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-082
 - Image rocov2-train-036026: Chandra J et al. (2021), CC BY, via PubMed Central (PMC8016570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8016570>. Published caption: "Axial view of CBCT scan revealing moth-eaten appearance of maxilla involving the hard palate and maxillary bone."
+
+## rad1-2612270021e10-006
+- Image rocov2-train-027118: Bellahammou K et al. (2016), CC BY, via PubMed Central (PMC5072823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5072823>. Published caption: "Facial computed tomography showing a large enhancing mass of the left maxillary sinus"
+
+## rad1-2612270021e10-016
+- Image rocov2-train-030327: Gujjar PK et al. (2015), CC BY, via PubMed Central (PMC4684847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4684847>. Published caption: "Panoramic radiography showing a homogenous radioopacity with thin radiolucent border from lower left canine to the lower left second molar."
+
+## rad1-2612270021e10-029
+- Image rocov2-train-019792: Forner D et al. (2018), CC BY, via PubMed Central (PMC6203236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6203236>. Published caption: "Computed tomography image of the patient’s neck demonstrates a homogeneous increase in the size of the left submandibular gland (arrow). No lymphadenopathy was present."
+
+## rad1-2612270021e10-038
+- Image rocov2-train-023342: Quirk B et al. (2019), CC BY, via PubMed Central (PMC7592472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7592472>. Published caption: "Showing typical common cavity without internal structure (red arrow). It takes its shape from the confluence of the outline of the cochlea and vestibule and is contiguous with the IAC (green arrow). Note that the cochlear promontory is not present given the ab"
+
+## rad1-2612270021e10-039
+- Image rocov2-test-006728: Lo TH et al. (2022), CC BY, via PubMed Central (PMC9324542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9324542>. Published caption: "Head and neck computed tomography showed enhanced lesion over the right medial periocular area with involvement of lacrimal sac (arrow)."
+
+## rad1-2612270021e10-049
+- Image rocov2-train-023358: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 66-year-old male patient, with tip fold-over. CBCT paraaxial maximum intensity projection image shows fold-over of the tip of the electrode in the cochlea (arrow)"
+
+## rad1-2612270021e10-050
+- Image rocov2-train-052470: Mellouli N et al. (2018), CC BY, via PubMed Central (PMC5925163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5925163>. Published caption: "Panoramic radiography showing unilocular radiolucency close to the 46."
+
+## rad1-2612270021e10-057
+- Image rocov2-train-017226: Parida PK et al. (2013), CC BY, via PubMed Central (PMC3838813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3838813>. Published caption: "CT fistulogram with coronal reconstruction (posterior to Figure 2) showing the bifurcation of the fistula tract; one opening into the external auditory canal (shown by right facing arrow) and other going to retroauricular region (shown by upward arrow)."
+
+## rad1-2612270021e10-062
+- Image rocov2-train-032225: Mizuno KI et al. (2016), CC BY, via PubMed Central (PMC5055953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5055953>. Published caption: "Plain chest radiography showing the ingested partial denture in the cervical esophagus."
+
+## rad1-2612270021e10-064
+- Image rocov2-train-031090: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) on the mandibular right quadrants, apical to LR6 (case 11)"
+
+## rad1-2612270021e10-066
+- Image rocov2-train-038307: Kakani S (2009), CC BY, via PubMed Central (PMC2769310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769310>. Published caption: "CT scan of head and neck. Note tonsillar swelling."
+
+## rad1-2612270021e10-079
+- Image rocov2-test-003529: Chebbi K et al. (2022), CC BY, via PubMed Central (PMC8789470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8789470>. Published caption: "Cone-beam computed tomography (coronal cut) showing the maxillary defect, connecting the oral cavity to the left maxillary sinus and the nasal fossae."
+
+## rad1-2612270021e10-086
+- Image rocov2-train-047944: Soldatos N et al. (2018), CC BY, via PubMed Central (PMC5925184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5925184>. Published caption: "Radiograph of tooth #3 showed periapical radiolucency on the mesial buccal root."
+
+## rad1-2612270021e10-090
+- Image rocov2-train-039426: Abu-Mostafa N et al. (2015), CC BY, via PubMed Central (PMC4554248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554248>. Published caption: "The right inverted upper third molar."
+
+## rad1-2612270021e10-092
+- Image rocov2-train-037346: Palikaraki G et al. (2019), CC BY, via PubMed Central (PMC6630765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630765>. Published caption: "An incidental finding was the parapremolar on the left side of the mandible, located diagonally with its crown mesial to the second left premolar and its apex distal to the left second incisor."

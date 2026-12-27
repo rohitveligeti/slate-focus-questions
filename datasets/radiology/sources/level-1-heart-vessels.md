@@ -4567,3 +4567,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-081
 - Image rocov2-train-008838: Huang XJ et al. (2015), CC BY, via PubMed Central (PMC4575988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575988>. Published caption: "Echocardiography of the patient's showed vegetation on the mitral valve leaflet (7.67 mm∗6.14 mm), mitral valve prolapse and moderate regurgitation, mild degree backstreaming of tricuspid valve, and left ventricular enlargement."
+
+## rad1-2612270021e10-032
+- Image rocov2-train-018413: McFarland JR et al. (2020), CC BY, via PubMed Central (PMC7500744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500744>. Published caption: "Pulmonary Arteriogram Showing Three Separate AVMs and Respective Supplying Arterial BranchesThe initial arteriogram from the main pulmonary artery demonstrates three separate AVMs in the medial segment of the right middle lobe, a lateral segment of the left lo"
+
+## rad1-2612270021e10-034
+- Image rocov2-train-031165: Bhaskar ME et al. (2010), CC BY, via PubMed Central (PMC2893420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893420>. Published caption: "Closer view of the sewing needle with its tip well inside the left cardiac margin"
+
+## rad1-2612270021e10-041
+- Image rocov2-test-001944: Al-Allaf AW et al. (2022), CC BY, via PubMed Central (PMC8867999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8867999>. Published caption: "Axial contrast-enhanced CT image acquired at the level of the celiac artery showing circumferential thickening of the wall of the celiac, splenic, and common hepatic arteries (white arrows) with mural enhancement indicating inflammation."
+
+## rad1-2612270021e10-042
+- Image rocov2-train-045300: İyigün T et al. (2018), CC BY, via PubMed Central (PMC5786213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5786213>. Published caption: "Thorax CT angiography showing the dilatation of ascending aorta of a patient before surgery on admission to our center."
+
+## rad1-2612270021e10-065
+- Image rocov2-test-004744: Norton L et al. (2021), CC BY, via PubMed Central (PMC8714121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714121>. Published caption: "High coronary artery calcium score–extensive and dense calcified plaque in left anterior descending coronary artery (arrows)."
+
+## rad1-2612270021e10-073
+- Image rocov2-train-049915: Alipourparsa S et al. (2014), CC BY, via PubMed Central (PMC4124836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124836>. Published caption: "Collateral veins in both right and left sides, draining the lower limb veins through the hemiazygos veins to the right heart."
+
+## rad1-2612270021e10-075
+- Image rocov2-train-041881: Ouarradi AE et al. (2021), CC BY, via PubMed Central (PMC8051227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051227>. Published caption: "computed tomography angiogram demonstrates bilateral filling defects in the main pulmonary arteries (red arrows)"
+
+## rad1-2612270021e10-080
+- Image rocov2-valid-008942: Barac S et al. (2021), CC BY, via PubMed Central (PMC8584433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8584433>. Published caption: "CT-Angio of 58 yo female with stage IIB acute right lower limb ischemia 14 days after SARS-CoV-2 infection."
+
+## rad1-2612270021e10-083
+- Image rocov2-train-055214: Rajiah P (2013), CC BY, via PubMed Central (PMC3874367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874367>. Published caption: "Penetrating atherosclerotic ulcer—axial postcontrast CT scan in a 48-year-old male with acute chest pain shows contrast outpouching from the anterior aspect of descending thoracic aorta (arrow), consistent with a penetrating atherosclerotic ulcer."
+
+## rad1-2612270021e10-093
+- Image rocov2-train-035620: Maaliki N et al. (2021), CC BY, via PubMed Central (PMC8141458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8141458>. Published caption: "TEE revealing vegetation at the anterior leaflet of the mitral valve."

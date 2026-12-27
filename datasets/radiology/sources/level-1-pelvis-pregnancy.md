@@ -925,3 +925,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-084
 - Image rocov2-train-004116: Damer SA (2017), CC BY, via PubMed Central (PMC7746027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746027>. Published caption: "Image 2: Fluid Collection - 4.9 x 3.8 cm."
+
+## rad1-2612270021e10-020
+- Image rocov2-train-042771: Thakkar NC et al. (2015), CC BY, via PubMed Central (PMC4448100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4448100>. Published caption: "Figure 1: CECT showing a pelvic mass with a hydronephrotic kidney separate from the mass."
+
+## rad1-2612270021e10-056
+- Image rocov2-train-043959: Darlong LM et al. (2009), CC BY, via PubMed Central (PMC2734899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734899>. Published caption: "Migrated Cu-T in plain X-ray pelvis"
+
+## rad1-2612270021e10-061
+- Image rocov2-train-043041: Tarchouli M et al. (2015), CC BY, via PubMed Central (PMC4581409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581409>. Published caption: "Computed tomography scan findings: axial section demonstrating a bulky and well-circumscribed mass developing in the pelvis with evident displacement of the rectum and bladder"
+
+## rad1-2612270021e10-078
+- Image rocov2-train-039595: Çift T et al. (2016), CC BY, via PubMed Central (PMC5558310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558310>. Published caption: "Ultrasound image of the uterine mass"

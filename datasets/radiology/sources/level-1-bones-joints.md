@@ -3451,3 +3451,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-085
 - Image rocov2-train-010832: La Torre F et al. (2014), CC BY, via PubMed Central (PMC4045933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045933>. Published caption: "Case 1 left knee ultrasound. Transverse gray-scale and color Doppler 12–5 MHz ultrasound image obtained over the medial aspect of the knee showing abundant synovial pannus filling the subquadriceps recess as a band of hypoechoic tissue intermingled with fluid."
+
+## rad1-2612270021e10-018
+- Image rocov2-train-000247: Iborra A et al. (2021), CC BY, via PubMed Central (PMC7903032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7903032>. Published caption: "Hypoechoic and thickened plantar fascia: 0.83 cm"
+
+## rad1-2612270021e10-036
+- Image rocov2-train-057405: Sandhu M et al. (2013), CC BY, via PubMed Central (PMC3816041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816041>. Published caption: "Hand wrist X-ray showing bony union of 3 fingers."
+
+## rad1-2612270021e10-040
+- Image rocov2-train-016669: Shearer H et al. (2007), CC BY, via PubMed Central (PMC2216021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2216021>. Published caption: "Lateral right ankle radiograph with evidence of calcified loose bodies (arrow) posterior to the talotibial joint. Small loose bodies are also seen anteriorly to the joint (arrow head)."
+
+## rad1-2612270021e10-063
+- Image rocov2-valid-004117: Weel H et al. (2022), CC BY, via PubMed Central (PMC9320601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9320601>. Published caption: "X-ray of the pelvis 2 months after an avulsion of the origin of the left rectus femoris tendon, showing a big osseous calcification on the anterior inferior iliac spine. (Only relevant findings are described)."
+
+## rad1-2612270021e10-097
+- Image rocov2-train-057432: Rethnam U et al. (2007), CC BY, via PubMed Central (PMC2241768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2241768>. Published caption: ""Z" phenomenon. (Proximal migration of screw into hip joint)."
+
+## rad1-2612270021e10-100
+- Image rocov2-train-027366: Kinoshita Y et al. (2021), CC BY, via PubMed Central (PMC8164530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164530>. Published caption: "Plain radiograph obtained at the initial visit of a 78-year-old man, showing severe heterotopic ossification around the left hip joint."

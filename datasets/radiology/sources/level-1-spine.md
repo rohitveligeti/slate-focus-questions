@@ -1264,3 +1264,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-073
 - Image rocov2-train-029007: Razok A et al. (2021), CC BY, via PubMed Central (PMC8253659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253659>. Published caption: "Magnetic resonance image of the spine with intravenous gadolinium showing bilateral contrast enhancement of the nerve roots in the lumbar region and the upper part of the cauda equina (as indicated by the arrows)."
+
+## rad1-2612270021e10-023
+- Image rocov2-train-000053: Lekovic G et al. (2016), CC BY, via PubMed Central (PMC4744073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4744073>. Published caption: "Cervical Spine MRI showing rapid enlargement. Sagittal MRI of the cervical spine demonstrated substantial and rapid enlargement of the contrast enhancing lesion at the cervicomedullary junction."
+
+## rad1-2612270021e10-044
+- Image rocov2-test-001679: Carrier RE et al. (2022), CC BY, via PubMed Central (PMC9401638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9401638>. Published caption: "X-ray of the cervical spine. Grade 1 C2 on C3 anterolisthesis (yellow arrow).Severe multilevel degenerative changes, particularly C3-C4 (green arrow) and C5-C6 (blue arrow). Narrowing of the disc spaces, anterior dorsal endplate with sclerotic degenerative cha"
+
+## rad1-2612270021e10-068
+- Image rocov2-train-043180: Goneppanavar U et al. (2010), CC BY, via PubMed Central (PMC3021830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021830>. Published caption: "MRI neck lateral view showing thick and short neck with restricted neck extension due to fused cervical vertebrae and the depth of the trachea from skin level to be 3.4 cm"

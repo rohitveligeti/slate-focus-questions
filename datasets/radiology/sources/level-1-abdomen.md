@@ -7288,3 +7288,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-078
 - Image rocov2-train-009066: Jung CY et al. (2020), CC BY, via PubMed Central (PMC7487647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7487647>. Published caption: "Abdominal computed tomographic findings. Free air in liver surface (white arrow) were observed"
+
+## rad1-2612270021e10-002
+- Image rocov2-train-009982: Asemota J et al. (2021), CC BY, via PubMed Central (PMC8202784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202784>. Published caption: "Plain abdominopelvic X-ray showing numerous crescentic calcifications (straight arrows) scattered throughout the abdomen and pelvis, spondylotic features are also present (curved arrows)."
+
+## rad1-2612270021e10-005
+- Image rocov2-train-042268: Zahid FE et al. (2009), CC BY, via PubMed Central (PMC2803984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803984>. Published caption: "Abdominal X ray shows air fluid levels."
+
+## rad1-2612270021e10-007
+- Image rocov2-train-001707: Boghossian V et al. (2007), CC BY, via PubMed Central (PMC2117014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2117014>. Published caption: "CT scan of pelvis showing right lower quadrant mass."
+
+## rad1-2612270021e10-008
+- Image rocov2-train-042911: Amaranathan A et al. (2017), CC BY, via PubMed Central (PMC5318148) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5318148>. Published caption: "Axial section of CECT abdomen showing enlarged left psoas muscle with ill-defined hypodense areas (star) and retroperitoneal fat stranding (solid arrow). Fluid collection with multiple air pockets are seen in the left posterior preperitoneal space (hollow arro"
+
+## rad1-2612270021e10-009
+- Image rocov2-train-008825: Stefanou C et al. (2016), CC BY, via PubMed Central (PMC4976162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976162>. Published caption: "Lateral abdominal radiograph shows the bullet in the pelvic cavity."
+
+## rad1-2612270021e10-013
+- Image rocov2-train-035879: Lourdusamy V et al. (2018), CC BY, via PubMed Central (PMC6032662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032662>. Published caption: "CT of the abdomen demonstrating spleen in the inferior quadrant of the abdomen."
+
+## rad1-2612270021e10-015
+- Image rocov2-train-027069: van der Vlies CH et al. (2011), CC BY, via PubMed Central (PMC3170179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170179>. Published caption: "Liver injury with intraperitoneal contrast extravasation visible on computed tomography scan."
+
+## rad1-2612270021e10-025
+- Image rocov2-train-016329: Bouadel N et al. (2013), CC BY, via PubMed Central (PMC3800659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3800659>. Published caption: "Contrast enhanced abdominal CT scan shows an empty renal lodge on the left side with voluminous retroperitoneal lymphadenopathies pre- and retroinferior cava rolling the inferior vena cava and the right renal vein."
+
+## rad1-2612270021e10-031
+- Image rocov2-test-009511: Park J et al. (2021), CC BY, via PubMed Central (PMC8592790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592790>. Published caption: "MRCP: common biliary duct dilatation. MRCP: magnetic resonance cholangiopancreatography."
+
+## rad1-2612270021e10-035
+- Image rocov2-train-014993: Limmer AM et al. (2017), CC BY, via PubMed Central (PMC5574228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574228>. Published caption: "Axial CT showing significantly dilated caecum."
+
+## rad1-2612270021e10-045
+- Image rocov2-valid-003244: Kian B et al. (2022), CC BY, via PubMed Central (PMC8908091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8908091>. Published caption: "In the scout image taken from the patient, there was a soft tissue mass in the left lower quadrant (arrow)"
+
+## rad1-2612270021e10-046
+- Image rocov2-valid-006906: Mehmood F et al. (2022), CC BY, via PubMed Central (PMC9033531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033531>. Published caption: "CT abdomen and pelvis, coronal image, shows a new peri-hepatic collection surrounding the hepatic dome (arrow)."
+
+## rad1-2612270021e10-052
+- Image rocov2-train-050680: Sobotka LA et al. (2019), CC BY, via PubMed Central (PMC6389483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6389483>. Published caption: "Multifocal Liver Lesions on MRI Abdomen with and without Contrast, T2 Weighted Image"
+
+## rad1-2612270021e10-055
+- Image rocov2-test-000870: Mohtashami A et al. (2022), CC BY, via PubMed Central (PMC8669364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669364>. Published caption: "Computed tomography Axial view demonstrating extensive dilatation of proximal duodenum marked by X, between SMA and AAA marked by blue and black arrow respectively."
+
+## rad1-2612270021e10-060
+- Image rocov2-test-005616: Miura D et al. (2022), CC BY, via PubMed Central (PMC9520509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520509>. Published caption: "Contrast-enhanced computed tomography findings in Case 1. Thickening of the hepatic round ligament and increased surrounding fat concentration are seen (circle)."
+
+## rad1-2612270021e10-070
+- Image rocov2-train-057987: Michele D et al. (2013), CC BY, via PubMed Central (PMC3850963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850963>. Published caption: "CT scan case 1: Gallbladder with thickened walls and with hydrogaseous levels."
+
+## rad1-2612270021e10-074
+- Image rocov2-valid-003693: Dweik A et al. (2022), CC BY, via PubMed Central (PMC9205271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205271>. Published caption: "Portal venous air seen on admission"
+
+## rad1-2612270021e10-077
+- Image rocov2-train-055630: Noomene R et al. (2013), CC BY, via PubMed Central (PMC3597911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3597911>. Published caption: "Ultrasound examination showing deformed gallbladder with a localized thickening in its wall"
+
+## rad1-2612270021e10-082
+- Image rocov2-train-033956: Vaz-Pereira R et al. (2021), CC BY, via PubMed Central (PMC8364787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364787>. Published caption: "Abdominal CT: image of high-density and filiform morphology compatible with FB."
+
+## rad1-2612270021e10-084
+- Image rocov2-valid-001725: Masood M (2022), CC BY, via PubMed Central (PMC8762623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762623>. Published caption: "Contrast‐enhanced CT reveals diffuse pancreatic enlargement (i.e. sausage pancreas) with “featureless borders” and a capsule‐like rim, which is characteristic of AIP. 46"
+
+## rad1-2612270021e10-085
+- Image rocov2-train-043616: Nagao Y et al. (2012), CC BY, via PubMed Central (PMC3292962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292962>. Published caption: "Enlarged lymph nodes near the abdominal aorta at the onset of illness. The enlarged lymph nodes are indicated."
+
+## rad1-2612270021e10-098
+- Image rocov2-valid-000519: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8786571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786571>. Published caption: "Ultrasound view image demonstrate prominent bowel loops are noted (double-headed arrow), with to and fro movement detected during the ultrasound examination"
+
+## rad1-2612270021e10-099
+- Image rocov2-train-019592: Thambidorai CR et al. (2008), CC BY, via PubMed Central (PMC2788461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2788461>. Published caption: "The first contrast-enhanced computed tomography (CECT) scan of the abdomen shows the heterogeneously enhancing mass (M) anterior to the aorta and inferior vena cava. The superior mesenteric vessels (V) are displaced anteriorly"

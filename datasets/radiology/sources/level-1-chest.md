@@ -7381,3 +7381,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-087
 - Image rocov2-train-010275: Ilango G et al. (2009), CC BY, via PubMed Central (PMC2900108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900108>. Published caption: "CXR showing bilateral lung infiltrates"
+
+## rad1-2612270021e10-001
+- Image rocov2-train-030387: Noguchi M et al. (2014), CC BY, via PubMed Central (PMC3919108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3919108>. Published caption: "A 9-year-old boy with symmetric chest wall deformity. The insertion point for the dissector was determined by CT examination. The insertion point of the Nuss bar on the left thoracic wall (↑). The depth between the body surface and the insertion point (*) was "
+
+## rad1-2612270021e10-004
+- Image rocov2-train-034254: Asakura T et al. (2015), CC BY, via PubMed Central (PMC4623923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4623923>. Published caption: "Positron emission tomography-computed tomography scan of the chest. A positron emission tomography-computed tomography scan showed intense 18F-fluorodeoxyglucose uptake in the nodular shadow with a maximum standard uptake value of 13.9"
+
+## rad1-2612270021e10-010
+- Image rocov2-train-022210: Elsayed AG et al. (2018), CC BY, via PubMed Central (PMC6065618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6065618>. Published caption: "10/2015: Slow progression of lung nodules."
+
+## rad1-2612270021e10-021
+- Image rocov2-train-045906: Ng TG et al. (2021), CC BY, via PubMed Central (PMC8135069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8135069>. Published caption: "Coronal computed tomography (CT) showing extensive pneumomediastinum with air extending into the right supraclavicular region and the soft tissue of the right lateral chest wall"
+
+## rad1-2612270021e10-022
+- Image rocov2-train-000710: Hsu P et al. (2020), CC BY, via PubMed Central (PMC7444964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444964>. Published caption: "Point-of-care lung ultrasound demonstrating a B-line profile (white lines)."
+
+## rad1-2612270021e10-026
+- Image rocov2-train-013481: González-Mesa E et al. (2013), CC BY, via PubMed Central (PMC3676995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3676995>. Published caption: "Chest X-ray showing left hemidiaphragmatic elevation due to the accumulation of gas in the splenic angle of the colon."
+
+## rad1-2612270021e10-027
+- Image rocov2-train-034061: Wang CY et al. (2013), CC BY, via PubMed Central (PMC3835315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835315>. Published caption: "Computed tomography with contrast showing the 2nd rib with bony destruction and a markedly enhanced mass."
+
+## rad1-2612270021e10-030
+- Image rocov2-train-051796: Al-Zakhari R et al. (2021), CC BY, via PubMed Central (PMC8162053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8162053>. Published caption: "Computed tomography (CT) of the chest without contrast shows a speculated 2.7 cm lesion in the right upper lobe (red arrow) with right hilar and paratracheal lymphadenopathy measuring 3.8 cm and 4.7 x 3.7 cm, respectively."
+
+## rad1-2612270021e10-037
+- Image rocov2-train-001603: Subbiah V et al. (2007), CC BY, via PubMed Central (PMC2211302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2211302>. Published caption: "PET/CT showing extensive hypermetabolic mediastinal adenopathy."
+
+## rad1-2612270021e10-043
+- Image rocov2-train-052328: Maeda A et al. (2020), CC BY, via PubMed Central (PMC7538469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7538469>. Published caption: "Axial slice of a CT scan showing a heterogeneous mass infiltrating the posterior thoracic tissue (in the white circle), and pleural thickening (white arrows)"
+
+## rad1-2612270021e10-051
+- Image rocov2-train-021431: Gourgiotis S et al. (2010), CC BY, via PubMed Central (PMC2878682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878682>. Published caption: "Chest X-ray shows a lesion in the 7th left rib."
+
+## rad1-2612270021e10-067
+- Image rocov2-valid-008673: Lyonga Ngonge A et al. (2022), CC BY, via PubMed Central (PMC8815802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815802>. Published caption: "Chest CT scan demonstrating two new left lung nodules"
+
+## rad1-2612270021e10-069
+- Image rocov2-test-001688: Slim S et al. (2021), CC BY, via PubMed Central (PMC8507229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507229>. Published caption: "Case 3: coronal section of thoracoabdominal CT scan, showing multiple bilateral mediastinal adenopathies of anterior cardiophrenic angles (red arrows)"
+
+## rad1-2612270021e10-071
+- Image rocov2-train-017471: Yanagitani N et al. (2009), CC BY, via PubMed Central (PMC2740189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740189>. Published caption: "Chest CT showing a partial response of the primary site and multiple metastases of the bilateral lungs."
+
+## rad1-2612270021e10-072
+- Image rocov2-test-009290: Galanis I et al. (2022), CC BY, via PubMed Central (PMC8913815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8913815>. Published caption: "CT image showing a thickening of the wall of the lower esophagus"
+
+## rad1-2612270021e10-076
+- Image rocov2-train-017563: Kozu Y et al. (2011), CC BY, via PubMed Central (PMC3204234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3204234>. Published caption: "A pre-treatment CT-scan showing metastatic lymph node invasion to the right subclavian artery (arrow)."
+
+## rad1-2612270021e10-081
+- Image rocov2-train-039255: Beg M et al. (2019), CC BY, via PubMed Central (PMC6467430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6467430>. Published caption: "Computed tomography of the chest showed tree-in-bud opacities along with bronchial wall thickening (arrow) consistent with an infectious process."
+
+## rad1-2612270021e10-087
+- Image rocov2-train-050648: Pringle RK et al. (2006), CC BY, via PubMed Central (PMC1488857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1488857>. Published caption: "Contrast-enhanced CT scan of the chest for patient #1. A large cavitating lesion was identified in the right upper lobe with pleural involvement and likely extension into the chest wall. In addition, right hilar lymphadenopathy was suspected. This was the prim"
+
+## rad1-2612270021e10-089
+- Image rocov2-train-006122: Hitawala A et al. (2020), CC BY, via PubMed Central (PMC7426663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7426663>. Published caption: "Chest X-ray shows patchy opacities especially in the left midlung region"
+
+## rad1-2612270021e10-094
+- Image rocov2-train-052830: Mack R et al. (2014), CC BY, via PubMed Central (PMC4279256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279256>. Published caption: "Chest X-ray AP view showing enlarged pericardial silhouette and right hilar mass."

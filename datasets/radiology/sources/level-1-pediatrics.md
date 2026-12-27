@@ -856,3 +856,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270021d9c-066
 - Image rocov2-train-048763: Ford J et al. (2020), CC BY, via PubMed Central (PMC7584303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584303>. Published caption: "Chest X-ray demonstrating absence of the thymic shadow (arrow)."
+
+## rad1-2612270021e10-012
+- Image rocov2-train-048335: Taner S et al. (2014), CC BY, via PubMed Central (PMC4287046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287046>. Published caption: "Radiograph of limbs shows Erlenmeyer flask deformity of distal femur and generalized increased bone density with the obliteration of the marrow cavity."
+
+## rad1-2612270021e10-095
+- Image rocov2-valid-004960: Neazy SA et al. (2021), CC BY, via PubMed Central (PMC8529410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529410>. Published caption: "Plain abdominal x-ray showing hugely dilated bowel loops (more likely colon) and air-fluid levels with no gas distally at the rectum.Arrow: dilated left-sided bowel loops, R: right."
