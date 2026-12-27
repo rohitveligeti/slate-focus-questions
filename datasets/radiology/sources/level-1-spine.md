@@ -1807,3 +1807,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-091
 - Image rocov2-train-005539: Segamwenge IL et al. (2012), CC BY, via PubMed Central (PMC3543206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3543206>. Published caption: "Computed tomography scan showing lytic lesions involving the entire spine."
+
+## rad1-2612270122ba6-047
+- Image rocov2-train-044501: Koç ZP et al. (2015), CC BY, via PubMed Central (PMC4372768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4372768>. Published caption: "Axial CT images at bone window level demonstrate low attenuated right paravertebral soft tissue mass (arrows). Soft tissue mass invades body of the T2 vertebra and forms a low attenuated lesion in the vertebral body (arrowheads)"
+
+## rad1-2612270122ba6-058
+- Image rocov2-valid-004469: Wang M et al. (2022), CC BY, via PubMed Central (PMC9337957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337957>. Published caption: "Cement leakage into the intervertebral disc on direct postoperative radiograph."

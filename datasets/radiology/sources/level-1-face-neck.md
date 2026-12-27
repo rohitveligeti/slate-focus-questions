@@ -4600,3 +4600,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-093
 - Image rocov2-train-055594: Gallego L et al. (2012), CC BY, via PubMed Central (PMC3448310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3448310>. Published caption: "Axial CT image showing large sequestrum around third molar included (red arrow)."
+
+## rad1-2612270122ba6-004
+- Image rocov2-train-015135: Michali MC et al. (2021), CC BY, via PubMed Central (PMC8454594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454594>. Published caption: "CT demonstrating opacified right maxillary sinus."
+
+## rad1-2612270122ba6-008
+- Image rocov2-train-040300: Faras F et al. (2015), CC BY, via PubMed Central (PMC4677224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4677224>. Published caption: "CT neck axial cut, postcontrast, soft tissue window: well-defined oval-shaped mass involving the lobe of the right parotid gland. The lesion shows an increase in density after IV contrast media injection."
+
+## rad1-2612270122ba6-029
+- Image rocov2-train-026661: Kuklani RM et al. (2010), CC BY, via PubMed Central (PMC3010637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010637>. Published caption: "Axial cone beam computed tomography view showing left maxillary alveolar expansile lesion with a dystrophic, ill-defined trabecular pattern."
+
+## rad1-2612270122ba6-035
+- Image rocov2-test-000576: Miyazaki R et al. (2022), CC BY, via PubMed Central (PMC8932004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932004>. Published caption: "Contrast-enhanced computed tomography showing swelling of the right submandibular lymph node (arrow)"
+
+## rad1-2612270122ba6-036
+- Image rocov2-train-022125: Patten DK et al. (2017), CC BY, via PubMed Central (PMC5397626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397626>. Published caption: "Neck CT scan showing the invasion of the trachea."
+
+## rad1-2612270122ba6-038
+- Image rocov2-train-023637: Alami Z et al. (2015), CC BY, via PubMed Central (PMC4450038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450038>. Published caption: "Axial contrast-enhanced chest CT scan demonstrates extravasation of non- ionic CM into the right subcutaneous cervical region"
+
+## rad1-2612270122ba6-039
+- Image rocov2-test-007664: Azzahim L et al. (2022), CC BY, via PubMed Central (PMC8860537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860537>. Published caption: "Preoperative radiograph showing a complex root canal configuration corresponding to that of type II DI associated with a large extending periapical image in relation to tooth #12."
+
+## rad1-2612270122ba6-051
+- Image rocov2-test-006310: Aladham Y et al. (2022), CC BY, via PubMed Central (PMC8831423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831423>. Published caption: "Contrast-enhanced MRI.A contrast-enhanced MRI, axial view, showing completely non-visualized left IJV that is compressed by the mass. The right IJV (black arrow) and left external jugular vein (red arrow) can be seen.IJV, internal jugular vein."
+
+## rad1-2612270122ba6-052
+- Image rocov2-train-033576: Bamgbose BO et al. (2014), CC BY, via PubMed Central (PMC3920671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3920671>. Published caption: "Multiple, well-defined, and bilateral calcifications in the angle-ramus region of the mandible (circle and arrow) in a 67-year-old female."
+
+## rad1-2612270122ba6-063
+- Image rocov2-train-012291: Ahn JY et al. (2007), CC BY, via PubMed Central (PMC1820784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1820784>. Published caption: "Contrast-enhanced axial orbital computed tomography showing a well-circumscirbed mass at lateral aspect of the left orbit without bone involvement."
+
+## rad1-2612270122ba6-073
+- Image rocov2-valid-002229: Ghosh A et al. (2022), CC BY, via PubMed Central (PMC9056249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056249>. Published caption: "Pretreatment computed tomography of neck soft tissue with contrast, axial image shows right internal jugular vein compressed to a slit by a large heterogenous jugulo-digastric mass."
+
+## rad1-2612270122ba6-076
+- Image rocov2-valid-006522: Hintschich CA et al. (2022), CC BY, via PubMed Central (PMC8930793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8930793>. Published caption: "PET/CT with FDG positive mass of the left cranial parapharyngeal space"
+
+## rad1-2612270122ba6-077
+- Image rocov2-train-029190: Vasan S et al. (2015), CC BY, via PubMed Central (PMC4709753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4709753>. Published caption: "Coronal CT image shows destruction of nasal septum (asterisk) with mass filling the nasal cavity (arrows"
+
+## rad1-2612270122ba6-080
+- Image rocov2-train-023022: Lee S et al. (2015), CC BY, via PubMed Central (PMC4456605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4456605>. Published caption: "Sagittal view of left eye globe showing floating lens in the posterior chamber (white arrow)"
+
+## rad1-2612270122ba6-089
+- Image rocov2-valid-000399: Alhayaza R et al. (2022), CC BY, via PubMed Central (PMC9155930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9155930>. Published caption: "The CT scan showing a right parotid gland lesion in 2017."
+
+## rad1-2612270122ba6-098
+- Image rocov2-train-044010: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4427763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427763>. Published caption: "CT scan showing the lowermost part of the toothbrush in the retropharyngeal space of the hypopharynx."
+
+## rad1-2612270122ba6-099
+- Image rocov2-train-009097: Lindor NM et al. (2012), CC BY, via PubMed Central (PMC3492097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492097>. Published caption: "Axial T1 image demonstrating the largest right parotid nodule near the anterior edge of the gland with a small nodule in the posterior gland and a nodule in the left anterior parotid gland."

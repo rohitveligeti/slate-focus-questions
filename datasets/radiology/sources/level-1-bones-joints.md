@@ -4606,3 +4606,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-100
 - Image rocov2-train-057713: Lee BC et al. (2021), CC BY, via PubMed Central (PMC8150991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8150991>. Published caption: "Unilateral foot ultrasonography: Cortical disruption at the dorsal aspect of right first distal phalanx (arrow)."
+
+## rad1-2612270122ba6-003
+- Image rocov2-train-012387: Azarpira N et al. (2011), CC BY, via PubMed Central (PMC3170342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170342>. Published caption: "Magnetic resonance imaging scan showing extensive soft tissue mass with bone destruction of the left humerus."
+
+## rad1-2612270122ba6-005
+- Image rocov2-train-030263: Nguyen M et al. (2018), CC BY, via PubMed Central (PMC6199147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6199147>. Published caption: "Pelvic X-ray showing diastases of the pubic symphysis measuring 3.75 cm"
+
+## rad1-2612270122ba6-007
+- Image rocov2-train-034076: Futani H et al. (2021), CC BY, via PubMed Central (PMC8389876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389876>. Published caption: "An anterior view of 18F-FDG PET images reveals an increased uptake in the calcaneus (SUVmas 6.6). No metastasis was found. PET = positron emission tomography."
+
+## rad1-2612270122ba6-014
+- Image rocov2-train-057465: Guveli TK et al. (2010), CC BY, via PubMed Central (PMC2934596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934596>. Published caption: "Radiographs of the right knee reveal calcified masses with lucent areas in the popliteal cavity of the knee joint"
+
+## rad1-2612270122ba6-021
+- Image rocov2-train-047541: Sen RK (2009), CC BY, via PubMed Central (PMC2739499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2739499>. Published caption: "Axial T1 weighted image shows fatty high signal within the necrotic area and hypointense line around them due to reparative new bone."
+
+## rad1-2612270122ba6-023
+- Image rocov2-train-040449: Mahajan M et al. (2013), CC BY, via PubMed Central (PMC3765347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765347>. Published caption: "Radiograph of a bony skier’s thumb."
+
+## rad1-2612270122ba6-034
+- Image rocov2-train-043491: Shetty SR et al. (2011), CC BY, via PubMed Central (PMC3335498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335498>. Published caption: "Radiograph showing bowing tibia and fibula."
+
+## rad1-2612270122ba6-059
+- Image rocov2-valid-007891: Imrani K et al. (2022), CC BY, via PubMed Central (PMC9499434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499434>. Published caption: "Pelvic XRays was performed (Figure 1) showing an osteolytic lesion of the right ischio pubic ramus."
+
+## rad1-2612270122ba6-068
+- Image rocov2-train-041412: Nakajima N et al. (2020), CC BY, via PubMed Central (PMC7469856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7469856>. Published caption: "Right iliac bone metastasis. In April 2018, metastasis in the iliac bone was observed by CT scan (arrowhead)."
+
+## rad1-2612270122ba6-075
+- Image rocov2-train-028982: Awan R et al. (2017), CC BY, via PubMed Central (PMC5800752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5800752>. Published caption: "X-ray of the wrist joint showing soft-tissue swelling in the hand and at the wrist joint"
+
+## rad1-2612270122ba6-079
+- Image rocov2-train-033592: Spetsieris N et al. (2018), CC BY, via PubMed Central (PMC5779756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5779756>. Published caption: "Left- suppressed contrast enhanced T1-weighted image (Image 3) and Image 2 show multiple foci of T1 hypointense and enhancing marrow lesions in both femora and extensive multicompartmental soft tissue mass involvement with peripheral thick band-like enhancemen"
+
+## rad1-2612270122ba6-091
+- Image rocov2-train-010161: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2527495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2527495>. Published caption: "Anteroposterior foot radiograph showed defective ossification of the tarsal bones as well as brachymetatarsia and Brachyphalangia were present. There was epiphyseal clefting of the distal first and the proximal 5th metatarsophalangeal joints."
+
+## rad1-2612270122ba6-093
+- Image rocov2-train-013995: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "ALPSA lesion (Anterior labroligamentous periosteal sleeve avulsion). Axial fat-saturated T1 weighted MR arthrographic image displays a chronically torn anteroinferior labrum, avulsed off together with a periosteal sleeve, which is bunched up medially as a fibr"

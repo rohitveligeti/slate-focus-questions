@@ -1603,3 +1603,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-087
 - Image rocov2-train-007337: Riteau AS et al. (2014), CC BY, via PubMed Central (PMC3986371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3986371>. Published caption: "Uterine bulging into the bladder on MRI."
+
+## rad1-2612270122ba6-027
+- Image rocov2-train-051143: Garry DJ et al. (2012), CC BY, via PubMed Central (PMC3270520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270520>. Published caption: "Postdelivery X-ray of the pelvis demonstrating two curvilinear triangular-shaped structures composed of 2 radiopaque threads in the vaginal/rectal area."
+
+## rad1-2612270122ba6-088
+- Image rocov2-train-059149: Wiafe YA et al. (2020), CC BY, via PubMed Central (PMC7532851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532851>. Published caption: "showing velamentous vessel overlying internal cervical os"

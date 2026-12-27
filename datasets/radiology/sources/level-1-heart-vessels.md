@@ -6292,3 +6292,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-094
 - Image rocov2-train-051223: Papadopoulos K et al. (2016), CC BY, via PubMed Central (PMC5298415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298415>. Published caption: "Selective coronary angiography of the right coronary artery (RCA) (RAO 30°) demonstrating that the left anterior descending (LAD) artery arose aberrantly from the right sinus of Valsalva and the proximal part of RCA (conus branch) supplying the area abandoned "
+
+## rad1-2612270122ba6-011
+- Image rocov2-test-001223: Dulberger A et al. (2022), CC BY, via PubMed Central (PMC9534222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534222>. Published caption: "Inferior epigastric artery demonstrating active extravasation on angiography"
+
+## rad1-2612270122ba6-030
+- Image rocov2-test-004269: McKenzie JM et al. (2021), CC BY, via PubMed Central (PMC8776522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8776522>. Published caption: "Large Mitral Valve Vegetations on Echocardiogram"
+
+## rad1-2612270122ba6-032
+- Image rocov2-test-006726: Shams P et al. (2022), CC BY, via PubMed Central (PMC9283803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283803>. Published caption: "Cardiac magnetic resonance imaging steady-state free precession still-frame 4-chamber view showing left ventricle non-compaction (arrow). LV left ventricle, RV right ventricle."
+
+## rad1-2612270122ba6-033
+- Image rocov2-test-001914: Ushioda R et al. (2022), CC BY, via PubMed Central (PMC8784176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8784176>. Published caption: "Cardiac computed tomography showing a cardiac mass in the mitral annulus with heavy mitral annular calcification."
+
+## rad1-2612270122ba6-043
+- Image rocov2-test-008802: Waack A et al. (2022), CC BY, via PubMed Central (PMC9483646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483646>. Published caption: "Coronal view CT demonstrating a migrated stent in the right ventricular outflow tract (white arrow). Black arrows indicate pacemaker leads placed for complete heart block."
+
+## rad1-2612270122ba6-044
+- Image rocov2-train-031737: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "T2-Weighted Cardiac Magnetic Resonance Image Showing the Right Atrial Mass"
+
+## rad1-2612270122ba6-046
+- Image rocov2-train-049434: Makary MS et al. (2017), CC BY, via PubMed Central (PMC5755943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5755943>. Published caption: "Contrast-enhanced axial CT image demonstrates a narrow aortomesenteric distance of 4 mm (calipers) (normal > 8 mm)."
+
+## rad1-2612270122ba6-054
+- Image rocov2-test-006322: Kuridze N et al. (2022), CC BY, via PubMed Central (PMC9244756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9244756>. Published caption: "X-ray image of implanted cardiac pacemaker in patient with persistent left superior vena cava (anteroposterior view)."
+
+## rad1-2612270122ba6-060
+- Image rocov2-train-003654: Wang C et al. (2021), CC BY, via PubMed Central (PMC8284758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8284758>. Published caption: "The Doppler ultrasonography revealed that left renal vein (LRV) that runs between the aorta (AO) and the superior mesenteric artery (SMA) is very narrow, which suggested nutcracker phenomenon."
+
+## rad1-2612270122ba6-065
+- Image rocov2-test-002385: Huang D et al. (2022), CC BY, via PubMed Central (PMC9427664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427664>. Published caption: "Sonogram depicting an asymmetric outpouching of the aortic wall without an intimal flap"
+
+## rad1-2612270122ba6-074
+- Image rocov2-train-001079: Kim S et al. (2021), CC BY, via PubMed Central (PMC7911238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7911238>. Published caption: "The radiograph with the anteroposterior view of the chest showed a right aortic arch (arrow)."
+
+## rad1-2612270122ba6-082
+- Image rocov2-train-039886: Winkle SM et al. (2020), CC BY, via PubMed Central (PMC7515097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515097>. Published caption: "Preprocedural transesophageal echocardiogram (TEE). Multiple large vegatations located on anterior and posterior leaflets of the tricuspid valve prior to percutaneous aspiration procedure."
+
+## rad1-2612270122ba6-087
+- Image rocov2-train-028348: Kuchynka P et al. (2015), CC BY, via PubMed Central (PMC4508386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508386>. Published caption: "Contrast-enhanced CT image demonstrating a diverticulum (arrow) at the lateral part of the left atrium, close to the mitral valve."
+
+## rad1-2612270122ba6-090
+- Image rocov2-train-046395: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-axial image shows dilatation of left renal vein in the lateral segment, at the level of the left ovarian vein confluence (arrow)"
+
+## rad1-2612270122ba6-094
+- Image rocov2-test-009256: Khalid A et al. (2022), CC BY, via PubMed Central (PMC9123940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123940>. Published caption: "Short axis view showing dilated proximal left coronary artery, measuring 4.2 mm in diameter, with some distal tapering"

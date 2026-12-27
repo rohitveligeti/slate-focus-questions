@@ -3190,3 +3190,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-077
 - Image rocov2-train-053278: Agunloye AM et al. (2011), CC BY, via PubMed Central (PMC3155893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155893>. Published caption: "USS of left kidney on 4th day of life showing dilated renal pelvis and calyces, renal parenchyma is thinned."
+
+## rad1-2612270122ba6-020
+- Image rocov2-test-004338: Ren S et al. (2021), CC BY, via PubMed Central (PMC8702285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702285>. Published caption: "CT abdomen: A quasi-circular slightly high-density mass in the lower part of the right kidney, with calcification in the lower part of the right kidney, protruding the outline of the kidney and showing obvious inhomogeneous enhancement in the arterial phase."
+
+## rad1-2612270122ba6-026
+- Image rocov2-train-026312: Nguyen QD et al. (2020), CC BY, via PubMed Central (PMC7553794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7553794>. Published caption: "Coronal Abdominal CTThis coronal abdominal CT demonstrates several masses in the right kidney suspicious for metastasis (purple circles). There was no invasion of the right renal vein nor any signs of recurrence in the left kidney bed where the radical nephrec"
+
+## rad1-2612270122ba6-049
+- Image rocov2-test-000536: Kandhi S et al. (2022), CC BY, via PubMed Central (PMC9012425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012425>. Published caption: "Computed tomography (CT) of abdomen and pelvis showing a large filling defect within the urinary bladder suspicious for a blood clot (blue arrow)"
+
+## rad1-2612270122ba6-064
+- Image rocov2-train-019846: Soto Soto J et al. (2012), CC BY, via PubMed Central (PMC3529440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3529440>. Published caption: "Retrograde pyelogram defines the exact location of the stricture (yellow arrows) and assesses for viable ureter to be used at the time of the renal auto transplantation."
+
+## rad1-2612270122ba6-070
+- Image rocov2-train-048758: Falcão G et al. (2020), CC BY, via PubMed Central (PMC7603829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7603829>. Published caption: "CT scan showing bladder lesion"
+
+## rad1-2612270122ba6-092
+- Image rocov2-train-015589: Thakore P et al. (2015), CC BY, via PubMed Central (PMC4646991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4646991>. Published caption: "CT abdomen with contrast on initial presentation. Arrows showing bilateral hypodense lesions represent leukemic deposits."

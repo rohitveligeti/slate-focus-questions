@@ -4333,3 +4333,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-099
 - Image rocov2-train-016034: Arshad HM et al. (2016), CC BY, via PubMed Central (PMC5011211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5011211>. Published caption: "CT scan of head without any intracranial lesion."
+
+## rad1-2612270122ba6-001
+- Image rocov2-valid-001777: Shanbhag NM et al. (2022), CC BY, via PubMed Central (PMC8807952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807952>. Published caption: "Coronal T1 MRI with contrast showing the space-occupying lesion marked by the arrow.MRI: magnetic resonance imaging"
+
+## rad1-2612270122ba6-013
+- Image rocov2-train-031978: Loo SW et al. (2009), CC BY, via PubMed Central (PMC2670313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2670313>. Published caption: "Coronal MRI image demonstrating the intracanalicular mass within the left internal auditory canal (arrowed) which enhanced with gadolinium."
+
+## rad1-2612270122ba6-017
+- Image rocov2-train-019217: Sarna B et al. (2020), CC BY, via PubMed Central (PMC7522398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522398>. Published caption: "Coronal CT of temporal bone showing air in the second cochlear turn (arrow)."
+
+## rad1-2612270122ba6-050
+- Image rocov2-train-002416: Veerman GDM et al. (2020), CC BY, via PubMed Central (PMC7577895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7577895>. Published caption: "Magnetic resonance image of the brain in April 2019; local recurrence predominantly in the right occipital lobe."
+
+## rad1-2612270122ba6-062
+- Image rocov2-train-017185: Urlapu KS et al. (2020), CC BY, via PubMed Central (PMC7676442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676442>. Published caption: "MRI Head T1, Coronal Section. In the figure the red circle shows abnormal enhancement of right CN 3 and blue circle shows normal left CN 3CN: cranial nerve"
+
+## rad1-2612270122ba6-078
+- Image rocov2-train-045963: Neppala S et al. (2021), CC BY, via PubMed Central (PMC8407943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407943>. Published caption: "Follow-up non-enhanced MRI brain; Axial FLAIR sequence demonstrates stable size and distribution of white matter changes in the brain. (White arrows)."
+
+## rad1-2612270122ba6-097
+- Image rocov2-valid-002328: Sabbagh B et al. (2022), CC BY, via PubMed Central (PMC8980618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980618>. Published caption: "CT head: showed Age-related parenchymal involutional changes including dilated ventricular system."

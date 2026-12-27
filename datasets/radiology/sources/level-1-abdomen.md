@@ -10507,3 +10507,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-098
 - Image rocov2-train-016479: Zheng G et al. (2017), CC BY, via PubMed Central (PMC5228670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5228670>. Published caption: "Axial view of FDG-PET/CT: hypermetabolic activity in upper rectum with average SUV of 5.0 and SUVmax of 10.0, 1.6 cm × 2.8 cm × 1.8 cm sizes."
+
+## rad1-2612270122ba6-002
+- Image rocov2-valid-006963: Khanduri A et al. (2022), CC BY, via PubMed Central (PMC8938208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938208>. Published caption: "Computed tomography of the abdomen showing dilated small bowel loops with air-fluid levels (arrows)."
+
+## rad1-2612270122ba6-016
+- Image rocov2-train-026670: Alhabhbeh A et al. (2021), CC BY, via PubMed Central (PMC8459801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8459801>. Published caption: "CT abdomen and pelvis without contrast: showing diffuse thickening of colonic wall with surrounding inflammatory changes. CT, computed tomography"
+
+## rad1-2612270122ba6-018
+- Image rocov2-train-020676: Zhang C et al. (2015), CC BY, via PubMed Central (PMC4658154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4658154>. Published caption: "Abdominal CT showing SPT located in head of pancreas and liver metastatic lesion in the right lobe."
+
+## rad1-2612270122ba6-025
+- Image rocov2-train-015729: Vecchio E et al. (2018), CC BY, via PubMed Central (PMC6098868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6098868>. Published caption: "CT scan notable for colonic distention with submucosal and intraluminal gas (arrow), distended fluid-filled distal small bowel loops (arrowhead)."
+
+## rad1-2612270122ba6-041
+- Image rocov2-train-001099: Azimi-Ghomi O et al. (2021), CC BY, via PubMed Central (PMC8460552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460552>. Published caption: "CT abdomen and pelvis demonstrating the thickened segment of ileum (yellow arrow) resulting in the transition point located in the right lower quadrant, with dilation of proximal loops of small bowel (red arrow)."
+
+## rad1-2612270122ba6-045
+- Image rocov2-train-008391: Cao SA et al. (2020), CC BY, via PubMed Central (PMC7834589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834589>. Published caption: "Computed tomography scan of the liver. An abdominal computed tomography scan revealed a large right hepatic hypodensity measuring 10 cm x 8.5 cm. There was no intra- or extra-hepatic biliary ductal dilation. The gallbladder was unremarkable."
+
+## rad1-2612270122ba6-053
+- Image rocov2-train-031182: Haddad FG et al. (2018), CC BY, via PubMed Central (PMC6089697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089697>. Published caption: "Abdominal computed tomography scan, coronal view, showing an irregular 5.5 cm soft tissue mass abutting the right colon medially"
+
+## rad1-2612270122ba6-055
+- Image rocov2-train-015644: Millet C et al. (2021), CC BY, via PubMed Central (PMC8255114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255114>. Published caption: "Repeat CT scan of the abdomen performed two weeks following admission. The image shows an interval increase in the size of the mass extending from the stomach, as well as new metastatic liver lesions and moderate ascites (arrow)CT: computed tomography"
+
+## rad1-2612270122ba6-056
+- Image rocov2-train-054987: Duan Y et al. (2021), CC BY, via PubMed Central (PMC7837927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837927>. Published caption: "Computed tomography imaging demonstrated the bowel-wall thickening and luminal dilatation in the ascending colon."
+
+## rad1-2612270122ba6-061
+- Image rocov2-valid-002980: Van Asbroeck E et al. (2022), CC BY, via PubMed Central (PMC9533516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9533516>. Published caption: "A suspicious big polypus mass in the colon at the valve of Bauhin, possibly ct. 2N. 0M. 0"
+
+## rad1-2612270122ba6-066
+- Image rocov2-train-030074: Tolman CJ (2017), CC BY, via PubMed Central (PMC6159237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159237>. Published caption: "Axial non-enhanced CT scan. Large, isodense lobulated mass (red star) at the ileocecal junction with some small calcifications (open yellow arrows). Notice the normal air-filled appendix (blue arrow)."
+
+## rad1-2612270122ba6-071
+- Image rocov2-valid-009053: Diaconu CC et al. (2022), CC BY, via PubMed Central (PMC9505864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9505864>. Published caption: "MRI—T1 post contrast sequence, coronal imaging plane: inhomogeneous cephalopancreatic lesion."
+
+## rad1-2612270122ba6-072
+- Image rocov2-valid-004859: Huang R et al. (2022), CC BY, via PubMed Central (PMC9518660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9518660>. Published caption: "18F-FDG PET/CT image revealed that the intestinal wall of some small intestine in the lower abdomen was significantly thickened segmentally, multiple lymph nodes were found in the retroperitoneal space, some of them were fused into clusters, and the glucose me"
+
+## rad1-2612270122ba6-083
+- Image rocov2-test-001598: Cao W et al. (2022), CC BY, via PubMed Central (PMC8812678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8812678>. Published caption: "Ultrasonogram showing fatty liver. Abdominal ultrasound showed liver with an increase in echogenicity (case 1)."
+
+## rad1-2612270122ba6-084
+- Image rocov2-train-058616: Sethi S et al. (2017), CC BY, via PubMed Central (PMC5392615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392615>. Published caption: "Ultrasound sonography image showing a well-defined anechoic lesion with thick double-lined hyperechoic wall and internal echogenic serpentine structures arising from the distal body and the tail of the pancreas (bold white arrow). The proximal body and the hea"
+
+## rad1-2612270122ba6-085
+- Image rocov2-train-019461: Poldemann JJ et al. (2020), CC BY, via PubMed Central (PMC7568784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7568784>. Published caption: "Axial image of MRI pelvis showing a nonspecific rectal mass (arrow)."
+
+## rad1-2612270122ba6-095
+- Image rocov2-train-053268: Pan Y et al. (2015), CC BY, via PubMed Central (PMC4301523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4301523>. Published caption: "Computed tomography scan revealing a mass in the retroperitoneal region."
