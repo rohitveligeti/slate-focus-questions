@@ -5137,3 +5137,40 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271622aa1060-02
 - In atrial fibrillation the left atrial appendage is the most common site of thrombus formation. Yu et al., Device related thrombus after left atrial appendage closure, PACE 2021 <https://pubmed.ncbi.nlm.nih.gov/33165978/>
 - Image from rad1-2612270110410-071: Image: Ciss AG et al. (2012), CC BY, via PubMed Central (PMC4008395). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008395>. Published caption: "Transesophageal image of the left atrial mass."
+
+## step1-26122716312d9e7d-01
+- The pericardium gets its blood from pericardiacophrenic branches of the internal thoracic arteries. StatPearls: Anatomy, Thorax, Pericardium <https://www.ncbi.nlm.nih.gov/books/NBK482256/>
+- Image from rad1-2612262030e14-005: Image: Mirza M et al. (2018), CC BY, via PubMed Central (PMC6247658). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247658>. Published caption: "Subcostal view of the pericardial effusion on transthoracic echocardiogram."
+
+## step1-26122716312d9e7d-04
+- The Bachmann bundle is a band of heart muscle that conducts the electrical impulse from the right atrium to the left atrium. Pisarek et al., The Bachmann's bundle connection, Folia Morphol 2026 <https://pubmed.ncbi.nlm.nih.gov/41685977/>
+- Image from rad1-26122700592be-075: Image: Karima T et al. (2020), CC BY, via PubMed Central (PMC7934194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934194>. Published caption: "left atrial mass on 2D transoesophageal echocardiography"
+
+## step1-2612271631b23b8f-01
+- The pericardial space comes from the pericardial coelom; congenital pericardial cysts arise when fetal lacunae fail to coalesce into it. Large Congenital Pericardial Cyst Presented by Palpitation (PMID 33467404) <https://pubmed.ncbi.nlm.nih.gov/33467404/>
+- Image from rad1-2612262237589-004: Image: Da Silva RC et al. (2021), CC BY, via PubMed Central (PMC8018225). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8018225>. Published caption: "Transthoracic echocardiogram showed normal left ventricular function and large circumferential pericardial effusion."
+
+## step1-26122716310cca83-00
+- When a pericardial effusion causes tamponade, the right ventricle collapses in diastole, a highly specific echocardiographic sign. What echocardiographic findings suggest a pericardial effusion is causing tamponade? <https://pubmed.ncbi.nlm.nih.gov/30471929/>
+- Image from rad1-2612262041548-012: Image: Nicolazzi MA et al. (2015), CC BY, via PubMed Central (PMC4985366). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4985366>. Published caption: "Transthoracic echocardiography: parasternal long axis view showing large pericardial effusion."
+
+## step1-26122716310cca83-02
+- A mass in the left atrium, such as a myxoma, can release emboli into the systemic circulation, which can cause stroke. Incidental Finding of an Exceptionally Large Left Atrial Myxoma, Cureus <https://pmc.ncbi.nlm.nih.gov/articles/PMC8523365/>
+- Image from rad1-2612262242a77-054: Image: Liao ZY et al. (2010), CC BY, via PubMed Central (PMC2933598). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933598>. Published caption: "Two-dimensional echocardiography view: a heterogeneous mass as large as 2.3 × 2.4 cm occupying the left atrium (LA) is revealed."
+
+## step1-2612271631362469-00
+- Normal human parietal pericardium has a surface layer of mesothelial cells over a fibrous layer of collagen fibrils in several directions. Ishihara et al, Histologic and ultrastructural features of normal human parietal pericardium <https://pubmed.ncbi.nlm.nih.gov/7435384/>
+- Image from rad1-2612270003ea2-029: Image: Oladiran O et al. (2018), CC BY, via PubMed Central (PMC6109521). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109521>. Published caption: "Parasternal long axis view of transthoracic echocardiogram showing fluid within the pericardial space."
+
+## step1-2612271631362469-02
+- Atrial muscle cells make atrial natriuretic peptide and store it in specific atrial granules. McGrath and de Bold, Determinants of natriuretic peptide gene expression, Peptides 2005 <https://pubmed.ncbi.nlm.nih.gov/15911063/>
+- Image from rad1-2612270129bb7-021: Image: Karima T et al. (2020), CC BY, via PubMed Central (PMC7934194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934194>. Published caption: "left atrial mass on 3D transoesophageal echocardiographraphy"
+
+## step1-261227163125e3b4-00
+- In tamponade, a pulmonary artery catheter shows equalization of diastolic pressures across all heart chambers. Tamponade: Hemodynamic and Echocardiographic Diagnosis <https://pubmed.ncbi.nlm.nih.gov/29137910/>
+- Right ventricular end-diastolic pressure was raised and equal to pericardial pressure in all patients with tamponade. <https://pubmed.ncbi.nlm.nih.gov/668074/>
+- Image from rad1-261226182224c-026: Image: Kapur S et al. (2014), CC BY, via PubMed Central (PMC5649816). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649816>. Published caption: "Transthoracic echocardiogram showing massive pericardial effusion."
+
+## step1-261227163125e3b4-02
+- A left atrial tumor such as a myxoma can mimic mitral stenosis by blocking blood flow at the mitral valve. Jamal et al., Atrial myxoma and rheumatic mitral stenosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC12093133/>
+- Image from rad1-26122616190a6-041: Image: Ikram C et al. (2022), CC BY, via PubMed Central (PMC9346307). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9346307>. Published caption: "Transesopheagal echocardiography showing a large mass, occupying nearly all the left atrium (blue arrow) and mitral obstruction."

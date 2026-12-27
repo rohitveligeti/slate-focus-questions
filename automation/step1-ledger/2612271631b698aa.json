@@ -1,16 +1,20 @@
 {
  "run": "2612271631b698aa",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-2612270116d5a-053": {
-   "status": "claimed"
-  },
   "rad1-2612262021965-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: SFTPC (surfactant protein C); A completely opaque left hemithorax with no clear mediastinal shift: effusion (WT1) and lung consolidation or collapse (SFTPC) cannot be told apart, so two answers are defensible."
   },
   "rad1-2612262319dac-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation uses the arrow to mark the mass behind the breastbone, but the caption says the arrow marks erasure of the extrapleural fat that suggested invasion."
+  },
+  "rad1-2612270116d5a-053": {
+   "status": "used",
+   "question": "step1-2612271631b698aa-00",
+   "fact": "pulmonary-fibrosis-0b4a5f"
   }
  }
 }

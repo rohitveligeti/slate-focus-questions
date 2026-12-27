@@ -1,19 +1,27 @@
 {
  "run": "261227163193b88d",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:16+00:00",
  "questions": {
-  "rad1-26122701102e7-058": {
-   "status": "claimed"
+  "rad1-26122621588e7-026": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only 'tumor' and does not name the liver or any other place"
   },
   "rad1-26122616190a6-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227163193b88d-01",
+   "fact": "large-dark-lesion-of-the-spleen-f8b44a"
   },
   "rad1-26122702027e8-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227163193b88d-02",
+   "fact": "enlarged-liver-1f731f"
   },
-  "rad1-26122621588e7-026": {
-   "status": "claimed"
+  "rad1-26122701102e7-058": {
+   "status": "used",
+   "question": "step1-261227163193b88d-00",
+   "fact": "mass-in-the-remaining-pancreas-14ba37"
   }
  }
 }

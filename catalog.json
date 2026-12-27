@@ -298,7 +298,7 @@
       "sourceURL": "https://doi.org/10.1038/s41597-024-03496-6",
       "factChecked": false,
       "releaseStatus": "beta",
-      "questionCount": 28093,
+      "questionCount": 28126,
       "packs": [
         {
           "id": "level-1-diagnosis",
@@ -471,15 +471,15 @@
         {
           "id": "step-1-abdomen",
           "name": "Step 1: Abdomen",
-          "version": 21,
+          "version": 22,
           "recommended": true,
           "level": 2,
           "path": "datasets/radiology/packs/step-1-abdomen.json",
-          "questionCount": 2078,
-          "bytes": 2907513,
-          "sha256": "aa5da99b47f8940187e9d621eb4be067e606b2760bff15c51dde7a5b9b0cd5d3",
-          "imageCount": 2078,
-          "imageBytes": 126770369,
+          "questionCount": 2086,
+          "bytes": 2917933,
+          "sha256": "a26ef6bc17abe2c331033cbbe67d3d0775844789fe4f6f0c874cc49bb6f671db",
+          "imageCount": 2086,
+          "imageBytes": 127339821,
           "imagesPath": "datasets/radiology/images/"
         },
         {
@@ -513,15 +513,15 @@
         {
           "id": "step-1-chest",
           "name": "Step 1: Chest",
-          "version": 20,
+          "version": 21,
           "recommended": true,
           "level": 2,
           "path": "datasets/radiology/packs/step-1-chest.json",
-          "questionCount": 1621,
-          "bytes": 2281931,
-          "sha256": "832170132ebab092a6c66e134f66c7d4bc6179b6ad4248039eb62484af7da596",
-          "imageCount": 1621,
-          "imageBytes": 96761125,
+          "questionCount": 1637,
+          "bytes": 2303776,
+          "sha256": "e868d5861e2334c4ffaf3f11b155ea0973610d0142812c08d08dccf01fd7ecd8",
+          "imageCount": 1637,
+          "imageBytes": 97713997,
           "imagesPath": "datasets/radiology/images/"
         },
         {
@@ -541,15 +541,15 @@
         {
           "id": "step-1-heart-vessels",
           "name": "Step 1: Heart and Vessels",
-          "version": 21,
+          "version": 22,
           "recommended": true,
           "level": 2,
           "path": "datasets/radiology/packs/step-1-heart-vessels.json",
-          "questionCount": 1262,
-          "bytes": 1786934,
-          "sha256": "9576f6992106edea503df9800af4dc50f56a71732c9d6690abddbd60860a3013",
-          "imageCount": 1262,
-          "imageBytes": 72837354,
+          "questionCount": 1271,
+          "bytes": 1799386,
+          "sha256": "fa456763d2fd5309545422125a7ec84ed2630397126f6190d2fc8c6eab15de72",
+          "imageCount": 1271,
+          "imageBytes": 73294798,
           "imagesPath": "datasets/radiology/images/"
         },
         {

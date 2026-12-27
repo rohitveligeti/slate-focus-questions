@@ -1,19 +1,22 @@
 {
  "run": "26122716318da594",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:16+00:00",
  "questions": {
-  "rad1-26122615209e0-040": {
-   "status": "claimed"
+  "rad1-2612270034f1f-085": {
+   "status": "used",
+   "question": "step1-26122716318da594-03",
+   "fact": "diffuse-cerebral-edema-482e3a"
   },
   "rad1-26122621239dc-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716318da594-01",
+   "fact": "enlarged-spleen-with-multiple-infarcts-9e070c"
   },
   "rad1-261227000374e-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716318da594-02",
+   "fact": "mass-in-the-head-of-the-pancreas-f07f93"
   }
  }
 }

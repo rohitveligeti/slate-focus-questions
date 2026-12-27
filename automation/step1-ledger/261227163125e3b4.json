@@ -1,19 +1,26 @@
 {
  "run": "261227163125e3b4",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-261226182224c-026": {
-   "status": "claimed"
+  "rad1-2612270129bb7-079": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a large heart shadow, with no cause"
   },
   "rad1-2612262120163-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 68%"
+  },
+  "rad1-261226182224c-026": {
+   "status": "used",
+   "question": "step1-261227163125e3b4-00",
+   "fact": "cardiac-tamponade-45ff2b"
   },
   "rad1-26122616190a6-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227163125e3b4-02",
+   "fact": "tumor-in-the-left-atrium-331055"
   }
  }
 }

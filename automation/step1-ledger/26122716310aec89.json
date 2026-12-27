@@ -1,16 +1,21 @@
 {
  "run": "26122716310aec89",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
   "rad1-2612262215b45-070": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Furin; Right basal opacity may be effusion, pneumonia or both, with left lung opacity too: calretinin and furin are both defensible.; text alone: right at 23% and 42%"
   },
   "rad1-2612261616ac3-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716310aec89-02",
+   "fact": "anterior-mediastinal-mass-d43ffc"
+  },
+  "rad1-261226212896b-034": {
+   "status": "used",
+   "question": "step1-26122716310aec89-01",
+   "fact": "covid-19-pneumonia-d9eb52"
   }
  }
 }

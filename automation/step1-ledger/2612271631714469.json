@@ -1,16 +1,21 @@
 {
  "run": "2612271631714469",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-2612270003e25-090": {
-   "status": "claimed"
-  },
   "rad1-2612262021965-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given for the clot option is false: it says pulmonary embolism 'would not by itself cause the main finding here', but the main finding is a pleural effusion, which pulmonary embolism commonly causes (about 20% of embolism patients had an effusion; PubMed, https://doi.org/10.4103/0366-6999"
   },
   "rad1-2612262242a77-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271631714469-02",
+   "fact": "anterior-mediastinal-mass-a39e9f"
+  },
+  "rad1-2612270003e25-090": {
+   "status": "used",
+   "question": "step1-2612271631714469-00",
+   "fact": "covid-19-pneumonia-3400fa"
   }
  }
 }

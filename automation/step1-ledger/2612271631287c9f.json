@@ -1,16 +1,21 @@
 {
  "run": "2612271631287c9f",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-26122701487e4-055": {
-   "status": "claimed"
-  },
   "rad1-2612261613755-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Makes surfactant for the airspaces; A completely opaque right hemithorax with little mediastinal shift: effusion and lung consolidation or collapse cannot be reliably told apart, so two answers are defensible."
+  },
+  "rad1-26122701487e4-055": {
+   "status": "used",
+   "question": "step1-2612271631287c9f-00",
+   "fact": "covid-19-pneumonia-2322b0"
   },
   "rad1-2612261920338-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271631287c9f-02",
+   "fact": "anterior-mediastinal-mass-f9346d"
   }
  }
 }

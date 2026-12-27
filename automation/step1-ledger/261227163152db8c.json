@@ -1,16 +1,22 @@
 {
  "run": "261227163152db8c",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-261226201373d-073": {
-   "status": "claimed"
+  "rad1-26122701105c1-004": {
+   "status": "used",
+   "question": "step1-261227163152db8c-02",
+   "fact": "anterior-mediastinal-tumor-a28c85"
   },
   "rad1-26122615209e0-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227163152db8c-01",
+   "fact": "covid-19-pneumonia-5973dc"
   },
-  "rad1-26122701105c1-004": {
-   "status": "claimed"
+  "rad1-261226201373d-073": {
+   "status": "used",
+   "question": "step1-261227163152db8c-00",
+   "fact": "pleural-effusion-5f4962"
   }
  }
 }

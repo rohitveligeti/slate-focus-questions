@@ -8426,3 +8426,36 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122716226a81d7-00
 - Intussusception is the telescoping of a proximal segment of the gastrointestinal tract into the lumen of the adjacent segment. Intussusception of the bowel in adults: a review (PubMed 19152443) <https://pubmed.ncbi.nlm.nih.gov/19152443/>
 - Image from rad1-2612261620821-097: Image: Eze VN (2016), CC BY, via PubMed Central (PMC6180850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Longitudinal view of intussuscepted bowel on ultrasound measuring 8.2 cm."
+
+## step1-26122716318da594-03
+- In acute liver failure high ammonia raises glutamine in astrocytes, which draws in water and contributes to brain edema. Zielinska et al., Dysregulation of astrocytic glutamine transport in acute hyperammonemic brain edema <https://pubmed.ncbi.nlm.nih.gov/35733937/>
+- Image from rad1-2612270034f1f-085: Image: Tian Y et al. (2021), CC BY, via PubMed Central (PMC8882680). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8882680>. Published caption: "The patient was found to have a single liver mass during a regular physical examination in 2016."
+
+## step1-26122716318da594-01
+- People without a working spleen are at risk of overwhelming infection, which is due to Streptococcus pneumoniae in 50% to 90% of cases. Chanet et al., Prevention and infection in adult patients with hyposplenism, Med Mal Infect 2004 <https://pubmed.ncbi.nlm.nih.gov/15620052/>
+- Image from rad1-26122621239dc-076: Image: Davis W et al. (2021), CC BY, via PubMed Central (PMC8312554). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312554>. Published caption: "Coronal plane CT of the abdomen and pelvis demonstrating splenomegaly (red arrow) measuring 15.2 cm craniocaudally"
+
+## step1-26122716318da594-02
+- After pancreatoduodenectomy, low fecal elastase-1, the stool test for pancreatic exocrine insufficiency, was found in 92% of patients. Hartman et al., Comparing faecal Elastase-1 and 13C mixed triglyceride breath test in patients undergoing pancreatic surgery, HPB 2026 <https://pubmed.ncbi.nlm.nih.gov/41582062/>
+- Image from rad1-261227000374e-037: Image: Tikue A et al. (2020), CC BY, via PubMed Central (PMC7478767). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478767>. Published caption: "Contrast enhanced axial image through the abdomen shows homogenous confluent mass at the pancreatic head (green arrows), with the duodenum (red arrow), and the surrounding lymphadenopathy (cyan arrows)."
+
+## step1-26122716313519be-00
+- The spleen grew in 19 of 20 healthy donors given granulocyte colony-stimulating factor (such as filgrastim) for five days. Stroncek D et al., G-CSF-induced spleen size changes in peripheral blood progenitor cell donors, Transfusion 2003 <https://pubmed.ncbi.nlm.nih.gov/12702182/>
+- Significant spleen enlargement was seen in 91 healthy donors during G-CSF treatment. <https://pubmed.ncbi.nlm.nih.gov/11239220/>
+- Image from rad1-261227001218c-011: Image: Carvalho J et al. (2021), CC BY, via PubMed Central (PMC7956018). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7956018>. Published caption: "Computed tomography scan. An enlarged spleen is seen (white arrow)."
+
+## step1-26122716313519be-03
+- Too much acetaminophen depletes glutathione and raises the toxic metabolite NAPQI, which causes necrosis of liver cells. Liao et al., Acetaminophen-induced liver injury, Front Pharmacol 2023 <https://pubmed.ncbi.nlm.nih.gov/37050900/>
+- Image from rad1-2612270148fb2-023: Image: Shibata M et al. (2016), CC BY, via PubMed Central (PMC4970241). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970241>. Published caption: "Magnetic resonance imaging (MRI) at 15 min since contrast injection. MRI enhanced with gadoxetate sodium showing a faint uptake of the contrast medium at the central area of the hepatic mass"
+
+## step1-261227163193b88d-01
+- The human spleen normally retains about one third of the body's platelets in an exchangeable pool. Chamberlain et al., Properties of the exchangeable splenic platelets, Am J Hematol 1990 <https://pubmed.ncbi.nlm.nih.gov/2363410/>
+- Image from rad1-26122616190a6-001: Image: Clark SM et al. (2020), CC BY, via PubMed Central (PMC7819457). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7819457>. Published caption: "CT abdomen and pelvis with IV contrast demonstrating splenomegaly with largest diameter of 32.7 cm in the craniocaudal direction."
+
+## step1-261227163193b88d-02
+- Hepatocytes make and secrete VLDL, the lipoprotein that carries triglycerides and cholesterol out of the liver. van Zwol et al., VLDL biogenesis and secretion: it takes a village, Circ Res 2024 <https://pubmed.ncbi.nlm.nih.gov/38236950/>
+- Image from rad1-26122702027e8-082: Image: Kumar P et al. (2018), CC BY, via PubMed Central (PMC6017131). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6017131>. Published caption: "Axial T1-weighted Sequence Obtained after Intravenous Injection of EovistAxial T1-weighted sequence obtained 20 minutes after intravenous injection of the hepatobiliary imaging agent Eovist (gadoxetate disodium). There was variable Eovist uptake in the liver lesions seen on T2-weighted imaging. In this centrally-located lesion (indicated by arrow), there is poor Eovist uptake compared with background liver parenchyma. Functional hepatocytes are required for Eovist uptake, and FNH typically contains functional hepatocytes; therefore, poor Eovist uptake is concerning for a non-hepatocyte-containing neoplasm. In this patient, this imaging expectation led to a false positive result. FNH - focal nodular hyperplasia."
+
+## step1-261227163193b88d-00
+- C-peptide is cut from proinsulin in beta cells, stored with insulin and released with it in equal molar amounts. Steiner, The proinsulin C-peptide: a multirole model, Exp Diabesity Res 2004 <https://pubmed.ncbi.nlm.nih.gov/15198367/>
+- Image from rad1-26122701102e7-058: Image: Arcovito G et al. (2020), CC BY, via PubMed Central (PMC7766336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7766336>. Published caption: "Frontal CT shows an expansive lesion of the pancreas head with irregular margins and indissociable from the superior mesenteric vein crushed for 38 cm."

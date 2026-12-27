@@ -6645,3 +6645,68 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227162286bd6c-02
 - The thymus normally forms in the neck from the third pharyngeal pouch and then descends to its place in the mediastinum. Krishnan et al., Ectopic cervical thymus, Ultrasound 2024 <https://pubmed.ncbi.nlm.nih.gov/39100796/>
 - Image from rad1-2612270148433-028: Image: Qureshi JM et al. (2016), CC BY, via PubMed Central (PMC5143738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143738>. Published caption: "(MR T1 postcontrast) heterogeneous anterior mediastinal mass (yellow arrow) without obvious enhancement."
+
+## step1-26122716310aec89-02
+- In the human thymus, terminal deoxynucleotidyl transferase (TdT) is found only in the nuclei of cortical thymocytes. Deibel et al., Expression of terminal deoxynucleotidyl transferase in human thymus <https://pubmed.ncbi.nlm.nih.gov/6408169/>
+- Image from rad1-2612261616ac3-006: Image: Maaroufi A et al. (2021), CC BY, via PubMed Central (PMC8675449). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675449>. Published caption: "Chest CT showing an anterosuperior mediastinal mass (the yellow star represents the tumor mass)"
+
+## step1-26122716310aec89-01
+- The host protease furin cleaves the SARS-CoV-2 spike protein at the S1/S2 site, a step needed for entry into human lung cells. Hoffmann et al., A Multibasic Cleavage Site in the Spike Protein of SARS-CoV-2, Mol Cell 2020 <https://pubmed.ncbi.nlm.nih.gov/32362314/>
+- Image from rad1-261226212896b-034: Image: Gillespie M et al. (2020), CC BY, via PubMed Central (PMC7434282). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434282>. Published caption: "Crazy-paving pattern noted on computed tomography chest of coronavirus disease 2019 patient as manifested by multiple, patchy ground-glass opacities with reticular and interlobular septal thickening and intralobular lines in the axial plane. Crazy-paving pattern can be seen in both lung fields, but the tile-like or stone pavement resemblance pattern is best noted in the left lung (arrow)."
+
+## step1-261227163152db8c-02
+- The thymus undergoes chronic involution with aging, which lowers T-cell production and the release of naive T cells. Dooley and Liston, Molecular control over thymic involution, Eur J Immunol 2012 <https://pubmed.ncbi.nlm.nih.gov/22539280/>
+- Image from rad1-26122701105c1-004: Image: Xiang Y et al. (2017), CC BY, via PubMed Central (PMC5758201). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5758201>. Published caption: "The contrast-enhanced CT revealed a 4.5 × 4.0 cm solid mass involving the anterior mediastinum (arrows)."
+
+## step1-261227163152db8c-01
+- The tracheobronchial tree gets its blood from a dual system, the pulmonary and the bronchial circulation. Kumar et al., Vessels of the Central Airways, Chest 2016 <https://pubmed.ncbi.nlm.nih.gov/26836893/>
+- Image from rad1-26122615209e0-033: Image: Masuyama S et al. (2022), CC BY, via PubMed Central (PMC9419247). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419247>. Published caption: "Chest computed tomography showing subpleural ground-glass shadows in the bilateral lower lobes. Typical image of acute interstitial pneumonia as coronavirus disease 2019."
+
+## step1-261227163152db8c-00
+- The normal pleural space in healthy, nonsmoking people holds about 0.26 mL of fluid per kilogram of body mass, only a few milliliters on each side. Noppen et al., Volume and cellular content of normal pleural fluid in humans, Am J Respir Crit Care Med 2000 <https://pubmed.ncbi.nlm.nih.gov/10988124/>
+- Image from rad1-261226201373d-073: Image: Rhazari M et al. (2022), CC BY, via PubMed Central (PMC9132562). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132562>. Published caption: "Chest x-ray showing mild unilateral left pleural effusion"
+
+## step1-26122716318cc6ec-01
+- Light's criteria point to an exudate when the pleural fluid to serum LDH ratio is greater than 0.6 or the protein ratio is greater than 0.5. Roth et al., The serum-effusion albumin gradient in the evaluation of pleural effusions <https://pubmed.ncbi.nlm.nih.gov/2152757/>
+- Image from rad1-2612261630c29-006: Image: Lim SL et al. (2020), CC BY, via PubMed Central (PMC7522179). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522179>. Published caption: "Chest X-ray showing bilateral pleural effusion with bibasilar atelectasis"
+
+## step1-26122716318cc6ec-02
+- When a malignant germ cell tumor is suspected among anterior mediastinal tumors in young men, the tumor markers AFP and hCG must be checked. Miyake et al., Malignant germ cell tumors in the mediastinum <https://pubmed.ncbi.nlm.nih.gov/2439890/>
+- Image from rad1-2612270045296-005: Image: Ogawa F et al. (2010), CC BY, via PubMed Central (PMC2995793). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995793>. Published caption: "Enhanced chest CT scan revealing a 42-mm-sized solid mass with an unclear margin (arrows) with the normal thymus in the anterior mediastinum."
+
+## step1-2612271631287c9f-00
+- Pulmonary surfactant is made and secreted by alveolar type II cells, and it lowers surface tension and keeps the normal shape of the alveoli. Jiang et al., Pulmonary surfactant homeostasis associated genetic abnormalities and lung diseases <https://pubmed.ncbi.nlm.nih.gov/27455022/>
+- Image from rad1-26122701487e4-055: Image: Gong X et al. (2020), CC BY, via PubMed Central (PMC7331988). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7331988>. Published caption: "A 27-year old female with menopause for 38+2 weeks presented with fever and cough for 2 days.Her husband was diagnosed with COVID-19 three days ago. She was diagnosed with COVID-19. The left upper lobe and the dorsal segment of the right lower lobe showed patchy shadow. Faint density shadows were seen throughout the lungs, displaying a halo sign."
+
+## step1-2612271631287c9f-02
+- In the thymic cortex, cortical epithelial cells show self-MHC with self-peptides, and thymocytes that can bind them pass positive selection. Zuniga et al., Thymocyte Survival and Death in the Thymic Medulla <https://pubmed.ncbi.nlm.nih.gov/42941850/>
+- Image from rad1-2612261920338-021: Image: Zhang Y et al. (2022), CC BY, via PubMed Central (PMC9388329). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9388329>. Published caption: "CT scan showing a right-sided anterior mediastinal mass measuring 6 cm x 4.8 cm x 7.1 cm (red arrow) and a thin saddle PE (blue arrow)PE: Pulmonary emboli."
+
+## step1-2612271631714469-02
+- A giant mass in the anterior mediastinum can compress the trachea and a main bronchus and cause sudden shortness of breath. Tani et al., Drainage of a giant mediastinal mature teratoma causing airway obstruction <https://pubmed.ncbi.nlm.nih.gov/37052854/>
+- Image from rad1-2612262242a77-029: Image: Oyake M et al. (2022), CC BY, via PubMed Central (PMC8892228). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8892228>. Published caption: "Contrast-enhanced CT chest (day 1).A 10 × 7 × 10 cm sized mass was found in the anterior mediastinum (arrowhead). The tracheal bifurcation was highly flattened (inside the circle).CT: computed tomography"
+
+## step1-2612271631714469-00
+- In 199 patients with COVID-19, shunting of blood through the lungs, and not ventilation-perfusion mismatch, was linked to worse hypoxia. Mayor et al., Intrapulmonary shunting is a key contributor to hypoxia in COVID-19, PLoS One 2022 <https://pubmed.ncbi.nlm.nih.gov/36264932/>
+- Image from rad1-2612270003e25-090: Image: Brennan Z et al. (2020), CC BY, via PubMed Central (PMC7746045). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746045>. Published caption: "Figure 4. COVID-19 positive patient with findings in left lung only"
+
+## step1-261227163140c75d-01
+- The bronchial network of the lung is built in the embryo by repeated branching of the airways into a space-filling tree. Varner and Nelson, Computational models of airway branching morphogenesis <https://pubmed.ncbi.nlm.nih.gov/27269374/>
+- Image from rad1-2612262125a3b-075: Image: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 56 years old. MDCT shows ground-glass attenuation opacities, partially or surrounded by a consolidation ring, characterized by the reversed halo sign (arrowheads) in both lungs. Positive RT-PCR for SARS-CoV-2."
+
+## step1-261227163140c75d-00
+- The pleural cavity is one of the body cavities that develop from the embryonic coelom, a primitive cavity lined by mesothelial cells. Wang, Anatomy and physiology of the pleural space, Clin Chest Med 1985 <https://pubmed.ncbi.nlm.nih.gov/3891209/>
+- Image from rad1-2612261614554-024: Image: Taweesedt PT et al. (2021), CC BY, via PubMed Central (PMC7854316). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854316>. Published caption: "Chest X-ray showing moderate left pleural effusion (red arrow)."
+
+## step1-26122716312d2bd1-02
+- Patients with chromosome 22q11.2 deletion syndrome (DiGeorge syndrome) typically have a small thymus, which lowers T-cell numbers. Piliero et al., T-cell homeostasis in humans with thymic hypoplasia due to chromosome 22q11.2 deletion syndrome, Blood 2004 <https://pubmed.ncbi.nlm.nih.gov/14525774/>
+- The thymus lies in the prevascular (anterior) compartment of the mediastinum. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8794420/>
+- Image from rad1-2612262237589-009: Image: Berbecar VT et al. (2017), CC BY, via PubMed Central (PMC5259596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259596>. Published caption: "CT scan cross section: anterior mediastinal mass, upper quadrant, with irregular shape, heterogenous iodophilia; it has small areas of necrosis; axial dimension approx 49/29 mm and 50 mm craniocaudal; it is situated between the ascendant aorta and the trunk of the pulmonary artery and has lateral relation with the pulmonary parenchyma."
+
+## step1-26122716312d2bd1-00
+- Preterm infants can lack surfactant in the lungs, which causes neonatal respiratory distress syndrome. Ainsworth SB. Pathophysiology of neonatal respiratory distress syndrome. 2005 <https://pubmed.ncbi.nlm.nih.gov/16336027/>
+- Image from rad1-2612270042188-089: Image: Saburi A et al. (2020), CC BY, via PubMed Central (PMC7716750). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7716750>. Published caption: "A 9-year-old case with the proven COVID-19 PCR test and bilateral lower lobes GGO."
+
+## step1-2612271631b698aa-00
+- Several mutations in the surfactant protein C gene (SFTPC) have been reported to cause familial pulmonary fibrosis. Surfactant protein C G100S mutation causes familial pulmonary fibrosis in Japanese kindred <https://pubmed.ncbi.nlm.nih.gov/21828032/>
+- Image from rad1-2612270116d5a-053: Image: Dybowska M et al. (2022), CC BY, via PubMed Central (PMC9499629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499629>. Published caption: "(a) Chest CT scans (lung window, coronal view) show patchy ground-glass opacities in accordance with COVID-19 dominant in the peripheral zones of the lower lungs (black arrows); (b) Chest CT scans (lung window, coronal view) after six months of follow-up show resolution of lung lesions (black arrows)."

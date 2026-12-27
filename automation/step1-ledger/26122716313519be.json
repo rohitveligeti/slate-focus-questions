@@ -1,19 +1,21 @@
 {
  "run": "26122716313519be",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:16+00:00",
  "questions": {
-  "rad1-261227001218c-011": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-032": {
-   "status": "claimed"
-  },
   "rad1-2612270148bae-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Acetaminophen"
+  },
+  "rad1-261227001218c-011": {
+   "status": "used",
+   "question": "step1-26122716313519be-00",
+   "fact": "splenomegaly-0e1247"
   },
   "rad1-2612270148fb2-023": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716313519be-03",
+   "fact": "large-liver-mass-c0b525"
   }
  }
 }

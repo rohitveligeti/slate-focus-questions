@@ -1,19 +1,26 @@
 {
  "run": "2612271631362469",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-2612270003ea2-029": {
-   "status": "claimed"
+  "rad1-2612270013f13-066": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a large heart shadow, with no cause"
   },
   "rad1-2612262220634-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 70%"
+  },
+  "rad1-2612270003ea2-029": {
+   "status": "used",
+   "question": "step1-2612271631362469-00",
+   "fact": "pericardial-effusion-4e61a9"
   },
   "rad1-2612270129bb7-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271631362469-02",
+   "fact": "left-atrial-mass-af02b7"
   }
  }
 }

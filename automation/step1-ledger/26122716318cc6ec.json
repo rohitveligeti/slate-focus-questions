@@ -1,16 +1,21 @@
 {
  "run": "26122716318cc6ec",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
   "rad1-2612262132f08-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation states 'This is COVID-19 pneumonia', but the caption gives only patchy ground-glass opacities and never mentions COVID-19 or a positive test, so the diagnosis (and the key that rests on it) goes beyond the caption; it also says the arrows mark the hazy patches, while the caption's lo"
   },
   "rad1-2612261630c29-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716318cc6ec-01",
+   "fact": "pleural-effusion-e5e2a9"
   },
   "rad1-2612270045296-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716318cc6ec-02",
+   "fact": "anterior-mediastinal-mass-23257c"
   }
  }
 }

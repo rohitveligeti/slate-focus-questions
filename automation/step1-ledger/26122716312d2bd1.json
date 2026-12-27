@@ -1,16 +1,21 @@
 {
  "run": "26122716312d2bd1",
- "state": "working",
- "started": "2026-12-27T16:31:30+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:41:17+00:00",
  "questions": {
-  "rad1-2612270042188-089": {
-   "status": "claimed"
-  },
   "rad1-26122617209fb-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Surfactant lack in a preterm baby"
   },
   "rad1-2612262237589-009": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122716312d2bd1-02",
+   "fact": "anterior-mediastinal-mass-b0d557"
+  },
+  "rad1-2612270042188-089": {
+   "status": "used",
+   "question": "step1-26122716312d2bd1-00",
+   "fact": "covid-19-pneumonia-5731b7"
   }
  }
 }
