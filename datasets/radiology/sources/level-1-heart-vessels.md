@@ -5551,3 +5551,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-093
 - Image rocov2-train-044759: Zammit A et al. (2013), CC BY, via PubMed Central (PMC3671511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671511>. Published caption: "Axial CT scan at T5 revealing the presence of an incidental right-sided thoracic aorta."
+
+## rad1-2612270055a38-042
+- Image rocov2-valid-009273: Wiliński J et al. (2022), CC BY, via PubMed Central (PMC9602483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9602483>. Published caption: "Magnetic resonance imaging of the heart showing disseminated subepicardial and midwall late enhancement lesions here in the lateral wall of the left ventricle (arrows)."
+
+## rad1-2612270055a38-058
+- Image rocov2-train-027188: Kolozsvari R et al. (2012), CC BY, via PubMed Central (PMC3292475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292475>. Published caption: "String sign of the left internal mammary artery graft (black arrow)."
+
+## rad1-2612270055a38-061
+- Image rocov2-train-011685: Prousi GS et al. (2019), CC BY, via PubMed Central (PMC6472717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472717>. Published caption: "Transesophageal echocardiographic image showing left atrial mass (red arrow) seated above the aortic valve"
+
+## rad1-2612270055a38-068
+- Image rocov2-train-044179: Flores Castro JA et al. (2021), CC BY, via PubMed Central (PMC8413683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8413683>. Published caption: "Echo after the surgical procedure showing a mass compressing the left atrium (arrow)"
+
+## rad1-2612270055a38-069
+- Image rocov2-train-053948: Kakizaki R et al. (2017), CC BY, via PubMed Central (PMC5457975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457975>. Published caption: "Coronary artery fistulae barnching from left circumflex artery. Coronary angiography showed two major fistulae (white arrows) from left circumflex artery (LCx) to pulmonary arteries. Right pulmonary artery (black arrow) was imaged via fistula branching proxima"
+
+## rad1-2612270055a38-092
+- Image rocov2-train-054855: Zhang X et al. (2016), CC BY, via PubMed Central (PMC5008542) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5008542>. Published caption: "The echocardiogram showed a strong echo of 0.97∗0.72 cm at the valvula coronaria sinistra valvae aortae."
+
+## rad1-2612270055a38-094
+- Image rocov2-train-019041: Banana Y et al. (2021), CC BY, via PubMed Central (PMC8187935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187935>. Published caption: "the apparence of more than 3 bubbles of the left side of the heart at the TTE with bubble test."
+
+## rad1-2612270055a38-095
+- Image rocov2-train-005694: Wang XX et al. (2009), CC BY, via PubMed Central (PMC2662788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2662788>. Published caption: "Parasternal short-axis view shows double-orifice mitral valve by two-dimensional echocardiography."

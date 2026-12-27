@@ -2893,3 +2893,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-096
 - Image rocov2-train-043796: Joshi P et al. (2021), CC BY, via PubMed Central (PMC8321762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321762>. Published caption: "MRI shows a dilated right proximal ureter and pelvicalyceal system."
+
+## rad1-2612270055a38-004
+- Image rocov2-train-005488: Richards MM et al. (2011), CC BY, via PubMed Central (PMC3099215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099215>. Published caption: "A plain X-Ray film shows the coiled proximal part of the JJ stent with formation of an incomplete knot."
+
+## rad1-2612270055a38-007
+- Image rocov2-train-044904: Rehder P et al. (2014), CC BY, via PubMed Central (PMC4166646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166646>. Published caption: "Lateral view showing extravasation of contrast solution into the soft tissues of the lower abdomen (white arrow)."
+
+## rad1-2612270055a38-009
+- Image rocov2-train-035515: Reid SL et al. (2014), CC BY, via PubMed Central (PMC4102019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102019>. Published caption: "Axial arterial phase staging CT scan again demonstrating a 96 mm left renal mass."
+
+## rad1-2612270055a38-044
+- Image rocov2-test-008160: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Left retrograde study showing a small annular stricture at the site of the injury, and the contrast ascend in the left ureter with no extravasation 11 weeks post traumatic injury (red arrow)"

@@ -1585,3 +1585,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-098
 - Image rocov2-train-001686: Min CJ et al. (2021), CC BY, via PubMed Central (PMC8298177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298177>. Published caption: "Sagittal T2-weighted MRI of the cervical spine, demonstrating spinal cord compression at the level of C4-C5."
+
+## rad1-2612270055a38-026
+- Image rocov2-test-005560: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "MRI of the spine with paraspinal soft tissue swelling and enhancement at the level of L1 and L2 as well as ventral epidural enhancement without rim-enhancing intraspinal or paraspinal fluid collections."
+
+## rad1-2612270055a38-039
+- Image rocov2-valid-008891: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Transverse computed tomography demonstrating a bony bridge between adjacent osteophytes, causing a left impression on the airway. The arrow pointing to the osteophytes at the C2-C3 vertebral level."
+
+## rad1-2612270055a38-064
+- Image rocov2-train-038344: Tahir N et al. (2021), CC BY, via PubMed Central (PMC8384391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8384391>. Published caption: "Magnetic resonance imaging of the cervical and upper thoracic spine with and without contrast showing a long segment of increased T2 signal within the central spinal cord extending at least from the C2-3 segment into the visualized thoracic spine (arrow)."
+
+## rad1-2612270055a38-071
+- Image rocov2-valid-007952: Jengojan S et al. (2021), CC BY, via PubMed Central (PMC8847387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847387>. Published caption: "Radiograph of the cervical spine shows a stump rib on both sides (white arrow)."
+
+## rad1-2612270055a38-077
+- Image rocov2-valid-002608: Lin TY et al. (2022), CC BY, via PubMed Central (PMC8938231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938231>. Published caption: "Magnetic resonance imaging for the spine in the axial plane. Magnetic resonance imaging (T2-weighted axial view) at the level of L5 shows short thickened pedicles (arrows), extremely decreased transverse diameter of the spinal canal (asterisk) and thickened la"

@@ -1309,3 +1309,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-099
 - Image rocov2-train-012662: Jimah BB et al. (2020), CC BY, via PubMed Central (PMC7752273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752273>. Published caption: "HSG image of right hydrosalpinx and left tubal patency."
+
+## rad1-2612270055a38-040
+- Image rocov2-train-059075: Kimoto T et al. (2021), CC BY, via PubMed Central (PMC8058129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8058129>. Published caption: "FDG accumulation was found only in the left inguinal region by PET (dotted arrow)"
+
+## rad1-2612270055a38-043
+- Image rocov2-train-009501: Khan AJJ et al. (2020), CC BY, via PubMed Central (PMC7584330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584330>. Published caption: "MRI (coronal view) of the pelvis showing large pelvic mass (red arrow)"
+
+## rad1-2612270055a38-066
+- Image rocov2-train-048821: Senol T et al. (2014), CC BY, via PubMed Central (PMC3920673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3920673>. Published caption: "CT scan revealed a large mass of the left ovary with pelvic tissue density."
+
+## rad1-2612270055a38-089
+- Image rocov2-train-007816: Tannus S et al. (2009), CC BY, via PubMed Central (PMC2804733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804733>. Published caption: "Ct scan of the abdomen reveals a distended urinary bladder (B) and adjacent distended Hematocervix (C)."

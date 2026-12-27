@@ -3790,3 +3790,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-082
 - Image rocov2-valid-008100: Alsallamin I et al. (2022), CC BY, via PubMed Central (PMC8857962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857962>. Published caption: "Brain MRI, multiplanar reconstructed sagittal. Sagittal brain MRI, showing cerebellar atrophy (red arrow)."
+
+## rad1-2612270055a38-012
+- Image rocov2-test-006861: Giri A et al. (2022), CC BY, via PubMed Central (PMC8849290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849290>. Published caption: "T2-weighted magnetic resonance imaging axial section of the brain showing increased signal intensity in the bilateral putamen (red arrow) and bilateral caudate nucleus (yellow arrow)."
+
+## rad1-2612270055a38-013
+- Image rocov2-test-000144: Ojemolon PE et al. (2022), CC BY, via PubMed Central (PMC9395122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395122>. Published caption: "Sagittal MRI showing periventricular enhancement with radiations (white arrows) perpendicular to the body of the lateral ventricle (Dawson’s fingers).MRI: magnetic resonance imaging"
+
+## rad1-2612270055a38-020
+- Image rocov2-train-007836: Berg A et al. (2021), CC BY, via PubMed Central (PMC8102158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8102158>. Published caption: "Enhancing oculomotor nerves (yellow arrows). Note that the optic nerves also enhance (green arrows). Axial Gd-enhanced T1 weighted image."
+
+## rad1-2612270055a38-035
+- Image rocov2-train-059925: Eid AJ et al. (2015), CC BY, via PubMed Central (PMC4496644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4496644>. Published caption: "Sagittal T1 postcontrast image of the brain: linear leptomeningeal enhancement along the ventral brainstem, the tectum, and the upper cervical spinal cord."
+
+## rad1-2612270055a38-036
+- Image rocov2-valid-004541: Palmisciano P et al. (2022), CC BY, via PubMed Central (PMC9221214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9221214>. Published caption: "[68Ga]Ga-DOTATOC PET/CT scan showing a left intraventricular lesion with high tracer uptake in a patient with a history of carcinoid. GK treatment was planned by contouring the margins of the lesion with tracer uptake."
+
+## rad1-2612270055a38-056
+- Image rocov2-test-004423: Angappan S et al. (2022), CC BY, via PubMed Central (PMC9123819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123819>. Published caption: "MRI brain without contrast: red arrows point to the small areas of high signal intensity on the FLAIR in the along the centrum semiovale; yellow arrows point to the high signal intensity on the FLAIR in the periventricular and subcortical white matter."
+
+## rad1-2612270055a38-079
+- Image rocov2-train-005509: Charles J et al. (2017), CC BY, via PubMed Central (PMC5389109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5389109>. Published caption: "Brain CT scan of Patient III-7 showing generalized cortical atrophy and atrophy of the head of the caudate nucleus"

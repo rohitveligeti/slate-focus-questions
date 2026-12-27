@@ -9175,3 +9175,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-097
 - Image rocov2-train-032043: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4381724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381724>. Published caption: "CT abdomen/pelvis done at time of admission to outside hospital showing colonic thickening at the splenic flexure."
+
+## rad1-2612270055a38-003
+- Image rocov2-train-020671: Binnani P et al. (2010), CC BY, via PubMed Central (PMC3009442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009442>. Published caption: "CT scan of abdomen showing, large calcified mass in left lower abdomen with extensive retroperitoneal and mesenteric lymphadenopathy"
+
+## rad1-2612270055a38-005
+- Image rocov2-train-027345: Matsuda S et al. (2016), CC BY, via PubMed Central (PMC5608120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5608120>. Published caption: "Magnetic resonance (MR) elastography stiffness map is fused on an opposed-phase T1-weighted gradient echo image. The liver stiffness measured using an MR elastography was 22 kPa (standard deviation, 3.5 kPa; minimum, 11 kPa; maximum, 33 kPa), indicating a mark"
+
+## rad1-2612270055a38-010
+- Image rocov2-train-039494: Fellous S et al. (2020), CC BY, via PubMed Central (PMC7467892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467892>. Published caption: "abdomino-pelvic CT showing collections in the left iliac psoas muscle and the left gluteal and the trochanteric region"
+
+## rad1-2612270055a38-017
+- Image rocov2-train-057573: Yildiz AE et al. (2013), CC BY, via PubMed Central (PMC3654276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3654276>. Published caption: "Coronal venous phase MIP image shows a wandering spleen (star) located at pelvis and its vascular pedicle (white arrow) originating from splenic artery (black arrow)."
+
+## rad1-2612270055a38-018
+- Image rocov2-train-039585: Taslimi R et al. (2009), CC BY, via PubMed Central (PMC2769305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769305>. Published caption: "CT scan of the abdomen revealed a shiny density near the vertebral column (arrowhead)."
+
+## rad1-2612270055a38-021
+- Image rocov2-train-002082: Sakharpe A et al. (2012), CC BY, via PubMed Central (PMC3385600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3385600>. Published caption: "CT scan of the abdomen with free air (star) and air in bowel wall (arrow)."
+
+## rad1-2612270055a38-022
+- Image rocov2-train-052539: Noergaard MM et al. (2016), CC BY, via PubMed Central (PMC5040824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040824>. Published caption: "Abdominal PET-CT scan showing a rectal mass, moderate quantities of ascites, and enlarged lymph nodes in pelvis and groin."
+
+## rad1-2612270055a38-024
+- Image rocov2-train-040695: Yamauchi N et al. (2020), CC BY, via PubMed Central (PMC7495800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495800>. Published caption: "Abdominal computed tomography shows wall thickening of the duodenum and small intestine, and mild to moderate ascites"
+
+## rad1-2612270055a38-028
+- Image rocov2-train-010426: Sumner B et al. (2020), CC BY, via PubMed Central (PMC7535866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535866>. Published caption: "Transverse view CT scan of the abdomen showing marked hepatic venous portal gas"
+
+## rad1-2612270055a38-029
+- Image rocov2-test-000535: Gill R et al. (2022), CC BY, via PubMed Central (PMC9345497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9345497>. Published caption: "Computed tomography (CT) of abdomen and pelvis showing bowel wall thickening of descending colon"
+
+## rad1-2612270055a38-032
+- Image rocov2-test-000881: Sharma V et al. (2022), CC BY, via PubMed Central (PMC8921033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921033>. Published caption: "Pre-operative CT-scan of Case 2 showing profuse turbid ascites, thickening of the intestinal wall, intestine tethered to the spinal column, but no peritoneal calcifications"
+
+## rad1-2612270055a38-034
+- Image rocov2-train-029778: Updike SW et al. (2021), CC BY, via PubMed Central (PMC7854337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854337>. Published caption: "Sagittal Slice CT Pelvis with IV ContrastRing enhancing lesion posterior to rectum (red arrow). And anterior is foley catheter (blue arrow)."
+
+## rad1-2612270055a38-037
+- Image rocov2-test-000175: Alghanmi HA et al. (2022), CC BY, via PubMed Central (PMC9506513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506513>. Published caption: "Axial view of the retroperitoneal mass"
+
+## rad1-2612270055a38-045
+- Image rocov2-valid-009181: Esmaeil M et al. (2021), CC BY, via PubMed Central (PMC8582619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582619>. Published caption: "Arterial enhanced T1: no arterial enhancement shown within the lesion."
+
+## rad1-2612270055a38-047
+- Image rocov2-test-007487: Ferzeliyev O et al. (2022), CC BY, via PubMed Central (PMC9524491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9524491>. Published caption: "Longitudinal abdominal US of the gallbladder (case number 14) with multiple echogenic polyps with various diameters (arrows) in the gallbladder. GB, gallbladder; US, ultrasonography."
+
+## rad1-2612270055a38-048
+- Image rocov2-test-008540: Bisbee CA et al. (2022), CC BY, via PubMed Central (PMC9302553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302553>. Published caption: "Axial view of an MRI abdomen T-1 weighted imaging taken one minute post contrast showing a hepatic lesion with peripheral enhancement (white arrow)MRI: Magnetic Resonance Imaging"
+
+## rad1-2612270055a38-050
+- Image rocov2-train-009776: Metcalfe MJ et al. (2010), CC BY, via PubMed Central (PMC2823150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823150>. Published caption: "Computed tomography, axial image, demonstrating a retroperitoneal fluid- and air-filled collection posterior to the second part of the duodenum. (P = pancreatic head, S = splenic vein, I = inferior vena cava, C = air- and fluid-filled collection, D = duodenum)"
+
+## rad1-2612270055a38-055
+- Image rocov2-train-041913: Oxenberg J (2016), CC BY, via PubMed Central (PMC4783560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4783560>. Published caption: "Smaller loculated fluid collection within the right midabdomen between the mesocolon of the proximal transverse colon/hepatic flexure and small intestine."
+
+## rad1-2612270055a38-057
+- Image rocov2-train-001936: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "F, CECT of the abdomen shows metastasis in the head of the pancreas (blue arrow) and both adrenals (green arrows), intercostal muscle involvement (red arrow) and joining of the right and left IVCs (yellow arrow)."
+
+## rad1-2612270055a38-072
+- Image rocov2-valid-009106: Stallworth JY et al. (2022), CC BY, via PubMed Central (PMC9079772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9079772>. Published caption: "Computed tomography of abdomen. Contrast-enhanced imaging obtained at initial presentation identifying a large, well-circumscribed 9 cm left adrenal mass (*), just above the kidney."
+
+## rad1-2612270055a38-076
+- Image rocov2-train-019620: Silva P et al. (2015), CC BY, via PubMed Central (PMC4706883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706883>. Published caption: "Intestinal loop dilatation with 18 mm."
+
+## rad1-2612270055a38-081
+- Image rocov2-train-015109: Sullivan TP et al. (2021), CC BY, via PubMed Central (PMC7826224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826224>. Published caption: "CT scan of the abdomen and pelvis for the second patient; the white arrow points towards a site of active extravasation (“blush”)."
+
+## rad1-2612270055a38-085
+- Image rocov2-train-014122: Kitade H et al. (2015), CC BY, via PubMed Central (PMC4560138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560138>. Published caption: "Contrast-enhanced CT at recurrence on postoperative day 36, showing peritoneal dissemination and liver metastases"
+
+## rad1-2612270055a38-090
+- Image rocov2-valid-004014: Ansari SA et al. (2022), CC BY, via PubMed Central (PMC8846421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846421>. Published caption: "CT with angiography showing hemoperitoneum with hemorrhagic mesenteric varix (black arrow); axial view."
+
+## rad1-2612270055a38-093
+- Image rocov2-valid-000436: Obeidat AE et al. (2021), CC BY, via PubMed Central (PMC8782628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782628>. Published caption: "Endoscopic ultrasound image (red arrow) shows a 15 mm mass in the head of the pancreas with no vascular invasion or surrounding pathological lymph nodes."

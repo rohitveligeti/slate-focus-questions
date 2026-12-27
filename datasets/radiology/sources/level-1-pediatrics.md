@@ -1084,3 +1084,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-028
 - Image rocov2-test-006177: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Post-intubation, increased abdominal distension."
+
+## rad1-2612270055a38-023
+- Image rocov2-train-002212: P R et al. (2014), CC BY, via PubMed Central (PMC4420447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420447>. Published caption: "Figure 1: Abdominal radiograph showing single gastric bubble and calcification in left iliac fossa."

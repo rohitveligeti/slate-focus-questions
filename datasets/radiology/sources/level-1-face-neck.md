@@ -3805,3 +3805,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-100
 - Image rocov2-train-018063: Xanthinaki AA et al. (2006), CC BY, via PubMed Central (PMC1660580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1660580>. Published caption: "Preoperative panoramic X-ray showing the left lower semi-impacted 3rd molar."
+
+## rad1-2612270055a38-006
+- Image rocov2-train-000418: Cheng Y et al. (2018), CC BY, via PubMed Central (PMC5908642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908642>. Published caption: "CT scan revealed a larger mass out of the left eye muscular cone space (the mass is indicated by arrows, 4.4 × 1.7 cm). CT = computed tomography."
+
+## rad1-2612270055a38-011
+- Image rocov2-train-058482: Harada F et al. (2021), CC BY, via PubMed Central (PMC8299266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8299266>. Published caption: "FDG‐PET image. The max‐SUV was 3.4 in the left maxillary lesion (arrowhead). No evidence of metastasis was found in the other organs"
+
+## rad1-2612270055a38-014
+- Image rocov2-valid-004093: Jumaat AF et al. (2022), CC BY, via PubMed Central (PMC9110072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110072>. Published caption: "On coronal cut, there is presence of rim-enhancing intramuscular hypodensity within the bulky (white arrows) and thickened right temporalis muscle with enhancement of the right temporalis muscle."
+
+## rad1-2612270055a38-031
+- Image rocov2-train-034977: Prasad LK et al. (2010), CC BY, via PubMed Central (PMC4993832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993832>. Published caption: "Radiographic view of CT facial bones showing impacted bilateral maxillary canines (13, 23) and mandibular teeth 42, 43, 44, 45"
+
+## rad1-2612270055a38-041
+- Image rocov2-train-000359: Matsumoto M et al. (2021), CC BY, via PubMed Central (PMC7819818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7819818>. Published caption: "Positron emission tomography (PET)/computed tomography showed a hot spot in a metastatic supraclavicular lymph node (arrow)."
+
+## rad1-2612270055a38-052
+- Image rocov2-train-015932: Popalzai MJ et al. (2009), CC BY, via PubMed Central (PMC2805656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2805656>. Published caption: "CT Scan on admission showing opacification of the sphenoid sinuses."
+
+## rad1-2612270055a38-059
+- Image rocov2-test-000387: Alhayaza R et al. (2022), CC BY, via PubMed Central (PMC9155930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9155930>. Published caption: "The CT scan showing a left deep parotid gland lesion in 2020."
+
+## rad1-2612270055a38-062
+- Image rocov2-train-039606: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5659302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5659302>. Published caption: "Noncontrast head computed tomography demonstrates heterogeneous mass in the right masticator space (arrow). Note the locules of air just lateral to the zygomatic arch (double arrow)."
+
+## rad1-2612270055a38-063
+- Image rocov2-valid-003789: Marcianò A et al. (2021), CC BY, via PubMed Central (PMC8582901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582901>. Published caption: "CBCT showing the necrotic bone extension."
+
+## rad1-2612270055a38-065
+- Image rocov2-valid-003569: Anand R et al. (2021), CC BY, via PubMed Central (PMC8654137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654137>. Published caption: "Plain x-ray shows the radiopaque structure in the left nasal cavity, embedded in the hard palate (white arrow)."
+
+## rad1-2612270055a38-070
+- Image rocov2-train-005232: Frizzell JD et al. (2009), CC BY, via PubMed Central (PMC2762186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2762186>. Published caption: "Thyroid mass at largest diameter of 3 × 4 cm."
+
+## rad1-2612270055a38-096
+- Image rocov2-test-002237: Shirke T et al. (2021), CC BY, via PubMed Central (PMC8610488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610488>. Published caption: "Right eye transverse view showing retinal separation with attachment at the level of the optic disc (*) and ora serrata (arrows)."
+
+## rad1-2612270055a38-097
+- Image rocov2-train-008072: Mohamed Ali AA et al. (2016), CC BY, via PubMed Central (PMC6243298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243298>. Published caption: "T1 weighted contrast-enhanced axial MR image with fat saturation shows the lesion involving the region of the left stylomastoid foramen (arrow), indicating perineural spread via the facial nerve."
+
+## rad1-2612270055a38-100
+- Image rocov2-train-046024: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "Ocular US in a 25-year-old woman with trisomy 21 and persistent hyperplastic primary vitreous. Axial US image shows a right eye that is smaller than normal, with a linear echogenic tract extending from the posterior surface of the lens to the posterior ocular "

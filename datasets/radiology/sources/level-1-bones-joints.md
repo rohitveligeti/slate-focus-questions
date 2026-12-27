@@ -4120,3 +4120,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700545a0-092
 - Image rocov2-train-046012: Kariminasab MH et al. (2012), CC BY, via PubMed Central (PMC3299302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3299302>. Published caption: "Anteroposterior radiography. This radiography shows right Sprengel's deformity associated with costal anomalies. Scapulovertebral bone is not seen."
+
+## rad1-2612270055a38-030
+- Image rocov2-train-009958: Rha EY et al. (2013), CC BY, via PubMed Central (PMC3892006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3892006>. Published caption: "Contrast-enhanced axial CT scan obtained on day 9. The scan shows a well-defined isodense to hypodense fluid collection (arrows)."
+
+## rad1-2612270055a38-053
+- Image rocov2-train-018286: Ricciardi E et al. (2012), CC BY, via PubMed Central (PMC3468405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3468405>. Published caption: "Fluid-filled sac (cm 15 × 6 × 5) on the right psoas major muscle."
+
+## rad1-2612270055a38-075
+- Image rocov2-train-046358: Çıçek H et al. (2015), CC BY, via PubMed Central (PMC4452851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4452851>. Published caption: "Anteroposterior radiograph of the pelvis demonstrating gross disruption of the pubic symphysis, with a separation of 2.4 cm and disruption of the left sacroiliac joint."
+
+## rad1-2612270055a38-088
+- Image rocov2-train-002908: Bhimani R et al. (2018), CC BY, via PubMed Central (PMC6279998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279998>. Published caption: "2 months post-operative radiograph of the pelvis showing signs of severe progressive destruction of the right femoral head with joint space narrowing and subchondral bone loss in the femoral head."
