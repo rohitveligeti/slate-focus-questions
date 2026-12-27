@@ -6118,3 +6118,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-060
 - Image rocov2-train-057029: Zhang H et al. (2011), CC BY, via PubMed Central (PMC3195093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195093>. Published caption: "The 42 mm ASD measured by TTE."
+
+## rad1-2612270116d5a-002
+- Image rocov2-train-044029: Qi Y et al. (2016), CC BY, via PubMed Central (PMC5070738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5070738>. Published caption: "Single-line type of the intimal flap on an axial CT image."
+
+## rad1-2612270116d5a-006
+- Image rocov2-train-038610: Ayub MT et al. (2020), CC BY, via PubMed Central (PMC7582066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7582066>. Published caption: "Cardiac CT axial images showing a 6.2 × 6.1 cm PAA."
+
+## rad1-2612270116d5a-038
+- Image rocov2-train-038594: Tekkatte R et al. (2014), CC BY, via PubMed Central (PMC4100086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100086>. Published caption: "Echocardiogram in follow up demonstrating bi atrial enlargement"
+
+## rad1-2612270116d5a-039
+- Image rocov2-train-041004: Moradi B et al. (2017), CC BY, via PubMed Central (PMC5409949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409949>. Published caption: "Apical four-chamber view in transthoracic echocardiography, showing an enlarged and pliable anterior tricuspid leaflet with mild tethering (horizontal arrow) and septal tricuspid leaflet with significant apical displacement (vertical arrow)"
+
+## rad1-2612270116d5a-051
+- Image rocov2-test-004877: Cawich SO et al. (2022), CC BY, via PubMed Central (PMC9578919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9578919>. Published caption: "Three-dimensional volume rendering CT image showing a complete CMT (arrow). The celiac branches visible include the splenic (1), left gastric (2), common hepatic (3), and gastroduodenal arteries (4). The mesenteric branches visible include the inferior pancrea"
+
+## rad1-2612270116d5a-086
+- Image rocov2-train-031824: Liao ZY et al. (2010), CC BY, via PubMed Central (PMC2933598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933598>. Published caption: "Another plane of CT images: the left pulmonary vein critically squeezed is clearly demonstrated."
+
+## rad1-2612270116d5a-088
+- Image rocov2-train-048895: Mulhall AM et al. (2015), CC BY, via PubMed Central (PMC4475710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4475710>. Published caption: "Transthoracic echocardiogram showing a 10 mm × 11 mm vegetation (arrow) on the ventricular aspect of the pulmonic valve."
+
+## rad1-2612270116d5a-089
+- Image rocov2-valid-003589: Anjum R et al. (2022), CC BY, via PubMed Central (PMC9334520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9334520>. Published caption: "Ostial Left Main coronary artery spasm (RAO-CRA projection) [Blue Arrow]IC-nitro: intra coronary nitroglycerin, RAO-CRA: right anterior oblique-cranial"
+
+## rad1-2612270116d5a-092
+- Image rocov2-train-058838: Rawala MS et al. (2018), CC BY, via PubMed Central (PMC6313962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6313962>. Published caption: "Catheterization showing the posterior descending artery and posterior left ventricular artery branches of the right coronary artery from the pulmonary artery (arrow)."
+
+## rad1-2612270116d5a-094
+- Image rocov2-train-012981: Akyol A et al. (2014), CC BY, via PubMed Central (PMC3970354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970354>. Published caption: "Supra-aortic MRA shows narrowing of the left internal carotid artery."

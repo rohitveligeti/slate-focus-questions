@@ -10189,3 +10189,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-089
 - Image rocov2-test-007356: Silangruz K et al. (2022), CC BY, via PubMed Central (PMC8930494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8930494>. Published caption: "Ill-defined soft tissue enlargement is seen at the level of the pancreatic head, approximately 4 cm in diameter."
+
+## rad1-2612270116d5a-011
+- Image rocov2-valid-003664: Gil González Y et al. (2022), CC BY, via PubMed Central (PMC8957285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957285>. Published caption: "Sagital CT section showing abundant perihepatic, perisplenic and around bowel loops fluid. Red arrow point perihepatic, perisplenic and around bowel loops fluid."
+
+## rad1-2612270116d5a-027
+- Image rocov2-train-000598: Ologun GO et al. (2018), CC BY, via PubMed Central (PMC5839747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5839747>. Published caption: "Computed tomography scan of abdomen and pelvis axial view showing calcified intra-abdominal mass (arrow)."
+
+## rad1-2612270116d5a-028
+- Image rocov2-train-042132: French J et al. (2020), CC BY, via PubMed Central (PMC7686928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686928>. Published caption: "Upper GI exam performed on the same patient.Fluoroscopic image of the stomach after the administration of barium with the patient in a right lateral decubitus position. There is contrast filling the gastric diverticulum (solid arrow) and the connection with th"
+
+## rad1-2612270116d5a-033
+- Image rocov2-train-048827: Godara R et al. (2007), CC BY, via PubMed Central (PMC2721616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721616>. Published caption: "CECT abdomen showing well-defi ned non-homogeneous mass separate from left kidneyt"
+
+## rad1-2612270116d5a-034
+- Image rocov2-train-030947: Azmaiparashvili Z et al. (2017), CC BY, via PubMed Central (PMC5512042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5512042>. Published caption: "Redemonstration of inflammatory fat stranding in the small bowel mesentery (coronal view)."
+
+## rad1-2612270116d5a-035
+- Image rocov2-train-047302: Lin YC et al. (2012), CC BY, via PubMed Central (PMC3438029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3438029>. Published caption: "Computed tomography scan of the abdomen showed a large mass over the spleen and adjacent lymph nodes."
+
+## rad1-2612270116d5a-044
+- Image rocov2-train-031778: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Bare area shunt. An intrahepatic shunt (white arrow) is seen arising from a peripheral branch of right portal vein (black arrow) and draining into the intercostal veins (arrowhead)"
+
+## rad1-2612270116d5a-058
+- Image rocov2-train-000674: Bharat A et al. (2020), CC BY, via PubMed Central (PMC7676822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676822>. Published caption: "PET/CT showing focal uptake of FDG by a 1.8 cm round and hypodense lesion (red arrow) in the body-tail of the pancreas (max SUV of 11)PET/CT: positive emission tomography/computed tomography; FDG: fluorodeoxyglucose; cm: centimeter; SUV: standardized uptake va"
+
+## rad1-2612270116d5a-063
+- Image rocov2-test-009510: Wilhelm D et al. (2022), CC BY, via PubMed Central (PMC9420541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420541>. Published caption: "Left periaortic retroperitoneal node measuring 4.2 cm x 2.4 cm"
+
+## rad1-2612270116d5a-065
+- Image rocov2-test-009206: Faulhaber S et al. (2022), CC BY, via PubMed Central (PMC8968414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8968414>. Published caption: "CT axial view: peritoneal thickening and mechanical ileus."
+
+## rad1-2612270116d5a-067
+- Image rocov2-train-023593: Ijaz S et al. (2008), CC BY, via PubMed Central (PMC2503992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2503992>. Published caption: "Abdominal computed tomography scan. Focal thickening of gallbladder neck, a hugely distended and inflamed gallbladder as well as fluid in the anterior hepatic space (as indicated by the arrow) can be seen."
+
+## rad1-2612270116d5a-068
+- Image rocov2-train-000160: Alzeer ZA et al. (2021), CC BY, via PubMed Central (PMC8502532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502532>. Published caption: "A sagittal view of the CT scan showing a subdiaphragmatic collection (red arrows).CT: Computed tomography."
+
+## rad1-2612270116d5a-073
+- Image rocov2-train-008471: Krasniqi AS et al. (2011), CC BY, via PubMed Central (PMC3178522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178522>. Published caption: "A barium enema image of the colon shows a filling defect in the ascendant colon (arrows)."
+
+## rad1-2612270116d5a-074
+- Image rocov2-train-042141: Low VH (2011), CC BY, via PubMed Central (PMC3350121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350121>. Published caption: "CT scan through the pelvis at the level of the acetabula demonstrates fluid (F) between the seminal vesicles and the rectum. Dense barium is present dependently within the fluid."
+
+## rad1-2612270116d5a-075
+- Image rocov2-train-001167: Fairhurst K et al. (2009), CC BY, via PubMed Central (PMC2801000) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2801000>. Published caption: "Stricture of the proximal bile duct at ERCP."
+
+## rad1-2612270116d5a-076
+- Image rocov2-train-056731: Okaniwa S (2021), CC BY, via PubMed Central (PMC8145033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8145033>. Published caption: "Hyperechoic spots and aggregations of echogenic spots (mulberry echo pattern). A high-frequency transducer depicted hyperechoic spots (arrow) and aggregations of echogenic spots with acoustic shadow (arrowhead) (cholesterol polyps)."
+
+## rad1-2612270116d5a-081
+- Image rocov2-test-009543: Young G et al. (2022), CC BY, via PubMed Central (PMC9541472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541472>. Published caption: "CT image (coronal View) showing appendiceal wall thickening."
+
+## rad1-2612270116d5a-083
+- Image rocov2-valid-004158: Frost JP et al. (2021), CC BY, via PubMed Central (PMC8522136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8522136>. Published caption: "MRI liver with hepatobiliary contrast. Diffusion-weighted imaging of the liver showing dominant metastasis in segment 8 measuring 3.6 cm (red arrow) and multisegmental subcentimeter metastases (black arrows)."
+
+## rad1-2612270116d5a-085
+- Image rocov2-train-006818: Chang WJ et al. (2017), CC BY, via PubMed Central (PMC5458026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5458026>. Published caption: "Coronal reconstructed noncontrast abdominal computed tomography revealing a comb‐shaped opacity within the stomach (white arrow)."
+
+## rad1-2612270116d5a-090
+- Image rocov2-train-053144: Jiang JY et al. (2021), CC BY, via PubMed Central (PMC7920224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920224>. Published caption: "CT abdomen/pelvis showed marked thickening of the terminal ileum and prominent ileocolic lymphadenopathy."
+
+## rad1-2612270116d5a-099
+- Image rocov2-valid-000421: Aziz AA et al. (2022), CC BY, via PubMed Central (PMC8831233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831233>. Published caption: "CT scan of the abdomen with IV contrast. Arrowhead demonstrates the cavernous transformation of the portal vein."
+
+## rad1-2612270116d5a-100
+- Image rocov2-test-006916: Huang D et al. (2022), CC BY, via PubMed Central (PMC9535202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535202>. Published caption: "Contrast computed tomography (CT) of the pelvis showing a rectal mass Transverse view of the pelvis showing wall thickening and an enhancing mass lesion of the rectosigmoid colon obliterating tissue planes in the low pelvis and encasing the rectum measuring ab"

@@ -10441,3 +10441,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-087
 - Image rocov2-train-054570: Rassam S et al. (2021), CC BY, via PubMed Central (PMC8159269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159269>. Published caption: "Thoracic X-ray with retrocardiac mass."
+
+## rad1-2612270116d5a-005
+- Image rocov2-train-025279: Dutta R et al. (2010), CC BY, via PubMed Central (PMC2841812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841812>. Published caption: "CECT chest axial section in mediastinal window, showing nodular lesion inside the right main bronchus (arrow)"
+
+## rad1-2612270116d5a-008
+- Image rocov2-train-045153: Aabdi M et al. (2021), CC BY, via PubMed Central (PMC7851439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851439>. Published caption: "Chest X-ray showed the presence of bilateral and diffuse alveolar interstitial opacities in the two pulmonary fields."
+
+## rad1-2612270116d5a-009
+- Image rocov2-train-000474: Thapa S et al. (2016), CC BY, via PubMed Central (PMC4751961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751961>. Published caption: "Computerized tomography of the chest after initial hospitalization showing a diffuse, bilateral, miliary pattern in the lung fields."
+
+## rad1-2612270116d5a-010
+- Image rocov2-train-012909: Alvarez-Cisneros T et al. (2021), CC BY, via PubMed Central (PMC7816133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816133>. Published caption: "Chest CT scan showing multiple bilateral and peripheral ground-glass and consolidative pulmonary opacities"
+
+## rad1-2612270116d5a-017
+- Image rocov2-train-017438: Afzal A et al. (2018), CC BY, via PubMed Central (PMC6329617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329617>. Published caption: "A large mass-like opacity associated with a cardiac silhouette on the right side"
+
+## rad1-2612270116d5a-023
+- Image rocov2-train-034002: Semba R et al. (2021), CC BY, via PubMed Central (PMC8241943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8241943>. Published caption: "Findings of computed tomography of case 3. A 45 mm-sized lesion with an equal density to soft tissue was observed in the upper area of the right breast"
+
+## rad1-2612270116d5a-030
+- Image rocov2-train-022160: O'Shaughnessy M et al. (2021), CC BY, via PubMed Central (PMC8243003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8243003>. Published caption: "CT chest from Day 1 of 2nd admission showing airspace opacities with cavitation."
+
+## rad1-2612270116d5a-031
+- Image rocov2-train-042339: Moriarty JM et al. (2012), CC BY, via PubMed Central (PMC3423047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423047>. Published caption: "Axial contrast-enhanced computed tomography image of the thorax demonstrates a 14cm enhancing breast mass (arrow). Branch vessels of the left internal mammary artery (arrowhead) passing anteriorly into the mass were noted."
+
+## rad1-2612270116d5a-042
+- Image rocov2-test-000778: Yadav AK et al. (2021), CC BY, via PubMed Central (PMC8636984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636984>. Published caption: "Chest x ray of patient no. 5 showing Right sided Cervical Rib.(Cervical rib shown by arrowhead)."
+
+## rad1-2612270116d5a-053
+- Image rocov2-valid-000855: Dybowska M et al. (2022), CC BY, via PubMed Central (PMC9499629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499629>. Published caption: "(a) Chest CT scans (lung window, coronal view) show patchy ground-glass opacities in accordance with COVID-19 dominant in the peripheral zones of the lower lungs (black arrows); (b) Chest CT scans (lung window, coronal view) after six months of follow-up show "
+
+## rad1-2612270116d5a-054
+- Image rocov2-train-059856: Larkin M et al. (2016), CC BY, via PubMed Central (PMC5035081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5035081>. Published caption: "Vagal Nerve StimulatorCase courtesy of Dr. Jayanth Keshavamurthy; Radiopaedia.org, rID: 26836"
+
+## rad1-2612270116d5a-055
+- Image rocov2-train-048956: Casali M et al. (2013), CC BY, via PubMed Central (PMC3600207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600207>. Published caption: "Accidental nodule of the right pulmonary upper lobe (arrow)."
+
+## rad1-2612270116d5a-062
+- Image rocov2-train-056281: Ball E et al. (2007), CC BY, via PubMed Central (PMC2048510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2048510>. Published caption: "MRI scan demonstrating sternal metastasis with loss of marrow signal and abnormal cortical margins. The white arrow identifies the metastasis within the body of the sternum."
+
+## rad1-2612270116d5a-064
+- Image rocov2-train-008779: Solomon M et al. (2020), CC BY, via PubMed Central (PMC7431291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431291>. Published caption: "Chest radiograph on day 12 demonstrating stable patchy bilateral airspace opacities with superimposed interstitial thickening (arrows). Cardiomediastinal silhouette and osseous structures are unremarkable."
+
+## rad1-2612270116d5a-072
+- Image rocov2-train-046852: Zheng C et al. (2018), CC BY, via PubMed Central (PMC6023669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6023669>. Published caption: "CT scanning at 17 months revealed that the esophageal wall was evenly thickened (arrow). CT = computed tomography."
+
+## rad1-2612270116d5a-079
+- Image rocov2-test-008261: Wassel E et al. (2021), CC BY, via PubMed Central (PMC8684410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684410>. Published caption: "CT of the chest (axial view) showing a mediastinal mass"
+
+## rad1-2612270116d5a-095
+- Image rocov2-test-005789: Bukhari N et al. (2021), CC BY, via PubMed Central (PMC8589452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589452>. Published caption: "CT scan revealing bilateral pulmonary metastasis (Case 4).Arrows showing bilateral pulmonary metastatic lesions."
+
+## rad1-2612270116d5a-096
+- Image rocov2-train-056366: Caronna R et al. (2013), CC BY, via PubMed Central (PMC3850928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850928>. Published caption: "Preoperative plain computed tomographic scan showing left hemidiaphragm lifting and gastric overdistension."

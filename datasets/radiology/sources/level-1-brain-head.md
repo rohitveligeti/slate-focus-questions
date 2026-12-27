@@ -4213,3 +4213,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-071
 - Image rocov2-train-029135: Abdelghany M et al. (2014), CC BY, via PubMed Central (PMC3970396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970396>. Published caption: "Axial T2 demonstrates hyperintensity within the left putamen."
+
+## rad1-2612270116d5a-003
+- Image rocov2-test-002453: Slim S et al. (2022), CC BY, via PubMed Central (PMC9382797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9382797>. Published caption: "Axial section of Cerebral MRI in FLAIR sequence showing: Hyper signal of the mammary and peri-aqueductal bodies"
+
+## rad1-2612270116d5a-014
+- Image rocov2-train-013172: Stroie OM et al. (2021), CC BY, via PubMed Central (PMC8330511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330511>. Published caption: "Noncontrast head CT through the frontal sinuses demonstrates the “Mount Fuji sign” of tension pneumocephalus (blue arrow).CT: computed tomography"
+
+## rad1-2612270116d5a-057
+- Image rocov2-train-027959: Hadjivassiliou M et al. (2020), CC BY, via PubMed Central (PMC7551372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7551372>. Published caption: "Brain MRI scan conducted on the same patient, as in Figure 3. The scan was conducted in 2018 and at that point showed evidence of cerebellar atrophy that apparently developed over an interval of 21 years. The patient now displays clinical evidence of cerebella"
+
+## rad1-2612270116d5a-066
+- Image rocov2-valid-009720: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "CT brain axial showing hyperdense lesion in the pineal gland region measuring 2.2 cm x 2.6 cm x 1.8 cm (yellow arrow)."
+
+## rad1-2612270116d5a-082
+- Image rocov2-train-016575: Persson ME et al. (2012), CC BY, via PubMed Central (PMC3514531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514531>. Published caption: "CT on day 11, 4 days post a left-sided hemicraniectomy. An EVD catheter in situ in the right hemisphere. There is a left-sided epidural expansive mass adjacent to the duraplasty (artificial membrane) causing a severe midline-shift."
+
+## rad1-2612270116d5a-093
+- Image rocov2-valid-002623: Igbokwe KK et al. (2021), CC BY, via PubMed Central (PMC8580127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580127>. Published caption: "T2-weighted brain MRI showing contrast-enhancing space occupying the lesion in the suprasellar compartment."
+
+## rad1-2612270116d5a-097
+- Image rocov2-train-023411: Bradel L et al. (2021), CC BY, via PubMed Central (PMC8328807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328807>. Published caption: "CT of the head showing chronic, small area of encephalomalacia in the left temporal lobe (yellow arrow)."

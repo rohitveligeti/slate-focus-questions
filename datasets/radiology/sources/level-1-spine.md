@@ -1762,3 +1762,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-086
 - Image rocov2-train-021335: Anderson DJ et al. (2021), CC BY, via PubMed Central (PMC8208333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208333>. Published caption: "Charcot spinal arthropathy.Severe narrowing with compression of the spinal cord/conus medullaris at this level."
+
+## rad1-2612270116d5a-001
+- Image rocov2-train-037583: Unnikrishnan R et al. (2010), CC BY, via PubMed Central (PMC2822417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822417>. Published caption: "Measurement of trunk balance: X-ray of dorsal, lumbar spine including lumbosacral junction (anteroposterior view) showing a central sacral line (blue), vertical line (red) bisecting a line drawn from the peripheral edges of the ribs of the apical vertebra. The"
+
+## rad1-2612270116d5a-047
+- Image rocov2-train-026375: Darakjian A et al. (2016), CC BY, via PubMed Central (PMC5120192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120192>. Published caption: "Large anterior osteophytes involving C2–4 (white arrow). Note there is sparing of the disc spaces. The bulge narrows the upper airway, abutting the epiglottis."
+
+## rad1-2612270116d5a-048
+- Image rocov2-train-025633: Kumar V et al. (2017), CC BY, via PubMed Central (PMC5611870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5611870>. Published caption: "Sagittal CT of cervical spine image showing expansile lesion at C3 with preserved surrounding cortex."
+
+## rad1-2612270116d5a-049
+- Image rocov2-train-055467: Kim Y et al. (2017), CC BY, via PubMed Central (PMC5481882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5481882>. Published caption: "Non-contrast-enhanced L-spine MRI taken a month after the onset of back pain and camptocormia. Axial T2-weighted imaging shows alterations in muscle signal intensity in the right paraspinal muscles (red circle) at the L1–2 level"
+
+## rad1-2612270116d5a-098
+- Image rocov2-test-003538: Kelley M et al. (2022), CC BY, via PubMed Central (PMC8929228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929228>. Published caption: "Axial T2-weighted image through the level of the mid-thoracic spinal cord demonstrates long segment central cord hyperintensity and expansion in the lower thoracic cord (arrowhead)."

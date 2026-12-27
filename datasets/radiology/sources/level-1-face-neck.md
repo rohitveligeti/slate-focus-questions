@@ -4426,3 +4426,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-083
 - Image rocov2-train-023723: Krüger M et al. (2013), CC BY, via PubMed Central (PMC3725788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725788>. Published caption: "Case  4—preoperative OPTG. A general horizontal loss of bone in both jaws with additional vertical translucencies in the front aspect of the mandible and signs of erosion of the alveolar crest at the left lower quadrant."
+
+## rad1-2612270116d5a-004
+- Image rocov2-train-009357: Cohn JE et al. (2017), CC BY, via PubMed Central (PMC5352877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5352877>. Published caption: "A coronal CT image demonstrating complete opacification of the right maxillary sinus with soft tissue extending through the ostiomeatal complex and into the right nasal cavity."
+
+## rad1-2612270116d5a-012
+- Image rocov2-train-000072: Ramesh RS et al. (2010), CC BY, via PubMed Central (PMC2821325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2821325>. Published caption: "CT scan showing lesion in right hemimandible."
+
+## rad1-2612270116d5a-018
+- Image rocov2-train-003588: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8019145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019145>. Published caption: "FDG-PET-CT axial view demonstrating increased uptake in the enlarged left upper jugular (posterior) lymph node. FDG: fludeoxyglucose, PET: positron emission tomography, CT: computed tomography"
+
+## rad1-2612270116d5a-045
+- Image rocov2-train-012108: Galluccio G et al. (2021), CC BY, via PubMed Central (PMC8395768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8395768>. Published caption: "Pretreatment panorex of patient L.C.: high vestibular impaction of 2.3; α angle 48°, α sector 2–3."
+
+## rad1-2612270116d5a-052
+- Image rocov2-test-003480: Younis M et al. (2022), CC BY, via PubMed Central (PMC9129057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9129057>. Published caption: "Computed Tomography (CT) sinuses showing a probable defect seen in the right side of the cribriform plate (red arrow), with fluid density seen at the upper nasal cavity."
+
+## rad1-2612270116d5a-056
+- Image rocov2-train-011503: Chaudhari S et al. (2011), CC BY, via PubMed Central (PMC3335457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335457>. Published caption: "T1-weighted axial image showing well-marginated isointense soft tissue lesion with few hypointense areas within."
+
+## rad1-2612270116d5a-059
+- Image rocov2-train-029124: Boussios S et al. (2015), CC BY, via PubMed Central (PMC4387980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387980>. Published caption: "Axial postcontrast CT image of the neck showing left lymphadenopathy with necrotic center and peripheral enhancement."
+
+## rad1-2612270116d5a-071
+- Image rocov2-test-009026: Alnahas Z et al. (2022), CC BY, via PubMed Central (PMC9252716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9252716>. Published caption: "CT neck scan with contrast showed a markedly enlarged bilateral thyroid gland measured approximately 7.8 × 7.2 cm, with marked transverse narrowing of the trachea at the level of the thyroid gland to approximately 8.6 mm (solid yellow line)."
+
+## rad1-2612270116d5a-080
+- Image rocov2-train-060128: Al Qahtani A et al. (2018), CC BY, via PubMed Central (PMC6132168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132168>. Published caption: "Teeth no: 26 and 27 Showed a Failed Endodontic Treatment with Poor Obturation and Missing Untreated Canals"
+
+## rad1-2612270116d5a-084
+- Image rocov2-train-018103: Hersh SP et al. (2021), CC BY, via PubMed Central (PMC8487627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487627>. Published caption: "Axial contrast-enhanced CT image revealing the presence of enhancing inflammatory soft tissue (arrow) encircling the left carotid bifurcation."

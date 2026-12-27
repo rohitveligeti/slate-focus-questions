@@ -4468,3 +4468,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-074
 - Image rocov2-train-049930: Gharaibeh KA et al. (2014), CC BY, via PubMed Central (PMC4189767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189767>. Published caption: "T2 coronal MR imaging showed enlarged predominantly hyperintense right psoas and iliopsoas (as pointed by arrow) without any discrete fluid collection. Right kidney displaced anteriorly and laterally."
+
+## rad1-2612270116d5a-013
+- Image rocov2-train-000599: Krishna Varanasi VR et al. (2016), CC BY, via PubMed Central (PMC6195935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195935>. Published caption: "Plain radiograph of the pelvis demonstrates an osteolytic lesion in the left iliac wing (arrow)."
+
+## rad1-2612270116d5a-015
+- Image rocov2-train-028259: Chang MJ et al. (2014), CC BY, via PubMed Central (PMC4081463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081463>. Published caption: "Sagittal fat-suppressed T2-weighted image shows bone contusions in the lateral femoral condyle and posterolateral tibia plateau."
+
+## rad1-2612270116d5a-016
+- Image rocov2-train-037906: Héritier S et al. (2010), CC BY, via PubMed Central (PMC2830950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2830950>. Published caption: "Skull radiography with rounded well-defined radiolucent bone lesions (case #15)."
+
+## rad1-2612270116d5a-019
+- Image rocov2-test-006393: Small C et al. (2022), CC BY, via PubMed Central (PMC9376213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9376213>. Published caption: "Extensive soft tissue (red arrows) and intraosseous (black arrows) gas around the left hip and hemipelvis, surrounding the left total hip arthroplasty."
+
+## rad1-2612270116d5a-020
+- Image rocov2-train-044103: Sahoo SS et al. (2021), CC BY, via PubMed Central (PMC8418272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418272>. Published caption: "Plain x-ray of left ankle lateral view at presentation. The x-ray showed an isolated lytic lesion in the talus bone with a sclerotic rim without any cortical breach (yellow arrow)."
+
+## rad1-2612270116d5a-021
+- Image rocov2-train-046177: Carmont MR et al. (2008), CC BY, via PubMed Central (PMC2438309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2438309>. Published caption: "Lateral radiograph of the knee demonstrating ossification in the peritendinous tissues."
+
+## rad1-2612270116d5a-025
+- Image rocov2-test-001887: Lee HJ et al. (2021), CC BY, via PubMed Central (PMC8615424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8615424>. Published caption: "Computerized tomography scan demonstrating humeral head flattening with large osteophytes and glenoid wear from center-to-posterior."
+
+## rad1-2612270116d5a-026
+- Image rocov2-train-033960: Broehm CJ et al. (2015), CC BY, via PubMed Central (PMC4700156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4700156>. Published caption: "Axial CT of the pelvis (February 2015) showed severe interval enlargement of the soft tissue mass (arrows) surrounding the right inferior ramus (soft tissue algorithm)."
+
+## rad1-2612270116d5a-036
+- Image rocov2-train-054781: McDonald LS et al. (2014), CC BY, via PubMed Central (PMC4022431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4022431>. Published caption: "Anterior Posterior view of the right arm taken in the emergency department demonstrating significant subcutaneous free air."
+
+## rad1-2612270116d5a-040
+- Image rocov2-test-000035: Cai D et al. (2022), CC BY, via PubMed Central (PMC9482422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482422>. Published caption: "Plain radiograph of the pelvis shows deformation of the left femoral head, narrowing of hip space, and osteophyte hyperplasia."
+
+## rad1-2612270116d5a-041
+- Image rocov2-test-002044: Elahi L et al. (2022), CC BY, via PubMed Central (PMC9376670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9376670>. Published caption: "MRI scan of the gluteal region (coronal view): accumulation of poorly defined fillers in different fat layers of both buttocks (white arrows)."
+
+## rad1-2612270116d5a-060
+- Image rocov2-train-034110: Saple DG et al. (2010), CC BY, via PubMed Central (PMC2941604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2941604>. Published caption: "Patient 3: Computerized tomography (CT) of the abdomen and pelvis. Contrast-enhanced axial CT image through the lower pelvis. Heterogeneously enhancing soft tissue mass destroying the sacrum. It displaces the urinary bladder anteriorly and also extends into th"
+
+## rad1-2612270116d5a-078
+- Image rocov2-train-000931: Gunay C et al. (2014), CC BY, via PubMed Central (PMC4122020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122020>. Published caption: "Radiography of the left shoulder revealed severe destructive changes with loss of bone and joint architecture, consistent with a Charcot joint."
+
+## rad1-2612270116d5a-091
+- Image rocov2-train-010251: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Residual red bone marrow.Coronal FS T2-WI shows multiple small island of residual red bone marrow of intermediate signal in the distal femur."

@@ -3109,3 +3109,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-079
 - Image rocov2-train-030092: Abid AF et al. (2010), CC BY, via PubMed Central (PMC2934583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934583>. Published caption: "IVU, shell injury of left upper ureter, contrast pass into drain tube"
+
+## rad1-2612270116d5a-029
+- Image rocov2-train-005983: Fatima Z et al. (2018), CC BY, via PubMed Central (PMC6101466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101466>. Published caption: "Contrast-enhanced computed tomography (CT) scan of the abdomen. Red arrows: Enlarged right adrenal gland with a hetrogenous hyperdense area. A similar hetrogenous lesion is present in lateral limb of left adrenal gland."
+
+## rad1-2612270116d5a-032
+- Image rocov2-test-002407: Rzepka E et al. (2022), CC BY, via PubMed Central (PMC9389316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389316>. Published caption: "Patient number 5: MRI of the abdomen, T2-weighted axial image – right adrenal lesion with mostly hyperintense signal with fluid-fluid level (thin arrow)."
+
+## rad1-2612270116d5a-037
+- Image rocov2-train-005347: Methe H et al. (2018), CC BY, via PubMed Central (PMC5799640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799640>. Published caption: "MRI father. Abdominal MRI of the patient's father revealed a nodule in the left adrenal gland (“*”)."
+
+## rad1-2612270116d5a-043
+- Image rocov2-train-054653: Raza M et al. (2013), CC BY, via PubMed Central (PMC3636075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3636075>. Published caption: "Severe renal injury with a midline shift, successfully managed non operatively, arrow showing injured kidney."
+
+## rad1-2612270116d5a-046
+- Image rocov2-train-028062: Sweigert SE et al. (2020), CC BY, via PubMed Central (PMC7478167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478167>. Published caption: "Coronal view of computed tomography of abdomen/pelvis revealing a large left renal mass with direct extension into the left gonadal vein."
+
+## rad1-2612270116d5a-050
+- Image rocov2-train-031668: Orouji Jokar T et al. (2021), CC BY, via PubMed Central (PMC8327252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8327252>. Published caption: "CT findings of lymphangiectasia: arrows pointing to perinephric lymphatic infiltration"
+
+## rad1-2612270116d5a-061
+- Image rocov2-train-053016: Zantour B et al. (2010), CC BY, via PubMed Central (PMC2934777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934777>. Published caption: "Tc-99m methylene diphosphonate scintigraphy: unilateral left renal aplasia."

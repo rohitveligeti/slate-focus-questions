@@ -1522,3 +1522,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011001a-076
 - Image rocov2-train-057330: Covali R (2017), CC BY, via PubMed Central (PMC5771253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771253>. Published caption: "Normal sized uterine cavity. Small isthmical synaechiaea on the left. The right fallopian tube is entirely visible, looks normal, but no contrast agent could pass beyond its end. Left hydrosalpinx . The contrast agent also opacified the periuterine veins, arou"
+
+## rad1-2612270116d5a-007
+- Image rocov2-train-057047: Katoh T et al. (2012), CC BY, via PubMed Central (PMC3527262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3527262>. Published caption: "T2-enhanced MR imaging demonstrates a solid mass measuring 14 cm in the great diameter in the pelvic cavity. The uterus is found to have a thickened endometrium (arrow) and endocervical glands (arrow head) (Case 3)."
+
+## rad1-2612270116d5a-022
+- Image rocov2-train-050320: Gupta A et al. (2018), CC BY, via PubMed Central (PMC6053254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6053254>. Published caption: "MRI image (Case 1)T2 weighted MRI image of the mass (sagittal view) showing prolapsed mass arising from the cervix and hanging outside vagina (white arrow)"
+
+## rad1-2612270116d5a-070
+- Image rocov2-valid-004363: Bentaleb D et al. (2022), CC BY, via PubMed Central (PMC8958459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958459>. Published caption: "Sagittal plane T1-weighted fat suppressed postcontrast pelvic MR section, showing a voluminous cervical polyp issuing from the cervix, with intense, homogenous contrast enhancement (white arrow)."
+
+## rad1-2612270116d5a-077
+- Image rocov2-train-013239: Aziz MU et al. (2015), CC BY, via PubMed Central (PMC4641280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641280>. Published caption: "HSG of secondary infertility patient showing bicornuate uterus."
+
+## rad1-2612270116d5a-087
+- Image rocov2-train-009926: Aksoy Ozcan U et al. (2012), CC BY, via PubMed Central (PMC3522375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522375>. Published caption: "A 24-week-old fetus with BPS on the right side. Homogeneous hyperintense lesion with regular contours with direct branching vessel from the thoracic aorta can be observed on axial HASTE image (arrow)."

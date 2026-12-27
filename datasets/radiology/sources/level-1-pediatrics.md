@@ -1162,3 +1162,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-049
 - Image rocov2-train-049602: Jackson R et al. (2021), CC BY, via PubMed Central (PMC8167625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167625>. Published caption: "High pressure distal loopogram demonstrating recto-bulbar fistula (white arrow) and expected position of neo-anus (paper clip)."
+
+## rad1-2612270116d5a-024
+- Image rocov2-valid-002805: Farlett R et al. (2022), CC BY, via PubMed Central (PMC9001874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001874>. Published caption: "X-ray of the right arm demonstrating absent radius"
+
+## rad1-2612270116d5a-069
+- Image rocov2-train-044775: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained before lung puncture. The chest radiograph obtained just before decompression shows diffuse pulmonary interstitial emphysema in the right lung and a mediastinal shift to the left."
