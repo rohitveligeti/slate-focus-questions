@@ -2842,3 +2842,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-052
 - Image rocov2-train-031202: Ebrahimi A et al. (2007), CC BY, via PubMed Central (PMC2045672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045672>. Published caption: "Plain x ray of the pelvis revealed marked lytic and sclerotic lesions involving the right hemipelvis."
+
+## rad1-2612270005409-002
+- Image rocov2-train-039741: Williams JL et al. (2020), CC BY, via PubMed Central (PMC7434258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434258>. Published caption: "Right humerus radiograph demonstrates an area of presumed soft-tissue mass causing bony destruction of the right proximal humerus (arrow) three months later."
+
+## rad1-2612270005409-019
+- Image rocov2-train-014335: Agarwal S et al. (2020), CC BY, via PubMed Central (PMC7781546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781546>. Published caption: "Lateral radiograph of the ankle and hindfoot demonstrates an exophytic sclerotic osseous lesion at neck of talus with punctate calcifications (black arrow)"
+
+## rad1-2612270005409-025
+- Image rocov2-valid-004023: Alsherbeeny MA et al. (2022), CC BY, via PubMed Central (PMC9362857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9362857>. Published caption: "Preoperative plain radiograph anterior-posterior (AP) view showed the site of malunion"
+
+## rad1-2612270005409-040
+- Image rocov2-train-037832: Pimentel A et al. (2021), CC BY, via PubMed Central (PMC8146279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8146279>. Published caption: "Bone scintigraphy: skeletal uptake of 99mTc-labelled diphosphonate in a patient with hyperparathyroidism. There is increased bone turnover shown by increased symmetric tracer uptake throughout the skeleton, including calvaria, mandible, humeral head, accentuat"

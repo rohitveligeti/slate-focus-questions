@@ -3757,3 +3757,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-072
 - Image rocov2-train-010357: Tahir H et al. (2015), CC BY, via PubMed Central (PMC4352732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352732>. Published caption: "Echocardiogram showing dilated LV and EF of 10%."
+
+## rad1-2612270005409-012
+- Image rocov2-train-023796: Dieng PA et al. (2015), CC BY, via PubMed Central (PMC4546949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546949>. Published caption: "Scan reconstruction showing the contrast filing the cervical AVM."
+
+## rad1-2612270005409-013
+- Image rocov2-train-001659: Pálinkás A et al. (2006), CC BY, via PubMed Central (PMC1382278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1382278>. Published caption: "Parasternal long axis two-dimensional echocardiographic view showing dilated coronary sinus. (LA = left atrium, LV = left ventricle, CS = coronary sinus)."
+
+## rad1-2612270005409-033
+- Image rocov2-train-052310: Tran D et al. (2020), CC BY, via PubMed Central (PMC7725415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725415>. Published caption: "Axial contrast-enhanced coronary CT at the level of the mitral annulus demonstrates hyperdense calcific deposits consistent with annular calcifications."
+
+## rad1-2612270005409-041
+- Image rocov2-train-008079: Sugawara Y et al. (2016), CC BY, via PubMed Central (PMC5069928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069928>. Published caption: "Transthoracic echocardiography showing a 33 × 30-mm mass in the left atrium (white arrow)"
+
+## rad1-2612270005409-054
+- Image rocov2-train-009512: van Schendel MP et al. (2012), CC BY, via PubMed Central (PMC3530762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530762>. Published caption: "Cross-sectional echocardiogram showing the protrusion of the echodense mass (arrows) into the right pulmonary artery, extending from obstructed left pulmonary artery (block arrows). MPA: main pulmonary artery. RPA: right pulmonary artery."
+
+## rad1-2612270005409-055
+- Image rocov2-train-025303: Washio Y et al. (2019), CC BY, via PubMed Central (PMC7470409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470409>. Published caption: "Echocardiogram performed on the first day in hospital. A movable mass (large white arrow, 23.7mm×14.9mm) can be seen on the anterior mitral leaflet (small white arrow), and this caused the valve annulus to adhere to the valve leaflet."
+
+## rad1-2612270005409-057
+- Image rocov2-train-057772: Bigdelian H et al. (2020), CC BY, via PubMed Central (PMC7688468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7688468>. Published caption: "Transthoracic echocardiogram showing a large 2.5 × 1.5 cm mass on tricuspid valve leaflet protruded to the right atrium and right ventricle."
+
+## rad1-2612270005409-063
+- Image rocov2-train-047560: Pinho E et al. (2013), CC BY, via PubMed Central (PMC5358187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358187>. Published caption: "1.9 cm ostium secundum type atrial septal defect in subcostal view."

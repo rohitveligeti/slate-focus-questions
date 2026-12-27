@@ -994,3 +994,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-002
 - Image rocov2-train-049835: Kalagi D et al. (2019), CC BY, via PubMed Central (PMC6675969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6675969>. Published caption: "MRI of pelvis with contrast showing a large encapsulated mass located at the presacral region from S1 to S3 measures 7.5 × 6.6 × 9.7 cm in transverse, AP, and long axis respectively."
+
+## rad1-2612270005409-046
+- Image rocov2-train-054142: Shah GS et al. (2010), CC BY, via PubMed Central (PMC2890619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890619>. Published caption: "Anteroposterior and lateral view of the dorsolumbar spine showing beaking of vertebrae."

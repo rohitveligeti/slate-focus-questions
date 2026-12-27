@@ -2431,3 +2431,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-073
 - Image rocov2-train-007778: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Cerebellar atrophy in a chronic phenytoin user. Coronal T2-weighted MRI sequence showing marked atrophy of the cerebellum, disproportionate to that observed in the rest of the brain parenchyma, in an 18-year-old patient who had been treated with phenytoin sinc"
+
+## rad1-2612270005409-005
+- Image rocov2-train-001370: Alves VPV et al. (2021), CC BY, via PubMed Central (PMC8475166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475166>. Published caption: "Case 1. Brain CT of an 80-year-old woman with COVID-19 showing an extensive acute ischemic stroke, affecting the right MCA territory (arrows)."
+
+## rad1-2612270005409-008
+- Image rocov2-train-011795: Singh T et al. (2018), CC BY, via PubMed Central (PMC6150751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6150751>. Published caption: "MRI brain axial T2 FLAIR sequence showing hyperintensities in bilateral basal ganglia.MRI: Magnetic resonance imaging; FLAIR: Fluid attenuated inversion recovery."
+
+## rad1-2612270005409-009
+- Image rocov2-valid-002224: Barthwal S et al. (2021), CC BY, via PubMed Central (PMC8631486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8631486>. Published caption: "Axial fluid-attenuated inversion recovery (FLAIR) image. Confluent hyperintensities involving the subcortical and deep white matter along bilateral frontoparietal regions (green arrows)."
+
+## rad1-2612270005409-022
+- Image rocov2-train-003796: Sherchan R et al. (2021), CC BY, via PubMed Central (PMC8214452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214452>. Published caption: "Magnetic resonance imaging brain: Sagittal T1 weighted image showing a flattened pituitary gland (red arrow) suggestive of partially empty sella appearance and cerebrospinal fluid in the sella (yellow asterisk)"
+
+## rad1-2612270005409-024
+- Image rocov2-valid-007530: Varghese M et al. (2022), CC BY, via PubMed Central (PMC9385574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9385574>. Published caption: "Oval shaped corpus callosum lesion with diffusion restriction, high T2 and FLAIR signal without enhancement or hemorrhagic component on SWI consistent with cytotoxic lesion of corpus callosum (Transient splenial lesion)."
+
+## rad1-2612270005409-035
+- Image rocov2-valid-009477: Chu S et al. (2022), CC BY, via PubMed Central (PMC9302454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302454>. Published caption: "CECT brain axial view (parenchymal window) showing large right frontotemporal extradural empyema (measuring 8.9 × 2.4 × 9.2 cm) causing mass effect and midline shift.CECT: contrast-enhanced computed tomography"
+
+## rad1-2612270005409-039
+- Image rocov2-train-018097: Al-Hameed M et al. (2020), CC BY, via PubMed Central (PMC7746315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746315>. Published caption: "Axial non-contrast CT of the head. Axial non-contrast CT of the head demonstrates a midline hypodense fat-attenuating lesion (red arrow) measuring up to 1.5 cm in axial diameter."
+
+## rad1-2612270005409-050
+- Image rocov2-train-013751: Aiyer R et al. (2017), CC BY, via PubMed Central (PMC5682054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682054>. Published caption: "Coronal reformatted postcontrast FSPGR sequence demonstrating filling defect within the left sigmoid sinus. Blue arrow is demonstrating a normal right vein. Red arrow is demonstrating clot within the left vein."
+
+## rad1-2612270005409-059
+- Image rocov2-train-053388: Handa R et al. (2014), CC BY, via PubMed Central (PMC4180373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180373>. Published caption: "MRI Brain T2W axial image showing empty sella and flattening of posterior aspect of globe."

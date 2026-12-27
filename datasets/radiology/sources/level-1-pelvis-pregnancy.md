@@ -649,3 +649,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-047
 - Image rocov2-train-035551: Jameel K et al. (2021), CC BY, via PubMed Central (PMC8118189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8118189>. Published caption: "Transabdominal ultrasound showing 6 mm single small gestational sac with yolk sac of five weeks located in anterior part of lower uterine segment at cesarean scar, myometrium between bladder wall and gestational sac absent, and empty uterine cavity shown by re"
+
+## rad1-2612270005409-026
+- Image rocov2-train-057329: Covali R (2017), CC BY, via PubMed Central (PMC5771253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771253>. Published caption: "Small uterine cavity. Slightly permissive right fallopian tube. Left hydrosalpinx."
+
+## rad1-2612270005409-044
+- Image rocov2-train-035164: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "Complete obliteration of the uterine cavity. Extrauterine intravasation of contrast into the pelvic vein and lymphatic system is seen."
+
+## rad1-2612270005409-062
+- Image rocov2-train-014558: Page R et al. (2014), CC BY, via PubMed Central (PMC4283398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283398>. Published caption: "Ultrasound image demonstrating intra-abdominal loops of bowel dilatation in fetal gastroschisis at 33 weeks of gestation."

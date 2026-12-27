@@ -1786,3 +1786,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-061
 - Image rocov2-train-037352: Mufeed A et al. (2014), CC BY, via PubMed Central (PMC4339576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4339576>. Published caption: "Radiograph showing presence of multiple radiopaque masses and retained permanent incisor"
+
+## rad1-2612270005409-014
+- Image rocov2-test-005146: Abesi F et al. (2022), CC BY, via PubMed Central (PMC9272968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9272968>. Published caption: "Coronal view of CBCT showing complete opacification of right maxillary sinus with calcified particles (red arrows). Notice Invasion to lateral wall of middle turbinate and the right OMC was blocked. Also, there was noticeable of palatal bone erosion (blue arro"
+
+## rad1-2612270005409-042
+- Image rocov2-train-039077: Tomita N et al. (2021), CC BY, via PubMed Central (PMC8286959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286959>. Published caption: "Dental abnormalities (unerupted teeth)"
+
+## rad1-2612270005409-047
+- Image rocov2-train-042502: Kjær I (2012), CC BY, via PubMed Central (PMC3467949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3467949>. Published caption: "Panoramic radiograph of the dentition in a girl with SMMCI, aged 12 years 1 month, shown in Figure 6. Note the maxillary central incisor, the narrow nasal cavity, and the close-set eyes. Apart from the maxillary front the dentition looks normal. Deviations all"
+
+## rad1-2612270005409-064
+- Image rocov2-train-033574: Bamgbose BO et al. (2014), CC BY, via PubMed Central (PMC3920671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3920671>. Published caption: "Multiple, well-defined calcifications in the right tonsil (circle) in a 54-year-old male."

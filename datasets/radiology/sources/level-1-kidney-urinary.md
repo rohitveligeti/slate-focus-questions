@@ -1921,3 +1921,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262340ee7-026
 - Image rocov2-train-007284: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "A huge anterior urethral diverticulum arising from the bulbar urethra in a 10-year-old male child. The boy had a history of a swelling at the penoscrotal region during micturition. An oblique VCUG image reveals a large ventral diverticulum (*) with a narrow ne"
+
+## rad1-2612270005409-032
+- Image rocov2-valid-008121: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Axial contrast CT scan showing extravasation of the contrast at the left renal pelvis one week post traumatic injury (red arrow)"
