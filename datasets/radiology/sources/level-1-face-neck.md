@@ -3058,3 +3058,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-087
 - Image rocov2-train-057448: Pellegrino G et al. (2020), CC BY, via PubMed Central (PMC7711829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7711829>. Published caption: "The panoramic radiograph showing the two regions affected by MRONJ."
+
+## rad1-2612270034181-009
+- Image rocov2-train-033394: Vasudevan V et al. (2011), CC BY, via PubMed Central (PMC5034092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034092>. Published caption: "Occlusal radiograph showing a multilocular radiolucent lesion with tennis racket pattern"
+
+## rad1-2612270034181-018
+- Image rocov2-train-017241: Bubshait RF et al. (2021), CC BY, via PubMed Central (PMC7984942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984942>. Published caption: "Coronal CT sinuses showing a right cribriform plate of ethmoid defect with soft tissue mass through defect.CT: computed tomography."
+
+## rad1-2612270034181-030
+- Image rocov2-test-004179: de Sio C et al. (2022), CC BY, via PubMed Central (PMC8964876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8964876>. Published caption: "The image, obtained using a multifrequency linear probe (7–13 MHz), shows the presence of echogenic material in the left jugular vein"
+
+## rad1-2612270034181-041
+- Image rocov2-train-023465: Alkrekshi A et al. (2021), CC BY, via PubMed Central (PMC7813096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813096>. Published caption: "Endotracheal tube traversing the esophagus (yellow arrow). Trachea (red arrow)"
+
+## rad1-2612270034181-042
+- Image rocov2-train-000056: Nair NP et al. (2020), CC BY, via PubMed Central (PMC7676948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676948>. Published caption: "Radiological image (axial cuts)Axial cut, soft tissue window contrast computed tomography of the neck showing a heterogeneously enhancing lesion of both sides of the supraglottis extending to the right pyriform sinus (lower arrow) invading the thyroid cartilag"
+
+## rad1-2612270034181-049
+- Image rocov2-test-005679: Kijak K et al. (2022), CC BY, via PubMed Central (PMC9603137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9603137>. Published caption: "Mucosal thickening in ethmoid cells and at the bottom of the sphenoid sinus—CBCT scan—sagittal view."
+
+## rad1-2612270034181-052
+- Image rocov2-valid-003741: Nikolopoulos E et al. (2021), CC BY, via PubMed Central (PMC8027543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8027543>. Published caption: "Three-dimensional CT angiography revealing blood supply of the mass. The arrow indicates the position of the mass in the right supraclavicular fossa. CT: computed tomography"
+
+## rad1-2612270034181-074
+- Image rocov2-test-000876: Gajdzis M et al. (2022), CC BY, via PubMed Central (PMC8911070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8911070>. Published caption: "Ultrasound B scan with numerous hyperechoic densities in vitreous chamber. The blue arrow marks a detached retina. Hyperechoic masses are visible under the retina."
+
+## rad1-2612270034181-079
+- Image rocov2-test-009876: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a predominantly solid nodule with smooth margins that is less echogenic than the rest of the thyroid parenchyma. The nodule pictured was solid (2 points), hypoechoic (2 points), and wider-than-tall (0 points), with well-defined margins (0 points) and "

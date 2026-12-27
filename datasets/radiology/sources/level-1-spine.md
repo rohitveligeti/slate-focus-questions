@@ -1366,3 +1366,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-068
 - Image rocov2-valid-005526: Fernandes J et al. (2022), CC BY, via PubMed Central (PMC8816955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8816955>. Published caption: "Sagittal, T2-weighted MRI of the cervical spine. Red arrow indicating a hyperintense lesion along the central grey matter extending from lower medulla-T1"
+
+## rad1-2612270034181-021
+- Image rocov2-train-010432: Skórka A et al. (2015), CC BY, via PubMed Central (PMC4557221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4557221>. Published caption: "MRI of the spine. Sagittal contrast enhanced T1- weighted image shows a well-circumscribed, ovoid, strong enhancing intradural extramedullary mass at the L3-L4/5 level"
+
+## rad1-2612270034181-027
+- Image rocov2-train-036071: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Sagittal fused PET-CT scan of his cervical spine showing a small focus of intense tracer uptake in the spinal canal at C2-C3 level in his neck."

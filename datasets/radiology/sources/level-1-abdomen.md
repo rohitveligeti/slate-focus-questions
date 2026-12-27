@@ -7849,3 +7849,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-090
 - Image rocov2-train-036206: Curcio G et al. (2010), CC BY, via PubMed Central (PMC2964605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964605>. Published caption: "Dilation of the common bile duct, with an angle in the medial tract (arrow)."
+
+## rad1-2612270034181-002
+- Image rocov2-train-041164: Yamamoto Y et al. (2017), CC BY, via PubMed Central (PMC5574302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574302>. Published caption: "Emergent CT shows massive free air when the patient complained of severe abdominal pain."
+
+## rad1-2612270034181-004
+- Image rocov2-train-042358: Rowe K et al. (2017), CC BY, via PubMed Central (PMC5493458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493458>. Published caption: "Contrast Enhanced Tomography of the AbdomenContrast enhanced computed tomography of the abdomen performed on the day of presentation demonstrates focal areas of hypoattenuation within the right hepatic lobe (arrows) with subtle adjacent hypoattenuation predomi"
+
+## rad1-2612270034181-013
+- Image rocov2-train-020536: Efeovbokhan N et al. (2011), CC BY, via PubMed Central (PMC3148994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3148994>. Published caption: "Computed tomography of the abdomen showing homogeneous parenchymal enhancement with an almost "feathery" border and "sausage" appearance of the pancreas."
+
+## rad1-2612270034181-015
+- Image rocov2-train-025710: Mavroeidis VK et al. (2013), CC BY, via PubMed Central (PMC3707284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707284>. Published caption: "Contrast and air inside the gallbladder (arrow)."
+
+## rad1-2612270034181-017
+- Image rocov2-train-038709: McKelvie MA et al. (2017), CC BY, via PubMed Central (PMC5610848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610848>. Published caption: "Abdominal plain film radiography demonstrating multiple dilated small bowel loops."
+
+## rad1-2612270034181-024
+- Image rocov2-train-033882: Nishikawa S et al. (2021), CC BY, via PubMed Central (PMC7826322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826322>. Published caption: "Computed tomography. Arrow indicates incarceration of a small in the neck of the gallbladder"
+
+## rad1-2612270034181-026
+- Image rocov2-train-031776: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "A giant recanalised paraumbilical vein draining via a large tuft of periumbilical varices (interrupted arrow) into the ipsilateral internal thoracic vein (solid arrow) as well as contralateral superficial epigastric vein (white arrowhead)"
+
+## rad1-2612270034181-028
+- Image rocov2-test-008175: Shawl SH et al. (2022), CC BY, via PubMed Central (PMC8918301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918301>. Published caption: "Abdomen CT demonstrating diffuse enlargement of pancreas with ill-defined borders (arrows)"
+
+## rad1-2612270034181-029
+- Image rocov2-train-000524: Zhi-Yu H et al. (2017), CC BY, via PubMed Central (PMC5255547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5255547>. Published caption: "Lesion (white arrow) pushing the left bile duct (black arrow) as shown with enhanced CT."
+
+## rad1-2612270034181-034
+- Image rocov2-test-001654: Santos SF et al. (2022), CC BY, via PubMed Central (PMC9254708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254708>. Published caption: "PMP. Axial CT scan shows the characteristic findings associated with PMP. Note the ascites (stars) and the typical scalloping of the surface of the liver, which was most pronounced in segment VIII (arrow)."
+
+## rad1-2612270034181-040
+- Image rocov2-train-043217: Wexler BB et al. (2017), CC BY, via PubMed Central (PMC5647163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5647163>. Published caption: "Image showing the computed tomography (CT) of the abdomen.Axial computed tomography (CT) image demonstrating collections of gas near the anterior gall bladder wall (white arrow)."
+
+## rad1-2612270034181-044
+- Image rocov2-train-055554: Rahbour G et al. (2010), CC BY, via PubMed Central (PMC2915954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2915954>. Published caption: "Water Soluble Contrast Enema (Gastrograffin). No therapeutic benefit was achieved. An obstructive lesion in the proximal descending colon is identified. No contrast passed beyond this."
+
+## rad1-2612270034181-050
+- Image rocov2-train-045860: Raoufi M et al. (2016), CC BY, via PubMed Central (PMC4894734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4894734>. Published caption: "CT abdomen in axial section without contrast injection, shows situs inversus totalis with liver in the left side and spleen in the right side"
+
+## rad1-2612270034181-051
+- Image rocov2-train-057678: Dhruv S et al. (2021), CC BY, via PubMed Central (PMC8253963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253963>. Published caption: "Coronal section of CT abdomen with IV contrast showing 1.5 cm hyperdense, circular jejunal lesion with regular borders in the left upper quadrant."
+
+## rad1-2612270034181-053
+- Image rocov2-train-014231: Howley I et al. (2010), CC BY, via PubMed Central (PMC2966580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966580>. Published caption: "CT of the abdomen prior to drain removal demonstrating both healing of the liver laceration and resolution of the intra-hepatic infection; however, pneumobilia persists"
+
+## rad1-2612270034181-055
+- Image rocov2-test-000174: Alghanmi HA et al. (2022), CC BY, via PubMed Central (PMC9506513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506513>. Published caption: "Sagittal view of the retroperitoneal mass"
+
+## rad1-2612270034181-056
+- Image rocov2-train-055806: Dotlacil V et al. (2020), CC BY, via PubMed Central (PMC7577785) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7577785>. Published caption: "The location of MFBs on an abdominal X-ray native abdominal image. MFBs, magnetic foreign bodies."
+
+## rad1-2612270034181-058
+- Image rocov2-test-008050: Alghanmi HA (2022), CC BY, via PubMed Central (PMC8956504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956504>. Published caption: "Dilated large bowel loops and multiple air-fluid."
+
+## rad1-2612270034181-059
+- Image rocov2-valid-002985: Sugita H et al. (2022), CC BY, via PubMed Central (PMC8828790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828790>. Published caption: "ERCP revealed irregular stricture of the distal CBD (arrow); brush cytology was performed at the same time."
+
+## rad1-2612270034181-062
+- Image rocov2-train-054029: Osumi H et al. (2013), CC BY, via PubMed Central (PMC3866299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866299>. Published caption: "Response of liver metastases to CPT-11-cetuximab. After 13 courses of chemotherapy with irinotecan and cetuximab (CPT-11 + C-mab), blood levels of CEA and CA19-9 dropped to 14.3 ng/mL and 16.8 U/mL, respectively, and liver metastases showed reduction, indicati"
+
+## rad1-2612270034181-070
+- Image rocov2-train-056782: Pastides P et al. (2010), CC BY, via PubMed Central (PMC3014833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3014833>. Published caption: "Abdominal ultrasound showing a dilated common bile duct (11 mm)."
+
+## rad1-2612270034181-071
+- Image rocov2-valid-003844: Passantino G et al. (2022), CC BY, via PubMed Central (PMC9559699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559699>. Published caption: "Abdominal ultrasound. Right middle abdomen window: presence of abundant amount of free hypoechoic fluid, and thickening of the parietal peritoneum where rounded formations adhere to clusters."
+
+## rad1-2612270034181-075
+- Image rocov2-train-007735: Shrestha BM et al. (2021), CC BY, via PubMed Central (PMC8219755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219755>. Published caption: "CECT abdomen (axial section) showing telescoping of the ileal segment into ascending colon with target sign (arrow)."
+
+## rad1-2612270034181-076
+- Image rocov2-train-048251: Lahlimi FE et al. (2020), CC BY, via PubMed Central (PMC7725567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725567>. Published caption: "Abdominal CT: solution of continuity of the colonic wall with collection of neighbors (arrow)."
+
+## rad1-2612270034181-081
+- Image rocov2-train-049496: Sistla SC et al. (2008), CC BY, via PubMed Central (PMC2613897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2613897>. Published caption: "Fistulogram demonstrating communication with the bowel."

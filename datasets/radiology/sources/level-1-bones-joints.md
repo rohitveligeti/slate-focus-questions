@@ -3652,3 +3652,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-088
 - Image rocov2-train-011893: Zandieh S et al. (2008), CC BY, via PubMed Central (PMC2518131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518131>. Published caption: "3D coronal CT of the ankle and hid foot showed significant talocalcaneal coalition."
+
+## rad1-2612270034181-001
+- Image rocov2-test-006816: Honnicke MB et al. (2022), CC BY, via PubMed Central (PMC8986924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8986924>. Published caption: "Anterior–posterior radiograph of the left shoulder showing a densely osteoblastic mass encasing the humersu, a cleavage plane and a focal lucency lateral"
+
+## rad1-2612270034181-016
+- Image rocov2-train-049646: Chand G et al. (2008), CC BY, via PubMed Central (PMC2771984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771984>. Published caption: "T2 weighted image at the same level shows of multiple nerve bundles (arrow) in the background of hyperintense signal which shows signal similar to subcutaneous fat suggesting fatty tissue. Flexor retinaculum is stretched above the lesion"
+
+## rad1-2612270034181-020
+- Image rocov2-train-057464: Guveli TK et al. (2010), CC BY, via PubMed Central (PMC2934596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934596>. Published caption: "The anteroposterior pelvis graphy, determined multilobular dense nodular components in the periarticular soft tissue around the pelvis joint"
+
+## rad1-2612270034181-035
+- Image rocov2-train-045237: Finnan RP et al. (2008), CC BY, via PubMed Central (PMC2576047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576047>. Published caption: "Presenting representative axial pelvic CT cut showing complete right sacroiliac joint disruption."
+
+## rad1-2612270034181-060
+- Image rocov2-valid-001681: Valandhan Vedha G et al. (2022), CC BY, via PubMed Central (PMC8844372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844372>. Published caption: "MRI of right ankle joint (coronal section) showing ankle valgus deformity."
+
+## rad1-2612270034181-065
+- Image rocov2-train-009659: Schimmenti A et al. (2018), CC BY, via PubMed Central (PMC6112089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6112089>. Published caption: "MRI of the the right knee and femur showing that the bone tissue is heavily disrupted with several infectious lytic foci in the diaphyseal and metaphyseal portion, swelling of the cancellous bone, and periosteal reaction. A cutaneous fistula draining from a fl"
+
+## rad1-2612270034181-085
+- Image rocov2-train-024815: Nozaka K et al. (2014), CC BY, via PubMed Central (PMC4109381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4109381>. Published caption: "Admission radiograph showing beaking and cortical thickening (arrow) in the left femur."

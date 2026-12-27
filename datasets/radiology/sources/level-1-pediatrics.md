@@ -934,3 +934,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-030
 - Image rocov2-train-012941: Al-Haggar M et al. (2013), CC BY, via PubMed Central (PMC3566490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3566490>. Published caption: "X-ray for the baby's feet showing rudimentary proximal phalanges, hallux valgus deformities with hallux valgus angle (HVA); angle (1) 65° and intermetatarsal angle (IMA); angle (2) 20°."
+
+## rad1-2612270034181-033
+- Image rocov2-valid-005600: Twayana AR et al. (2022), CC BY, via PubMed Central (PMC9446493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9446493>. Published caption: "X-ray image of the child with congenital upper limb deficiency."

@@ -2539,3 +2539,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-077
 - Image rocov2-train-022109: Patel NH et al. (2017), CC BY, via PubMed Central (PMC5451772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451772>. Published caption: "Coronal image of delayed phase demonstrating exophytic renal lesion within the right lower pole of the kidney."
+
+## rad1-2612270034181-006
+- Image rocov2-valid-002189: Schmeusser BN et al. (2022), CC BY, via PubMed Central (PMC9382288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9382288>. Published caption: "CT-Abdomen with IV contrast. Coronal view demonstrating large, 7.5x8.3x10.0cm heterogeneous solid mass in solitary left kidney. Stent in place (white arrow), indicating compressed and arched ureter superior to the mass."
+
+## rad1-2612270034181-022
+- Image rocov2-train-009482: Kural AR et al. (2006), CC BY, via PubMed Central (PMC1513593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1513593>. Published caption: "Computerized tomography shows a heterogeneous mass originating from the lower pole of the left kidney and infiltrating to the psoas muscle."
+
+## rad1-2612270034181-032
+- Image rocov2-train-052758: Berrondo C et al. (2011), CC BY, via PubMed Central (PMC3198716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3198716>. Published caption: "Ultrasound image of the left testicle. Arrow annotates abnormal mass lesion within testicular parenchyma."
+
+## rad1-2612270034181-043
+- Image rocov2-train-042050: Uçar M et al. (2018), CC BY, via PubMed Central (PMC6225073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6225073>. Published caption: "İntravenous pyelogram showing filling defects (arrow) in right proximal ureter corresponding to fibroepithelial polyps. Distal ureter is not still observed at fifth hour after administration of contrast material."
+
+## rad1-2612270034181-045
+- Image rocov2-train-021246: Mohamed AO et al. (2021), CC BY, via PubMed Central (PMC8096564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096564>. Published caption: "Dilated posterior urethra and a trabeculated urinary bladder."
+
+## rad1-2612270034181-063
+- Image rocov2-train-016138: Medeiros LR et al. (2011), CC BY, via PubMed Central (PMC3101792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101792>. Published caption: "Urogram revealed absence of the left kidney."
+
+## rad1-2612270034181-064
+- Image rocov2-train-048599: Ahsaini M et al. (2013), CC BY, via PubMed Central (PMC3909696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909696>. Published caption: "Pelvic computed tomography (CT) shows a hydroaeric level and a pneumo bladder with air bubbles at the level of the vesical wall"
+
+## rad1-2612270034181-086
+- Image rocov2-train-037369: Einama T et al. (2009), CC BY, via PubMed Central (PMC2858885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2858885>. Published caption: "Preoperative abdominal enhanced computed tomography (a large solid mass can be noted in the left kidney; the abdominal lymph nodes were not swollen)"

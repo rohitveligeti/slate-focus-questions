@@ -4918,3 +4918,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-078
 - Image rocov2-train-034233: Bakoyiannis C et al. (2012), CC BY, via PubMed Central (PMC3530795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530795>. Published caption: "Computed tomography angiogram (axial view) revealing the double-barrel sign of the dissected superior mesenteric artery."
+
+## rad1-2612270034181-011
+- Image rocov2-valid-009946: Mamatov JM et al. (2021), CC BY, via PubMed Central (PMC8752401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752401>. Published caption: "A CT image in the axial plane demonstrates multi-chamber cardiac enlargement. The PLSVC (not imaged) connects to a dilated coronary sinus which drains into the right atrium.PLSVC: persistent left superior vena cava, CS: coronary sinus, RA: right atrium."
+
+## rad1-2612270034181-012
+- Image rocov2-train-001310: Zaalouk TM et al. (2021), CC BY, via PubMed Central (PMC8142407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142407>. Published caption: "Parasternal short‐axis view showing dilated right ventricle (RV) with interventricular septum (IVS) shifted toward small left ventricle (LV)"
+
+## rad1-2612270034181-067
+- Image rocov2-train-048922: Nasr GH et al. (2021), CC BY, via PubMed Central (PMC8061883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8061883>. Published caption: "Coronal view of Aortic CTA revealing contrast leakage in the pericardium (yellow arrow) consistent with LVFWR"
+
+## rad1-2612270034181-072
+- Image rocov2-train-022455: Giuliana B et al. (2010), CC BY, via PubMed Central (PMC2828432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2828432>. Published caption: "Transthoracic echocardiogram showing a mitral vegetation of 15 × 13 mm on the anterior cusp."
+
+## rad1-2612270034181-073
+- Image rocov2-valid-004696: Norton L et al. (2021), CC BY, via PubMed Central (PMC8714121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714121>. Published caption: "Moderate coronary artery calcium score–calcified plaques in both left anterior descending and intermediate left coronary artery branches (arrows)."
+
+## rad1-2612270034181-083
+- Image rocov2-train-009325: Leye M et al. (2013), CC BY, via PubMed Central (PMC3878254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3878254>. Published caption: "Bidimensionnal multiplane transoesophageal echocardiography: apical 4-chamber view incidence 0° showing mass in the pericarial mass around the right auriculo-ventricular junction."

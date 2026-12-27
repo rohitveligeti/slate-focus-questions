@@ -3259,3 +3259,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-085
 - Image rocov2-train-045331: Imam SF et al. (2017), CC BY, via PubMed Central (PMC5690469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690469>. Published caption: "Axial view on contrast CT scan showing superior sagittal sinus blockage CT: computed tomography"
+
+## rad1-2612270034181-003
+- Image rocov2-train-008121: Parekh R et al. (2014), CC BY, via PubMed Central (PMC4248556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4248556>. Published caption: "Magnetic resonance imaging of the brain showing ring enhancing lesion in the left cerebellum with mass effect on the fourth ventricle, on initial presentation."
+
+## rad1-2612270034181-007
+- Image rocov2-train-049130: Kishore K et al. (2010), CC BY, via PubMed Central (PMC2884456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884456>. Published caption: "X-ray AP view showing nail in situ"
+
+## rad1-2612270034181-008
+- Image rocov2-train-011854: Watanabe T et al. (2010), CC BY, via PubMed Central (PMC2997228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2997228>. Published caption: "CT scan with contrast medium of the head showing a homogeneously enhanced lesion in the clivus and petrous bone with extensive osteolytic reaction"
+
+## rad1-2612270034181-038
+- Image rocov2-train-004837: Khan N et al. (2020), CC BY, via PubMed Central (PMC7478582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478582>. Published caption: "Contrast enhancement seen in cortical sulci of both parieto-occipital lobes."
+
+## rad1-2612270034181-046
+- Image rocov2-train-047368: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CT head without contrast. Arrow=Pellet in right facial soft tissues"

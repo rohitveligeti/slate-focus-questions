@@ -1069,3 +1069,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270028b94-075
 - Image rocov2-train-016565: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3914485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914485>. Published caption: "A 24 years old woman with history of three curettages. HSG detected a small filling defect with totally sharp contour and typical synechiae. The adhesion involves less than ¼ of uterine cavity."
+
+## rad1-2612270034181-031
+- Image rocov2-valid-006780: Chauhan S et al. (2022), CC BY, via PubMed Central (PMC9546745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9546745>. Published caption: "CECT abdomen showing bilateral ovarian masses. No ascites/omental caking detected. Arrows show bilateral ovarian mass."
+
+## rad1-2612270034181-069
+- Image rocov2-test-000011: Gyliene A et al. (2022), CC BY, via PubMed Central (PMC9210988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210988>. Published caption: "Transverse US image of the left ovary demonstrates the “string of pearls” sign."
