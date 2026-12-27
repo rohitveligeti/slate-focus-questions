@@ -9376,3 +9376,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-097
 - Image rocov2-test-005420: Avva K et al. (2022), CC BY, via PubMed Central (PMC9199964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199964>. Published caption: "A computed tomography scan of the abdomen and pelvis. The peri-aortic and retroperitoneal lymph nodes are circled."
+
+## rad1-26122700552ed-008
+- Image rocov2-test-008682: Farooq A et al. (2022), CC BY, via PubMed Central (PMC9250646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250646>. Published caption: "Axial CT image showing dominant lesion (arrow) in the right upper abdominal wall."
+
+## rad1-26122700552ed-012
+- Image rocov2-test-002447: Deslarzes P et al. (2022), CC BY, via PubMed Central (PMC9152181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9152181>. Published caption: "CT-scan of the abdomen. Axial CT scan of the abdomen reveals a large abdominal mass measuring 10 × 8 × 10 cm without lymphadenopathy."
+
+## rad1-26122700552ed-015
+- Image rocov2-train-001938: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "H, CECT of the abdomen shows a subcutaneous nodule (blue arrow), right intrarenal metastasis (green arrow) and left perirenal metastasis (yellow arrow)."
+
+## rad1-26122700552ed-022
+- Image rocov2-train-023849: Yacoub H et al. (2020), CC BY, via PubMed Central (PMC7752610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752610>. Published caption: "Portal phase: hypovascular nodular lesions involving the left liver measuring 86 × 53 mm with irregular shaggy margins (asterisk)"
+
+## rad1-26122700552ed-026
+- Image rocov2-train-019902: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced CT image shows multiple low-attenuation splenic nodules. Note multiple enlarged LN (small arrows) and hepatic lesions (long arrows)."
+
+## rad1-26122700552ed-032
+- Image rocov2-train-021111: Maccallum C et al. (2015), CC BY, via PubMed Central (PMC4667055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4667055>. Published caption: "CT abdomen and pelvis, coronal view. Torsion of lipomatous appendage of falciform ligament circled."
+
+## rad1-26122700552ed-033
+- Image rocov2-test-005772: Deniz MA et al. (2022), CC BY, via PubMed Central (PMC9234383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234383>. Published caption: "12-year-old male patient: two magnets (arrow) at duodenum level"
+
+## rad1-26122700552ed-034
+- Image rocov2-train-033527: Li J et al. (2021), CC BY, via PubMed Central (PMC8183787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183787>. Published caption: "Computed tomography scan showing enlargement of the pancreatic head, as well as infiltraion of peripancreatic fat."
+
+## rad1-26122700552ed-047
+- Image rocov2-train-042673: Chikkappa MG et al. (2009), CC BY, via PubMed Central (PMC2769424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769424>. Published caption: "CT showing gastric dilatation."
+
+## rad1-26122700552ed-054
+- Image rocov2-train-029440: Diaconu C et al. (2010), CC BY, via PubMed Central (PMC3019029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3019029>. Published caption: "Abdominal computed tomography scan with contrast during the arterial phase. Multiple low– density masses in the liver;ill defined, low–density mass, in the pancreas."
+
+## rad1-26122700552ed-057
+- Image rocov2-train-034560: Rogers E et al. (2019), CC BY, via PubMed Central (PMC6716748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6716748>. Published caption: "Computed tomography (CT) scan showing diverticula (yellow arrow) in the descending colon with fat stranding"
+
+## rad1-26122700552ed-063
+- Image rocov2-test-005561: Bin Gheshayan S et al. (2021), CC BY, via PubMed Central (PMC8778648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8778648>. Published caption: "CT image (sagittal view) showing the retroperitoneal mass displacing the inferior vena cava."
+
+## rad1-26122700552ed-064
+- Image rocov2-valid-001933: Piltcher-da-Silva R et al. (2022), CC BY, via PubMed Central (PMC9491867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491867>. Published caption: "Portal phase coronal section image on CT showing excluded stomach distention with parietal thickening of the pylorus and antrum (arrow)."
+
+## rad1-26122700552ed-067
+- Image rocov2-test-005788: Bukhari N et al. (2021), CC BY, via PubMed Central (PMC8589452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589452>. Published caption: "CT abdomen shows pancreatic mass prior to starting second-line GNP chemotherapy (Case 3)Arrows indicate the pancreatic mass"
+
+## rad1-26122700552ed-075
+- Image rocov2-test-000890: Newman K et al. (2021), CC BY, via PubMed Central (PMC8794581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794581>. Published caption: "CT abdomen and pelvis showing mucosal thickening and hyperenhancement with slight vascular engorgement in the cecum and ascending colon"
+
+## rad1-26122700552ed-076
+- Image rocov2-valid-000300: Yum J et al. (2021), CC BY, via PubMed Central (PMC8610489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610489>. Published caption: "Ultrasound image from Case 2 showing enhanced peritoneal stripe sign in the right upper quadrant, indicative of free intraperitoneal air (arrow)."
+
+## rad1-26122700552ed-092
+- Image rocov2-train-024736: Medgyesy K et al. (2020), CC BY, via PubMed Central (PMC7813529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813529>. Published caption: "Follow-up CT of the abdomen and pelvis with contrast. Computed tomography (CT) with curvilinear foci of air in the wall of the large bowel at the splenic flexure without bowel wall thickening."
+
+## rad1-26122700552ed-093
+- Image rocov2-train-034626: Sulieman I et al. (2019), CC BY, via PubMed Central (PMC6487366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6487366>. Published caption: "Patient 2: Preoperative contrast-enhanced CT shows new metastasis of the right lobe of the liver (Black arrow). The RFA treated old lesion is marked with a white arrow."
+
+## rad1-26122700552ed-095
+- Image rocov2-valid-008981: Farooq A et al. (2022), CC BY, via PubMed Central (PMC9225582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9225582>. Published caption: "Sagittal view of a contrast-enhanced computed tomography scan of the abdomen showing stomach distension and a thickened, narrow segment of the third portion of the duodenum with surrounding enlarged lymph nodes."
+
+## rad1-26122700552ed-096
+- Image rocov2-valid-006133: Cheema A et al. (2022), CC BY, via PubMed Central (PMC9278484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9278484>. Published caption: "Computed tomography of the abdomen showing an enlarged retroperitoneal lymph node."
+
+## rad1-26122700552ed-097
+- Image rocov2-train-044977: Shinoda M et al. (2013), CC BY, via PubMed Central (PMC3654885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3654885>. Published caption: "Postoperative contrast-enhanced computed tomography findings. Six months after surgery, a computed tomography examination revealed multiple swollen lymph nodes around the abdominal aorta. One of the para-aortic lymph nodes located at the left side of the cauda"

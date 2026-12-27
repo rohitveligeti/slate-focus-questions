@@ -4171,3 +4171,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-098
 - Image rocov2-test-004072: Kougioumtzis IE et al. (2021), CC BY, via PubMed Central (PMC8742247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742247>. Published caption: "Axial view of the left wrist (MRI; T1W image). The mass shows an increased and heterogenous signal density.MRI: magnetic resonance imaging; T1W: T1-weighted"
+
+## rad1-26122700552ed-003
+- Image rocov2-train-023951: Pakos EE et al. (2009), CC BY, via PubMed Central (PMC2729313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2729313>. Published caption: "Radiograph showing an osteolytic lesion to the distal third of the tibia with cortical destruction."
+
+## rad1-26122700552ed-005
+- Image rocov2-test-006808: AlYami AH et al. (2022), CC BY, via PubMed Central (PMC9341479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9341479>. Published caption: "Anteroposterior radiograph showing a large aggressive expansile lytic lesion of the left proximal tibia. Another lesion was noted on the distal left tibia."
+
+## rad1-26122700552ed-016
+- Image rocov2-test-000719: Soltanolkotabi M et al. (2022), CC BY, via PubMed Central (PMC9139293) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139293>. Published caption: "Prior history of subtalar arthroereisis placement. Mortise radiograph of the ankle demonstrates increased lucency surrounding the hardware concerning for loosening (white arrows)."
+
+## rad1-26122700552ed-023
+- Image rocov2-train-001859: Manzo C et al. (2021), CC BY, via PubMed Central (PMC8293207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293207>. Published caption: "Proximal interphalangeal joint, third finger, right hand. Iuxta-articular erosions (see arrows)."
+
+## rad1-26122700552ed-037
+- Image rocov2-train-037658: Yeoh J et al. (2008), CC BY, via PubMed Central (PMC2584082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584082>. Published caption: "Dorsoplantar weight-bearing film of the right foot. The radiograph shows a 3 mm lateral displacement of the 2nd metatarsal and a mild 2 mm lateral displacement of the first metatarsal consistent with a homolateral (Type B2) Lisfranc injury."
+
+## rad1-26122700552ed-043
+- Image rocov2-test-006910: Sharifinejad N et al. (2021), CC BY, via PubMed Central (PMC8647063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8647063>. Published caption: "The X-ray of the patient shows signs of periosteal reaction in the diaphysis (red arrow) and a lucent area with sclerotic borders in the metaphysis of right femur (yellow arrow)"
+
+## rad1-26122700552ed-060
+- Image rocov2-train-015550: Kelly JP et al. (2021), CC BY, via PubMed Central (PMC8110198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110198>. Published caption: "Posteroanterior plain radiograph of the left hand demonstrating amputation through the ring finger middle phalanx."
+
+## rad1-26122700552ed-068
+- Image rocov2-train-056049: Sterian A et al. (2015), CC BY, via PubMed Central (PMC4656972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656972>. Published caption: "Kirschner wire migrating through distal cortical wall in a femur. Secondary bowing of the bone marginal to the distal end of the wire"
+
+## rad1-26122700552ed-081
+- Image rocov2-test-006256: Amano S et al. (2022), CC BY, via PubMed Central (PMC8955945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8955945>. Published caption: "Magnetic resonance imaging of the lower leg revealed inflammation of the muscle in short T1 inversion recovery."
+
+## rad1-26122700552ed-099
+- Image rocov2-train-038218: Smiyan S et al. (2020), CC BY, via PubMed Central (PMC7416511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416511>. Published caption: "Transverse plane computed tomography image showing signs of destruction of the left sternoclavicular joint (arrow)"

@@ -2926,3 +2926,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-089
 - Image rocov2-train-047395: Al Sbihi AF et al. (2020), CC BY, via PubMed Central (PMC7847224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847224>. Published caption: "CT of abdomen-pelvis showed thickened bladder wall and polypoid projections into the bladder’s lumen"
+
+## rad1-26122700552ed-025
+- Image rocov2-train-035513: Reid SL et al. (2014), CC BY, via PubMed Central (PMC4102019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102019>. Published caption: "Portal venous phase CT (oblique sagittal MPR) showing an enhancing 9 mm soft tissue lesion (arrows) obstructing the lower moiety ureter right kidney."
+
+## rad1-26122700552ed-028
+- Image rocov2-train-012476: Sutton B et al. (2013), CC BY, via PubMed Central (PMC3771459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3771459>. Published caption: "Retrograde pyelograms demonstrating bilateral filling defects in both ureters (black arrows)."
+
+## rad1-26122700552ed-044
+- Image rocov2-train-012470: Cholin L et al. (2015), CC BY, via PubMed Central (PMC4578833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578833>. Published caption: "MRI showing low signal lesions invading the corpora cavernosa."

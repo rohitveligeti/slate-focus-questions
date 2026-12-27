@@ -5650,3 +5650,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-096
 - Image rocov2-train-021647: Peng S et al. (2016), CC BY, via PubMed Central (PMC4766185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4766185>. Published caption: "A 15 mm long high density band dividing the left atrium into true chamber and accessory chamber, with a 4-mm orifice connecting two chambers"
+
+## rad1-26122700552ed-009
+- Image rocov2-train-024577: Assamti M et al. (2020), CC BY, via PubMed Central (PMC7744213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744213>. Published caption: "Chest CT scan with contrast showing a well-defined hypodense mass (red arrow) of 35 mm x 32 mm, partially calcified that straddles between the RA and the RV, associated with similar pulmonary lesions located in the segmentary branches of the left inferior loba"
+
+## rad1-26122700552ed-018
+- Image rocov2-train-059092: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295524>. Published caption: "RAO (right anterior oblique) view of dilated and tortuous right coronary artery."
+
+## rad1-26122700552ed-019
+- Image rocov2-train-000906: Li JS et al. (2017), CC BY, via PubMed Central (PMC5293429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5293429>. Published caption: "Chest radiograph showed enlargment of cardiac shadow and the cardiothoracic ratio was 0.6."
+
+## rad1-26122700552ed-039
+- Image rocov2-train-047591: Chen Q et al. (2012), CC BY, via PubMed Central (PMC3532427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3532427>. Published caption: "The 38 mm ASD measured by TTE."
+
+## rad1-26122700552ed-050
+- Image rocov2-train-008728: Kanfi A et al. (2012), CC BY, via PubMed Central (PMC3305168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305168>. Published caption: "Contrast-enhanced MR angiogram demonstrates partial anomalous pulmonary venous return. A pulmonary vein draining the right upper and middle lobes terminates in the superior vena cava."
+
+## rad1-26122700552ed-058
+- Image rocov2-train-028984: Hejazi Y et al. (2022), CC BY, via PubMed Central (PMC8391013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8391013>. Published caption: "Fetal echocardiographic view showing the left outflow tract and a large AP window (arrow) connecting the aorta with the pulmonary artery. Ao aorta, PA pulmonary artery, LV left ventricle"
+
+## rad1-26122700552ed-062
+- Image rocov2-train-049914: Alipourparsa S et al. (2014), CC BY, via PubMed Central (PMC4124836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124836>. Published caption: "Rich collateral formations between left circumflex artery and right lung assumed as multiple fistulas."
+
+## rad1-26122700552ed-066
+- Image rocov2-train-014828: Vanhomwegen C et al. (2021), CC BY, via PubMed Central (PMC8054231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054231>. Published caption: "Bubble contrast echocardiography. Two-dimensional transthoracic echocardiography image showing a right-to-left shunt upon release of the Valsalva maneuver"
+
+## rad1-26122700552ed-069
+- Image rocov2-valid-006918: Rizza A et al. (2022), CC BY, via PubMed Central (PMC9033075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033075>. Published caption: "Preprocedural CT scan; red arrow shows PAU."
+
+## rad1-26122700552ed-073
+- Image rocov2-train-032679: Mohmand B et al. (2021), CC BY, via PubMed Central (PMC8051553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051553>. Published caption: "Well-established collateral arteries from right coronary artery supplying the midsegment of the left anterior descending artery"
+
+## rad1-26122700552ed-083
+- Image rocov2-test-008341: Qureshi IA et al. (2022), CC BY, via PubMed Central (PMC9010009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010009>. Published caption: "Large echogenic densities were noted on the aortic valve on the transthoracic echocardiogram."
+
+## rad1-26122700552ed-087
+- Image rocov2-valid-000149: Ciliberti P et al. (2022), CC BY, via PubMed Central (PMC9149285) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9149285>. Published caption: "Veno-venous collateral vessel seen by Cardiac Catheterization. After injection in the left arm a large vessel (red arrow) arising from the left brachiocephalic venous system is visualized. The vessel courses inferiorly connecting to the left pulmonary veins."
+
+## rad1-26122700552ed-089
+- Image rocov2-train-040076: Dungu J et al. (2012), CC BY, via PubMed Central (PMC3305187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305187>. Published caption: "A late gadolinium enhancement image in a patient with ATTR demonstrating biventricular thickening, transmural enhancement at the base, a base-apex gradient and right ventricular involvement."
+
+## rad1-26122700552ed-090
+- Image rocov2-valid-006014: Boudihi A et al. (2022), CC BY, via PubMed Central (PMC8642827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8642827>. Published caption: "Apical view of TTE that shows a dilated right ventricle."
+
+## rad1-26122700552ed-091
+- Image rocov2-train-048535: Yassin AS et al. (2018), CC BY, via PubMed Central (PMC6120333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6120333>. Published caption: "Left ventriculogram in the right anterior oblique projection showing the ventricular ballooning suggestive of takotsubo cardiomyopathy."

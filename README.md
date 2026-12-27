@@ -5,7 +5,7 @@ Question datasets for the Slate Focus app. The app reads `catalog.json`, shows t
 **Status: beta.** The MedMCQA questions are not fact-checked, and some answers are wrong or outdated. They are for study practice only, not medical advice. Each dataset keeps its own license and credits in its folder. Rights holders can open an issue to have content removed.
 
 <!-- progress -->
-**Radiology images:** **79.1% done** `████████████████░░░░` 42,085 of 53,204 images reviewed, 14,641 questions made. [Details](PROGRESS.md)
+**Radiology images:** **79.6% done** `████████████████░░░░` 42,334 of 53,204 images reviewed, 14,741 questions made. [Details](PROGRESS.md)
 <!-- progress -->
 
 ## Layout

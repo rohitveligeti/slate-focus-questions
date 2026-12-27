@@ -3853,3 +3853,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-048
 - Image rocov2-train-018870: Bu Y et al. (2020), CC BY, via PubMed Central (PMC7583296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7583296>. Published caption: "Plain computed tomography of the brain at third admission showing calcifications in bilateral temporal corticosubcortical areas were increased"
+
+## rad1-26122700552ed-002
+- Image rocov2-train-001971: Edet A et al. (2020), CC BY, via PubMed Central (PMC7772041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7772041>. Published caption: "Brain MRI without contrast revealed symmetric hyperintense T2 FLAIR signaling in the periventricular white matter and the splenium of the corpus callosum."
+
+## rad1-26122700552ed-004
+- Image rocov2-train-024077: Sperling M et al. (2018), CC BY, via PubMed Central (PMC6247715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247715>. Published caption: "MRI brain precontrast T1-weighted axial spin echo image. Arrows highlight the right basal ganglia showing abnormal hyperintense signal."
+
+## rad1-26122700552ed-011
+- Image rocov2-valid-004771: Alshuaylan RN et al. (2021), CC BY, via PubMed Central (PMC8557790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557790>. Published caption: "MRI brain.MRI demonstrating the mass lesion near the foramen of Monro with increased T1 signal intensity."
+
+## rad1-26122700552ed-013
+- Image rocov2-train-040526: Papanikolaou V et al. (2010), CC BY, via PubMed Central (PMC2898762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898762>. Published caption: "Extensive WML"
+
+## rad1-26122700552ed-014
+- Image rocov2-train-013690: Healy CF et al. (2011), CC BY, via PubMed Central (PMC3200072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200072>. Published caption: "Lateral radiograph skull: diffuse lytic lesions giving classical “pepper pot skull” appearance."
+
+## rad1-26122700552ed-020
+- Image rocov2-train-042731: Feidert A (2020), CC BY, via PubMed Central (PMC7449631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449631>. Published caption: "Non-contrast enhanced computed tomography of the head. Enlarged hypodense left parieto-occipital lobe with a “mass-like” effect (white arrows)."
+
+## rad1-26122700552ed-021
+- Image rocov2-train-005841: Zoric L et al. (2014), CC BY, via PubMed Central (PMC3976455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3976455>. Published caption: "Coronal T2W magnetic resonance image shows the absence of the septum pellucidum, a flat roof of the lateral ventricles, a “point down” appearance to the inferior parts of the frontal horns, the loss of normal gyral architecture of the left temporal lobe, thick"
+
+## rad1-26122700552ed-024
+- Image rocov2-train-045821: Gregoire A et al. (2015), CC BY, via PubMed Central (PMC6032804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032804>. Published caption: "Sagittal non-enhanced CT image showing a spontaneously well circumscribed hyperdense suprasellar mass (asterisk) near the optic chiasm (arrow). The pituitary gland is not involved (open arrow)."
+
+## rad1-26122700552ed-036
+- Image rocov2-train-043232: Nerlich AG et al. (2021), CC BY, via PubMed Central (PMC8096010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096010>. Published caption: "CT scan of the skull base showing bilateral calcifications of the internal carotid artery (arrows)."
+
+## rad1-26122700552ed-040
+- Image rocov2-train-027665: Drekolias D et al. (2020), CC BY, via PubMed Central (PMC7430430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430430>. Published caption: "MRI of the brain revealing non-enhancing T2/fluid-attenuated inversion recovery (FLAIR) abnormalities affecting the area of the left frontal lobe, the left subcallosal region and the left mesial temporal lobe."
+
+## rad1-26122700552ed-041
+- Image rocov2-train-039428: Beber BC et al. (2014), CC BY, via PubMed Central (PMC5619409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619409>. Published caption: "Coronal FLAIR brain MRI image. Image reveals bilateral hippocampal reduction predominantly to the left."
+
+## rad1-26122700552ed-051
+- Image rocov2-train-004326: Sunwoo YK et al. (2009), CC BY, via PubMed Central (PMC2796072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2796072>. Published caption: "Magnetic resonance imaging. T2-weighted axial images showing areas of slightly decreased signal intensity in the globus pallidus bilaterally."
+
+## rad1-26122700552ed-061
+- Image rocov2-train-013424: Chandran CJ et al. (2010), CC BY, via PubMed Central (PMC2924518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924518>. Published caption: "Axial T2 image showing hyperintensity in the right half of the midbrain. Note that the right side of the midbrain is swollen"
+
+## rad1-26122700552ed-065
+- Image rocov2-valid-008763: Subramani M et al. (2021), CC BY, via PubMed Central (PMC8654143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654143>. Published caption: "CT Head With Dehiscence of Inner Table"
+
+## rad1-26122700552ed-080
+- Image rocov2-train-023817: Harati A et al. (2018), CC BY, via PubMed Central (PMC5867577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5867577>. Published caption: "DSA reveal no flow into the internal jugular vein and many collaterals through the sagittal sinus."
+
+## rad1-26122700552ed-098
+- Image rocov2-train-056389: El Soufi H et al. (2021), CC BY, via PubMed Central (PMC7875643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875643>. Published caption: "Noncontrast coronal CT head showing right crescent-shaped subdural blood collection measuring up to 6 mm in thickness."

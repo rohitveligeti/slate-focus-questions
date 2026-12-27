@@ -3919,3 +3919,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-099
 - Image rocov2-train-005480: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "The styloid process was in the upper limits at the right side (25 mm) and elongated at the left side (35 mm)."
+
+## rad1-26122700552ed-029
+- Image rocov2-train-000744: Bijou W et al. (2021), CC BY, via PubMed Central (PMC7947978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7947978>. Published caption: "Axial computed tomography showing a bilateral well-defined, hypodense, extraosseous lesion near the ala nasi; note the cortical scalloping on the right side (arrow)."
+
+## rad1-26122700552ed-048
+- Image rocov2-train-013079: Somani R et al. (2012), CC BY, via PubMed Central (PMC4093641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4093641>. Published caption: "Occlusal radiograph showing expansion of buccal and lingual cortical plate"
+
+## rad1-26122700552ed-052
+- Image rocov2-train-046626: Villwock JA et al. (2013), CC BY, via PubMed Central (PMC3874948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874948>. Published caption: "Axial contrast enhanced CT scan redemonstrating subcutaneous nasal lesion."
+
+## rad1-26122700552ed-053
+- Image rocov2-train-035544: Abo-Alhassan F et al. (2015), CC BY, via PubMed Central (PMC4706888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706888>. Published caption: "CT head and neck axial cut, after contrast, soft tissue window: a well-defined, oval shaped solid lesion involving the left superficial lobe of the parotid gland. The lesion shows a diffuse intense enhancement after IV contrast media injection."
+
+## rad1-26122700552ed-074
+- Image rocov2-train-019514: Vera-Aguilera J et al. (2016), CC BY, via PubMed Central (PMC4743162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4743162>. Published caption: "Computed tomography scan of the head showing broad-based multiple bilateral retro-orbital masses along the medial side of the lateral rectus muscle, the largest one measuring 10 mm"
+
+## rad1-26122700552ed-079
+- Image rocov2-train-055118: Saadoun R et al. (2021), CC BY, via PubMed Central (PMC7980312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7980312>. Published caption: "A CT scan with contrast (axial plane) conducted six months prior to surgery. The mass is highlighted by the red arrow in the left supraglottic region."
+
+## rad1-26122700552ed-082
+- Image rocov2-train-028013: Hattab FN (2014), CC BY, via PubMed Central (PMC4282909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4282909>. Published caption: "Occlusal radiograph depict central incisor fused along the entire length to the supernumerary tooth. Each tooth had a separate pulpal system and roots."
+
+## rad1-26122700552ed-084
+- Image rocov2-train-013049: Thankappan S et al. (2009), CC BY, via PubMed Central (PMC2765180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765180>. Published caption: "Orthopantomogram (OPG) shows a well-defined multilocular radiolucency (arrows) extending from teeth 34 to 37"
+
+## rad1-26122700552ed-088
+- Image rocov2-train-047618: Testa D et al. (2013), CC BY, via PubMed Central (PMC3851004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3851004>. Published caption: "CT scan of larynx showing left vocal cord mass and destruction at left side of thyroid cartilage."
+
+## rad1-26122700552ed-100
+- Image rocov2-train-044671: Matsuo M et al. (2016), CC BY, via PubMed Central (PMC4901411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4901411>. Published caption: "Computed tomography indicating recurrence in the paratracheal lymph node. The paratracheal lymph node is indicated with an arrow"

@@ -1354,3 +1354,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-084
 - Image rocov2-train-035644: Ventura FL et al. (2021), CC BY, via PubMed Central (PMC8381446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381446>. Published caption: "CT demonstrating gas-filled structure within the posterior aspect of the prostate communicating with the adjacent rectum.CT: computed tomography"
+
+## rad1-26122700552ed-007
+- Image rocov2-test-003758: Young H et al. (2022), CC BY, via PubMed Central (PMC9034528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034528>. Published caption: "Large left pelvic hypodense structure (yellow arrow) drained by left gonadal vein (red arrow). There is moderate-volume ascites (blue arrows)"
+
+## rad1-26122700552ed-017
+- Image rocov2-train-048361: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Beaded tube" . Multiple constrictions along the fallopian tube giving rise to a " beaded" appearance [arrows (32)]."
+
+## rad1-26122700552ed-055
+- Image rocov2-train-045147: Agostini TCF et al. (2020), CC BY, via PubMed Central (PMC7545732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545732>. Published caption: "Sagittal T2-weighted MRI sequence showing placental protrusion into the internal cervical os."
+
+## rad1-26122700552ed-059
+- Image rocov2-train-038924: Wanis M et al. (2016), CC BY, via PubMed Central (PMC4840574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4840574>. Published caption: "Ultrasound image demonstrating gas within the scrotum."
+
+## rad1-26122700552ed-085
+- Image rocov2-train-012896: Sumiyoshi R et al. (2021), CC BY, via PubMed Central (PMC8131282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8131282>. Published caption: "Compression of the interior vena cava by the uterus and fetus"

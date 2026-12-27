@@ -1633,3 +1633,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-067
 - Image rocov2-train-037041: Dang T et al. (2020), CC BY, via PubMed Central (PMC7220002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220002>. Published caption: "Computed tomography scan of sagittal plane of cervical spine showing fourth and fifth cervical fusion (arrow) two years after initial presentation."
+
+## rad1-26122700552ed-042
+- Image rocov2-train-024661: Mehrian P et al. (2013), CC BY, via PubMed Central (PMC3767014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767014>. Published caption: "Bone window axial computed tomography scan at the level of T9 showing an abnormal bony mass arising from the posterior arch of T9 with extension to the spinal canal and compression of the spinal cord."
+
+## rad1-26122700552ed-056
+- Image rocov2-test-000688: Shin BS et al. (2022), CC BY, via PubMed Central (PMC8869914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8869914>. Published caption: "Sagittal T2-weighted spine magnetic resonance image demonstrates block vertebrae L4-5 (arrow) and sacral dysgenesis."
