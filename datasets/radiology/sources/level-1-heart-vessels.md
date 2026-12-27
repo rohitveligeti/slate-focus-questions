@@ -5929,3 +5929,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-100
 - Image rocov2-test-002325: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8857986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857986>. Published caption: "CMR showing features of ARVC such as LGE (blue arrow)Arrhythmogenic right ventricular cardiomyopathy (ARVC); non-specific late gadolinium enhancement (LGE)"
+
+## rad1-2612270110f7f-012
+- Image rocov2-train-024933: Noronha N et al. (2017), CC BY, via PubMed Central (PMC5823058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5823058>. Published caption: "Pulmonary angiography showing absent right pulmonary artery and patent left pulmonary artery branches"
+
+## rad1-2612270110f7f-037
+- Image rocov2-train-049768: Tamim M et al. (2020), CC BY, via PubMed Central (PMC7712538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7712538>. Published caption: "Doppler two-dimensional (2D) transesophageal ECHO showing a large mitral regurgitant jet."
+
+## rad1-2612270110f7f-056
+- Image rocov2-train-016447: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5659337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5659337>. Published caption: "Frontal project fluoroscopic image reveals the markedly tortuous left vertebral artery (arrows). The tortuosity prevented adequate guiding catheter access to support the intracranial microcatheter manipulation."Right" indicates the patient's right side."
+
+## rad1-2612270110f7f-062
+- Image rocov2-train-013595: Ioakeimidis NS et al. (2021), CC BY, via PubMed Central (PMC7867445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7867445>. Published caption: "Coronary angiography confirming the anomalous aortic origin of the RCA from the left coronary sinus. LM: left main."
+
+## rad1-2612270110f7f-073
+- Image rocov2-train-040216: Dimancea A et al. (2021), CC BY, via PubMed Central (PMC7813005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813005>. Published caption: "TEE revealing an aortic arch plaque with a maximum thickness of 9 mm (dotted yellow line) with a superimposed mobile component (yellow arrow)"
+
+## rad1-2612270110f7f-077
+- Image rocov2-train-031781: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal MIP image showing a mesocaval shunt (interrupted arrow) communicating between the SMV (arrow) and IVC (arrowhead) with a bunch of mesenteric collaterals (asterisk)"
+
+## rad1-2612270110f7f-078
+- Image rocov2-train-049520: Soliman M et al. (2019), CC BY, via PubMed Central (PMC6414190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6414190>. Published caption: "Cardiac magnetic resonance imaging (MRI)MRI image of cine sequence cutting through a right atrial mass showing the origin of the mass from the liver"
+
+## rad1-2612270110f7f-079
+- Image rocov2-train-060136: Mattsson G et al. (2017), CC BY, via PubMed Central (PMC5538064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538064>. Published caption: "Short‐axis view, late contrast: late gadolinium enhancement (arrow) in the left ventricular wall and in the septum. Enhancement is patchy and multifocal with tendency toward endocardial sparing."
+
+## rad1-2612270110f7f-084
+- Image rocov2-train-023773: Smer A et al. (2015), CC BY, via PubMed Central (PMC4561312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561312>. Published caption: "Parasternal short axis view of the aortic valve shows dilated left sinus of Valsalva. Note that the left coronary cusp (LCC) is markedly enlarged compared to the other two cusps. Normally, all three cusps are equal in size. RV: right ventricle, RA: right atriu"
+
+## rad1-2612270110f7f-088
+- Image rocov2-train-046927: Khorgami MR et al. (2017), CC BY, via PubMed Central (PMC5849592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5849592>. Published caption: "4-chamber view in echocardiography showed severe LV hypertrophy indicated hypertrophic cardiomyopathy."
+
+## rad1-2612270110f7f-090
+- Image rocov2-train-024579: Jayawardena S et al. (2008), CC BY, via PubMed Central (PMC2503962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2503962>. Published caption: "Left ventriculography during end-systole showing systolic dysfunction of the left ventricular apex and mid-ventricle, with hyperkinesis of the basal left ventricular segments (A). This finding on left ventriculography resembles the look of a Japanese takotsubo"
+
+## rad1-2612270110f7f-096
+- Image rocov2-train-014196: Gangadhar TC et al. (2008), CC BY, via PubMed Central (PMC2633360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633360>. Published caption: "Echocardiograph showing dilatation of the left ventricle in the acute phase."

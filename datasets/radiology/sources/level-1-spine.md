@@ -1696,3 +1696,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-024
 - Image rocov2-test-008094: Iyer RD et al. (2022), CC BY, via PubMed Central (PMC8988902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988902>. Published caption: "Preoperative sagittal T2-weighted MRI of spine showing the extent of damage to the spinal cord and posterior ligamentous complex"
+
+## rad1-2612270110f7f-025
+- Image rocov2-train-020712: Ziechmann R et al. (2018), CC BY, via PubMed Central (PMC6175264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6175264>. Published caption: "Preoperative T1 sagittal MRI showing a hyperintense lesion at the T3-T4 level. MRI: magnetic resonance imaging"
+
+## rad1-2612270110f7f-038
+- Image rocov2-train-037258: Haykal T et al. (2018), CC BY, via PubMed Central (PMC5985991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5985991>. Published caption: "T2‐Weighted sequence of MRI of the cervical spine in sagittal view, showing a 2.1*1.3 centimeter heterogeneous enhancing solid intramedullary mass involving the cervical spine at C4‐C5 level with expansion of the cord."
+
+## rad1-2612270110f7f-045
+- Image rocov2-train-045094: Lee DH et al. (2014), CC BY, via PubMed Central (PMC4046517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4046517>. Published caption: "Spinal cord magnetic resonance imaging (T2-weighted imaging from C4 to Th6) one year after the start of combination treatment with rituxan and cyclophosphamide depicting longitudinally extensive spinal cord lesions (see arrows) with significant cord atrophy."
+
+## rad1-2612270110f7f-058
+- Image rocov2-train-050317: Shim JH et al. (2012), CC BY, via PubMed Central (PMC3353156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3353156>. Published caption: "Anteroposterior thoracolumbar plain radiograph. The radiograph shows osseous exostoses on the right side of T12-L1."
+
+## rad1-2612270110f7f-059
+- Image rocov2-train-009175: Sidlow JS et al. (2018), CC BY, via PubMed Central (PMC6000865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6000865>. Published caption: "Cervical MRI image revealing slight dysplastic enlargement of the anterior arch of C1 vertebrae (white arrow)."

@@ -4171,3 +4171,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-092
 - Image rocov2-valid-004412: Loroch A et al. (2022), CC BY, via PubMed Central (PMC8881992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881992>. Published caption: "Follow-up CT of the neck with contrast (axial plane) showing calcification of the elongated right stylohyoid ligament (red arrow)."
+
+## rad1-2612270110f7f-009
+- Image rocov2-train-026835: Chueng K et al. (2012), CC BY, via PubMed Central (PMC3420434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420434>. Published caption: "Axial CT image of patient preoperatively at level of hyoid. Note again presence of gas in anterior cervical space and stranding of fat suggestive of acute infection."
+
+## rad1-2612270110f7f-013
+- Image rocov2-valid-009165: Ishikawa Y et al. (2022), CC BY, via PubMed Central (PMC8787017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8787017>. Published caption: "Positron emission tomography-CT (PET-CT) showed uptake of 18F-2-fluoro-2-deoxy-d-glucose in the sphenoid sinus (maximum standardized uptake value of 15.83) (white arrow)"
+
+## rad1-2612270110f7f-028
+- Image rocov2-test-008504: Kamath S et al. (2022), CC BY, via PubMed Central (PMC8824768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8824768>. Published caption: "Axial CT head showing polypoidal mucosal thickening of right maxillary sinus (blue arrow) and focal thickening of left maxillary sinus (red arrow)"
+
+## rad1-2612270110f7f-042
+- Image rocov2-train-049920: Bouter AR et al. (2021), CC BY, via PubMed Central (PMC8039772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8039772>. Published caption: "Axial slice of the performed CTA showing abnormal dilated vessels in the right parotid space (circle). There is early filling of the right external jugular vein compared to the left side, suggestive of an arteriovenous communication."
+
+## rad1-2612270110f7f-044
+- Image rocov2-train-058793: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2766907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766907>. Published caption: "Radiograph of the mandible (PA view) shows a diffuse, radiodense lesion with a honeycomb appearance in the anterior mandible on the right, with lingual displacement of the adjacent teeth and possible extension across the symphysis"
+
+## rad1-2612270110f7f-052
+- Image rocov2-train-031658: Taori K et al. (2011), CC BY, via PubMed Central (PMC3522327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522327>. Published caption: "Post-Contrast Sagittal 3D Gradient (TFE) T1 Weighted Images Show Involvement of the Left Jugular Canal."
+
+## rad1-2612270110f7f-053
+- Image rocov2-train-050934: Bajpai M et al. (2013), CC BY, via PubMed Central (PMC3782764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3782764>. Published caption: "OPG of the patient reveals a large multilocular radiolucency."
+
+## rad1-2612270110f7f-060
+- Image rocov2-train-039425: Abu-Mostafa N et al. (2015), CC BY, via PubMed Central (PMC4554248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554248>. Published caption: "Bilateral inverted maxillary third molars."
+
+## rad1-2612270110f7f-064
+- Image rocov2-train-030671: Ramlatchan SR et al. (2018), CC BY, via PubMed Central (PMC6314392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314392>. Published caption: "Radiograph demonstrating enlarged epiglottis and aryepiglottic folds."
+
+## rad1-2612270110f7f-068
+- Image rocov2-train-042762: Gray SC et al. (2020), CC BY, via PubMed Central (PMC7433264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433264>. Published caption: "Magnified axial non-contrasted computed tomography demonstrating gas in the mildly distended left Stenson’s (parotid) duct (black arrowhead)."
+
+## rad1-2612270110f7f-086
+- Image rocov2-train-000435: Ng YS et al. (2021), CC BY, via PubMed Central (PMC7931651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931651>. Published caption: "Computed tomography image showing bony erosion of the lamina papyracea of the right orbit caused by Chrysomya bezziana larvae"
+
+## rad1-2612270110f7f-092
+- Image rocov2-train-046866: Acharya S et al. (2014), CC BY, via PubMed Central (PMC4100378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100378>. Published caption: "Preoperative orthopantomograph showing radiolucent lesion in relation to unerupted right maxillary canine."
+
+## rad1-2612270110f7f-093
+- Image rocov2-train-028545: El Kettani NE et al. (2010), CC BY, via PubMed Central (PMC2844739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844739>. Published caption: "Axial contrast-enhanced CT scan of the larynx shows regular thickening of the left vocal cord (arrow)"

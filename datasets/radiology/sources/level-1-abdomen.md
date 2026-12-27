@@ -9844,3 +9844,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-096
 - Image rocov2-test-004139: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8794462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794462>. Published caption: "Computed tomography axial view of the abdomen (light green arrows) demonstrates massive pneumoperitoneum."
+
+## rad1-2612270110f7f-016
+- Image rocov2-train-049558: Xue D et al. (2013), CC BY, via PubMed Central (PMC3700843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3700843>. Published caption: "Abdominal computed tomography (CT) showing a hypodense lesion in the right lobe of the liver."
+
+## rad1-2612270110f7f-017
+- Image rocov2-train-038837: Allaparthi SB et al. (2013), CC BY, via PubMed Central (PMC3683454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3683454>. Published caption: "Gastric emphysema on CT scan, coronal reformat (arrows)."
+
+## rad1-2612270110f7f-020
+- Image rocov2-train-011688: Rahmat K et al. (2006), CC BY, via PubMed Central (PMC3097637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097637>. Published caption: "Coronal CT scan of the abdomen. The mass showed combination of fat (asterisk), calcification (white arrow) and soft tissue (black arrow)."
+
+## rad1-2612270110f7f-021
+- Image rocov2-valid-001094: Johnson CL et al. (2022), CC BY, via PubMed Central (PMC9116581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116581>. Published caption: "Large pneumoperitoneum with subcutaneous emphysema."
+
+## rad1-2612270110f7f-039
+- Image rocov2-train-010699: Toritani K et al. (2020), CC BY, via PubMed Central (PMC7516172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7516172>. Published caption: "Image from abdominal enhanced computed tomography (CT) after the second PTGBA.CT revealed a large well-circumscribed fluid collection between abdominal wall, diaphragm and liver."
+
+## rad1-2612270110f7f-043
+- Image rocov2-train-032953: Bassi M et al. (2021), CC BY, via PubMed Central (PMC8349507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349507>. Published caption: "A 5.2 cm × 4.6 cm irregular mass involving the jejunum"
+
+## rad1-2612270110f7f-065
+- Image rocov2-train-043625: Madhab G et al. (2014), CC BY, via PubMed Central (PMC5736958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5736958>. Published caption: "Sagittal reconstructed CT scanning of the same patient as Figure 1 shows reduced AMD of about 8 mm between SMA (double arrows) and aorta (*). Narrowed 3rd part of duodenum is seen (long arrow)"
+
+## rad1-2612270110f7f-071
+- Image rocov2-valid-006675: Katta T et al. (2022), CC BY, via PubMed Central (PMC8764969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8764969>. Published caption: "Gall bladder showing the presence of inflammation"
+
+## rad1-2612270110f7f-072
+- Image rocov2-train-028717: Ariyoshi Y et al. (2020), CC BY, via PubMed Central (PMC7527395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527395>. Published caption: "CT image at first visit. A luminal structure with liquid retention is evident just below the umbilicus (arrow)"
+
+## rad1-2612270110f7f-075
+- Image rocov2-train-029877: Harrison S et al. (2009), CC BY, via PubMed Central (PMC2803903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803903>. Published caption: "CT of the abdomen of patient 2 showing the inflamed appendix (green arrow)."
+
+## rad1-2612270110f7f-080
+- Image rocov2-train-020395: Zala A et al. (2015), CC BY, via PubMed Central (PMC6082433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6082433>. Published caption: "Initial ERCP showing contrast extravasation from the main pancreatic duct and the neck of the pancreas, managed with pancreatic duct stent."
+
+## rad1-2612270110f7f-082
+- Image rocov2-train-008472: Krasniqi AS et al. (2011), CC BY, via PubMed Central (PMC3178522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178522>. Published caption: "An abdominal computed tomography scan shows a 'sausage'-shape soft-tissue mass in the ascendant colon and thickened walls of the ileum."
+
+## rad1-2612270110f7f-089
+- Image rocov2-train-032119: Rupasinghe M et al. (2021), CC BY, via PubMed Central (PMC8157699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8157699>. Published caption: "This portion of an abdominopelvic CT taken prior to the preexploratory laparotomy demonstrates hypodense spherical and ovoid locules (arrows) within the mesentery and adjacent to the small bowel (arrowhead)"
+
+## rad1-2612270110f7f-095
+- Image rocov2-train-019607: Pitiakoudis M et al. (2015), CC BY, via PubMed Central (PMC4457091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4457091>. Published caption: "Abdominal ultrasonogram. Small bowel loop with thickened wall and round lesion within the intestinal lumen indicates polyp (arrows)."

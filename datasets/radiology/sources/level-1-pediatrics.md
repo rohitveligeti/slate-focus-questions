@@ -1120,3 +1120,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701049c3-099
 - Image rocov2-train-002357: Suzuki H et al. (2013), CC BY, via PubMed Central (PMC3741951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741951>. Published caption: "The chest X-ray of the first recipient-twin showed cardiac dilatation: the cardiothoracic ratio was 70%."
+
+## rad1-2612270110f7f-014
+- Image rocov2-train-029665: Khaladkar SM et al. (2021), CC BY, via PubMed Central (PMC8330504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330504>. Published caption: "Radiograph of bilateral hands demonstrating polydactyly in the left thumb."
+
+## rad1-2612270110f7f-023
+- Image rocov2-train-034731: Canbolat Ayhan A et al. (2014), CC BY, via PubMed Central (PMC3970456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970456>. Published caption: "Plain abdominal radiograph shows subdiaphragmatic free air."
+
+## rad1-2612270110f7f-048
+- Image rocov2-train-054143: Shah GS et al. (2010), CC BY, via PubMed Central (PMC2890619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890619>. Published caption: "X-ray of the hands showing phalanges and metacarpals are widened with proximal tapering of metacarpals."
+
+## rad1-2612270110f7f-069
+- Image rocov2-train-030818: B GR et al. (2009), CC BY, via PubMed Central (PMC2747421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747421>. Published caption: "Single live gestation at 30 weeks. T1W axial MRI image at the level of the lateral ventricles shows tubers as subependymal hyperintense nodules (arrows)."

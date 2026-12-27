@@ -4051,3 +4051,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-073
 - Image rocov2-train-044933: Sadiq MF et al. (2014), CC BY, via PubMed Central (PMC3932826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932826>. Published caption: "Anteroposterior radiograph of the skull demonstrating a focus of calcification to the left of the midline (arrow)."
+
+## rad1-2612270110f7f-003
+- Image rocov2-valid-009348: Lee C et al. (2021), CC BY, via PubMed Central (PMC8653859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653859>. Published caption: "Brain MRI (DWI) on day two of hospital admission. The axial view of the DWI shows symmetrical high-intensity lesions at the bilateral head of caudate nucleus and putamen.DWI: diffusion-weighted imaging"
+
+## rad1-2612270110f7f-004
+- Image rocov2-train-057161: Hu X et al. (2020), CC BY, via PubMed Central (PMC7685805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7685805>. Published caption: "CT imaging of the head demonstrated brain metastasis."
+
+## rad1-2612270110f7f-024
+- Image rocov2-valid-003108: Hoffman JE et al. (2022), CC BY, via PubMed Central (PMC9147523) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9147523>. Published caption: "Non-operative Brainstem CCM. T2 axial MRI of a patient with familial CCMs found to have a non-hemorrhagic brainstem lesion (white arrow) that does not come to the surface. This patient was closely monitored without operative intervention."
+
+## rad1-2612270110f7f-026
+- Image rocov2-train-024520: Bhaskar H et al. (2010), CC BY, via PubMed Central (PMC3065218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065218>. Published caption: "MRI image of the brain in an axial view showing the “pre-contrast T2 image”. Note the abnormal lesions (circled) in the per ventricular area suggesting white matter pathology."
+
+## rad1-2612270110f7f-029
+- Image rocov2-train-018844: Li X et al. (2018), CC BY, via PubMed Central (PMC6189412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6189412>. Published caption: "T2WI FLAIR image in a 12-year-old female. Axial images show hyperintensity in caudate nucleus (a), putamen (b), globus pallidus (c), and thalamus (d)."
+
+## rad1-2612270110f7f-035
+- Image rocov2-train-018207: Aghaghazvini L et al. (2012), CC BY, via PubMed Central (PMC3522374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522374>. Published caption: "Coronal skull base CT scan. Lytic expansile mass on the left side of the hypoglossal foramen extended to jugular foramen and internal auditory canal."
+
+## rad1-2612270110f7f-054
+- Image rocov2-train-000565: Singh P et al. (2010), CC BY, via PubMed Central (PMC3087988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087988>. Published caption: "Axial T2-weighted image: Hypoplasia of left cerebral peduncle"
+
+## rad1-2612270110f7f-074
+- Image rocov2-train-036327: Guan Y et al. (2021), CC BY, via PubMed Central (PMC8263453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263453>. Published caption: "case 1: Brain MRI shouwed lesion in right brachium pontis on Flair on admission"
+
+## rad1-2612270110f7f-081
+- Image rocov2-train-047373: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CTA head demonstrating dilation of the distal branches of the left MCA territory"
+
+## rad1-2612270110f7f-094
+- Image rocov2-test-002590: Battah A et al. (2022), CC BY, via PubMed Central (PMC9273174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273174>. Published caption: "CT of the head without contrast identified open-lip schizencephaly on the right (red arrow) with possible superimposed periventricular leukomalacia adjacent to the right atria."

@@ -1444,3 +1444,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-086
 - Image rocov2-train-014095: Abdul Rashid S et al. (2012), CC BY, via PubMed Central (PMC3432257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432257>. Published caption: "Contrast enhanced pelvic CT in axial section showing a heterogeneous mass in the pelvis with calcification (white arrow) and the surrounding bowels are poorly separated from this mass (black arrows)."
+
+## rad1-2612270110f7f-010
+- Image rocov2-train-021821: Takase Y et al. (2013), CC BY, via PubMed Central (PMC3596896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3596896>. Published caption: "Sagittal T2-weighted magnetic resonance imaging showing a large pelvic mass (13 × 13 × 11 cm) compressing the posterior bladder wall."
+
+## rad1-2612270110f7f-050
+- Image rocov2-test-000031: Choy J et al. (2022), CC BY, via PubMed Central (PMC9576432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576432>. Published caption: "Coronal view of the lesion within the left adnexa, which contains a thin septation measuring 4.3 cm and adjacent free fluid extending to the posterior cul-de-sac and a homogeneously enlarged liver."
+
+## rad1-2612270110f7f-063
+- Image rocov2-valid-009293: Chan A et al. (2022), CC BY, via PubMed Central (PMC8958868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958868>. Published caption: "Axial, venous phase post-contrast CT, through the pelvis, showing engorged, tortuous right ovarian vein (arrow)."
+
+## rad1-2612270110f7f-091
+- Image rocov2-train-050592: Ologun GO et al. (2017), CC BY, via PubMed Central (PMC5642812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642812>. Published caption: "Computed tomography (CT) axial view of the pelvis demonstrating an abnormal mass in the pelvis (outlined) which appears to arise from the uterus with bulbous soft tissue expansion of the organ diffusely measuring approximately 20 x 14.5 x 16.7 cm. There may be"

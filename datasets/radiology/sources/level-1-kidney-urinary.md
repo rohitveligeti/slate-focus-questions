@@ -3028,3 +3028,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-099
 - Image rocov2-train-005465: Aggarwal G et al. (2016), CC BY, via PubMed Central (PMC4936092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4936092>. Published caption: "CECT with arrow demonstrating contrast leak from the upper ureter, well away from the fornix"
+
+## rad1-2612270110f7f-015
+- Image rocov2-train-023486: Zheng K et al. (2016), CC BY, via PubMed Central (PMC4900698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4900698>. Published caption: "Retrograde pyelography. Showing the marked bilateral dilatation of the ureter and renal pelvis."
+
+## rad1-2612270110f7f-057
+- Image rocov2-train-056937: Mujo T et al. (2016), CC BY, via PubMed Central (PMC4880677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4880677>. Published caption: "Left ureteral retrograde pyelogram demonstrates contrast opacification of the left external iliac artery (solid blue arrow) consistent with left ureteral-arterial fistula. Scattered surgical clips are present throughout the pelvis."
+
+## rad1-2612270110f7f-070
+- Image rocov2-train-019489: Hazimeh YM et al. (2014), CC BY, via PubMed Central (PMC4058218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058218>. Published caption: "There is a heterogeneous mass measuring 6.0 × 5.0 × 4.9 cm in the expected location of right adrenal gland (arrow)."
+
+## rad1-2612270110f7f-087
+- Image rocov2-train-054443: Pacheco AJ et al. (2009), CC BY, via PubMed Central (PMC2684313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684313>. Published caption: "Image in T2 which revealed an intratesticular lesion of 8 mm and a small satellite nodule of 5 mm, hypointense in comparison with the testicular parenchyma. Both were situated in the superior pole of the left testicle."

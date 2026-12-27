@@ -4336,3 +4336,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f8b-095
 - Image rocov2-valid-009538: Doehring MC et al. (2022), CC BY, via PubMed Central (PMC9197751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197751>. Published caption: "Plain radiograph of the right knee demonstrating mild suprapatellar soft tissue swelling (arrow)."
+
+## rad1-2612270110f7f-008
+- Image rocov2-train-028579: Loya R et al. (2017), CC BY, via PubMed Central (PMC5403326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5403326>. Published caption: "Left shoulder CTAxial CT image at the level of the left shoulder demonstrates dense multilobulated periarticular masses (arrow). Note lack of osseus destruction in the adjacent left scapula."
+
+## rad1-2612270110f7f-011
+- Image rocov2-train-034456: Sokolovskaya E et al. (2014), CC BY, via PubMed Central (PMC4240243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4240243>. Published caption: "X-Ray right femur, AP view, demonstrates a large lucent lesion of the right femur with endosteal scalloping."
+
+## rad1-2612270110f7f-040
+- Image rocov2-train-018344: Bastien N et al. (2021), CC BY, via PubMed Central (PMC8059998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059998>. Published caption: "Radiograph of 28-year-old woman demonstrating poorly defined, mixed, cortically based lesion with endosteal scalloping without apparent cortical destruction (case 2: AP and lateral radiographs of diaphyseal tibia lesion)."
+
+## rad1-2612270110f7f-047
+- Image rocov2-train-054151: Xu J et al. (2017), CC BY, via PubMed Central (PMC5287952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5287952>. Published caption: "Preoperative anteroposterior radiographs of a 34-year-old man revealing narrowed joint space and marked osteophyte formation."
+
+## rad1-2612270110f7f-067
+- Image rocov2-train-024541: Nehme AH et al. (2012), CC BY, via PubMed Central (PMC3530226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530226>. Published caption: "MR arthrogram of the right hip showing a lesion located at the base of the femoral neck."
+
+## rad1-2612270110f7f-076
+- Image rocov2-train-037504: Krapf D et al. (2015), CC BY, via PubMed Central (PMC4456698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4456698>. Published caption: "Sagittal magnetic resonance imaging of the foot, T2-weighted image showing the calcaneus secundarius (arrow) preoperatively."
