@@ -1537,3 +1537,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-087
 - Image rocov2-train-009926: Aksoy Ozcan U et al. (2012), CC BY, via PubMed Central (PMC3522375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522375>. Published caption: "A 24-week-old fetus with BPS on the right side. Homogeneous hyperintense lesion with regular contours with direct branching vessel from the thoracic aorta can be observed on axial HASTE image (arrow)."
+
+## rad1-26122701223de-020
+- Image rocov2-valid-000319: Ishikawa Y et al. (2021), CC BY, via PubMed Central (PMC8549302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8549302>. Published caption: "Coronal T2-weighted magnetic resonance imaging of the pelvis. The lesion in the right inguinal region shows iso- to slightly high intensity (yellow arrow)"
+
+## rad1-26122701223de-028
+- Image rocov2-train-029899: Sarsu SB et al. (2015), CC BY, via PubMed Central (PMC4288832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4288832>. Published caption: "Figure 1:CT scan showing bullet in the pelvis near the right side of the urinary bladder."
+
+## rad1-26122701223de-092
+- Image rocov2-valid-008476: Randhawa HS et al. (2021), CC BY, via PubMed Central (PMC8664277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664277>. Published caption: "A magnified four-chambered view of the heart with slight probe angulation shows a defect in the membranous part of the interventricular septum (arrow)."

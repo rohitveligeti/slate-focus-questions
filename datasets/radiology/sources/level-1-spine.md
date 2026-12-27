@@ -1777,3 +1777,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-098
 - Image rocov2-test-003538: Kelley M et al. (2022), CC BY, via PubMed Central (PMC8929228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929228>. Published caption: "Axial T2-weighted image through the level of the mid-thoracic spinal cord demonstrates long segment central cord hyperintensity and expansion in the lower thoracic cord (arrowhead)."
+
+## rad1-26122701223de-009
+- Image rocov2-train-033861: Southam BR et al. (2018), CC BY, via PubMed Central (PMC5885401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5885401>. Published caption: "Coronal computed tomography (CT) scan of the chest and abdomen taken at 28 years of age illustrating the vertebral segmentation defects and a stable scoliotic curve. What appeared to be disc spacing has mostly undergone segmental fusions."

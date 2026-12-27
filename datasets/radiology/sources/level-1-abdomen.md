@@ -10255,3 +10255,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-100
 - Image rocov2-test-006916: Huang D et al. (2022), CC BY, via PubMed Central (PMC9535202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535202>. Published caption: "Contrast computed tomography (CT) of the pelvis showing a rectal mass Transverse view of the pelvis showing wall thickening and an enhancing mass lesion of the rectosigmoid colon obliterating tissue planes in the low pelvis and encasing the rectum measuring ab"
+
+## rad1-26122701223de-012
+- Image rocov2-valid-001128: Kadado KJ et al. (2022), CC BY, via PubMed Central (PMC8803371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803371>. Published caption: "CT abdomen and pelvis The yellow arrow shows a lesion measuring 13.4 cm x 11.2 cm in the lower abdomen"
+
+## rad1-26122701223de-017
+- Image rocov2-train-007018: Michalopoulos A et al. (2011), CC BY, via PubMed Central (PMC3073921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073921>. Published caption: "Double contrast barium enema revealing a stricture in the region of the ileo-cecal valve and ascending colon."
+
+## rad1-26122701223de-021
+- Image rocov2-train-019885: Rodríguez-Gutiérrez R et al. (2014), CC BY, via PubMed Central (PMC3991903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3991903>. Published caption: "Pelvic enhanced computed tomography that shows a 10×9×7 cm mass with heterogeneous density and calcifications (Arrow)."
+
+## rad1-26122701223de-023
+- Image rocov2-train-033825: Teelucksingh S et al. (2020), CC BY, via PubMed Central (PMC7567300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7567300>. Published caption: "Axial T2-weighted MRI image shows mural thickening, fluid-filled intramural diverticula (arrow) representing the “pearl necklace sign”."
+
+## rad1-26122701223de-027
+- Image rocov2-train-021294: Al-Hussaini AA et al. (2009), CC BY, via PubMed Central (PMC2841420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841420>. Published caption: "Barium swallow study reveals multiple esophageal rings (arrows)"
+
+## rad1-26122701223de-029
+- Image rocov2-train-024174: Bhatti Z et al. (2007), CC BY, via PubMed Central (PMC1810538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1810538>. Published caption: "Cross sectional cut of CT scan of abdomen at the time of clinical presentation. Multiple hypoechoic densities are present in the spleen (arrows)."
+
+## rad1-26122701223de-030
+- Image rocov2-train-001600: Fu X et al. (2013), CC BY, via PubMed Central (PMC3662156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3662156>. Published caption: "Preoperative computed tomography (CT) scan of the mesenteric mass. Contrast-enhanced CT demonstrating a poorly circumscribed solid mass with mild heterogeneous enhancement located at mesentery and showed adhesions of wall of jejunum. The multiple irregular hyp"
+
+## rad1-26122701223de-046
+- Image rocov2-train-050997: Subasinghe D et al. (2016), CC BY, via PubMed Central (PMC4804510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4804510>. Published caption: "Contrast CT abdomen showing enhancing mass on the anterior gastric wall"
+
+## rad1-26122701223de-049
+- Image rocov2-train-004926: Warner M et al. (2020), CC BY, via PubMed Central (PMC7676793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676793>. Published caption: "Gastrografin radiography showing percutaneous endoscopic gastrostomy tube in the colon with contrast filling colon at the splenic flexure (top arrow) and proximal descending colon (bottom arrow) suggestive of colocutaneous fistula formation."
+
+## rad1-26122701223de-053
+- Image rocov2-train-007442: Yu MY et al. (2011), CC BY, via PubMed Central (PMC3914124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914124>. Published caption: "Due to persistent fluid discharge postoperatively, further abdominal CT revealed fluid collection within the abdominal cavity. A percutaneous drainage was inserted and massive pus-like fluid was drained."
+
+## rad1-26122701223de-054
+- Image rocov2-test-004822: Alkaissi HR et al. (2021), CC BY, via PubMed Central (PMC8665670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8665670>. Published caption: "Point-of-care ultrasound showing dilated bowel loops in the right lower quadrant filled with anechoic secretions."
+
+## rad1-26122701223de-057
+- Image rocov2-valid-003074: Petrillo P et al. (2022), CC BY, via PubMed Central (PMC9522399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9522399>. Published caption: "A CT scan of the abdomen and pelvis with contrast revealing a dilatation of the distal jejunum with air fluid levels and fecalization."
+
+## rad1-26122701223de-059
+- Image rocov2-train-042320: Hughes P et al. (2017), CC BY, via PubMed Central (PMC5909341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5909341>. Published caption: "Contrast-enhanced axial CT image one day after TAE illustrating numerous hypoattenuating foci consistent with devascularised metastases"
+
+## rad1-26122701223de-061
+- Image rocov2-train-022619: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Inflamed diverticulum. Intravenous contrast-enhanced axial CT of the abdomen, showing the diverticulum with discrete wall thickening (arrow) and increased attenuation of pericolonic fat."
+
+## rad1-26122701223de-062
+- Image rocov2-train-015258: McQueen S et al. (2018), CC BY, via PubMed Central (PMC6159152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159152>. Published caption: "Widespread contrast media leak within the peritoneal cavity. Black arrows indicate blood in the pelvis and left paracolic gutter. White arrows indicate superior displacement of the left lobe of the liver."
+
+## rad1-26122701223de-065
+- Image rocov2-train-058124: Khan A et al. (2017), CC BY, via PubMed Central (PMC5585651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585651>. Published caption: "Whole body MIP image showing abnormal focal activity in the region of the gallbladder (red arrow)."
+
+## rad1-26122701223de-075
+- Image rocov2-train-015108: Sullivan TP et al. (2021), CC BY, via PubMed Central (PMC7826224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826224>. Published caption: "CT scan of the abdomen and pelvis for the first patient; the white arrow points towards a site of active extravasation (“blush”)."
+
+## rad1-26122701223de-082
+- Image rocov2-train-014066: Osaki Y et al. (2021), CC BY, via PubMed Central (PMC8268449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268449>. Published caption: "Abdominal CT showed the patency capsule stagnated in the proximal part of the ileum (arrow head) and mild dilatation of the oral part of the small intestine"
+
+## rad1-26122701223de-085
+- Image rocov2-test-008332: Mouri N et al. (2022), CC BY, via PubMed Central (PMC8812923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8812923>. Published caption: "Follow-up CT.The image shows enhancement of the right lower peritoneum mass.CT: computed tomography"
+
+## rad1-26122701223de-086
+- Image rocov2-train-029271: Amberger M et al. (2018), CC BY, via PubMed Central (PMC6020628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020628>. Published caption: "Rectosigmoid colonic wall thickening again demonstrated with white arrows at the site of stricture."
+
+## rad1-26122701223de-091
+- Image rocov2-train-040492: Terada T (2014), CC BY, via PubMed Central (PMC4273474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273474>. Published caption: "Abdominal CT. The appendix shows a mass measuring 5 × 4 × 4 cm. The appendix cannot be identified (arrow)."
+
+## rad1-26122701223de-094
+- Image rocov2-valid-008008: Alghanmi HA (2022), CC BY, via PubMed Central (PMC8956504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956504>. Published caption: "CT scan in the axial plane pelvic cut showing apple-core appearance (arrows) of the rectosigmoid mass lesion keeping with malignancy."
+
+## rad1-26122701223de-096
+- Image rocov2-train-015211: Malik MN et al. (2019), CC BY, via PubMed Central (PMC6634277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6634277>. Published caption: "Abdominal USG showing dilated common bile duct with growth at the distal end. USG, ultrasonogram"
+
+## rad1-26122701223de-097
+- Image rocov2-train-038415: Laydi M et al. (2017), CC BY, via PubMed Central (PMC5429931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5429931>. Published caption: "Abdominal contrast enhanced CT scan, portal phase: “Whirl sign” of the gallbladder pedicle."

@@ -4510,3 +4510,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-091
 - Image rocov2-train-010251: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Residual red bone marrow.Coronal FS T2-WI shows multiple small island of residual red bone marrow of intermediate signal in the distal femur."
+
+## rad1-26122701223de-001
+- Image rocov2-train-059676: Balakumar B et al. (2021), CC BY, via PubMed Central (PMC7818608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7818608>. Published caption: "Failure at the base of trunnion."
+
+## rad1-26122701223de-031
+- Image rocov2-train-004568: Tiwari V et al. (2018), CC BY, via PubMed Central (PMC6132596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132596>. Published caption: "Plain radiograph of pelvis with bilateral hips – anteroposterior view.Broadening of femoral neck with bridge like heterotopic ossifications extending across both the hip joints as well as lateral to the right iliac bone (white arrows)."
+
+## rad1-26122701223de-041
+- Image rocov2-train-016009: Yadav P et al. (2012), CC BY, via PubMed Central (PMC3518090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518090>. Published caption: "A 60- year-old female came with the c/o pain and swelling in upper arm. Radiograph of left shoulder shows lobulated, and expansile, osteolytic lesion involving the head, neck and proximal shaft of humerus including medullary and cortical region. Few specks of "
+
+## rad1-26122701223de-047
+- Image rocov2-train-002055: Martinez-Romo MA et al. (2021), CC BY, via PubMed Central (PMC8143815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8143815>. Published caption: "Left shoulder radiograph demonstrating the shaft of the humerus (yellow arrow) in fixed abduction. The humeral head (blue arrow) is inferior to the glenoid fossa (star). Note the scapular spine (white arrow) is almost parallel to the shaft of the humerus (yell"
+
+## rad1-26122701223de-058
+- Image rocov2-train-019661: Haviv B et al. (2013), CC BY, via PubMed Central (PMC3595689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3595689>. Published caption: "Ultrasound of patient's left hip at the emergency room showing distention of the hip joint due to increased fluid level."
+
+## rad1-26122701223de-078
+- Image rocov2-train-046356: Girish G et al. (2013), CC BY, via PubMed Central (PMC3621383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3621383>. Published caption: "Tophaceous gout involving the 1st MTP joint. Anteroposterior radiograph shows a calcified soft tissue tophus (asterisk) with adjacent erosions (arrow). MT: first metatarsal head; PP: proximal phalanx. Possible associated calcium pyrophosphate or hydroxyapatite"

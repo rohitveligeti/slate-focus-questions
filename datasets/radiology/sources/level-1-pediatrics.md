@@ -1168,3 +1168,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-069
 - Image rocov2-train-044775: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained before lung puncture. The chest radiograph obtained just before decompression shows diffuse pulmonary interstitial emphysema in the right lung and a mediastinal shift to the left."
+
+## rad1-26122701223de-015
+- Image rocov2-train-022958: Sharma D et al. (2014), CC BY, via PubMed Central (PMC4339572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4339572>. Published caption: "X-ray showing intestine as the content of the sac"
+
+## rad1-26122701223de-033
+- Image rocov2-valid-005736: Deniz MA et al. (2022), CC BY, via PubMed Central (PMC9234383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234383>. Published caption: "10-year-old female patient: baby bottle cap at the level of the jejunum (arrow) and secondary ileus appearance"
+
+## rad1-26122701223de-090
+- Image rocov2-train-000898: Chuang YH et al. (2020), CC BY, via PubMed Central (PMC7770137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770137>. Published caption: "Upper gastrointestinal series with water-soluble contrast shows right-sided duodenojejunal junction with suspicious Ladd band compression at the 2nd portion of the duodenum (white arrow)."

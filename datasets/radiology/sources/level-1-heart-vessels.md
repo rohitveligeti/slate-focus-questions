@@ -6148,3 +6148,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-094
 - Image rocov2-train-012981: Akyol A et al. (2014), CC BY, via PubMed Central (PMC3970354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970354>. Published caption: "Supra-aortic MRA shows narrowing of the left internal carotid artery."
+
+## rad1-26122701223de-005
+- Image rocov2-train-021015: Toro-Pape F et al. (2018), CC BY, via PubMed Central (PMC6019331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6019331>. Published caption: "Right lower extremity angiography at the level of the knee with the patient’s leg held in extension. There is a retained bullet fragment in the popliteal fossa and abrupt cessation of vascular enhancement in the above the knee popliteal artery."
+
+## rad1-26122701223de-007
+- Image rocov2-train-041950: Trauzeddel RF et al. (2021), CC BY, via PubMed Central (PMC7943502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7943502>. Published caption: "Mitral valve regurgitation, with doppler, via 4C view"
+
+## rad1-26122701223de-011
+- Image rocov2-train-011088: Ibrahim el-SH et al. (2015), CC BY, via PubMed Central (PMC4578844) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578844>. Published caption: "Chest X-ray image showing a significantly enlarged cardiac silhouette."
+
+## rad1-26122701223de-025
+- Image rocov2-train-053155: Gadi SR et al. (2018), CC BY, via PubMed Central (PMC6304925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304925>. Published caption: "IVC on right upper quadrant ultrasound. Visualization of the hepatic vein dilatation (green) as well as the IVC dilatation (blue). Also visualized is the right atrium in the left lower corner."
+
+## rad1-26122701223de-032
+- Image rocov2-train-001122: Seol SH et al. (2009), CC BY, via PubMed Central (PMC2749808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749808>. Published caption: "Modified four-chamber apical view showing an oval (1.1 × 0.9 cm in size) mass having refractive appearance with echolucent areas on the septal leaflet of tricuspid vlave. LA = left atrium; RA = right atrium; LV = left ventricle; RV = right ventricle."
+
+## rad1-26122701223de-036
+- Image rocov2-test-007304: Adeniyi A et al. (2022), CC BY, via PubMed Central (PMC8900971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900971>. Published caption: "Transthoracic echocardiogram imaging with the echogenic mass in the right ventricle obstructing the tricuspid valve"
+
+## rad1-26122701223de-038
+- Image rocov2-train-013358: Moody AE et al. (2019), CC BY, via PubMed Central (PMC6699348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699348>. Published caption: "Right internal jugular venogram via micropuncture access revealing an occluded right internal jugular vein."
+
+## rad1-26122701223de-050
+- Image rocov2-train-016536: Wu BC et al. (2020), CC BY, via PubMed Central (PMC7458174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458174>. Published caption: "A filling defect (arrow) in left carotid bulb region by magnetic resonance angiography."
+
+## rad1-26122701223de-060
+- Image rocov2-train-018615: Fu J et al. (2015), CC BY, via PubMed Central (PMC4499616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4499616>. Published caption: "2D aortic valve short-axis, transesophageal view displaying fungal vegetation on all three aortic valve leaflets."
+
+## rad1-26122701223de-063
+- Image rocov2-test-005744: Sfairopoulos D et al. (2022), CC BY, via PubMed Central (PMC9154015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9154015>. Published caption: "Case 2 echocardiogram showing mitral annular disjunction."
+
+## rad1-26122701223de-073
+- Image rocov2-train-014294: Salik I et al. (2021), CC BY, via PubMed Central (PMC8012058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012058>. Published caption: "Dilated left main coronary artery"
+
+## rad1-26122701223de-074
+- Image rocov2-test-008831: Khalid I et al. (2022), CC BY, via PubMed Central (PMC9467486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467486>. Published caption: "Quadricuspid aortic valve on transesophageal echocardiogram (TEE) short axis view."
+
+## rad1-26122701223de-079
+- Image rocov2-valid-003851: Ono M (2022), CC BY, via PubMed Central (PMC9579441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579441>. Published caption: "Short-axis view at end-diastolic phase of transthoracic echocardiography in Case 3. Note that the right ventricle is much larger than the left ventricle, and the left ventricle is very small."
+
+## rad1-26122701223de-081
+- Image rocov2-train-028332: Hayes D et al. (2021), CC BY, via PubMed Central (PMC8489994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489994>. Published caption: "Computed tomography angiography notable for aortic coarctation with narrowing of aortic lumen distal to origin of left subclavian artery. White arrow pointing at site of coarctation. BA, brachiocephalic artery; LCCA, left common carotid artery; LSA, left subcl"
+
+## rad1-26122701223de-087
+- Image rocov2-train-021504: Siddiqui MU et al. (2015), CC BY, via PubMed Central (PMC4471421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4471421>. Published caption: "Cardiac catheterization showing left ventriculogram during systole. Midventricular ballooning with apical contraction."
+
+## rad1-26122701223de-093
+- Image rocov2-train-030223: Hassan AM et al. (2009), CC BY, via PubMed Central (PMC2706800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2706800>. Published caption: "The initial computerized tomography scan demonstrating the bullet position between the heart apex and diaphragm (see arrow)."
+
+## rad1-26122701223de-095
+- Image rocov2-test-000477: Mustafa A et al. (2022), CC BY, via PubMed Central (PMC8882343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8882343>. Published caption: "Four-chamber view demonstrating clot burden within the right atrium (arrow)"

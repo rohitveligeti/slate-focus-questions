@@ -10495,3 +10495,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-096
 - Image rocov2-train-056366: Caronna R et al. (2013), CC BY, via PubMed Central (PMC3850928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850928>. Published caption: "Preoperative plain computed tomographic scan showing left hemidiaphragm lifting and gastric overdistension."
+
+## rad1-26122701223de-003
+- Image rocov2-train-041507: Zhang G et al. (2020), CC BY, via PubMed Central (PMC7748351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748351>. Published caption: "B lines were detected by ultrasound (black arrows)."
+
+## rad1-26122701223de-006
+- Image rocov2-train-050333: Hajsadeghi S et al. (2021), CC BY, via PubMed Central (PMC8403714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8403714>. Published caption: "AP scout view of the chest CT showed the whole nail route in the chest (white arrowhead)."
+
+## rad1-26122701223de-008
+- Image rocov2-train-033346: Sethi A et al. (2021), CC BY, via PubMed Central (PMC8026086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026086>. Published caption: "PET scan. Hypermetabolic right lung mass abutting the mediastinum, with SUV measuring 14.4SUV: standardized uptake value; PET: positron emission tomography"
+
+## rad1-26122701223de-016
+- Image rocov2-train-030979: Kitada M et al. (2016), CC BY, via PubMed Central (PMC4826510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826510>. Published caption: "Chest computed tomography reveals a mass measuring 15 cm with no invasion to the thoracic wall"
+
+## rad1-26122701223de-018
+- Image rocov2-train-025860: Hassan M et al. (2021), CC BY, via PubMed Central (PMC8215566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215566>. Published caption: "MRI of the mass. Complex heterogeneously enhancing abnormality within the posterior upper left chest soft tissues with a multilobulated exophytic mass that protrudes posteriorly."
+
+## rad1-26122701223de-024
+- Image rocov2-test-002535: Cerro Chiang G et al. (2022), CC BY, via PubMed Central (PMC9381257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9381257>. Published caption: "Admission chest radiograph demonstrates bilateral ill-defined opacities with mid and lower lung predominance."
+
+## rad1-26122701223de-034
+- Image rocov2-test-002565: Luís H et al. (2021), CC BY, via PubMed Central (PMC8761487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761487>. Published caption: "Chest X-ray with mediastinal widening and an enlarged cardiomediastinal silhouette"
+
+## rad1-26122701223de-035
+- Image rocov2-train-031281: Dadhwal R et al. (2021), CC BY, via PubMed Central (PMC7861059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7861059>. Published caption: "Computed tomography chest showing interlobular and intralobular septal thickening and some ground-glass opacities (arrows)Right: Indicates the right side of the patient"
+
+## rad1-26122701223de-037
+- Image rocov2-train-037737: Khalid TJ et al. (2009), CC BY, via PubMed Central (PMC2635122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635122>. Published caption: "CT scan: image showing a solid and likely necrotic mass (arrows) extending posterior to the left atrium."
+
+## rad1-26122701223de-042
+- Image rocov2-train-036265: Hashmi AT et al. (2018), CC BY, via PubMed Central (PMC6318085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318085>. Published caption: "Chest X-ray showing round mass-like opacity in left suprahilar region"
+
+## rad1-26122701223de-044
+- Image rocov2-test-009457: Figart MW et al. (2021), CC BY, via PubMed Central (PMC8580411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580411>. Published caption: "CT chest with scattered pulmonary nodules"
+
+## rad1-26122701223de-045
+- Image rocov2-train-016935: Dzefi-Tettey K et al. (2020), CC BY, via PubMed Central (PMC8042805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042805>. Published caption: "An axial non-enhanced chest CT scan of a 62-year-old male with fever and cough of 3-days duration. Lung window image shows “crazy paving pattern” (interlobular & intralobular septal thickening) in the periphery of the left lower lobe (arrow) and subtle patchy "
+
+## rad1-26122701223de-051
+- Image rocov2-train-023125: Pena D et al. (2018), CC BY, via PubMed Central (PMC5885493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5885493>. Published caption: "Chest X-ray showing diffuse bilateral alveolar infiltrates."
+
+## rad1-26122701223de-052
+- Image rocov2-train-015295: Kleiman JD et al. (2020), CC BY, via PubMed Central (PMC7603897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7603897>. Published caption: "Chest CT without contrast demonstrating patchy, bilateral ground-glass opacifications."
+
+## rad1-26122701223de-055
+- Image rocov2-valid-008486: Ganchinho Lucas S et al. (2021), CC BY, via PubMed Central (PMC8718965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718965>. Published caption: "Thoracic CT: Esophageal mass merged with the trachea."
+
+## rad1-26122701223de-067
+- Image rocov2-train-055837: Kelly J et al. (2008), CC BY, via PubMed Central (PMC2475514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2475514>. Published caption: "chest radiograph shows large colon in the left hemi-thorax with an air-fluid level. There is associated contralateral shift of the mediastinal contents."
+
+## rad1-26122701223de-068
+- Image rocov2-train-021713: Qiu Y et al. (2014), CC BY, via PubMed Central (PMC4030576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4030576>. Published caption: "Chest HRCT showed plaques and exudation disseminated throughout both lung fields, especially the upper lung."
+
+## rad1-26122701223de-069
+- Image rocov2-train-049571: Di Crescenzo V et al. (2013), CC BY, via PubMed Central (PMC3851208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3851208>. Published caption: "CT scan demonstrated soft-tissue swelling of the neck and encapsulated fluid collections with gas bubbles within anterior mediastinum, especially on the right side."
+
+## rad1-26122701223de-070
+- Image rocov2-train-041001: El ghadbane Abdedaim H et al. (2014), CC BY, via PubMed Central (PMC4214563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4214563>. Published caption: "Chest radiograph showing bilateral opacities in favor of the presence of fluid in the alveoli"
+
+## rad1-26122701223de-072
+- Image rocov2-train-051893: Spiliopoulos D et al. (2013), CC BY, via PubMed Central (PMC3556415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556415>. Published caption: "MRI scan of the neck region showing the extent of the esophageal dilatation (arrow) (coronal view)."
+
+## rad1-26122701223de-076
+- Image rocov2-train-027291: Scheidl S et al. (2009), CC BY, via PubMed Central (PMC2769459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769459>. Published caption: "HR-CT showing diffuse ground glass opacities predominantly involving the lung basis. This aspect being consistent with the clinical finding of fine inspiratory basal crackles at auscultation."
+
+## rad1-26122701223de-077
+- Image rocov2-train-038856: Okuma K et al. (2011), CC BY, via PubMed Central (PMC3069951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3069951>. Published caption: "Chest CT image before radiation therapy. A bulky mediastinal lymph node metastasis was detected."
+
+## rad1-26122701223de-080
+- Image rocov2-train-005778: Espinoza D et al. (2020), CC BY, via PubMed Central (PMC7526959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526959>. Published caption: "Portable chest X-ray. Chest X-ray seven hours after admission, showing worsening bilateral patchy infiltrates."
+
+## rad1-26122701223de-098
+- Image rocov2-train-024346: Oualim S et al. (2016), CC BY, via PubMed Central (PMC5267874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267874>. Published caption: "Computed tomography with enhancement showing patchy areas of ground-glass opacity in both lung fileds"

@@ -3130,3 +3130,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-061
 - Image rocov2-train-053016: Zantour B et al. (2010), CC BY, via PubMed Central (PMC2934777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934777>. Published caption: "Tc-99m methylene diphosphonate scintigraphy: unilateral left renal aplasia."
+
+## rad1-26122701223de-013
+- Image rocov2-valid-001878: Aya A et al. (2022), CC BY, via PubMed Central (PMC9523738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9523738>. Published caption: "CT abdomen showing 4.7-mm non-obstructing calcification in the left kidney (red arrow)"
+
+## rad1-26122701223de-043
+- Image rocov2-train-052140: George L et al. (2017), CC BY, via PubMed Central (PMC5723964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723964>. Published caption: "Long-axis/sagittal ultrasound image from the right upper quadrant showing no evidence of renal parenchyma."
+
+## rad1-26122701223de-083
+- Image rocov2-test-007878: Zeng W et al. (2022), CC BY, via PubMed Central (PMC8989602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8989602>. Published caption: "Ga68-DOTANOC PET/CT demonstrating increased DOTANOC avidity seen in the inferior aspect of the right side of the prostate gland (red arrow)."
+
+## rad1-26122701223de-084
+- Image rocov2-train-047216: Li Z et al. (2020), CC BY, via PubMed Central (PMC7478760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478760>. Published caption: "Pelvic CT revealed a progress of gas and purulent exudates collection in the prostate gland (arrow) on day 14 of admission (after aspiration)."
+
+## rad1-26122701223de-089
+- Image rocov2-test-009420: Balawender K et al. (2022), CC BY, via PubMed Central (PMC9005161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9005161>. Published caption: "Doppler ultrasound of penis: longitudinal section. Yellow Arrow—Dorsal Superficial penile vein without flow"

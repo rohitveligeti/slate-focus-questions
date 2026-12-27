@@ -4234,3 +4234,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-097
 - Image rocov2-train-023411: Bradel L et al. (2021), CC BY, via PubMed Central (PMC8328807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328807>. Published caption: "CT of the head showing chronic, small area of encephalomalacia in the left temporal lobe (yellow arrow)."
+
+## rad1-26122701223de-004
+- Image rocov2-train-025152: LaPointe MM et al. (2014), CC BY, via PubMed Central (PMC4057563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057563>. Published caption: "Brain MRI of the sister showing PNH."
+
+## rad1-26122701223de-010
+- Image rocov2-train-058624: Amer RR et al. (2017), CC BY, via PubMed Central (PMC5460377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460377>. Published caption: "Contrast enhanced coronal T1 weighted image of the brain showing bilateral well-defined enhancing lesions in the temporal poles located laterally to the amygdala (bold arrows)."
+
+## rad1-26122701223de-022
+- Image rocov2-train-024999: Anvekar P et al. (2021), CC BY, via PubMed Central (PMC8442808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8442808>. Published caption: "MRI of the brain suggestive of a right temporoparietal large hemorrhagic lesion"
+
+## rad1-26122701223de-026
+- Image rocov2-train-008025: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8318614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318614>. Published caption: "CT Head (Coronal View) Showing Hyperdense Lesion in the Right Posterior Parietal Lobe"
+
+## rad1-26122701223de-039
+- Image rocov2-train-002136: Peng X et al. (2021), CC BY, via PubMed Central (PMC8497823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8497823>. Published caption: "Initial head CT revealed left frontal lobe and left insular lobe hypodensities."
+
+## rad1-26122701223de-056
+- Image rocov2-train-055758: Caixeta L (2007), CC BY, via PubMed Central (PMC5619560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619560>. Published caption: "Case 1 – RM (T2 axial) showing multiple confluent white matter lesions, not reaching the “U” fibers."
+
+## rad1-26122701223de-071
+- Image rocov2-test-009747: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "MRI brain (T1) axial showing an ill-defined lesion in the fourth ventricle, appearing isointense (yellow arrow)"

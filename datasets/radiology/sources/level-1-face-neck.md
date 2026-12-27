@@ -4456,3 +4456,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270116d5a-084
 - Image rocov2-train-018103: Hersh SP et al. (2021), CC BY, via PubMed Central (PMC8487627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487627>. Published caption: "Axial contrast-enhanced CT image revealing the presence of enhancing inflammatory soft tissue (arrow) encircling the left carotid bifurcation."
+
+## rad1-26122701223de-002
+- Image rocov2-train-033203: Slim I et al. (2012), CC BY, via PubMed Central (PMC3420780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420780>. Published caption: "CT of the face with contrast that showed a large enhancing soft tissue mass involving the left malar bone with maxillary wall extension."
+
+## rad1-26122701223de-014
+- Image rocov2-train-050557: Xian Z et al. (2021), CC BY, via PubMed Central (PMC8389974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389974>. Published caption: "Preoperative plain CT scanning of the neck presents an oval soft tissue density shadow in the right pharyngeal wall, with CT value of about 31 HU."
+
+## rad1-26122701223de-019
+- Image rocov2-train-050378: Das D et al. (2009), CC BY, via PubMed Central (PMC2804131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804131>. Published caption: "Computed tomography scan in axial view showing a soft tissue enhanced irregular mass in the antero-lateral aspect of the left orbit without evidence of bone erosion and defect"
+
+## rad1-26122701223de-040
+- Image rocov2-valid-005276: Beumer LJ et al. (2022), CC BY, via PubMed Central (PMC8719794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8719794>. Published caption: "A round radiopacity (arrow) is located in the Stensens duct of the parotid gland."
+
+## rad1-26122701223de-048
+- Image rocov2-train-003916: Nanda Kishore D et al. (2013), CC BY, via PubMed Central (PMC3804041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3804041>. Published caption: "Preoperative occlusal radiograph revealed irregular radiopacities extending into soft tissue shadow of buccal mucosa and lower lip from the buccal cortex."
+
+## rad1-26122701223de-064
+- Image rocov2-test-004320: Bolyachin A et al. (2022), CC BY, via PubMed Central (PMC9119794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119794>. Published caption: "Apical radiograph of tooth # 46. Isolated furcation bone and apical bone destruction in the mesial and distal roots."
+
+## rad1-26122701223de-066
+- Image rocov2-train-041419: Rousseau M et al. (2018), CC BY, via PubMed Central (PMC6100848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100848>. Published caption: "Panoramic radiograph of a subject affected by OI type III with missing teeth and DI.This picture was selected from the authors’ archives."
+
+## rad1-26122701223de-088
+- Image rocov2-train-031956: Hs S et al. (2010), CC BY, via PubMed Central (PMC2890916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890916>. Published caption: "Panoramic radiograph shows a unilateral (R) multilocular ZACD (arrow)"
