@@ -8674,3 +8674,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-068
 - Image rocov2-train-038960: Bar M et al. (2015), CC BY, via PubMed Central (PMC4434215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4434215>. Published caption: "USG of right breast showing hypoechoic, heterogeneous mass lesion with echogenic foci (arrowhead)."
+
+## rad1-26122700429ad-001
+- Image rocov2-train-038280: Hou S et al. (2017), CC BY, via PubMed Central (PMC5521880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5521880>. Published caption: "Maximum intensity projection image for F-18 FDG PET/CT showing intense accumulation of F-18 FDG in multiple lymph nodes, lung, liver, and spleen. F-18 FDG PET/CT = 18F-fluorodeoxyglucose positron emission tomography/computed tomography, SUVmax = maximum standa"
+
+## rad1-26122700429ad-002
+- Image rocov2-test-003259: Xuan L et al. (2022), CC BY, via PubMed Central (PMC8802448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802448>. Published caption: "A computerized tomography chest scan showing multiple bilateral pulmonary nodules (Case 1)"
+
+## rad1-26122700429ad-014
+- Image rocov2-train-022212: Elsayed AG et al. (2018), CC BY, via PubMed Central (PMC6065618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6065618>. Published caption: "7/2017: Slow progression of lung nodules."
+
+## rad1-26122700429ad-020
+- Image rocov2-train-053409: Landry I et al. (2021), CC BY, via PubMed Central (PMC8189530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189530>. Published caption: "Chest-CT with contrast, coronal view, 10.3 cm anterior mediastinal mass with two adjacent enlarged mediastinal lymph nodes"
+
+## rad1-26122700429ad-023
+- Image rocov2-train-035924: Malik UF et al. (2010), CC BY, via PubMed Central (PMC3104650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3104650>. Published caption: "CT scan of the chest and abdomen revealed presence of a 3.4 cm mass adjacent to the left hemidiaphragm."
+
+## rad1-26122700429ad-026
+- Image rocov2-train-046984: Khurram D et al. (2015), CC BY, via PubMed Central (PMC4320792) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4320792>. Published caption: "The chest X-ray demonstrates extensive subcutaneous emphysema and pneumopericardium (red arrows)."
+
+## rad1-26122700429ad-029
+- Image rocov2-test-007334: Dirie AMH et al. (2022), CC BY, via PubMed Central (PMC8844783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844783>. Published caption: "CT scan showing pneumomediastinum (blue arrow), pneumopericardium (red arrows) and pneumorrachis (green arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-26122700429ad-034
+- Image rocov2-train-036756: Hussein M et al. (2021), CC BY, via PubMed Central (PMC8055601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055601>. Published caption: "Chest x-ray showed airspace opacity is noted in the left perihilar region."
+
+## rad1-26122700429ad-036
+- Image rocov2-valid-006586: Hinojosa V et al. (2022), CC BY, via PubMed Central (PMC8923726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8923726>. Published caption: "CT of the chest without IV contrast on arrival to our hospital depicting ground glass opacities consistent with a COVID-19 infection"
+
+## rad1-26122700429ad-043
+- Image rocov2-train-035747: Kanchustambham V et al. (2017), CC BY, via PubMed Central (PMC5375953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5375953>. Published caption: "The CT scan of the chest showing a soft tissue attenuating mass in the medial left lower lobe measuring 3.5 x 4.1 x 3.1cm"
+
+## rad1-26122700429ad-051
+- Image rocov2-train-019506: Sun TY et al. (2021), CC BY, via PubMed Central (PMC8020193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020193>. Published caption: "Upright chest X-ray (AP view) on hospital day one. The image shows spontaneous pneumomediastinum at the base of the left neck (arrows)AP: anteroposterior"
+
+## rad1-26122700429ad-052
+- Image rocov2-train-024000: Tolaymat O et al. (2018), CC BY, via PubMed Central (PMC6165619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6165619>. Published caption: "Bibasilar opacities."
+
+## rad1-26122700429ad-057
+- Image rocov2-test-008518: Iftikhar S et al. (2022), CC BY, via PubMed Central (PMC9534341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534341>. Published caption: "The chest CT with contrast, axial view (lung window), depicted multiple centri-lobular tree in bud nodulations.CT: Computed Tomography"
+
+## rad1-26122700429ad-060
+- Image rocov2-train-058802: Yassa M et al. (2020), CC BY, via PubMed Central (PMC7538823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7538823>. Published caption: "Arrows indicate multiple B-lines and the star indicates a broken and thickened pleural line (Scored 2)"
+
+## rad1-26122700429ad-068
+- Image rocov2-valid-000637: Sakızcı Uyar B et al. (2022), CC BY, via PubMed Central (PMC9361135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9361135>. Published caption: "Subpleural and central emphysema along with diffuse honeycomb."
+
+## rad1-26122700429ad-075
+- Image rocov2-test-005850: Salame H et al. (2021), CC BY, via PubMed Central (PMC8777170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8777170>. Published caption: "Lateral pleural lesion measuring 5.8 cm (arrow)"

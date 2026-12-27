@@ -5173,3 +5173,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-050
 - Image rocov2-train-010380: Mishra K et al. (2021), CC BY, via PubMed Central (PMC8369973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369973>. Published caption: "Mid Esophageal Long Axis View at Zero Degrees of Aortic Valve Vegetation."
+
+## rad1-26122700429ad-010
+- Image rocov2-train-053208: Ghandi Y et al. (2017), CC BY, via PubMed Central (PMC5643871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643871>. Published caption: "Computed tomography angiography scan of the thorax, showing pulmonary artery sling."
+
+## rad1-26122700429ad-022
+- Image rocov2-train-025138: Waness A et al. (2015), CC BY, via PubMed Central (PMC5295525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295525>. Published caption: "Transesophageal echocardiogram (TOE): transverse view of the right chambers. There is a large firm infiltrating mass (M) in the right atrium (RA), with a propagation (arrow) within the right atrial cavity. RA: right atrium; TV: tricuspide valve; RV: right vent"
+
+## rad1-26122700429ad-054
+- Image rocov2-train-052098: Sharp G et al. (2015), CC BY, via PubMed Central (PMC4299304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299304>. Published caption: "Axial contrast CT in our patient showing a grossly dilated LRV (11.7 mm) prior to impingement due to mesoaortic compression."
+
+## rad1-26122700429ad-063
+- Image rocov2-train-037586: Gaspar A et al. (2018), CC BY, via PubMed Central (PMC6180473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180473>. Published caption: "Dilated cardiomyopathy."
+
+## rad1-26122700429ad-067
+- Image rocov2-train-000236: de Picciotto C et al. (2017), CC BY, via PubMed Central (PMC5568202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5568202>. Published caption: "Contrast-enhanced transthoracic echocardiography. Passage of microbubbles to the left atrium during the first three beats after right atrial opacification"
+
+## rad1-26122700429ad-076
+- Image rocov2-train-018252: Furukawa N et al. (2012), CC BY, via PubMed Central (PMC3514252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514252>. Published caption: "Cardiac magnetic resonance imaging demonstrating a mass in the right atrium involving the left atrial dome and atrial septum."

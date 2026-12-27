@@ -8401,3 +8401,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-066
 - Image rocov2-train-054059: Akhtar A et al. (2018), CC BY, via PubMed Central (PMC5947932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947932>. Published caption: "X-ray of the patient showing the nasogastric tube coiled up in the esophagus (white arrow) with a huge distended stomach (letter X)"
+
+## rad1-26122700429ad-013
+- Image rocov2-train-057754: Kuramoto T et al. (2013), CC BY, via PubMed Central (PMC3804369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3804369>. Published caption: "Abdominal computed tomography showing para-aortic and pelvic lymph node enlargement."
+
+## rad1-26122700429ad-016
+- Image rocov2-train-048169: Razok A et al. (2021), CC BY, via PubMed Central (PMC7773681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773681>. Published caption: "FDG Whole body PET CT showing Retroperitoneal mass lesion encasing the aorta, inferior vena cava and common iliac arteries with hypermetabolic activity (SUV max 9.1). (This figure does not need to be printed in color). (For interpretation of the references to "
+
+## rad1-26122700429ad-018
+- Image rocov2-valid-007065: Pombo F et al. (2022), CC BY, via PubMed Central (PMC9467480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467480>. Published caption: "Gastric distension from liquid intake (white arrow)."
+
+## rad1-26122700429ad-028
+- Image rocov2-train-000087: Upadhyay A et al. (2017), CC BY, via PubMed Central (PMC5390630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390630>. Published caption: "Abdominal X-ray showing scattered air-fluid levels in minimally prominent small bowel loops (case  1)."
+
+## rad1-26122700429ad-037
+- Image rocov2-test-003385: Mushtaq N et al. (2022), CC BY, via PubMed Central (PMC8803222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803222>. Published caption: "Abdominal radiograph demonstrating dilated central bowel loops with predominantly right-sided peripheral faecal loading. No evidence of pneumoperitoneum."
+
+## rad1-26122700429ad-038
+- Image rocov2-train-045599: Sarsu SB et al. (2014), CC BY, via PubMed Central (PMC4090820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090820>. Published caption: "Figure 1: Plain abdominal X-rays showing a calcified mass in the pelvis."
+
+## rad1-26122700429ad-040
+- Image rocov2-train-052554: Khan K et al. (2020), CC BY, via PubMed Central (PMC7522051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522051>. Published caption: "Abdomen CT, coronal view, showing grade 3 hepatic laceration after stab (yellow arrow)"
+
+## rad1-26122700429ad-044
+- Image rocov2-train-041342: Hudgi AR et al. (2021), CC BY, via PubMed Central (PMC8319233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319233>. Published caption: "CT Abdomen with IV contrast: A lobulated endophytic avidly enhancing mass is identified in the Ileum, which measures approximately 2.4x2.2cm. This lesion demonstrates brisk active arterial bleeding into the intestinal lumen."
+
+## rad1-26122700429ad-047
+- Image rocov2-train-010980: Jones A et al. (2019), CC BY, via PubMed Central (PMC6280009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280009>. Published caption: "PET-CT scan of the chest, abdomen, and pelvis. Axial slice of the same PET-CT scan demonstrating the same hypermetabolic focus in the cecum (demonstrated by the blue arrow)."
+
+## rad1-26122700429ad-053
+- Image rocov2-test-000399: Hashmi SSH et al. (2022), CC BY, via PubMed Central (PMC9007278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9007278>. Published caption: "CT angiography of the abdomen and pelvis with contrast; the yellow arrow shows a hypodense mass in the body and the tail of the pancreas. CT: computed tomography"
+
+## rad1-26122700429ad-056
+- Image rocov2-train-039398: Shanmugarajah K et al. (2009), CC BY, via PubMed Central (PMC2827061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827061>. Published caption: "CT scan demonstrated a mass, arising from the uncinate process of the pancreas."
+
+## rad1-26122700429ad-061
+- Image rocov2-train-009314: Altiti M et al. (2021), CC BY, via PubMed Central (PMC8114107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114107>. Published caption: "A stricture at the proximal common bile duct with proximal intrahepatic biliary tree dilatation."
+
+## rad1-26122700429ad-065
+- Image rocov2-train-020331: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7478560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478560>. Published caption: "Retrocecal inflamed appendix adhered to the cecum"
+
+## rad1-26122700429ad-069
+- Image rocov2-valid-001798: Corsi NJ et al. (2022), CC BY, via PubMed Central (PMC9337918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337918>. Published caption: "Axial CT abdomen showing compression of the third portion of the duodenum (black arrow) from the superior mesenteric artery (blue), with distention of the stomach (red arrow)."
+
+## rad1-26122700429ad-073
+- Image rocov2-train-015968: Schwitkis A et al. (2017), CC BY, via PubMed Central (PMC5965420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965420>. Published caption: "Abdominal computed tomography, cross section, demonstrating location of hemoperitoneum (asterisks)."

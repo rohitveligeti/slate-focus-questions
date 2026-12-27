@@ -3481,3 +3481,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-033
 - Image rocov2-valid-008146: Ostreni I et al. (2022), CC BY, via PubMed Central (PMC9428415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428415>. Published caption: "Sagittal T1 Post-Contrast. There are large bilateral heterogeneously enhancing masses centered within the body (white arrow) and genu (yellow arrow) of the corpus callosum."
+
+## rad1-26122700429ad-009
+- Image rocov2-train-011897: Trainor M et al. (2021), CC BY, via PubMed Central (PMC8088673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8088673>. Published caption: "Brain FLAIR MRI with medial left temporal lobe enhancement"
+
+## rad1-26122700429ad-011
+- Image rocov2-test-003344: Sarkar N et al. (2022), CC BY, via PubMed Central (PMC9123648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123648>. Published caption: "T2 axial MRI scan of the brain shows a hyperintense lesion in the pre-pontine cistern indenting the brainstem.MRI: magnetic resonance imaging"
+
+## rad1-26122700429ad-012
+- Image rocov2-train-038706: Firstenberg MS et al. (2012), CC BY, via PubMed Central (PMC3350134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350134>. Published caption: "CT of head demonstrates intraventricular and intraparenchymal blood."
+
+## rad1-26122700429ad-021
+- Image rocov2-train-046726: Pereira MEVDC et al. (2020), CC BY, via PubMed Central (PMC7657045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7657045>. Published caption: "Contrast-enhanced CT scan of the skull. Hypoattenuation area in the left frontal white matter, accentuating the expansive effect on adjacent structures, measuring about 7.0 x 5.0 cm."
+
+## rad1-26122700429ad-024
+- Image rocov2-train-021800: Seedat F et al. (2018), CC BY, via PubMed Central (PMC5902126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902126>. Published caption: "Cerebellar calcification."
+
+## rad1-26122700429ad-041
+- Image rocov2-test-004986: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC9022045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022045>. Published caption: "Computed tomography (CT) head with the yellow arrow showing 3.0 X 2.9 cm mass in the right cerebral hemisphere near the gray-white junction."
+
+## rad1-26122700429ad-045
+- Image rocov2-train-041939: Akdemir A et al. (2014), CC BY, via PubMed Central (PMC5558370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558370>. Published caption: "A bullet with 9x6 mm can be seen in the left posterior parieto-occipital area in the cranial CT sagittal cross-section"
+
+## rad1-26122700429ad-048
+- Image rocov2-train-023739: Major CK et al. (2021), CC BY, via PubMed Central (PMC7988618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7988618>. Published caption: "Coronal T2 weighted magnetic resonance imaging (MRI) scan of patient 2, in the stage of mild cognitive impairment. Coronal T2 sequences in patient 2 with blue arrows pointing towards volume loss in the hippocampus."
+
+## rad1-26122700429ad-050
+- Image rocov2-valid-007476: Alfakhri AS et al. (2022), CC BY, via PubMed Central (PMC9268493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9268493>. Published caption: "Brain MRI sagittal view showing focal anterior pituitary hypoenhancing lesion at the midline and eccentric to the right"

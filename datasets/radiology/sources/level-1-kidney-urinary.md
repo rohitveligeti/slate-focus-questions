@@ -2686,3 +2686,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-058
 - Image rocov2-train-052025: Hungerhuber E et al. (2008), CC BY, via PubMed Central (PMC2396656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2396656>. Published caption: "A computed tomography scan showing a thickening of the entire bladder wall with no predominant location, such as the bladder dome."
+
+## rad1-26122700429ad-007
+- Image rocov2-train-042529: Sinopidis X et al. (2012), CC BY, via PubMed Central (PMC3446646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446646>. Published caption: "Pelvic plain radiography: twisted cable forming a coiled refractory structure in the posterior urethra."
+
+## rad1-26122700429ad-072
+- Image rocov2-train-053907: Mitome T et al. (2018), CC BY, via PubMed Central (PMC6081520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6081520>. Published caption: "Retrograde pyelogram image, showing a duplex collecting system in the right kidney and calyceal diverticulum connected to the upper renal calyx. Defect sign of retrograde pyelogram, caused by filling of the diverticulum by the soft protein matrix, is observabl"

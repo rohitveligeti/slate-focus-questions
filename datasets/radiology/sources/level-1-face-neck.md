@@ -3388,3 +3388,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-055
 - Image rocov2-valid-008161: Alshaibani AK et al. (2022), CC BY, via PubMed Central (PMC8993031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993031>. Published caption: "Computed tomography (CT) of the head with contrast showing a well-defined hyperdense subcutaneous soft tissue lesion seen at the medial aspect of the left orbit (eyelid-extra orbital)."
+
+## rad1-26122700429ad-006
+- Image rocov2-train-029493: Islam A et al. (2008), CC BY, via PubMed Central (PMC2613410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2613410>. Published caption: "Sagittal reconstruction of CT of the neck and upper mediastinum; extensive soft tissue abnormality (swelling and surgical emphysema) in the retropharynx with loss of normal fat plane with the prevertebral space and possible communication with the oropharynx. A"
+
+## rad1-26122700429ad-031
+- Image rocov2-test-009410: Pawar S et al. (2022), CC BY, via PubMed Central (PMC9205380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205380>. Published caption: "Cone-beam computed tomographic scan of the resorption site"
+
+## rad1-26122700429ad-033
+- Image rocov2-valid-006874: Lorusso L et al. (2021), CC BY, via PubMed Central (PMC8572199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572199>. Published caption: "CT scan of the skull image showing an inflammatory morphological pattern of the left maxillary bone with bone erosion, in communication with the oral cavity. The inflammatory lesion involved the contiguous soft tissues too"
+
+## rad1-26122700429ad-035
+- Image rocov2-train-059554: Phulambrikar T et al. (2015), CC BY, via PubMed Central (PMC4664037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4664037>. Published caption: "Axial section demonstrated lesion extending from mesial surface of #11 up to mesial surface of #27 with loss of buccal cortical plate in relation with #23, #24, #25 and expansion of the lingual cortical plate."
+
+## rad1-26122700429ad-039
+- Image rocov2-train-033631: Monteiro ML et al. (2016), CC BY, via PubMed Central (PMC5221384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5221384>. Published caption: "Coronal T1-weighted gadolinium-enhanced magnetic resonance imaging of the orbits showing marked hyperintense enlarged inferior rectus muscle on the left"
+
+## rad1-26122700429ad-046
+- Image rocov2-train-040833: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2276222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2276222>. Published caption: "Radiographic pantogram showed total anodontia, in addition there was inverted V shaped dysplastic mental protuberance (arrow)."
+
+## rad1-26122700429ad-055
+- Image rocov2-train-016071: Sheikh AB et al. (2018), CC BY, via PubMed Central (PMC6075641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075641>. Published caption: "Computed tomography scan of the neck showing a necrotic thyroid mass (labeled X) on the left side, extending into the anterior mediastinum, and compressing the surrounding structures including the internal jugular vein (yellow arrow). Also visible is the trach"
+
+## rad1-26122700429ad-062
+- Image rocov2-train-008182: Yegya-Raman N et al. (2018), CC BY, via PubMed Central (PMC5892251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5892251>. Published caption: "Thyroid ultrasound on hospital day 4 showed a 6.8 × 4.8 × 4.5 cm heterogeneous, necrotic, and hypervascular mass in a sagittal view of the right lobe."
+
+## rad1-26122700429ad-064
+- Image rocov2-train-035782: Bozkurt M et al. (2015), CC BY, via PubMed Central (PMC4306249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306249>. Published caption: "Two-year follow-up radiograph showing 2 additional supernumerary teeth, 1 in the maxillary left premolar region and 1 in the maxillary anterior region."
+
+## rad1-26122700429ad-070
+- Image rocov2-train-026398: Knight CT et al. (2021), CC BY, via PubMed Central (PMC8481101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481101>. Published caption: "Noncontrasted axial CT of the brain with images centered through the optic nerve demonstrating diffuse thickening with mass-like appearance of the right optic nerve. There is also a thickening and mass-like appearance of the left optic nerve."
+
+## rad1-26122700429ad-071
+- Image rocov2-train-020917: Li D et al. (2021), CC BY, via PubMed Central (PMC7793459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7793459>. Published caption: "A laryngeal enhanced CT revealed a space occupying lesion of approximately 4.5cm × 3.0 cm × 2.0 cm in size located in postcricoid area."
+
+## rad1-26122700429ad-077
+- Image rocov2-train-012589: Nakamura Y et al. (2017), CC BY, via PubMed Central (PMC5583972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5583972>. Published caption: "Computed tomographic scan showing thyroid enlargement (arrowheads)"

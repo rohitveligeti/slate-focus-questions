@@ -1456,3 +1456,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-064
 - Image rocov2-test-001480: Vithoosan S et al. (2022), CC BY, via PubMed Central (PMC9580144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9580144>. Published caption: "T2W fat supressed MRI spine shows T2 high signal extending from cervico medullary junction to the thoracic spinal cord"
+
+## rad1-26122700429ad-005
+- Image rocov2-train-024412: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Axial CT of T7Axial thoracic spine computed tomography (CT) demonstrating a lytic bone lesion at the level of T7."
+
+## rad1-26122700429ad-008
+- Image rocov2-train-036072: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Axial fused PET-CT scan of the cervical spine showing a small focus of intense tracer uptake in the spinal canal at C2-C3 level in the neck."
+
+## rad1-26122700429ad-015
+- Image rocov2-train-013163: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A sagittal CT scan sagittal images shows basilar invagination (arrow), enlarged pituitary fossa (arrowhead), and a deformed clivus (black arrow)"
+
+## rad1-26122700429ad-058
+- Image rocov2-train-044430: Bajaj M et al. (2010), CC BY, via PubMed Central (PMC2890915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890915>. Published caption: "Coronal T2W MRI image shows a well-defined depression (arrow) on the superior aspect of the body of C2 with non-visualization of the dens"
+
+## rad1-26122700429ad-059
+- Image rocov2-train-001937: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "G, Abdominal CT with bone window shows sclerotic metastasis in the vertebral body (blue arrow)."
+
+## rad1-26122700429ad-074
+- Image rocov2-valid-004084: González DCN et al. (2022), CC BY, via PubMed Central (PMC9316247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316247>. Published caption: "Subluxation C1-C2 by MRI."

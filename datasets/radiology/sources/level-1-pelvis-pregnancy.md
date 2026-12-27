@@ -1171,3 +1171,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-034
 - Image rocov2-train-003805: Stabile G et al. (2020), CC BY, via PubMed Central (PMC7555978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555978>. Published caption: "2D Transvaginal image of a scar pregnancy. No fetal parts in the uterus or cervix, the presence of a GS in the anterior isthmic portion covering the scar site, entirely embedded within the myometrium and absence of contact between the bladder and GS."
+
+## rad1-26122700429ad-004
+- Image rocov2-train-022367: Adasonla K et al. (2021), CC BY, via PubMed Central (PMC8257259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257259>. Published caption: "Coronal CT urinary tract image demonstrating the device lying between uterus and bladder, with one horn of the device embedded into the bladder."
+
+## rad1-26122700429ad-042
+- Image rocov2-train-011711: Cavalheiro S et al. (2017), CC BY, via PubMed Central (PMC5496971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496971>. Published caption: "Two-dimensional ultrasonography. The “lemon sign”—the skull in a shape of a lemon due frontal scalloping bone caused by intracranial hypotension"
+
+## rad1-26122700429ad-066
+- Image rocov2-train-043130: Mandato VD et al. (2017), CC BY, via PubMed Central (PMC5728806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728806>. Published caption: "Computed tomography scan showing an intrauterine mass (yellow arrow)."

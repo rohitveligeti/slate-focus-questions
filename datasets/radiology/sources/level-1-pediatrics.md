@@ -991,3 +991,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-065
 - Image rocov2-train-030568: Aghili H et al. (2017), CC BY, via PubMed Central (PMC5727649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5727649>. Published caption: "Coxa valga deformity in PDO sufferers."
+
+## rad1-26122700429ad-019
+- Image rocov2-train-054762: Calcaterra V et al. (2021), CC BY, via PubMed Central (PMC8163152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163152>. Published caption: "Thyroid ultrasound at birth in which the enlargement of the gland was detected (cursor 1 isthmus, 0.8 cm; cursor 2 antero–posterior diameter of the right lobe, 2.5 cm; cursor 3 antero–posterior diameter of the left lobe, 2.2 cm)."
+
+## rad1-26122700429ad-027
+- Image rocov2-train-017902: Thomas EM et al. (2010), CC BY, via PubMed Central (PMC3056623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056623>. Published caption: "Axial CT scan shows medial approximation of the nasal processes of the maxilla (arrows) causing marked pyriform aperture narrowing"
+
+## rad1-26122700429ad-049
+- Image rocov2-train-007277: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "An IVU image of a child with bladder exstrophy shows pubic diastasis. Note the lack of a well-formed bladder (contrast from the ureters can be seen escaping out on to the skin surface)"

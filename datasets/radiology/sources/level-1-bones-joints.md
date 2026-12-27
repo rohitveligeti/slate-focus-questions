@@ -3841,3 +3841,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270042b20-063
 - Image rocov2-test-003425: Lee SJ et al. (2022), CC BY, via PubMed Central (PMC8875584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8875584>. Published caption: "Typical findings on magnetic resonance imaging (MRI) in patients with painful shoulder stiffness. High signal intensity is observed in thickened joint capsule, which is emphasized on axillary capsular pouch."
+
+## rad1-26122700429ad-003
+- Image rocov2-train-020552: Minami A et al. (2010), CC BY, via PubMed Central (PMC2892703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892703>. Published caption: "Preoperative plain X-ray showed an expansile, multilobular, and radiolucent lesion with a clear margin in the distal end of the left ulna."
+
+## rad1-26122700429ad-017
+- Image rocov2-valid-000806: Yadav AK et al. (2021), CC BY, via PubMed Central (PMC8636984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636984>. Published caption: "Bilateral cervical rib (right more than left) (shown by arrowhead)."
+
+## rad1-26122700429ad-025
+- Image rocov2-valid-005790: Katagiri H et al. (2022), CC BY, via PubMed Central (PMC9422087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422087>. Published caption: "Preoperative computed tomography (CT) imaging: Case 1. CT images revealing a lytic lesion with a sclerotic rim located in the anteromedial side of the femoral head. The white arrow indicates the direction in which the osteotome was driven"
+
+## rad1-26122700429ad-030
+- Image rocov2-train-000541: Salzmann GM et al. (2016), CC BY, via PubMed Central (PMC4967685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967685>. Published caption: "Sagittal T2-weighted MRI of left knee joint depicting cartilage lesion and large underlying BME at dorsomedial femoral condyle."
+
+## rad1-26122700429ad-032
+- Image rocov2-train-001729: Garala K et al. (2013), CC BY, via PubMed Central (PMC3639708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639708>. Published caption: "An anterior-posterior plain radiograph of the patient's hips taken 3 months prior to the repeat left psoas release surgery. There are only mild dysplastic changes present in the left hip. There is significant ossification, demonstrated by the arrow, superior t"
