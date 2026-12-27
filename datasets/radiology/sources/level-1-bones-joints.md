@@ -5188,3 +5188,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-084
 - Image rocov2-valid-006394: Mao Q et al. (2022), CC BY, via PubMed Central (PMC9433798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9433798>. Published caption: "Bilateral hip MRI show bilateral ONFH."
+
+## rad1-2612270148474-001
+- Image rocov2-train-041069: Khan RA et al. (2010), CC BY, via PubMed Central (PMC2987908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2987908>. Published caption: "X-ray image showing hypertrophy of the soft tissues of the 2nd digit of right foot. The phalanges of the involved digit also appear enlarged."
+
+## rad1-2612270148474-024
+- Image rocov2-train-025750: Canders CP et al. (2013), CC BY, via PubMed Central (PMC3922229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922229>. Published caption: "Subcutaneous soft tissue mass measuring 12.0 × 10.3 × 4.7 cm3 in the vicinity of prior greater saphenous vein, without abnormal enhancement."
+
+## rad1-2612270148474-025
+- Image rocov2-train-024923: Tran HA et al. (2007), CC BY, via PubMed Central (PMC2173901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2173901>. Published caption: "Plain XR showing extensive and ominous gaseous formation in the left pelvis and thigh."
+
+## rad1-2612270148474-067
+- Image rocov2-train-045109: Yun A et al. (2021), CC BY, via PubMed Central (PMC8061755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8061755>. Published caption: "Anteroposterior radiograph of the pelvis showing characteristic protrusio acetabuli deformities. Note medial displacement of right femoral head past Kohler’s line, acetabular bone stock deficiency, incarcerated femoral head, and reduced hip offset and length."
+
+## rad1-2612270148474-072
+- Image rocov2-valid-008947: Samant S et al. (2021), CC BY, via PubMed Central (PMC8583227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8583227>. Published caption: "Sclerotic focus of 1.7 cm in the left ilium"
+
+## rad1-2612270148474-083
+- Image rocov2-train-035101: Noh JH et al. (2021), CC BY, via PubMed Central (PMC7981897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981897>. Published caption: "A skyline axial-projection radiograph shows lateral patellar displacement of 6.5 mm corresponding to patellar maltracking"

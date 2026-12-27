@@ -1813,3 +1813,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-085
 - Image rocov2-train-035344: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The sagittal cross section from the magnetic resonance imaging (MRI) of the abdomen-pelvis, performed in 2016, of the ovarian mass."
+
+## rad1-2612270148474-038
+- Image rocov2-train-033439: Arroud M et al. (2009), CC BY, via PubMed Central (PMC2702966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702966>. Published caption: "The pelvic T1-weighted magnetic resonance imaging in the sagittal slice showing a presacral mass with rectal compression"
+
+## rad1-2612270148474-087
+- Image rocov2-train-048357: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Tufted tube" . Multiple small diverticular like appearance surrounding the ampulla produce d by caseous ulceration gives the tubal outline a Rosette-like appearance [arrow (32)]."

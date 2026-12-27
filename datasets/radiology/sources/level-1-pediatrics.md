@@ -1288,3 +1288,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-076
 - Image rocov2-train-000739: Mahmoudi A et al. (2013), CC BY, via PubMed Central (PMC3617621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3617621>. Published caption: "Radiographic X-Ray revealed dilated bowel loops but no air-fluid levels or pelvic gas"
+
+## rad1-2612270148474-077
+- Image rocov2-train-012970: Olicker AL et al. (2021), CC BY, via PubMed Central (PMC8005197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005197>. Published caption: "Chest radiograph demonstrating diffuse patchy opacification of the lungs, an example from an infant with meconium aspiration."

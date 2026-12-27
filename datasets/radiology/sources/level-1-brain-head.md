@@ -4945,3 +4945,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-090
 - Image rocov2-train-049163: Saifudheen K et al. (2010), CC BY, via PubMed Central (PMC2859595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859595>. Published caption: "Sagittal T2-weighted image shows complete empty sella (white arrow)"
+
+## rad1-2612270148474-003
+- Image rocov2-test-007809: Paudel AC et al. (2021), CC BY, via PubMed Central (PMC8653863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653863>. Published caption: "Multiple ring-enhancing lesions noted in a coronal section of brain MRI"
+
+## rad1-2612270148474-027
+- Image rocov2-test-000371: Cheikh MM et al. (2022), CC BY, via PubMed Central (PMC9441403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441403>. Published caption: "Brian MRI showing bilateral cerebral subcortical, deep white matter, and centrum semioval bright signal foci in T2/weighted images."
+
+## rad1-2612270148474-029
+- Image rocov2-train-038596: Gupta K et al. (2015), CC BY, via PubMed Central (PMC4470415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4470415>. Published caption: "Axial section on T2W sequence shows hypointense subependymal nodules (black arrow) and hyperintense cortical tubers (white arrows)"
+
+## rad1-2612270148474-045
+- Image rocov2-train-050693: Vieira DR et al. (2016), CC BY, via PubMed Central (PMC5642410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642410>. Published caption: "T2-weighted image reveals asymmetrical areas of hyperintensity, more marked in the left temporal region (white arrows)."
+
+## rad1-2612270148474-046
+- Image rocov2-train-036762: Mason A et al. (2016), CC BY, via PubMed Central (PMC5040629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040629>. Published caption: "Brain MRI, Sagittal View Without Contrast EnhancementA large temporal lobe mass bridging the skull base into the left pterygomaxillary region."
+
+## rad1-2612270148474-047
+- Image rocov2-train-006564: Fahal A et al. (2015), CC BY, via PubMed Central (PMC4359145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4359145>. Published caption: "Skull X-ray showing massive thickening of the skull tables and generalised osteoblastic changes."
+
+## rad1-2612270148474-048
+- Image rocov2-train-020183: Hoshiai S et al. (2016), CC BY, via PubMed Central (PMC6180856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180856>. Published caption: "An MRI performed 1 year ago shows hyperintense areas in the bilateral temporal lobes, indicating radiation-induced change on a T 2 weighted image (arrows)."
+
+## rad1-2612270148474-051
+- Image rocov2-train-054484: Konca C et al. (2013), CC BY, via PubMed Central (PMC3671267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671267>. Published caption: "The presence of mega cisterna magna in the retrocerebellar region."
+
+## rad1-2612270148474-056
+- Image rocov2-train-007097: Malikova H et al. (2016), CC BY, via PubMed Central (PMC4980423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980423>. Published caption: "Wallerian degeneration of the right pyramidal tract. The irradiated AVM was situated in the right centrum semiovale. The degenerated pyramidal tract is depicted by the white arrow (TSE T2 coronal scan)"
+
+## rad1-2612270148474-068
+- Image rocov2-test-009694: Al-Smair A et al. (2022), CC BY, via PubMed Central (PMC9114833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9114833>. Published caption: "Axial T2 image showing the batwing shape of the fourth ventricle."
+
+## rad1-2612270148474-074
+- Image rocov2-train-056420: Jain D et al. (2014), CC BY, via PubMed Central (PMC4300804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4300804>. Published caption: "Computed tomography scan showing hyperpneumatization of frontal sinus, thickened calvarial bone with hyperpneumatisation of mastoid air cells"
+
+## rad1-2612270148474-085
+- Image rocov2-train-049876: Serindere M et al. (2017), CC BY, via PubMed Central (PMC5757098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5757098>. Published caption: "Axial CT image with bone window settings shows enlargement of left jugular foramen (∗)."
+
+## rad1-2612270148474-097
+- Image rocov2-train-048942: Hoyle JC et al. (2008), CC BY, via PubMed Central (PMC2249602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2249602>. Published caption: "MRI findings one month before initiation of thalidomide, showing marked enhancement of infundibulum (6 mm) and bilateral optic nerves (6 mm)."

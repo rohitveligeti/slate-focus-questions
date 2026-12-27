@@ -6985,3 +6985,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-077
 - Image rocov2-train-023052: Nantsupawat T et al. (2013), CC BY, via PubMed Central (PMC4528787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528787>. Published caption: "Three-dimensional computed tomography angiogram reconstruction demonstrating extensive severe luminal narrowing of the infrarenal abdominal aorta, bilateral common iliac, external iliac, and common femoral arteries by calcified and noncalcified plaques."
+
+## rad1-2612270148474-004
+- Image rocov2-train-009628: Wallace IR et al. (2011), CC BY, via PubMed Central (PMC3420681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420681>. Published caption: "Plain radiograph of right leg showing diffuse vascular calcification of the femoral and popliteal arteries."
+
+## rad1-2612270148474-009
+- Image rocov2-train-038044: Wahlin B et al. (2016), CC BY, via PubMed Central (PMC5018313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5018313>. Published caption: "CT scan. Calcifications are seen in the bifurcation of the left coronary artery (LCA), the proximal part of left circumflex artery (LCx), and the left anterior descending artery (LAD). Noncalcified parts are visible both proximal and more distal in LAD, seen a"
+
+## rad1-2612270148474-021
+- Image rocov2-train-021206: Loomba RS et al. (2020), CC BY, via PubMed Central (PMC7824649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7824649>. Published caption: "Computed tomography in the coronal plane. The left pulmonary artery arises from the ascending aorta and courses superiorly to cross the origin of the right pulmonary artery."
+
+## rad1-2612270148474-023
+- Image rocov2-train-034401: Korai T et al. (2020), CC BY, via PubMed Central (PMC7708544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7708544>. Published caption: "Selective angiography of the anterior superior pancreaticoduodenal artery (ASPDA). ASPDA angiography shows an abnormal vascular shunt at the pancreatic head (arrow) and early visualization of the portal vein in the early arterial phase (arrowhead)"
+
+## rad1-2612270148474-033
+- Image rocov2-valid-003415: Chu EC (2022), CC BY, via PubMed Central (PMC9321497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9321497>. Published caption: "Lateral view identified the presence of a significant calcified aorta from the L2-L5 region."
+
+## rad1-2612270148474-034
+- Image rocov2-train-048477: Mallia A et al. (2009), CC BY, via PubMed Central (PMC3224004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224004>. Published caption: "Second CT scan showing a right-atrial mass, measuring 5.7 cm in diameter together with pulmonary lesions."
+
+## rad1-2612270148474-042
+- Image rocov2-train-046898: Mozayan M et al. (2012), CC BY, via PubMed Central (PMC3714059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3714059>. Published caption: "2D MR angiography demonstrating the severely narrowed lumen shown by the small focus of flow-related signal of the left internal carotid artery (short arrow) is compared to the normal right internal carotid artery (long arrow) and to the vertebral arteries (th"
+
+## rad1-2612270148474-070
+- Image rocov2-train-031740: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Fluorodeoxyglucose–Positron Emission Tomography Showing Moderate Uptake in the Right Atrial Mass"
+
+## rad1-2612270148474-086
+- Image rocov2-train-042908: Jakanani GC et al. (2008), CC BY, via PubMed Central (PMC2572602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572602>. Published caption: "AXR shows curvilinear calcification in wall of AAA. The psoas shadow is preserved."
+
+## rad1-2612270148474-092
+- Image rocov2-test-006888: Butt N et al. (2022), CC BY, via PubMed Central (PMC9248980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9248980>. Published caption: "Longitudinal axial computed tomographic angiography image revealing a pedunculated aortic mass in the ascending aorta."
+
+## rad1-2612270148474-099
+- Image rocov2-test-007359: Brito Monteiro M et al. (2021), CC BY, via PubMed Central (PMC8721965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8721965>. Published caption: "Transthoracic echocardiography (parasternal short-axis view) showing the presence of mass involving the three cups (arrow)"

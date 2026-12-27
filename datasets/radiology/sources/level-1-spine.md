@@ -2020,3 +2020,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-082
 - Image rocov2-train-016773: Schirmer CM et al. (2011), CC BY, via PubMed Central (PMC3050071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3050071>. Published caption: "Computed tomography of the lumbar spine. Sagittal reconstruction through the perched right L5–S1 facet joint"
+
+## rad1-2612270148474-002
+- Image rocov2-train-012890: Negrini A et al. (2008), CC BY, via PubMed Central (PMC2639536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639536>. Published caption: "At 5 year follow-up. The 5 years follow-up showed a slight progression to right thoracic 31.5° and left lumbar 40°."
+
+## rad1-2612270148474-006
+- Image rocov2-train-058971: Alshahri J et al. (2021), CC BY, via PubMed Central (PMC8040199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040199>. Published caption: "Magnetic resonance imaging of the pelvis showed a large midline, well-defined, oval shaped lesion replacing the sacrococcygeal portion of the spine, with extension to the presacral region"
+
+## rad1-2612270148474-057
+- Image rocov2-test-004479: Chan SK et al. (2022), CC BY, via PubMed Central (PMC9444833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9444833>. Published caption: "Sagittal MRI of the cervical spine This is the MRI from the time of clinical presentation. The light blue arrows show the lesion contained within the C2 vertebra and involving anterior and posterior columns."
+
+## rad1-2612270148474-063
+- Image rocov2-train-024533: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "X ray showing fused cervical spine"
+
+## rad1-2612270148474-064
+- Image rocov2-train-010433: Skórka A et al. (2015), CC BY, via PubMed Central (PMC4557221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4557221>. Published caption: "MRI of the spine. Axial T1-weighted post-contrast injection image: the mass occupies the entire cross-section of the spinal canal"

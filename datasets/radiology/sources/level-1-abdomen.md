@@ -11875,3 +11875,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-091
 - Image rocov2-train-054715: Chee C (2009), CC BY, via PubMed Central (PMC2737782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737782>. Published caption: "Computed tomography scan of the abdomen showing a mixed attenuation mass of the head of pancreas."
+
+## rad1-2612270148474-007
+- Image rocov2-valid-006656: Touarsa F et al. (2022), CC BY, via PubMed Central (PMC9518734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9518734>. Published caption: "Liver MRI. Axial T2 weighted image showed marked hypointensity without hypointensity in the spleen."
+
+## rad1-2612270148474-013
+- Image rocov2-test-006506: Yawar B et al. (2021), CC BY, via PubMed Central (PMC8597679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8597679>. Published caption: "CT lung window helps to depict intra-abdominal air more than soft tissue window (see white arrows)."
+
+## rad1-2612270148474-015
+- Image rocov2-train-037447: Salehzadeh F et al. (2019), CC BY, via PubMed Central (PMC6476019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6476019>. Published caption: "Contrast-enhanced sagittal reconstruction CT scan of superior mesenteric artery (SMA) and its adjacent anatomy shows narrowing of the aortomesenteric angle to less than 15° and distended stomach (∗) and full of fluids loops of the small intestine."
+
+## rad1-2612270148474-018
+- Image rocov2-valid-003862: Ishikawa Y et al. (2022), CC BY, via PubMed Central (PMC8842904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8842904>. Published caption: "Axial enhanced computed tomography scan images of the abdomen showing a low-enhanced lesion of 21 × 15 mm in size in the S4 area (yellow arrow)"
+
+## rad1-2612270148474-035
+- Image rocov2-train-006414: Khan K et al. (2018), CC BY, via PubMed Central (PMC6197709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197709>. Published caption: "Computed Tomography of abdomen axial view showing dilated small bowels (target sign) (red arrow)."
+
+## rad1-2612270148474-039
+- Image rocov2-valid-003783: Van den Eede S et al. (2022), CC BY, via PubMed Central (PMC8992766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8992766>. Published caption: "Axial Fluoro-deoxyglucose-Positron Emission Tomography shows a moderate uptake in the splenic lesion. Extra-splenic lesions were absent."
+
+## rad1-2612270148474-052
+- Image rocov2-train-039479: Shaikh O et al. (2021), CC BY, via PubMed Central (PMC7970331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7970331>. Published caption: "X-ray of the abdomen showing a dilated stomach (arrows are depicting greater curvature of the stomach)."
+
+## rad1-2612270148474-054
+- Image rocov2-train-036226: Parashar K et al. (2020), CC BY, via PubMed Central (PMC7709076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709076>. Published caption: "Fluoroscopic small bowel evaluation with gastrografin contrast, status postendovascular stent repair, revealed persistent gastrografin contrast in proximal third portion of the duodenum (red arrow) with no contrast traversing in distal small bowel loops in fro"
+
+## rad1-2612270148474-058
+- Image rocov2-train-031765: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Axial CECT image showing multiple submucosal as well as paraduodenal collaterals along the third part of duodenum (arrows)"
+
+## rad1-2612270148474-060
+- Image rocov2-train-001519: Challa KT et al. (2020), CC BY, via PubMed Central (PMC7657440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7657440>. Published caption: "CT scan of the abdomen revealing central necrotic mass measuring 7 x 5.4 x 9 cm with mass-effect"
+
+## rad1-2612270148474-061
+- Image rocov2-train-043514: Castro R et al. (2013), CC BY, via PubMed Central (PMC3838809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3838809>. Published caption: "Color Doppler ultrasound image demonstrates multiple tortuous venous structures in the hepatic hilum, keeping with the cavernomatous transformation of the portal vein."
+
+## rad1-2612270148474-075
+- Image rocov2-test-001964: Vegas A et al. (2022), CC BY, via PubMed Central (PMC9005309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9005309>. Published caption: "AP supine X-ray of the abdomen showing moderate gaseous distention of the small bowel."
+
+## rad1-2612270148474-076
+- Image rocov2-train-052552: Canda AE et al. (2008), CC BY, via PubMed Central (PMC2553079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553079>. Published caption: "Abdominal CT scan: axial view showing an 8 cm in size antral intramural mass."
+
+## rad1-2612270148474-079
+- Image rocov2-valid-003730: Bahl N et al. (2021), CC BY, via PubMed Central (PMC8487249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487249>. Published caption: "CT abdomen and pelvis showing thickening of sigmoid colon"
+
+## rad1-2612270148474-082
+- Image rocov2-train-013253: Andersen K et al. (2020), CC BY, via PubMed Central (PMC7591984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7591984>. Published caption: "Coronal view of CT scan of the abdomen and pelvis showing wall thickening of the 2nd and 3rd parts of the duodenum and proximal distention of the 1st part of the duodenum and stomach."
+
+## rad1-2612270148474-094
+- Image rocov2-train-017521: Chauhan V et al. (2015), CC BY, via PubMed Central (PMC6159134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159134>. Published caption: "Axial portal venous phase contrast-enhanced CT: arrow shows left upper quadrant fat density mass with peripheral enhancement adjacent to the greater curve of the stomach."
+
+## rad1-2612270148474-095
+- Image rocov2-train-023275: Kumar Sahoo A et al. (2014), CC BY, via PubMed Central (PMC5736957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5736957>. Published caption: "Ultrasonography showed dilated and obstructed portal vein"
+
+## rad1-2612270148474-096
+- Image rocov2-test-000575: Haenen SM et al. (2022), CC BY, via PubMed Central (PMC9533525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9533525>. Published caption: "Mass located in the left pancreas, in contact with the stomach"
+
+## rad1-2612270148474-098
+- Image rocov2-train-020646: Guzman Rojas P et al. (2018), CC BY, via PubMed Central (PMC6044488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6044488>. Published caption: "Computed tomography (CT) abdomen showing a solitary circumscribed mass (red circle) in segment 2 of the liver, measuring 2.5 x 2.0 cm and arising exophytically and anteriorly."

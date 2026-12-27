@@ -12070,3 +12070,96 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-092
 - Image rocov2-train-015710: Sharma S et al. (2017), CC BY, via PubMed Central (PMC5237738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5237738>. Published caption: "MRI chest revealing an anterior mediastinal mass which is infiltrating the surrounding lung parenchyma."
+
+## rad1-2612270148474-005
+- Image rocov2-train-048249: Xie C et al. (2020), CC BY, via PubMed Central (PMC7527008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527008>. Published caption: "The CT performed at the time of the new cough showed an increase in size of the 2 cm nodule in the right lower lobe into a 5 cm mass with cavitation."
+
+## rad1-2612270148474-008
+- Image rocov2-valid-008319: Hefeda M et al. (2022), CC BY, via PubMed Central (PMC8727045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8727045>. Published caption: "Female patient aged 47 years, with single nodule with Halo sign"
+
+## rad1-2612270148474-011
+- Image rocov2-valid-009134: Bethel N et al. (2022), CC BY, via PubMed Central (PMC9067889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9067889>. Published caption: "Axial computed tomography (CT) image of an osteolytic sternal mass"
+
+## rad1-2612270148474-012
+- Image rocov2-train-027717: Bassareo PP et al. (2010), CC BY, via PubMed Central (PMC3017073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017073>. Published caption: "Computed tomography scan of the chest. The abdominal contents pass into the anterior mediastinum and compress the right side of the heart,"
+
+## rad1-2612270148474-014
+- Image rocov2-test-003287: Vishnu Sharma M et al. (2022), CC BY, via PubMed Central (PMC8886349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8886349>. Published caption: "Bilateral infiltrates with tree in bud appearance and cavity in left upper lobe"
+
+## rad1-2612270148474-016
+- Image rocov2-train-032988: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "The nodule had a thick wall, but a smooth inner wall, and there were no lymph nodes in the mediastinum."
+
+## rad1-2612270148474-017
+- Image rocov2-train-022400: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7769789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769789>. Published caption: "CT chest.CT chest showing a focal ground-glass attenuation in the left upper lobe of lung."
+
+## rad1-2612270148474-019
+- Image rocov2-train-024842: Mathiselvan N et al. (2019), CC BY, via PubMed Central (PMC8278991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278991>. Published caption: "The computed tomography scan of the chest showed a large lobulated soft-tissue anterior mediastinal mass, with multiple nodular pleural-based mass lesions on the left side."
+
+## rad1-2612270148474-020
+- Image rocov2-train-018941: Saynak M et al. (2017), CC BY, via PubMed Central (PMC5450857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5450857>. Published caption: "CT scan of the chest showing a lobulated mass with heterogeneous enhancement, compressing the mediastinum, right main bronchus and right pulmonary artery."
+
+## rad1-2612270148474-026
+- Image rocov2-test-003260: Liu J et al. (2022), CC BY, via PubMed Central (PMC9168351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9168351>. Published caption: "Chest X-ray during extracorporeal membrane oxygenation treatment diffuse density enhancement shadow in both lungs"
+
+## rad1-2612270148474-028
+- Image rocov2-valid-003638: Barron M et al. (2021), CC BY, via PubMed Central (PMC8569647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569647>. Published caption: "HRCT chest showing enlarged left axillary lymphadenopathy (green arrows)HRCT: High-Resolution Computerized Tomography"
+
+## rad1-2612270148474-030
+- Image rocov2-valid-009248: Pueringer J et al. (2022), CC BY, via PubMed Central (PMC9477492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477492>. Published caption: "Chest radiograph showing cavitary lesion in the right upper lung lobe (circle) and new focal opacity (red arrow)."
+
+## rad1-2612270148474-031
+- Image rocov2-train-044688: Ahmad K et al. (2013), CC BY, via PubMed Central (PMC3808952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3808952>. Published caption: "This chest radiograph (posteroanterior view) shows innumerable widespread, small, dense nodules, diffusely involving both lungs-predominantly in the basal regions - with obscuration of the mediastinal, cardiac, and diaphragmatic borders. A few fibrotic strands"
+
+## rad1-2612270148474-032
+- Image rocov2-test-007604: Ahmed M et al. (2022), CC BY, via PubMed Central (PMC9440355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440355>. Published caption: "Axial contrast-enhanced CT of the chest at a level above the carina demonstrates circumferential thickening and calcification of the distal trachea without sparing of the posterior wall."
+
+## rad1-2612270148474-036
+- Image rocov2-train-057473: Chiang JC et al. (2010), CC BY, via PubMed Central (PMC2957859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2957859>. Published caption: "Chest X-ray was taken with abdominal shield. There was a huge mass occupying the left chest; trachea is deviated to the right. The mass caused loss of volume in left lung and elevated left hemidiaphragm."
+
+## rad1-2612270148474-040
+- Image rocov2-train-002171: Vijayakumar B et al. (2010), CC BY, via PubMed Central (PMC2900746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900746>. Published caption: "CT picture showing pneumomediastinum (white arrow)"
+
+## rad1-2612270148474-041
+- Image rocov2-train-030798: Abdullah S et al. (2016), CC BY, via PubMed Central (PMC6243329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243329>. Published caption: "Left anterior oblique reformatted CT image demonstrating the ICMF arising from the left sixth intercostal space. Central ossification resembling a rib is shown."
+
+## rad1-2612270148474-043
+- Image rocov2-train-017666: Ibrahim U et al. (2016), CC BY, via PubMed Central (PMC5106207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106207>. Published caption: "PET/CT scan in May 2016Pathologic uptake seen within the enlarged right paramediastinal soft tissue mass."
+
+## rad1-2612270148474-044
+- Image rocov2-train-028796: Zhou Y et al. (2014), CC BY, via PubMed Central (PMC3861583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861583>. Published caption: "Follow-up CT subsequent to surgery showing a soft tissue mass of 5 cm in diameter found in the anterior mediastinum. CT, computed tomography."
+
+## rad1-2612270148474-049
+- Image rocov2-train-037707: Li D et al. (2020), CC BY, via PubMed Central (PMC7523409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523409>. Published caption: "Multiple external subpleural ground-glass opacity."
+
+## rad1-2612270148474-053
+- Image rocov2-train-029371: Foto NJ et al. (2021), CC BY, via PubMed Central (PMC7993423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993423>. Published caption: "Gallium-68 DOTATATE maximum intensity projection image demonstrates increased radiotracer uptake in the location of the left upper lobe endobronchial lesion, as well as physiologic distribution in the spleen; liver; bowel; urinary tract; and pituitary, thyroid"
+
+## rad1-2612270148474-055
+- Image rocov2-test-000443: Costa R et al. (2021), CC BY, via PubMed Central (PMC8604423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604423>. Published caption: "Chest x-ray with hypotransparency of the right lower lobe"
+
+## rad1-2612270148474-059
+- Image rocov2-valid-002200: Wang LJ et al. (2021), CC BY, via PubMed Central (PMC8572681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572681>. Published caption: "Computed tomography scan of the chest showed diffuse airspace opacities within the lungs bilaterally"
+
+## rad1-2612270148474-065
+- Image rocov2-train-051963: Pezzoli A et al. (2011), CC BY, via PubMed Central (PMC3199850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3199850>. Published caption: "X-ray of the chest. X-ray of the chest confirming the presence of the capsule in the left side of the bronchopulmonary tree."
+
+## rad1-2612270148474-066
+- Image rocov2-train-058922: Sarkar S et al. (2010), CC BY, via PubMed Central (PMC2946718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946718>. Published caption: "CT scan of chest of Case 2, showing bilateral basal ground glass opacities with interlobular septal thickening"
+
+## rad1-2612270148474-071
+- Image rocov2-train-042652: Cetin B et al. (2011), CC BY, via PubMed Central (PMC3350075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350075>. Published caption: "PET CT showed pathological increased FDG involvement of the left supraclavicular (suvmax: 4.5), aorticopulmonary (suvmax: 3.6), paratracheal (suvmax: 4.1), left tracheobronchial (suvmax: 5), left hilar (suvmax: 4.95), superior phrenic (suvmax: 5.1), paraaortic"
+
+## rad1-2612270148474-081
+- Image rocov2-train-052718: Barghouthi N et al. (2018), CC BY, via PubMed Central (PMC6332954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332954>. Published caption: "Breast ultrasound: lobulated solid left breast mass at 11:00, approximately 0.8 × 1.1 × 1.4 cm."
+
+## rad1-2612270148474-084
+- Image rocov2-train-030616: Buckle C et al. (2013), CC BY, via PubMed Central (PMC3601500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601500>. Published caption: "Erect chest x-ray demonstrating free gas under the right and left hemi-diaphragms."
+
+## rad1-2612270148474-088
+- Image rocov2-test-000261: Shidei H et al. (2022), CC BY, via PubMed Central (PMC9066919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9066919>. Published caption: "Computed tomography imaging. Chest computed tomography revealed an isolated anterior mediastinal mass with a maximum diameter measuring 22 mm without invasion to the surrounding tissues"
+
+## rad1-2612270148474-090
+- Image rocov2-train-043591: Gopalakrishna A et al. (2008), CC BY, via PubMed Central (PMC2740532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740532>. Published caption: "Patient - 2 mercury deposit in anterior chest wall"
+
+## rad1-2612270148474-091
+- Image rocov2-valid-001889: Flynn DN et al. (2022), CC BY, via PubMed Central (PMC9187206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187206>. Published caption: "Bilateral pneumothoraxes following breast surgery."

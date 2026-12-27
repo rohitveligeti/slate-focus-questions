@@ -5296,3 +5296,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-078
 - Image rocov2-train-028546: El Kettani NE et al. (2010), CC BY, via PubMed Central (PMC2844739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844739>. Published caption: "Axial contrast-enhanced CT scan of the larynx shows irregular thickening of the posterior laryngeal wall (arrow)"
+
+## rad1-2612270148474-010
+- Image rocov2-train-019430: Wong E et al. (2016), CC BY, via PubMed Central (PMC4917707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4917707>. Published caption: "CT (axial view) showing complete opacification of left frontal, ethmoid, maxillary, and sphenoid sinuses and nasal cavity."
+
+## rad1-2612270148474-022
+- Image rocov2-train-049355: Ohta N et al. (2013), CC BY, via PubMed Central (PMC3606777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606777>. Published caption: "A 36-year-old female had a 2-month history of recurrent epistaxis. Initial coronal contrast-enhanced computed tomography scan of the paranasal sinuses revealed a 36 × 24 mm heterogeneous enhanced mass in the right maxillary sinus. The central region of the mas"
+
+## rad1-2612270148474-037
+- Image rocov2-train-039632: Anand S et al. (2021), CC BY, via PubMed Central (PMC8254205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8254205>. Published caption: "Orthopantomogram showing a well-defined radiolucent lesion extending from the lower left first premolar to retromolar region."
+
+## rad1-2612270148474-050
+- Image rocov2-train-034911: Summers SM et al. (2017), CC BY, via PubMed Central (PMC5965448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965448>. Published caption: "Coronal non-enhanced CT in soft tissue window: Inferior rectus muscle (curved arrow) and orbital fat (straight arrow) in the extra-orbital maxillary antrum."
+
+## rad1-2612270148474-078
+- Image rocov2-train-008657: Cheung SS et al. (2017), CC BY, via PubMed Central (PMC5274690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5274690>. Published caption: "Coronal T2 weighted image through the orbit demonstrates inferior displacement of the lateral rectus muscles bilaterally (arrows) without abnormal signal."
+
+## rad1-2612270148474-080
+- Image rocov2-train-031241: Sarna K et al. (2021), CC BY, via PubMed Central (PMC8380088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380088>. Published caption: "Axial view illustrating three‐rooted maxillary second premolars (blue arrows) and transverse orientation of impacted 18 and 28 (red arrows)"
+
+## rad1-2612270148474-089
+- Image rocov2-train-025824: Cho TJ et al. (2010), CC BY, via PubMed Central (PMC2988177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988177>. Published caption: "Lateral neck X-ray of case 2 reveals emphysema in the prevertebral space"

@@ -3553,3 +3553,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014824b-083
 - Image rocov2-train-024532: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "CT showing absent kidney"
+
+## rad1-2612270148474-062
+- Image rocov2-train-032574: Dhabalia JV et al. (2008), CC BY, via PubMed Central (PMC2684280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684280>. Published caption: "Retrograde Pyelogram showing stricture left lower ureter"
+
+## rad1-2612270148474-069
+- Image rocov2-train-032852: Chondros K et al. (2015), CC BY, via PubMed Central (PMC4415670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4415670>. Published caption: "CT scan showing a solid soft-tissue mass of 3.6 × 3.7 × 5.8 cm in the right scrotum (white arrow)."
+
+## rad1-2612270148474-073
+- Image rocov2-train-013023: Linden-Castro E et al. (2014), CC BY, via PubMed Central (PMC4033549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4033549>. Published caption: "Abdominal computerized tomography revealing a right kidney dilatation."
+
+## rad1-2612270148474-093
+- Image rocov2-train-031869: Bayraktar A et al. (2010), CC BY, via PubMed Central (PMC3017339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017339>. Published caption: "The presence of supernumerary testis that had the same signal characteristics as the normal testicles on MRI"
+
+## rad1-2612270148474-100
+- Image rocov2-train-028908: Chernev I et al. (2009), CC BY, via PubMed Central (PMC2803917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803917>. Published caption: "Axial pelvic CT scan without contrast. Note the multiple calcifications located in the dependent portion of the bladder demonstrating interval change in appearance (arrows)."
