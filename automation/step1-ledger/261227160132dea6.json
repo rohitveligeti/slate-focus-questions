@@ -1,0 +1,19 @@
+{
+ "run": "261227160132dea6",
+ "state": "working",
+ "started": "2026-12-27T16:01:50+00:00",
+ "questions": {
+  "rad1-26122700546c0-098": {
+   "status": "claimed"
+  },
+  "rad1-2612262021965-002": {
+   "status": "claimed"
+  },
+  "rad1-2612262355a03-030": {
+   "status": "claimed"
+  },
+  "rad1-2612270148b85-084": {
+   "status": "claimed"
+  }
+ }
+}
