@@ -4597,3 +4597,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-091
 - Image rocov2-valid-004736: Khan BA et al. (2022), CC BY, via PubMed Central (PMC8843975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8843975>. Published caption: "Dilated lateral ventricle consistent with hydrocephalus."
+
+## rad1-2612270148932-002
+- Image rocov2-test-004276: Parker BM et al. (2022), CC BY, via PubMed Central (PMC9440351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440351>. Published caption: "CT of the head showing left frontal intraparenchymal intracranial bleed (arrow)"
+
+## rad1-2612270148932-005
+- Image rocov2-train-029136: Abdelghany M et al. (2014), CC BY, via PubMed Central (PMC3970396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970396>. Published caption: "Coronal T1 postcontrast demonstrates enhancement in the left putamen and right caudothalamic groove."
+
+## rad1-2612270148932-006
+- Image rocov2-train-026817: Raeiq A (2018), CC BY, via PubMed Central (PMC5910015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910015>. Published caption: "Axial unenhanced CT of the head with large lucency (blue arrows) in the left temporal lobe.CT - computed tomography"
+
+## rad1-2612270148932-008
+- Image rocov2-train-047369: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CT head without contrast demonstrating a pellet in the expected location of the left MCA"
+
+## rad1-2612270148932-009
+- Image rocov2-valid-005860: Dejam D et al. (2021), CC BY, via PubMed Central (PMC8556764) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8556764>. Published caption: "Preoperative T1-weighted MRI with contrast demonstrating right CPA mass indicated by the red arrow. CPA, cerebellopontine angle"
+
+## rad1-2612270148932-012
+- Image rocov2-train-005968: Elsawaf Y et al. (2021), CC BY, via PubMed Central (PMC8005317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005317>. Published caption: "Preoperative T1-weighted MRI - Horos ROI segmentation. Preoperative T1-weighted MRI demonstrating Horos region of interest (ROI) segmentation function with 4.2509 cm3 mass of the left cerebellum circumferentially outlined."
+
+## rad1-2612270148932-017
+- Image rocov2-train-019158: Anugwom CM et al. (2020), CC BY, via PubMed Central (PMC7755722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755722>. Published caption: "Brain magnetic resonance T2-flair images with prominent hypo-intense signal in the region of the basal ganglia (white arrows); A: anterior, R: right side"
+
+## rad1-2612270148932-037
+- Image rocov2-train-044934: Sadiq MF et al. (2014), CC BY, via PubMed Central (PMC3932826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932826>. Published caption: "Axial contrast enhanced CTA (MIP) of the brain demonstrating a serpiginous intraventricular enhancing structure (arrow)."
+
+## rad1-2612270148932-056
+- Image rocov2-train-039275: Koie T et al. (2020), CC BY, via PubMed Central (PMC7509564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7509564>. Published caption: "T2-weighted magnetic resonance imaging revealed multiple leptomeningeal metastases at bilateral trigeminal, facial, and abductor nerves and surrounding tissues of the brain stem and cervical spinal cord (arrows)."
+
+## rad1-2612270148932-062
+- Image rocov2-train-029241: Bisinotto HS et al. (2021), CC BY, via PubMed Central (PMC8029941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029941>. Published caption: "A 77-year-old female patient who presented with short-term memory loss and attention deficit. Coronal T1-weighted MRI sequence showing enlargement of the temporal horns and a reduction in the volume of the hippocampi."

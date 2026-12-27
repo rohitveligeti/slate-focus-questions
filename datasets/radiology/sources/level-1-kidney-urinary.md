@@ -3358,3 +3358,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-095
 - Image rocov2-train-052468: Okeke LI (2008), CC BY, via PubMed Central (PMC2491652) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2491652>. Published caption: "A retrograde urethrogram showing a tight ring urethral stricture in the middle third of the penile urethra."
+
+## rad1-2612270148932-029
+- Image rocov2-valid-002195: Perry KW et al. (2022), CC BY, via PubMed Central (PMC9573244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573244>. Published caption: "Abdominal and pelvic computed tomography (CT) showing right sided dilated ureter (red arrow) and a stable, left sided renal mass (white arrow)."
+
+## rad1-2612270148932-076
+- Image rocov2-train-009531: Gite VA et al. (2016), CC BY, via PubMed Central (PMC4920567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4920567>. Published caption: "Nephrostomogram showing complete blockage at PUJ."
+
+## rad1-2612270148932-077
+- Image rocov2-train-052754: Roy S et al. (2012), CC BY, via PubMed Central (PMC3485863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485863>. Published caption: "CT scan of the abdomen showing a 2.2 cm solid lesion in the midpole of the left kidney near the pelvis (white arrow)."
+
+## rad1-2612270148932-082
+- Image rocov2-train-047562: Washington S et al. (2016), CC BY, via PubMed Central (PMC5021480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021480>. Published caption: "CT A/P demonstrating extent of injuries noted on presentation. A: bladder with contrast. B: balloon of suprapubic tube. C: contrast extravasation outside of the bladder."
+
+## rad1-2612270148932-084
+- Image rocov2-train-006692: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "A delayed-phase CT shows a left renal pelvis with extravasation of urine anterior to it (arrow). Note the unopacified urine in the perinephric space (arrowheads)"
+
+## rad1-2612270148932-087
+- Image rocov2-train-016997: Mukendi AM (2020), CC BY, via PubMed Central (PMC7495863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495863>. Published caption: "Axial view of CT abdomen/pelvis demonstrating the presence of extensive air in the bladder wall"
+
+## rad1-2612270148932-091
+- Image rocov2-train-031237: Armah HB et al. (2007), CC BY, via PubMed Central (PMC1884130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1884130>. Published caption: "Contrast computed tomography scan of abdomen demonstrating right renal mass with calcifications (arrow). R indicates right side."
+
+## rad1-2612270148932-099
+- Image rocov2-train-047342: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 3. Close up of Figure 2. The bladder is marked with an open arrowhead. The largest left diverticulum with a left sided position is marked with an open arrow."

@@ -6622,3 +6622,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-097
 - Image rocov2-train-055987: Okoro KU et al. (2017), CC BY, via PubMed Central (PMC5471576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5471576>. Published caption: "Transesophageal echocardiogram with color flow Doppler showing the aortic regurgitant jet (blue color) contacting the septal wall of the left ventricular outflow tract at the attachment site of the mass (red arrow). Ao = aorta and AV = aortic valve."
+
+## rad1-2612270148932-034
+- Image rocov2-valid-004824: Cawich SO et al. (2022), CC BY, via PubMed Central (PMC9578919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9578919>. Published caption: "Incomplete CMT: hepato-mesenteric variant showing a replaced right hepatic artery (C) arising from the superior mesenteric artery (B) instead of the celiac trunk (A)."
+
+## rad1-2612270148932-038
+- Image rocov2-train-001660: Pálinkás A et al. (2006), CC BY, via PubMed Central (PMC1382278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1382278>. Published caption: "Modified apical 4 chamber two-dimensional echocardiographic view showing dilated coronary sinus with 2.8 cm in diameter. (LA = left atrium, LV = left ventricle, CS = coronary sinus)"
+
+## rad1-2612270148932-046
+- Image rocov2-train-043637: Jeyashanmugaraja GP et al. (2021), CC BY, via PubMed Central (PMC7885150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885150>. Published caption: "Transesophageal echocardiography. Agitated saline study with bubbles crossing from right atrium to left atrium through PFO."
+
+## rad1-2612270148932-050
+- Image rocov2-train-031303: Agarwal A et al. (2021), CC BY, via PubMed Central (PMC8364742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364742>. Published caption: "Transverse ultrasound of upper abdomen demonstrates compression of the LRV (1) between SMA (2) and the aorta (3).LRV - left renal vein; SMA - superior mesenteric artery"
+
+## rad1-2612270148932-051
+- Image rocov2-train-037962: Epperla N et al. (2015), CC BY, via PubMed Central (PMC4457096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4457096>. Published caption: "CT scan of the chest with contrast. The yellow arrow depicts enlarged main pulmonary arterial trunk"
+
+## rad1-2612270148932-065
+- Image rocov2-test-003855: Ono M (2022), CC BY, via PubMed Central (PMC9579441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579441>. Published caption: "Short-axis view at end-diastolic phase of transthoracic echocardiography in Case 2. Note that the right ventricle is much larger than the left ventricle."
+
+## rad1-2612270148932-074
+- Image rocov2-train-046965: Testa-Fernández A et al. (2011), CC BY, via PubMed Central (PMC3162540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3162540>. Published caption: "Coronary angiography showing stenoses in mid-dominant circumflex coronary artery."
+
+## rad1-2612270148932-096
+- Image rocov2-train-034521: Rameh C et al. (2009), CC BY, via PubMed Central (PMC2814130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2814130>. Published caption: "Contrast Enhanced computed tomography scan of the neck showing the right carotid stent occluded with no blood flow in the lumen. The carotid is surrounded by the ulcerative mass."

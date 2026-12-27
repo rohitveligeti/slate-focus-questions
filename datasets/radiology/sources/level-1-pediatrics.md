@@ -1225,3 +1225,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270129fbf-050
 - Image rocov2-train-024448: Palau MA et al. (2017), CC BY, via PubMed Central (PMC5322422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5322422>. Published caption: "Anterior-posterior (AP) chest x-ray demonstrating marked enlargement of the cardiothymic silhouette."
+
+## rad1-2612270148932-021
+- Image rocov2-train-058656: Anekar AA et al. (2021), CC BY, via PubMed Central (PMC8081028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8081028>. Published caption: "The barium-filled chest x-ray shows the NG tube and the contrast present in the thoracic cavity, indicating a CDH."

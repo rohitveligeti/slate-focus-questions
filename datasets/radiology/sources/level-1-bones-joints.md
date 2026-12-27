@@ -4912,3 +4912,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-098
 - Image rocov2-train-029970: Chen S et al. (2021), CC BY, via PubMed Central (PMC8407998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407998>. Published caption: "Injury of the supraspinatus tendon in tendon 1."
+
+## rad1-2612270148932-004
+- Image rocov2-train-047111: Jakhar SL et al. (2009), CC BY, via PubMed Central (PMC2930306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930306>. Published caption: "X-ray showing destruction of the first phalanx of the ring finger"
+
+## rad1-2612270148932-014
+- Image rocov2-train-021477: Knapp P et al. (2020), CC BY, via PubMed Central (PMC7746132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746132>. Published caption: "Figure 1(c): Anteroposterior (AP) radiographs of post-op total hip arthroplasties with differing classes of HO according to the Brooker classification. Class 3: bone growth extending from femur and pelvis with <1cm between ends"
+
+## rad1-2612270148932-020
+- Image rocov2-train-035615: Marmor S et al. (2020), CC BY, via PubMed Central (PMC7596676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7596676>. Published caption: "Arthrography showing the fistula pathway."
+
+## rad1-2612270148932-030
+- Image rocov2-valid-005636: Ishikawa Y et al. (2022), CC BY, via PubMed Central (PMC9528051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528051>. Published caption: "Positron emission tomography–computed tomography showed uptake of 18F-2-fluoro-2-deoxy-D-glucose in the left erector spinae muscle with a maximum standardized uptake value (SUVmax) of 2.8 (yellow arrow)."
+
+## rad1-2612270148932-032
+- Image rocov2-test-007831: Shah RK et al. (2022), CC BY, via PubMed Central (PMC9238300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238300>. Published caption: "Coronal section demonstrating small proximal extension into carpal tunnel with resultant median nerve compression."
+
+## rad1-2612270148932-041
+- Image rocov2-train-017504: Mohammadi A et al. (2011), CC BY, via PubMed Central (PMC3079678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3079678>. Published caption: "Longitudinal sonogram shows a hyperechoic 4 mm long broken glass (long arrow) without posterior acoustic shadowing in the forearm of a 24 years old man."
+
+## rad1-2612270148932-060
+- Image rocov2-train-021949: Nishibaba R et al. (2016), CC BY, via PubMed Central (PMC5078886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5078886>. Published caption: "Preoperative fluorodeoxyglucose-positron emission tomography showed elevated glucose levels in the multiple lesions on the left hand, left forearm, and left axillary lymph nodes"
+
+## rad1-2612270148932-070
+- Image rocov2-train-013351: Eden JK et al. (2020), CC BY, via PubMed Central (PMC7527007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527007>. Published caption: "Plain skull film digital X-ray—demonstrating classic multiple lytic calvarial lesions often termed “rain drop” lesions or “pepper pot” skull."

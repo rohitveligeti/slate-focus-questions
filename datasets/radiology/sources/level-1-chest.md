@@ -11398,3 +11398,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-100
 - Image rocov2-train-047050: Aparicio G et al. (2014), CC BY, via PubMed Central (PMC3996492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3996492>. Published caption: "Anteroposterior chest radiograph after nailing. Note the diffuse bilateral infiltrates."
+
+## rad1-2612270148932-001
+- Image rocov2-train-049451: Quispe-Cholan A et al. (2020), CC BY, via PubMed Central (PMC7590569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7590569>. Published caption: "Image of a 36-year-old asymptomatic patient with negative RT-PCR. Pulmonary parenchymal window thin section computed tomography shows ground glass opacity in the left lower lobe of the anterobasal segment of peripheral distribution"
+
+## rad1-2612270148932-003
+- Image rocov2-train-027017: Solav S et al. (2010), CC BY, via PubMed Central (PMC3109823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109823>. Published caption: "F18-FDG PET CT study: Maximum intensity projection image shows FDG-avid lesions in the brain (), lungs (), mediastinal-retroperitoneal lymph nodes, and skeleton (→)"
+
+## rad1-2612270148932-007
+- Image rocov2-train-021424: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5519313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519313>. Published caption: "Computerized tomography (CT) of the chest showing right middle lobe opacity (arrow)."
+
+## rad1-2612270148932-013
+- Image rocov2-valid-008059: Pais JP et al. (2021), CC BY, via PubMed Central (PMC8601156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8601156>. Published caption: "Chest X-ray obtained in the first observation, revealing two images of condensation, in the right pulmonary base (black arrow) and in the superior right lobe (white arrow)."
+
+## rad1-2612270148932-018
+- Image rocov2-train-015490: Asif S et al. (2019), CC BY, via PubMed Central (PMC6625673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625673>. Published caption: "CT angiogram chest showing multifocal infiltrates and prominent right hilar lymphadenopathy."
+
+## rad1-2612270148932-019
+- Image rocov2-train-004659: Mehta AC et al. (2014), CC BY, via PubMed Central (PMC4227358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4227358>. Published caption: "Computed tomography scan of the chest revealing a 19 × 8 mm nodule (arrow) involving the area of transbronchial biopsy on day 20 of the procedure."
+
+## rad1-2612270148932-022
+- Image rocov2-train-033837: Esposito S et al. (2013), CC BY, via PubMed Central (PMC3851260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3851260>. Published caption: "Chest X-ray showing a significant enlargement of the left lung hilum (white arrow) with pneumomediastinum (grey arrow) and subcutaneous emphysema (SE, black arrows)."
+
+## rad1-2612270148932-026
+- Image rocov2-valid-005970: Ali EA et al. (2022), CC BY, via PubMed Central (PMC9212524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9212524>. Published caption: "Anteroposterior chest X-ray of case 2 showing multiple airspace inhomogeneous opacities are noted on both lung fields as seen in the arrows."
+
+## rad1-2612270148932-027
+- Image rocov2-train-045424: Adhikari P et al. (2020), CC BY, via PubMed Central (PMC7797414) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797414>. Published caption: "Chest X-ray.Arrows showing diffuse interstitial opacity"
+
+## rad1-2612270148932-042
+- Image rocov2-test-007937: Fayed M et al. (2022), CC BY, via PubMed Central (PMC9419897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419897>. Published caption: "Patient's CT chest, lung window.Blue arrow: pneumonic patch"
+
+## rad1-2612270148932-044
+- Image rocov2-train-054918: Gao Z et al. (2010), CC BY, via PubMed Central (PMC2998526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2998526>. Published caption: "High resolution CT scan of the patient's lungs demonstrating apical bullae. Note the prominent bronchial arteries (arrow)."
+
+## rad1-2612270148932-045
+- Image rocov2-train-011647: Zheng H et al. (2020), CC BY, via PubMed Central (PMC7524023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7524023>. Published caption: "Chest Radiography of a Patient with Mild COVID-19Chest radiography on admission showed patch infiltrate on right lower lobe."
+
+## rad1-2612270148932-054
+- Image rocov2-train-011945: Shaikhrezai K et al. (2011), CC BY, via PubMed Central (PMC3072318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3072318>. Published caption: "Right upper lobe laceration (arrow) containing gas communicating with the anterior chest wall (post ICD removal)."
+
+## rad1-2612270148932-063
+- Image rocov2-train-000921: Tahiri LL et al. (2013), CC BY, via PubMed Central (PMC3623763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623763>. Published caption: "Chest X-ray showing elevation of the right hemidiaphragm."
+
+## rad1-2612270148932-067
+- Image rocov2-train-016735: Simioli F et al. (2021), CC BY, via PubMed Central (PMC8224766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8224766>. Published caption: "Diffuse bilateral ground glass opacities. Uneven distribution in the upper left lobe (arrow)."
+
+## rad1-2612270148932-068
+- Image rocov2-test-000167: Štingl J et al. (2022), CC BY, via PubMed Central (PMC9406651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406651>. Published caption: "Lung CT on day 11 showing multifocal ground-glass opacities with crazy paving signs bilaterally."
+
+## rad1-2612270148932-072
+- Image rocov2-train-029681: Yonal-Hindilerden I et al. (2021), CC BY, via PubMed Central (PMC8013978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8013978>. Published caption: "Chest computed tomography (CT) showed patchy peripheral bibasilar ground glass opacities in both lungs."
+
+## rad1-2612270148932-079
+- Image rocov2-train-038578: Hochart A et al. (2015), CC BY, via PubMed Central (PMC4454704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454704>. Published caption: "Initial chest X-ray: right upper and lower lobe infiltrations."
+
+## rad1-2612270148932-086
+- Image rocov2-train-019562: Basuthakur S et al. (2008), CC BY, via PubMed Central (PMC3019340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3019340>. Published caption: "X-ray chest showing left pleural based mass."
+
+## rad1-2612270148932-097
+- Image rocov2-train-033072: Winterton J et al. (2020), CC BY, via PubMed Central (PMC7752392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752392>. Published caption: "CT scan demonstrating pneumopericardium"

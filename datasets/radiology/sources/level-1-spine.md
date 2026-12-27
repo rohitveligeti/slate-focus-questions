@@ -1891,3 +1891,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-056
 - Image rocov2-train-010041: Zantah M et al. (2016), CC BY, via PubMed Central (PMC4773541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4773541>. Published caption: "MRI of spine showing intramedullary demyelination in the spinal cord, evident as enhanced T2 signal, with peripheral contrast enhancement, extending from C2 to T1 vertebral body (arrows)."
+
+## rad1-2612270148932-025
+- Image rocov2-train-015529: Giblin E et al. (2007), CC BY, via PubMed Central (PMC2910379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2910379>. Published caption: "Sagital MRI depicting a right paraspinal mass in the mid thoracic spine"
+
+## rad1-2612270148932-028
+- Image rocov2-train-004266: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of cervical spine revealing partial anterior sublaxation (C5 over C6 cervical vertebrae)."
+
+## rad1-2612270148932-061
+- Image rocov2-train-049255: Ralapanawa DM et al. (2015), CC BY, via PubMed Central (PMC4495625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4495625>. Published caption: "MRI image of cervical and thoracic spine. There is an intradural extra-medullary mass with an extraspinal component at C7-D2 level causing cord compression and there is a paraspinal component at this level which shows some degree of enhancement. Intervening in"
+
+## rad1-2612270148932-071
+- Image rocov2-train-016994: Terzi R et al. (2014), CC BY, via PubMed Central (PMC4265516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4265516>. Published caption: "Lateral thoracolumbar X-ray; loss of height in vertebrae and biconcave appearance in vertebrae."
+
+## rad1-2612270148932-092
+- Image rocov2-test-001534: Slimp KL et al. (2022), CC BY, via PubMed Central (PMC8890814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890814>. Published caption: "Sagittal T2 image showing central cord ischemia"
+
+## rad1-2612270148932-100
+- Image rocov2-train-006937: Kahn DE et al. (2011), CC BY, via PubMed Central (PMC4010061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010061>. Published caption: "Sagittal view of the lumbar spine on CT reveals a calcified L2-L3 disc bulge with narrowing of the intervertebral disc space."

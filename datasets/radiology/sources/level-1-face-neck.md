@@ -4939,3 +4939,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-084
 - Image rocov2-train-031184: Koukoutsis G et al. (2013), CC BY, via PubMed Central (PMC3860152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860152>. Published caption: "Lateral radiograph of the neck showing extensive subcutaneous emphysema (arrows)."
+
+## rad1-2612270148932-010
+- Image rocov2-train-023533: Caja KR et al. (2021), CC BY, via PubMed Central (PMC8330491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330491>. Published caption: "Ocular point-of-care ultrasound showing "spot sign"."
+
+## rad1-2612270148932-011
+- Image rocov2-train-012445: Iwai T et al. (2013), CC BY, via PubMed Central (PMC3767015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767015>. Published caption: "Figure 1. Coronal CT image. A 36 × 35 × 30 mm sized lesion is seen that arises from the right mandibular notch."
+
+## rad1-2612270148932-016
+- Image rocov2-train-037568: Smitha M et al. (2008), CC BY, via PubMed Central (PMC2766890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766890>. Published caption: "Post-contrast axial CT image showing heterogeneous enhancement of the lesion (arrow)"
+
+## rad1-2612270148932-023
+- Image rocov2-train-009339: Urushidani S et al. (2021), CC BY, via PubMed Central (PMC8245747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8245747>. Published caption: "Head computed tomography shows emphysema in the nasopharynx"
+
+## rad1-2612270148932-031
+- Image rocov2-train-005659: Biderman P et al. (2010), CC BY, via PubMed Central (PMC2958601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2958601>. Published caption: "A CT in a patient with a short neck and with a very large goiter. The CT cut is approximately 1 cm above the sternal notch. The trachea is surrounded by the goiter and cannot be safely reached from the anterior portion of the neck, unless thyroidectomy is perf"
+
+## rad1-2612270148932-039
+- Image rocov2-train-044751: Glaas MF et al. (2017), CC BY, via PubMed Central (PMC5534267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5534267>. Published caption: "Ultrasonography of the left parotid gland showing a well-defined, homogenic, round, and hypodense mass with a diameter of 2.5 × 2 × 1.9 cm."
+
+## rad1-2612270148932-047
+- Image rocov2-test-000211: Kasielska-Trojan A et al. (2022), CC BY, via PubMed Central (PMC8947534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947534>. Published caption: "Defect of alveolus and nose at the age of 40 (CT scan)."
+
+## rad1-2612270148932-055
+- Image rocov2-train-017735: Mourad WF et al. (2013), CC BY, via PubMed Central (PMC3697149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3697149>. Published caption: "The solitary left lateral retropharyngeal lymph node involvement."
+
+## rad1-2612270148932-057
+- Image rocov2-train-036033: Pastuszak P et al. (2020), CC BY, via PubMed Central (PMC7760661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7760661>. Published caption: "Angle of unerupted canine inclination was drawn through the long axis of the permanent maxillary canine and midsagittal vertical reference line."
+
+## rad1-2612270148932-066
+- Image rocov2-train-047232: Tofé VI et al. (2020), CC BY, via PubMed Central (PMC7462378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7462378>. Published caption: "Computed tomography with evident mandibular osteolysis in case 6."
+
+## rad1-2612270148932-075
+- Image rocov2-train-010170: Sudhanthar S et al. (2019), CC BY, via PubMed Central (PMC6552945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6552945>. Published caption: "Section of the CT shows the fluid present in the nasopharyngeal region is 3.4 cm transverse by 2.2 cm AP"
+
+## rad1-2612270148932-090
+- Image rocov2-train-020874: Velez I et al. (2011), CC BY, via PubMed Central (PMC3350266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350266>. Published caption: "Case 4. Panoramic radiograph showing lytic area with floating teeth. Maxilla."

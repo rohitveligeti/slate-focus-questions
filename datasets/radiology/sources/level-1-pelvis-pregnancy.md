@@ -1705,3 +1705,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270128a91-089
 - Image rocov2-train-059237: Zafarani F et al. (2017), CC BY, via PubMed Central (PMC5347453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347453>. Published caption: "Hysterosalpingography in a 27-year-old woman with primary infertility of 5 years. The uterus is bicornuate with a low cervical communication and left atretic hemicervix. The cannula is located in the right hemicervix. The right external os is visible. Injectio"
+
+## rad1-2612270148932-035
+- Image rocov2-train-036305: Dhanda S et al. (2014), CC BY, via PubMed Central (PMC4122023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122023>. Published caption: "Sagittal reformation of contrast enhanced CT in a patient with complete hydatiform mole shows a large low attenuation, central uterine mass with intact surrounding myometrium."
+
+## rad1-2612270148932-064
+- Image rocov2-train-052113: Shah S et al. (2017), CC BY, via PubMed Central (PMC6159234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159234>. Published caption: "Axial T2 weighted MRI image showing dilated, tortuous seminal vesicle."
+
+## rad1-2612270148932-088
+- Image rocov2-train-045155: Jindal G et al. (2009), CC BY, via PubMed Central (PMC2800935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2800935>. Published caption: "Transabdominal USG showing right endometrial cavity distended with fluid containing low-level internal echoes and grossly distended right cervix"
