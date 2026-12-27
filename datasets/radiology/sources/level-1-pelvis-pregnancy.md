@@ -772,3 +772,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-038
 - Image rocov2-train-029307: Armstrong-Kempter S et al. (2018), CC BY, via PubMed Central (PMC5874981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874981>. Published caption: "Large dilated vessels (arrowed) in the placental bed (P), possibly extending into bladder (B)."
+
+## rad1-2612270017c2a-002
+- Image rocov2-train-023039: Depes Dde B et al. (2013), CC BY, via PubMed Central (PMC4872978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4872978>. Published caption: "Pelvic x-ray showing intrauterine system and microdevices in tubes"
+
+## rad1-2612270017c2a-006
+- Image rocov2-train-052235: Elagami MM et al. (2021), CC BY, via PubMed Central (PMC8265861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8265861>. Published caption: "MRI image in the sagittal plane. The image shows a soft tissue mass in the right pelvis, measuring approximately 7 cm. It is proximal to the urinary bladder and seminal vesicles and is unrelated to them (yellow arrows). It has heterogeneous enhancement. It is "
+
+## rad1-2612270017c2a-050
+- Image rocov2-train-057654: Rastogi R (2010), CC BY, via PubMed Central (PMC2963752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963752>. Published caption: "Subserosal fibroid. Sagittal fat-suppressed T2W MRI image shows a pedunculated subserosal fibroid along the anterior wall (white arrow shows the stalk)"

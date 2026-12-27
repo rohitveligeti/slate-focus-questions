@@ -2749,3 +2749,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-086
 - Image rocov2-test-002818: Sharma N et al. (2022), CC BY, via PubMed Central (PMC8878572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8878572>. Published caption: "T2-weighted magnetic resonance image showing bilateral symmetric signal abnormality involving the caudate and putamen (blue arrows)."
+
+## rad1-2612270017c2a-003
+- Image rocov2-train-042474: Ravindran K et al. (2019), CC BY, via PubMed Central (PMC6348813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6348813>. Published caption: "Preoperative sagittal MRI with contrast demonstrating the homogenously contrast enhancing sellar/suprasellar mass with mass effect on the optic chiasm."
+
+## rad1-2612270017c2a-009
+- Image rocov2-train-028223: Khaiboullina SF et al. (2017), CC BY, via PubMed Central (PMC5581831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5581831>. Published caption: "MRI examination (T2 weighted sagittal image) of patient D. Notice clear cerebellar atrophy. Patient information and technical text were closed."
+
+## rad1-2612270017c2a-025
+- Image rocov2-train-024322: Ahmed S et al. (2020), CC BY, via PubMed Central (PMC7515211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7515211>. Published caption: "Hyper-intense signals in the medial thalamus (arrows)"
+
+## rad1-2612270017c2a-034
+- Image rocov2-train-048713: Mespreuve M et al. (2016), CC BY, via PubMed Central (PMC6100658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100658>. Published caption: "FCCM. Axial SWI. Bilateral diffuse presence of multiple focal regions of susceptibility-induced signal loss of variable size. Blooming is most obvious around the two larger lesions."
+
+## rad1-2612270017c2a-039
+- Image rocov2-train-011427: Kilaikode S et al. (2013), CC BY, via PubMed Central (PMC5649852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649852>. Published caption: "X-ray of the skull showing lytic lesion in the right parietal region."

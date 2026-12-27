@@ -4180,3 +4180,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-085
 - Image rocov2-train-025608: Rubin CB et al. (2015), CC BY, via PubMed Central (PMC4575993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575993>. Published caption: "Initial coronary angiography showing two high grade lesions in series in the left anterior descending artery."
+
+## rad1-2612270017c2a-016
+- Image rocov2-valid-000398: Salem M et al. (2022), CC BY, via PubMed Central (PMC8909683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909683>. Published caption: "Echocardiographic imaging of a CM located in the left atrium."
+
+## rad1-2612270017c2a-033
+- Image rocov2-train-036251: Anand A et al. (2007), CC BY, via PubMed Central (PMC1794242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1794242>. Published caption: "MRI of the right hand showing a pseudosarcomatous mass encircling the ulnar artery."
+
+## rad1-2612270017c2a-062
+- Image rocov2-train-008096: Župan Ž et al. (2017), CC BY, via PubMed Central (PMC5410731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5410731>. Published caption: "Initial transesophageal echo imaging demonstrating severe dilation of the right ventricle (diameter 4.84 cm) and left ventricle (diameter 6.23 cm) measured in four chambers view."
+
+## rad1-2612270017c2a-065
+- Image rocov2-train-009104: Myerson SG (2012), CC BY, via PubMed Central (PMC3305609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305609>. Published caption: "LVOT view in diastole showing turbulent jet of aortic regurgitation (arrow) and position for through-plane velocity mapping image (dashed lines) to quantify aortic flow."
+
+## rad1-2612270017c2a-069
+- Image rocov2-train-032054: Ammar A et al. (2021), CC BY, via PubMed Central (PMC8444122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8444122>. Published caption: "IRM showing the popliteal artery laminated and trapped between the gastrocnemius muscle and the medial condyle"
+
+## rad1-2612270017c2a-071
+- Image rocov2-train-054415: Nguyen T et al. (2009), CC BY, via PubMed Central (PMC2632988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2632988>. Published caption: "A transthoracic echocardiogram parasternal long axis view demonstrating a mildly dilated left ventricle and global LV systolic dysfunction."
+
+## rad1-2612270017c2a-074
+- Image rocov2-test-007254: Sanku K et al. (2022), CC BY, via PubMed Central (PMC8837418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837418>. Published caption: "Transesophageal echocardiogram (TEE) showing an echogenic mass (red arrow) that represents the septic vegetation attached to the aortic valve cusp"
+
+## rad1-2612270017c2a-082
+- Image rocov2-train-041635: Mohamed MA et al. (2018), CC BY, via PubMed Central (PMC6082586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6082586>. Published caption: "Computed tomography with contrast of chest (Transverse view) demonstrating a soft tissue mass in the left atrium."

@@ -6430,3 +6430,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-097
 - Image rocov2-train-049486: Amarjothi JMV et al. (2018), CC BY, via PubMed Central (PMC6332964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332964>. Published caption: "MRI pelvis of the same patient showing circumferential thickening of the rectum."
+
+## rad1-2612270017c2a-004
+- Image rocov2-train-009013: Harhar M et al. (2021), CC BY, via PubMed Central (PMC7984941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984941>. Published caption: "Axial abdominal CT scan showing a right retroperitoneal mass (blue arrow)."
+
+## rad1-2612270017c2a-008
+- Image rocov2-train-034442: Narayan S et al. (2015), CC BY, via PubMed Central (PMC4549540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4549540>. Published caption: "Loculated liver mass, as soon on admission CT."
+
+## rad1-2612270017c2a-014
+- Image rocov2-train-035113: Lotfalla MM et al. (2019), CC BY, via PubMed Central (PMC6612390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6612390>. Published caption: "Computed tomography image showing multifocal hepatic lesions with peripheral enhancement and central hypoattenuation. Blue arrows point to calcifications."
+
+## rad1-2612270017c2a-015
+- Image rocov2-train-032856: Pal B et al. (2021), CC BY, via PubMed Central (PMC8202812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202812>. Published caption: "Chest X-ray showing a thin rim of air under the right diaphragm (red arrows)."
+
+## rad1-2612270017c2a-017
+- Image rocov2-train-007183: Veyseh M et al. (2018), CC BY, via PubMed Central (PMC6052887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6052887>. Published caption: "Frontal view panel showing liver metastasis and thickening of deuodenum and jejunum."
+
+## rad1-2612270017c2a-021
+- Image rocov2-train-011439: Ali S et al. (2020), CC BY, via PubMed Central (PMC7425833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7425833>. Published caption: "CT scan of the abdomen without contrast showing retraction of the internal bolster of the percutaneous endoscopic gastrostomy tube (solid white arrow) into the subcutaneous fat adjacent to the gastric wall."
+
+## rad1-2612270017c2a-023
+- Image rocov2-train-000782: Golash V (2006), CC BY, via PubMed Central (PMC3016484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016484>. Published caption: "CT scan of situs inversus"
+
+## rad1-2612270017c2a-030
+- Image rocov2-train-027807: Kesieme EB et al. (2012), CC BY, via PubMed Central (PMC3437271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437271>. Published caption: "Fistulogram showing contrast emptying into the descending colon."
+
+## rad1-2612270017c2a-035
+- Image rocov2-train-044067: Santos SC et al. (2019), CC BY, via PubMed Central (PMC6476121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6476121>. Published caption: "CT enterography—coronal CT image lesion compatible with GIST."
+
+## rad1-2612270017c2a-036
+- Image rocov2-valid-005157: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "A coronal contrast-enhanced CT image of a 43-year-old male shows multiple hypodense lesions (arrows) in the liver and spleen. Hepatic and splenic TB"
+
+## rad1-2612270017c2a-046
+- Image rocov2-train-037052: Iqbal SM et al. (2019), CC BY, via PubMed Central (PMC6485830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485830>. Published caption: "Upper gastrointestinal fluoroscopic contrast study showing fistula formation originating from the distal part of the stomach and terminating in the right pleural cavity"
+
+## rad1-2612270017c2a-047
+- Image rocov2-test-000584: Khanna V et al. (2022), CC BY, via PubMed Central (PMC9209407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209407>. Published caption: "CT abdomen and pelvis showing irregular exophytic soft tissue mass within the ascending colon, with enlarged retroperitoneal lymph nodes"
+
+## rad1-2612270017c2a-052
+- Image rocov2-train-015080: Oike N et al. (2017), CC BY, via PubMed Central (PMC5426015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5426015>. Published caption: "Computed tomography (CT) at 2 months after the second surgery. Axial contrast-enhanced CT reveals multiple metastatic lesions in the pancreas (arrows)"
+
+## rad1-2612270017c2a-054
+- Image rocov2-train-009980: Karona P et al. (2021), CC BY, via PubMed Central (PMC8105234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105234>. Published caption: "CT scan.CT scan after gastrografin administration revealing distended small bowel loops."
+
+## rad1-2612270017c2a-057
+- Image rocov2-train-020647: Guzman Rojas P et al. (2018), CC BY, via PubMed Central (PMC6044488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6044488>. Published caption: "Magnetic resonance imaging (MRI) abdomen showing a mass (red circle) in segment 2 of the liver measuring 2.4 x 2.0 cm arising exophytically and anteriorly, similar to that seen in the previous computed tomography (CT) abdomen."
+
+## rad1-2612270017c2a-058
+- Image rocov2-train-057707: Reis Filho AJS et al. (2018), CC BY, via PubMed Central (PMC6178851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6178851>. Published caption: "Pancreatic nodule. Coronal contrast-enhanced tomography in the arterial phase demonstrating a hypervascular nodule with neuroendocrine lesion features on the pancreas head (arrow)"
+
+## rad1-2612270017c2a-059
+- Image rocov2-valid-006401: Probert S et al. (2022), CC BY, via PubMed Central (PMC9170448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170448>. Published caption: "Chest x-ray showing distended gastric outline (blue arrows).L: left, AP: anteroposterior."
+
+## rad1-2612270017c2a-064
+- Image rocov2-train-003610: Ozkok A et al. (2009), CC BY, via PubMed Central (PMC2804004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804004>. Published caption: "Upper gastrointestinal series shows multiple narrowing in second part of the duodenum (arrows) and post-stenotic dilatation in third part of the duodenum (asterix)."
+
+## rad1-2612270017c2a-070
+- Image rocov2-valid-005634: Abdullah M et al. (2022), CC BY, via PubMed Central (PMC9447472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447472>. Published caption: "CT scan with contrast of the abdomen and pelvis, coronal view showed laceration through the body of the pancreas and peripancreatic fluid collection."
+
+## rad1-2612270017c2a-079
+- Image rocov2-train-003926: Hamid A et al. (2021), CC BY, via PubMed Central (PMC8141350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8141350>. Published caption: "Coronal CT scan abdomen of a patient with SITArrow pointed to the liver, located on the left side in a patient with SIT.SIT, Situs inversus totalis."

@@ -3136,3 +3136,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-098
 - Image rocov2-train-056202: MacLean S et al. (2013), CC BY, via PubMed Central (PMC3964674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3964674>. Published caption: "Plain lateral x-ray of the knee showing prepatellar soft tissue swelling; no obvious bony lesion"
+
+## rad1-2612270017c2a-051
+- Image rocov2-test-008169: Fujii M et al. (2022), CC BY, via PubMed Central (PMC9041229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9041229>. Published caption: "Preoperative MRI, axial view, shows the high-intensity mass between the iliopsoas muscle and anterior capsule."
+
+## rad1-2612270017c2a-066
+- Image rocov2-train-040624: Aradoini N et al. (2015), CC BY, via PubMed Central (PMC4742039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4742039>. Published caption: "Radiography of both hands showing soft-tissue swelling and periarticular erosions in metacarpophalangeal and interphalangeal joints"
+
+## rad1-2612270017c2a-076
+- Image rocov2-train-014311: Polyzois I et al. (2009), CC BY, via PubMed Central (PMC2637254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2637254>. Published caption: "Anteroposterior (AP) view radiograph of the left femur demonstrating the large lytic metastasis in the subtronchanteric area."

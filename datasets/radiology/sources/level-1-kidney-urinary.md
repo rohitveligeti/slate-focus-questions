@@ -2134,3 +2134,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-099
 - Image rocov2-train-007285: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Anterior urethral diverticulum arising from the distal penile urethra and having a very narrow neck. A double-contrast RGU (using air and iodinated contrast agent) image provides an excellent delineation of the diverticulum and its communication with the penil"
+
+## rad1-2612270017c2a-028
+- Image rocov2-train-008774: Jamil SB et al. (2021), CC BY, via PubMed Central (PMC8466326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466326>. Published caption: "CT abdomen and pelvis showing excreted free contrast seen leaking into pelvis (orange arrow)."
+
+## rad1-2612270017c2a-041
+- Image rocov2-train-053202: Sinha S et al. (2013), CC BY, via PubMed Central (PMC4420341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420341>. Published caption: "Figure 3: MCUG showing VUR."
+
+## rad1-2612270017c2a-044
+- Image rocov2-train-041251: Zangan SM et al. (2011), CC BY, via PubMed Central (PMC3263573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263573>. Published caption: "Left renal sonogram demonstrates a duplicated collecting system. Note the dilation of the upper pole moiety."
+
+## rad1-2612270017c2a-048
+- Image rocov2-train-001164: Nath V et al. (2015), CC BY, via PubMed Central (PMC4621338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4621338>. Published caption: "Axial noncontrast CT of the abdomen and pelvis demonstrated a 7.5 × 6.8 cm homogeneous, predominantly exophytic mass arising from the inferior pole of the left kidney. CT-guided biopsy of the left renal mass was performed with a large needle (18 G × 15 cm) (as"
+
+## rad1-2612270017c2a-073
+- Image rocov2-train-033050: Shirakawa C et al. (2021), CC BY, via PubMed Central (PMC8187509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187509>. Published caption: "Abdominal computed tomography. A tense bladder is revealed on computed tomography"

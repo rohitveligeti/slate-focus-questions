@@ -787,3 +787,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270003ea2-076
 - Image rocov2-test-002167: Pandit T et al. (2022), CC BY, via PubMed Central (PMC9392985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392985>. Published caption: "Chest X-ray on day of life 3: right lung base infiltrates increased (white arrow)"
+
+## rad1-2612270017c2a-027
+- Image rocov2-train-008016: Khan SA et al. (2008), CC BY, via PubMed Central (PMC2373302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2373302>. Published caption: "AP radiograph of the left lower limb with the foot showing two fibulae with multiple metatarsals."
+
+## rad1-2612270017c2a-061
+- Image rocov2-train-037507: Schneider KN et al. (2021), CC BY, via PubMed Central (PMC8231411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8231411>. Published caption: "Typical enlargement of the IPS in a 14-year-old female patient with right-sided VND."
+
+## rad1-2612270017c2a-078
+- Image rocov2-train-010206: Qinghua L et al. (2015), CC BY, via PubMed Central (PMC4517646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517646>. Published caption: "Ultrasonography showing dilatation of the duodenum and proximal jejunum. A membrane (arrow) and a pinhole (small arrowhead) are seen in the jejunal membrane"

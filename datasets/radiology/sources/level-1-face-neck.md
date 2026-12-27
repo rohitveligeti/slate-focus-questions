@@ -2263,3 +2263,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-087
 - Image rocov2-train-011890: Chan CY et al. (2021), CC BY, via PubMed Central (PMC8349271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349271>. Published caption: "Computed tomography scan of the temporal bone with the arrowhead pointing to the electrodes outside the cochlear."
+
+## rad1-2612270017c2a-001
+- Image rocov2-train-040707: Povlow MR et al. (2021), CC BY, via PubMed Central (PMC8281787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281787>. Published caption: "Axial CT image of the neck with intravenous contrast at the level of the parotid glands showing asymmetric left parotid gland enlargement with replacement by a soft tissue mass (white arrow)."
+
+## rad1-2612270017c2a-020
+- Image rocov2-train-026731: Gana P et al. (2008), CC BY, via PubMed Central (PMC2596163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2596163>. Published caption: "Sinus computed tomography scan (coronal section) showing a 2 × 2.2 × 1.4 cm mass in the left nasal cavity."
+
+## rad1-2612270017c2a-029
+- Image rocov2-train-025765: Rajbanshi L et al. (2020), CC BY, via PubMed Central (PMC7580350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580350>. Published caption: "CT scan of the orbit showed multiple metallic densities in and around both orbits and bilateral maxillofacial soft tissue."
+
+## rad1-2612270017c2a-040
+- Image rocov2-train-049073: Allaoui M et al. (2016), CC BY, via PubMed Central (PMC4864901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4864901>. Published caption: "CT showing a large heterogeneous mass of the thyroid gland"
+
+## rad1-2612270017c2a-045
+- Image rocov2-train-012014: Walijee HZ et al. (2015), CC BY, via PubMed Central (PMC4663298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4663298>. Published caption: "CT sinuses: axial section showing the lesion within the right nasolacrimal duct with evidence of bony remodelling."
+
+## rad1-2612270017c2a-049
+- Image rocov2-train-007407: Mahajan A et al. (2017), CC BY, via PubMed Central (PMC5748093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5748093>. Published caption: "Contrast-enhanced computed tomography. CECT axial section shows ill-defined heterogeneously enhancing soft tissue lesion in the left submandibular region with no obvious bone erosion. Few subcentimetric nodes are seen along bilateral submandibular and upper ju"
+
+## rad1-2612270017c2a-053
+- Image rocov2-test-001615: Wang C et al. (2022), CC BY, via PubMed Central (PMC9525777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525777>. Published caption: "The CT of the neck in patient 4, showing occupation of the right thyroid lobe."
+
+## rad1-2612270017c2a-055
+- Image rocov2-train-040239: Shetty S et al. (2021), CC BY, via PubMed Central (PMC7856681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856681>. Published caption: "Panoramic radiograph showing enlarged right condyle with beak like projection."
+
+## rad1-2612270017c2a-056
+- Image rocov2-test-004102: Jumaat AF et al. (2022), CC BY, via PubMed Central (PMC9110072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110072>. Published caption: "Axial HRCT of the temporal bone showing soft tissue density in right middle ear occupying epitympanum (black arrow). Bony erosion at anterior the wall of right mastoid air cells, fluid-filled right mastoid air cells (white arrow).HRCT: High resolution computed"
+
+## rad1-2612270017c2a-072
+- Image rocov2-train-046138: Alqunaee M et al. (2018), CC BY, via PubMed Central (PMC6207856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6207856>. Published caption: "High-resolution CT scan (axial cut) of the temporal bone. Total opacification of the left-sided hypo- and mesotympanum by a soft tissue density. Mastoid air cells totally opacified with resorption of septae and partially sclerosed bone. Partial dehiscence of t"
+
+## rad1-2612270017c2a-075
+- Image rocov2-train-034541: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC7883589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883589>. Published caption: "CT neck with contrast (sagittal view) showing filling defect of the left internal jugular vein (red arrow).CT, computed tomography"

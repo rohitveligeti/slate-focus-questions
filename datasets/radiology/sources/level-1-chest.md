@@ -6514,3 +6514,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-100
 - Image rocov2-train-019455: Baba M et al. (2015), CC BY, via PubMed Central (PMC4449963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4449963>. Published caption: "Dense nodule in the right lower lobe measuring 17 × 13 mm."
+
+## rad1-2612270017c2a-005
+- Image rocov2-train-037079: Azeem SM et al. (2021), CC BY, via PubMed Central (PMC8427205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8427205>. Published caption: "Chest X-ray of the patient showing a wide mediastinum."
+
+## rad1-2612270017c2a-007
+- Image rocov2-train-043812: Kitada M et al. (2011), CC BY, via PubMed Central (PMC3198949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3198949>. Published caption: "CT image. A nodular shadow, 10 mm in diameter, is seen in the right S10 region."
+
+## rad1-2612270017c2a-010
+- Image rocov2-train-055262: Nieder C et al. (2012), CC BY, via PubMed Central (PMC3431070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3431070>. Published caption: "Computed tomography scan of the chest showing multiple bilateral lung metastases."
+
+## rad1-2612270017c2a-011
+- Image rocov2-train-050864: Muneeb A et al. (2018), CC BY, via PubMed Central (PMC6390888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390888>. Published caption: "Axial CT of chest (with contrast)Well-defined, rounded, soft tissue density mass (arrow) between the left pectoralis major and minor muscles.CT: computed tomography"
+
+## rad1-2612270017c2a-012
+- Image rocov2-train-035593: Shoji F et al. (2005), CC BY, via PubMed Central (PMC1173139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1173139>. Published caption: "Posterior-anterior view of a chest X-ray film demonstrated a huge mass shadow in the left upper lung field."
+
+## rad1-2612270017c2a-013
+- Image rocov2-train-043100: Steinfort DP et al. (2008), CC BY, via PubMed Central (PMC2700446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700446>. Published caption: "CT chest demonstrating left lower lobe nodule"
+
+## rad1-2612270017c2a-018
+- Image rocov2-train-018962: Ngo DQ et al. (2021), CC BY, via PubMed Central (PMC8241540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8241540>. Published caption: "CT chest. Red arrow - Superior lingular lesion"
+
+## rad1-2612270017c2a-019
+- Image rocov2-train-054798: Logan G et al. (2020), CC BY, via PubMed Central (PMC7676786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676786>. Published caption: "Chest radiograph at initial presentation showing diffuse pulmonary infiltrates. White arrows showing infiltrates."
+
+## rad1-2612270017c2a-022
+- Image rocov2-train-015270: Wang X et al. (2020), CC BY, via PubMed Central (PMC7309204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7309204>. Published caption: "A male patient infected with SARS-CoV-2 who presented severe difficulty in breathing. Transverse CT performed on six days after onset of symptoms shows peripheral ground glass opacities (red arrow) under the pleura of the middle and lower lobes in both lungs"
+
+## rad1-2612270017c2a-024
+- Image rocov2-test-002279: de Bock E et al. (2022), CC BY, via PubMed Central (PMC8917012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8917012>. Published caption: "MRI showed left axillary lymph nodes (arrow), twenty-nine days after second COVID-19 vaccination."
+
+## rad1-2612270017c2a-026
+- Image rocov2-train-001158: Schoeppler KE et al. (2015), CC BY, via PubMed Central (PMC4446491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4446491>. Published caption: "Axial chest computed tomography scan after two weeks of antifungal therapy showing thick-walled, subpleural cavitation and nodules (arrow)."
+
+## rad1-2612270017c2a-031
+- Image rocov2-train-001192: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7500727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500727>. Published caption: "CT Chest (Coronal View)Multifocal ground-glass opacities predominately affecting the right lung in addition to the worsening of the left apical lobe comparing to the previous study."
+
+## rad1-2612270017c2a-032
+- Image rocov2-valid-003952: Shahid M et al. (2021), CC BY, via PubMed Central (PMC8653851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653851>. Published caption: "Transverse section chest HRCT showing the stomach and intestines with gas bubbles (red arrow) reaching up until the level of the arch of the aorta with ascending (blue arrow) and descending (green arrow) branches visible"
+
+## rad1-2612270017c2a-038
+- Image rocov2-train-024796: Çakmak V et al. (2021), CC BY, via PubMed Central (PMC8283427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283427>. Published caption: "Each lung lobe and lingula (six lung zones) were scored quantitatively (0–24 points). 1 point (1%–25% involvement) for the inferior lobe of the left lung. Ground-glass opacities with reticular pattern with placement of the superior segment of the inferior lobe"
+
+## rad1-2612270017c2a-042
+- Image rocov2-train-028341: Alabed IB (2014), CC BY, via PubMed Central (PMC4616281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616281>. Published caption: "A patchy infiltrate affecting both lungs."
+
+## rad1-2612270017c2a-043
+- Image rocov2-train-041621: Campbell J et al. (2015), CC BY, via PubMed Central (PMC4603591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4603591>. Published caption: "CT scan of thorax. CT of chest showing enlarged axillary nodes (arrow)."
+
+## rad1-2612270017c2a-060
+- Image rocov2-train-000411: Maepa HM (2019), CC BY, via PubMed Central (PMC8278854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278854>. Published caption: "Computed tomography chest scan showing multiple thick-walled cavities."
+
+## rad1-2612270017c2a-063
+- Image rocov2-train-051690: Rajdev K et al. (2018), CC BY, via PubMed Central (PMC5908718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908718>. Published caption: "Computed tomography scan of the chest of the same area, at current presentation, showing a lung mass encasing the right upper lobe bronchus"
+
+## rad1-2612270017c2a-067
+- Image rocov2-train-050931: Niyitanga G et al. (2021), CC BY, via PubMed Central (PMC8478691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478691>. Published caption: "Thoracic CT scan. Axial CT showing an irregular posterior and right lateral basal pleural (star) thickening suggestive of a recurrence."
+
+## rad1-2612270017c2a-068
+- Image rocov2-train-033332: Morar R et al. (2012), CC BY, via PubMed Central (PMC3523579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523579>. Published caption: "Chest X-ray revealing a rounded opacity in the right upper lobe."
+
+## rad1-2612270017c2a-077
+- Image rocov2-train-042951: Suchitha S et al. (2012), CC BY, via PubMed Central (PMC3420626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420626>. Published caption: "Spiral CT of the thorax showing an irregular mass lesion in the anterior and superior mediastinum."
+
+## rad1-2612270017c2a-080
+- Image rocov2-valid-000171: Douedi S et al. (2021), CC BY, via PubMed Central (PMC8585239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8585239>. Published caption: "CTA of the chest.Computed tomography angiography (CTA) scan of the chest showing multifocal patchy infiltrates with slight mosaic pattern but no noted cavitary lesion."
+
+## rad1-2612270017c2a-081
+- Image rocov2-train-030057: Lima LL et al. (2016), CC BY, via PubMed Central (PMC5073391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073391>. Published caption: "Posteroanterior chest X-ray, acquired during follow-up, showing numerous, dense, bilateral metastatic nodules, of varying sizes."

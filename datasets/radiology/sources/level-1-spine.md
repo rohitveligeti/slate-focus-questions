@@ -1117,3 +1117,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270004f09-063
 - Image rocov2-train-040610: Nituleasa A et al. (2021), CC BY, via PubMed Central (PMC8206866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8206866>. Published caption: "MRI cervical spine reveals pannus formation (arrow) at C1-C2 region. MRI: magnetic resonance imaging. C. 1: cervical vertebra one. C. 2: cervical vertebra two"
+
+## rad1-2612270017c2a-037
+- Image rocov2-valid-008780: Barron M et al. (2021), CC BY, via PubMed Central (PMC8715835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8715835>. Published caption: "CT chest: sagittal view with multiple lytic and sclerotic lesions in the thoracic spine (yellow arrows).CT: computed tomography"
