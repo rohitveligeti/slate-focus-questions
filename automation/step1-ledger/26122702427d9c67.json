@@ -1,52 +1,78 @@
 {
  "run": "26122702427d9c67",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122617295da-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-022": {
-   "status": "claimed"
-  },
   "rad1-2612261616ac3-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-026": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-092": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-024": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic lesion with no cause in the caption"
   },
   "rad1-2612270148bae-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "looks the same as a tumor or other dense lung, so suppuration cannot be told from the image"
   },
   "rad1-2612270148fb2-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause in the caption"
+  },
+  "rad1-2612262030e14-024": {
+   "status": "failed",
+   "note": "tester chose Trachea pushed off the quiet side; Direction of tracheal shift is hard to judge on this single slice, so pushed versus pulled is uncertain"
+  },
+  "rad1-2612262220634-097": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122615209e0-099": {
+   "status": "failed",
+   "note": "also defensible: An enlarged liver is pushing it up"
+  },
+  "rad1-2612261621f7b-081": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Trachea pulled toward the quiet side"
+  },
+  "rad1-261226182173b-020": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-08",
+   "fact": "pleural-effusion-with-patchy-lung-opacit-d29ba8"
+  },
+  "rad1-261226212503b-009": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-12",
+   "fact": "cystic-fibrosis-with-pneumothorax-and-br-cedb14"
+  },
+  "rad1-2612262003b9f-029": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-06",
+   "fact": "bronchiectasis-4d2ea2"
+  },
+  "rad1-2612262220634-026": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-07",
+   "fact": "cyst-of-the-posterior-mediastinum-2127c4"
+  },
+  "rad1-26122617295da-040": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-00",
+   "fact": "diaphragmatic-hernia-5c16ce"
+  },
+  "rad1-2612270202110-022": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-01",
+   "fact": "thickened-interlobular-septa-413014"
+  },
+  "rad1-2612261530834-092": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-09",
+   "fact": "right-pleural-effusion-1490a1"
+  },
+  "rad1-2612270148bae-061": {
+   "status": "used",
+   "question": "step1-26122702427d9c67-03",
+   "fact": "lung-metastases-431d10"
   }
  }
 }

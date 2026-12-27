@@ -1,52 +1,53 @@
 {
  "run": "26122702499b703c",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-261227002793e-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-004": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "on this one slice the clot cannot be told from another anterior mediastinal mass"
   },
   "rad1-26122701228ad-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-085": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-099": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-094": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-016": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widespread uptake with no cause in the caption"
   },
   "rad1-2612270129bb7-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal wire in the lung"
+  },
+  "rad1-26122621588e7-004": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-26122621264f7-094": {
+   "status": "failed",
+   "note": "tester chose Tumor cells spread along alveolar walls; also defensible: Pleural lymphatics cannot keep up; also defensible: Dead lung tissue drains into a bronchus; also defensible: Air tracks along bronchovascular sheaths; finding not visible; No definite main finding can be identified on this film; costophrenic angles look clear and several options are guesses"
+  },
+  "rad1-26122615209e0-058": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612261630c29-086": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
   },
   "rad1-26122701224d4-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702499b703c-14",
+   "fact": "lung-cavity-d58dbf"
+  },
+  "rad1-2612270042b20-067": {
+   "status": "used",
+   "question": "step1-26122702499b703c-03",
+   "fact": "pneumomediastinum-075101"
+  },
+  "rad1-26122701224d4-063": {
+   "status": "used",
+   "question": "step1-26122702499b703c-12",
+   "fact": "pneumomediastinum-d1629e"
   }
  }
 }

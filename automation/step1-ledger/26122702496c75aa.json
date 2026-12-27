@@ -1,52 +1,78 @@
 {
  "run": "26122702496c75aa",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-2612270110fdf-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives late enhancement only, with no cause"
   },
   "rad1-26122700592be-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Fabry disease is named in the caption but cannot be told from the scan"
   },
   "rad1-2612261620821-074": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
   },
   "rad1-26122701049c3-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
-  "rad1-26122621262b3-035": {
-   "status": "claimed"
+  "rad1-261227002793e-085": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Bacteria growing on a heart valve; Arrow marks calcium at the aortic valve/root, not a coronary artery; the link to coronary calcium is indirect and a student could reasonably pick valve infection"
   },
-  "rad1-2612262319dac-048": {
-   "status": "claimed"
+  "rad1-2612261620373-084": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
   "rad1-261226215690a-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702496c75aa-10",
+   "fact": "aortic-coarctation-with-an-aortic-aneury-87aba0"
+  },
+  "rad1-2612262021965-059": {
+   "status": "used",
+   "question": "step1-26122702496c75aa-03",
+   "fact": "right-atrial-myxoma-6dfc3a"
   },
   "rad1-26122615209e0-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702496c75aa-11",
+   "fact": "common-femoral-artery-occlusion-50aa55"
   },
-  "rad1-2612270049603-081": {
-   "status": "claimed"
+  "rad1-2612262319dac-048": {
+   "status": "used",
+   "question": "step1-26122702496c75aa-09",
+   "fact": "collateral-arteries-feeding-the-right-lu-8b30ce"
+  },
+  "rad1-26122621262b3-035": {
+   "status": "used",
+   "question": "step1-26122702496c75aa-08",
+   "fact": "scarring-of-the-heart-muscle-905594"
   },
   "rad1-26122616190a6-088": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702496c75aa-13",
+   "fact": "vascular-malformation-74310d"
   },
   "rad1-26122700546c0-060": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702496c75aa-14",
+   "fact": "severe-left-ventricular-hypertrophy-8eb53f"
+  },
+  "rad1-2612270049603-081": {
+   "status": "used",
+   "question": "step1-26122702496c75aa-12",
+   "fact": "leak-around-an-artificial-heart-valve-7e13ab"
+  },
+  "rad1-2612261620821-083": {
+   "status": "used",
+   "question": "step1-26122702496c75aa-06",
+   "fact": "bleeding-renal-artery-aneurysm-74817d"
   }
  }
 }

@@ -1,52 +1,66 @@
 {
  "run": "2612270249a7f6b1",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261226182224c-011": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-058": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-030": {
-   "status": "claimed"
-  },
-  "rad1-dx-002": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense fluid in the left gutter, caption gives no cause"
   },
   "rad1-26122701481a3-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-057": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-011": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says active bleeding but does not name the organ"
   },
   "rad1-2612262156138-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large liver, spleen and nodes, caption gives no cause"
+  },
+  "rad1-2612261815c73-057": {
+   "status": "failed",
+   "note": "Second right option: the liver also clears old red blood cells (Kupffer cells and recruited liver macrophages; Theurl et al., Nat Med 2016, PMID 27428900), so 'It clears old red blood cells' is also true of the liver and the explanation is wrong to assign it to the spleen alone."
+  },
+  "rad1-2612270017c2a-046": {
+   "status": "failed",
+   "note": "tester chose It releases glucagon"
+  },
+  "rad1-dx-002": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Trypsinogen turns on in acinar cells"
+  },
+  "rad1-2612270148d27-058": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: KRAS signaling stays switched on; The twist itself is not shown; an obstructing colon cancer (KRAS option) can give the same massively dilated bowel on this single slice."
+  },
+  "rad1-2612262041548-077": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: A twist shuts veins before arteries; finding not visible; The obvious finding is bowel and a collection passing through the abdominal wall, and no option covers a hernia; diverticula are not shown clearly, so the keyed mechanism cannot be derived from the image"
+  },
+  "rad1-26122702027e8-089": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-26122617256b0-030": {
+   "status": "used",
+   "question": "step1-2612270249a7f6b1-03",
+   "fact": "cystic-tumor-of-the-pancreas-dfe1a6"
+  },
+  "rad1-2612262220634-069": {
+   "status": "used",
+   "question": "step1-2612270249a7f6b1-10",
+   "fact": "subcapsular-hematoma-of-the-liver-c894bf"
+  },
+  "rad1-2612270129fbf-025": {
+   "status": "used",
+   "question": "step1-2612270249a7f6b1-08",
+   "fact": "acute-pancreatitis-e3bd2c"
+  },
+  "rad1-26122615209e0-088": {
+   "status": "used",
+   "question": "step1-2612270249a7f6b1-05",
+   "fact": "pancreatic-cancer-2dfa29"
   }
  }
 }

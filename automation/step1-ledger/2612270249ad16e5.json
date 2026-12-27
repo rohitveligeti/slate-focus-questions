@@ -1,52 +1,45 @@
 {
  "run": "2612270249ad16e5",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612261613755-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-006": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-100": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives only defects in the pulmonary arteries, not embolism"
   },
   "rad1-2612270122af5-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pleural uptake with no cause in the caption"
   },
-  "rad1-2612261826e3b-037": {
-   "status": "claimed"
+  "rad1-26122617295da-100": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 50%"
+  },
+  "rad1-2612262125a3b-054": {
+   "status": "failed",
+   "note": "The caption does not name the bleeding vessel, and with sternal fractures and an anterior mediastinal hematoma it could be the internal thoracic artery (a subclavian branch), so 'An aortic branch bleeds into the pleura' goes beyond the caption."
+  },
+  "rad1-26122621264f7-002": {
+   "status": "used",
+   "question": "step1-2612270249ad16e5-11",
+   "fact": "pneumothorax-b22449"
+  },
+  "rad1-26122700274d4-006": {
+   "status": "used",
+   "question": "step1-2612270249ad16e5-06",
+   "fact": "subcutaneous-emphysema-c0ef4e"
+  },
+  "rad1-2612261525fd4-038": {
+   "status": "used",
+   "question": "step1-2612270249ad16e5-02",
+   "fact": "hemothorax-9605ae"
   },
   "rad1-2612261925fa9-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249ad16e5-14",
+   "fact": "septic-emboli-651c97"
   }
  }
 }

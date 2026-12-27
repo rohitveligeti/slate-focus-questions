@@ -1,52 +1,74 @@
 {
  "run": "26122702494fcfa7",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612261614554-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-034": {
-   "status": "claimed"
-  },
   "rad1-2612270122af5-096": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-042": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Leak beside a gastric tube is a surgical complication"
   },
   "rad1-2612261613755-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Hepatic diverticulum of the foregut; text alone: right at 25% and 32%"
   },
-  "rad1-26122621239dc-056": {
-   "status": "claimed"
+  "rad1-2612262355796-042": {
+   "status": "failed",
+   "note": "tester chose Acid-secreting parietal cells; finding not visible; The arrowhead lies at the pyloroduodenal junction, so stomach (parietal cells) and duodenum (submucosal glands) are both defensible as the abnormal organ"
   },
-  "rad1-26122621577a8-050": {
-   "status": "claimed"
+  "rad1-2612261614554-021": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Mucus glands in the submucosa; On this single slice an intrathoracic stomach and a massively dilated esophagus are hard to tell apart, so both parietal cells and submucosal glands are defensible"
   },
   "rad1-2612261625c75-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702494fcfa7-13",
+   "fact": "common-bile-duct-stone-ba9652"
+  },
+  "rad1-26122621239dc-056": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-11",
+   "fact": "liver-metastases-d9bbe4"
+  },
+  "rad1-2612262120163-037": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-01",
+   "fact": "fecaloma-with-colon-perforation-a5bb80"
+  },
+  "rad1-26122621150eb-034": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-02",
+   "fact": "hereditary-hemorrhagic-telangiectasia-33199f"
+  },
+  "rad1-26122621274b9-042": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-05",
+   "fact": "colorectal-cancer-75fde6"
+  },
+  "rad1-26122621577a8-050": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-12",
+   "fact": "liver-abscess-6ba540"
+  },
+  "rad1-26122621264f7-054": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-06",
+   "fact": "imperforate-anus-7b7a38"
+  },
+  "rad1-2612261530834-046": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-09",
+   "fact": "splenic-laceration-3197ca"
+  },
+  "rad1-26122619297a9-029": {
+   "status": "used",
+   "question": "step1-26122702494fcfa7-08",
+   "fact": "kidney-hemorrhage-059718"
   },
   "rad1-26122620151fe-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702494fcfa7-14",
+   "fact": "port-site-hernia-with-bowel-obstruction-10a9b3"
   }
  }
 }

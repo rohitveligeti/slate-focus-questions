@@ -1,52 +1,72 @@
 {
  "run": "2612270249f66363",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122621582d0-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-063": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-004": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-017": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-070": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stool-filled colon and free fluid, no cause in the caption"
   },
   "rad1-261226161402e-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small infarcts are faint and unmarked"
   },
-  "rad1-26122621254a9-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-050": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-047": {
-   "status": "claimed"
+  "rad1-26122701223d8-070": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Germs and white cells liquefy tissue; also defensible: Blood escapes a torn artery wall; The defect has the same density as the surrounding free fluid; infarct, abscess and splenic rupture are all plausible and the stem gives nothing to separate them."
   },
   "rad1-2612262157ca5-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-26122621254a9-082": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Germs and white cells liquefy tissue; Wall thickening with fat stranding could equally be an inflammatory or perforated gastric process; cancer is not certain from this image"
+  },
+  "rad1-2612262233d3e-050": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Zona glomerulosa; Single MIP PET cannot firmly localize the mass to the stomach; adrenal or pancreatic tail origin is possible"
+  },
+  "rad1-26122621582d0-063": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Lining cells grow as a cancer; also defensible: Germs and white cells liquefy tissue; finding not visible; Single MRI slice is ambiguous: pseudoaneurysm, gastric cancer and abscess with gas are all defensible"
+  },
+  "rad1-26122621582d0-018": {
+   "status": "used",
+   "question": "step1-2612270249f66363-00",
+   "fact": "adrenal-hemorrhage-b5a994"
+  },
+  "rad1-2612261625c75-004": {
+   "status": "used",
+   "question": "step1-2612270249f66363-03",
+   "fact": "small-bowel-obstruction-f454f4"
+  },
+  "rad1-2612262030e14-017": {
+   "status": "used",
+   "question": "step1-2612270249f66363-07",
+   "fact": "parastomal-hernia-containing-stomach-aebea8"
+  },
+  "rad1-2612261625c75-047": {
+   "status": "used",
+   "question": "step1-2612270249f66363-13",
+   "fact": "gastric-adenocarcinoma-cb07d8"
+  },
+  "rad1-2612270122988-028": {
+   "status": "used",
+   "question": "step1-2612270249f66363-06",
+   "fact": "narrowing-of-the-duodenum-8f463d"
+  },
+  "rad1-261226215690a-088": {
+   "status": "used",
+   "question": "step1-2612270249f66363-09",
+   "fact": "splenic-laceration-3197ca"
+  },
+  "rad1-26122620151fe-022": {
+   "status": "used",
+   "question": "step1-2612270249f66363-04",
+   "fact": "small-bowel-obstruction-caused-by-a-dent-5a09eb"
   }
  }
 }

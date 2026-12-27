@@ -1,52 +1,76 @@
 {
  "run": "2612270249c75137",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122700211e5-064": {
-   "status": "claimed"
-  },
   "rad1-2612262246b51-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Dense peritoneal fluid with no cause in the caption"
   },
   "rad1-2612262157ca5-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-071": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-095": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Mesenteric tumor of no stated type"
   },
   "rad1-261227014804b-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-011": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Free air with no cause in the caption"
   },
   "rad1-26122621264f7-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
+  },
+  "rad1-2612270025f03-011": {
+   "status": "failed",
+   "note": "also defensible: Pouches forming where vessels enter"
+  },
+  "rad1-2612270028b94-071": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612270034e74-047": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 25% and 33%"
+  },
+  "rad1-2612270055545-025": {
+   "status": "failed",
+   "note": "also defensible: Lymphoid sheaths around arterioles"
+  },
+  "rad1-2612262237589-076": {
+   "status": "failed",
+   "note": "tester chose Twisted mesentery blocking its veins; also defensible: Pouches forming where vessels enter; finding not visible; Image is not specific: volvulus, neutropenic colitis, right-sided diverticulitis and hematoma cannot be told apart on this single slice"
+  },
+  "rad1-26122620291d5-041": {
+   "status": "used",
+   "question": "step1-2612270249c75137-09",
+   "fact": "hip-synovitis-with-iliopsoas-inflammatio-d8cd6c"
+  },
+  "rad1-261227014804b-095": {
+   "status": "used",
+   "question": "step1-2612270249c75137-05",
+   "fact": "inflammation-of-the-left-colon-7e9248"
+  },
+  "rad1-26122700211e5-064": {
+   "status": "used",
+   "question": "step1-2612270249c75137-00",
+   "fact": "liver-metastases-d9bbe4"
+  },
+  "rad1-2612262021965-034": {
+   "status": "used",
+   "question": "step1-2612270249c75137-10",
+   "fact": "lumbar-artery-pseudoaneurysm-99ab9c"
+  },
+  "rad1-2612261616ac3-057": {
+   "status": "used",
+   "question": "step1-2612270249c75137-13",
+   "fact": "splenic-laceration-199061"
+  },
+  "rad1-261226202563a-072": {
+   "status": "used",
+   "question": "step1-2612270249c75137-06",
+   "fact": "volvulus-of-the-bowel-62cfbc"
   }
  }
 }

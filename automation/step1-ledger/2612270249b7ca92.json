@@ -1,52 +1,60 @@
 {
  "run": "2612270249b7ca92",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612262027b41-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-002": {
-   "status": "claimed"
+  "rad1-26122700274d4-015": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 33%"
   },
   "rad1-261226182173b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-068": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Arteries drain directly into veins; also defensible: Blocked outflow raises vein pressure; finding not visible; One low-resolution post-contrast slice does not separate an arteriovenous malformation or fistula from an enhancing tumor or venous sinus disease, so more than one option can be defended; text alone: right at 24% and 30%"
   },
   "rad1-261227002243c-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
   "rad1-2612270011c2d-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'extensive sinus blockage' and never names the dural venous sinuses or thrombosis (it could equally mean paranasal sinuses), so the diagnosis of blocked dural venous sinuses, and the key that rests on it, go beyond the caption."
+  },
+  "rad1-2612261625c75-002": {
+   "status": "failed",
+   "note": "Stem 'seen for headaches' does not match an obvious open depressed skull fracture with bone fragments in the brain and a head dressing; the trauma is unmentioned."
+  },
+  "rad1-2612262027b41-041": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262009a3c-013": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Macrophages fused into giant cells; also defensible: Sheets of malignant B lymphocytes; Multiple ring-enhancing lesions fit metastases and tuberculomas equally; two defensible answers with no history"
+  },
+  "rad1-2612261620821-056": {
+   "status": "used",
+   "question": "step1-2612270249b7ca92-04",
+   "fact": "large-right-sided-brain-hemorrhage-7b3049"
+  },
+  "rad1-2612262143ed4-020": {
+   "status": "used",
+   "question": "step1-2612270249b7ca92-09",
+   "fact": "brain-metastasis-in-the-thalamus-5c8b32"
+  },
+  "rad1-2612261613755-058": {
+   "status": "used",
+   "question": "step1-2612270249b7ca92-07",
+   "fact": "left-frontal-and-mesial-temporal-flair-a-369ff4"
+  },
+  "rad1-26122621577a8-024": {
+   "status": "used",
+   "question": "step1-2612270249b7ca92-05",
+   "fact": "ischemic-stroke-10825e"
   },
   "rad1-2612270034181-046": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249b7ca92-14",
+   "fact": "retained-surgical-gauze-7efaff"
   }
  }
 }

@@ -1,52 +1,67 @@
 {
  "run": "2612270249834c42",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261227011001a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-066": {
-   "status": "claimed"
-  },
   "rad1-261227002793e-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a large, bright spermatic cord with no cause"
   },
   "rad1-2612270055545-078": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a fleshy cortical nodule with no diagnosis"
   },
   "rad1-2612270013f13-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
   },
-  "rad1-2612270012860-088": {
-   "status": "claimed"
+  "rad1-261227002808b-014": {
+   "status": "failed",
+   "note": "The arrow marks gas in the collecting system, but no option explains gas; the best option depends on the unmarked transplant kidney."
+  },
+  "rad1-2612262027b41-043": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612270012860-054": {
+   "status": "failed",
+   "note": "also defensible: A branch of the renal artery is blocked; finding not visible"
+  },
+  "rad1-2612262220634-025": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Urogenital sinus; finding not visible"
   },
   "rad1-2612270122205-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249834c42-13",
+   "fact": "emphysematous-cystitis-5c54f5"
   },
   "rad1-26122701488a3-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249834c42-14",
+   "fact": "emphysematous-cystitis-1527b9"
+  },
+  "rad1-2612262224c4e-066": {
+   "status": "used",
+   "question": "step1-2612270249834c42-01",
+   "fact": "kidney-injury-3683c7"
+  },
+  "rad1-2612261614554-025": {
+   "status": "used",
+   "question": "step1-2612270249834c42-07",
+   "fact": "bladder-stone-9cf63b"
+  },
+  "rad1-261227011001a-079": {
+   "status": "used",
+   "question": "step1-2612270249834c42-00",
+   "fact": "contrast-leaking-from-the-ureter-f41a92"
+  },
+  "rad1-2612270012860-088": {
+   "status": "used",
+   "question": "step1-2612270249834c42-12",
+   "fact": "kidney-injury-with-urine-leak-0a2c56"
   }
  }
 }

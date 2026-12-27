@@ -1,52 +1,73 @@
 {
  "run": "2612270249640618",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122621588e7-033": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-026": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-011": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-090": {
-   "status": "claimed"
-  },
   "rad1-2612262156138-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-060": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-053": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the fungus is known only from culture; the image alone also fits an abscess or cancer"
   },
   "rad1-2612262333cd6-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives calcified micronodules without a diagnosis"
+  },
+  "rad1-2612262233d3e-060": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
+  },
+  "rad1-2612270110410-090": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Growth factors activate myofibroblasts; Two defensible answers: the scan shows both emphysematous spaces and coarse basal fibrotic bands, so fibrosis from activated myofibroblasts can also be defended as the main finding; text alone: right at 25% and 27%"
+  },
+  "rad1-26122621262b3-060": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
+  },
+  "rad1-26122621262b3-026": {
+   "status": "failed",
+   "note": "confidence 72; Pattern is patchy, subpleural and honeycomb-like, resembling UIP, whose histology is heterogeneous; 'evenly inflamed alveolar walls' (NSIP) may be the wrong teaching"
+  },
+  "rad1-26122621254a9-012": {
+   "status": "used",
+   "question": "step1-2612270249640618-04",
+   "fact": "lung-tumor-growing-into-the-spine-59be81"
+  },
+  "rad1-2612261920338-006": {
+   "status": "used",
+   "question": "step1-2612270249640618-03",
+   "fact": "lung-metastases-431d10"
+  },
+  "rad1-26122617209fb-051": {
+   "status": "used",
+   "question": "step1-2612270249640618-07",
+   "fact": "interstitial-lung-disease-with-fibrosis-bc8418"
+  },
+  "rad1-261226212896b-011": {
+   "status": "used",
+   "question": "step1-2612270249640618-06",
+   "fact": "systemic-sclerosis-interstitial-lung-dis-ddb267"
+  },
+  "rad1-261227002820a-010": {
+   "status": "used",
+   "question": "step1-2612270249640618-01",
+   "fact": "colon-in-the-chest-bdc14c"
+  },
+  "rad1-26122621565ef-053": {
+   "status": "used",
+   "question": "step1-2612270249640618-12",
+   "fact": "boerhaave-syndrome-23a40b"
+  },
+  "rad1-26122621588e7-033": {
+   "status": "used",
+   "question": "step1-2612270249640618-00",
+   "fact": "diaphragmatic-hernia-d53013"
+  },
+  "rad1-26122700546c0-082": {
+   "status": "used",
+   "question": "step1-2612270249640618-02",
+   "fact": "calciphylaxis-of-the-breast-2215d4"
   }
  }
 }

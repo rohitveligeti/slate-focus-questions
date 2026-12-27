@@ -1,52 +1,75 @@
 {
  "run": "2612270242a4cc75",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612262120163-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-050": {
-   "status": "claimed"
-  },
   "rad1-2612262009a3c-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "effusion looks the same as a raised right diaphragm"
   },
   "rad1-2612262356905-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cavity, with no cause"
   },
   "rad1-2612270122d52-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-079": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cavity, with no cause"
   },
   "rad1-261226215676c-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-002": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Tumor cells lodged in small arteries; finding not visible; The most obvious finding is a huge right pleural collection compressing the lung, so option 4 is defensible: blood cannot be excluded from this image, and the stem does not point to the arrowed arteries."
   },
   "rad1-2612262155a7d-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 45%"
   },
-  "rad1-2612262224c4e-021": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-083": {
-   "status": "claimed"
+  "rad1-2612262126cee-002": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-08",
+   "fact": "bronchiectasis-52d1d3"
   },
   "rad1-2612270033928-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242a4cc75-13",
+   "fact": "lung-metastases-c1a757"
+  },
+  "rad1-261226212503b-028": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-06",
+   "fact": "mediastinal-mass-compressing-the-superio-05de2c"
+  },
+  "rad1-2612262224c4e-021": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-10",
+   "fact": "consolidation-in-both-lower-lobes-b2e00c"
+  },
+  "rad1-261226232471b-092": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-11",
+   "fact": "rudimentary-right-bronchus-5b87b1"
   },
   "rad1-26122617150d7-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242a4cc75-14",
+   "fact": "lung-metastases-1d3fbf"
+  },
+  "rad1-2612261618136-079": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-05",
+   "fact": "right-pleural-effusion-dcd826"
+  },
+  "rad1-2612262139bb0-083": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-12",
+   "fact": "congenital-pulmonary-airway-malformation-92c870"
+  },
+  "rad1-2612262120163-090": {
+   "status": "used",
+   "question": "step1-2612270242a4cc75-00",
+   "fact": "pleural-effusion-b1a950"
   }
  }
 }

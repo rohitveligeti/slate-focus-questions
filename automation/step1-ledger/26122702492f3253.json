@@ -1,52 +1,68 @@
 {
  "run": "26122702492f3253",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612261616ac3-055": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-044": {
-   "status": "claimed"
-  },
   "rad1-261227014814c-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Free fluid on trauma ultrasound"
   },
   "rad1-261227011003d-029": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Thick appendix with calcium, no diagnosis in the caption"
   },
   "rad1-2612262034a81-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-073": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-029": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Cyst of no stated type"
   },
   "rad1-26122701104e8-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Retroperitoneal air with no cause in the caption"
+  },
+  "rad1-261226232471b-047": {
+   "status": "failed",
+   "note": "The caption gives no diagnosis (heterogeneous fat and solid density), and the source article for this caption is titled 'Giant retroperitoneal liposarcoma' (World J Surg Oncol 2008, 6:115), so the key 'Sheets of mature fat cells' and the explanation, supported by a benign lipoma source, describe the"
+  },
+  "rad1-2612270116d5a-044": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: High conjugated bilirubin; finding not visible"
+  },
+  "rad1-2612261513248-073": {
+   "status": "failed",
+   "note": "also defensible: Spindle cells that stain for KIT"
+  },
+  "rad1-26122621274b9-004": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Spindle cells that stain for KIT; Tracer is not stated; if FDG, a metastatic GIST (KIT-positive spindle cells) fits as well, so two options are defensible"
   },
   "rad1-26122621274b9-032": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702492f3253-13",
+   "fact": "blocked-bile-duct-at-the-head-of-the-pan-842d3c"
   },
-  "rad1-2612270004f09-060": {
-   "status": "claimed"
+  "rad1-2612261616ac3-055": {
+   "status": "used",
+   "question": "step1-26122702492f3253-00",
+   "fact": "hip-synovitis-with-iliopsoas-inflammatio-d8cd6c"
+  },
+  "rad1-26122622286c6-005": {
+   "status": "used",
+   "question": "step1-26122702492f3253-06",
+   "fact": "perforated-stomach-with-free-air-5beb50"
+  },
+  "rad1-26122617150d7-029": {
+   "status": "used",
+   "question": "step1-26122702492f3253-10",
+   "fact": "ascending-colon-cancer-ccda6e"
+  },
+  "rad1-26122617256b0-064": {
+   "status": "used",
+   "question": "step1-26122702492f3253-02",
+   "fact": "swallowed-foreign-body-in-the-small-bowe-ba2bd2"
   }
  }
 }

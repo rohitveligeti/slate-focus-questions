@@ -1,52 +1,56 @@
 {
  "run": "26122702491fddb7",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122616126cf-062": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-068": {
-   "status": "claimed"
-  },
   "rad1-2612270148932-088": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-087": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a fluid-filled uterus and cervix, with no cause"
   },
   "rad1-2612261826e3b-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Implantation low in the uterus; finding not visible; Cropped view shows no uterus or ovary landmark, so the ectopic site cannot be confirmed; low implantation is hard to exclude"
   },
-  "rad1-2612270022437-052": {
-   "status": "claimed"
+  "rad1-26122701105c1-092": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
   },
-  "rad1-26122700274d4-025": {
-   "status": "claimed"
+  "rad1-2612270021c89-040": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270045296-078": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-261226212503b-036": {
+   "status": "failed",
+   "note": "'Local scarring that seals the tubes' can be read as scarred, blocked lymph channels, which also cause lymphatic reflux, and the caption does not say that valve failure is the cause, so there is a second defensible option."
   },
   "rad1-2612270027dcf-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
-  "rad1-26122621262b3-079": {
-   "status": "claimed"
+  "rad1-2612270017c2a-002": {
+   "status": "used",
+   "question": "step1-26122702491fddb7-06",
+   "fact": "intrauterine-device-with-tubal-implants-41e46d"
+  },
+  "rad1-261227014804b-047": {
+   "status": "used",
+   "question": "step1-26122702491fddb7-01",
+   "fact": "single-umbilical-artery-aca392"
+  },
+  "rad1-26122700274d4-025": {
+   "status": "used",
+   "question": "step1-26122702491fddb7-12",
+   "fact": "bowed-femur-9daec6"
+  },
+  "rad1-2612262233d3e-087": {
+   "status": "used",
+   "question": "step1-26122702491fddb7-07",
+   "fact": "ruptured-dermoid-cyst-with-peritonitis-7e0d8d"
   }
  }
 }

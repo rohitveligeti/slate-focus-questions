@@ -1,52 +1,55 @@
 {
  "run": "26122702497f5cfc",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612262354373-081": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-056": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-060": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-057": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-021": {
-   "status": "claimed"
-  },
   "rad1-261227004912c-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a wide uterine cavity and cervix, with no cause"
   },
   "rad1-261226215676c-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives cystic ovarian tumors with no type"
   },
-  "rad1-26122621269c7-098": {
-   "status": "claimed"
+  "rad1-2612262158f09-021": {
+   "status": "failed",
+   "note": "Stem gives the patient's age as 34, but the published caption for this image says a 38-year-old woman."
+  },
+  "rad1-261227002808b-055": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Blockage of the fimbrial end of the tube; Two arrows mark two different findings, so \"main finding\" is ambiguous between the device and the pelvic mass"
+  },
+  "rad1-2612262354373-081": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%"
+  },
+  "rad1-2612270045296-065": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-261227001077c-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given for 'Right umbilical vein that persisted' is wrong as a rule: the persistent right vein usually replaces the left one and the cord keeps three vessels, with four vessels only in a minority."
+  },
+  "rad1-2612262224c4e-057": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Benign growth of uterine smooth muscle; Several dark T2 pelvic masses look like fibroids, so both ovarian metastasis and smooth muscle growth can be defended"
+  },
+  "rad1-2612270002330-057": {
+   "status": "failed",
+   "note": "The reason given for 'Right umbilical vein that persisted' is wrong as a rule: the persistent right vein usually replaces the left one and the cord keeps three vessels, with four vessels only in a minority."
+  },
+  "rad1-261227002243c-032": {
+   "status": "used",
+   "question": "step1-26122702497f5cfc-04",
+   "fact": "triplet-pregnancy-5fbc26"
+  },
+  "rad1-261227004211d-038": {
+   "status": "used",
+   "question": "step1-26122702497f5cfc-08",
+   "fact": "pelvic-varicose-veins-9e7179"
   }
  }
 }

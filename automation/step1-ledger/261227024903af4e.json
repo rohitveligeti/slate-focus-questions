@@ -1,52 +1,74 @@
 {
  "run": "261227024903af4e",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-26122621239dc-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives thick tissue around the aorta but no cause"
   },
   "rad1-2612270148fb2-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-021": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says filling defect only, not thrombus or tumor"
   },
   "rad1-2612270022437-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "poor distal flow with no cause given"
   },
   "rad1-26122621239dc-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst in the septum with no cause given"
   },
   "rad1-26122617150d7-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'dextrocardia', but the key and the explanation 'the atria are reversed' need mirror-image atria (situs inversus); in dextrocardia with normally placed atria the P wave is upright in lead I, so the claim goes beyond the caption."
+  },
+  "rad1-2612270043fbd-028": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612270122d52-073": {
+   "status": "failed",
+   "note": "also defensible: Third aortic arch"
+  },
+  "rad1-2612261620373-021": {
+   "status": "used",
+   "question": "step1-261227024903af4e-04",
+   "fact": "pericardial-effusion-7db4eb"
   },
   "rad1-2612261530834-093": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024903af4e-13",
+   "fact": "dextrocardia-0d7dc2"
+  },
+  "rad1-261226202563a-084": {
+   "status": "used",
+   "question": "step1-261227024903af4e-05",
+   "fact": "pericardial-effusion-f5490f"
+  },
+  "rad1-2612262045e18-008": {
+   "status": "used",
+   "question": "step1-261227024903af4e-07",
+   "fact": "coronary-artery-aneurysm-d4f2ad"
+  },
+  "rad1-2612261530834-013": {
+   "status": "used",
+   "question": "step1-261227024903af4e-11",
+   "fact": "dextrocardia-with-a-right-sided-stomach-cd2091"
+  },
+  "rad1-2612262242a77-017": {
+   "status": "used",
+   "question": "step1-261227024903af4e-06",
+   "fact": "pericardial-effusion-96faba"
   },
   "rad1-2612270148433-089": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024903af4e-14",
+   "fact": "cor-triatriatum-sinister-2ed542"
   }
  }
 }

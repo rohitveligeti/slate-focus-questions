@@ -1,52 +1,73 @@
 {
  "run": "2612270249a5a894",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612260900aaa-005": {
-   "status": "claimed"
-  },
   "rad1-2612270025f03-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only bilateral perinephric fat stranding, no cause given"
   },
   "rad1-2612261618136-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says plain CT, but the scan has contrast and the collection is as dark as fluid"
   },
-  "rad1-2612270122af5-042": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-007": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-030": {
-   "status": "claimed"
+  "rad1-2612260900aaa-005": {
+   "status": "failed",
+   "note": "The image is printed 'RT KIDNEY LONG' and 'Rt Renal', which names the abnormal organ and hands over the answer (renal artery) without reading the scan.; text alone: right at 60% and 45%"
   },
   "rad1-2612262143ed4-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Enoxaparin; text alone: right at 55% and 65%"
   },
-  "rad1-26122617295da-008": {
-   "status": "claimed"
+  "rad1-2612270122af5-042": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
   },
-  "rad1-2612261625c75-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-051": {
-   "status": "claimed"
+  "rad1-26122616190a6-020": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
   },
   "rad1-26122700274d4-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249a5a894-14",
+   "fact": "angiomyolipoma-in-tuberous-sclerosis-13e903"
+  },
+  "rad1-2612262024b44-007": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-06",
+   "fact": "bladder-cancer-ff212b"
+  },
+  "rad1-261226161402e-030": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-07",
+   "fact": "bladder-cancer-20e522"
+  },
+  "rad1-2612261513248-083": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-11",
+   "fact": "testicular-rupture-c25a48"
+  },
+  "rad1-2612261625c75-064": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-10",
+   "fact": "renal-papillary-necrosis-bde124"
+  },
+  "rad1-2612262224c4e-076": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-12",
+   "fact": "testicular-rupture-c6bea8"
+  },
+  "rad1-2612262020e1a-051": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-13",
+   "fact": "kidney-stone-4a3f42"
+  },
+  "rad1-2612261618136-034": {
+   "status": "used",
+   "question": "step1-2612270249a5a894-02",
+   "fact": "retroperitoneal-hematoma-36985b"
   }
  }
 }

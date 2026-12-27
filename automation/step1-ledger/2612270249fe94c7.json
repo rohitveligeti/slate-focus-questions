@@ -1,52 +1,67 @@
 {
  "run": "2612270249fe94c7",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122621239dc-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-059": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-073": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-097": {
-   "status": "claimed"
-  },
   "rad1-2612262124fa1-083": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
   "rad1-2612261525fd4-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; finding not visible; Finding is ambiguous on this unenhanced slice: subcapsular hematoma, renal mass and swollen infected kidney look alike, so the link to renin hypertension is hard to reach fairly"
   },
   "rad1-2612262224c4e-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
   },
   "rad1-2612270148b85-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122616158d9-055": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Caseating granulomas; Imaging cannot establish the histology: a poorly enhancing renal mass with bulky nodes is far more often urothelial cancer or lymphoma, so neuroendocrine tumor is reached only by elimination"
+  },
+  "rad1-261227014824b-003": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-03",
+   "fact": "emphysematous-cystitis-69fc28"
+  },
+  "rad1-2612262215b45-037": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-11",
+   "fact": "nephrocalcinosis-96854c"
+  },
+  "rad1-2612262125a3b-016": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-04",
+   "fact": "renal-artery-pseudoaneurysm-e56745"
+  },
+  "rad1-2612270021c89-059": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-02",
+   "fact": "emphysematous-cystitis-a32e0a"
+  },
+  "rad1-26122621239dc-078": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-00",
+   "fact": "hydronephrosis-be8a83"
+  },
+  "rad1-26122616158d9-097": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-06",
+   "fact": "bladder-stone-c22a09"
+  },
+  "rad1-26122700136a0-085": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-01",
+   "fact": "emphysematous-cystitis-5c54f5"
+  },
+  "rad1-2612262139bb0-073": {
+   "status": "used",
+   "question": "step1-2612270249fe94c7-05",
+   "fact": "adrenal-metastases-3d67f7"
   }
  }
 }

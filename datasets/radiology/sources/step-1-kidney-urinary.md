@@ -97,3 +97,123 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270242bf7770-00
 - Citrate in urine normally inhibits calcium oxalate crystallization, so low urine citrate promotes kidney stones. Worcester EM, Stones from bowel disease, Endocrinol Metab Clin North Am 2002 <https://pubmed.ncbi.nlm.nih.gov/12474641/>
 - Image from rad1-26122615209e0-004: Image: Albadawi H et al. (2016), CC BY, via PubMed Central (PMC5177999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5177999>. Published caption: "CT scan showing the left renal stone."
+
+## step1-261227024925869e-05
+- The main proteins mutated in polycystic kidney disease (polycystins and fibrocystin) localize to the primary cilium. Cilia and polycystic kidney disease, Semin Cell Dev Biol <https://pubmed.ncbi.nlm.nih.gov/32475690/>
+- Image from rad1-2612262027b41-025: Image: Yurdakul OV et al. (2018), CC BY, via PubMed Central (PMC5857328). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5857328>. Published caption: "T2-weighted axial MRI scan showing polycystic kidneys."
+
+## step1-261227024925869e-09
+- Citrate in urine normally inhibits calcium oxalate crystallization, so low urine citrate promotes kidney stones. Worcester EM, Stones from bowel disease, Endocrinol Metab Clin North Am 2002 <https://pubmed.ncbi.nlm.nih.gov/12474641/>
+- Image from rad1-26122621274b9-002: Image: Singh A et al. (2022), CC BY, via PubMed Central (PMC9148245). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9148245>. Published caption: "Axial view of CT abdomen pelvis without IV contrast. Red circle marking 6 mm non-obstructing left renal stone."
+
+## step1-261227024925869e-14
+- Blocked urine flow raises pressure in the collecting system and tubules, which lowers blood supply and in time causes fibrosis, cortical thinning and atrophy. StatPearls, Obstructive Uropathy <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-261226202563a-064: Image: Gordillo C et al. (2022), CC BY, via PubMed Central (PMC9055977). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9055977>. Published caption: "Coronal image illustrates right-sided hydronephrosis (green arrow) caused by the pelvic mass"
+
+## step1-261227024925869e-03
+- The ureteric bud forms the collecting ducts, renal pelvis and ureter. Cell and molecular biology of kidney development (PMC2789488) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2789488/>
+- Image from rad1-2612270021d9c-022: Image: Naranji I et al. (2012), CC BY, via PubMed Central (PMC3443651). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443651>. Published caption: "Left nephrostogram demonstrating resolution of clots and a dilated tortuous ureter."
+
+## step1-261227024925869e-00
+- Pheochromocytoma is a neuroendocrine tumor that originates from chromaffin cells of the adrenal medulla. Tsang et al., Pheochromocytomas in Multiple Endocrine Neoplasia Type 2 <https://pubmed.ncbi.nlm.nih.gov/26494388/>
+- Image from rad1-2612260900aaa-023: Image: Kumar S et al. (2010), CC BY, via PubMed Central (PMC2992657). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2992657>. Published caption: "CECT-Left adrenal mass with areas of haemorrhage and necrosis (pheochromocytoma)."
+
+## step1-261227024925869e-11
+- The male anterior urethra, which includes the bulbar segment, lies within the corpus spongiosum. Carroll and Dixon, Surgical anatomy of the male and female urethra <https://pubmed.ncbi.nlm.nih.gov/1574824/>
+- Image from rad1-2612262340ee7-026: Image: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "A huge anterior urethral diverticulum arising from the bulbar urethra in a 10-year-old male child. The boy had a history of a swelling at the penoscrotal region during micturition. An oblique VCUG image reveals a large ventral diverticulum (*) with a narrow neck"
+
+## step1-261227024925869e-01
+- Pheochromocytomas produce catecholamines, including epinephrine, norepinephrine and dopamine. Tsang et al., Pheochromocytomas in Multiple Endocrine Neoplasia Type 2 <https://pubmed.ncbi.nlm.nih.gov/26494388/>
+- Image from rad1-dx-077: Image: de Freminville JB et al. (2022), CC BY, via PubMed Central (PMC8780426). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8780426>. Published caption: "Abdominal CT (DFOV 85 × 37 mm): Pheochromocytoma, left heterogenous adrenal tumor."
+
+## step1-261227024925869e-07
+- Hepatic cyst formation is associated with increased proliferation and fluid secretion in cholangiocytes, partly from impaired primary cilia. A missense mutation in furinb causes hepatic cystogenesis in zebrafish, Hepatol Commun <https://pubmed.ncbi.nlm.nih.gov/36017776/>
+- Image from rad1-26122617295da-098: Image: Sumida K et al. (2013), CC BY, via PubMed Central (PMC3644260). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3644260>. Published caption: "Abdominal computed tomography shows an enlarged liver and kidneys with multiple cysts in case 2."
+
+## step1-2612270249a5a894-14
+- Tuberous sclerosis is caused by loss of TSC1 (hamartin) or TSC2 (tuberin), which together inhibit mTOR signaling. Henske et al., Tuberous sclerosis complex, Nat Rev Dis Primers 2016 <https://pubmed.ncbi.nlm.nih.gov/27226234/>
+- Image from rad1-26122700274d4-043: Image: Vos N et al. (2018), CC BY, via PubMed Central (PMC6032655). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032655>. Published caption: "UECT showing bilateral and multiple AMLs in a patient with TSC. Each lesion contains attenuation numbers less than –10 HU, consistent with fat-rich AML [3]."
+
+## step1-2612270249a5a894-06
+- The higher risk of bladder cancer in smokers is attributed to aromatic amines, known bladder carcinogens in tobacco smoke. Genotoxicity of tobacco smoke-derived aromatic amines and bladder cancer, FASEB J <https://pubmed.ncbi.nlm.nih.gov/23449930/>
+- Image from rad1-2612262024b44-007: Image: Taga M et al. (2013), CC BY, via PubMed Central (PMC3870619). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870619>. Published caption: "Enhanced MRI showing a bladder tumor at the left wall (arrow). Arrow head shows urethral balloon catheter."
+
+## step1-2612270249a5a894-07
+- The bladder is supplied by vesical arteries, which come from the internal iliac artery or its umbilical branch. Anatomical study of the inferior vesical artery, Surg Radiol Anat <https://pubmed.ncbi.nlm.nih.gov/28229186/>
+- Image from rad1-261226161402e-030: Image: Noda M et al. (2021), CC BY, via PubMed Central (PMC8560432). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8560432>. Published caption: "CT scan findings of the muscle‐invasive bladder cancer before RARC."
+
+## step1-2612270249a5a894-11
+- The testicular artery, a branch of the abdominal aorta, supplies the testis, along with the deferential and cremasteric arteries. Testicular arteries anatomy applied to Fowler-Stephens surgery, Int Braz J Urol <https://pubmed.ncbi.nlm.nih.gov/34003614/>
+- Image from rad1-2612261513248-083: Image: Yokokawa S et al. (2021), CC BY, via PubMed Central (PMC7924093). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924093>. Published caption: "Prolapse of ruptured tunica albuginea (arrow) and testicular contents (arrowhead)."
+
+## step1-2612270249a5a894-10
+- Papillary ischemia from impaired blood supply through the vasa recta and calyceal arteries is thought to be the essential factor in renal papillary necrosis. Renal papillary necrosis associated with Wegener's granulomatosis, Hum Pathol <https://pubmed.ncbi.nlm.nih.gov/6852814/>
+- Image from rad1-2612261625c75-064: Image: Tallai B et al. (2021), CC BY, via PubMed Central (PMC7805526). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805526>. Published caption: "Left retrograde pyelography showing multiple filling defects in almost all caliceal ends. Arrows demonstrate the lobster claw sign as the characteristic radiology feature of renal papillary necrosis."
+
+## step1-2612270249a5a894-12
+- Blunt scrotal injury can trap the testis against the pubic bone and rupture the tunica albuginea. Testicular Rupture: The Other Nutcracker Syndrome <https://pubmed.ncbi.nlm.nih.gov/35173506/>
+- Image from rad1-2612262224c4e-076: Image: Fonseca EKUN et al. (2018), CC BY, via PubMed Central (PMC6034721). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6034721>. Published caption: "Testicular trauma. Post-trauma ultrasound of the testis showing a fracture line in the tunica albuginea (arrows). Note the diffusely heterogeneous echotexture, with hypoechoic foci of permeation, indicative of intratesticular hematoma."
+
+## step1-2612270249a5a894-13
+- Topiramate inhibits renal carbonic anhydrase, causing low urine citrate and high urine pH, which raises the risk of kidney stones. Vega D et al., Expert Opin Drug Saf 2007 <https://pubmed.ncbi.nlm.nih.gov/17877442/>
+- Image from rad1-2612262020e1a-051: Image: Middela S et al. (2009), CC BY, via PubMed Central (PMC2740104). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740104>. Published caption: "CT showing an inversely placed kidney with stone in the renal pelvis."
+
+## step1-2612270249a5a894-02
+- Spontaneous retroperitoneal hematoma is a serious complication of anticoagulants such as enoxaparin. Salemis et al., Enoxaparin-induced spontaneous massive retroperitoneal hematoma, Am J Emerg Med 2014 <https://pubmed.ncbi.nlm.nih.gov/24972961/>
+- Image from rad1-2612261618136-034: Image: Philippou P et al. (2010), CC BY, via PubMed Central (PMC2955059). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955059>. Published caption: "Abdominal computed tomography scan prior to angiography. A large left perinephric haematoma with active extravasation of contrast is identified (arrows)."
+
+## step1-2612270249fe94c7-03
+- In emphysematous cystitis, gas made by the infecting organisms collects in the submucosa or lumen of the bladder. Emphysematous Cystitis, Cureus 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7772176>
+- Image from rad1-261227014824b-003: Image: Hashimoto T et al. (2012), CC BY, via PubMed Central (PMC3519746). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3519746>. Published caption: "Computed tomography image showing extensive gas within the wall of the urinary bladder."
+
+## step1-2612270249fe94c7-11
+- Nephrocalcinosis is calcium salt deposition in the kidney and usually involves the medulla, much less often the cortex. StatPearls, Nephrocalcinosis <https://www.statpearls.com/point-of-care/25701>
+- Image from rad1-2612262215b45-037: Image: Nishimura N et al. (2020), CC BY, via PubMed Central (PMC7609182). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7609182>. Published caption: "Nephrocalcinosis of native kidneys. Abdominal CT revealed severe calcification of the bilateral kidneys in October 20XX. Nephrocalcinosis was not improved although the urine calcium levels maintained a normal range thereafter. In this case, tumoral calcinosis was found only in the kidney."
+
+## step1-2612270249fe94c7-04
+- A renal pseudoaneurysm forms when a ruptured artery bleeds into a cavity walled by surrounding tissue, without a normal arterial wall. Embolization of renal artery pseudoaneurysm following laparoscopic partial nephrectomy: two cases (PMC4049670) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4049670/>
+- Image from rad1-2612262125a3b-016: Image: Dos Reis JMC et al. (2020), CC BY, via PubMed Central (PMC8218018). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8218018>. Published caption: "Superselective catheterization of the interlobular artery showing pseudoaneurysm in a 66-year-old woman after videolaparoscopic partial nephrectomy."
+
+## step1-2612270249fe94c7-02
+- Diabetes mellitus is the greatest risk factor for emphysematous cystitis; about 62% of reported patients have it. Grupper M et al., Emphysematous cystitis: illustrative case report and review of the literature, Medicine 2007 <https://pubmed.ncbi.nlm.nih.gov/17220755/>
+- Image from rad1-2612270021c89-059: Image: Tariq T et al. (2018), CC BY, via PubMed Central (PMC6118292). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6118292>. Published caption: "A computed tomographic (CT) scan of the pelvis shows diffuse collection of gas within the bladder wall (arrow head), and air in the peritoneum (arrow)"
+
+## step1-2612270249fe94c7-00
+- Lasting obstruction of urine flow causes tubulointerstitial fibrosis, cortical thinning and renal atrophy. StatPearls, Obstructive Uropathy <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-26122621239dc-078: Image: Parekh JD et al. (2018), CC BY, via PubMed Central (PMC6003794). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003794>. Published caption: "Axial CT image showing thickened left ureter (white arrow) and moderate hydronephrosis of the left kidney (red arrow)CT: computed tomography"
+
+## step1-2612270249fe94c7-06
+- Bladder stones form when urine stasis, altered urine chemistry and a nidus let salts crystallize. StatPearls, Bladder Stones <https://www.statpearls.com/point-of-care/18358>
+- Image from rad1-26122616158d9-097: Image: Wek C et al. (2013), CC BY, via PubMed Central (PMC3745917). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745917>. Published caption: "Plain abdominal radiograph clearly showing spiculated bladder calculi."
+
+## step1-2612270249fe94c7-01
+- Organisms infecting the bladder can ferment glucose and release gases such as carbon dioxide, which collect in the bladder wall and lumen. Emphysematous Cystitis, Cureus 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7772176>
+- Image from rad1-26122700136a0-085: Image: Yokokawa D et al. (2021), CC BY, via PubMed Central (PMC7921339). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7921339>. Published caption: "A computed tomography scan showing gases within the bladder and bladder wall"
+
+## step1-2612270249fe94c7-05
+- The adrenal glands are a common site of metastasis from lung cancer. Adrenal metastases in lung cancer: Clinical implications of a mathematical model, J Thorac Oncol 2014 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3989547>
+- Image from rad1-2612262139bb0-073: Image: Naka N et al. (2007), CC BY, via PubMed Central (PMC1821329). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1821329>. Published caption: "CT scan showing bilateral adrenal enlargement consistent with lung cancer metastases (asterisk)."
+
+## step1-2612270249834c42-13
+- Organisms infecting the bladder can ferment glucose and release gases such as carbon dioxide, which collect in the bladder wall and lumen. Emphysematous Cystitis, Cureus 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7772176>
+- Image from rad1-2612270122205-004: Image: Ganji A et al. (2020), CC BY, via PubMed Central (PMC7574996). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574996>. Published caption: "A CT scan of the pelvis and abdomen without contrast indicating abnormal bladder wall thickening that contained air"
+
+## step1-2612270249834c42-14
+- The urogenital sinus, formed when the cloaca is divided, grows into the bladder. StatPearls, Embryology, Kidney, Bladder, and Ureter <https://www.statpearls.com/point-of-care/36194>
+- Image from rad1-26122701488a3-018: Image: Bobba RK et al. (2004), CC BY, via PubMed Central (PMC524183). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC524183>. Published caption: "X-ray of pelvis showing gas in the urinary bladder wall (Arrow)"
+
+## step1-2612270249834c42-01
+- The segmental arteries of the kidney are end arteries with no collateral supply, so blocking one infarcts its segment. StatPearls, Anatomy, Abdomen and Pelvis, Renal Artery <https://www.ncbi.nlm.nih.gov/sites/books/NBK459158/>
+- Image from rad1-2612262224c4e-066: Image: Saarinen HJ et al. (2016), CC BY, via PubMed Central (PMC4862219). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4862219>. Published caption: "A contrast-enhanced abdominal computed tomography scan performed a day after the first visit reveals a renal infarction of the left kidney"
+
+## step1-2612270249834c42-07
+- Bladder stones are a risk factor for primary squamous cell carcinoma of the bladder, through chronic mucosal injury and inflammation. StatPearls, Bladder Stones <https://www.statpearls.com/point-of-care/18358>
+- Image from rad1-2612261614554-025: Image: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2804014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804014>. Published caption: "X-ray of abdomen, taken on 29 November 2001, showed several vesical calculi."
+
+## step1-2612270249834c42-00
+- The ureter develops from the ureteric bud, an outgrowth of the mesonephric duct. StatPearls, Anatomy, Abdomen and Pelvis Ureter <https://www.statpearls.com/point-of-care/30808>
+- Image from rad1-261227011001a-079: Image: Abid AF et al. (2010), CC BY, via PubMed Central (PMC2934583). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934583>. Published caption: "IVU, shell injury of left upper ureter, contrast pass into drain tube"
+
+## step1-2612270249834c42-12
+- A grade IV kidney injury is a laceration that reaches the collecting system, which lets urine leak out. Conservative management of grade IV renal injury with complete transection: a case report <https://pmc.ncbi.nlm.nih.gov/articles/PMC2531172>
+- Image from rad1-2612270012860-088: Image: Healy C et al. (2008), CC BY, via PubMed Central (PMC2531172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531172>. Published caption: "Polar diastasis and urinary extravasation as seen on IVP."

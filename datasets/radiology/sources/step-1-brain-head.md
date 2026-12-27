@@ -121,3 +121,52 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227024214edb2-06
 - Bilateral occipital infarcts can cause cortical blindness that the patient denies (Anton syndrome). StatPearls, Posterior Cerebral Artery Stroke <https://www.ncbi.nlm.nih.gov/books/NBK532296/>
 - Image from rad1-261226215690a-022: Image: El-Sheikh S et al. (2018), CC BY, via PubMed Central (PMC6318117). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318117>. Published caption: "Magnetic resonance imaging (MRI) images diffusion-weighted imaging/apparent diffusion coefficient (DWI/ADC) showing an acute infarct in the left occipitoparietal, left thalamic, and right occipital region involving both the posterior cerebral artery (PCA) territories."
+
+## step1-26122702490596b6-09
+- The sac of a human cerebral aneurysm lacks the internal elastic lamina and the tunica media. Histologic and morphologic comparison of experimental aneurysms with human intracranial aneurysms, AJNR <https://pubmed.ncbi.nlm.nih.gov/9726474/>
+- A saccular aneurysm bulges through a defect in the internal elastic lamina and tunica media. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2323531/>
+- Image from rad1-2612261616ac3-011: Image: Guida M et al. (2012), CC BY, via PubMed Central (PMC3728774). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728774>. Published caption: "saccular aneurysm of A2"
+
+## step1-26122702490596b6-10
+- Intracranial aneurysms are found in about 9 to 12% of people with autosomal dominant polycystic kidney disease, compared with 2 to 3% of the general population, and PKD1 mutations are linked to them. Review of vascular complications in autosomal dominant polycystic kidney disease, PMC4904833 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4904833>
+- Image from rad1-2612262045e18-026: Image: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5820010). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820010>. Published caption: "Axial computed tomography angiogram shows the wide neck multilobulated left posterior communicating artery region aneurysm (arrow)."
+
+## step1-26122702490596b6-11
+- A left posterior cerebral artery infarct that also damages the splenium of the corpus callosum can cause loss of reading with preserved writing. Alexia without Agraphia: report of five cases and review of literature <https://pubmed.ncbi.nlm.nih.gov/31559778/>
+- Infarction of the left occipital lobe and splenium cuts visual input off from the language area. <https://pubmed.ncbi.nlm.nih.gov/28690938/>
+- Image from rad1-26122617256b0-063: Image: Vegunta R et al. (2021), CC BY, via PubMed Central (PMC7919759). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7919759>. Published caption: "Patient 3 imaging result. The image shows acute or subacute left PCA distribution infarct. Additional smaller infarct within the left splenium of the corpus callosum is also seen. PCA: posterior cerebral artery"
+
+## step1-26122702490596b6-13
+- In atrial fibrillation blood stagnates in the left atrium, and clot formed there can embolize to the brain. Atrial Fibrillation and Stroke (PubMed) <https://pubmed.ncbi.nlm.nih.gov/33516402/>
+- A cardiac source of embolism was found in 31% of patients with superficial posterior cerebral artery infarcts. <https://pubmed.ncbi.nlm.nih.gov/9352455/>
+- Image from rad1-2612270021d9c-024: Image: Nissan B et al. (2022), CC BY, via PubMed Central (PMC9424788). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424788>. Published caption: "Brain MRI fluid-attenuated inversion recovery (FLAIR) scan (transverse view) showing an acute stroke within the territory of the left posterior cerebral artery (green arrow)"
+
+## step1-26122702490596b6-12
+- In brain ischemia, loss of ATP impairs the sodium-potassium pump, so sodium and water enter cells. Ionic Regulation of Cell Volume Changes and Cell Death after Ischemic Stroke, PMC3978072 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3978072/>
+- Image from rad1-2612261630c29-021: Image: Kurukumbi M et al. (2018), CC BY, via PubMed Central (PMC6311803). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311803>. Published caption: "Brain MRI axial T2 FLAIR image showing left PCA infarction."
+
+## step1-26122702490596b6-05
+- The cuboidal epithelium of the choroid plexus makes most of the cerebrospinal fluid. Cerebrospinal fluid secretion by the choroid plexus (PubMed) <https://pubmed.ncbi.nlm.nih.gov/24137023/>
+- Hydrocephalus is a buildup of cerebrospinal fluid in the ventricles, which enlarge. <https://pubmed.ncbi.nlm.nih.gov/38337135/>
+- Image from rad1-2612262355530-046: Image: Gaini S et al. (2015), CC BY, via PubMed Central (PMC4678059). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4678059>. Published caption: "CT of the brain with intravenous contrast 6 months after admission showing progression of hydrocephalus."
+
+## step1-2612270249b7ca92-04
+- Damage to the visual pathway behind the chiasm in one hemisphere causes loss of the opposite half of the visual field in both eyes. StatPearls, Homonymous Hemianopsia <https://www.ncbi.nlm.nih.gov/books/NBK558929/>
+- Image from rad1-2612261620821-056: Image: Nguyen TK et al. (2015), CC BY, via PubMed Central (PMC4659581). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4659581>. Published caption: "Preoperative MRI of the HeadAxial slice. T2-weighted image that demonstrates a solitary 2.9 cm left occipital lobe adenocarincoma, metastatic from a lung primary."
+
+## step1-2612270249b7ca92-09
+- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Schmahmann, Vascular syndromes of the thalamus, Stroke <https://pubmed.ncbi.nlm.nih.gov/12933968/>
+- Patients with one-sided thalamic lesions had sensory loss on the opposite side. <https://pubmed.ncbi.nlm.nih.gov/8190279/>
+- Image from rad1-2612262143ed4-020: Image: Ribeiro BNF et al. (2021), CC BY, via PubMed Central (PMC8475170). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475170>. Published caption: "Metastases in a patient with clear cell renal cell carcinoma. Contrast- enhanced axial T1-weighted MRI sequence showing an expansile lesion, with contrast uptake, in the right thalamus, as well as other multiple lesions on both sides (arrowheads)."
+
+## step1-2612270249b7ca92-07
+- The hippocampus and parahippocampal region of the medial temporal lobe are essential for memory, and damage can prevent new memories from forming. StatPearls, Neuroanatomy, Hippocampus <https://www.ncbi.nlm.nih.gov/books/NBK482171/>
+- Image from rad1-2612261613755-058: Image: Abbott A et al. (2021), CC BY, via PubMed Central (PMC8525692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525692>. Published caption: "MRI of the head with extensive confluent vasogenic edema within the bitemporal lobes"
+
+## step1-2612270249b7ca92-05
+- In brain ischemia, loss of ATP impairs the sodium-potassium pump, so sodium and water enter cells. Ionic Regulation of Cell Volume Changes and Cell Death after Ischemic Stroke, PMC3978072 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3978072/>
+- Image from rad1-26122621577a8-024: Image: Graf AM et al. (2022), CC BY, via PubMed Central (PMC9464447). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464447>. Published caption: "MRI brain without contrast showing ischemia/infarction within the right midbrain, right pons, right brachium pontis, and right cerebellar hemisphere (circle).MRI, Magnetic Resonance Imaging"
+
+## step1-2612270249b7ca92-14
+- In the foreign body reaction, macrophages fuse into foreign body giant cells on the surface of the implanted material. Foreign body reaction to biomaterials <https://pubmed.ncbi.nlm.nih.gov/18162407/>
+- Image from rad1-2612270034181-046: Image: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CT head without contrast. Arrow=Pellet in right facial soft tissues"

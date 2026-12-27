@@ -1,52 +1,62 @@
 {
  "run": "26122702499c6aea",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612261513248-021": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-046": {
-   "status": "claimed"
-  },
   "rad1-2612270029119-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-027": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives gas and inflammation but no cause"
   },
   "rad1-2612262355772-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-077": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only tracer uptake"
   },
   "rad1-2612270122205-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "unnamed accessory muscle"
   },
   "rad1-2612262125a3b-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation says septic arthritis 'shows fluid, air and bone damage', but air in the joint is not a typical feature of septic arthritis; it is seen only with uncommon gas-forming infection or after a puncture or open wound."
   },
-  "rad1-26122621588e7-049": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-034": {
-   "status": "claimed"
+  "rad1-261227002820a-064": {
+   "status": "failed",
+   "note": "finding not visible; Abnormality is not clear on the image: no obvious fracture or marker, and 'the abnormal bone' is never identified; answer is reachable only because one option belongs to the elbow"
   },
   "rad1-2612262139bb0-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Neutrophils in the joint fluid"
+  },
+  "rad1-2612262143ed4-066": {
+   "status": "failed",
+   "note": "also defensible: Malignant cartilage growing in bone"
+  },
+  "rad1-261226212896b-046": {
+   "status": "failed",
+   "note": "also defensible: Cartilage nodules within synovium"
+  },
+  "rad1-2612261513248-021": {
+   "status": "used",
+   "question": "step1-26122702499c6aea-00",
+   "fact": "fracture-of-the-base-of-the-fifth-metata-afa847"
+  },
+  "rad1-2612261618136-020": {
+   "status": "used",
+   "question": "step1-26122702499c6aea-10",
+   "fact": "proximal-femur-fracture-c62ddd"
+  },
+  "rad1-261227002793e-034": {
+   "status": "used",
+   "question": "step1-26122702499c6aea-13",
+   "fact": "periprosthetic-osteolysis-7ac613"
+  },
+  "rad1-26122621588e7-049": {
+   "status": "used",
+   "question": "step1-26122702499c6aea-12",
+   "fact": "fracture-of-the-posterior-process-of-the-2ea2ee"
   }
  }
 }

@@ -1,52 +1,74 @@
 {
  "run": "2612270249821b30",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261226215690a-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-038": {
-   "status": "claimed"
-  },
   "rad1-2612270128199-080": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-089": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives matted bowel and ascites with no cause"
   },
   "rad1-2612270022437-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives dense pelvic nodules with no cause"
   },
-  "rad1-2612270017c2a-017": {
-   "status": "claimed"
+  "rad1-2612262157df4-075": {
+   "status": "failed",
+   "note": "also defensible: Dark urine and pale stools"
   },
-  "rad1-2612262233d3e-025": {
-   "status": "claimed"
+  "rad1-261226232471b-089": {
+   "status": "failed",
+   "note": "tester chose Gas bubbles in the urine; Only a colonic stricture is shown, with no diverticula or fistula; a stricture does not lead directly to gas in the urine, so the keyed link is a guess."
+  },
+  "rad1-26122619297a9-063": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-2612262139bb0-028": {
+   "status": "used",
+   "question": "step1-2612270249821b30-06",
+   "fact": "acute-pancreatitis-e3bd2c"
+  },
+  "rad1-2612270048b26-048": {
+   "status": "used",
+   "question": "step1-2612270249821b30-07",
+   "fact": "wandering-spleen-23c8c2"
+  },
+  "rad1-2612262003b9f-038": {
+   "status": "used",
+   "question": "step1-2612270249821b30-01",
+   "fact": "hepatosplenic-candidiasis-fe7ee2"
   },
   "rad1-26122621262b3-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-067": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249821b30-11",
+   "fact": "tumor-of-the-pancreatic-head-4f372f"
   },
   "rad1-2612261815c73-064": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249821b30-13",
+   "fact": "large-esophageal-diverticulum-52d998"
+  },
+  "rad1-2612261625c75-067": {
+   "status": "used",
+   "question": "step1-2612270249821b30-12",
+   "fact": "ventral-hernia-with-an-abscess-8727aa"
+  },
+  "rad1-261226215690a-051": {
+   "status": "used",
+   "question": "step1-2612270249821b30-00",
+   "fact": "mucocele-of-the-appendix-b23073"
+  },
+  "rad1-2612262233d3e-025": {
+   "status": "used",
+   "question": "step1-2612270249821b30-10",
+   "fact": "tumor-of-the-pancreatic-head-7bd383"
   },
   "rad1-26122701223d8-046": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249821b30-14",
+   "fact": "duodenal-diverticulum-112790"
   }
  }
 }

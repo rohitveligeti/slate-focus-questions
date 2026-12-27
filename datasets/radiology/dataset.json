@@ -96,28 +96,28 @@
     {
       "id": "step-1-abdomen",
       "name": "Step 1: Abdomen",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-bones-joints",
       "name": "Step 1: Bones and Joints",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-brain-head",
       "name": "Step 1: Brain and Head",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-chest",
       "name": "Step 1: Chest",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },
@@ -131,14 +131,14 @@
     {
       "id": "step-1-heart-vessels",
       "name": "Step 1: Heart and Vessels",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },
     {
       "id": "step-1-kidney-urinary",
       "name": "Step 1: Kidney and Urinary",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },
@@ -152,7 +152,7 @@
     {
       "id": "step-1-pelvis-pregnancy",
       "name": "Step 1: Pelvis and Pregnancy",
-      "version": 2,
+      "version": 3,
       "recommended": true,
       "level": 2
     },

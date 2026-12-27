@@ -1,52 +1,76 @@
 {
  "run": "261227024925869e",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612260900aaa-023": {
-   "status": "claimed"
-  },
-  "rad1-dx-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-022": {
-   "status": "claimed"
+  "rad1-2612262340ee7-020": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only punctate calcification, not a stone"
   },
   "rad1-2612262356905-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-025": {
-   "status": "claimed"
-  },
-  "rad1-dx-081": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
   },
   "rad1-26122700484c0-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Urogenital sinus; 'Urogenital sinus' is a second defensible answer, because the epithelium of the penile urethra comes from the urethral plate, an endodermal extension of the urogenital sinus, and the explanation wrongly limits the sinus to the bladder and prostatic urethra."
   },
   "rad1-26122621565ef-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 45; also defensible: Infected glands beside the urethra; also defensible: Loss of the protein tuberin; Bilateral hydronephrosis is nonspecific and usually obstructive; without polyuria or lithium history the image does not support one single option"
+  },
+  "rad1-2612262143ed4-080": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262120163-044": {
+   "status": "failed",
+   "note": "also defensible: Metanephric mesenchyme"
+  },
+  "rad1-dx-081": {
+   "status": "failed",
+   "note": "also defensible: Blocked urine flow lowers filtration"
+  },
+  "rad1-2612262027b41-025": {
+   "status": "used",
+   "question": "step1-261227024925869e-05",
+   "fact": "polycystic-kidney-disease-5a2f33"
+  },
+  "rad1-26122621274b9-002": {
+   "status": "used",
+   "question": "step1-261227024925869e-09",
+   "fact": "kidney-stone-de5646"
   },
   "rad1-261226202563a-064": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024925869e-14",
+   "fact": "hydronephrosis-734baa"
+  },
+  "rad1-2612270021d9c-022": {
+   "status": "used",
+   "question": "step1-261227024925869e-03",
+   "fact": "dilated-ureter-d172f6"
+  },
+  "rad1-2612260900aaa-023": {
+   "status": "used",
+   "question": "step1-261227024925869e-00",
+   "fact": "pheochromocytoma-4d2214"
+  },
+  "rad1-2612262340ee7-026": {
+   "status": "used",
+   "question": "step1-261227024925869e-11",
+   "fact": "anterior-urethral-diverticulum-d7cb90"
+  },
+  "rad1-dx-077": {
+   "status": "used",
+   "question": "step1-261227024925869e-01",
+   "fact": "pheochromocytoma-3459b2"
+  },
+  "rad1-26122617295da-098": {
+   "status": "used",
+   "question": "step1-261227024925869e-07",
+   "fact": "polycystic-liver-cysts-fa47f8"
   }
  }
 }

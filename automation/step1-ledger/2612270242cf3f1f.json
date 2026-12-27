@@ -1,52 +1,77 @@
 {
  "run": "2612270242cf3f1f",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122615209e0-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-094": {
-   "status": "claimed"
-  },
   "rad1-2612262017f26-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-054": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the pouch overlies the kidney level and looks like a kidney; its parent artery cannot be made out"
   },
   "rad1-2612270148932-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; The image has three labeled vessels (A, B, C) and the stem does not say which is meant. The finding is a normal anatomic variant, not an 'abnormal area', so the question is ambiguous."
+  },
+  "rad1-261227002820a-041": {
+   "status": "failed",
+   "note": "tester chose Mitral valve; finding not visible; 'Abnormal area' is undefined. If it means lung tissue, blood goes on to the left atrium and mitral valve; if it means the feeding vessels, lung capillaries is defensible. The image is also a poor-quality photograph with no marker."
+  },
+  "rad1-2612261525fd4-099": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612262337178-094": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261525fd4-079": {
+   "status": "failed",
+   "note": "also defensible: Lung capillaries"
+  },
+  "rad1-2612262333cd6-021": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-02",
+   "fact": "carotid-artery-calcification-d6f7b1"
+  },
+  "rad1-2612262125a3b-033": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-04",
+   "fact": "cerebral-aneurysm-21c261"
+  },
+  "rad1-2612262009a3c-029": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-01",
+   "fact": "brachial-artery-stenosis-2eda5a"
+  },
+  "rad1-2612262233d3e-035": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-08",
+   "fact": "coronary-sinus-defect-93521c"
+  },
+  "rad1-2612270012386-064": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-03",
+   "fact": "left-ventricular-noncompaction-92c5fd"
+  },
+  "rad1-2612270028b94-011": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-13",
+   "fact": "replaced-right-hepatic-artery-17c763"
+  },
+  "rad1-2612270049eeb-054": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-11",
+   "fact": "intercostal-artery-bleeding-58c603"
+  },
+  "rad1-26122615209e0-065": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-00",
+   "fact": "absent-left-pulmonary-artery-ca2035"
+  },
+  "rad1-2612261513248-089": {
+   "status": "used",
+   "question": "step1-2612270242cf3f1f-06",
+   "fact": "right-atrial-clot-crossing-the-tricuspid-edc678"
   }
  }
 }

@@ -1,52 +1,64 @@
 {
  "run": "26122702423720f2",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612261925fa9-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-049": {
-   "status": "claimed"
+  "rad1-2612270128a91-074": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the bleeding branch is not named and the parent artery cannot be identified on the close-up view"
   },
   "rad1-2612270148433-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-005": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Right ventricle and the lower wall; finding not visible; The arrow is labeled only 'RCA', whose usual territory (right ventricle and lower wall) is also an option. One frame cannot prove the left coronary is absent, so two answers are defensible."
   },
   "rad1-261226161402e-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
   },
-  "rad1-2612270128a91-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-046": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-007": {
-   "status": "claimed"
+  "rad1-2612270148932-096": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
   "rad1-26122701223d8-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 60%"
+  },
+  "rad1-2612261920338-056": {
+   "status": "failed",
+   "note": "also defensible: Front septum, front wall and side wall; 'Front septum, front wall and side wall' is a defensible second answer: the LAD's diagonal branches supply the anterolateral wall, so proximal LAD occlusion can involve all three, and the claim that this 'would need a block in the left main artery' is false."
+  },
+  "rad1-2612262045e18-041": {
+   "status": "failed",
+   "note": "tester chose Yellow skin and eyes"
+  },
+  "rad1-26122700545a0-061": {
+   "status": "failed",
+   "note": "Arrows mark veins on both sides but the stem asks about one abnormal vein; the right ovarian vein drains to the inferior vena cava, which is not an option. The stem should say the left vein"
+  },
+  "rad1-2612261925fa9-074": {
+   "status": "failed",
+   "note": "also defensible: Front wall and front of the septum"
+  },
+  "rad1-2612262021965-005": {
+   "status": "used",
+   "question": "step1-26122702423720f2-05",
+   "fact": "pericardial-effusion-621e9d"
+  },
+  "rad1-26122701104e8-007": {
+   "status": "used",
+   "question": "step1-26122702423720f2-13",
+   "fact": "persistent-left-superior-vena-cava-5cb69e"
+  },
+  "rad1-26122621262b3-049": {
+   "status": "used",
+   "question": "step1-26122702423720f2-02",
+   "fact": "may-thurner-syndrome-with-venous-collate-f56deb"
+  },
+  "rad1-2612270042188-080": {
+   "status": "used",
+   "question": "step1-26122702423720f2-10",
+   "fact": "vertebral-artery-arising-from-the-common-7ffb2b"
   }
  }
 }

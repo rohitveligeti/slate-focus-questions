@@ -1,52 +1,51 @@
 {
  "run": "26122702492a5ed2",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261226202563a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-035": {
-   "status": "claimed"
-  },
   "rad1-2612270005409-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid level with no cause in the caption"
   },
   "rad1-2612270148433-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse nodules with no cause in the caption"
   },
   "rad1-261226232956d-073": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse nodules, caption says only similar to miliary TB"
   },
   "rad1-2612270021c89-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-006": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white-out with no cause in the caption"
   },
   "rad1-2612270025f03-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "necrotic nodes with no cause in the caption"
   },
-  "rad1-261227002793e-009": {
-   "status": "claimed"
+  "rad1-2612261618136-070": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
-  "rad1-26122700429ad-029": {
-   "status": "claimed"
+  "rad1-261226182224c-013": {
+   "status": "used",
+   "question": "step1-26122702492a5ed2-11",
+   "fact": "usual-interstitial-pneumonia-9214be"
+  },
+  "rad1-2612262246b51-058": {
+   "status": "used",
+   "question": "step1-26122702492a5ed2-08",
+   "fact": "pneumomediastinum-075101"
+  },
+  "rad1-261226202563a-079": {
+   "status": "used",
+   "question": "step1-26122702492a5ed2-00",
+   "fact": "septic-emboli-from-the-tricuspid-valve-b1a77e"
   }
  }
 }

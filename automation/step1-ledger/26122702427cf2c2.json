@@ -1,52 +1,78 @@
 {
  "run": "26122702427cf2c2",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-2612270012860-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Narrow descending duodenum with no cause in the caption"
   },
   "rad1-26122700570b5-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "The air-filled pouch is tiny and cannot be told from normal duodenal gas"
   },
   "rad1-2612270012386-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-079": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "The caption does not name the drug, so no drug fact can be tested"
   },
   "rad1-261226232956d-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Diffuse bowel wall thickening with no cause in the caption"
   },
   "rad1-2612270029119-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Protein C shutting off factor V"
+  },
+  "rad1-2612261618136-089": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612261625c75-079": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Bowel infarction from blocked outflow; finding not visible"
+  },
+  "rad1-2612261621f7b-041": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-2612270045296-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702427cf2c2-14",
+   "fact": "ascites-c17074"
+  },
+  "rad1-2612262037211-032": {
+   "status": "used",
+   "question": "step1-26122702427cf2c2-06",
+   "fact": "situs-inversus-totalis-with-bile-duct-st-8280af"
+  },
+  "rad1-2612262340ee7-006": {
+   "status": "used",
+   "question": "step1-26122702427cf2c2-12",
+   "fact": "ascites-ab8aa5"
+  },
+  "rad1-2612262030e14-055": {
+   "status": "used",
+   "question": "step1-26122702427cf2c2-10",
+   "fact": "cholecystoduodenal-fistula-590380"
+  },
+  "rad1-261227001218c-056": {
+   "status": "used",
+   "question": "step1-26122702427cf2c2-09",
+   "fact": "dilated-common-bile-duct-and-pancreatic-9e3766"
+  },
+  "rad1-2612262355772-084": {
+   "status": "used",
+   "question": "step1-26122702427cf2c2-04",
+   "fact": "intestinal-malrotation-f978fa"
+  },
+  "rad1-2612262237589-019": {
+   "status": "used",
+   "question": "step1-26122702427cf2c2-01",
+   "fact": "superior-mesenteric-vein-thrombosis-e93de7"
   }
  }
 }

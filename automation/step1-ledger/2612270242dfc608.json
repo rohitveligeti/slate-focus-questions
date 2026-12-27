@@ -1,52 +1,71 @@
 {
  "run": "2612270242dfc608",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-26122700353e0-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives an overexpanded segment without a cause"
   },
   "rad1-2612270128a91-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-048": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption names only pellets, not the metal or any effect"
   },
   "rad1-26122701481a3-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widened mediastinum with no cause"
   },
   "rad1-26122700546c0-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widened mediastinum with no cause"
   },
   "rad1-26122700592be-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-069": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-080": {
-   "status": "claimed"
-  },
-  "rad1-dx-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abnormal aortic contour with no cause"
   },
   "rad1-2612262139bb0-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption leaves abscess versus empyema open"
   },
   "rad1-26122621269c7-035": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Blood flows past exudate-filled alveoli; Two defensible answers: the right red arrow points to airless lung with air bronchograms (consolidation) while the left looks like effusion, so both the pleural fluid and the filled-alveoli options fit; the arrowed pleural air is unexplained"
+  },
+  "rad1-26122621264f7-048": {
+   "status": "used",
+   "question": "step1-2612270242dfc608-03",
+   "fact": "lobar-pneumonia-e2ace5"
+  },
+  "rad1-2612270128199-069": {
+   "status": "used",
+   "question": "step1-2612270242dfc608-09",
+   "fact": "sternal-metastasis-560a16"
+  },
+  "rad1-26122621588e7-080": {
+   "status": "used",
+   "question": "step1-2612270242dfc608-10",
+   "fact": "kartagener-syndrome-26de39"
+  },
+  "rad1-2612262124a08-018": {
+   "status": "used",
+   "question": "step1-2612270242dfc608-01",
+   "fact": "air-embolism-167cf3"
+  },
+  "rad1-dx-094": {
+   "status": "used",
+   "question": "step1-2612270242dfc608-11",
+   "fact": "lung-abscess-23d6a3"
+  },
+  "rad1-26122700552ed-077": {
+   "status": "used",
+   "question": "step1-2612270242dfc608-13",
+   "fact": "pneumopericardium-d85c52"
   }
  }
 }

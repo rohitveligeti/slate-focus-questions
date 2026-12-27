@@ -1,52 +1,55 @@
 {
  "run": "2612270249991819",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-26122700552ed-010": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-074": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-088": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "septal lines with no firm cause in the caption"
   },
   "rad1-2612262132f08-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-064": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities with no cause in the caption"
   },
   "rad1-2612261618136-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not given"
   },
   "rad1-2612270148bae-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with mild uptake and no diagnosis in the caption"
+  },
+  "rad1-261226202563a-078": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Damaged muscle in the diaphragm's crura; The scan shows two major findings: diffuse ground-glass lungs and a large retrocardiac hiatal hernia or esophageal mass. Options 0 and 3 are both defensible for 'main finding'."
   },
   "rad1-2612262009a3c-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612270004f09-009": {
+   "status": "used",
+   "question": "step1-2612270249991819-09",
+   "fact": "esophageal-foreign-body-c389d3"
+  },
+  "rad1-2612261614554-088": {
+   "status": "used",
+   "question": "step1-2612270249991819-02",
+   "fact": "right-pleural-effusion-dcd826"
+  },
+  "rad1-2612261613755-053": {
+   "status": "used",
+   "question": "step1-2612270249991819-04",
+   "fact": "encysted-pleural-effusion-5e2168"
+  },
+  "rad1-2612261920338-080": {
+   "status": "used",
+   "question": "step1-2612270249991819-06",
+   "fact": "acute-respiratory-distress-syndrome-8458fb"
   }
  }
 }

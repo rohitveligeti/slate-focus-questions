@@ -1,52 +1,73 @@
 {
  "run": "26122702427d90d4",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612262355530-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-024": {
-   "status": "claimed"
-  },
   "rad1-26122700570b5-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colonic wall thickening with no cause in the caption"
   },
   "rad1-26122700216cd-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colonic filling defect with no cause in the caption"
   },
   "rad1-261227011003d-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "varices with no cause or named vein in the caption"
   },
   "rad1-26122701224d4-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the ducts and the common channel are too faint at this size"
   },
   "rad1-26122700552ed-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "CT shows only a bright metal object with streaks, not recognizable as magnets"
+  },
+  "rad1-2612262355530-043": {
+   "status": "failed",
+   "note": "also defensible: Gut bacteria leak and get walled off"
+  },
+  "rad1-2612270025f03-005": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 72%"
+  },
+  "rad1-2612261614554-014": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-2612262355530-040": {
+   "status": "failed",
+   "note": "The explanation diagnoses colonic obstruction, but the caption reports only a cut-off sign at the splenic flexure with a distended transverse colon, which is also a classic sign of acute pancreatitis without mechanical obstruction."
+  },
+  "rad1-2612262045e18-005": {
+   "status": "used",
+   "question": "step1-26122702427d90d4-01",
+   "fact": "hydatid-cyst-of-the-liver-550a39"
+  },
+  "rad1-2612261625c75-024": {
+   "status": "used",
+   "question": "step1-26122702427d90d4-03",
+   "fact": "replaced-right-hepatic-artery-ec3ff0"
+  },
+  "rad1-2612270012e3a-045": {
+   "status": "used",
+   "question": "step1-26122702427d90d4-09",
+   "fact": "metastasis-in-the-right-iliopsoas-muscle-1caffb"
+  },
+  "rad1-26122700211e5-045": {
+   "status": "used",
+   "question": "step1-26122702427d90d4-12",
+   "fact": "duodenal-strictures-e8e2c0"
+  },
+  "rad1-2612262135cc8-020": {
+   "status": "used",
+   "question": "step1-26122702427d90d4-06",
+   "fact": "metallic-object-in-the-appendix-ff3792"
   }
  }
 }

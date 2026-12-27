@@ -1,52 +1,75 @@
 {
  "run": "26122702425c4c15",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612262156138-062": {
-   "status": "claimed"
-  },
   "rad1-261227000374e-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Air-fluid levels only, no diagnosis in the caption"
   },
   "rad1-2612262246b51-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-057": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-071": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Diffuse liver nodules with no cause in the caption"
   },
   "rad1-2612270049603-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Abdominal wall metastasis with no primary tumor named"
   },
   "rad1-2612262045e18-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Diagnosis goes beyond the caption, which describes an irregular, thick-walled appendix with cystic dilation and calcification and never says mucocele; the source case (PMC9352829) is a signet-ring cell carcinoma of the appendix, so 'This is a mucocele' and the half-of-patients figure do not apply."
+  },
+  "rad1-2612262125a3b-049": {
+   "status": "failed",
+   "note": "tester chose Hepatic diverticulum; finding not visible; Organ is hard to identify on this single low slice; a distended appendix or cecum (midgut) looks much the same"
   },
   "rad1-2612270055a38-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; finding not visible; Four differently colored arrows point at different structures (mass, left renal vein, adrenals, chest wall) and the stem does not say which one matters; the adrenal finding is subtle."
+  },
+  "rad1-2612270148433-006": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-26122701104e8-087": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-26122617256b0-044": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612262156138-062": {
+   "status": "failed",
+   "note": "confidence 55; finding not visible; The organ cannot be identified with confidence from this single unlabeled ultrasound view.; text alone: right at 28% and 33%"
+  },
+  "rad1-2612261530834-072": {
+   "status": "used",
+   "question": "step1-26122702425c4c15-10",
+   "fact": "right-diaphragmatic-hernia-c9a168"
+  },
+  "rad1-26122621239dc-038": {
+   "status": "used",
+   "question": "step1-26122702425c4c15-12",
+   "fact": "mucocele-of-the-appendix-b23073"
+  },
+  "rad1-2612261630c29-057": {
+   "status": "used",
+   "question": "step1-26122702425c4c15-05",
+   "fact": "splenic-hydatid-cyst-f36e4a"
+  },
+  "rad1-26122619297a9-089": {
+   "status": "used",
+   "question": "step1-26122702425c4c15-06",
+   "fact": "splenic-hydatid-cyst-dd9e0d"
+  },
+  "rad1-2612270003e25-071": {
+   "status": "used",
+   "question": "step1-26122702425c4c15-07",
+   "fact": "stricture-of-the-sigmoid-colon-a52332"
   }
  }
 }

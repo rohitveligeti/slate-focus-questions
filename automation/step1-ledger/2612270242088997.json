@@ -1,52 +1,68 @@
 {
  "run": "2612270242088997",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261226163458a-017": {
-   "status": "claimed"
-  },
   "rad1-2612261613755-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Unnamed bright object in the mediastinum, with no type or effect in the caption"
   },
   "rad1-26122621150eb-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-075": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-002": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-003": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption shows consolidation months before a later diagnosis that it does not name, so pneumonia is not stated"
   },
   "rad1-2612270148b85-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Air around the heart is hard to tell from bowel and stomach gas, and the star sits on gray tissue"
   },
-  "rad1-2612262355796-010": {
-   "status": "claimed"
+  "rad1-2612261625c75-005": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
-  "rad1-2612262143ed4-048": {
-   "status": "claimed"
+  "rad1-26122621565ef-035": {
+   "status": "failed",
+   "note": "also defensible: Plasmin breaks down the fibrin clot; The source case (PMC7992914) was finally diagnosed as daptomycin-induced acute eosinophilic pneumonia, not infectious neutrophilic pneumonia, so the keyed answer and explanation (macrophages clearing dying neutrophils) do not fit the disease actually shown."
+  },
+  "rad1-261226161402e-002": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
   "rad1-2612261618136-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Coughing expels an inhaled object"
+  },
+  "rad1-2612270042188-026": {
+   "status": "used",
+   "question": "step1-2612270242088997-09",
+   "fact": "pneumomediastinum-9fbc15"
+  },
+  "rad1-261226201373d-003": {
+   "status": "used",
+   "question": "step1-2612270242088997-07",
+   "fact": "pneumothorax-c20dfe"
+  },
+  "rad1-2612262355796-010": {
+   "status": "used",
+   "question": "step1-2612270242088997-12",
+   "fact": "accessory-lung-fissure-24df6a"
+  },
+  "rad1-261226163458a-017": {
+   "status": "used",
+   "question": "step1-2612270242088997-00",
+   "fact": "bleeding-intercostal-artery-with-pleural-fb49c0"
+  },
+  "rad1-2612262143ed4-048": {
+   "status": "used",
+   "question": "step1-2612270242088997-13",
+   "fact": "pleural-effusion-6ffba4"
+  },
+  "rad1-2612262020e1a-043": {
+   "status": "used",
+   "question": "step1-2612270242088997-02",
+   "fact": "pneumonia-with-consolidation-ccd714"
   }
  }
 }

@@ -1,52 +1,78 @@
 {
  "run": "2612270249356d90",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612262125a3b-059": {
-   "status": "claimed"
-  },
   "rad1-26122700286f3-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-082": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-073": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small bowel narrowing, caption gives no cause"
   },
   "rad1-26122701102e7-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ileus, caption gives no cause and calls the finding questionable"
   },
   "rad1-261227002243c-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick cecum, caption gives no cause"
+  },
+  "rad1-2612262125a3b-059": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 50%"
+  },
+  "rad1-2612262355796-074": {
+   "status": "failed",
+   "note": "finding not visible; The arrow points at fat where the gallbladder should be; one noncontrast slice cannot prove an absent or diseased gallbladder, and the stem never says the organ is missing"
+  },
+  "rad1-26122616178d9-073": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Clonal growth of B lymphocytes; finding not visible; The marked splenic and renal lesions are too subtle on this slice to tell infarcts from lymphoma, so two options are defensible"
+  },
+  "rad1-26122621565ef-033": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-2612270045296-077": {
+   "status": "used",
+   "question": "step1-2612270249356d90-13",
+   "fact": "single-liver-metastasis-762f4c"
+  },
+  "rad1-2612270012e3a-008": {
+   "status": "used",
+   "question": "step1-2612270249356d90-06",
+   "fact": "colon-between-the-liver-and-diaphragm-b79612"
+  },
+  "rad1-2612270021c89-054": {
+   "status": "used",
+   "question": "step1-2612270249356d90-08",
+   "fact": "injury-to-the-tail-of-the-pancreas-1d3204"
+  },
+  "rad1-2612270042f42-005": {
+   "status": "used",
+   "question": "step1-2612270249356d90-07",
+   "fact": "greatly-dilated-stomach-ac5c23"
+  },
+  "rad1-261227001077c-050": {
+   "status": "used",
+   "question": "step1-2612270249356d90-04",
+   "fact": "bile-duct-stricture-c11ba9"
+  },
+  "rad1-26122621274b9-023": {
+   "status": "used",
+   "question": "step1-2612270249356d90-09",
+   "fact": "neuroendocrine-tumors-of-the-pancreas-an-343f41"
+  },
+  "rad1-2612261620821-082": {
+   "status": "used",
+   "question": "step1-2612270249356d90-02",
+   "fact": "desmoid-tumor-of-the-mesentery-4458aa"
+  },
+  "rad1-26122701228ad-065": {
+   "status": "used",
+   "question": "step1-2612270249356d90-12",
+   "fact": "non-hodgkin-lymphoma-18c5a0"
   }
  }
 }

@@ -1,52 +1,68 @@
 {
  "run": "2612270249e00fe2",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122621262b3-095": {
-   "status": "claimed"
-  },
   "rad1-2612270122ba6-084": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-035": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-002": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-074": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption describes a cyst with membranes but names no diagnosis"
   },
   "rad1-2612261613755-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only two liver cysts, no type or cause"
+  },
+  "rad1-2612270045296-061": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 40%"
+  },
+  "rad1-26122621269c7-041": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122616178d9-017": {
+   "status": "failed",
+   "note": "'Erythropoietin' is also technically correct, because the adult liver normally makes a small amount of it, so the stem needs 'mainly' or that option needs replacing."
+  },
+  "rad1-261226163458a-027": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Digestive proenzymes; also defensible: Albumin; finding not visible; The abnormal organ is not clear: the obstructed duodenum (secretin), an annular pancreas (proenzymes) and the arrowed biliary ducts could each be meant, so two or more options are defensible"
+  },
+  "rad1-26122701481a3-005": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-03",
+   "fact": "free-air-under-the-diaphragm-b16d0c"
+  },
+  "rad1-26122617209fb-002": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-06",
+   "fact": "hydatid-cysts-of-the-liver-c139e1"
+  },
+  "rad1-2612262233d3e-021": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-10",
+   "fact": "superior-mesenteric-vein-thrombosis-ad2fba"
+  },
+  "rad1-261227001077c-045": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-02",
+   "fact": "free-air-under-the-diaphragm-ab3ed9"
+  },
+  "rad1-2612261630c29-035": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-05",
+   "fact": "hydatid-cyst-of-the-liver-5a56b5"
+  },
+  "rad1-26122621262b3-095": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-00",
+   "fact": "gallstones-with-a-bile-duct-stone-35fd01"
+  },
+  "rad1-2612270045296-069": {
+   "status": "used",
+   "question": "step1-2612270249e00fe2-13",
+   "fact": "retroperitoneal-bleeding-c02277"
   }
  }
 }

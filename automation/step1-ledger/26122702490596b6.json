@@ -1,52 +1,62 @@
 {
  "run": "26122702490596b6",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-26122621582d0-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-053": {
-   "status": "claimed"
+  "rad1-2612262156138-095": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says right MCA, but by the usual display the dark area is on the patient's left"
   },
   "rad1-2612270028b94-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Polycystin-1 gene mutation; 'Polycystin-1 gene mutation' is a second right option: polycystic kidney disease is a known setting for intracerebral hemorrhage, through hypertension as well as aneurysm rupture, and the explanation does not rule it out."
   },
   "rad1-261226182173b-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-046": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-095": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-026": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "'Loss of the merlin protein' is a defensible second option: NF2 schwannomas and meningiomas can obstruct CSF flow and cause hydrocephalus, and the caption gives no cause that favors arachnoid scarring."
   },
   "rad1-26122700592be-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Dense layers of mature lamellar bone"
+  },
+  "rad1-2612262009a3c-053": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Failed ion pumps swell neurons; also defensible: Artery wall loses its muscle layer; Looks like a diffusion-weighted image with a very bright lesion, so infarct (failed ion pumps) can be defended; a single sequence does not settle it; 'Artery wall loses its muscle layer' is a second defensible answer, because loss of arterial smooth muscle in cerebral amyloid angiop"
+  },
+  "rad1-2612262126cee-078": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612261616ac3-011": {
+   "status": "used",
+   "question": "step1-26122702490596b6-09",
+   "fact": "cerebral-aneurysm-3bb309"
+  },
+  "rad1-2612262045e18-026": {
+   "status": "used",
+   "question": "step1-26122702490596b6-10",
+   "fact": "cerebral-aneurysm-8589a1"
+  },
+  "rad1-26122617256b0-063": {
+   "status": "used",
+   "question": "step1-26122702490596b6-11",
+   "fact": "posterior-cerebral-artery-infarct-aadeea"
+  },
+  "rad1-2612270021d9c-024": {
+   "status": "used",
+   "question": "step1-26122702490596b6-13",
+   "fact": "posterior-cerebral-artery-infarct-6be3a1"
+  },
+  "rad1-2612261630c29-021": {
+   "status": "used",
+   "question": "step1-26122702490596b6-12",
+   "fact": "ischemic-stroke-10825e"
+  },
+  "rad1-2612262355530-046": {
+   "status": "used",
+   "question": "step1-26122702490596b6-05",
+   "fact": "hydrocephalus-5819b0"
   }
  }
 }

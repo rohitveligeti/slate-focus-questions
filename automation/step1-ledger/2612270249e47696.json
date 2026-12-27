@@ -1,52 +1,72 @@
 {
  "run": "2612270249e47696",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261227004211d-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-039": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-017": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-079": {
-   "status": "claimed"
+  "rad1-26122621582d0-071": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Macrophages and foreign-body giant cells; The image shows only a nonspecific low-density soft tissue collection; abscess, hematoma, seroma or foreign-body reaction cannot be told apart from the scan or stem.; text alone: right at 35% and 36%"
   },
   "rad1-2612260900aaa-002": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-2612261513248-071": {
-   "status": "claimed"
+  "rad1-26122700216cd-022": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Neutrophils and dead tissue"
   },
-  "rad1-26122621582d0-071": {
-   "status": "claimed"
+  "rad1-26122622286c6-057": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and dead tissue"
+  },
+  "rad1-26122621577a8-079": {
+   "status": "failed",
+   "note": "also defensible: Loading outpaces normal bone repair; text alone: right at 35% and 36%"
   },
   "rad1-26122621274b9-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249e47696-12",
+   "fact": "acromioclavicular-joint-dislocation-87c799"
+  },
+  "rad1-2612261915812-010": {
+   "status": "used",
+   "question": "step1-2612270249e47696-03",
+   "fact": "achilles-tendon-rupture-f4c001"
   },
   "rad1-2612262156138-038": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249e47696-13",
+   "fact": "coracoid-process-fracture-40eeed"
+  },
+  "rad1-261227004211d-015": {
+   "status": "used",
+   "question": "step1-2612270249e47696-00",
+   "fact": "periprosthetic-osteolysis-47c662"
+  },
+  "rad1-26122620151fe-017": {
+   "status": "used",
+   "question": "step1-2612270249e47696-06",
+   "fact": "lipoma-of-the-hand-9d5a06"
+  },
+  "rad1-2612262020e1a-039": {
+   "status": "used",
+   "question": "step1-2612270249e47696-05",
+   "fact": "lipoma-of-the-hand-b5945c"
+  },
+  "rad1-26122621262b3-100": {
+   "status": "used",
+   "question": "step1-2612270249e47696-04",
+   "fact": "calcaneal-avulsion-fracture-463352"
+  },
+  "rad1-2612261513248-071": {
+   "status": "used",
+   "question": "step1-2612270249e47696-10",
+   "fact": "vertical-shear-fracture-of-the-pelvic-ri-674386"
   },
   "rad1-2612270005409-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249e47696-14",
+   "fact": "hyperparathyroidism-b3369e"
   }
  }
 }

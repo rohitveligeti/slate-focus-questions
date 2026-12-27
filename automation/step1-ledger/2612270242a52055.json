@@ -1,52 +1,81 @@
 {
  "run": "2612270242a52055",
- "state": "working",
- "started": "2026-12-27T02:42:20+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-2612270004f09-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-013": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-068": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-061": {
-   "status": "claimed"
+  "rad1-2612270049eeb-064": {
+   "status": "failed",
+   "note": "The caption says only that a heterogeneous mass presents as an enterocutaneous fistula and gives no site, so the front-midline location and passage through the linea alba, on which the key depends, go beyond the caption."
   },
   "rad1-26122701223d8-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242a52055-10",
+   "fact": "esophageal-foreign-body-c389d3"
   },
-  "rad1-26122700274d4-038": {
-   "status": "claimed"
+  "rad1-26122621264f7-020": {
+   "status": "used",
+   "question": "step1-2612270242a52055-05",
+   "fact": "liver-metastases-e53149"
   },
-  "rad1-2612270049eeb-064": {
-   "status": "claimed"
+  "rad1-2612270148148-013": {
+   "status": "used",
+   "question": "step1-2612270242a52055-02",
+   "fact": "nodule-in-the-stomach-wall-8ec505"
   },
-  "rad1-26122701104e8-051": {
-   "status": "claimed"
+  "rad1-261226182996d-047": {
+   "status": "used",
+   "question": "step1-2612270242a52055-04",
+   "fact": "liver-metastases-3845ed"
   },
   "rad1-2612261613755-080": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270242a52055-14",
+   "fact": "bile-duct-stricture-c11ba9"
+  },
+  "rad1-2612262020e1a-045": {
+   "status": "used",
+   "question": "step1-2612270242a52055-07",
+   "fact": "adrenal-adenoma-0117b5"
+  },
+  "rad1-2612270005409-023": {
+   "status": "used",
+   "question": "step1-2612270242a52055-06",
+   "fact": "large-liver-metastases-b65b26"
+  },
+  "rad1-26122701104e8-051": {
+   "status": "used",
+   "question": "step1-2612270242a52055-13",
+   "fact": "small-bowel-obstruction-0eec34"
+  },
+  "rad1-2612262034a81-083": {
+   "status": "used",
+   "question": "step1-2612270242a52055-01",
+   "fact": "free-air-under-the-diaphragm-b16d0c"
+  },
+  "rad1-2612270025f03-061": {
+   "status": "used",
+   "question": "step1-2612270242a52055-09",
+   "fact": "liver-metastases-d9bbe4"
+  },
+  "rad1-261226182173b-068": {
+   "status": "used",
+   "question": "step1-2612270242a52055-03",
+   "fact": "volvulus-of-the-bowel-62cfbc"
+  },
+  "rad1-26122700274d4-038": {
+   "status": "used",
+   "question": "step1-2612270242a52055-11",
+   "fact": "enterocutaneous-fistula-f3d940"
+  },
+  "rad1-2612270012860-043": {
+   "status": "used",
+   "question": "step1-2612270242a52055-08",
+   "fact": "extensive-lymph-node-enlargement-a9a461"
+  },
+  "rad1-2612270004f09-091": {
+   "status": "used",
+   "question": "step1-2612270242a52055-00",
+   "fact": "small-bowel-obstruction-f454f4"
   }
  }
 }

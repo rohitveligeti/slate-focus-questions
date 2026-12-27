@@ -1,52 +1,60 @@
 {
  "run": "2612270249a27efb",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-2612270110fdf-011": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-076": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-017": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-034": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-031": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-018": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse soft tissue uptake with no cause in the caption"
   },
   "rad1-2612270017c2a-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "erosions in finger joints with no named arthritis"
   },
   "rad1-26122700592be-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destroyed elbow with no cause in the caption"
+  },
+  "rad1-2612261915812-076": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612262143ed4-027": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
   "rad1-26122700546c0-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270249a27efb-14",
+   "fact": "lateral-clavicle-fracture-50b87d"
+  },
+  "rad1-2612262030e14-011": {
+   "status": "used",
+   "question": "step1-2612270249a27efb-11",
+   "fact": "spiral-long-bone-fracture-d897b1"
+  },
+  "rad1-26122700429ad-017": {
+   "status": "used",
+   "question": "step1-2612270249a27efb-04",
+   "fact": "cervical-rib-28d31d"
+  },
+  "rad1-2612270148b85-065": {
+   "status": "used",
+   "question": "step1-2612270249a27efb-09",
+   "fact": "common-peroneal-nerve-injury-8b857b"
+  },
+  "rad1-261227000371d-034": {
+   "status": "used",
+   "question": "step1-2612270249a27efb-05",
+   "fact": "calcific-tendinopathy-d2b82c"
+  },
+  "rad1-261226201373d-037": {
+   "status": "used",
+   "question": "step1-2612270249a27efb-08",
+   "fact": "tibial-nerve-lesion-710ff3"
   }
  }
 }

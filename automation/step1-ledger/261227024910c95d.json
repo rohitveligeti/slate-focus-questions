@@ -1,52 +1,70 @@
 {
  "run": "261227024910c95d",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
   "rad1-261227011003d-045": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-051": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-033": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives only an inflamed cecum with no cause"
   },
   "rad1-2612261621f7b-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption says CT but the picture is an MRI, and the mass cannot be told from other tumors"
   },
   "rad1-2612270055a38-005": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-071": {
-   "status": "claimed"
-  },
-  "rad1-dx-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives only high liver stiffness with no cause"
   },
   "rad1-2612270029119-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "The band is seen edge-on and cannot be recognized"
+  },
+  "rad1-2612262158f09-088": {
+   "status": "failed",
+   "note": "finding not visible; The explanation says atrial fibrillation 'is not linked to a thick ileum', which is false: it causes superior mesenteric artery emboli, and the resulting small bowel ischemia can thicken the bowel wall."
+  },
+  "rad1-dx-019": {
+   "status": "failed",
+   "note": "also defensible: Weak tissue at the esophageal hiatus"
+  },
+  "rad1-261227001218c-033": {
+   "status": "used",
+   "question": "step1-261227024910c95d-03",
+   "fact": "superior-mesenteric-artery-syndrome-95f8d2"
+  },
+  "rad1-26122616158d9-071": {
+   "status": "used",
+   "question": "step1-261227024910c95d-01",
+   "fact": "superior-mesenteric-artery-syndrome-6465f2"
+  },
+  "rad1-2612262333cd6-030": {
+   "status": "used",
+   "question": "step1-261227024910c95d-11",
+   "fact": "migrated-gastric-band-cd9eb3"
   },
   "rad1-2612262021965-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227024910c95d-14",
+   "fact": "splenic-infarcts-525e93"
+  },
+  "rad1-2612261620373-033": {
+   "status": "used",
+   "question": "step1-261227024910c95d-10",
+   "fact": "cholecystoduodenal-fistula-with-gallston-731bda"
+  },
+  "rad1-261227014804b-048": {
+   "status": "used",
+   "question": "step1-261227024910c95d-04",
+   "fact": "hiatal-hernia-with-an-intrathoracic-stom-337692"
+  },
+  "rad1-261226212503b-071": {
+   "status": "used",
+   "question": "step1-261227024910c95d-07",
+   "fact": "sigmoid-volvulus-0bb9c2"
   }
  }
 }

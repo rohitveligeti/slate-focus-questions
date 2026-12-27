@@ -1,52 +1,74 @@
 {
  "run": "26122702492c67b9",
- "state": "working",
- "started": "2026-12-27T02:49:01+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:15:11+00:00",
  "questions": {
-  "rad1-261227004912c-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-076": {
-   "status": "claimed"
-  },
   "rad1-2612262120163-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only cardiomegaly, no cause"
   },
   "rad1-2612262045e18-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only cardiomegaly, no cause"
   },
   "rad1-2612261530834-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-018": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only cardiomegaly, no cause"
   },
   "rad1-26122615209e0-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: A coronary bud joins the wrong sinus; Stem says 18-year-old man, but the film is of a small child (tiny unfused proximal humeral epiphyses); the printed '18 M' most likely means 18 months. Stem contradicts the image."
   },
   "rad1-261227002820a-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 47%"
   },
-  "rad1-2612270122ba6-030": {
-   "status": "claimed"
+  "rad1-26122621582d0-076": {
+   "status": "failed",
+   "note": "also defensible: It splits into two vessels at L4; Two right answers: the abnormal structure is the aorta, and the aorta does normally split into two vessels at L4, so that option is also true. Needs 'abnormal segment' wording or a different distractor.; text alone: right at 25% and 32%"
+  },
+  "rad1-2612262009a3c-018": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-08",
+   "fact": "contained-rupture-of-an-aortic-aneurysm-123d2b"
+  },
+  "rad1-261227004912c-050": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-00",
+   "fact": "coarctation-of-the-aorta-8b24d3"
+  },
+  "rad1-2612270110f7f-062": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-07",
+   "fact": "anomalous-origin-of-the-coronary-arterie-5052cb"
   },
   "rad1-2612262355796-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122702492c67b9-14",
+   "fact": "mitral-valve-vegetation-ed5902"
+  },
+  "rad1-2612270025f03-054": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-01",
+   "fact": "coarctation-of-the-aorta-d95551"
+  },
+  "rad1-2612270122ba6-030": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-13",
+   "fact": "mitral-valve-vegetation-069b22"
+  },
+  "rad1-2612270148474-086": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-10",
+   "fact": "abdominal-aortic-aneurysm-5224c1"
+  },
+  "rad1-261226182996d-032": {
+   "status": "used",
+   "question": "step1-26122702492c67b9-09",
+   "fact": "abdominal-aortic-aneurysm-1cb79f"
   }
  }
 }
