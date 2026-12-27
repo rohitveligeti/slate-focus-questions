@@ -7738,3 +7738,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-078
 - Image rocov2-train-006488: Shukla R et al. (2015), CC BY, via PubMed Central (PMC4697093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697093>. Published caption: "Chest computed tomography scan in lung window shows a well-circumscribed large solid mass."
+
+## rad1-261227002820a-001
+- Image rocov2-train-055380: Kotov G et al. (2018), CC BY, via PubMed Central (PMC6089485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089485>. Published caption: "Computed tomography (CT) of the chest - axial image; azygos lobe (arrow)"
+
+## rad1-261227002820a-006
+- Image rocov2-train-034557: Del Castillo Y et al. (2010), CC BY, via PubMed Central (PMC2834622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2834622>. Published caption: "Pulmonary CT scan shows extensive ground glass opacities."
+
+## rad1-261227002820a-010
+- Image rocov2-train-011075: Onafowokan OO et al. (2021), CC BY, via PubMed Central (PMC8315875) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8315875>. Published caption: "CT scan: colon and omentum lodged within the right chest (white arrows)."
+
+## rad1-261227002820a-012
+- Image rocov2-train-040261: Demetrious J et al. (2008), CC BY, via PubMed Central (PMC2533337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533337>. Published caption: "PA chest radiograph reveals a right hilar mass."
+
+## rad1-261227002820a-013
+- Image rocov2-train-004967: Bourdeanu L et al. (2013), CC BY, via PubMed Central (PMC5649851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649851>. Published caption: "Chest X-ray showing new multiple bilateral cavitary nodules and focal infiltrates in the lateral aspect of the right upper lobe."
+
+## rad1-261227002820a-024
+- Image rocov2-valid-006988: Yavuz S et al. (2022), CC BY, via PubMed Central (PMC9209344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209344>. Published caption: "CT chest showed bilateral multiple patchy areas of differential pulmonary attenuation (mosaic pattern of lung attenuation) (black arrows)."
+
+## rad1-261227002820a-040
+- Image rocov2-train-014251: Firstenberg MS et al. (2011), CC BY, via PubMed Central (PMC3336222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3336222>. Published caption: "Admission chest X-ray showing severe bilateral diffuse pulmonary infiltrates."
+
+## rad1-261227002820a-048
+- Image rocov2-train-051746: Wang J et al. (2010), CC BY, via PubMed Central (PMC2818658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2818658>. Published caption: "The corresponding breast ultrasound of the patient in Figure 1 shows a lobular mass at left lower breast, measuring about 3.1 × 2.1 cm in diameter with heterogeneous echogenicity (arrows)."
+
+## rad1-261227002820a-050
+- Image rocov2-train-015476: Miles SE et al. (2008), CC BY, via PubMed Central (PMC2553409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553409>. Published caption: "CT scan of the thorax demonstrating circumscribed calcified bilateral pleural plaques."
+
+## rad1-261227002820a-071
+- Image rocov2-train-029105: Sethi AK et al. (2021), CC BY, via PubMed Central (PMC8235008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8235008>. Published caption: "CT scan showing right hilar mass"

@@ -904,3 +904,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-070
 - Image rocov2-train-048326: Abulebda K et al. (2017), CC BY, via PubMed Central (PMC5538045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538045>. Published caption: "Chest radiograph at admission shows enlarged and confluent appearance of the anterior ribs at the costochondral joints bilaterally consistent with rachitic rosary."
+
+## rad1-261227002820a-011
+- Image rocov2-valid-004643: Taha MM et al. (2022), CC BY, via PubMed Central (PMC9439880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439880>. Published caption: "Plain X-ray of abdomen anteroposterior view, showing tip of peritoneal end of the shunt located in the right scrotum."
+
+## rad1-261227002820a-017
+- Image rocov2-train-058758: Yan H et al. (2020), CC BY, via PubMed Central (PMC7574212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574212>. Published caption: "Axial unenhanced CT image of the mass: CT showed a hyperattenuating axial skeleton (arrowhead)"
+
+## rad1-261227002820a-018
+- Image rocov2-train-022315: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 3-month-old patient. Sagittal T1-weighted MRI slice, without contrast, showing craniofacial disproportion with a microcephalic aspect, together with occipital prominence and cutis verticis gyrata (arrowheads). Note also the confluence of the enlarged dural v"

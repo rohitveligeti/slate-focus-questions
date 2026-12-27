@@ -3187,3 +3187,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-058
 - Image rocov2-train-031791: Suwan PT et al. (2012), CC BY, via PubMed Central (PMC3471412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3471412>. Published caption: "Axial CT without contrast on presentation demonstrating erosion of the anterior and posterior tables of the frontal sinus (arrows), frontal sinus opacification (arrowhead), and soft tissue swelling of the forehead."
+
+## rad1-261227002820a-031
+- Image rocov2-train-040279: Pirzadeh Z et al. (2017), CC BY, via PubMed Central (PMC5703630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703630>. Published caption: "Axial T2 weighted MRI scan of patient 4 shows frontotemporal brain atrophy, temporal hypoplasia,"
+
+## rad1-261227002820a-033
+- Image rocov2-train-057950: Habibi Z et al. (2010), CC BY, via PubMed Central (PMC2964809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964809>. Published caption: "Brain computed tomography scan of the second patient shows a small rim of pneumocephalus"
+
+## rad1-261227002820a-054
+- Image rocov2-train-051329: Arif S et al. (2020), CC BY, via PubMed Central (PMC7641480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641480>. Published caption: "Axial MRA 3-D reformatted image of the brain. Axial MRA 3-D reformatted image visualizes the intracranial arterial system. Right ICA appears attenuated in caliber (red arrows) involving its cavernous, clinoid, and supraclinoid segments. Subtle marginal irregul"

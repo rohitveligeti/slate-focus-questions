@@ -7651,3 +7651,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-084
 - Image rocov2-train-045648: Inukai K et al. (2018), CC BY, via PubMed Central (PMC6311299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311299>. Published caption: "Abdominal radiography performed in upright position revealed distended loops of small bowel containing gas and fluid in the left upper abdomen."
+
+## rad1-261227002820a-004
+- Image rocov2-test-006475: Ordaya EE et al. (2022), CC BY, via PubMed Central (PMC8825322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8825322>. Published caption: "Computed tomography of the abdomen (coronal plane) showing a severe cecal wall thickening (C) and a conglomerate lymph nodal mass (N)"
+
+## rad1-261227002820a-007
+- Image rocov2-train-054202: Kesarwani V et al. (2009), CC BY, via PubMed Central (PMC2772243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2772243>. Published caption: "Transverse section at the level of the liver showing tubular areas of decreased attenuation in the periphery of the liver; findings that are consistent with gas in the intrahepatic portal veins"
+
+## rad1-261227002820a-008
+- Image rocov2-train-044973: Chang CY et al. (2020), CC BY, via PubMed Central (PMC7670753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670753>. Published caption: "Computed tomography (CT) of the abdomen and pelvis shows multiloculated rim-enhancing collections at the right iliopsoas muscle"
+
+## rad1-261227002820a-019
+- Image rocov2-train-052466: Vincenzi M et al. (2014), CC BY, via PubMed Central (PMC4212532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4212532>. Published caption: "Multiple lesions. An arterial phase acquisition on CT shows two synchronous metastases as inhomogeneously enhancing nodular masses in the pancreatic body and tail."
+
+## rad1-261227002820a-022
+- Image rocov2-test-007103: Weber B et al. (2022), CC BY, via PubMed Central (PMC9397488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397488>. Published caption: "CT abdomen/pelvis with oral and IV contrast. Extensive soft tissue masses encasing the mesenteric vessels, omentum, retroperitoneal, and the sigmoid colon and rectum (red circles)"
+
+## rad1-261227002820a-030
+- Image rocov2-train-052288: Van Holsbeeck A et al. (2015), CC BY, via PubMed Central (PMC6032608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032608>. Published caption: "Contrast-enhanced axial CT scan (February 2012) showed a hypervascular lesion (white arrows) in the pancreatic tail in proximity to the splenic vein and measuring 2.5 cm × 2.4 cm × 1.7 cm."
+
+## rad1-261227002820a-038
+- Image rocov2-train-050053: Baba H et al. (2015), CC BY, via PubMed Central (PMC4769045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4769045>. Published caption: "Partially calcified mass with heterogeneous contrast enhancement on the fundal region and greater curvature of the stomach"
+
+## rad1-261227002820a-039
+- Image rocov2-train-000834: Van de Voorde N et al. (2017), CC BY, via PubMed Central (PMC6032658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032658>. Published caption: "Oblique coronal view of contrast-enhanced CT shows the close relation between the mesenteric mass (arrowhead) and its extension towards the small bowel (arrow). Note the distended small bowel loops (*)."
+
+## rad1-261227002820a-044
+- Image rocov2-valid-000387: Alharbi AK et al. (2021), CC BY, via PubMed Central (PMC8788889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788889>. Published caption: "Computed tomography showing sigmoid colon mural thickening and luminal narrowing with decreased enhancement (yellow arrows)."
+
+## rad1-261227002820a-047
+- Image rocov2-train-059365: Aichouni N et al. (2021), CC BY, via PubMed Central (PMC8355828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355828>. Published caption: "MRI a T2-weighted axial sequence showing an encapsulated mass with well-defined borders located in the pancreas's head (arrow)."
+
+## rad1-261227002820a-051
+- Image rocov2-train-031779: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Aberrant left gastric vein (arrow) draining into the portal vein (arrowhead)"
+
+## rad1-261227002820a-063
+- Image rocov2-train-000959: Patel D et al. (2017), CC BY, via PubMed Central (PMC5303833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303833>. Published caption: "Ultrasound Doppler showing gallbladder mass with high blood flow."
+
+## rad1-261227002820a-067
+- Image rocov2-train-055562: Bhattarai S et al. (2021), CC BY, via PubMed Central (PMC8259073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259073>. Published caption: "Computed tomography showing growth in the rectal wall (arrow), predominantly exophytic, causing thinning of the mesorectum, without any evidence of intra-abdominal metastasis."

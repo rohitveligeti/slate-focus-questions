@@ -4789,3 +4789,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-085
 - Image rocov2-train-011366: Desai AR et al. (2021), CC BY, via PubMed Central (PMC8325982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325982>. Published caption: "CT chest without contrast showing dislodged RCA stent. RCA: right coronary artery"
+
+## rad1-261227002820a-002
+- Image rocov2-train-004939: Shaw AG et al. (2009), CC BY, via PubMed Central (PMC2783097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783097>. Published caption: "Computed tomography scan showing a densely calcified aorta measuring 5.9 cm."
+
+## rad1-261227002820a-021
+- Image rocov2-train-034378: Guler A et al. (2013), CC BY, via PubMed Central (PMC3941094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941094>. Published caption: "Transesophageal modified long-axis view showing vegetations on both atrial (arrow) and ventricular aspects (dotted arrow) of the mitral anterior leaflet (LA: left atrium, LV: left ventricle)."
+
+## rad1-261227002820a-025
+- Image rocov2-train-000879: Kusajima K et al. (2015), CC BY, via PubMed Central (PMC4747971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4747971>. Published caption: "Transthoracic echocardiography image showing a mass in the intraventricular septum. RA right atrium, RV right ventricle, LV left ventricle, M mass"
+
+## rad1-261227002820a-026
+- Image rocov2-train-050675: Sun H et al. (2018), CC BY, via PubMed Central (PMC5794369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5794369>. Published caption: "Cardiac magnetic resonance image showing evidence of ventricular non-compaction. Arrows indicate the non-compacted ventricle. The ratio between non-compaction to compaction of the ventricular myocardium is >2.3 at the end of diastole, which is one of the diagn"
+
+## rad1-261227002820a-027
+- Image rocov2-test-007671: Hwang J et al. (2022), CC BY, via PubMed Central (PMC9526020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9526020>. Published caption: "Axial contrast-enhanced CTA maximum intensity projection image: the distal portion of the LCX CAF (blue star) connects to the left atrium (blue arrow) near the left atrial appendage."
+
+## rad1-261227002820a-028
+- Image rocov2-test-001634: Zayour M et al. (2022), CC BY, via PubMed Central (PMC9206713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206713>. Published caption: "Sagittal view of the pericardial fat stranding (blue Arrow) shown on the CT angio."
+
+## rad1-261227002820a-029
+- Image rocov2-train-018357: Bhindi R et al. (2007), CC BY, via PubMed Central (PMC2063496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2063496>. Published caption: "Image obtained using intracardiac echocardiography (ICE): With colour flow mapping of the interatrial septum demonstrating 2 jets (arrows) across the septum."
+
+## rad1-261227002820a-034
+- Image rocov2-train-016266: Martini B et al. (2015), CC BY, via PubMed Central (PMC4609788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4609788>. Published caption: "Left ventriculogram showing a left ventricular diverticulum (arrow)."
+
+## rad1-261227002820a-041
+- Image rocov2-train-017640: Prasad R et al. (2009), CC BY, via PubMed Central (PMC2876708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876708>. Published caption: "Aortography revealing anterobasal and posteromediobasal segments of left lower lobe, perfused via a single feeding vessel originating from descending thoracic aorta"
+
+## rad1-261227002820a-042
+- Image rocov2-test-006838: Croce M et al. (2022), CC BY, via PubMed Central (PMC9322589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322589>. Published caption: "Echocardiographic right parasternal long axis view showing right ventricular hypertrophy and dilation, right atrial enlargement, and dilation of the coronary sinus (white arrow) in Case 2."
+
+## rad1-261227002820a-049
+- Image rocov2-test-003854: Ono M (2022), CC BY, via PubMed Central (PMC9579441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579441>. Published caption: "Short-axis view at end-diastolic phase of transthoracic echocardiography in Case 1. Note that the right ventricle is much larger than the left ventricle."
+
+## rad1-261227002820a-055
+- Image rocov2-train-047655: Mandak J et al. (2012), CC BY, via PubMed Central (PMC3437312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437312>. Published caption: "Selective angiogram of the origin of the occluded left subclavian artery (arrow)."
+
+## rad1-261227002820a-056
+- Image rocov2-train-018616: Fu J et al. (2015), CC BY, via PubMed Central (PMC4499616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4499616>. Published caption: "2D midesophageal aortic valve long axis with notable large vegetation."
+
+## rad1-261227002820a-061
+- Image rocov2-train-027412: Sai Krishna C et al. (2008), CC BY, via PubMed Central (PMC2390577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2390577>. Published caption: "Parasternal long axis view showing the malaligned ventricular septal defect, aortic override (Ao), vegetation on the right coronary cusp (Vrcc) and thickened mitral valve (M)."

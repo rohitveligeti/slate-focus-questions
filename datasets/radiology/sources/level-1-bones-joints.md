@@ -3577,3 +3577,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-069
 - Image rocov2-train-002789: Vaishya R et al. (2017), CC BY, via PubMed Central (PMC5472454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5472454>. Published caption: "Nine months post-operative x-ray of the pelvis showing implant failure of the right hip"
+
+## rad1-261227002820a-014
+- Image rocov2-train-055970: Beauchamp-Chalifour P et al. (2018), CC BY, via PubMed Central (PMC5892980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5892980>. Published caption: "Thoracic CT scan axial view illustrating the solid mass measuring 2.6 cm T × 2.6 cm AP × 2.2 cm CC (orange arrow) at the superomedial aspect of the right scapula."
+
+## rad1-261227002820a-036
+- Image rocov2-train-048661: Nagano A et al. (2009), CC BY, via PubMed Central (PMC2694310) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2694310>. Published caption: "Plain radiography at first visit. Marked calcification was observed in the right thigh."
+
+## rad1-261227002820a-064
+- Image rocov2-train-013357: Haddad S et al. (2010), CC BY, via PubMed Central (PMC2929684) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2929684>. Published caption: "Hypoplasia and subluxation of the head of the radius."
+
+## rad1-261227002820a-065
+- Image rocov2-train-035043: Carr BJ et al. (2016), CC BY, via PubMed Central (PMC4943935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4943935>. Published caption: "A longitudinal diagnostic ultrasound of the shoulder revealed evidence of significant fibrous scar tissue and disruption of the supraspinatus fiber pattern (red arrows)."

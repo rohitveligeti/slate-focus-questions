@@ -1006,3 +1006,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-077
 - Image rocov2-train-008842: Herraiz JL et al. (2015), CC BY, via PubMed Central (PMC4460195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460195>. Published caption: "CT scan demonstrating a large mass occupying the vaginal cavity."
+
+## rad1-261227002820a-037
+- Image rocov2-train-033129: Chaemsaithong P et al. (2012), CC BY, via PubMed Central (PMC3566610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3566610>. Published caption: "Coronal scan through the fetal chest and abdomen revealed bilateral echogenic lungs and ascites."
+
+## rad1-261227002820a-057
+- Image rocov2-train-048125: Lewis JA et al. (2018), CC BY, via PubMed Central (PMC6333266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333266>. Published caption: "Case 2: imaging of the pelvis. Magnetic resonance imaging of the pelvis was obtained six weeks after her initial positron emission tomography/computed tomography to evaluate the areas of hypermetabolic activity. This showed metastases to bilateral ovaries. The"
+
+## rad1-261227002820a-060
+- Image rocov2-train-000017: Mudaliyar US et al. (2017), CC BY, via PubMed Central (PMC6159170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159170>. Published caption: "Strawberry skull."

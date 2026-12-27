@@ -2476,3 +2476,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-074
 - Image rocov2-train-017046: Calderon Miranda WG et al. (2018), CC BY, via PubMed Central (PMC6032506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032506>. Published caption: "Sagittal grayscale US image shows a marked increase in the size and echogenicity of the right spermatic cord (arrows)."
+
+## rad1-261227002820a-005
+- Image rocov2-test-002281: Zhao Y et al. (2022), CC BY, via PubMed Central (PMC8750799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8750799>. Published caption: "Preoperative urological CT. A rounded hypointense shadow (approximately 47.2 × 46.1 × 59.3 mm) with clear borders observed in the left kidney"
+
+## rad1-261227002820a-045
+- Image rocov2-test-006582: Sharafeldeen M et al. (2022), CC BY, via PubMed Central (PMC9396959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9396959>. Published caption: "Axial CT abdomen showing large left renal mass infiltrating the spleen and pancreas."
+
+## rad1-261227002820a-052
+- Image rocov2-train-058744: Singh BP et al. (2010), CC BY, via PubMed Central (PMC2878426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878426>. Published caption: "Computed tomography scan: Bilaterally dilated ureters with a small bladder"
+
+## rad1-261227002820a-053
+- Image rocov2-train-037340: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2783124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783124>. Published caption: "Computerized tomography scan showing urinary bladder wall thickening."
+
+## rad1-261227002820a-058
+- Image rocov2-train-057982: Pinggera GM et al. (2009), CC BY, via PubMed Central (PMC2740007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740007>. Published caption: "Abdominal CT scan (native) image showing hypodense renal mass involving the right kidney with perinephric extension."
+
+## rad1-261227002820a-069
+- Image rocov2-valid-009482: Sah AK et al. (2021), CC BY, via PubMed Central (PMC9107804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107804>. Published caption: "CT Scan showing a polypoidal enhancing mass arising from the bladder diverticulum."
+
+## rad1-261227002820a-070
+- Image rocov2-train-027218: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3863837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3863837>. Published caption: "Figure 1: MCUG showing leakage of contrast outside the bladder in the pelvis and upper thigh."

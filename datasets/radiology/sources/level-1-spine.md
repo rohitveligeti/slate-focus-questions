@@ -1315,3 +1315,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-041
 - Image rocov2-train-019667: Merrill S et al. (2020), CC BY, via PubMed Central (PMC7502122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502122>. Published caption: "Preoperative cervical X-ray demonstrating severe right laterocollis."
+
+## rad1-261227002820a-023
+- Image rocov2-train-017167: Voin V et al. (2017), CC BY, via PubMed Central (PMC5621778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621778>. Published caption: "Axial magnetic resonance imaging (MRI) of patient 1.Representative axial MRI of patient 1 noting expansile lesion of right lumbar nerve root."
+
+## rad1-261227002820a-035
+- Image rocov2-train-041481: Kumar M et al. (2020), CC BY, via PubMed Central (PMC7458712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458712>. Published caption: "MRI of thoracic spine-posterior epidural soft tissue in the thoracic spine at T3-T4, T5/T6/T7, and T9-T10 with resultant cord compression most prominent at T6 and T9."
+
+## rad1-261227002820a-043
+- Image rocov2-train-023406: Moens M et al. (2010), CC BY, via PubMed Central (PMC2843712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843712>. Published caption: "T2-weighted sagittal magnetic resonance imaging of the lower spinal cord. Green arrow points to elongated spinal cord."
+
+## rad1-261227002820a-046
+- Image rocov2-valid-006436: Bhardwaj PV et al. (2022), CC BY, via PubMed Central (PMC9547554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547554>. Published caption: "Sagittal T2 mildly hyperintense and enhancing soft tissue within the epidural space at mid T9 extending inferiorly through T12 (see white arrow)"
+
+## rad1-261227002820a-062
+- Image rocov2-train-024185: Zwingenberger S et al. (2012), CC BY, via PubMed Central (PMC3404937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404937>. Published caption: "Lateral radiograph of the cervical spine shows a spondylolisthesis at C7-T1 (preoperative); the sagittal diameter of T1 (A) was 22.6 mm and the horizontal displacement (B) between C7 and T1 was 13 mm."
+
+## rad1-261227002820a-066
+- Image rocov2-train-014342: Karber B et al. (2016), CC BY, via PubMed Central (PMC5002298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002298>. Published caption: "MRI spine, with and without contrast: expansile, somewhat lobulated mass in conus medullaris (see arrow)."
+
+## rad1-261227002820a-068
+- Image rocov2-train-007396: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "CT image from SPECT/CT demonstrating discontinuity of the left pars interarticularis (continuous arrow) and an incidental spina bifida occulta (dashed arrow)."

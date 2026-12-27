@@ -2941,3 +2941,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002793e-080
 - Image rocov2-train-015348: Yadav AK et al. (2013), CC BY, via PubMed Central (PMC3807718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3807718>. Published caption: "Plain radiograph of soft tissue of nasopharynx lateral view showing well defined round mass (marked by thin arrow) in the oropharyngeal region with no calcification or cavitation and causing significant narrowing of oropharynx."
+
+## rad1-261227002820a-003
+- Image rocov2-train-024384: Fyrmpas G et al. (2011), CC BY, via PubMed Central (PMC3050834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3050834>. Published caption: "Axial CT scan of the nose and paranasal sinuses showing that the lesion occupies the left nasal cavity and ethmoid sinuses."
+
+## rad1-261227002820a-009
+- Image rocov2-train-041922: Mannina EM et al. (2011), CC BY, via PubMed Central (PMC3139134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3139134>. Published caption: "Axial view from fused PET/CT study demonstrates an enlarged right jugulodigastric node with heterogeneous but overall increased FDG avidity with peak SUV of 7.3."
+
+## rad1-261227002820a-015
+- Image rocov2-train-044914: de Freitas GB et al. (2018), CC BY, via PubMed Central (PMC5998165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5998165>. Published caption: "Panoramic radiographic examination revealed a unilocular radiolucent lesion extending from the body of the mandible through to the angle and right ascending ramus."
+
+## rad1-261227002820a-016
+- Image rocov2-train-054647: Dekeyzer S (2017), CC BY, via PubMed Central (PMC6032512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032512>. Published caption: "Contrast-enhanced fat suppressed axial T1-weighted MR-images of the orbit confirm fusiform thickening of the left medial and lateral muscles. No extension of intra-orbital changes into the cavernous sinus is seen."
+
+## rad1-261227002820a-020
+- Image rocov2-train-015323: Chawla S et al. (2011), CC BY, via PubMed Central (PMC5034080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034080>. Published caption: "Occlusal view of maxilla showing impacted right maxillary canine"
+
+## rad1-261227002820a-032
+- Image rocov2-train-024211: Assao A et al. (2018), CC BY, via PubMed Central (PMC6311403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311403>. Published caption: "Panoramic radiography showing a multilocular osteolytic radiolucency at the right mandibular angle (arrows), with irregular and indefinite margins, extending to ascendant ramus."
+
+## rad1-261227002820a-059
+- Image rocov2-train-059980: Homsioglou E et al. (2007), CC BY, via PubMed Central (PMC1779773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1779773>. Published caption: "Coronal CT scan revealing pneumatization of the superior left turbinate (arrow)."
