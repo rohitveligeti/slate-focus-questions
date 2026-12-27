@@ -1021,3 +1021,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-079
 - Image rocov2-train-031608: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 2-year-old female patient presenting with jaundice. On the US, a saccular outpouching arising from the supraduodenal extrahepatic bile duct was found (not shown). Coronal plane MRCP MIP image shows a diverticulum (asterisk), arising from the supraduodenal ex"
+
+## rad1-26122700484c0-025
+- Image rocov2-train-047343: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 5. The classic findings of HPS demonstrated by ultrasound as abnormal muscle thickness and an elongated pyloric channel (cervix sign)."
+
+## rad1-26122700484c0-033
+- Image rocov2-train-008392: Kosmidis I et al. (2010), CC BY, via PubMed Central (PMC2931496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931496>. Published caption: "Case 1- Plain radiograph of the left tibia, demonstrating the mass in the inner-upper part."
+
+## rad1-26122700484c0-054
+- Image rocov2-train-033558: Palle L et al. (2010), CC BY, via PubMed Central (PMC2963747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963747>. Published caption: "Frontal radiograph from a barium meal follow-through study shows dilated contrast-opacified small bowel (arrows); gastroesophageal reflux is seen"
+
+## rad1-26122700484c0-063
+- Image rocov2-train-055833: Wijerathne BT et al. (2012), CC BY, via PubMed Central (PMC3945765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945765>. Published caption: "CT image of 2 days old newborns brain.Dilated third ventricle (V) with absent thalami and basal ganglia and cerebral cortex."

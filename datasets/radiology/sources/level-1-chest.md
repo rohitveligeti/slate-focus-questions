@@ -8794,3 +8794,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-061
 - Image rocov2-train-019719: Gurram RP et al. (2020), CC BY, via PubMed Central (PMC7500734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500734>. Published caption: "CECT demonstrating tracheoesophageal fistula (arrow highlighting fistula)CECT - Contrast-enhanced computerized tomography"
+
+## rad1-26122700484c0-015
+- Image rocov2-train-041150: El Ochi MR et al. (2016), CC BY, via PubMed Central (PMC5046801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5046801>. Published caption: "Coronal 18F-fluorodeoxyglucose positron emission tomography/computed tomography fused image showing hypermetabolic foci in the right lung, mediastinal lymph node, adrenal glands and the left thigh"
+
+## rad1-26122700484c0-016
+- Image rocov2-train-038201: Alsit N et al. (2013), CC BY, via PubMed Central (PMC3634713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3634713>. Published caption: "CT scan: coronal reconstruction of a left lung mass (arrow)"
+
+## rad1-26122700484c0-022
+- Image rocov2-train-025916: Lucero A et al. (2021), CC BY, via PubMed Central (PMC7876532) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7876532>. Published caption: "Axial view computed tomographic scan of the chest demonstrating diffuse central predominant interstitial opacities (black arrows)"
+
+## rad1-26122700484c0-027
+- Image rocov2-valid-008929: Aydin Y et al. (2022), CC BY, via PubMed Central (PMC9344942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9344942>. Published caption: "Chest radiograph shows multiple metastatic nodules in all lobes of both lungs."
+
+## rad1-26122700484c0-032
+- Image rocov2-train-028956: Koh LP et al. (2011), CC BY, via PubMed Central (PMC3103259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3103259>. Published caption: "Non-contrast high resolution computed tomography axial image of the thorax showing an irregular thick-walled right upper lobe cavitary lesion (arrow) with adjacent multiseptated cavitary lesion (arrowhead). Faint bilateral circumscribed areas of ground glass o"
+
+## rad1-26122700484c0-034
+- Image rocov2-train-037036: Al-Haidary AS et al. (2017), CC BY, via PubMed Central (PMC5414320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5414320>. Published caption: "Computed tomographic scan of the chest showed ground-glass opacification and interlobular septal thickening (crazy paving pattern)"
+
+## rad1-26122700484c0-039
+- Image rocov2-valid-001312: Bowers KM et al. (2022), CC BY, via PubMed Central (PMC9124481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124481>. Published caption: "CT abdomen and pelvis without contrast. Air-fluid levels are apparent in the mediastinum as well as the vertebral body. Aortic involvement is also highlighted (arrows)."
+
+## rad1-26122700484c0-041
+- Image rocov2-train-060007: Powers B et al. (2013), CC BY, via PubMed Central (PMC4010015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010015>. Published caption: "Chest X-ray showing diffuse bilateral patchy infiltrates at admission."
+
+## rad1-26122700484c0-042
+- Image rocov2-train-058512: Goel K et al. (2020), CC BY, via PubMed Central (PMC7529489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529489>. Published caption: "Positron emission tomography (PET) scan demonstrating F-18 fluorodeoxyglucose (FDG)-avid lytic lesion in the second right rib"
+
+## rad1-26122700484c0-043
+- Image rocov2-train-004920: Sun L et al. (2019), CC BY, via PubMed Central (PMC6389554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6389554>. Published caption: "Ultrasound of left breast showing an avascular heterogeneous mass."
+
+## rad1-26122700484c0-048
+- Image rocov2-train-004389: Kanchustambham V et al. (2017), CC BY, via PubMed Central (PMC5342890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5342890>. Published caption: "Mass with internal enhancing septa centered in the left lower lobe and measuring 10.5 x 5.7 cm"
+
+## rad1-26122700484c0-056
+- Image rocov2-train-034311: Hamaoka M et al. (2021), CC BY, via PubMed Central (PMC7888975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7888975>. Published caption: "Chest CT at the onset of COVID-19 showing bilateral patchy ground-glass opacities and infiltrative shadows."
+
+## rad1-26122700484c0-059
+- Image rocov2-valid-003584: Lescalleet K et al. (2022), CC BY, via PubMed Central (PMC9479498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9479498>. Published caption: "Chest CT scan showing a complex heterogenous air and fluid-filled mediastinal collection."
+
+## rad1-26122700484c0-062
+- Image rocov2-test-006061: Akinboboye O et al. (2022), CC BY, via PubMed Central (PMC9442546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9442546>. Published caption: "Chest xray revealing left lung mass (Red arrow) with near complete opacification of the left lung"
+
+## rad1-26122700484c0-064
+- Image rocov2-train-044350: Leite TF et al. (2015), CC BY, via PubMed Central (PMC5051033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051033>. Published caption: "Thoracic CT scan showing the Zenker’s diverticulum."
+
+## rad1-26122700484c0-067
+- Image rocov2-train-002108: Pelayo J et al. (2020), CC BY, via PubMed Central (PMC7563040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563040>. Published caption: "Chest radiograph on admission at the outside hospital showing interval worsening of hazy airspace opacities in the bilateral mid to lower lung fields."
+
+## rad1-26122700484c0-072
+- Image rocov2-train-055802: Gunasekera SN et al. (2020), CC BY, via PubMed Central (PMC7657689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7657689>. Published caption: "Chest radiograph—posterior-anterior view—right side apical ill-defined mass causing tracheal deviation to opposite side."
+
+## rad1-26122700484c0-073
+- Image rocov2-train-008861: Balcı TA et al. (2012), CC BY, via PubMed Central (PMC3590970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590970>. Published caption: "Chest radiograph shows small sized left lung and slight increase of interstitial markings on left. Right to left mediastinal shift and hypertrophic right lung is also seen"
+
+## rad1-26122700484c0-074
+- Image rocov2-train-049200: Mehta S et al. (2020), CC BY, via PubMed Central (PMC7599039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7599039>. Published caption: "Computed tomography (CT) scan of the chest. CT scan showing extensive peripheral ground-glass opacities in both lungs"
+
+## rad1-26122700484c0-088
+- Image rocov2-train-025997: Verma SK et al. (2011), CC BY, via PubMed Central (PMC3109842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109842>. Published caption: "Chest radiograph showing bilateral hilar prominence"

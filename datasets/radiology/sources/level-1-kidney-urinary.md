@@ -2722,3 +2722,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-078
 - Image rocov2-test-003738: Domínguez A et al. (2022), CC BY, via PubMed Central (PMC9062270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9062270>. Published caption: "Prostate mass showed in MRI."
+
+## rad1-26122700484c0-011
+- Image rocov2-train-021245: Mohamed AO et al. (2021), CC BY, via PubMed Central (PMC8096564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096564>. Published caption: "Dilated posterior urethra and left grade V reflux."
+
+## rad1-26122700484c0-020
+- Image rocov2-train-037584: Pesapane F et al. (2017), CC BY, via PubMed Central (PMC5854319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854319>. Published caption: "Axial T2WI. PCa lesions have homogeneous low signal intensity (arrows)."
+
+## rad1-26122700484c0-028
+- Image rocov2-train-011720: Nasrullah A et al. (2019), CC BY, via PubMed Central (PMC6485522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485522>. Published caption: "A non-contrast computerized tomography scan of the abdomen and pelvis showing an asymmetrical thickening of the bladder wall (red arrows)."
+
+## rad1-26122700484c0-035
+- Image rocov2-valid-006928: Kolachana SM et al. (2022), CC BY, via PubMed Central (PMC8865364) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865364>. Published caption: "Computed tomography angiography of the abdomen.Note the reduced enhancement of the lower pole of the left kidney and a filling defect of the left renal artery (thin arrow). Also seen are perinephric fat stranding (thick arrow), patent left superior renal arter"
+
+## rad1-26122700484c0-036
+- Image rocov2-train-013579: Mirzakhani H et al. (2020), CC BY, via PubMed Central (PMC7499334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499334>. Published caption: "Noncontrast CT abdomen in coronal plane demonstrates enlarged bladder to the level of the umbilicus."
+
+## rad1-26122700484c0-044
+- Image rocov2-train-046537: Cataño J et al. (2020), CC BY, via PubMed Central (PMC7470546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470546>. Published caption: "Abdominal contrasted tomography (coronal view) showing an enlarged right adrenal gland (arrows)."
+
+## rad1-26122700484c0-050
+- Image rocov2-train-026957: Abuzeid AM et al. (2012), CC BY, via PubMed Central (PMC3329648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3329648>. Published caption: "Ascending urethrography Showed a diverticulum in the penile urethra."
+
+## rad1-26122700484c0-075
+- Image rocov2-train-018755: Mirza A et al. (2021), CC BY, via PubMed Central (PMC8105114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105114>. Published caption: "Postnephrostogram on readmission with no distal flow of contrast in the ureter."
+
+## rad1-26122700484c0-078
+- Image rocov2-train-019977: Shenouda M et al. (2016), CC BY, via PubMed Central (PMC4945327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945327>. Published caption: "Preoperative CT of the abdomen and pelvis (coronal view) showing multilobulated mass involving the right adrenal gland."
+
+## rad1-26122700484c0-092
+- Image rocov2-train-007233: Ni H et al. (2012), CC BY, via PubMed Central (PMC3493057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3493057>. Published caption: "CT abdomen. Right adrenal mass with break down areas and calcifications."

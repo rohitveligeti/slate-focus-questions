@@ -3889,3 +3889,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-060
 - Image rocov2-train-013543: Hemeleers W et al. (2018), CC BY, via PubMed Central (PMC6183325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6183325>. Published caption: "Lateral X-ray of the knee shows a linear bony fragment at the upper pole of the patella."
+
+## rad1-26122700484c0-004
+- Image rocov2-train-011558: Khim OG et al. (2021), CC BY, via PubMed Central (PMC8423318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423318>. Published caption: "MRI of the arm showed heterogenous mass on the medial aspect of the left arm (blue arrow) and matted axillary lymph nodes (red arrow)."
+
+## rad1-26122700484c0-057
+- Image rocov2-train-056056: van Hoef S et al. (2016), CC BY, via PubMed Central (PMC4893580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893580>. Published caption: "Anterior-posterior X-ray showing medial migration of the lag screw into the acetabulum after 12 weeks."

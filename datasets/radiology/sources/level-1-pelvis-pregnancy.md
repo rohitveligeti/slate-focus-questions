@@ -1207,3 +1207,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-076
 - Image rocov2-train-058883: Zula DJ et al. (2021), CC BY, via PubMed Central (PMC8370843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8370843>. Published caption: "Antenatal ultrasound at 31/40 gestation showing normal calibre of distal bowel with dilated proximal bowel loops"
+
+## rad1-26122700484c0-066
+- Image rocov2-train-016375: Zhang P et al. (2020), CC BY, via PubMed Central (PMC7505329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505329>. Published caption: "Pelvic MRI showed a solid enhancing mass on the left seminal vesicle on contrast-enhanced T1-weighted image."
+
+## rad1-26122700484c0-076
+- Image rocov2-train-035345: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The additional image from the magnetic resonance imaging (MRI) of the abdomen and pelvis, of the ovarian mass, which demonstrates that the mass extends into the colon."
+
+## rad1-26122700484c0-083
+- Image rocov2-train-010559: Abesamis MG et al. (2017), CC BY, via PubMed Central (PMC5965216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965216>. Published caption: "Coronal computed tomography of the abdomen/pelvis with arrows revealing a tablet-like, radiopaque mass within the cervix extending into the uterus."

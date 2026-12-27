@@ -5245,3 +5245,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-082
 - Image rocov2-train-007967: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 31-week fetus with right ventricle diverticulum. Fetal CMR B-TFE four-chamber view image shows the large right ventricle diverticulum (arrow)"
+
+## rad1-26122700484c0-038
+- Image rocov2-train-001170: Tzachanis D et al. (2014), CC BY, via PubMed Central (PMC4241305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241305>. Published caption: "Steady-state free precession magnetic resonance image demonstrating a broad based, isointense structure (black arrow) measuring 3 cm × 1 cm arising from the lateral wall of the right atrium adjacent to the atrioventricular junction of the right atrium. Connect"
+
+## rad1-26122700484c0-040
+- Image rocov2-train-045298: Sonou A et al. (2017), CC BY, via PubMed Central (PMC5591926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591926>. Published caption: "Chest X-ray seen from the front showing the cardiac stimulation lead descending into the LSVC, making a loop in the right atrium before being fixed in the right ventricle, just behind tricuspid valve."
+
+## rad1-26122700484c0-045
+- Image rocov2-train-038045: Ponnapalli A et al. (2021), CC BY, via PubMed Central (PMC7981775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981775>. Published caption: "Chest radiograph demonstrating enlarged cardiac silhouette"
+
+## rad1-26122700484c0-047
+- Image rocov2-train-013502: Abdullah B (2009), CC BY, via PubMed Central (PMC3097726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097726>. Published caption: "Arch aortogram performed with catheter tip in the aortic arch showing a coarctation (arrows) with the large internal mammary arteries."
+
+## rad1-26122700484c0-065
+- Image rocov2-train-030608: Makvandi S et al. (2020), CC BY, via PubMed Central (PMC7654563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7654563>. Published caption: "Mitral valve regurgitation"
+
+## rad1-26122700484c0-071
+- Image rocov2-train-029034: Gupta ML et al. (2009), CC BY, via PubMed Central (PMC2813113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813113>. Published caption: "Left pulmonary vein ending into left atrium is well visualized (straight arrow); corresponding pulmonary vein on the right side is absent"
+
+## rad1-26122700484c0-077
+- Image rocov2-train-054617: Zhou W (2013), CC BY, via PubMed Central (PMC3561161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3561161>. Published caption: "CTA demonstrated a right-sided aortic arch and a right descending thoracic aorta, a type B aortic."
+
+## rad1-26122700484c0-090
+- Image rocov2-train-026971: Ahamed Riyaaz AA et al. (2016), CC BY, via PubMed Central (PMC4736389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736389>. Published caption: "2D echocardiogram showing large sessile vegetation attached to anterior mitral valve leaflet."

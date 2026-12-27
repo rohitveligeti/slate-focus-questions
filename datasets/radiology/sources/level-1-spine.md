@@ -1495,3 +1495,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-077
 - Image rocov2-valid-004432: Adelsmayr G et al. (2021), CC BY, via PubMed Central (PMC8665951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8665951>. Published caption: "MRI (TIRM sequence) of the thoracic spine. Image in the sagittal plane in a patient (male, 61 years old) diagnosed with axial SpA. Multiple thoracic anterior syndesmophytes are depicted (white arrowheads)"
+
+## rad1-26122700484c0-013
+- Image rocov2-train-023408: Kasai Y et al. (2021), CC BY, via PubMed Central (PMC8183755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183755>. Published caption: "Kissing spine, spinous processes that were clearly in contact with each other."
+
+## rad1-26122700484c0-029
+- Image rocov2-train-028672: Keese M et al. (2011), CC BY, via PubMed Central (PMC3179456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3179456>. Published caption: "Arterial phase computed tomography (CT) image of the erosion of the fourth lumbar vertebra."

@@ -8572,3 +8572,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-073
 - Image rocov2-test-005876: Desai GS et al. (2021), CC BY, via PubMed Central (PMC8674093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8674093>. Published caption: "Coronal contrast-enhanced computed tomography scan portal venous phase with multiplanar reformation image showing the reversal of relation between superior mesenteric vein (blue arrow) and superior mesenteric artery (yellow arrow). The red arrow shows the repl"
+
+## rad1-26122700484c0-002
+- Image rocov2-train-050658: Savlania A et al. (2012), CC BY, via PubMed Central (PMC3415152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3415152>. Published caption: "Biphasic CT abdomen showing gallbladder grossly distended: soft tissue mass in gallbladder with multiple intraluminal projections and features suggestive of cholelithasis with polypoidal gallbladder malignancy."
+
+## rad1-26122700484c0-003
+- Image rocov2-train-020505: Sommer CA et al. (2014), CC BY, via PubMed Central (PMC3945763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945763>. Published caption: "CT Abdomen.Calcifications within the pancreas are shown by arrows."
+
+## rad1-26122700484c0-007
+- Image rocov2-test-009351: Billari WR et al. (2021), CC BY, via PubMed Central (PMC8716118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716118>. Published caption: "Sagittal view CT of the abdomen and pelvis with intravenous contrast demonstrating a large fluid collection in the left upper quadrant (arrow).CT - computed tomography"
+
+## rad1-26122700484c0-010
+- Image rocov2-train-010912: Tanrikulu Y et al. (2009), CC BY, via PubMed Central (PMC2808324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2808324>. Published caption: "Image of partial denture at right lower quadrant."
+
+## rad1-26122700484c0-017
+- Image rocov2-train-033020: Ito H et al. (2011), CC BY, via PubMed Central (PMC3198751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3198751>. Published caption: "An enhanced abdominal CT showed a mass (72 mm × 63 mm) surrounding suprapubic."
+
+## rad1-26122700484c0-026
+- Image rocov2-train-042888: AlMuhsin AM et al. (2021), CC BY, via PubMed Central (PMC7797438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797438>. Published caption: "Intraoperative picture demonstrating the use of C-arm fluoroscopy in detection and localization of the foreign bodies within the gastrointestinal tract"
+
+## rad1-26122700484c0-061
+- Image rocov2-train-049985: Pasumarthy L et al. (2009), CC BY, via PubMed Central (PMC5139696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139696>. Published caption: "Intravenous contrast extravasating into the stomach from the splenic artery."
+
+## rad1-26122700484c0-069
+- Image rocov2-train-010339: Golash V (2007), CC BY, via PubMed Central (PMC2980726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2980726>. Published caption: "Plain X-ray abdomen showing the air filled loop of small bowel in the umbilical port site"
+
+## rad1-26122700484c0-079
+- Image rocov2-train-000780: Olatunde OI (2014), CC BY, via PubMed Central (PMC4229001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4229001>. Published caption: "Double contrast barium enema showing a bilobed giant sigmoid diverticulum"
+
+## rad1-26122700484c0-080
+- Image rocov2-train-006449: Paul M et al. (2010), CC BY, via PubMed Central (PMC2881009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881009>. Published caption: "Scout film showing air along the greater curvature of the stomach."
+
+## rad1-26122700484c0-081
+- Image rocov2-train-013834: Morita FH et al. (2013), CC BY, via PubMed Central (PMC3765877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765877>. Published caption: "Pneumoperitoneum (arrow 1), gaseous distension of the colon (arrow 2) and the presence of free fluid in the abdominal cavity is shown in the abdominal CT."
+
+## rad1-26122700484c0-082
+- Image rocov2-valid-004205: Kongkatong MM et al. (2022), CC BY, via PubMed Central (PMC8885236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885236>. Published caption: "Supine chest radiograph after intubation demonstrating extremely dilated colon (arrow)."
+
+## rad1-26122700484c0-084
+- Image rocov2-train-027197: Ota H et al. (2016), CC BY, via PubMed Central (PMC4788994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4788994>. Published caption: "The pelvic mass on dynamic computed tomography. A 40-mm solid pelvic mass was observed anterior to the rectum and was enhanced homogeneously (arrow)"
+
+## rad1-26122700484c0-086
+- Image rocov2-train-006933: Kircher S et al. (2008), CC BY, via PubMed Central (PMC2503997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2503997>. Published caption: "Ultrasonography showing free air bubbles in the hepatic blood vessels."
+
+## rad1-26122700484c0-089
+- Image rocov2-train-010180: Wiles R et al. (2017), CC BY, via PubMed Central (PMC5544788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5544788>. Published caption: "Pseudopolyps. This selected image from a transabdominal ultrasound scan demonstrates three separate pseudopolyps. Note the reverberation or “comet-tail” artefact posterior to the lesions (arrows)"
+
+## rad1-26122700484c0-091
+- Image rocov2-train-044760: Desolneux G et al. (2009), CC BY, via PubMed Central (PMC2786995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2786995>. Published caption: "US findings showing a “bilobar” gallbladder."

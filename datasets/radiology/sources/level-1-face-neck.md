@@ -3466,3 +3466,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-031
 - Image rocov2-train-000791: Tamgadge S et al. (2013), CC BY, via PubMed Central (PMC3660158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3660158>. Published caption: "Panoramic radiograph showing multilocular radiolucent lesion in ascending ramus"
+
+## rad1-26122700484c0-005
+- Image rocov2-train-058934: Iglesias-Martin F et al. (2012), CC BY, via PubMed Central (PMC3505695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505695>. Published caption: "Panoramic radiograph showing an inverted third molar associated with a radiolucent image in the left subcondylar region."
+
+## rad1-26122700484c0-008
+- Image rocov2-train-002179: Ko HL et al. (2009), CC BY, via PubMed Central (PMC2785810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2785810>. Published caption: "Coronal view of the orbital computerized tomographic scan showing left intra-orbital mass lesion, occupying the upper-outer quadrant and compressing the superior rectus muscle."
+
+## rad1-26122700484c0-009
+- Image rocov2-train-047331: Villatoro TM et al. (2018), CC BY, via PubMed Central (PMC6158946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6158946>. Published caption: "CT sinuses (coronal) for Case 2. There is a 3 cm ovoid opacity in the mid to superior aspect of the right nasal cavity with extension to the roof of the nasal cavity."
+
+## rad1-26122700484c0-012
+- Image rocov2-train-011923: Ali IK et al. (2016), CC BY, via PubMed Central (PMC4999156) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4999156>. Published caption: "Computed Tomography in the Coronal SectionA large, extensive, lytic lesion with soft-tissue density involving the entire mandible, maxilla, and lifting of the orbital floor."
+
+## rad1-26122700484c0-014
+- Image rocov2-train-040988: Wardas P et al. (2015), CC BY, via PubMed Central (PMC4676836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4676836>. Published caption: "Computed tomography of paranasal sinuses. Axial projection. Hipodensive masses in the posterior ethmoid and sphenoid sinuses with expansion to nasal cavities. Partially pneumatised ethmoid cells are visible"
+
+## rad1-26122700484c0-018
+- Image rocov2-valid-003014: Daghri S et al. (2022), CC BY, via PubMed Central (PMC9110038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110038>. Published caption: "Sagittal CT scan of the neck showing multiple bilateral cervical lymphadenopathies (blue arrows)."
+
+## rad1-26122700484c0-019
+- Image rocov2-train-014880: Deb S et al. (2016), CC BY, via PubMed Central (PMC6243361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243361>. Published caption: "Axial CT with contrast demonstrating abnormal, hyperenhancing right levels 1B and 2 lymphadenopathy (white arrows)."
+
+## rad1-26122700484c0-023
+- Image rocov2-train-018421: Giugliano FM et al. (2013), CC BY, via PubMed Central (PMC3637413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637413>. Published caption: "A positron emission tomography/computed tomography scan identified increased fluorodeoxyglucose uptake in the mandible bone."
+
+## rad1-26122700484c0-024
+- Image rocov2-train-012859: Alves N et al. (2016), CC BY, via PubMed Central (PMC4906182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906182>. Published caption: "Panoramic X-ray (2009) showing radioopaque area of the image with the appearance of ground glass in the right hemimandible. It can be seen that pieces 4.5 and 4.8 have been removed."
+
+## rad1-26122700484c0-030
+- Image rocov2-train-017268: Mohd Zulkefli NA et al. (2021), CC BY, via PubMed Central (PMC8239477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8239477>. Published caption: "Coronal HRCT temporal (soft tissue algorithm)This CT scan depicts an opacified left middle ear and mastoid antrum with the appearance of an ovoid lesion occupying the left parapharyngeal space (arrowheads) in contrast with the normal right parapharyngeal space"
+
+## rad1-26122700484c0-037
+- Image rocov2-train-027320: Sandhu KS et al. (2021), CC BY, via PubMed Central (PMC8052485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052485>. Published caption: "Arrow depicts bony defect in the cribriform plate of ethmoid bone on right side"
+
+## rad1-26122700484c0-046
+- Image rocov2-train-000664: Shah S et al. (2015), CC BY, via PubMed Central (PMC4628688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4628688>. Published caption: "Right phthisical eye."
+
+## rad1-26122700484c0-051
+- Image rocov2-valid-001280: Karube T et al. (2021), CC BY, via PubMed Central (PMC8684643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684643>. Published caption: "Panorama X-ray photograph revealing the shadow of the mass in the right maxillary premolar region, which includes some hard tissues (arrows)"
+
+## rad1-26122700484c0-052
+- Image rocov2-train-024710: Malik A et al. (2009), CC BY, via PubMed Central (PMC2804132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804132>. Published caption: "Computer tomography scan of orbit revealed bilateral multiple, well-defined, round, soft tissue masses, isointense with muscles in intraconal and extraconal space without any bony erosion"
+
+## rad1-26122700484c0-060
+- Image rocov2-train-021807: Gupta SS et al. (2010), CC BY, via PubMed Central (PMC2946728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946728>. Published caption: "Computed tomography (CT) scan of neck revealing enhancing soft tissue mass predominantly on left side (Transverse View)"
+
+## rad1-26122700484c0-068
+- Image rocov2-test-000064: Krishnan S et al. (2022), CC BY, via PubMed Central (PMC9270951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270951>. Published caption: "Cone-beam computed tomography scan showing radiopaque nonhomogeneous mass with calcification flecks on the lingual aspect of the right bicuspid region (arrow)."

@@ -3562,3 +3562,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048b26-081
 - Image rocov2-train-058272: Sayhan MB et al. (2011), CC BY, via PubMed Central (PMC3200088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200088>. Published caption: "Plain radiograph of the skull taken at time of presentation showing a lytic lesion on the left frontoparietal bone."
+
+## rad1-26122700484c0-001
+- Image rocov2-train-028293: Chattopadhyay SS et al. (2010), CC BY, via PubMed Central (PMC3003858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003858>. Published caption: "Computed tomography scan image showing impacted nozzle, with intact bony architecture"
+
+## rad1-26122700484c0-006
+- Image rocov2-train-002121: Yoon DJ et al. (2016), CC BY, via PubMed Central (PMC6243328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243328>. Published caption: "A non-contrast CT scan of the head demonstrates a heterogeneous mass in the pineal gland, resulting in obstructive hydrocephalus of the third and lateral ventricles."
+
+## rad1-26122700484c0-021
+- Image rocov2-train-046917: Uduma FU et al. (2013), CC BY, via PubMed Central (PMC4776813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4776813>. Published caption: "T1W axial MR image showing left hemicerebral atrophy with hypointense parietal lesion, enlargements of frontal sinus and left atrium"
+
+## rad1-26122700484c0-031
+- Image rocov2-test-006862: Giri A et al. (2022), CC BY, via PubMed Central (PMC8849290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849290>. Published caption: "FLAIR magnetic resonance imaging axial section of the brain showing increased signal intensity in the bilateral putamen (red arrow) and bilateral caudate nucleus (yellow arrow)."
+
+## rad1-26122700484c0-049
+- Image rocov2-test-007927: Yousaf MIK et al. (2022), CC BY, via PubMed Central (PMC8912171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912171>. Published caption: "T1 (sagittal view) showing an empty sella (magenta arrow)"
+
+## rad1-26122700484c0-053
+- Image rocov2-valid-006180: Sharma A et al. (2022), CC BY, via PubMed Central (PMC8901151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901151>. Published caption: "Skull radiography lateral view showing copper beaten appearance with widened roof of sella."
+
+## rad1-26122700484c0-055
+- Image rocov2-train-033651: Raina S et al. (2009), CC BY, via PubMed Central (PMC2811984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811984>. Published caption: "Mid-sagittal T1-weighted MR image showing thin corpus callosum mainly involving rostrum and genu (arrows) with frontoparietal lobe atrophy"
+
+## rad1-26122700484c0-058
+- Image rocov2-train-008258: Martins LT et al. (2018), CC BY, via PubMed Central (PMC5901253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5901253>. Published caption: "MRI with difuse cortical atrophy, frontal predominance."
+
+## rad1-26122700484c0-070
+- Image rocov2-train-056164: Lammy S et al. (2016), CC BY, via PubMed Central (PMC5175374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175374>. Published caption: "Computed tomography (axial) showing a large right-sided craniectomy and expansion of brain parenchyma away from the midline"
+
+## rad1-26122700484c0-085
+- Image rocov2-train-036609: Walcott BP et al. (2013), CC BY, via PubMed Central (PMC3759290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759290>. Published caption: "MRI venogram. An MRI venogram demonstrated that the left transverse sinus was atretic and the right transverse sinus was dominant."
+
+## rad1-26122700484c0-087
+- Image rocov2-train-024053: Shoukat S et al. (2009), CC BY, via PubMed Central (PMC2678270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2678270>. Published caption: "Cerebral Angiogram showing the "puff of smoke" that comprises the abnormal collaterals."
