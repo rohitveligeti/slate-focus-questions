@@ -1267,3 +1267,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-072
 - Image rocov2-train-044905: Rehder P et al. (2014), CC BY, via PubMed Central (PMC4166646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166646>. Published caption: "CT scan showing a big swab from the perineum into small pelvis to the right. Note that the swab (round mark) lies directly adjacent to the membranous urethra/transurethral catheter (arrow)."
+
+## rad1-2612270045296-051
+- Image rocov2-train-010612: Storey JV et al. (2018), CC BY, via PubMed Central (PMC5964500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5964500>. Published caption: "Coronal T2-weighted image of the pelvis at 18 weeks of gestation demonstrates a hypointense round structure (arrow) at the lower uterine segment infringing upon (and invaginating into) the gestational cavity. Fetal knee abuts and deforms the lesion."
+
+## rad1-2612270045296-064
+- Image rocov2-train-043960: Darlong LM et al. (2009), CC BY, via PubMed Central (PMC2734899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734899>. Published caption: "CT scan showing IUCD in the rectum"
+
+## rad1-2612270045296-065
+- Image rocov2-train-033278: Kinare A (2008), CC BY, via PubMed Central (PMC2747450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747450>. Published caption: "A tranverse section of the cord (arrow) shows a four-vessel cord"
+
+## rad1-2612270045296-067
+- Image rocov2-train-055662: Kim JH et al. (2014), CC BY, via PubMed Central (PMC3946718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3946718>. Published caption: "CT quantification of hemoperitoneum.The depth in the anterior cul-de-sac and the posterior cul-de-sac are defined the distance from the anterior peritoneum to the anterior uterine wall and the distance from the posterior uterine wall to the rectum, respectivel"
+
+## rad1-2612270045296-078
+- Image rocov2-valid-000290: Concatto NH et al. (2022), CC BY, via PubMed Central (PMC9254701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254701>. Published caption: "A 30-year-old patient with total placenta previa. Sagittal T2-weighted HASTE sequence showing prominent subplacental vessels, especially at the myometrium-bladder interface (arrow), suggestive of a placenta accreta spectrum disorder."
+
+## rad1-2612270045296-088
+- Image rocov2-train-026520: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Case1: Uterine cavity with normal shape and size. Also there is rigid pipe stem appearance of the fallopian tubes"

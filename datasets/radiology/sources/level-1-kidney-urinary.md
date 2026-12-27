@@ -2830,3 +2830,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-073
 - Image rocov2-train-007094: Bouassida K et al. (2012), CC BY, via PubMed Central (PMC3464797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3464797>. Published caption: "Renal ultrasnography: a peri-renal fluid collection with heterogeneous parenchyma."
+
+## rad1-2612270045296-002
+- Image rocov2-train-002183: Pan J et al. (2019), CC BY, via PubMed Central (PMC6615315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6615315>. Published caption: "Contrast-enhanced CT presenting bilateral kidneys located in the pelvic cavity (white arrow)."
+
+## rad1-2612270045296-006
+- Image rocov2-train-057877: Wray J et al. (2020), CC BY, via PubMed Central (PMC7434256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434256>. Published caption: "Axial T2-weighted magnetic resonance imaging of the pelvis revealing a hypointense signal of the right corpus cavernosum."
+
+## rad1-2612270045296-019
+- Image rocov2-train-058116: Healy CF et al. (2016), CC BY, via PubMed Central (PMC4904708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904708>. Published caption: "Transrectal ultrasound of the prostate gland. Image taken before core biopsy demonstrates a well-circumscribed lesion on the right, which is more convincingly extracapsular to the prostate gland and contains echogenic internal echoes (callipers)."
+
+## rad1-2612270045296-048
+- Image rocov2-train-044960: Li SX et al. (2017), CC BY, via PubMed Central (PMC5278811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5278811>. Published caption: "Initial retrograde ureteropyelography showing active extravasation."
+
+## rad1-2612270045296-079
+- Image rocov2-train-044701: Burnei G et al. (2009), CC BY, via PubMed Central (PMC5051477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051477>. Published caption: "Retrograde pyelography. Right hydronephrotic dilatation due to an aberrant polar vessel."
+
+## rad1-2612270045296-100
+- Image rocov2-train-011848: Abbas SM et al. (2007), CC BY, via PubMed Central (PMC1950882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950882>. Published caption: "CT Scan of the Pelvis showing prostatic mass."

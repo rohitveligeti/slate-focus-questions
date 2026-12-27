@@ -1066,3 +1066,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-060
 - Image rocov2-train-057415: Huseynova RA et al. (2021), CC BY, via PubMed Central (PMC8077324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8077324>. Published caption: "Chest radiography shows the tip of the umbilical venous catheter in the right atrium (displaced)"
+
+## rad1-2612270045296-071
+- Image rocov2-valid-004429: Khvorostov I et al. (2022), CC BY, via PubMed Central (PMC8913180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8913180>. Published caption: "Esophagram via gastrografin swallow showing tubular esophageal duplication extending from the neck to the diaphragm."

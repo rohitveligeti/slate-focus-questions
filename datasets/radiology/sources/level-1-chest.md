@@ -9160,3 +9160,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-090
 - Image rocov2-train-058035: Sinha N et al. (2014), CC BY, via PubMed Central (PMC3972869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972869>. Published caption: "CT chest: right lower lobe spiculated mass."
+
+## rad1-2612270045296-005
+- Image rocov2-train-013775: Ogawa F et al. (2010), CC BY, via PubMed Central (PMC2995793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995793>. Published caption: "Enhanced chest CT scan revealing a 42-mm-sized solid mass with an unclear margin (arrows) with the normal thymus in the anterior mediastinum."
+
+## rad1-2612270045296-007
+- Image rocov2-valid-008263: Dluzewski S et al. (2022), CC BY, via PubMed Central (PMC9461741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461741>. Published caption: "MRI with enhancing primary right breast lesion and axillary lymphadenopathy."
+
+## rad1-2612270045296-017
+- Image rocov2-test-001034: Shrestha DB et al. (2022), CC BY, via PubMed Central (PMC8834647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8834647>. Published caption: "Lobulated mass in the lower lobe of the lung."
+
+## rad1-2612270045296-021
+- Image rocov2-train-042675: Chikkappa MG et al. (2009), CC BY, via PubMed Central (PMC2769424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769424>. Published caption: "CT showing pneumomediastinum."
+
+## rad1-2612270045296-023
+- Image rocov2-train-031571: Carroll AG et al. (2021), CC BY, via PubMed Central (PMC7869130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869130>. Published caption: "Day 16 post-operative. CXR shows stable air space opacification bilaterally. The child has developed recurrent pneumomediastinum, while intubated. CXR, chest X-ray."
+
+## rad1-2612270045296-024
+- Image rocov2-train-013981: Chakrabarti R et al. (2021), CC BY, via PubMed Central (PMC8285263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285263>. Published caption: "CT scan in the axial view demonstrating a non-calcified, lobulated mass (arrow) in the right costophrenic angle. CT: computed tomography"
+
+## rad1-2612270045296-026
+- Image rocov2-train-057642: Nair G et al. (2009), CC BY, via PubMed Central (PMC2860416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2860416>. Published caption: "HRCT thorax showing honeycombing with bilateral reticular lesions and a left-sided pleural-based mass"
+
+## rad1-2612270045296-030
+- Image rocov2-test-002916: Litvin R et al. (2022), CC BY, via PubMed Central (PMC9365400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9365400>. Published caption: "Computed tomography of the chest on day four of azacitidine. Red arrows indicate ground-glass opacities, blue arrow indicates alveolar opacities."
+
+## rad1-2612270045296-034
+- Image rocov2-valid-005789: Casamento Tumeo C et al. (2022), CC BY, via PubMed Central (PMC9297547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297547>. Published caption: "Chest CT (coronal view) showing the “atoll sign” or “reversed halo sign” bilaterally (arrrows)"
+
+## rad1-2612270045296-036
+- Image rocov2-train-055218: Tannous T et al. (2021), CC BY, via PubMed Central (PMC8012258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012258>. Published caption: "Arrow showing the 4 × 4.2 cm hilar mass that was brushed."
+
+## rad1-2612270045296-041
+- Image rocov2-train-049123: Wright T et al. (2019), CC BY, via PubMed Central (PMC6325068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6325068>. Published caption: "CT chest ordered for hypoxemia and showed ground-glass opacities in the lung bases."
+
+## rad1-2612270045296-042
+- Image rocov2-train-023903: Turner T et al. (2013), CC BY, via PubMed Central (PMC3862316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3862316>. Published caption: "Fused PET/CT sagittal section showing two hypermetabolic lung nodules (marked with arrows)."
+
+## rad1-2612270045296-052
+- Image rocov2-train-008995: Wang Y et al. (2020), CC BY, via PubMed Central (PMC7529556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529556>. Published caption: "Chest computed tomography (CT) scan revealed an 5.8 × 4.4 cm mass in the right inferior lobe of patient No. 1."
+
+## rad1-2612270045296-054
+- Image rocov2-test-000734: Hoffer M et al. (2021), CC BY, via PubMed Central (PMC8610480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610480>. Published caption: "Computed tomography of the chest with contrast (sagittal view) showing fluid enhancing mass overlying the sternum with bony destruction of the sternum (blue arrow)."
+
+## rad1-2612270045296-068
+- Image rocov2-train-021736: Taniguchi A et al. (2018), CC BY, via PubMed Central (PMC5986047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5986047>. Published caption: "Chest radiography shows bilateral pleural fluid."
+
+## rad1-2612270045296-074
+- Image rocov2-train-008974: Stead TS et al. (2020), CC BY, via PubMed Central (PMC7431296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431296>. Published caption: "Chest radiograph demonstrating mild bilateral perihilar airspace opacities (arrows)"
+
+## rad1-2612270045296-076
+- Image rocov2-train-006282: Wejih DM et al. (2019), CC BY, via PubMed Central (PMC6607269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6607269>. Published caption: "Chest CT scan showing a heterogeneous mass localized in the 6th left rib"
+
+## rad1-2612270045296-085
+- Image rocov2-train-057300: Jaafar N et al. (2021), CC BY, via PubMed Central (PMC7869444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869444>. Published caption: "CT chest showing bilateral mediastinal and hilar adenopathy."
+
+## rad1-2612270045296-097
+- Image rocov2-train-031255: Truong J et al. (2020), CC BY, via PubMed Central (PMC7676790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676790>. Published caption: "Computed tomography of the chest with intravenous contrast depicting mid and upper lung nodularity with a perilymphatic distribution involving the central peribronchial vascular regions as well as subpleural and fissural surfaces (arrow)."

@@ -3697,3 +3697,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-048
 - Image rocov2-train-042313: Johnson PB et al. (2014), CC BY, via PubMed Central (PMC3972884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972884>. Published caption: "Axial post-Gad T1WI FSE. Dural enhancement is noted along the cavernous sinuses (yellow arrows). There is dural enhancement extending into the right internal auditory canal, with abnormal enhancement of the facial and vestibulocochlear nerves (red arrows)."
+
+## rad1-2612270045296-001
+- Image rocov2-train-055482: Patchana T et al. (2020), CC BY, via PubMed Central (PMC7455395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455395>. Published caption: "Coronal CT demonstrating penetration of the anterior skull base, demonstrating proximity to the anterior cerebral artery (ACA)"
+
+## rad1-2612270045296-029
+- Image rocov2-train-036048: Lu XJ et al. (2021), CC BY, via PubMed Central (PMC8202617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202617>. Published caption: "FLAIR. Cranial MRI images revealed left hyperintensity of the hippocampus on the FLAIR sequence. FLAIR = fluid-attenuated inversion recovery, MRI = magnetic resonance imaging."
+
+## rad1-2612270045296-032
+- Image rocov2-test-005986: Spyridakis AC et al. (2022), CC BY, via PubMed Central (PMC9392422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392422>. Published caption: "T1-blade sag on day two of life. Large cisterna magna and cerebellar hypoplasia with the majority of the cerebellar vermis can be seen, suggesting a possible Dandy-Walker variant (cerebellar vermis hypoplasia)."
+
+## rad1-2612270045296-033
+- Image rocov2-valid-005197: Moulder Z et al. (2022), CC BY, via PubMed Central (PMC8931818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931818>. Published caption: "T1 coronal volumetric view of the brain shows loss of the flow void in the left ICA and its thin calibre (straight arrow). In comparison, the right ICA shows normal flow void (curved arrow)."
+
+## rad1-2612270045296-040
+- Image rocov2-valid-000334: Sehgal V et al. (2022), CC BY, via PubMed Central (PMC9386328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386328>. Published caption: "Hyperintense areas are seen in the pons and both middle cerebellar peduncles (RT >LT) on axial T2W images. RT - right, LT - left"
+
+## rad1-2612270045296-046
+- Image rocov2-train-007052: Jacobsen CL et al. (2012), CC BY, via PubMed Central (PMC3503843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3503843>. Published caption: "MRI horizontal section T1 + Gadolinium. Arrow shows local thickening and enhancement of the dura."
+
+## rad1-2612270045296-056
+- Image rocov2-train-049162: Saifudheen K et al. (2010), CC BY, via PubMed Central (PMC2859595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859595>. Published caption: "Sagittal T2-weighted image shows vertical tortuosity of optic nerve ( black arrow)"
+
+## rad1-2612270045296-062
+- Image rocov2-train-055247: Mishra A et al. (2021), CC BY, via PubMed Central (PMC8319439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319439>. Published caption: "CT scan of the head revealed an approximately 3 cm sized defect involving both inner and outer table in the right temporoparietal calvarial with scalloped margin."
+
+## rad1-2612270045296-082
+- Image rocov2-train-045964: Neppala S et al. (2021), CC BY, via PubMed Central (PMC8407943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407943>. Published caption: "Follow-up non-enhanced MRI of the brain; Axial FLAIR sequence demonstrates central encephalomalacia in the lesions within the frontal lobe (White arrows)."
+
+## rad1-2612270045296-095
+- Image rocov2-train-028121: Menezes R et al. (2015), CC BY, via PubMed Central (PMC4616569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616569>. Published caption: "MRI findings in a patient with Multiple System Atrophy—Parkinsonian type. Sagittal view of the brain on MRI FLAIR sequence demonstrates that there is diffuse atrophy of the pons, cerebellum, and midbrain."

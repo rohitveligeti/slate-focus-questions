@@ -1555,3 +1555,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-083
 - Image rocov2-valid-003978: Faisal M et al. (2022), CC BY, via PubMed Central (PMC9301260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9301260>. Published caption: "MRI of the cervical spine. A long segment of heterogeneously bright T2 signal intensity in the cervical spinal cord extending from C2 down to C7 vertebral level with mild cord expansion.MRI: Magnetic resonance imaging."
+
+## rad1-2612270045296-044
+- Image rocov2-valid-000657: Jung C et al. (2021), CC BY, via PubMed Central (PMC8774787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774787>. Published caption: "Sagittal T2-weighted fast spin-echo sequence; 59 y/o female; congenital block vertebra C6/7 with degenerative changes in segments C3/4, C4/5, and C5/6 (disk prolapse); however, the segment C7/Th1 is not affected by degeneration, representing a combination of A"
+
+## rad1-2612270045296-090
+- Image rocov2-valid-007200: Theodorou DJ et al. (2022), CC BY, via PubMed Central (PMC9262421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262421>. Published caption: "Schmorl nodes.Sagittal MR image demonstrates large cartilaginous (Schmorl) node (arrow). Note disruption of the midportion of the vertebral end-plate (arrowhead)."

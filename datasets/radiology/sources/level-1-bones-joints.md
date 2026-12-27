@@ -3994,3 +3994,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-071
 - Image rocov2-train-030044: Özdemir M et al. (2021), CC BY, via PubMed Central (PMC8008460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008460>. Published caption: "Antero posterior pelvis radiograph shows short and wide femoral necks with enlarged and elevated greater trochanters. Lesser trochanters, as well as intertrochanteric region, are prominent."
+
+## rad1-2612270045296-011
+- Image rocov2-train-013858: Adamson P et al. (2018), CC BY, via PubMed Central (PMC6197538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197538>. Published caption: "Eight-month follow-up radiograph shows the posterior-most fixation screw backed out of the dorsal metatarsophalangeal plate approximately 9 mm"
+
+## rad1-2612270045296-012
+- Image rocov2-train-049995: Kotela A et al. (2020), CC BY, via PubMed Central (PMC7824657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7824657>. Published caption: "Protrusion of the prosthetic acetabulum, migration of the acetabular component, head and proximal part of the stem above the iliopectineal line. An antero-posterior (AP) radiograph of the pelvis and the hip joints."
+
+## rad1-2612270045296-015
+- Image rocov2-train-032416: Abate M et al. (2016), CC BY, via PubMed Central (PMC5333662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333662>. Published caption: "Anterior-posterior radiograph of right elbow, showing the presence of a large calcification in the soft tissues near the lateral epicondyle."
+
+## rad1-2612270045296-018
+- Image rocov2-train-035475: Jayasekera N et al. (2015), CC BY, via PubMed Central (PMC4387939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387939>. Published caption: "Lateral radiograph of the replaced knee demonstrates the loose patella prosthesis and surrounding osteolysis."
+
+## rad1-2612270045296-031
+- Image rocov2-train-010330: Qi L et al. (2016), CC BY, via PubMed Central (PMC4748923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4748923>. Published caption: "54-year-old man with left elbow pain ∼1.6 years (Tendinopathy score = 2; PRTEE score = 57). Coronal T2-weighted fat-suppressed MR image shows moderate focal increased signal in tendon (white arrow). PRTEE = Patient-Rated Tennis Elbow Evaluation."
+
+## rad1-2612270045296-035
+- Image rocov2-valid-009613: Cullen SE et al. (2021), CC BY, via PubMed Central (PMC8575291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575291>. Published caption: "CT axial view demonstrating cuboid comminution1: Cuboid comminution."
+
+## rad1-2612270045296-037
+- Image rocov2-train-028203: Doering S et al. (2017), CC BY, via PubMed Central (PMC5854276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854276>. Published caption: "Skeletal scintigraphy – corresponding metabolically active lesion in the right femur (arrow) and multiple other widespread skeletal metastases."
+
+## rad1-2612270045296-038
+- Image rocov2-train-040092: Hong D et al. (2013), CC BY, via PubMed Central (PMC3691830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691830>. Published caption: "Vascular calcification in radiographs of the hand."
+
+## rad1-2612270045296-039
+- Image rocov2-test-009911: Llanes ACD et al. (2022), CC BY, via PubMed Central (PMC9421124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9421124>. Published caption: "AP radiograph of the left ankle shows ossified fragments at the distal lateral malleolus (yellow arrow), similar to the appearance on prior radiographs.AP: anterior-posterior."
+
+## rad1-2612270045296-053
+- Image rocov2-train-025604: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4780687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780687>. Published caption: "Anteroposterior radiograph of the knees showing diffuse heterotopic ossification"
+
+## rad1-2612270045296-057
+- Image rocov2-test-005852: Bandebuche AR et al. (2022), CC BY, via PubMed Central (PMC8990979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8990979>. Published caption: "Radiograph showing subacromial osteolysis (arrows) after clavicular hook plate fixation."
+
+## rad1-2612270045296-081
+- Image rocov2-train-019408: El-Sayed MM et al. (2010), CC BY, via PubMed Central (PMC2904284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2904284>. Published caption: "Preoperative plain lateral radiograph of the Rt. foot, with passive dorsiflexion of the foot, showing parallelism of the talus and calcaneus, severe equinus of the calcaneus and an acute tibio-calcaneal angle."
+
+## rad1-2612270045296-083
+- Image rocov2-test-009688: Onada Y et al. (2022), CC BY, via PubMed Central (PMC9205116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205116>. Published caption: "Anteroposterior radiograph of the right shoulder of a 59-year-old Asian woman showing a subacromial spur (arrow)"
+
+## rad1-2612270045296-084
+- Image rocov2-train-058090: Khanduri S et al. (2017), CC BY, via PubMed Central (PMC5435127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435127>. Published caption: "Anteroposterior (AP) view of right upper limb. Radiograph shows similar laid down lamellated periosteal reaction involving lateral and medial cortex of ulna (arrow)."
+
+## rad1-2612270045296-087
+- Image rocov2-train-009279: Beslikas T et al. (2012), CC BY, via PubMed Central (PMC3504237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504237>. Published caption: "MRI of the left knee: narrowing of the proximal tibial growth plate, arrest of the tibial tubercle, thickening and shortening of the extensor mechanism, relaxation of the posterior cruciate ligament, and posterior subluxation of the joint."
+
+## rad1-2612270045296-099
+- Image rocov2-train-019366: Pezzillo F et al. (2008), CC BY, via PubMed Central (PMC2570438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570438>. Published caption: "Preoperative MRI showed a relatively dense and well-demarcated ossified mass at a juxtacortical lesion of the distal femur without medullar involvement."

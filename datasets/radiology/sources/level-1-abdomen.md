@@ -8893,3 +8893,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-084
 - Image rocov2-train-005351: Haddad FG et al. (2017), CC BY, via PubMed Central (PMC5621781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621781>. Published caption: "Coronal view of contrast computed tomography scan of the abdomen showing a 3.5 cm mass (white arrow) located laterally to the second part of the duodenum, anteriorly to the right kidney and posteriorly to the hepatic flexure. The mass was separate from the adr"
+
+## rad1-2612270045296-003
+- Image rocov2-valid-007082: Weber B et al. (2022), CC BY, via PubMed Central (PMC9397488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397488>. Published caption: "Ultrasound Paracentesis finding of a total of 5500cc of chylous ascites prior to removal."
+
+## rad1-2612270045296-004
+- Image rocov2-test-008748: Tofigh AM et al. (2022), CC BY, via PubMed Central (PMC9207035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207035>. Published caption: "Intra-Rectal hose on abdominal plain film."
+
+## rad1-2612270045296-008
+- Image rocov2-test-009681: Patel H et al. (2021), CC BY, via PubMed Central (PMC8569685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8569685>. Published caption: "CT scan of abdomen without contrast (coronal view) demonstrating thickened gastric wall with gas bubbles (red arrow), gas in portal venous system - main portal vein, right portal vein, and intra-hepatic veins (yellow arrow), and gas in peri-gastric vein (pink "
+
+## rad1-2612270045296-010
+- Image rocov2-train-012150: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295551>. Published caption: "Visceral situs inversus seen on cardiac MRI. Axial cut at the level of the left-sided liver and right-sided spleen and stomach. The aorta (Ao) is on the right while the inferior vena cava (IVC) is on the left."
+
+## rad1-2612270045296-016
+- Image rocov2-train-021796: Katagiri H et al. (2016), CC BY, via PubMed Central (PMC4939196) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4939196>. Published caption: "Abdominal computed tomography scan revealed dilation of the duodenum and small intestine in the left upper quadrant."
+
+## rad1-2612270045296-022
+- Image rocov2-train-026656: Jia C et al. (2013), CC BY, via PubMed Central (PMC3850891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850891>. Published caption: "Contrast-enhanced CT axial section of the abdomen showing ahypodense lesion in the right lobe of the liver. The lesion is differentiated from the surrounding hepatic tissue by lower enhancement."
+
+## rad1-2612270045296-025
+- Image rocov2-train-005024: Páez Hernández EM et al. (2020), CC BY, via PubMed Central (PMC7805528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805528>. Published caption: "Axial view, concentric thickening in ascending colon."
+
+## rad1-2612270045296-028
+- Image rocov2-train-049707: Zhang Y et al. (2015), CC BY, via PubMed Central (PMC4579907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4579907>. Published caption: "Computed tomography scan of a subcutaneous nodule (6.2×3.3 cm)."
+
+## rad1-2612270045296-047
+- Image rocov2-train-017486: Morunglav M et al. (2010), CC BY, via PubMed Central (PMC2913790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913790>. Published caption: "Abdomen computed tomography after intravenous contrast. Significant thickening of the Treitz angle and proximal jejunum (arrows), with infiltration of the loco-regional fat."
+
+## rad1-2612270045296-049
+- Image rocov2-train-036714: Takano Y et al. (2013), CC BY, via PubMed Central (PMC3888701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3888701>. Published caption: "Contrast-enhanced abdominal CT findings demonstrated small intestinal dilatation with wall thickening and contrast enhancement."
+
+## rad1-2612270045296-050
+- Image rocov2-train-036106: Somerset A et al. (2021), CC BY, via PubMed Central (PMC7872477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872477>. Published caption: "CT scan in axial view demonstrating ascites and a large ascending colon mass (arrow)."
+
+## rad1-2612270045296-055
+- Image rocov2-train-048012: Sidiqi MM et al. (2020), CC BY, via PubMed Central (PMC7530197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7530197>. Published caption: "A moderate amount of intraperitoneal gas anterior to the liver."
+
+## rad1-2612270045296-058
+- Image rocov2-train-004767: Aiyekomogbon JO et al. (2016), CC BY, via PubMed Central (PMC5321160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5321160>. Published caption: "Cone view of the right hypochondrium of case 2 showing multiple crescentic and oval-shaped opacities of calcific density in region of the liver"
+
+## rad1-2612270045296-060
+- Image rocov2-train-027893: Shah D et al. (2021), CC BY, via PubMed Central (PMC8433047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8433047>. Published caption: "Non-contrast computed tomography (CT) scan demonstrating free fluid (asterisks)."
+
+## rad1-2612270045296-061
+- Image rocov2-train-050371: Tojal A et al. (2021), CC BY, via PubMed Central (PMC7850068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7850068>. Published caption: "Sagittal CT scan shows small bowel distension with air/fluid levels (arrows)."
+
+## rad1-2612270045296-069
+- Image rocov2-train-018525: Tavakol M et al. (2012), CC BY, via PubMed Central (PMC4777042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4777042>. Published caption: "Retroperitoneal bleeding following cardiac catheterization via right femoral access."
+
+## rad1-2612270045296-070
+- Image rocov2-train-020243: von Waagner W et al. (2015), CC BY, via PubMed Central (PMC4491394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4491394>. Published caption: "Computerized axial tomography scan with IV and PO contrast showing a mass in the gastric fundus (red arrow)."
+
+## rad1-2612270045296-073
+- Image rocov2-train-038673: Elyamine O et al. (2021), CC BY, via PubMed Central (PMC8167154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167154>. Published caption: "X-ray of the abdomen without preparation showing hail water levels."
+
+## rad1-2612270045296-077
+- Image rocov2-train-041560: Negoi I et al. (2016), CC BY, via PubMed Central (PMC5101107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101107>. Published caption: "Computed Tomography Image Revealing a Single Liver Metastasis, Located in Segments 5 and 6 of the Liver"
+
+## rad1-2612270045296-089
+- Image rocov2-train-011300: Mao A et al. (2021), CC BY, via PubMed Central (PMC7920225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920225>. Published caption: "Contrasted axial CT demonstrates bilateral hypoattenuating masses in the parapsoas and presacral regions with homogenous appearance (yellow arrows)."
+
+## rad1-2612270045296-091
+- Image rocov2-test-006324: Rampersad CA et al. (2022), CC BY, via PubMed Central (PMC8912172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8912172>. Published caption: "CT image showing an ovoid calcific density within the right iliac fossa, consistent with an appendicolith.CT: computed tomography"
+
+## rad1-2612270045296-092
+- Image rocov2-train-058947: Nasrullah A et al. (2017), CC BY, via PubMed Central (PMC5522014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5522014>. Published caption: "Computed tomography scan of the abdomen showing a large left-sided sub-phrenic collection involving the left lobe of the liver"
+
+## rad1-2612270045296-093
+- Image rocov2-train-001252: Ueno M et al. (2021), CC BY, via PubMed Central (PMC7813057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813057>. Published caption: "CT image. The duodenal wall is markedly thickened (arrowheads)"
+
+## rad1-2612270045296-096
+- Image rocov2-train-028245: Vaidyanathan S et al. (2009), CC BY, via PubMed Central (PMC2804010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804010>. Published caption: "X-ray of abdomen, taken on 26 October 2009, showed marked faecal loading through the colon. Electrodes of Brindley stimulator, originally placed in sacral region, were no longer visible, as they had been removed. Please compare with Figure 1."

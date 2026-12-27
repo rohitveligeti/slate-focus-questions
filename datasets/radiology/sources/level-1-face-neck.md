@@ -3646,3 +3646,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-085
 - Image rocov2-train-031504: Moturi K et al. (2018), CC BY, via PubMed Central (PMC6005402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6005402>. Published caption: "Paranasal sinus view shows the position of the impacted canine near the left infraorbital margin"
+
+## rad1-2612270045296-009
+- Image rocov2-train-013052: Thankappan S et al. (2009), CC BY, via PubMed Central (PMC2765180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765180>. Published caption: "Axial CT scan (bone window) shows an expansile, osteolytic lesion (arrows), with gross expansion of both cortical plates"
+
+## rad1-2612270045296-013
+- Image rocov2-test-007636: Gism Elseed I et al. (2022), CC BY, via PubMed Central (PMC9009272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009272>. Published caption: "Neck CT: lateral sagittal view of right deep cervical lymphadenopathy."
+
+## rad1-2612270045296-020
+- Image rocov2-train-019484: Li W et al. (2015), CC BY, via PubMed Central (PMC4508811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508811>. Published caption: "Bilateral enlargement of the accessory parotid glands (short arrows) and main parotid glands (long arrows) are observed on CT film"
+
+## rad1-2612270045296-027
+- Image rocov2-train-011228: Yu R et al. (2015), CC BY, via PubMed Central (PMC4639695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4639695>. Published caption: "Axial contrast-enhanced CT image demonstrates a solid avidly enhancing nodule (white solid arrow) superficial to the masseter muscle and deep to the platysma. It is intimately associated with the parotid duct (dashed white arrow). The mass is anterior to the p"
+
+## rad1-2612270045296-063
+- Image rocov2-train-050822: Sekine M et al. (2021), CC BY, via PubMed Central (PMC7815405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815405>. Published caption: "Computed tomography scan revealed a mass lesion localized in the anterior part of the right nasal cavity (arrow)."
+
+## rad1-2612270045296-066
+- Image rocov2-train-019218: Sarna B et al. (2020), CC BY, via PubMed Central (PMC7522398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522398>. Published caption: "Coronal CT of temporal bone showing extensive air in the cochlea, superior canal, horizontal canal, and vestibule (arrows)."
+
+## rad1-2612270045296-072
+- Image rocov2-train-044018: Gupta M et al. (2018), CC BY, via PubMed Central (PMC6247719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247719>. Published caption: "Contrast-enhanced CT scan of neck showing filling defect in left internal jugular vein (asterisk)."
+
+## rad1-2612270045296-075
+- Image rocov2-train-002679: Zhang H et al. (2019), CC BY, via PubMed Central (PMC6702657) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6702657>. Published caption: "Hypoechoic nodule of right lobe of thyroid (white arrow)."
+
+## rad1-2612270045296-086
+- Image rocov2-train-018766: Abdellaoui T et al. (2020), CC BY, via PubMed Central (PMC7700045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700045>. Published caption: "B-scan ultrasonography: large choroidal dome-shaped mass, with neither acoustic hollowing nor calcification, associated with a retinal detachment (subretinal fluid around the mass, without RD extending to the periphery)."

@@ -5437,3 +5437,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049603-088
 - Image rocov2-train-039561: Navas-Blanco JR et al. (2021), CC BY, via PubMed Central (PMC7952814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952814>. Published caption: "Mid-esophageal four chamber view demonstrating a moderate to severely dilated right ventricle (RV), a posteriorly-directed jet across the tricuspid valve (yellow arrow) into the right atrium (RA), and an inter-atrial septum (green arrow) bowing towards the lef"
+
+## rad1-2612270045296-014
+- Image rocov2-train-031840: Ho YL et al. (2021), CC BY, via PubMed Central (PMC8164241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164241>. Published caption: "Echogenicity mass (arrow) in right atrium attached by a stalk to interatrial septum"
+
+## rad1-2612270045296-043
+- Image rocov2-train-058147: Chen-Milhone CS et al. (2018), CC BY, via PubMed Central (PMC5829353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5829353>. Published caption: "Transthoracic echocardiogram showing a mass involving the tricuspid valve and both the right atrium and ventricle."
+
+## rad1-2612270045296-045
+- Image rocov2-test-003893: Nemes A et al. (2022), CC BY, via PubMed Central (PMC9174541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9174541>. Published caption: "Typical two-dimensional echocardiographic apical four-chamber view demonstrating prominent trabeculations (white arrows) and intertrabecular recesses (dashed arrows) in a patient with typical features of left ventricular non-compaction. White arrows represent "
+
+## rad1-2612270045296-059
+- Image rocov2-train-058577: Hashmi AT et al. (2018), CC BY, via PubMed Central (PMC6016002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016002>. Published caption: "Transthoracic echocardiogram showing vegetations on aortic valve."
+
+## rad1-2612270045296-080
+- Image rocov2-train-023303: Gill I et al. (2013), CC BY, via PubMed Central (PMC4098608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4098608>. Published caption: "Computed tomography angiography showing the medial clavicle (C) compressing the subclavian artery (S) with significantly reduced volume (arrow)"
+
+## rad1-2612270045296-094
+- Image rocov2-valid-009211: Khalid A et al. (2022), CC BY, via PubMed Central (PMC9123940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123940>. Published caption: "Short axis view showing dilated proximal left coronary artery, measuring 5.5 mm in diameter"
+
+## rad1-2612270045296-098
+- Image rocov2-train-049058: Montcriol A et al. (2009), CC BY, via PubMed Central (PMC2737767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737767>. Published caption: "Transthoracic echocardiography showing large vegetations attached to the prosthetic mitral valve."
