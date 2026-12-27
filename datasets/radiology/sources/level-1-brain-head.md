@@ -3025,3 +3025,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-069
 - Image rocov2-train-005906: Möhn N et al. (2020), CC BY, via PubMed Central (PMC7749779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749779>. Published caption: "Brain MRI of Case 1. The red arrow displays metastasis within the right cavernous sinus."
+
+## rad1-2612270021d9c-002
+- Image rocov2-train-046403: Mohmand B et al. (2021), CC BY, via PubMed Central (PMC8388234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8388234>. Published caption: "Non-contrast axial CT image of the head demonstrating subtle foci of hypo-attenuation in the region of the anterior right thalamus (red arrows). Bilateral basal ganglia calcifications are noted (blue arrows)."
+
+## rad1-2612270021d9c-012
+- Image rocov2-train-053135: Beatty N et al. (2016), CC BY, via PubMed Central (PMC4781952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781952>. Published caption: "T1 SAG SELLA (MRI brain with and without contrast). Red arrow indicating large pituitary mass."
+
+## rad1-2612270021d9c-024
+- Image rocov2-test-003124: Nissan B et al. (2022), CC BY, via PubMed Central (PMC9424788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424788>. Published caption: "Brain MRI fluid-attenuated inversion recovery (FLAIR) scan (transverse view) showing an acute stroke within the territory of the left posterior cerebral artery (green arrow)"
+
+## rad1-2612270021d9c-051
+- Image rocov2-train-040914: Moshref R et al. (2021), CC BY, via PubMed Central (PMC8381464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381464>. Published caption: "Preoperative image - CT brain axial cut shows obstructive hydrocephalus showing posterior fossa lesion"

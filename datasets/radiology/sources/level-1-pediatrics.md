@@ -850,3 +850,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-088
 - Image rocov2-train-049234: Engelsma Y et al. (2012), CC BY, via PubMed Central (PMC3533873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3533873>. Published caption: "Patient 1. The anteroposterior X-ray after removal of the screw fixation shows progression of the slip to nearly 70 degrees."
+
+## rad1-2612270021d9c-033
+- Image rocov2-train-056515: Al Qahtani HM et al. (2016), CC BY, via PubMed Central (PMC4997085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4997085>. Published caption: "Abdominal radiograph for abdominal distention evaluation. It shows significantly dilated air and fecal filled bowel loops with fecaliths. There is a sickle-shaped sacral defect (arrow), not reported initially."
+
+## rad1-2612270021d9c-066
+- Image rocov2-train-048763: Ford J et al. (2020), CC BY, via PubMed Central (PMC7584303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584303>. Published caption: "Chest X-ray demonstrating absence of the thymic shadow (arrow)."

@@ -1243,3 +1243,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-065
 - Image rocov2-train-044732: Motah M et al. (2014), CC BY, via PubMed Central (PMC4163178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4163178>. Published caption: "Lumbar MRI showing a lowlying conus medullaris at S1and filum terminale fixed to subcutaneous"
+
+## rad1-2612270021d9c-003
+- Image rocov2-train-051603: Goldstein A et al. (2018), CC BY, via PubMed Central (PMC6188173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188173>. Published caption: "Axial MRI of lesion.T1 weighted MRI of cervical spine with axial images showing a hypointense mass in posterior elements from C2 to C4 measuring approximately 3.5 cm x 1.7 cm x 1.6 cm."
+
+## rad1-2612270021d9c-043
+- Image rocov2-train-031806: Nilegaonkar S et al. (2010), CC BY, via PubMed Central (PMC3003288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003288>. Published caption: "Sclerotic lesion in pars interarticularis of L3 vertebra"
+
+## rad1-2612270021d9c-047
+- Image rocov2-train-015219: Kobayashi T et al. (2015), CC BY, via PubMed Central (PMC4537593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4537593>. Published caption: "Computed tomography on admission. Erosive changes of the bilateral lateral masses of the atlas (open arrows) are visible"
+
+## rad1-2612270021d9c-055
+- Image rocov2-train-050009: McLaughlin AM et al. (2010), CC BY, via PubMed Central (PMC2841068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841068>. Published caption: "MRI cervical spine saggital section, with saturation band, anterior beaking of the cervical vertebrae and syrinx between C3 and C7 is noted. Arrows indicate odontoid peg and syrinx."
+
+## rad1-2612270021d9c-065
+- Image rocov2-train-059927: Eid AJ et al. (2015), CC BY, via PubMed Central (PMC4496644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4496644>. Published caption: "Sagittal T1 postcontrast fat-suppressed image of the thoracic spine: linear leptomeningeal enhancement of the thoracic spinal cord and cauda equina nerve roots."
+
+## rad1-2612270021d9c-072
+- Image rocov2-train-059688: Zahid AS et al. (2018), CC BY, via PubMed Central (PMC5984254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5984254>. Published caption: "Spinal MRI (saggital) of the dorsal column. T-2 weighted image shows hyper-intense signals between T5-L1 (arrows).MRI: Magnetic resonance imaging."
+
+## rad1-2612270021d9c-073
+- Image rocov2-train-029007: Razok A et al. (2021), CC BY, via PubMed Central (PMC8253659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253659>. Published caption: "Magnetic resonance image of the spine with intravenous gadolinium showing bilateral contrast enhancement of the nerve roots in the lumbar region and the upper part of the cauda equina (as indicated by the arrows)."

@@ -7309,3 +7309,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-090
 - Image rocov2-train-034313: Ahuja A et al. (2008), CC BY, via PubMed Central (PMC2822323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822323>. Published caption: "Computerized tomography of the thorax reveals a left sided diffuse pleural thickening and large soft tissue mass arising from thoracic and mediastinal pleura."
+
+## rad1-2612270021d9c-001
+- Image rocov2-train-034576: Schiavon LL et al. (2010), CC BY, via PubMed Central (PMC5139719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139719>. Published caption: "Thoracic computed tomography (CT) showing pneumomediastinum (white arrows) and subcutaneous emphysema (black arrows)."
+
+## rad1-2612270021d9c-005
+- Image rocov2-train-019149: Moazam S et al. (2017), CC BY, via PubMed Central (PMC5491460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491460>. Published caption: "CT thorax from December 2015 showing a spiculated elongated nodule in the right upper lobe."
+
+## rad1-2612270021d9c-006
+- Image rocov2-train-045724: Bolvardi E et al. (2014), CC BY, via PubMed Central (PMC4054972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4054972>. Published caption: "Mediastinal CT scan, axial section; free air is present around trachea and in mediastinum (arrow)."
+
+## rad1-2612270021d9c-009
+- Image rocov2-train-057513: Yıldırım F et al. (2015), CC BY, via PubMed Central (PMC4348588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4348588>. Published caption: "Chest CT showed a lesion protruding to the lumen in distal trachea at the posterior wall."
+
+## rad1-2612270021d9c-015
+- Image rocov2-valid-003308: Alsheikh SH et al. (2021), CC BY, via PubMed Central (PMC8752407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752407>. Published caption: "CTPA revealed many diffuse bilateral pulmonary nodules measuring up to 1.5 cm and an ill-defined mass with speculated margins noted in the left upper lobe (white arrow).CTPA: computed tomography pulmonary angiogram"
+
+## rad1-2612270021d9c-016
+- Image rocov2-train-036932: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7478520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478520>. Published caption: "CT scan of the chest. Axial section of CT showing severe bilateral emphysematous changes with a giant bulla involving left upper lobe, compressing left lower lobe parenchyma (arrow)."
+
+## rad1-2612270021d9c-023
+- Image rocov2-train-060092: Bhattarai B et al. (2015), CC BY, via PubMed Central (PMC4378697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4378697>. Published caption: "Chest CT scan: Rt upper lobe density."
+
+## rad1-2612270021d9c-025
+- Image rocov2-train-028343: Alabed IB (2014), CC BY, via PubMed Central (PMC4616281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616281>. Published caption: "Diffuse alveolar infiltrate with butterfly pattern."
+
+## rad1-2612270021d9c-026
+- Image rocov2-train-002428: Sattler R et al. (2020), CC BY, via PubMed Central (PMC7834551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834551>. Published caption: "Repeat chest x-ray on the second presentation to the emergency department. Repeat chest x-ray showcasing patchy airspace opacities diffusely to both lungs"
+
+## rad1-2612270021d9c-027
+- Image rocov2-train-012190: Lin K et al. (2017), CC BY, via PubMed Central (PMC5769989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5769989>. Published caption: "Computed tomography scan (chest) with contrast at T4 level showed long segment dilation of the upper and mid thoracic esophagus with intraluminal heterogeneous material with generalized circumferential thickening of the distal esophagus.T4 (4th thoracic verteb"
+
+## rad1-2612270021d9c-028
+- Image rocov2-train-032519: Higueruela-Mínguez C et al. (2020), CC BY, via PubMed Central (PMC7598214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598214>. Published caption: "Chest X-ray: bilateral hilar enlargement (arrows) and reticulonodular opacities (arrowheads)"
+
+## rad1-2612270021d9c-030
+- Image rocov2-train-040101: Tata R et al. (2021), CC BY, via PubMed Central (PMC8321423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321423>. Published caption: "Chest X-ray shows bilateral ginkgo leaf sign indicating SE (red arrows) and air in the mediastinal pleura indicating pneumomediastinum (white arrows).SE: subcutaneous emphysema"
+
+## rad1-2612270021d9c-032
+- Image rocov2-train-007542: Annadatha A et al. (2021), CC BY, via PubMed Central (PMC8489536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489536>. Published caption: "The image is showing the appearance of new infiltrates on the chest x-ray after the chest pain episode"
+
+## rad1-2612270021d9c-035
+- Image rocov2-train-057112: Feinsilber D et al. (2017), CC BY, via PubMed Central (PMC5519314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519314>. Published caption: "Computed tomography (CT) of the chest.A CT of the chest with contrast revealed a 7.69 cm x 9.25 cm anterior mediastinal mass with central calcification and extension into the anterior left chest abutting the pleura (yellow arrow)."
+
+## rad1-2612270021d9c-037
+- Image rocov2-test-009284: Hirata R et al. (2022), CC BY, via PubMed Central (PMC9307877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307877>. Published caption: "Chest radiograph obtained on admission. Infiltrative shadows (arrowheads) can be seen in the left lower lung field"
+
+## rad1-2612270021d9c-044
+- Image rocov2-train-007612: Mohan AV et al. (2009), CC BY, via PubMed Central (PMC2769415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769415>. Published caption: "Chest radiograph showing diffuse, patchy bilateral interstitial infiltrates."
+
+## rad1-2612270021d9c-048
+- Image rocov2-valid-008542: Luo M et al. (2022), CC BY, via PubMed Central (PMC9354287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9354287>. Published caption: "After the second admission, the preoperative chest radiograph showed nodular space in the right lung"
+
+## rad1-2612270021d9c-054
+- Image rocov2-train-005981: Fatima Z et al. (2018), CC BY, via PubMed Central (PMC6101466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101466>. Published caption: "Chest X-ray. Red arrow: Hilar and perihilar interstitial prominences.Yellow arrows: Bilateral nodular opacities."
+
+## rad1-2612270021d9c-059
+- Image rocov2-train-012303: Cherin P et al. (2017), CC BY, via PubMed Central (PMC5336681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5336681>. Published caption: "Lung scan showing the presence of interstitial basal lung infiltrate"
+
+## rad1-2612270021d9c-062
+- Image rocov2-train-010154: Alfraji N et al. (2020), CC BY, via PubMed Central (PMC7562839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562839>. Published caption: "Chest X‐ray revealing bilateral fullness of the pulmonary hila with patchy opacity within the right upper lobe"
+
+## rad1-2612270021d9c-063
+- Image rocov2-valid-001757: Mogami R et al. (2022), CC BY, via PubMed Central (PMC9098330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098330>. Published caption: "Chest CT in a lung window. An axial section at the level of the lower lobes. Subpleural ground-glass opacities (arrows)."
+
+## rad1-2612270021d9c-076
+- Image rocov2-train-044724: Smeets R et al. (2008), CC BY, via PubMed Central (PMC2358884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2358884>. Published caption: "Contrast enhanced CT, soft tissue window: Soft tissue metastasis at the left upper ventral throracic wall."
+
+## rad1-2612270021d9c-086
+- Image rocov2-train-048946: Guzman Rojas P et al. (2018), CC BY, via PubMed Central (PMC6029742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6029742>. Published caption: "Chest x-rays: pneumomediastinum and subcutaneous emphysema at the right base of the neck. Circle: emphysema; Arrows: pneumomediastinum."
+
+## rad1-2612270021d9c-087
+- Image rocov2-train-010275: Ilango G et al. (2009), CC BY, via PubMed Central (PMC2900108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900108>. Published caption: "CXR showing bilateral lung infiltrates"

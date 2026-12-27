@@ -7243,3 +7243,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-081
 - Image rocov2-train-045246: Hamid HKS et al. (2020), CC BY, via PubMed Central (PMC7481483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7481483>. Published caption: "Coronal enhanced CT scan exhibiting a linear metallic density in the CBD consistent with a surgical endoclip."
+
+## rad1-2612270021d9c-007
+- Image rocov2-valid-005412: Barrie J et al. (2022), CC BY, via PubMed Central (PMC9403883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403883>. Published caption: "Sagittal CT scan view of the abdomen showing a hair clip (white arrowhead) and a ballpen (white arrow) in the stomach."
+
+## rad1-2612270021d9c-008
+- Image rocov2-train-025306: Platon A et al. (2016), CC BY, via PubMed Central (PMC4712503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712503>. Published caption: "Thirty-years-old man, positive for conveying dug packets. Axial low-dose CT scan shows numerous drug containers inside the stomach (arrowheads); measurement of attenuation is performed within one drug container (arrow)"
+
+## rad1-2612270021d9c-010
+- Image rocov2-valid-002867: Liu X et al. (2022), CC BY, via PubMed Central (PMC8982790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8982790>. Published caption: "A 22-year-old male HEH patient. On portal phase image, target sign could be observed on a medium lesion (black arrow), while both small and large lesions failed to show target appearance (white arrow)"
+
+## rad1-2612270021d9c-011
+- Image rocov2-train-047888: Ologun GO et al. (2017), CC BY, via PubMed Central (PMC5757848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5757848>. Published caption: "Computed tomography (CT) scan of abdomen/pelvis, axial view showing a right colon (hepatic flexure) mass invading the second portion of the duodenum and the right kidney. Areas of interest outlined, and arrow pointing at the hepatic flexure mass."
+
+## rad1-2612270021d9c-034
+- Image rocov2-train-033563: Parlakgumus A et al. (2009), CC BY, via PubMed Central (PMC2726480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726480>. Published caption: "Axial non-enhanced CT scan showed hyperdensity due to metallic sewing needles in the jejunal lumen."
+
+## rad1-2612270021d9c-040
+- Image rocov2-test-003229: Kuka WP et al. (2022), CC BY, via PubMed Central (PMC9250675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250675>. Published caption: "MRI pelvis, sagittal T2 weighted image showing lobulated enhancing mass arising from the lower rectum close to the anal sphincter"
+
+## rad1-2612270021d9c-042
+- Image rocov2-train-000128: Amini M et al. (2018), CC BY, via PubMed Central (PMC5890377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5890377>. Published caption: "Smooth, semilunar filling defect in upper esophagus of case 1 after barium swallow which shown by arrow."
+
+## rad1-2612270021d9c-052
+- Image rocov2-train-049435: Makary MS et al. (2017), CC BY, via PubMed Central (PMC5755943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5755943>. Published caption: "Contrast-enhanced sagittal CT image demonstrates a narrow aortomesenteric angle of 9° (calipers) (normal > 22°)."
+
+## rad1-2612270021d9c-064
+- Image rocov2-valid-006297: Odeh AM et al. (2022), CC BY, via PubMed Central (PMC8958125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958125>. Published caption: "Abdomen CT scan showing spleen enlargement and a large subcapsular fluid collection."
+
+## rad1-2612270021d9c-068
+- Image rocov2-train-058011: Sun GR et al. (2015), CC BY, via PubMed Central (PMC4468343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4468343>. Published caption: "Axial view of abdomen showing ascites."
+
+## rad1-2612270021d9c-069
+- Image rocov2-train-051851: Kamiya M et al. (2020), CC BY, via PubMed Central (PMC7399003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399003>. Published caption: "Endoscopic retrograde cholangiopancreatography revealed mild dilatation of the intra- and extrahepatic bile duct and an irregular filling defect in the middle portion of the common bile duct (arrow)"
+
+## rad1-2612270021d9c-070
+- Image rocov2-valid-007706: Li CQ et al. (2022), CC BY, via PubMed Central (PMC9010653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010653>. Published caption: "CT showed that the ileocecal intestinal wall was thickened."
+
+## rad1-2612270021d9c-071
+- Image rocov2-train-049570: Pandit N et al. (2020), CC BY, via PubMed Central (PMC7562831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562831>. Published caption: "Contrast‐enhanced CT abdomen showing cavernomatous transformation (arrow) of main portal vein with intrahepatic bile duct dilatation and absence of spleen on the left side"
+
+## rad1-2612270021d9c-077
+- Image rocov2-train-038838: Allaparthi SB et al. (2013), CC BY, via PubMed Central (PMC3683454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3683454>. Published caption: "Portal venous gas on CT scan, coronal reformat (arrows)."
+
+## rad1-2612270021d9c-078
+- Image rocov2-train-009066: Jung CY et al. (2020), CC BY, via PubMed Central (PMC7487647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7487647>. Published caption: "Abdominal computed tomographic findings. Free air in liver surface (white arrow) were observed"

@@ -3436,3 +3436,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-082
 - Image rocov2-train-043485: Jacob M et al. (2018), CC BY, via PubMed Central (PMC6304185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304185>. Published caption: "Shortened metacarpals (except the 2nd) of the left hand."
+
+## rad1-2612270021d9c-004
+- Image rocov2-train-034811: Khan YA et al. (2013), CC BY, via PubMed Central (PMC3754400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754400>. Published caption: "Figure 3: Plain radiograph - right hand: showing soft tissue density swelling with multiple phleboliths."
+
+## rad1-2612270021d9c-013
+- Image rocov2-train-023821: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4969150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969150>. Published caption: "Plain radiograph anteroposterior view showing large expansile lytic lesion involving the distal end of fibula"
+
+## rad1-2612270021d9c-079
+- Image rocov2-train-020273: Koplay M et al. (2009), CC BY, via PubMed Central (PMC2740046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740046>. Published caption: "A preoperative radiograph of the foot shows a bony prominence (arrows) raising from posteromedial of the calcaneus."
+
+## rad1-2612270021d9c-083
+- Image rocov2-test-005035: Bashir A et al. (2022), CC BY, via PubMed Central (PMC8934519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934519>. Published caption: "As described in the anthropology literature, the coalition appears to be more complete along the plantar aspect of the joints involved, with opposing bone surfaces curving toward each other (seen here: fifth metatarsal-cuboid coalition)."
+
+## rad1-2612270021d9c-085
+- Image rocov2-train-010832: La Torre F et al. (2014), CC BY, via PubMed Central (PMC4045933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045933>. Published caption: "Case 1 left knee ultrasound. Transverse gray-scale and color Doppler 12–5 MHz ultrasound image obtained over the medial aspect of the knee showing abundant synovial pannus filling the subquadriceps recess as a band of hypoechoic tissue intermingled with fluid."

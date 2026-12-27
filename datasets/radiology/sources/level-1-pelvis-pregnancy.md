@@ -913,3 +913,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-091
 - Image rocov2-train-022932: Moawad GN et al. (2016), CC BY, via PubMed Central (PMC4761390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4761390>. Published caption: "Hysterosalpingogram with unicornuate uterus pushed to the left."
+
+## rad1-2612270021d9c-019
+- Image rocov2-train-015568: Yu H et al. (2016), CC BY, via PubMed Central (PMC5126867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126867>. Published caption: "Heterotopic complete placenta previa and placenta accreta at ultrasonography at 16+3 weeks’ gestation"
+
+## rad1-2612270021d9c-036
+- Image rocov2-valid-000025: Choy J et al. (2022), CC BY, via PubMed Central (PMC9576432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576432>. Published caption: "Transverse view of the lesion within the left adnexa, which contains a thin septation measuring 4.3 cm and adjacent free fluid extending to the posterior cul-de-sac."
+
+## rad1-2612270021d9c-080
+- Image rocov2-train-053242: Saito S et al. (2021), CC BY, via PubMed Central (PMC8113723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8113723>. Published caption: "Transabdominal ultrasonography revealed a non-homogeneous low-echoic mass in the right adnexal region."
+
+## rad1-2612270021d9c-084
+- Image rocov2-train-004116: Damer SA (2017), CC BY, via PubMed Central (PMC7746027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746027>. Published caption: "Image 2: Fluid Collection - 4.9 x 3.8 cm."

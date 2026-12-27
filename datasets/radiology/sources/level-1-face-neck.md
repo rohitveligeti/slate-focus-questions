@@ -2683,3 +2683,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-085
 - Image rocov2-train-007873: Loudin M et al. (2016), CC BY, via PubMed Central (PMC4893591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893591>. Published caption: "Coronal CT demonstrating a rim-enhancing fluid collection in the right neck (arrow) and inflammatory changes tracking into the mediastinum (chevrons)."
+
+## rad1-2612270021d9c-018
+- Image rocov2-train-019557: Gosau M et al. (2008), CC BY, via PubMed Central (PMC2644679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644679>. Published caption: "Axial MRI scan revealing a bone destroying mass of approximately 7 × 8 × 6 cm3 surrounding the mandible and massively infiltrating the soft tissue of the floor of the mouth and the tongue."
+
+## rad1-2612270021d9c-020
+- Image rocov2-train-028380: Kunieda K et al. (2021), CC BY, via PubMed Central (PMC7981674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981674>. Published caption: "Videofluoroscopic examination of swallowing 14 mo after onset. Presence of a severe bolus residue in the pyriform sinus owing to weak pharyngeal contraction and an impaired UES relaxation (arrowhead)"
+
+## rad1-2612270021d9c-039
+- Image rocov2-train-059726: Kerdoud O et al. (2021), CC BY, via PubMed Central (PMC7806938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7806938>. Published caption: "The panoramic dental x-rays showing central opacity with tooth displacement."
+
+## rad1-2612270021d9c-041
+- Image rocov2-valid-005593: Shah K et al. (2022), CC BY, via PubMed Central (PMC9512255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9512255>. Published caption: "Showing Radiopaque Foreign Material in Right Periorbital Soft Tissue."
+
+## rad1-2612270021d9c-050
+- Image rocov2-train-025925: Chew C et al. (2021), CC BY, via PubMed Central (PMC8085716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085716>. Published caption: "T1-weighted MRI orbit post-gadolinium showing generalised bilateral optic nerve thickening and enhancement (white arrows)."
+
+## rad1-2612270021d9c-057
+- Image rocov2-test-002311: Silver E et al. (2022), CC BY, via PubMed Central (PMC9162483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162483>. Published caption: "Coronal view of the CT scan on hospital day 5White arrows represent fluid collection from descending infection."
+
+## rad1-2612270021d9c-058
+- Image rocov2-train-037344: Palikaraki G et al. (2019), CC BY, via PubMed Central (PMC6630765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630765>. Published caption: "The four impacted third molars and the impacted paramolar are seen in the panoramic radiograph. The root of the paramolar seems to be close to the sinus maxillary wall."
+
+## rad1-2612270021d9c-074
+- Image rocov2-train-057560: da Silva NG et al. (2012), CC BY, via PubMed Central (PMC3489779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3489779>. Published caption: "A Panoramic radiography. A multilocular radiolucent area crossing the midline and causing resorption in certain teeth."
+
+## rad1-2612270021d9c-075
+- Image rocov2-train-033573: Bamgbose BO et al. (2014), CC BY, via PubMed Central (PMC3920671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3920671>. Published caption: "Multiple, well-defined calcifications in the right tonsil (circle) in a 79-year-old male."
+
+## rad1-2612270021d9c-082
+- Image rocov2-train-036026: Chandra J et al. (2021), CC BY, via PubMed Central (PMC8016570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8016570>. Published caption: "Axial view of CBCT scan revealing moth-eaten appearance of maxilla involving the hard palate and maxillary bone."

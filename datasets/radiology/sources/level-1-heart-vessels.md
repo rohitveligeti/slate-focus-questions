@@ -4537,3 +4537,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-086
 - Image rocov2-valid-002757: Mittal N et al. (2022), CC BY, via PubMed Central (PMC8933142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933142>. Published caption: "TEE indicates 2.7 × 1.0 cm vegetation in the superior vena cava. TEE: transesophageal echocardiography"
+
+## rad1-2612270021d9c-014
+- Image rocov2-valid-007523: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9213089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9213089>. Published caption: "Aortic root dilation. bSSFP cine image in a vertical long-axis view through the inlet and outlet of the LV demonstrates a significant dilation of the aortic root. Ao indicates aorta; LA, left atrium; and LV, left ventricle."
+
+## rad1-2612270021d9c-021
+- Image rocov2-train-003210: Kumar M et al. (2019), CC BY, via PubMed Central (PMC6623990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6623990>. Published caption: "Atrial septal defect."
+
+## rad1-2612270021d9c-029
+- Image rocov2-train-009288: Matteo J et al. (2018), CC BY, via PubMed Central (PMC6318114) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318114>. Published caption: "Preparation for stent and IVC placement. Bilateral iliac vein sheaths with wires were placed in the preparation for stent placement. A transjugular venous catheter was placed in the left renal vein as a reference for stent and filter placement. The venogram de"
+
+## rad1-2612270021d9c-031
+- Image rocov2-valid-005211: Dissaux B et al. (2022), CC BY, via PubMed Central (PMC8788444) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788444>. Published caption: "Maximum intensity projection reformat of CTPA showing a segmental filling defect in a segmental artery of the right lower lobe."
+
+## rad1-2612270021d9c-038
+- Image rocov2-train-056302: Luk TL (2009), CC BY, via PubMed Central (PMC2827051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827051>. Published caption: "CT showing AAA."
+
+## rad1-2612270021d9c-046
+- Image rocov2-test-007101: Ghosh R et al. (2020), CC BY, via PubMed Central (PMC9297338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297338>. Published caption: "Parasternal long axis view using color Doppler flow imaging of aortic valve showing severe aortic regurgitation with vena contract width of 7 mm"
+
+## rad1-2612270021d9c-060
+- Image rocov2-train-037888: Bibi M et al. (2021), CC BY, via PubMed Central (PMC8330387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330387>. Published caption: "Plain radiography. Globular enlargement of the cardiac shadow giving a water bottle configuration."
+
+## rad1-2612270021d9c-061
+- Image rocov2-train-041654: Gale M et al. (2015), CC BY, via PubMed Central (PMC4561098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561098>. Published caption: "Echocardiogram with severely decreased EF of 13% and possible stress cardiomyopathy. PAP systolic 40 mmHg. Apical ballooning involving all left ventricular (LV) wall."
+
+## rad1-2612270021d9c-067
+- Image rocov2-train-021444: Nd Perera G et al. (2012), CC BY, via PubMed Central (PMC3506433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506433>. Published caption: "Aortic angiogram demonstrating absent flow in the left subclavian artery withnarrowing of the left common carotid artery."
+
+## rad1-2612270021d9c-081
+- Image rocov2-train-008838: Huang XJ et al. (2015), CC BY, via PubMed Central (PMC4575988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4575988>. Published caption: "Echocardiography of the patient's showed vegetation on the mitral valve leaflet (7.67 mm∗6.14 mm), mitral valve prolapse and moderate regurgitation, mild degree backstreaming of tricuspid valve, and left ventricular enlargement."

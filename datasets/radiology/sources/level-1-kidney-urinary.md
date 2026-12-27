@@ -2365,3 +2365,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700216cd-083
 - Image rocov2-valid-009629: Dai C et al. (2022), CC BY, via PubMed Central (PMC9465864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465864>. Published caption: "Abdominal ultrasound showed a huge mass in the right adrenal gland"
+
+## rad1-2612270021d9c-017
+- Image rocov2-test-003452: Klaib M et al. (2021), CC BY, via PubMed Central (PMC8772620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8772620>. Published caption: "CT scan (coronal view) showing atrophied non-scarred right kidney, suggestive of hypoplasia (blue arrow), and hypertrophied left kidney with moderate hydronephrotic changes (red arrow).CT: computed tomography"
+
+## rad1-2612270021d9c-022
+- Image rocov2-train-023772: Naranji I et al. (2012), CC BY, via PubMed Central (PMC3443651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443651>. Published caption: "Left nephrostogram demonstrating resolution of clots and a dilated tortuous ureter."
+
+## rad1-2612270021d9c-045
+- Image rocov2-train-034418: Noyes JD et al. (2021), CC BY, via PubMed Central (PMC7981709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981709>. Published caption: "Barium enema highlighting the fistula between the rectum and bladder"
+
+## rad1-2612270021d9c-049
+- Image rocov2-train-001518: Goel A et al. (2008), CC BY, via PubMed Central (PMC2684368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684368>. Published caption: "Intravenous urogram showing a ‘thimble’ bladder"
+
+## rad1-2612270021d9c-053
+- Image rocov2-valid-004713: Singh A et al. (2021), CC BY, via PubMed Central (PMC8589336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589336>. Published caption: "Computed tomography demonstrating the large heterogeneous solid renal mass on the left measuring 9.7 x 7.8 x 8.6 cm with extension through Gerota’s fascia and metastases to regional lymph nodes with no renal vein involvement (arrow) or distant metastatic foci "
+
+## rad1-2612270021d9c-056
+- Image rocov2-train-015958: Hernando Arteche A et al. (2013), CC BY, via PubMed Central (PMC3819793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819793>. Published caption: "Uro-NMR: retrovesical 12 × 14 cm mass cranial to the prostate and seminal vesicles and without communication with the bladder."
