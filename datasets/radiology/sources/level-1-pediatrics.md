@@ -739,3 +739,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-021
 - Image rocov2-train-005548: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Proximal focal femoral deficiency: Frontal radiograph of the pelvis and both hips shows that the proximal femur is absent and the acetabulum is malformed on the left side. Only a hypoplastic portion of the distal left femur is apparent"
+
+## rad1-2612270002330-006
+- Image rocov2-test-004537: Poudel I (2021), CC BY, via PubMed Central (PMC8747478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747478>. Published caption: "Transabdominal ultrasound demonstrating pyloric wall thickening of 3 mm and elongation of the pylorus 15 mm as represented by dotted yellow lines."
+
+## rad1-2612270002330-027
+- Image rocov2-train-004778: Tarocco A et al. (2015), CC BY, via PubMed Central (PMC4426665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4426665>. Published caption: "Chest radiograph (20 days of life) showing bilateral diffuse alveolar opacities."
+
+## rad1-2612270002330-041
+- Image rocov2-train-019051: Robbins CA (2021), CC BY, via PubMed Central (PMC8303124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8303124>. Published caption: "Standing X-ray of the 20-month-old child in Figure 1 with bilateral ITV; MDA right 22°, MDA left 16°."

@@ -721,3 +721,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-062
 - Image rocov2-train-036506: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Sagittal computed tomography scan image demonstrating uterine fundus mass which has poor demarcation with the uterus inferiorly (arrow)"
+
+## rad1-2612270002330-017
+- Image rocov2-train-046972: Gomez-Ramirez J et al. (2012), CC BY, via PubMed Central (PMC3443986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443986>. Published caption: "Pelvic magnetic resonance imaging: coronal T2-weighted imaging shows a well-capsulated, hyperintense, solid mass (black arrow), next to the iliac vessels (white arrow)."
+
+## rad1-2612270002330-043
+- Image rocov2-train-031864: Kamanda MI (2016), CC BY, via PubMed Central (PMC6180886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180886>. Published caption: "Pre-intravenous contrast CT scan (sagittal reformat) showing the vaginal tampon in situ within the vagina for case 1."
+
+## rad1-2612270002330-057
+- Image rocov2-valid-005596: Menon BE et al. (2021), CC BY, via PubMed Central (PMC8669075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669075>. Published caption: "Grey scale sonographic image showing many of the features of PAS, including loss of the retroplacental hypoechoic zone, retroplacental myometrial thickness < 1 mm, and a lower uterine segment echogenic “bulge” (arrows)"

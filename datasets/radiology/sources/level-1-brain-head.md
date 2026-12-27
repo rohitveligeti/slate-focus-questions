@@ -2611,3 +2611,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-069
 - Image rocov2-train-028379: Kunieda K et al. (2021), CC BY, via PubMed Central (PMC7981674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981674>. Published caption: "Magnetic resonance imaging 14 mo after onset. T2‐weighted image showing high intensity and confined to a small region of the left dorsolateral medulla (yellow arrow)"
+
+## rad1-2612270002330-001
+- Image rocov2-train-043587: Scumpia AJ et al. (2017), CC BY, via PubMed Central (PMC5965235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965235>. Published caption: "Computed tomography (axial view) of the brain demonstrating extensive, right greater than left, frontal pneumocephalus (solid white arrow), subarachnoid (yellow dotted arrow) and bilateral frontal ventricular horn gas (white dotted arrow) without midline shift"
+
+## rad1-2612270002330-005
+- Image rocov2-train-048472: Helsen G et al. (2011), CC BY, via PubMed Central (PMC3099216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099216>. Published caption: "Axial T2-weighted brain MRI shows a large left-sided hyperintense occipital lesion."
+
+## rad1-2612270002330-009
+- Image rocov2-train-033058: Bertot B et al. (2017), CC BY, via PubMed Central (PMC5790211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5790211>. Published caption: "Axial fast imaging employing steady-state acquisition (FIESTA) sequence magnetic resonance imaging (MRI)Image demonstrates a 17-mm hyperintense mass in the left cerebellopontine angle (CPA) with moderate mass effect on brainstem and surrounding structures. Arr"
+
+## rad1-2612270002330-037
+- Image rocov2-train-038175: Siddiqui AA et al. (2012), CC BY, via PubMed Central (PMC3284869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3284869>. Published caption: "Selective injection in the right common carotid artery on digital subtraction angiography showing exclusive termination of the right internal carotid artery into the ophthalmic artery with no contribution to cerebral circulation. The external carotid artery is"
+
+## rad1-2612270002330-038
+- Image rocov2-train-036468: Al-Tabbaa MM et al. (2018), CC BY, via PubMed Central (PMC6192138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6192138>. Published caption: "Post-cyclophosphamide MRI showed progressive periventricular, mid, and also a component of superficial/juxtacortical white matter T2/FLAIR hyperintensity, the latter of which is more apparent within the frontal lobes. There has been further progression of hydr"
+
+## rad1-2612270002330-042
+- Image rocov2-train-036587: Anisau A et al. (2019), CC BY, via PubMed Central (PMC6509955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6509955>. Published caption: "CT of the skull, bone window, axial reformatted image. Air bubbles at sinus cavernosus (white arrow) and sinus intercavernosus (white arrowhead)."
+
+## rad1-2612270002330-044
+- Image rocov2-test-003751: Costa A et al. (2022), CC BY, via PubMed Central (PMC8860676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860676>. Published caption: "Admission brain-CT showing multiple and bilateral cerebellar ischemic lesions (arrows).CT, computed tomography."
+
+## rad1-2612270002330-056
+- Image rocov2-test-000614: Yossef K et al. (2022), CC BY, via PubMed Central (PMC9119666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9119666>. Published caption: "MRI of the brain with contrast T1 weighted coronal cross section highlighting abnormal enhancement and thickening demonstrating inflammation of the pituitary gland and stalk"
+
+## rad1-2612270002330-064
+- Image rocov2-train-049728: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Maximum intensity projection susceptibility weighted image sequence (mIP SWI) MRI demonstrating haemosiderin deposition in the cerebral sulci."

@@ -1066,3 +1066,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-058
 - Image rocov2-train-028437: Srivastava S et al. (2008), CC BY, via PubMed Central (PMC2533017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533017>. Published caption: "Lateral radiograph of the cervical spine showing anterior osteophyte formation most marked at the C3/C4 vertebrae and calcification of the anterior longitudinal ligaments."
+
+## rad1-2612270002330-014
+- Image rocov2-train-009173: Bordon G et al. (2014), CC BY, via PubMed Central (PMC4065683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065683>. Published caption: "Axial CT scan demonstrates the intracanal position of the bullet and no damage to the posterior arc of S1-S2 level."

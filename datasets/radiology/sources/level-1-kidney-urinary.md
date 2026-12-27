@@ -2044,3 +2044,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-079
 - Image rocov2-train-056856: He L et al. (2013), CC BY, via PubMed Central (PMC3789079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789079>. Published caption: "Doppler sonography image of the right testicular region demonstrating a large mass with mixed echogenicity and blood flow signal."
+
+## rad1-2612270002330-003
+- Image rocov2-valid-007747: Eslahi A et al. (2022), CC BY, via PubMed Central (PMC9463070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9463070>. Published caption: "Abdominal computed tomography image showing the bilateral adrenal masses (arrows)."
+
+## rad1-2612270002330-011
+- Image rocov2-train-035512: Reid SL et al. (2014), CC BY, via PubMed Central (PMC4102019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102019>. Published caption: "Axial portal venous phase CT scan at initial presentation demonstrating a 56 mm mass of the interpolar left kidney. Normal left renal vein."
+
+## rad1-2612270002330-012
+- Image rocov2-train-025689: Armah HB et al. (2009), CC BY, via PubMed Central (PMC2704177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2704177>. Published caption: "Anterior-posterior view of lumbar X-ray showing a large calcification (arrow) overlying the lower pole of the right kidney. R indicates right side."
+
+## rad1-2612270002330-020
+- Image rocov2-test-004074: Sibira RM et al. (2021), CC BY, via PubMed Central (PMC8609184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8609184>. Published caption: "Abdominopelvic CT scan showed extravasation of contrast from the bladder to the pelvis through left lateral bladder wall defect"
+
+## rad1-2612270002330-062
+- Image rocov2-train-034471: Chand R et al. (2020), CC BY, via PubMed Central (PMC7478770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478770>. Published caption: "CT scan of the abdomen and pelvis without contrast showing a low-attenuation mass in the left adrenal gland measuring 15.8 mm. An atrophic kidney is seen on the right side."

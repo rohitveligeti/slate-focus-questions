@@ -2047,3 +2047,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-084
 - Image rocov2-train-010093: Haefliger S et al. (2021), CC BY, via PubMed Central (PMC8134641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8134641>. Published caption: "Initial axial CT scan of the jaw. Axial section of a CT scan of the mandible showing bilateral, slightly expansile and mineralized lesions without signs of aggressive behaviour"
+
+## rad1-2612270002330-022
+- Image rocov2-train-031152: Sanwal C et al. (2019), CC BY, via PubMed Central (PMC6485520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485520>. Published caption: "Coronal contrast-enhanced computed tomography (CT) image of the neck. Green arrow labels the right enlarged cervical lymph node. Yellow arrow indicates the primary hypopharyngeal mass."
+
+## rad1-2612270002330-025
+- Image rocov2-train-031053: Ao R et al. (2014), CC BY, via PubMed Central (PMC3997691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997691>. Published caption: "18F-FDG uptake in the lesions detected by positron emission tomography/computed tomography. The (A) left nasal alar lesion, (B) nasopharyngeal neoplasm and (C) parapharyngeal lymph nodes demonstrate 18F-FDG uptake. 18F-FDG, 8-fluorine-2-fluoro-2-deoxy-d-glucos"
+
+## rad1-2612270002330-030
+- Image rocov2-train-006804: Hegde N et al. (2013), CC BY, via PubMed Central (PMC4034642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034642>. Published caption: "Maxillary right incisor of a 15-year-old male showing an infection induced communicating internal-external inflammatory root resorption and a related periapical inflammatory lesion in 11"
+
+## rad1-2612270002330-032
+- Image rocov2-train-008146: Salvatori P et al. (2017), CC BY, via PubMed Central (PMC5443715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5443715>. Published caption: "Pt no. 2. Transverse plane of the preoperative CT scan showing a radiopaque mass of the left maxilla"
+
+## rad1-2612270002330-033
+- Image rocov2-train-005475: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "Towne radiograph shows bilateral elongated styloid processes (right: 44 mm, left: 44 mm)."
+
+## rad1-2612270002330-035
+- Image rocov2-train-014382: Gupta V et al. (2012), CC BY, via PubMed Central (PMC3423666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423666>. Published caption: "The left parotid. A large well-defined hypoechoic lesion (arrowhead) within the left parotid."
+
+## rad1-2612270002330-036
+- Image rocov2-train-013418: Chintamani et al. (2007), CC BY, via PubMed Central (PMC1847680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1847680>. Published caption: "Case 1: Computed tomography showing the growth with pressure on the trachea."
+
+## rad1-2612270002330-049
+- Image rocov2-valid-006025: Faria C et al. (2021), CC BY, via PubMed Central (PMC8668199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668199>. Published caption: "Computed tomography showing multiple cervical lymphadenopathies. Orange arrow showing lymphadenopathies"
+
+## rad1-2612270002330-053
+- Image rocov2-train-006062: Mullins BT et al. (2014), CC BY, via PubMed Central (PMC4273476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273476>. Published caption: "T1-weighted axial MRI demonstrating the mass in the right nasal cavity."
+
+## rad1-2612270002330-060
+- Image rocov2-train-021203: Saluja K et al. (2017), CC BY, via PubMed Central (PMC5506459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5506459>. Published caption: "USG B-scan showing choroidal detachment with moderate intensity echoes in suprachoroidal space."
+
+## rad1-2612270002330-066
+- Image rocov2-train-046635: Chen D et al. (2013), CC BY, via PubMed Central (PMC3813809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3813809>. Published caption: "CT plain scan showing an oval, heterogeneous, well-defined mass in the left parotid gland."

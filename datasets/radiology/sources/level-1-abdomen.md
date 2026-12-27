@@ -6103,3 +6103,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-087
 - Image rocov2-train-005123: Kazimi M et al. (2009), CC BY, via PubMed Central (PMC2654482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2654482>. Published caption: "Oral and intravenous contrast enhanced computed tomography scan showing the mesenteric mass of the ileal small bowel segment (arrow)."
+
+## rad1-2612270002330-008
+- Image rocov2-train-059212: Saberi H et al. (2009), CC BY, via PubMed Central (PMC2642783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2642783>. Published caption: "Barium enema depicting dolichoectatic colon and effacement of normal haustrations."
+
+## rad1-2612270002330-015
+- Image rocov2-train-012753: Sage MJ et al. (2012), CC BY, via PubMed Central (PMC3423063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423063>. Published caption: "Radiograph of the chest showing gross dilatation of the right side of the colon with Chilaiditi’s sign."
+
+## rad1-2612270002330-023
+- Image rocov2-train-018940: Harris C et al. (2017), CC BY, via PubMed Central (PMC5574267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574267>. Published caption: "Cigarette lighter on abdominal X-ray."
+
+## rad1-2612270002330-029
+- Image rocov2-train-057195: Capilli F et al. (2017), CC BY, via PubMed Central (PMC5266821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5266821>. Published caption: "Nonenhanced CT scan of the abdomen shows blood in the peritoneal space (white arrows)."
+
+## rad1-2612270002330-031
+- Image rocov2-train-017928: Puri T et al. (2006), CC BY, via PubMed Central (PMC1654154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1654154>. Published caption: "Contrast enhanced CT (CECT) scan of the abdomen done in November 2004 after 6 cycles of ifosfamide and epirubicin combination chemotherapy showing a 10 × 8 cm sized heterogeneously enhancing mesenteric mass."
+
+## rad1-2612270002330-034
+- Image rocov2-train-036755: Takemura M et al. (2012), CC BY, via PubMed Central (PMC3292804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292804>. Published caption: "Abdominal computed tomography three months after surgery showed multiple metastatic lesions in the liver and ascites."
+
+## rad1-2612270002330-045
+- Image rocov2-valid-001630: Hauge T et al. (2022), CC BY, via PubMed Central (PMC8885573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885573>. Published caption: "CT-image showing the splenic metastasis to be removed (white arrow)."
+
+## rad1-2612270002330-058
+- Image rocov2-valid-008640: Naragund AV et al. (2022), CC BY, via PubMed Central (PMC9395760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395760>. Published caption: "CT image showing pancreatic injury"
+
+## rad1-2612270002330-059
+- Image rocov2-train-022481: Fernando AR et al. (2017), CC BY, via PubMed Central (PMC5667479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5667479>. Published caption: "Axial section of NCCT abdomen showing dilated bowel loops with the mango seed (arrow)"
+
+## rad1-2612270002330-061
+- Image rocov2-train-006428: Katsourakis A et al. (2012), CC BY, via PubMed Central (PMC3389723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3389723>. Published caption: "CT examination of the abdomen revealed a mass at the pancreatic head (arrow)."
+
+## rad1-2612270002330-063
+- Image rocov2-train-012665: Bhandarwar AH et al. (2012), CC BY, via PubMed Central (PMC3506902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506902>. Published caption: "CT scan showing mass lesion in segment 4 abutting the left branch of portal vein."

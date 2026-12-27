@@ -3016,3 +3016,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-082
 - Image rocov2-train-017275: Miller J et al. (2014), CC BY, via PubMed Central (PMC4005421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005421>. Published caption: "Magnetic resonance imaging axial image of the Morel-Lavallée lesion over the left trochanteric region with extension to the back."
+
+## rad1-2612270002330-007
+- Image rocov2-train-038419: Storz MA et al. (2017), CC BY, via PubMed Central (PMC5368373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5368373>. Published caption: "X-ray of the right humeral shaft, indicating emphysema."
+
+## rad1-2612270002330-018
+- Image rocov2-valid-008838: Toliopoulos A (2022), CC BY, via PubMed Central (PMC9080343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9080343>. Published caption: "MRI STIR Sequence Axial ViewAxial view of the right hip at the level of the greater trochanter.  High signal (Grade II muscle strain) in the obturator internus muscle belly at the intrapelvic route. No other pathology was revealed. The red arrow shows the obtu"
+
+## rad1-2612270002330-021
+- Image rocov2-train-036746: Starčević N et al. (2021), CC BY, via PubMed Central (PMC8464431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8464431>. Published caption: "The nonunion is widened, with the plate providing stability in AP view."
+
+## rad1-2612270002330-039
+- Image rocov2-train-017103: Lawande M et al. (2008), CC BY, via PubMed Central (PMC2768633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768633>. Published caption: "Coronal high-resolution T1W image confirms the relationship of the meniscal ossicle (arrow) to the posterior horn of the medial meniscus"
+
+## rad1-2612270002330-051
+- Image rocov2-train-031215: Suntrup-Krueger S et al. (2015), CC BY, via PubMed Central (PMC4636768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4636768>. Published caption: "Axial T2-weighted MRI of the pelvis. It shows bilateral enlarged sciatic nerves (arrows) with increased signal intensity. Note that single fascicles are separated from each other but the fascicular structure of the nerve is preserved"

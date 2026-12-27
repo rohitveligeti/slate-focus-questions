@@ -6157,3 +6157,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-065
 - Image rocov2-train-036669: Aslam HM et al. (2019), CC BY, via PubMed Central (PMC6559437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559437>. Published caption: "Peribronchovascular and interlobular septal thickening Irregular, nodular or smooth, peribronchovascular fissure and interlobular septal thickening. Thickening of fissure as a result of the involvement of the lymphatics concentrated in the subpleural interstit"
+
+## rad1-2612270002330-002
+- Image rocov2-train-016580: Patti L et al. (2017), CC BY, via PubMed Central (PMC5660768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660768>. Published caption: "Massive subcutaneous free air, pneumoperitoneum, and pneumomediastinum."
+
+## rad1-2612270002330-004
+- Image rocov2-train-002627: Matsumoto RAEK et al. (2018), CC BY, via PubMed Central (PMC6290740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290740>. Published caption: "Mammogram of a 46-year-old woman with a palpable, high-density, oval, circumscribed, noncalcified mass in the lower inner quadrant of the right breast."
+
+## rad1-2612270002330-013
+- Image rocov2-train-004935: Alemu BN (2020), CC BY, via PubMed Central (PMC8054460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054460>. Published caption: "Figure 2: Left upper lobe intra-cavitary mass, with an air crescent sign"
+
+## rad1-2612270002330-016
+- Image rocov2-train-058546: Deana C et al. (2021), CC BY, via PubMed Central (PMC7826035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826035>. Published caption: "CT scan of the thorax at hospital admission (day 0) demonstrates diffuse subpleural ground-glass opacity."
+
+## rad1-2612270002330-019
+- Image rocov2-train-009510: Sivasubramanian G (2021), CC BY, via PubMed Central (PMC8111254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111254>. Published caption: "CT chest showing air in the soft tissues right side of neck and chest wall."
+
+## rad1-2612270002330-026
+- Image rocov2-train-013367: Aljehani Y et al. (2018), CC BY, via PubMed Central (PMC6230628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230628>. Published caption: "Chest x‐ray showing right hemi‐thorax opacification"
+
+## rad1-2612270002330-028
+- Image rocov2-train-042958: Gil H et al. (2020), CC BY, via PubMed Central (PMC7434236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434236>. Published caption: "Computed tomography of the chest with contrast that demonstrates peripheral, ground-glass opacities (GGO) (arrowheads) in the periphery and a large area of GGO (star)."
+
+## rad1-2612270002330-048
+- Image rocov2-valid-008396: Rahman A et al. (2022), CC BY, via PubMed Central (PMC9107317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107317>. Published caption: "CXR demonstrates diffuse bilateral airspace opacities, new when compared to prior from approximately five months ago."
+
+## rad1-2612270002330-050
+- Image rocov2-valid-005151: AlTarawneh S et al. (2022), CC BY, via PubMed Central (PMC8920806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920806>. Published caption: "Axial computed tomography image demonstrating the broncho-parenchymal-esophageal fistula (arrow)"
+
+## rad1-2612270002330-052
+- Image rocov2-train-044758: Zammit A et al. (2013), CC BY, via PubMed Central (PMC3671511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671511>. Published caption: "Axial CT scan with contrast at T4, showing retrosternal extension of the left thyroid lobe, with maximal diameter of 78 mm."
+
+## rad1-2612270002330-054
+- Image rocov2-train-017897: Kesieme EB et al. (2012), CC BY, via PubMed Central (PMC3466021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3466021>. Published caption: "Repeat chest radiographs revealed 2 huge pneumatoceles and several smaller ones on the left lung zone."
+
+## rad1-2612270002330-055
+- Image rocov2-train-002411: Wong JF et al. (2012), CC BY, via PubMed Central (PMC3464696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3464696>. Published caption: "Pulmonary LELC with local recurrence in right lung (pre-resection)."
+
+## rad1-2612270002330-065
+- Image rocov2-train-053054: Bulut N et al. (2017), CC BY, via PubMed Central (PMC5642873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642873>. Published caption: "Pneumonic infiltration on chest X-ray."

@@ -4009,3 +4009,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270013fb3-076
 - Image rocov2-train-034761: Ananthakrishna R et al. (2012), CC BY, via PubMed Central (PMC3540705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3540705>. Published caption: "Two-dimensional transthoracic echocardiography in parasternal long axis view illustrating the vegetation (arrow head). In addition, significant submitral pathology can be appreciated. (LA: left atrium, MV: mitral valve, LV: left ventricle)."
+
+## rad1-2612270002330-010
+- Image rocov2-train-038963: Maloy J et al. (2018), CC BY, via PubMed Central (PMC6075502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075502>. Published caption: "Transthoracic echocardiogram apical view demonstrating severe right ventricular (RV, walls outlined) and right atrial (RA) dilation consistent with right heart strain.LV, left ventricle; LA, left atrium."
+
+## rad1-2612270002330-024
+- Image rocov2-train-058284: Chapra A et al. (2021), CC BY, via PubMed Central (PMC8345015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345015>. Published caption: "Computed tomography angiography (CTA) of the abdomen of the patient, parasagittal reconstruction showing a narrowed celiac artery with hook‐like configuration (white arrow) due to indentation of median arcuate ligament in the superior aspect of the celiac arte"
+
+## rad1-2612270002330-040
+- Image rocov2-train-022509: John T et al. (2005), CC BY, via PubMed Central (PMC1156959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1156959>. Published caption: "Trans oesophageal echo demonstrating right ventricular mass (arrows) RA: right atrium, LA: left atrium, LV: left ventricle."
+
+## rad1-2612270002330-046
+- Image rocov2-train-028534: Alvarez C et al. (2018), CC BY, via PubMed Central (PMC5902081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902081>. Published caption: "Magnified short-axis aortic view of 12 mm aortic arch plaque."
+
+## rad1-2612270002330-047
+- Image rocov2-train-028681: Nina VJ et al. (2012), CC BY, via PubMed Central (PMC3277469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3277469>. Published caption: "An image of a chest computed tomography scan with intravenous contrast shows an enlarged cardiac silhouette with intra-atrial hypodensity."
