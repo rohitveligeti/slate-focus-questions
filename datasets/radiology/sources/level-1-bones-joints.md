@@ -3589,3 +3589,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-065
 - Image rocov2-train-035043: Carr BJ et al. (2016), CC BY, via PubMed Central (PMC4943935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4943935>. Published caption: "A longitudinal diagnostic ultrasound of the shoulder revealed evidence of significant fibrous scar tissue and disruption of the supraspinatus fiber pattern (red arrows)."
+
+## rad1-26122700286f3-001
+- Image rocov2-train-015161: Li X et al. (2010), CC BY, via PubMed Central (PMC2939628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2939628>. Published caption: "Medial migration of the Lag Screw into the pelvis at the ten week post operative clinic visit."
+
+## rad1-26122700286f3-006
+- Image rocov2-train-055714: Das A et al. (2014), CC BY, via PubMed Central (PMC4145377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145377>. Published caption: "CXR-PA view showing osteolytic lesion in left midhumerus and a spiculated nodule in left midzone."
+
+## rad1-26122700286f3-014
+- Image rocov2-train-015778: Beytemür O et al. (2014), CC BY, via PubMed Central (PMC3971503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971503>. Published caption: "Hypointense lesion in infrapatellar region on T1-weighted MRI sequences."
+
+## rad1-26122700286f3-015
+- Image rocov2-train-012757: Misiorowski W et al. (2017), CC BY, via PubMed Central (PMC5671544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671544>. Published caption: "Case 1: CT scan—the similar osteolytic region of left clavicle (arrow)"
+
+## rad1-26122700286f3-050
+- Image rocov2-test-008515: Lv H et al. (2022), CC BY, via PubMed Central (PMC8943936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8943936>. Published caption: "Coronal view shows multiple enhancing soft-tissue mass in the left popliteal fossa"
+
+## rad1-26122700286f3-061
+- Image rocov2-train-048633: Iba K et al. (2010), CC BY, via PubMed Central (PMC2887900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2887900>. Published caption: "Radiography of patient 1 showed pagetic changes as osteolytic (white arrow) and sclerotic (white arrow head) changes in the left acetabulum, half of the ilium, and the pubic bone."
+
+## rad1-26122700286f3-065
+- Image rocov2-train-012773: Marzuillo P et al. (2013), CC BY, via PubMed Central (PMC3598247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598247>. Published caption: "This hand wrist radiograph was made when she was 14 years old. The arrow shows a duplication of terminal phalanx of the thumb."
+
+## rad1-26122700286f3-068
+- Image rocov2-train-026665: Keles-Celik N et al. (2017), CC BY, via PubMed Central (PMC5786346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5786346>. Published caption: "Radiographic appearance of the os supratalare located over the head of the talus (white arrow)"
+
+## rad1-26122700286f3-069
+- Image rocov2-train-021173: Vieira L et al. (2021), CC BY, via PubMed Central (PMC8175186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8175186>. Published caption: "Ultrasonography of the right shoulder identified a hypoechoic nodular formation (yellow arrow) in the posterior deltoid, with approximately 8 × 10 × 13 mm in size."
+
+## rad1-26122700286f3-074
+- Image rocov2-valid-005381: Hansra SS et al. (2022), CC BY, via PubMed Central (PMC8829534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829534>. Published caption: "Transversely oriented ultrasound of the right antecubital region demonstrating a soft tissue mass involving the anterior aspect of the humerus. The center of the mass is isoechoic, and the periphery is hypoechoic."
+
+## rad1-26122700286f3-078
+- Image rocov2-train-053050: Yukata K et al. (2020), CC BY, via PubMed Central (PMC7576339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576339>. Published caption: "Color Doppler sonogram showing fragmented calcification (dotted line) with hypervascularity, the anterior acromion (white arrowheads), and the deltoid (black arrowheads)."

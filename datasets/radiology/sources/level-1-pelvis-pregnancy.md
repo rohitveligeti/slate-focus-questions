@@ -1015,3 +1015,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-060
 - Image rocov2-train-000017: Mudaliyar US et al. (2017), CC BY, via PubMed Central (PMC6159170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159170>. Published caption: "Strawberry skull."
+
+## rad1-26122700286f3-007
+- Image rocov2-train-039122: Kim JY et al. (2012), CC BY, via PubMed Central (PMC3502436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502436>. Published caption: "Contrast-enhanced CT scan on the pelvis. It reveals an oval shaped, low attenuation mass (asterisk), measuring 5.0x2.5x2.1 cm, and showing a well demarcated smooth margin in the right inguinal area."
+
+## rad1-26122700286f3-020
+- Image rocov2-train-037652: Suzuki S et al. (2021), CC BY, via PubMed Central (PMC7813024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813024>. Published caption: "Magnetic resonance image at 19 wk of gestation (sagittal, T2‐weighted). The image shows an excessively stretched uterine cervix, one of the characteristic symptoms of the incarcerated gravid uterus. The uterus appears severely retroverted, and the uterine fibr"
+
+## rad1-26122700286f3-040
+- Image rocov2-train-019961: Wani MM et al. (2010), CC BY, via PubMed Central (PMC3008953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3008953>. Published caption: "MRI showing pelvic kidney and absent uterus (Arrow)"
+
+## rad1-26122700286f3-070
+- Image rocov2-test-009005: Bakhsh A et al. (2022), CC BY, via PubMed Central (PMC9313962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9313962>. Published caption: "Pelvic MRI showed a lower cervical mass with transmural stromal involvement measuring 4 × 4 × 3 cm (arrow). It is protruding to the upper half of the vagina and expanding vaginal fornices."
+
+## rad1-26122700286f3-073
+- Image rocov2-train-014902: Nowakowski A et al. (2014), CC BY, via PubMed Central (PMC3893460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3893460>. Published caption: "Axial computed tomography scan of the pelvis. A large mass arising from the cervix (arrows) and compressing the bladder and the rectum."
+
+## rad1-26122700286f3-079
+- Image rocov2-train-028331: Tanigaki S et al. (2017), CC BY, via PubMed Central (PMC5371214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371214>. Published caption: "Transvaginal sonographic imaging. A midline sagittal view presenting the gestational sac at the uterine scar of a previous caesarean section and empty uterine cavity (power Doppler study). Triangle indicates the gestational sac."
+
+## rad1-26122700286f3-081
+- Image rocov2-valid-002684: López de Sa A et al. (2021), CC BY, via PubMed Central (PMC8606074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606074>. Published caption: "Coronal reformatted CT image with IV contrast in a portal phase. Large pelvic mass, well-defined, predominantly hypoattenuating, with many thin septa and some enhancing areas in the periphery and the centre of the lesion. The right kidney shows mild calyceal d"
+
+## rad1-26122700286f3-085
+- Image rocov2-train-035318: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 18. HSG shows small congenital diverticula on the left side of the uterine isthmus in a patient without a history of uterine surgery."
+
+## rad1-26122700286f3-092
+- Image rocov2-train-045410: Oshodi O et al. (2021), CC BY, via PubMed Central (PMC8093125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093125>. Published caption: "An ultrasound image of the cornual pregnancy"

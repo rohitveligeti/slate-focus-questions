@@ -913,3 +913,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-018
 - Image rocov2-train-022315: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656072>. Published caption: "A 3-month-old patient. Sagittal T1-weighted MRI slice, without contrast, showing craniofacial disproportion with a microcephalic aspect, together with occipital prominence and cutis verticis gyrata (arrowheads). Note also the confluence of the enlarged dural v"
+
+## rad1-26122700286f3-017
+- Image rocov2-test-003598: Tanimoto T et al. (2022), CC BY, via PubMed Central (PMC9378802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9378802>. Published caption: "Chest radiography taken after birth showing folding of the nasogastric tube in the upper pouch and hypoplasia of the left lung"
+
+## rad1-26122700286f3-028
+- Image rocov2-train-020464: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto-perineal fistula: The distal colon is opening at the base of a hypospadiac penis (marked by an arrow). A metallic marker was placed over the base of penis on dorsal aspect (marked by arrowhead). This is associated with a low type of ARM. (P: penis)"
+
+## rad1-26122700286f3-071
+- Image rocov2-train-059773: Alabbas F et al. (2021), CC BY, via PubMed Central (PMC7874635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874635>. Published caption: "Plain abdominal X-ray showing bilateral adrenal calcification"
+
+## rad1-26122700286f3-091
+- Image rocov2-train-007956: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 24-week fetus with BPS. Fetal CMR SSTSE four-chamber view image shows that bronchopulmonary sequestration in left lung (arrow) pushes the heart to the right side (open arrow)"

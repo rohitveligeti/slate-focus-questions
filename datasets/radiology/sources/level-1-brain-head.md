@@ -3196,3 +3196,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-054
 - Image rocov2-train-051329: Arif S et al. (2020), CC BY, via PubMed Central (PMC7641480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641480>. Published caption: "Axial MRA 3-D reformatted image of the brain. Axial MRA 3-D reformatted image visualizes the intracranial arterial system. Right ICA appears attenuated in caliber (red arrows) involving its cavernous, clinoid, and supraclinoid segments. Subtle marginal irregul"
+
+## rad1-26122700286f3-013
+- Image rocov2-train-046341: Desai VD et al. (2013), CC BY, via PubMed Central (PMC4034643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034643>. Published caption: "AP skull shows multiple lytic lesions in the frontal and parietal bones"
+
+## rad1-26122700286f3-023
+- Image rocov2-train-005560: Kalapurackal Mathai V et al. (2020), CC BY, via PubMed Central (PMC7442998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7442998>. Published caption: "T2 weighted image of left posterior parietal lesion."
+
+## rad1-26122700286f3-030
+- Image rocov2-train-002329: Katyal N et al. (2018), CC BY, via PubMed Central (PMC6003800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003800>. Published caption: "Magnetic resonance imaging (MRI).MRI brain scan showing diffuse white matter changes (circles)."
+
+## rad1-26122700286f3-035
+- Image rocov2-test-001785: Alluhaybi AA et al. (2022), CC BY, via PubMed Central (PMC8967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8967070>. Published caption: "Preoperative coronal T1-weighted MRI and DTI with contrast. The image shows left thalamic mass with heterogenous enhancement and mass effect on the third ventricle.DTI: diffusion tensor imaging"
+
+## rad1-26122700286f3-054
+- Image rocov2-train-020999: Nieder C et al. (2017), CC BY, via PubMed Central (PMC5574629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574629>. Published caption: "Brain metastases (computed tomography)"

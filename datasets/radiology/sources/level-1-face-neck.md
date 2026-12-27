@@ -2962,3 +2962,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-059
 - Image rocov2-train-059980: Homsioglou E et al. (2007), CC BY, via PubMed Central (PMC1779773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1779773>. Published caption: "Coronal CT scan revealing pneumatization of the superior left turbinate (arrow)."
+
+## rad1-26122700286f3-004
+- Image rocov2-train-017771: Chen SL et al. (2021), CC BY, via PubMed Central (PMC8307750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8307750>. Published caption: "Positron emission tomography images showing radiotracer uptake in the left EAC."
+
+## rad1-26122700286f3-011
+- Image rocov2-train-042413: Marcotullio D et al. (2015), CC BY, via PubMed Central (PMC4639669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4639669>. Published caption: "Preoperative MRI, coronal T2-W: 5 × 4 × 3 cm mass originating from the left submandibular gland. Two different multilobed neoformations with colliquate areas (black square and black trapezius) delimited by a thick pathological peripheral tissue are clearly vis"
+
+## rad1-26122700286f3-012
+- Image rocov2-valid-005096: Lotfallah A et al. (2021), CC BY, via PubMed Central (PMC8531244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531244>. Published caption: "Axial CT image slice showing opacification of the right middle ear cavity and mastoid air cells."
+
+## rad1-26122700286f3-016
+- Image rocov2-train-034326: Shaikh A et al. (2021), CC BY, via PubMed Central (PMC8133096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133096>. Published caption: "FDG PET CT scan showing axial cut of the sinus with metabolic activity limited to the right maxillary sinus walls"
+
+## rad1-26122700286f3-022
+- Image rocov2-train-032050: Ebrahim MAK et al. (2018), CC BY, via PubMed Central (PMC6015682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015682>. Published caption: "Axial CT with contrast shows a mass in the superficial lobe of the right parotid gland with post-contrast enhancement."
+
+## rad1-26122700286f3-024
+- Image rocov2-valid-004886: Hufdhi R et al. (2022), CC BY, via PubMed Central (PMC9359211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9359211>. Published caption: "MRI of the orbits with contrast showing subtle uniform enhancement of the left and right optic nerves immediately behind the globes (arrows)"
+
+## rad1-26122700286f3-029
+- Image rocov2-train-008274: Deftereos SP et al. (2008), CC BY, via PubMed Central (PMC2629473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2629473>. Published caption: "Axial MR image (T1 with fat saturation). An isointense to brain and optic nerve (arrow) lesion which produces exopthalmos. The lesion appears as marked widening along the path of the optic nerve but there is no intracranial extension."
+
+## rad1-26122700286f3-053
+- Image rocov2-train-036592: Chapurin N et al. (2016), CC BY, via PubMed Central (PMC4779514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4779514>. Published caption: "MRI of brain with sagittal view demonstrating expansile lesion centered in sphenoid sinus. The area with the signal void represents fungal debris. There is noticeable mass effect upon the sella with superior deviation of the pituitary gland and kinking of the "
+
+## rad1-26122700286f3-063
+- Image rocov2-train-050957: Cullen GD et al. (2021), CC BY, via PubMed Central (PMC8329517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8329517>. Published caption: "MRI of the brain, coronal view postcontrast T1 fat-suppressed CUBE, demonstrating phlegmonous extension of the right paranasal sinus infection into the orbital apex and toward the right cavernous sinus."
+
+## rad1-26122700286f3-066
+- Image rocov2-train-000030: Kelesidis T et al. (2010), CC BY, via PubMed Central (PMC2882928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2882928>. Published caption: "Sagittal view of the calcified nasal packing."
+
+## rad1-26122700286f3-077
+- Image rocov2-valid-000676: Konar KD et al. (2022), CC BY, via PubMed Central (PMC9425879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9425879>. Published caption: "Left eye with tractional bands and a round intravitreal lesion.Scan of B-ultrasonography of patients orbits."

@@ -4831,3 +4831,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-061
 - Image rocov2-train-027412: Sai Krishna C et al. (2008), CC BY, via PubMed Central (PMC2390577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2390577>. Published caption: "Parasternal long axis view showing the malaligned ventricular septal defect, aortic override (Ao), vegetation on the right coronary cusp (Vrcc) and thickened mitral valve (M)."
+
+## rad1-26122700286f3-025
+- Image rocov2-train-054085: Elmassry M et al. (2020), CC BY, via PubMed Central (PMC7491686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7491686>. Published caption: "CT of the chest and abdomen (coronal section) showing the migrated inferior vena cava filter strut (red arrow)."
+
+## rad1-26122700286f3-037
+- Image rocov2-train-011732: Prattley S et al. (2019), CC BY, via PubMed Central (PMC6500643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6500643>. Published caption: "Angiography depicting extravasation of contrast at the sites of arteriocavernous fistulae."
+
+## rad1-26122700286f3-044
+- Image rocov2-train-012661: Watson A et al. (2018), CC BY, via PubMed Central (PMC6164705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6164705>. Published caption: "Right parasternal longitudinal view of the left ventricular outflow tract showing large vegetations over an aortic valve cusp and above the mitral valve protruding into the left atrium. Abbreviations: LV, left ventricle; AO, aorta; LA, left atrium."
+
+## rad1-26122700286f3-052
+- Image rocov2-train-047689: Roberts CE et al. (2021), CC BY, via PubMed Central (PMC8516026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8516026>. Published caption: "Anteroposterior view of coronary angiography of the left coronary artery with a calcified mass seen projecting over the left heart (yellow circle)."
+
+## rad1-26122700286f3-056
+- Image rocov2-valid-009255: Bhatt AB et al. (2022), CC BY, via PubMed Central (PMC9174545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9174545>. Published caption: "Cardiac magnetic resonance imaging (MRI) of isolated CoA. Cardiac MRI showing a discrete and isolated CoA. This modality offers high resolution imaging of the entire aortic arch, helping localize the extent and significance of the coarctation."
+
+## rad1-26122700286f3-060
+- Image rocov2-train-013475: Jun HJ (2013), CC BY, via PubMed Central (PMC3593173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3593173>. Published caption: "Computed tomography (CT) coronal view demonstrated the hepatic veins draining directly into the right atrium (red arrow)."
+
+## rad1-26122700286f3-086
+- Image rocov2-train-048540: Alwattar W et al. (2021), CC BY, via PubMed Central (PMC8459506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8459506>. Published caption: "Conventional angiography showing narrowing of the right subclavian artery (yellow arrow)"
+
+## rad1-26122700286f3-087
+- Image rocov2-test-001727: Torpey E et al. (2021), CC BY, via PubMed Central (PMC8616685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616685>. Published caption: "Transesophageal echocardiogram showing a mobile lesion at the junction of the SVC and right atrium. The lesion is irregular and measures about 1.7 cm in greatest dimension."
+
+## rad1-26122700286f3-095
+- Image rocov2-train-041991: Kannan BR et al. (2008), CC BY, via PubMed Central (PMC2840749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840749>. Published caption: "Pulmonary artery angiogram in antero-posterior projection showing congenital multiple distal left pulmonary artery stenoses beyond the hilum"

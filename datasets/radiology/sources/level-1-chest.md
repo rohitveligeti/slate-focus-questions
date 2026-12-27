@@ -7768,3 +7768,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-071
 - Image rocov2-train-029105: Sethi AK et al. (2021), CC BY, via PubMed Central (PMC8235008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8235008>. Published caption: "CT scan showing right hilar mass"
+
+## rad1-26122700286f3-003
+- Image rocov2-train-027927: Carvalho L et al. (2020), CC BY, via PubMed Central (PMC7841371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7841371>. Published caption: "Chest CT scan. Presence of a spiky, solid image in the upper left lobe, with 22 mm diameter and ground-glass opacity, highly suggestive of a neoplastic process.CT: computed tomography"
+
+## rad1-26122700286f3-005
+- Image rocov2-train-047965: Wu Z et al. (2014), CC BY, via PubMed Central (PMC4063578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063578>. Published caption: "Contrast-enhanced computed tomography of the chest showing the circumscribed mass identifiable in the left superior mediastinum with a smooth and clear margin, and measuring 78×66×59 mm."
+
+## rad1-26122700286f3-008
+- Image rocov2-train-053670: Sotiropoulos C et al. (2021), CC BY, via PubMed Central (PMC8302780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302780>. Published caption: "Chest radiography shows an excessive right diaphragmatic eventration and a distended bowel filled with gases under the right hemidiaphragm (red arrows)."
+
+## rad1-26122700286f3-009
+- Image rocov2-test-009860: Guo X et al. (2022), CC BY, via PubMed Central (PMC9019075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9019075>. Published caption: "Contrast-enhanced CT images at 18 months after second surgery: lump in upper lobe of the right lung."
+
+## rad1-26122700286f3-010
+- Image rocov2-test-008701: Lyonga Ngonge A et al. (2022), CC BY, via PubMed Central (PMC8815802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8815802>. Published caption: "CXR demonstrating increased RUL nodule size to 2.2 cm"
+
+## rad1-26122700286f3-019
+- Image rocov2-train-052749: Kadian YS et al. (2010), CC BY, via PubMed Central (PMC2998669) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2998669>. Published caption: "Esophagogram anteroposterior view reveals extravasation of contrast from the distal third of esophagus on left side"
+
+## rad1-26122700286f3-031
+- Image rocov2-train-036504: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Sagittal computed tomography scan of the thorax demonstrates mass at the right lower lobe with associated surrounding satellite nodules (arrows)"
+
+## rad1-26122700286f3-032
+- Image rocov2-train-047911: Hayes GE et al. (2016), CC BY, via PubMed Central (PMC5753080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753080>. Published caption: "Aspergillus nodule—CT scan from a patient with an isolated pulmonary nodule attributable to Aspergillus spp., unusually this lesion is showing signs of early cavitation."
+
+## rad1-26122700286f3-033
+- Image rocov2-train-008691: Yamada S et al. (2021), CC BY, via PubMed Central (PMC7791691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7791691>. Published caption: "Chest radiograph on admission showing infiltrates in the right lower lung field"
+
+## rad1-26122700286f3-038
+- Image rocov2-train-001195: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7500727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500727>. Published caption: "Chest X-RayStable diffuse interstitial infiltrates with mild heterogeneous alveolar confluence."
+
+## rad1-26122700286f3-043
+- Image rocov2-test-003722: Urbanska EM et al. (2021), CC BY, via PubMed Central (PMC8161553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161553>. Published caption: "Chest X-ray with a large left hilar mass."
+
+## rad1-26122700286f3-046
+- Image rocov2-train-052249: McDonald P et al. (2012), CC BY, via PubMed Central (PMC3515415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3515415>. Published caption: "Chest x-ray demonstrating an elevated right hemi-diaphragm, mediastinal lymphadenopathy, and tracheal compression near the level of the carina."
+
+## rad1-26122700286f3-048
+- Image rocov2-train-032792: Mahajan V et al. (2011), CC BY, via PubMed Central (PMC3099512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099512>. Published caption: "CT thorax showing diffuse ground glass opacities"
+
+## rad1-26122700286f3-059
+- Image rocov2-train-056365: Caronna R et al. (2013), CC BY, via PubMed Central (PMC3850928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850928>. Published caption: "Preoperative plain abdominal X ray showing left hemidiaphragm lifting and gastric overdistension."
+
+## rad1-26122700286f3-062
+- Image rocov2-valid-005541: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8760893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760893>. Published caption: "Computed tomography chest showing pneumopericardium (blue arrow)"
+
+## rad1-26122700286f3-075
+- Image rocov2-train-057847: Gildeh E et al. (2016), CC BY, via PubMed Central (PMC5118513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118513>. Published caption: "Chest computed tomography scan showing cavitary lesion in the right lung apex."
+
+## rad1-26122700286f3-080
+- Image rocov2-train-010925: Puttarajappa C et al. (2008), CC BY, via PubMed Central (PMC2556664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2556664>. Published caption: "Computed tomography scan of the chest showed presence of significant fat in the mediastinum surrounding the heart and other mediastinal structures."
+
+## rad1-26122700286f3-082
+- Image rocov2-train-019145: Saad AB et al. (2019), CC BY, via PubMed Central (PMC7906545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906545>. Published caption: "Chest X ray - case 2: mediastinal widening (white arrow)"
+
+## rad1-26122700286f3-083
+- Image rocov2-train-024452: Saini ML et al. (2006), CC BY, via PubMed Central (PMC1626485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1626485>. Published caption: "Computed tomography (CT) of the thorax showed a well defined lesion in the anterior segment of the left upper lobe."
+
+## rad1-26122700286f3-084
+- Image rocov2-train-020145: Abdelazeem B et al. (2021), CC BY, via PubMed Central (PMC8423569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423569>. Published caption: "Chest X-ray.Chest X-ray revealed patchy airspace opacities mainly in the right middle and lower zones."
+
+## rad1-26122700286f3-088
+- Image rocov2-train-028694: Hountis P et al. (2008), CC BY, via PubMed Central (PMC2633340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633340>. Published caption: "Thoracic CT scan disclosed stomach and bowel loops (chronic) as well as bilateral pulmonary contusion and small hemothoraces (acute)."
+
+## rad1-26122700286f3-096
+- Image rocov2-train-036301: Davis W et al. (2021), CC BY, via PubMed Central (PMC8312554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312554>. Published caption: "CT chest scan with IV contrast demonstrating moderate diffuse ground glass opacities (red arrows)"

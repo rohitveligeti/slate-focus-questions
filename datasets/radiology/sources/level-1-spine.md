@@ -1336,3 +1336,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-068
 - Image rocov2-train-007396: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "CT image from SPECT/CT demonstrating discontinuity of the left pars interarticularis (continuous arrow) and an incidental spina bifida occulta (dashed arrow)."
+
+## rad1-26122700286f3-026
+- Image rocov2-test-007675: Armouti M et al. (2022), CC BY, via PubMed Central (PMC8850663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8850663>. Published caption: "Cervical spine MRI, Sagittal T2 sequence, showing kyphotic deformity of the cervical spine causing significant cord compression and T2-hyperintense signal abnormality related to myelomalacic changes."
+
+## rad1-26122700286f3-036
+- Image rocov2-valid-003361: Sumarriva G et al. (2022), CC BY, via PubMed Central (PMC8929233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929233>. Published caption: "Anteroposterior lower lumbar spine preoperative radiograph demonstrates prominent L5 transverse processes bilaterally (left greater than right). The left transverse process appears to articulate with the sacrum (arrow demonstrates articulation)."
+
+## rad1-26122700286f3-041
+- Image rocov2-train-033388: Kaushik A et al. (2016), CC BY, via PubMed Central (PMC5233708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5233708>. Published caption: "Lateral cephalogram of the patient showing fusion of cervical vertebra 2 and 3 (C2 and C3)"
+
+## rad1-26122700286f3-064
+- Image rocov2-test-004626: Dias Antunes J et al. (2022), CC BY, via PubMed Central (PMC9550215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550215>. Published caption: "Computed tomography scan of the lumbar spine.Soft tissue mass that infiltrates the L4 vertebral body (stars), the pedicle, and left transverse apophysis (arrow), extending to the L3-L4 and L4-L5 intersomatic spaces and also intracanal extension."
+
+## rad1-26122700286f3-067
+- Image rocov2-train-030894: Cordova Sanchez A et al. (2021), CC BY, via PubMed Central (PMC8494596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494596>. Published caption: "CT of the lumbar spine showing erosive degenerative changes of the right L5-S1 facet joint (arrow), with mild soft tissue prominence surrounding this region. Narrowing of the right L5-S1 neural foramina is also appreciated."
+
+## rad1-26122700286f3-076
+- Image rocov2-valid-009208: Kirkland Z et al. (2022), CC BY, via PubMed Central (PMC9205276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205276>. Published caption: "MRI cervical spine, axial T2 at the level of C3-4 showing dorsal column hyperintensity in a classic ‘inverted V’ pattern typical for subacute combined degeneration/copper myeloneuropathy (arrow)."

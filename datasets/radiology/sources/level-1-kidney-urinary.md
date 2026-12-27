@@ -2497,3 +2497,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-070
 - Image rocov2-train-027218: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3863837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3863837>. Published caption: "Figure 1: MCUG showing leakage of contrast outside the bladder in the pelvis and upper thigh."
+
+## rad1-26122700286f3-002
+- Image rocov2-train-052521: Vidhyarthy AK et al. (2020), CC BY, via PubMed Central (PMC7676780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676780>. Published caption: "Radiograph of kidney, ureters and bladder showing a giant radiodensity overlying the bladder."
+
+## rad1-26122700286f3-042
+- Image rocov2-train-021659: Tapkire R et al. (2009), CC BY, via PubMed Central (PMC2779969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779969>. Published caption: "Ascending urethrogram showing the urethral stricture"
+
+## rad1-26122700286f3-045
+- Image rocov2-train-005126: Wang J et al. (2014), CC BY, via PubMed Central (PMC4122014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122014>. Published caption: "Abdominal computed tomography (CT) scan revealing a 3.6 × 2.7 cm mass (red arrow) involving the right adrenal gland."
+
+## rad1-26122700286f3-049
+- Image rocov2-valid-002493: Tong E et al. (2022), CC BY, via PubMed Central (PMC9135782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135782>. Published caption: "A coronal CT image of a ureteric stent in situ showing encrustations. Case courtesy of Dr Chris O’Donnell, Radiopaedia.org"
+
+## rad1-26122700286f3-090
+- Image rocov2-train-035363: Williams MU et al. (2018), CC BY, via PubMed Central (PMC6192136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6192136>. Published caption: "Axial computed tomography (CT) image, depicting a heterogeneous right testicle, with associated right scrotal fluid collection (long arrow) and inflamed right epididymis (short arrow)."
+
+## rad1-26122700286f3-094
+- Image rocov2-train-024607: Holton-Burke RC et al. (2017), CC BY, via PubMed Central (PMC5382298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5382298>. Published caption: "CT scan of the abdomen demonstrating a fistula between the upper pole of the right kidney and the duodenum."

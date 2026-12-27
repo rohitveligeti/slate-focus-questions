@@ -7690,3 +7690,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002820a-067
 - Image rocov2-train-055562: Bhattarai S et al. (2021), CC BY, via PubMed Central (PMC8259073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259073>. Published caption: "Computed tomography showing growth in the rectal wall (arrow), predominantly exophytic, causing thinning of the mesorectum, without any evidence of intra-abdominal metastasis."
+
+## rad1-26122700286f3-018
+- Image rocov2-train-008824: Stefanou C et al. (2016), CC BY, via PubMed Central (PMC4976162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976162>. Published caption: "Erect abdominal radiograph shows the bullet in the lower abdomen."
+
+## rad1-26122700286f3-021
+- Image rocov2-test-002545: Eke C et al. (2022), CC BY, via PubMed Central (PMC9403218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403218>. Published caption: "CT showing a well-circumscribed 4.9-cm round mass (arrow) abutting the fourth portion of the duodenum."
+
+## rad1-26122700286f3-027
+- Image rocov2-train-011636: Sawano T et al. (2016), CC BY, via PubMed Central (PMC4997736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4997736>. Published caption: "Computed tomography obtained on admission day showed hepatic portal venous gas (thick arrow) and air within the gastric wall (thin arrow)"
+
+## rad1-26122700286f3-034
+- Image rocov2-train-006268: Smith D et al. (2017), CC BY, via PubMed Central (PMC7746031) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746031>. Published caption: "Figure 1CT Scan of Patient #1 Highlighting Defect Between Anterior Ribs 9-10 and Cecum, Ascending Colon, and Omental Fat"
+
+## rad1-26122700286f3-039
+- Image rocov2-train-019176: Bhatta OP et al. (2021), CC BY, via PubMed Central (PMC8358643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8358643>. Published caption: "CT image showing the cocoon membrane encasing the bowel loops (arrow)."
+
+## rad1-26122700286f3-047
+- Image rocov2-test-003864: Yadav SK et al. (2022), CC BY, via PubMed Central (PMC9486733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486733>. Published caption: "CECT abdomen and pelvis showing lump in mesenteric lump with traversing vessels."
+
+## rad1-26122700286f3-051
+- Image rocov2-train-049583: Şahin Aker S et al. (2016), CC BY, via PubMed Central (PMC5558309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558309>. Published caption: "Axial contrast-enhanced computed tomographic image reveals a 13x11 cm mass located between the liver and para-aortic area"
+
+## rad1-26122700286f3-055
+- Image rocov2-train-000658: Mukohyama J et al. (2018), CC BY, via PubMed Central (PMC6198103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6198103>. Published caption: "Fluoroscopic study of 5-cm narrowing at the small intestine."
+
+## rad1-26122700286f3-057
+- Image rocov2-valid-002440: Umar Z et al. (2022), CC BY, via PubMed Central (PMC9236687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236687>. Published caption: "CT scan of the abdomen with contrast showing a 1.6 cm hypodense lesion in the left lobe of the liver."
+
+## rad1-26122700286f3-058
+- Image rocov2-train-051559: Shrestha AL et al. (2020), CC BY, via PubMed Central (PMC7781716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781716>. Published caption: "Plain abdominal erect radiograph showing subdiaphragmatic free air."
+
+## rad1-26122700286f3-072
+- Image rocov2-valid-002912: Liang Z et al. (2022), CC BY, via PubMed Central (PMC9271822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271822>. Published caption: "Representative coronal plane enhanced computed tomography (CT) image from a 66-year-old female patient with persistent pain for the previous 10 h, showing a typical-looking inflamed gallbladder (arrow) with marked distention and wall thickening."
+
+## rad1-26122700286f3-089
+- Image rocov2-valid-003757: Young H et al. (2022), CC BY, via PubMed Central (PMC9034528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034528>. Published caption: "Hemoperitonieum with layering hyperdense material (blue arrow) compatible with blood products"
+
+## rad1-26122700286f3-093
+- Image rocov2-train-009379: Rhudd AR (2021), CC BY, via PubMed Central (PMC8297111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297111>. Published caption: "CT scan of abdomen - axial slice at lower pole showing left retro-renal colon with air in the lumen"
