@@ -1546,3 +1546,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-025
 - Image rocov2-valid-001242: Holden R et al. (2022), CC BY, via PubMed Central (PMC9056654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056654>. Published caption: "X-ray image of the pelvis depicting intrathecal pump delivering Ziconotide."
+
+## rad1-2612270049603-001
+- Image rocov2-valid-008068: Haghshenas V et al. (2022), CC BY, via PubMed Central (PMC8830437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830437>. Published caption: "Preoperative posterior-anterior radiograph of the spine showing a right thoracolumbar curvature of 94 degrees from T4 to L2 following a chest wall resection of the ninth rib and radiation therapy."
+
+## rad1-2612270049603-076
+- Image rocov2-train-034577: Demetrious J (2007), CC BY, via PubMed Central (PMC2253541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253541>. Published caption: "T2 Weighted Image: Syrinx extending from C2-C7 (Large White Arrow)."
+
+## rad1-2612270049603-083
+- Image rocov2-valid-003978: Faisal M et al. (2022), CC BY, via PubMed Central (PMC9301260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9301260>. Published caption: "MRI of the cervical spine. A long segment of heterogeneously bright T2 signal intensity in the cervical spinal cord extending from C2 down to C7 vertebral level with mild cord expansion.MRI: Magnetic resonance imaging."

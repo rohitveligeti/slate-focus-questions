@@ -1249,3 +1249,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-077
 - Image rocov2-test-006568: Cifuentes S et al. (2022), CC BY, via PubMed Central (PMC9556572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9556572>. Published caption: "Coronal view of pelvic magnetic resonance image showing enlarged bilateral periprostatic venous plexus ≤8 mm in diameter."
+
+## rad1-2612270049603-013
+- Image rocov2-train-043589: Perez-Carbajo E et al. (2015), CC BY, via PubMed Central (PMC4348580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4348580>. Published caption: "Abnormal skull shape observed by conventional sonographic scan."
+
+## rad1-2612270049603-047
+- Image rocov2-train-050025: Soro Marín S et al. (2017), CC BY, via PubMed Central (PMC5366760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366760>. Published caption: "Coronal plane pelvic MRI showed an irregular mass with crenulated margins occupying the urethra and vagina."
+
+## rad1-2612270049603-052
+- Image rocov2-train-046509: Kobayashi M et al. (2020), CC BY, via PubMed Central (PMC7770600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770600>. Published caption: "CT image at presentation showing multiple swollen pelvic lymph nodes (arrowheads)."
+
+## rad1-2612270049603-059
+- Image rocov2-train-007505: Kendi AT et al. (2015), CC BY, via PubMed Central (PMC6159163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159163>. Published caption: "Axial fused positron emission tomography/CT image shows bilateral hypermetabolic inguinal lymph nodes and hypermetabolic activity of the vulvar region."
+
+## rad1-2612270049603-064
+- Image rocov2-train-026525: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Normal shape of uterine cavity, irregular contour and diverticular outpouching which surround isthmus of right fallopian tube and make SIN appearance"
+
+## rad1-2612270049603-072
+- Image rocov2-train-044905: Rehder P et al. (2014), CC BY, via PubMed Central (PMC4166646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166646>. Published caption: "CT scan showing a big swab from the perineum into small pelvis to the right. Note that the swab (round mark) lies directly adjacent to the membranous urethra/transurethral catheter (arrow)."

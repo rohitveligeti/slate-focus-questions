@@ -2818,3 +2818,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-076
 - Image rocov2-train-004023: Hu X et al. (2018), CC BY, via PubMed Central (PMC6277215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6277215>. Published caption: "Computed tomography revealed a small lesion on the superior wall of the urinary bladder."
+
+## rad1-2612270049603-036
+- Image rocov2-train-046203: Mitterberger M et al. (2009), CC BY, via PubMed Central (PMC2740059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740059>. Published caption: "X-ray of the pelvis showing the Allen key in the urethra."
+
+## rad1-2612270049603-042
+- Image rocov2-train-010049: González ID et al. (2021), CC BY, via PubMed Central (PMC7856918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856918>. Published caption: "Positron emission tomography following 18F-FDG uptake. An infiltrative, hyper-metabolic nodule dependent on the right adrenal gland can be seen in the image. It measured 24 x 19 mm and exhibited a soft tissue density and an SUVmax of 6. 8. SUVmax: maximum stan"
+
+## rad1-2612270049603-061
+- Image rocov2-train-045812: Afzal U et al. (2013), CC BY, via PubMed Central (PMC4927052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4927052>. Published caption: "IVU showing double ureter on the right side."
+
+## rad1-2612270049603-073
+- Image rocov2-train-007094: Bouassida K et al. (2012), CC BY, via PubMed Central (PMC3464797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3464797>. Published caption: "Renal ultrasnography: a peri-renal fluid collection with heterogeneous parenchyma."

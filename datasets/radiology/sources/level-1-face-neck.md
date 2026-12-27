@@ -3625,3 +3625,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-082
 - Image rocov2-train-015845: Farrukh H et al. (2021), CC BY, via PubMed Central (PMC8412197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412197>. Published caption: "Computed Tomography (CT) of the head (without contrast) demonstrating retinal detachment with evidence of high attenuation material within the left ocular globe"
+
+## rad1-2612270049603-015
+- Image rocov2-test-007482: Pearl RC et al. (2021), CC BY, via PubMed Central (PMC8610479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610479>. Published caption: "Computed tomography image of multiple embedded, high-density foreign bodies within left facial wound (arrow)."
+
+## rad1-2612270049603-020
+- Image rocov2-train-003775: Opoko U et al. (2021), CC BY, via PubMed Central (PMC8260862) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8260862>. Published caption: "X-ray showing radiopaque images (phleboliths) in the right mandible."
+
+## rad1-2612270049603-023
+- Image rocov2-train-030570: Sturgis CD et al. (2015), CC BY, via PubMed Central (PMC4441986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4441986>. Published caption: "Magnetic resonance imaging of the head and neck revealed a nasopharyngeal mass with extension into the left pterygopalatine fossa. Bony involvement of the greater wings of the sphenoid and clivus was described."
+
+## rad1-2612270049603-035
+- Image rocov2-train-006976: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating right middle concha bullosa (left arrow) and left nasal septal deviation (right arrow). No sinus inflammation is present. Also note the differences in shape of the concha: the right middle concha is larger than the left middle; th"
+
+## rad1-2612270049603-053
+- Image rocov2-train-027946: Tiwari PK et al. (2008), CC BY, via PubMed Central (PMC2747462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747462>. Published caption: "CT scan of the neck shows absence of the right lobe of the thyroid. The left lobe is well seen (arrow)"
+
+## rad1-2612270049603-066
+- Image rocov2-train-052735: Rajkarnikar Sthapit P et al. (2021), CC BY, via PubMed Central (PMC7893390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893390>. Published caption: "Plain CT scan orbit. Axial view showing multiple (at least 16) well defined round to oval, intra and extraconal masses in the left orbit-size ranged from 0.4 (small arrow) to 2.3 cm (big arrow) in largest diameter."
+
+## rad1-2612270049603-085
+- Image rocov2-train-031504: Moturi K et al. (2018), CC BY, via PubMed Central (PMC6005402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6005402>. Published caption: "Paranasal sinus view shows the position of the impacted canine near the left infraorbital margin"

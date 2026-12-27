@@ -1057,3 +1057,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-026
 - Image rocov2-train-002741: Merjaneh L et al. (2014), CC BY, via PubMed Central (PMC4148676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4148676>. Published caption: "Bone age radiograph of patient’s younger brother showing the cone shaped epiphyses with diffuse shortening of the phalanges."
+
+## rad1-2612270049603-040
+- Image rocov2-train-008492: Datta AK et al. (2009), CC BY, via PubMed Central (PMC2635121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635121>. Published caption: "CT scan showed a hyperluscent, hyper extended lobe attenuated but intact pattern of organized vascularity."
+
+## rad1-2612270049603-050
+- Image rocov2-train-048328: Abulebda K et al. (2017), CC BY, via PubMed Central (PMC5538045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538045>. Published caption: "Radiographic image at admission of the wrist shows generalized osteopenia with cupping and fraying of metaphysis consistent with rachitic changes."
+
+## rad1-2612270049603-060
+- Image rocov2-train-057415: Huseynova RA et al. (2021), CC BY, via PubMed Central (PMC8077324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8077324>. Published caption: "Chest radiography shows the tip of the umbilical venous catheter in the right atrium (displaced)"

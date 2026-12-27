@@ -3685,3 +3685,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-069
 - Image rocov2-test-001707: De Jesus O et al. (2021), CC BY, via PubMed Central (PMC8253461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8253461>. Published caption: "Axial brain MRI gradient echo sequence showing that the lesion (black arrow) appears as a dark lesion, indicating a calcium-containing object."
+
+## rad1-2612270049603-006
+- Image rocov2-train-047372: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CTA head demonstrating pellet in left MCA distal M1 or proximal M2 branch (streak artifact limits exact localization)"
+
+## rad1-2612270049603-030
+- Image rocov2-train-000133: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5665693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5665693>. Published caption: "Axial source image from an intracranial magnetic resonance angiogram reveals abnormal arterial signal elevation in the left more than right cavernous sinuses consistent with a carotid cavernous fistula, as indicated by the arrow."
+
+## rad1-2612270049603-033
+- Image rocov2-train-012565: Luo W et al. (2017), CC BY, via PubMed Central (PMC5662312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662312>. Published caption: "The brain lesion recurred 7 mo later after the ACNU chemotherapy (red arrow)."
+
+## rad1-2612270049603-048
+- Image rocov2-train-042313: Johnson PB et al. (2014), CC BY, via PubMed Central (PMC3972884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972884>. Published caption: "Axial post-Gad T1WI FSE. Dural enhancement is noted along the cavernous sinuses (yellow arrows). There is dural enhancement extending into the right internal auditory canal, with abnormal enhancement of the facial and vestibulocochlear nerves (red arrows)."

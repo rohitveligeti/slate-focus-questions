@@ -8824,3 +8824,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-080
 - Image rocov2-train-013260: Alsahwan AG et al. (2021), CC BY, via PubMed Central (PMC8176354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176354>. Published caption: "A axial plane of CT abdomen showing a large intra-gastric mass, pointed by the red arrow."
+
+## rad1-2612270049603-003
+- Image rocov2-train-043195: Ahmed AOE et al. (2021), CC BY, via PubMed Central (PMC8176475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176475>. Published caption: "Computed tomography (CT) scan of the abdomen showing extensive surgical emphysema (arrow) and pneumoperitoneum (arrowhead). No free fluid was noted. No signs of peritoneal or mesenteric inflammation were observed."
+
+## rad1-2612270049603-007
+- Image rocov2-train-031034: Trigui K et al. (2013), CC BY, via PubMed Central (PMC3626436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3626436>. Published caption: "Pelvi-abdominal computed tomography showing a large, well-defined, oval mass measuring 23 × 18 × 13 cm in dimensions overlapping the left side of the abdominal cavity"
+
+## rad1-2612270049603-009
+- Image rocov2-valid-006266: Constantin A et al. (2021), CC BY, via PubMed Central (PMC8622596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8622596>. Published caption: "Irigographic examination—rectal evaluation sequence. Impressive dimensions of the rectum are found—about 18 cm diameter lumen, full of fecal matter, occupying the entire pelvis and compressing the adjacent viscera."
+
+## rad1-2612270049603-011
+- Image rocov2-train-059684: Karki B et al. (2020), CC BY, via PubMed Central (PMC7669412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669412>. Published caption: "Sagittal section of CECT abdomen showing a narrowed AO angle of 20°"
+
+## rad1-2612270049603-012
+- Image rocov2-train-015925: Shin HC et al. (2015), CC BY, via PubMed Central (PMC4596292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4596292>. Published caption: "Abdominal CT scan. Abdominal CT scan shows a polypoid, submucosal mass (arrow) located in the distal body of the stomach"
+
+## rad1-2612270049603-014
+- Image rocov2-train-030789: Tanna R et al. (2020), CC BY, via PubMed Central (PMC7704267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704267>. Published caption: "Axial view of a CT scan showing the cocaine packets distributed in the abdomen."
+
+## rad1-2612270049603-016
+- Image rocov2-train-016263: Schmutz K et al. (2020), CC BY, via PubMed Central (PMC7434244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434244>. Published caption: "Sagital computed tomography with intravenous contrast demonstrating marked colonic distention with large stool burden."
+
+## rad1-2612270049603-025
+- Image rocov2-train-056196: Shahid M et al. (2018), CC BY, via PubMed Central (PMC6248713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248713>. Published caption: "Computed tomography (CT) scan of the abdomen, with contrast, showing a bi-lobed soft tissue density lesion (arrows), inseparable from the pancreas"
+
+## rad1-2612270049603-027
+- Image rocov2-train-042528: Bohlok A et al. (2018), CC BY, via PubMed Central (PMC5914115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5914115>. Published caption: "FDG PET-CT showing the hypermetabolic segment III liver lesion (SUV max: 7.3)."
+
+## rad1-2612270049603-038
+- Image rocov2-train-036141: Behranwala KA et al. (2005), CC BY, via PubMed Central (PMC1097763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1097763>. Published caption: "CT scan showing the gallbladder inflammatory mass"
+
+## rad1-2612270049603-041
+- Image rocov2-train-009641: Nakamura H et al. (2018), CC BY, via PubMed Central (PMC5799644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799644>. Published caption: "Abdominal radiograph revealing marked dilation of the small bowel due to adhesive ileus."
+
+## rad1-2612270049603-045
+- Image rocov2-train-006264: Khalsa B et al. (2014), CC BY, via PubMed Central (PMC4179939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4179939>. Published caption: "Coronal CT showing marked gastric distension with large amount of intraluminal gastric contents. A small bowel feces sign (arrow) is also appreciable in the region of the pylorus and the first portion of the proximal duodenum with surrounding adjacent inflamma"
+
+## rad1-2612270049603-046
+- Image rocov2-train-016895: Sherret J et al. (2020), CC BY, via PubMed Central (PMC7440271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7440271>. Published caption: "CT of the abdomen obtained two days prior to admission shows wall thickening and perisigmoid fat stranding.Wall thickening is marked with an arrow head and the perisigmoid fat stranding is marked with an arrow."
+
+## rad1-2612270049603-051
+- Image rocov2-train-018837: El Bakouri A et al. (2021), CC BY, via PubMed Central (PMC7750439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7750439>. Published caption: "CT scan of abdomen (axial plane) reveal mesenteric and para-aortic lymphadenopathy (three vertical arrows)."
+
+## rad1-2612270049603-054
+- Image rocov2-train-015407: Gilani MB et al. (2021), CC BY, via PubMed Central (PMC8486497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486497>. Published caption: "CT imaging of the abdomen and pelvis reveals large retroperitoneal process with dense infiltrative tissue extending along the aorta at day 9."
+
+## rad1-2612270049603-056
+- Image rocov2-train-049368: Al-Waheeb S et al. (2009), CC BY, via PubMed Central (PMC2813630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813630>. Published caption: "CT scan shows multiple dilated small bowel loops with multiple calcific peritoneal deposits."
+
+## rad1-2612270049603-063
+- Image rocov2-train-024825: Ahmed I et al. (2008), CC BY, via PubMed Central (PMC2377251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2377251>. Published caption: "CT scan of the abdomen showing ascites."
+
+## rad1-2612270049603-067
+- Image rocov2-train-052195: Zeidan Z et al. (2019), CC BY, via PubMed Central (PMC6617874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6617874>. Published caption: "Sagittal CT highlighting a hyperdense tubular foreign object in the sigmoid colon (arrow), in addition to displaying a mass-like thickening of the sigmoid colon."
+
+## rad1-2612270049603-070
+- Image rocov2-valid-009059: de Oliveira Santana MA et al. (2022), CC BY, via PubMed Central (PMC9045463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045463>. Published caption: "CT abdomen showing the presence of mesenteric and retroperitoneal adenopathy (red arrow) and multiple ill-defined splenic lesions (white arrows)CT: computed tomography"
+
+## rad1-2612270049603-075
+- Image rocov2-train-055180: Jesrani G et al. (2020), CC BY, via PubMed Central (PMC7652369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652369>. Published caption: "Ultrasound of the liver showing a hypodense lesion (arrow) in the right lobe."
+
+## rad1-2612270049603-077
+- Image rocov2-train-047892: Vijayasekar C et al. (2008), CC BY, via PubMed Central (PMC2542374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542374>. Published caption: "CT scan of the mass, showing abdominal wall metastasis."
+
+## rad1-2612270049603-078
+- Image rocov2-train-049659: Dicpinigaitis PV et al. (2015), CC BY, via PubMed Central (PMC4568352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568352>. Published caption: "Axial CT image demonstrating inflammation of the head and body of the pancreas."
+
+## rad1-2612270049603-084
+- Image rocov2-train-005351: Haddad FG et al. (2017), CC BY, via PubMed Central (PMC5621781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621781>. Published caption: "Coronal view of contrast computed tomography scan of the abdomen showing a 3.5 cm mass (white arrow) located laterally to the second part of the duodenum, anteriorly to the right kidney and posteriorly to the hepatic flexure. The mass was separate from the adr"

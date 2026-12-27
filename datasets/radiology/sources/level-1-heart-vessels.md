@@ -5407,3 +5407,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-081
 - Image rocov2-train-004002: Pushpakumara J et al. (2017), CC BY, via PubMed Central (PMC5687147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5687147>. Published caption: "Vegetation (7 × 4 mm) seen on the tricuspid valve in transoesophageal echocardiogram (TOE)."
+
+## rad1-2612270049603-002
+- Image rocov2-train-017911: Zhou Z et al. (2021), CC BY, via PubMed Central (PMC8183783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183783>. Published caption: "A 31-year-old male patient. The true and false lumens are revealed in these contrast-enhanced CT angiography images. CT = computed tomography."
+
+## rad1-2612270049603-010
+- Image rocov2-valid-001752: Yamamoto K et al. (2021), CC BY, via PubMed Central (PMC8256619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8256619>. Published caption: "Fetal echocardiography at 26 weeks. A large left ventricular apical mass (arrow) and small nodules in the interventricular septum and right ventricular wall (arrowheads) were observed. RA right atrium, RV right ventricle, LA left atrium"
+
+## rad1-2612270049603-019
+- Image rocov2-test-009291: Achuthanandan S et al. (2022), CC BY, via PubMed Central (PMC9203128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203128>. Published caption: "Computed tomography angiography of the chest, axial view. The red arrow shows a 1.6cm rounded hypodensity within the right ventricle."
+
+## rad1-2612270049603-032
+- Image rocov2-train-012674: Isawa T et al. (2017), CC BY, via PubMed Central (PMC5538061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538061>. Published caption: "Chest X‐ray on admission showing the older two leads at the left pectoral region, confirming the cutting of proximal segments during a previous procedure, and the newer two leads on her right side."
+
+## rad1-2612270049603-043
+- Image rocov2-valid-006010: Nkoke C et al. (2022), CC BY, via PubMed Central (PMC9250667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250667>. Published caption: "transthoracic echocardiography showing severe tricuspid regurgitation on apical four chamber view"
+
+## rad1-2612270049603-044
+- Image rocov2-train-030359: Iblher N et al. (2011), CC BY, via PubMed Central (PMC3350209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350209>. Published caption: "Digital angiography showing complete blockage of perfusion to the 4th and 5th digits."
+
+## rad1-2612270049603-065
+- Image rocov2-test-007341: Satyavolu B et al. (2021), CC BY, via PubMed Central (PMC8511468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8511468>. Published caption: "PericardiocentesisFluoroscopy showing evidence of a large pneumopericardium (asterisk)."
+
+## rad1-2612270049603-068
+- Image rocov2-train-040399: Choukair MO et al. (2020), CC BY, via PubMed Central (PMC7723428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7723428>. Published caption: "Parasternal long axis view echocardiography showing septal hypertrophy. Red line: Septal hypertrophy"
+
+## rad1-2612270049603-081
+- Image rocov2-train-006073: Geleijnse ML et al. (2016), CC BY, via PubMed Central (PMC5011797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5011797>. Published caption: "Multiple PVL jets seen at 2–3 o’clock, 4–6 o’clock, and 10 o’clock in the parasternal short-axis"
+
+## rad1-2612270049603-088
+- Image rocov2-train-039561: Navas-Blanco JR et al. (2021), CC BY, via PubMed Central (PMC7952814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952814>. Published caption: "Mid-esophageal four chamber view demonstrating a moderate to severely dilated right ventricle (RV), a posteriorly-directed jet across the tricuspid valve (yellow arrow) into the right atrium (RA), and an inter-atrial septum (green arrow) bowing towards the lef"

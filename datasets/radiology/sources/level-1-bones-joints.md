@@ -3982,3 +3982,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270049eeb-068
 - Image rocov2-train-026955: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2759591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759591>. Published caption: "Radiograph of both feet shows acro-osteolysis"
+
+## rad1-2612270049603-028
+- Image rocov2-train-031544: Grupp TM et al. (2010), CC BY, via PubMed Central (PMC2824687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824687>. Published caption: "X-ray of a hip with a failed neck."
+
+## rad1-2612270049603-034
+- Image rocov2-train-025671: Ozkan K et al. (2008), CC BY, via PubMed Central (PMC2495003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2495003>. Published caption: "Magnetic resonance imaging of the pelvis showing fluid accumulation (arrow) at the tensor fascia lata."
+
+## rad1-2612270049603-049
+- Image rocov2-test-009800: Goldfarb A et al. (2022), CC BY, via PubMed Central (PMC9043343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043343>. Published caption: "Magnetic resonance image of the patient’s bilateral lower extremities. Image demonstrates decreased T1 and increased T2 signal abnormality in the intertrochanteric femora bilaterally, right slightly greater than left."
+
+## rad1-2612270049603-071
+- Image rocov2-train-030044: Özdemir M et al. (2021), CC BY, via PubMed Central (PMC8008460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008460>. Published caption: "Antero posterior pelvis radiograph shows short and wide femoral necks with enlarged and elevated greater trochanters. Lesser trochanters, as well as intertrochanteric region, are prominent."
