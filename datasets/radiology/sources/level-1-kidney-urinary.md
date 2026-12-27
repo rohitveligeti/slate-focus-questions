@@ -1957,3 +1957,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-068
 - Image rocov2-train-059948: Masciovecchio S et al. (2014), CC BY, via PubMed Central (PMC3971849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971849>. Published caption: "Stricture of the distal anterior urethra."
+
+## rad1-2612262355530-019
+- Image rocov2-train-036993: Lee KYG et al. (2019), CC BY, via PubMed Central (PMC6726184) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6726184>. Published caption: "Contrast CT Urogram (arterial phase-coronal). At least two direct fistula sites seen from left renal artery leading to dilated left renal vein (arrows)."
+
+## rad1-2612262355530-049
+- Image rocov2-train-022768: Saifee Y et al. (2016), CC BY, via PubMed Central (PMC4996576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996576>. Published caption: "MCUG showing right vesicoureteral reflux in right dysplastic pelvic kidney (black arrow) and opacification of right vas deferens along the entire course till testis (white arrow)."

@@ -682,3 +682,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-076
 - Image rocov2-train-004429: Montanarella M et al. (2021), CC BY, via PubMed Central (PMC7870132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870132>. Published caption: "CT scan of the pelvis demonstrating percutaneous biopsy of the right ovarian mass. Axial non-contrast CT obtained at time of biopsy six weeks prior to ablation demonstrates a well-circumscribed right adnexal mass (white arrow) measuring 6.0 cm in greatest dime"
+
+## rad1-2612262355530-024
+- Image rocov2-test-003360: Ago BU et al. (2022), CC BY, via PubMed Central (PMC9463750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9463750>. Published caption: "plain X-ray of the pelvis; a calcified bladder mass is noted with the intrauterine contraceptive device embedded in it"

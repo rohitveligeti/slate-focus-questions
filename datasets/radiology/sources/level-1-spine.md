@@ -1018,3 +1018,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-069
 - Image rocov2-train-044871: Qin BG et al. (2016), CC BY, via PubMed Central (PMC5080541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080541>. Published caption: "A 25-year-old man with a history of motor cycle accident nine months back.Coronal image shows C5 root is continuous but thickening in T2-weighted images."
+
+## rad1-2612262355530-038
+- Image rocov2-train-059431: Bini R et al. (2014), CC BY, via PubMed Central (PMC4012096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4012096>. Published caption: "CT scan. Black arrow indicates the misplaced pedicle screw."
+
+## rad1-2612262355530-050
+- Image rocov2-train-045944: Ibebuike K et al. (2018), CC BY, via PubMed Central (PMC6306986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306986>. Published caption: "Sagittal CT scan of patient on day of accident/admission showing posterior subluxation of C2 on C3 with narrowing of the spinal canal at C2/C3 level."

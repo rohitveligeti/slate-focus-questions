@@ -1861,3 +1861,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-085
 - Image rocov2-train-016338: Oh J et al. (2021), CC BY, via PubMed Central (PMC8500250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8500250>. Published caption: "Video Fluoroscopy Swallow Study, Lateral View. Collection of contrast within the Killian-Jamieson diverticulum."
+
+## rad1-2612262355530-005
+- Image rocov2-train-006966: Görgülü FF et al. (2018), CC BY, via PubMed Central (PMC6120283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6120283>. Published caption: "A large volume of emphysema in subcutaneous tissue, the neck planes, peritracheal, and periesophageal spaces."
+
+## rad1-2612262355530-020
+- Image rocov2-train-014659: Raja Lakshmi C et al. (2014), CC BY, via PubMed Central (PMC4243604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4243604>. Published caption: "Posteroanterior view of skull revealing osteolysis involving left body and ramus of the mandible till the condylar head."
+
+## rad1-2612262355530-037
+- Image rocov2-train-016417: Li P et al. (2009), CC BY, via PubMed Central (PMC2804018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804018>. Published caption: "Axial T2-weighted MR images show abnormal thickening of the bone involving the frontal bone, sphenoid bone, lateral and medial orbital walls, with right canal is shallow and optic nerve is compressed."
+
+## rad1-2612262355530-058
+- Image rocov2-train-053631: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "Aaxial T2 W SSFP image shows bilateral thin hypoplastic optic nerves (arrows"
+
+## rad1-2612262355530-063
+- Image rocov2-train-045854: Baraças C et al. (2021), CC BY, via PubMed Central (PMC8454463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454463>. Published caption: "Axial contrast-enhanced computed tomography.Contrast-enhanced CT shows a well-circumscribed solid lesion in the right postcricoid region of the hypopharynx (black arrow). The lesion shows mild homogeneous enhancement. The right vocal cord is slightly medially "

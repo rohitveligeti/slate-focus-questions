@@ -2893,3 +2893,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-078
 - Image rocov2-train-023822: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4969150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969150>. Published caption: "Computed tomography (CT scan)- Sagittal view showing large lesion in distal end of fibula"
+
+## rad1-2612262355530-006
+- Image rocov2-train-027107: Singhal R et al. (2014), CC BY, via PubMed Central (PMC4058068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058068>. Published caption: "Right foot with seven phalanges polydactyly"
+
+## rad1-2612262355530-016
+- Image rocov2-train-037305: Ceran C et al. (2012), CC BY, via PubMed Central (PMC3423797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423797>. Published caption: "Lateral pelvic radiogram of case  2 revealed that FB was about 13 cm in length."
+
+## rad1-2612262355530-017
+- Image rocov2-train-030731: Ferrer-Santacreu EM et al. (2012), CC BY, via PubMed Central (PMC3346996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3346996>. Published caption: "Cartilage lesion occupying epiphysis, metaphysis and diaphysis. Biopsy showed an LGC."
+
+## rad1-2612262355530-026
+- Image rocov2-train-002936: Davies A et al. (2019), CC BY, via PubMed Central (PMC6366388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366388>. Published caption: "Lateral view of the left wrist showing dorsal displacement of the proximal ends of the second through fifth metacarpals (arrow)."
+
+## rad1-2612262355530-035
+- Image rocov2-valid-008330: Gigis I et al. (2022), CC BY, via PubMed Central (PMC9555901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9555901>. Published caption: "Radiograph showing the Erlenmeyer flask deformity of the distal femur."

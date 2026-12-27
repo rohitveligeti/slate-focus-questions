@@ -5701,3 +5701,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-086
 - Image rocov2-train-058367: Gallego-Plazas J et al. (2008), CC BY, via PubMed Central (PMC2481251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2481251>. Published caption: "Left lobe liver metastatic lesion of size 6 cms. in thoracic-abdominal-pelvic CT performed in February 2007."
+
+## rad1-2612262355530-001
+- Image rocov2-train-049383: Rybojad B et al. (2012), CC BY, via PubMed Central (PMC3349088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349088>. Published caption: "A spring which was later expelled spontaneously."
+
+## rad1-2612262355530-002
+- Image rocov2-test-006718: Do TVC et al. (2021), CC BY, via PubMed Central (PMC8684541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684541>. Published caption: "PET scan showing increased FDG uptake in the spleen. PET: positron emission tomography; FDG: fluorodeoxyglucose"
+
+## rad1-2612262355530-003
+- Image rocov2-train-005907: Dimitrios C et al. (2008), CC BY, via PubMed Central (PMC2702889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702889>. Published caption: "X-ray showing intestinal loops with air-fluid levels"
+
+## rad1-2612262355530-009
+- Image rocov2-train-024198: Watanabe J et al. (2020), CC BY, via PubMed Central (PMC7669416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669416>. Published caption: "Computed tomographic image of the abdomen, demonstrating a round and encapsulated 4 × 4 cm mass without any contrast enhancement"
+
+## rad1-2612262355530-025
+- Image rocov2-valid-002240: Rahman AU et al. (2022), CC BY, via PubMed Central (PMC9176829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9176829>. Published caption: "Arrow points to enlarged spleen"
+
+## rad1-2612262355530-034
+- Image rocov2-test-005106: Rein J et al. (2021), CC BY, via PubMed Central (PMC8687799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8687799>. Published caption: "Abdominal ultrasound demonstrating gallbladder wall (blue arrow) of thickness 0.73 cm (yellow dashed crosses)."
+
+## rad1-2612262355530-036
+- Image rocov2-valid-007665: Damiani G et al. (2022), CC BY, via PubMed Central (PMC8887548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8887548>. Published caption: "Case 2. Contrast-enhanced abdominal CT scan. The white arrow points to a homogenous mass on the posterior wall of the stomach."
+
+## rad1-2612262355530-039
+- Image rocov2-valid-001782: Vedula SV et al. (2021), CC BY, via PubMed Central (PMC8545553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8545553>. Published caption: "Abdominal CT scan taken at the L5 level, demonstrating focal mucosal thickening and dilation of the ascending and proximal descending colon."
+
+## rad1-2612262355530-040
+- Image rocov2-train-032046: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4381724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381724>. Published caption: "CT abdomen/pelvis done at admission to tertiary medical center demonstrating cut-off sign at the splenic flexure with distended transverse colon."
+
+## rad1-2612262355530-043
+- Image rocov2-train-007390: Ormeci T et al. (2015), CC BY, via PubMed Central (PMC4369899) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4369899>. Published caption: "This CECT image shows metastatic implantations (stars) disseminated across serosal surfaces in the intraperitoneal area."
+
+## rad1-2612262355530-051
+- Image rocov2-train-027677: Okamoto T et al. (2021), CC BY, via PubMed Central (PMC8146653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8146653>. Published caption: "Computed tomography with contrast revealed non-specific thickening of the pylorus (arrow) with no clear signs of gastrointestinal bleeding"
+
+## rad1-2612262355530-054
+- Image rocov2-train-042780: Kibirige D et al. (2012), CC BY, via PubMed Central (PMC3514369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514369>. Published caption: "Erect plain X-ray showing pancreatic calcifications. The arrows illustrate the calcifications in the pancreatic region."

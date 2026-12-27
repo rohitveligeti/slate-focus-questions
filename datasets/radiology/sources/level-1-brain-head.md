@@ -2497,3 +2497,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-030
 - Image rocov2-train-012340: Furtner J et al. (2021), CC BY, via PubMed Central (PMC8397686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397686>. Published caption: "Virchow-Robin spaces. Illustration of enlarged Virchow-Robin spaces (circles) in the lower aspect of the basal ganglia on both sides on axial T2-weighted images"
+
+## rad1-2612262355530-011
+- Image rocov2-train-017072: Soler Riera C et al. (2009), CC BY, via PubMed Central (PMC2783101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783101>. Published caption: "Brain MRI T2 Bilateral parieto-occipital hyperintese lesion."
+
+## rad1-2612262355530-029
+- Image rocov2-train-055618: John R et al. (2021), CC BY, via PubMed Central (PMC8415802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8415802>. Published caption: "Magnetic resonance imaging coronal view of the brain showing T1 weighted image revealing hyperintensity in bilateral basal ganglia due to mineral deposition.Both the arrows point out to the hypertense foci at the basal ganglia bilaterally on a T1-weighted MRI "
+
+## rad1-2612262355530-032
+- Image rocov2-train-006250: Maqsood H et al. (2021), CC BY, via PubMed Central (PMC8049738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049738>. Published caption: "Computed tomography scan showing the aggressive destruction of the bones of the base of the skull."
+
+## rad1-2612262355530-046
+- Image rocov2-train-042110: Gaini S et al. (2015), CC BY, via PubMed Central (PMC4678059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4678059>. Published caption: "CT of the brain with intravenous contrast 6 months after admission showing progression of hydrocephalus."
+
+## rad1-2612262355530-055
+- Image rocov2-train-038394: Balan A et al. (2011), CC BY, via PubMed Central (PMC5030498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5030498>. Published caption: "Lateral skull view showing increased radiopacity of the base of the skull, roof of the orbit and narrowing of the sella turcica. Increased radiopacity of maxilla and mandible with multiple unerrupted tooth buds. Note the typical “endobone” or bone within bone "
+
+## rad1-2612262355530-056
+- Image rocov2-train-035222: Qin K et al. (2017), CC BY, via PubMed Central (PMC5216582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5216582>. Published caption: "T1-weighted head MRI showing lateral ventricles and the third ventricle enlargement"
+
+## rad1-2612262355530-060
+- Image rocov2-train-027857: Rai B et al. (2017), CC BY, via PubMed Central (PMC5582363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582363>. Published caption: "Coronal T2 weighted MRI of the brain showing fused frontal lobes of both the cerebral hemisphere"

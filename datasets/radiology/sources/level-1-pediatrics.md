@@ -709,3 +709,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-063
 - Image rocov2-train-029236: Mansour C et al. (2020), CC BY, via PubMed Central (PMC7594903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594903>. Published caption: "Enlarged thyroid in an infant with dyshormonogenesis due to a thyroid peroxidase gene defect (patient P6 in Table 1). The thyroid lobe is too large to be shown on one image so that its length had to be estimated by extrapolation."
+
+## rad1-2612262355530-059
+- Image rocov2-train-059311: Katsura D et al. (2016), CC BY, via PubMed Central (PMC5080481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080481>. Published caption: "Fetal ultrasound: four-chamber view showing the diverticulum arising from the right ventricle. LV, left ventricle; RV, right ventricle."

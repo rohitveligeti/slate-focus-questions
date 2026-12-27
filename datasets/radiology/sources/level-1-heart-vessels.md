@@ -3820,3 +3820,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355796-081
 - Image rocov2-train-043883: Alves M et al. (2018), CC BY, via PubMed Central (PMC5831989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831989>. Published caption: "Transthoracic echocardiogram (subcostal window) with mobile vegetation attached to Eustachian valve."
+
+## rad1-2612262355530-027
+- Image rocov2-train-045136: Roberts KJ et al. (2012), CC BY, via PubMed Central (PMC3954267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954267>. Published caption: "Pre-stent venography demonstrated an occluded main portal vein with filling of the right and left portal veins (RPV and LPV)."
+
+## rad1-2612262355530-031
+- Image rocov2-test-001356: Zaidi SH et al. (2022), CC BY, via PubMed Central (PMC9196964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9196964>. Published caption: "Cardiac magnetic resonance imaging with true fast imaging with steady-state free precession (TRUFI) sequence showing oblong left ventricle mass along the basal and mid anterior wall measuring approximately 5.3 mm × 2.5 mm in the 4-chamber view. The signal of t"
+
+## rad1-2612262355530-042
+- Image rocov2-test-001039: Sachdeva AS et al. (2022), CC BY, via PubMed Central (PMC8994692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8994692>. Published caption: "Vegetation noted in non-coronary cusp as a mobile mass with independent motion"
+
+## rad1-2612262355530-044
+- Image rocov2-test-003823: Hohri Y et al. (2022), CC BY, via PubMed Central (PMC9387505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9387505>. Published caption: "Results of preoperative coronary angiography in Case 4. The left coronary artery could not be catheterized directly because the left main coronary artery was occluded. When we catheterized the right coronary artery, the left coronary artery was lightly contras"
+
+## rad1-2612262355530-052
+- Image rocov2-train-050845: Glodeanu A et al. (2020), CC BY, via PubMed Central (PMC7748613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748613>. Published caption: "Multislice computer tomography, venous phase left atrium and dilated coronary sinus (green arrow)"
+
+## rad1-2612262355530-053
+- Image rocov2-train-059418: Amin R et al. (2016), CC BY, via PubMed Central (PMC5624189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624189>. Published caption: "Apical two-chamber view showing thickened ventricular septum and apical clot."
+
+## rad1-2612262355530-064
+- Image rocov2-train-021753: Al-Matary A et al. (2013), CC BY, via PubMed Central (PMC3639060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639060>. Published caption: "Echocardiography of a 15-month male infant with dilated myocardiopathy."
