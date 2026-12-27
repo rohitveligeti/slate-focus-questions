@@ -1192,3 +1192,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-069
 - Image rocov2-train-058491: Grote CW et al. (2018), CC BY, via PubMed Central (PMC5870059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5870059>. Published caption: "Axial cut from CT scan showing large fluid collection (arrow) measuring 5.5 × 6.0 × 10.4 cm that is originating from THA and displacing external iliac vasculature. CT, computed tomography."
+
+## rad1-2612270048b26-025
+- Image rocov2-train-014244: Narice BF et al. (2021), CC BY, via PubMed Central (PMC8120628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8120628>. Published caption: "Transvaginal ultrasound of the cervix in longitudinal view at 22 weeks of gestation. The cervix was 4.58 mm long (yellow callipers), with a large funnel and intra-amniotic sludge."
+
+## rad1-2612270048b26-055
+- Image rocov2-train-010829: Watanabe N et al. (2009), CC BY, via PubMed Central (PMC2796213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2796213>. Published caption: "MRI at 47 days after delivery. Arrows point to placental polyp."
+
+## rad1-2612270048b26-063
+- Image rocov2-train-023146: Gerday A et al. (2020), CC BY, via PubMed Central (PMC7671087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7671087>. Published caption: "Cesarean scar pregnancy—Sonography. 1. Uterine cavity. 2. Cesarean scar pregnancy. 3.Cervix."
+
+## rad1-2612270048b26-068
+- Image rocov2-train-005245: Gajendran I et al. (2019), CC BY, via PubMed Central (PMC6741396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741396>. Published caption: "Single arrow: the endometrial cavity in the right-sided horn distended up to 2.9 cm in diameter and containing T1 hyperintense and intermediate T2 signal material suggestive of blood products. Double arrows: the endometrium in the left-sided horn measures 1.4 "
+
+## rad1-2612270048b26-076
+- Image rocov2-train-058883: Zula DJ et al. (2021), CC BY, via PubMed Central (PMC8370843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8370843>. Published caption: "Antenatal ultrasound at 31/40 gestation showing normal calibre of distal bowel with dilated proximal bowel loops"

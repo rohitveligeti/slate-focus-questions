@@ -3526,3 +3526,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-072
 - Image rocov2-train-045718: Bordes SJ et al. (2021), CC BY, via PubMed Central (PMC7956048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7956048>. Published caption: "Axial unenhanced CT scan of the brain demonstrates an 8 mm sellar/suprasellar high-density lesion with mass effect on the optic chiasm (arrow)CT, computed tomography"
+
+## rad1-2612270048b26-004
+- Image rocov2-train-022506: Sahinoglu-Keşkek N et al. (2015), CC BY, via PubMed Central (PMC4302350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4302350>. Published caption: "Magnetic resonance imaging. Sagittal T1-weighted MRI scan shows dural tail sign."
+
+## rad1-2612270048b26-005
+- Image rocov2-train-018423: Mansour A et al. (2014), CC BY, via PubMed Central (PMC4331827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331827>. Published caption: "Axial post-contrast T1WI shows a slit-like center (white arrow) in an otherwise intensely, solidly contrast-enhancing mass in the right frontal white-matter. The mass causes little mass-effect relative to its large size."
+
+## rad1-2612270048b26-015
+- Image rocov2-train-008206: Qamar MS et al. (2020), CC BY, via PubMed Central (PMC7710345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710345>. Published caption: "A selected axial T2-weighted FLAIR image. It is showing slightly high signal intensity (red arrows) in the left temporal, parietal, and occipital regions. These signals are diffusely involving the white and grey matter.FLAIR: fluid-attenuated inversion recover"
+
+## rad1-2612270048b26-020
+- Image rocov2-valid-003737: Baluch A et al. (2022), CC BY, via PubMed Central (PMC9569131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9569131>. Published caption: "Sagittal T1-weighted magnetic resonance imaging of the initial 0.7 cm ring-enhancing lesion in the left inferior frontal cortex."
+
+## rad1-2612270048b26-021
+- Image rocov2-train-060126: Marshall CR et al. (2016), CC BY, via PubMed Central (PMC5177672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5177672>. Published caption: "Magnetic resonance image. Coronal volumetric T1-weighted MRI showing asymmetric atrophy of left insula and opercular inferior frontal gyrus (arrow), a pattern typical of nonfluent variant primary progressive aphasia."
+
+## rad1-2612270048b26-045
+- Image rocov2-test-008320: Bhandari S et al. (2021), CC BY, via PubMed Central (PMC8702392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702392>. Published caption: "Pneumocephalus in the right frontal lobe sulcus."
+
+## rad1-2612270048b26-047
+- Image rocov2-train-047415: Eslamiyeh H et al. (2015), CC BY, via PubMed Central (PMC4515342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515342>. Published caption: "Sagital MRV view without gadolinium showing defect in sagital cerebral sinus (arrow)."
+
+## rad1-2612270048b26-052
+- Image rocov2-valid-003487: Randhawa HS et al. (2022), CC BY, via PubMed Central (PMC9095436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095436>. Published caption: "Coronal T1W image in a four-year-old male child with developmental delay shows markedly thickened grey matter with few and shallow sulci in the bilateral frontal region. The findings are consistent with pachygyria. A focus on heterotropic grey matter is also n"
+
+## rad1-2612270048b26-053
+- Image rocov2-train-048306: Wang XH et al. (2019), CC BY, via PubMed Central (PMC6737727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6737727>. Published caption: "A CT scan before treatment showing a high-density shadow in the superior sagittal sinus."
+
+## rad1-2612270048b26-062
+- Image rocov2-test-005987: Spyridakis AC et al. (2022), CC BY, via PubMed Central (PMC9392422) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392422>. Published caption: "T1-blade sag at six months of life. Stable global white matter loss, diminished size of the brainstem, and profound decrease in the cerebellum can be seen with cerebellar disruption, pontocerebellar hypoplasia, and global cerebellar hypoplasia."
+
+## rad1-2612270048b26-066
+- Image rocov2-train-052982: Batra R et al. (2009), CC BY, via PubMed Central (PMC2803879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803879>. Published caption: "Post operative CT scan of brain showing ischaemic changes in Left Middle Cerebral artery territory."
+
+## rad1-2612270048b26-081
+- Image rocov2-train-058272: Sayhan MB et al. (2011), CC BY, via PubMed Central (PMC3200088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3200088>. Published caption: "Plain radiograph of the skull taken at time of presentation showing a lytic lesion on the left frontoparietal bone."

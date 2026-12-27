@@ -1483,3 +1483,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-074
 - Image rocov2-train-023288: McKean D et al. (2016), CC BY, via PubMed Central (PMC6180874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180874>. Published caption: "Pagetic expansion of the T10 vertebral body with extension across the fused costovertebral joints. Bony expansion results in marked reduction in the calibre of the vertebral canal."
+
+## rad1-2612270048b26-017
+- Image rocov2-train-028953: Akhtar S et al. (2016), CC BY, via PubMed Central (PMC4735619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4735619>. Published caption: "A soft tissue density enhancing expansile lytic lesion involving the spinous process of the L5 vertebra"
+
+## rad1-2612270048b26-040
+- Image rocov2-test-003748: Stuebe CM et al. (2022), CC BY, via PubMed Central (PMC9521510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521510>. Published caption: "T2-weighted magnetic resonance imaging of the lumbar spine at L4-5 demonstrating clumping of the nerve roots (arrows) to the edges of the dura bilaterally (i.e., an "empty sac sign")."
+
+## rad1-2612270048b26-044
+- Image rocov2-valid-000115: Gulati N et al. (2022), CC BY, via PubMed Central (PMC9482381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482381>. Published caption: "T2-weighted axial image showing hyperintense signal in the cervical cord on the right side."
+
+## rad1-2612270048b26-077
+- Image rocov2-valid-004432: Adelsmayr G et al. (2021), CC BY, via PubMed Central (PMC8665951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8665951>. Published caption: "MRI (TIRM sequence) of the thoracic spine. Image in the sagittal plane in a patient (male, 61 years old) diagnosed with axial SpA. Multiple thoracic anterior syndesmophytes are depicted (white arrowheads)"

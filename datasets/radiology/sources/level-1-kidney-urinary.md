@@ -2707,3 +2707,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-075
 - Image rocov2-train-040850: Zhang Y et al. (2020), CC BY, via PubMed Central (PMC7437769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7437769>. Published caption: "The left seminal vesicle was enlarged, and the inhomogeneous hypoechoic area was observed."
+
+## rad1-2612270048b26-010
+- Image rocov2-train-042386: Bezinque A et al. (2021), CC BY, via PubMed Central (PMC8350046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350046>. Published caption: "Lateral view pelvic X-ray identifies staples in distal penile urethra, which requires endoscopic removal."
+
+## rad1-2612270048b26-026
+- Image rocov2-test-003743: Ciancio G et al. (2021), CC BY, via PubMed Central (PMC8704680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8704680>. Published caption: "Computed tomography scan showing a renal mass infiltrating the left kidney (yellow arrow), also demonstrated a lymph node over the aorta (red arrow)."
+
+## rad1-2612270048b26-029
+- Image rocov2-train-037230: Anfigeno L et al. (2021), CC BY, via PubMed Central (PMC8196731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8196731>. Published caption: "Patient with fUTI: signs of acute parenchymal involvement (multiple focal renal lesions) detected by DWI (b-value diffusion = 1000)."
+
+## rad1-2612270048b26-070
+- Image rocov2-test-008013: Balouch B et al. (2022), CC BY, via PubMed Central (PMC9336864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336864>. Published caption: "Enlarged prostate gland (Yellow arrow)."
+
+## rad1-2612270048b26-078
+- Image rocov2-test-003738: Domínguez A et al. (2022), CC BY, via PubMed Central (PMC9062270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9062270>. Published caption: "Prostate mass showed in MRI."

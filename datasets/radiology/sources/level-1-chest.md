@@ -8767,3 +8767,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-071
 - Image rocov2-valid-005956: Seal S et al. (2021), CC BY, via PubMed Central (PMC8714056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714056>. Published caption: "Cross-sectional CT showing pericardial mass measuring 110.5 x 70.6 mm. Pleural plaques are present on the inferior aspect of the left lung."
+
+## rad1-2612270048b26-009
+- Image rocov2-train-054683: Schiavo DN et al. (2014), CC BY, via PubMed Central (PMC3923567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3923567>. Published caption: "Anteroposterior chest radiograph taken at time of admission. This image shows diffuse bilateral interstitial and airspace opacities."
+
+## rad1-2612270048b26-027
+- Image rocov2-train-018399: Alamer A et al. (2013), CC BY, via PubMed Central (PMC3664866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3664866>. Published caption: "Axial CT image shows left breast mass with internal septations and peripheral enhancement"
+
+## rad1-2612270048b26-037
+- Image rocov2-valid-007764: Ali Nasir S et al. (2021), CC BY, via PubMed Central (PMC8571996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571996>. Published caption: "High-resolution CT (HRCT) scan of the chest with a coronal view of the patient with ground glass opacities bilaterally as shown by arrows with a CT severity score of 31/40"
+
+## rad1-2612270048b26-038
+- Image rocov2-train-013096: Koufakis T et al. (2015), CC BY, via PubMed Central (PMC4670643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670643>. Published caption: "Computed tomography scan of the chest demonstrating diffuse bilateral opacities, mainly at the left side."
+
+## rad1-2612270048b26-039
+- Image rocov2-train-020889: Kurishima K et al. (2014), CC BY, via PubMed Central (PMC4151632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4151632>. Published caption: "Chest computed tomography scan at the time of first admission showing a large mass in the right lower lobe of the lungs."
+
+## rad1-2612270048b26-042
+- Image rocov2-train-050627: Silverman AL et al. (2020), CC BY, via PubMed Central (PMC7197363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7197363>. Published caption: "Axial CT Chest without IV Contrast: Diffuse interlobular septal thickening and ground-glass opacities involving the bilateral lung fields"
+
+## rad1-2612270048b26-050
+- Image rocov2-train-010196: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan of a 52-year-old male patient with a 6-day history of anosmia and dry cough who tested positive for SARS-CoV-2 on RT-PCR, showing a bilateral crazy-paving pattern, with ground-glass opacities and interlobular septal thickening."
+
+## rad1-2612270048b26-054
+- Image rocov2-test-004994: Ukegjini K et al. (2021), CC BY, via PubMed Central (PMC8578083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578083>. Published caption: "Plain chest X-ray showing a dilated gastric conduit with air-fluid level in a patient with DGE after esophagectomy and gastric conduit reconstruction"
+
+## rad1-2612270048b26-061
+- Image rocov2-train-019719: Gurram RP et al. (2020), CC BY, via PubMed Central (PMC7500734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500734>. Published caption: "CECT demonstrating tracheoesophageal fistula (arrow highlighting fistula)CECT - Contrast-enhanced computerized tomography"

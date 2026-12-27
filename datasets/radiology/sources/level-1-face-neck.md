@@ -3451,3 +3451,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-076
 - Image rocov2-train-020215: Rahmani G et al. (2017), CC BY, via PubMed Central (PMC5664271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664271>. Published caption: "Axial CT angiogram showing bilateral cervical lymphadenopathy, the largest of which measures 4 × 3.4 × 2.5 cm (arrow). The posterior portion of the node demonstrates arterial phase enhancement while the anterior portion does not demonstrate it. This mixed dens"
+
+## rad1-2612270048b26-001
+- Image rocov2-test-001850: Alqahtani AA et al. (2022), CC BY, via PubMed Central (PMC9010010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010010>. Published caption: "T2-WI imaging, axial view. The arrow shows the identified subcutaneous lesion"
+
+## rad1-2612270048b26-012
+- Image rocov2-train-006217: Kökoğlu K et al. (2014), CC BY, via PubMed Central (PMC4147292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4147292>. Published caption: "CT imaging. A mass that has popcorn calcification is seen in the posterior part of laryngeal airway."
+
+## rad1-2612270048b26-013
+- Image rocov2-train-000665: Shah S et al. (2015), CC BY, via PubMed Central (PMC4628688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4628688>. Published caption: "Lobulated soft tissue mass covering the anterior segment of left eye."
+
+## rad1-2612270048b26-016
+- Image rocov2-train-056126: Faras F et al. (2014), CC BY, via PubMed Central (PMC4259141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4259141>. Published caption: "Preoperative MRI T1-weighted coronal cut: bilateral enlarged parotids and intraglandular lymph nodes."
+
+## rad1-2612270048b26-031
+- Image rocov2-train-000791: Tamgadge S et al. (2013), CC BY, via PubMed Central (PMC3660158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3660158>. Published caption: "Panoramic radiograph showing multilocular radiolucent lesion in ascending ramus"

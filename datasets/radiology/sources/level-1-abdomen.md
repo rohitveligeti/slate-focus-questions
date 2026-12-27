@@ -8506,3 +8506,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-070
 - Image rocov2-train-049772: Mironova M et al. (2021), CC BY, via PubMed Central (PMC8238616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238616>. Published caption: "MRI of the liver with contrast showing a sizable hemorrhagic HA measuring 9.0 × 8.5 cm and adjacent nonhemorrhagic HA 5.9 × 5.1 cm (segment 4) and several HAs smaller than 5 cm in diameter."
+
+## rad1-2612270048b26-002
+- Image rocov2-test-002045: Aldera AP et al. (2022), CC BY, via PubMed Central (PMC9073298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9073298>. Published caption: "Abdominal X-ray showing a calcified lesion in the left upper quadrant."
+
+## rad1-2612270048b26-006
+- Image rocov2-train-032743: Nammour T et al. (2021), CC BY, via PubMed Central (PMC8280081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280081>. Published caption: "Endoscopic retrograde cholangiopancreatography showed the presence of multiple filling defects filling the entire common bile duct, common hepatic duct, and right and left hepatic ducts."
+
+## rad1-2612270048b26-011
+- Image rocov2-train-005348: Cherouaqi Y et al. (2021), CC BY, via PubMed Central (PMC8451536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451536>. Published caption: "The entero-CT showing the jejunal mass"
+
+## rad1-2612270048b26-018
+- Image rocov2-train-000559: Mohamed AA et al. (2021), CC BY, via PubMed Central (PMC8093106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093106>. Published caption: "CT scan angiogram image showing the soft tissue lesion (the white arrow) with the feeding blood vessels from the central mesenteric blood vessels (the yellow arrow)."
+
+## rad1-2612270048b26-019
+- Image rocov2-valid-002488: Deslarzes P et al. (2022), CC BY, via PubMed Central (PMC9152181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9152181>. Published caption: "CT-scan of the abdomen. Coronal-view CT scan of the abdomen reveals a large abdominal mass measuring 10 × 8 × 10 cm without lymphadenopathy."
+
+## rad1-2612270048b26-023
+- Image rocov2-train-007931: Schwartz G et al. (2008), CC BY, via PubMed Central (PMC2542373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542373>. Published caption: "CT scan of the abdomen and pelvis; CT scan of the abdomen and pelvis with IV contrast demonstrates a 4.9 × 4.9 cm enhancing, poorly marginated mass in segment II of the liver."
+
+## rad1-2612270048b26-024
+- Image rocov2-valid-009872: Alotaibi MA et al. (2022), CC BY, via PubMed Central (PMC9013209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9013209>. Published caption: "Abdominal ultrasound demonstrating ascitic fluid around the liver (arrow)"
+
+## rad1-2612270048b26-028
+- Image rocov2-train-034496: Maeda A et al. (2016), CC BY, via PubMed Central (PMC4974742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4974742>. Published caption: "A coronal CT scan of the abdomen showed severe PI and subcutaneous emphysema (white arrow). Gas tracking wall is visualized parallel to the intestinal mucosa"
+
+## rad1-2612270048b26-030
+- Image rocov2-train-059981: Basnayake O et al. (2021), CC BY, via PubMed Central (PMC7834822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7834822>. Published caption: "Coronal view of contrast-enhanced CT scan image arterial phase: yellow arrow shows the jejunal lesion; red arrow shows the contrast enhancement of superior mesenteric vein."
+
+## rad1-2612270048b26-032
+- Image rocov2-train-053099: Baagar K et al. (2013), CC BY, via PubMed Central (PMC3681292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3681292>. Published caption: "CT abdomen after development of hemorrhagic shock showed multiple heterogeneously enhancing masses in the liver with peripheral enhancement. Also, there is intraperitoneal fluid."
+
+## rad1-2612270048b26-033
+- Image rocov2-train-050609: Hamid M et al. (2017), CC BY, via PubMed Central (PMC5660300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660300>. Published caption: "Preoperative CT scan: coronal image of the gastro-duodenal trichobezoar"
+
+## rad1-2612270048b26-034
+- Image rocov2-train-018021: Raja J et al. (2017), CC BY, via PubMed Central (PMC5749940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749940>. Published caption: "Computed tomography (CT) of abdomen in coronal view demonstrating a large, irregularly shaped lesion of the transverse colon."
+
+## rad1-2612270048b26-036
+- Image rocov2-train-006255: Iorga C et al. (2011), CC BY, via PubMed Central (PMC3056413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056413>. Published caption: "CT Image of the splenic cys"
+
+## rad1-2612270048b26-041
+- Image rocov2-valid-003474: Klaib M et al. (2021), CC BY, via PubMed Central (PMC8772620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8772620>. Published caption: "CT scan (transverse view) showing prominent azygous system draining the collateral (blue arrow).CT: computed tomography"
+
+## rad1-2612270048b26-046
+- Image rocov2-train-013347: Yeung V et al. (2015), CC BY, via PubMed Central (PMC6319674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319674>. Published caption: "Coronal contrast-enhanced CT image demonstrates the hypo-attenuating mass in the head of the pancreas (arrow)."
+
+## rad1-2612270048b26-048
+- Image rocov2-train-031691: Masroor M et al. (2021), CC BY, via PubMed Central (PMC8190838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190838>. Published caption: "A coronal CT section showing empty left hemidiaphragm distended small and large bowel, misplaced non enhanced mildly enlarge spleen in the right lower abdomen extending into the pelvis, resting above the urinary bladder and bright capsule (rim sign) of the sur"
+
+## rad1-2612270048b26-049
+- Image rocov2-train-035066: Kanai R et al. (2021), CC BY, via PubMed Central (PMC7875629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875629>. Published caption: "An abdominal X-ray scan demonstrated multifocal air-fluid levels."
+
+## rad1-2612270048b26-057
+- Image rocov2-valid-001633: Inoue T et al. (2022), CC BY, via PubMed Central (PMC9259073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259073>. Published caption: "Abdominal contrast-enhanced CT scans, axial view. Diverticula and pericolic fat stranding were confirmed in the cecum (arrow)."
+
+## rad1-2612270048b26-059
+- Image rocov2-train-008546: Scorpio R et al. (2008), CC BY, via PubMed Central (PMC2810826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810826>. Published caption: "Coronal view on CT with bezoar"
+
+## rad1-2612270048b26-069
+- Image rocov2-train-011103: Malik A et al. (2020), CC BY, via PubMed Central (PMC7444891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444891>. Published caption: "Computed tomography post-intravenous contrast axial section (soft tissue window) at the level of aortic bifurcation showing enlarged mesenteric lymph nodes (arrows)."
+
+## rad1-2612270048b26-072
+- Image rocov2-test-001487: Patel A et al. (2022), CC BY, via PubMed Central (PMC9156021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156021>. Published caption: "CT scan coronal view: dilated appendix with fat stranding."
+
+## rad1-2612270048b26-073
+- Image rocov2-test-005876: Desai GS et al. (2021), CC BY, via PubMed Central (PMC8674093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8674093>. Published caption: "Coronal contrast-enhanced computed tomography scan portal venous phase with multiplanar reformation image showing the reversal of relation between superior mesenteric vein (blue arrow) and superior mesenteric artery (yellow arrow). The red arrow shows the repl"

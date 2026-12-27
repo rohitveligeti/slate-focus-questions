@@ -5215,3 +5215,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-059
 - Image rocov2-train-049626: Ya'qoub L et al. (2018), CC BY, via PubMed Central (PMC5931410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5931410>. Published caption: "Computed tomography (CT) chest showing a large, multi-lobulated, heterogenous mass in the right ventricle"
+
+## rad1-2612270048b26-007
+- Image rocov2-test-006019: Aknouk M et al. (2022), CC BY, via PubMed Central (PMC8860702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860702>. Published caption: "Mitral Regurgitation (two-chamber view on echocardiogram)"
+
+## rad1-2612270048b26-008
+- Image rocov2-valid-001989: Harrison S (2022), CC BY, via PubMed Central (PMC8898869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898869>. Published caption: "Transthoracic echocardiogram, four chamber view. Mass depicted in the right atrium, not obstructing the tricuspid valve. RV = right ventricle; LV = left ventricle; RA = right atrium; LA = left atrium; MV = mitral valve; TV = tricuspid valve."
+
+## rad1-2612270048b26-058
+- Image rocov2-train-032446: Ikeda A et al. (2016), CC BY, via PubMed Central (PMC4870507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4870507>. Published caption: "Preoperative computed tomography showing a defect between the right coronary sinus and the right atrium (arrow). LA left atrium, RA right atrium, RV right ventricle"
+
+## rad1-2612270048b26-064
+- Image rocov2-train-000711: Hsu P et al. (2020), CC BY, via PubMed Central (PMC7444964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444964>. Published caption: "Bedside transthoracic echocardiogram (parasternal long-axis window) demonstrating a flail posterior mitral leaflet (solid arrow) and left atrial dilation (dotted arrow). Ao, aortic root; LA, left atrium; LV, left ventricle."
+
+## rad1-2612270048b26-065
+- Image rocov2-train-027113: Tregubenko P et al. (2021), CC BY, via PubMed Central (PMC8259892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259892>. Published caption: "Patient's transthoracic echocardiogram with a large soft-tissue mass (arrow) involving the right ventricle (RV) wall and cavity from the tricuspid annulus to the RV outflow tract.Maximal dimension recorded was 4.6 cm x 3.6 cm."
+
+## rad1-2612270048b26-067
+- Image rocov2-train-027007: Javadzadegan H et al. (2011), CC BY, via PubMed Central (PMC4010033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010033>. Published caption: "Complete interruption of Aorta."
+
+## rad1-2612270048b26-071
+- Image rocov2-train-041777: Nakamura Y et al. (2012), CC BY, via PubMed Central (PMC5649790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649790>. Published caption: "The image of right pulmonary angiography. Vascularized mass (white arrow) with a fistula from the right pulmonary artery to the left atrium (black arrow)."
+
+## rad1-2612270048b26-074
+- Image rocov2-train-043586: Kumanayaka D et al. (2021), CC BY, via PubMed Central (PMC8171987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171987>. Published caption: "TEE showing a vegetation on the anterior mitral valve leaflet.TEE: transesophageal echocardiogram"
+
+## rad1-2612270048b26-080
+- Image rocov2-train-001217: Lloyd DF et al. (2016), CC BY, via PubMed Central (PMC5082528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5082528>. Published caption: "Still from a bSSFP cine (real‐time) sequence in a 30‐week fetus with a large right ventricular diverticulum (arrowed). R, right ventricle; L, left ventricle"
+
+## rad1-2612270048b26-082
+- Image rocov2-train-007967: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 31-week fetus with right ventricle diverticulum. Fetal CMR B-TFE four-chamber view image shows the large right ventricle diverticulum (arrow)"

@@ -1006,3 +1006,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-078
 - Image rocov2-train-047007: Vanden Berghe S et al. (2018), CC BY, via PubMed Central (PMC6108451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108451>. Published caption: "Lateral plain radiograph of the chest. The mediastinal air can be seen as a translucency in the areas surrounding the heart with a sharp delineation."
+
+## rad1-2612270048b26-003
+- Image rocov2-train-034615: Garg MK (2009), CC BY, via PubMed Central (PMC2766887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766887>. Published caption: "Chest radiograph of the baby with contrast shows the blindending upper end of the esophagus (black arrow) and the gas-filled stomach (white arrow)"
+
+## rad1-2612270048b26-035
+- Image rocov2-train-055619: Shakya VC et al. (2009), CC BY, via PubMed Central (PMC2827101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827101>. Published caption: "Invertogram of the child showing high type of ARM."
+
+## rad1-2612270048b26-056
+- Image rocov2-train-020465: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Cloaca in a female child. The DC shows rectum and uterus opening into a common chamber of cloaca marked by an arrow head. The contrast filled the common chamber and vaginal cavity (marked by an arrow), while it was not filing bladder retrogradely. The urethral"
+
+## rad1-2612270048b26-075
+- Image rocov2-train-013554: Bawa P et al. (2014), CC BY, via PubMed Central (PMC3972850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972850>. Published caption: "Representative slice from CT scan shows loculated pneumomediastinum (arrow) and multiple branching lucencies in a perivascular distribution, compatible with PIE."
+
+## rad1-2612270048b26-079
+- Image rocov2-train-031608: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 2-year-old female patient presenting with jaundice. On the US, a saccular outpouching arising from the supraduodenal extrahepatic bile duct was found (not shown). Coronal plane MRCP MIP image shows a diverticulum (asterisk), arising from the supraduodenal ex"

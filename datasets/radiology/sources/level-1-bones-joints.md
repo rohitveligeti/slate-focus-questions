@@ -3874,3 +3874,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270043fbd-077
 - Image rocov2-train-004880: M Seagger R et al. (2009), CC BY, via PubMed Central (PMC2904540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2904540>. Published caption: "Axial section of glenoid showing 55 degrees of retroversion and hypoplastic glenoid"
+
+## rad1-2612270048b26-014
+- Image rocov2-train-032922: Oostenbroek-Bisschop JSLI et al. (2016), CC BY, via PubMed Central (PMC5806957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5806957>. Published caption: "Bone scintigraphy showing a monostotic lesion in the right mandibular condyle."
+
+## rad1-2612270048b26-022
+- Image rocov2-train-033219: Zhang X et al. (2014), CC BY, via PubMed Central (PMC4189048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189048>. Published caption: "Preoperative radiographs of anterioposterior and lateral radiographs of knees shows HO on the peripheral areas of knee-joints, especially on the interior."
+
+## rad1-2612270048b26-043
+- Image rocov2-test-008139: Kaneko Y et al. (2021), CC BY, via PubMed Central (PMC8795080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8795080>. Published caption: "Radiography showing bone erosions of the wrist joint (red arrow) (image of right hand)."
+
+## rad1-2612270048b26-051
+- Image rocov2-train-043362: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC5063719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5063719>. Published caption: "Separated ossicle and bony prominence seen in lateral radiography of knee in OSD."
+
+## rad1-2612270048b26-060
+- Image rocov2-train-013543: Hemeleers W et al. (2018), CC BY, via PubMed Central (PMC6183325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6183325>. Published caption: "Lateral X-ray of the knee shows a linear bony fragment at the upper pole of the patella."
