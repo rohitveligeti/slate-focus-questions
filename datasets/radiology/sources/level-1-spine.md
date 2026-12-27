@@ -2017,3 +2017,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-058
 - Image rocov2-train-012557: Hawi N et al. (2016), CC BY, via PubMed Central (PMC4826932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826932>. Published caption: "The initial axial CT scan of C1-C2 demonstrates rotatory displacement, CT-MIP (maximum intensity projection)."
+
+## rad1-261227014824b-082
+- Image rocov2-train-016773: Schirmer CM et al. (2011), CC BY, via PubMed Central (PMC3050071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3050071>. Published caption: "Computed tomography of the lumbar spine. Sagittal reconstruction through the perched right L5–S1 facet joint"

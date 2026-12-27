@@ -1285,3 +1285,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-094
 - Image rocov2-valid-000174: Suriapperuma T et al. (2022), CC BY, via PubMed Central (PMC9306061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306061>. Published caption: "Chest x-ray showing coat-hanger appearance of the rib cage with increased coat-hanger angle (33° on the right side and 31° on the left side). In addition, the ratio between mid-to-widest thoracic diameter is significantly decreased to 68%"
+
+## rad1-261227014824b-076
+- Image rocov2-train-000739: Mahmoudi A et al. (2013), CC BY, via PubMed Central (PMC3617621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3617621>. Published caption: "Radiographic X-Ray revealed dilated bowel loops but no air-fluid levels or pelvic gas"

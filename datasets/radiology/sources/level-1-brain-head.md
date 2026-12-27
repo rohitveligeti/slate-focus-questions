@@ -4915,3 +4915,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-082
 - Image rocov2-valid-005732: Wan Y et al. (2021), CC BY, via PubMed Central (PMC8626982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626982>. Published caption: "Brain MRA. MRA showed a total absence of right internal and external carotid arteries as well as left extracranial carotid arteries"
+
+## rad1-261227014824b-005
+- Image rocov2-train-012341: Furtner J et al. (2021), CC BY, via PubMed Central (PMC8397686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397686>. Published caption: "Microbleeds. Illustration of microbleeds on axial susceptibility-weighted images in the frontal and parietal lobe on both sides (the two most prominent microbleeds are marked with an arrow)"
+
+## rad1-261227014824b-013
+- Image rocov2-train-042902: Hanna R et al. (2020), CC BY, via PubMed Central (PMC7734695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7734695>. Published caption: "Mass measuring 5.5 x 3 x 3 cm, abutting and likely invading the midline superior sagittal sinus and the premotor and motor strip on the left. Heterogeneous enhancement with areas of somewhat decreased signal noted within it. Lobulated, with fairly well-defined"
+
+## rad1-261227014824b-017
+- Image rocov2-train-038174: Siddiqui AA et al. (2012), CC BY, via PubMed Central (PMC3284869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3284869>. Published caption: "Selective injection in the left internal carotid artery on digital subtraction angiography showing the internal carotid artery terminating into the ophthalmic artery with no contribution to cerebral vasculature."
+
+## rad1-261227014824b-020
+- Image rocov2-train-038204: Denzer F et al. (2012), CC BY, via PubMed Central (PMC3408334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3408334>. Published caption: "Empty sella. MRI Scan of the brain. Sagittal, T2-weighted. The arrow indicates the empty sella."
+
+## rad1-261227014824b-024
+- Image rocov2-train-013498: Saleem S et al. (2019), CC BY, via PubMed Central (PMC6777934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6777934>. Published caption: "MRI sagittal section showing periventricular hyperintensities (Arrows)"
+
+## rad1-261227014824b-028
+- Image rocov2-train-051962: Bantan NAA et al. (2021), CC BY, via PubMed Central (PMC7814591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7814591>. Published caption: "A Computed tomography scan post excision of the left occipital diploic lesion showed atrophic left occipital lobe with encephalomalacia (Red arrows), and ex-vacuo dilatation of the occipital horn of the left lateral ventricle (Yellow asterisk)"
+
+## rad1-261227014824b-047
+- Image rocov2-train-054305: Avcu S et al. (2009), CC BY, via PubMed Central (PMC2827135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827135>. Published caption: "Axial T2-weighted MRI image showing bilateral inferiorly located thalami (arrows) and giant schizencephaly clefts."
+
+## rad1-261227014824b-048
+- Image rocov2-train-047416: Eslamiyeh H et al. (2015), CC BY, via PubMed Central (PMC4515342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4515342>. Published caption: "Coronal MRV view without gadolinium showing defect in sagital cerebral sinus (arrow)."
+
+## rad1-261227014824b-086
+- Image rocov2-train-004038: Bal KK et al. (2016), CC BY, via PubMed Central (PMC5149634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149634>. Published caption: "Magnetic resonance imaging of the inner ear showing the bilateral large vestibular aqueduct was demonstrated."
+
+## rad1-261227014824b-090
+- Image rocov2-train-049163: Saifudheen K et al. (2010), CC BY, via PubMed Central (PMC2859595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859595>. Published caption: "Sagittal T2-weighted image shows complete empty sella (white arrow)"

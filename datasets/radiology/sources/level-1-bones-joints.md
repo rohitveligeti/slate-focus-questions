@@ -5167,3 +5167,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-084
 - Image rocov2-train-010657: Ahaneku H et al. (2021), CC BY, via PubMed Central (PMC8409693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409693>. Published caption: "Coronal CT scan showing lytic lesions in the axial skeleton"
+
+## rad1-261227014824b-030
+- Image rocov2-train-048217: Rozis M et al. (2021), CC BY, via PubMed Central (PMC7936015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7936015>. Published caption: "CT evaluation of the pelvis. The sacrum and the right sacroiliac joint are both affected with noticeable corrosions."
+
+## rad1-261227014824b-036
+- Image rocov2-train-013161: Satishchandra H et al. (2008), CC BY, via PubMed Central (PMC2768630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768630>. Published caption: "A frontal foot radiograph shows acro-osteolysis of the distal phalanges of both great toes, with resorption of the proximal phalanx of the right great toe"
+
+## rad1-261227014824b-057
+- Image rocov2-train-030353: Stead TS et al. (2016), CC BY, via PubMed Central (PMC4989056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4989056>. Published caption: "Radiograph of left leg demonstrating gas within the necrotic wound (arrows)."
+
+## rad1-261227014824b-058
+- Image rocov2-train-046355: Girish G et al. (2013), CC BY, via PubMed Central (PMC3621383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3621383>. Published caption: "Subchondral gout. Anteroposterior view of the interphalangeal joint of the big toe showing subchondral deposition (long arrow) and associated erosive changes (arrowhead)."
+
+## rad1-261227014824b-059
+- Image rocov2-train-002489: Lim W et al. (2021), CC BY, via PubMed Central (PMC7886590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7886590>. Published caption: "Sagittal hindfoot in a 20-year-old female demonstrating a nonosseous calcaneonavicular coalition. Note the irregular, opposing joint margins."
+
+## rad1-261227014824b-062
+- Image rocov2-train-005664: Weber U et al. (2012), CC BY, via PubMed Central (PMC3446505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446505>. Published caption: "Backfill, baseline MRI (T1SE sequence). HLA B27 positive, 25-year-old male AS patient. The T1SE sequence of the SIJ displays extended erosion of the iliac joint portion on both sides. The excavated iliac bone is replaced by tissue showing MR signal intensity s"
+
+## rad1-261227014824b-084
+- Image rocov2-valid-006394: Mao Q et al. (2022), CC BY, via PubMed Central (PMC9433798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9433798>. Published caption: "Bilateral hip MRI show bilateral ONFH."

@@ -3538,3 +3538,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-089
 - Image rocov2-valid-009245: Mantica G et al. (2021), CC BY, via PubMed Central (PMC8614939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614939>. Published caption: "CT Scan image showing right upper pole kidney TB lesions—transversal view."
+
+## rad1-261227014824b-003
+- Image rocov2-train-054489: Hashimoto T et al. (2012), CC BY, via PubMed Central (PMC3519746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3519746>. Published caption: "Computed tomography image showing extensive gas within the wall of the urinary bladder."
+
+## rad1-261227014824b-014
+- Image rocov2-train-013047: Alvarez JC et al. (2021), CC BY, via PubMed Central (PMC8106258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106258>. Published caption: "Venous contrast computerized axial tomography scan-Coronal section. Left kidney in the pelvic cavity, located near the left sigmoid, in contact with the upper border of the bladder; no dilation was observed, although the uréter was extremely short. Uptake is h"
+
+## rad1-261227014824b-027
+- Image rocov2-train-048464: Sajadi KP et al. (2009), CC BY, via PubMed Central (PMC2612754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2612754>. Published caption: "Ultrasound of the right testis, longitudinal view. A hypoechoic lesion (arrow) is seen in the posterior testis, near the mediastinum testis."
+
+## rad1-261227014824b-064
+- Image rocov2-train-031669: Orouji Jokar T et al. (2021), CC BY, via PubMed Central (PMC8327252) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8327252>. Published caption: "CT findings of perirenal lymphangiectasia: arrows pointing to bilateral perinephric lymphangiectasia with more pronounced changes on the left"
+
+## rad1-261227014824b-083
+- Image rocov2-train-024532: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "CT showing absent kidney"

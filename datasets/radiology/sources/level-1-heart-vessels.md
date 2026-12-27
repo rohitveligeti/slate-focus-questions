@@ -6949,3 +6949,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-100
 - Image rocov2-train-041738: Johari MI et al. (2021), CC BY, via PubMed Central (PMC8489654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489654>. Published caption: "Transthoracic echocardiography. The color Doppler five-chamber view shows the finding of aortic valve insufficiency."
+
+## rad1-261227014824b-002
+- Image rocov2-train-045775: Morka A et al. (2020), CC BY, via PubMed Central (PMC7432637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7432637>. Published caption: "Two-dimensional echocardiography: parasternal long axis image obtained in a 16-year boy shows a huge hyperechoic mass (*) in the left atrium (LA) which was significantly hindering the flow of blood to the left ventricle through the mitral valve. RV—Right Ventr"
+
+## rad1-261227014824b-031
+- Image rocov2-train-031736: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "T1-Weighted Cardiac Magnetic Resonance Image Showing the Right Atrial Mass"
+
+## rad1-261227014824b-032
+- Image rocov2-train-028272: Chen Q et al. (2015), CC BY, via PubMed Central (PMC4493115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493115>. Published caption: "The ASD image shown by TTE."
+
+## rad1-261227014824b-034
+- Image rocov2-train-008975: Watanabe R et al. (2017), CC BY, via PubMed Central (PMC5734084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734084>. Published caption: "Enhanced computed tomography revealed a low density area surrounding the aorta at the level of the inferior mesenteric artery and the right total iliac artery."
+
+## rad1-261227014824b-039
+- Image rocov2-train-010299: O'Connor JV et al. (2009), CC BY, via PubMed Central (PMC2749011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749011>. Published caption: "Aortogram depicting aortic injury (arrow) with undeployed endovascular graft in position (arrowhead)."
+
+## rad1-261227014824b-042
+- Image rocov2-train-014195: Gangadhar TC et al. (2008), CC BY, via PubMed Central (PMC2633360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633360>. Published caption: "Left ventriculography during systole showing apical ballooning akinesis with basal hyperkinesis in a characteristic takotsubo ventricle."
+
+## rad1-261227014824b-043
+- Image rocov2-train-027941: Baghdasaryan D et al. (2017), CC BY, via PubMed Central (PMC5538233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538233>. Published caption: "Occluded RCA in first injection."
+
+## rad1-261227014824b-052
+- Image rocov2-valid-003278: Ferrel MN et al. (2021), CC BY, via PubMed Central (PMC8607559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8607559>. Published caption: "Computed tomography demonstrates pericardial calcification (white arrow)"
+
+## rad1-261227014824b-065
+- Image rocov2-train-047879: Singh B et al. (2016), CC BY, via PubMed Central (PMC5174167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5174167>. Published caption: "Large right cardiac mass (arrow) on CT angiography."
+
+## rad1-261227014824b-067
+- Image rocov2-train-015519: Diaconu CC (2011), CC BY, via PubMed Central (PMC3056427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056427>. Published caption: "2D Transthoracic echocardiography. The right atrium dilated in apical 4 chamber–view. AD=right atrium, AS=left atrium, VS=left ventricle, VD=right ventricle."
+
+## rad1-261227014824b-074
+- Image rocov2-train-023642: Shi Y et al. (2021), CC BY, via PubMed Central (PMC8163279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163279>. Published caption: "Right anterior oblique caudal view showing the fistulae originating from the left circumflex artery"
+
+## rad1-261227014824b-077
+- Image rocov2-train-023052: Nantsupawat T et al. (2013), CC BY, via PubMed Central (PMC4528787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528787>. Published caption: "Three-dimensional computed tomography angiogram reconstruction demonstrating extensive severe luminal narrowing of the infrarenal abdominal aorta, bilateral common iliac, external iliac, and common femoral arteries by calcified and noncalcified plaques."

@@ -11998,3 +11998,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-098
 - Image rocov2-train-010653: Faircloth EL et al. (2018), CC BY, via PubMed Central (PMC6318142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318142>. Published caption: "Lateral chest X-ray demonstrating pneumopericardium."
+
+## rad1-261227014824b-004
+- Image rocov2-train-021798: Zhang XH et al. (2013), CC BY, via PubMed Central (PMC3699360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3699360>. Published caption: "Contrast-enhanced CT detected a large, wel-defined, lobulated mass (indicated with long arrows) associated with heterogeneous enhancement in the pretracheal space and aortopulmonary window. The capsule of the mass (indicated with short arrows) also exhibited e"
+
+## rad1-261227014824b-007
+- Image rocov2-train-040444: Cheng H et al. (2015), CC BY, via PubMed Central (PMC4458025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458025>. Published caption: "On lung window image of the chest computed tomography (CT) scan, three 3–5 mm-sized, well-defined, round nodule are seen in the bilateral pulmonary lobes, and one nodule is revealed beneath the pleura (black arrow)"
+
+## rad1-261227014824b-009
+- Image rocov2-valid-008962: Bani Fawwaz BA et al. (2021), CC BY, via PubMed Central (PMC8656134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8656134>. Published caption: "CT chest without contrast. Multiple arch mediastinal and bilateral hilar lymph nodes, including a subcarinal lymph node conglomerate measuring 7.9 x 3.6 cm."
+
+## rad1-261227014824b-010
+- Image rocov2-train-028970: Goyal S et al. (2020), CC BY, via PubMed Central (PMC7526158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526158>. Published caption: "Chest x-ray showing pin in the left main bronchus"
+
+## rad1-261227014824b-011
+- Image rocov2-train-023529: Sahin A et al. (2014), CC BY, via PubMed Central (PMC4005089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005089>. Published caption: "Figure 1:The mass of 8x5 cm. occupying the anterior mediastinum."
+
+## rad1-261227014824b-012
+- Image rocov2-valid-002372: Jha S et al. (2022), CC BY, via PubMed Central (PMC9440191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440191>. Published caption: "Chest x-ray Anteroposterior view - Left basilar opacity and elevation of the left diaphragm (indicated by the arrow)"
+
+## rad1-261227014824b-018
+- Image rocov2-test-008052: Alghanmi HA (2022), CC BY, via PubMed Central (PMC8956504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956504>. Published caption: "CT scan chest of the same patient’s basal cut lung window showing a left side lung mass (arrow) 2.5 cm and related atelectatic plates."
+
+## rad1-261227014824b-022
+- Image rocov2-valid-004454: Akopyan GB et al. (2021), CC BY, via PubMed Central (PMC8534345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534345>. Published caption: "Crazy paving pattern."
+
+## rad1-261227014824b-033
+- Image rocov2-train-046284: Saravu K et al. (2012), CC BY, via PubMed Central (PMC3295726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295726>. Published caption: "Computed tomography chest scan showing anterior mediastinal mass in the right paratracheal region."
+
+## rad1-261227014824b-037
+- Image rocov2-train-003953: Rossi CM et al. (2020), CC BY, via PubMed Central (PMC7537980) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7537980>. Published caption: "The X-ray shows bilateral and extensive interstitial infiltrates"
+
+## rad1-261227014824b-040
+- Image rocov2-valid-006867: Karacan A et al. (2021), CC BY, via PubMed Central (PMC8771018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771018>. Published caption: "A 49-year-old female COVID-19 patient presenting chest pain for 14 days. Subpleural lines (black arrows) with thickened intralobular and interlobular septums (blue arrows)."
+
+## rad1-261227014824b-044
+- Image rocov2-test-006409: Raikar M et al. (2022), CC BY, via PubMed Central (PMC9236667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9236667>. Published caption: "CT chest in the axial window shows a solid mass in the left upper lobe measuring 4.3 x 2 cm in axial dimensions and 3.9 cm in craniocaudal dimensions. The solid component measures 2.7 x 1.6 cm in axial dimensions and 1.7 cm in craniocaudal dimensions."
+
+## rad1-261227014824b-050
+- Image rocov2-train-020534: Chafik A et al. (2009), CC BY, via PubMed Central (PMC2825664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2825664>. Published caption: "Chest radiography : Ovoïd opacity of the lateral arch of the 6th left rib."
+
+## rad1-261227014824b-051
+- Image rocov2-train-051439: Feres GA et al. (2008), CC BY, via PubMed Central (PMC2684391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684391>. Published caption: "Patient 2: Chest computed tomography (CT) showing large mediastinal mass involving aortic arch and compressing main bronchi"
+
+## rad1-261227014824b-053
+- Image rocov2-train-031859: Fahim A et al. (2010), CC BY, via PubMed Central (PMC3018402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018402>. Published caption: "Chest radiograph showing left hilar abnormality (arrow) and opacity in the left mid zone."
+
+## rad1-261227014824b-056
+- Image rocov2-train-008986: Shikino K et al. (2021), CC BY, via PubMed Central (PMC8190540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190540>. Published caption: "Computed tomography revealed circumferential esophageal wall thickening (arrows)"
+
+## rad1-261227014824b-063
+- Image rocov2-train-030147: Wani AM et al. (2009), CC BY, via PubMed Central (PMC2765190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765190>. Published caption: "USG of the breast shows diffuse calcifications with acoustic shadowing (arrows)"
+
+## rad1-261227014824b-070
+- Image rocov2-train-049497: Palama E et al. (2009), CC BY, via PubMed Central (PMC2769394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769394>. Published caption: "Postero-anterior chest radiograph revealing multiple diffuse small opacities at both lungs."
+
+## rad1-261227014824b-073
+- Image rocov2-train-050171: Mukherjee S et al. (2011), CC BY, via PubMed Central (PMC3099515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099515>. Published caption: "Chest x-ray showing right parahilar cavitary lesion"
+
+## rad1-261227014824b-075
+- Image rocov2-train-000463: Faria VS et al. (2021), CC BY, via PubMed Central (PMC8087388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087388>. Published caption: "An anteroposterior chest radiograph at admission demonstrating bilateral interstitial infiltrates."
+
+## rad1-261227014824b-079
+- Image rocov2-train-004623: Alramadhan MM et al. (2021), CC BY, via PubMed Central (PMC8046554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046554>. Published caption: "Computed tomography of the chest demonstrating large bilateral perihilar opacities at presentation."
+
+## rad1-261227014824b-080
+- Image rocov2-train-030706: Benlamkaddem S et al. (2018), CC BY, via PubMed Central (PMC5835991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5835991>. Published caption: "Chest X-ray showing emphysema and pneumomediastinum."
+
+## rad1-261227014824b-087
+- Image rocov2-train-020490: Amin AA et al. (2020), CC BY, via PubMed Central (PMC7725570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725570>. Published caption: "Chest X-ray showing interstitial opacities throughout the perihilar and basal lung regions."
+
+## rad1-261227014824b-092
+- Image rocov2-train-015710: Sharma S et al. (2017), CC BY, via PubMed Central (PMC5237738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5237738>. Published caption: "MRI chest revealing an anterior mediastinal mass which is infiltrating the surrounding lung parenchyma."

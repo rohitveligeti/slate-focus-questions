@@ -5263,3 +5263,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-099
 - Image rocov2-train-028154: Komatsu H et al. (2013), CC BY, via PubMed Central (PMC3605125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3605125>. Published caption: "Contrast-enhanced CT. CT shows dilation of the left superior ophthalmic vein (arrow)."
+
+## rad1-261227014824b-001
+- Image rocov2-train-015136: Michali MC et al. (2021), CC BY, via PubMed Central (PMC8454594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454594>. Published caption: "CT showing opacified right frontal sinus."
+
+## rad1-261227014824b-006
+- Image rocov2-train-001568: Zhang Y et al. (2021), CC BY, via PubMed Central (PMC8167975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167975>. Published caption: "CT demonstrated a hyperdense choroidal plaque with the same density as bone typically (white arrow)"
+
+## rad1-261227014824b-015
+- Image rocov2-valid-001629: Wang C et al. (2022), CC BY, via PubMed Central (PMC9525777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525777>. Published caption: "This is the thyroid ultrasound of patient 5 who underwent endoscopic surgery 8 months after the initial surgery. The ultrasound showed a local recurrence in the right lobe of the thyroid, with unclear margins and irregular shape."
+
+## rad1-261227014824b-035
+- Image rocov2-train-055598: Zhang Q et al. (2020), CC BY, via PubMed Central (PMC7417119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417119>. Published caption: "Chest CT scan A 39x33 mm mass located at the right retroclavicular location that indented and deviated the trachea to the left side."
+
+## rad1-261227014824b-045
+- Image rocov2-valid-001431: Figaro N et al. (2021), CC BY, via PubMed Central (PMC8575600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575600>. Published caption: "Axial CT imaging of the head showing the nasopharyngeal mass."
+
+## rad1-261227014824b-054
+- Image rocov2-test-009879: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a nodule extending beyond the anterior limit of the thyroid. The nodule pictured was solid (2 points), hypoechoic (2 points), and wider-than-tall (0 points), with extrathyroidal extension (3 points) and without posterior attenuation artifacts or echog"
+
+## rad1-261227014824b-060
+- Image rocov2-train-044711: Ghassemzadeh S et al. (2021), CC BY, via PubMed Central (PMC8214591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214591>. Published caption: "Tonsilloliths are superimposed in the right mandibular ramus"
+
+## rad1-261227014824b-068
+- Image rocov2-train-044994: Khalil HS et al. (2011), CC BY, via PubMed Central (PMC3100233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3100233>. Published caption: "Residual uncinate process and Haller cell. A coronal C.T scan of a patient admitted for revision FESS showing a residual right uncinate process (arrow head) and a residual left Haller (infraorbital) cell (arrow)."
+
+## rad1-261227014824b-069
+- Image rocov2-train-059753: Gholami M et al. (2016), CC BY, via PubMed Central (PMC5045709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045709>. Published caption: "The panoramic radiograph demonstrates a well demarcated sequestrum and remaining mobile roots in the left mandibular alveolar segment"
+
+## rad1-261227014824b-072
+- Image rocov2-train-013830: Turan A et al. (2014), CC BY, via PubMed Central (PMC4241304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241304>. Published caption: "Neck MRI with contrast showed internal jugular venous distention with a thickened enhancing wall and filling defects."
+
+## rad1-261227014824b-078
+- Image rocov2-train-028546: El Kettani NE et al. (2010), CC BY, via PubMed Central (PMC2844739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844739>. Published caption: "Axial contrast-enhanced CT scan of the larynx shows irregular thickening of the posterior laryngeal wall (arrow)"

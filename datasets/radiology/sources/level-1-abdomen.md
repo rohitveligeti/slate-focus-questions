@@ -11824,3 +11824,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-095
 - Image rocov2-train-038403: Kondo H et al. (2021), CC BY, via PubMed Central (PMC8418030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418030>. Published caption: "Computed tomography. Imaging performed before the initial endoscopic resection shows wall thickening in the descending colon but no enlarged lymph nodes or distant metastasis"
+
+## rad1-261227014824b-008
+- Image rocov2-train-033802: Guelfguat M et al. (2016), CC BY, via PubMed Central (PMC6180876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180876>. Published caption: "Supine abdominal anteroposterior radiograph shows a single crown (white arrow) with a post (black arrow) in the gastric antrum."
+
+## rad1-261227014824b-016
+- Image rocov2-train-022304: Brummund D et al. (2020), CC BY, via PubMed Central (PMC7447146) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7447146>. Published caption: "Sagittal CT with IV contrast showing a soft tissue abutting anterior liver, and infiltrating anterior abdominal wall."
+
+## rad1-261227014824b-019
+- Image rocov2-train-048887: Otsuka S et al. (2016), CC BY, via PubMed Central (PMC5097779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5097779>. Published caption: "Magnetic resonance cholangiopancreatography demonstrated no communication between the dorsal pancreatic duct and the ventral pancreatic duct: pancreas divisum"
+
+## rad1-261227014824b-021
+- Image rocov2-valid-004557: Kinoshita M et al. (2022), CC BY, via PubMed Central (PMC9474757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9474757>. Published caption: "The 18F-fluorodeoxyglucose-PET (FDG-PET). FDG-PET CT showed abnormal accumulation in the pancreatic head (the maximum standardized uptake value [SUV] max = 9.5)"
+
+## rad1-261227014824b-023
+- Image rocov2-train-036330: Ergenç M et al. (2021), CC BY, via PubMed Central (PMC8105654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105654>. Published caption: "Axial image of the abdomen CT scan showing a mass in the head of the pancreas (white arrow)"
+
+## rad1-261227014824b-025
+- Image rocov2-train-033545: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8262579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262579>. Published caption: "CT abdomen. Axial planes of a contrast-enhanced CT abdomen and pelvis in the plane show conglomerate of ill-defined low attenuating lesions in the right hepatic lobe (marked by white arrow) and enlarged left adrenal gland( marked by yellow arrow) consistent wi"
+
+## rad1-261227014824b-029
+- Image rocov2-train-037186: Randhawa J et al. (2021), CC BY, via PubMed Central (PMC8106461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8106461>. Published caption: "Post-contrast image showing a hypodense filling defect in the main portal vein (arrow)."
+
+## rad1-261227014824b-038
+- Image rocov2-test-005968: Chin X et al. (2021), CC BY, via PubMed Central (PMC8760008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760008>. Published caption: "Axial contrast-enhanced computed tomography of the abdomen and pelvis. Yellow arrow and line show a thick-walled, distended gallbladder measuring 11.1 cm in the right abdominal cavity"
+
+## rad1-261227014824b-041
+- Image rocov2-train-025017: Shima T et al. (2016), CC BY, via PubMed Central (PMC5069216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069216>. Published caption: "CT scan findings. CT scan revealed a 10-mm space-occupying lesion in the liver with ringed enhancement (arrows)"
+
+## rad1-261227014824b-046
+- Image rocov2-train-020284: Hobbs N et al. (2020), CC BY, via PubMed Central (PMC7813539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813539>. Published caption: "An axial cut CT scan showing air in the gallbladder fundus (white arrow indicates air within the gallbladder)"
+
+## rad1-261227014824b-049
+- Image rocov2-train-024127: Javed Z et al. (2018), CC BY, via PubMed Central (PMC6209516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6209516>. Published caption: "Computed tomography (CT) scan of abdomen with contrast showed omental thickening and nodularity (arrows)."
+
+## rad1-261227014824b-061
+- Image rocov2-train-023260: Mugino M et al. (2020), CC BY, via PubMed Central (PMC7718047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7718047>. Published caption: "Axial CT demonstrating intraluminal mass causing SBO."
+
+## rad1-261227014824b-066
+- Image rocov2-train-038388: Elwir S et al. (2017), CC BY, via PubMed Central (PMC5566631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5566631>. Published caption: "Thickening of the pyloric wall with an intramural fluid collection (white arrow), black arrow represents gall bladder."
+
+## rad1-261227014824b-081
+- Image rocov2-train-024076: Roll GR et al. (2011), CC BY, via PubMed Central (PMC3033349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033349>. Published caption: "Computed tomography (CT) scan. The CT scan demonstrates hemoperitoneum and a grade IV splenic laceration in our patient, who had no history of trauma."
+
+## rad1-261227014824b-088
+- Image rocov2-train-003173: Tang W et al. (2021), CC BY, via PubMed Central (PMC8481375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481375>. Published caption: "Endoscopic retrograde cholangiopancreatography indicating multiple filling defects at the left hepatic duct and the distal bile ducts were dilated."
+
+## rad1-261227014824b-089
+- Image rocov2-test-005650: Gupta S et al. (2022), CC BY, via PubMed Central (PMC9246513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9246513>. Published caption: "Contrast enhanced CT scan Abdomen showing umbilical lesion."
+
+## rad1-261227014824b-091
+- Image rocov2-train-054715: Chee C (2009), CC BY, via PubMed Central (PMC2737782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737782>. Published caption: "Computed tomography scan of the abdomen showing a mixed attenuation mass of the head of pancreas."

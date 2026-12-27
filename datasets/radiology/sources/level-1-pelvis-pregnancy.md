@@ -1801,3 +1801,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148b85-001
 - Image rocov2-train-060083: Kumar S et al. (2014), CC BY, via PubMed Central (PMC4127247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4127247>. Published caption: "Photograph of the X-ray of pelvis showing the K-wire in the pelvis. A previously inserted copper-T in the uterus is also seen."
+
+## rad1-261227014824b-026
+- Image rocov2-train-033287: Kinare A (2008), CC BY, via PubMed Central (PMC2747450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747450>. Published caption: "Demonstration of the technique to measure a single vertical pocket of liquor. Hydramnios is present in this case"
+
+## rad1-261227014824b-055
+- Image rocov2-train-015799: Ramdani A et al. (2020), CC BY, via PubMed Central (PMC7806191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7806191>. Published caption: "Axial T2-weighted MRI showing a mass of the right later wall of the lower rectum (white arrow)"
+
+## rad1-261227014824b-071
+- Image rocov2-train-011847: Kotter HC et al. (2017), CC BY, via PubMed Central (PMC5965174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965174>. Published caption: "Transabdominal point-of-care ultrasound in transverse view showing a distended uterus measuring 6.0 × 4.4 × 6.8cm and containing hypoechoic blood and endometrial tissue (star), consistent with hematometrocolpos. Internal echotexture of the blood and tissue can"
+
+## rad1-261227014824b-085
+- Image rocov2-train-035344: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The sagittal cross section from the magnetic resonance imaging (MRI) of the abdomen-pelvis, performed in 2016, of the ovarian mass."
