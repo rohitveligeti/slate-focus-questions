@@ -2518,3 +2518,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-060
 - Image rocov2-train-027857: Rai B et al. (2017), CC BY, via PubMed Central (PMC5582363) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582363>. Published caption: "Coronal T2 weighted MRI of the brain showing fused frontal lobes of both the cerebral hemisphere"
+
+## rad1-2612262355a03-002
+- Image rocov2-train-008495: Menon B et al. (2009), CC BY, via PubMed Central (PMC2812743) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2812743>. Published caption: "Plain CT head shows bilateral calcification in the anterior lentiform nucleus, caudate nucleus, and dentate nucleus of cerebellum"
+
+## rad1-2612262355a03-009
+- Image rocov2-train-053594: Gökçe Çokal B et al. (2017), CC BY, via PubMed Central (PMC5439050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5439050>. Published caption: "Diffuse hemispheric signal hyperintensity in white matter along the corticospinal tract on axial T2-weighted brain MRI sequence"
+
+## rad1-2612262355a03-014
+- Image rocov2-train-024506: Gabel BC et al. (2015), CC BY, via PubMed Central (PMC4627831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627831>. Published caption: "Pre-Treatment MRICoronal T1-weighted, contrast-enhanced image illustrating an enhancing mass involving the left cavernous and sphenoid sinus."
+
+## rad1-2612262355a03-024
+- Image rocov2-valid-004118: Babici D et al. (2021), CC BY, via PubMed Central (PMC8608377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608377>. Published caption: "Anterior-posterior digital subtraction angiogram (DSA) of the left external carotid artery (ECA)1: middle meningeal artery; 2: fistulous point; 3: venous ectasia; 4: Sylvian vein; 5: superior sagittal sinus"
+
+## rad1-2612262355a03-035
+- Image rocov2-test-007352: Salimi Z et al. (2022), CC BY, via PubMed Central (PMC8924854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8924854>. Published caption: "Brain MRI showing hyperintense FLAIR lesion in the cerebellar peduncle (arrow)MRI: magnetic resonance imaging; FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-2612262355a03-042
+- Image rocov2-train-049751: Karimzadeh P (2015), CC BY, via PubMed Central (PMC4322494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4322494>. Published caption: "Severe brain atrophy in a patient with biotinidase deficiency"
+
+## rad1-2612262355a03-064
+- Image rocov2-valid-008236: Wassel E et al. (2021), CC BY, via PubMed Central (PMC8684410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684410>. Published caption: "MRI of the brain (sagittal view) showing a contrast-enhancing lesion of the optic chiasm"
+
+## rad1-2612262355a03-066
+- Image rocov2-train-016201: Ziu E et al. (2016), CC BY, via PubMed Central (PMC4959818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959818>. Published caption: "Concomitant MRVConcomitant MRV in the coronal view demonstrates occluded left transverse sinus."
+
+## rad1-2612262355a03-075
+- Image rocov2-train-057964: Aggarwal A et al. (2016), CC BY, via PubMed Central (PMC6243318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243318>. Published caption: "Axial CT soft tissue image showing a contusion injury in right frontal brain parenchyma and midline shift towards the contralateral side."

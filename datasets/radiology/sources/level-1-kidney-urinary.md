@@ -1963,3 +1963,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-049
 - Image rocov2-train-022768: Saifee Y et al. (2016), CC BY, via PubMed Central (PMC4996576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996576>. Published caption: "MCUG showing right vesicoureteral reflux in right dysplastic pelvic kidney (black arrow) and opacification of right vas deferens along the entire course till testis (white arrow)."
+
+## rad1-2612262355a03-013
+- Image rocov2-train-023037: Öztürk H (2015), CC BY, via PubMed Central (PMC4356352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4356352>. Published caption: "Computed tomography imaging of the coronal reconstruction indicating the right renal mass (long arrow), the right adrenal metastatic mass (arrowhead) and the left adrenal metastatic mass (short arrow)."
+
+## rad1-2612262355a03-023
+- Image rocov2-train-053015: Zantour B et al. (2010), CC BY, via PubMed Central (PMC2934777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934777>. Published caption: "Abdominal CT: unilateral left renal aplasia."
+
+## rad1-2612262355a03-031
+- Image rocov2-train-023921: Sannu A et al. (2017), CC BY, via PubMed Central (PMC5650260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5650260>. Published caption: "Delayed axial post-contrast computed tomography image showing irregular thickening of the right posterolateral bladder wall involving the ureterovesical junction"
+
+## rad1-2612262355a03-070
+- Image rocov2-train-003571: Denzinger S et al. (2007), CC BY, via PubMed Central (PMC1855326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1855326>. Published caption: "Anastomotic insufficiency (white arrow) in radiologic control. Small white arrows point at ureters."
+
+## rad1-2612262355a03-076
+- Image rocov2-train-019606: Tazi F et al. (2012), CC BY, via PubMed Central (PMC3459711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3459711>. Published caption: "Abdominal computed tomography scan with excretory time shows hypogastric collection above the bladder, with the absence of the communication between the collection and the bladder."

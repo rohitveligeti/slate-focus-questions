@@ -5803,3 +5803,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-065
 - Image rocov2-valid-003307: Alsheikh SH et al. (2021), CC BY, via PubMed Central (PMC8752407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752407>. Published caption: "Chest X-ray images revealed bilateral patchy infiltration."
+
+## rad1-2612262355a03-003
+- Image rocov2-train-005149: Mrabet FZ et al. (2018), CC BY, via PubMed Central (PMC5904799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5904799>. Published caption: "Posteroanterior chest roentgenogram showing a homogeneous opacity taking the whole hemi thoracic left field and pushing the mediastinum towards the contralateral side."
+
+## rad1-2612262355a03-007
+- Image rocov2-train-016054: Sumiya R et al. (2021), CC BY, via PubMed Central (PMC8460271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460271>. Published caption: "Preoperative enhanced CT scan demonstrates a well-defined 44 mm solid nodule with calcification in the right lateral thoracic cavity (yellow arrow). CT: computed tomography."
+
+## rad1-2612262355a03-008
+- Image rocov2-test-000054: Bakir M et al. (2022), CC BY, via PubMed Central (PMC9484758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484758>. Published caption: "A CT scan of the chest The scan shows a small cavitary nodule in the anterior segment of the left upper lobe (white arrow)."
+
+## rad1-2612262355a03-011
+- Image rocov2-train-057429: Dubey PK (2009), CC BY, via PubMed Central (PMC2772263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2772263>. Published caption: "Chest X-ray showing the misplacement of right internal jugular hemodialysis catheter"
+
+## rad1-2612262355a03-020
+- Image rocov2-train-011617: Khaliq M et al. (2020), CC BY, via PubMed Central (PMC7444962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444962>. Published caption: "A 30-year-old female patient with mild symptoms. CT shows a single patch of ground-glass opacity in the superior segment of the left lower lobe (box)CT: computed tomography"
+
+## rad1-2612262355a03-021
+- Image rocov2-train-008364: Andrada-Elena M et al. (2021), CC BY, via PubMed Central (PMC7995507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7995507>. Published caption: "Lung CT-scan: solitary pulmonary nodule situated in the posterior segment of the right lung’s superior lobe (white arrow)"
+
+## rad1-2612262355a03-022
+- Image rocov2-valid-008435: Reddy VK et al. (2021), CC BY, via PubMed Central (PMC8575281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575281>. Published caption: "CT chest lung window showing right upper lobe lung nodule during chemotherapy on 11/27/2017"
+
+## rad1-2612262355a03-025
+- Image rocov2-valid-002810: Ceriz T et al. (2022), CC BY, via PubMed Central (PMC9072258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9072258>. Published caption: "Second CT scan after the thoracic drainage technique. On the right side, contrast extravasation from the esophagus in the pleural cavity (lozenge) is shown, indicating a probable lesion of the middle third of the esophagus."
+
+## rad1-2612262355a03-033
+- Image rocov2-train-036554: Phan MB et al. (2021), CC BY, via PubMed Central (PMC8212892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212892>. Published caption: "Right Infraclavicular UltrasoundImage shows two adjacent abnormal appearing infraclavicular lymph nodes (red circles) which measure 10 mm x 9 mm x 12 mm (A) and 8 mm x 10 mm x 12 mm (B) with mild associated increased vascularity (arrow)."
+
+## rad1-2612262355a03-034
+- Image rocov2-train-029994: Meiler S et al. (2020), CC BY, via PubMed Central (PMC7676698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676698>. Published caption: "Crazy paving.Axial reconstruction of a CT in lung window demonstrating crazy paving."
+
+## rad1-2612262355a03-038
+- Image rocov2-train-014548: Sökücü SN et al. (2012), CC BY, via PubMed Central (PMC3349321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3349321>. Published caption: "Chest X-ray of a patient showing a mass lesion located left hiler localization."
+
+## rad1-2612262355a03-039
+- Image rocov2-train-014006: Daya R et al. (2021), CC BY, via PubMed Central (PMC8249138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249138>. Published caption: "Contrast-enhanced computed tomography (CT) of the chest showing a lung mass measuring 4.4 × 4.0 × 4.0 cm."
+
+## rad1-2612262355a03-044
+- Image rocov2-train-019152: Williams AB et al. (2021), CC BY, via PubMed Central (PMC7896838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896838>. Published caption: "Axial slice from the CTPA, demonstrating the large, complex PAVM in the left lung’s lower lobe (red arrow)."
+
+## rad1-2612262355a03-047
+- Image rocov2-valid-003309: Ano S et al. (2022), CC BY, via PubMed Central (PMC9318910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9318910>. Published caption: "Non-contrast computed tomography of the chest at admission. Diffuse frosted shadows in both lungs and an infiltrative shadow in the right lower lobe can be observed (yellow arrows)."
+
+## rad1-2612262355a03-049
+- Image rocov2-train-051774: Gerogianni I et al. (2009), CC BY, via PubMed Central (PMC2803839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803839>. Published caption: "A computed tomography scan of the chest showing enlarged paratracheal lymph nodes over the superior anterior mediastinum."
+
+## rad1-2612262355a03-051
+- Image rocov2-train-010632: Lorenzo-Rios D et al. (2020), CC BY, via PubMed Central (PMC7744218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744218>. Published caption: "PET/CT showing hypermetabolic mediastinal lymph nodes in the precarinal and left prevascular spaces.PET/CT: positron emission computerized tomographic scanning."
+
+## rad1-2612262355a03-053
+- Image rocov2-train-038806: Varshney M et al. (2011), CC BY, via PubMed Central (PMC3420573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420573>. Published caption: "CECT at the level of arch of aorta showing thymic mass."
+
+## rad1-2612262355a03-057
+- Image rocov2-train-055437: Zhang C et al. (2012), CC BY, via PubMed Central (PMC3420732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420732>. Published caption: "Ultrasound image at the time of core needle biopsy shows a well-circumscribed, 1.7 × 1.5 × 1.4 cm mass in the left axilla."
+
+## rad1-2612262355a03-061
+- Image rocov2-train-057698: Agrawal A et al. (2021), CC BY, via PubMed Central (PMC8387822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8387822>. Published caption: "Lymphangiogram Depicting Lymphatic Leak"
+
+## rad1-2612262355a03-062
+- Image rocov2-train-029733: Okuda N et al. (2012), CC BY, via PubMed Central (PMC4008242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008242>. Published caption: "Chest X-ray on admission showing bilateral pulmonary infiltration and cardiac dilatation."
+
+## rad1-2612262355a03-063
+- Image rocov2-train-012234: Ministrini S et al. (2015), CC BY, via PubMed Central (PMC4641384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641384>. Published caption: "Retained projectile in the left lung"
+
+## rad1-2612262355a03-065
+- Image rocov2-train-051717: Anisau A et al. (2018), CC BY, via PubMed Central (PMC6266964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266964>. Published caption: "CECT of the thorax, lung window, coronal MinIP reconstruction. Tracheal bronchus arising at the right side of the carina (blue arrow)."

@@ -712,3 +712,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-059
 - Image rocov2-train-059311: Katsura D et al. (2016), CC BY, via PubMed Central (PMC5080481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080481>. Published caption: "Fetal ultrasound: four-chamber view showing the diverticulum arising from the right ventricle. LV, left ventricle; RV, right ventricle."
+
+## rad1-2612262355a03-045
+- Image rocov2-train-019111: Al Kaissi A et al. (2015), CC BY, via PubMed Central (PMC4359824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4359824>. Published caption: "AP standing radiograph at the age of 7 years showed squaring of the iliac wings, coxa vara, and bilateral and symmetrical lateral bowing of the femora associated with thickening of the cortices. The tibiae and fibulae showed bilateral sabre deformity with post"

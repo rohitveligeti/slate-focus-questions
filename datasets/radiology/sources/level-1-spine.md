@@ -1024,3 +1024,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-050
 - Image rocov2-train-045944: Ibebuike K et al. (2018), CC BY, via PubMed Central (PMC6306986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306986>. Published caption: "Sagittal CT scan of patient on day of accident/admission showing posterior subluxation of C2 on C3 with narrowing of the spinal canal at C2/C3 level."
+
+## rad1-2612262355a03-041
+- Image rocov2-test-002464: Nogueira Gomes T et al. (2022), CC BY, via PubMed Central (PMC9249022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249022>. Published caption: "CT neck axial view demonstrating area of calcification around the odontoid process (red arrow)."

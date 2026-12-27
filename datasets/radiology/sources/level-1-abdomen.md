@@ -5737,3 +5737,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-054
 - Image rocov2-train-042780: Kibirige D et al. (2012), CC BY, via PubMed Central (PMC3514369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514369>. Published caption: "Erect plain X-ray showing pancreatic calcifications. The arrows illustrate the calcifications in the pancreatic region."
+
+## rad1-2612262355a03-001
+- Image rocov2-train-039266: Mohammed AA et al. (2019), CC BY, via PubMed Central (PMC6463815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6463815>. Published caption: "Plain abdominal X-ray in erect position showing the metallic nail in the region of the right iliac fossa."
+
+## rad1-2612262355a03-004
+- Image rocov2-train-020173: Garces CA et al. (2008), CC BY, via PubMed Central (PMC2572163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572163>. Published caption: "Triple-phase abdominal CT showing 7 cm low-density lesion in right lobe of liver."
+
+## rad1-2612262355a03-006
+- Image rocov2-train-058131: Tanwar H et al. (2015), CC BY, via PubMed Central (PMC4465692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4465692>. Published caption: "X-ray erect abdomen showing air fluid levels."
+
+## rad1-2612262355a03-017
+- Image rocov2-train-014046: Dabek RJ et al. (2020), CC BY, via PubMed Central (PMC7529493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529493>. Published caption: "Axial noncontrast CT of abdomen demonstrating free air (arrows) around the stomach and anterior abdominal wall"
+
+## rad1-2612262355a03-026
+- Image rocov2-train-050653: Brandon CT et al. (2015), CC BY, via PubMed Central (PMC4644051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644051>. Published caption: "Large fluid collection adjacent to the rectum (white arrow)."
+
+## rad1-2612262355a03-036
+- Image rocov2-train-036625: Kim HH et al. (2012), CC BY, via PubMed Central (PMC3320127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320127>. Published caption: "Initial abdominopelvic computed tomography reveals the spleen is occupied with multiple, well-defined, low density, lesions measured 0.5 to 1.5 cm in sized (arrows) and moderate amount of ascites."
+
+## rad1-2612262355a03-040
+- Image rocov2-train-055265: Kobalava B et al. (2021), CC BY, via PubMed Central (PMC7920233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920233>. Published caption: "CT with rectal contrast. Green arrow: contrast in rectum; white arrow: extraluminal contrast; blue arrow: pneumoperitoneum.CT, computed tomography"
+
+## rad1-2612262355a03-048
+- Image rocov2-train-038390: Meijs AC et al. (2021), CC BY, via PubMed Central (PMC8421286) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421286>. Published caption: "Abdominal CT scan demonstrating a mass of 13 cm originating from the right adrenal gland in patient 3"
+
+## rad1-2612262355a03-050
+- Image rocov2-train-034608: Nassif AT et al. (2021), CC BY, via PubMed Central (PMC8387063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8387063>. Published caption: "Abdominal computed tomography scan with intravenous contrast, portal phase, showing a hypodense and septated lesion in the hepatic segment V with peripheral enhancement."
+
+## rad1-2612262355a03-055
+- Image rocov2-train-005901: Tagowski M et al. (2014), CC BY, via PubMed Central (PMC4180205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180205>. Published caption: "Axial contrast-enhanced CT scan of AEF."
+
+## rad1-2612262355a03-056
+- Image rocov2-train-047916: Sabbah M et al. (2021), CC BY, via PubMed Central (PMC7981728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981728>. Published caption: "Longitudinal section of abdominal CT showing wall thickening of the right colon (arrow)"
+
+## rad1-2612262355a03-060
+- Image rocov2-train-007916: Sasi W et al. (2010), CC BY, via PubMed Central (PMC2967567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2967567>. Published caption: "An abdominal X-ray showing air filled giant diverticulum."
+
+## rad1-2612262355a03-068
+- Image rocov2-train-013614: Abboud EC et al. (2018), CC BY, via PubMed Central (PMC6230413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230413>. Published caption: "CT scan of the abdomen and pelvis showing a dilated jejunum and transition point."
+
+## rad1-2612262355a03-073
+- Image rocov2-train-005917: Hasan A et al. (2018), CC BY, via PubMed Central (PMC6171780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6171780>. Published caption: "Pancreatic head mass with biliary stent in place"
+
+## rad1-2612262355a03-077
+- Image rocov2-train-031761: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal-oblique maximum intensity projection (MIP) contrast-enhanced CT (CECT) image demonstrating multiple collaterals in the oesophageal mucosa (solid arrows) and para-oesophageal region (interrupted arrow). Asterisk denotes the gastro-oesophageal junction"

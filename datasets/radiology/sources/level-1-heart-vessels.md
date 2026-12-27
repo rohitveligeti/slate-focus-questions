@@ -3841,3 +3841,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-064
 - Image rocov2-train-021753: Al-Matary A et al. (2013), CC BY, via PubMed Central (PMC3639060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639060>. Published caption: "Echocardiography of a 15-month male infant with dilated myocardiopathy."
+
+## rad1-2612262355a03-015
+- Image rocov2-train-011066: Ete T et al. (2015), CC BY, via PubMed Central (PMC5295573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295573>. Published caption: "Apical two-chamber view showing heterogenous echogenic irregular vascular mass lesion in the endocardium with normal apical mobility."
+
+## rad1-2612262355a03-016
+- Image rocov2-train-005110: Darwazah AK et al. (2013), CC BY, via PubMed Central (PMC3606138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606138>. Published caption: "Preoperative chest x-ray showing marked cardiomegally and widening of the carina."
+
+## rad1-2612262355a03-019
+- Image rocov2-train-031995: Wu X et al. (2013), CC BY, via PubMed Central (PMC3702725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3702725>. Published caption: "Coronary sinus angiography (anteroposterior) showing a diverticulum with a narrow neck (arrow) near the ostium."
+
+## rad1-2612262355a03-029
+- Image rocov2-train-034197: Verhaert D et al. (2010), CC BY, via PubMed Central (PMC2846925) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2846925>. Published caption: "An oblique sagittal reconstruction from the whole heart navigator showing the large, subarterial ventricular septal defect (arrow). LV: left ventricle; RV: right ventricle"
+
+## rad1-2612262355a03-058
+- Image rocov2-train-053765: Butler MW et al. (2009), CC BY, via PubMed Central (PMC2740172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740172>. Published caption: "Echocardiographic appearance. Transthoracic echocardiogram apical four chamber view in ventricular diastole shows a 3.5 x 3cm tissue-density echo (arrows) filling the right atrium and reaching the plane of the tricuspid valve annulus. RV, right ventricle. LV, "
+
+## rad1-2612262355a03-059
+- Image rocov2-test-004369: Zhang A et al. (2022), CC BY, via PubMed Central (PMC9488858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9488858>. Published caption: "Preoperative TTE apical four-chamber view showing (A) dilated right ventricle with increased wall thickness and (B) left ventricle. TTE: transthoracic echocardiogram"
+
+## rad1-2612262355a03-067
+- Image rocov2-train-059531: Ma RC et al. (2007), CC BY, via PubMed Central (PMC1855694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1855694>. Published caption: "Duplex Ultrasound of the Right Carotid ArteryThe image shows diffuse thickening of the intimal wall (intimal medial thickness of 0.15 cm at right bulb, 0.16 cm at left bulb) with focal plaques present at bilateral distal common carotid arteries at bulb regions"
+
+## rad1-2612262355a03-069
+- Image rocov2-train-044637: Takaki J et al. (2021), CC BY, via PubMed Central (PMC8364996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364996>. Published caption: "Preoperative computed tomography showing a large left atrial mass"
+
+## rad1-2612262355a03-078
+- Image rocov2-train-056322: Gadre A et al. (2021), CC BY, via PubMed Central (PMC8238022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238022>. Published caption: "Color Doppler mode showing flow across ventricular septal defect"

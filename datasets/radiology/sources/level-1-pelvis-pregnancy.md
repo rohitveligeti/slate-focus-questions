@@ -685,3 +685,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-024
 - Image rocov2-test-003360: Ago BU et al. (2022), CC BY, via PubMed Central (PMC9463750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9463750>. Published caption: "plain X-ray of the pelvis; a calcified bladder mass is noted with the intrauterine contraceptive device embedded in it"
+
+## rad1-2612262355a03-012
+- Image rocov2-valid-003196: Gonzalez-Urquijo M et al. (2022), CC BY, via PubMed Central (PMC9008342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008342>. Published caption: "Abdominal x-ray. Red circle showing the bullet in the left inguinal region"

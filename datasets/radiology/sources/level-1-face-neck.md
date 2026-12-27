@@ -1876,3 +1876,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-063
 - Image rocov2-train-045854: Baraças C et al. (2021), CC BY, via PubMed Central (PMC8454463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454463>. Published caption: "Axial contrast-enhanced computed tomography.Contrast-enhanced CT shows a well-circumscribed solid lesion in the right postcricoid region of the hypopharynx (black arrow). The lesion shows mild homogeneous enhancement. The right vocal cord is slightly medially "
+
+## rad1-2612262355a03-005
+- Image rocov2-train-000141: Verma A et al. (2012), CC BY, via PubMed Central (PMC3444054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3444054>. Published caption: "Large cervicomediastinal mass (coronal view)."
+
+## rad1-2612262355a03-010
+- Image rocov2-valid-000593: Miyazaki R et al. (2022), CC BY, via PubMed Central (PMC8932004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932004>. Published caption: "T2 fat-suppression magnetic resonance imaging demonstrating a mass in the right buccal region (arrow)"
+
+## rad1-2612262355a03-027
+- Image rocov2-train-028536: Yassaei S et al. (2013), CC BY, via PubMed Central (PMC3556411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556411>. Published caption: "Panoramic radiograph of the patient showing the presence of seven supernumerary premolars."
+
+## rad1-2612262355a03-028
+- Image rocov2-train-056897: Jana M et al. (2010), CC BY, via PubMed Central (PMC3003857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003857>. Published caption: "Axial CECT image of orbit showing disorganized soft tissue replacing bilateral eyeballs (arrows), absent bilateral optic nerves and narrow orbital diameter. The extra-ocular muscles are present bilaterally (block arrows)"
+
+## rad1-2612262355a03-032
+- Image rocov2-test-007056: Takeda K et al. (2022), CC BY, via PubMed Central (PMC8901271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901271>. Published caption: "Gadolinium-enhanced T1-weighted magnetic resonance imaging showing the TMJ mass compressing the bottom of the right temporal lobe of the brain."
+
+## rad1-2612262355a03-046
+- Image rocov2-train-039240: Alrumaih R et al. (2013), CC BY, via PubMed Central (PMC3880180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880180>. Published caption: "Iodinated, contrast-enhanced computed tomography scan of the head and neck (cross-section) showing non-enhancing, homogenous enlargement of the right tonsil."
+
+## rad1-2612262355a03-052
+- Image rocov2-train-009916: Chang YL et al. (2014), CC BY, via PubMed Central (PMC3881919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3881919>. Published caption: "CT revealing a mass (arrow) occupying almost the entire nasopharyngeal space. CT, computed tomography."
+
+## rad1-2612262355a03-071
+- Image rocov2-train-002217: Zribi A et al. (2020), CC BY, via PubMed Central (PMC7648472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648472>. Published caption: "cerebro-spinal MRI, a locally aggressive lesion of the clivus invading the right cavernous sinus (axial cut of brain)"
+
+## rad1-2612262355a03-074
+- Image rocov2-train-008276: Deftereos SP et al. (2008), CC BY, via PubMed Central (PMC2629473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2629473>. Published caption: "Axial MR image (T1 with fat saturation) after intravenous administration of paramagnetic media. There is homogeneous intense enhancement producing a "tram track" appearance around the hypointense optic nerve. Surrounding structures remain intact."

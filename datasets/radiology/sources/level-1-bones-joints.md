@@ -2908,3 +2908,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355530-035
 - Image rocov2-valid-008330: Gigis I et al. (2022), CC BY, via PubMed Central (PMC9555901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9555901>. Published caption: "Radiograph showing the Erlenmeyer flask deformity of the distal femur."
+
+## rad1-2612262355a03-018
+- Image rocov2-train-044336: Nakayama S et al. (2012), CC BY, via PubMed Central (PMC3517754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517754>. Published caption: "Axial computed tomography of the pelvis demonstrating a solitary, lytic, expansile lesion in the left superior pubic ramus."
+
+## rad1-2612262355a03-030
+- Image rocov2-test-006523: Driskill JH et al. (2022), CC BY, via PubMed Central (PMC9363927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9363927>. Published caption: "CT scan shows a lobulated 1.6 cm vascular mass in the pronator quadratus muscles along the interosseous membrane near the distal radioulnar joint."
+
+## rad1-2612262355a03-037
+- Image rocov2-train-006247: Lee YK et al. (2015), CC BY, via PubMed Central (PMC4620757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620757>. Published caption: "Anteroposterior radiograph of the left wrist, showing pressure bone erosion with sclerotic margin in the triquetrum (arrows)."
+
+## rad1-2612262355a03-043
+- Image rocov2-test-006316: Ochi J et al. (2022), CC BY, via PubMed Central (PMC9068663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068663>. Published caption: "Plain radiograph of SIFK in a 75-year-old female patient. Saucerized defect (arrow) of the epiphysis can be observed in the medial femoral condyle of the left knee"
+
+## rad1-2612262355a03-054
+- Image rocov2-valid-007979: Fujita K et al. (2022), CC BY, via PubMed Central (PMC9134316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9134316>. Published caption: "Preoperative ultrasonographic finding (long-axis image). Two ossicles are in the deep infrapatellar bursa. (DIB, deep infrapatellar bursa; OS, ossicle; PT, patellar tendon; TT, tibial tuberosity.)"
+
+## rad1-2612262355a03-072
+- Image rocov2-train-033494: Vaishya R et al. (2017), CC BY, via PubMed Central (PMC5679775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5679775>. Published caption: "Sagittal T2-weighted magnetic resonance image showing fusiform mass (arrow) that is almost homogeneously hyperintense in the anterior cruciate ligament (ACL)."
