@@ -7186,3 +7186,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-084
 - Image rocov2-train-042199: Rabie ME et al. (2010), CC BY, via PubMed Central (PMC3033147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033147>. Published caption: "CT scan of the abdomen showing free fluid surrounding the liver."
+
+## rad1-26122700216cd-006
+- Image rocov2-train-034399: Gupta R et al. (2020), CC BY, via PubMed Central (PMC7510177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7510177>. Published caption: "Abdominal radiograph showing the extensive pneumoperitoneum with outlining of the liver, spleen and the small intestine (arrows)."
+
+## rad1-26122700216cd-008
+- Image rocov2-train-002204: De Macedo FPPC et al. (2019), CC BY, via PubMed Central (PMC6700468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6700468>. Published caption: "Intraoperative Cholangiography examination evidencing ballistic projectile inside of biliary tract."
+
+## rad1-26122700216cd-012
+- Image rocov2-train-013803: Eitler K et al. (2021), CC BY, via PubMed Central (PMC7981884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981884>. Published caption: "Preoperative CT scan: the liver is located on the left side, the intra- and extrahepatic bile ducts are dilated"
+
+## rad1-26122700216cd-013
+- Image rocov2-train-024738: Al Noumani J et al. (2021), CC BY, via PubMed Central (PMC8283244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8283244>. Published caption: "Selected coronal reconstructed image of contrast-enhanced CT abdomen showing mildly enlarged spleen measuring about 14 cm with no focal lesion."
+
+## rad1-26122700216cd-021
+- Image rocov2-train-036969: Shenoy G et al. (2020), CC BY, via PubMed Central (PMC7555268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555268>. Published caption: "Axial (a) and coronal (b) intravenous contrast-enhanced CT scans of the chest, abdomen, and pelvis at initial presentation show a 3.1 × 2.1 cm hypo-enhancing mass in the head of the pancreas (white arrows) with mild upstream pancreatic ductal dilatation and pa"
+
+## rad1-26122700216cd-023
+- Image rocov2-train-057537: Mouawad NJ et al. (2011), CC BY, via PubMed Central (PMC3083339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3083339>. Published caption: "Computed tomography scan in sagittal section demonstrating a large hydropic gallbladder."
+
+## rad1-26122700216cd-027
+- Image rocov2-train-028829: Yoldas T et al. (2015), CC BY, via PubMed Central (PMC4377455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4377455>. Published caption: "Endoluminal filling defect in barium enema study."
+
+## rad1-26122700216cd-029
+- Image rocov2-train-009985: Asemota J et al. (2021), CC BY, via PubMed Central (PMC8202784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202784>. Published caption: "Axial non-contrast enhanced computerized tomography scan of the pelvis showing calcified Armillifer armillatus in the pelvis (red arrows)."
+
+## rad1-26122700216cd-030
+- Image rocov2-train-014139: Malik MN et al. (2019), CC BY, via PubMed Central (PMC6592459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6592459>. Published caption: "Contrast-enhanced computed tomography (CECT) scan of the abdomen showing multiple ill-defined low-density areas in the right lobe of the liver replacing the liver parenchyma, the largest measuring 90 x 78 mm."
+
+## rad1-26122700216cd-039
+- Image rocov2-train-001393: Al Attar L et al. (2018), CC BY, via PubMed Central (PMC6263492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6263492>. Published caption: "Retroperitoneal adenopathy encasing the aorta and partially encasing inferior vena cava."
+
+## rad1-26122700216cd-040
+- Image rocov2-train-056437: Buiar PG et al. (2017), CC BY, via PubMed Central (PMC5435810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435810>. Published caption: "Abdominal CT with the multiple liver metastasis."
+
+## rad1-26122700216cd-045
+- Image rocov2-test-008590: Iqbal K et al. (2021), CC BY, via PubMed Central (PMC8614170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614170>. Published caption: "Computed tomography of abdomen and pelvis without contrast showing infiltrative/inflammatory change of fat around the pancreas."
+
+## rad1-26122700216cd-047
+- Image rocov2-train-004930: Liu Q et al. (2014), CC BY, via PubMed Central (PMC4096735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096735>. Published caption: "Abdominal computed tomography (CT) showed an 8 cm × 10 cm lobulated solitary mass encircling the duodenum with low attenuation and inhomogeneous enhancement (arrow)."
+
+## rad1-26122700216cd-052
+- Image rocov2-train-011035: Elm'hadi C et al. (2017), CC BY, via PubMed Central (PMC5223539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223539>. Published caption: "An abdominal magnetic resonance imaging scan showing a nodule in liver segment VII, hypointense on T1, measuring 37 mm × 32 mm"
+
+## rad1-26122700216cd-057
+- Image rocov2-train-039480: Shaikh O et al. (2021), CC BY, via PubMed Central (PMC7970331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7970331>. Published caption: "X-ray of the abdomen showing a dilated stomach (arrows)."
+
+## rad1-26122700216cd-059
+- Image rocov2-train-004657: Sakamoto R et al. (2021), CC BY, via PubMed Central (PMC8426449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8426449>. Published caption: "Preoperative computed tomography (coronal view). The common channel of the pancreaticobiliary duct (arrow) was long at 9.3 mm in length and seemed to be joined outside the muscular layer of the duodenal papilla on the enhanced computed tomography coronal view."
+
+## rad1-26122700216cd-062
+- Image rocov2-train-050467: Matli VVK et al. (2021), CC BY, via PubMed Central (PMC8454458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454458>. Published caption: "Magnetic resonance image of the biliary tree showing perihepatic bile ascites causing mass effect on the liver."
+
+## rad1-26122700216cd-079
+- Image rocov2-train-025618: Drexel S et al. (2018), CC BY, via PubMed Central (PMC5818954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5818954>. Published caption: "CT scan nine days after surgery with persistent ascites and peritoneal enhancement."
+
+## rad1-26122700216cd-081
+- Image rocov2-train-045246: Hamid HKS et al. (2020), CC BY, via PubMed Central (PMC7481483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7481483>. Published caption: "Coronal enhanced CT scan exhibiting a linear metallic density in the CBD consistent with a surgical endoclip."

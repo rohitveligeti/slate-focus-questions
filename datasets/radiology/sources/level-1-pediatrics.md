@@ -844,3 +844,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-061
 - Image rocov2-train-034269: Özkan B et al. (2011), CC BY, via PubMed Central (PMC3119438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3119438>. Published caption: "The metaphyses are frayed, cupped and splayed in the distal radius and ulna in rickets"
+
+## rad1-26122700216cd-087
+- Image rocov2-train-056124: Sparks B et al. (2014), CC BY, via PubMed Central (PMC4258365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4258365>. Published caption: "A large ovoid filling defect is noted within the gastric body on this image from an upper gastrointestinal fluoroscopic series."
+
+## rad1-26122700216cd-088
+- Image rocov2-train-049234: Engelsma Y et al. (2012), CC BY, via PubMed Central (PMC3533873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3533873>. Published caption: "Patient 1. The anteroposterior X-ray after removal of the screw fixation shows progression of the slip to nearly 70 degrees."

@@ -2341,3 +2341,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-074
 - Image rocov2-train-052955: Tazi MF et al. (2009), CC BY, via PubMed Central (PMC2740239) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740239>. Published caption: "Ultrasonography showing a heterogeneous mass located in the bladder dome."
+
+## rad1-26122700216cd-014
+- Image rocov2-train-041036: Lallemand B et al. (2007), CC BY, via PubMed Central (PMC2721502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721502>. Published caption: "Postcontrast T1 weighted (TR/TE 430/10) MR axial image shows an homogenous enhancement of the mass (M). B, Bladder. SV, left seminal vesicle. R, rectum"
+
+## rad1-26122700216cd-024
+- Image rocov2-train-044072: Krishna A et al. (2012), CC BY, via PubMed Central (PMC3714085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3714085>. Published caption: "CT scan demonstrating distended urinary bladder in the pelvis."
+
+## rad1-26122700216cd-031
+- Image rocov2-train-036501: Govindarajan KK et al. (2019), CC BY, via PubMed Central (PMC6699441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699441>. Published caption: "Isolated right renal injury (Grade-3)."
+
+## rad1-26122700216cd-034
+- Image rocov2-train-034884: Ajmera P et al. (2021), CC BY, via PubMed Central (PMC7993288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993288>. Published caption: "Sagittal reconstruction of CT abdomen revealed a massive air pocket in the pelvis of right kidney, extending into the upper ureter (red arrows). The proximal end of the DJ stent was noted in the upper ureter, suggestive of migrated DJ stent. A small air pocket"
+
+## rad1-26122700216cd-046
+- Image rocov2-train-025545: Regragui S et al. (2016), CC BY, via PubMed Central (PMC5326199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5326199>. Published caption: "Left bifid ureter"
+
+## rad1-26122700216cd-055
+- Image rocov2-train-029142: Shen G et al. (2014), CC BY, via PubMed Central (PMC4186610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186610>. Published caption: "Contrast multi-slice computed tomography scan revealed a right fat-containing renal mass with renal vein and vena caval extension."
+
+## rad1-26122700216cd-077
+- Image rocov2-train-057686: Ghaouti M et al. (2013), CC BY, via PubMed Central (PMC3653706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3653706>. Published caption: "Computed tomography of the abdomen and pelvis showing parenchymal mass of fat density of the right kidney (arrow)."
+
+## rad1-26122700216cd-083
+- Image rocov2-valid-009629: Dai C et al. (2022), CC BY, via PubMed Central (PMC9465864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465864>. Published caption: "Abdominal ultrasound showed a huge mass in the right adrenal gland"

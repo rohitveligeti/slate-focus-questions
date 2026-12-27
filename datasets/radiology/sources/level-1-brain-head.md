@@ -3007,3 +3007,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-048
 - Image rocov2-train-030049: Kacem HH et al. (2014), CC BY, via PubMed Central (PMC4218639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4218639>. Published caption: "Orbital MRI; Axial view of T2-weighted MRI Hyperintense cerebrospinal fluid-intensity dilated sheath surrounding normal optic nerves (bull's eye)"
+
+## rad1-26122700216cd-003
+- Image rocov2-valid-006312: Shao P et al. (2022), CC BY, via PubMed Central (PMC8990891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8990891>. Published caption: "CMBs lesions with different size in SWI image."
+
+## rad1-26122700216cd-009
+- Image rocov2-train-037110: Garg A et al. (2010), CC BY, via PubMed Central (PMC2951139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2951139>. Published caption: "Lateral X-ray showing a new discontinuity of the right extension lead over the skull at the connection to the right DBS electrode. Note the braided appearance of the right extension lead."
+
+## rad1-26122700216cd-028
+- Image rocov2-valid-007779: Oghene J et al. (2021), CC BY, via PubMed Central (PMC8794403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794403>. Published caption: "Initial coronal contrast-enhanced T1-weighted MRI The image is demonstrating enhancement of the right cavernous sinus extending into the right orbital apex (yellow arrow)."
+
+## rad1-26122700216cd-044
+- Image rocov2-train-053713: Montoro J et al. (2014), CC BY, via PubMed Central (PMC4217537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4217537>. Published caption: "Axial T2 weighted MR image at the level of the posterior fossa revealing a slightly hyperintense infiltrating lesion adjacent to the right side of the fourth ventricle."
+
+## rad1-26122700216cd-051
+- Image rocov2-test-003625: Bozkurt S et al. (2022), CC BY, via PubMed Central (PMC8903628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903628>. Published caption: "Diffuse symmetric calcifications in MRI"
+
+## rad1-26122700216cd-069
+- Image rocov2-train-005906: Möhn N et al. (2020), CC BY, via PubMed Central (PMC7749779) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749779>. Published caption: "Brain MRI of Case 1. The red arrow displays metastasis within the right cavernous sinus."

@@ -3409,3 +3409,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-087
 - Image rocov2-train-015111: Wang S et al. (2014), CC BY, via PubMed Central (PMC4616300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616300>. Published caption: "Posterior–anterior plain radiograph shows an ill-defined osteolytic lesion (arrow) without sclerotic margin in the medial part of left clavicle with soft-tissue swelling above the lesion."
+
+## rad1-26122700216cd-002
+- Image rocov2-train-044107: Chillemi C et al. (2013), CC BY, via PubMed Central (PMC3766144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3766144>. Published caption: "Radiographic study showed a large bony lesion deforming the medial border of the left scapula."
+
+## rad1-26122700216cd-007
+- Image rocov2-train-043221: Guanche CA (2015), CC BY, via PubMed Central (PMC4718494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4718494>. Published caption: "AP of pelvis showing bilateral bony avulsions of the ischial tuberosities in a 14-year-old athlete."
+
+## rad1-26122700216cd-011
+- Image rocov2-train-008626: Aigner N et al. (2008), CC BY, via PubMed Central (PMC2329633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2329633>. Published caption: "48-year-old man with a large BME in the medial femoral condyle not limited to the subchondral bone on the initial T2-weighted MR investigation (STIR)."
+
+## rad1-26122700216cd-022
+- Image rocov2-train-033039: Ishikura H et al. (2021), CC BY, via PubMed Central (PMC8152131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8152131>. Published caption: "A plain anteroposterior radiograph of the bilateral hip at the patient’s first visit showing extensive osteolysis around the implant and upper migration of the left femur"
+
+## rad1-26122700216cd-026
+- Image rocov2-valid-009386: Tomar L et al. (2022), CC BY, via PubMed Central (PMC8884455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884455>. Published caption: "Antero-posterior view radiograph of the left ankle shows an increased medial clear space (white arrow) of the ankle joint."
+
+## rad1-26122700216cd-042
+- Image rocov2-train-002410: Yu S et al. (2021), CC BY, via PubMed Central (PMC8415166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8415166>. Published caption: "Plain radiography of pelvis at the first week of local pain showed flake bone destruction in right femoral trochanter."
+
+## rad1-26122700216cd-054
+- Image rocov2-train-038896: Prabhakar G et al. (2021), CC BY, via PubMed Central (PMC8437079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437079>. Published caption: "Axial view of T1. MRI showing 6 cm x 5.6 cm x 4.5 cm mass along the right ilium extending into the ipsilateral sacroiliac joint."
+
+## rad1-26122700216cd-072
+- Image rocov2-train-026951: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2759591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759591>. Published caption: "Radiograph of the chest shows absence of the lateral half of the clavicle and thin ribbon-like third rib on both sides"
+
+## rad1-26122700216cd-082
+- Image rocov2-train-043485: Jacob M et al. (2018), CC BY, via PubMed Central (PMC6304185) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304185>. Published caption: "Shortened metacarpals (except the 2nd) of the left hand."

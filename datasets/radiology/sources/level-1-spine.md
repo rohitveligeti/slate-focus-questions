@@ -1228,3 +1228,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-078
 - Image rocov2-train-014407: Al Kaissi A et al. (2006), CC BY, via PubMed Central (PMC1624850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1624850>. Published caption: "Axial CT image demonstrated AARF; the right lateral mass of the atlas C1 lies anterior to the articular surface of C2."
+
+## rad1-26122700216cd-004
+- Image rocov2-train-035542: Wright JB et al. (2021), CC BY, via PubMed Central (PMC8105188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8105188>. Published caption: "CT image depicting scoliotic vertebrae.CT, computed tomography"
+
+## rad1-26122700216cd-019
+- Image rocov2-train-026133: Khan MS et al. (2013), CC BY, via PubMed Central (PMC3598892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598892>. Published caption: "Lateral abdominal radiograph of the patient. Radiograph showing bullet to be lateral to the spine."
+
+## rad1-26122700216cd-050
+- Image rocov2-train-017849: Gupta L et al. (2014), CC BY, via PubMed Central (PMC4005092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005092>. Published caption: "Figure 2:Showing vertebral and rib anomalies."
+
+## rad1-26122700216cd-058
+- Image rocov2-train-050323: Wasnik AP et al. (2007), CC BY, via PubMed Central (PMC2981900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2981900>. Published caption: "Frontal radiograph showing absence of left sacrum(Scimitar sacrum)-Case 2"
+
+## rad1-26122700216cd-065
+- Image rocov2-train-044732: Motah M et al. (2014), CC BY, via PubMed Central (PMC4163178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4163178>. Published caption: "Lumbar MRI showing a lowlying conus medullaris at S1and filum terminale fixed to subcutaneous"

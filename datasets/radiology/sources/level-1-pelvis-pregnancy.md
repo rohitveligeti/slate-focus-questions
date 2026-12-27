@@ -901,3 +901,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-060
 - Image rocov2-train-017374: Moon KS et al. (2011), CC BY, via PubMed Central (PMC3033851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033851>. Published caption: "Enhanced pelvic CT scan demonstrates a heterogeneously enhanced mass on female urethra."
+
+## rad1-26122700216cd-061
+- Image rocov2-train-024085: Lahiri A et al. (2008), CC BY, via PubMed Central (PMC2766896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766896>. Published caption: "Axial CT image through the mass shows heterogeneously enhancing nodular masses (arrows)"
+
+## rad1-26122700216cd-063
+- Image rocov2-train-017267: Qian ZD et al. (2017), CC BY, via PubMed Central (PMC5346263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5346263>. Published caption: "A cesarean scar pregnancy demonstrated by ultrasound showing the gestational sac implanted in the lower segment dehiscence of the anterior myometrium. The residual myometrium was thin and the amniotic sac bulged into the uterovesical fold under the cesarean sc"
+
+## rad1-26122700216cd-075
+- Image rocov2-train-036900: Al-Salem AH et al. (2014), CC BY, via PubMed Central (PMC4420436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420436>. Published caption: "Figure 1: CT-Scan showing hydrometrocolpos. Note the dilated vagina and uterus."
+
+## rad1-26122700216cd-091
+- Image rocov2-train-022932: Moawad GN et al. (2016), CC BY, via PubMed Central (PMC4761390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4761390>. Published caption: "Hysterosalpingogram with unicornuate uterus pushed to the left."

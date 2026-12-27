@@ -4510,3 +4510,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-086
 - Image rocov2-train-011440: Solt SA et al. (2020), CC BY, via PubMed Central (PMC7844390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7844390>. Published caption: "Echocardiogram of patient with dilated cardiomyopathy."
+
+## rad1-26122700216cd-001
+- Image rocov2-train-008713: Ho S et al. (2017), CC BY, via PubMed Central (PMC5298934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298934>. Published caption: "Sagittal reformatted contrast-enhanced CTSagittal reformatted contrast-enhanced CT image showing longitudinal plane of the nail with the tip as previously described and the tail in the posterior wall of the right ventricle (arrows)."
+
+## rad1-26122700216cd-037
+- Image rocov2-valid-002858: Rao PS (2022), CC BY, via PubMed Central (PMC9222141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222141>. Published caption: "Transesophageal echocardiographic study of a fenestrated atrial septal defect in short projection demonstrating left-to-right shunt across a fenestrated atrial defect (arrows). LA, Left atrium; RA, right atrium. Reproduced from Reference [4]."
+
+## rad1-26122700216cd-048
+- Image rocov2-valid-003849: Ono M (2022), CC BY, via PubMed Central (PMC9579441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579441>. Published caption: "Four-chamber view at end-systolic phase of transthoracic echocardiography in Case 1. Note that the tricuspid valve does not close at all, and the right atrium is hugely dilated."
+
+## rad1-26122700216cd-049
+- Image rocov2-train-000713: Hsu P et al. (2020), CC BY, via PubMed Central (PMC7444964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444964>. Published caption: "Comprehensive transthoracic echocardiogram (parasternal long-axis window) with color Doppler demonstrating flail motion of the posterior mitral leaflet and a severe eccentric mitral regurgitant jet (arrows). Ao, aortic root; LA, left atrium; LV, left ventricle"
+
+## rad1-26122700216cd-067
+- Image rocov2-train-012239: Mouine N et al. (2014), CC BY, via PubMed Central (PMC3976167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3976167>. Published caption: "Echocardiography short axis parasternal view showed double orifice mitral valve."
+
+## rad1-26122700216cd-068
+- Image rocov2-test-001522: Parekh A et al. (2022), CC BY, via PubMed Central (PMC9503891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9503891>. Published caption: "Computed tomography chest axial view showing presence of air in the right ventricle."
+
+## rad1-26122700216cd-073
+- Image rocov2-train-027643: Hamdulay KA et al. (2021), CC BY, via PubMed Central (PMC8272394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272394>. Published caption: "CTA of left upper limb in the coronal plane. X—axillary artery with contrast showing flow as evident in transverse imaging (see Fig. 3), patent in the transverse plane marked A. Flow ceases approximately at the level of the plane marked B. Y—axillary artery oc"
+
+## rad1-26122700216cd-078
+- Image rocov2-test-009087: Papaioannou I et al. (2022), CC BY, via PubMed Central (PMC9038585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038585>. Published caption: "Coronal conventional angiography image of the left hip and proximal femur demonstrates the arterial flow to the hip, while the green arrow demonstrates active bleeding."
+
+## rad1-26122700216cd-086
+- Image rocov2-valid-002757: Mittal N et al. (2022), CC BY, via PubMed Central (PMC8933142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933142>. Published caption: "TEE indicates 2.7 × 1.0 cm vegetation in the superior vena cava. TEE: transesophageal echocardiography"

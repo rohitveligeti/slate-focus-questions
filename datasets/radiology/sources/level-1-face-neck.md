@@ -2662,3 +2662,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-077
 - Image rocov2-train-052733: Foppiani L et al. (2015), CC BY, via PubMed Central (PMC4299556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299556>. Published caption: "Thyroid ultrasonography showing a left 5 cm solid and isohypoechoic nodule with peripheral and intranodular vascularization."
+
+## rad1-26122700216cd-010
+- Image rocov2-train-042624: Wushou A et al. (2014), CC BY, via PubMed Central (PMC4186634) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186634>. Published caption: "Sagittal computed tomography (CT) scan revealing a soft-tissue mass in the right infratemporal fossa (ITF) and an enlarged foramen ovale."
+
+## rad1-26122700216cd-018
+- Image rocov2-train-031486: Khan M et al. (2014), CC BY, via PubMed Central (PMC4095648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095648>. Published caption: "Axial noncontrast brain CT (bone algorithm image) showing a large sinonasal mass involving the ethmoid/sphenoid minuses (arrows) with right orbital extension (arrowhead)."
+
+## rad1-26122700216cd-041
+- Image rocov2-train-024255: Riaz K et al. (2013), CC BY, via PubMed Central (PMC3639687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639687>. Published caption: "Computed tomography of neck showing left thyroid mass of size 8 × 7.5 cm."
+
+## rad1-26122700216cd-043
+- Image rocov2-valid-009819: Al Arfaj D et al. (2022), CC BY, via PubMed Central (PMC9436620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436620>. Published caption: "The CT scan of the paranasal sinuses shows a left ethmoid mass."
+
+## rad1-26122700216cd-060
+- Image rocov2-train-053195: Kalina P et al. (2012), CC BY, via PubMed Central (PMC3350190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350190>. Published caption: "Head CT, noncontrast: multiple nodular masses of varying sizes in both parotid glands."
+
+## rad1-26122700216cd-071
+- Image rocov2-train-060044: Biswas R et al. (2010), CC BY, via PubMed Central (PMC3823522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3823522>. Published caption: "CT orbit showing swollen inferior rectus muscle in both eyes."
+
+## rad1-26122700216cd-085
+- Image rocov2-train-007873: Loudin M et al. (2016), CC BY, via PubMed Central (PMC4893591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893591>. Published caption: "Coronal CT demonstrating a rim-enhancing fluid collection in the right neck (arrow) and inflammatory changes tracking into the mediastinum (chevrons)."

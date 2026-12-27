@@ -7243,3 +7243,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270027dcf-085
 - Image rocov2-train-047580: Niccoli L et al. (2015), CC BY, via PubMed Central (PMC4465479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4465479>. Published caption: "Thoracic HRCT. Presence of pleural plaques"
+
+## rad1-26122700216cd-005
+- Image rocov2-test-006505: Yawar B et al. (2021), CC BY, via PubMed Central (PMC8597679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8597679>. Published caption: "Erect CXR is better than AXR in the detection of the pneumoperitoneum (see white arrow).CXR: chest X-ray; AXR: abdominal X-ray."
+
+## rad1-26122700216cd-015
+- Image rocov2-train-018928: Hu X et al. (2021), CC BY, via PubMed Central (PMC8216226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216226>. Published caption: "The chest X-ray showed a large dense shadow with an unclear boundary in the left lung field, and the heart was obviously compressed and shifted to the right."
+
+## rad1-26122700216cd-016
+- Image rocov2-train-014180: Kandah E et al. (2021), CC BY, via PubMed Central (PMC8082315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8082315>. Published caption: "CT chest without contrast (cross-sectional view) demonstrating diffuse bilateral pulmonary opacities (blue arrows)."
+
+## rad1-26122700216cd-017
+- Image rocov2-train-048353: Chongaway A (2021), CC BY, via PubMed Central (PMC8272600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272600>. Published caption: "Preoperative chest CT following neoadjuvant chemotherapy demonstrating 10.8 mm nodule in the right lung. CT: computed tomography."
+
+## rad1-26122700216cd-020
+- Image rocov2-train-014532: Arrangoiz R et al. (2012), CC BY, via PubMed Central (PMC3359680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3359680>. Published caption: "Lymph node uptake."
+
+## rad1-26122700216cd-025
+- Image rocov2-train-056489: Khateeb D et al. (2016), CC BY, via PubMed Central (PMC5118515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118515>. Published caption: "CT Scan of the chest showing miliary pulmonary nodules."
+
+## rad1-26122700216cd-032
+- Image rocov2-train-044695: Scheel AH et al. (2012), CC BY, via PubMed Central (PMC3348083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3348083>. Published caption: "Chest x-ray showing centrally pronounced bilateral pulmonary infiltrates with ground-glass opacities."
+
+## rad1-26122700216cd-033
+- Image rocov2-train-051317: Batista RR et al. (2009), CC BY, via PubMed Central (PMC2769487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769487>. Published caption: "Thoracic CT scan showing soft-tissue mass in the sternum."
+
+## rad1-26122700216cd-035
+- Image rocov2-train-031342: Shah SWH et al. (2017), CC BY, via PubMed Central (PMC5768854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5768854>. Published caption: "Pre dilatation barium swallow, dilated esophagus."
+
+## rad1-26122700216cd-036
+- Image rocov2-train-047713: Vandeix E et al. (2012), CC BY, via PubMed Central (PMC3485493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485493>. Published caption: "CT scan of the chest obtained on Day 1 showing diffuse bilateral alveolar infiltrate."
+
+## rad1-26122700216cd-038
+- Image rocov2-train-034927: Ezzeddine F et al. (2017), CC BY, via PubMed Central (PMC5796811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5796811>. Published caption: "The chest x-ray showing large bilateral pneumothoraces."
+
+## rad1-26122700216cd-053
+- Image rocov2-train-053327: Valentin L et al. (2013), CC BY, via PubMed Central (PMC3799548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3799548>. Published caption: "Chest CT on admission revealed multiple cavitary and non-cavitary lung nodules (arrows), suspicious for mycobacterial infection."
+
+## rad1-26122700216cd-056
+- Image rocov2-train-027314: Afzal S et al. (2020), CC BY, via PubMed Central (PMC7032606) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7032606>. Published caption: "Ultrasound showing an enlarged left axillary node with loss of fatty hilum and thickened cortex (arrow)."
+
+## rad1-26122700216cd-064
+- Image rocov2-valid-008020: Hussein MAM et al. (2021), CC BY, via PubMed Central (PMC8702419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702419>. Published caption: "47-year-old man with a PMT of the 4th rib. He presented to the rheumatology service, with an 18-month history of recurrent back pain and unexpected weight loss. On physical examination, he had reduced spinal movement and point tenderness over his sacroiliac jo"
+
+## rad1-26122700216cd-066
+- Image rocov2-train-032231: Itagaki T et al. (2014), CC BY, via PubMed Central (PMC3917368) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3917368>. Published caption: "Chest X-ray at the beginning of extracorporeal membrane oxygenation. Chest X-ray shows diffuse white-out of the lungs. A 19-Fr drainage cannula is seen inserted into the inferior vena cava."
+
+## rad1-26122700216cd-070
+- Image rocov2-train-025264: Rogan MP et al. (2007), CC BY, via PubMed Central (PMC2014765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2014765>. Published caption: "The patient's CT demonstrating bilateral, miliary interstitial infiltrate pattern."
+
+## rad1-26122700216cd-074
+- Image rocov2-train-026084: Adhikary AB et al. (2021), CC BY, via PubMed Central (PMC8473938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8473938>. Published caption: "CASE 8: Pneumopericardium extending along the great vessels into the left carotid sheath"
+
+## rad1-26122700216cd-076
+- Image rocov2-train-001074: Elhassan NO et al. (2010), CC BY, via PubMed Central (PMC2933637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933637>. Published caption: "Cross-sectional view on computed tomography angiography confirming hypoplasia of the left lung."
+
+## rad1-26122700216cd-080
+- Image rocov2-train-054353: Sant'Ana JPE et al. (2021), CC BY, via PubMed Central (PMC8214494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214494>. Published caption: "Chest X-ray showing enlargement of cardiac silhouette."
+
+## rad1-26122700216cd-084
+- Image rocov2-train-020977: Nishtar T et al. (2021), CC BY, via PubMed Central (PMC7794162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7794162>. Published caption: "49 years old male patient chest X-ray on presentation showed right three zone and left two zone heterogeneous predominant peripheral opacities."
+
+## rad1-26122700216cd-089
+- Image rocov2-train-054771: Rush J et al. (2017), CC BY, via PubMed Central (PMC5602954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602954>. Published caption: "CT scan of chest. Red arrow indicates lung metastasis. PET scan and CT chest, abdomen and pelvis were only positive for the isolated lung metastasis"
+
+## rad1-26122700216cd-090
+- Image rocov2-train-034313: Ahuja A et al. (2008), CC BY, via PubMed Central (PMC2822323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822323>. Published caption: "Computerized tomography of the thorax reveals a left sided diffuse pleural thickening and large soft tissue mass arising from thoracic and mediastinal pleura."
