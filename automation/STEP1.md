@@ -49,7 +49,7 @@ Keep any helper script inside your own `W`, never in `/tmp`, because other write
 
     python3 automation/step1.py blind OUT W1 W2 W3 ...      # OUT: a new folder away from the W folders
 
-Start one **fresh** tester per `OUT/testN`, with only this prompt:
+Start one **fresh** tester per `OUT/testN`, with only this prompt (`blind` also saves each prompt, filled in, as `TASK.txt` in its folder):
 
 > You are a physician sitting a USMLE Step 1 style test with images. Open only files in FOLDER and run only the one command below. No web search. Never look in any other folder. (1) Read FOLDER/blind.json. From the text alone, pick an option for every question, guessing when you must, and write FOLDER/text_answers.json: an array of {"id", "answer" (0-based option index), "confidence" (0-100, honest: 20 is a pure guess)}. (2) Run `python3 OUT/unlock.py testN`. It freezes those answers and unpacks the images. (3) Read every image FOLDER/<id>.jpg and answer again from the text and the image. Write FOLDER/answers.json: an array of {"id", "seen" (your diagnosis from the image), "answer", "confidence", "also_defensible" (indexes of other options an expert could defend as the best answer), "finding_visible" (true if a careful medical student could see the finding), "answerable_without_image" (true if the text alone gives the answer away), "patient_details" (true if a patient's name, ID or birth date is readable), "problem" (a flaw serious enough to pull the question: a medical error, two right answers, a stem that contradicts the image, printed words that name the diagnosis; plain arrows are fine; otherwise "")}. Look at each image for real. Be strict: a wrong question teaches students something false. Reply only with the number written.
 

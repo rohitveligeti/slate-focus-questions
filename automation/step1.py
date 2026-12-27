@@ -213,6 +213,9 @@ def blind(OUT, Ws, size=40):
                 B.append({"id": k, "question": q["question"], "options": q["options"]}); F = bank()[q["fact_id"]]
                 R.append({"id": k, "published_caption": c["caption"], "question": q["question"], "options": q["options"], "key": q["answer"], "explanation": q["explanation"], "tested_fact": F["fact"], "source": f"{F['source']} <{F['url']}>"})
         dump(d / "blind.json", B); dump(OUT / f"text{g}" / "blind.json", B); dump(r / "review.json", R)
+    P = [" ".join(l.lstrip("> ") for l in b.splitlines()) for b in re.findall(r"(?:^>.*\n?)+", (ROOT / "automation/STEP1.md").read_text("utf-8"), re.M)]  # tester, text-only tester, reviewer
+    for t, x in zip(("test", "text", "review"), P):
+        for g in range(n): (OUT / f"{t}{g}" / "TASK.txt").write_text(x.replace("FOLDER", str(OUT / f"{t}{g}")).replace("OUT/unlock.py testN", f"{OUT}/unlock.py test{g}") + "\n", "utf-8")
     (OUT / "unlock.py").write_text(UNLOCK); dump(OUT / ".key/map.json", M); print(f"{len(L)} questions, {n} test and {n} review folders in {OUT}")
 
 def grade(OUT):
