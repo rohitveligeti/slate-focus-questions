@@ -3706,3 +3706,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-048
 - Image rocov2-train-037512: Khan H et al. (2013), CC BY, via PubMed Central (PMC3745924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745924>. Published caption: "Coronal T2-weighted MRI scan showing collection in subacromial bursa."
+
+## rad1-26122700355ad-054
+- Image rocov2-train-045490: Carrafiello G et al. (2009), CC BY, via PubMed Central (PMC2769455) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769455>. Published caption: "CT scan before the radiofrequency session. CT scan acquired with the patient in a prone position shows an osteolytic metastasis of 2.5 cm in the right back-upper ileum spine (black arrows)."

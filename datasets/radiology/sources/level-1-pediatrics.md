@@ -946,3 +946,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-065
 - Image rocov2-train-055621: Shakya VC et al. (2009), CC BY, via PubMed Central (PMC2827101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827101>. Published caption: "A supine abdominal radiograph showing large dilated bowel loop occupying more than half of the diameter of the abdomen."
+
+## rad1-26122700355ad-030
+- Image rocov2-train-007286: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Fusiform megalourethra in an infant. Lateral VCUG image reveals an extensively dilated anterior and posterior urethra (arrows)"
+
+## rad1-26122700355ad-042
+- Image rocov2-train-054156: Mirza B et al. (2012), CC BY, via PubMed Central (PMC4420311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420311>. Published caption: "Figure 1: X ray showing single air shadow"
+
+## rad1-26122700355ad-052
+- Image rocov2-train-017898: Kesieme EB et al. (2012), CC BY, via PubMed Central (PMC3466021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3466021>. Published caption: "Repeat chest radiograph revealed enlargement of the pneumatoceles causing massive mediastinal shift to the right."
+
+## rad1-26122700355ad-068
+- Image rocov2-train-052815: Kaissi AA et al. (2011), CC BY, via PubMed Central (PMC3279479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279479>. Published caption: "Anteroposterior pelvic-femoral radiograph showed coxa valga associated with mid-diaphyseal endosteal thickening with subsequent medullary narrowing compatible with defective endosteal resorption (arrows)."
+
+## rad1-26122700355ad-072
+- Image rocov2-train-059635: Al Kaissi A et al. (2011), CC BY, via PubMed Central (PMC3203843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203843>. Published caption: "(Patient II). Anteroposterior pelvis radiograph showed massive osteolysis crosses the epiphyseal growth centers of the proximal femora bilaterally, resulting in growth disturbance with radiological appearance resembles the sucked end of a candy-sugar stick, se"

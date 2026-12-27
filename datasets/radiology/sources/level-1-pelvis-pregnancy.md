@@ -1087,3 +1087,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-087
 - Image rocov2-train-035312: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 11. A 33-year-old lady with narrowing and irregularity at the uterine isthmus secondary to cesarean scar"
+
+## rad1-26122700355ad-034
+- Image rocov2-test-003809: Stukan M et al. (2022), CC BY, via PubMed Central (PMC9222075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222075>. Published caption: "Transvaginal ultrasonogram of the uterus in a patient. Red arrows indicate a lesion in the myometrium in the uterine doom; blue arrows indicate the uterine corpus; and the yellow arrow indicates an intrauterine device."
+
+## rad1-26122700355ad-046
+- Image rocov2-train-006985: Schwartz M et al. (2017), CC BY, via PubMed Central (PMC5239864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5239864>. Published caption: "Computed tomography of the abdomen and pelvis showing the 8.8 × 7.3 × 8.3 cm degenerated fibroid (arrow) and free fluid in Morison's pouch (arrowhead)."
+
+## rad1-26122700355ad-075
+- Image rocov2-train-050014: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "T2 weighted sagittal section of the pelvis. Discrete zones of low and high signal are demonstrated within the lesion. The mass appears to be arising within the posterior vaginal wall with displacement of the vaginal lumen anteriorly."

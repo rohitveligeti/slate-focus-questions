@@ -4993,3 +4993,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-074
 - Image rocov2-train-033993: Bharati A et al. (2016), CC BY, via PubMed Central (PMC6243342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243342>. Published caption: "Cardiac MR image in the standard four-chamber view showing preserved RV volume (RV) and a large ventricular septal defect (v). The tricuspid leaflets (stars) are seen in proximity to the ventricular septal defect. LA, left atrium; LV, left ventricle; RA, right"
+
+## rad1-26122700355ad-007
+- Image rocov2-train-025998: Verma SK et al. (2011), CC BY, via PubMed Central (PMC3109842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109842>. Published caption: "Section of CT thorax showing aberrant course of left pulmonary artery (arrow)"
+
+## rad1-26122700355ad-019
+- Image rocov2-valid-001881: O'Beirn E et al. (2022), CC BY, via PubMed Central (PMC8761251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761251>. Published caption: "Axial slice of a non-contrast CT AP with red arrows showing calcified external iliac arteries and black arrows showing calcified internal iliac arteries."
+
+## rad1-26122700355ad-050
+- Image rocov2-train-000420: Ata Y et al. (2009), CC BY, via PubMed Central (PMC2777143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2777143>. Published caption: "Dilated right coronary artery and coronary arteriovenous fistula draining into the coronary sinus."
+
+## rad1-26122700355ad-055
+- Image rocov2-train-042559: Dimitrova IN et al. (2018), CC BY, via PubMed Central (PMC6039215) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6039215>. Published caption: "Arteriography of the right arm presenting brachial artery coiling (arrowhead)"

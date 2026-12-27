@@ -3148,3 +3148,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-080
 - Image rocov2-train-032182: Chua J et al. (2012), CC BY, via PubMed Central (PMC3350208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350208>. Published caption: "An irregular-surfaced ciliary body mass with heterogeneous echogenicity as seen on B-scan ultrasound imaging. There was no satellite lesion."
+
+## rad1-26122700355ad-002
+- Image rocov2-train-045627: Birkent H et al. (2008), CC BY, via PubMed Central (PMC2267472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2267472>. Published caption: "An axial fat saturated T2-weighted image through the parotid gland demonstrates a well-defined high signal intensity mass in the superficial area of the right parotid gland."
+
+## rad1-26122700355ad-008
+- Image rocov2-train-022292: Ozer N et al. (2013), CC BY, via PubMed Central (PMC3580928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3580928>. Published caption: "A panoramic radiograph revealed that the left maxillary third molar was displaced in a posterosuperior direction."
+
+## rad1-26122700355ad-011
+- Image rocov2-train-043922: Uribe P et al. (2018), CC BY, via PubMed Central (PMC6282833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6282833>. Published caption: "Radiograph showing an impacted canine tooth used for autotransplantation."
+
+## rad1-26122700355ad-015
+- Image rocov2-train-025952: Xia Y et al. (2014), CC BY, via PubMed Central (PMC4256385) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256385>. Published caption: "A 78-year-old female patient with non-diffuse PTL.The transverse sonogram shows the extremely hypoechoic lesions (arrows) with posterior acoustic enhancement (arrow heads)."
+
+## rad1-26122700355ad-018
+- Image rocov2-train-044359: Jaensch S et al. (2019), CC BY, via PubMed Central (PMC6409058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6409058>. Published caption: "Sagittal CT showing retropharyngeal emphysema extending to the skull base."
+
+## rad1-26122700355ad-020
+- Image rocov2-train-058103: Verma AS et al. (2007), CC BY, via PubMed Central (PMC2246098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2246098>. Published caption: "T2-weighted MR scan of a patient with unilateral anophthalmia. Note the presence of amorphous tissue and structures resembling extraocular muscles within the anophthalmic right orbit. The right optic nerve/chiasm junction appears attenuated rather than absent "
+
+## rad1-26122700355ad-022
+- Image rocov2-train-021219: C N et al. (2012), CC BY, via PubMed Central (PMC3292823) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292823>. Published caption: "Orthopantomogram showing impacted supernumeraries."
+
+## rad1-26122700355ad-028
+- Image rocov2-valid-009331: Abdul NS et al. (2022), CC BY, via PubMed Central (PMC9306443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306443>. Published caption: "A panoramic scan showed several missing teeth, extensive interdental alveolar bone loss, and teeth that seemed to be "floating in air" due to their increased spacing and gingival recession up to the apical third of roots on the patient."
+
+## rad1-26122700355ad-032
+- Image rocov2-valid-001025: Tanaka I et al. (2022), CC BY, via PubMed Central (PMC9206850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206850>. Published caption: "Cervical spine MRI at initial examination (axial)MRI also shows swelling of the retropharynx."
+
+## rad1-26122700355ad-038
+- Image rocov2-train-016428: Ng SP et al. (2017), CC BY, via PubMed Central (PMC5685648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5685648>. Published caption: "PET imaging.Representative PET image showing bilateral avid submandibular nodes (arrows).PET: Positron emission imaging"
+
+## rad1-26122700355ad-048
+- Image rocov2-valid-007574: Ahmed M et al. (2022), CC BY, via PubMed Central (PMC9440355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440355>. Published caption: "Axial contrast-enhanced CT of the neck with prominent circumferential thickening (blue arrow) of the subglottic airway with calcifications and associated airway narrowing."
+
+## rad1-26122700355ad-051
+- Image rocov2-train-054632: ELmrini S et al. (2021), CC BY, via PubMed Central (PMC8358635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8358635>. Published caption: "The panoramic which objectifies a multilocular image."
+
+## rad1-26122700355ad-056
+- Image rocov2-train-016028: Gaballah K et al. (2021), CC BY, via PubMed Central (PMC8313313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8313313>. Published caption: "Pre-Op Orthopantomograph showing a well-defined radiolucent lesion in the left posterior mandible."
+
+## rad1-26122700355ad-063
+- Image rocov2-train-031933: Ahmadi A et al. (2021), CC BY, via PubMed Central (PMC8298143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298143>. Published caption: "CT scan, axial view. There is an abnormal enhancing mass in the left pyriform sinus."
+
+## rad1-26122700355ad-074
+- Image rocov2-train-003706: Darouassi Y et al. (2016), CC BY, via PubMed Central (PMC5094058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5094058>. Published caption: "Computed tomography scan (sagittal cut) showing a filling of the sphenoid sinus with a breach (arrow) in the sinus roof"
+
+## rad1-26122700355ad-077
+- Image rocov2-train-057269: Schneider M et al. (2009), CC BY, via PubMed Central (PMC2787487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2787487>. Published caption: "Panoramic radiography (patient, 23 years): 13 mm osteolysis in left mandible (red arrow). Noted translucency within the right ramus (blue arrow)."

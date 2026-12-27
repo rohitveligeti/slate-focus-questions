@@ -1387,3 +1387,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-022
 - Image rocov2-valid-002703: Risos K et al. (2022), CC BY, via PubMed Central (PMC9329150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329150>. Published caption: "Computed tomography coronal view of the thoracic spine from the initial visit. This demonstrates bony destruction of the T9 vertebral body."
+
+## rad1-26122700355ad-005
+- Image rocov2-train-043606: Tomycz L et al. (2017), CC BY, via PubMed Central (PMC5783329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5783329>. Published caption: "Sagittal magnetic resonance imaging showing serpiginous veins (white arrows) throughout the cervicothoracic spine"
+
+## rad1-26122700355ad-070
+- Image rocov2-train-010081: Hindy J et al. (2014), CC BY, via PubMed Central (PMC3971857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971857>. Published caption: "T1 MRI with fat suppression after IV Gadolinium in sagittal plane, demonstrating prevertebral collection (short arrow), with extension through the disk space into the epidural space (long arrow)."
+
+## rad1-26122700355ad-079
+- Image rocov2-train-023679: Turshudzhyan A et al. (2020), CC BY, via PubMed Central (PMC7816189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816189>. Published caption: "Magnetic Resonance Imaging (MRI) lumbar spine: L3 vertebral body metastasis (red arrow) without compression deformity or canal compromise. Not visualized, severe facet arthropathy with grade 1 anterolisthesis of L4 on L5."

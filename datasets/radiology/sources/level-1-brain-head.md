@@ -3304,3 +3304,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-071
 - Image rocov2-train-006602: Ural UM et al. (2014), CC BY, via PubMed Central (PMC3926295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3926295>. Published caption: "MRI, T2-weighted coronal image: hyperintense signal on bilateral occipital and cerebellar regions."
+
+## rad1-26122700355ad-006
+- Image rocov2-test-009151: Stallworth JY et al. (2022), CC BY, via PubMed Central (PMC9079772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9079772>. Published caption: "Magnetic-resonance imaging of left anterior cranial mass. T1 Flair coronal image obtained at the patient's initial presentation demonstrating an approximately spherical 5.5 cm diameter heterogenous mass centered on the left sphenoid wing. It exerts mass effect"
+
+## rad1-26122700355ad-013
+- Image rocov2-valid-009330: Nakashima K et al. (2022), CC BY, via PubMed Central (PMC8758326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758326>. Published caption: "FLAIR image of brain MRI after development of neurological symptoms reveals high-intensity area in bilateral temporal lobes (red arrowheads)."
+
+## rad1-26122700355ad-021
+- Image rocov2-test-005629: Saeed H et al. (2021), CC BY, via PubMed Central (PMC8545555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8545555>. Published caption: "The same periventricular hyperintensities continuing at a lower level"
+
+## rad1-26122700355ad-039
+- Image rocov2-train-059298: Munira Y et al. (2012), CC BY, via PubMed Central (PMC3492079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492079>. Published caption: "Magnetic resonance venography showing absence of signal of part of right transverse sinus and superior sagittal sinus."
+
+## rad1-26122700355ad-041
+- Image rocov2-train-012479: van Burgel ND et al. (2010), CC BY, via PubMed Central (PMC3009961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009961>. Published caption: "DUAL TSE at presentation with a diffuse lesion located centrally in the pons."
+
+## rad1-26122700355ad-057
+- Image rocov2-train-000564: Singh P et al. (2010), CC BY, via PubMed Central (PMC3087988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087988>. Published caption: "Axial T2-weighted image: Left cerebral hemiatrophy, ipsilateral occipital horn dilatation, ipsilateral midline shift, hypoplasia of thalamus, caudate nucleus, and lentiform nucleus are demonstrated. In addition, ipsilateral pneumosinus dilatans (frontal) is se"

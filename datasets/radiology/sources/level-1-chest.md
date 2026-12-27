@@ -8158,3 +8158,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-082
 - Image rocov2-valid-003891: Rajkarnikar R et al. (2022), CC BY, via PubMed Central (PMC9226742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9226742>. Published caption: "Chest X-ray showing elevated dome of left hemidiaphragm with cardiac silhouette towards the right side."
+
+## rad1-26122700355ad-001
+- Image rocov2-test-000932: Soares R et al. (2022), CC BY, via PubMed Central (PMC9416628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9416628>. Published caption: "CT scan showing a 4.2-cm right breast mass (axial view)"
+
+## rad1-26122700355ad-004
+- Image rocov2-valid-005725: Gulaya K et al. (2021), CC BY, via PubMed Central (PMC8502719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8502719>. Published caption: "Low density anterior mediastinal mass (white arrow) identified on contrast enhanced CT"
+
+## rad1-26122700355ad-009
+- Image rocov2-train-048124: Lewis JA et al. (2018), CC BY, via PubMed Central (PMC6333266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333266>. Published caption: "Case 1: chest imaging. Computed tomography of the chest at presentation showing a 7 x 5-cm left upper lobe mass."
+
+## rad1-26122700355ad-016
+- Image rocov2-train-005672: Sharma S et al. (2020), CC BY, via PubMed Central (PMC7462649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7462649>. Published caption: "Axial image of the CT scan of chest at the level of axilla shows bilateral axillary lymphadenopathy (blue arrows)"
+
+## rad1-26122700355ad-017
+- Image rocov2-train-016611: Grover K et al. (2015), CC BY, via PubMed Central (PMC4578829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578829>. Published caption: "Chest X-ray 5-6 weeks before admission showing bilateral patchy lung opacities."
+
+## rad1-26122700355ad-027
+- Image rocov2-train-037254: Costa RB et al. (2018), CC BY, via PubMed Central (PMC5902098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902098>. Published caption: "Chest CT showing diffuse ground glass opacities and new interlobular interstitial thickening."
+
+## rad1-26122700355ad-035
+- Image rocov2-train-059006: No TH et al. (2015), CC BY, via PubMed Central (PMC4522994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4522994>. Published caption: "Chest X-ray showing protruding well-defined mass shadow in the left upper hilar space."
+
+## rad1-26122700355ad-043
+- Image rocov2-train-015194: Mohapatra M et al. (2012), CC BY, via PubMed Central (PMC3485908) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485908>. Published caption: "CT angiography maximum intensity projection image in coronal plane depicts anomalous arterial supply (arrow) to the normal lung tissue contiguous with sequestration."
+
+## rad1-26122700355ad-047
+- Image rocov2-train-026215: Cuch B et al. (2015), CC BY, via PubMed Central (PMC5008520) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5008520>. Published caption: "Computed tomography scan showed the well circumscribed mass in the posterior mediastinum (sagittal view)."
+
+## rad1-26122700355ad-049
+- Image rocov2-train-013944: Lim W et al. (2021), CC BY, via PubMed Central (PMC8349278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349278>. Published caption: "Chest CT of the COVID-19 patient showing patchy and peripheral ground glass opacities mid to lower lobe predominant (taken from another COVID-19-positive patient for comparison)."
+
+## rad1-26122700355ad-059
+- Image rocov2-test-001066: Haridi M et al. (2022), CC BY, via PubMed Central (PMC9170362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170362>. Published caption: "Chest CT demonstrating right lung opacity and infiltrating mass. Arrow indicates the infiltrate"
+
+## rad1-26122700355ad-065
+- Image rocov2-valid-000145: Yousaf K et al. (2022), CC BY, via PubMed Central (PMC9389142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389142>. Published caption: "Frontal chest X-ray shows bilateral multiple confluent alveolar peripheral and medial peribronchovascular infiltrations with air bronchogram."
+
+## rad1-26122700355ad-069
+- Image rocov2-train-036185: Salmi H et al. (2021), CC BY, via PubMed Central (PMC7852333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7852333>. Published caption: "Follow-up chest X-ray 12 h after arrival. The left lung is completely atelectatic, and the mediastinum has shifted to the left."
+
+## rad1-26122700355ad-073
+- Image rocov2-test-005634: Luttmann KF et al. (2022), CC BY, via PubMed Central (PMC8849488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849488>. Published caption: "Multifocal nodular opacities in a tree-in-bud distribution"
+
+## rad1-26122700355ad-080
+- Image rocov2-valid-000566: Axelerad AD et al. (2022), CC BY, via PubMed Central (PMC8871037) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8871037>. Published caption: "In evolution, CT images of the Case 10 patient show important numerical and dimensional progression of pulmonary lesions randomly distributed on more than 70% of the entire surface of both pulmonary fields. In conclusion, bilateral pulmonary condensations of S"

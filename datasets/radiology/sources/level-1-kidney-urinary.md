@@ -2578,3 +2578,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-086
 - Image rocov2-train-048598: Ahsaini M et al. (2013), CC BY, via PubMed Central (PMC3909696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909696>. Published caption: "Urinary tract X-ray without preparation: showing air in the bladder region"
+
+## rad1-26122700355ad-024
+- Image rocov2-train-054913: Wani NA et al. (2010), CC BY, via PubMed Central (PMC2955231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955231>. Published caption: "Coronal reformation contrast enhanced CT shows the fatty mass with some dense components on the superior and lateral aspects of right kidney displacing it medially"
+
+## rad1-26122700355ad-036
+- Image rocov2-train-001225: Dong J et al. (2020), CC BY, via PubMed Central (PMC7478432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478432>. Published caption: "Abdominal pelvic enhanced CT. A round mass (black arrow) is showed in the middle part of the left kidney with a maximum diameter of 3.4 cm, slight enhancement in the early artery phase."
+
+## rad1-26122700355ad-040
+- Image rocov2-train-005198: Modi S et al. (2016), CC BY, via PubMed Central (PMC5347375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5347375>. Published caption: "CT scan – coronal view. Large mass lesion (arrow) within right kidney measuring up to 7.4 × 7.5 × 9.2 cm."
+
+## rad1-26122700355ad-060
+- Image rocov2-train-023180: Iqbal R et al. (2021), CC BY, via PubMed Central (PMC7837355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837355>. Published caption: "Right renal mass and adrenal/nodal metastasis."
+
+## rad1-26122700355ad-061
+- Image rocov2-train-050655: Pazeto CL et al. (2018), CC BY, via PubMed Central (PMC6092673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092673>. Published caption: "Focal thickening of 3.0 × 3.0cm in the bladder wall at the level of the right uretero-vesical junction."
+
+## rad1-26122700355ad-064
+- Image rocov2-train-027620: Młodożeniec P et al. (2021), CC BY, via PubMed Central (PMC8349284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349284>. Published caption: "Computed tomography showed a solid mass measuring 40 × 36 × 30 mm in the right kidney."
+
+## rad1-26122700355ad-067
+- Image rocov2-train-056481: Boulanger Y et al. (2016), CC BY, via PubMed Central (PMC6100686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100686>. Published caption: "Axial ultrasound scan of the right pelvic ureter containing a fungus ball (open arrow)."
+
+## rad1-26122700355ad-081
+- Image rocov2-train-045904: Murányi M et al. (2011), CC BY, via PubMed Central (PMC3182765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182765>. Published caption: "Coronal magnetic resonance imaging scan demonstrating 30 mm left renal mass (arrow)."

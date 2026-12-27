@@ -8038,3 +8038,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034f1f-089
 - Image rocov2-train-058531: Ferreira Junior EG et al. (2019), CC BY, via PubMed Central (PMC6279997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279997>. Published caption: "MRI axial T1 without contrast. The arrow points to the isointense 4 cm marginated mass in the pancreas head."
+
+## rad1-26122700355ad-003
+- Image rocov2-train-030068: O'Kane AM et al. (2008), CC BY, via PubMed Central (PMC2241597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2241597>. Published caption: "Contrast-enhanced computerised tomography scan of the abdomen demonstrating multiple liver metastases."
+
+## rad1-26122700355ad-010
+- Image rocov2-train-047104: Yucel M et al. (2009), CC BY, via PubMed Central (PMC2726527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726527>. Published caption: "Abdominal computed tomography images revealing a large retroperitoneal mass, extending across the midline."
+
+## rad1-26122700355ad-012
+- Image rocov2-valid-007729: Chen BQ et al. (2022), CC BY, via PubMed Central (PMC8966294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8966294>. Published caption: "A 59-year-old male with gas within the gallbladder lumen. A nonenhanced CT showed gas (arrow) within the gallbladder lumen. The patient underwent PC on the same day, and the bile was purulent"
+
+## rad1-26122700355ad-014
+- Image rocov2-train-038231: Georgiev A et al. (2021), CC BY, via PubMed Central (PMC8170008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8170008>. Published caption: "In an axial view, in the area of the pylorus of the stomach, an oval-shaped formation with a fatty density characteristic, sharp and smooth outlines is visualized."
+
+## rad1-26122700355ad-023
+- Image rocov2-train-005138: Starr J et al. (2021), CC BY, via PubMed Central (PMC8420138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8420138>. Published caption: "Magnetic resonance imaging (coronal) shows a pancreatic tail mass (red arrow), liver metastasis (blue arrow), and retroperitoneal lymphadenopathy (asterisk)."
+
+## rad1-26122700355ad-025
+- Image rocov2-train-030072: Farah RH et al. (2015), CC BY, via PubMed Central (PMC4491479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4491479>. Published caption: "Abdominal CT scan demonstrating small intestinal dilatation with free air fluid level"
+
+## rad1-26122700355ad-026
+- Image rocov2-valid-008666: Brimo Alsaman MZ et al. (2022), CC BY, via PubMed Central (PMC9289344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289344>. Published caption: "Abdominal ct scan showed multipe metastasis in liver and free fluid around the liver and spleen."
+
+## rad1-26122700355ad-029
+- Image rocov2-train-054757: Ayari M et al. (2021), CC BY, via PubMed Central (PMC7981693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981693>. Published caption: "X‐ray image at presentation showing multiple air‐fluid levels"
+
+## rad1-26122700355ad-031
+- Image rocov2-valid-003799: Marín-Martínez L et al. (2022), CC BY, via PubMed Central (PMC9123349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123349>. Published caption: "SPECT-CT: Bilateral metabolic activity increase in both adrenal glands."
+
+## rad1-26122700355ad-033
+- Image rocov2-train-034878: Dewey J et al. (2020), CC BY, via PubMed Central (PMC7494421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7494421>. Published caption: "Coronal CT image demonstrating pericolonic inflammatory changes (white arrowhead) and bowel wall thickening (white arrow) of the descending colon."
+
+## rad1-26122700355ad-037
+- Image rocov2-train-020018: Kataoka M et al. (2021), CC BY, via PubMed Central (PMC8065276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065276>. Published caption: "Computed tomography shows a mass in the subcutaneous tissue of the abdominal wall along the VP shunt."
+
+## rad1-26122700355ad-044
+- Image rocov2-train-010000: Reis E et al. (2018), CC BY, via PubMed Central (PMC6351118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6351118>. Published caption: "Computed Tomography (CT) AbdomenComputed tomography (CT) abdomen with contrast post-treatment with first-line paclitaxel showing X. Ill-defined low-attenuating lesion in the inferior right hepatic lobe laterally measuring up to 2.0 x 2.1 cm concerning for meta"
+
+## rad1-26122700355ad-045
+- Image rocov2-test-004160: Chihab M et al. (2022), CC BY, via PubMed Central (PMC9277939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277939>. Published caption: "Plain upright PA-CXR. Image shows a large volume of sub-diaphragmatic free air"
+
+## rad1-26122700355ad-053
+- Image rocov2-valid-005130: Madan N et al. (2021), CC BY, via PubMed Central (PMC8563110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8563110>. Published caption: "CT angiogram of the abdomen showed active bleeding in the jejunum (arrow)."
+
+## rad1-26122700355ad-058
+- Image rocov2-train-046595: Liu XF et al. (2013), CC BY, via PubMed Central (PMC3765290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3765290>. Published caption: "Plain computed tomography (CT) abdomen showing gallbladder grossly distended and soft tissue mass in the gallbladder."
+
+## rad1-26122700355ad-062
+- Image rocov2-train-001885: Džupová O et al. (2020), CC BY, via PubMed Central (PMC7694143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694143>. Published caption: "Abdominal CT scan shows multiple lesions in the liver (arrows)."
+
+## rad1-26122700355ad-066
+- Image rocov2-train-038277: Falidas E et al. (2012), CC BY, via PubMed Central (PMC3457598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3457598>. Published caption: "Transverse CT image of the upper abdomen demonstrating subcutaneous emphysema and pneumoperitoneum. Free air surrounds both kidneys and overlaps both great vessels."
+
+## rad1-26122700355ad-071
+- Image rocov2-train-005519: Di Piazza A et al. (2017), CC BY, via PubMed Central (PMC5494561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494561>. Published caption: "A 45-year-old female with scleroderma. Exam performed in the supine position, in the anteroposterior view. During deglutition, it is possible to highlight the presence of multiple tertiary antiperistaltic waves (arrows) in the whole esophagus; this pattern is "
+
+## rad1-26122700355ad-076
+- Image rocov2-train-026918: Cortes G et al. (2020), CC BY, via PubMed Central (PMC7540074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7540074>. Published caption: "CT scan of the abdomen showing free air in the perihepatic region. CT: computed tomography"
+
+## rad1-26122700355ad-078
+- Image rocov2-train-047345: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 7. Upper GI series shows diverticulum in the distal third of the esophagus as the epiphrenic type (short arrow). Radiologic signs of HPS also noted as elongation of the pylorus and an umbrella sign upon the duodenal cap (long arrow)."
