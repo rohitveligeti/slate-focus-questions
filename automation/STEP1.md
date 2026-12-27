@@ -70,6 +70,9 @@ In questions.json give every question a "set" name, such as "set": "A". `build` 
 
 Make as many sets as the folder allows, and vary the kind of question between sets. Source questions that fit no set: leave them out of both files, and they go back to the pool (do not call them unusable for that reason).
 
+### Location sets, for loose findings
+When the caption gives only a finding but clearly states where it is ("right adrenal mass"), the question may test a Step 1 fact about that place: nerve, artery, vein, lymph drainage, embryologic origin, cell or hormone made there, or the deficit a lesion there causes. The `dx` is the finding and place as the caption gives it, and neither stem nor explanation ever says what the lesion is. Use matched sets in which each image shows a different place, and say "the finding on this scan", never the organ. If the caption does not state a clear place, the source stays `vague-answer`.
+
 ## Screen (main chat)
 In the first big round only 34% passed, because testers guessed over half the answers from the text. So screen before the real test:
 
