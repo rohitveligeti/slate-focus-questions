@@ -898,3 +898,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-003
 - Image rocov2-train-034616: Garg MK (2009), CC BY, via PubMed Central (PMC2766887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766887>. Published caption: "Chest radiograph of the baby with contrast shows the blindending upper end of the esophagus (long white arrow), contrast in the trachea (black arrow), the lower end of the esophagus communicating with the trachea (black arrow head) and contrast in the stomach "
+
+## rad1-261227002793e-068
+- Image rocov2-train-045631: Laamrani FZ et al. (2014), CC BY, via PubMed Central (PMC4369303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4369303>. Published caption: "A twenty-day-old female child with a failure to pass to meconium. Technique and findings: Image from a barium enema study shows an atretic inferior rectal segment (arrow) with a superior rectal pouch with no fistula"
+
+## rad1-261227002793e-070
+- Image rocov2-train-048326: Abulebda K et al. (2017), CC BY, via PubMed Central (PMC5538045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538045>. Published caption: "Chest radiograph at admission shows enlarged and confluent appearance of the anterior ribs at the costochondral joints bilaterally consistent with rachitic rosary."

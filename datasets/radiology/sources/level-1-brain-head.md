@@ -3154,3 +3154,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-048
 - Image rocov2-train-044948: Kim WH et al. (2009), CC BY, via PubMed Central (PMC2796043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2796043>. Published caption: "Magnetic resonance imaging. The midsagittal image shows marked atrophy of the midbrain tegmentum and the "penguin silhouette" sign (arrow). The midbrain area was 65 mm2 and the pons area was 550 mm2. Therefore, the ratio of the midbrain area to the pons area w"
+
+## rad1-261227002793e-001
+- Image rocov2-valid-005849: Mao A et al. (2022), CC BY, via PubMed Central (PMC9286519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286519>. Published caption: "T2-weighted MRIThis figure shows an AVM in the frontoparietal region with several flow voids and a characteristic “bag of worms” appearance (red arrow)."
+
+## rad1-261227002793e-004
+- Image rocov2-train-015541: Ochi T et al. (2021), CC BY, via PubMed Central (PMC8424910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8424910>. Published caption: "Enhanced head magnetic resonance imaging revealed multiple ring-enhancing lesions over the cerebrum and cerebellum"
+
+## rad1-261227002793e-007
+- Image rocov2-train-056421: Jain D et al. (2014), CC BY, via PubMed Central (PMC4300804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4300804>. Published caption: "Magnetic resonance imaging scan revealing ipsilateral displacement of falx cerebri, cerebral atrophy and elevation of petrous ridge"
+
+## rad1-261227002793e-016
+- Image rocov2-train-042941: Lukas C et al. (2005), CC BY, via PubMed Central (PMC1236932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1236932>. Published caption: "Cranial MRI (FLAIR) on the day of admission showing multiple lesions of the supratentorial grey and white matter."
+
+## rad1-261227002793e-025
+- Image rocov2-train-043543: Thompson RJ et al. (2015), CC BY, via PubMed Central (PMC4307725) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307725>. Published caption: "T2 weighted magnetic resonance imaging of Patient 2, with hyperintensity of posterior parietal and occipital lobes."
+
+## rad1-261227002793e-033
+- Image rocov2-train-013611: Gozke E et al. (2008), CC BY, via PubMed Central (PMC2547099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2547099>. Published caption: "The cortical ribboning sign on diffusion MRI of the patient."
+
+## rad1-261227002793e-043
+- Image rocov2-train-012832: El Jammal T et al. (2021), CC BY, via PubMed Central (PMC8304686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8304686>. Published caption: "Brain magnetic resonance imaging from our patient with progressive multifocal leukoencephalopathy. Hyperintense left cerebellar mass on T2 FLAIR weighted sequences (arrow)."
+
+## rad1-261227002793e-044
+- Image rocov2-train-053633: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "T2W Axial image shows symmetrical white matter hyperintensities (red arrows) in bilateral cerebral hemispheres with thickened pachygyriccortex"
+
+## rad1-261227002793e-047
+- Image rocov2-valid-002180: Quinonez J et al. (2021), CC BY, via PubMed Central (PMC8663752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8663752>. Published caption: "MRI brain with contrast showing enhancement of the splenial lesion. MRI: magnetic resonance imaging"
+
+## rad1-261227002793e-056
+- Image rocov2-train-002650: Nikolaidis V et al. (2010), CC BY, via PubMed Central (PMC2853487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853487>. Published caption: "T1-weighted temporal bone MRI showing a homogenous mass with increased signal intensity relatively to the brain. Arrows indicate the mass."
+
+## rad1-261227002793e-058
+- Image rocov2-train-031791: Suwan PT et al. (2012), CC BY, via PubMed Central (PMC3471412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3471412>. Published caption: "Axial CT without contrast on presentation demonstrating erosion of the anterior and posterior tables of the frontal sinus (arrows), frontal sinus opacification (arrowhead), and soft tissue swelling of the forehead."

@@ -7690,3 +7690,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-074
 - Image rocov2-valid-003040: Thompson C et al. (2021), CC BY, via PubMed Central (PMC8575327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575327>. Published caption: "Bilateral breast MRIRight breast irregular enhancing mass (yellow arrow) at the 3:00 axis next to the implant measuring 1.9 cm anterior-posterior by 0.8 cm transverse by 0.9 cm craniocaudal located 2.7 cm from the nipple."
+
+## rad1-261227002793e-003
+- Image rocov2-train-045958: Yumrukçal F et al. (2014), CC BY, via PubMed Central (PMC4251885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4251885>. Published caption: "Thorax CT showing lesion in the right lung."
+
+## rad1-261227002793e-009
+- Image rocov2-train-014833: Manden PK et al. (2009), CC BY, via PubMed Central (PMC2714570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714570>. Published caption: "CT chest showing pneumomediastinum, pneumopericardium and surgical emphysema"
+
+## rad1-261227002793e-010
+- Image rocov2-train-050494: Makanjuola D et al. (2014), CC BY, via PubMed Central (PMC4314149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4314149>. Published caption: "Ultrasound imaging confirms the microlobulated mass with posterior shadowing in the right breast revealing malignant characteristics (arrowed)"
+
+## rad1-261227002793e-035
+- Image rocov2-train-032651: Kafle S et al. (2021), CC BY, via PubMed Central (PMC8352746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352746>. Published caption: "Transverse slice of CT image from mid-thoracic level showing pneumomediastinum (shown by orange arrow)"
+
+## rad1-261227002793e-036
+- Image rocov2-train-005109: Leonard R et al. (2019), CC BY, via PubMed Central (PMC6474780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6474780>. Published caption: "Axial computer tomography images of the chest demonstrate a left lower lobe nodule measuring 2.0 × 2.4 cm with endobronchial involvement."
+
+## rad1-261227002793e-039
+- Image rocov2-test-000879: Argyle TC et al. (2022), CC BY, via PubMed Central (PMC9345625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9345625>. Published caption: "Computerized tomography scan of the chest showing enlarged mediastinal lymph node."
+
+## rad1-261227002793e-045
+- Image rocov2-train-055958: Abdul Rashid S et al. (2009), CC BY, via PubMed Central (PMC3097716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097716>. Published caption: "Ultrasound examination of the right breast showing a well circumscribed hypoechoic mass (white arrow) with internal echogenicity and acoustic enhancement with lobulated margins."
+
+## rad1-261227002793e-046
+- Image rocov2-train-057622: Ramirez-Marrero MA et al. (2012), CC BY, via PubMed Central (PMC3420561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420561>. Published caption: "Axial plane showing cardiac dextroposition and hypoplasia of the right lung and right pulmonary artery (white arrow)."
+
+## rad1-261227002793e-050
+- Image rocov2-valid-005152: AlTarawneh S et al. (2022), CC BY, via PubMed Central (PMC8920806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920806>. Published caption: "Coronal view of the computed tomography image of the parenchymal-esophageal fistula before closure (arrow)"
+
+## rad1-261227002793e-052
+- Image rocov2-train-032914: Koufakis T et al. (2015), CC BY, via PubMed Central (PMC4329759) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4329759>. Published caption: "Patient's high resolution chest computed tomography demonstrating distortion of the pulmonary architecture with thickening of pulmonary interstitium and areas of ground-glass morphology, enlargement of pulmonary arteries, and right lower lobe opacities."
+
+## rad1-261227002793e-054
+- Image rocov2-train-010198: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan of a 71-year-old female patient with an 8-day history of dyspnea and dry cough who tested positive for SARS-CoV-2 on RT-PCR, showing bilateral reticular opacities (arrows), with a peripheral distribution, in the lung bases."
+
+## rad1-261227002793e-059
+- Image rocov2-train-036396: Kaul P (2006), CC BY, via PubMed Central (PMC1613243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1613243>. Published caption: "MR scan showing large anterior mediastinal collection of clot and blood (arrow)."
+
+## rad1-261227002793e-064
+- Image rocov2-train-004758: Rodrigues C et al. (2021), CC BY, via PubMed Central (PMC7955781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7955781>. Published caption: "Coronal segment of a CT scan showing a distended stomach, with a major portion in the intrathoracic segment.The right arrow shows a stomach portion within the thoracic cavity and the left arrow shows another stomach portion within the abdominal cavity."
+
+## rad1-261227002793e-066
+- Image rocov2-train-013786: Barakat MJ et al. (2005), CC BY, via PubMed Central (PMC555568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC555568>. Published caption: "Three-dimensional CT reconstruction demonstrating the diaphragmatic defect"
+
+## rad1-261227002793e-072
+- Image rocov2-test-005309: Baikpour M et al. (2022), CC BY, via PubMed Central (PMC9025720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025720>. Published caption: "Dense infiltrate in the left lower lobe."
+
+## rad1-261227002793e-078
+- Image rocov2-train-006488: Shukla R et al. (2015), CC BY, via PubMed Central (PMC4697093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697093>. Published caption: "Chest computed tomography scan in lung window shows a well-circumscribed large solid mass."

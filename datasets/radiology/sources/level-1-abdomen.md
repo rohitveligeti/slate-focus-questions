@@ -7588,3 +7588,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-075
 - Image rocov2-test-009826: Tapasak B et al. (2022), CC BY, via PubMed Central (PMC8863397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863397>. Published caption: "CT abdomen/pelvis with stomach mass."
+
+## rad1-261227002793e-002
+- Image rocov2-train-005317: Miller D (2015), CC BY, via PubMed Central (PMC4644053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644053>. Published caption: "Initial abdominal film, in left lateral decubitus position demonstrating large amount of free air (black arrows), dilated loops of bowel (double white arrows) and inferior and medial displacement of the liver (“saddle bag sign” [triple clear arrows])."
+
+## rad1-261227002793e-008
+- Image rocov2-train-034042: Sampson CS et al. (2016), CC BY, via PubMed Central (PMC5225336) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5225336>. Published caption: "CT scout film showing dilated loops of bowel."
+
+## rad1-261227002793e-014
+- Image rocov2-train-032608: Singh M et al. (2013), CC BY, via PubMed Central (PMC3754403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754403>. Published caption: "Figure 1: CT scan showing a large heterogenous soft tissue mass showing areas of fat, fluid, soft tissue attenuation with calcifications."
+
+## rad1-261227002793e-018
+- Image rocov2-train-048469: Madabhavi I et al. (2014), CC BY, via PubMed Central (PMC4267168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4267168>. Published caption: "Postchemotherapy CT image shows a heterogeneously enhancing soft tissue density lesion of size 45 × 65 mm, with internal foci of calcification involving right lobe of liver."
+
+## rad1-261227002793e-019
+- Image rocov2-train-020225: Usuda D et al. (2020), CC BY, via PubMed Central (PMC7664064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7664064>. Published caption: "An abdominal X-ray on admission revealed a thickened gut wall and extremely dilated sigmoid colon and rectum filled with a massive amount of stool as well as gas"
+
+## rad1-261227002793e-020
+- Image rocov2-valid-007989: Qamar Y et al. (2022), CC BY, via PubMed Central (PMC9123347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123347>. Published caption: "Computed tomography (CT) scan of the abdomen, in coronal view, showing multiple hypoechoic lesions within the spleen."
+
+## rad1-261227002793e-023
+- Image rocov2-train-056449: Sompalli S et al. (2020), CC BY, via PubMed Central (PMC7485918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485918>. Published caption: "Axial abdominal computed tomography (CT) scan. Portovenous delay showing gastric fundal varices (red arrow)"
+
+## rad1-261227002793e-024
+- Image rocov2-valid-003418: Hopmann P et al. (2022), CC BY, via PubMed Central (PMC9448357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448357>. Published caption: "Ultrasound imaging of the gallbladder showing multiple septations resulting in a ‘sack of grapes’ appearance."
+
+## rad1-261227002793e-026
+- Image rocov2-train-012242: Nagaraj S et al. (2018), CC BY, via PubMed Central (PMC6153090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6153090>. Published caption: "Ultrasound of the abdomen showing multiple fluid-filled loculations"
+
+## rad1-261227002793e-027
+- Image rocov2-train-028412: Smith A et al. (2012), CC BY, via PubMed Central (PMC3375071) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3375071>. Published caption: "Contrast-enhanced coronal CT image demonstrates an ill-defined mass in the porta hepatis causing compression of the portal vein and common bile duct (red arrow)."
+
+## rad1-261227002793e-031
+- Image rocov2-train-016499: Abebe M et al. (2012), CC BY, via PubMed Central (PMC3477656) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3477656>. Published caption: "Computed tomography (CT) of the abdomen and pelvis with IV contrast showing marked thickening of the terminal ileum."
+
+## rad1-261227002793e-037
+- Image rocov2-test-005835: Madhavnarayan Totadri V et al. (2022), CC BY, via PubMed Central (PMC9506677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506677>. Published caption: "“Coffee bean sign” on X-ray abdomen erect"
+
+## rad1-261227002793e-042
+- Image rocov2-train-039715: Esen HK et al. (2015), CC BY, via PubMed Central (PMC4485303) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4485303>. Published caption: "Computed tomography scan shows a mass arising in the retro peritoneum."
+
+## rad1-261227002793e-051
+- Image rocov2-train-014187: Khattri S et al. (2011), CC BY, via PubMed Central (PMC3036637) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3036637>. Published caption: "A massive conglomerate of periaortic, aortocaval lymph nodes and retroperitoneal necrotic mass measuring up to 14.4 cm, which encases the abdominal vasculature."
+
+## rad1-261227002793e-053
+- Image rocov2-train-003202: Cedrés S et al. (2012), CC BY, via PubMed Central (PMC3332391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3332391>. Published caption: "CT scans which show rectal mass."
+
+## rad1-261227002793e-062
+- Image rocov2-train-005420: Abe I et al. (2012), CC BY, via PubMed Central (PMC3407736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407736>. Published caption: "Abdominal computed tomography on the fifth postoperative day. A CT scan revealed severe colonic dilation. The diameter of the transverse colon was over 6cm. However, colonic wall thickening was absent."
+
+## rad1-261227002793e-063
+- Image rocov2-train-009852: Lin S et al. (2017), CC BY, via PubMed Central (PMC5815745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5815745>. Published caption: "Abdominal ultrasonography. A well-defined, heterogeneously hypo-echoic mass (4.7×3.6 cm in size) was found in the left lateral liver. The boundary and vascular network were not clearly defined."
+
+## rad1-261227002793e-075
+- Image rocov2-train-025999: Verma SK et al. (2011), CC BY, via PubMed Central (PMC3109842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109842>. Published caption: "Radiograph of barium study showing anterior indentation of oesophagus"
+
+## rad1-261227002793e-079
+- Image rocov2-train-019904: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL involving the spleen. Axial abdominal CT after administration of intravenous CM reveals a large mass in spleen (arrows)."
+
+## rad1-261227002793e-081
+- Image rocov2-train-019037: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8412003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412003>. Published caption: "MRI Liver (axial view) showing large, heterogenous and extensively necrotic mass invading the liver with peripheral enhancement arising from the gallbladder.MRI: magnetic resonance imaging."
+
+## rad1-261227002793e-084
+- Image rocov2-train-045648: Inukai K et al. (2018), CC BY, via PubMed Central (PMC6311299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6311299>. Published caption: "Abdominal radiography performed in upright position revealed distended loops of small bowel containing gas and fluid in the left upper abdomen."

@@ -2467,3 +2467,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-061
 - Image rocov2-train-041642: Syler LB et al. (2021), CC BY, via PubMed Central (PMC7904501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904501>. Published caption: "Outside imaging of left renal mass (CT scan)Arrow: Indicates the left renal mass"
+
+## rad1-261227002793e-032
+- Image rocov2-train-006691: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Delayed-phase CT shows fluid filling the right perinephric space in a patient following blunt trauma. The kidney has been lacerated (short arrow), and urinary contrast extravasation is shown posteriorly (long arrow)"
+
+## rad1-261227002793e-049
+- Image rocov2-test-004871: Brodie Z et al. (2022), CC BY, via PubMed Central (PMC9573787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573787>. Published caption: "Coronal view of computerized tomography with adrenal protocol demonstrating the left adrenal mass (arrow)."
+
+## rad1-261227002793e-074
+- Image rocov2-train-017046: Calderon Miranda WG et al. (2018), CC BY, via PubMed Central (PMC6032506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032506>. Published caption: "Sagittal grayscale US image shows a marked increase in the size and echogenicity of the right spermatic cord (arrows)."

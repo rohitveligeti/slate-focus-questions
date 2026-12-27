@@ -2911,3 +2911,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-068
 - Image rocov2-train-017886: Conzo G et al. (2014), CC BY, via PubMed Central (PMC3961299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961299>. Published caption: "Computed tomography scan depicting a nodular lesion of the right lobe of the thyroid gland."
+
+## rad1-261227002793e-005
+- Image rocov2-test-008585: Abdulhaleem K et al. (2022), CC BY, via PubMed Central (PMC8894058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8894058>. Published caption: "An axial MRI image demonstrating a lobulated lesion centered within the superficial lobe parotid gland (right side)."
+
+## rad1-261227002793e-012
+- Image rocov2-train-032710: Shahidi Sh et al. (2012), CC BY, via PubMed Central (PMC3372040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3372040>. Published caption: "Axial CTscan shows expansile lesion affecting left sinonasal region."
+
+## rad1-261227002793e-013
+- Image rocov2-train-045284: Menat S et al. (2013), CC BY, via PubMed Central (PMC3809591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3809591>. Published caption: "OPG showing multilocular radiolucency in relation to left third molar involving the angle, ramus, and coronoid process of the mandible. Root resorption is evident in mandibular I, II, and III molar."
+
+## rad1-261227002793e-028
+- Image rocov2-train-032002: Chen F et al. (2018), CC BY, via PubMed Central (PMC6320170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6320170>. Published caption: "Coronal CT image showed a mass convex to the pharyngeal cavity (about 27 mm × 21 mm × 26 mm in size). CT = computed tomography."
+
+## rad1-261227002793e-040
+- Image rocov2-train-056027: Sohrabi M et al. (2021), CC BY, via PubMed Central (PMC8380125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380125>. Published caption: "Initial orthopantomography (OPG) obtained from the patient upon presentation to our dental office. Notice the extension and multilocular pattern of radiolucency"
+
+## rad1-261227002793e-048
+- Image rocov2-train-021947: Hamasha AA et al. (2010), CC BY, via PubMed Central (PMC2861631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2861631>. Published caption: "Talon cusp radiograph. Periapical radiograph of upper central incisor showing a V-shape structure superimposed over the normal image of the crown"
+
+## rad1-261227002793e-071
+- Image rocov2-valid-001940: Manta R et al. (2022), CC BY, via PubMed Central (PMC9016104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9016104>. Published caption: "68Ga-DOTATATE PET/CT coronal fusion image showing high uptake in the left thyroid nodule and mild and diffuse physiological uptake in the right lobe"
+
+## rad1-261227002793e-073
+- Image rocov2-train-034937: Olusanya AA et al. (2012), CC BY, via PubMed Central (PMC3310281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3310281>. Published caption: "An orthopantomogram of the patient in case 2 showing a significant bone destruction of the right mandible extending from the lower right lateral incisor to a region just short of the mandibular angle. The radiolucency also encompasses the irregular mass of rad"
+
+## rad1-261227002793e-076
+- Image rocov2-train-035734: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Occlusal radiograph showing talon cusp on 12 and 22; fusion of 22 and supplemental supernumerary 22."
+
+## rad1-261227002793e-080
+- Image rocov2-train-015348: Yadav AK et al. (2013), CC BY, via PubMed Central (PMC3807718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3807718>. Published caption: "Plain radiograph of soft tissue of nasopharynx lateral view showing well defined round mass (marked by thin arrow) in the oropharyngeal region with no calcification or cavitation and causing significant narrowing of oropharynx."

@@ -4759,3 +4759,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-076
 - Image rocov2-train-030110: Iwazawa J et al. (2008), CC BY, via PubMed Central (PMC2768641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768641>. Published caption: "Contrast-enhanced CT scan shows a prominent median arcuate ligament (arrow) compressing the origin of the celiac axis"
+
+## rad1-261227002793e-006
+- Image rocov2-train-033813: Arning C et al. (2004), CC BY, via PubMed Central (PMC493280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC493280>. Published caption: "The string-of-beads sign with alternating regions of lumen narrowing and vessel dilatation on angiogram of the ICA (arrows) in a 52-year-old woman sufferning from recurrent transient ischemic attacks."
+
+## rad1-261227002793e-029
+- Image rocov2-train-013659: Maki S et al. (2021), CC BY, via PubMed Central (PMC7879611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7879611>. Published caption: "Computed tomography angiography in the coronal plane revealed a left blunt vertebral artery injury (arrows)"
+
+## rad1-261227002793e-038
+- Image rocov2-train-008882: Ryabtsev B et al. (2020), CC BY, via PubMed Central (PMC7676773) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676773>. Published caption: "Axial computed tomography image showing decreased vertebral artery flow bilaterally at the level of the third cervical vertebra."
+
+## rad1-261227002793e-057
+- Image rocov2-train-013187: Senthilvel E et al. (2009), CC BY, via PubMed Central (PMC2740218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740218>. Published caption: "CT scan with contrast shows prominent caliber of the azygous vein due to collateral flow."
+
+## rad1-261227002793e-060
+- Image rocov2-test-002125: Yacoub MS et al. (2022), CC BY, via PubMed Central (PMC9045554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9045554>. Published caption: "CT angiography of the head shows a high-grade luminal narrowing of mid and distal left internal carotid artery. Arrow points to left internal carotid artery with 80% luminal narrowing."
+
+## rad1-261227002793e-061
+- Image rocov2-train-008098: Župan Ž et al. (2017), CC BY, via PubMed Central (PMC5410731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5410731>. Published caption: "Severe tricuspid regurgitation on the second day after admission."
+
+## rad1-261227002793e-067
+- Image rocov2-valid-007372: Kasliwal N et al. (2022), CC BY, via PubMed Central (PMC9481213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481213>. Published caption: "Digital subtraction angiography (DSA) of an arteriovenous fistula between the right superficial femoral (dashed arrow) and profunda femoral artery branches to the right common femoral vein (bolded arrow)"
+
+## rad1-261227002793e-082
+- Image rocov2-train-014963: Tran TT et al. (2009), CC BY, via PubMed Central (PMC2680850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680850>. Published caption: "Three chamber view of the left atrium, left ventricle and right ventricle demonstrating modest mitral incompetence and large left atrium."
+
+## rad1-261227002793e-083
+- Image rocov2-train-058850: Nwokediuko SC et al. (2010), CC BY, via PubMed Central (PMC5139840) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139840>. Published caption: "Two dimensional echocardiography showed a hyperactive, dilated right ventricle with rigid immobile tricuspid valve leaflets and moderately severe tricuspid regurgitation, dilated right atrium and normal aortic and pulmonary valves."
+
+## rad1-261227002793e-085
+- Image rocov2-train-011366: Desai AR et al. (2021), CC BY, via PubMed Central (PMC8325982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325982>. Published caption: "CT chest without contrast showing dislodged RCA stent. RCA: right coronary artery"

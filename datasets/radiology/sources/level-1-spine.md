@@ -1303,3 +1303,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-062
 - Image rocov2-train-058157: Veli C et al. (2015), CC BY, via PubMed Central (PMC4484203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4484203>. Published caption: "The plate is broken at the level of the anterior disc space C45 is seen"
+
+## rad1-261227002793e-015
+- Image rocov2-test-003028: May IJ et al. (2022), CC BY, via PubMed Central (PMC9217680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217680>. Published caption: "Pre-operative MRI spine. Note the short segment syringomyelia. It extends from the level of the C5/6 disc space to the inferior end-plate of C7, superior to the level of the ciliospinal centre of Budge and Waller."
+
+## rad1-261227002793e-017
+- Image rocov2-train-048968: Ren XF et al. (2014), CC BY, via PubMed Central (PMC3961110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961110>. Published caption: "CT angiography showed destruction of the C2 body and that the VA was displaced. CT, computed tomography; VA, vertebral artery."
+
+## rad1-261227002793e-022
+- Image rocov2-test-001174: Hua Z et al. (2022), CC BY, via PubMed Central (PMC8944033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944033>. Published caption: "Occupation rate of the spinal canal. a Canal diameter; b anteroposterior diameter of ossification. Occupation ratio (OR) = b/a × 100%"
+
+## rad1-261227002793e-041
+- Image rocov2-train-019667: Merrill S et al. (2020), CC BY, via PubMed Central (PMC7502122) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502122>. Published caption: "Preoperative cervical X-ray demonstrating severe right laterocollis."

@@ -997,3 +997,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-056
 - Image rocov2-test-003224: O'Connell A et al. (2022), CC BY, via PubMed Central (PMC9436496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436496>. Published caption: "Coronal T2 weighted magnetic resonance imaging of the pelvis demonstrates a 7-centimeter fluid signal tubal mass (star) with a twisted appearance of the torsed right fallopian tube (arrow)."
+
+## rad1-261227002793e-011
+- Image rocov2-train-014538: Bratton L et al. (2016), CC BY, via PubMed Central (PMC5031870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5031870>. Published caption: "Computed tomography scan: There is a large irregular heterogeneous exophytic mass that appears to be arising from the right adnexa which intraoperatively arose from the serosa of the sigmoid colon."
+
+## rad1-261227002793e-065
+- Image rocov2-train-040055: Sassine D et al. (2021), CC BY, via PubMed Central (PMC8134959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8134959>. Published caption: "Magnetic resonance T1 axial image showing didelphic uterus with a mass in left uterine horn (orange arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of this article.)"
+
+## rad1-261227002793e-077
+- Image rocov2-train-008842: Herraiz JL et al. (2015), CC BY, via PubMed Central (PMC4460195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460195>. Published caption: "CT scan demonstrating a large mass occupying the vaginal cavity."

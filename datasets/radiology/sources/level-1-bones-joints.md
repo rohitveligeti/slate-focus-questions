@@ -3562,3 +3562,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700274d4-072
 - Image rocov2-train-006245: Hou Z et al. (2011), CC BY, via PubMed Central (PMC3025835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3025835>. Published caption: "X-rays showing the symphysis pubis with 4.0 cm diastasis initially."
+
+## rad1-261227002793e-021
+- Image rocov2-train-039992: Zetter DR et al. (2020), CC BY, via PubMed Central (PMC7566983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566983>. Published caption: "CT of the abdomen and pelvis axial view showing numerous osteolytic lesions in the pelvis and sacrum"
+
+## rad1-261227002793e-030
+- Image rocov2-train-044511: Karuppal R et al. (2008), CC BY, via PubMed Central (PMC2394530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2394530>. Published caption: "X-ray showing multiple soft-tissue swellings, hypotrophy of the bone, and multiple well-defined, radio-opaque lesions consistent with phleboliths."
+
+## rad1-261227002793e-034
+- Image rocov2-train-005057: Saadi SB et al. (2021), CC BY, via PubMed Central (PMC8505126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505126>. Published caption: "Osteolytic lesion superior to the well-fixed modular acetabular component [62]."
+
+## rad1-261227002793e-055
+- Image rocov2-train-033931: Sarantis M et al. (2020), CC BY, via PubMed Central (PMC7524017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7524017>. Published caption: "Asymptomatic aseptic loosening of the acetabular component in an 87-year-old patient at the six-year follow-up, as shown by the white arrow"
+
+## rad1-261227002793e-069
+- Image rocov2-train-002789: Vaishya R et al. (2017), CC BY, via PubMed Central (PMC5472454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5472454>. Published caption: "Nine months post-operative x-ray of the pelvis showing implant failure of the right hip"
