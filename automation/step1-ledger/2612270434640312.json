@@ -1,67 +1,74 @@
 {
  "run": "2612270434640312",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612262355530-005": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-053": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone-like structure without a diagnosis"
   },
   "rad1-261227014814c-056": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bony defect with no cause, and scan text is printed on the image"
   },
   "rad1-2612262034a81-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not given in the caption"
   },
   "rad1-261227000371d-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "air in the turbinates is too faint"
   },
-  "rad1-26122700484c0-046": {
-   "status": "claimed"
+  "rad1-2612270049eeb-065": {
+   "status": "failed",
+   "note": "The angiofibroma sentence is wrong: angiofibroma is a growth of fibrous (fibroblast/myofibroblast) stroma and vessels that lack a true muscular coat (StatPearls), not an overgrowth of smooth muscle and vessels."
+  },
+  "rad1-261226215690a-046": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 35%; The explanation says the arrow marks swollen fat of the left cheek, but the caption's white arrow marks aggressive osseous changes, and the explanation never mentions the bone changes or suspected invasive sinusitis."
+  },
+  "rad1-2612270122988-092": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Lingual nerve; finding not visible; Two unexplained labels (1 and 2) mark different findings, so \"the abnormality\" is unclear and the nerve depends on which is meant; text alone: right at 25% and 38%; 'This is a parotid fistula' goes beyond the caption, which describes only a fistula tract passing through the deep part of the parotid with a skin opening; a parotid ("
+  },
+  "rad1-2612262355530-005": {
+   "status": "used",
+   "question": "step1-2612270434640312-00",
+   "fact": "subcutaneous-emphysema-of-the-neck-0922a1"
+  },
+  "rad1-2612261525fd4-053": {
+   "status": "used",
+   "question": "step1-2612270434640312-11",
+   "fact": "calcified-thyroid-lobe-pushing-the-trach-23a969"
+  },
+  "rad1-2612262024b44-012": {
+   "status": "used",
+   "question": "step1-2612270434640312-02",
+   "fact": "submandibular-duct-stone-b317e9"
+  },
+  "rad1-2612262041548-025": {
+   "status": "used",
+   "question": "step1-2612270434640312-05",
+   "fact": "both-maxillary-sinuses-filled-in-c166e3"
+  },
+  "rad1-2612261620821-060": {
+   "status": "used",
+   "question": "step1-2612270434640312-03",
+   "fact": "fluid-behind-the-throat-26d893"
+  },
+  "rad1-2612270202110-017": {
+   "status": "used",
+   "question": "step1-2612270434640312-15",
+   "fact": "swallowed-foreign-body-b669ca"
+  },
+  "rad1-2612261614554-058": {
+   "status": "used",
+   "question": "step1-2612270434640312-04",
+   "fact": "bilateral-choanal-atresia-55e768"
   }
  }
 }

@@ -1,67 +1,84 @@
 {
  "run": "2612270434c6008b",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
   "rad1-2612270129bb7-089": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-013": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-031": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-065": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "poor photo, growth on the bladder wall cannot be seen"
   },
   "rad1-261227001077c-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "calcified sling tape"
   },
-  "rad1-2612270011c2d-004": {
-   "status": "claimed"
+  "rad1-2612270003e25-013": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 48%"
   },
-  "rad1-261226182173b-018": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-058": {
-   "status": "claimed"
+  "rad1-2612261620821-065": {
+   "status": "failed",
+   "note": "also defensible: Mucosa bulging through bladder muscle"
   },
   "rad1-2612270110f8b-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Urine absorbed across the peritoneum"
   },
-  "rad1-2612262158f09-086": {
-   "status": "claimed"
+  "rad1-2612270011c2d-004": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-09",
+   "fact": "horseshoe-kidney-fd5371"
+  },
+  "rad1-261226182173b-018": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-10",
+   "fact": "polycystic-kidney-disease-9c6cd9"
+  },
+  "rad1-261226182173b-036": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-11",
+   "fact": "kidney-tumor-growing-into-the-vena-cava-068986"
+  },
+  "rad1-26122621274b9-034": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-12",
+   "fact": "emphysematous-pyelonephritis-4a29da"
+  },
+  "rad1-2612262124fa1-052": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-13",
+   "fact": "angiomyolipoma-ca6654"
   },
   "rad1-26122617150d7-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434c6008b-19",
+   "fact": "ruptured-angiomyolipoma-of-the-kidney-7d2cd3"
+  },
+  "rad1-2612262355772-056": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-07",
+   "fact": "renal-agenesis-4a8e33"
+  },
+  "rad1-2612261618136-058": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-16",
+   "fact": "kidney-stones-05fc21"
+  },
+  "rad1-261226215690a-053": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-04",
+   "fact": "prostate-abscess-b95cb7"
+  },
+  "rad1-2612262158f09-086": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-18",
+   "fact": "ectopic-ureter-draining-into-the-vagina-8014fe"
+  },
+  "rad1-261226163458a-031": {
+   "status": "used",
+   "question": "step1-2612270434c6008b-03",
+   "fact": "hydronephrosis-cc07e7"
   }
  }
 }

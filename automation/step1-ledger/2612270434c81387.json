@@ -1,67 +1,58 @@
 {
  "run": "2612270434c81387",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-26122701223de-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-072": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-024": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-044": {
-   "status": "claimed"
+  "rad1-2612270110f8b-066": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the tracheal walls are hard to see on this image, and the caption gives no cause"
   },
   "rad1-2612262125fd6-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74"
   },
-  "rad1-2612270110f8b-066": {
-   "status": "claimed"
+  "rad1-2612261618136-056": {
+   "status": "failed",
+   "note": "also defensible: Stiff alveoli packed with exudate"
+  },
+  "rad1-26122616178d9-034": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Collapsed, empty alveoli; text alone: right at 22% and 28%"
   },
   "rad1-26122617256b0-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Spoken E heard as A over the lung; finding not visible; Poor quality film; mediastinal shift toward the white side cannot be shown, so collapse, consolidation and effusion are not separable"
+  },
+  "rad1-2612262242a77-024": {
+   "status": "used",
+   "question": "step1-2612270434c81387-06",
+   "fact": "massive-subcutaneous-emphysema-ae1cd1"
   },
   "rad1-261227004912c-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434c81387-19",
+   "fact": "free-air-under-the-diaphragm-8a850d"
+  },
+  "rad1-2612262143ed4-060": {
+   "status": "used",
+   "question": "step1-2612270434c81387-04",
+   "fact": "pneumonia-with-consolidation-b20749"
+  },
+  "rad1-2612262017f26-056": {
+   "status": "used",
+   "question": "step1-2612270434c81387-10",
+   "fact": "bilateral-pneumothorax-340b76"
+  },
+  "rad1-2612270021d9c-086": {
+   "status": "used",
+   "question": "step1-2612270434c81387-14",
+   "fact": "pneumomediastinum-66ce59"
+  },
+  "rad1-2612262354373-072": {
+   "status": "used",
+   "question": "step1-2612270434c81387-02",
+   "fact": "pneumopericardium-69c642"
   }
  }
 }

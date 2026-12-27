@@ -1,67 +1,85 @@
 {
  "run": "261227043466a77f",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612261530834-095": {
-   "status": "claimed"
-  },
   "rad1-2612261614554-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type is not given in the caption"
   },
   "rad1-2612270042f42-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-073": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-042": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-093": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "plaques are described without a diagnosis"
   },
   "rad1-2612270013f13-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "swollen eye muscles with no cause in the caption"
   },
-  "rad1-2612270034181-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-012": {
-   "status": "claimed"
+  "rad1-26122616190a6-056": {
+   "status": "failed",
+   "note": "also defensible: Neural crest cells helped to form it; The stem says the man 'is seen in clinic', but the caption describes a repeat CT on hospital day 4, so he is an inpatient."
   },
   "rad1-2612270017c2a-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose It forks near the thyroid cartilage; finding not visible"
+  },
+  "rad1-2612270122af5-093": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: It drains venous blood from the brain; The arrow points at a vessel next to the elongated styloid, so the abnormal structure is ambiguous"
+  },
+  "rad1-2612270055545-073": {
+   "status": "failed",
+   "note": "tester chose It drains venous blood from the brain; finding not visible; The arrow marks irregular contrast that could belong to the jugular vein or a carotid pseudoaneurysm, giving two defensible answers"
+  },
+  "rad1-2612270110fdf-056": {
+   "status": "failed",
+   "note": "also defensible: Infection in the posterior mediastinum; Tracheal rupture with soft tissue gas may already be present, which makes mediastinitis (option 1) defensible"
+  },
+  "rad1-2612262354cff-057": {
+   "status": "failed",
+   "note": "tester chose Its low pH weakens aminoglycosides"
+  },
+  "rad1-2612270003e25-020": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-26122621269c7-003": {
+   "status": "used",
+   "question": "step1-261227043466a77f-16",
+   "fact": "maxillary-sinusitis-fa7b4f"
+  },
+  "rad1-261226201373d-012": {
+   "status": "used",
+   "question": "step1-261227043466a77f-08",
+   "fact": "bleeding-behind-both-eyes-e7f82c"
+  },
+  "rad1-2612270034181-018": {
+   "status": "used",
+   "question": "step1-261227043466a77f-13",
+   "fact": "defect-in-the-cribriform-plate-7db5aa"
+  },
+  "rad1-2612270110fdf-031": {
+   "status": "used",
+   "question": "step1-261227043466a77f-09",
+   "fact": "air-in-the-danger-space-a7de4c"
+  },
+  "rad1-261226161402e-011": {
+   "status": "used",
+   "question": "step1-261227043466a77f-11",
+   "fact": "mastoid-osteoma-f9f94b"
+  },
+  "rad1-2612262246b51-072": {
+   "status": "used",
+   "question": "step1-261227043466a77f-05",
+   "fact": "goiter-5e9954"
+  },
+  "rad1-2612262132f08-042": {
+   "status": "used",
+   "question": "step1-261227043466a77f-07",
+   "fact": "goiter-extending-into-the-chest-8180a7"
   }
  }
 }

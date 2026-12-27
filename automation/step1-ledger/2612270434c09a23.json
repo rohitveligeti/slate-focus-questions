@@ -1,67 +1,87 @@
 {
  "run": "2612270434c09a23",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612261925fa9-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-031": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-038": {
-   "status": "claimed"
-  },
   "rad1-2612270045296-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick duodenal wall with no cause in the caption"
   },
   "rad1-2612270027dcf-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "liver and spleen nodules with no cause in the caption"
+  },
+  "rad1-2612262124a08-096": {
+   "status": "failed",
+   "note": "The caption reports only multilocular abscess cavities and names no organ, so the diagnosis of a liver abscess (and the key's 'solid organ') goes beyond the caption."
+  },
+  "rad1-261227014804b-032": {
+   "status": "failed",
+   "note": "The abnormal organ is unclear: the arrow marks a foreign body between stomach and liver, and the liver itself looks nearly normal"
+  },
+  "rad1-2612261618136-085": {
+   "status": "failed",
+   "note": "also defensible: Makes the hormone insulin; text alone: right at 30% and 38%"
+  },
+  "rad1-2612262139bb0-041": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612262337178-069": {
+   "status": "failed",
+   "note": "also defensible: A hole in a hollow organ"
+  },
+  "rad1-2612261625c75-065": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-12",
+   "fact": "extra-inner-lobe-of-the-spleen-125713"
+  },
+  "rad1-2612262139bb0-031": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-05",
+   "fact": "appendicitis-with-an-appendicolith-d919ca"
+  },
+  "rad1-2612270013fb3-002": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-17",
+   "fact": "free-air-and-free-fluid-in-the-abdomen-dbbd2f"
+  },
+  "rad1-2612261614554-051": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-14",
+   "fact": "ventral-hernia-a4642e"
+  },
+  "rad1-2612262124a08-026": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-03",
+   "fact": "inguinal-hernia-containing-colon-7361b4"
+  },
+  "rad1-2612270028b94-021": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-07",
+   "fact": "inflamed-descending-colon-23341f"
+  },
+  "rad1-2612261925fa9-052": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-00",
+   "fact": "nodule-in-the-head-of-the-pancreas-93a03a"
+  },
+  "rad1-26122621565ef-062": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-15",
+   "fact": "tumors-in-the-pancreas-479146"
+  },
+  "rad1-2612262157ca5-072": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-04",
+   "fact": "tuberculous-peritonitis-039729"
+  },
+  "rad1-2612270049603-067": {
+   "status": "used",
+   "question": "step1-2612270434c09a23-08",
+   "fact": "metastasis-to-the-colon-988204"
   }
  }
 }

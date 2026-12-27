@@ -1,67 +1,74 @@
 {
  "run": "2612270434cfa23f",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-26122701223de-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-082": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-069": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-063": {
-   "status": "claimed"
+  "rad1-261227002793e-075": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a dent in the esophagus, no cause"
   },
   "rad1-261227011003d-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ferments fiber into fatty acids"
   },
-  "rad1-261227002793e-075": {
-   "status": "claimed"
+  "rad1-2612270148474-075": {
+   "status": "failed",
+   "note": "also defensible: Ferments fiber into fatty acids"
+  },
+  "rad1-26122621150eb-054": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Metabolic alkalosis from lost acid; also defensible: Necrosis of pinched bowel wall; finding not visible; The circled narrowing fits more than one option: a small bowel stricture supports bacterial overgrowth, a gastric outlet stricture supports metabolic alkalosis, and the segment cannot be identified with confidence"
+  },
+  "rad1-2612270033928-074": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-09",
+   "fact": "lower-esophageal-stricture-5a0007"
+  },
+  "rad1-2612270129fbf-063": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-17",
+   "fact": "bronchobiliary-fistula-df0597"
+  },
+  "rad1-2612270148b85-022": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-15",
+   "fact": "lymphatic-leak-in-the-pelvis-2ea119"
+  },
+  "rad1-2612270042f42-070": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-10",
+   "fact": "gas-distended-colon-908e3f"
+  },
+  "rad1-26122701223de-017": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-00",
+   "fact": "cecum-lying-in-the-pelvis-911f93"
+  },
+  "rad1-2612270148474-054": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-07",
+   "fact": "obstruction-of-the-third-part-of-the-duo-43d205"
+  },
+  "rad1-2612262355772-082": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-03",
+   "fact": "narrowing-of-the-middle-esophagus-38d5c0"
+  },
+  "rad1-2612262354373-055": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-14",
+   "fact": "bile-leak-1fecf5"
+  },
+  "rad1-2612270012386-059": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-02",
+   "fact": "swallowed-magnets-8a15f1"
+  },
+  "rad1-26122621577a8-088": {
+   "status": "used",
+   "question": "step1-2612270434cfa23f-06",
+   "fact": "obstruction-of-the-duodenum-d5d7d6"
   }
  }
 }

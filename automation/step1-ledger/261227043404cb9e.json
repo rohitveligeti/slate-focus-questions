@@ -1,67 +1,52 @@
 {
  "run": "261227043404cb9e",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
   "rad1-2612270042f42-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "raised hemidiaphragm with no cause in the caption"
   },
   "rad1-2612270022437-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-018": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-075": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-002": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-066": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white lung with no cause in the caption"
   },
   "rad1-2612262045e18-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; finding not visible"
   },
-  "rad1-26122621577a8-070": {
-   "status": "claimed"
+  "rad1-2612270012860-018": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
   },
   "rad1-2612262037211-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Stomach acid reflux helps form it; also defensible: Lack of antitrypsin helps form it; Unilateral airspace opacity is nonspecific (edema, aspiration, pneumonia, hemorrhage); acid reflux/aspiration could be defended and the stem gives nothing to separate them"
+  },
+  "rad1-261226161402e-026": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-261227011001a-002": {
+   "status": "failed",
+   "note": "also defensible: Shunt past fluid-filled alveoli; Two defensible answers: retained lead pellets suggest lead poisoning, but the lung opacity suggests contusion with shunt"
+  },
+  "rad1-2612261920338-016": {
+   "status": "used",
+   "question": "step1-261227043404cb9e-07",
+   "fact": "hiatal-hernia-a5af44"
+  },
+  "rad1-26122701228ad-042": {
+   "status": "used",
+   "question": "step1-261227043404cb9e-12",
+   "fact": "pneumomediastinum-f19cd4"
   },
   "rad1-2612262215b45-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043404cb9e-19",
+   "fact": "pulmonary-edema-0e646e"
   }
  }
 }

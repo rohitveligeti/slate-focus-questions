@@ -1,67 +1,82 @@
 {
  "run": "2612270434fc6d8c",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
   "rad1-26122621565ef-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-087": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-035": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the blocked cavity"
   },
   "rad1-26122701104e8-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "air along fascial planes and crepitus are at the limit, and the caption gives no cause"
   },
   "rad1-2612270003ea2-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the small cavity"
   },
   "rad1-26122701105c1-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption describes shape only, no cause"
+  },
+  "rad1-2612262157ca5-079": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: A curette injured the muscle wall; Uterine synechiae after curettage could also be defended from this image"
+  },
+  "rad1-2612270122205-029": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612270029119-053": {
+   "status": "failed",
+   "note": "tester chose Acid-fast rods rich in mycolic acids; Two defensible answers: blocked club-ended tubes fit both tuberculosis and hydrosalpinx with flattened, deciliated lining; Second right option: the golf-club tube is a described hysterosalpingography sign of genital tuberculosis (PMC3941312), so 'Acid-fast rods rich in mycolic acids' also fits, and the reason given for rejecting it is false becaus"
+  },
+  "rad1-26122701488a3-081": {
+   "status": "failed",
+   "note": "tester chose Infection arrived through the blood; Two defensible answers: corkscrew, fixed tubes fit both blood-borne tuberculosis and dense peritubal adhesions; Second right option: peritubal adhesions with fixed tubes are a described result of genital tuberculosis, which usually spreads through the blood, and the question's own cited source (PMC3941312) says so; thus 'Infection arrived through t"
+  },
+  "rad1-2612270148148-004": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 40%"
   },
   "rad1-2612270003e25-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The stem says she has been unable to conceive for two years, but the caption states 5 years of primary infertility."
+  },
+  "rad1-2612270202110-044": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Faulty merging of paired embryonic ducts; The round pouch and laterally displaced cavity can be read as acquired wall injury or as a Mullerian anomaly; the film does not settle it"
+  },
+  "rad1-2612262124a08-072": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Lead that disrupts heme synthesis"
+  },
+  "rad1-26122621577a8-035": {
+   "status": "failed",
+   "note": "also defensible: Dense scar outside the tubes fixes them"
+  },
+  "rad1-2612262354cff-048": {
+   "status": "failed",
+   "note": "also defensible: A curette injured the muscle wall"
+  },
+  "rad1-2612262355a03-012": {
+   "status": "used",
+   "question": "step1-2612270434fc6d8c-04",
+   "fact": "retained-bullet-e38502"
+  },
+  "rad1-2612262355796-054": {
+   "status": "used",
+   "question": "step1-2612270434fc6d8c-01",
+   "fact": "cesarean-scar-defect-e7ceae"
+  },
+  "rad1-26122617256b0-022": {
+   "status": "used",
+   "question": "step1-2612270434fc6d8c-09",
+   "fact": "hip-osteoarthritis-from-developmental-dy-130c5e"
   }
  }
 }

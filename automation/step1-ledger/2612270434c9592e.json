@@ -1,67 +1,80 @@
 {
  "run": "2612270434c9592e",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612262017f26-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-012": {
-   "status": "claimed"
-  },
   "rad1-26122701487e4-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Meckel diverticulum itself cannot be told from other right lower bowel bleeding"
   },
   "rad1-26122700571c6-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bleeding vessel not named in caption"
   },
   "rad1-26122700353e0-051": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-019": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-046": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "contrast pooling with no cause in caption"
   },
   "rad1-2612262333cd6-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass type not stated in caption"
   },
   "rad1-26122620291d5-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hematoma with no source or cause in caption"
+  },
+  "rad1-26122701228ad-078": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Lower esophagus"
+  },
+  "rad1-261226201373d-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612262020e1a-012": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-03",
+   "fact": "gallstone-4185cc"
+  },
+  "rad1-2612262003b9f-026": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-10",
+   "fact": "varices-from-cirrhosis-e8d0d4"
+  },
+  "rad1-2612262158f09-019": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-13",
+   "fact": "stenosis-of-a-portosystemic-shunt-stent-6064c5"
   },
   "rad1-26122616190a6-067": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434c9592e-19",
+   "fact": "bile-duct-stricture-eb7915"
+  },
+  "rad1-2612262017f26-044": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-00",
+   "fact": "pseudoaneurysm-9d40bc"
+  },
+  "rad1-2612262009a3c-023": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-07",
+   "fact": "splenic-and-renal-infarcts-5fab67"
+  },
+  "rad1-261227002808b-067": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-15",
+   "fact": "thickened-appendix-8a9af9"
+  },
+  "rad1-2612270034f1f-083": {
+   "status": "used",
+   "question": "step1-2612270434c9592e-05",
+   "fact": "gallstone-696383"
   }
  }
 }

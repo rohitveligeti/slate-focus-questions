@@ -1,67 +1,87 @@
 {
  "run": "2612270434aeb134",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-261226232471b-096": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-089": {
-   "status": "claimed"
-  },
   "rad1-2612270049603-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-086": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "perirenal fluid with no cause in the caption"
   },
   "rad1-2612262319dac-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-004": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-091": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bladder wall thickening with no cause in the caption"
   },
   "rad1-2612270054d22-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bladder nodule with no diagnosis in the caption"
+  },
+  "rad1-26122701223de-089": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "vein without flow, no diagnosis in the caption"
   },
   "rad1-2612261920338-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
   },
   "rad1-2612262037211-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
   },
-  "rad1-2612261621f7b-055": {
-   "status": "claimed"
+  "rad1-2612262233d3e-090": {
+   "status": "failed",
+   "note": "tester chose A narrow point that traps a stone"
+  },
+  "rad1-26122621254a9-089": {
+   "status": "failed",
+   "note": "also defensible: Microbes that ferment sugar into gas"
+  },
+  "rad1-2612262120163-063": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612261618136-004": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-10",
+   "fact": "kidney-stone-2c3402"
+  },
+  "rad1-2612261620373-043": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-08",
+   "fact": "multicystic-dysplastic-kidney-a5b5e4"
+  },
+  "rad1-2612262224c4e-041": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-14",
+   "fact": "infected-urachal-cyst-e359e0"
+  },
+  "rad1-2612262125a3b-082": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-07",
+   "fact": "nephrotic-syndrome-881821"
+  },
+  "rad1-261227012805a-078": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-12",
+   "fact": "subcapsular-kidney-hematoma-2cf381"
+  },
+  "rad1-26122620151fe-091": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-11",
+   "fact": "varicocele-97db87"
+  },
+  "rad1-2612262157ca5-086": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-04",
+   "fact": "renal-dysplasia-74efc5"
+  },
+  "rad1-261226232471b-096": {
+   "status": "used",
+   "question": "step1-2612270434aeb134-00",
+   "fact": "gas-in-the-kidneys-c62789"
   }
  }
 }

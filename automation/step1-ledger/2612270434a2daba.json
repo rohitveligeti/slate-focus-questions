@@ -1,67 +1,81 @@
 {
  "run": "2612270434a2daba",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612262125fd6-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-006": {
-   "status": "claimed"
-  },
   "rad1-261227001077c-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "narrow joint space with no cause in the caption"
   },
   "rad1-26122621577a8-075": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dissolved bone with no cause in the caption"
   },
   "rad1-26122621269c7-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-043": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-052": {
-   "status": "claimed"
-  },
-  "rad1-dx-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-088": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given for the cartilage option is false: 'Cartilage tumors lie within the shaft or metaphysis' ignores chondroblastoma and clear cell chondrosarcoma, which typically arise in the epiphysis or bone end, including the humeral head."
   },
   "rad1-dx-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 38% and 35%"
+  },
+  "rad1-2612262157ca5-006": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-2612262143ed4-052": {
+   "status": "failed",
+   "note": "tester chose Inflamed synovium invades the bone; Two defensible answers: the largest arrow marks a widened scapholunate gap (torn ligament), while the diffuse joint space loss fits rheumatoid arthritis; text alone: right at 30% and 27%"
+  },
+  "rad1-2612262132f08-009": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 30%"
+  },
+  "rad1-2612270122d52-081": {
+   "status": "failed",
+   "note": "also defensible: Socket grew without the ball in place"
+  },
+  "rad1-2612270110f8b-088": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-17",
+   "fact": "acromioclavicular-joint-dislocation-87c799"
+  },
+  "rad1-2612262126cee-019": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-09",
+   "fact": "tibial-plateau-fracture-with-tibial-spin-5e09f4"
+  },
+  "rad1-2612262125fd6-025": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-00",
+   "fact": "carpometacarpal-fracture-dislocation-d8432e"
+  },
+  "rad1-dx-072": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-16",
+   "fact": "paget-disease-of-bone-b8988a"
+  },
+  "rad1-2612262233d3e-081": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-05",
+   "fact": "volar-barton-fracture-be43d7"
+  },
+  "rad1-2612262233d3e-093": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-13",
+   "fact": "osteochondroma-2e7f74"
+  },
+  "rad1-261226161402e-083": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-12",
+   "fact": "multiple-enchondromas-9451f3"
+  },
+  "rad1-2612262242a77-043": {
+   "status": "used",
+   "question": "step1-2612270434a2daba-11",
+   "fact": "chondrolysis-of-the-hip-e7af98"
   }
  }
 }

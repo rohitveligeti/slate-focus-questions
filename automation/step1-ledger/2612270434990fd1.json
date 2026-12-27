@@ -1,67 +1,68 @@
 {
  "run": "2612270434990fd1",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612262356905-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-071": {
-   "status": "claimed"
+  "rad1-2612270055545-046": {
+   "status": "failed",
+   "note": "The explanation says 'This is a narrowed trachea', but the caption gives only a minimum airway lumen of 8 mm x 3 mm and never names the trachea (the level could be laryngeal or subglottic), so the diagnosis goes beyond the caption."
   },
   "rad1-26122616126cf-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-032": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-056": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-078": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
   },
   "rad1-2612261614554-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Midline outgrowth of the pharynx floor; The arrow marks a foreign body outside the esophageal lumen near the thyroid, so 'abnormal structure' is ambiguous"
+  },
+  "rad1-2612262045e18-032": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612270128a91-012": {
+   "status": "used",
+   "question": "step1-2612270434990fd1-09",
+   "fact": "tooth-in-the-wrong-place-ectopic-tooth-ae29b5"
   },
   "rad1-26122702027e8-053": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434990fd1-15",
+   "fact": "subcutaneous-emphysema-of-the-neck-0922a1"
   },
   "rad1-26122700484c0-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434990fd1-16",
+   "fact": "defect-in-the-cribriform-plate-7db5aa"
+  },
+  "rad1-2612261614554-032": {
+   "status": "used",
+   "question": "step1-2612270434990fd1-03",
+   "fact": "bilateral-dacryocystocele-31f981"
+  },
+  "rad1-26122700429ad-070": {
+   "status": "used",
+   "question": "step1-2612270434990fd1-06",
+   "fact": "optic-neuritis-e28ab5"
+  },
+  "rad1-26122621264f7-089": {
+   "status": "used",
+   "question": "step1-2612270434990fd1-07",
+   "fact": "medial-orbital-wall-fracture-with-orbita-df52ca"
+  },
+  "rad1-2612261614554-056": {
+   "status": "used",
+   "question": "step1-2612270434990fd1-11",
+   "fact": "swollen-parotid-glands-dc60d0"
+  },
+  "rad1-26122700216cd-071": {
+   "status": "used",
+   "question": "step1-2612270434990fd1-01",
+   "fact": "swollen-inferior-rectus-muscles-7ae043"
   },
   "rad1-26122617295da-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434990fd1-17",
+   "fact": "material-filling-the-internal-jugular-ve-c270ca"
   }
  }
 }

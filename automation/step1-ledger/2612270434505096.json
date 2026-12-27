@@ -1,67 +1,66 @@
 {
  "run": "2612270434505096",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612262120163-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-066": {
-   "status": "claimed"
+  "rad1-26122700216cd-073": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 22% and 33%"
   },
   "rad1-2612270122205-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%; The caption gives only the origin of the right coronary artery from the left sinus and no interarterial course, so the key (squeezed between two vessels) and the statement that it passes between the great vessels go beyond the caption."
   },
-  "rad1-26122617150d7-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-079": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-074": {
-   "status": "claimed"
+  "rad1-2612262233d3e-066": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 42%"
   },
   "rad1-2612270122988-090": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-093": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-027": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-049": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Right anterior cardinal vein; finding not visible"
   },
   "rad1-26122621254a9-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Jejunum"
+  },
+  "rad1-26122619297a9-093": {
+   "status": "failed",
+   "note": "tester chose Jejunum"
+  },
+  "rad1-26122617150d7-022": {
+   "status": "used",
+   "question": "step1-2612270434505096-05",
+   "fact": "superior-mesenteric-artery-stenosis-695506"
+  },
+  "rad1-261227014814c-018": {
+   "status": "used",
+   "question": "step1-2612270434505096-18",
+   "fact": "occlusion-of-the-right-coronary-artery-8d76fe"
+  },
+  "rad1-2612262155a7d-078": {
+   "status": "used",
+   "question": "step1-2612270434505096-01",
+   "fact": "left-internal-carotid-artery-dissection-d57e2f"
+  },
+  "rad1-2612270122988-088": {
+   "status": "used",
+   "question": "step1-2612270434505096-16",
+   "fact": "arterial-thoracic-outlet-syndrome-937f2c"
+  },
+  "rad1-2612262120163-066": {
+   "status": "used",
+   "question": "step1-2612270434505096-00",
+   "fact": "coronary-artery-aneurysm-dd43fe"
+  },
+  "rad1-261227014824b-074": {
+   "status": "used",
+   "question": "step1-2612270434505096-07",
+   "fact": "coronary-arteriovenous-fistula-c5c1e7"
+  },
+  "rad1-2612261616ac3-049": {
+   "status": "used",
+   "question": "step1-2612270434505096-17",
+   "fact": "popliteal-artery-aneurysm-708e41"
   }
  }
 }

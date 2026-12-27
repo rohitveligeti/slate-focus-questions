@@ -1,67 +1,77 @@
 {
  "run": "26122704347bf580",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-26122700570b5-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-082": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-001": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-028": {
-   "status": "claimed"
+  "rad1-2612270148148-029": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "single gastric air bubble, caption gives no cause"
   },
   "rad1-2612262220634-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
   },
   "rad1-2612270042b20-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-2612262157df4-092": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Middle colic artery; finding not visible; Arrowed gas is hard to tell from stool on this film, and the two arrows do not make clear which bowel segment is abnormal"
+  },
+  "rad1-2612270049eeb-033": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
   "rad1-261227011003d-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Macrophages fused into giant cells; also defensible: Iron deficiency with odd cravings; Nature of the dense object cannot be told from the film: retained sponge, retained capsule and swallowed object all fit, so options 1, 2 and 3 are each defensible"
+  },
+  "rad1-26122700546c0-001": {
+   "status": "used",
+   "question": "step1-26122704347bf580-05",
+   "fact": "swallowed-rocks-in-the-colon-73a69f"
   },
   "rad1-261227014814c-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704347bf580-15",
+   "fact": "injury-to-the-tail-of-the-pancreas-1d3204"
   },
-  "rad1-2612270003ea2-054": {
-   "status": "claimed"
+  "rad1-2612262021965-028": {
+   "status": "used",
+   "question": "step1-26122704347bf580-09",
+   "fact": "small-bowel-obstruction-0eec34"
   },
   "rad1-26122700570b5-090": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704347bf580-17",
+   "fact": "bronchobiliary-fistula-e19fa0"
+  },
+  "rad1-26122701223de-027": {
+   "status": "used",
+   "question": "step1-26122704347bf580-08",
+   "fact": "esophageal-cancer-8292d7"
+  },
+  "rad1-2612262355796-070": {
+   "status": "used",
+   "question": "step1-26122704347bf580-11",
+   "fact": "fistula-from-the-gastric-fundus-to-the-l-f7004c"
+  },
+  "rad1-2612270003ea2-054": {
+   "status": "used",
+   "question": "step1-26122704347bf580-16",
+   "fact": "gas-filled-splenic-flexure-of-the-colon-db454c"
   },
   "rad1-2612270003e25-041": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704347bf580-18",
+   "fact": "transit-test-markers-in-parkinson-diseas-72f8ab"
   },
-  "rad1-2612270054d22-071": {
-   "status": "claimed"
+  "rad1-26122616158d9-089": {
+   "status": "used",
+   "question": "step1-26122704347bf580-07",
+   "fact": "large-tumor-of-the-transverse-colon-4df8fd"
   }
  }
 }

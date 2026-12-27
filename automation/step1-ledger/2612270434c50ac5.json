@@ -1,67 +1,67 @@
 {
  "run": "2612270434c50ac5",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
   "rad1-2612270012860-074": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-050": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the cavity"
   },
   "rad1-2612262124fa1-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-043": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-006": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-023": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-065": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only infiltrates and consolidation"
   },
   "rad1-261226182173b-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the cavity"
+  },
+  "rad1-2612261621f7b-044": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Washing out nitrogen helps clear it; Loculated pneumothorax with a chest tube is hard to exclude on this slice, which makes nitrogen washout defensible"
+  },
+  "rad1-2612262356905-072": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-2612261915812-011": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-261226163458a-023": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Stomach acid entering the lung causes it; finding not visible; Opacity around the left lung looks like pleural effusion, which no option addresses; lung window only, so atelectasis cannot be confirmed"
+  },
+  "rad1-2612262220634-076": {
+   "status": "failed",
+   "note": "Second right option: somatic lateral plate mesoderm also forms the diaphragm, because it gives rise to the pleuroperitoneal folds that make its connective tissue and central tendon (stated in the question's own source, PMC6089379); the stem asks about the whole structure, so ask about the diaphragm'"
+  },
+  "rad1-261226212503b-006": {
+   "status": "used",
+   "question": "step1-2612270434c50ac5-07",
+   "fact": "cannonball-metastases-of-the-lungs-72aff7"
+  },
+  "rad1-2612262355a03-065": {
+   "status": "used",
+   "question": "step1-2612270434c50ac5-17",
+   "fact": "tracheal-bronchus-261421"
+  },
+  "rad1-26122620151fe-077": {
+   "status": "used",
+   "question": "step1-2612270434c50ac5-18",
+   "fact": "mesothelioma-fe1d9f"
+  },
+  "rad1-261227002820a-050": {
+   "status": "used",
+   "question": "step1-2612270434c50ac5-01",
+   "fact": "pleural-plaques-51f7cb"
+  },
+  "rad1-2612261525fd4-043": {
+   "status": "used",
+   "question": "step1-2612270434c50ac5-06",
+   "fact": "subcutaneous-emphysema-e2eb6f"
   }
  }
 }

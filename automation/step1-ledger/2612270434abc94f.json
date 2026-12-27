@@ -1,67 +1,79 @@
 {
  "run": "2612270434abc94f",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612262155a7d-015": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-017": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-016": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake at several sites with no cause in the caption"
   },
   "rad1-26122701223d8-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one node, called reactive"
   },
   "rad1-26122701049c3-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "node with a nondiagnostic biopsy"
   },
   "rad1-2612270033928-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "active nodes with no cause"
   },
   "rad1-2612270003ea2-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "uptake is faint and spread out"
   },
-  "rad1-261227011003d-021": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-040": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-027": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-038": {
-   "status": "claimed"
+  "rad1-2612270055a38-041": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%; The stem asks which cancer 'most often spreads first' to the marked supraclavicular node and keys stomach, but gastric cancer normally spreads first to perigastric nodes and the Virchow node is a late, distant site; the caption also gives neither the left side nor the primary."
   },
   "rad1-2612270128a91-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Third pharyngeal pouch; text alone: right at 45% and 42%"
+  },
+  "rad1-26122700355ad-038": {
+   "status": "failed",
+   "note": "also defensible: Palatine tonsil"
+  },
+  "rad1-26122700286f3-016": {
+   "status": "used",
+   "question": "step1-2612270434abc94f-04",
+   "fact": "defect-in-the-orbital-floor-96d2d7"
+  },
+  "rad1-261227014804b-040": {
+   "status": "used",
+   "question": "step1-2612270434abc94f-13",
+   "fact": "papillary-thyroid-cancer-322d0a"
+  },
+  "rad1-2612262027b41-046": {
+   "status": "used",
+   "question": "step1-2612270434abc94f-03",
+   "fact": "high-fdg-uptake-in-the-right-parotid-gla-d938ac"
+  },
+  "rad1-26122615209e0-014": {
+   "status": "used",
+   "question": "step1-2612270434abc94f-05",
+   "fact": "carotid-body-tumors-afb390"
   },
   "rad1-2612262233d3e-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434abc94f-18",
+   "fact": "swollen-parotid-glands-dc60d0"
   },
-  "rad1-26122617150d7-009": {
-   "status": "claimed"
+  "rad1-261227014804b-027": {
+   "status": "used",
+   "question": "step1-2612270434abc94f-14",
+   "fact": "upper-jugular-level-ii-lymph-node-167809"
+  },
+  "rad1-26122621588e7-016": {
+   "status": "used",
+   "question": "step1-2612270434abc94f-02",
+   "fact": "neck-abscess-376f13"
   }
  }
 }

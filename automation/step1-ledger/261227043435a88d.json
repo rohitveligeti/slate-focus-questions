@@ -1,67 +1,72 @@
 {
  "run": "261227043435a88d",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612270021c89-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-017": {
-   "status": "claimed"
-  },
   "rad1-2612270128199-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-080": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say why the teeth are missing"
   },
   "rad1-2612270110f7f-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no diagnosis in the caption"
   },
   "rad1-26122700484c0-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives only the look of ground glass, no diagnosis"
   },
   "rad1-26122701223de-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss with no cause in the caption"
   },
   "rad1-2612270128199-034": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "missing teeth with no cause"
   },
   "rad1-2612270122af5-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "quality of a root filling"
+  },
+  "rad1-26122701488a3-080": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612270055545-065": {
+   "status": "failed",
+   "note": "also defensible: Disordered growth of dental tissues"
+  },
+  "rad1-2612270005409-047": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Overactive dental lamina; finding not visible; The midline upper tooth can be read as a solitary median incisor (hedgehog fault) or as a supernumerary mesiodens (overactive dental lamina); this film does not settle it, so two answers are defensible."
+  },
+  "rad1-2612270054d22-043": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible; No arrow, and the film shows many abnormalities (caries, bone loss, missing teeth), so the target is unclear"
+  },
+  "rad1-2612262017f26-022": {
+   "status": "failed",
+   "note": "also defensible: Disordered growth of dental tissues"
+  },
+  "rad1-2612270148433-034": {
+   "status": "used",
+   "question": "step1-261227043435a88d-11",
+   "fact": "complex-odontoma-c9cce0"
+  },
+  "rad1-2612262356905-068": {
+   "status": "used",
+   "question": "step1-261227043435a88d-07",
+   "fact": "esophageal-web-fe7f6c"
+  },
+  "rad1-2612270128a91-084": {
+   "status": "used",
+   "question": "step1-261227043435a88d-13",
+   "fact": "subcutaneous-emphysema-of-the-neck-d44151"
   }
  }
 }

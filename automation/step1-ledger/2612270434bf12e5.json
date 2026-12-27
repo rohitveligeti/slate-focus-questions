@@ -1,67 +1,88 @@
 {
  "run": "2612270434bf12e5",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
-  "rad1-2612261620821-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-030": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-043": {
-   "status": "claimed"
-  },
   "rad1-26122700136a0-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-079": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no tumor type or primary site"
   },
   "rad1-2612270003ea2-060": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-017": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say what the device is"
   },
   "rad1-26122700484c0-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-068": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-090": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "object in the cervix is not identified"
   },
   "rad1-261227002808b-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in the scrotum with no cause in the caption"
+  },
+  "rad1-26122701105c1-017": {
+   "status": "failed",
+   "note": "tester chose Reticulocytosis after sudden blood loss; also defensible: The superantigen toxin TSST-1; finding not visible; The finding is ambiguous: bright lines could be bowel contrast around clot or sponge markers, which support different answers"
+  },
+  "rad1-26122701223de-028": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Fluid made by the choroid plexus; finding not visible; A single photographed slice cannot tell a bullet (lead) from a shunt or catheter tip, so options 1 and 4 are both defensible"
+  },
+  "rad1-261226212896b-017": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 55%"
+  },
+  "rad1-2612270025f03-068": {
+   "status": "failed",
+   "note": "confidence 73"
+  },
+  "rad1-2612270002330-043": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-04",
+   "fact": "tampon-in-the-vagina-2ab38d"
   },
   "rad1-2612261525fd4-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434bf12e5-19",
+   "fact": "ovarian-dermoid-1a3987"
+  },
+  "rad1-2612262125fd6-066": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-13",
+   "fact": "retroperitoneal-hematoma-ad6b12"
+  },
+  "rad1-2612262139bb0-079": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-07",
+   "fact": "abdominal-pregnancy-2b2abb"
+  },
+  "rad1-2612270054d22-030": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-01",
+   "fact": "hemoperitoneum-a0ed55"
+  },
+  "rad1-261226161402e-032": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-15",
+   "fact": "large-adnexal-cyst-9e5da9"
+  },
+  "rad1-2612262157ca5-040": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-06",
+   "fact": "mucinous-cystadenoma-of-the-ovary-f75a6b"
+  },
+  "rad1-26122700136a0-090": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-16",
+   "fact": "fistula-between-the-uterus-and-small-int-7d90b4"
+  },
+  "rad1-2612270013f13-078": {
+   "status": "used",
+   "question": "step1-2612270434bf12e5-03",
+   "fact": "pelvic-lipomatosis-f940a2"
   }
  }
 }

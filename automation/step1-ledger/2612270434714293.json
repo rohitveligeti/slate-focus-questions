@@ -1,67 +1,72 @@
 {
  "run": "2612270434714293",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
-  "rad1-2612270128199-094": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-056": {
-   "status": "claimed"
-  },
   "rad1-261227004912c-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-004": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-019": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only bladder wall thickening, no cause"
   },
   "rad1-2612270054d22-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "vascular anomaly of unstated type"
   },
   "rad1-2612262020e1a-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral tumors of unstated type"
   },
-  "rad1-2612262124a08-030": {
-   "status": "claimed"
+  "rad1-2612270128199-094": {
+   "status": "failed",
+   "note": "confidence 45; finding not visible; The main finding is unclear: the most obvious abnormality is a large pelvic mass that no option addresses, and the renal change is subtle and unmarked"
   },
-  "rad1-2612262027b41-037": {
-   "status": "claimed"
+  "rad1-26122616158d9-020": {
+   "status": "failed",
+   "note": "Stem contains a stray template code, 'object{x}', that must be fixed"
   },
-  "rad1-261226215690a-014": {
-   "status": "claimed"
+  "rad1-2612261925fa9-008": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262124fa1-018": {
+   "status": "failed",
+   "note": "Stray text {x} printed in the stem (typo, needs fixing)"
   },
   "rad1-2612262156138-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Stray text {x} printed in the stem (typo, needs fixing)"
   },
-  "rad1-26122701223d8-060": {
-   "status": "claimed"
+  "rad1-2612261920338-004": {
+   "status": "used",
+   "question": "step1-2612270434714293-05",
+   "fact": "intraperitoneal-bladder-rupture-38323e"
+  },
+  "rad1-261226215690a-014": {
+   "status": "used",
+   "question": "step1-2612270434714293-17",
+   "fact": "renal-replacement-lipomatosis-9688cf"
+  },
+  "rad1-2612262037211-019": {
+   "status": "used",
+   "question": "step1-2612270434714293-11",
+   "fact": "bladder-cancer-ff212b"
+  },
+  "rad1-2612261530834-045": {
+   "status": "used",
+   "question": "step1-2612270434714293-03",
+   "fact": "transplanted-kidney-7790ff"
+  },
+  "rad1-26122700592be-056": {
+   "status": "used",
+   "question": "step1-2612270434714293-06",
+   "fact": "contrast-leaking-from-the-ureter-into-a-204c7c"
+  },
+  "rad1-26122617295da-012": {
+   "status": "used",
+   "question": "step1-2612270434714293-01",
+   "fact": "obstruction-of-both-ureters-a1a9c7"
   }
  }
 }

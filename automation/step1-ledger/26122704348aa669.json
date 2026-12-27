@@ -1,67 +1,93 @@
 {
  "run": "26122704348aa669",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
-  "rad1-26122621264f7-090": {
-   "status": "claimed"
-  },
   "rad1-2612270148148-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "the cesarean scar implantation fact is at the limit"
   },
   "rad1-2612270148fb2-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-028": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free fluid with no cause in the caption"
   },
   "rad1-26122700552ed-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in the scrotum with no cause in the caption"
   },
   "rad1-2612262037211-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only a multicystic placenta, not a mole"
   },
-  "rad1-2612270003ea2-066": {
-   "status": "claimed"
+  "rad1-261227002820a-060": {
+   "status": "failed",
+   "note": "tester chose Failed closure of the caudal neuropore"
+  },
+  "rad1-2612262020e1a-075": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Infection that climbed from the cervix; The image shows only an anechoic cyst with no landmark; a hydrosalpinx would look the same, so the stem does not single out one answer"
+  },
+  "rad1-26122701488a3-077": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Tissue that causes postpartum bleeding; Focal uterine hypervascularity fits invasive trophoblastic disease, retained products of conception or an arteriovenous malformation; without pregnancy history or hCG two options can be defended"
   },
   "rad1-2612262045e18-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612270034f1f-068": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Infection that climbed from the cervix; finding not visible; The image is poor and the finding is not specific; echogenic material could be retained tissue or infection"
+  },
+  "rad1-2612270003ea2-066": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 35% and 36%"
+  },
+  "rad1-2612270029119-060": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Blood between the chorion and uterus; finding not visible; Three sacs separated by thick tissue suggest separate placentas, which does not support a single embryo that split; labels 1, 2, 3 unexplained and bleeding source not shown"
+  },
+  "rad1-2612262143ed4-061": {
+   "status": "failed",
+   "note": "Month of pelvic pain is not a feature of PCOS; decorative pearl necklace inset printed on the image hints at the diagnosis"
+  },
+  "rad1-26122621264f7-090": {
+   "status": "failed",
+   "note": "also defensible: Implants that make their own estradiol"
+  },
+  "rad1-2612270021c89-028": {
+   "status": "used",
+   "question": "step1-26122704348aa669-05",
+   "fact": "vasa-previa-f6ab49"
   },
   "rad1-26122700592be-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704348aa669-19",
+   "fact": "echogenic-focus-in-the-fetal-heart-306969"
+  },
+  "rad1-2612262356905-052": {
+   "status": "used",
+   "question": "step1-26122704348aa669-02",
+   "fact": "two-uterine-bodies-4a0144"
+  },
+  "rad1-2612270035faf-052": {
+   "status": "used",
+   "question": "step1-26122704348aa669-13",
+   "fact": "complete-hydatidiform-mole-a8fdfa"
+  },
+  "rad1-2612262135cc8-051": {
+   "status": "used",
+   "question": "step1-26122704348aa669-10",
+   "fact": "cervical-ectopic-pregnancy-048004"
+  },
+  "rad1-26122621254a9-084": {
+   "status": "used",
+   "question": "step1-26122704348aa669-14",
+   "fact": "retroperitoneal-teratoma-1e8ba9"
   }
  }
 }

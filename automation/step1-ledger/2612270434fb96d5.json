@@ -1,67 +1,72 @@
 {
  "run": "2612270434fb96d5",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612261925fa9-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-028": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-078": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-024": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-096": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-054": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-045": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-083": {
-   "status": "claimed"
+  "rad1-2612270110410-094": {
+   "status": "failed",
+   "note": "confidence 62"
   },
   "rad1-2612262132f08-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cecum"
+  },
+  "rad1-261227002793e-006": {
+   "status": "failed",
+   "note": "also defensible: Loss of an artery's muscular layer"
   },
   "rad1-2612261614554-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Spinal cord ischemia; text alone: right at 25% and 31%"
   },
-  "rad1-2612270110410-094": {
-   "status": "claimed"
+  "rad1-2612270122af5-078": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Bleeding into the gut; finding not visible; Image is too blurred and unlabeled for a student to tell a pulmonary angiogram from a portal venogram"
+  },
+  "rad1-26122616158d9-075": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-13",
+   "fact": "right-coronary-artery-stenosis-2c6baa"
+  },
+  "rad1-2612261620821-009": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-06",
+   "fact": "superior-mesenteric-artery-syndrome-210e81"
+  },
+  "rad1-26122620291d5-024": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-04",
+   "fact": "celiac-artery-dissection-4ea7c1"
+  },
+  "rad1-2612270028b94-028": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-01",
+   "fact": "aneurysm-of-an-artery-around-the-pancrea-57a1e5"
+  },
+  "rad1-2612262337178-096": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-07",
+   "fact": "left-subclavian-artery-occlusion-ddcb3f"
   },
   "rad1-2612262246b51-080": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434fb96d5-19",
+   "fact": "aortic-dissection-340f71"
+  },
+  "rad1-2612261925fa9-081": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-00",
+   "fact": "coronary-artery-aneurysm-2d8331"
+  },
+  "rad1-261227000371d-079": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-10",
+   "fact": "persistent-left-superior-vena-cava-5cb69e"
+  },
+  "rad1-261226182173b-059": {
+   "status": "used",
+   "question": "step1-2612270434fb96d5-05",
+   "fact": "right-coronary-artery-occlusion-878d1f"
   }
  }
 }

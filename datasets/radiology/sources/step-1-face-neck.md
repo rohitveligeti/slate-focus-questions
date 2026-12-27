@@ -1143,3 +1143,211 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270401130738-13
 - Mucous retention cysts of the maxillary sinus result from blocked ducts of the seromucous glands and have a thin epithelial lining. Anitua et al., Mucous retention cysts and pseudocysts in the maxillary sinus (2021) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8141309/>
 - Image from rad1-26122615209e0-076: Image: Rastegar H et al. (2022), CC BY, via PubMed Central (PMC9377968). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377968>. Published caption: "The tips of the arrows show the smooth and well-defined borders of the mucous retention cyst."
+
+## step1-2612270434990fd1-09
+- An ectopic tooth erupts outside its normal anatomical position, for example in the maxillary sinus or nasal cavity. Ectopic tooth in maxillary sinus compressing the nasolacrimal canal <https://pubmed.ncbi.nlm.nih.gov/33950926/>
+- Image from rad1-2612270128a91-012: Image: Raubaite R et al. (2022), CC BY, via PubMed Central (PMC9126415). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126415>. Published caption: "Preoperative axial computed tomography imaging of the paranasal sinuses showing an intranasal tooth (white arrow)."
+
+## step1-2612270434990fd1-15
+- In subcutaneous emphysema, air lies in the interstices of loose connective tissue and may follow the fascial planes of the head and neck. Lee et al., Emphysema following air-powder abrasive treatment, 2018 <https://pubmed.ncbi.nlm.nih.gov/29774206/>
+- Image from rad1-26122702027e8-053: Image: Paouris D et al. (2022), CC BY, via PubMed Central (PMC9465693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465693>. Published caption: "Axial plane HRCT scan – bilateral SCE evident at the level of C1, between the suboccipital muscles bilateraly"
+
+## step1-2612270434990fd1-16
+- Openings in the cribriform plate carry olfactory nerve fibers from the nasal cavity to the olfactory bulb. Cribriform Plate Foramina Count in Patients With Acquired and Congenital Anosmia <https://pubmed.ncbi.nlm.nih.gov/39428867/>
+- Image from rad1-26122700484c0-037: Image: Sandhu KS et al. (2021), CC BY, via PubMed Central (PMC8052485). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052485>. Published caption: "Arrow depicts bony defect in the cribriform plate of ethmoid bone on right side"
+
+## step1-2612270434990fd1-03
+- The nasolacrimal duct opens into the inferior meatus, and tears drain through it into the nose. PMC3999077, anatomy of the nasolacrimal duct opening <https://pmc.ncbi.nlm.nih.gov/articles/PMC3999077/>
+- Image from rad1-2612261614554-032: Image: Vanden Bossche S et al. (2017), CC BY, via PubMed Central (PMC6032638). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032638>. Published caption: "Axial CT image in bone window at the level of the nasal cavity shows the bilateral anterior intranasal mass, compatible with a bilateral dacryocystocele."
+
+## step1-2612270434990fd1-06
+- Retinal ganglion cells are the only output neurons of the retina, and their axons run in the optic nerve and carry visual signals to the brain. Review of retinal ganglion cells and the optic nerve <https://pmc.ncbi.nlm.nih.gov/articles/PMC13860329>
+- Image from rad1-26122700429ad-070: Image: Knight CT et al. (2021), CC BY, via PubMed Central (PMC8481101). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481101>. Published caption: "Noncontrasted axial CT of the brain with images centered through the optic nerve demonstrating diffuse thickening with mass-like appearance of the right optic nerve. There is also a thickening and mass-like appearance of the left optic nerve."
+
+## step1-2612270434990fd1-07
+- A fracture of an orbital bone lets air pass from the sinuses into the orbit; behind the lamina papyracea lie the ethmoid air cells. Sasaki T et al., Orbital emphysema associated with frontal sinus pneumocele, J Neurol Surg Rep 2013, doi:10.1055/s-0033-1347903 <https://pubmed.ncbi.nlm.nih.gov/23943722/>
+- A fracture of the ethmoid bone in the medial orbital wall caused air within the orbit. <https://pubmed.ncbi.nlm.nih.gov/18267045/>
+- Image from rad1-26122621264f7-089: Image: Sood A et al. (2016), CC BY, via PubMed Central (PMC4922373). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4922373>. Published caption: "Coronal view of computed tomography max/face revealing a right-sided medial orbital wall blowout fracture without entrapment."
+
+## step1-2612270434990fd1-11
+- The epithelium of the salivary glands, including the parotid, begins as a thickening of the oral ectoderm. Salivary gland development and anatomy review (PMC4048853) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4048853/>
+- Image from rad1-2612261614554-056: Image: Grinnell M et al. (2019), CC BY, via PubMed Central (PMC6409038). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6409038>. Published caption: "Axial CT image revealing retromandibular right deep lobe parotid abscess."
+
+## step1-2612270434990fd1-01
+- The inferior rectus depresses the eye and is supplied by the oculomotor nerve. StatPearls, extraocular muscles <https://www.statpearls.com/point-of-care/26289>
+- Image from rad1-26122700216cd-071: Image: Biswas R et al. (2010), CC BY, via PubMed Central (PMC3823522). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3823522>. Published caption: "CT orbit showing swollen inferior rectus muscle in both eyes."
+
+## step1-2612270434990fd1-17
+- The internal jugular veins derive from the right and left anterior cardinal veins. Surgical review of the anatomical variations of the internal jugular vein <https://pmc.ncbi.nlm.nih.gov/articles/PMC6303832/>
+- Image from rad1-26122617295da-092: Image: Coultas JA et al. (2015), CC BY, via PubMed Central (PMC4323061). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4323061>. Published caption: "Contrast CT scan of the neck showing a thrombus in the left jugular vein (arrow)."
+
+## step1-261227043413c5c2-06
+- Cochlear implants directly stimulate the auditory neurons of the spiral ganglion and bypass lost or nonfunctioning hair cells. Hahnewald et al., Response profiles of murine spiral ganglion neurons on multi-electrode arrays (background statement on implants) <https://pubmed.ncbi.nlm.nih.gov/26656212/>
+- Image from rad1-26122700136a0-079: Image: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 66-year-old female patient, with underinserted electrode. CBCT paraaxial maximum intensity projection image shows extracochlear location of electrode contacts 9 to 12"
+
+## step1-261227043413c5c2-14
+- Dehiscence of a semicircular canal acts as a pathologic third window of the inner ear and can cause conductive hearing loss. Merchant and Rosowski, Conductive hearing loss caused by third-window lesions of the inner ear <https://pubmed.ncbi.nlm.nih.gov/18223508/>
+- Image from rad1-2612270055545-041: Image: Ribeiro BNF et al. (2017), CC BY, via PubMed Central (PMC5656074). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656074>. Published caption: "Superior semicircular canal dehiscence. CT with a bone window and oblique reconstruction in the Pöschl plane, showing a bone defect in the superior semicircular canal."
+
+## step1-261227043413c5c2-07
+- Subcutaneous emphysema is swelling caused by air or gas in the interstices of loose connective tissue. Lee et al., Emphysema following air-powder abrasive treatment, 2018 <https://pubmed.ncbi.nlm.nih.gov/29774206/>
+- Image from rad1-261227004912c-013: Image: Ono Y et al. (2017), CC BY, via PubMed Central (PMC5412042). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5412042>. Published caption: "Computed tomography scan showing air in the regions of the left mandible and right styloid process of the temporal bone (white arrows), suggesting a penetrating neck injury extending to the skull base"
+
+## step1-261227043413c5c2-12
+- Retinal ganglion cells are the only output neurons of the retina, and their axons run through the optic nerve. Yang Y et al. ER-targeted Bcl2 and axon regeneration of adult retinal ganglion cells <https://pmc.ncbi.nlm.nih.gov/articles/PMC13860329>
+- Image from rad1-2612270022437-005: Image: Wang JM et al. (2017), CC BY, via PubMed Central (PMC5707172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707172>. Published caption: "Computed tomography (CT) of head: axial view through the maxillary sinus.Blue arrow: the globe with intact lens sitting within the maxillary sinus."
+
+## step1-261227043413c5c2-05
+- The spinal accessory nerve gives motor supply to the sternocleidomastoid and trapezius muscles. StatPearls, accessory nerve anatomy <https://www.statpearls.com/point-of-care/17059>
+- Image from rad1-2612270202110-030: Image: Shaariyah MM et al. (2010), CC BY, via PubMed Central (PMC2994166). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994166>. Published caption: "CT revealing the fish bone transversely located at the right sternocleidomastoid muscle."
+
+## step1-2612270434af172a-15
+- In subcutaneous emphysema, air lies in the interstices of loose connective tissue and may follow the fascial planes of the head and neck. Lee et al., Emphysema following air-powder abrasive treatment, 2018 <https://pubmed.ncbi.nlm.nih.gov/29774206/>
+- Image from rad1-2612270048fb6-077: Image: Kietdumrongwong P et al. (2005), CC BY, via PubMed Central (PMC1282576). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1282576>. Published caption: "Lateral neck X-Ray showed air in retropharyngeal space."
+
+## step1-2612270434af172a-03
+- In the neck, both recurrent laryngeal nerves ascend in the tracheoesophageal groove, next to the esophagus and trachea. StatPearls, recurrent laryngeal nerve anatomy <https://www.statpearls.com/point-of-care/21480>
+- Image from rad1-2612270021e10-062: Image: Mizuno KI et al. (2016), CC BY, via PubMed Central (PMC5055953). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5055953>. Published caption: "Plain chest radiography showing the ingested partial denture in the cervical esophagus."
+
+## step1-2612270434abc94f-04
+- The infraorbital nerve runs along the orbital floor. Infraorbital canal variants and its clinical and surgical implications. A systematic review (PubMed) <https://pubmed.ncbi.nlm.nih.gov/38684553/>
+- Image from rad1-26122700286f3-016: Image: Shaikh A et al. (2021), CC BY, via PubMed Central (PMC8133096). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133096>. Published caption: "FDG PET CT scan showing axial cut of the sinus with metabolic activity limited to the right maxillary sinus walls"
+
+## step1-2612270434abc94f-13
+- The recurrent laryngeal nerve is expected in the tracheoesophageal groove, where it is looked for in thyroid surgery. Yussuf and Iftikhar, Non-recurrent laryngeal nerve with dual branch pattern and merging <https://pubmed.ncbi.nlm.nih.gov/42931958/>
+- Image from rad1-261227014804b-040: Image: Sen M et al. (2021), CC BY, via PubMed Central (PMC8116379). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116379>. Published caption: "PET–CT. Abnormal accumulation is seen in the left thyroid lobe (SUVmax, 23.90), no other abnormalities"
+
+## step1-2612270434abc94f-03
+- The facial nerve runs through the parotid gland. Jinnin T et al., Facial nerve dissection in parotid surgery, Anat Sci Int 2024, doi:10.1007/s12565-023-00737-3 <https://pubmed.ncbi.nlm.nih.gov/37530927/>
+- Image from rad1-2612262027b41-046: Image: Wiggins RH et al. (2022), CC BY, via PubMed Central (PMC9179458). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9179458>. Published caption: "Non-Hodgkin lymphoma of the right parotid gland. On this axial FDG PET-CT image, diffuse large B-cell lymphoma completely fills the superficial (white arrow) and deep (white arrowhead) lobes of the right parotid gland."
+
+## step1-2612270434abc94f-05
+- Carotid body tumors are slow-growing neck masses that arise from neural crest cells at the carotid bifurcation. Carotid Body Tumors: Institutional Experience of 10 Cases and a Review of Literature, 2023 <https://pubmed.ncbi.nlm.nih.gov/37275006/>
+- Image from rad1-26122615209e0-014: Image: Meijs AC et al. (2021), CC BY, via PubMed Central (PMC8421286). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421286>. Published caption: "68 Ga-DOTATATE PET-CT scan demonstrating increased uptake in a right-sided vagal body tumour and a left-sided carotid body tumour in patient 2"
+
+## step1-2612270434abc94f-18
+- The epithelium of the salivary glands, including the parotid, begins as a thickening of the oral ectoderm. Salivary gland development and anatomy review (PMC4048853) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4048853/>
+- Image from rad1-2612262233d3e-048: Image: Johnson JM et al. (2021), CC BY, via PubMed Central (PMC7813040). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813040>. Published caption: "61‐y‐old man with benign mixed tumor (pleomorphic adenoma) of the left parotid gland. Fluorodeoxyglucose‐PET imaging approximately 1 h following radiotracer injection reveals modest lesion metabolism compared to background structures, with a maximum standardized uptake value of 2.9"
+
+## step1-2612270434abc94f-14
+- The first draining (sentinel) node of tonsil carcinoma lies in level II, the upper jugular nodes. Werner et al., Radiolabeled sentinel nodes in 48 head and neck cancer patients, 2002 <https://pubmed.ncbi.nlm.nih.gov/11954940/>
+- Hidden node metastases of tonsil carcinoma were mainly in level II on the same side, and none were in level I. <https://pubmed.ncbi.nlm.nih.gov/18710821/>
+- Image from rad1-261227014804b-027: Image: Tregubenko P et al. (2021), CC BY, via PubMed Central (PMC8259892). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259892>. Published caption: "Coronal view PET scan showing increased fluorodeoxyglucose (FDG) uptake in the right level 2B (upper jugular) lymph nodes (arrow)."
+
+## step1-2612270434abc94f-02
+- The accessory nerve runs deep to the sternocleidomastoid, crosses the posterior triangle of the neck near the surface and ends in the trapezius. Neuroanatomy, Cranial Nerve 11 (Accessory) (StatPearls) <https://www.statpearls.com/point-of-care/17059>
+- The spinal accessory nerve crosses the posterior triangle and ends within the trapezius. <https://pubmed.ncbi.nlm.nih.gov/38696101/>
+- Image from rad1-26122621588e7-016: Image: Harmon CE et al. (2021), CC BY, via PubMed Central (PMC8051535). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051535>. Published caption: "Biopsied left trapezius lesion identified on PET/CT. FDG PET/CT reconstructed images demonstrate the FDG avid left trapezius lesion with a maximum standardized uptake value of 7.7 (red circle). This lesion corresponds to biopsy-proven metastatic pancreatic adenocarcinoma by histopathological analysis.PET/CT, positron emission tomography/computed tomography; FDG, fludeoxyglucose F-18"
+
+## step1-261227043435a88d-11
+- A complex odontoma is made of disorganized dental tissues, including enamel, dentin, cementum and pulp. Dodamani et al., Giant complex odontoma of the posterior mandible, 2024 <https://pubmed.ncbi.nlm.nih.gov/39473647/>
+- Image from rad1-2612270148433-034: Image: Satish V et al. (2011), CC BY, via PubMed Central (PMC5034075). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5034075>. Published caption: "Radiograph of complex odontome"
+
+## step1-261227043435a88d-07
+- An excised upper esophageal web consisted of a transverse fold of mucosa with submucosa. Nakamura et al., Dysphagia resulting from an upper esophageal web, 1991 <https://pubmed.ncbi.nlm.nih.gov/1787615/>
+- Image from rad1-2612262356905-068: Image: Karthikeyan P et al. (2017), CC BY, via PubMed Central (PMC5592419). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5592419>. Published caption: "Barium esophagram showing the presence of Cervical-Esophageal Web."
+
+## step1-261227043435a88d-13
+- Subcutaneous emphysema is swelling caused by air or gas in the interstices of loose connective tissue. Lee et al., Emphysema following air-powder abrasive treatment, 2018 <https://pubmed.ncbi.nlm.nih.gov/29774206/>
+- Image from rad1-2612270128a91-084: Image: Koukoutsis G et al. (2013), CC BY, via PubMed Central (PMC3860152). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860152>. Published caption: "Lateral radiograph of the neck showing extensive subcutaneous emphysema (arrows)."
+
+## step1-2612270434640312-00
+- In subcutaneous emphysema, air lies in the interstices of loose connective tissue and may follow the fascial planes of the head and neck. Lee et al., Emphysema following air-powder abrasive treatment, 2018 <https://pubmed.ncbi.nlm.nih.gov/29774206/>
+- Image from rad1-2612262355530-005: Image: Görgülü FF et al. (2018), CC BY, via PubMed Central (PMC6120283). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6120283>. Published caption: "A large volume of emphysema in subcutaneous tissue, the neck planes, peritracheal, and periesophageal spaces."
+
+## step1-2612270434640312-11
+- The recurrent laryngeal nerve passes behind the thyroid lobe in the tracheoesophageal groove and supplies nearly all the intrinsic muscles of the larynx. StatPearls chapter on the recurrent laryngeal nerve <https://www.statpearls.com/point-of-care/21480>
+- Image from rad1-2612261525fd4-053: Image: Kim HAJ et al. (2022), CC BY, via PubMed Central (PMC9575506). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9575506>. Published caption: "Locally advanced left thyroid tumor 2 months prior to initiation of lenvatinib therapy. T, tumor. Bulky tumor with invasion into the trachea is visualized (arrow)."
+
+## step1-2612270434640312-02
+- The lingual nerve crosses the submandibular (Wharton) duct near the second molar in most people. Dydykin et al., Topographic features of the lingual nerve, 2016 <https://pubmed.ncbi.nlm.nih.gov/26925560/>
+- Image from rad1-2612262024b44-012: Image: Thong HK et al. (2020), CC BY, via PubMed Central (PMC7813980). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813980>. Published caption: "CT scan of the neck (coronal view) with a stone (white arrow) seen in the Wharton's duct"
+
+## step1-2612270434640312-05
+- The infraorbital nerve, a branch of the maxillary nerve, carries feeling from the lower eyelid, side of the nose, upper lip and upper teeth. Infraorbital Nerve Block (StatPearls) <https://www.statpearls.com/point-of-care/25724>
+- The infraorbital nerve runs in the roof of the maxillary sinus. <https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/>
+- Image from rad1-2612262041548-025: Image: Ramanathan A et al. (2020), CC BY, via PubMed Central (PMC7562861). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562861>. Published caption: "Axial section CT scan reveals maxillary sinusitis"
+
+## step1-2612270434640312-03
+- The retropharyngeal space lies between the buccopharyngeal fascia in front and the prevertebral fascia behind. Surgical implications of the retropharyngeal space <https://pubmed.ncbi.nlm.nih.gov/6691632/>
+- Image from rad1-2612261620821-060: Image: Baek JH et al. (2020), CC BY, via PubMed Central (PMC7402911). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7402911>. Published caption: "Post-intubation computed tomographic image of the neck. Axial view shows a retropharyngeal hematoma occupying the whole retropharyngeal space (arrows) and the endotracheal tube maintaining airway patency."
+
+## step1-2612270434640312-15
+- Esophageal foreign bodies most often lodge at physiologic narrowings: the upper esophageal sphincter, the level of the aortic arch and the lower esophageal sphincter. StatPearls, Esophageal Foreign Body <https://www.statpearls.com/point-of-care/21360>
+- Image from rad1-2612270202110-017: Image: Saleem S (2018), CC BY, via PubMed Central (PMC6128602). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6128602>. Published caption: "Computed tomography (CT) of neck showing a bone in the esophagus at the level of cervical vertebra 7-thoracic vertebra 1"
+
+## step1-2612270434640312-04
+- Theories for choanal atresia include persistence of the buccopharyngeal membrane and persistence of the nasobuccal membrane. Management of Choanal Atresia: National Recommendations with a Comprehensive Literature Review, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC9856561/>
+- Image from rad1-2612261614554-058: Image: Habibullah A et al. (2022), CC BY, via PubMed Central (PMC9462955). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9462955>. Published caption: "Unilateral choanal atresia. This is an axial cut CT scan of a four-year-old male child showing left-sided mixed choanal atresia with a deviated nasal septum to the left side"
+
+## step1-26122704343908e8-04
+- Supernumerary teeth are attributed to an overactive dental lamina that forms additional tooth germs. Consolaro A et al., Supernumerary teeth in patients with cleft lip and palate, Dental Press J Orthod 2021, doi:10.1590/2177-6709.26.4.e21ins4 <https://pubmed.ncbi.nlm.nih.gov/34524382/>
+- Image from rad1-26122700570b5-054: Image: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3320060). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3320060>. Published caption: "Two unerupted normally oriented conical supernumerary teeth causing failure of eruption of 11 and 21."
+
+## step1-26122704343908e8-12
+- Supernumerary premolars are thought to belong to a third tooth series that develops from extensions of the dental lamina. A Review of Supernumerary Teeth in the Premolar Region <https://pubmed.ncbi.nlm.nih.gov/30631362/>
+- Image from rad1-2612262315cd8-015: Image: Cruz CV et al. (2016), CC BY, via PubMed Central (PMC4811072). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4811072>. Published caption: "Orthopantomogram. Nine supernumerary teeth distributed in the maxillary and mandibular arches."
+
+## step1-26122704343908e8-11
+- High-concentration oxygen is a known treatment for subcutaneous emphysema with pneumothorax or pneumomediastinum, because it allows nitrogen to wash out. StatPearls, Subcutaneous Emphysema <https://statpearls.com/kb/viewarticle/29619>
+- Image from rad1-26122701104e8-021: Image: Alnofal WY et al. (2021), CC BY, via PubMed Central (PMC7931777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931777>. Published caption: "Anteroposterior neck X-ray demonstrated subcutaneous emphysema in the soft tissue of the neck and upper chest wall"
+
+## step1-26122704343908e8-09
+- Radicular and dentigerous cysts of the jaws are odontogenic cysts with an epithelial lining; in radicular cysts it comes from odontogenic epithelial cell rests. Nagano et al., Int Endod J 2024 <https://pubmed.ncbi.nlm.nih.gov/38204205/>
+- Image from rad1-26122621565ef-056: Image: Shreedhar B et al. (2012), CC BY, via PubMed Central (PMC3312265). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3312265>. Published caption: "Oral pantomogram showing well-defined radiolucent cyst with canine tooth (arrow)."
+
+## step1-26122704343908e8-05
+- The poststyloid part of the parapharyngeal space contains the carotid artery, the jugular vein and cranial nerves IX, X, XI and XII. Pandolfo et al., CT of the parapharyngeal space, Radiol Med 1987 <https://pubmed.ncbi.nlm.nih.gov/3615977/>
+- Image from rad1-2612270012386-023: Image: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4475538). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4475538>. Published caption: "Preoperative X-ray of the skull, lateral view, showing the bullet (B) in the left parapharyngeal space at the level of the atlas (A)."
+
+## step1-261227043466a77f-16
+- In 200 CT scans of sinuses, the infraorbital nerve ran within the roof of the maxillary sinus in about 60% and lower, near or inside the sinus, in the rest. Ference et al., Surgical anatomy and variations of the infraorbital nerve, 2015 <https://pubmed.ncbi.nlm.nih.gov/25992806/>
+- Image from rad1-26122621269c7-003: Image: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating right nasal septal deviation and severe bilateral maxillary sinusitis. No concha bullosa is present. The left maxillary sinus has a greater degree of inflammatory involvement than the right sinus."
+
+## step1-261227043466a77f-08
+- The intraconal compartment of the orbit contains fat, blood vessels and nerves, including the optic nerve. Dadson et al., The Relevance and Potential Role of Orbital Fat in Inflammatory Orbital Diseases, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11754589/>
+- Image from rad1-261226201373d-012: Image: Siedlecki AN et al. (2016), CC BY, via PubMed Central (PMC5080503). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080503>. Published caption: "A representative axial head computed tomography image demonstrating an intraorbital metallic foreign body adjacent to the left optic nerve."
+
+## step1-261227043466a77f-13
+- Openings in the cribriform plate carry olfactory nerve fibers from the nasal cavity to the olfactory bulb. Cribriform Plate Foramina Count in Patients With Acquired and Congenital Anosmia <https://pubmed.ncbi.nlm.nih.gov/39428867/>
+- Image from rad1-2612270034181-018: Image: Bubshait RF et al. (2021), CC BY, via PubMed Central (PMC7984942). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984942>. Published caption: "Coronal CT sinuses showing a right cribriform plate of ethmoid defect with soft tissue mass through defect.CT: computed tomography."
+
+## step1-261227043466a77f-09
+- Neck infection can spread through the danger space, which lies behind the true retropharyngeal space, down into the mediastinum. Taking heed of the danger space, BMJ Case Rep 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5990080/>
+- Image from rad1-2612270110fdf-031: Image: Hagr A (2010), CC BY, via PubMed Central (PMC2930658). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930658>. Published caption: "An axial computed tomogram (non-enhanced) reveals free air and air bubbles within the dangerous space (two horizontal arrows), ET tube (vertical arrow) and NG tube (one horizontal arrow)"
+
+## step1-261227043466a77f-11
+- Within the temporal bone the facial nerve has a labyrinthine, a tympanic and a vertical mastoid segment, which ends at the stylomastoid foramen. Toulgoat et al., Facial nerve: from anatomy to pathology, 2013 <https://pubmed.ncbi.nlm.nih.gov/23891166/>
+- Image from rad1-261226161402e-011: Image: Donati G et al. (2022), CC BY, via PubMed Central (PMC9149988). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9149988>. Published caption: "Axial CT scan. Left mastoid cortex osteoma (asterisk) with trabeculae in the deepest component (arrow)."
+
+## step1-261227043466a77f-05
+- Iodination of the tyrosyl residues of thyroglobulin comes before the formation of thyroid hormone. Thyroid hormone biosynthesis and release <https://pubmed.ncbi.nlm.nih.gov/28153798/>
+- Image from rad1-2612262246b51-072: Image: Zhang F et al. (2020), CC BY, via PubMed Central (PMC7585655). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585655>. Published caption: "Thyroid left lobe nodule, in a female, 45 years old. Plain CT scan showing smooth low-density ring sign (↑) around the nodule, pathologically confirmed as nodular goiter."
+
+## step1-261227043466a77f-07
+- A retrosternal goiter can compress the superior vena cava and cause facial swelling and distended neck veins. Almawaz et al., retrosternal goiter causing superior vena cava syndrome, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12482332/>
+- Image from rad1-2612262132f08-042: Image: Sandasecra S et al. (2022), CC BY, via PubMed Central (PMC9271320). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271320>. Published caption: "CT (sagittal plane) of the goiter extending below thoracic inlet into mediastinum.Yellow arrow indicates solid cystic component of goiter at the cervical region, green arrow indicates goiter extending below thoracic inlet, upper border of the manubrium (front) to upper border body of first thoracic (behind), red arrow indicates arch of the aorta, with the goiter extending below the arch of the aorta, blue arrow indicates the compressed superior vena cava, and orange arrow indicates goiter’s inferior border extending till T9 vertebra."
+
+## step1-2612270434c67ac7-18
+- A lingual thyroid results when the thyroid gland, or remnants of it, does not descend from the foramen cecum to its normal place in front of the trachea. Massine et al., Lingual thyroid carcinoma: case report and review, 2001 <https://pubmed.ncbi.nlm.nih.gov/12186508/>
+- Image from rad1-2612270128199-056: Image: Huang H et al. (2021), CC BY, via PubMed Central (PMC8556010). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8556010>. Published caption: "Non-contrast computed tomography scan of the neck showed a well-defined, mixed hyperdense and hypodense nodule, measuring 26 × 24 × 19 mm in the midline at the tongue base with focal ring calcification, suggestive of lingual thyroid. No thyroid gland was seen in the orthotopic location."
+
+## step1-2612270434c67ac7-11
+- Odontoblasts are the cells that form dentin (dentinogenesis). Zhang et al., Chromatin accessibility predetermines odontoblast terminal differentiation, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8655119/>
+- Image from rad1-2612261620373-009: Image: Gupta S et al. (2021), CC BY, via PubMed Central (PMC8475738). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475738>. Published caption: "Coronal CT of sinuses confirms the presence of an ectopic nasal tooth (*), extending from the incisive canal (red arrow) into the nasal cavity."
+
+## step1-2612270434c67ac7-06
+- An iron-containing foreign body in the eye is toxic to the retina and can lead to dysfunction of all retinal layers (ocular siderosis). Imaizumi et al., Electroretinographic assessment of early changes in ocular siderosis, 2000 <https://pubmed.ncbi.nlm.nih.gov/10965251/>
+- Image from rad1-2612261826e3b-005: Image: Ren P et al. (2022), CC BY, via PubMed Central (PMC9458393). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9458393>. Published caption: "Open globe injury in a 34-year-old man. Axial unenhanced CT image showing a metallic intraocular foreign body."
+
+## step1-2612270434c67ac7-13
+- Pneumolabyrinth, or air in the inner ear, can cause vertigo and marked hearing loss. Andrade et al., Pediatric pneumolabyrinth: managing otologic trauma, 2025 <https://pubmed.ncbi.nlm.nih.gov/39891693/>
+- Image from rad1-261226232471b-056: Image: Matsuda H et al. (2020), CC BY, via PubMed Central (PMC7683612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683612>. Published caption: "Preoperative CT scan. Air bubbles (arrow) are visible in the vestibule."
+
+## step1-2612270434c67ac7-00
+- Among 3,014 patients with open globe injuries, those with an intraocular foreign body had a higher risk of retinal detachment, endophthalmitis and traumatic cataract. Chen et al., Open globe injuries in Southwest China, Front Med 2024 <https://pubmed.ncbi.nlm.nih.gov/38384411/>
+- Image from rad1-2612262157df4-028: Image: Bloom WR et al. (2019), CC BY, via PubMed Central (PMC6634274). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6634274>. Published caption: "CT scan without contrast of the orbits confirming the presence of a retained intraocular foreign body in the right eye.Red arrow points to the presence of an intraocular foreign body in the right eye."
+
+## step1-2612270434c67ac7-15
+- Ranulas are extravasation mucoceles that arise from the sublingual gland, usually from a torn duct of Rivinus. Harrison, Modern management and pathophysiology of ranula, 2010 <https://pubmed.ncbi.nlm.nih.gov/20054853/>
+- Image from rad1-26122700570b5-091: Image: Dayton K et al. (2014), CC BY, via PubMed Central (PMC4273473). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273473>. Published caption: "CT image demonstrating tracheal compression secondary to a large expanding ranula."

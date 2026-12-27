@@ -1,67 +1,74 @@
 {
  "run": "2612270434790148",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-26122700546c0-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-015": {
-   "status": "claimed"
-  },
   "rad1-261227000374e-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only an active nodule, with no cause"
   },
   "rad1-2612270148474-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only active lymph nodes, with no cause"
   },
   "rad1-26122701228ad-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only active axillary nodes, with no cause"
   },
   "rad1-2612270022437-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-098": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-025": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives active nodes and spleen, with no cause"
   },
   "rad1-2612270148433-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only one active node, with no cause"
   },
   "rad1-2612262355772-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only active axillary nodes, with no cause"
   },
   "rad1-26122700592be-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose One clone of lymphocytes multiplies"
+  },
+  "rad1-2612261630c29-033": {
+   "status": "failed",
+   "note": "also defensible: One clone of lymphocytes multiplies"
+  },
+  "rad1-2612270122af5-098": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: One clone of lymphocytes multiplies; Whole-body PET cannot place the small chest foci in lung rather than nodes or ribs; lymphoma is also defensible; text alone: right at 28% and 33%"
+  },
+  "rad1-2612262156138-030": {
+   "status": "used",
+   "question": "step1-2612270434790148-18",
+   "fact": "pneumomediastinum-with-air-under-the-ski-76f1e8"
+  },
+  "rad1-26122700571c6-013": {
+   "status": "used",
+   "question": "step1-2612270434790148-05",
+   "fact": "lung-metastases-c1a757"
+  },
+  "rad1-2612262220634-035": {
+   "status": "used",
+   "question": "step1-2612270434790148-09",
+   "fact": "lymphoma-of-the-spleen-657ffe"
+  },
+  "rad1-2612262009a3c-032": {
+   "status": "used",
+   "question": "step1-2612270434790148-01",
+   "fact": "breast-carcinoma-06842d"
+  },
+  "rad1-2612262215b45-015": {
+   "status": "used",
+   "question": "step1-2612270434790148-10",
+   "fact": "paraganglioma-f23a6d"
   }
  }
 }

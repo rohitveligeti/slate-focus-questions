@@ -1,67 +1,56 @@
 {
  "run": "261227043413c5c2",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-26122701049c3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-095": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-070": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-069": {
-   "status": "claimed"
+  "rad1-2612270110410-036": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612270055a38-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-079": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports only necrotic bone on CBCT, so stating 'necrotic bone of the mandible' (repeated as 'lower jaw' in every distractor reason) gives a site that the caption does not support."
   },
   "rad1-26122700355ad-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 20% and 28%"
   },
-  "rad1-2612270022437-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-037": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-021": {
-   "status": "claimed"
+  "rad1-26122701488a3-069": {
+   "status": "failed",
+   "note": "also defensible: Optic"
   },
   "rad1-2612270054d22-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 42% and 45%"
   },
-  "rad1-26122701487e4-070": {
-   "status": "claimed"
+  "rad1-26122621239dc-070": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Swollen tissue with neutrophils"
+  },
+  "rad1-26122700136a0-079": {
+   "status": "used",
+   "question": "step1-261227043413c5c2-06",
+   "fact": "underinserted-cochlear-implant-8ed9c4"
+  },
+  "rad1-2612270055545-041": {
+   "status": "used",
+   "question": "step1-261227043413c5c2-14",
+   "fact": "superior-semicircular-canal-dehiscence-8619a6"
+  },
+  "rad1-261227004912c-013": {
+   "status": "used",
+   "question": "step1-261227043413c5c2-07",
+   "fact": "subcutaneous-emphysema-of-the-neck-d44151"
+  },
+  "rad1-2612270022437-005": {
+   "status": "used",
+   "question": "step1-261227043413c5c2-12",
+   "fact": "enhancement-along-both-optic-nerves-bb3982"
+  },
+  "rad1-2612270202110-030": {
+   "status": "used",
+   "question": "step1-261227043413c5c2-05",
+   "fact": "fish-bone-in-the-sternocleidomastoid-mus-613994"
   }
  }
 }

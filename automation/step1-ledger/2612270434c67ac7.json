@@ -1,67 +1,81 @@
 {
  "run": "2612270434c67ac7",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612262157df4-028": {
-   "status": "claimed"
-  },
   "rad1-261226215676c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "orbital cyst with no type in the caption"
   },
   "rad1-2612270055545-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction and haze with no cause in the caption"
   },
   "rad1-2612270012386-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse bone expansion with no cause in the caption"
   },
   "rad1-2612262124a08-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type is not given in the caption"
   },
   "rad1-2612262220634-024": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-056": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%"
   },
   "rad1-2612261815c73-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55"
+  },
+  "rad1-2612262135cc8-023": {
+   "status": "failed",
+   "note": "also defensible: It can spread through valveless veins; The caption's first finding is left periorbital inflammatory/infective change with Klebsiella, so 'It can spread through valveless veins' is a second defensible option for 'the main finding', and the explanation wrongly dismisses infection as not the main finding."
+  },
+  "rad1-26122621239dc-032": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Rosettes of small round blue cells; Destructive soft tissue mass of the ramus is nonspecific on one CT slice; a small round cell sarcoma cannot be excluded, so histology cannot be chosen reliably from the image"
+  },
+  "rad1-2612262120163-029": {
+   "status": "failed",
+   "note": "also defensible: Vertigo and hearing loss"
+  },
+  "rad1-2612262143ed4-003": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 40%"
+  },
+  "rad1-2612270128199-056": {
+   "status": "used",
+   "question": "step1-2612270434c67ac7-18",
+   "fact": "lingual-thyroid-24aa86"
+  },
+  "rad1-2612261620373-009": {
+   "status": "used",
+   "question": "step1-2612270434c67ac7-11",
+   "fact": "ectopic-nasal-tooth-bc4a83"
+  },
+  "rad1-2612261826e3b-005": {
+   "status": "used",
+   "question": "step1-2612270434c67ac7-06",
+   "fact": "metallic-intraocular-foreign-body-f497af"
+  },
+  "rad1-261226232471b-056": {
+   "status": "used",
+   "question": "step1-2612270434c67ac7-13",
+   "fact": "pneumolabyrinth-0fddad"
+  },
+  "rad1-2612262157df4-028": {
+   "status": "used",
+   "question": "step1-2612270434c67ac7-00",
+   "fact": "intraocular-foreign-body-f1141f"
+  },
+  "rad1-26122700570b5-091": {
+   "status": "used",
+   "question": "step1-2612270434c67ac7-15",
+   "fact": "ranula-8abd49"
   }
  }
 }

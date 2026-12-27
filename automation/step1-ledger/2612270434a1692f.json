@@ -1,67 +1,69 @@
 {
  "run": "2612270434a1692f",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
   "rad1-2612261616ac3-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pancreatic tail mass with no tumor type in caption"
   },
   "rad1-26122701223d8-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wall thickening with no cause in caption"
   },
   "rad1-261226201373d-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only cystic lesion, not simple cyst"
   },
   "rad1-26122701223de-097": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-071": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-030": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Neutrophils break down infected tissue; finding not visible"
   },
   "rad1-261226201373d-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Gas leaks from gut behind peritoneum; Gas-containing retroperitoneal collections fit both an abscess and a retroperitoneal bowel perforation, and both are offered as answers."
   },
   "rad1-26122700570b5-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
   },
-  "rad1-2612270128199-087": {
-   "status": "claimed"
+  "rad1-2612261614554-037": {
+   "status": "used",
+   "question": "step1-2612270434a1692f-10",
+   "fact": "intussusception-ddd5ca"
   },
-  "rad1-2612262125a3b-035": {
-   "status": "claimed"
+  "rad1-2612270110fdf-005": {
+   "status": "used",
+   "question": "step1-2612270434a1692f-03",
+   "fact": "gas-around-the-kidney-e29d2a"
+  },
+  "rad1-26122701224d4-071": {
+   "status": "used",
+   "question": "step1-2612270434a1692f-07",
+   "fact": "superior-mesenteric-artery-syndrome-bfb315"
+  },
+  "rad1-2612262224c4e-092": {
+   "status": "used",
+   "question": "step1-2612270434a1692f-13",
+   "fact": "lipoma-of-the-colon-5046fa"
+  },
+  "rad1-26122621577a8-034": {
+   "status": "used",
+   "question": "step1-2612270434a1692f-12",
+   "fact": "perforated-diverticulitis-7b152a"
+  },
+  "rad1-26122621577a8-010": {
+   "status": "used",
+   "question": "step1-2612270434a1692f-04",
+   "fact": "pancreatic-pseudocyst-8d36f6"
   },
   "rad1-2612262340ee7-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434a1692f-19",
+   "fact": "appendicitis-with-an-abscess-bdf34f"
   }
  }
 }

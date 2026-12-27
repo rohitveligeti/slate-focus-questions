@@ -699,3 +699,277 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270401464e33-11
 - Matrix stones are soft, mucoproteinaceous material within the renal collecting system. Canales et al., Proteomic analysis of a matrix stone, Urol Res 2009 <https://pubmed.ncbi.nlm.nih.gov/19730843/>
 - Image from rad1-26122616126cf-082: Image: Cobley J et al. (2018), CC BY, via PubMed Central (PMC5937608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937608>. Published caption: "Contrast enhanced CT scan of renal tract, in coronal plane showing appearance of matrix stone throughout the right kidney."
+
+## step1-26122704341b0340-04
+- A colovesical fistula is an abnormal communication between the bowel and the urinary bladder. Colovesical fistula: review on conservative management, surgical techniques and minimally invasive approaches, G Chir 2018 <https://pubmed.ncbi.nlm.nih.gov/30039786/>
+- Image from rad1-2612262027b41-015: Image: Asif T et al. (2017), CC BY, via PubMed Central (PMC5584999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5584999>. Published caption: "X-ray cystogram showing colovesical fistula (red arrow) connecting the bladder to the proximal sigmoid colon"
+
+## step1-26122704341b0340-17
+- Blocked urine flow raises pressure in the collecting system and tubules, which lowers blood supply and in time causes fibrosis, cortical thinning and atrophy. StatPearls, Obstructive Uropathy <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-2612262017f26-014: Image: Suillot J et al. (2020), CC BY, via PubMed Central (PMC7773467). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773467>. Published caption: "Retrograde pyelography showing bilateral hydro-uretero-nephrosis with a complete ureteral stenosis on the right and a partial ureteral stenosis on the left."
+
+## step1-26122704341b0340-00
+- Vesicoureteral reflux results from a shortened intravesical ureter with an enlarged or malpositioned ureteric orifice. Nino F et al., Genetics of Vesicoureteral Reflux. 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4780477/>
+- Image from rad1-261226232956d-037: Image: Pal DK et al. (2016), CC BY, via PubMed Central (PMC4852054). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852054>. Published caption: "Figure 2:MCUG showing reflux in the whole length of left ureter with a normal bladder."
+
+## step1-26122704341b0340-12
+- A ureterocele is a cystic dilatation of the part of the ureter that lies within the bladder, and it often goes with a complete ureteral duplication. Obstructive ureterocele: an ongoing challenge, World J Urol 2004 <https://pubmed.ncbi.nlm.nih.gov/15205909/>
+- Image from rad1-2612262156138-099: Image: Zangan SM et al. (2011), CC BY, via PubMed Central (PMC3263573). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263573>. Published caption: "Characteristic large intravesical filling defect (arrow) on voiding cystourethrogram consistent with ureterocele."
+
+## step1-26122704341b0340-02
+- Bladder outlet obstruction raises detrusor pressure and leads to detrusor hypertrophy and fibrosis. A novel approach to bladder dysfunction induced by bladder outlet obstruction (PubMed abstract), 2025 <https://pubmed.ncbi.nlm.nih.gov/40505832/>
+- Image from rad1-2612261815c73-080: Image: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2783124). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783124>. Published caption: "Cystogram showing marked trabecular thickening."
+
+## step1-26122704341b0340-09
+- The ureteric bud forms the collecting ducts, renal pelvis and ureter. Cell and molecular biology of kidney development (PMC2789488) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2789488/>
+- Image from rad1-2612262024b44-031: Image: Abid AF et al. (2010), CC BY, via PubMed Central (PMC2934583). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934583>. Published caption: "Retrograde ureterogram of the same patient revealed complete obstruction of ureter"
+
+## step1-26122704341b0340-19
+- Failure of ascent of the kidney during development makes it remain in the pelvis. Eid S et al., Pelvic Kidney: A Review of the Literature, Cureus 2018 <https://pubmed.ncbi.nlm.nih.gov/30109168/>
+- Image from rad1-2612270034f1f-076: Image: Plagakis S et al. (2016), CC BY, via PubMed Central (PMC4996582). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996582>. Published caption: "Case 1—CT urogram; axial image showing the medial location of a congenital pelvic kidney, which is rotated with renal vein in the lateral position."
+
+## step1-2612270434d4ced4-15
+- Small collections of leaked urine around the kidney (urinomas) usually resolve because the urine is reabsorbed. Utility of Cystatin C in the Setting of Urinoma (PMC6176303) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6176303>
+- Urine that leaks into the abdominal cavity can raise serum creatinine without kidney damage, because its solutes diffuse back into the blood. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11694327/>
+- Image from rad1-261227011001a-026: Image: Bannowsky A (2008), CC BY, via PubMed Central (PMC2611977). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2611977>. Published caption: "Abdominal plain radiograph with sickle-shaped perirenal contrast medium extravasation."
+
+## step1-2612270434d4ced4-18
+- Duplication of the ureter and collecting system results from abnormal division of the ureteric bud. StatPearls: chapter on the ureter <https://www.statpearls.com/point-of-care/30808>
+- Image from rad1-26122700216cd-046: Image: Regragui S et al. (2016), CC BY, via PubMed Central (PMC5326199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5326199>. Published caption: "Left bifid ureter"
+
+## step1-2612270434d4ced4-02
+- In a series of patients treated for arterioureteral fistula, all of them presented with gross hematuria. Augustin et al., Endovascular therapy of arterioureteral fistulas, Vasa 2021 <https://pubmed.ncbi.nlm.nih.gov/33140697/>
+- Image from rad1-2612270110f7f-057: Image: Mujo T et al. (2016), CC BY, via PubMed Central (PMC4880677). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4880677>. Published caption: "Left ureteral retrograde pyelogram demonstrates contrast opacification of the left external iliac artery (solid blue arrow) consistent with left ureteral-arterial fistula. Scattered surgical clips are present throughout the pelvis."
+
+## step1-2612270434aeb134-10
+- Excess parathyroid hormone raises blood calcium, and kidney stones are a classic manifestation. Oberger Marques JV, Moreira CA, Primary hyperparathyroidism, Best Pract Res Clin Rheumatol 2020 <https://pubmed.ncbi.nlm.nih.gov/32336576/>
+- Image from rad1-2612261618136-004: Image: Brown N et al. (2019), CC BY, via PubMed Central (PMC6745128). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6745128>. Published caption: "Longitudinal view of a right kidney showing a calculus (white arrow) with posterior clean shadowing (triangles)."
+
+## step1-2612270434aeb134-08
+- Multicystic dysplastic kidney is attributed to a disturbed connection between the ureteric bud and the renal blastema, with abnormal metanephros differentiation. Gupta et al., Multicystic renal dysplasia, a histomorphological spectrum <https://pubmed.ncbi.nlm.nih.gov/38427756/>
+- Image from rad1-2612261620373-043: Image: Morales-Roselló J et al. (2012), CC BY, via PubMed Central (PMC3395183). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3395183>. Published caption: "Transabdominal ultrasound showing a dysplastic (multicystic) kidney (arrow)."
+
+## step1-2612270434aeb134-14
+- The urachus forms from the allantois; remnants such as a urachal cyst can persist after birth, and infection is their most common complication. Yagi et al., Imaging of the umbilicus, Abdom Radiol 2025 <https://pubmed.ncbi.nlm.nih.gov/40423704/>
+- Image from rad1-2612262224c4e-041: Image: Quinn V et al. (2022), CC BY, via PubMed Central (PMC9197745). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197745>. Published caption: "A point-of-care ultrasound image obtained with a linear transducer in the transverse plane illustrates a heterogeneous collection superior and to the right of the urinary bladder surrounded by hyperechoic inflammatory changes. (U = urachal cyst; B = bladder)"
+
+## step1-2612270434aeb134-07
+- Diseases with nephrotic-range proteinuria share a causal defect that affects the glomerular podocyte, directly or indirectly. Review of genetic diagnostics in nephrotic syndrome, Ther Umsch 2015 <https://pubmed.ncbi.nlm.nih.gov/25722313/>
+- Podocytes play a vital role in nephrotic syndrome, which features heavy proteinuria, low albumin, high lipids and edema. <https://pubmed.ncbi.nlm.nih.gov/33861526/>
+- Image from rad1-2612262125a3b-082: Image: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Nephrotic syndrome. Hyperechoic kidney without demarcation of cortex and medulla."
+
+## step1-2612270434aeb134-12
+- A subcapsular collection compresses the kidney, which lowers its perfusion and activates the renin-angiotensin-aldosterone system (Page kidney). Warnich et al., Page kidney: A rare cause of secondary hypertension, SA J Radiol 2019 <https://pubmed.ncbi.nlm.nih.gov/31754544/>
+- Image from rad1-261227012805a-078: Image: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Renal trauma with laceration of the lower pole and subcapsular fluid collection below the kidney."
+
+## step1-2612270434aeb134-11
+- Varicocele is commonly due to absent or incompetent valves in the testicular veins and pampiniform plexus. Report of a varicocele in portal hypertension treated with TIPS (PMID 37189067) <https://pubmed.ncbi.nlm.nih.gov/37189067/>
+- Image from rad1-26122620151fe-091: Image: Bertolotto M et al. (2020), CC BY, via PubMed Central (PMC7588576). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7588576>. Published caption: "Grey-scale appearance of varicocele. Multiple, hypoechoic serpiginous dilated veins (arrowheads) larger than 3 mm containing low-level internal echoes"
+
+## step1-2612270434aeb134-04
+- Primitive ducts with a fibromuscular collar are the defining microscopic feature of renal dysplasia. Histomorphology of renal dysplasia, an autopsy study, Fetal Pediatr Pathol 2006 <https://pubmed.ncbi.nlm.nih.gov/16908457/>
+- Image from rad1-2612262157ca5-086: Image: Khorramirouz R et al. (2014), CC BY, via PubMed Central (PMC4293780). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4293780>. Published caption: "Sonography was done in 6th day which shows a right dysplastic kidney with the largest cyst size measuring 33∗16 mm after cyst aspiration."
+
+## step1-2612270434aeb134-00
+- In emphysematous urinary tract infection, gas production is attributed to mixed acid fermentation of glucose by bacteria. Mixed acid fermentation of glucose as a mechanism of emphysematous urinary tract infection, J Urol <https://pubmed.ncbi.nlm.nih.gov/2056576/>
+- Image from rad1-261226232471b-096: Image: Brock GM et al. (2022), CC BY, via PubMed Central (PMC9363503). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9363503>. Published caption: "Bladder ultrasound demonstrating echogenic gas in the bladder wall."
+
+## step1-2612270434a94d10-12
+- In gas-forming kidney infection, Enterobacteriaceae produce the gas mainly by mixed acid fermentation of glucose. Huang JJ, Tseng CC, Emphysematous pyelonephritis, Arch Intern Med 2000 <https://pubmed.ncbi.nlm.nih.gov/10737279/>
+- Image from rad1-dx-006: Image: Nasr AA et al. (2013), CC BY, via PubMed Central (PMC3955493). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955493>. Published caption: "CT Features of Left Sided Emphysematous Pyelonephritis (Axial Cut)"
+
+## step1-2612270434a94d10-10
+- The main proteins mutated in polycystic kidney disease (polycystins and fibrocystin) localize to the primary cilium. Cilia and polycystic kidney disease, Semin Cell Dev Biol <https://pubmed.ncbi.nlm.nih.gov/32475690/>
+- Image from rad1-26122621254a9-006: Image: El Haj Chehade A et al. (2022), CC BY, via PubMed Central (PMC8741495). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8741495>. Published caption: "CT scan of the abdomen bilateral extensive kidney cystic disease consistent with patient's history of ADPKD."
+
+## step1-2612270434a94d10-03
+- Extraperitoneal bladder rupture is associated with pelvic fractures and stays confined to the extraperitoneal space. Traumatic extraperitoneal bladder rupture in the absence of pelvic fracture, 2022 <https://pubmed.ncbi.nlm.nih.gov/35653943/>
+- Image from rad1-261226212503b-021: Image: Washington S et al. (2016), CC BY, via PubMed Central (PMC5021480). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021480>. Published caption: "CT A/P demonstrating significant injuries in the pelvis including bladder injury with contrast extravasation and open book pelvic fractures. A: bladder filled with contrast. B: contrast extravasation anteriorly. C: fracture of the pubic ramus."
+
+## step1-2612270434a94d10-02
+- Adrenal myelolipomas are benign tumors made of mature adipose tissue and hematopoietic elements. Olivar Roldan J, Giant adrenal myelolipoma: case report and literature review <https://pubmed.ncbi.nlm.nih.gov/22967880/>
+- Image from rad1-261226201373d-022: Image: Ghatak S et al. (2009), CC BY, via PubMed Central (PMC2803976). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803976>. Published caption: "Coronal section CT scan of right sided adrenal myelolipoma."
+
+## step1-2612270434a94d10-15
+- A kidney found in the chest of an adult can reflect a congenital or traumatic diaphragmatic hernia, or a congenital ectopic kidney. Esquis et al., Thoracic kidney: congenital or traumatic origin? <https://pubmed.ncbi.nlm.nih.gov/16297847/>
+- Image from rad1-261226232471b-010: Image: Daha SK et al. (2019), CC BY, via PubMed Central (PMC7580416). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580416>. Published caption: "Axial view of CT showing the right kidney in the thoracic cavity near the pericardial region along with bowel loops."
+
+## step1-2612270434a94d10-01
+- Kidney stones usually form when urine becomes supersaturated with crystal-forming salts, which promotes nucleation and crystal growth. Principles of Crystallization and Urine Supersaturation (PubMed abstract, 2026) <https://pubmed.ncbi.nlm.nih.gov/43139435/>
+- Image from rad1-2612261620373-088: Image: Rudra OS et al. (2022), CC BY, via PubMed Central (PMC9177235). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9177235>. Published caption: "Non-contrast CT scan showing calcific calculus in right pelvic-ureteric junction measuring 15mm x 5mm with right hydronephrosis. CT: computed tomography"
+
+## step1-2612270434a94d10-17
+- Renal cortical necrosis is destruction of the renal cortex that results from greatly reduced renal arterial perfusion, due to vascular spasm and microvascular injury. Jaynul Islam et al., Renal Cortical Necrosis; Five Consecutive Cases within Short Span of Time <https://pubmed.ncbi.nlm.nih.gov/31464250/>
+- Image from rad1-26122617209fb-061: Image: Amacher SA et al. (2021), CC BY, via PubMed Central (PMC7913388). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913388>. Published caption: "Contrast-enhanced abdominal CT scan, with a bilateral hypo-perfused renal cortex and an adequately perfused renal medulla = “reverse rim sign”. This finding is pathognomonic for acute renal cortical necrosis"
+
+## step1-2612270434a94d10-04
+- Three arteries supply each adrenal gland, but venous drainage is typically through a single vein, and this mismatch may predispose the gland to hemorrhage. StatPearls, Adrenal Hemorrhage <https://pubmed.ncbi.nlm.nih.gov/32310371/>
+- Image from rad1-2612261513248-091: Image: Patousis A et al. (2022), CC BY, via PubMed Central (PMC9447475). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447475>. Published caption: "CT scan confirms bilateral adrenal hemorrhage. Adrenal congestion with adrenal thickening and periadrenal stranding. The adrenal hematoma appears oval with surrounding stranding of the periadrenal fat."
+
+## step1-2612270434a94d10-18
+- Pheochromocytomas show the zellballen pattern, made of chief and sustentacular cells surrounded by abundant capillaries. Kimura et al., Immunohistochemical expression of choline acetyltransferase and catecholamine-synthesizing enzymes in paragangliomas and pheochromocytomas <https://pubmed.ncbi.nlm.nih.gov/34743284/>
+- Image from rad1-261226201373d-044: Image: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Axial portal venous CT shows a heterogeneous mass (short arrow) at the right renal hilum, with invasion of the inferior vena cava (long arrow). This was excised and was pathologically shown to be a phaeochromocytoma"
+
+## step1-2612270434a94d10-13
+- Under the microscope, tissue liquefied by an infection contains numerous neutrophils, and pus gives it a creamy yellow look. StatPearls, Necrosis, Cell (Liquefactive, Coagulative, Caseous, Fat, Fibrinoid, and Gangrenous) <https://www.ncbi.nlm.nih.gov/books/NBK430935/>
+- Image from rad1-26122620291d5-078: Image: Bakir M et al. (2022), CC BY, via PubMed Central (PMC9484758). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484758>. Published caption: "Pelvic CT scan. The scan shows loculated prostatic abscesses (dashed circle)."
+
+## step1-2612270434fbfe59-08
+- A bladder diverticulum is a herniation of the bladder mucosa and submucosa through a weak point in the detrusor muscle. Sow et al., Giant bladder diverticulum in a postmenopausal woman, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8368989/>
+- Image from rad1-261226201373d-035: Image: Chen JH et al. (2009), CC BY, via PubMed Central (PMC3290045). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3290045>. Published caption: "Sonography of the pelvis showing a large cystic lesion 9.5 cm in diameter (right) and a 0.25 cm small hole connecting the diverticulum (right) and the bladder (left) with a left-to-right jet phenomenon."
+
+## step1-2612270434fbfe59-06
+- Sporadic renal angiomyolipomas show increased mTOR activity, in a pattern consistent with disrupted TSC1/2 function. Kenerson et al., Activation of the mTOR pathway in sporadic angiomyolipomas and other perivascular epithelioid cell neoplasms <https://pubmed.ncbi.nlm.nih.gov/17521703/>
+- Image from rad1-26122700136a0-058: Image: Muttarak M et al. (2007), CC BY, via PubMed Central (PMC3097681). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097681>. Published caption: "Oblique coronal US scan of the kidney of another patient with uncomplicated AML shows a hyperechoic mass (cursors) in the upper pole."
+
+## step1-2612270434fbfe59-01
+- The inguinoscrotal phase of testicular descent, when the gubernaculum migrates to the scrotum, is under the control of testosterone. Hutson et al., Regulation of testicular descent <https://pubmed.ncbi.nlm.nih.gov/25690562/>
+- Image from rad1-2612270042b20-054: Image: Renu D et al. (2010), CC BY, via PubMed Central (PMC2844757). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844757>. Published caption: "USG shows testis (T) in the left inguinal region with uniform low to intermediate internal echoes"
+
+## step1-2612270434fbfe59-15
+- RET mutations are linked to renal agenesis in humans; GDNF signals through RET to drive growth and branching of the ureteric bud. Skinner et al., Renal aplasia in humans is associated with RET mutations, Am J Hum Genet 2008 <https://pubmed.ncbi.nlm.nih.gov/18252215/>
+- GDNF signaling through the RET receptor is needed for ureteric bud branching. <https://pubmed.ncbi.nlm.nih.gov/20084103/>
+- Image from rad1-2612270034181-063: Image: Medeiros LR et al. (2011), CC BY, via PubMed Central (PMC3101792). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101792>. Published caption: "Urogram revealed absence of the left kidney."
+
+## step1-2612270434fbfe59-02
+- Staghorn stones are usually struvite and form during infection with urease-producing bacteria such as Proteus; few E. coli strains make urease. Staghorn renal stones: what the urologist needs to know (PMC7527092) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7527092/>
+- Image from rad1-2612262041548-050: Image: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Staghorn calculi filling the entire collecting system and creating pronounced shadowing."
+
+## step1-2612270434fbfe59-09
+- Pressure in Bowman space opposes filtration, so a rise lowers GFR; blocked urine flow raises the pressure upstream in the tubules. StatPearls, Physiology, Glomerular Filtration Rate <https://www.statpearls.com/point-of-care/22278>
+- Blocked urine flow raises back pressure into the collecting system and the pressure inside the tubules. <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-26122701228ad-077: Image: Agunloye AM et al. (2011), CC BY, via PubMed Central (PMC3155893). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155893>. Published caption: "USS of left kidney on 4th day of life showing dilated renal pelvis and calyces, renal parenchyma is thinned."
+
+## step1-2612270434c6008b-09
+- The upward migration of a horseshoe kidney is stopped by the inferior mesenteric artery at about L3. StatPearls: Horseshoe Kidney <https://www.statpearls.com/point-of-care/23001>
+- Image from rad1-2612270011c2d-004: Image: Afzal U et al. (2013), CC BY, via PubMed Central (PMC4927052). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4927052>. Published caption: "CT images showing lower moieties of both kidneys and the adjoining isthmus."
+
+## step1-2612270434c6008b-10
+- In polycystic kidney disease, cAMP promotes cyst enlargement by stimulating epithelial proliferation and chloride-driven fluid secretion. Cyclic AMP-mediated cyst expansion, Biochim Biophys Acta <https://pubmed.ncbi.nlm.nih.gov/21118718/>
+- Image from rad1-261226182173b-018: Image: Raut A et al. (2020), CC BY, via PubMed Central (PMC7752578). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752578>. Published caption: "CT scan (coronal view) Multiple variable‐sized cystic lesions are seen (arrows) involving all poles of both kidneys. No calcification, septation, or enhancing solid components seen within the cyst"
+
+## step1-2612270434c6008b-11
+- Renal cell carcinoma may extend into the venous system, with tumor thrombus in the inferior vena cava in about 4 to 10% of patients. Renal Cell Carcinoma with Vena Cava Invasion: Contemporary Oncovascular Management, 2026 <https://pubmed.ncbi.nlm.nih.gov/43082449/>
+- Image from rad1-261226182173b-036: Image: Schlussel AT et al. (2013), CC BY, via PubMed Central (PMC3638526). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638526>. Published caption: "Extension of right kidney mass into the lumen of the inferior vena cava. Arrow annotates the inferior vena cava and tumor thrombus."
+
+## step1-2612270434c6008b-12
+- Escherichia coli, Klebsiella pneumoniae and Proteus are the organisms isolated most often in emphysematous pyelonephritis. Desai and Batura, A systematic review and meta-analysis of risk factors and treatment choices in emphysematous pyelonephritis <https://pubmed.ncbi.nlm.nih.gov/35103928/>
+- Image from rad1-26122621274b9-034: Image: McCafferty G et al. (2017), CC BY, via PubMed Central (PMC5965426). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965426>. Published caption: "Computed tomography of the abdomen and pelvis showing an enlarged right kidney with perinephric stranding and air in the renal cortex (white arrow) consistent with emphysematous pyelonephritis."
+
+## step1-2612270434c6008b-13
+- Angiomyolipoma arises from perivascular epithelioid cells and expresses melanocytic markers such as HMB-45 and Melan-A. Angiomyolipoma of the kidney: clinicopathological analysis of 52 cases (PMC9868137) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9868137/>
+- Image from rad1-2612262124fa1-052: Image: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Retroperitoneal blood in the perinephric space secondary to haemorrhage from a large angiomyolipoma, evident as a fatty cleft in the right kidney (arrows). Only a small amount of kidney can be seen on the medial side"
+
+## step1-2612270434c6008b-19
+- Aneurysms within renal angiomyolipomas may rupture into the tumor or the pararenal space. Kikuchi et al., Embolization of spontaneous intratumoral hemorrhage in renal angiomyolipoma <https://pubmed.ncbi.nlm.nih.gov/25789276/>
+- Image from rad1-26122617150d7-065: Image: Bretterbauer KM et al. (2015), CC BY, via PubMed Central (PMC4374331). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4374331>. Published caption: "Arterial phase of the computerized tomography showing the ruptured kidney with the central renal angiomyolipoma with retroperitoneal hematoma and precaval right renal artery. 116 × 87 mm (150 × 150 DPI)."
+
+## step1-2612270434c6008b-07
+- RET mutations are linked to renal agenesis in humans; GDNF signals through RET to drive growth and branching of the ureteric bud. Skinner et al., Renal aplasia in humans is associated with RET mutations, Am J Hum Genet 2008 <https://pubmed.ncbi.nlm.nih.gov/18252215/>
+- GDNF signaling through the RET receptor is needed for ureteric bud branching. <https://pubmed.ncbi.nlm.nih.gov/20084103/>
+- Image from rad1-2612262355772-056: Image: Pal DK et al. (2016), CC BY, via PubMed Central (PMC4852054). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852054>. Published caption: "Figure 1:CECT of KUB region showing absent left kidney."
+
+## step1-2612270434c6008b-16
+- Citrate in urine inhibits calcium stone formation, so low urinary citrate is a common abnormality in stone formers. Zomorodian and Moe, Citrate and calcium kidney stones, Clin Kidney J 2025 <https://pubmed.ncbi.nlm.nih.gov/40978115/>
+- Image from rad1-2612261618136-058: Image: Fonseka CL et al. (2016), CC BY, via PubMed Central (PMC4797127). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4797127>. Published caption: "Non-contrast CT kidneys showing bilateral nephrolithiasis"
+
+## step1-2612270434c6008b-04
+- In a series of patients with prostatic abscess, Escherichia coli was the organism found most often in the pus. Pathak et al., Contemporary management of prostatic abscess: Our experience <https://pubmed.ncbi.nlm.nih.gov/35711491/>
+- Image from rad1-261226215690a-053: Image: Goyal NK et al. (2013), CC BY, via PubMed Central (PMC3693178). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3693178>. Published caption: "Contrast-enhanced CT image of a patient showing multiloculated prostatic abscesses involving almost whole of the prostate. Patient with prior failed TRUS-guided aspirationgo responded well after TURP."
+
+## step1-2612270434c6008b-18
+- An ectopic ureter is caused by a delay in, or failure of, separation of the ureteric bud from the mesonephric duct during development. Ansari et al., Ectopic ureter with urinary incontinence <https://pubmed.ncbi.nlm.nih.gov/12601520/>
+- Image from rad1-2612262158f09-086: Image: Behaeghe M et al. (2018), CC BY, via PubMed Central (PMC6183326). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6183326>. Published caption: "Curved reformatted image of the contrast-enhanced computed tomography shows the full-length ectopic dilated ureter and the left side with proximal implantation on the left upper renal pole and distal implantation on the proximal third of the vagina."
+
+## step1-2612270434c6008b-03
+- Pressure in Bowman space opposes filtration, so a rise lowers GFR; blocked urine flow raises the pressure upstream in the tubules. StatPearls, Physiology, Glomerular Filtration Rate <https://www.statpearls.com/point-of-care/22278>
+- Blocked urine flow raises back pressure into the collecting system and the pressure inside the tubules. <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-261226163458a-031: Image: Gagne ML et al. (2018), CC BY, via PubMed Central (PMC5965131). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965131>. Published caption: "Computed tomography of the abdomen and pelvis in axial view with arrows demonstrating bilateral hydronephrosis"
+
+## step1-2612270434b64267-02
+- In a meta-analysis, unruptured intracranial aneurysms were found in about 13% of people with autosomal dominant polycystic kidney disease, compared with about 4% of a reference population. Dremel et al., Prevalence of unruptured intracranial aneurysms: systematic review and meta-analysis (Lancet Neurol 2026) <https://pubmed.ncbi.nlm.nih.gov/42679840/>
+- Autosomal dominant polycystic kidney disease is the most common genetic condition associated with intracranial aneurysms. <https://pubmed.ncbi.nlm.nih.gov/36961086/>
+- Image from rad1-2612262156138-033: Image: Cavoli GL et al. (2020), CC BY, via PubMed Central (PMC7657046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7657046>. Published caption: "Axial T1-weighted MRI section: multiple cysts in both kidneys; most of them are hypointense (simple cysts) and some of them are hyperintense (blood breakdown products or proteinaceous or colloid contents). Cysts in liver."
+
+## step1-2612270434b64267-14
+- The main proteins mutated in polycystic kidney disease (polycystins and fibrocystin) localize to the primary cilium. Cilia and polycystic kidney disease, Semin Cell Dev Biol <https://pubmed.ncbi.nlm.nih.gov/32475690/>
+- Image from rad1-26122617295da-009: Image: He Y et al. (2020), CC BY, via PubMed Central (PMC7507809). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7507809>. Published caption: "A renal MRI with 4 or more cysts with 1 cm or more in each kidney leads to the diagnosis of ADPKD"
+
+## step1-2612270434b64267-06
+- In women with nutcracker syndrome and pelvic congestion, imaging showed a dilated left ovarian vein with permanent reflux. Hartung et al., Endovascular stenting in pelvic vein congestion caused by nutcracker syndrome (J Vasc Surg 2005) <https://pubmed.ncbi.nlm.nih.gov/16102626/>
+- Image from rad1-2612262220634-018: Image: Granata A et al. (2021), CC BY, via PubMed Central (PMC7826835). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826835>. Published caption: "RMI, axial FIESTA sequence, shows the compression of the left renal vein between the aorta and superior mesenteric artery in a patient affected by nutcracker syndrome with flank pain and pelvic congestion syndrome. In this image, the beck sign (white arrow) is highlighted; SMA: superior mesenteric artery, A: aorta, LRV: left renal vein."
+
+## step1-2612270434b64267-00
+- The prostate arises from the urogenital sinus under the influence of testicular androgens. The role of Sox9 in prostate development, 2008 <https://pubmed.ncbi.nlm.nih.gov/18557758/>
+- Prostatic buds arise from the urogenital sinus epithelium at about 10 weeks of gestation. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7768987>
+- Image from rad1-26122700484c0-020: Image: Pesapane F et al. (2017), CC BY, via PubMed Central (PMC5854319). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854319>. Published caption: "Axial T2WI. PCa lesions have homogeneous low signal intensity (arrows)."
+
+## step1-2612270434b64267-11
+- In crossed renal ectopia the ectopic kidney lies on the opposite side of the midline from where its ureter enters the bladder. Mikuz, Ectopias of the kidney, urinary tract organs, and male genitalia, 2019 <https://pubmed.ncbi.nlm.nih.gov/30446779/>
+- Image from rad1-26122700353e0-008: Image: Ratola A et al. (2015), CC BY, via PubMed Central (PMC4531181). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4531181>. Published caption: "11-year-old adolescent female with left-to-right crossed renal ectopia. Sagittal RM scan, showing a clear plane of separation between the two kidneys (white arrow) and each kidney, having its own Gerota's fascia."
+
+## step1-2612270434b64267-18
+- Paragangliomas are chromaffin cell tumors that develop from neural crest cells, outside the adrenal gland. Lee and Duh, Sporadic paraganglioma, World J Surg 2008 <https://pubmed.ncbi.nlm.nih.gov/18224469/>
+- Image from rad1-2612261613755-064: Image: Santos MS et al. (2022), CC BY, via PubMed Central (PMC9377794). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9377794>. Published caption: "Magnetic resonance imaging of the abdomen in T2, showing the left mass corresponding to the paraganglioma (blue arrow)"
+
+## step1-2612270434b64267-08
+- Adrenal myelolipomas are benign tumors made of mature adipose tissue and hematopoietic elements. Olivar Roldan J, Giant adrenal myelolipoma: case report and literature review <https://pubmed.ncbi.nlm.nih.gov/22967880/>
+- Image from rad1-26122617256b0-075: Image: Doddi S et al. (2009), CC BY, via PubMed Central (PMC2769438). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769438>. Published caption: "MRI confirming that the mass is an adrenal myelolipoma."
+
+## step1-2612270434b64267-17
+- Pressure in Bowman space opposes filtration, so a rise lowers GFR; blocked urine flow raises the pressure upstream in the tubules. StatPearls, Physiology, Glomerular Filtration Rate <https://www.statpearls.com/point-of-care/22278>
+- Blocked urine flow raises back pressure into the collecting system and the pressure inside the tubules. <https://www.statpearls.com/point-of-care/26086>
+- Image from rad1-2612262124a08-061: Image: Uçar M et al. (2018), CC BY, via PubMed Central (PMC6225073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6225073>. Published caption: "Three-dimensional MR urography with T2-weighted images; filling defects in right proximal ureter (bold arrow), causing ureteral obstruction and moderate pyelocaliceal upstream dilation (thin arrow)."
+
+## step1-2612270434b64267-05
+- The distal part of the processus vaginalis persists as the tunica vaginalis around the testis, and fluid collecting there is a hydrocele. StatPearls, Hydrocele <https://statpearls.com/point-of-care/23067>
+- Image from rad1-26122621264f7-091: Image: Trivedi J et al. (2021), CC BY, via PubMed Central (PMC7973355). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7973355>. Published caption: "Sagittal T2W image shows large high T2 signal lesion in the right scrotum in keeping with a hydrocele (red arrow), thickened bladder wall which is low T2 signal is in keeping with a trabeculated bladder wall with debris (black arrow). Low T2 signal lesions seen in the prostate (white arrow) represent prostate calcifications as discussed previously in Fig. 2"
+
+## step1-2612270434b64267-10
+- One theory of kidney ectopia is that the umbilical arteries block the rising kidney and leave it in the pelvis. Crossed Unfused Ectopic Pelvic Kidneys: A Case Illustration (PMC5964582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5964582/>
+- Image from rad1-26122701488a3-030: Image: Gokalp G et al. (2010), CC BY, via PubMed Central (PMC2806859). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806859>. Published caption: "T2-weighted half Fourier single-shot turbo spin echo (HASTE) sequence showing bilateral renal ectopy (arrows)."
+
+## step1-2612270434b64267-13
+- The mesonephric (Wolffian) ducts give rise to the epididymis, vas deferens and seminal vesicles. StatPearls, Embryology, Wolffian Ducts <https://pubmed.ncbi.nlm.nih.gov/32491750/>
+- Image from rad1-26122615209e0-061: Image: Rahoui M et al. (2022), CC BY, via PubMed Central (PMC9289330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289330>. Published caption: "MRI showing the cyst of the right seminal vesicle."
+
+## step1-2612270434714293-05
+- A full bladder is more prone to rupture, and the dome is the most affected place. Bladder Injuries in Pediatric Age: A 12-Year Experience in a Tertiary Center, 2025 <https://pubmed.ncbi.nlm.nih.gov/41116927/>
+- Image from rad1-2612261920338-004: Image: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Coronal reformatted image from CT cystogram shows bladder (B) with rupture of bladder dome (thin white arrow) and extravasation of contrast material (thick white arrow) into peritoneal space."
+
+## step1-2612270434714293-17
+- In renal replacement lipomatosis, mature adipose tissue with fibrous septa replaces much of the kidney, whose own tissue is markedly atrophied. Renal Replacement Lipomatosis Presenting in the Setting of Ureteral Stricture (PMC8557040) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8557040/>
+- Image from rad1-261226215690a-014: Image: Choh NA et al. (2010), CC BY, via PubMed Central (PMC2931141). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931141>. Published caption: "Contrast-enhanced CT of abdomen shows replacement of the right kidney by fat with a large central hyperdense calculus. A small posterior perinephric collection is noted extending into the adjacent psoas. Thin residual strands of renal tissue are noted"
+
+## step1-2612270434714293-11
+- The higher risk of bladder cancer in smokers is attributed to aromatic amines, known bladder carcinogens in tobacco smoke. Genotoxicity of tobacco smoke-derived aromatic amines and bladder cancer, FASEB J <https://pubmed.ncbi.nlm.nih.gov/23449930/>
+- Image from rad1-2612262037211-019: Image: Mizusawa H et al. (2021), CC BY, via PubMed Central (PMC8413222). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8413222>. Published caption: "Thoracoabdominal contrast‐enhanced computed tomography. There were multiple large tumors in the bladder (arrows). There were no findings of lymph node enlargement or distant metastasis."
+
+## step1-2612270434714293-03
+- The artery of a transplanted kidney is commonly joined end to side to the external iliac artery. Ayvazoglu Soy et al., Vascular complications after renal transplant, Exp Clin Transplant 2017 <https://pubmed.ncbi.nlm.nih.gov/28260440/>
+- The donor vessels are connected to the recipient's external iliac vessels. <https://www.ncbi.nlm.nih.gov/sites/books/NBK567755/>
+- Image from rad1-2612261530834-045: Image: Nawabi A et al. (2021), CC BY, via PubMed Central (PMC8208800). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208800>. Published caption: "Sagittal view CT: herniation of the transplanted kidney through the right abdominal wall."
+
+## step1-2612270434714293-06
+- In the retroperitoneum the ureters pass in front of the psoas muscle. StatPearls, Anatomy, Abdomen and Pelvis: Ureter <https://www.statpearls.com/point-of-care/30808>
+- Image from rad1-26122700592be-056: Image: Wang F et al. (2022), CC BY, via PubMed Central (PMC9004477). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004477>. Published caption: "An irregular high-density shadow was present in the left upper ureter."
+
+## step1-2612270434714293-01
+- Constriction of a ureter raises hydrostatic pressure in Bowman's space, which lowers net filtration pressure and GFR. StatPearls, Physiology, Renal Blood Flow and Filtration <https://www.ncbi.nlm.nih.gov/books/NBK482248/>
+- Image from rad1-26122617295da-012: Image: Liang R et al. (2022), CC BY, via PubMed Central (PMC9239290). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239290>. Published caption: "Bilateral hydroureteronephrosis (red arrows) and distended bladder (orange arrow) noted on computed tomography of the abdomen and pelvis."
+
+## step1-2612270434e35ec4-01
+- In gas-forming kidney infection, Enterobacteriaceae produce the gas mainly by mixed acid fermentation of glucose. Huang JJ, Tseng CC, Emphysematous pyelonephritis, Arch Intern Med 2000 <https://pubmed.ncbi.nlm.nih.gov/10737279/>
+- Image from rad1-261226215690a-015: Image: Fernandez Felix DA et al. (2022), CC BY, via PubMed Central (PMC9156399). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9156399>. Published caption: "Right EPN Day 5: Axial view non-contrast showing fluid/gas level with fluid collection in the perinephric area in the setting of EPN consistent with abscess formation. Day five of hospital admission.EPN: emphysematous pyelonephritis"
+
+## step1-2612270434e35ec4-14
+- A drop in renal perfusion pressure, sensed by renal baroreceptors, makes juxtaglomerular cells release renin. StatPearls: Biochemistry, Renin <https://www.statpearls.com/point-of-care/37219>
+- Image from rad1-26122700484c0-035: Image: Kolachana SM et al. (2022), CC BY, via PubMed Central (PMC8865364). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865364>. Published caption: "Computed tomography angiography of the abdomen.Note the reduced enhancement of the lower pole of the left kidney and a filling defect of the left renal artery (thin arrow). Also seen are perinephric fat stranding (thick arrow), patent left superior renal artery, and normal left upper renal pole enhancement."
+
+## step1-2612270434e35ec4-18
+- Staghorn stones are usually struvite and form during infection with urease-producing bacteria such as Proteus; few E. coli strains make urease. Staghorn renal stones: what the urologist needs to know (PMC7527092) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7527092/>
+- Image from rad1-2612262215b45-087: Image: Swonke ML et al. (2018), CC BY, via PubMed Central (PMC6286750). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286750>. Published caption: "Coronal CT scan of the abdomen and pelvis with contrast revealed a 6 mm obstructing right proximal ureteral stone (not shown in image) causing mild hydronephrosis and a 2 cm left inferior pole staghorn calculus causing calyceal dilatation (arrow)."
+
+## step1-2612270434e35ec4-02
+- In renal lymphangiectasia, lymphatic vessels dilate in peripelvic, perirenal and intrarenal locations. Bilateral renal lymphangiectasia: Literature review of a rare entity, 2024 <https://pubmed.ncbi.nlm.nih.gov/38734432/>
+- Image from rad1-261227014824b-064: Image: Orouji Jokar T et al. (2021), CC BY, via PubMed Central (PMC8327252). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8327252>. Published caption: "CT findings of perirenal lymphangiectasia: arrows pointing to bilateral perinephric lymphangiectasia with more pronounced changes on the left"

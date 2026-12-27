@@ -1,67 +1,63 @@
 {
  "run": "261227043409a78e",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612270122af5-058": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-079": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-009": {
-   "status": "claimed"
-  },
   "rad1-2612262157ca5-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fibrin strands wall off pleural fluid; The thick hypoechoic layer with internal echoes could also be read as complex pleural fluid, so option 4 is hard to exclude on one still; text alone: right at 45% and 48%"
   },
   "rad1-2612261625c75-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 70%"
+  },
+  "rad1-2612270012860-045": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and fibrin pack the alveoli"
   },
   "rad1-2612262220634-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Spindle cells in Antoni A and B areas; Ultrasound alone does not separate breast carcinoma from a chest wall schwannoma; options 0 and 2 both defensible"
   },
   "rad1-26122621582d0-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043409a78e-13",
+   "fact": "loculated-pleural-effusion-1a4aaa"
   },
-  "rad1-2612262233d3e-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-020": {
-   "status": "claimed"
+  "rad1-26122620151fe-073": {
+   "status": "used",
+   "question": "step1-261227043409a78e-04",
+   "fact": "pleural-effusion-772ac0"
   },
   "rad1-2612262156138-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043409a78e-16",
+   "fact": "encysted-pleural-effusion-5e2168"
   },
   "rad1-26122620291d5-069": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043409a78e-19",
+   "fact": "pulmonary-edema-983b70"
+  },
+  "rad1-2612261621f7b-085": {
+   "status": "used",
+   "question": "step1-261227043409a78e-18",
+   "fact": "fibroadenoma-0573ca"
+  },
+  "rad1-261227012805a-062": {
+   "status": "used",
+   "question": "step1-261227043409a78e-01",
+   "fact": "interstitial-syndrome-b-lines-bb5305"
+  },
+  "rad1-2612261616ac3-091": {
+   "status": "used",
+   "question": "step1-261227043409a78e-17",
+   "fact": "triple-negative-breast-cancer-ee0f83"
+  },
+  "rad1-2612270049eeb-035": {
+   "status": "used",
+   "question": "step1-261227043409a78e-08",
+   "fact": "pneumocystis-pneumonia-2c45a6"
   }
  }
 }

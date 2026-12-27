@@ -1,67 +1,94 @@
 {
  "run": "2612270434a94d10",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-26122617295da-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-088": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-022": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-100": {
-   "status": "claimed"
-  },
-  "rad1-dx-006": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-078": {
-   "status": "claimed"
+  "rad1-2612261625c75-054": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only a tumor arising from the prostate, no cell type"
   },
   "rad1-2612262319dac-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "perirenal fluid with no cause in the caption"
   },
-  "rad1-261226232471b-010": {
-   "status": "claimed"
+  "rad1-2612270013fb3-035": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in a transplant ureter, no cause in the caption"
   },
-  "rad1-2612261625c75-054": {
-   "status": "claimed"
+  "rad1-2612262355a03-013": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says renal mass, no tumor type"
   },
-  "rad1-26122617209fb-061": {
-   "status": "claimed"
+  "rad1-26122617295da-014": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says renal tumor only"
   },
-  "rad1-261226201373d-044": {
-   "status": "claimed"
+  "rad1-2612261620821-066": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; The kidney graft and the subcapsular collection cannot be told apart on this unenhanced slice, and the stem does not mention a transplant"
+  },
+  "rad1-26122621150eb-043": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
   },
   "rad1-26122621269c7-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 48; also defensible: Nests of cells ringed by capillaries; also defensible: Neutrophils in liquefied tissue; finding not visible; Histology cannot be told from this single CT: clear cell carcinoma, other renal cancers and abscess all remain possible, so more than one option is defensible"
+  },
+  "rad1-dx-006": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-12",
+   "fact": "gas-in-the-kidney-70d1c0"
+  },
+  "rad1-26122621254a9-006": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-10",
+   "fact": "polycystic-kidney-disease-5a2f33"
+  },
+  "rad1-261226212503b-021": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-03",
+   "fact": "extraperitoneal-bladder-rupture-e0c39c"
+  },
+  "rad1-261226201373d-022": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-02",
+   "fact": "adrenal-myelolipoma-880af6"
+  },
+  "rad1-261226232471b-010": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-15",
+   "fact": "right-kidney-in-the-chest-e064ca"
+  },
+  "rad1-2612261620373-088": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-01",
+   "fact": "kidney-stone-edc788"
+  },
+  "rad1-26122617209fb-061": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-17",
+   "fact": "acute-renal-cortical-necrosis-fcadc4"
+  },
+  "rad1-2612261513248-091": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-04",
+   "fact": "adrenal-hemorrhage-721be1"
+  },
+  "rad1-261226201373d-044": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-18",
+   "fact": "pheochromocytoma-growing-into-the-vena-c-d055a9"
+  },
+  "rad1-26122620291d5-078": {
+   "status": "used",
+   "question": "step1-2612270434a94d10-13",
+   "fact": "prostate-abscesses-9e372c"
   }
  }
 }

@@ -1,67 +1,78 @@
 {
  "run": "26122704342355c9",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612270110f8b-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-026": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-051": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-038": {
-   "status": "claimed"
-  },
   "rad1-261226182996d-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
   },
   "rad1-2612262237589-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Proximal bowel slides into distal bowel; finding not visible"
   },
-  "rad1-261226212503b-015": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-027": {
-   "status": "claimed"
+  "rad1-2612262126cee-038": {
+   "status": "failed",
+   "note": "also defensible: Secretin makes it add bicarbonate; The caption's arrow marks the LEFT portal vein, which supplies only the left side of the liver, so the key 'It brings most of the liver's blood' is true of the main portal vein (about 75%) and not of the structure at the arrow."
   },
   "rad1-261226215676c-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: It arises in the dorsal mesogastrium; The marked mass could be the falciform ligament (umbilical vein remnant) or the greater omentum (from the dorsal mesogastrium), and both are offered as options"
+  },
+  "rad1-26122700429ad-073": {
+   "status": "used",
+   "question": "step1-26122704342355c9-06",
+   "fact": "blood-in-the-abdominal-cavity-hemoperito-6dd04f"
+  },
+  "rad1-26122620151fe-009": {
+   "status": "used",
+   "question": "step1-26122704342355c9-03",
+   "fact": "fecal-impaction-63710a"
+  },
+  "rad1-2612262139bb0-026": {
+   "status": "used",
+   "question": "step1-26122704342355c9-01",
+   "fact": "ileocolic-intussusception-3354b7"
   },
   "rad1-2612270042f42-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704342355c9-16",
+   "fact": "dextrocardia-0d7dc2"
+  },
+  "rad1-2612270148433-037": {
+   "status": "used",
+   "question": "step1-26122704342355c9-08",
+   "fact": "omental-cake-b6535f"
   },
   "rad1-dx-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-004": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704342355c9-17",
+   "fact": "extra-inner-lobe-of-the-spleen-125713"
   },
   "rad1-261227004211d-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704342355c9-19",
+   "fact": "ulcerative-colitis-afb66e"
+  },
+  "rad1-2612270013f13-015": {
+   "status": "used",
+   "question": "step1-26122704342355c9-07",
+   "fact": "bile-leak-1fecf5"
+  },
+  "rad1-26122617256b0-051": {
+   "status": "used",
+   "question": "step1-26122704342355c9-02",
+   "fact": "gallstone-ileus-f9beb2"
+  },
+  "rad1-2612262155a7d-012": {
+   "status": "used",
+   "question": "step1-26122704342355c9-10",
+   "fact": "splenomegaly-with-absent-intrahepatic-po-f2d954"
+  },
+  "rad1-26122621269c7-051": {
+   "status": "used",
+   "question": "step1-26122704342355c9-11",
+   "fact": "caroli-disease-531e2e"
   }
  }
 }

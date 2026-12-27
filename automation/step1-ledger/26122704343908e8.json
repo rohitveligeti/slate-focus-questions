@@ -1,67 +1,84 @@
 {
  "run": "26122704343908e8",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612262340ee7-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-076": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-062": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives lost sinus borders and no cause"
   },
   "rad1-26122700570b5-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small jaws and unerupted teeth with no cause in the caption"
   },
   "rad1-26122701487e4-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "impacted teeth with bone expansion and no cause in the caption"
   },
   "rad1-26122701481a3-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense bone with no cause in the caption"
   },
-  "rad1-261227004912c-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-080": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-040": {
-   "status": "claimed"
+  "rad1-2612262340ee7-061": {
+   "status": "failed",
+   "note": "The caption reports only multiple radiopaque masses with a retained permanent incisor and does not name an odontoma, so the diagnosis and the histology key go beyond the caption."
   },
   "rad1-261227004912c-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Enamel, dentin, cementum and pulp; The radiopaque mass by the roots is not specific: odontoma, cementoblastoma and dense bone island look alike here, so two options can be defended"
+  },
+  "rad1-2612261614554-076": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Osteoclasts resorbed the toothless ridge"
+  },
+  "rad1-2612262355796-040": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 35%"
+  },
+  "rad1-2612262354cff-017": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 34%"
+  },
+  "rad1-26122701104e8-081": {
+   "status": "failed",
+   "note": "The caption shows only hemihyperplasia (a CBCT panoramic reconstruction, not a plain X-ray), but the key and explanation state that an active condylar growth center is the driver; that is true of condylar/hemimandibular hyperplasia, whereas hemi(facial) hyperplasia is a separate congenital overgrowt"
+  },
+  "rad1-2612262124a08-015": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-26122700570b5-080": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-26122700570b5-054": {
+   "status": "used",
+   "question": "step1-26122704343908e8-04",
+   "fact": "supernumerary-tooth-d9cc8f"
+  },
+  "rad1-2612262315cd8-015": {
+   "status": "used",
+   "question": "step1-26122704343908e8-12",
+   "fact": "impacted-supernumerary-premolar-0c09ae"
+  },
+  "rad1-26122701104e8-021": {
+   "status": "used",
+   "question": "step1-26122704343908e8-11",
+   "fact": "subcutaneous-emphysema-c83a4c"
+  },
+  "rad1-26122621565ef-056": {
+   "status": "used",
+   "question": "step1-26122704343908e8-09",
+   "fact": "jaw-cyst-340259"
+  },
+  "rad1-2612270012386-023": {
+   "status": "used",
+   "question": "step1-26122704343908e8-05",
+   "fact": "bullet-in-the-parapharyngeal-space-4344fb"
   }
  }
 }

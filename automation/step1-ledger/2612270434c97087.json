@@ -1,67 +1,63 @@
 {
  "run": "2612270434c97087",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-26122700429ad-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-050": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-075": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-015": {
-   "status": "claimed"
-  },
-  "rad1-dx-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "halo sign nodules with no cause in the caption"
   },
   "rad1-2612262319dac-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities with no cause in the caption"
+  },
+  "rad1-2612270054d22-090": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Shunt past fluid-filled alveoli"
+  },
+  "rad1-2612262120163-070": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612262017f26-015": {
+   "status": "failed",
+   "note": "also defensible: Cells of another organ"
+  },
+  "rad1-2612270049603-069": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Cells that line the pleura; finding not visible"
+  },
+  "rad1-26122621588e7-034": {
+   "status": "used",
+   "question": "step1-2612270434c97087-16",
+   "fact": "bronchogenic-carcinoma-cf823b"
+  },
+  "rad1-2612270055a38-001": {
+   "status": "used",
+   "question": "step1-2612270434c97087-08",
+   "fact": "foreign-body-in-a-bronchus-6a12a4"
+  },
+  "rad1-2612262237589-025": {
+   "status": "used",
+   "question": "step1-2612270434c97087-09",
+   "fact": "tension-pneumothorax-c6e3a2"
+  },
+  "rad1-261227002808b-041": {
+   "status": "used",
+   "question": "step1-2612270434c97087-06",
+   "fact": "tracheal-bronchus-566254"
   },
   "rad1-26122621254a9-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434c97087-19",
+   "fact": "collapsed-right-lung-fddcd6"
+  },
+  "rad1-2612261621f7b-049": {
+   "status": "used",
+   "question": "step1-2612270434c97087-10",
+   "fact": "pneumatocele-1d936b"
   }
  }
 }

@@ -1,67 +1,73 @@
 {
  "run": "2612270434fa3441",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612270148148-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-041": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-078": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-046": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-024": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Artery joins a vein with no capillaries; finding not visible"
   },
   "rad1-26122616158d9-090": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
-  "rad1-26122619297a9-081": {
-   "status": "claimed"
+  "rad1-2612262354373-080": {
+   "status": "failed",
+   "note": "confidence 65; The defect looks like a carotid web or mural thrombus; a dissection is not clearly shown"
   },
-  "rad1-2612262315cd8-055": {
-   "status": "claimed"
+  "rad1-261226201373d-065": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
   },
-  "rad1-26122700552ed-087": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-041": {
-   "status": "claimed"
+  "rad1-2612262124fa1-004": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-11",
+   "fact": "abdominal-aortic-aneurysm-with-clot-450b84"
   },
   "rad1-26122701223de-087": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434fa3441-18",
+   "fact": "apical-ballooning-of-the-left-ventricle-33192a"
+  },
+  "rad1-2612262041548-024": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-08",
+   "fact": "renal-malperfusion-2c7660"
+  },
+  "rad1-2612262125fd6-041": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-04",
+   "fact": "internal-carotid-artery-stenosis-1622f6"
+  },
+  "rad1-26122700571c6-041": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-17",
+   "fact": "aortoiliac-occlusion-leriche-syndrome-2f5ae2"
+  },
+  "rad1-2612261920338-038": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-01",
+   "fact": "central-vein-stenosis-08a8c2"
+  },
+  "rad1-2612262124a08-075": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-10",
+   "fact": "super-dominant-right-coronary-artery-f784d2"
+  },
+  "rad1-26122619297a9-081": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-14",
+   "fact": "internal-iliac-artery-occlusion-3c7287"
   },
   "rad1-2612270035faf-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434fa3441-19",
+   "fact": "nutcracker-syndrome-c74337"
+  },
+  "rad1-261226215676c-053": {
+   "status": "used",
+   "question": "step1-2612270434fa3441-09",
+   "fact": "renal-arteriovenous-fistula-cff640"
   }
  }
 }

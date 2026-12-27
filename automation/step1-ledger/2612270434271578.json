@@ -1,67 +1,82 @@
 {
  "run": "2612270434271578",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-26122700545a0-054": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-085": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-053": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-074": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "loose fixation screw behind the knee"
   },
   "rad1-26122616126cf-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%; The caption names no bone or joint, so 'osteonecrosis of the humeral head' goes beyond the caption; the tested fact also mentions Mueller-Weiss disease of the navicular, which does not match a humeral head."
   },
-  "rad1-26122617295da-054": {
-   "status": "claimed"
+  "rad1-26122616178d9-053": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Mucin in a sac with no epithelium; A single MRI slice of a nonspecific soft tissue mass cannot establish the histology"
   },
-  "rad1-2612262157ca5-073": {
-   "status": "claimed"
+  "rad1-26122621254a9-074": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612261513248-092": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
   "rad1-26122621262b3-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122621582d0-073": {
+   "status": "used",
+   "question": "step1-2612270434271578-08",
+   "fact": "achilles-tendinosis-1f8168"
+  },
+  "rad1-26122621262b3-023": {
+   "status": "used",
+   "question": "step1-2612270434271578-14",
+   "fact": "pectoralis-major-tear-b6019a"
+  },
+  "rad1-2612262143ed4-004": {
+   "status": "used",
+   "question": "step1-2612270434271578-03",
+   "fact": "achilles-tendon-tear-033028"
+  },
+  "rad1-26122621262b3-039": {
+   "status": "used",
+   "question": "step1-2612270434271578-07",
+   "fact": "osteonecrosis-of-the-femoral-head-4c9077"
+  },
+  "rad1-26122617295da-054": {
+   "status": "used",
+   "question": "step1-2612270434271578-16",
+   "fact": "injury-of-the-rectus-femoris-muscle-3a0a12"
+  },
+  "rad1-261227000374e-033": {
+   "status": "used",
+   "question": "step1-2612270434271578-01",
+   "fact": "medial-patellofemoral-ligament-tear-454962"
+  },
+  "rad1-2612270045296-031": {
+   "status": "used",
+   "question": "step1-2612270434271578-09",
+   "fact": "tendinopathy-at-the-outer-elbow-9bd4c3"
+  },
+  "rad1-2612262157ca5-073": {
+   "status": "used",
+   "question": "step1-2612270434271578-17",
+   "fact": "biceps-tendon-dislocation-784f7b"
+  },
+  "rad1-2612262215b45-054": {
+   "status": "used",
+   "question": "step1-2612270434271578-13",
+   "fact": "soft-tissue-chondroma-a16c0e"
   },
   "rad1-26122621582d0-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434271578-19",
+   "fact": "glenolabral-articular-disruption-glad-le-569619"
   }
  }
 }

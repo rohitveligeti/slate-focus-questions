@@ -342,3 +342,76 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122704011eb416-07
 - In newborns with respiratory distress, excessive alveolar distention was suggested as the mechanism of the air leak behind pneumothorax. Hall RT, Pneumothorax and pneumomediastinum in infants with idiopathic respiratory distress syndrome, 1975 <https://pubmed.ncbi.nlm.nih.gov/236534/>
 - Image from rad1-2612262021965-014: Image: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "Bilateral pneumothorax seen in the neonate with meconium aspiration"
+
+## step1-2612270434ad3ae4-13
+- The histologic hallmark of an aneurysmal bone cyst is blood-filled cystic spaces that have no epithelial or endothelial lining. Bakarman KA. Diagnosis and Current Treatment of Aneurysmal Bone Cysts <https://pmc.ncbi.nlm.nih.gov/articles/PMC10915701/>
+- Image from rad1-2612262139bb0-039: Image: Restrepo R et al. (2022), CC BY, via PubMed Central (PMC9360065). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9360065>. Published caption: "Epiphyseal extension of an aneurysmal bone cyst of the left distal femur in a 14-year-old girl. An anteroposterior radiograph of the left femur shows a well-defined, lytic, expansile metadiaphyseal lesion (black asterisk) with multiple internal septations causing cortical thinning. There is clear epiphyseal extension (white asterisk) of the lesion across the physis (arrow)"
+
+## step1-2612270434ad3ae4-02
+- The new form of bronchopulmonary dysplasia is marked by an arrest in lung growth that leads to simplified alveoli and abnormal lung vessels. Bronchopulmonary dysplasia (review), Paediatr Anaesth <https://pubmed.ncbi.nlm.nih.gov/34877749/>
+- Image from rad1-26122621582d0-046: Image: Higano NS et al. (2022), CC BY, via PubMed Central (PMC8921108). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921108>. Published caption: "Typical appearance of bronchopulmonary dysplasia (BPD). Anteroposterior (AP) chest radiograph of a girl born at 25 weeks of gestation who is now post-menstrual age 36 weeks (11 weeks old) with severe BPD. The girl is still intubated and has a ductus arteriosus closure device. The lungs are characterized by overall hyperinflation, with mixed areas of density and hyperlucency characteristic of the AP chest radiograph appearance of severe BPD"
+
+## step1-2612270434ad3ae4-15
+- Acute leukemias are marked by a buildup of immature myeloid or lymphoid progenitor cells in the bone marrow, with limited ability to mature. Schmalzing et al., Myelodysplastic syndrome, acute leukemia and stem cell transplantation, Z Rheumatol 2017 <https://pubmed.ncbi.nlm.nih.gov/29330757/>
+- Image from rad1-2612270148fb2-079: Image: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 6-year-old girl with AML presenting with weakness, pallor and tenderness of lower extremities.Radiography reveals metaphyseal hypodensity on both femurs with sclerotic lesions (arrows). There are also lytic lesions in the left femoral neck (arrowhead)."
+
+## step1-2612270434ad3ae4-11
+- The tip of a ventriculoperitoneal shunt can migrate through a patent processus vaginalis into the scrotum. Migration of abdominal catheter of ventriculoperitoneal shunt into the scrotum <https://pubmed.ncbi.nlm.nih.gov/10398996/>
+- Image from rad1-261227002820a-011: Image: Taha MM et al. (2022), CC BY, via PubMed Central (PMC9439880). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439880>. Published caption: "Plain X-ray of abdomen anteroposterior view, showing tip of peritoneal end of the shunt located in the right scrotum."
+
+## step1-26122704347f6ae8-09
+- The esophagus and trachea both form from one foregut tube that must separate, and defects in foregut development can leave abnormal connections such as a tracheoesophageal fistula. One shall become two: Separation of the esophagus and trachea from the common foregut tube <https://pmc.ncbi.nlm.nih.gov/articles/PMC4778253/>
+- Abnormal connections between the esophagus and airway, such as tracheoesophageal fistula, can result from defects in foregut development. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7714922/>
+- Image from rad1-2612270054d22-031: Image: Syed MK et al. (2020), CC BY, via PubMed Central (PMC7781882). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781882>. Published caption: "A preoperative plain radiograph demonstrating coiling of the NG tube in the upper pouch of the esophagus (yellow arrow) and gas in the stomach (red arrow), indicating a tracheoesophageal fistula. NG: nasogastric"
+
+## step1-26122704347f6ae8-03
+- Sprengel deformity is the congenital failure of descent of the scapula, and in about one third of cases an omovertebral bone joins the scapula to the cervical spine. Prenatal ultrasonographic diagnosis of Sprengel's deformity <https://pubmed.ncbi.nlm.nih.gov/11400944/>
+- Image from rad1-261227000374e-060: Image: Kadavkolan AS et al. (2011), CC BY, via PubMed Central (PMC3109767). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109767>. Published caption: "Oblique radiograph (arrow – omovertebral bar; H – Hypoplastic humerus)"
+
+## step1-26122704347f6ae8-19
+- In one model of bladder exstrophy, the cloacal membrane stays abnormally placed against a low body stalk and acts as a wedge that keeps the abdominal wall structures apart. Mildenberger et al., Embryology of bladder exstrophy, J Pediatr Surg 1988 <https://pubmed.ncbi.nlm.nih.gov/3343652/>
+- Image from rad1-26122700429ad-049: Image: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "An IVU image of a child with bladder exstrophy shows pubic diastasis. Note the lack of a well-formed bladder (contrast from the ureters can be seen escaping out on to the skin surface)"
+
+## step1-26122704347f6ae8-06
+- The left or right position of the organs is set in the embryo by a leftward flow of fluid driven by cilia, and defects in these cilia can randomize it. Vertebrate Left-Right Asymmetry: What Can Nodal Cascade Gene Expression Patterns Tell Us? <https://pmc.ncbi.nlm.nih.gov/articles/PMC5872349/>
+- Image from rad1-261227011003d-031: Image: Alshaikh MA et al. (2021), CC BY, via PubMed Central (PMC8494151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494151>. Published caption: "Plain X-ray of chest and abdomen revealing right-sided cardiac shadow, NGT in the stomach with double bubble sign on the right side, and hepatic shadow on the left side. A temperature probe on the right side of the abdomen was used as a site marker.NGT, frequent nasogastric tube."
+
+## step1-26122704347f6ae8-00
+- Congenital pseudarthrosis of the clavicle is a rare condition in which the primary ossification center of the clavicle fails to coalesce. Kim et al., Congenital pseudarthrosis of the clavicle: surgical decision making and outcomes, 2020 <https://pubmed.ncbi.nlm.nih.gov/31427229/>
+- Image from rad1-2612262017f26-025: Image: Al-Abdi SY et al. (2022), CC BY, via PubMed Central (PMC9562886). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9562886>. Published caption: "X-ray demonstrating congenital pseudarthrosis of the right clavicle."
+
+## step1-26122704347f6ae8-17
+- In the hepatization stages of pneumonia, alveoli are filled with neutrophils and fibrin. Pneumonia Pathology, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK526116/>
+- Image from rad1-26122621150eb-051: Image: Thomas N et al. (2018), CC BY, via PubMed Central (PMC5789292). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5789292>. Published caption: "Chest X-ray showing extensive bronchopneumonia."
+
+## step1-26122704347f6ae8-11
+- Absorption, compression and reduced surfactant are the three mechanisms implicated in atelectasis. Randtke MA et al., Pathophysiology and Prevention of Intraoperative Atelectasis. 2015 <https://pubmed.ncbi.nlm.nih.gov/26596387/>
+- Image from rad1-2612261614554-073: Image: Goyal S et al. (2020), CC BY, via PubMed Central (PMC7526158). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526158>. Published caption: "Chest x-ray showing collapse, consolidation and mediastinal shift of left lung due to long standing vegetative FB"
+
+## step1-26122704340d198d-11
+- In developmental dysplasia of the hip, the acetabulum remains shallow and the femoral head grows in a wrong position. Developmental Dysplasia of the Hip: A Review <https://pubmed.ncbi.nlm.nih.gov/35993988/>
+- Image from rad1-26122620291d5-034: Image: Uruc V et al. (2014), CC BY, via PubMed Central (PMC4058270). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058270>. Published caption: "A six-year-old girl with right side neglected modified Severin classification type IV developmental dysplasia of hip."
+
+## step1-26122704340d198d-12
+- In congenital diaphragmatic hernia, disturbed development of the pleuroperitoneal folds often leaves the diaphragm incomplete, so organs herniate. Ameis D, Abnormal lung development in congenital diaphragmatic hernia, Semin Pediatr Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/28641748/>
+- Image from rad1-2612270148932-021: Image: Anekar AA et al. (2021), CC BY, via PubMed Central (PMC8081028). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8081028>. Published caption: "The barium-filled chest x-ray shows the NG tube and the contrast present in the thoracic cavity, indicating a CDH."
+
+## step1-26122704340d198d-14
+- In cleidocranial dysplasia, hypoplastic clavicles result from defective intramembranous ossification. Dysregulation of chondrogenesis in human cleidocranial dysplasia <https://pubmed.ncbi.nlm.nih.gov/15952089/>
+- Image from rad1-261227012805a-030: Image: Dixit R et al. (2010), CC BY, via PubMed Central (PMC2946725). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946725>. Published caption: "X-ray chest showing bilateral, severely hypoplastic clavicles seen only in lateral aspects"
+
+## step1-26122704340d198d-13
+- Esophageal perforation is a full-thickness tear that lets esophageal and gastric contents leak into the mediastinum. StatPearls, Esophageal Perforation and Tears <https://www.statpearls.com/point-of-care/21341>
+- Image from rad1-26122622286c6-014: Image: Bernadette NN et al. (2017), CC BY, via PubMed Central (PMC5591923). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591923>. Published caption: "Chest X-ray of the 6 Y/O girl after the incident. Massive pleural effusion and air fluid level; foreign body in the right chest at the anatomical site of the esophagus and radiological signs of perforation."
+
+## step1-26122704340d198d-10
+- Osteogenesis imperfecta is characterised by abnormalities in type I collagen synthesis or processing, and its severe forms cause intrauterine fractures and bone deformity. Primary osteoporosis (review of osteogenesis imperfecta in children) <https://pubmed.ncbi.nlm.nih.gov/19494666/>
+- Image from rad1-2612262020e1a-042: Image: Brizola E et al. (2017), CC BY, via PubMed Central (PMC5496728). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496728>. Published caption: "Female patient with osteogenesis imperfecta type 4. Radiographic image of the thoracolumbar spine showing multiple vertebral fractures."
+
+## step1-26122704340d198d-17
+- The left or right position of the organs is set in the embryo by a leftward flow of fluid driven by cilia, and defects in these cilia can randomize it. Vertebrate Left-Right Asymmetry: What Can Nodal Cascade Gene Expression Patterns Tell Us? <https://pmc.ncbi.nlm.nih.gov/articles/PMC5872349/>
+- Image from rad1-26122619297a9-036: Image: Sayuti KA et al. (2021), CC BY, via PubMed Central (PMC8302079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302079>. Published caption: "Pre-operative chest radiograph showed apparent dextrocardia and visceral situs inversus (evidenced by lower tip of feeding tube in the right-sided stomach with left-sided homogenous liver opacity)."
+
+## step1-26122704340d198d-16
+- Pulmonary interstitial emphysema occurs when air leaks into the pulmonary interstitium due to overdistension of distal airways. Refractory Pulmonary Interstitial Emphysema in Extreme Premature Newborn <https://pubmed.ncbi.nlm.nih.gov/34055462/>
+- Image from rad1-2612270116d5a-069: Image: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained before lung puncture. The chest radiograph obtained just before decompression shows diffuse pulmonary interstitial emphysema in the right lung and a mediastinal shift to the left."

@@ -1,67 +1,51 @@
 {
  "run": "2612270434e35ec4",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
-  "rad1-2612270148932-084": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-015": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-070": {
-   "status": "claimed"
-  },
   "rad1-2612262220634-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Bacteria that ferment glucose; also defensible: Bacteria that split urea"
   },
   "rad1-2612261925fa9-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Stem prints a stray template placeholder '{x}'. The image also has two arrows on two different adrenal lesions, and the stem does not say which is meant.; The stem asks about 'the abnormal area{x}' (unfilled placeholder) without naming the dashed arrow, while the caption shows two lesions, a right adrenal adenoma and a left myelolipoma, so the question does not identify which lesion is meant and t"
   },
-  "rad1-261226161402e-094": {
-   "status": "claimed"
+  "rad1-2612262003b9f-033": {
+   "status": "failed",
+   "note": "Stem prints a stray template placeholder '{x}'."
+  },
+  "rad1-2612262157df4-012": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Renin release from low perfusion"
+  },
+  "rad1-2612270034181-064": {
+   "status": "failed",
+   "note": "also defensible: Many neutrophils in liquefied tissue; The stem contains a leftover placeholder, '{x}'"
+  },
+  "rad1-2612261613755-021": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
+  },
+  "rad1-261226215690a-015": {
+   "status": "used",
+   "question": "step1-2612270434e35ec4-01",
+   "fact": "gas-in-the-kidney-70d1c0"
+  },
+  "rad1-26122700484c0-035": {
+   "status": "used",
+   "question": "step1-2612270434e35ec4-14",
+   "fact": "renal-malperfusion-2c7660"
   },
   "rad1-2612262215b45-087": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434e35ec4-18",
+   "fact": "staghorn-kidney-stone-2c314f"
   },
-  "rad1-2612270049eeb-011": {
-   "status": "claimed"
+  "rad1-261227014824b-064": {
+   "status": "used",
+   "question": "step1-2612270434e35ec4-02",
+   "fact": "renal-lymphangiectasia-4a32bf"
   }
  }
 }

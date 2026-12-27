@@ -1,67 +1,79 @@
 {
  "run": "261227043484a982",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612262319dac-084": {
-   "status": "claimed"
-  },
   "rad1-2612261630c29-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no cause for the weak bone"
   },
   "rad1-2612270017c2a-076": {
-   "status": "claimed"
-  },
-  "rad1-dx-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-059": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says left femur, image shows a right femur"
   },
   "rad1-2612270013fb3-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "flat femoral heads with no cause in the caption"
   },
   "rad1-2612262354373-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-057": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-072": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-044": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air under the skin with no cause in the caption"
   },
   "rad1-2612270043fbd-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss and bending with no cause in the caption"
   },
   "rad1-26122621264f7-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Radial artery"
   },
-  "rad1-26122700286f3-001": {
-   "status": "claimed"
+  "rad1-dx-047": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 26%"
+  },
+  "rad1-261226232471b-005": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 31%"
+  },
+  "rad1-2612262233d3e-037": {
+   "status": "used",
+   "question": "step1-261227043484a982-02",
+   "fact": "osteoid-osteoma-6eb534"
+  },
+  "rad1-2612262354cff-028": {
+   "status": "used",
+   "question": "step1-261227043484a982-15",
+   "fact": "scaphoid-fracture-that-has-not-healed-008e28"
+  },
+  "rad1-26122621565ef-059": {
+   "status": "used",
+   "question": "step1-261227043484a982-06",
+   "fact": "patella-fracture-6a9b55"
+  },
+  "rad1-2612262319dac-084": {
+   "status": "used",
+   "question": "step1-261227043484a982-00",
+   "fact": "hallux-valgus-35efce"
+  },
+  "rad1-26122616190a6-032": {
+   "status": "used",
+   "question": "step1-261227043484a982-14",
+   "fact": "hip-osteoarthritis-from-developmental-dy-130c5e"
+  },
+  "rad1-26122617256b0-072": {
+   "status": "used",
+   "question": "step1-261227043484a982-12",
+   "fact": "greater-trochanter-fracture-289015"
   },
   "rad1-26122617256b0-093": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043484a982-19",
+   "fact": "tibia-and-fibula-fracture-45a4b8"
   }
  }
 }

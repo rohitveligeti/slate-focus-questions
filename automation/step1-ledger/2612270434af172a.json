@@ -1,67 +1,41 @@
 {
  "run": "2612270434af172a",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612270012386-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-090": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-057": {
-   "status": "claimed"
+  "rad1-261227001218c-082": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-2612270003ea2-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-065": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-087": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-091": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-050": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Calcium phosphate builds up in layers"
   },
   "rad1-2612262215b45-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; The film shows a radiolucent resorption defect at the tooth neck, not bone filling in for the root, so the best option describes a different process (replacement resorption)."
   },
-  "rad1-2612270013f13-067": {
-   "status": "claimed"
+  "rad1-261227014814c-083": {
+   "status": "failed",
+   "note": "also defensible: Inferior alveolar; finding not visible"
   },
-  "rad1-2612270048fb6-040": {
-   "status": "claimed"
+  "rad1-2612270012860-091": {
+   "status": "failed",
+   "note": "also defensible: Soft tissue cells become osteoblasts; text alone: right at 30% and 40%"
   },
-  "rad1-2612270034e74-037": {
-   "status": "claimed"
+  "rad1-2612270110fdf-057": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Glossopharyngeal; finding not visible; No clear marked abnormality on this unlabeled lateral jaw film, so the site cannot be settled: a mandibular lesion supports the inferior alveolar nerve and tonsil enlargement the glossopharyngeal nerve; text alone: right at 38% and 45%"
+  },
+  "rad1-2612270048fb6-077": {
+   "status": "used",
+   "question": "step1-2612270434af172a-15",
+   "fact": "subcutaneous-emphysema-of-the-neck-0922a1"
+  },
+  "rad1-2612270021e10-062": {
+   "status": "used",
+   "question": "step1-2612270434af172a-03",
+   "fact": "denture-stuck-in-the-cervical-esophagus-ff9f7e"
   }
  }
 }

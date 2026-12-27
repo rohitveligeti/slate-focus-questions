@@ -1,67 +1,78 @@
 {
  "run": "261227043483da63",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612262003b9f-028": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-041": {
-   "status": "claimed"
+  "rad1-2612262037211-067": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 34%"
   },
   "rad1-2612270055545-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key depends on the right colon, but the caption says only 'colonic wall' and gives no side or segment; the accordion sign often occurs in pancolitis, so the explanation goes beyond the caption and 'Hindgut' cannot be excluded."
   },
-  "rad1-261226182996d-093": {
-   "status": "claimed"
+  "rad1-261227001077c-041": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Trapped stool loses water and hardens; finding not visible; The most obvious finding is a stool-filled cecum, so 'trapped stool hardens' is defensible; the arrowed hernia is subtle and the stem does not direct to the arrows"
   },
   "rad1-2612262220634-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-042": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-030": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%; The published caption says only 'colonic wall thickening' and never names the segment, so 'diverticulitis of the sigmoid colon' and 'thick sigmoid colon wall' go beyond it; without the sigmoid site the key is not secured, because a right-sided segment would make 'Right colic artery' correct."
   },
   "rad1-2612270116d5a-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043483da63-19",
+   "fact": "ascites-f7e9cb"
+  },
+  "rad1-26122700429ad-018": {
+   "status": "used",
+   "question": "step1-261227043483da63-08",
+   "fact": "gastric-outlet-obstruction-2f1a16"
+  },
+  "rad1-26122700211e5-026": {
+   "status": "used",
+   "question": "step1-261227043483da63-05",
+   "fact": "inflammation-of-the-celiac-artery-fa365a"
+  },
+  "rad1-2612270045296-025": {
+   "status": "used",
+   "question": "step1-261227043483da63-07",
+   "fact": "diverticulitis-of-the-right-colon-cfdcee"
+  },
+  "rad1-2612262037211-030": {
+   "status": "used",
+   "question": "step1-261227043483da63-15",
+   "fact": "multiple-liver-cysts-1987b3"
+  },
+  "rad1-261227014804b-033": {
+   "status": "used",
+   "question": "step1-261227043483da63-16",
+   "fact": "giant-fecal-stone-in-the-bowel-51fc81"
+  },
+  "rad1-2612262003b9f-028": {
+   "status": "used",
+   "question": "step1-261227043483da63-00",
+   "fact": "obturator-hernia-5f18de"
+  },
+  "rad1-2612270049603-014": {
+   "status": "used",
+   "question": "step1-261227043483da63-13",
+   "fact": "swallowed-cocaine-packets-80388f"
+  },
+  "rad1-26122700570b5-088": {
+   "status": "used",
+   "question": "step1-261227043483da63-14",
+   "fact": "bowel-perforation-effcf9"
+  },
+  "rad1-261226182996d-093": {
+   "status": "used",
+   "question": "step1-261227043483da63-03",
+   "fact": "very-large-gallbladder-dc81f6"
+  },
+  "rad1-2612261618136-044": {
+   "status": "used",
+   "question": "step1-261227043483da63-17",
+   "fact": "active-bleeding-from-the-inferior-epigas-b8181f"
   }
  }
 }

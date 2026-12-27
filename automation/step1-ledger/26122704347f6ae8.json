@@ -1,67 +1,75 @@
 {
  "run": "26122704347f6ae8",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
-  "rad1-2612262017f26-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-020": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-003": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-088": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-060": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-031": {
-   "status": "claimed"
-  },
   "rad1-26122701487e4-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "open fontanelles, caption gives no diagnosis"
   },
   "rad1-2612270202110-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "leg length difference after surgery"
   },
   "rad1-26122621264f7-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "leg bone hypoplasia, no cause"
   },
   "rad1-2612270148d27-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "open fontanelle, caption gives no diagnosis"
   },
-  "rad1-26122621150eb-051": {
-   "status": "claimed"
+  "rad1-2612270110410-088": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "short limb bones, caption gives no diagnosis"
   },
-  "rad1-26122621588e7-058": {
-   "status": "claimed"
+  "rad1-2612270025f03-052": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Gas is absorbed past a blocked bronchus"
+  },
+  "rad1-2612261613755-033": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
+  },
+  "rad1-2612270054d22-031": {
+   "status": "used",
+   "question": "step1-26122704347f6ae8-09",
+   "fact": "esophageal-atresia-with-tracheoesophagea-8c9cc2"
+  },
+  "rad1-261227000374e-060": {
+   "status": "used",
+   "question": "step1-26122704347f6ae8-03",
+   "fact": "omovertebral-bone-c48ed2"
   },
   "rad1-26122700429ad-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704347f6ae8-19",
+   "fact": "bladder-exstrophy-a7f582"
+  },
+  "rad1-261227011003d-031": {
+   "status": "used",
+   "question": "step1-26122704347f6ae8-06",
+   "fact": "dextrocardia-with-situs-inversus-ff0fa5"
+  },
+  "rad1-2612262017f26-025": {
+   "status": "used",
+   "question": "step1-26122704347f6ae8-00",
+   "fact": "congenital-pseudarthrosis-of-the-clavicl-14043d"
+  },
+  "rad1-26122621150eb-051": {
+   "status": "used",
+   "question": "step1-26122704347f6ae8-17",
+   "fact": "pneumonia-with-consolidation-47b047"
+  },
+  "rad1-2612261614554-073": {
+   "status": "used",
+   "question": "step1-26122704347f6ae8-11",
+   "fact": "atelectasis-eaa4ed"
   }
  }
 }

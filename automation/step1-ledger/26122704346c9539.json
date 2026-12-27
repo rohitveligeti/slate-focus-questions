@@ -1,67 +1,82 @@
 {
  "run": "26122704346c9539",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612261621f7b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-014": {
-   "status": "claimed"
-  },
   "rad1-26122700570b5-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-045": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-087": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-049": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-077": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peritoneal disease with no cause in caption"
   },
   "rad1-26122701223de-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "extravasation site and cause not stated in caption"
   },
-  "rad1-2612261620373-039": {
-   "status": "claimed"
+  "rad1-2612262124fa1-048": {
+   "status": "failed",
+   "note": "tester chose Extending the right hip hurts"
+  },
+  "rad1-2612270048fb6-032": {
+   "status": "failed",
+   "note": "Second right option: the liver also clears old red blood cells, since Kupffer cells play an important part in removing senescent erythrocytes (PMID 11729749), so 'Clears old red blood cells' is also a normal job of the marked organ and the reason for rejecting it is false."
+  },
+  "rad1-2612262224c4e-045": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Undigested material clumps together"
+  },
+  "rad1-2612270128a91-003": {
+   "status": "failed",
+   "note": "also defensible: Activates mu receptors in the gut; Body packers carry cocaine or heroin and the scan cannot tell which, so mu receptor activation is also a correct drug action; Second right option: swallowed drug packets hold heroin as well as cocaine and look alike on CT (PubMed 26063072, 25300715, 40347256), so with 'Activates mu receptors in the gut' on offer, nothing in the stem or scan lets "
+  },
+  "rad1-2612261614554-077": {
+   "status": "failed",
+   "note": "tester chose Blocks cyclooxygenase; also defensible: Blocks dopamine reuptake; Finding at the arrow is ambiguous (perforation, ileus or ischemia), so NSAID, opioid and cocaine actions can each be defended"
+  },
+  "rad1-2612261618136-007": {
+   "status": "used",
+   "question": "step1-26122704346c9539-04",
+   "fact": "ascites-f7e9cb"
+  },
+  "rad1-26122701105c1-032": {
+   "status": "used",
+   "question": "step1-26122704346c9539-16",
+   "fact": "small-bowel-bezoar-664943"
+  },
+  "rad1-26122619297a9-087": {
+   "status": "used",
+   "question": "step1-26122704346c9539-08",
+   "fact": "fistula-from-the-stomach-to-the-pleural-5452ef"
   },
   "rad1-26122700545a0-091": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704346c9539-19",
+   "fact": "acute-pancreatitis-with-bleeding-fcc164"
+  },
+  "rad1-2612261621f7b-063": {
+   "status": "used",
+   "question": "step1-26122704346c9539-00",
+   "fact": "necrotizing-pancreatitis-daa4c9"
+  },
+  "rad1-2612262009a3c-014": {
+   "status": "used",
+   "question": "step1-26122704346c9539-05",
+   "fact": "small-bowel-obstruction-96aa4e"
+  },
+  "rad1-2612262143ed4-081": {
+   "status": "used",
+   "question": "step1-26122704346c9539-10",
+   "fact": "gallstone-with-a-thick-gallbladder-wall-f062dc"
+  },
+  "rad1-2612262020e1a-060": {
+   "status": "used",
+   "question": "step1-26122704346c9539-02",
+   "fact": "cholecystoduodenal-fistula-b88c0b"
+  },
+  "rad1-2612262027b41-020": {
+   "status": "used",
+   "question": "step1-26122704346c9539-13",
+   "fact": "common-bile-duct-stones-1965f7"
   }
  }
 }

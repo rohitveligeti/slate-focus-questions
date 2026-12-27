@@ -1,67 +1,65 @@
 {
  "run": "2612270434d4ced4",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-26122621274b9-085": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-008": {
-   "status": "claimed"
+  "rad1-26122700286f3-002": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names only a radiodensity over the bladder"
   },
   "rad1-26122701223d8-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-018": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-056": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-070": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "displaced ureteral stent"
   },
   "rad1-261227001218c-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated ureter with no cause in the caption"
   },
-  "rad1-2612262354cff-044": {
-   "status": "claimed"
+  "rad1-26122621577a8-008": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
   },
-  "rad1-26122700216cd-046": {
-   "status": "claimed"
+  "rad1-26122701487e4-096": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Faulty mesonephric duct development; The S-shaped (fish-hook) proximal ureter resembles a retrocaval ureter, a venous developmental error that no option names; the image does not clearly establish any listed option."
+  },
+  "rad1-261226215690a-056": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 38%"
   },
   "rad1-2612262003b9f-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612270148433-018": {
+   "status": "failed",
+   "note": "also defensible: Urogenital sinus; The proximal urethra comes from the urogenital sinus, so option 3 is also defensible for a duplicated urethra; Urogenital sinus is a second right option: the posterior urethra, where the two channels join, comes from it, and the urethral plate that forms the penile urethra is its extension (PMID 10234808); the explanation wrongly dismisses it as forming only the "
+  },
+  "rad1-26122701487e4-097": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Metanephric mesenchyme; Abnormal organ could be the kidney (metanephric mesenchyme) or the ureter and collecting system (ureteric bud); two defensible answers"
+  },
+  "rad1-26122621274b9-085": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227011001a-026": {
+   "status": "used",
+   "question": "step1-2612270434d4ced4-15",
+   "fact": "torn-renal-collecting-system-45d0df"
+  },
+  "rad1-26122700216cd-046": {
+   "status": "used",
+   "question": "step1-2612270434d4ced4-18",
+   "fact": "duplicated-kidney-74a6d0"
+  },
+  "rad1-2612270110f7f-057": {
+   "status": "used",
+   "question": "step1-2612270434d4ced4-02",
+   "fact": "fistula-between-the-iliac-artery-and-the-0d2e10"
   }
  }
 }

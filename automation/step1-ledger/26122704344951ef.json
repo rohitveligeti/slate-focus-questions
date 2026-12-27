@@ -1,67 +1,52 @@
 {
  "run": "26122704344951ef",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-261227014814c-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-059": {
-   "status": "claimed"
-  },
-  "rad1-dx-069": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-045": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-003": {
-   "status": "claimed"
-  },
   "rad1-2612270012860-029": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "a reticulonodular pattern with no cause in the caption"
   },
   "rad1-26122616126cf-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-070": {
-   "status": "claimed"
-  },
-  "rad1-dx-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-054": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Serous pericardial sac; finding not visible; The arrows mark the outer cardiac-looking borders, so an enlarged pericardial sac is also defensible; text alone: right at 25% and 35%"
   },
   "rad1-2612270110f7f-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Crura beside the esophageal opening"
   },
-  "rad1-26122700592be-064": {
-   "status": "claimed"
+  "rad1-261226182173b-057": {
+   "status": "failed",
+   "note": "Second right option: raised capillary pressure, as in heart failure, is a leading mechanism of pleural effusion (listed in the cited StatPearls chapter), so 'High capillary pressure pushed fluid out' also explains this effusion of unstated cause and cannot be dismissed as pulmonary edema only."
+  },
+  "rad1-261227014814c-024": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 26%"
+  },
+  "rad1-26122700353e0-054": {
+   "status": "failed",
+   "note": "also defensible: Crura beside the esophageal opening"
+  },
+  "rad1-2612262021965-008": {
+   "status": "used",
+   "question": "step1-26122704344951ef-08",
+   "fact": "foreign-body-in-the-throat-at-c5-c6-2759b6"
+  },
+  "rad1-26122617295da-034": {
+   "status": "used",
+   "question": "step1-26122704344951ef-16",
+   "fact": "lobar-pneumonia-f70e01"
+  },
+  "rad1-2612270116d5a-042": {
+   "status": "used",
+   "question": "step1-26122704344951ef-06",
+   "fact": "cervical-ribs-51b79c"
+  },
+  "rad1-dx-069": {
+   "status": "used",
+   "question": "step1-26122704344951ef-02",
+   "fact": "cardiomegaly-with-pulmonary-edema-b956c3"
   }
  }
 }

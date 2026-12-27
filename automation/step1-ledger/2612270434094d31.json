@@ -1,67 +1,63 @@
 {
  "run": "2612270434094d31",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
   "rad1-2612261826e3b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-065": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-045": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-074": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-025": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-059": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 33%"
   },
   "rad1-2612262157ca5-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Less blood reaches the legs"
   },
-  "rad1-2612262340ee7-068": {
-   "status": "claimed"
+  "rad1-261227014804b-087": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Ductus arteriosus stays open; finding not visible; text alone: right at 25% and 28%"
   },
-  "rad1-26122617150d7-017": {
-   "status": "claimed"
+  "rad1-26122616126cf-088": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
+  },
+  "rad1-2612261616ac3-016": {
+   "status": "used",
+   "question": "step1-2612270434094d31-02",
+   "fact": "pulmonary-embolism-16abb6"
+  },
+  "rad1-2612270005409-012": {
+   "status": "used",
+   "question": "step1-2612270434094d31-01",
+   "fact": "pelvic-arteriovenous-malformation-014f73"
+  },
+  "rad1-2612262124a08-074": {
+   "status": "used",
+   "question": "step1-2612270434094d31-10",
+   "fact": "calcified-coronary-artery-plaques-6b7fcd"
+  },
+  "rad1-26122700571c6-065": {
+   "status": "used",
+   "question": "step1-2612270434094d31-05",
+   "fact": "ventricular-septal-defect-11eb57"
+  },
+  "rad1-261227011001a-057": {
+   "status": "used",
+   "question": "step1-2612270434094d31-08",
+   "fact": "pneumopericardium-d51988"
   },
   "rad1-2612270027dcf-027": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434094d31-17",
+   "fact": "air-around-the-heart-pneumopericardium-9b5660"
   },
   "rad1-2612262125fd6-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434094d31-18",
+   "fact": "aberrant-right-subclavian-artery-bda294"
   },
-  "rad1-2612262034a81-037": {
-   "status": "claimed"
+  "rad1-261226212896b-025": {
+   "status": "used",
+   "question": "step1-2612270434094d31-11",
+   "fact": "blocked-stent-in-the-thoracic-aorta-2f87fa"
   }
  }
 }

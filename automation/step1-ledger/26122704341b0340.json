@@ -1,67 +1,71 @@
 {
  "run": "26122704341b0340",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-261226232956d-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-080": {
-   "status": "claimed"
+  "rad1-261227000374e-031": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only scattered non-enhancement with no cause"
   },
   "rad1-2612261915812-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Too short a ureter tunnel in the bladder; Two arrows mark two findings, urethral strictures and ureteral reflux, and each has its own matching option, so two answers are defensible."
   },
-  "rad1-26122615209e0-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-083": {
-   "status": "claimed"
+  "rad1-2612262237589-080": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
   },
   "rad1-2612262021965-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Urogenital sinus; Second right option: the urethral plate and the lining of the male urethra come from the urogenital sinus (PMID 10234808, 27809709), so 'Urogenital sinus' is also right for the anterior urethra, and the explanation wrongly treats it as the source of the bladder only."
   },
   "rad1-2612262157df4-001": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 45% and 48%"
+  },
+  "rad1-2612262045e18-074": {
+   "status": "failed",
+   "note": "'The dome is the usual place' is false for bladder rupture in general: about 60% of ruptures are extraperitoneal and tear the anterior or lateral wall, and the dome is the usual site only of intraperitoneal rupture (StatPearls 18357), which this caption does not specify; the cited source is a pediat"
+  },
+  "rad1-26122615209e0-082": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612262027b41-015": {
+   "status": "used",
+   "question": "step1-26122704341b0340-04",
+   "fact": "colovesical-fistula-3ac880"
   },
   "rad1-2612262017f26-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704341b0340-17",
+   "fact": "hydronephrosis-734baa"
   },
-  "rad1-261227000374e-031": {
-   "status": "claimed"
+  "rad1-261226232956d-037": {
+   "status": "used",
+   "question": "step1-26122704341b0340-00",
+   "fact": "vesicoureteral-reflux-8478e3"
+  },
+  "rad1-2612262156138-099": {
+   "status": "used",
+   "question": "step1-26122704341b0340-12",
+   "fact": "ureterocele-4c1413"
+  },
+  "rad1-2612261815c73-080": {
+   "status": "used",
+   "question": "step1-26122704341b0340-02",
+   "fact": "trabeculated-bladder-45f934"
+  },
+  "rad1-2612262024b44-031": {
+   "status": "used",
+   "question": "step1-26122704341b0340-09",
+   "fact": "dilated-ureter-d172f6"
   },
   "rad1-2612270034f1f-076": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704341b0340-19",
+   "fact": "pelvic-kidney-9c3b29"
   }
  }
 }

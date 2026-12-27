@@ -1,67 +1,83 @@
 {
  "run": "2612270434ad6bdc",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612262132f08-047": {
-   "status": "claimed"
-  },
   "rad1-261227014814c-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-085": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-070": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "marrow edema with no cause in the caption"
   },
   "rad1-2612262126cee-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "joint fluid with no cause in the caption"
   },
-  "rad1-2612262355772-075": {
-   "status": "claimed"
+  "rad1-2612262132f08-047": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
-  "rad1-2612262143ed4-051": {
-   "status": "claimed"
+  "rad1-2612261630c29-045": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Loss of blood flow kills bone cells"
   },
-  "rad1-2612262045e18-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-052": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-052": {
-   "status": "claimed"
+  "rad1-2612262157df4-038": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Secretes hyaluronan into the joint; The abnormal structure is a cyst, not a normal structure; the stem asks what it normally does, so the student must guess that the popliteus is meant"
   },
   "rad1-2612261613755-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Parallel type I collagen bundles; Unclear whether the abnormal area is muscle or a torn proximal tendon with fluid; options 0 and 1 both defensible"
   },
-  "rad1-2612262158f09-096": {
-   "status": "claimed"
+  "rad1-2612262143ed4-051": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-11",
+   "fact": "knee-joint-effusion-419c49"
+  },
+  "rad1-2612261621f7b-070": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-07",
+   "fact": "rotator-cuff-tear-1a6129"
+  },
+  "rad1-2612270148fb2-061": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-04",
+   "fact": "sacroiliac-joint-erosions-bb94ff"
+  },
+  "rad1-261227004912c-056": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-03",
+   "fact": "medial-meniscal-extrusion-4b7b07"
+  },
+  "rad1-2612262125fd6-055": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-14",
+   "fact": "bone-marrow-edema-of-the-talus-c1fe49"
+  },
+  "rad1-2612262155a7d-085": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-02",
+   "fact": "adductor-muscle-abscess-5bed38"
+  },
+  "rad1-2612270148bae-033": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-13",
+   "fact": "hip-synovitis-with-muscle-inflammation-c2cfec"
+  },
+  "rad1-26122617150d7-052": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-17",
+   "fact": "displaced-femoral-neck-fracture-b9a692"
+  },
+  "rad1-26122617256b0-086": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-08",
+   "fact": "early-ossification-of-the-patella-a7b552"
+  },
+  "rad1-2612262355772-075": {
+   "status": "used",
+   "question": "step1-2612270434ad6bdc-10",
+   "fact": "bone-metastasis-in-the-humerus-7bf2f0"
   }
  }
 }

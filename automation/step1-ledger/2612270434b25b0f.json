@@ -1,67 +1,76 @@
 {
  "run": "2612270434b25b0f",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:46+00:00",
  "questions": {
-  "rad1-2612262224c4e-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-082": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-032": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-064": {
-   "status": "claimed"
-  },
   "rad1-2612270029119-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Tumor type is not given in the caption"
   },
   "rad1-2612270148b85-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Thick wall with no cause in the caption"
   },
-  "rad1-26122701104e8-079": {
-   "status": "claimed"
+  "rad1-261227011003d-017": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 45%"
+  },
+  "rad1-26122700353e0-004": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-02",
+   "fact": "scar-from-a-heart-attack-bd2320"
+  },
+  "rad1-2612262125a3b-056": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-14",
+   "fact": "pulmonary-embolism-a315f0"
+  },
+  "rad1-26122700286f3-056": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-03",
+   "fact": "coarctation-of-the-aorta-d95551"
+  },
+  "rad1-26122617150d7-030": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-05",
+   "fact": "autoimmune-myocarditis-60b775"
+  },
+  "rad1-26122621150eb-046": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-12",
+   "fact": "coronary-artery-aneurysm-in-kawasaki-dis-f8db5b"
+  },
+  "rad1-26122701224d4-043": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-06",
+   "fact": "ebstein-anomaly-low-set-septal-tricuspid-f12708"
+  },
+  "rad1-2612262155a7d-066": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-13",
+   "fact": "pulmonary-valve-stenosis-aa6081"
+  },
+  "rad1-2612262120163-061": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-09",
+   "fact": "celiac-artery-aneurysm-3a132f"
   },
   "rad1-26122616126cf-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434b25b0f-18",
+   "fact": "left-ventricular-aneurysm-5919ab"
   },
   "rad1-2612270110410-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434b25b0f-19",
+   "fact": "complete-atrioventricular-septal-defect-4ea009"
+  },
+  "rad1-2612261630c29-064": {
+   "status": "used",
+   "question": "step1-2612270434b25b0f-10",
+   "fact": "tumor-in-the-inferior-vena-cava-5ad200"
   }
  }
 }

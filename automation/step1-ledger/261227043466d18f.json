@@ -1,67 +1,81 @@
 {
  "run": "261227043466d18f",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612270048b26-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-044": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-019": {
-   "status": "claimed"
-  },
   "rad1-261227000374e-016": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "knotted guidewire, no disease"
   },
   "rad1-2612270042f42-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-040": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-015": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-053": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "joint destruction with no cause in the caption"
   },
   "rad1-2612270129fbf-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Carpal cartilage failed to separate"
+  },
+  "rad1-2612262041548-084": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Carpal cartilage failed to separate; text alone: right at 32% and 30%"
   },
   "rad1-2612270012e3a-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-26122619297a9-079": {
-   "status": "claimed"
+  "rad1-261226202563a-015": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; The injury is not visible: no definite fracture or dislocation can be seen, only a metallic fragment medial to the femoral neck, so the damaged area is unclear"
   },
   "rad1-2612262027b41-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; The breaks are at the tibial shaft and talus; the common fibular nerve lies at the fibular neck, so it is not truly the closest nerve"
+  },
+  "rad1-26122616190a6-043": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 33%"
+  },
+  "rad1-261226202563a-057": {
+   "status": "used",
+   "question": "step1-261227043466d18f-15",
+   "fact": "subdeltoid-bursitis-1b70e7"
+  },
+  "rad1-2612270042f42-054": {
+   "status": "used",
+   "question": "step1-261227043466d18f-08",
+   "fact": "aseptic-loosening-of-an-implant-1ec578"
+  },
+  "rad1-2612261621f7b-003": {
+   "status": "used",
+   "question": "step1-261227043466d18f-09",
+   "fact": "ankle-osteoarthritis-eb7107"
+  },
+  "rad1-2612270048b26-051": {
+   "status": "used",
+   "question": "step1-261227043466d18f-00",
+   "fact": "osgood-schlatter-disease-20fecb"
+  },
+  "rad1-2612261620821-019": {
+   "status": "used",
+   "question": "step1-261227043466d18f-10",
+   "fact": "lunotriquetral-coalition-8841a8"
+  },
+  "rad1-2612270054d22-019": {
+   "status": "used",
+   "question": "step1-261227043466d18f-05",
+   "fact": "postaxial-polydactyly-d79d77"
+  },
+  "rad1-261227001077c-053": {
+   "status": "used",
+   "question": "step1-261227043466d18f-14",
+   "fact": "bony-outgrowth-from-the-tibial-tubercle-65a60d"
+  },
+  "rad1-26122619297a9-079": {
+   "status": "used",
+   "question": "step1-261227043466d18f-18",
+   "fact": "fatigue-fracture-of-the-femur-8c9b0f"
   }
  }
 }

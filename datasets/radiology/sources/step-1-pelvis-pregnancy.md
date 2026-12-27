@@ -261,3 +261,77 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270401915ffa-02
 - In isolated fallopian tube torsion, the tube twists around its own axis, which blocks venous and lymphatic flow and can lead to ischemia. Sivasubramanian D, Isolated fallopian tube torsion with hydrosalpinx, Int J Surg Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/39809055/>
 - Image from rad1-26122702027e8-086: Image: Güney C et al. (2019), CC BY, via PubMed Central (PMC6787606). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6787606>. Published caption: "Magnetic resonance image (MRI) of a patient diagnosed with preoperative isolated fallopian tube torsion. T1A sections show blue arrow torsion, red arrow indicates hydrohematosalpinx."
+
+## step1-2612270434fc6d8c-04
+- Blood lead levels are higher in people with retained bullet fragments than in controls, and lead disrupts several steps of heme synthesis. Apte et al., Lead toxicity from retained bullet fragments, 2019 <https://pubmed.ncbi.nlm.nih.gov/30939573/>
+- Lead affects the heme synthesis pathway at several sites and lowers aminolevulinate dehydratase activity. <https://pubmed.ncbi.nlm.nih.gov/832388/>
+- Image from rad1-2612262355a03-012: Image: Gonzalez-Urquijo M et al. (2022), CC BY, via PubMed Central (PMC9008342). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008342>. Published caption: "Abdominal x-ray. Red circle showing the bullet in the left inguinal region"
+
+## step1-2612270434fc6d8c-01
+- A cesarean delivery may leave a defect of the myometrium at the site of the uterine scar. Vrijdaghs V et al., Hysteroscopic management of caesarean scar defects <https://pubmed.ncbi.nlm.nih.gov/35014923/>
+- Image from rad1-2612262355796-054: Image: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 10. A 32-year-old lady with hanging (anchoring) defect resulting from a narrowed region above the cesarean scar at the uterine isthmus"
+
+## step1-2612270434fc6d8c-09
+- Higher cumulative hip contact stress predicts osteoarthritis in developmental dysplasia of the hip. Mavcic, Cumulative hip contact stress predicts osteoarthritis in DDH <https://pubmed.ncbi.nlm.nih.gov/18288549/>
+- Image from rad1-26122617256b0-022: Image: Goetze C et al. (2021), CC BY, via PubMed Central (PMC8461941). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8461941>. Published caption: "Antero-posterior radiography of the pelvis which shows advanced osteoarthritis secondary to hip dysplasia of both sides combined with a congenital pubic diastasis of 18 cm"
+
+## step1-2612270434bf12e5-04
+- Menstrual toxic shock syndrome is caused by Staphylococcus aureus making the superantigen toxin TSST-1, and tampon use is a risk factor. Schlievert PM et al., Device-associated menstrual toxic shock syndrome <https://pmc.ncbi.nlm.nih.gov/articles/PMC7254860/>
+- Image from rad1-2612270002330-043: Image: Kamanda MI (2016), CC BY, via PubMed Central (PMC6180886). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180886>. Published caption: "Pre-intravenous contrast CT scan (sagittal reformat) showing the vaginal tampon in situ within the vagina for case 1."
+
+## step1-2612270434bf12e5-19
+- Ovarian teratomas, mostly mature ones, are strongly associated with anti-NMDA receptor encephalitis, a paraneoplastic autoimmune syndrome. Wu et al., The Association of Ovarian Teratoma and Anti-NMDA Receptor Encephalitis <https://pubmed.ncbi.nlm.nih.gov/34681570/>
+- Image from rad1-2612261525fd4-014: Image: Boujoual M et al. (2016), CC BY, via PubMed Central (PMC5072828). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5072828>. Published caption: "Pelvic CT showing ovarian teratoma measuring 66x 53 mm with lobulated contours, fat density and calcifications"
+
+## step1-2612270434bf12e5-13
+- Sudden blood loss triggers increased red cell production and an acute reticulocytosis. Clinical Methods, Reticulocytes (NCBI Bookshelf) <https://www.ncbi.nlm.nih.gov/books/NBK264/>
+- Blood loss increases erythropoiesis, and the reticulocyte count rises after erythropoietin has been high for 3 to 4 days. <https://www.ncbi.nlm.nih.gov/books/NBK542172/>
+- Image from rad1-2612262125fd6-066: Image: Awwad A et al. (2018), CC BY, via PubMed Central (PMC6319536). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319536>. Published caption: "A 64-year-old polytrauma female patient admitted with reduced consciousness, pelvic fracture dislocation and right pelvic haematoma. Urgent arterial phase trauma CT scan (1 mm slice thickness) axial image showing a high-density focus (red arrow) representing contrast extravasation in keeping with active bleeding, see online Additional file 1"
+
+## step1-2612270434bf12e5-07
+- In a review of late abdominal pregnancies, the placenta was attached to the uterus or adnexa in 48% and to the bowel in 30%. Hymel et al., Late Abdominal Pregnancies: A Review from 1965 to 2012 <https://pubmed.ncbi.nlm.nih.gov/25924581/>
+- Image from rad1-2612262139bb0-079: Image: Patel C et al. (2016), CC BY, via PubMed Central (PMC4751677). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751677>. Published caption: "Computed tomography angiogram of abdomen and pelvis. 1 Intra-abdominal pregnancy. 2 Hematoma in cul-de-sac. 3 Uterus"
+
+## step1-2612270434bf12e5-01
+- Irritation of the diaphragm is carried by the phrenic nerve and felt as referred pain above the clavicle (Kehr sign). Soyuncu et al., Traditional Kehr's sign, Ulus Travma Acil Cerrahi Derg 2012 <https://pubmed.ncbi.nlm.nih.gov/22290058/>
+- Image from rad1-2612270054d22-030: Image: Sant CL et al. (2012), CC BY, via PubMed Central (PMC3350117). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350117>. Published caption: "Massive hemoperitoneum and pregnant uterus. The pregnancy looks like a normal intrauterine pregnancy."
+
+## step1-2612270434bf12e5-15
+- An ovarian mass or cyst is a risk factor for ovarian torsion, in which the ovary rotates along its supporting ligaments and its blood flow is blocked. Bridwell RE et al., High risk and low prevalence diseases: ovarian torsion <https://pubmed.ncbi.nlm.nih.gov/35397355/>
+- Image from rad1-261226161402e-032: Image: Wani I et al. (2010), CC BY, via PubMed Central (PMC2884461). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884461>. Published caption: "Computed tomography scan showing large cyst in the abdomen arising from the right adenexa"
+
+## step1-2612270434bf12e5-06
+- KRAS mutations occur in ovarian mucinous tumors, including cystadenomas, and become more frequent from cystadenoma to carcinoma. Yuan et al., FOXA1 expression, mucin expression and KRAS mutation in ovarian mucinous tumors <https://pubmed.ncbi.nlm.nih.gov/39992437/>
+- Image from rad1-2612262157ca5-040: Image: Lee MS et al. (2018), CC BY, via PubMed Central (PMC6040737). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6040737>. Published caption: "A 32-year-old woman with left ovarian mucinous cystadenoma.Uterine deviation (curved arrow) toward the pelvic mass (asterisk) is noted but there is no discernable thickened pedicle between the left uterine cornu and the pelvic mass. Surgery revealed a left ovarian cystic mass without torsion."
+
+## step1-2612270434bf12e5-16
+- An enterouterine fistula is typically associated with malodorous vaginal discharge. Ghorpade et al., Uterine adenocarcinoma with a neoplastic enterouterine fistula <https://pmc.ncbi.nlm.nih.gov/articles/PMC9403212/>
+- Image from rad1-26122700136a0-090: Image: Ghorpade R et al. (2022), CC BY, via PubMed Central (PMC9403212). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403212>. Published caption: "CT scan of the abdomen and pelvis showing complex air bubbles in the uterine cavity (white arrow) suggesting a fistulous tract between the uterine cavity and the small intestine."
+
+## step1-2612270434bf12e5-03
+- Pelvic lipomatosis is a benign proliferation of mature adipose tissue around the bladder and rectum. Tong RS et al., Pelvic lipomatosis associated with proliferative cystitis in two brothers <https://pubmed.ncbi.nlm.nih.gov/11927334/>
+- Image from rad1-2612270013f13-078: Image: Hermie I et al. (2016), CC BY, via PubMed Central (PMC6100427). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100427>. Published caption: "Contrast enhanced computed tomography. Axial image showing the presence of uncapsuled hypodense fat in the pelvis (arrows), causing extrinsic pressure of the bladder (white star) and the rectum."
+
+## step1-26122704348aa669-05
+- In vasa previa, fetal vessels run within the membranes over the cervix, unprotected by Wharton jelly or placenta. Ross N, Evidence-based Diagnosis and Treatment of Vasa Previa, Clin Obstet Gynecol 2025 <https://pubmed.ncbi.nlm.nih.gov/39846882/>
+- Image from rad1-2612270021c89-028: Image: Samuel JM et al. (2021), CC BY, via PubMed Central (PMC8046566). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046566>. Published caption: "Transvaginal ultrasound image at 16 weeks showing vasa previa."
+
+## step1-26122704348aa669-19
+- Fetal intracardiac echogenic foci likely represent microcalcification of the papillary muscles. Wax JR et al., Fetal intracardiac echogenic foci <https://pubmed.ncbi.nlm.nih.gov/10804537/>
+- Image from rad1-26122700592be-055: Image: Aydin C et al. (2013), CC BY, via PubMed Central (PMC3867918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867918>. Published caption: "Echogenic cardiac focus in left ventricle."
+
+## step1-26122704348aa669-02
+- Uterus didelphys and bicornuate uterus are fusion anomalies of the Mullerian (paramesonephric) ducts. Yoo RE et al., MRI-based differential diagnosis of congenital Mullerian duct anomalies <https://pubmed.ncbi.nlm.nih.gov/25070770/>
+- Image from rad1-2612262356905-052: Image: Kozłowski M et al. (2020), CC BY, via PubMed Central (PMC7579596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7579596>. Published caption: "Sonogram of a 13-year-old patient imaging two uterine bodies with endometrium. There was no blood in the uterus."
+
+## step1-26122704348aa669-13
+- Hydatidiform mole is characterized by atypical trophoblastic hyperplasia and hydropic chorionic villi. Salima S et al., Recurrent Partial Hydatidiform Mole: A Case Report of Seven Consecutive Molar Pregnancies <https://pubmed.ncbi.nlm.nih.gov/37554967/>
+- Image from rad1-2612270035faf-052: Image: Kinare A (2008), CC BY, via PubMed Central (PMC2747450). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747450>. Published caption: "Twin gestation. Molar changes are seen in the first placenta. Sagittal image shows both placentae to be anterior. A typical bunch-ofgrapes appearance (arrow) is present in the first placenta. The second placenta (arrowhead) is normal"
+
+## step1-26122704348aa669-10
+- In a cervical pregnancy, the embryo implants and grows inside the endocervical canal. Stabile et al., Ectopic Cervical Pregnancy: Treatment Route <https://pubmed.ncbi.nlm.nih.gov/32545627/>
+- Image from rad1-2612262135cc8-051: Image: Handley KF et al. (2020), CC BY, via PubMed Central (PMC7755558). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755558>. Published caption: "Sagittal (SAG) ultrasound of cervical ectopic pregnancy at 13 weeks 3 days’ gestation, demonstrating an hourglass-shaped uterus with a ballooned endocervical canal, gestational tissue at the level of the cervix, and empty uterine cavity."
+
+## step1-26122704348aa669-14
+- Teratomas are defined by tissues derived from all three germ layers, and most contain fat, which comes from mesoderm. Peterson 2012, Teratomas: a multimodality review <https://pubmed.ncbi.nlm.nih.gov/23009771/>
+- Image from rad1-26122621254a9-084: Image: Asaturova A et al. (2022), CC BY, via PubMed Central (PMC9222151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222151>. Published caption: "Transvaginal ultrasound examination (2020) of the left ovarian teratoma. The left ovary showed a solid tumor (3.5 × 3.0 × 3.4 cm) with increased echogenicity and clear smooth contour, without vascularization zones (1: tumor; 2: remaining ovarian tissue; previously unpublished, original photos)."

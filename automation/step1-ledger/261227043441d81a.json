@@ -1,67 +1,74 @@
 {
  "run": "261227043441d81a",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612261625c75-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-054": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-035": {
-   "status": "claimed"
+  "rad1-2612262319dac-069": {
+   "status": "failed",
+   "note": "The caption reports only a mesenteric whirl sign, but the explanation diagnoses a small bowel volvulus; the sign is not specific and also occurs with adhesions or after colectomy (Blake and Mendelson 1996, PubMed, https://doi.org/10.1111/j.1440-1673.1996.tb00367.x)."
   },
   "rad1-2612262354373-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 37%"
   },
-  "rad1-2612262009a3c-030": {
-   "status": "claimed"
+  "rad1-2612270034f1f-054": {
+   "status": "failed",
+   "note": "also defensible: Gut bacteria walled off after spreading"
   },
-  "rad1-2612262125a3b-061": {
-   "status": "claimed"
+  "rad1-2612262045e18-003": {
+   "status": "used",
+   "question": "step1-261227043441d81a-03",
+   "fact": "splenic-infarct-6426bf"
   },
-  "rad1-2612270122af5-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-033": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-082": {
-   "status": "claimed"
+  "rad1-2612270013f13-034": {
+   "status": "used",
+   "question": "step1-261227043441d81a-01",
+   "fact": "inflamed-sigmoid-colon-b29204"
   },
   "rad1-2612262126cee-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043441d81a-18",
+   "fact": "abscesses-around-the-liver-and-spleen-74bd05"
+  },
+  "rad1-2612261614554-030": {
+   "status": "used",
+   "question": "step1-261227043441d81a-14",
+   "fact": "lumbar-hernia-01553d"
+  },
+  "rad1-2612262132f08-011": {
+   "status": "used",
+   "question": "step1-261227043441d81a-04",
+   "fact": "portal-venous-gas-d86f57"
+  },
+  "rad1-2612262009a3c-030": {
+   "status": "used",
+   "question": "step1-261227043441d81a-11",
+   "fact": "subcapsular-liver-hematoma-796a57"
+  },
+  "rad1-2612261920338-033": {
+   "status": "used",
+   "question": "step1-261227043441d81a-16",
+   "fact": "hydropic-gallbladder-d68537"
+  },
+  "rad1-2612262125a3b-061": {
+   "status": "used",
+   "question": "step1-261227043441d81a-12",
+   "fact": "carcinoid-tumor-spread-to-the-mesentery-9149ae"
+  },
+  "rad1-261226212503b-082": {
+   "status": "used",
+   "question": "step1-261227043441d81a-17",
+   "fact": "pancreatic-cancer-2dfa29"
   },
   "rad1-261226232471b-081": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227043441d81a-19",
+   "fact": "swallowed-metal-objects-in-the-stomach-e0c803"
+  },
+  "rad1-2612261920338-094": {
+   "status": "used",
+   "question": "step1-261227043441d81a-02",
+   "fact": "femoral-artery-pseudoaneurysm-0398c9"
   }
  }
 }

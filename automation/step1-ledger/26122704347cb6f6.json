@@ -1,67 +1,59 @@
 {
  "run": "26122704347cb6f6",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-26122701488a3-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-001": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-092": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-031": {
-   "status": "claimed"
-  },
   "rad1-2612262242a77-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "unnamed object, site not given"
   },
   "rad1-2612262315cd8-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "needle, organ not given"
   },
   "rad1-2612261925fa9-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-2612270048fb6-016": {
-   "status": "claimed"
+  "rad1-26122701488a3-009": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 38%"
   },
   "rad1-26122700545a0-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ductules with centroacinar cells"
   },
-  "rad1-261227001077c-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-044": {
-   "status": "claimed"
+  "rad1-261227000374e-093": {
+   "status": "used",
+   "question": "step1-26122704347cb6f6-06",
+   "fact": "free-air-under-the-diaphragm-303607"
   },
   "rad1-2612270122988-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704347cb6f6-19",
+   "fact": "organoaxial-twist-of-the-stomach-2e567e"
+  },
+  "rad1-2612270021d9c-042": {
+   "status": "used",
+   "question": "step1-26122704347cb6f6-02",
+   "fact": "mid-esophageal-diverticulum-1ca201"
+  },
+  "rad1-261226232956d-031": {
+   "status": "used",
+   "question": "step1-26122704347cb6f6-08",
+   "fact": "swallowed-mercury-e39226"
+  },
+  "rad1-26122700136a0-096": {
+   "status": "used",
+   "question": "step1-26122704347cb6f6-04",
+   "fact": "leak-from-the-pancreatic-duct-into-the-c-8e4e42"
+  },
+  "rad1-2612270129bb7-092": {
+   "status": "used",
+   "question": "step1-26122704347cb6f6-07",
+   "fact": "air-in-the-bile-ducts-f81d22"
   }
  }
 }

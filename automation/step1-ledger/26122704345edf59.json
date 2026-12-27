@@ -1,67 +1,61 @@
 {
  "run": "26122704345edf59",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612261925fa9-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-002": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-045": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-025": {
-   "status": "claimed"
-  },
   "rad1-2612262030e14-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 30%"
   },
   "rad1-2612262233d3e-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Infected material lodged in lung vessels; With no injury in the stem, a cavitating infection is hard to exclude"
+  },
+  "rad1-26122622286c6-026": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-2612262158f09-079": {
+   "status": "failed",
+   "note": "tester chose Stiff alveoli packed with exudate"
+  },
+  "rad1-2612262139bb0-063": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Weak tissue let the stomach move up; also defensible: A blow tore the lung tissue apart; finding not visible; Large air-fluid cavity could equally be an intrathoracic stomach, and the patient is imaged on the side; the image alone does not settle the diagnosis"
+  },
+  "rad1-26122700353e0-029": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 29%; The explanation calls this a hernia at the esophageal hiatus caused by weak tissue around the esophagus, but the caption says only that the body and antrum lie above the diaphragm with the fundus below; it names neither the hiatus nor a cause, so a hernia through another diaphragm defect is not excl"
   },
   "rad1-261226215676c-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704345edf59-17",
+   "fact": "pleural-effusion-with-pneumothorax-50c717"
   },
-  "rad1-2612261616ac3-094": {
-   "status": "claimed"
+  "rad1-2612270022437-025": {
+   "status": "used",
+   "question": "step1-26122704345edf59-14",
+   "fact": "interstitial-lung-disease-9fe462"
   },
-  "rad1-26122621582d0-066": {
-   "status": "claimed"
+  "rad1-2612270002330-002": {
+   "status": "used",
+   "question": "step1-26122704345edf59-02",
+   "fact": "massive-subcutaneous-emphysema-ae1cd1"
+  },
+  "rad1-2612261616ac3-020": {
+   "status": "used",
+   "question": "step1-26122704345edf59-05",
+   "fact": "tuberculosis-with-cavities-da4190"
+  },
+  "rad1-2612262233d3e-054": {
+   "status": "used",
+   "question": "step1-26122704345edf59-13",
+   "fact": "miliary-tuberculosis-0cbb44"
+  },
+  "rad1-2612270011c2d-025": {
+   "status": "used",
+   "question": "step1-26122704345edf59-12",
+   "fact": "calcified-lymph-nodes-ea4799"
   }
  }
 }

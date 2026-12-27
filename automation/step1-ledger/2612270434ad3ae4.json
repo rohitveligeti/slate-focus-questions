@@ -1,67 +1,78 @@
 {
  "run": "2612270434ad3ae4",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:47+00:00",
  "questions": {
-  "rad1-2612262034a81-051": {
-   "status": "claimed"
+  "rad1-261227000371d-065": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bell-shaped chest, caption gives no cause"
   },
   "rad1-2612270049eeb-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-011": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-068": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cone epiphyses, caption gives no diagnosis"
   },
   "rad1-2612270003ea2-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-074": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-026": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-079": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periosteal new bone, caption gives no diagnosis"
   },
   "rad1-2612270148bae-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
+  },
+  "rad1-2612262354373-079": {
+   "status": "failed",
+   "note": "tester chose Immature blood cells crowd the marrow; finding not visible"
+  },
+  "rad1-2612262139bb0-009": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-261227001218c-068": {
+   "status": "failed",
+   "note": "tester chose A break runs through growth cartilage"
   },
   "rad1-26122700592be-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Bowel passes a gap in the diaphragm; One film cannot separate diaphragmatic eventration from congenital diaphragmatic hernia, and both are offered as answers."
   },
-  "rad1-261227000371d-065": {
-   "status": "claimed"
+  "rad1-2612262233d3e-011": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-26122621150eb-050": {
+   "status": "failed",
+   "note": "tester chose Proximal bowel slides into distal bowel"
+  },
+  "rad1-2612262120163-036": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-2612261525fd4-074": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible; Marked finding is too subtle to tell pleural fluid from other causes of left-sided haze"
+  },
+  "rad1-2612262139bb0-039": {
+   "status": "used",
+   "question": "step1-2612270434ad3ae4-13",
+   "fact": "aneurysmal-bone-cyst-fc9847"
+  },
+  "rad1-26122621582d0-046": {
+   "status": "used",
+   "question": "step1-2612270434ad3ae4-02",
+   "fact": "bronchopulmonary-dysplasia-fbd2d9"
+  },
+  "rad1-2612270148fb2-079": {
+   "status": "used",
+   "question": "step1-2612270434ad3ae4-15",
+   "fact": "leukemic-deposits-in-both-kidneys-e949a0"
+  },
+  "rad1-261227002820a-011": {
+   "status": "used",
+   "question": "step1-2612270434ad3ae4-11",
+   "fact": "shunt-tube-tip-in-the-scrotum-15457d"
   }
  }
 }

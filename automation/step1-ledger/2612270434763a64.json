@@ -1,67 +1,69 @@
 {
  "run": "2612270434763a64",
- "state": "working",
- "started": "2026-12-27T04:34:41+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:45+00:00",
  "questions": {
-  "rad1-2612270148932-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-096": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-092": {
-   "status": "claimed"
-  },
   "rad1-2612262233d3e-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Food leaks from esophagus into lung; Two defensible answers: the starred collection is an empyema and the arrow marks a probable esophageal fistula; the stem does not say which is asked"
   },
   "rad1-2612261920338-069": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-001": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: It is an extra outgrowth of the trachea; A bronchogenic cyst can look the same on this single slice, which makes option 1 defensible"
   },
   "rad1-261226232471b-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Neutrophil-rich pus fills the pleura"
   },
-  "rad1-26122615209e0-035": {
-   "status": "claimed"
+  "rad1-2612270012386-018": {
+   "status": "used",
+   "question": "step1-2612270434763a64-07",
+   "fact": "subcutaneous-emphysema-of-the-hand-32e3e1"
   },
   "rad1-2612261618136-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270434763a64-18",
+   "fact": "miliary-tuberculosis-0cbb44"
   },
-  "rad1-26122621577a8-084": {
-   "status": "claimed"
+  "rad1-26122615209e0-035": {
+   "status": "used",
+   "question": "step1-2612270434763a64-17",
+   "fact": "retroperitoneal-teratoma-1e8ba9"
+  },
+  "rad1-2612262125a3b-001": {
+   "status": "used",
+   "question": "step1-2612270434763a64-15",
+   "fact": "pleural-effusion-1e2242"
+  },
+  "rad1-26122700136a0-015": {
+   "status": "used",
+   "question": "step1-2612270434763a64-04",
+   "fact": "tracheal-bronchus-5102d8"
+  },
+  "rad1-2612262124a08-027": {
+   "status": "used",
+   "question": "step1-2612270434763a64-09",
+   "fact": "bronchiectasis-667e02"
+  },
+  "rad1-26122701102e7-019": {
+   "status": "used",
+   "question": "step1-2612270434763a64-03",
+   "fact": "covid-19-pneumonia-7970b5"
+  },
+  "rad1-2612262135cc8-006": {
+   "status": "used",
+   "question": "step1-2612270434763a64-05",
+   "fact": "pathologic-fracture-through-a-lytic-bone-0b51c8"
+  },
+  "rad1-26122701488a3-031": {
+   "status": "used",
+   "question": "step1-2612270434763a64-02",
+   "fact": "catheter-in-the-internal-thoracic-vein-47bec3"
+  },
+  "rad1-26122701481a3-081": {
+   "status": "used",
+   "question": "step1-2612270434763a64-14",
+   "fact": "superior-vena-cava-blockage-d482e7"
   }
  }
 }

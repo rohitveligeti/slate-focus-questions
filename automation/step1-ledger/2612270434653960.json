@@ -1,67 +1,58 @@
 {
  "run": "2612270434653960",
- "state": "working",
- "started": "2026-12-27T04:34:42+00:00",
+ "state": "done",
+ "finished": "2026-12-27T05:01:44+00:00",
  "questions": {
-  "rad1-2612262045e18-030": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-066": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-099": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-079": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mottled filling defect with no cause in the caption"
   },
   "rad1-26122700592be-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick stomach wall with no cause in the caption"
   },
-  "rad1-2612270035d77-072": {
-   "status": "claimed"
+  "rad1-26122700353e0-058": {
+   "status": "failed",
+   "note": "confidence 74; text alone: right at 25% and 27%; The key and explanation depend on a midline (linea alba) defect, but the caption says only 'abdominal wall defect' and gives no midline site, so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612262017f26-041": {
+   "status": "failed",
+   "note": "tester chose A blocked portal vein; finding not visible; The arrow points at an indistinct low-density liver region; portal or hepatic vein occlusion and infiltrating liver cancer can both be defended and a student could not name the finding"
   },
   "rad1-2612270148148-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Damaged bowel mucosa"
+  },
+  "rad1-2612270035d77-072": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Bile outside the biliary tree"
+  },
+  "rad1-2612262034a81-079": {
+   "status": "used",
+   "question": "step1-2612270434653960-12",
+   "fact": "epigastric-hernia-f9db65"
+  },
+  "rad1-2612262045e18-030": {
+   "status": "used",
+   "question": "step1-2612270434653960-00",
+   "fact": "retained-surgical-gauze-680a96"
+  },
+  "rad1-2612270116d5a-099": {
+   "status": "used",
+   "question": "step1-2612270434653960-08",
+   "fact": "cavernous-transformation-of-the-portal-v-611c9f"
+  },
+  "rad1-261227000371d-052": {
+   "status": "used",
+   "question": "step1-2612270434653960-02",
+   "fact": "trichobezoar-ce0888"
+  },
+  "rad1-26122701223de-061": {
+   "status": "used",
+   "question": "step1-2612270434653960-09",
+   "fact": "colonic-diverticula-da2e88"
   }
  }
 }
