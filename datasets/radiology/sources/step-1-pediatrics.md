@@ -275,7 +275,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122616190a6-061: Image: Gallucci M et al. (2017), CC BY, via PubMed Central (PMC5747121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5747121>. Published caption: "HRCT of a 3-year-old child showing several cylindrical bronchiectasis of the lower left lobe. The arrow indicates the classic “signet ring sign”"
 
 ## step1-2612270401faceb4-01
-- Congenital lobar emphysema arises from a ball valve effect with bronchial blockage and inadequate bronchial cartilage, which overinflates the lobe. Mukhtar S et al., Congenital Lobar Emphysema, StatPearls 2024 <https://pubmed.ncbi.nlm.nih.gov/32809437/>
+- Congenital lobar emphysema arises from a ball valve effect with bronchial blockage and inadequate bronchial cartilage, which overinflates the lobe. Clubley, 2007 <https://pubmed.ncbi.nlm.nih.gov/17206431/>
 - Image from rad1-2612270049603-040: Image: Datta AK et al. (2009), CC BY, via PubMed Central (PMC2635121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635121>. Published caption: "CT scan showed a hyperluscent, hyper extended lobe attenuated but intact pattern of organized vascularity."
 
 ## step1-2612270401faceb4-11
@@ -586,7 +586,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261915812-059: Image: Samelis PV et al. (2022), CC BY, via PubMed Central (PMC8868030). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8868030>. Published caption: "Birth-associated fracture of the right femur; sufficient callus formation at the age of two weeks.Arrow indicates the healed fracture of the right femur."
 
 ## step1-2612271319f57c4a-27
-- Defects of the esophagus reduce the ability of the fetus to swallow, and this results in polyhydramnios. StatPearls, Embryology, Esophagus <https://pubmed.ncbi.nlm.nih.gov/31194444/>
+- Defects of the esophagus reduce the ability of the fetus to swallow, and this results in polyhydramnios. Kimble, 1998 <https://pubmed.ncbi.nlm.nih.gov/9563021/>
 - The fetus swallows amniotic fluid every day, so impaired swallowing can cause polyhydramnios. <https://www.ncbi.nlm.nih.gov/books/NBK562140/>
 - Image from rad1-2612261815c73-013: Image: Subbarao K (2008), CC BY, via PubMed Central (PMC2747425). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747425>. Published caption: "Esophageal atresia. The blind pouch filled with Lipiodol is quite characteristic of this condition"
 
@@ -663,7 +663,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262126cee-004: Image: Schneidmüller D et al. (2011), CC BY, via PubMed Central (PMC3096600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3096600>. Published caption: "A buckle fracture of the distal radius. The classification is determined as follows: localization in the skeleton - radius = 2; localization in the bone - metaphysis (square rule) = 3; morphology - shaft = s; fracture type - buckle fracture = 2; displacement - non-displaced = 0. Code: 2.3.s.2.0."
 
 ## step1-261227131930cc93-27
-- Defects of the esophagus reduce the ability of the fetus to swallow, and this results in polyhydramnios. StatPearls, Embryology, Esophagus <https://pubmed.ncbi.nlm.nih.gov/31194444/>
+- Defects of the esophagus reduce the ability of the fetus to swallow, and this results in polyhydramnios. Kimble, 1998 <https://pubmed.ncbi.nlm.nih.gov/9563021/>
 - The fetus swallows amniotic fluid every day, so impaired swallowing can cause polyhydramnios. <https://www.ncbi.nlm.nih.gov/books/NBK562140/>
 - Image from rad1-261226232471b-040: Image: Al-Shawwa B et al. (2008), CC BY, via PubMed Central (PMC2442605). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2442605>. Published caption: "Proximal esophagus with blind pouch. A catheter is present for contrast."
 
@@ -688,7 +688,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262156138-056: Image: Ahmed A et al. (2021), CC BY, via PubMed Central (PMC8783570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783570>. Published caption: "Axial T2 FLAIR demonstrating subtle increased intensity involving posterior insular cortices bilaterally (yellow arrows) along with bilateral parietal cephalohematomas (purple arrows).FLAIR: Fluid-attenuated inversion recovery"
 
 ## step1-261227131930cc93-15
-- In acute lymphoblastic leukemia, lymphoblasts involve the bone marrow or blood, whereas lymphoblastic lymphoma involves the lymph nodes. StatPearls, Acute Lymphoblastic Leukemia/Lymphoblastic Lymphoma <https://pubmed.ncbi.nlm.nih.gov/30725922/>
+- In acute lymphoblastic leukemia, lymphoblasts involve the bone marrow or blood, whereas lymphoblastic lymphoma involves the lymph nodes. Cortelazzo et al., 2017 <https://pubmed.ncbi.nlm.nih.gov/28427520/>
 - Image from rad1-2612270022437-051: Image: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with pallor and wrist tenderness Wrist X-ray reveals metaphyseal lucent band (arrow head) in radial and ulnar metaphyses. Note the lucent bony lesions of the first and third metacarpal bone on the right side (arrows)."
 
 ## step1-261227131930cc93-18
@@ -716,7 +716,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262017f26-010: Image: Kassem MW et al. (2018), CC BY, via PubMed Central (PMC5896872). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5896872>. Published caption: "MRI scout image noting the large VGAM (red arrow) seen in the patient shown in Figure 2MRI: magnetic resonance imaging; VGAM: vein of Galen aneurysmal malformation."
 
 ## step1-2612271319905937-25
-- Dental anomalies in cleidocranial dysplasia include delayed eruption of the permanent teeth, retained primary teeth and supernumerary teeth. GeneReviews, Cleidocranial Dysplasia Spectrum Disorder <https://pubmed.ncbi.nlm.nih.gov/20301686/>
+- Dental anomalies in cleidocranial dysplasia include delayed eruption of the permanent teeth, retained primary teeth and supernumerary teeth. Nagarathna, Cleidocranial dysplasia with retained deciduous teeth, 2012 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3292823/>
 - Image from rad1-2612261616ac3-086: Image: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "PA view head of 9 years old male with cleidocranial dysplasia showing open metopic fontanelle and suture with numerous Wormian bones"
 
 ## step1-2612271319905937-22
@@ -744,7 +744,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262157df4-082: Image: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "A 5-year-old child with multiple epiphyseal dysplasia, autosomal dominant type. Radiographs show delayed, disorganized epiphyseal ossification including small and round capital femoral epiphyses and irregular epiphyseal ossification of the knee"
 
 ## step1-2612271319905937-29
-- In a femoral shaft fracture the proximal segment is generally flexed, abducted and externally rotated by the iliopsoas and hip abductors. StatPearls, Femoral Shaft Fractures <https://pubmed.ncbi.nlm.nih.gov/32310517/>
+- In a femoral shaft fracture the proximal segment is generally flexed, abducted and externally rotated by the iliopsoas and hip abductors. Intramedullary nailing for irreducible spiral subtrochanteric fractures, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11401497/>
 - Image from rad1-2612262220634-002: Image: Tarabishi MM et al. (2022), CC BY, via PubMed Central (PMC8837814). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837814>. Published caption: "X-ray image taken on the day of the admission showing the hip, femur, and knee of a skeletally immature patient. A right femur spiral fracture in the mid-diaphyseal region can be seen along with a deformity that cannot be reduced due to epidermolysis bullosa and the fear of sloughing off the skin due to the nature of the disease. Narcotics and analgesia were administered and the patient was left in the best-preferred position for maximum comfort."
 
 ## step1-2612271319905937-24
@@ -857,7 +857,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262132f08-022: Image: Tirta M et al. (2022), CC BY, via PubMed Central (PMC9441153). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441153>. Published caption: "Subluxation of the left femoral head in a nine-month girl with persistent septic arthritis of the hip.The yellow arrow shows the subluxation of the left femoral head. Fluoroscopy-assisted closed reduction was performed and maintained with a hip spica cast."
 
 ## step1-2612271601c8cbc8-04
-- The distal colon and the rectum are hindgut structures; in the embryo the rectum is the posterior compartment left when the urorectal septum divides the cloaca. Struller et al., Peritoneal innervation: embryology and functional anatomy, Pleura Peritoneum 2017 <https://pubmed.ncbi.nlm.nih.gov/30911646/>
+- The distal colon and the rectum are hindgut structures; in the embryo the rectum is the posterior compartment left when the urorectal septum divides the cloaca. Thomas, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7155797/>
 - The urorectal septum divides the cloaca into the primary urogenital sinus in front and the rectum behind. <https://pubmed.ncbi.nlm.nih.gov/10504783/>
 - Image from rad1-261227002793e-068: Image: Laamrani FZ et al. (2014), CC BY, via PubMed Central (PMC4369303). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4369303>. Published caption: "A twenty-day-old female child with a failure to pass to meconium. Technique and findings: Image from a barium enema study shows an atretic inferior rectal segment (arrow) with a superior rectal pouch with no fistula"
 

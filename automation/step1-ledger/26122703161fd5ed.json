@@ -80,9 +80,8 @@
    "fact": "fistula-to-the-descending-colon-85c493"
   },
   "rad1-2612261525fd4-084": {
-   "status": "used",
-   "question": "step1-26122703161fd5ed-09",
-   "fact": "massive-widening-of-the-colon-d98c6b"
+   "status": "failed",
+   "note": "withdrawn step1-26122703161fd5ed-09: source for the tested fact could not be confirmed"
   },
   "rad1-2612262246b51-079": {
    "status": "used",

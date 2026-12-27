@@ -97,9 +97,8 @@
    "fact": "large-mass-in-the-left-atrium-1acd14"
   },
   "rad1-2612270021c89-036": {
-   "status": "used",
-   "question": "step1-2612271422a97a4a-26",
-   "fact": "left-ventricular-thrombus-a656db"
+   "status": "failed",
+   "note": "withdrawn step1-2612271422a97a4a-26: source for the tested fact could not be confirmed"
   }
  }
 }

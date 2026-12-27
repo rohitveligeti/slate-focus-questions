@@ -251,7 +251,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148bae-061: Image: Gauchan E et al. (2017), CC BY, via PubMed Central (PMC5574244). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574244>. Published caption: "Non contrast computed tomography scan showing soft tissue density lesion in left paravertebral area (red arrow) along with multiple lung metastases (yellow arrowheads)"
 
 ## step1-26122702499b703c-14
-- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Gadkowski and Stout, Cavitary pulmonary disease, Clin Microbiol Rev 2008, doi 10.1128/CMR.00060-07 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2292573/>
+- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Pulmonary cavitary lesions: a captivating visual review, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12433063/>
 - Image from rad1-26122701224d4-018: Image: Barry M et al. (2022), CC BY, via PubMed Central (PMC9112502). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9112502>. Published caption: "Axial CT chest with right lower lobe cavitary lesion containing air-fluid level (arrow)"
 
 ## step1-26122702499b703c-03
@@ -283,11 +283,11 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182173b-073: Image: Adoga AA et al. (2009), CC BY, via PubMed Central (PMC2769369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769369>. Published caption: "Anterior-posterior chest X-ray showing the radio-opaque foreign body in right main bronchus (Arrow)."
 
 ## step1-2612270249ece571-06
-- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. Concepts in Immunology and Diagnosis of Hydatid Disease (PMC145297) <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. Echinococcus granulosus protoscolex formation in natural infections, 2002 <https://pubmed.ncbi.nlm.nih.gov/12462989/>
 - Image from rad1-2612262125fd6-050: Image: Almutairi A et al. (2018), CC BY, via PubMed Central (PMC5976941). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5976941>. Published caption: "Axial T2 weighted image shows a large cyst in the right lower lobe representing parenchymal hydatid cyst (blue arrow); there is also a large cyst with air seen in the left lower lobe representing hydatid cyst in the left lung (green arrow)."
 
 ## step1-2612270249ece571-03
-- B-lines appear on lung ultrasound when the lung interstitium is thickened, by fluid or by fibrosis. Lung Ultrasound: The Essentials, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8098095>
+- B-lines appear on lung ultrasound when the lung interstitium is thickened, by fluid or by fibrosis. The reliability of lung ultrasound in assessment of idiopathic pulmonary fibrosis, 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5868611/>
 - Image from rad1-2612262155a7d-009: Image: European Society of Radiology (ESR) (2021), CC BY, via PubMed Central (PMC8214066). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214066>. Published caption: "Lung ultrasonography, in comparison to Fig. 3, there is an increased density of B-lines (white arrows) indicating an interstitial syndrome of the lung with irregular, discontinuous pleural line with a small subpleural consolidation (bold white arrow)"
 
 ## step1-2612270249ece571-05
@@ -295,7 +295,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262158f09-084: Image: Shirani F et al. (2021), CC BY, via PubMed Central (PMC7829494). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829494>. Published caption: "Pulmonary hemorrhage: thin section CT shows diffuse bilateral parahilar GGO without round configuration"
 
 ## step1-2612270249640618-04
-- An apical lung tumor that involves the stellate ganglion and cervical sympathetic chain causes Horner syndrome: ptosis, miosis and anhidrosis. StatPearls, Pancoast Syndrome <https://pubmed.ncbi.nlm.nih.gov/29489146/>
+- An apical lung tumor that involves the stellate ganglion and cervical sympathetic chain causes Horner syndrome: ptosis, miosis and anhidrosis. Mankal, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12520714/>
 - Image from rad1-26122621254a9-012: Image: Hashmi R (2019), CC BY, via PubMed Central (PMC6352052). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6352052>. Published caption: "Contrast enhanced CT of the chest of a 64 years old male smoker with a large mass (asterisk) in the apical portion of the right lung shows absence of contrast in the right brachiocephalic vein (white arrow) suggesting tumor thrombus. Other vessels are well opacified. Mass destroys right side of the vertebral body and adjacent rib and extends into the spinal canal (double black arrows). Dilated hemi-azygous vein (oval arrow) is noted along the left side of the mediastinum suggesting collateral flow"
 
 ## step1-2612270249640618-03
@@ -793,7 +793,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270110f7f-019: Image: Kokkonouzis I et al. (2011), CC BY, via PubMed Central (PMC3336246). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3336246>. Published caption: "On a CT scan view of the upper lobes cavity lesions are demonstrated, with new shadows inside them, most probably due to aspergillus infection."
 
 ## step1-261227031609ec07-11
-- Cystic echinococcosis (hydatid disease) is caused by the larval stages of Echinococcus species. StatPearls: Echinococcus Granulosus <https://pubmed.ncbi.nlm.nih.gov/30969573/>
+- Cystic echinococcosis (hydatid disease) is caused by the larval stages of Echinococcus species. Sarkar, Cystic pulmonary hydatidosis, 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4797438/>
 - Image from rad1-2612262045e18-062: Image: Savu C et al. (2020), CC BY, via PubMed Central (PMC7694107). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694107>. Published caption: "Computed tomography (CT) view of primary pleural hydatid disease."
 
 ## step1-261227031609ec07-08
@@ -805,7 +805,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262315cd8-014: Image: Mondello B et al. (2011), CC BY, via PubMed Central (PMC3170318). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170318>. Published caption: "CT scan demonstrating a vegetating neoplasm of the left main bronchus (white arrow) without signs of extrabronchial infiltration."
 
 ## step1-261227031609ec07-01
-- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Gadkowski and Stout, Cavitary pulmonary disease, Clin Microbiol Rev 2008, doi 10.1128/CMR.00060-07 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2292573/>
+- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Pulmonary cavitary lesions: a captivating visual review, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12433063/>
 - Image from rad1-2612270012386-016: Image: Busch BH et al. (2022), CC BY, via PubMed Central (PMC9162905). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162905>. Published caption: "CT scan of the chest revealing the presence of 2.9 x 3.7 cm posterior right lower lobe cavitary nodule (as indicated by the arrow) as well as multiple smaller bilateral pulmonary nodules with shaggy indistinct margins."
 
 ## step1-261227031609ec07-10
@@ -1075,7 +1075,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700484c0-064: Image: Leite TF et al. (2015), CC BY, via PubMed Central (PMC5051033). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051033>. Published caption: "Thoracic CT scan showing the Zenker’s diverticulum."
 
 ## step1-2612270334b5e238-19
-- Early lesions of epipericardial fat necrosis show a central focus of necrotic fat cells surrounded by macrophages with many neutrophils. Fred, Epipericardial fat necrosis: a unique clinicoradiologic disease, Proc (Bayl Univ Med Cent) 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5023313>
+- Early lesions of epipericardial fat necrosis show a central focus of necrotic fat cells surrounded by macrophages with many neutrophils. Zafar, Epipericardial fat necrosis review, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7935229/>
 - Image from rad1-2612270034e74-045: Image: Giassi KS et al. (2018), CC BY, via PubMed Central (PMC5844445). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844445>. Published caption: "CT scan of a 29-year-old female with acute pleuritic chest pain showing a soft, round, fatty attenuating lesion in the epipericardial fat, the pain and the lesion both being features that are characteristic of EFN."
 
 ## step1-2612270334b5e238-00
@@ -1267,7 +1267,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261530834-010: Image: Takahashi T et al. (2022), CC BY, via PubMed Central (PMC9561913). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9561913>. Published caption: "Chest radiograph on admission showing subcutaneous and mediastinal emphysema. Bilateral pneumothorax is unclear."
 
 ## step1-2612270341428a69-10
-- Subcutaneous emphysema is air in the subcutaneous layer, and it spreads along connecting fascial planes to areas of least tension. StatPearls, Subcutaneous Emphysema <https://pubmed.ncbi.nlm.nih.gov/31194349/>
+- Subcutaneous emphysema is air in the subcutaneous layer, and it spreads along connecting fascial planes to areas of least tension. Benign subcutaneous emphysema: case report and review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8491730/>
 - Image from rad1-2612262246b51-017: Image: Merle E et al. (2020), CC BY, via PubMed Central (PMC7555461). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555461>. Published caption: "CXR with arrows demonstrating severe subcutaneous emphysema."
 
 ## step1-2612270341428a69-01
@@ -1398,7 +1398,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270129fbf-078: Image: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "Left pneumopericardium (solid white arrow). Note that the JVP line is also falling short of the SVC (hollow white arrow). The tip of Swan-Ganz catheter lies within the right main pulmonary artery"
 
 ## step1-2612270341851b4e-00
-- Perforation of an intraperitoneal segment such as the jejunum can release free intraperitoneal gas, whereas the second part of the duodenum and lower rectum leak gas outside the peritoneum. Evolution of imaging for abdominal perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- Perforation of an intraperitoneal segment such as the jejunum can release free intraperitoneal gas, whereas the second part of the duodenum and lower rectum leak gas outside the peritoneum. Coleman et al., 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10899068/>
 - Image from rad1-261227014814c-007: Image: Brar AS et al. (2011), CC BY, via PubMed Central (PMC3140930). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3140930>. Published caption: "Chest radiograph demonstrating free intra-abdominal air below the diaphragm. (Black arrows demonstrate the air below the diaphragm)."
 
 ## step1-2612270341851b4e-11
@@ -1703,7 +1703,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262155a7d-048: Image: Delgado D et al. (2020), CC BY, via PubMed Central (PMC7732047). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732047>. Published caption: "Coronal reconstruction of chest computed tomography showing at least three pleural plaques with inner calcifications. Diaphragmatic location is considered almost as a pathognomonic sign of the disease. It is worth noting that sparing of costophrenic angles supports the diagnosis of pleural plaques."
 
 ## step1-2612270401839a6b-16
-- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Methods to address metal artifacts in post-processed CT images <https://pmc.ncbi.nlm.nih.gov/articles/PMC8267498/>
+- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Current and Novel Techniques for Metal Artifact Reduction at CT <https://pubmed.ncbi.nlm.nih.gov/29528826/>
 - Image from rad1-2612262355a03-063: Image: Ministrini S et al. (2015), CC BY, via PubMed Central (PMC4641384). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641384>. Published caption: "Retained projectile in the left lung"
 
 ## step1-2612270401839a6b-08
@@ -1791,7 +1791,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227002793e-050: Image: AlTarawneh S et al. (2022), CC BY, via PubMed Central (PMC8920806). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920806>. Published caption: "Coronal view of the computed tomography image of the parenchymal-esophageal fistula before closure (arrow)"
 
 ## step1-261227040161dc62-19
-- The center of an abscess holds an acute inflammatory exudate of many viable and necrotic neutrophils, tissue debris, fibrin and live bacteria. Pathogenesis of Staphylococcus aureus Abscesses, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4450319/>
+- The center of an abscess holds an acute inflammatory exudate of many viable and necrotic neutrophils, tissue debris, fibrin and live bacteria. SpsL Is Required for Abscess Formation in a Murine Model, 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6204706/>
 - Image from rad1-2612262155a7d-091: Image: Swarup MS et al. (2020), CC BY, via PubMed Central (PMC7564854). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7564854>. Published caption: "A 14-year-old female presenting with a left breast swelling. Axial post-contrast computed tomography image shows a large chest wall abscess involving the left pectoralis muscle with involvement of the costal cartilage and 5th rib. A similar but smaller collection was seen in the left subscapularis muscle (white arrow)."
 
 ## step1-261227040161dc62-03
@@ -1835,7 +1835,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262158f09-054: Image: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2714572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714572>. Published caption: "A frontal chest radiograph showing a left–upper-lobe atelectasis. The radiograph reveals hazy opacification of the left hilum, elevation of the left hilum, near-horizontal course of the left main bronchus, posterior leftward rotation of the heart and the Luftsichel or air crescent sign, the name given to the appearance of aerated lung abutting the arch of the aorta, between the mediastinum and the collapsed left upper lobe. An appearance on a lateral radiograph, if available, of the ICU patient may show retrosternal opacity and displacement of the greater fissure anteriorly"
 
 ## step1-2612270401f71bab-08
-- In subcutaneous emphysema, air gets into the tissues under the skin and can dissect through the soft tissues of the face, neck, upper chest and shoulders. Classification and Management of Subcutaneous Emphysema: a 10-Year Experience, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4692895/>
+- In subcutaneous emphysema, air gets into the tissues under the skin and can dissect through the soft tissues of the face, neck, upper chest and shoulders. Karadakhy, 2022 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8918830/>
 - Image from rad1-261227014814c-075: Image: Vijayakumar B et al. (2010), CC BY, via PubMed Central (PMC2900746). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2900746>. Published caption: "A closer view of the X-ray picture showing subcutaneous emphysema (white arrow)"
 
 ## step1-2612270401f71bab-05
@@ -1860,7 +1860,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262156138-050: Image: Ishida K et al. (2015), CC BY, via PubMed Central (PMC4667051). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4667051>. Published caption: "A chest radiograph on admission to the intensive care unit showed diffuse bilateral infiltrates, consistent with pulmonary edema and hemorrhage."
 
 ## step1-26122704019c1c69-01
-- The internal jugular veins derive from the right and left anterior cardinal veins. Surgical review of the anatomical variations of the internal jugular vein <https://pmc.ncbi.nlm.nih.gov/articles/PMC6303832/>
+- The internal jugular veins derive from the right and left anterior cardinal veins. Burstin, 1997 <https://pubmed.ncbi.nlm.nih.gov/9334779/>
 - Image from rad1-2612270148433-035: Image: Diamantidis D et al. (2022), CC BY, via PubMed Central (PMC9378939). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9378939>. Published caption: "Chest X-ray showing the distal tip of the catheter into the right internal jugular vein"
 
 ## step1-2612270401cd6f42-18
@@ -1970,7 +1970,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261616ac3-028: Image: O'Kelly F et al. (2009), CC BY, via PubMed Central (PMC2740079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740079>. Published caption: "CT study showing extensive subcutaneous emphysema and left-sided pneumothorax, but no demonstration of the esophageal defect."
 
 ## step1-261227040181e57e-00
-- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. Concepts in Immunology and Diagnosis of Hydatid Disease (PMC145297) <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. Echinococcus granulosus protoscolex formation in natural infections, 2002 <https://pubmed.ncbi.nlm.nih.gov/12462989/>
 - Image from rad1-2612262143ed4-023: Image: Almutairi A et al. (2018), CC BY, via PubMed Central (PMC5976941). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5976941>. Published caption: "CT axial image shows a large cyst in the right lower lobe representing parenchymal hydatid cyst (yellow arrow); there is also a large cyst with air seen in the left lower lobe representing hydatid cyst in the left lung (green arrow)."
 
 ## step1-261227040181e57e-10
@@ -2022,7 +2022,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261525fd4-022: Image: Salem MN et al. (2020), CC BY, via PubMed Central (PMC7430657). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430657>. Published caption: "CT chest with 1 cm hyper-density (red arrow) at the bifurcation of the left main bronchus extending into the left upper lobe concerning for an aspirated FB,FB, foreign body"
 
 ## step1-2612270422e193af-04
-- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Gadkowski and Stout, Cavitary pulmonary disease, Clin Microbiol Rev 2008, doi 10.1128/CMR.00060-07 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2292573/>
+- A lung cavity is produced when necrotic tissue is expelled through the bronchial tree. Pulmonary cavitary lesions: a captivating visual review, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12433063/>
 - Image from rad1-261226163458a-005: Image: Israr Ul Haq M et al. (2018), CC BY, via PubMed Central (PMC6175253). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6175253>. Published caption: "Computed tomography of the patient with tuberculosis.Large cavitation with surrounding area of consolidation."
 
 ## step1-2612270422e193af-14
@@ -2203,7 +2203,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261621f7b-085: Image: Binh NT et al. (2021), CC BY, via PubMed Central (PMC8052620). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052620>. Published caption: "fibroadenoma at the 3 o'clock position in the left breast, measuring 20mm x 12mm"
 
 ## step1-261227043409a78e-01
-- B-lines appear on lung ultrasound when the lung interstitium is thickened, by fluid or by fibrosis. Lung Ultrasound: The Essentials, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8098095>
+- B-lines appear on lung ultrasound when the lung interstitium is thickened, by fluid or by fibrosis. The reliability of lung ultrasound in assessment of idiopathic pulmonary fibrosis, 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5868611/>
 - Image from rad1-261227012805a-062: Image: Demi M et al. (2022), CC BY, via PubMed Central (PMC8774376). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774376>. Published caption: "B lines (horizontal arrows) and pleural line (vertical arrows)."
 
 ## step1-261227043409a78e-17
@@ -2541,7 +2541,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700545a0-018: Image: Kapetanakis S et al. (2018), CC BY, via PubMed Central (PMC5799645). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799645>. Published caption: "Thorax CT, lung window. Pulmonary cavitation in right lower lobe is present, demonstrating parenchymal destruction."
 
 ## step1-2612270515e97336-05
-- Congenital lobar emphysema arises from a ball valve effect with bronchial blockage and inadequate bronchial cartilage, which overinflates the lobe. Mukhtar S et al., Congenital Lobar Emphysema, StatPearls 2024 <https://pubmed.ncbi.nlm.nih.gov/32809437/>
+- Congenital lobar emphysema arises from a ball valve effect with bronchial blockage and inadequate bronchial cartilage, which overinflates the lobe. Clubley, 2007 <https://pubmed.ncbi.nlm.nih.gov/17206431/>
 - Image from rad1-26122621262b3-070: Image: Datta AK et al. (2009), CC BY, via PubMed Central (PMC2635121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635121>. Published caption: "CT scan showed a hyperluscent, hyper extended lobe with midline substantial herniation and compression of the remaining lung. The mediastinum is significantly shifted away from the side of the abnormal lobe."
 
 ## step1-2612270515e97336-11
@@ -2573,7 +2573,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261920338-025: Image: Marques LC et al. (2017), CC BY, via PubMed Central (PMC5344664). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5344664>. Published caption: "Chest X-ray (anteroposterior - bed). Marked cardiomegaly and free pulmonary fields."
 
 ## step1-2612270515b07fe0-18
-- When the diaphragm contracts in inspiration, it flattens and enlarges the thoracic cavity. StatPearls, Anatomy, Thorax, Diaphragm <https://pubmed.ncbi.nlm.nih.gov/29262242/>
+- When the diaphragm contracts in inspiration, it flattens and enlarges the thoracic cavity. Developmental origin and morphogenesis of the diaphragm <https://pmc.ncbi.nlm.nih.gov/articles/PMC6089379/>
 - Image from rad1-2612270013fb3-030: Image: Chow J et al. (2022), CC BY, via PubMed Central (PMC8958460). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958460>. Published caption: "Posterior-anterior projection upright chest radiograph of the patient with chronic left hemidiaphragm elevation from unknown etiology."
 
 ## step1-2612270515630387-00
@@ -2977,7 +2977,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701487e4-068: Image: Mouawad NJ et al. (2015), CC BY, via PubMed Central (PMC4444529). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4444529>. Published caption: "Chest radiography of kinked PAC at the confluence of the left internal jugular vein and left subclavian vein."
 
 ## step1-26122713194e9c02-11
-- In bronchiectasis, neutrophil proteases such as elastase destroy elastin, basement membrane collagen and proteoglycans in the airway. Chalmers et al., Neutrophil Elastase Activity in Bronchiectasis <https://pmc.ncbi.nlm.nih.gov/articles/PMC5443898>
+- In bronchiectasis, neutrophil proteases such as elastase destroy elastin, basement membrane collagen and proteoglycans in the airway. Chalmers, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11962982/>
 - Image from rad1-2612261815c73-006: Image: Swenson C et al. (2018), CC BY, via PubMed Central (PMC6286975). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286975>. Published caption: "CT chest image showing cystic bronchiectasis in the right and left lower lobes."
 
 ## step1-26122713194e9c02-29
@@ -3226,7 +3226,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262124fa1-087: Image: Hamers LA et al. (2013), CC BY, via PubMed Central (PMC3603614). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603614>. Published caption: "Chest radiography showing unilateral pleural effusion."
 
 ## step1-26122713193d6b81-25
-- Chief cells in the gastric lining release pepsinogen, the inactive form of pepsin. StatPearls: Physiology, Pepsin <https://pubmed.ncbi.nlm.nih.gov/30725690/>
+- Chief cells in the gastric lining release pepsinogen, the inactive form of pepsin. Pepsinogens: physiology, pharmacology pathophysiology and exercise, 2000 <https://pubmed.ncbi.nlm.nih.gov/10675278/>
 - Image from rad1-2612261625c75-026: Image: Sakran N et al. (2017), CC BY, via PubMed Central (PMC5523536). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5523536>. Published caption: "CT scan showing huge hiatal hernia and upside-down stomach."
 
 ## step1-26122713193d6b81-18
@@ -3798,7 +3798,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270054d22-098: Image: Nagata H et al. (2018), CC BY, via PubMed Central (PMC6277400). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6277400>. Published caption: "Chest CT scan 8 months after TAVI. The nodule in the right lower lobe grew larger"
 
 ## step1-2612271352c23125-06
-- In bronchiectasis, neutrophil proteases such as elastase destroy elastin, basement membrane collagen and proteoglycans in the airway. Chalmers et al., Neutrophil Elastase Activity in Bronchiectasis <https://pmc.ncbi.nlm.nih.gov/articles/PMC5443898>
+- In bronchiectasis, neutrophil proteases such as elastase destroy elastin, basement membrane collagen and proteoglycans in the airway. Chalmers, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11962982/>
 - Image from rad1-26122617256b0-013: Image: King P (2012), CC BY, via PubMed Central (PMC3567431). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3567431>. Published caption: "Computed tomography (CT) scan of a subject with severe lower lobe bronchiectasis and recurrent isolation of H . influenzae from sputum."
 
 ## step1-2612271352c23125-02
@@ -3883,10 +3883,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - In a large prevention trial, tamoxifen raised the rates of pulmonary embolism and deep vein thrombosis. Fisher et al., Tamoxifen for prevention of breast cancer (NSABP P-1), J Natl Cancer Inst 1998 <https://pubmed.ncbi.nlm.nih.gov/9747868/>
 - Image from rad1-26122620291d5-084: Image: Alsamman M et al. (2021), CC BY, via PubMed Central (PMC8389857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389857>. Published caption: "Computed tomography angiography (CTA) - blue arrow showing left pulmonary embolism"
 
-## step1-261227135268c1b3-20
-- The right upper lobe has three segments: apical (B1), posterior (B2) and anterior (B3). A multi-stage 3D convolutional neural network algorithm for CT-based lung segment parcellation, J Appl Clin Med Phys (table of lung segments) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
-- Image from rad1-2612270034e74-005: Image: Michaelides SA et al. (2015), CC BY, via PubMed Central (PMC4670640). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670640>. Published caption: "CT-scan of the chest showing an irregular elongated shadow in apical segment of right upper lobe."
-
 ## step1-261227135268c1b3-28
 - The left lower lobe has a superior segment (B6) and three basal segments, because the anterior and medial basal segments are fused into one (B7/8). A multi-stage 3D convolutional neural network algorithm for CT-based lung segment parcellation, J Appl Clin Med Phys (table of lung segments) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
 - Image from rad1-2612270033928-075: Image: Nukaga S et al. (2021), CC BY, via PubMed Central (PMC8272905). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272905>. Published caption: "Computed tomography scan of the chest. A computed tomography scan of the chest showing an irregularly shaped solitary nodule in the periphery of the left lower lobe. The nodule was in contact with the pleura, and bronchial dilatation was seen inside the nodule"
@@ -3945,7 +3941,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262233d3e-020: Image: Hayes D (2011), CC BY, via PubMed Central (PMC3162889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3162889>. Published caption: "High resolution CT scan of the chest demonstrating bilateral bronchiectasis (right more severe than left) in a patient who underwent right single lung transplantation in 1992 for alpha-1-antitrypsin deficiency and left single lung transplantation in 2003 for bronchiolitis obliterans syndrome."
 
 ## step1-2612271352eeb62f-21
-- The recurrent laryngeal nerve loops around the subclavian artery on the right and the aortic arch on the left, then climbs to the neck in the tracheoesophageal groove. Reliability of the tracheoesophageal groove and ligament of Berry as landmarks for the recurrent laryngeal nerve <https://pubmed.ncbi.nlm.nih.gov/28271065/>
+- The recurrent laryngeal nerve loops around the subclavian artery on the right and the aortic arch on the left, then climbs to the neck in the tracheoesophageal groove. Haller, 2012 <https://pubmed.ncbi.nlm.nih.gov/21540775/>
 - Image from rad1-26122700592be-033: Image: Edwards M et al. (2022), CC BY, via PubMed Central (PMC9206849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206849>. Published caption: "Coronal CT image of the chest at the T1 vertebral level. Compression of the tracheal lumen (yellow arrow tip) by the mediastinal mass at its narrowest point can be seen."
 
 ## step1-2612271352eeb62f-24
@@ -3969,7 +3965,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262355a03-053: Image: Varshney M et al. (2011), CC BY, via PubMed Central (PMC3420573). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420573>. Published caption: "CECT at the level of arch of aorta showing thymic mass."
 
 ## step1-2612271352eeb62f-20
-- Superior sulcus (Pancoast) tumors can invade the lower part of the brachial plexus, and damage to C8 and T1 weakens hand grip. Marulli et al., Ann Transl Med 2016 <https://pubmed.ncbi.nlm.nih.gov/27429965/>
+- Superior sulcus (Pancoast) tumors can invade the lower part of the brachial plexus, and damage to C8 and T1 weakens hand grip. Hoo and Shelat, 2023 <https://pubmed.ncbi.nlm.nih.gov/37658538/>
 - A patient with C8 and T1 radiculopathy had weak hand grip on the same side. <https://pubmed.ncbi.nlm.nih.gov/36324982/>
 - Image from rad1-26122621150eb-040: Image: Limbu SH et al. (2022), CC BY, via PubMed Central (PMC9199995). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199995>. Published caption: "Pancoast superior sulcus tumor."
 
@@ -4697,7 +4693,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122617150d7-081: Image: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9249078). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249078>. Published caption: "Chest radiograph showing right-sided pneumothorax following removal of malpositioned chest tube"
 
 ## step1-2612271422cdcb25-09
-- Superior sulcus (Pancoast) tumors can invade the lower part of the brachial plexus, and damage to C8 and T1 weakens hand grip. Marulli et al., Ann Transl Med 2016 <https://pubmed.ncbi.nlm.nih.gov/27429965/>
+- Superior sulcus (Pancoast) tumors can invade the lower part of the brachial plexus, and damage to C8 and T1 weakens hand grip. Hoo and Shelat, 2023 <https://pubmed.ncbi.nlm.nih.gov/37658538/>
 - A patient with C8 and T1 radiculopathy had weak hand grip on the same side. <https://pubmed.ncbi.nlm.nih.gov/36324982/>
 - Image from rad1-2612270043fbd-005: Image: Liu H et al. (2022), CC BY, via PubMed Central (PMC9352143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9352143>. Published caption: "Chest X-ray Chest X-ray showing a right upper lung zone mass (asterisk) and leftward tracheal deviation (arrow)."
 
@@ -5161,7 +5157,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701223d8-042: Image: Ulusoy H et al. (2020), CC BY, via PubMed Central (PMC7512063). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512063>. Published caption: "Chest X-ray shows diffuse opacities in the upper zone of the right lung. Also, it reveals deviation of the trachea to the right side and blunting of the right costophrenic sinus."
 
 ## step1-2612271449fcd2bb-01
-- Abnormal breath sounds on auscultation are highly specific for pneumothorax or hemothorax in chest trauma; sounds are weakened on the affected side. Detection of pneumothorax visualized by computer analysis of bilateral respiratory sounds <https://pubmed.ncbi.nlm.nih.gov/24031132/>
+- Abnormal breath sounds on auscultation are highly specific for pneumothorax or hemothorax in chest trauma; sounds are weakened on the affected side. Chen, 1997 <https://pubmed.ncbi.nlm.nih.gov/9003263/>
 - In penetrating chest injury, auscultation had a specificity of 98% for hemothorax, pneumothorax or both. <https://pubmed.ncbi.nlm.nih.gov/9003263/>
 - Image from rad1-2612262143ed4-040: Image: Sethi SM et al. (2021), CC BY, via PubMed Central (PMC7873461). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873461>. Published caption: "Chest x-ray showing right pneumothorax."
 
@@ -5553,7 +5549,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270035faf-032: Image: Zhang F et al. (2014), CC BY, via PubMed Central (PMC4081412). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081412>. Published caption: "Computed tomography of the chest showed a large mass in the posterior mediastinum."
 
 ## step1-26122715219c23de-03
-- Abnormal breath sounds on auscultation are highly specific for pneumothorax or hemothorax in chest trauma; sounds are weakened on the affected side. Detection of pneumothorax visualized by computer analysis of bilateral respiratory sounds <https://pubmed.ncbi.nlm.nih.gov/24031132/>
+- Abnormal breath sounds on auscultation are highly specific for pneumothorax or hemothorax in chest trauma; sounds are weakened on the affected side. Chen, 1997 <https://pubmed.ncbi.nlm.nih.gov/9003263/>
 - In penetrating chest injury, auscultation had a specificity of 98% for hemothorax, pneumothorax or both. <https://pubmed.ncbi.nlm.nih.gov/9003263/>
 - Image from rad1-26122621565ef-088: Image: Reekie T et al. (2014), CC BY, via PubMed Central (PMC4145376). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145376>. Published caption: "Chest X-ray taken ten minutes after partial decompression of left sided tension pneumothorax (patient still requiring positive pressure ventilation)."
 

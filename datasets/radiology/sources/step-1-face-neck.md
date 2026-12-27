@@ -3,7 +3,7 @@
 The diagnosis comes from the published caption of the figure. The tested fact comes from the linked source, in our own words. No clinician has reviewed these.
 
 ## step1-2612270220dcf-01
-- Compact osteomas consist mainly of sheets of lamellar bone, with little osteoblast or osteoclast activity. Nielsen and Rosenberg, Update on Bone Forming Tumors of the Head and Neck, 2007 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2807498>
+- Compact osteomas consist mainly of sheets of lamellar bone, with little osteoblast or osteoclast activity. Peyser, 1996 <https://pubmed.ncbi.nlm.nih.gov/8753709/>
 - Image from rad1-26122620151fe-019: Image: Li XZ et al. (2011), CC BY, via PubMed Central (PMC3285051). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3285051>. Published caption: "Ethmoid osteoma. CT revealed a high-density bony shadow in his left ethmoid sinus."
 
 ## step1-2612270220dcf-02
@@ -20,7 +20,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261925fa9-088: Image: Rana K et al. (2022), CC BY, via PubMed Central (PMC9581877). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9581877>. Published caption: "Cysticercosis. Contrast-enhanced CT of the orbits demonstrates a hypodense cystic mass within the left superior rectus with peripheral rim enhancement (arrow)"
 
 ## step1-2612270220dcf-00
-- The endothelial cells of infantile hemangioma express GLUT1. Association of Somatic GNAQ Mutation With Capillary Malformations in a Case of Choroidal Hemangioma, PMC6382586 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6382586>
+- The endothelial cells of infantile hemangioma express GLUT1. Drut, 2007 <https://pubmed.ncbi.nlm.nih.gov/17478771/>
 - Image from rad1-2612262220634-070: Image: Baker AH et al. (2022), CC BY, via PubMed Central (PMC8885223). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885223>. Published caption: "Magnetic resonance imaging of brain and orbits demonstrating signal abnormality consistent with orbital infantile hemangioma (arrow)."
 
 ## step1-26122702421b6029-05
@@ -52,7 +52,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270012860-085: Image: Gupta N et al. (2022), CC BY, via PubMed Central (PMC8785391). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8785391>. Published caption: "T1 post-contrast axial sequence showing thickened enhancing right inferior alveolar nerve (arrow)"
 
 ## step1-26122702426a793b-14
-- Compact osteomas consist mainly of sheets of lamellar bone, with little osteoblast or osteoclast activity. Nielsen and Rosenberg, Update on Bone Forming Tumors of the Head and Neck, 2007 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2807498>
+- Compact osteomas consist mainly of sheets of lamellar bone, with little osteoblast or osteoclast activity. Peyser, 1996 <https://pubmed.ncbi.nlm.nih.gov/8753709/>
 - Image from rad1-2612262021965-056: Image: Saratziotis A et al. (2014), CC BY, via PubMed Central (PMC4244941). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244941>. Published caption: "Axial view of the CT scan of the paranasal sinus showing the osteoma of the medial wall of the left-sided maxillary sinus."
 
 ## step1-2612270242c8ad5b-12
@@ -72,7 +72,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270021d9c-050: Image: Chew C et al. (2021), CC BY, via PubMed Central (PMC8085716). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085716>. Published caption: "T1-weighted MRI orbit post-gadolinium showing generalised bilateral optic nerve thickening and enhancement (white arrows)."
 
 ## step1-2612270242c8ad5b-10
-- The infraorbital nerve, a branch of the maxillary nerve, runs in a canal and groove in the roof of the maxillary sinus. The maxillary sinus: physiology, development and imaging anatomy (PMC6951102) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/>
+- The infraorbital nerve, a branch of the maxillary nerve, runs in a canal and groove in the roof of the maxillary sinus. Evaluation of Infraorbital Canal in CBCT of Maxillary Sinus <https://pmc.ncbi.nlm.nih.gov/articles/PMC5817342/>
 - Image from rad1-2612270122ba6-004: Image: Michali MC et al. (2021), CC BY, via PubMed Central (PMC8454594). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8454594>. Published caption: "CT demonstrating opacified right maxillary sinus."
 
 ## step1-2612270242c8ad5b-14
@@ -132,7 +132,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270042f42-064: Image: Aghili H et al. (2013), CC BY, via PubMed Central (PMC3600129). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600129>. Published caption: "Lateral cephalogram showing mandibular deficiency and vertical growth pattern."
 
 ## step1-2612270249a8ed67-08
-- The infraorbital nerve, a branch of the maxillary nerve, runs in a canal and groove in the roof of the maxillary sinus. The maxillary sinus: physiology, development and imaging anatomy (PMC6951102) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/>
+- The infraorbital nerve, a branch of the maxillary nerve, runs in a canal and groove in the roof of the maxillary sinus. Evaluation of Infraorbital Canal in CBCT of Maxillary Sinus <https://pmc.ncbi.nlm.nih.gov/articles/PMC5817342/>
 - Image from rad1-2612270055545-004: Image: Konate M et al. (2021), CC BY, via PubMed Central (PMC8692004). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8692004>. Published caption: "Frontal CT section showing the filling of the left maxillary sinus."
 
 ## step1-2612270249a8ed67-13
@@ -204,7 +204,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122702027e8-095: Image: Tresoldi M et al. (2021), CC BY, via PubMed Central (PMC8660213). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8660213>. Published caption: "Temporomandibular joint posterior disc displacement."
 
 ## step1-2612270249394d40-01
-- Concha bullosa is a variant of ethmoid air cell development in which anterior or posterior ethmoid cells fill a middle turbinate with air. Uzun, Is pneumatization of middle turbinates compensatory or congenital? <https://pmc.ncbi.nlm.nih.gov/articles/PMC3608377>
+- Concha bullosa is a variant of ethmoid air cell development in which anterior or posterior ethmoid cells fill a middle turbinate with air. Cantone, 2015 <https://pubmed.ncbi.nlm.nih.gov/26214765/>
 - Image from rad1-26122701105c1-098: Image: Cukurova I et al. (2012), CC BY, via PubMed Central (PMC3338398). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338398>. Published caption: "Coronal paranasal computed tomographic scan showing a concha bullosa inside the bilateral middle concha. Arrows indicate the inferior aspect of the middle conchae, from which the bilateral conchae bullosa originated."
 
 ## step1-2612270249394d40-02
@@ -228,7 +228,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262003b9f-064: Image: Alston K et al. (2021), CC BY, via PubMed Central (PMC8478693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478693>. Published caption: "Axial-view computed tomography image demonstrating midline shift and tonsillar abscess on the left (yellow oval)"
 
 ## step1-261227024991e328-05
-- White adipocytes each contain a single large lipid droplet. Adipocyte Heterogeneity Underlying Adipose Tissue Functions <https://pmc.ncbi.nlm.nih.gov/articles/PMC8660558/>
+- White adipocytes each contain a single large lipid droplet. Nishimoto, 2017 <https://pubmed.ncbi.nlm.nih.gov/28883211/>
 - Image from rad1-2612270048fb6-022: Image: Forde K et al. (2021), CC BY, via PubMed Central (PMC7913425). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913425>. Published caption: "MRI at 4 years demonstrating extensive fatty infiltration and hypertrophy of the right side of the face (patient two)"
 
 ## step1-261227024991e328-01
@@ -264,7 +264,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182173b-063: Image: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Squamous cell carcinoma of the left maxillary sinus. Contrast-enhanced CT image showing an ill-demarcated, heterogeneously enhanced bulky mass with extensive bony destruction (arrows)."
 
 ## step1-2612270249b12ade-04
-- Compact osteomas consist mainly of sheets of lamellar bone, with little osteoblast or osteoclast activity. Nielsen and Rosenberg, Update on Bone Forming Tumors of the Head and Neck, 2007 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2807498>
+- Compact osteomas consist mainly of sheets of lamellar bone, with little osteoblast or osteoclast activity. Peyser, 1996 <https://pubmed.ncbi.nlm.nih.gov/8753709/>
 - Image from rad1-261226182224c-010: Image: Gima E et al. (2022), CC BY, via PubMed Central (PMC9508323). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508323>. Published caption: "Sagittal view of the patient’s CT PNSThe osteoma is indicated by the green arrow.FS: frontal sinus; FSDP: frontal sinus drainage pathway; CT: computed tomography; PNS: paranasal sinus"
 
 ## step1-2612270249b12ade-12
@@ -645,7 +645,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700429ad-031: Image: Pawar S et al. (2022), CC BY, via PubMed Central (PMC9205380). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9205380>. Published caption: "Cone-beam computed tomographic scan of the resorption site"
 
 ## step1-261227034167f3f2-08
-- Subcutaneous emphysema is air in the subcutaneous layer, and it spreads along connecting fascial planes to areas of least tension. StatPearls, Subcutaneous Emphysema <https://pubmed.ncbi.nlm.nih.gov/31194349/>
+- Subcutaneous emphysema is air in the subcutaneous layer, and it spreads along connecting fascial planes to areas of least tension. Benign subcutaneous emphysema: case report and review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8491730/>
 - Image from rad1-2612262333cd6-022: Image: Mohebbi MR et al. (2017), CC BY, via PubMed Central (PMC5965452). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965452>. Published caption: "Computed tomography shows subcutaneous emphysema around the left orbit (arrow)."
 
 ## step1-261227034167f3f2-19
@@ -673,7 +673,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262020e1a-041: Image: Kawaguchi M et al. (2017), CC BY, via PubMed Central (PMC5742805). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742805>. Published caption: "Olfactory neuroblastoma of the right nasal cavity. Contrast-enhanced CT image showing a homogeneously enhanced lesion in the right olfactory cleft (arrow)."
 
 ## step1-261227034167f3f2-12
-- The maxillary sinus begins as an outpouching of the nasal mucosa within the ethmoid infundibulum at 60 to 70 days of embryonic development. The Location of Maxillary Sinus Ostium and Its Clinical Application, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC3266099/>
+- The maxillary sinus begins as an outpouching of the nasal mucosa within the ethmoid infundibulum at 60 to 70 days of embryonic development. Morphogenesis of the lateral nasal wall from 6 to 36 weeks <https://pubmed.ncbi.nlm.nih.gov/8570251/>
 - Image from rad1-2612270048fb6-038: Image: Kandogan T et al. (2013), CC BY, via PubMed Central (PMC3589771). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3589771>. Published caption: "Paranasal Sinus CT, Coronal Section, Indicating Aplasia of the Maxillary Sinus and Minimal Pneumatization in the Ethmoid Cells."
 
 ## step1-261227034167f3f2-14
@@ -725,7 +725,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262355a03-027: Image: Yassaei S et al. (2013), CC BY, via PubMed Central (PMC3556411). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556411>. Published caption: "Panoramic radiograph of the patient showing the presence of seven supernumerary premolars."
 
 ## step1-2612270341d4cf4c-17
-- In subcutaneous emphysema, air gets into the tissues under the skin and can dissect through the soft tissues of the face, neck, upper chest and shoulders. Classification and Management of Subcutaneous Emphysema: a 10-Year Experience, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4692895/>
+- In subcutaneous emphysema, air gets into the tissues under the skin and can dissect through the soft tissues of the face, neck, upper chest and shoulders. Karadakhy, 2022 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8918830/>
 - Image from rad1-2612270027dcf-018: Image: Zakaria R et al. (2010), CC BY, via PubMed Central (PMC2920271). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2920271>. Published caption: "Lateral X-ray of neck showing subcutaneous emphysema."
 
 ## step1-2612270341d4cf4c-13
@@ -781,7 +781,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226161402e-044: Image: Maspero C et al. (2022), CC BY, via PubMed Central (PMC8947424). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947424>. Published caption: "Orthopantomography showing foreign body in the left external auditory canal."
 
 ## step1-2612270341b647a7-06
-- The infraorbital nerve, a branch of the maxillary nerve, runs in a canal and groove in the roof of the maxillary sinus. The maxillary sinus: physiology, development and imaging anatomy (PMC6951102) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/>
+- The infraorbital nerve, a branch of the maxillary nerve, runs in a canal and groove in the roof of the maxillary sinus. Evaluation of Infraorbital Canal in CBCT of Maxillary Sinus <https://pmc.ncbi.nlm.nih.gov/articles/PMC5817342/>
 - Image from rad1-26122700546c0-027: Image: Görgülü FF et al. (2018), CC BY, via PubMed Central (PMC5937591). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5937591>. Published caption: "Preoperative X-ray of the skull lateral view, showing the Allen key in the left maxillary sinus to nasopharynx."
 
 ## step1-2612270341b647a7-16
@@ -819,7 +819,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621264f7-024: Image: Chalard F et al. (2022), CC BY, via PubMed Central (PMC8873326). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873326>. Published caption: "Left parotid gland abscess on CT, after intravenous injection of contrast medium"
 
 ## step1-26122703412b2025-14
-- Subcutaneous emphysema is air in the subcutaneous layer, and it spreads along connecting fascial planes to areas of least tension. StatPearls, Subcutaneous Emphysema <https://pubmed.ncbi.nlm.nih.gov/31194349/>
+- Subcutaneous emphysema is air in the subcutaneous layer, and it spreads along connecting fascial planes to areas of least tension. Benign subcutaneous emphysema: case report and review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8491730/>
 - Image from rad1-2612262340ee7-058: Image: Zaki HA et al. (2021), CC BY, via PubMed Central (PMC8794462). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794462>. Published caption: "Computed tomography axial view of the head demonstrates extensive emphysema in almost all of the compartments of the visualized neck (white arrows). We also saw bilateral intra-orbital emphysema."
 
 ## step1-26122703412b2025-08
@@ -858,10 +858,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122703415cc8ca-17
 - The tympanic membrane and the ossicles amplify airborne sound and pass it to the cochlea. Middle Ear Mechanics: The Science of Ossiculoplasty, Otolaryngol Clin North Am 2026 <https://pubmed.ncbi.nlm.nih.gov/41535176/>
 - Image from rad1-261227014814c-011: Image: Alzahrani M et al. (2013), CC BY, via PubMed Central (PMC3880741). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3880741>. Published caption: "Axial high-resolution CT scan showing a right tympanomastoid homogenous opacity and petrous bone remodeling."
-
-## step1-26122703415cc8ca-01
-- A mandibular torus is made of dense bony tissue with normal osteocytes and grows very slowly. Torus mandibularis case report, PMC4527908 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4527908>
-- Image from rad1-2612270034e74-056: Image: Van Hoe S et al. (2021), CC BY, via PubMed Central (PMC8034399). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8034399>. Published caption: "Axial CT showing torus mandibularis."
 
 ## step1-26122703415cc8ca-00
 - Ankylosis of the temporomandibular joint limits mouth opening, and surgery to release it can restore it. Concomitant Temporomandibular Joint Ankylosis and Maxillomandibular Fusion in a Child, J Clin Pediatr Dent 2018 <https://pubmed.ncbi.nlm.nih.gov/29763351/>
@@ -1073,7 +1069,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122616178d9-078: Image: Vengaloor Thomas T et al. (2021), CC BY, via PubMed Central (PMC8392822). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8392822>. Published caption: "Computed tomography images of necrotic lymph nodes (necrotic lymph nodes in right level 3). Black arrow pointing towards the necrosis."
 
 ## step1-2612270401100b94-18
-- The internal jugular veins derive from the right and left anterior cardinal veins. Surgical review of the anatomical variations of the internal jugular vein <https://pmc.ncbi.nlm.nih.gov/articles/PMC6303832/>
+- The internal jugular veins derive from the right and left anterior cardinal veins. Burstin, 1997 <https://pubmed.ncbi.nlm.nih.gov/9334779/>
 - Image from rad1-26122616126cf-078: Image: Bendiouri R et al. (2021), CC BY, via PubMed Central (PMC8176300). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176300>. Published caption: "Sagittal CECT scan showing a jugular vein thrombosis (arrow head) penetrated by a metal density foreign body (white arrow)."
 
 ## step1-2612270401100b94-00
@@ -1085,7 +1081,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270013fb3-005: Image: Priyamvada S et al. (2021), CC BY, via PubMed Central (PMC8526073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526073>. Published caption: "CT scan of the neck: coronal view.Arrows show the elongated styloid process.CT: computed tomography"
 
 ## step1-2612270401db1cfd-18
-- The center of an abscess holds an acute inflammatory exudate of many viable and necrotic neutrophils, tissue debris, fibrin and live bacteria. Pathogenesis of Staphylococcus aureus Abscesses, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4450319/>
+- The center of an abscess holds an acute inflammatory exudate of many viable and necrotic neutrophils, tissue debris, fibrin and live bacteria. SpsL Is Required for Abscess Formation in a Murine Model, 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6204706/>
 - Image from rad1-2612262158f09-002: Image: Debnam JM (2011), CC BY, via PubMed Central (PMC3108502). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108502>. Published caption: "Left facial abscess: (a) Axial contrast-enhanced CT (soft tissue window) shows an abscess (arrow) of the left face. This is characterized by a peripherally enhancing fluid collection with a small focus of air and adjacent soft tissue swelling."
 
 ## step1-2612270401db1cfd-05
@@ -1109,7 +1105,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262224c4e-100: Image: Gharavi SM et al. (2022), CC BY, via PubMed Central (PMC9031630). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031630>. Published caption: "Trauma. Sagittal CT image of the TMJ demonstrates comminuted fracture of the condylar neck with a displacement of the fracture fragments. Mild sclerosis around the fracture lines suggests a component of interval healing. The tip of the mandibular condyle (arrow) is displaced antero-inferiorly."
 
 ## step1-2612270401db1cfd-00
-- The maxillary sinus begins as an outpouching of the nasal mucosa within the ethmoid infundibulum at 60 to 70 days of embryonic development. The Location of Maxillary Sinus Ostium and Its Clinical Application, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC3266099/>
+- The maxillary sinus begins as an outpouching of the nasal mucosa within the ethmoid infundibulum at 60 to 70 days of embryonic development. Morphogenesis of the lateral nasal wall from 6 to 36 weeks <https://pubmed.ncbi.nlm.nih.gov/8570251/>
 - Image from rad1-2612270128a91-010: Image: Abesi F et al. (2022), CC BY, via PubMed Central (PMC9498644). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498644>. Published caption: "Axial view of cone-beam computed tomography showing a complete septum in the posterior area of the right maxillary sinus."
 
 ## step1-2612270401db1cfd-16
@@ -1178,7 +1174,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700216cd-071: Image: Biswas R et al. (2010), CC BY, via PubMed Central (PMC3823522). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3823522>. Published caption: "CT orbit showing swollen inferior rectus muscle in both eyes."
 
 ## step1-2612270434990fd1-17
-- The internal jugular veins derive from the right and left anterior cardinal veins. Surgical review of the anatomical variations of the internal jugular vein <https://pmc.ncbi.nlm.nih.gov/articles/PMC6303832/>
+- The internal jugular veins derive from the right and left anterior cardinal veins. Burstin, 1997 <https://pubmed.ncbi.nlm.nih.gov/9334779/>
 - Image from rad1-26122617295da-092: Image: Coultas JA et al. (2015), CC BY, via PubMed Central (PMC4323061). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4323061>. Published caption: "Contrast CT scan of the neck showing a thrombus in the left jugular vein (arrow)."
 
 ## step1-261227043413c5c2-06
@@ -1385,7 +1381,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621150eb-008: Image: Sarepally G et al. (2022), CC BY, via PubMed Central (PMC8849431). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849431>. Published caption: "OPG showing fracture site. OPG: orthopantomograph"
 
 ## step1-261227050275bb9a-06
-- General sensation to the maxillary teeth, including the canines, is supplied by the maxillary division of the trigeminal nerve through the superior alveolar nerves. Maxillary sinus anatomy review (PMC6951102) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/>
+- General sensation to the maxillary teeth, including the canines, is supplied by the maxillary division of the trigeminal nerve through the superior alveolar nerves. Littner, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12321928/>
 - Image from rad1-261227004912c-054: Image: Gebert TJ et al. (2014), CC BY, via PubMed Central (PMC4299428). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299428>. Published caption: "Occlusal radiograph revealing impaction of tooth #21 with complete root formation."
 
 ## step1-261227050275bb9a-08
@@ -1834,7 +1830,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227004211d-020: Image: Yoo T et al. (2016), CC BY, via PubMed Central (PMC4826937). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826937>. Published caption: "Axial CT neck showing a lingual thyroid."
 
 ## step1-2612270529dfd4ce-17
-- Venous thrombi are classically described as mostly red blood cells trapped in fibrin. Bacigaluppi M et al. J Cereb Blood Flow Metab 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6681524/>
+- Venous thrombi are classically described as mostly red blood cells trapped in fibrin. Lippi, 2018 <https://pubmed.ncbi.nlm.nih.gov/28946150/>
 - Image from rad1-2612262157df4-080: Image: Meher-Homji Z et al. (2017), CC BY, via PubMed Central (PMC5361631). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5361631>. Published caption: "Post-contrast CT scan of the neck showing the left common carotid artery (A) and left internal jugular vein (B). Arrows indicate the extent of the thrombosis and the filling defect of the left internal jugular vein at the level of the thyroid cartilage, extending superiorly to the base of skull. There was also fusiform thickening of the left sternocleidomastoid muscle (C) without a discrete collection."
 
 ## step1-2612270529dfd4ce-07
@@ -2685,7 +2681,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270049603-066: Image: Rajkarnikar Sthapit P et al. (2021), CC BY, via PubMed Central (PMC7893390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893390>. Published caption: "Plain CT scan orbit. Axial view showing multiple (at least 16) well defined round to oval, intra and extraconal masses in the left orbit-size ranged from 0.4 (small arrow) to 2.3 cm (big arrow) in largest diameter."
 
 ## step1-26122714223517b2-13
-- The maxillary sinus begins as an outpouching of the nasal mucosa within the ethmoid infundibulum at 60 to 70 days of embryonic development. The Location of Maxillary Sinus Ostium and Its Clinical Application, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC3266099/>
+- The maxillary sinus begins as an outpouching of the nasal mucosa within the ethmoid infundibulum at 60 to 70 days of embryonic development. Morphogenesis of the lateral nasal wall from 6 to 36 weeks <https://pubmed.ncbi.nlm.nih.gov/8570251/>
 - Image from rad1-26122622286c6-010: Image: Jadhav S et al. (2022), CC BY, via PubMed Central (PMC9124007). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124007>. Published caption: "Coronal plane CT-PNS image showing, soft tissue density lesion completely occluding right maxillary sinus, entering the right nasal cavity through the widened ostium with mass effect on the nasal septum resulting in deviated nasal septum with convexity toward the left side causing partial obstruction of the left nasal cavity and atrophy of the corresponding middle turbinate due to compression.PNS - paranasal sinuses"
 
 ## step1-26122714223517b2-04
@@ -2758,7 +2754,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270045296-013: Image: Gism Elseed I et al. (2022), CC BY, via PubMed Central (PMC9009272). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009272>. Published caption: "Neck CT: lateral sagittal view of right deep cervical lymphadenopathy."
 
 ## step1-261227144938575d-25
-- The lacrimal gland lies in the superolateral orbit, and its artery runs along the superolateral orbit to reach it. Allen RC, Diab MM. A swinging upper eyelid approach for excision of lacrimal gland masses. Orbit <https://pubmed.ncbi.nlm.nih.gov/38743616/>
+- The lacrimal gland lies in the superolateral orbit, and its artery runs along the superolateral orbit to reach it. Kluckman et al., 2015 <https://pubmed.ncbi.nlm.nih.gov/25708184/>
 - The lacrimal artery reaches the lacrimal gland in the lateral orbit. <https://pubmed.ncbi.nlm.nih.gov/25708184/>
 - Image from rad1-2612270148bae-025: Image: Riffle JE et al. (2011), CC BY, via PubMed Central (PMC3350301). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350301>. Published caption: "CT scan of right orbital rim mass."
 
@@ -3549,7 +3545,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227011001a-047: Image: Ogundipe T et al. (2018), CC BY, via PubMed Central (PMC5969803). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969803>. Published caption: "Computed tomography scan of the neck with supraclavicular mass"
 
 ## step1-2612271521b6e8c6-10
-- The lacrimal gland lies in the superolateral orbit, and its artery runs along the superolateral orbit to reach it. Allen RC, Diab MM. A swinging upper eyelid approach for excision of lacrimal gland masses. Orbit <https://pubmed.ncbi.nlm.nih.gov/38743616/>
+- The lacrimal gland lies in the superolateral orbit, and its artery runs along the superolateral orbit to reach it. Kluckman et al., 2015 <https://pubmed.ncbi.nlm.nih.gov/25708184/>
 - The lacrimal artery reaches the lacrimal gland in the lateral orbit. <https://pubmed.ncbi.nlm.nih.gov/25708184/>
 - Image from rad1-2612262158f09-083: Image: Froelich NT et al. (2019), CC BY, via PubMed Central (PMC6433455). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6433455>. Published caption: "CT of lytic lesion concerning for eosinophilic granuloma (EG) or hematologic malignancy (HM).Sharply defined lytic lesion zygomatic process of the left frontal bone forming the superolateral wall of the left orbit with intraorbital extension; also extension to the left temporal fossa as described. Findings probably indicate eosinophilic granuloma. Differential is hematologic malignancy; mild left proptosis; hematologic workup requested for further assessment; biopsy of the lesion with imaging guidance can be considered following metastatic and hematologic workup."
 
@@ -3684,7 +3680,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262355796-075: Image: Nisa L et al. (2011), CC BY, via PubMed Central (PMC3420782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420782>. Published caption: "Magnetic resonance imaging of the head and neck assessing the deep extension of the tongue mass."
 
 ## step1-2612271521ac5250-02
-- Afferent lymph enters a lymph node at the subcapsular sinus, where macrophages capture particles from the lymph. Jana S et al., The Multifaceted Effects of Breast Cancer on Tumor-Draining Lymph Nodes <https://pmc.ncbi.nlm.nih.gov/articles/PMC8351123>
+- Afferent lymph enters a lymph node at the subcapsular sinus, where macrophages capture particles from the lymph. Moalli, 2015 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4358226/>
 - Macrophages on the floor of the subcapsular sinus of lymph nodes capture viral particles from the lymph. <https://pubmed.ncbi.nlm.nih.gov/17934446/>
 - Image from rad1-2612270128a91-049: Image: Reimer P et al. (2013), CC BY, via PubMed Central (PMC3846498). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846498>. Published caption: "CT scan of the neck before starting belinostat therapy (January 2010) showing multiple lymph nodes mainly at the right site of the neck (arrow)."
 

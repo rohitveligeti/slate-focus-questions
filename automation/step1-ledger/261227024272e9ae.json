@@ -46,9 +46,8 @@
    "fact": "pituitary-macroadenoma-4c2a6b"
   },
   "rad1-2612270148932-008": {
-   "status": "used",
-   "question": "step1-261227024272e9ae-12",
-   "fact": "bilateral-carotid-stenosis-with-a-blocke-83885b"
+   "status": "failed",
+   "note": "withdrawn step1-261227024272e9ae-12: source for the tested fact could not be confirmed"
   },
   "rad1-2612262355a03-066": {
    "status": "used",

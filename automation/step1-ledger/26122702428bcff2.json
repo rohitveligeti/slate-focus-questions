@@ -30,9 +30,8 @@
    "note": "also defensible: Splenic artery"
   },
   "rad1-2612261925fa9-024": {
-   "status": "used",
-   "question": "step1-26122702428bcff2-10",
-   "fact": "simple-renal-cyst-e23720"
+   "status": "failed",
+   "note": "withdrawn step1-26122702428bcff2-10: source for the tested fact could not be confirmed"
   },
   "rad1-2612262126cee-018": {
    "status": "used",

@@ -72,7 +72,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148148-072: Image: Zhu X et al. (2015), CC BY, via PubMed Central (PMC4602529). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602529>. Published caption: "A gestational sac implanted in the previous cesarean scar (sagittal view of the magnetic resonance imaging)."
 
 ## step1-261227031604af00-13
-- In placenta percreta, the placental villi penetrate the full thickness of the myometrium and may invade nearby organs such as the bladder. Placenta Percreta and the Urologist <https://pmc.ncbi.nlm.nih.gov/articles/PMC2777065/>
+- In placenta percreta, the placental villi penetrate the full thickness of the myometrium and may invade nearby organs such as the bladder. Urological Manifestations of Placenta Percreta, 2016 <https://pubmed.ncbi.nlm.nih.gov/26889119/>
 - Image from rad1-2612270003ea2-075: Image: Concatto NH et al. (2022), CC BY, via PubMed Central (PMC9254701). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254701>. Published caption: "A 36-year-old patient with placenta percreta. Axial T2-weighted HASTE sequence showing abnormal uterine bulging, with a lumpy external uterine contour anteriorly (full arrow), together with myometrial thinning (dashed arrow)."
 
 ## step1-261227031604af00-00
@@ -96,7 +96,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270012e3a-058: Image: Galani A et al. (2021), CC BY, via PubMed Central (PMC7807208). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7807208>. Published caption: "No detectable fetal pole into the gestational sac, 3 weeks after discharge."
 
 ## step1-26122703160fc3e4-06
-- In placenta accreta, no decidua lies between the placenta and the myometrium; normally a decidual layer separates the villi from the muscle. Placenta Percreta and the Urologist <https://pmc.ncbi.nlm.nih.gov/articles/PMC2777065/>
+- In placenta accreta, no decidua lies between the placenta and the myometrium; normally a decidual layer separates the villi from the muscle. HLA-G expression in extravillous trophoblasts, 2000 <https://pubmed.ncbi.nlm.nih.gov/10825371/>
 - Image from rad1-2612270122988-034: Image: Armstrong-Kempter S et al. (2018), CC BY, via PubMed Central (PMC5874981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874981>. Published caption: "Ongoing evidence of adherent placenta (P) with likely bladder (B) invasion (arrowed) and dilated vesical and uterine vessels."
 
 ## step1-26122703160fc3e4-17
@@ -457,7 +457,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270022437-042: Image: Dell'Edera D et al. (2021), CC BY, via PubMed Central (PMC8058992). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8058992>. Published caption: "Nuclear magnetic resonance imaging. Medium sagittal image enhanced in T2. The absence of the uterus (star) is confirmed"
 
 ## step1-2612271319b1ff54-05
-- In placenta accreta, no decidua lies between the placenta and the myometrium; normally a decidual layer separates the villi from the muscle. Placenta Percreta and the Urologist <https://pmc.ncbi.nlm.nih.gov/articles/PMC2777065/>
+- In placenta accreta, no decidua lies between the placenta and the myometrium; normally a decidual layer separates the villi from the muscle. HLA-G expression in extravillous trophoblasts, 2000 <https://pubmed.ncbi.nlm.nih.gov/10825371/>
 - Image from rad1-26122701487e4-050: Image: Davie S et al. (2016), CC BY, via PubMed Central (PMC5124684). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5124684>. Published caption: "MRI demonstrating placental invasion into the myometrium (arrow)."
 
 ## step1-2612271319b1ff54-03
@@ -525,7 +525,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262220634-028: Image: Ahlschlager LM et al. (2021), CC BY, via PubMed Central (PMC8364120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364120>. Published caption: "CT scan of the abdomen and pelvis in the coronal plane. The scan revealed large volume hemoperitoneum (red arrows), location of interstitial ectopic pregnancy (blue arrows), an empty uterine cavity (blue arrows), and the area of suspected rupture (yellow arrows)"
 
 ## step1-2612271352246db4-22
-- Pyometra is an accumulation of pus in the uterine cavity; pus is made of living and dead white blood cells, dead tissue and germs. Spontaneous uterine perforation of pyometra presenting as acute abdomen <https://pubmed.ncbi.nlm.nih.gov/25057420/>
+- Pyometra is an accumulation of pus in the uterine cavity; pus is made of living and dead white blood cells, dead tissue and germs. Russell, 2008 <https://pubmed.ncbi.nlm.nih.gov/18329606/>
 - Pus is a buildup of fluid, living and dead white blood cells, dead tissue, and bacteria. <https://medlineplus.gov/ency/article/001353.htm>
 - Image from rad1-261227014814c-098: Image: Browne IL (2022), CC BY, via PubMed Central (PMC9427201). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427201>. Published caption: "Pyometra with moderate ascites."
 

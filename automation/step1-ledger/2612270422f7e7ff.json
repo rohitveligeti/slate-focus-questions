@@ -51,9 +51,8 @@
    "fact": "calcified-ligaments-around-the-odontoid-51d0b6"
   },
   "rad1-2612262355530-050": {
-   "status": "used",
-   "question": "step1-2612270422f7e7ff-16",
-   "fact": "c2-slipped-backward-on-c3-a0304d"
+   "status": "failed",
+   "note": "withdrawn step1-2612270422f7e7ff-16: source for the tested fact could not be confirmed"
   },
   "rad1-261226212503b-084": {
    "status": "used",

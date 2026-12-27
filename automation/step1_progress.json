@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-27T16:41:19Z",
- "published": 9206,
+ "updated": "2026-12-27T16:41:53Z",
+ "published": 9183,
  "byPack": {
-  "step-1-chest": 1637,
-  "step-1-abdomen": 2086,
-  "step-1-kidney-urinary": 600,
-  "step-1-brain-head": 950,
-  "step-1-spine": 355,
-  "step-1-bones-joints": 945,
+  "step-1-chest": 1636,
+  "step-1-abdomen": 2082,
+  "step-1-kidney-urinary": 597,
+  "step-1-brain-head": 945,
+  "step-1-spine": 352,
+  "step-1-bones-joints": 944,
   "step-1-pelvis-pregnancy": 199,
-  "step-1-face-neck": 945,
+  "step-1-face-neck": 944,
   "step-1-pediatrics": 218,
-  "step-1-heart-vessels": 1271
+  "step-1-heart-vessels": 1266
  },
  "sourceQuestions": 18917,
- "used": 9206,
+ "used": 9183,
  "unusable": 3951,
- "failedTest": 5548,
+ "failedTest": 5571,
  "left": 212,
  "unusableReasons": {
   "no-step1-angle": 280,
@@ -27,5 +27,5 @@
   "patient-details": 29,
   "gives-away": 9
  },
- "facts": 5159
+ "facts": 5148
 }

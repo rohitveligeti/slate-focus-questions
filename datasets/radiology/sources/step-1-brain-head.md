@@ -155,7 +155,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261620821-056: Image: Nguyen TK et al. (2015), CC BY, via PubMed Central (PMC4659581). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4659581>. Published caption: "Preoperative MRI of the HeadAxial slice. T2-weighted image that demonstrates a solitary 2.9 cm left occipital lobe adenocarincoma, metastatic from a lung primary."
 
 ## step1-2612270249b7ca92-09
-- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Schmahmann, Vascular syndromes of the thalamus, Stroke <https://pubmed.ncbi.nlm.nih.gov/12933968/>
+- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Griffin AS, Neurosurg Rev 2020 <https://pubmed.ncbi.nlm.nih.gov/31709467/>
 - Patients with one-sided thalamic lesions had sensory loss on the opposite side. <https://pubmed.ncbi.nlm.nih.gov/8190279/>
 - Image from rad1-2612262143ed4-020: Image: Ribeiro BNF et al. (2021), CC BY, via PubMed Central (PMC8475170). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475170>. Published caption: "Metastases in a patient with clear cell renal cell carcinoma. Contrast- enhanced axial T1-weighted MRI sequence showing an expansile lesion, with contrast uptake, in the right thalamus, as well as other multiple lesions on both sides (arrowheads)."
 
@@ -171,17 +171,9 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - In the foreign body reaction, macrophages fuse into foreign body giant cells on the surface of the implanted material. Foreign body reaction to biomaterials <https://pubmed.ncbi.nlm.nih.gov/18162407/>
 - Image from rad1-2612270034181-046: Image: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CT head without contrast. Arrow=Pellet in right facial soft tissues"
 
-## step1-261227024246cbe4-03
-- The middle cerebral artery supplies the lateral motor cortex, so its occlusion weakens the opposite face and arm more than the leg. Lo BWY, Fukuda H. Advances in Ischemic Stroke Treatment <https://pmc.ncbi.nlm.nih.gov/articles/PMC12450147>
-- Image from rad1-2612262009a3c-046: Image: Sapra A et al. (2020), CC BY, via PubMed Central (PMC7489789). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489789>. Published caption: "The magnetic resonance angiogram of the head shows a high-grade stenosis versus segmental occlusion of the right middle cerebral artery M1 segment (red arrow)"
-
 ## step1-261227024246cbe4-13
 - In cytotoxic edema sodium export from the cell fails, so sodium and then water collect inside brain cells. StatPearls: Cerebral Edema <https://www.ncbi.nlm.nih.gov/books/NBK537272/>
 - Image from rad1-2612270003e25-018: Image: Ghumman GM et al. (2021), CC BY, via PubMed Central (PMC8580112). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580112>. Published caption: "Axial CT scan of the head shows complete loss of gray-white matter differentiation and complete obliteration of brain sulci and cisterns suggesting diffuse anoxic brain injury CT, computerized tomography"
-
-## step1-261227024246cbe4-01
-- The middle cerebral artery supplies the lateral motor cortex, so its occlusion weakens the opposite face and arm more than the leg. Lo BWY, Fukuda H. Advances in Ischemic Stroke Treatment <https://pmc.ncbi.nlm.nih.gov/articles/PMC12450147>
-- Image from rad1-261226201373d-030: Image: Ilyayeva E et al. (2018), CC BY, via PubMed Central (PMC6260547). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6260547>. Published caption: "Maximum intensity projection (MIP) axial image of the CT angiogram demonstrates severe stenosis of the internal carotid arteries (single arrows) and occlusion of the Rt, MCA (double arrows)."
 
 ## step1-261227024246cbe4-08
 - Damage to basal ganglia motor circuits on both sides can cause bradykinesia and rigidity. Zanardo Faggion B et al. Manganese Deposition Encephalopathy Associated With Prolonged Total Parenteral Nutrition <https://pmc.ncbi.nlm.nih.gov/articles/PMC13722496>
@@ -231,10 +223,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Pituitary adenomas are clonal, which means that each one arises from a single altered cell. Jacoby LB et al. Clonal origin of pituitary adenomas <https://pubmed.ncbi.nlm.nih.gov/2213163/>
 - Image from rad1-2612261616ac3-075: Image: Rai HK et al. (2020), CC BY, via PubMed Central (PMC7417088). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417088>. Published caption: "Magnetic resonance imaging showing pituitary macroadenoma in sagittal view"
 
-## step1-261227024272e9ae-12
-- The middle cerebral artery supplies the lateral motor cortex, so its occlusion weakens the opposite face and arm more than the leg. Lo BWY, Fukuda H. Advances in Ischemic Stroke Treatment <https://pmc.ncbi.nlm.nih.gov/articles/PMC12450147>
-- Image from rad1-2612270148932-008: Image: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CT head without contrast demonstrating a pellet in the expected location of the left MCA"
-
 ## step1-261227024272e9ae-04
 - Factor V Leiden makes factor V resist inactivation by activated protein C and raises the risk of venous thrombosis and pulmonary embolism. Kujovich, Factor V Leiden thrombophilia <https://pubmed.ncbi.nlm.nih.gov/21116184/>
 - Image from rad1-2612262355a03-066: Image: Ziu E et al. (2016), CC BY, via PubMed Central (PMC4959818). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959818>. Published caption: "Concomitant MRVConcomitant MRV in the coronal view demonstrates occluded left transverse sinus."
@@ -262,10 +250,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702496f56d3-11
 - Loss of flow in surface branches of the middle cerebral artery causes weakness and sensory loss of the opposite face and hand. Lo BWY, Fukuda H. Advances in Ischemic Stroke Treatment <https://pmc.ncbi.nlm.nih.gov/articles/PMC12450147>
 - Image from rad1-2612262156138-057: Image: Haider AS et al. (2018), CC BY, via PubMed Central (PMC5929888). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929888>. Published caption: "Coronal reconstructed image from the computed tomography angiogram confirms the right M1 segment middle cerebral artery occlusion (arrow). Also noted are the right superior hypophyseal and anterior communicating artery aneurysms (double arrows)"
-
-## step1-26122702496f56d3-06
-- Within the cavernous sinus the abducens nerve runs beside the internal carotid artery and medial to the ophthalmic nerve, while the oculomotor, trochlear and trigeminal nerves run in the lateral wall. Anatomical Relationships of Intracavernous Internal Carotid Artery, PMC3023332 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3023332/>
-- Image from rad1-26122621565ef-025: Image: Abdelmasih R et al. (2021), CC BY, via PubMed Central (PMC8059482). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059482>. Published caption: "MRI brain with and without contrast: arrow showing an extra-axial tumor, measuring 3.3 x 2.4 x 3.0 cm, at the level of the left cavernous sinus with evidence of concavity involving the pituitary gland"
 
 ## step1-26122702496f56d3-05
 - A brain abscess can form by spread from a nearby infection such as sinusitis, otitis or mastoiditis. Intracranial Abscess, Undersea Hyperb Med <https://pubmed.ncbi.nlm.nih.gov/39821772/>
@@ -451,10 +435,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270306a0ada4-04
 - Tumor invasion and metastasis depend on metalloproteinases such as gelatinase A that degrade type IV collagen of the basement membrane. Sato et al., Nature 1994 <https://pubmed.ncbi.nlm.nih.gov/8015608/>
 - Image from rad1-2612270042188-060: Image: Wu SG et al. (2015), CC BY, via PubMed Central (PMC4791284). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4791284>. Published caption: "Magnetic resonance image of a patient who has a hippocampal metastasis. The red contour represents the hippocampal metastasis."
-
-## step1-2612270306a0ada4-02
-- Within the cavernous sinus the abducens nerve runs beside the internal carotid artery and medial to the ophthalmic nerve, while the oculomotor, trochlear and trigeminal nerves run in the lateral wall. Anatomical Relationships of Intracavernous Internal Carotid Artery, PMC3023332 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3023332/>
-- Image from rad1-26122621274b9-040: Image: Dewan K et al. (2019), CC BY, via PubMed Central (PMC6390259). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390259>. Published caption: "T1-weighted magnetic resonance imaging (MRI) of the head demonstrating abnormal signal along the dural surface of the right medial petrous region (smaller arrow) and paraclinoid region as well as sphenoid bone and cavernous sinus with upper sphenoid tumor extension (larger arrow), also extending to the foramen ovale and into the upper margins of the right infratemporal fossa."
 
 ## step1-2612270306a0ada4-07
 - The cerebellum and pons develop from the metencephalon. StatPearls, Embryology, Weeks 6-8 <https://www.ncbi.nlm.nih.gov/sites/books/NBK563181/>
@@ -846,7 +826,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227004912c-064: Image: Dosani M et al. (2017), CC BY, via PubMed Central (PMC5593749). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5593749>. Published caption: "Magnetic resonance imaging (MRI) showing solitary metastasis in the left frontal lobe"
 
 ## step1-2612270341f4a5c9-19
-- Mega cisterna magna is believed to arise from late permeabilization of the Blake pouch, which enlarges before it opens. Congenital basis of posterior fossa anomalies <https://pmc.ncbi.nlm.nih.gov/articles/PMC4757284/>
+- Mega cisterna magna is believed to arise from late permeabilization of the Blake pouch, which enlarges before it opens. Dandy-Walker syndrome: an updated literature review, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125060/>
 - Image from rad1-2612270148474-051: Image: Konca C et al. (2013), CC BY, via PubMed Central (PMC3671267). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671267>. Published caption: "The presence of mega cisterna magna in the retrocerebellar region."
 
 ## step1-2612270341f4a5c9-09
@@ -878,7 +858,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270012386-049: Image: Berg A et al. (2021), CC BY, via PubMed Central (PMC8102158). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8102158>. Published caption: "Enhancing trigeminal nerves (pink arrows) Axial Gd-enhanced T1 weighted image."
 
 ## step1-26122703417de85c-19
-- Repeated bleeding into the subarachnoid space deposits hemosiderin in the subpial layers of the brain and spinal cord. Neuroimaging in Superficial Siderosis: An In-Depth Look <https://pmc.ncbi.nlm.nih.gov/articles/PMC7964065/>
+- Repeated bleeding into the subarachnoid space deposits hemosiderin in the subpial layers of the brain and spinal cord. Superficial siderosis <https://pubmed.ncbi.nlm.nih.gov/16636229/>
 - Image from rad1-2612270002330-064: Image: Connolly B et al. (2017), CC BY, via PubMed Central (PMC6159180). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159180>. Published caption: "Maximum intensity projection susceptibility weighted image sequence (mIP SWI) MRI demonstrating haemosiderin deposition in the cerebral sulci."
 
 ## step1-26122703417de85c-10
@@ -963,7 +943,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226202563a-010: Image: Sghir M et al. (2015), CC BY, via PubMed Central (PMC4594980). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4594980>. Published caption: "Cerebral MRI showing agenesis of cerebellar vermis causing the “molar tooth sign”"
 
 ## step1-2612270401ead395-01
-- The center of an abscess holds an acute inflammatory exudate of many viable and necrotic neutrophils, tissue debris, fibrin and live bacteria. Pathogenesis of Staphylococcus aureus Abscesses, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4450319/>
+- The center of an abscess holds an acute inflammatory exudate of many viable and necrotic neutrophils, tissue debris, fibrin and live bacteria. SpsL Is Required for Abscess Formation in a Murine Model, 2018 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6204706/>
 - Image from rad1-2612262124a08-094: Image: Ibrahim IG et al. (2022), CC BY, via PubMed Central (PMC9486728). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486728>. Published caption: "A contrast-enhanced T1 axial MRI showed a cranial epidural abscess. on the left side of the epidural space."
 
 ## step1-2612270401ead395-18
@@ -1031,7 +1011,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148fb2-050: Image: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 16-year-old female patient, with unilateral deafness from birth. HRCT axial image shows high-grade stenotic bony cochlear nerve canal (dashed arrow) and the stenotic internal auditory canal (arrow). Cochlea (C) and vestibulum (V) appear normal"
 
 ## step1-261227040157c1a3-17
-- Fibers from the nasal half of each retina cross in the center of the optic chiasm. Pawar PR et al. Nerve fibre organisation in the human optic nerve and chiasm <https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597>
+- Fibers from the nasal half of each retina cross in the center of the optic chiasm. Imaging of the Primary Visual Pathway, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8053434/>
 - Image from rad1-2612270004f09-024: Image: Puglisi V et al. (2022), CC BY, via PubMed Central (PMC8953299). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8953299>. Published caption: "Sagittal brain computed tomography scan showing a giant mass lesion (>5.5 cm diameter) expanding upward to the suprasellar cistern and to the third ventricle, over-running the sphenoid sinus, and with lateral invasion of the cavernous sinus."
 
 ## step1-261227040157c1a3-19
@@ -2393,7 +2373,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261920338-017: Image: Mao A et al. (2021), CC BY, via PubMed Central (PMC7920225). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920225>. Published caption: "Non-contrasted coronal CT demonstrates hyperdense lentiform epidural hematoma in the left temporal lobe with maximum thickness measuring approximately 1.4 cm (yellow arrow)."
 
 ## step1-2612271319cf65e6-11
-- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Methods to address metal artifacts in post-processed CT images <https://pmc.ncbi.nlm.nih.gov/articles/PMC8267498/>
+- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Current and Novel Techniques for Metal Artifact Reduction at CT <https://pubmed.ncbi.nlm.nih.gov/29528826/>
 - Image from rad1-2612262315cd8-052: Image: Ministrini S et al. (2015), CC BY, via PubMed Central (PMC4641384). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641384>. Published caption: "Retained bullet in the brain"
 
 ## step1-2612271319cf65e6-18
@@ -2442,7 +2422,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700429ad-045: Image: Akdemir A et al. (2014), CC BY, via PubMed Central (PMC5558370). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558370>. Published caption: "A bullet with 9x6 mm can be seen in the left posterior parieto-occipital area in the cranial CT sagittal cross-section"
 
 ## step1-2612271319cf65e6-08
-- Nitrous oxide should be avoided in patients who already have pneumocephalus, and in animals breathing it sharply raised the intracranial pressure when air was inside the skull. Is nitrous oxide use appropriate in neurosurgical and neurologically at-risk patients? <https://pubmed.ncbi.nlm.nih.gov/20689409/>
+- Nitrous oxide should be avoided in patients who already have pneumocephalus, and in animals breathing it sharply raised the intracranial pressure when air was inside the skull. Skahen, 1986 <https://pubmed.ncbi.nlm.nih.gov/3740508/>
 - In rabbits with air infused into the skull, 75% nitrous oxide caused an abrupt rise in intracranial pressure, but not when fluid was infused. <https://pubmed.ncbi.nlm.nih.gov/3740508/>
 - Image from rad1-261227004912c-040: Image: D'Ignazio T et al. (2021), CC BY, via PubMed Central (PMC8357512). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357512>. Published caption: "Brain scan demonstrating beginning of pneumocephalus."
 
@@ -2455,7 +2435,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621565ef-011: Image: Mao A et al. (2022), CC BY, via PubMed Central (PMC9286519). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286519>. Published caption: "Cerebral digital subtraction angiogram (venous phase)Right transradial cerebral digital subtraction angiogram (venous phase) shows a large Spetzler-Martin grade 5 (SM5) left frontoparietal AVM measuring 8.5 cm x 8.5 cm x 7.5 cm (red arrow).AVM: Arteriovenous malformation."
 
 ## step1-2612271319c12ef3-18
-- Nitrous oxide should be avoided in patients who already have pneumocephalus, and in animals breathing it sharply raised the intracranial pressure when air was inside the skull. Is nitrous oxide use appropriate in neurosurgical and neurologically at-risk patients? <https://pubmed.ncbi.nlm.nih.gov/20689409/>
+- Nitrous oxide should be avoided in patients who already have pneumocephalus, and in animals breathing it sharply raised the intracranial pressure when air was inside the skull. Skahen, 1986 <https://pubmed.ncbi.nlm.nih.gov/3740508/>
 - In rabbits with air infused into the skull, 75% nitrous oxide caused an abrupt rise in intracranial pressure, but not when fluid was infused. <https://pubmed.ncbi.nlm.nih.gov/3740508/>
 - Image from rad1-261226201373d-004: Image: J Cochrane T et al. (2017), CC BY, via PubMed Central (PMC5494049). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494049>. Published caption: "CT of patient on admission demonstrating pneumocranium with old skull fractures"
 
@@ -2472,7 +2452,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261925fa9-083: Image: Rossettini G et al. (2021), CC BY, via PubMed Central (PMC7899735). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899735>. Published caption: "Coronal brain MRI.Coronal brain MRI showing cerebellar tonsil herniation (arrow) through the foramen magnum."
 
 ## step1-2612271319c12ef3-24
-- Fibers from the nasal half of each retina cross in the center of the optic chiasm. Pawar PR et al. Nerve fibre organisation in the human optic nerve and chiasm <https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597>
+- Fibers from the nasal half of each retina cross in the center of the optic chiasm. Imaging of the Primary Visual Pathway, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8053434/>
 - Image from rad1-2612261815c73-053: Image: Hsu CC et al. (2022), CC BY, via PubMed Central (PMC9276179). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276179>. Published caption: "Coronal view of T1-weighted sellar MRI: a pituitary macroadenoma, 2 cm in height, with both intrasellar and suprasellar components. MRI = magnetic resonance imaging."
 
 ## step1-2612271319c12ef3-21
@@ -3237,7 +3217,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148932-005: Image: Abdelghany M et al. (2014), CC BY, via PubMed Central (PMC3970396). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970396>. Published caption: "Coronal T1 postcontrast demonstrates enhancement in the left putamen and right caudothalamic groove."
 
 ## step1-2612271422bfbd5b-09
-- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Schmahmann, Vascular syndromes of the thalamus, Stroke <https://pubmed.ncbi.nlm.nih.gov/12933968/>
+- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Griffin AS, Neurosurg Rev 2020 <https://pubmed.ncbi.nlm.nih.gov/31709467/>
 - Patients with one-sided thalamic lesions had sensory loss on the opposite side. <https://pubmed.ncbi.nlm.nih.gov/8190279/>
 - Image from rad1-26122701488a3-033: Image: Murthy A et al. (2013), CC BY, via PubMed Central (PMC5358249). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358249>. Published caption: "Necrotic left thalamic rim enhancing mass measuring about 2.5 × 2.3 cm."
 
@@ -3262,7 +3242,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700136a0-087: Image: Kalia V et al. (2010), CC BY, via PubMed Central (PMC2963744). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963744>. Published caption: "Axial T2W MRI of the brain shows symmetric areas of hyperintensity involving the splenium of the corpus callosum (arrow)"
 
 ## step1-26122714222897b0-02
-- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Schmahmann, Vascular syndromes of the thalamus, Stroke <https://pubmed.ncbi.nlm.nih.gov/12933968/>
+- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Griffin AS, Neurosurg Rev 2020 <https://pubmed.ncbi.nlm.nih.gov/31709467/>
 - Patients with one-sided thalamic lesions had sensory loss on the opposite side. <https://pubmed.ncbi.nlm.nih.gov/8190279/>
 - Image from rad1-2612262319dac-006: Image: Hassanzadeh Rad A et al. (2017), CC BY, via PubMed Central (PMC5329764). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5329764>. Published caption: "The coronal view of brain MRI with bilateral signal intensity in both thalamus"
 
@@ -3300,7 +3280,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262354cff-058: Image: Sanivarapu R et al. (2022), CC BY, via PubMed Central (PMC9348901). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9348901>. Published caption: "MRI showing a small hyperintense lesion in the left frontal cortical region.MRI: magnetic resonance imaging"
 
 ## step1-261227144910f0b0-20
-- The rhombencephalon later becomes the metencephalon and the myelencephalon, and the metencephalon forms the cerebellum and pons. Comprehensive review of the cerebral aqueduct: anatomy, embryology, imaging, genetics, molecular, and pathology (PMC13291700) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13291700/>
+- The rhombencephalon later becomes the metencephalon and the myelencephalon, and the metencephalon forms the cerebellum and pons. Dandy-Walker syndrome: an updated literature review, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125060/>
 - The cerebellum and pons develop from the metencephalon. <https://www.ncbi.nlm.nih.gov/sites/books/NBK563181/>
 - Image from rad1-2612270148433-003: Image: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8405177). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405177>. Published caption: "MRI of the brain showing right medial cerebellum mass."
 
@@ -3834,7 +3814,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270002330-005: Image: Helsen G et al. (2011), CC BY, via PubMed Central (PMC3099216). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099216>. Published caption: "Axial T2-weighted brain MRI shows a large left-sided hyperintense occipital lesion."
 
 ## step1-2612271601215dc3-10
-- The rhombencephalon later becomes the metencephalon and the myelencephalon, and the metencephalon forms the cerebellum and pons. Comprehensive review of the cerebral aqueduct: anatomy, embryology, imaging, genetics, molecular, and pathology (PMC13291700) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13291700/>
+- The rhombencephalon later becomes the metencephalon and the myelencephalon, and the metencephalon forms the cerebellum and pons. Dandy-Walker syndrome: an updated literature review, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125060/>
 - The cerebellum and pons develop from the metencephalon. <https://www.ncbi.nlm.nih.gov/sites/books/NBK563181/>
 - Image from rad1-2612270021e10-017: Image: Kurihara I et al. (2021), CC BY, via PubMed Central (PMC8294046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8294046>. Published caption: "Magnetic resonance imaging of the brain. On diffusion‐weighted images, there is a high‐signal area on the left cerebellum (arrow head)"
 

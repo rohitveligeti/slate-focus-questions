@@ -90,9 +90,8 @@
    "fact": "pulmonary-embolism-ffe132"
   },
   "rad1-2612270034e74-005": {
-   "status": "used",
-   "question": "step1-261227135268c1b3-20",
-   "fact": "irregular-shadow-in-the-right-upper-lobe-db802f"
+   "status": "failed",
+   "note": "withdrawn step1-261227135268c1b3-20: text alone: right at 27% and 30% (guess check redone)"
   },
   "rad1-2612270033928-075": {
    "status": "used",

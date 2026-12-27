@@ -64,9 +64,8 @@
    "fact": "paget-disease-of-bone-caa162"
   },
   "rad1-2612262021965-049": {
-   "status": "used",
-   "question": "step1-26122703168abd5d-04",
-   "fact": "t9-vertebral-fracture-15b18c"
+   "status": "failed",
+   "note": "withdrawn step1-26122703168abd5d-04: source for the tested fact could not be confirmed"
   },
   "rad1-26122700286f3-067": {
    "status": "used",

@@ -77,9 +77,8 @@
    "fact": "lung-cancer-with-lung-metastases-59763e"
   },
   "rad1-26122621274b9-040": {
-   "status": "used",
-   "question": "step1-2612270306a0ada4-02",
-   "fact": "aneurysm-of-the-cavernous-internal-carot-2ce688"
+   "status": "failed",
+   "note": "withdrawn step1-2612270306a0ada4-02: source for the tested fact could not be confirmed"
   },
   "rad1-2612270013f13-092": {
    "status": "used",

@@ -80,9 +80,8 @@
    "fact": "crossed-fused-renal-ectopia-e3aae4"
   },
   "rad1-2612262125a3b-081": {
-   "status": "used",
-   "question": "step1-261227034150c2b5-07",
-   "fact": "simple-renal-cyst-e23720"
+   "status": "failed",
+   "note": "withdrawn step1-261227034150c2b5-07: source for the tested fact could not be confirmed"
   },
   "rad1-26122616178d9-025": {
    "status": "used",

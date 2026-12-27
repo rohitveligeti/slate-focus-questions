@@ -96,9 +96,8 @@
    "fact": "umbilical-mass-b47c5b"
   },
   "rad1-2612270042b20-040": {
-   "status": "used",
-   "question": "step1-261227144983bc10-25",
-   "fact": "abnormally-long-and-enlarged-colon-592538"
+   "status": "failed",
+   "note": "withdrawn step1-261227144983bc10-25: source for the tested fact could not be confirmed"
   },
   "rad1-2612270122af5-077": {
    "status": "used",

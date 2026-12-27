@@ -41,9 +41,8 @@
    "fact": "opacified-middle-ear-and-mastoid-2f1d21"
   },
   "rad1-2612270034e74-056": {
-   "status": "used",
-   "question": "step1-26122703415cc8ca-01",
-   "fact": "torus-mandibularis-8d51cb"
+   "status": "failed",
+   "note": "withdrawn step1-26122703415cc8ca-01: source for the tested fact could not be confirmed"
   },
   "rad1-2612262237589-034": {
    "status": "used",

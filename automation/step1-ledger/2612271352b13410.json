@@ -85,9 +85,8 @@
    "fact": "fracture-of-the-humeral-shaft-dcb259"
   },
   "rad1-2612262003b9f-043": {
-   "status": "used",
-   "question": "step1-2612271352b13410-06",
-   "fact": "osteonecrosis-of-both-femoral-heads-370486"
+   "status": "failed",
+   "note": "withdrawn step1-2612271352b13410-06: text alone: right at 36% and 36% (guess check redone)"
   },
   "rad1-2612262009a3c-012": {
    "status": "used",

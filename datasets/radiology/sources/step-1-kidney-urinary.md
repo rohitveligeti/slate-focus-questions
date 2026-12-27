@@ -218,12 +218,8 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - A grade IV kidney injury is a laceration that reaches the collecting system, which lets urine leak out. Conservative management of grade IV renal injury with complete transection: a case report <https://pmc.ncbi.nlm.nih.gov/articles/PMC2531172>
 - Image from rad1-2612270012860-088: Image: Healy C et al. (2008), CC BY, via PubMed Central (PMC2531172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2531172>. Published caption: "Polar diastasis and urinary extravasation as seen on IVP."
 
-## step1-26122702428bcff2-10
-- A simple renal cyst has a smooth wall lined by a single layer of epithelial cells. How simple are 'simple renal cysts'? (PMC4158337) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4158337/>
-- Image from rad1-2612261925fa9-024: Image: Hansen KL et al. (2015), CC BY, via PubMed Central (PMC4808817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4808817>. Published caption: "Simple cyst with posterior enhancement in an adult kidney. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line."
-
 ## step1-26122702428bcff2-06
-- The ascending and descending colon are retroperitoneal, so perforation during colonoscopy can cause free retroperitoneal gas. Review of gas from bowel perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- The ascending and descending colon are retroperitoneal, so perforation during colonoscopy can cause free retroperitoneal gas. Dirty Mass sign of abdominal imaging, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10899068/>
 - Image from rad1-2612262126cee-018: Image: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Conal portal venous CT shows gas in the perinephric space (arrowhead), demonstrating its longitudinal conal orientation and that it contains both the kidney and the adrenal (arrow). The gas was secondary to a perforation during colonoscopy"
 
 ## step1-26122702428bcff2-03
@@ -279,10 +275,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - A grade IV kidney injury is a laceration that reaches the collecting system, which lets urine leak out. Conservative management of grade IV renal injury with complete transection: a case report <https://pmc.ncbi.nlm.nih.gov/articles/PMC2531172>
 - Image from rad1-2612270005409-032: Image: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Axial contrast CT scan showing extravasation of the contrast at the left renal pelvis one week post traumatic injury (red arrow)"
 
-## step1-2612270316cfcceb-09
-- A simple renal cyst has a smooth wall lined by a single layer of epithelial cells. How simple are 'simple renal cysts'? (PMC4158337) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4158337/>
-- Image from rad1-26122616190a6-073: Image: Kobayashi K et al. (2022), CC BY, via PubMed Central (PMC8889350). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8889350>. Published caption: "CT showed the recurrence of the renal cyst, measuring 148 mm in diameter."
-
 ## step1-2612270316cfcceb-16
 - The inferior vena cava forms by fusion and regression of the posterior cardinal, subcardinal, supracardinal and vitelline veins, and its renal segment comes from subcardinal and supracardinal connections. The inferior vena cava: anatomical variants and acquired pathologies, Insights into Imaging 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8405820/>
 - Image from rad1-2612262224c4e-031: Image: Hussain A et al. (2021), CC BY, via PubMed Central (PMC8592782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592782>. Published caption: "Sagittal contrast-enhanced CT with intravenous and oral contrast demonstrates the split of the IVC at the level of the L1 vertebral body with a pre-isthmic IVC (white arrow) and a posterior IVC (red arrow) which closely approximates the horseshoe kidney before rejoining at the level of the L5 vertebral body.IVC: inferior vena cava"
@@ -325,7 +317,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261621f7b-077: Image: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3754401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754401>. Published caption: "Figure 2: Voiding Cysturethrogram showing utricle cyst posterior to bladder and communicating with prostatic urethra"
 
 ## step1-2612270316a55732-19
-- Pyelonephritis generally results from an ascending infection that spreads from the bladder up to the kidney. StatPearls, Acute Pyelonephritis <https://pubmed.ncbi.nlm.nih.gov/30137822/>
+- Pyelonephritis generally results from an ascending infection that spreads from the bladder up to the kidney. Boccatonda, Ultrasound and pyelonephritis review, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11439092/>
 - Image from rad1-2612270048b26-029: Image: Anfigeno L et al. (2021), CC BY, via PubMed Central (PMC8196731). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8196731>. Published caption: "Patient with fUTI: signs of acute parenchymal involvement (multiple focal renal lesions) detected by DWI (b-value diffusion = 1000)."
 
 ## step1-2612270316a55732-06
@@ -369,10 +361,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - In crossed fused renal ectopia, one kidney and its ureter cross the midline during development and fuse with the other kidney, while the ureter still enters the bladder on its original side. Drevna et al., Rev Urol 2018, cross-fused renal ectopia <https://pmc.ncbi.nlm.nih.gov/articles/PMC6003307>
 - Image from rad1-261226182996d-092: Image: Modi P et al. (2009), CC BY, via PubMed Central (PMC2779970). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779970>. Published caption: "A computed tomography showing crossed fused ectopia. The ectopic kidney is situated anterolateral to the orthotopic kidney"
 
-## step1-261227034150c2b5-07
-- A simple renal cyst has a smooth wall lined by a single layer of epithelial cells. How simple are 'simple renal cysts'? (PMC4158337) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4158337/>
-- Image from rad1-2612262125a3b-081: Image: Khanduri S et al. (2017), CC BY, via PubMed Central (PMC5440043). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5440043>. Published caption: "A 41-year-old female patient with complaint of left flank pain.Intravenous contrast-enhanced coronal computed tomography scan section of the affected left kidney shows multiple simple unenhanced hypodense cysts separated by contrast-enhanced thinned out residual renal parenchyma (white arrow)."
-
 ## step1-261227034150c2b5-08
 - Ureteropelvic junction obstruction can come from a congenital segment of ureter that does not move urine by peristalsis, because abnormal muscle and fibrous tissue replace its circular muscle. StatPearls: Ureteropelvic Junction Obstruction <https://www.statpearls.com/point-of-care/30820>
 - Image from rad1-26122616178d9-025: Image: Kamaraj SG et al. (2020), CC BY, via PubMed Central (PMC7455810). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455810>. Published caption: "CT showing severe PUJO, ruptured with compressive urinoma. P: pelvis, U: compressive urinoma."
@@ -382,7 +370,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227014824b-083: Image: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "CT showing absent kidney"
 
 ## step1-2612270341b93c1d-10
-- On contrast CT after trauma, contrast that leaks from a vessel into the surrounding tissue indicates active bleeding. Sutphin and Baliyan, Semin Intervent Radiol 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8049758>
+- On contrast CT after trauma, contrast that leaks from a vessel into the surrounding tissue indicates active bleeding. Ryan, 2004 <https://pubmed.ncbi.nlm.nih.gov/15237777/>
 - Image from rad1-26122621262b3-048: Image: Kiriyama M et al. (2021), CC BY, via PubMed Central (PMC8121604). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121604>. Published caption: "Enhanced abdominal computed tomography (CT) on arrival. CT showed extravasation of contrast medium from the injured right kidney. An accompanying massive retroperitoneal hematoma had pushed up the visceral organs into the ventral side."
 
 ## step1-2612270341b93c1d-11
@@ -394,7 +382,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148d27-073: Image: Lopez VM et al. (2010), CC BY, via PubMed Central (PMC2938507). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938507>. Published caption: "Axial computed tomography enhanced with IV contrast exhibiting minimal enhancement of the right kidney with some spared areas of the periphery, consistent with a cortical rim sign (spared peripheral circulation via the capsular collateral arterioles)"
 
 ## step1-2612270341b93c1d-18
-- In a retrocaval ureter, the supracardinal vein fails to form the infrarenal vena cava, and another fetal vein persists in its place in front of the ureter. Report and review of retrocaval ureter (PMC6182029) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6182029>
+- In a retrocaval ureter, the supracardinal vein fails to form the infrarenal vena cava, and another fetal vein persists in its place in front of the ureter. Ichikawa et al., 2023 <https://pubmed.ncbi.nlm.nih.gov/35411547/>
 - Image from rad1-261227002243c-050: Image: Dudekula A et al. (2014), CC BY, via PubMed Central (PMC4247957). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247957>. Published caption: "CECT delayed phase shows the right ureter traversing behind the right IVC (arrow) with extrinsic compression at that site causing dilatation of the proximal ureter."
 
 ## step1-2612270341b93c1d-05
@@ -596,7 +584,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227004211d-019: Image: Govindarajan KK et al. (2019), CC BY, via PubMed Central (PMC6699441). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6699441>. Published caption: "Combined splenic injury and Grade-4 left renal injury."
 
 ## step1-2612270401832423-11
-- Cystic echinococcosis (hydatid disease) is caused by the larval stages of Echinococcus species. StatPearls: Echinococcus Granulosus <https://pubmed.ncbi.nlm.nih.gov/30969573/>
+- Cystic echinococcosis (hydatid disease) is caused by the larval stages of Echinococcus species. Sarkar, Cystic pulmonary hydatidosis, 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4797438/>
 - Image from rad1-26122621582d0-014: Image: Rami M et al. (2011), CC BY, via PubMed Central (PMC3201596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3201596>. Published caption: "TDM aspect of a renal hydatid cyst after injection of contrast"
 
 ## step1-2612270401832423-12
@@ -803,7 +791,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122617209fb-061: Image: Amacher SA et al. (2021), CC BY, via PubMed Central (PMC7913388). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913388>. Published caption: "Contrast-enhanced abdominal CT scan, with a bilateral hypo-perfused renal cortex and an adequately perfused renal medulla = “reverse rim sign”. This finding is pathognomonic for acute renal cortical necrosis"
 
 ## step1-2612270434a94d10-04
-- Three arteries supply each adrenal gland, but venous drainage is typically through a single vein, and this mismatch may predispose the gland to hemorrhage. StatPearls, Adrenal Hemorrhage <https://pubmed.ncbi.nlm.nih.gov/32310371/>
+- Three arteries supply each adrenal gland, but venous drainage is typically through a single vein, and this mismatch may predispose the gland to hemorrhage. Lodhia, Spontaneous adrenal hemorrhage in a newborn, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11781211/>
 - Image from rad1-2612261513248-091: Image: Patousis A et al. (2022), CC BY, via PubMed Central (PMC9447475). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9447475>. Published caption: "CT scan confirms bilateral adrenal hemorrhage. Adrenal congestion with adrenal thickening and periadrenal stranding. The adrenal hematoma appears oval with surrounding stranding of the periadrenal fat."
 
 ## step1-2612270434a94d10-18
@@ -930,7 +918,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701488a3-030: Image: Gokalp G et al. (2010), CC BY, via PubMed Central (PMC2806859). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806859>. Published caption: "T2-weighted half Fourier single-shot turbo spin echo (HASTE) sequence showing bilateral renal ectopy (arrows)."
 
 ## step1-2612270434b64267-13
-- The mesonephric (Wolffian) ducts give rise to the epididymis, vas deferens and seminal vesicles. StatPearls, Embryology, Wolffian Ducts <https://pubmed.ncbi.nlm.nih.gov/32491750/>
+- The mesonephric (Wolffian) ducts give rise to the epididymis, vas deferens and seminal vesicles. Shaw, 2014 <https://pubmed.ncbi.nlm.nih.gov/24942390/>
 - Image from rad1-26122615209e0-061: Image: Rahoui M et al. (2022), CC BY, via PubMed Central (PMC9289330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289330>. Published caption: "MRI showing the cyst of the right seminal vesicle."
 
 ## step1-2612270434714293-05

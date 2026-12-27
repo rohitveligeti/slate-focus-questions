@@ -44,9 +44,8 @@
    "fact": "metal-pellet-in-the-left-middle-cerebral-ecad62"
   },
   "rad1-26122621565ef-025": {
-   "status": "used",
-   "question": "step1-26122702496f56d3-06",
-   "fact": "aneurysm-of-the-cavernous-internal-carot-2ce688"
+   "status": "failed",
+   "note": "withdrawn step1-26122702496f56d3-06: source for the tested fact could not be confirmed"
   },
   "rad1-2612262037211-061": {
    "status": "used",

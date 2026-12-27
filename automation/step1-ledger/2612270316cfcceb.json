@@ -58,9 +58,8 @@
    "fact": "kidney-injury-with-urine-leak-0a2c56"
   },
   "rad1-26122616190a6-073": {
-   "status": "used",
-   "question": "step1-2612270316cfcceb-09",
-   "fact": "simple-renal-cyst-e23720"
+   "status": "failed",
+   "note": "withdrawn step1-2612270316cfcceb-09: source for the tested fact could not be confirmed"
   },
   "rad1-2612262224c4e-031": {
    "status": "used",

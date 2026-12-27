@@ -29,9 +29,8 @@
    "note": "text alone: right at 30% and 32%"
   },
   "rad1-2612262009a3c-046": {
-   "status": "used",
-   "question": "step1-261227024246cbe4-03",
-   "fact": "bilateral-carotid-stenosis-with-a-blocke-83885b"
+   "status": "failed",
+   "note": "withdrawn step1-261227024246cbe4-03: source for the tested fact could not be confirmed"
   },
   "rad1-2612270003e25-018": {
    "status": "used",
@@ -39,9 +38,8 @@
    "fact": "diffuse-anoxic-brain-injury-8de9eb"
   },
   "rad1-261226201373d-030": {
-   "status": "used",
-   "question": "step1-261227024246cbe4-01",
-   "fact": "bilateral-carotid-stenosis-with-a-blocke-83885b"
+   "status": "failed",
+   "note": "withdrawn step1-261227024246cbe4-01: source for the tested fact could not be confirmed"
   },
   "rad1-26122701049c3-008": {
    "status": "used",

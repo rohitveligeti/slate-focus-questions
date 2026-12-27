@@ -98,9 +98,8 @@
    "fact": "duodenum-compressed-by-a-ladd-band-5fcbd1"
   },
   "rad1-2612262246b51-015": {
-   "status": "used",
-   "question": "step1-2612271352b7461c-15",
-   "fact": "abnormally-long-and-enlarged-colon-592538"
+   "status": "failed",
+   "note": "withdrawn step1-2612271352b7461c-15: source for the tested fact could not be confirmed"
   },
   "rad1-2612270122ba6-041": {
    "status": "used",

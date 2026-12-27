@@ -127,20 +127,16 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270035d77-013: Image: Theodorou DJ et al. (2022), CC BY, via PubMed Central (PMC9262421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262421>. Published caption: "Vacuum disc.A reformatted sagittal CT image reveals a radiolucent area consistent with a vacuum phenomenon in the disc (arrow). Note the calcification of the upper disc (arrowhead)."
 
 ## step1-26122703168abd5d-12
-- The C6 dermatome is tested on the back of the thumb. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- The C6 dermatome is tested on the back of the thumb. Vasko, 2017 <https://pubmed.ncbi.nlm.nih.gov/26312387/>
 - Nerves C1 to C7 leave the spine above their matching vertebrae, so the C6 root leaves between C5 and C6. <https://www.statpearls.com/point-of-care/29335>
 - Image from rad1-2612270148932-028: Image: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of cervical spine revealing partial anterior sublaxation (C5 over C6 cervical vertebrae)."
 
 ## step1-26122703168abd5d-08
-- In Paget disease the osteoclast is the main cell affected, and rapid bone formation then lays down poor-quality, disorganized bone. Paget disease of bone (review, PMC546434) <https://pmc.ncbi.nlm.nih.gov/articles/PMC546434/>
+- In Paget disease the osteoclast is the main cell affected, and rapid bone formation then lays down poor-quality, disorganized bone. Gennari et al., 2019 <https://pubmed.ncbi.nlm.nih.gov/30671590/>
 - Image from rad1-2612270043fbd-074: Image: McKean D et al. (2016), CC BY, via PubMed Central (PMC6180874). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180874>. Published caption: "Pagetic expansion of the T10 vertebral body with extension across the fused costovertebral joints. Bony expansion results in marked reduction in the calibre of the vertebral canal."
 
-## step1-26122703168abd5d-04
-- The T9 dermatome lies midway between T8 and T10, and T10 is at the umbilicus. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
-- Image from rad1-2612262021965-049: Image: Ravago MA et al. (2021), CC BY, via PubMed Central (PMC8412849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412849>. Published caption: "Coronal reformatted view shows fracture through T9 vertebral body (arrowhead) with small air bubbles (arrow) in the left paraspinal region."
-
 ## step1-26122703168abd5d-07
-- The L5 dermatome is tested on the top of the foot at the third metatarsophalangeal joint. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- The L5 dermatome is tested on the top of the foot at the third metatarsophalangeal joint. Zhang, 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5387421/>
 - Lumbar foraminal stenosis is most common at the lumbosacral junction, and the L5 root is the one most often involved. <https://pubmed.ncbi.nlm.nih.gov/11300129/>
 - Image from rad1-26122700286f3-067: Image: Cordova Sanchez A et al. (2021), CC BY, via PubMed Central (PMC8494596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494596>. Published caption: "CT of the lumbar spine showing erosive degenerative changes of the right L5-S1 facet joint (arrow), with mild soft tissue prominence surrounding this region. Narrowing of the right L5-S1 neural foramina is also appreciated."
 
@@ -169,7 +165,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270003ea2-031: Image: Rotter J et al. (2021), CC BY, via PubMed Central (PMC7924968). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924968>. Published caption: "CT myelogram. Axial CT thoracic myelogram showing hyperdense paraspinal vein consistent with CSF-venous fistula arising from left T10-T11 nerve root. CSF: cerebrospinal fluid."
 
 ## step1-261227031638cb49-10
-- The wasp-waist sign is a narrowing at the midpoint of a congenital cervical fusion, which results from incomplete segmentation in the embryo. The prevalence of Klippel-Feil syndrome in pediatric patients: analysis of 831 CT scans <https://pmc.ncbi.nlm.nih.gov/articles/PMC6465471/>
+- The wasp-waist sign is a narrowing at the midpoint of a congenital cervical fusion, which results from incomplete segmentation in the embryo. Mahajan, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8019583/>
 - Image from rad1-2612270110fdf-060: Image: Mahajan UV et al. (2021), CC BY, via PubMed Central (PMC8019583). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019583>. Published caption: "CT of Cervical Spine. A mid-sagittal reformatted CT scan of the cervical spine again showing fusion of multiple vertebral bodies, with associated kyphotic deformity of the cervical spine. Characteristic narrowing of the vertebral bodies, known as the Wasp-Waist sign (red curves) is also seen here."
 
 ## step1-261227031638cb49-16
@@ -203,7 +199,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262024b44-021: Image: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "Parasagittal CBCT view depict posterior arch agenesis of C1 (yellow arrow) and cochlear implant associated with the left ear. There is a thinning of cortices in the mandibular anterior region."
 
 ## step1-2612270316df613d-10
-- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Methods to address metal artifacts in post-processed CT images <https://pmc.ncbi.nlm.nih.gov/articles/PMC8267498/>
+- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Current and Novel Techniques for Metal Artifact Reduction at CT <https://pubmed.ncbi.nlm.nih.gov/29528826/>
 - Image from rad1-261227002808b-007: Image: Islam S et al. (2021), CC BY, via PubMed Central (PMC8405173). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405173>. Published caption: "The bullet lodge in the soft tissue of the back at the level of the right first lumbar vertebra"
 
 ## step1-2612270316df613d-07
@@ -244,7 +240,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612270341573ab9-07
 - The lateral corticospinal tract carries voluntary motor commands from the motor cortex down the cord to the limbs, and damage to it gives upper motor neuron signs. StatPearls, Neuroanatomy, Lateral Corticospinal Tract <https://www.statpearls.com/point-of-care/36654>
-- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8737332/>
 - Image from rad1-2612262009a3c-002: Image: Kaliaperumal C (2022), CC BY, via PubMed Central (PMC9310421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310421>. Published caption: "Axial CT scan of the thorax demonstrating foreign body(knife) in the spinal canal in an oblique position reaching the anterior aspect of the spinal canal"
 
 ## step1-2612270341573ab9-06
@@ -264,7 +260,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226212503b-035: Image: Weber U et al. (2012), CC BY, via PubMed Central (PMC3446505). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3446505>. Published caption: "Backfill, follow-up MRI after five years (T1SE sequence). Five years later, the same patient as in Figure 3 shows marked progression of structural lesions in both SIJ with ankylosis in previous areas of backfill (arrows). MRI, magnetic resonance imaging; SIJ, sacroiliac joint; T1SE, T1-weighted spin echo sequence."
 
 ## step1-2612270341f47b9d-12
-- Epithelioid cell granulomas, often with necrosis and Langhans giant cells, are the most common histologic finding in spinal tuberculosis, seen in about 90%. Garg RK, Somvanshi DS. Spinal tuberculosis: A review <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184481/>
+- Epithelioid cell granulomas, often with necrosis and Langhans giant cells, are the most common histologic finding in spinal tuberculosis, seen in about 90%. Francis et al., 1999 <https://pubmed.ncbi.nlm.nih.gov/10607010/>
 - Image from rad1-26122621254a9-011: Image: Singh PK et al. (2008), CC BY, via PubMed Central (PMC2572605). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572605>. Published caption: "Sagittal MR image showing a huge prevertebral tubercular abscess extending from D6 to D12 levels with severe destruction vertebral bodies of D7 to D12 resulting in anterior angulation of spinal column leading to kinking of spinal cord at D7/8 and D10/11 with signal changes (arrowheads)."
 
 ## step1-2612270341f47b9d-10
@@ -284,7 +280,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122616126cf-035: Image: Gowda A et al. (2018), CC BY, via PubMed Central (PMC6314791). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6314791>. Published caption: "Magnetic Resonance Imaging with Contrast of the Lumbar SpineAxial image of the lumbar spine revealing multiple abscesses (see arrows) in the psoas muscles with prevertebral inflammation"
 
 ## step1-2612270341f47b9d-02
-- In Hirayama disease the posterior dura shifts forward in neck flexion and presses the cord against the vertebrae, which wastes C7 to T1 muscles of the hand and forearm, typically without sensory loss. Sarawagi R et al. Hirayama Disease: Imaging Profile of Three Cases Emphasizing the Role of Flexion MRI <https://pmc.ncbi.nlm.nih.gov/articles/PMC4190772/>
+- In Hirayama disease the posterior dura shifts forward in neck flexion and presses the cord against the vertebrae, which wastes C7 to T1 muscles of the hand and forearm, typically without sensory loss. Kumar, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13734828/>
 - Image from rad1-26122701223d8-036: Image: Raval M et al. (2010), CC BY, via PubMed Central (PMC3056618). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056618>. Published caption: "T2W sagittal magnetic resonance image in flexion shows anterior displacement of the dorsal dura (arrow) compressing the thecal sac, with a prominent dorsal epidural compartment (arrowhead)"
 
 ## step1-2612270341f47b9d-08
@@ -292,7 +288,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270003ea2-068: Image: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Representative axial T2-weighted image of the spine at the level of T9 at five years of age shows a slit-like syrinx (gray arrow)"
 
 ## step1-2612270341f47b9d-13
-- The supraspinous and interspinous ligaments limit flexion of the spine and are disrupted in flexion-distraction injuries. Gamanagatti S et al. Imaging evaluation of traumatic thoracolumbar spine injuries: Radiological review <https://pmc.ncbi.nlm.nih.gov/articles/PMC4585949/>
+- The supraspinous and interspinous ligaments limit flexion of the spine and are disrupted in flexion-distraction injuries. Posterior Ligamentous Complex Injuries of the Thoracolumbar Spine, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8590454/>
 - Image from rad1-26122616190a6-077: Image: Gotfryd AO et al. (2016), CC BY, via PubMed Central (PMC4872921). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4872921>. Published caption: "Magnetic resonance imaing showing complete rupture of posterior ligaments (supra and interspinous) between T11 and T12"
 
 ## step1-2612270341f47b9d-01
@@ -431,12 +427,8 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Calcium pyrophosphate dihydrate crystals in the transverse ligament of the atlas give calcification around the odontoid process, the crowned dens; hydroxyapatite can also cause it. Scutellari PN et al. The crowned dens syndrome. Evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
 - Image from rad1-261226182996d-050: Image: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Coronal CT section of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis shaped like a crown or halo around the dens."
 
-## step1-2612270422f7e7ff-16
-- The C3 dermatome is tested in the supraclavicular fossa, behind the clavicle. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
-- Image from rad1-2612262355530-050: Image: Ibebuike K et al. (2018), CC BY, via PubMed Central (PMC6306986). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306986>. Published caption: "Sagittal CT scan of patient on day of accident/admission showing posterior subluxation of C2 on C3 with narrowing of the spinal canal at C2/C3 level."
-
 ## step1-2612270422f7e7ff-00
-- The T6 dermatome lies at the level of the xiphoid process. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- The T6 dermatome lies at the level of the xiphoid process. Unnithan, 2022 <https://pubmed.ncbi.nlm.nih.gov/35288542/>
 - Image from rad1-261226212503b-084: Image: Davy SW et al. (2021), CC BY, via PubMed Central (PMC9185849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9185849>. Published caption: "Sclerotic pathological wedge compression fractures of T6 and T7 secondary to metastatic disease on sagittal reconstruction of staging CT thorax in patient with primary non-small cell lung cancer correlating with uptake in bone scan in Figure 5."
 
 ## step1-2612270422f7e7ff-15
@@ -501,12 +493,12 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262030e14-007: Image: Ojemolon PE et al. (2020), CC BY, via PubMed Central (PMC7470667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470667>. Published caption: "Axial section CT of the neck showing chondrocalcinosis of the transverse ligament of the atlas. The arrow highlights area of calcinosis of the transverse ligament posterior to the dens."
 
 ## step1-2612270422c631a5-09
-- The C6 dermatome is tested on the back of the thumb. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- The C6 dermatome is tested on the back of the thumb. Vasko, 2017 <https://pubmed.ncbi.nlm.nih.gov/26312387/>
 - Nerves C1 to C7 leave the spine above their matching vertebrae, so the C6 root leaves between C5 and C6. <https://www.statpearls.com/point-of-care/29335>
 - Image from rad1-261227004211d-022: Image: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of the cervical spine revealing complete anterior sublaxation (C5 over C6 cervical vertebrae)."
 
 ## step1-2612270422c631a5-19
-- The T6 dermatome lies at the level of the xiphoid process. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- The T6 dermatome lies at the level of the xiphoid process. Unnithan, 2022 <https://pubmed.ncbi.nlm.nih.gov/35288542/>
 - Image from rad1-2612261620821-010: Image: Jiang B et al. (2014), CC BY, via PubMed Central (PMC4202694). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4202694>. Published caption: "Three-dimensional reconstruction of computed tomography showed spinal fracture-dislocation of T6 to T7."
 
 ## step1-2612270422c631a5-02
@@ -524,10 +516,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270422c631a5-05
 - Spondylolysis likely represents a stress fracture of the pars interarticularis from the cumulative effect of repetitive stress. Standaert CJ et al., Spondylolysis <https://pubmed.ncbi.nlm.nih.gov/11092019/>
 - Image from rad1-261227002820a-068: Image: Carstensen MH et al. (2011), CC BY, via PubMed Central (PMC3039827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039827>. Published caption: "CT image from SPECT/CT demonstrating discontinuity of the left pars interarticularis (continuous arrow) and an incidental spina bifida occulta (dashed arrow)."
-
-## step1-2612270422c631a5-13
-- The C5 dermatome is tested on the lateral side of the antecubital fossa. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
-- Image from rad1-26122700546c0-067: Image: Dang T et al. (2020), CC BY, via PubMed Central (PMC7220002). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220002>. Published caption: "Computed tomography scan of sagittal plane of cervical spine showing fourth and fifth cervical fusion (arrow) two years after initial presentation."
 
 ## step1-2612270502522c61-12
 - Loss of the posterior restraint of the bony hook can let one vertebra move forward on the vertebra below. Hammerberg, New concepts on the pathogenesis and classification of spondylolisthesis, Spine 2005 <https://pubmed.ncbi.nlm.nih.gov/15767885/>
@@ -578,7 +566,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122617150d7-014: Image: Alshamrani AM et al. (2021), CC BY, via PubMed Central (PMC8643015). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8643015>. Published caption: "Coronal computed tomography image of the spine demonstrating complete lateral dislocation of the lumbar spine (arrow)"
 
 ## step1-2612270502be28c1-15
-- The wasp-waist sign is a narrowing at the midpoint of a congenital cervical fusion, which results from incomplete segmentation in the embryo. The prevalence of Klippel-Feil syndrome in pediatric patients: analysis of 831 CT scans <https://pmc.ncbi.nlm.nih.gov/articles/PMC6465471/>
+- The wasp-waist sign is a narrowing at the midpoint of a congenital cervical fusion, which results from incomplete segmentation in the embryo. Mahajan, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8019583/>
 - Image from rad1-2612270021e10-068: Image: Goneppanavar U et al. (2010), CC BY, via PubMed Central (PMC3021830). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021830>. Published caption: "MRI neck lateral view showing thick and short neck with restricted neck extension due to fused cervical vertebrae and the depth of the trachea from skin level to be 3.4 cm"
 
 ## step1-2612270502be28c1-16
@@ -811,7 +799,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262246b51-051: Image: Hasegawa A et al. (2015), CC BY, via PubMed Central (PMC4458293). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458293>. Published caption: "Lateral view of the cervical radiograph showing atlantoaxial subluxation in the flexion position."
 
 ## step1-261227051593190b-12
-- Epithelioid cell granulomas, often with necrosis and Langhans giant cells, are the most common histologic finding in spinal tuberculosis, seen in about 90%. Garg RK, Somvanshi DS. Spinal tuberculosis: A review <https://pmc.ncbi.nlm.nih.gov/articles/PMC3184481/>
+- Epithelioid cell granulomas, often with necrosis and Langhans giant cells, are the most common histologic finding in spinal tuberculosis, seen in about 90%. Francis et al., 1999 <https://pubmed.ncbi.nlm.nih.gov/10607010/>
 - Image from rad1-26122616178d9-075: Image: Zhang T et al. (2016), CC BY, via PubMed Central (PMC4736612). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4736612>. Published caption: "Preoperative magnetic resonance image of a 43 year old male patient with lumbosacral tuberculosis"
 
 ## step1-261227051593190b-04
@@ -1020,7 +1008,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612271352912db4-11
 - The femoral nerve arises from the L2, L3 and L4 roots and drives hip flexion as well as knee extension. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
-- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8737332/>
 - Image from rad1-261226201373d-014: Image: Siasios I et al. (2016), CC BY, via PubMed Central (PMC4933853). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4933853>. Published caption: "Sagittal CT scan of the thoracic spine showing an oblique fracture traversing the T8 inferior endplate, T8-T9 interspace, and posterior aspect of the T9 vertebral body (arrow)."
 
 ## step1-2612271352912db4-24
@@ -1029,7 +1017,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612271352912db4-19
 - In C5 radiculopathy, weakness or denervation of the deltoid was found in all patients, so C5 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
-- The deltoid is the muscle that abducts the arm. <https://pubmed.ncbi.nlm.nih.gov/11641698/>
+- The deltoid is the muscle that abducts the arm. <https://pubmed.ncbi.nlm.nih.gov/23784480/>
 - Image from rad1-26122621254a9-092: Image: Malinovic M et al. (2021), CC BY, via PubMed Central (PMC8547379). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8547379>. Published caption: "Preoperative MRI.Preoperative MRI indicating mild cord atrophy from C2 to C4, moderate stenosis at C2-C3 and C5-C7, and severe stenosis at C3-C5 (indicated by the arrow). In addition, disc herniation was noted at C4-C5 and C6-C7."
 
 ## step1-2612271352912db4-18
@@ -1073,7 +1061,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270021d9c-043: Image: Nilegaonkar S et al. (2010), CC BY, via PubMed Central (PMC3003288). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3003288>. Published caption: "Sclerotic lesion in pars interarticularis of L3 vertebra"
 
 ## step1-2612271352d71749-13
-- The T6 dermatome lies at the level of the xiphoid process. International Standards for Neurological Classification of Spinal Cord Injury <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- The T6 dermatome lies at the level of the xiphoid process. Unnithan, 2022 <https://pubmed.ncbi.nlm.nih.gov/35288542/>
 - Image from rad1-261226201373d-059: Image: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "MRI thoracic spine with findings of discitis/osteomyelitis involving T5-6 with trace enhancement of the left anterior T5-6 epidural space."
 
 ## step1-2612271352d71749-05
@@ -1184,7 +1172,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612271422402a94-10
 - In C5 radiculopathy, weakness or denervation of the deltoid was found in all patients, so C5 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
-- The deltoid is the muscle that abducts the arm. <https://pubmed.ncbi.nlm.nih.gov/11641698/>
+- The deltoid is the muscle that abducts the arm. <https://pubmed.ncbi.nlm.nih.gov/23784480/>
 - Image from rad1-26122701105c1-043: Image: Vierendeels C et al. (2021), CC BY, via PubMed Central (PMC7977012). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977012>. Published caption: "Lateral cervical X-ray showing soft tissue thickness of 30 mm in front of C5 (double arrow)."
 
 ## step1-2612271422402a94-21
@@ -1245,7 +1233,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612271449bde823-12
 - The femoral nerve arises from the L2, L3 and L4 roots and drives hip flexion as well as knee extension. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
-- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8737332/>
 - Image from rad1-261227004912c-021: Image: Pourtsidis A et al. (2014), CC BY, via PubMed Central (PMC4182008). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4182008>. Published caption: "MRI revealed a huge mass adjacent to the first and second lumbar vertebrae with extension into the spinal canal."
 
 ## step1-2612271449bde823-24
@@ -1253,7 +1241,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148932-061: Image: Ralapanawa DM et al. (2015), CC BY, via PubMed Central (PMC4495625). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4495625>. Published caption: "MRI image of cervical and thoracic spine. There is an intradural extra-medullary mass with an extraspinal component at C7-D2 level causing cord compression and there is a paraspinal component at this level which shows some degree of enhancement. Intervening intervertebral discs are normal."
 
 ## step1-2612271449bde823-26
-- The recurrent laryngeal nerve loops around the subclavian artery on the right and the aortic arch on the left, then climbs to the neck in the tracheoesophageal groove. Reliability of the tracheoesophageal groove and ligament of Berry as landmarks for the recurrent laryngeal nerve <https://pubmed.ncbi.nlm.nih.gov/28271065/>
+- The recurrent laryngeal nerve loops around the subclavian artery on the right and the aortic arch on the left, then climbs to the neck in the tracheoesophageal groove. Haller, 2012 <https://pubmed.ncbi.nlm.nih.gov/21540775/>
 - Image from rad1-2612270148433-085: Image: Nawawi O et al. (2012), CC BY, via PubMed Central (PMC3569554). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3569554>. Published caption: "Axial T2 fat suppressed MR image at the level of T3 showing a paravertebral mass extending into the spinal canal causing spinal cord displacement and compression. The mass has also indented the posterior wall of the trachea (white arrow) and displacing the esophagus anteriorly (black arrow)."
 
 ## step1-2612271449d25d4c-13
@@ -1425,7 +1413,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612271601ed8efb-14
 - The lateral corticospinal tract carries voluntary motor commands from the motor cortex down the cord to the limbs, and damage to it gives upper motor neuron signs. StatPearls, Neuroanatomy, Lateral Corticospinal Tract <https://www.statpearls.com/point-of-care/36654>
-- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8737332/>
 - Image from rad1-2612262354cff-021: Image: Tripathi R et al. (2018), CC BY, via PubMed Central (PMC5845505). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5845505>. Published caption: "Sagittal T2-weighted images of the cervical spine showing abnormal signal cord at C2 and C4-5 level (arrows)."
 
 ## step1-2612271601ed8efb-23

@@ -84,9 +84,8 @@
    "fact": "internal-carotid-artery-occlusion-133e82"
   },
   "rad1-261227002820a-034": {
-   "status": "used",
-   "question": "step1-261227135245f127-27",
-   "fact": "left-ventricular-thrombus-a656db"
+   "status": "failed",
+   "note": "withdrawn step1-261227135245f127-27: source for the tested fact could not be confirmed"
   },
   "rad1-26122616126cf-055": {
    "status": "used",

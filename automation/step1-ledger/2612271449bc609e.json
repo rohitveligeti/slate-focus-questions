@@ -70,9 +70,8 @@
    "fact": "left-atrial-myxoma-433684"
   },
   "rad1-26122620151fe-033": {
-   "status": "used",
-   "question": "step1-2612271449bc609e-01",
-   "fact": "left-ventricular-thrombus-a656db"
+   "status": "failed",
+   "note": "withdrawn step1-2612271449bc609e-01: source for the tested fact could not be confirmed"
   },
   "rad1-2612270002330-010": {
    "status": "used",

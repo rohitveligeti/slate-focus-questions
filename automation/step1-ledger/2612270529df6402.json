@@ -20,9 +20,8 @@
    "note": "text alone: right at 25% and 28%"
   },
   "rad1-2612262125a3b-047": {
-   "status": "used",
-   "question": "step1-2612270529df6402-13",
-   "fact": "aneurysm-of-the-cavernous-internal-carot-2ce688"
+   "status": "failed",
+   "note": "withdrawn step1-2612270529df6402-13: source for the tested fact could not be confirmed"
   },
   "rad1-26122620291d5-035": {
    "status": "used",

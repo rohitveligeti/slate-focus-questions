@@ -3,7 +3,7 @@
 The diagnosis comes from the published caption of the figure. The tested fact comes from the linked source, in our own words. No clinician has reviewed these.
 
 ## step1-261227022028f-03
-- A diagnosis of invasive colorectal adenocarcinoma requires tumor that passes through the muscularis mucosae into at least the submucosa; most tumors form glands. Colorectal carcinoma: Pathologic aspects (PMC3418538) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3418538/>
+- A diagnosis of invasive colorectal adenocarcinoma requires tumor that passes through the muscularis mucosae into at least the submucosa; most tumors form glands. Kuo, Focused review on malignant polyps, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7665855/>
 - Image from rad1-2612262132f08-017: Image: O'Connor OJ et al. (2011), CC BY, via PubMed Central (PMC3263658). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263658>. Published caption: "Carcinoma at the rectosigmoid junction at CT colonography. There is enhancing tissue at the rectosigmoid junction with circumferential wall thickening (arrow), shouldered margins, and luminal stenosis consistent with carcinoma."
 
 ## step1-261227022028f-04
@@ -69,7 +69,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270025f03-030: Image: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced abdominal CT shows retroperitoneal lymph nodes (arrows)."
 
 ## step1-261227024274ff83-00
-- Duodenal perforation is a common cause of gas in the retroperitoneum, as when the second part of the duodenum is injured. Computed tomography findings of abnormal gas in the abdomen and pelvis (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9329545/>
+- Duodenal perforation is a common cause of gas in the retroperitoneum, as when the second part of the duodenum is injured. Yagan, 2009 <https://pubmed.ncbi.nlm.nih.gov/19164118/>
 - Image from rad1-2612270042b20-015: Image: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of abdomen at the level of the pancreas showing pneumoperitoneum with retroperitoneal air involving the right perinephric region."
 
 ## step1-261227024274ff83-04
@@ -77,7 +77,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227001218c-018: Image: Feng J et al. (2022), CC BY, via PubMed Central (PMC9234165). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234165>. Published caption: "Computed tomography scan of the abdomen showing liver on the left."
 
 ## step1-261227024274ff83-07
-- The wall of the appendix has many lymphoid follicles in the submucosa and lamina propria, unlike the rest of the colon. The immunology of the vermiform appendix: a review of the literature (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC5011360/>
+- The wall of the appendix has many lymphoid follicles in the submucosa and lamina propria, unlike the rest of the colon. Histomorphological study of lymphoid follicles in the vermiform appendix, 2025 <https://pubmed.ncbi.nlm.nih.gov/40160055/>
 - Image from rad1-26122700211e5-059: Image: Ariyaratnam S et al. (2010), CC BY, via PubMed Central (PMC2845142). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845142>. Published caption: "Computed tomography of the abdomen showing a metallic artefact (likely dental amalgam) in appendix region. Scan taken during the initial admission."
 
 ## step1-2612270242502093-11
@@ -149,7 +149,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262233d3e-068: Image: Reddy R (2021), CC BY, via PubMed Central (PMC8489599). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489599>. Published caption: "Longitudinal ultrasonography image demonstrating a well-defined collection (arrow) with a hypoechoic wall and internal contents that shows fine low-level echoes consistent with features of amoebic liver abscess.Note the distal acoustic enhancement posterior to the lesion in the right lobe of liver."
 
 ## step1-2612270242601d1e-06
-- The inferior epigastric artery is a branch of the external iliac artery and runs along the back of the rectus sheath. Inferior epigastric artery pseudoaneurysms <https://pmc.ncbi.nlm.nih.gov/articles/PMC4473860/>
+- The inferior epigastric artery is a branch of the external iliac artery and runs along the back of the rectus sheath. Won, 2012 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3531593/>
 - Image from rad1-2612270042188-040: Image: Zhou Y et al. (2022), CC BY, via PubMed Central (PMC8886753). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8886753>. Published caption: "Axial slice of arterial phase contrast computed tomography abdominal scan showing a jet of active arterial bleeding (red arrow) from the right inferior epigastric artery"
 
 ## step1-2612270242601d1e-00
@@ -205,7 +205,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182996d-047: Image: Abboud EC et al. (2018), CC BY, via PubMed Central (PMC6230413). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230413>. Published caption: "CT scan showing some of the multiple ill-defined liver lesions concerning for metastatic disease in setting of a primary SBO."
 
 ## step1-2612270242a52055-14
-- In cholestasis too little bile reaches the duodenum, so fat is poorly absorbed and steatorrhea follows. Nutritional Management of Cholestasis (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7041952/>
+- In cholestasis too little bile reaches the duodenum, so fat is poorly absorbed and steatorrhea follows. Lanspa, 1985 <https://pubmed.ncbi.nlm.nih.gov/2411648/>
 - Image from rad1-2612261613755-080: Image: Tian D et al. (2022), CC BY, via PubMed Central (PMC9450330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450330>. Published caption: "Magnetic resonance cholangiopancreatography (MRCP) shows hepatobiliary duct dilation and stones in the common bile duct (blue arrow). The main pancreatic duct dilated irregularly (yellow arrow)"
 
 ## step1-2612270242a52055-07
@@ -225,7 +225,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262034a81-083: Image: Leung C et al. (2022), CC BY, via PubMed Central (PMC8862156). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862156>. Published caption: "Coronal CT Abdomen and PelvisInitial CT abdomen and pelvis on presentation to Emergency Department with A = extraluminal gas showing perforation, B = thickened rectosigmoid junction, and C = gas under diaphragm"
 
 ## step1-2612270242a52055-09
-- Hepatocytes are arranged in cords one or two cells thick that are separated by sinusoids. Microscopic anatomy of the liver <https://pmc.ncbi.nlm.nih.gov/articles/PMC6448667/>
+- Hepatocytes are arranged in cords one or two cells thick that are separated by sinusoids. Schulze et al., 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6605791/>
 - Image from rad1-2612270025f03-061: Image: Sankar S et al. (2008), CC BY, via PubMed Central (PMC2570680). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570680>. Published caption: "Massive bilobar liver metastasis."
 
 ## step1-2612270242a52055-03
@@ -285,7 +285,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270003e25-071: Image: Yoshida T et al. (2021), CC BY, via PubMed Central (PMC7900365). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900365>. Published caption: "Radiographic contrast enema findings. A 3-cm stricture can be seen in the sigmoid colon, and the apple core sign is positive (yellow arrow)"
 
 ## step1-261227024901d325-04
-- Duodenal perforation is a common cause of gas in the retroperitoneum, as when the second part of the duodenum is injured. Computed tomography findings of abnormal gas in the abdomen and pelvis (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9329545/>
+- Duodenal perforation is a common cause of gas in the retroperitoneum, as when the second part of the duodenum is injured. Yagan, 2009 <https://pubmed.ncbi.nlm.nih.gov/19164118/>
 - Image from rad1-2612270028b94-074: Image: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of abdomen illustrating extraluminal air outlining the right kidney, psoas muscle, and diaphragmatic crus."
 
 ## step1-261227024901d325-10
@@ -333,7 +333,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270042f42-005: Image: Ali M et al. (2022), CC BY, via PubMed Central (PMC9364062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364062>. Published caption: "Computed tomography scan of the abdomen with oral contrast in the axial view showing gross dilatation of the stomach and retention of the oral contrast (yellow arrow)."
 
 ## step1-2612270249356d90-04
-- In cholestasis too little bile reaches the duodenum, so fat is poorly absorbed and steatorrhea follows. Nutritional Management of Cholestasis (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7041952/>
+- In cholestasis too little bile reaches the duodenum, so fat is poorly absorbed and steatorrhea follows. Lanspa, 1985 <https://pubmed.ncbi.nlm.nih.gov/2411648/>
 - Image from rad1-261227001077c-050: Image: Altiti M et al. (2021), CC BY, via PubMed Central (PMC8114107). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114107>. Published caption: "Rounded porta hepatis soft tissue lesion measuring compression of the common hepatic duct with proximal intrahepatic biliary tree dilatation."
 
 ## step1-2612270249356d90-09
@@ -385,7 +385,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270048b26-048: Image: Masroor M et al. (2021), CC BY, via PubMed Central (PMC8190838). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190838>. Published caption: "A coronal CT section showing empty left hemidiaphragm distended small and large bowel, misplaced non enhanced mildly enlarge spleen in the right lower abdomen extending into the pelvis, resting above the urinary bladder and bright capsule (rim sign) of the surface adjacent to the bladder"
 
 ## step1-2612270249821b30-01
-- Hepatosplenic candidiasis typically occurs in patients with long-lasting neutropenia. Cornely et al., Hepatosplenic candidiasis <https://pmc.ncbi.nlm.nih.gov/articles/PMC6490647>
+- Hepatosplenic candidiasis typically occurs in patients with long-lasting neutropenia. Sallah, 1999 <https://pubmed.ncbi.nlm.nih.gov/10216488/>
 - Image from rad1-2612262003b9f-038: Image: Albiin N (2012), CC BY, via PubMed Central (PMC3462338). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3462338>. Published caption: "Candidiasis with multiple microabscesses (a few are indicated with arrows) in both the liver and the spleen. The abscesses are in the portal-venous phase hypointense on T1."
 
 ## step1-2612270249821b30-11
@@ -445,7 +445,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701481a3-005: Image: Ali AM et al. (2022), CC BY, via PubMed Central (PMC9112500). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9112500>. Published caption: "Chest X-ray showing a large volume of free sub-diaphragmatic gas with air–fluid levels under both hemidiaphragm (arrows)"
 
 ## step1-2612270249e00fe2-06
-- Cystic echinococcosis (hydatid disease) is caused by the larval stages of Echinococcus species. StatPearls: Echinococcus Granulosus <https://pubmed.ncbi.nlm.nih.gov/30969573/>
+- Cystic echinococcosis (hydatid disease) is caused by the larval stages of Echinococcus species. Sarkar, Cystic pulmonary hydatidosis, 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4797438/>
 - Image from rad1-26122617209fb-002: Image: Chakrabarti S et al. (2015), CC BY, via PubMed Central (PMC4350530). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350530>. Published caption: "Computed tomography (CT) image of the same two ruptured unilocular hydatid cysts with the clearly visible cyst walls collapsed away from the liver. This is known as the “serpent sign.”"
 
 ## step1-2612270249e00fe2-10
@@ -473,7 +473,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261625c75-031: Image: Chakhachiro D et al. (2022), CC BY, via PubMed Central (PMC8963363). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8963363>. Published caption: "CT scan of the abdomen with intravenous contrast shows liver abscess of the left lobe with multiple fluid levels on the sagittal plane (white arrow)"
 
 ## step1-26122702494fcfa7-11
-- Hepatocytes are arranged in cords one or two cells thick that are separated by sinusoids. Microscopic anatomy of the liver <https://pmc.ncbi.nlm.nih.gov/articles/PMC6448667/>
+- Hepatocytes are arranged in cords one or two cells thick that are separated by sinusoids. Schulze et al., 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6605791/>
 - Image from rad1-26122621239dc-056: Image: Strobel S et al. (2022), CC BY, via PubMed Central (PMC8957035). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957035>. Published caption: "CT chest/abdomen/pelvis with contrast, sagittal view, obtained on hospital day 1 showing large hepatic abscesses."
 
 ## step1-26122702494fcfa7-01
@@ -517,7 +517,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227014804b-095: Image: Shaikh DH et al. (2021), CC BY, via PubMed Central (PMC7948695). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948695>. Published caption: "CT scan of the abdomen with contrast on admission demonstrating mild dilatation of the right colon with diffuse wall thickening and surrounding inflammation along the splenic flexure and descending colon. CT: computed tomography"
 
 ## step1-2612270249c75137-00
-- Hepatocytes are arranged in cords one or two cells thick that are separated by sinusoids. Microscopic anatomy of the liver <https://pmc.ncbi.nlm.nih.gov/articles/PMC6448667/>
+- Hepatocytes are arranged in cords one or two cells thick that are separated by sinusoids. Schulze et al., 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6605791/>
 - Image from rad1-26122700211e5-064: Image: Khomenko I et al. (2017), CC BY, via PubMed Central (PMC5557719). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557719>. Published caption: "Illustration of abdominal CT scan on the 14th day after injury. The zone of the irreversible ischemia of the fifth to sixth segments of the liver is marked by arrow"
 
 ## step1-2612270249c75137-10
@@ -585,11 +585,11 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701223d8-005: Image: Haidar A et al. (2020), CC BY, via PubMed Central (PMC7746062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746062>. Published caption: "Image 1: A computer tomography image of the abdomen and pelvis with intravenous contrast showed a significantly fluid distended stomach and SMA angle of 6 degrees (yellow arrow)."
 
 ## step1-26122702495b61b9-03
-- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. StatPearls: Intussusception in Adults <https://pubmed.ncbi.nlm.nih.gov/31424848/>
+- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. Intussusception in the Neonate: A Case Study, 2019 <https://pubmed.ncbi.nlm.nih.gov/31470388/>
 - Image from rad1-26122617209fb-021: Image: Eze VN (2016), CC BY, via PubMed Central (PMC6180850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180850>. Published caption: "Cross-sectional ultrasound showing small bowel intussusceptionwith a “targetoid” appearance measuring 5.5 × 4.1 cm."
 
 ## step1-26122702495b61b9-05
-- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. StatPearls: Vitamin B12 Deficiency <https://pubmed.ncbi.nlm.nih.gov/28722952/>
+- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. Human intrinsic factor secretion: vesicular transport in parietal cells <https://pmc.ncbi.nlm.nih.gov/articles/PMC2111897/>
 - Image from rad1-261227014804b-001: Image: Tweed-Kent AM et al. (2010), CC BY, via PubMed Central (PMC2966577). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2966577>. Published caption: "Coronal image of an abdominal CT scan, which reveal a distended stomach containing air and circular radiodense material, which was later revealed to be pasta"
 
 ## step1-26122702495b61b9-12
@@ -601,7 +601,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226232956d-082: Image: Shively J et al. (2020), CC BY, via PubMed Central (PMC7444847). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444847>. Published caption: "Axial CT scan showing a large amount of blood (arrow) in the lesser sac"
 
 ## step1-26122702495b61b9-09
-- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. StatPearls: Physiology, Gastric Intrinsic Factor <https://pubmed.ncbi.nlm.nih.gov/31536261/>
+- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. Festen, 1991 <https://pubmed.ncbi.nlm.nih.gov/1775933/>
 - Image from rad1-2612262020e1a-077: Image: Araki A et al. (2012), CC BY, via PubMed Central (PMC3492030). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492030>. Published caption: "Abdominal computed tomography. Abdominal computed tomography showed a 3.0-cm low-density tumor in the ileum, suggesting a diagnosis of intestinal lipoma."
 
 ## step1-26122702495b61b9-14
@@ -609,7 +609,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262135cc8-048: Image: Navarro F et al. (2022), CC BY, via PubMed Central (PMC9481408). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481408>. Published caption: "Computed tomography of the thorax, abdomen, and pelvis. Coronal reconstruction showing a giant HH involving the stomach and part of the duodenum and transverse colon. The blue arrow corresponds to the esophagus compressed by the hiatal hernia; the red arrow corresponds to the duodenum."
 
 ## step1-26122702495b61b9-08
-- A liver abscess is a pus-filled mass that can develop from liver injury or from an infection elsewhere in the abdomen. StatPearls: Liver Abscess <https://pubmed.ncbi.nlm.nih.gov/30855818/>
+- A liver abscess is a pus-filled mass that can develop from liver injury or from an infection elsewhere in the abdomen. Kania, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8635680/>
 - Image from rad1-2612262158f09-037: Image: Armstrong T et al. (2020), CC BY, via PubMed Central (PMC7709073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709073>. Published caption: "Sagittal CT scan with reconstruction to demonstrate the contiguous nature of the large pyogenic abscess extending from the right hepatic lobe inferiorly through multiple lobulated interconnected fluid collections which can be seen arising from the appendiceal tip (white arrow) in turn arising from the retrocaecum."
 
 ## step1-26122703065777ec-19
@@ -657,7 +657,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270003e25-009: Image: Salih AA et al. (2020), CC BY, via PubMed Central (PMC7719476). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719476>. Published caption: "CT showed linear hyper-density extending from the posterior aspect of the spleen (arrows) compatible with active extravasation likely due to active bleeding."
 
 ## step1-2612270306730336-01
-- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. StatPearls: Vitamin B12 Deficiency <https://pubmed.ncbi.nlm.nih.gov/28722952/>
+- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. Human intrinsic factor secretion: vesicular transport in parietal cells <https://pmc.ncbi.nlm.nih.gov/articles/PMC2111897/>
 - Image from rad1-2612270148148-011: Image: Piao X et al. (2021), CC BY, via PubMed Central (PMC8378312). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378312>. Published caption: "CT abdomen and pelvis with contrast revealing moderate to severely distended stomach (white arrow) with abrupt caliber change in the proximal duodenum. There is also moderate dilatation of the common bile duct (arrowhead) with abrupt caliber change at the ampulla, likely related to the duodenal findings.CT: computed tomography."
 
 ## step1-2612270306730336-03
@@ -690,7 +690,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270022437-043: Image: Shanker BA et al. (2013), CC BY, via PubMed Central (PMC3789281). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789281>. Published caption: "Post-hepatectomy ERCP. Post-hepatectomy ERCP demonstrating extravasation of contrast (black arrow) from the confluence of the right hepatic duct and left hepatic duct stumps."
 
 ## step1-26122703069f8a02-08
-- Pulsion diverticula of the esophagus develop when raised pressure in the lumen acts on a weak area, usually just above a sphincter that does not open normally; false diverticula are mucosa and submucosa herniating through the muscle. StatPearls: Esophageal Diverticula (PMID 30422453) <https://pubmed.ncbi.nlm.nih.gov/30422453/>
+- Pulsion diverticula of the esophagus develop when raised pressure in the lumen acts on a weak area, usually just above a sphincter that does not open normally; false diverticula are mucosa and submucosa herniating through the muscle. Foregut Diverticula (Roh) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8164925/>
 - Image from rad1-2612270202110-035: Image: Chowdhry M et al. (2016), CC BY, via PubMed Central (PMC5112309). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5112309>. Published caption: "Oesophageal diverticulum with air-fluid level. Barium swallow."
 
 ## step1-26122703069f8a02-14
@@ -698,7 +698,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261613755-045: Image: Leake TF et al. (2010), CC BY, via PubMed Central (PMC2829519). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2829519>. Published caption: "This is a gastrograffin meal highlighting diverticulae in the duodenum, performed six weeks prior to admission for further evaluation of oesophagitis."
 
 ## step1-26122703069f8a02-09
-- Secretin is secreted by S cells in the duodenum. StatPearls: Physiology, Secretin <https://pubmed.ncbi.nlm.nih.gov/30725801/>
+- Secretin is secreted by S cells in the duodenum. Peptic ulceration may be a hormonal deficiency disease, 2008 <https://pubmed.ncbi.nlm.nih.gov/18280672/>
 - Image from rad1-2612270017c2a-064: Image: Ozkok A et al. (2009), CC BY, via PubMed Central (PMC2804004). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804004>. Published caption: "Upper gastrointestinal series shows multiple narrowing in second part of the duodenum (arrows) and post-stenotic dilatation in third part of the duodenum (asterix)."
 
 ## step1-26122703069f8a02-12
@@ -811,7 +811,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122622286c6-090: Image: Colvin HS et al. (2009), CC BY, via PubMed Central (PMC2737788). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737788>. Published caption: "Computed tomography scan demonstrating marked soft tissue stranding containing multiple small locules of gas and which is surrounded by several small bowel loops (arrow). This area appears to connect to a loop of small bowel but does not definitely lie in continuity with the rest of the bowel, which is very suspicious for a localised perforation of the small bowel."
 
 ## step1-261227030636646b-07
-- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. StatPearls: Intussusception in Adults <https://pubmed.ncbi.nlm.nih.gov/31424848/>
+- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. Intussusception in the Neonate: A Case Study, 2019 <https://pubmed.ncbi.nlm.nih.gov/31470388/>
 - Image from rad1-261226161402e-034: Image: Zenaidi H et al. (2020), CC BY, via PubMed Central (PMC7467618). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467618>. Published caption: "axial view of a CT scan of the abdomen showing a lipoma of 6cm of diameter filling the rectum and being the lead point to a colorectal intussusception (yellow arrow)"
 
 ## step1-261227030636646b-19
@@ -872,7 +872,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700570b5-046: Image: Zacharakis E et al. (2008), CC BY, via PubMed Central (PMC2562357). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2562357>. Published caption: "CT scan showing an adrenal metastasis to the contralateral gland, 2 years after a right nephrectomy for primary RCC."
 
 ## step1-261227031683f06f-07
-- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. StatPearls: Vitamin B12 Deficiency <https://pubmed.ncbi.nlm.nih.gov/28722952/>
+- Intrinsic factor is a glycoprotein produced by parietal cells in the stomach. Human intrinsic factor secretion: vesicular transport in parietal cells <https://pmc.ncbi.nlm.nih.gov/articles/PMC2111897/>
 - Image from rad1-26122700592be-041: Image: Kamran S et al. (2020), CC BY, via PubMed Central (PMC7656275). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7656275>. Published caption: "Abdominopelvic CT scan with contrast is primarily nonrevealing for a malignant process.Nonspecific gastric fold thickening in the fundus is observed ( arrow). An incidental finding in the liver was noted by a small focal hypoattenuation in the middle segment of the left lobe of the liver adjacent to the fissure for ligamentum teres ( arrowhead). This nodule was confirmed as PET-negative on later PET/CT studies."
 
 ## step1-261227031683f06f-09
@@ -960,10 +960,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122703161fd5ed-08
 - Butyrate, a four-carbon short-chain fatty acid, is made when microbes ferment dietary fiber in the lower intestinal tract. Butyrate: A Double-Edged Sword for Health? (PubMed 29438462) <https://pubmed.ncbi.nlm.nih.gov/29438462/>
 - Image from rad1-2612270017c2a-030: Image: Kesieme EB et al. (2012), CC BY, via PubMed Central (PMC3437271). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437271>. Published caption: "Fistulogram showing contrast emptying into the descending colon."
-
-## step1-26122703161fd5ed-09
-- Perforation of a dilated colon becomes more common when the cecal diameter exceeds 14 cm, reaching up to 23%. Review of acute colonic pseudo-obstruction, PMC2780141 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780141>
-- Image from rad1-2612261525fd4-084: Image: Pamarthy R et al. (2020), CC BY, via PubMed Central (PMC7410023). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7410023>. Published caption: "An x-ray showing diffuse marked dilatation of the ascending and transverse colon measuring up to approximately 15 cm in a patient with amyloidosis."
 
 ## step1-26122703161fd5ed-02
 - The abdominal esophagus is supplied by the left gastric artery and a branch of the left phrenic artery. StatPearls: Anatomy, Thorax, Esophagus <https://www.ncbi.nlm.nih.gov/books/NBK482513/>
@@ -1089,7 +1085,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261925fa9-072: Image: Ghanaati H et al. (2010), CC BY, via PubMed Central (PMC3270347). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3270347>. Published caption: "Percutaneous transhepatic cholangiogram of a patient with cholangiocarcinoma shows a severe stenosis of common bile duct"
 
 ## step1-26122703169989c4-01
-- The celiac and superior mesenteric arteries come from persisting vitelline arteries, and incomplete regression of the links between them explains a hepatic artery that arises from the superior mesenteric artery. Walker, Mesenteric Vasculature and Collateral Pathways, 2009 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3036491>
+- The celiac and superior mesenteric arteries come from persisting vitelline arteries, and incomplete regression of the links between them explains a hepatic artery that arises from the superior mesenteric artery. A Unique Conglomeration of Variations in the Celiac, Hepatic, and Superior Mesenteric Artery <https://pmc.ncbi.nlm.nih.gov/articles/PMC6259297/>
 - Image from rad1-26122616158d9-009: Image: Alali AA et al. (2021), CC BY, via PubMed Central (PMC8713302). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713302>. Published caption: "Coronal CT image demonstrating an obstructive thrombus (arrow) seen in the superior mesenteric artery. CT: computed tomography"
 
 ## step1-26122703169989c4-09
@@ -1213,7 +1209,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621582d0-050: Image: Zang X et al. (2022), CC BY, via PubMed Central (PMC9537471). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9537471>. Published caption: "Contrast-enhanced CT of the whole abdomen revealed liver cirrhosis, splenomegaly, ascites, and portal hypertension. Varicose veins in the lower part of the esophagus. Varicose veins around the fundus of the stomach and around the spleen (2 July)."
 
 ## step1-261227031653f8e6-06
-- Secretin is secreted by S cells in the duodenum. StatPearls: Physiology, Secretin <https://pubmed.ncbi.nlm.nih.gov/30725801/>
+- Secretin is secreted by S cells in the duodenum. Peptic ulceration may be a hormonal deficiency disease, 2008 <https://pubmed.ncbi.nlm.nih.gov/18280672/>
 - Image from rad1-26122621582d0-058: Image: Franken R et al. (2021), CC BY, via PubMed Central (PMC7914078). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914078>. Published caption: "Duodenal diverticulitis with retroperitoneal perforation: (a) coronal CT scans at admission, (b) after 8 days of conservative treatment, and (c) after six weeks. The retroperitoneal air slowly resolves while the inflamed duodenal diverticulum (arrow) regains its normal aspect."
 
 ## step1-261227031653f8e6-15
@@ -1233,7 +1229,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262030e14-048: Image: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Axial CT non-contrast demonstrates gallstone (black arrow) fistulated into duodenum with gas in the gallbladder (white arrow)."
 
 ## step1-261227031653f8e6-14
-- People get cystic echinococcosis by swallowing Echinococcus eggs shed in the feces of dogs, the definitive host. Concepts in Immunology and Diagnosis of Hydatid Disease (PMC145297) <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- People get cystic echinococcosis by swallowing Echinococcus eggs shed in the feces of dogs, the definitive host. Logar, Human cystic echinococcosis in Slovenia, 2008 <https://pubmed.ncbi.nlm.nih.gov/18471283/>
 - Echinococcus eggs leave the dog, the definitive host, in feces and infect people through contaminated food or water. <https://pmc.ncbi.nlm.nih.gov/articles/PMC12936615/>
 - Image from rad1-2612262017f26-042: Image: Chaouch MA et al. (2022), CC BY, via PubMed Central (PMC9643409). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9643409>. Published caption: "Axial view of abdominal CT scan showing the two psoas muscle hydatid cyst."
 
@@ -1286,7 +1282,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261620821-038: Image: Saroj SK et al. (2016), CC BY, via PubMed Central (PMC5198190). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5198190>. Published caption: "CT scan showing stomach herniation in left Bochdalek hernia."
 
 ## step1-2612270334e9b5a5-04
-- The spermatic cord runs through the inguinal canal to the scrotum and carries the blood vessels of the testis; the testicular artery arises directly from the abdominal aorta. StatPearls, Acute Scrotum Pain <https://pubmed.ncbi.nlm.nih.gov/29262236/>
+- The spermatic cord runs through the inguinal canal to the scrotum and carries the blood vessels of the testis; the testicular artery arises directly from the abdominal aorta. Ozdemir, 2004 <https://pubmed.ncbi.nlm.nih.gov/14695592/>
 - Image from rad1-2612262355772-022: Image: Wanis M et al. (2016), CC BY, via PubMed Central (PMC4840574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4840574>. Published caption: "CT image (coronal slice) showing gas tracking from the right iliac fossa, down the spermatic cord into the scrotum."
 
 ## step1-2612270334e9b5a5-09
@@ -1298,7 +1294,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700484c0-061: Image: Pasumarthy L et al. (2009), CC BY, via PubMed Central (PMC5139696). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139696>. Published caption: "Intravenous contrast extravasating into the stomach from the splenic artery."
 
 ## step1-2612270334e9b5a5-13
-- Colonic diverticula form where the vasa recta enter, because these sites are natural weak points in the colon wall. Diverticular disease: update on pathophysiology, classification and management (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC10935533/>
+- Colonic diverticula form where the vasa recta enter, because these sites are natural weak points in the colon wall. Wedel, 2015 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4789973/>
 - Image from rad1-2612270148148-087: Image: Nemeth K et al. (2015), CC BY, via PubMed Central (PMC4380387). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380387>. Published caption: "Coronal view of the caecum with multiple diverticulae, one of which has a dense wall (white arrow)."
 
 ## step1-2612270334e9b5a5-08
@@ -1354,15 +1350,15 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182173b-011: Image: Dayco J et al. (2022), CC BY, via PubMed Central (PMC9090140). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9090140>. Published caption: "Computed tomography of the abdomen showing innumerable cysts throughout the entire liver (arrow), giving a surface of the moon appearance."
 
 ## step1-26122703340b2a30-04
-- The wall of the appendix has many lymphoid follicles in the submucosa and lamina propria, unlike the rest of the colon. The immunology of the vermiform appendix: a review of the literature (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC5011360/>
+- The wall of the appendix has many lymphoid follicles in the submucosa and lamina propria, unlike the rest of the colon. Histomorphological study of lymphoid follicles in the vermiform appendix, 2025 <https://pubmed.ncbi.nlm.nih.gov/40160055/>
 - Image from rad1-2612270029119-062: Image: Haug J et al. (2018), CC BY, via PubMed Central (PMC6077606). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077606>. Published caption: "Coronal contrast enhanced CT image demonstrates a long, hypodense tubular structure representing a normal appendix (arrow) invaginating in the lumen of the cecal base."
 
 ## step1-26122703340b2a30-01
-- Chief cells in the gastric lining release pepsinogen, the inactive form of pepsin. StatPearls: Physiology, Pepsin <https://pubmed.ncbi.nlm.nih.gov/30725690/>
+- Chief cells in the gastric lining release pepsinogen, the inactive form of pepsin. Pepsinogens: physiology, pharmacology pathophysiology and exercise, 2000 <https://pubmed.ncbi.nlm.nih.gov/10675278/>
 - Image from rad1-2612262355772-092: Image: Angelino V et al. (2017), CC BY, via PubMed Central (PMC5854280). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854280>. Published caption: "Contrast-enhanced CT, MPR reformats. Large amounts of intramural gas in the stomach (arrow) with no evidence of free peritoneal air."
 
 ## step1-26122703340b2a30-03
-- The second and third parts of the duodenum are retroperitoneal, so their perforation can release gas into the retroperitoneum. Review of gas from bowel perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- The second and third parts of the duodenum are retroperitoneal, so their perforation can release gas into the retroperitoneum. Yagan, 2009 <https://pubmed.ncbi.nlm.nih.gov/19164118/>
 - Image from rad1-2612262354cff-029: Image: Katsinelos P et al. (2008), CC BY, via PubMed Central (PMC2584076). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584076>. Published caption: "Radiograph showing air (arrow) in the retroperitoneal space."
 
 ## step1-26122703340b2a30-08
@@ -1567,7 +1563,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262139bb0-040: Image: Chien CY et al. (2012), CC BY, via PubMed Central (PMC3292925). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292925>. Published caption: "Enhanced CT scan showed a ruptured irregular liver mass. Enhanced CT scan showed a ruptured irregular liver mass (balck arrow) with prominent enhancement at the liver surface inducing contrast leakage into the right subphrenic space."
 
 ## step1-26122703412db060-06
-- When the bowel mucosa is damaged, gas can pass from the lumen into the mesenteric veins and on to the portal veins in the liver. Abboud, Hepatic portal venous gas <https://pmc.ncbi.nlm.nih.gov/articles/PMC2721230/>
+- When the bowel mucosa is damaged, gas can pass from the lumen into the mesenteric veins and on to the portal veins in the liver. Hepatic portal venous gas: A case report and review of literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC2772243/>
 - Image from rad1-26122622286c6-034: Image: Schwab ME et al. (2022), CC BY, via PubMed Central (PMC8800360). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800360>. Published caption: "Pneumatosis intestinalis. CT of the abdomen without contrast. Gas and fluid distension of the stomach and duodenum. Mild duodenal pneumatosis intestinalis (hollow arrow). Gas in the main portal vein (solid arrow)"
 
 ## step1-26122703412db060-07
@@ -1836,7 +1832,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270110f7f-075: Image: Harrison S et al. (2009), CC BY, via PubMed Central (PMC2803903). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803903>. Published caption: "CT of the abdomen of patient 2 showing the inflamed appendix (green arrow)."
 
 ## step1-261227034168f1db-06
-- When the bowel mucosa is damaged, gas can pass from the lumen into the mesenteric veins and on to the portal veins in the liver. Abboud, Hepatic portal venous gas <https://pmc.ncbi.nlm.nih.gov/articles/PMC2721230/>
+- When the bowel mucosa is damaged, gas can pass from the lumen into the mesenteric veins and on to the portal veins in the liver. Hepatic portal venous gas: A case report and review of literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC2772243/>
 - Image from rad1-261227002820a-007: Image: Kesarwani V et al. (2009), CC BY, via PubMed Central (PMC2772243). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2772243>. Published caption: "Transverse section at the level of the liver showing tubular areas of decreased attenuation in the periphery of the liver; findings that are consistent with gas in the intrahepatic portal veins"
 
 ## step1-2612270341816ca4-03
@@ -1952,11 +1948,11 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262034a81-085: Image: Giakoustidis A et al. (2014), CC BY, via PubMed Central (PMC4295412). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4295412>. Published caption: "A CT image demonstrating the recurrent incisional hernia containing bowel loops."
 
 ## step1-2612270341f416ec-10
-- In the mechanical theory of pneumatosis intestinalis, a mucosal defect lets gas from the lumen enter and dissect the layers of the bowel wall. Benign pneumatosis intestinalis: Dilemma for primary care clinicians (PMC5638473) <https://pmc.ncbi.nlm.nih.gov/articles/PMC5638473/>
+- In the mechanical theory of pneumatosis intestinalis, a mucosal defect lets gas from the lumen enter and dissect the layers of the bowel wall. Alpuim Costa, Pneumatosis cystoides intestinalis scoping review, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7926085/>
 - Image from rad1-261226215690a-018: Image: Sassi C et al. (2017), CC BY, via PubMed Central (PMC6159274). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159274>. Published caption: "Case 4. A 57-year-old female receiving chemotherapy, including cetuximab after surgery, and radiotherapy for colorectal cancer. Restaging total-body CT scan; coronal oblique reformatted image; lung window. Moderate amount of intramural gas involving the caecum and ascending colon with the absence of pathological wall dilatation or thickening."
 
 ## step1-2612270341f416ec-07
-- Colonic diverticula form where the vasa recta enter, because these sites are natural weak points in the colon wall. Diverticular disease: update on pathophysiology, classification and management (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC10935533/>
+- Colonic diverticula form where the vasa recta enter, because these sites are natural weak points in the colon wall. Wedel, 2015 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4789973/>
 - Image from rad1-2612270035d77-043: Image: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Hinchey stage 0. Intravenous contrast-enhanced abdominal CT, in the axial plane, showing colonic diverticula (arrow), with discrete wall thickening."
 
 ## step1-2612270341f416ec-17
@@ -1984,7 +1980,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262158f09-041: Image: Gendvilaitė N et al. (2021), CC BY, via PubMed Central (PMC8311849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311849>. Published caption: "CT scan of the lymphangioma (open arrows) in right abdomen area. The mass extends from pancreatic head and superior mesenteric vein near ileum to right iliac area along the ileocolic artery and vein. Superior mesenteric vein and ileal veins are visible (bold arrows)."
 
 ## step1-26122703412eaf6c-15
-- In the mechanical theory of pneumatosis intestinalis, a mucosal defect lets gas from the lumen enter and dissect the layers of the bowel wall. Benign pneumatosis intestinalis: Dilemma for primary care clinicians (PMC5638473) <https://pmc.ncbi.nlm.nih.gov/articles/PMC5638473/>
+- In the mechanical theory of pneumatosis intestinalis, a mucosal defect lets gas from the lumen enter and dissect the layers of the bowel wall. Hyperbaric Oxygen Therapy in Pneumatosis Cystoides Intestinalis, scoping review, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7926085/>
 - Image from rad1-2612261620821-027: Image: Schweitzer D et al. (2021), CC BY, via PubMed Central (PMC8521232). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8521232>. Published caption: "Coronal CT image, the largest diameter of the caecum is 10 cm, intestinal pneumatosis is indicated by 1 arrow."
 
 ## step1-26122703412eaf6c-01
@@ -2076,7 +2072,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270012e3a-046: Image: Nahar R et al. (2022), CC BY, via PubMed Central (PMC9232361). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9232361>. Published caption: "Fluoroscopy from previous endoscopic retrograde cholangiopancreatography demonstrating a hilar stricture with proximal dilation of the intrahepatic biliary tree."
 
 ## step1-261227034173b820-15
-- An adjustable gastric band around the upper stomach creates a small pouch with a narrow outlet, which restricts intake. Clayton RD, Carucci LR. Imaging following bariatric surgery <https://pmc.ncbi.nlm.nih.gov/articles/PMC6223156/>
+- An adjustable gastric band around the upper stomach creates a small pouch with a narrow outlet, which restricts intake. Laparoscopic adjustable silicone gastric banding: radiological appearances, 1999 <https://pubmed.ncbi.nlm.nih.gov/10525801/>
 - Image from rad1-2612262319dac-012: Image: Mansour S et al. (2020), CC BY, via PubMed Central (PMC7689376). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7689376>. Published caption: "Plain abdominal X-ray showing gastric band localized to the left lower quadrant (arrow)."
 
 ## step1-261227034173b820-12
@@ -2096,7 +2092,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270035faf-050: Image: Mehmood F et al. (2021), CC BY, via PubMed Central (PMC8260199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8260199>. Published caption: "Barium enema showing a stricture demonstrating 4.4-cm-long segment of narrowing at the proximal transverse colon."
 
 ## step1-261227034173b820-09
-- People get cystic echinococcosis by swallowing Echinococcus eggs shed in the feces of dogs, the definitive host. Concepts in Immunology and Diagnosis of Hydatid Disease (PMC145297) <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- People get cystic echinococcosis by swallowing Echinococcus eggs shed in the feces of dogs, the definitive host. Logar, Human cystic echinococcosis in Slovenia, 2008 <https://pubmed.ncbi.nlm.nih.gov/18471283/>
 - Echinococcus eggs leave the dog, the definitive host, in feces and infect people through contaminated food or water. <https://pmc.ncbi.nlm.nih.gov/articles/PMC12936615/>
 - Image from rad1-2612262120163-017: Image: Aydin Y et al. (2022), CC BY, via PubMed Central (PMC9359342). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9359342>. Published caption: "Posteroanterior chest radiography showing a subdiaphragmatic calcified hepatic hydatid cyst."
 
@@ -2407,7 +2403,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122620151fe-059: Image: Kobayashi N et al. (2021), CC BY, via PubMed Central (PMC8555214). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555214>. Published caption: "Abdominal computed tomography indicated traumatic splenic injury and intra-abdominal hemorrhage. Contrast extravasation from the lower pole of the spleen was observed"
 
 ## step1-2612270401c04508-06
-- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. Concepts in Immunology and Diagnosis of Hydatid Disease (PMC145297) <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. Echinococcus granulosus protoscolex formation in natural infections, 2002 <https://pubmed.ncbi.nlm.nih.gov/12462989/>
 - Image from rad1-2612262045e18-058: Image: Majbar AM et al. (2014), CC BY, via PubMed Central (PMC3937430). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3937430>. Published caption: "Daugther cysts seen as unilocular cysts in the peritoneal cavity."
 
 ## step1-2612270401c04508-14
@@ -2481,7 +2477,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182996d-068: Image: Castelijn DAR et al. (2018), CC BY, via PubMed Central (PMC5843162). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843162>. Published caption: "Abdominal ultrasound shows signs of an AAC with gall bladder wall thickening (white arrow).AAC, acute acalculous cholecystitis."
 
 ## step1-2612270401d07430-14
-- In intussusception with a lead point, peristalsis pushes the lead point and its bowel segment into the bowel beyond it. Intussusception in adults: clinical characteristics, diagnosis and operative strategies <https://pmc.ncbi.nlm.nih.gov/articles/PMC2675089/>
+- In intussusception with a lead point, peristalsis pushes the lead point and its bowel segment into the bowel beyond it. Intestinal Intussusception <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
 - Image from rad1-261226202563a-062: Image: Zavras N et al. (2016), CC BY, via PubMed Central (PMC5061943). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5061943>. Published caption: "Axial U/S view of ileocolic intussusception: multiple concentric ring/donut sign."
 
 ## step1-2612270401d07430-02
@@ -2596,7 +2592,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262242a77-004: Image: Kulkarni A et al. (2018), CC BY, via PubMed Central (PMC5771933). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771933>. Published caption: "Transverse view of large, rectal fecalith (triangular arrow)."
 
 ## step1-261227040179d598-17
-- In intussusception with a lead point, peristalsis pushes the lead point and its bowel segment into the bowel beyond it. Intussusception in adults: clinical characteristics, diagnosis and operative strategies <https://pmc.ncbi.nlm.nih.gov/articles/PMC2675089/>
+- In intussusception with a lead point, peristalsis pushes the lead point and its bowel segment into the bowel beyond it. Intestinal Intussusception <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
 - Image from rad1-2612262024b44-038: Image: Haq MS et al. (2021), CC BY, via PubMed Central (PMC8357410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357410>. Published caption: "Abdominal CT scan with contrast (coronal view) revealing a distended small bowel (yellow arrow), mesenteric lymphadenopathy (blue arrows), and intussusception of distal ileum into cecum (red arrow)."
 
 ## step1-261227040179d598-16
@@ -2672,7 +2668,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701102e7-016: Image: Rajesh S et al. (2015), CC BY, via PubMed Central (PMC4620257). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620257>. Published caption: "Axial MIP image showing a severely attenuated and partially calcified retropancreatic splenic vein (interrupted arrows) resulting in formation of a prominent gastroepiploic collateral channel (arrowheads) between the SMV and the remnant splenic vein at splenic hilum (solid arrow) along the greater curvature of stomach. Asterisk denotes the gastric lumen."
 
 ## step1-2612270401bccd3e-00
-- In subcutaneous emphysema, air gets into the tissues under the skin and can dissect through the soft tissues of the face, neck, upper chest and shoulders. Classification and Management of Subcutaneous Emphysema: a 10-Year Experience, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4692895/>
+- In subcutaneous emphysema, air gets into the tissues under the skin and can dissect through the soft tissues of the face, neck, upper chest and shoulders. Karadakhy, 2022 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8918830/>
 - Image from rad1-2612262354373-001: Image: Fujii L et al. (2010), CC BY, via PubMed Central (PMC2901617). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901617>. Published caption: "Transverse section of CT abdomen showing subcutaneous emphysema, pneumoperitoneum, and pneumoretroperitoneum (arrow)."
 
 ## step1-2612270401bccd3e-16
@@ -2800,7 +2796,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122617150d7-076: Image: Lourenço S et al. (2020), CC BY, via PubMed Central (PMC7733777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733777>. Published caption: "Abdomino-pelvic CT (axial section) revealing the gallstone (white arrow) impacted in terminal ileum, causing proximal small bowel dilatation."
 
 ## step1-2612270401d57f6b-13
-- Colonic diverticula form where the vasa recta enter, because these sites are natural weak points in the colon wall. Diverticular disease: update on pathophysiology, classification and management (PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC10935533/>
+- Colonic diverticula form where the vasa recta enter, because these sites are natural weak points in the colon wall. Wedel, 2015 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4789973/>
 - Image from rad1-2612262024b44-070: Image: Sundararajan T et al. (2022), CC BY, via PubMed Central (PMC9107380). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107380>. Published caption: "CT of the abdomen and pelvis showing focally perforated diverticulitis of the sigmoid colon (red arrow)"
 
 ## step1-2612270401d57f6b-19
@@ -2828,7 +2824,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701104e8-065: Image: Ben-Ishay O et al. (2010), CC BY, via PubMed Central (PMC2843666). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843666>. Published caption: "Computerized Tomography showing active bleeding into the lumen of the gallbladder."
 
 ## step1-261227042294d4b2-01
-- Organs derived from the midgut include the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon and proximal two thirds of the transverse colon. Embryology, Midgut (StatPearls) <https://pubmed.ncbi.nlm.nih.gov/31985949/>
+- Organs derived from the midgut include the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon and proximal two thirds of the transverse colon. Large intestine embryogenesis review, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7255481/>
 - Image from rad1-26122701223d8-089: Image: Guven H et al. (2014), CC BY, via PubMed Central (PMC3899621). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3899621>. Published caption: "Non-spesific granulomatous: small segment in the terminal ileal wall thickening and inflammation in the adjacent fatty tissue and reactive lymph nodes."
 
 ## step1-261227042294d4b2-09
@@ -2840,7 +2836,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227011001a-064: Image: Nada KM et al. (2017), CC BY, via PubMed Central (PMC5468554). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5468554>. Published caption: "Parenchymal emphysema of the right hepatic lobe (transverse section)."
 
 ## step1-26122704226f81f1-15
-- In organoaxial rotation, the stomach rotates around the line that joins the cardia and the pylorus. Gastric Volvulus (StatPearls) <https://pubmed.ncbi.nlm.nih.gov/29939663/>
+- In organoaxial rotation, the stomach rotates around the line that joins the cardia and the pylorus. Morelli et al., 2008 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2500025/>
 - Image from rad1-26122701487e4-011: Image: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7445095). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445095>. Published caption: "Upper GI series using gas showing organo-axial malrotation of the stomach."
 
 ## step1-26122704226f81f1-05
@@ -2925,7 +2921,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270202110-042: Image: Tan HH et al. (2022), CC BY, via PubMed Central (PMC9200430). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200430>. Published caption: "Repeat CT abdomen pelvis with contrast in the portal venous phase showed (C) filling defect in the superior mesenteric vein. Multiple dilated small bowel loops without a clear transition point were also evident, suggestive of ileus."
 
 ## step1-2612270422ed86a2-11
-- People get cystic echinococcosis by swallowing Echinococcus eggs shed in the feces of dogs, the definitive host. Concepts in Immunology and Diagnosis of Hydatid Disease (PMC145297) <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- People get cystic echinococcosis by swallowing Echinococcus eggs shed in the feces of dogs, the definitive host. Logar, Human cystic echinococcosis in Slovenia, 2008 <https://pubmed.ncbi.nlm.nih.gov/18471283/>
 - Echinococcus eggs leave the dog, the definitive host, in feces and infect people through contaminated food or water. <https://pmc.ncbi.nlm.nih.gov/articles/PMC12936615/>
 - Image from rad1-261226215676c-064: Image: Malekzadeh S et al. (2021), CC BY, via PubMed Central (PMC7897188). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897188>. Published caption: "Cystic echinococcosis type CL in a 32-year-old female patient with upper abdominal discomfort. Axial contrast-enhanced CT image shows two large cystic lesions with thin walls in segment VII and VIII of the liver (white arrow). Ultrasound (not shown) revealed an anechoic cyst with a double layered wall, no internal daughter cyst or detached membrane"
 
@@ -2934,7 +2930,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262132f08-020: Image: Haug HM et al. (2019), CC BY, via PubMed Central (PMC6288317). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6288317>. Published caption: "Patient 1. CT on second postop. day. Infarction in the left liver lobe (1) and the spleen (2) with neighbouring fluid collection (3)."
 
 ## step1-2612270422f0c5a3-14
-- Splenic infarction occurs when blood flow to the spleen is compromised, causing tissue ischemia and eventual necrosis. StatPearls: Splenic Infarcts <https://pubmed.ncbi.nlm.nih.gov/28613652/>
+- Splenic infarction occurs when blood flow to the spleen is compromised, causing tissue ischemia and eventual necrosis. Splenic infarction case series with literature review, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC9881492/>
 - Image from rad1-2612262041548-080: Image: Chang CH et al. (2017), CC BY, via PubMed Central (PMC5585904). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585904>. Published caption: "Computed tomography of the abdomen, revealing a splenic infarction"
 
 ## step1-2612270422f0c5a3-04
@@ -2950,7 +2946,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227012805a-023: Image: Philips C et al. (2017), CC BY, via PubMed Central (PMC5409820). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409820>. Published caption: "Computed tomographic venogram of the abdomen. A computed tomographic venogram of the abdomen showing cirrhotic architecture of the liver (asterisk) and associated large tortuous lieno-renal-shunt (arrows)."
 
 ## step1-2612270422f0c5a3-15
-- In the mechanical theory of pneumatosis intestinalis, a mucosal defect lets gas from the lumen enter and dissect the layers of the bowel wall. Benign pneumatosis intestinalis: Dilemma for primary care clinicians (PMC5638473) <https://pmc.ncbi.nlm.nih.gov/articles/PMC5638473/>
+- In the mechanical theory of pneumatosis intestinalis, a mucosal defect lets gas from the lumen enter and dissect the layers of the bowel wall. Alpuim Costa, Pneumatosis cystoides intestinalis scoping review, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7926085/>
 - Image from rad1-261226161402e-010: Image: Alratrout H et al. (2022), CC BY, via PubMed Central (PMC8956143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956143>. Published caption: "Abdominal computerized tomography (CT) scan with pneumatosis intestinalis of the right colon (arrows) (lung window)"
 
 ## step1-2612270422f0c5a3-16
@@ -2978,7 +2974,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122617256b0-068: Image: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Coronal CT showing gallstone within the lumen of the duodenum (white arrow) and also note gas within the common bile duct (black arrow)."
 
 ## step1-261227042259ac89-11
-- Splenic infarction occurs when blood flow to the spleen is compromised, causing tissue ischemia and eventual necrosis. StatPearls: Splenic Infarcts <https://pubmed.ncbi.nlm.nih.gov/28613652/>
+- Splenic infarction occurs when blood flow to the spleen is compromised, causing tissue ischemia and eventual necrosis. Splenic infarction case series with literature review, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC9881492/>
 - Image from rad1-2612262135cc8-028: Image: Qasim Agha O et al. (2020), CC BY, via PubMed Central (PMC7479473). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479473>. Published caption: "An area of hypodensity involving the right half of the spleen consistent with splenic infarction (arrow)."
 
 ## step1-261227042259ac89-03
@@ -3010,7 +3006,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182173b-058: Image: Mouaqit O et al. (2013), CC BY, via PubMed Central (PMC3725171). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725171>. Published caption: "US images showing ruptured hydatid cysts of the liver."
 
 ## step1-261227042247c345-15
-- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. StatPearls: Intussusception in Adults <https://pubmed.ncbi.nlm.nih.gov/31424848/>
+- Intussusception occurs when a segment of bowel telescopes into an adjacent segment, causing obstruction and, in severe cases, ischemia. Intussusception in the Neonate: A Case Study, 2019 <https://pubmed.ncbi.nlm.nih.gov/31470388/>
 - Image from rad1-26122621588e7-099: Image: Fonio P et al. (2013), CC BY, via PubMed Central (PMC3711736). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711736>. Published caption: "Ultrasound features of intussusceptions. US obtained at the apex shows a hyper echoic outer ring separated from a hypo echoic center by a thin hyper echoic ring, which likely represents the opposed serous surface of the intussuscepted."
 
 ## step1-261227042247c345-07
@@ -3070,7 +3066,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270042f42-040: Image: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7445095). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445095>. Published caption: "CT of the abdomen (axial view) showing organo-axial malrotation of the stomach."
 
 ## step1-2612270422a75f00-10
-- Tumor cells that reach the liver in the blood are trapped in the sinusoidal capillaries, where a minority survive to form metastases. Liver Tropism in Cancer: The Hepatic Metastatic Niche <https://pmc.ncbi.nlm.nih.gov/articles/PMC7050581/>
+- Tumor cells that reach the liver in the blood are trapped in the sinusoidal capillaries, where a minority survive to form metastases. Groom, 1999 <https://pubmed.ncbi.nlm.nih.gov/10633826/>
 - Image from rad1-2612270034f1f-016: Image: Kobayashi J et al. (2012), CC BY, via PubMed Central (PMC3414787). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3414787>. Published caption: "CT findings showed metastases to the liver, spine, mediastinal lymph nodes, and abdominal subcutaneous tissue (indicated by the red circle)."
 
 ## step1-2612270422a75f00-14
@@ -3381,11 +3377,11 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262027b41-020: Image: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "Unenhanced axial CT image showing a gallstone (arrow) in a patient with metastatic angiosarcoma."
 
 ## step1-2612270434a1692f-10
-- In intussusception with a lead point, peristalsis pushes the lead point and its bowel segment into the bowel beyond it. Intussusception in adults: clinical characteristics, diagnosis and operative strategies <https://pmc.ncbi.nlm.nih.gov/articles/PMC2675089/>
+- In intussusception with a lead point, peristalsis pushes the lead point and its bowel segment into the bowel beyond it. Intestinal Intussusception <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
 - Image from rad1-2612261614554-037: Image: Dagistanli S et al. (2022), CC BY, via PubMed Central (PMC9076038). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076038>. Published caption: "The invaginated intestinal segment at the cecum-ascending colon level in the lower-right quadrant of the abdomen (Red Arrow: Ileocolic intussusception)"
 
 ## step1-2612270434a1692f-03
-- The second and third parts of the duodenum are retroperitoneal, so their perforation can release gas into the retroperitoneum. Review of gas from bowel perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- The second and third parts of the duodenum are retroperitoneal, so their perforation can release gas into the retroperitoneum. Yagan, 2009 <https://pubmed.ncbi.nlm.nih.gov/19164118/>
 - Image from rad1-2612270110fdf-005: Image: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of abdomen showing pneumoperitoneum at region of 2nd and 3rd part of the duodenum with retroperitoneal air involving the right perinephric region."
 
 ## step1-2612270434a1692f-07
@@ -3450,7 +3446,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182996d-093: Image: Hanandeh A et al. (2019), CC BY, via PubMed Central (PMC6687419). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6687419>. Published caption: "Initial CT scan illustrating the gallstone within the gallbladder (white arrow)"
 
 ## step1-261227043483da63-17
-- The inferior epigastric artery is a branch of the external iliac artery and runs along the back of the rectus sheath. Inferior epigastric artery pseudoaneurysms <https://pmc.ncbi.nlm.nih.gov/articles/PMC4473860/>
+- The inferior epigastric artery is a branch of the external iliac artery and runs along the back of the rectus sheath. Won, 2012 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3531593/>
 - Image from rad1-2612261618136-044: Image: Bakirov I et al. (2020), CC BY, via PubMed Central (PMC7533056). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533056>. Published caption: "All 3 components of the haematoma: yellow arrow showing the RSH, blue arrow showing the pelvic extension and the black arrow showing the retroperitoneal part surrounding the left ureter."
 
 ## step1-261227043441d81a-03
@@ -3503,7 +3499,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227000374e-093: Image: Thornton SL et al. (2015), CC BY, via PubMed Central (PMC4644057). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644057>. Published caption: "White arrows demonstrate medial displacement of viscera. Free air is present."
 
 ## step1-26122704347cb6f6-19
-- In organoaxial rotation, the stomach rotates around the line that joins the cardia and the pylorus. Gastric Volvulus (StatPearls) <https://pubmed.ncbi.nlm.nih.gov/29939663/>
+- In organoaxial rotation, the stomach rotates around the line that joins the cardia and the pylorus. Morelli et al., 2008 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2500025/>
 - Image from rad1-2612270122988-035: Image: Gurala D et al. (2020), CC BY, via PubMed Central (PMC7445095). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7445095>. Published caption: "Upper GI series using barium showing organo-axial malrotation of the stomach."
 
 ## step1-26122704347cb6f6-02
@@ -3547,7 +3543,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270048fb6-083: Image: Maheshkumar GS et al. (2007), CC BY, via PubMed Central (PMC2749186). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749186>. Published caption: "Barium meal picture showing intrathoracic migration of fundoplication wrap"
 
 ## step1-2612270449a75741-00
-- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Biliary Anatomy <https://pmc.ncbi.nlm.nih.gov/articles/PMC8354732/>
+- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Hagai H, Configurational anatomy of the pancreas, 2003 <https://pubmed.ncbi.nlm.nih.gov/12918457/>
 - Image from rad1-2612270034181-059: Image: Sugita H et al. (2022), CC BY, via PubMed Central (PMC8828790). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8828790>. Published caption: "ERCP revealed irregular stricture of the distal CBD (arrow); brush cytology was performed at the same time."
 
 ## step1-2612270449a75741-01
@@ -3615,7 +3611,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700211e5-046: Image: Raza M et al. (2013), CC BY, via PubMed Central (PMC3636075). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3636075>. Published caption: "Shows both liver and splenic injuries indicated by arrows."
 
 ## step1-2612270449af68a5-03
-- Tumor cells that reach the liver in the blood are trapped in the sinusoidal capillaries, where a minority survive to form metastases. Liver Tropism in Cancer: The Hepatic Metastatic Niche <https://pmc.ncbi.nlm.nih.gov/articles/PMC7050581/>
+- Tumor cells that reach the liver in the blood are trapped in the sinusoidal capillaries, where a minority survive to form metastases. Groom, 1999 <https://pubmed.ncbi.nlm.nih.gov/10633826/>
 - Image from rad1-2612270043fbd-060: Image: Forero Molina MA et al. (2017), CC BY, via PubMed Central (PMC5582400). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582400>. Published caption: "Abdominal CT-scan showing liver metastasis"
 
 ## step1-2612270449af68a5-19
@@ -3623,7 +3619,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270043fbd-062: Image: Arigami T et al. (2020), CC BY, via PubMed Central (PMC7572942). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7572942>. Published caption: "After three courses of ramucirumab + paclitaxel, the size of the metastatic lymph node was 58 mm × 57 mm (arrow)"
 
 ## step1-2612270449af68a5-11
-- Organs derived from the midgut include the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon and proximal two thirds of the transverse colon. Embryology, Midgut (StatPearls) <https://pubmed.ncbi.nlm.nih.gov/31985949/>
+- Organs derived from the midgut include the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon and proximal two thirds of the transverse colon. Large intestine embryogenesis review, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7255481/>
 - Image from rad1-2612262340ee7-062: Image: Cresser S et al. (2019), CC BY, via PubMed Central (PMC6280599). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280599>. Published caption: "Admission CT scan demonstrating thick walled caecum with pericaecal inflammation."
 
 ## step1-2612270449af68a5-08
@@ -3647,7 +3643,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262125fd6-001: Image: White BM et al. (2019), CC BY, via PubMed Central (PMC6741388). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741388>. Published caption: "Contrast-enhanced midline sagittal CT image showing a 9.5 cm infrarenal AAA with mural thrombus. The yellow horizontal line denotes the level of the axial image in Figure 1.AAA: abdominal aortic aneurysm; CT: computed tomography"
 
 ## step1-2612270449fbe32f-15
-- The second and third parts of the duodenum are retroperitoneal, so their perforation can release gas into the retroperitoneum. Review of gas from bowel perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- The second and third parts of the duodenum are retroperitoneal, so their perforation can release gas into the retroperitoneum. Yagan, 2009 <https://pubmed.ncbi.nlm.nih.gov/19164118/>
 - Image from rad1-261227001077c-004: Image: Lakshmi AY et al. (2008), CC BY, via PubMed Central (PMC2813139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813139>. Published caption: "Contrast-enhanced computed tomography axial section at the level of the lower pole of the kidneys showing evidence of foci of air in the mesentery and air collection around the right kidney"
 
 ## step1-2612270449fbe32f-08
@@ -3851,7 +3847,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-261227044984ffa2-03
 - Hydatid cyst is a parasitic disease caused by the tapeworm Echinococcus granulosus and is rare in the iliofemoral region. Unusual hydatid cysts: cardiac and pelvic-iliofemoral hydatid cyst case reports <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7454634/>
-- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2939407/>
 - Image from rad1-261226182996d-070: Image: Heendeniya A et al. (2018), CC BY, via PubMed Central (PMC6221217). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221217>. Published caption: "Coronal view of a T2-weighted magnetic resonance imaging (MRI) demonstrating multiple hydatid cysts of the liver."
 
 ## step1-261227044984ffa2-19
@@ -3871,7 +3867,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262120163-039: Image: Tasci T et al. (2009), CC BY, via PubMed Central (PMC2803863). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803863>. Published caption: "Abdominal MRI showing bilateral psoas muscle abscesses (arrows)."
 
 ## step1-2612270449afc371-06
-- Perforation of an intraperitoneal segment such as the jejunum can release free intraperitoneal gas, whereas the second part of the duodenum and lower rectum leak gas outside the peritoneum. Evolution of imaging for abdominal perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- Perforation of an intraperitoneal segment such as the jejunum can release free intraperitoneal gas, whereas the second part of the duodenum and lower rectum leak gas outside the peritoneum. Coleman et al., 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10899068/>
 - Image from rad1-2612270003e25-025: Image: Recinos LM et al. (2020), CC BY, via PubMed Central (PMC7571777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571777>. Published caption: "CT scan of the abdomen. Pneumoperitoneum is shown by white arrows; irregular bowel thickening was noted in right lower quadrant (red arrow)."
 
 ## step1-2612270449afc371-10
@@ -3931,7 +3927,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261620373-039: Image: Adnan AI et al. (2022), CC BY, via PubMed Central (PMC9427024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427024>. Published caption: "Axial CT non-contrast gallstone within the lumen of the duodenum (white arrow)."
 
 ## step1-26122705022ca3de-02
-- Splenic infarction occurs when blood flow to the spleen is compromised, causing tissue ischemia and eventual necrosis. StatPearls: Splenic Infarcts <https://pubmed.ncbi.nlm.nih.gov/28613652/>
+- Splenic infarction occurs when blood flow to the spleen is compromised, causing tissue ischemia and eventual necrosis. Splenic infarction case series with literature review, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC9881492/>
 - Image from rad1-2612261525fd4-057: Image: Tana C et al. (2020), CC BY, via PubMed Central (PMC7565100). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7565100>. Published caption: "Splenic enlargement in a case of sarcoidosis, here with the presence of overt infarction (asterisk)."
 
 ## step1-26122705022ca3de-10
@@ -3973,7 +3969,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261613755-017: Image: Steiger S et al. (2022), CC BY, via PubMed Central (PMC9239293). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239293>. Published caption: "Coronal view moderate pancolitis. Red arrows indicate significant bowel wall thickening to the cecum, ascending, and descending colon"
 
 ## step1-2612270502462988-08
-- The ascending and descending colon are retroperitoneal, so perforation during colonoscopy can cause free retroperitoneal gas. Review of gas from bowel perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- The ascending and descending colon are retroperitoneal, so perforation during colonoscopy can cause free retroperitoneal gas. Dirty Mass sign of abdominal imaging, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10899068/>
 - Image from rad1-261226202563a-052: Image: George J et al. (2018), CC BY, via PubMed Central (PMC6079490). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6079490>. Published caption: "Axial CT image showing (A) retroperitoneal free gas around the right kidney (not typical with transverse colon perforation), (B) transverse colon, and (C) perforation of the transverse colon."
 
 ## step1-2612270502462988-13
@@ -3993,7 +3989,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621262b3-019: Image: Khatib S et al. (2022), CC BY, via PubMed Central (PMC9071239). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9071239>. Published caption: "CT scan of the abdomen with IV contrast after paracentesis. CT scan of the abdomen with IV contrast after abdominal paracentesis showing improved abdominal ascites (yellow arrow), and a new bowel loop inside the umbilical hernia (red arrow)."
 
 ## step1-26122705022aec2b-04
-- When the bowel mucosa is damaged, gas can pass from the lumen into the mesenteric veins and on to the portal veins in the liver. Abboud, Hepatic portal venous gas <https://pmc.ncbi.nlm.nih.gov/articles/PMC2721230/>
+- When the bowel mucosa is damaged, gas can pass from the lumen into the mesenteric veins and on to the portal veins in the liver. Hepatic portal venous gas: A case report and review of literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC2772243/>
 - Image from rad1-2612270128a91-062: Image: Patel NM (2009), CC BY, via PubMed Central (PMC5139887). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139887>. Published caption: "Showing portal venous air in the left hepatic lobe."
 
 ## step1-26122705022aec2b-07
@@ -4359,7 +4355,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227012805a-051: Image: Sasi W et al. (2010), CC BY, via PubMed Central (PMC2967567). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2967567>. Published caption: "A giant colonic diverticulum on computed tomography."
 
 ## step1-261227051549a168-10
-- Chief cells in the gastric lining release pepsinogen, the inactive form of pepsin. StatPearls: Physiology, Pepsin <https://pubmed.ncbi.nlm.nih.gov/30725690/>
+- Chief cells in the gastric lining release pepsinogen, the inactive form of pepsin. Pepsinogens: physiology, pharmacology pathophysiology and exercise, 2000 <https://pubmed.ncbi.nlm.nih.gov/10675278/>
 - Image from rad1-26122702027e8-098: Image: Hirotsu A et al. (2019), CC BY, via PubMed Central (PMC6453829). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6453829>. Published caption: "Abdominal computed tomography revealed thickening of the posterior wall of the upper part of the stomach with contrast effect (arrow) and no enlarged abdominal lymph nodes or distant metastases."
 
 ## step1-261227051549a168-02
@@ -4541,7 +4537,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262030e14-030: Image: Frossard JL et al. (2011), CC BY, via PubMed Central (PMC3094361). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094361>. Published caption: "Percutaneous cholangiography showing a dilated common bile duct containing multiple calcified stones (arrows) impacted above the papilla of Vater."
 
 ## step1-261227052995b9ce-19
-- Perforation of an intraperitoneal segment such as the jejunum can release free intraperitoneal gas, whereas the second part of the duodenum and lower rectum leak gas outside the peritoneum. Evolution of imaging for abdominal perforation (PMC3080072) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3080072/>
+- Perforation of an intraperitoneal segment such as the jejunum can release free intraperitoneal gas, whereas the second part of the duodenum and lower rectum leak gas outside the peritoneum. Coleman et al., 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10899068/>
 - Image from rad1-261227001218c-089: Image: Cawich SO et al. (2013), CC BY, via PubMed Central (PMC3825970). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825970>. Published caption: "Axial CT slice of upper abdomen demonstrating a pneumopertioneum (P) that is contained by the diaphragm (D) and liver (L)."
 
 ## step1-261227052995b9ce-06
@@ -4565,7 +4561,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262003b9f-032: Image: Raashed S et al. (2015), CC BY, via PubMed Central (PMC4423092). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423092>. Published caption: "Pseudoaneurysm of the right hepatic artery on angiogram."
 
 ## step1-261227052995b9ce-04
-- Organs derived from the midgut include the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon and proximal two thirds of the transverse colon. Embryology, Midgut (StatPearls) <https://pubmed.ncbi.nlm.nih.gov/31985949/>
+- Organs derived from the midgut include the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon and proximal two thirds of the transverse colon. Large intestine embryogenesis review, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7255481/>
 - Image from rad1-26122700355ad-053: Image: Madan N et al. (2021), CC BY, via PubMed Central (PMC8563110). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8563110>. Published caption: "CT angiogram of the abdomen showed active bleeding in the jejunum (arrow)."
 
 ## step1-26122705299ceae7-15
@@ -4649,7 +4645,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261915812-066: Image: Mukthinuthalapati VVPK et al. (2019), CC BY, via PubMed Central (PMC6485526). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485526>. Published caption: "Computed tomography (CT) of the abdomen and pelvis with intravenous contrast on admission, showing hepatomegaly (marked by arrows)"
 
 ## step1-2612270529db07af-04
-- In an untreated intussusception, the mesentery attached to the telescoped bowel can be stretched and compressed, which may cause vascular insufficiency and necrosis. Intestinal Intussusception <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
+- In an untreated intussusception, the mesentery attached to the telescoped bowel can be stretched and compressed, which may cause vascular insufficiency and necrosis. Intussusception in the Neonate: A Case Study, 2019 <https://pubmed.ncbi.nlm.nih.gov/31470388/>
 - Image from rad1-2612262125a3b-090: Image: Ahmed SM et al. (2021), CC BY, via PubMed Central (PMC8668146). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668146>. Published caption: "Coronal view of intussusception.The coronal view above demonstrates a long segment fat density in the lumen, from the proximal transverse colon to the distal descending colon, consistent with intussusception."
 
 ## step1-2612270529db07af-08
@@ -4686,7 +4682,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612270529a4a2f3-15
 - Hydatid cyst is a parasitic disease caused by the tapeworm Echinococcus granulosus and is rare in the iliofemoral region. Unusual hydatid cysts: cardiac and pelvic-iliofemoral hydatid cyst case reports <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7454634/>
-- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2939407/>
 - Image from rad1-261226182996d-038: Image: Kirmizi S et al. (2016), CC BY, via PubMed Central (PMC5118859). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118859>. Published caption: "Hydatid cyst at the hepatic hilum, the cavernous transformation of the portal vein and patent superior mesenteric vein"
 
 ## step1-2612270529a4a2f3-14
@@ -4738,7 +4734,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122616126cf-049: Image: Warner B et al. (2016), CC BY, via PubMed Central (PMC5138485). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5138485>. Published caption: "CT showing liver abscess formation within the liver."
 
 ## step1-26122705291cefa2-06
-- In an untreated intussusception, the mesentery attached to the telescoped bowel can be stretched and compressed, which may cause vascular insufficiency and necrosis. Intestinal Intussusception <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
+- In an untreated intussusception, the mesentery attached to the telescoped bowel can be stretched and compressed, which may cause vascular insufficiency and necrosis. Intussusception in the Neonate: A Case Study, 2019 <https://pubmed.ncbi.nlm.nih.gov/31470388/>
 - Image from rad1-26122616126cf-097: Image: Keese D et al. (2019), CC BY, via PubMed Central (PMC6606722). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6606722>. Published caption: "Sonography in the transverse plane of the right lower abdominal quadrant revealed the typical “target sign” of intussusception with a diameter of 27 mm, focal bowel wall thickening and fluid between the two bowel walls."
 
 ## step1-26122705291cefa2-11
@@ -4774,7 +4770,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226215676c-033: Image: Parza K et al. (2021), CC BY, via PubMed Central (PMC8214500). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214500>. Published caption: "Computed tomography (CT) abdomen and pelvis with contrast (axial view). Dilated and inflamed gallbladder consistent with acute cholecystitis.Gallbladder wall thickening (blue arrow)."
 
 ## step1-2612270529501e25-02
-- A diagnosis of invasive colorectal adenocarcinoma requires tumor that passes through the muscularis mucosae into at least the submucosa; most tumors form glands. Colorectal carcinoma: Pathologic aspects (PMC3418538) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3418538/>
+- A diagnosis of invasive colorectal adenocarcinoma requires tumor that passes through the muscularis mucosae into at least the submucosa; most tumors form glands. Kuo, Focused review on malignant polyps, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7665855/>
 - Image from rad1-2612262157ca5-085: Image: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Adenocarcinoma of the colon. Intravenous and rectal contrast-enhanced coronal CT of the abdomen, showing asymmetric wall thickening in the descending colon (arrow), with an abrupt transition to the normal loop (the shoulder sign)"
 
 ## step1-2612270529501e25-00
@@ -5049,7 +5045,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270043fbd-058: Image: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Degree Ⅳ liver laceration. White arrowhead – branch of right hepatic vein. Black arrow – inferior vena cava. Black arrowhead – middle hepatic vein"
 
 ## step1-261227131948695d-25
-- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. StatPearls: Physiology, Gastric Intrinsic Factor <https://pubmed.ncbi.nlm.nih.gov/31536261/>
+- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. Festen, 1991 <https://pubmed.ncbi.nlm.nih.gov/1775933/>
 - Image from rad1-2612262021965-007: Image: Lourenço S et al. (2020), CC BY, via PubMed Central (PMC7733777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733777>. Published caption: "Abdomino-pelvic CT (coronal section) revealing the gallstone (white arrow) impacted in terminal ileum, causing proximal small bowel dilatation."
 
 ## step1-261227131948695d-28
@@ -5418,15 +5414,15 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262333cd6-053: Image: Martelo R et al. (2021), CC BY, via PubMed Central (PMC8711260). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8711260>. Published caption: "Contrast-enhanced CT scan (axial plane) on admission showing irregular margins on the tail of the pancreas in contact with a collection that extend into the anterior pararenal space."
 
 ## step1-2612271319fa3a9b-21
-- The right colon is drained by tributaries of the superior mesenteric vein. Sharma M, Collateral pathways in portal hypertension <https://pmc.ncbi.nlm.nih.gov/articles/PMC3940321/>
+- The right colon is drained by tributaries of the superior mesenteric vein. Vascular anatomy of the right colon: cadaveric study, Vietnamese population <https://pmc.ncbi.nlm.nih.gov/articles/PMC13606972/>
 - Image from rad1-2612262355796-015: Image: Kawamura YJ et al. (2015), CC BY, via PubMed Central (PMC4560142). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560142>. Published caption: "CT performed 39 days after the initial surgery demonstrating a mass that had originated from the ascending colon and had invaded the abdominal wall"
 
 ## step1-2612271319fa3a9b-16
-- The superior rectal vein is continuous with the inferior mesenteric vein, so rectal blood reaches the portal system. Sharma M, Collateral pathways in portal hypertension <https://pmc.ncbi.nlm.nih.gov/articles/PMC3940321/>
+- The superior rectal vein is continuous with the inferior mesenteric vein, so rectal blood reaches the portal system. Chinnappan, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10348441/>
 - Image from rad1-26122621274b9-099: Image: Uçar A et al. (2013), CC BY, via PubMed Central (PMC3759308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759308>. Published caption: "29-year-old man with pT. 4N. 1 rectal cancer. First observerstaged the tumor as T3N2, second observer staged as T4N2 in thepreoperative MR imaging. Two observers accurately predicted CRMinvolvement. T2-weighted para-axial MR image shows the tumor withmesorectal fascia invasion at the left side"
 
 ## step1-2612271319fa3a9b-00
-- In an untreated intussusception, the mesentery attached to the telescoped bowel can be stretched and compressed, which may cause vascular insufficiency and necrosis. Intestinal Intussusception <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
+- In an untreated intussusception, the mesentery attached to the telescoped bowel can be stretched and compressed, which may cause vascular insufficiency and necrosis. Intussusception in the Neonate: A Case Study, 2019 <https://pubmed.ncbi.nlm.nih.gov/31470388/>
 - Image from rad1-2612262224c4e-061: Image: Lee C et al. (2008), CC BY, via PubMed Central (PMC2259327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2259327>. Published caption: "CT scan of abdomen showing i) multiple intussusceptions demonstrating doughnut signs (white arrows), intussusceptiens [A], intussusceptum [B], distended loop of small bowel [C] and ii) haemangioma of right quadratus lumborum muscle (dark arrow)."
 
 ## step1-2612271319fa3a9b-22
@@ -5442,7 +5438,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270049603-038: Image: Behranwala KA et al. (2005), CC BY, via PubMed Central (PMC1097763). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1097763>. Published caption: "CT scan showing the gallbladder inflammatory mass"
 
 ## step1-26122713191c9fa2-18
-- All the taeniae of the cecum converge on the base of the appendix, so they guide the surgeon to it. A comprehensive study of mesoappendix and arterial pattern of appendix (PMC9278360) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9278360/>
+- All the taeniae of the cecum converge on the base of the appendix, so they guide the surgeon to it. Sumi, 2026 <https://pubmed.ncbi.nlm.nih.gov/42375045/>
 - Image from rad1-26122701488a3-048: Image: Basendowah MH et al. (2022), CC BY, via PubMed Central (PMC8938233). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938233>. Published caption: "Coronal oral contrast CT scan of the abdomen and pelvis showing pericecal collection of fluids and gases, which is suggestive of leakage. The red arrow points to the pericecal fluid collection, while the blue indicated the gas collection."
 
 ## step1-26122713191c9fa2-24
@@ -5558,7 +5554,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122615209e0-043: Image: Kilkenny J et al. (2022), CC BY, via PubMed Central (PMC8906555). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906555>. Published caption: "CT abdomen/pelvis showing a dilated, fluid-filled appendix with an appendicolith at the proximal aspect in keeping with acute appendicitis."
 
 ## step1-2612271352bf2d36-00
-- Tumor cells that reach the liver in the blood are trapped in the sinusoidal capillaries, where a minority survive to form metastases. Liver Tropism in Cancer: The Hepatic Metastatic Niche <https://pmc.ncbi.nlm.nih.gov/articles/PMC7050581/>
+- Tumor cells that reach the liver in the blood are trapped in the sinusoidal capillaries, where a minority survive to form metastases. Groom, 1999 <https://pubmed.ncbi.nlm.nih.gov/10633826/>
 - Image from rad1-2612262355796-034: Image: Kenchaiah M et al. (2011), CC BY, via PubMed Central (PMC3197538). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3197538>. Published caption: "CT of her abdomen revealing multiple low density opacities in the liver consistent with metastases."
 
 ## step1-2612271352bf2d36-15
@@ -5619,7 +5615,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700592be-052: Image: Arora E et al. (2021), CC BY, via PubMed Central (PMC8679662). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8679662>. Published caption: "Abdominal computed tomography (CT) scan. Blue arrowhead points to the well-circumscribed mass arising from the posterior gastric wall."
 
 ## step1-2612271352939225-02
-- The mesentery is attached to the small bowel, and it is dragged along, stretched and compressed when one loop telescopes into the next. PMC2780199 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
+- The mesentery is attached to the small bowel, and it is dragged along, stretched and compressed when one loop telescopes into the next. Park, 2007 <https://pubmed.ncbi.nlm.nih.gov/17412545/>
 - A long small bowel mesentery with a narrow base makes the small bowel overly mobile. <https://pubmed.ncbi.nlm.nih.gov/30788104/>
 - Image from rad1-2612262132f08-018: Image: Kimura N et al. (2015), CC BY, via PubMed Central (PMC4530921). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530921>. Published caption: "Axial image-donut sign (arrow) indicative of intussusception: fat, vessels and a segment of small bowel (the intussusceptum) prolapsed into the lumen of another segment of small bowel (the intussuscipiens, the outer ring or donut)."
 
@@ -5660,7 +5656,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227001218c-041: Image: Choi SJ et al. (2016), CC BY, via PubMed Central (PMC4971692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4971692>. Published caption: "CT shows diffuse low density wall thickening of stomach"
 
 ## step1-261227135229f79e-13
-- At L4 to L5 the femoral nerve lies within the psoas major in most people, so blood or fluid in the iliopsoas can irritate it and send pain to the front of the thigh. Lumbar plexus and psoas major muscle: not always as expected, Reg Anesth Pain Med 2008 <https://pubmed.ncbi.nlm.nih.gov/18299090/>
+- At L4 to L5 the femoral nerve lies within the psoas major in most people, so blood or fluid in the iliopsoas can irritate it and send pain to the front of the thigh. Nusselder, 1990 <https://pubmed.ncbi.nlm.nih.gov/2336120/>
 - An iliopsoas hematoma causes groin and flank pain that spreads to the front of the thigh. <https://pubmed.ncbi.nlm.nih.gov/2336120/>
 - Image from rad1-261227004211d-039: Image: Janardan A et al. (2022), CC BY, via PubMed Central (PMC9239527). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239527>. Published caption: "Collection centered within the left iliopsoas extending laterally into the abdominal oblique musculature and inferiorly into the inguinal region, measuring 110 mm × 63.8 mm."
 
@@ -5682,7 +5678,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261920338-024: Image: Yamada K et al. (2021), CC BY, via PubMed Central (PMC7803827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803827>. Published caption: "Computed tomography demonstrates that the whole bowel is distended, with an air-fluid level in the small intestine. Wall thickening and stenosis of the terminal ileum (white arrow) are found"
 
 ## step1-261227135229f79e-02
-- The mesentery is attached to the small bowel, and it is dragged along, stretched and compressed when one loop telescopes into the next. PMC2780199 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
+- The mesentery is attached to the small bowel, and it is dragged along, stretched and compressed when one loop telescopes into the next. Park, 2007 <https://pubmed.ncbi.nlm.nih.gov/17412545/>
 - A long small bowel mesentery with a narrow base makes the small bowel overly mobile. <https://pubmed.ncbi.nlm.nih.gov/30788104/>
 - Image from rad1-261227002808b-017: Image: Romano M et al. (2020), CC BY, via PubMed Central (PMC7452584). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7452584>. Published caption: "CT scan image: The arrow indicates invagination of intestinal loop in the left hypochondrium with endolume corpuscular fluid component."
 
@@ -5825,7 +5821,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270122205-082: Image: Lawless AK et al. (2017), CC BY, via PubMed Central (PMC5602373). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5602373>. Published caption: "Endoscopic retrograde cholangiopancreatography demonstrates an intraluminal lesion at the duodenal ampulla of Vater"
 
 ## step1-2612271352fa5cd0-08
-- A liver abscess is a pus-filled mass that can develop from liver injury or from an infection elsewhere in the abdomen. StatPearls: Liver Abscess <https://pubmed.ncbi.nlm.nih.gov/30855818/>
+- A liver abscess is a pus-filled mass that can develop from liver injury or from an infection elsewhere in the abdomen. Kania, 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8635680/>
 - Image from rad1-2612261625c75-086: Image: Holmås K et al. (2014), CC BY, via PubMed Central (PMC4184646). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184646>. Published caption: "Abdominal CT scan showed a 7.3 × 7.5 cm inhomogeneous abscess in liver segment 6. A therapeutic pigtail catheter was inserted."
 
 ## step1-2612271352fa5cd0-04
@@ -5841,7 +5837,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262124a08-057: Image: Vasconcellos D et al. (2022), CC BY, via PubMed Central (PMC9124120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124120>. Published caption: "Axial CT abdomen and pelvis imaging showing an enlarged spleen with evidence of acute segmental infarction with well-defined hypodensities."
 
 ## step1-26122713525ac9c0-24
-- The foregut receives its blood supply from the celiac artery, the midgut from the superior mesenteric artery and the hindgut from the inferior mesenteric artery. Bhatia et al., StatPearls, Embryology, Gastrointestinal <https://pubmed.ncbi.nlm.nih.gov/30725857/>
+- The foregut receives its blood supply from the celiac artery, the midgut from the superior mesenteric artery and the hindgut from the inferior mesenteric artery. Gupta M, Clin Anat 2013 <https://pubmed.ncbi.nlm.nih.gov/23055345/>
 - Image from rad1-2612270122af5-016: Image: Bokhari SFH et al. (2022), CC BY, via PubMed Central (PMC9547125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547125>. Published caption: "Axial CT scan of abdomen showing an intraluminal lesion in the ileocecal junction (red arrow) and dilated proximal small bowel loops."
 
 ## step1-26122713525ac9c0-20
@@ -5869,7 +5865,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270048fb6-019: Image: Al-Halawani M et al. (2014), CC BY, via PubMed Central (PMC4157003). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4157003>. Published caption: "Axial CT scan of the abdomen showing the dilated large bowel."
 
 ## step1-26122713525ac9c0-12
-- The foregut receives its blood supply from the celiac artery, the midgut from the superior mesenteric artery and the hindgut from the inferior mesenteric artery. Bhatia et al., StatPearls, Embryology, Gastrointestinal <https://pubmed.ncbi.nlm.nih.gov/30725857/>
+- The foregut receives its blood supply from the celiac artery, the midgut from the superior mesenteric artery and the hindgut from the inferior mesenteric artery. Gupta M, Clin Anat 2013 <https://pubmed.ncbi.nlm.nih.gov/23055345/>
 - Image from rad1-261227002808b-060: Image: Subahi EA et al. (2021), CC BY, via PubMed Central (PMC7981700). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981700>. Published caption: "Diffuse circumferential wall thickening of the large colon involving the distal third of the transverse colon (blue arrow), splenic flexure (green arrow), and the entire descending colon (white arrow), associated with reduce mural enhancement and surrounding pericolonic fat stranding"
 
 ## step1-26122713525ac9c0-13
@@ -5941,7 +5937,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270021e10-035: Image: Limmer AM et al. (2017), CC BY, via PubMed Central (PMC5574228). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574228>. Published caption: "Axial CT showing significantly dilated caecum."
 
 ## step1-2612271352df1c3e-10
-- The right colon is drained by tributaries of the superior mesenteric vein. Sharma M, Collateral pathways in portal hypertension <https://pmc.ncbi.nlm.nih.gov/articles/PMC3940321/>
+- The right colon is drained by tributaries of the superior mesenteric vein. Vascular anatomy of the right colon: cadaveric study, Vietnamese population <https://pmc.ncbi.nlm.nih.gov/articles/PMC13606972/>
 - Image from rad1-2612270122ba6-053: Image: Haddad FG et al. (2018), CC BY, via PubMed Central (PMC6089697). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089697>. Published caption: "Abdominal computed tomography scan, coronal view, showing an irregular 5.5 cm soft tissue mass abutting the right colon medially"
 
 ## step1-2612271352df1c3e-05
@@ -6026,10 +6022,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Peyer patches in the human terminal ileum are groups of B cell follicles surrounded by T cells, beneath a dome region. Spencer J, Finn T, Isaacson PG, Human Peyer's patches: an immunohistochemical study, Gut 1986 <https://pubmed.ncbi.nlm.nih.gov/3514387/>
 - Image from rad1-2612261614554-031: Image: Saita M et al. (2012), CC BY, via PubMed Central (PMC3350181). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350181>. Published caption: "Contrast examination of the ileus tube shows total obstruction of the ileum by the mass."
 
-## step1-26122713523ad38a-19
-- Biopsies of normal large bowel mucosa from the rectum show crypts with goblet cells that hold mucus, under a surface of columnar absorptive cells. PubMed 710839, normal rectal mucosa biopsy study <https://pubmed.ncbi.nlm.nih.gov/710839/>
-- Image from rad1-2612270049eeb-049: Image: Liu MY et al. (2014), CC BY, via PubMed Central (PMC4082853). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082853>. Published caption: "Low gastrointestinal series shows the thick and long colon and the abdomen full of the colon."
-
 ## step1-2612271352b7461c-14
 - An accessory spleen found in the tail of the pancreas was composed of red and white pulp, like the normal spleen. Szumilo J et al. Intrapancreatic accessory spleen. Folia Morphol 2012 <https://pubmed.ncbi.nlm.nih.gov/22532185/>
 - Image from rad1-261226215676c-006: Image: Tun NT et al. (2013), CC BY, via PubMed Central (PMC5649929). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649929>. Published caption: "CT of abdomen and pelvis without contrast showing massive splenomegaly measuring 22.8 cm."
@@ -6059,7 +6051,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227002243c-053: Image: Simon M et al. (2020), CC BY, via PubMed Central (PMC7641679). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641679>. Published caption: "Axial CT of the abdomen with contrast demonstrates intrahepatic biliary dilatation."
 
 ## step1-2612271352b7461c-05
-- The mesentery is attached to the small bowel, and it is dragged along, stretched and compressed when one loop telescopes into the next. PMC2780199 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2780199/>
+- The mesentery is attached to the small bowel, and it is dragged along, stretched and compressed when one loop telescopes into the next. Park, 2007 <https://pubmed.ncbi.nlm.nih.gov/17412545/>
 - A long small bowel mesentery with a narrow base makes the small bowel overly mobile. <https://pubmed.ncbi.nlm.nih.gov/30788104/>
 - Image from rad1-261226182224c-060: Image: Bousseaden A et al. (2011), CC BY, via PubMed Central (PMC3155120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155120>. Published caption: "Axial CT of the abdomen shows the edematous wall of the intussuscipiens and the mass around the invaginating mesenteric fat."
 
@@ -6070,10 +6062,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271352b7461c-23
 - Intestinal malrotation results from failure of the midgut to complete its normal 270-degree counterclockwise rotation, and Ladd bands can then compress the duodenum. Sandhu and Hussain, Cureus 2026 <https://pubmed.ncbi.nlm.nih.gov/41705011/>
 - Image from rad1-2612270148b85-060: Image: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7431308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431308>. Published caption: "Dilated cecum 12.1 cm"
-
-## step1-2612271352b7461c-15
-- Biopsies of normal large bowel mucosa from the rectum show crypts with goblet cells that hold mucus, under a surface of columnar absorptive cells. PubMed 710839, normal rectal mucosa biopsy study <https://pubmed.ncbi.nlm.nih.gov/710839/>
-- Image from rad1-2612262246b51-015: Image: Elyassi AR et al. (2009), CC BY, via PubMed Central (PMC2644681). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644681>. Published caption: "Axial view of Computed Tomography (CT), which revealed 13 × 12 × 16 cm right-sided ill-defined soft tissue mass involving the ascending colon."
 
 ## step1-2612271352b7461c-03
 - Peyer patches in the human terminal ileum are groups of B cell follicles surrounded by T cells, beneath a dome region. Spencer J, Finn T, Isaacson PG, Human Peyer's patches: an immunohistochemical study, Gut 1986 <https://pubmed.ncbi.nlm.nih.gov/3514387/>
@@ -6246,7 +6234,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612261525fd4-073: Image: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "A right perinephric pseudocyst (short arrow). Note the substantial inflammation in the anterior pararenal space centred on the pancreas (long arrow) in a patient with acute pancreatitis"
 
 ## step1-26122714223ebc04-18
-- The superior rectal vein is continuous with the inferior mesenteric vein, so rectal blood reaches the portal system. Sharma M, Collateral pathways in portal hypertension <https://pmc.ncbi.nlm.nih.gov/articles/PMC3940321/>
+- The superior rectal vein is continuous with the inferior mesenteric vein, so rectal blood reaches the portal system. Chinnappan, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10348441/>
 - Image from rad1-261227011003d-071: Image: Sahli N et al. (2016), CC BY, via PubMed Central (PMC5025574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025574>. Published caption: "Image showing sagittal view of a T2-weighted magnetic resonance image of the pelvis, which showed a mass in the rectum"
 
 ## step1-26122714223ebc04-21
@@ -6384,7 +6372,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621577a8-021: Image: Nguyen MTT et al. (2021), CC BY, via PubMed Central (PMC8610472). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610472>. Published caption: "Coronal view of the patient’s computed tomography, showing one of the two transition points (arrow) noted of the high-grade small bowel obstruction located in the right mid-abdomen. There was a small amount of free fluid in the dependent aspects of the abdomen, likely reactive."
 
 ## step1-26122714222a3734-17
-- White adipocytes each contain a single large lipid droplet. Adipocyte Heterogeneity Underlying Adipose Tissue Functions <https://pmc.ncbi.nlm.nih.gov/articles/PMC8660558/>
+- White adipocytes each contain a single large lipid droplet. Nishimoto, 2017 <https://pubmed.ncbi.nlm.nih.gov/28883211/>
 - Image from rad1-261227014804b-019: Image: Owedah RJ et al. (2021), CC BY, via PubMed Central (PMC8520696). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520696>. Published caption: "Computed tomography scan of the abdomen demonstrating a heterogenous fat density mass anterior to the ascending colon with adjacent fat stranding (arrow)."
 
 ## step1-2612271422c736bc-12
@@ -6445,7 +6433,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262009a3c-036: Image: Issa H et al. (2011), CC BY, via PubMed Central (PMC5139850). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139850>. Published caption: "CT-scan showing small intestines intussusceptions secondary to a metastasizing malignant melanoma."
 
 ## step1-2612271422c736bc-29
-- The spermatic cord runs through the inguinal canal to the scrotum and carries the blood vessels of the testis; the testicular artery arises directly from the abdominal aorta. StatPearls, Acute Scrotum Pain <https://pubmed.ncbi.nlm.nih.gov/29262236/>
+- The spermatic cord runs through the inguinal canal to the scrotum and carries the blood vessels of the testis; the testicular artery arises directly from the abdominal aorta. Ozdemir, 2004 <https://pubmed.ncbi.nlm.nih.gov/14695592/>
 - Image from rad1-2612261625c75-020: Image: Tan SP et al. (2007), CC BY, via PubMed Central (PMC1910602). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1910602>. Published caption: "Imaging of the abdomen (cross sectional). CT scan showing tumour of the transverse colon (white arrow) presenting within a left inguinoscrotal hernia."
 
 ## step1-2612271422c736bc-04
@@ -6559,7 +6547,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262356905-071: Image: Rahman SH et al. (2022), CC BY, via PubMed Central (PMC9559925). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559925>. Published caption: "Focal wall thickening (red arrow) along the proximal lesser curvature of stomach."
 
 ## step1-26122714228b9547-08
-- The superior rectal vein is continuous with the inferior mesenteric vein, so rectal blood reaches the portal system. Sharma M, Collateral pathways in portal hypertension <https://pmc.ncbi.nlm.nih.gov/articles/PMC3940321/>
+- The superior rectal vein is continuous with the inferior mesenteric vein, so rectal blood reaches the portal system. Chinnappan, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10348441/>
 - Image from rad1-261227002820a-067: Image: Bhattarai S et al. (2021), CC BY, via PubMed Central (PMC8259073). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259073>. Published caption: "Computed tomography showing growth in the rectal wall (arrow), predominantly exophytic, causing thinning of the mesorectum, without any evidence of intra-abdominal metastasis."
 
 ## step1-26122714228b9547-19
@@ -6671,7 +6659,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262337178-034: Image: Ali M et al. (2022), CC BY, via PubMed Central (PMC9364062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9364062>. Published caption: "Computed tomography scan of the abdomen in coronal image showing dilated stomach (straight arrow) and dilated second portion of the duodenum (curved arrow with pointer)."
 
 ## step1-2612271422098d52-24
-- White adipocytes each contain a single large lipid droplet. Adipocyte Heterogeneity Underlying Adipose Tissue Functions <https://pmc.ncbi.nlm.nih.gov/articles/PMC8660558/>
+- White adipocytes each contain a single large lipid droplet. Nishimoto, 2017 <https://pubmed.ncbi.nlm.nih.gov/28883211/>
 - Image from rad1-2612270048fb6-001: Image: Moshref LH (2021), CC BY, via PubMed Central (PMC8601396). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8601396>. Published caption: "CT chest, abdomen, and pelvis for staging: large fat-containing lesion (arrow) seen intra-abdominally extending from the left upper quadrant."
 
 ## step1-2612271422098d52-00
@@ -6749,7 +6737,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148474-076: Image: Canda AE et al. (2008), CC BY, via PubMed Central (PMC2553079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553079>. Published caption: "Abdominal CT scan: axial view showing an 8 cm in size antral intramural mass."
 
 ## step1-26122714228b52d6-07
-- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. StatPearls: Physiology, Gastric Intrinsic Factor <https://pubmed.ncbi.nlm.nih.gov/31536261/>
+- Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum. Festen, 1991 <https://pubmed.ncbi.nlm.nih.gov/1775933/>
 - Image from rad1-26122701481a3-071: Image: Zahid FE et al. (2009), CC BY, via PubMed Central (PMC2803984). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803984>. Published caption: "Abdominal tomography shows a calcified mass in lower ileum."
 
 ## step1-2612271422183421-18
@@ -6873,10 +6861,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - The umbilicus marks the watershed between skin that drains to the axillary nodes and skin that drains to the superficial inguinal nodes. Melenkis et al. J Plast Reconstr Aesthet Surg 2026 <https://pubmed.ncbi.nlm.nih.gov/41935421/>
 - Image from rad1-2612270148148-008: Image: Majdoubi A et al. (2021), CC BY, via PubMed Central (PMC8683450). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683450>. Published caption: "CT-scan of the abdomen; this image shows an umbilical mass"
 
-## step1-261227144983bc10-25
-- Biopsies of normal large bowel mucosa from the rectum show crypts with goblet cells that hold mucus, under a surface of columnar absorptive cells. PubMed 710839, normal rectal mucosa biopsy study <https://pubmed.ncbi.nlm.nih.gov/710839/>
-- Image from rad1-2612270042b20-040: Image: Wilhelm D et al. (2022), CC BY, via PubMed Central (PMC9420541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420541>. Published caption: "Large heterogeneous soft tissue mass identified within the right lower quadrant, which indents upon the ascending colon with significant mass-like thickening of the cecum (black arrows)"
-
 ## step1-261227144983bc10-09
 - The first station lymph nodes for the gallbladder are the cystic node and the pericholedochal node. Uesaka K et al. J Am Coll Surg 1996 <https://pubmed.ncbi.nlm.nih.gov/8843263/>
 - Image from rad1-2612270122af5-077: Image: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8412003). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412003>. Published caption: "CT Abdomen (axial view) showing a large heterogeneous mass which appears continuous with the gallbladder and liver. The mass likely extends from the gallbladder fundus into the liver parenchyma. The mass is peripherally enhancing with central hypoenhancement having multiple patchy areas of enhancement. The mass measures 105 x 145 x 154 millimeters in AP, transverse, and craniocaudal dimensions.CT: computed tomography."
@@ -6960,7 +6944,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621254a9-031: Image: Hazama A et al. (2018), CC BY, via PubMed Central (PMC6257653). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6257653>. Published caption: "Computed tomography (CT) scan of the abdomen and pelvis.CT scan of the abdomen and pelvis demonstrating a large cystic mass in the retroperitoneal and pelvic cavities, displacing bowel rightward and compressing the left kidney."
 
 ## step1-26122714493a6570-27
-- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Li et al., The role of the mesentery in Crohn's disease, Inflamm Bowel Dis 2016 <https://pubmed.ncbi.nlm.nih.gov/27167572/>
+- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Arterial distribution to abdominal digestive organs in human fetuses, 1990 <https://pubmed.ncbi.nlm.nih.gov/2254394/>
 - The superior mesenteric artery supplies the jejunum and ileum. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4263800/>
 - Image from rad1-2612270148433-011: Image: Gomes DC et al. (2017), CC BY, via PubMed Central (PMC5622839). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622839>. Published caption: "Coronal CT scan with contrast, demonstrating vascular encasement within the mesenteric lesion"
 
@@ -6977,7 +6961,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270049eeb-073: Image: Rong Y et al. (2010), CC BY, via PubMed Central (PMC2912803). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2912803>. Published caption: "Abdominal computed tomography. Abdominal computed tomography showed a low density mass at the pancreatic head (arrows)."
 
 ## step1-26122714493a6570-29
-- The right colon is drained by tributaries of the superior mesenteric vein. Sharma M, Collateral pathways in portal hypertension <https://pmc.ncbi.nlm.nih.gov/articles/PMC3940321/>
+- The right colon is drained by tributaries of the superior mesenteric vein. Vascular anatomy of the right colon: cadaveric study, Vietnamese population <https://pmc.ncbi.nlm.nih.gov/articles/PMC13606972/>
 - Image from rad1-2612270122ba6-066: Image: Tolman CJ (2017), CC BY, via PubMed Central (PMC6159237). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159237>. Published caption: "Axial non-enhanced CT scan. Large, isodense lobulated mass (red star) at the ileocecal junction with some small calcifications (open yellow arrows). Notice the normal air-filled appendix (blue arrow)."
 
 ## step1-26122714493a6570-22
@@ -7136,7 +7120,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270034e74-007: Image: Zou H et al. (2016), CC BY, via PubMed Central (PMC4891064). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4891064>. Published caption: "Contrast abdomen computed tomography shows multiple mesenteric and retroperitoneal lymph node enlargement and integration into masses with mild-middle enhancement, the mesenteric vessels embedded (sandwich sign)"
 
 ## step1-26122714492f6622-23
-- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Li et al., The role of the mesentery in Crohn's disease, Inflamm Bowel Dis 2016 <https://pubmed.ncbi.nlm.nih.gov/27167572/>
+- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Arterial distribution to abdominal digestive organs in human fetuses, 1990 <https://pubmed.ncbi.nlm.nih.gov/2254394/>
 - The superior mesenteric artery supplies the jejunum and ileum. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4263800/>
 - Image from rad1-26122622286c6-011: Image: Kuroda K et al. (2022), CC BY, via PubMed Central (PMC8865912). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8865912>. Published caption: "The coronal image of the contrast-enhanced computed tomography scan of the abdomen and pelvis.(A) Thickening of the small bowel mesentery consistent with a mass. (B) Dilated loops of the bowel with air-fluid levels. (C) Fecalization of the small bowel contents. (D) Collapsed loops of the distal small bowel."
 
@@ -7418,7 +7402,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262356905-061: Image: Williamson JM et al. (2012), CC BY, via PubMed Central (PMC3957503). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957503>. Published caption: "Computed tomography showing a 2cm submucosal lesion in the mid body of the stomach"
 
 ## step1-2612271449d38d31-29
-- The distal colon and the rectum are hindgut structures; in the embryo the rectum is the posterior compartment left when the urorectal septum divides the cloaca. Struller et al., Peritoneal innervation: embryology and functional anatomy, Pleura Peritoneum 2017 <https://pubmed.ncbi.nlm.nih.gov/30911646/>
+- The distal colon and the rectum are hindgut structures; in the embryo the rectum is the posterior compartment left when the urorectal septum divides the cloaca. Thomas, 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7155797/>
 - The urorectal septum divides the cloaca into the primary urogenital sinus in front and the rectum behind. <https://pubmed.ncbi.nlm.nih.gov/10504783/>
 - Image from rad1-2612270005409-052: Image: Ramdani A et al. (2020), CC BY, via PubMed Central (PMC7806191). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7806191>. Published caption: "Pelvic computed tomography showing a mass of the right lateral rectal wall (red arrow)"
 
@@ -7564,7 +7548,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261227002808b-046: Image: Pitiakoudis M et al. (2011), CC BY, via PubMed Central (PMC3052194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3052194>. Published caption: "Upright posteroanterior chest radiograph after insufflating air into the stomach. The free subdiaphragmatic air has slightly increased in size bilaterally compared with Figure 1 (white arrows)."
 
 ## step1-261227152136152f-21
-- All the taeniae of the cecum converge on the base of the appendix, so they guide the surgeon to it. A comprehensive study of mesoappendix and arterial pattern of appendix (PMC9278360) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9278360/>
+- All the taeniae of the cecum converge on the base of the appendix, so they guide the surgeon to it. Sumi, 2026 <https://pubmed.ncbi.nlm.nih.gov/42375045/>
 - Image from rad1-26122700353e0-043: Image: Grewal JS et al. (2021), CC BY, via PubMed Central (PMC8343436). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8343436>. Published caption: "Abdominal coronal view CT scan with contrast demonstrating focal hypodense mass within the base of the appendix, which measures 1cm x 1cm. The more distal portions of the appendix are unremarkable. There is no evidence of periappendiceal fat stranding.CT: Computerized tomography"
 
 ## step1-261227152136152f-00
@@ -7716,7 +7700,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122701228ad-098: Image: Zheng G et al. (2017), CC BY, via PubMed Central (PMC5228670). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5228670>. Published caption: "Axial view of FDG-PET/CT: hypermetabolic activity in upper rectum with average SUV of 5.0 and SUVmax of 10.0, 1.6 cm × 2.8 cm × 1.8 cm sizes."
 
 ## step1-26122715213ad641-11
-- Portal tracts of the liver contain a bile duct, a hepatic artery branch and a portal vein branch. Krishna, Microscopic anatomy of the liver, Clin Liver Dis 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6448667/>
+- Portal tracts of the liver contain a bile duct, a hepatic artery branch and a portal vein branch. Crawford, 1998 <https://pubmed.ncbi.nlm.nih.gov/9695993/>
 - Image from rad1-2612270045296-022: Image: Jia C et al. (2013), CC BY, via PubMed Central (PMC3850891). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3850891>. Published caption: "Contrast-enhanced CT axial section of the abdomen showing ahypodense lesion in the right lobe of the liver. The lesion is differentiated from the surrounding hepatic tissue by lower enhancement."
 
 ## step1-26122715213ad641-19
@@ -7732,7 +7716,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148fb2-013: Image: Khan N et al. (2021), CC BY, via PubMed Central (PMC8654092). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654092>. Published caption: "CT of abdomen revealing retroperitoneal lymphadenopathy."
 
 ## step1-26122715213ad641-07
-- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Biliary Anatomy <https://pmc.ncbi.nlm.nih.gov/articles/PMC8354732/>
+- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Hagai H, Configurational anatomy of the pancreas, 2003 <https://pubmed.ncbi.nlm.nih.gov/12918457/>
 - Image from rad1-2612270048fb6-074: Image: Lee JH et al. (2021), CC BY, via PubMed Central (PMC7837973). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837973>. Published caption: "Abdominopelvic computed tomography showing a 4 × 4.5-cm-sized solid enhancing lesion in the periampullary region."
 
 ## step1-26122715213ad641-06
@@ -7748,7 +7732,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270004f09-057: Image: Minutolo V et al. (2013), CC BY, via PubMed Central (PMC3727204). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3727204>. Published caption: "CT abdomen showing the liver mass and hemoperitoneum."
 
 ## step1-26122715213ad641-10
-- All the taeniae of the cecum converge on the base of the appendix, so they guide the surgeon to it. A comprehensive study of mesoappendix and arterial pattern of appendix (PMC9278360) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9278360/>
+- All the taeniae of the cecum converge on the base of the appendix, so they guide the surgeon to it. Sumi, 2026 <https://pubmed.ncbi.nlm.nih.gov/42375045/>
 - Image from rad1-26122700570b5-022: Image: Turki M et al. (2021), CC BY, via PubMed Central (PMC7924967). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924967>. Published caption: "Axial view of a CT of the abdomen and pelvis with oral and intravenous contrast. An 8-cm cecal mass (Transparent blue arrow) with loss of the fat plane between the cecal mass and the anterior lateral right abdominal wall with possible invasion of the wall."
 
 ## step1-26122715213ad641-20
@@ -7760,7 +7744,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122700570b5-050: Image: Gaut D et al. (2018), CC BY, via PubMed Central (PMC5996425). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996425>. Published caption: "Abdominal CT scan on hospital admission revealing a complex lower attenuating 6.0 cm hepatic segment 4A/B lesion with a thick marginal rim, adjacent parenchymal inflammation, and biliary prominence."
 
 ## step1-26122715213ad641-29
-- Secretin is secreted by S cells in the duodenum. StatPearls: Physiology, Secretin <https://pubmed.ncbi.nlm.nih.gov/30725801/>
+- Secretin is secreted by S cells in the duodenum. Peptic ulceration may be a hormonal deficiency disease, 2008 <https://pubmed.ncbi.nlm.nih.gov/18280672/>
 - Image from rad1-2612270021e10-055: Image: Mohtashami A et al. (2022), CC BY, via PubMed Central (PMC8669364). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8669364>. Published caption: "Computed tomography Axial view demonstrating extensive dilatation of proximal duodenum marked by X, between SMA and AAA marked by blue and black arrow respectively."
 
 ## step1-26122715213ad641-08
@@ -8175,7 +8159,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270129fbf-045: Image: Prakash M et al. (2008), CC BY, via PubMed Central (PMC2747442). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747442>. Published caption: "Axial contrast-enhanced CT scan shows a large, lobulated, heterogeneous mass in the left half of the retroperitoneum (arrow) with a fatty component posteriorly (arrowhead)"
 
 ## step1-261227160104997d-08
-- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Li et al., The role of the mesentery in Crohn's disease, Inflamm Bowel Dis 2016 <https://pubmed.ncbi.nlm.nih.gov/27167572/>
+- The mesentery holds nerves, blood vessels and lymphatics as well as fat; its arteries to the jejunum and ileum come from the superior mesenteric artery. Arterial distribution to abdominal digestive organs in human fetuses, 1990 <https://pubmed.ncbi.nlm.nih.gov/2254394/>
 - The superior mesenteric artery supplies the jejunum and ileum. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4263800/>
 - Image from rad1-2612270002330-031: Image: Puri T et al. (2006), CC BY, via PubMed Central (PMC1654154). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1654154>. Published caption: "Contrast enhanced CT (CECT) scan of the abdomen done in November 2004 after 6 cycles of ifosfamide and epirubicin combination chemotherapy showing a 10 × 8 cm sized heterogeneously enhancing mesenteric mass."
 
@@ -8197,7 +8181,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270148433-057: Image: Khan YA et al. (2014), CC BY, via PubMed Central (PMC4090815). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090815>. Published caption: "Figure 1: CT scan abdomen showing dilated fluid filled bowel loops with a heterogeneous mass in the small bowel lumen with spongiform appearance."
 
 ## step1-2612271601b31672-05
-- Portal tracts of the liver contain a bile duct, a hepatic artery branch and a portal vein branch. Krishna, Microscopic anatomy of the liver, Clin Liver Dis 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6448667/>
+- Portal tracts of the liver contain a bile duct, a hepatic artery branch and a portal vein branch. Crawford, 1998 <https://pubmed.ncbi.nlm.nih.gov/9695993/>
 - Image from rad1-2612262037211-025: Image: Weatherall TJ et al. (2015), CC BY, via PubMed Central (PMC4506901). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4506901>. Published caption: "An 8.6 cm right-sided liver mass with associated abscess."
 
 ## step1-2612271601b31672-24
@@ -8356,7 +8340,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262155a7d-036: Image: Luz JH et al. (2017), CC BY, via PubMed Central (PMC5295188). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295188>. Published caption: "Magnetic Resonance before DEB TACE. A 62 year-old male with alcoholic liver cirrhosis and a large HCC in the right hepatic lobe. At magenetic resonance the lesion is hypervascular with its central portion showing some areas of no contrast enhancement suggestive of necrosis"
 
 ## step1-2612271601a73d91-20
-- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Biliary Anatomy <https://pmc.ncbi.nlm.nih.gov/articles/PMC8354732/>
+- The common bile duct runs behind the first part of the duodenum and then behind the head of the pancreas. Hagai H, Configurational anatomy of the pancreas, 2003 <https://pubmed.ncbi.nlm.nih.gov/12918457/>
 - Image from rad1-261226232956d-091: Image: Bauer K et al. (2017), CC BY, via PubMed Central (PMC5554818). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554818>. Published caption: "ERCP with gallbladder and widened bile duct"
 
 ## step1-2612271601a73d91-12

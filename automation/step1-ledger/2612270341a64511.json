@@ -81,9 +81,8 @@
    "fact": "pseudoaneurysm-of-the-thoracic-aorta-38a44e"
   },
   "rad1-26122616158d9-067": {
-   "status": "used",
-   "question": "step1-2612270341a64511-06",
-   "fact": "blood-clot-in-the-iliac-and-femoral-vein-e2e0dc"
+   "status": "failed",
+   "note": "withdrawn step1-2612270341a64511-06: source for the tested fact could not be confirmed"
   }
  }
 }

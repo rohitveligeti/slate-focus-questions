@@ -1191,7 +1191,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 
 ## step1-2612270401c5b2cb-19
 - Hydatid cyst is a parasitic disease caused by the tapeworm Echinococcus granulosus and is rare in the iliofemoral region. Unusual hydatid cysts: cardiac and pelvic-iliofemoral hydatid cyst case reports <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7454634/>
-- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. <https://pmc.ncbi.nlm.nih.gov/articles/PMC145297/>
+- Protoscolices, the larval heads of Echinococcus, bud from the inner germinal layer of a hydatid cyst. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2939407/>
 - Image from rad1-26122617295da-048: Image: Kankilic N et al. (2020), CC BY, via PubMed Central (PMC7454634). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7454634>. Published caption: "MRI image of pelvic iliofemoral hydatid cyst."
 
 ## step1-2612270401c5b2cb-07
@@ -1368,7 +1368,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612270035d77-075: Image: Rex C et al. (2011), CC BY, via PubMed Central (PMC3259103). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3259103>. Published caption: "Postoperative lateral radiograph of 28 year female showing the well formed elbow joint(marked by thin black arrows) with unexcised static HO anteriorly (shown by thick black arrow) at 8 months follow up."
 
 ## step1-2612270422148fb3-11
-- In osteomyelitis, dead bone (sequestrum) forms when the medullary and periosteal blood supplies are cut off, and living new bone (involucrum) wraps around it. Calhoun et al., Osteomyelitis of the Long Bones, 2009 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2884908/>
+- In osteomyelitis, dead bone (sequestrum) forms when the medullary and periosteal blood supplies are cut off, and living new bone (involucrum) wraps around it. Mulualem, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10026118/>
 - Image from rad1-261226201373d-050: Image: Geurts JAP et al. (2021), CC BY, via PubMed Central (PMC7894567). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894567>. Published caption: "Chronic osteomyelitis of the radial bone, showing complete involvement of cortex and intramedullary canal (Cierny IV)"
 
 ## step1-2612270422148fb3-00
@@ -1396,7 +1396,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122615209e0-017: Image: Ostermann RC et al. (2022), CC BY, via PubMed Central (PMC8779502). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8779502>. Published caption: "Plain radiography of the right shoulder with inferior dislocation: the arm is fixed in abduction under the inferior glenoid rim (black arrows), the greater tuberosity is fractured (red arrows)."
 
 ## step1-2612270422e0b1d4-08
-- Anteroposterior compression injuries of the pelvis come from force at the front or back, which rotates the hemipelvis outward and widens the pubic symphysis. Classifications in Brief: Young and Burgess Classification of Pelvic Ring Injuries <https://pmc.ncbi.nlm.nih.gov/articles/PMC4079881>
+- Anteroposterior compression injuries of the pelvis come from force at the front or back, which rotates the hemipelvis outward and widens the pubic symphysis. Hefzy, 2003 <https://pubmed.ncbi.nlm.nih.gov/12649010/>
 - Image from rad1-261226215676c-061: Image: Finnan RP et al. (2008), CC BY, via PubMed Central (PMC2576047). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576047>. Published caption: "Presenting AP pelvis radiograph demonstrating the open-book pelvic fracture with right, nondisplaced superior and inferior rami fractures, symphyseal diastasis of 4 cm and complete disruption of the right sacroiliac joint."
 
 ## step1-2612270422e0b1d4-04
@@ -1748,7 +1748,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122616158d9-001: Image: Curran MG et al. (2021), CC BY, via PubMed Central (PMC7900576). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7900576>. Published caption: "Anterior posterior radiograph of the right leg showing a comminuted midshaft fracture of the tibia with a minimally displaced comminuted fracture of the fibula."
 
 ## step1-2612270449a19e2e-06
-- The flexor digitorum brevis attaches to the medial process of the calcaneal tuberosity, or to the tip of a plantar calcaneal spur when one is present. Kirkpatrick J et al. The plantar calcaneal spur, J Anat 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5442149>
+- The flexor digitorum brevis attaches to the medial process of the calcaneal tuberosity, or to the tip of a plantar calcaneal spur when one is present. Abreu, Plantar calcaneal enthesophytes, 2003 <https://pubmed.ncbi.nlm.nih.gov/12525939/>
 - Image from rad1-26122617150d7-040: Image: Vellingiri K et al. (2020), CC BY, via PubMed Central (PMC7523747). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523747>. Published caption: "Plain radiographs of the right foot lateral view showing comminuted right calcaneum fracture with bone loss."
 
 ## step1-2612270449a19e2e-17
@@ -2335,7 +2335,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-261226182224c-049: Image: Baig MN et al. (2018), CC BY, via PubMed Central (PMC6080731). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080731>. Published caption: "X-ray of the pelvis. Pre-operative X-ray showing hip dysplasia and leg shortening."
 
 ## step1-2612270529324f84-19
-- In Paget disease the osteoclast is the main cell affected, and rapid bone formation then lays down poor-quality, disorganized bone. Paget disease of bone (review, PMC546434) <https://pmc.ncbi.nlm.nih.gov/articles/PMC546434/>
+- In Paget disease the osteoclast is the main cell affected, and rapid bone formation then lays down poor-quality, disorganized bone. Gennari et al., 2019 <https://pubmed.ncbi.nlm.nih.gov/30671590/>
 - Image from rad1-261227000371d-059: Image: Iba K et al. (2010), CC BY, via PubMed Central (PMC2887900). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2887900>. Published caption: "Radiography of patient 2 showed pagetic changes as osteolytic (white arrow) and sclerotic (white arrowhead) changes in the left acetabulum, half of the ilium, and the pubic bone."
 
 ## step1-2612270529324f84-08
@@ -2418,7 +2418,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122621274b9-062: Image: Boavida L et al. (2021), CC BY, via PubMed Central (PMC8439395). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8439395>. Published caption: "Axial MRI demonstrating increased volume and heterogeneity of the adductor, vastus and sartorius muscles (arrows) associated with perifascial edema and multiple areas compatible with muscle infarction.MRI, magnetic resonance imaging"
 
 ## step1-26122705296e4d24-15
-- Ganglia of bone and of soft tissue look the same under the microscope: a cystic space that holds mucoid material and scattered macrophages, without an epithelial lining. Fine needle aspiration cytology of intraosseous ganglion: a case report <https://pubmed.ncbi.nlm.nih.gov/18702363/>
+- Ganglia of bone and of soft tissue look the same under the microscope: a cystic space that holds mucoid material and scattered macrophages, without an epithelial lining. Sakamoto, Intraosseous ganglia: 17 cases, 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3697270/>
 - Intraosseous ganglia are usually a cystic space without epithelial lining, often filled with gelatinous, mucoid material. <https://pubmed.ncbi.nlm.nih.gov/7102899/>
 - Image from rad1-2612270013f13-095: Image: Azzopardi EA et al. (2009), CC BY, via PubMed Central (PMC2649054). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649054>. Published caption: "MRI appearance of thenar eminence ganglion."
 
@@ -2659,7 +2659,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262125a3b-041: Image: Popat R et al. (2020), CC BY, via PubMed Central (PMC7686009). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686009>. Published caption: "Sourcil (Tönnis) angle. The right hip (green angle) represents normal Sourcil angle, whereas the left hip (red angle) represents increased Sourcil angle. Lateral translation of the femoral head is clearly visible in keeping with hip dysplasia"
 
 ## step1-2612271319f05130-22
-- The annular ligament is a primary stabilizer that holds the radial head against the radial notch of the ulna during forearm rotation. The annular ligament-revisited (PubMed) <https://pubmed.ncbi.nlm.nih.gov/28993111/>
+- The annular ligament is a primary stabilizer that holds the radial head against the radial notch of the ulna during forearm rotation. Hayami, 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5697087/>
 - Image from rad1-261226215690a-017: Image: Miyahara LK et al. (2022), CC BY, via PubMed Central (PMC8993176). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993176>. Published caption: "A 44-year-old man who had fallen from an overhead duct onto his right forearm, evolving to pain and deformity. Anteroposterior X-ray of the right elbow showing a Bado type III Monteggia fracture-dislocation, characterized by a fracture in the proximal third of the ulna with lateral dislocation of the radial head (thick arrow). Note also the trace fracture in the medial epicondyle (thin arrow), due to avulsion."
 
 ## step1-2612271319f05130-16
@@ -2671,7 +2671,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-dx-031: Image: Sethuraman SA et al. (2022), CC BY, via PubMed Central (PMC8762863). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8762863>. Published caption: "Anteroposterior radiograph of left foot demonstrating “fleck” sign pathognomonic for Lisfranc joint disruption"
 
 ## step1-2612271319f05130-11
-- The elbow is a hinge joint, as are the knee, the interphalangeal joints and the ankle. StatPearls chapter on joints (PubMed 30085509) <https://pubmed.ncbi.nlm.nih.gov/30085509/>
+- The elbow is a hinge joint, as are the knee, the interphalangeal joints and the ankle. Keefe, 2004 <https://pubmed.ncbi.nlm.nih.gov/15474232/>
 - Image from rad1-26122616178d9-063: Image: Khan SK et al. (2008), CC BY, via PubMed Central (PMC2409352). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2409352>. Published caption: "Anteroposterior view showing pure lateral elbow dislocation."
 
 ## step1-2612271319f05130-20
@@ -3051,10 +3051,6 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - In the spiral groove of the humerus, the radial nerve lies close to the profunda (deep) brachii artery and vein. Ultrasound anatomy of the radial nerve in the distal upper arm <https://pubmed.ncbi.nlm.nih.gov/17543816/>
 - Image from rad1-2612261625c75-049: Image: Leenknegt B et al. (2019), CC BY, via PubMed Central (PMC6337048). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6337048>. Published caption: "X-ray of the humerus: Fracture of the proximal humeral diaphysis (arrow) with a hazy appearance and a wide transition zone."
 
-## step1-2612271352b13410-06
-- Necrotic lesions of the femoral head show trabecular bone with empty lacunae and debris of marrow cells. Pathology of femoral head collapse following transtrochanteric rotational osteotomy for osteonecrosis (2000) <https://pubmed.ncbi.nlm.nih.gov/11011665/>
-- Image from rad1-2612262003b9f-043: Image: Wood TJ et al. (2016), CC BY, via PubMed Central (PMC4858445). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4858445>. Published caption: "Coronal T2-weighted magnetic resonance imaging of both hips showing collapse of the left femoral head, and a focal area of osteonecrosis in the right femoral head."
-
 ## step1-2612271352b13410-02
 - Two perforators run within 5 mm of the medial femoral shaft. Risk of arterial injury during hip internal fixation (PubMed 31596820) <https://pubmed.ncbi.nlm.nih.gov/31596820/>
 - Image from rad1-2612262009a3c-012: Image: Tsakotos GA et al. (2010), CC BY, via PubMed Central (PMC2917441). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2917441>. Published caption: "Initial post traumatic anteroposterior X-ray of the femur. Hip dysplasia with severe arthritis is recognized. An oblique mid shaft fracture is revealed"
@@ -3198,7 +3194,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262124a08-046: Image: Iwakura T et al. (2013), CC BY, via PubMed Central (PMC3671522). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3671522>. Published caption: "Radiograph showing an unstable trochanteric fracture of the right femur classified as 31-A2.2 according to the Orthopaedic Trauma Association classification."
 
 ## step1-2612271422088fe7-17
-- The flexor digitorum brevis attaches to the medial process of the calcaneal tuberosity, or to the tip of a plantar calcaneal spur when one is present. Kirkpatrick J et al. The plantar calcaneal spur, J Anat 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5442149>
+- The flexor digitorum brevis attaches to the medial process of the calcaneal tuberosity, or to the tip of a plantar calcaneal spur when one is present. Abreu, Plantar calcaneal enthesophytes, 2003 <https://pubmed.ncbi.nlm.nih.gov/12525939/>
 - Image from rad1-2612270048fb6-059: Image: Fathinul F et al. (2010), CC BY, via PubMed Central (PMC3097771). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097771>. Published caption: "Lateral view of the right ankle shows a small lucent lesion within the calcaneum (arrow). [Image courtesy of Prince Court Medical Centre, Kuala Lumpur, Malaysia ]."
 
 ## step1-2612271422088fe7-24
@@ -3256,7 +3252,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-26122617295da-031: Image: Rahman S et al. (2021), CC BY, via PubMed Central (PMC8053230). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053230>. Published caption: "Chest X-ray revealed a non-displaced fracture of her left clavicle"
 
 ## step1-26122714226ec32b-19
-- The flexor digitorum brevis attaches to the medial process of the calcaneal tuberosity, or to the tip of a plantar calcaneal spur when one is present. Kirkpatrick J et al. The plantar calcaneal spur, J Anat 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5442149>
+- The flexor digitorum brevis attaches to the medial process of the calcaneal tuberosity, or to the tip of a plantar calcaneal spur when one is present. Abreu, Plantar calcaneal enthesophytes, 2003 <https://pubmed.ncbi.nlm.nih.gov/12525939/>
 - Image from rad1-2612270013f13-012: Image: Khal AA et al. (2021), CC BY, via PubMed Central (PMC8699836). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699836>. Published caption: "Plain radiography, lateral projection. Lytic calcaneus lesion (arrow). Small central sclerotic focus (arrowhead)-“Cockade sign” [14]."
 
 ## step1-26122714226ec32b-05
@@ -3681,7 +3677,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262157df4-030: Image: Lidder S et al. (2009), CC BY, via PubMed Central (PMC2767143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2767143>. Published caption: "A radiograph of the right lateral hip showing the dislocated right Exeter total hip replacement, with the prosthetic femoral head articulating freely within a neoacetabulum."
 
 ## step1-261227152181af1c-04
-- At L4 to L5 the femoral nerve lies within the psoas major in most people, so blood or fluid in the iliopsoas can irritate it and send pain to the front of the thigh. Lumbar plexus and psoas major muscle: not always as expected, Reg Anesth Pain Med 2008 <https://pubmed.ncbi.nlm.nih.gov/18299090/>
+- At L4 to L5 the femoral nerve lies within the psoas major in most people, so blood or fluid in the iliopsoas can irritate it and send pain to the front of the thigh. Nusselder, 1990 <https://pubmed.ncbi.nlm.nih.gov/2336120/>
 - An iliopsoas hematoma causes groin and flank pain that spreads to the front of the thigh. <https://pubmed.ncbi.nlm.nih.gov/2336120/>
 - Image from rad1-26122700570b5-095: Image: Keikhaei B et al. (2011), CC BY, via PubMed Central (PMC3224508). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224508>. Published caption: "MRI scan shows a large hyper signal mass in the right iliopsoas muscle"
 
